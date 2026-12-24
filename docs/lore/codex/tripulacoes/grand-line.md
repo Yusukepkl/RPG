@@ -227,7 +227,7 @@
 ## TR-196 — Matilha Sombrios #196
 `capitão: Orlan Vesp. · mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: S · poder: 74 · membros: 7 · recompensa: 185000000 · coleção: LIVING_CREWS_600`
 **História:** Orlan Vesp saiu da guilda com rastreadores depois que o mestre vendeu a trilha das cavernas a um colecionador de mapas. O bando é médio e anda a trilha de memória. Querem a trilha das cavernas livre para quem precisa da presa do dia.
-**memberHistory 1 › detail:** Mirella redesenhou a trilha em couro, porque o mapa de papel já tinha ido para a vitrine do comprador.
+**memberHistory 1 › detail:** Mirella marcou a entrada falsa da caverna com ossos de presa, porque o colecionador já tinha posto guarda na boca verdadeira.
 **memberHistory 2 › detail:** Talia enfrentou o guarda posto na boca da caverna, motivo pelo qual os rastreadores voltaram a entrar sem pagar pedágio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":195,"id":"cr-196","code":"TR-196","name":"Matilha Sombrios #196","origin":"Original","captain":"Orlan Vesp.","sea":"Grand Line","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"S","power":74,"members":7,"bounty":185000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 74 (S).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -445,7 +445,7 @@
 `capitão: Dante Brut. · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · tier: B · poder: 56 · membros: 13 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
 **História:** Dante Brut deixou uma serra de respiração com discípulos depois que os mestres passaram a cobrar o treino em pele de presa rara. O grupo numeroso treina o fôlego sem troféu na parede. Querem a aula aberta a quem não tem presa para entregar.
 **memberHistory 1 › detail:** Zara escondeu os alunos que não tinham pele para pagar, porque o mestre já tinha mandado expulsá-los.
-**memberHistory 2 › detail:** Dario enfrentou o porteiro da serra para tirar os alunos sem troféu, já que sem essa briga eles ficariam na encosta.
+**memberHistory 2 › detail:** Dario deixou peles de peixe seco no gancho do portão, porque o porteiro só contava troféu e os alunos sem presa rara passaram enquanto ele conferia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":381,"id":"cr-382","code":"TR-382","name":"Grimório de Prata #382","origin":"Original","captain":"Dante Brut.","sea":"Grand Line","culture":"Serras da Respiração (Demon Slayer)","tier":"B","power":56,"members":13,"bounty":140000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-388 — Lâminas Sombrios #388
@@ -564,7 +564,7 @@
 `capitão: Nora Renz. · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · tier: B · poder: 56 · membros: 7 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
 **História:** Nora Renz deixou uma fortaleza de ferro negro com ferreiros depois que o senhor passou a cobrar a armadura em dias de trabalho na mina. O bando é médio e forja placa sem cobrar mina. Querem ferro no peito de quem guarda o muro, sem dívida de picareta.
 **memberHistory 1 › detail:** Mirella tirou as placas inacabadas do arsenal, porque sem elas os fugitivos não teriam com que se cobrir.
-**memberHistory 2 › detail:** Haru segurou o portão da oficina enquanto os ferreiros embarcavam, já que a guarda já descia a rampa.
+**memberHistory 2 › detail:** Haru afundou o batel da guarda no canal da mina, já que sem barco a ronda não alcançaria os ferreiros no cais.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":483,"id":"cr-484","code":"TR-484","name":"Bando Sombrios #484","origin":"Original","captain":"Nora Renz.","sea":"Grand Line","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"B","power":56,"members":7,"bounty":140000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-490 — Piratas do Vento #490
@@ -585,7 +585,7 @@
 `capitão: Dante Brut. · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: S · poder: 74 · membros: 13 · recompensa: 185000000 · coleção: LIVING_CREWS_600`
 **História:** Dante Brut acolheu despertos de um atol depois que a milícia passou a marcar com ferro quente quem mudava de forma. O grupo numeroso trata a queimadura no convés. Querem o fim da marca a ferro, não só o fim da caçada.
 **memberHistory 1 › detail:** Zara escondeu os marcados no porão e tratou as queimaduras, porque a milícia já vasculhava as casas atrás deles.
-**memberHistory 2 › detail:** Dario afastou a lancha da milícia com o bote, motivo pelo qual os marcados subiram a bordo sem nova ferida.
+**memberHistory 2 › detail:** Dario apagou as tochas do cais e cobriu os marcados com lona de peixe, motivo pelo qual a lancha passou ao largo sem ver as queimaduras.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":501,"id":"cr-502","code":"TR-502","name":"Grimório do Norte #502","origin":"Original","captain":"Dante Brut.","sea":"Grand Line","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"S","power":74,"members":13,"bounty":185000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 74 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-508 — Lâminas do Sino #508
@@ -641,7 +641,7 @@
 `capitão: Hector Livi. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: B · poder: 54 · membros: 13 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
 **História:** Hector Livi reuniu copistas depois que o reino passou a cobrar o empréstimo de grimório em hora de trabalho na mina. O grupo numeroso empresta cópia sem mandar ninguém à mina. Querem o livro fora da dívida de picareta do reino.
 **memberHistory 1 › detail:** Zara copiou os grimórios mais pedidos, porque os originais já estavam trancados até o pagamento em hora de mina.
-**memberHistory 2 › detail:** Orlan levou as cópias ao cais, motivo pelo qual o povo deixou de pedir livro ao reino.
+**memberHistory 2 › detail:** Orlan trancou a picareta do cobrador no porão do navio, motivo pelo qual o reino não pôde mandar o leitor à mina naquela manhã.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":549,"id":"cr-550","code":"TR-550","name":"Piratas do Norte #550","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"B","power":54,"members":13,"bounty":135000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 54 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-556 — Matilha do Sino #556
@@ -662,14 +662,14 @@
 `capitão: Ayla Zara. · mar: Grand Line · cultura: Corsários (One Piece) · tier: A · poder: 72 · membros: 7 · recompensa: 180000000 · coleção: LIVING_CREWS_600`
 **História:** Ayla Zara juntou mercadores miúdos depois que o consórcio passou a cobrar o frete em filho de marinheiro como garantia. O bando é médio e escolta carga sem tomar criança. Querem o frete pago em moeda, não em filho.
 **memberHistory 1 › detail:** Mirella tirou as crianças do depósito de garantia, porque a lista de troca já estava na mesa do consórcio.
-**memberHistory 2 › detail:** Dante levou as crianças de volta às famílias, motivo pelo qual o consórcio perdeu a garantia do frete.
+**memberHistory 2 › detail:** Dante cortou a corrente do depósito e jogou a chave no canal, já que o consórcio não poderia usar as crianças como penhor do frete.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":567,"id":"cr-568","code":"TR-568","name":"Lâminas da Névoa #568","origin":"Original","captain":"Ayla Zara.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"A","power":72,"members":7,"bounty":180000000,"clock":3,"maxClock":5,"status":"Ativa no Grand Line · Poder 72 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-574 — Bando de Prata #574
 `capitão: Haru Gide. · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · tier: S · poder: 78 · membros: 13 · recompensa: 195000000 · coleção: LIVING_CREWS_600`
-**História:** Haru Gide deixou uma serra de respiração depois que os mestres passaram a cobrar o treino em noite de caça sem lua. O grupo numeroso treina o fôlego de dia, no convés. Querem a aula fora da caçada noturna da serra.
-**memberHistory 1 › detail:** Zara tirou os alunos da lista de caça noturna, porque os mestres já tinham separado as presas daquela noite.
-**memberHistory 2 › detail:** Nora apagou as tochas da trilha de caça e guiou os alunos pela encosta baixa, já que a mata escura era o preço cobrado pelo treino.
+**História:** Haru Gide reuniu discípulos de uma serra depois que os mestres passaram a vender o direito de respirar fundo só a quem entregasse o próprio irmão como refém de treino. O grupo numeroso pratica o fôlego no convés, longe do altar da serra. Querem aula em que ninguém precise deixar parente preso para aprender.
+**memberHistory 1 › detail:** Zara tirou os irmãos da lista de refém, porque os mestres já tinham separado quem ficaria preso no altar.
+**memberHistory 2 › detail:** Nora cortou a corda do altar e levou os reféns pela trilha baixa, já que o treino só começava depois que o parente ficava preso.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":573,"id":"cr-574","code":"TR-574","name":"Bando de Prata #574","origin":"Original","captain":"Haru Gide.","sea":"Grand Line","culture":"Serras da Respiração (Demon Slayer)","tier":"S","power":78,"members":13,"bounty":195000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 78 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-580 — Piratas Sombrios #580
