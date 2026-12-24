@@ -248,7 +248,7 @@
 ## TR-216 — Matilha da Névoa #216
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
 **História:** Três despertos se escondem na névoa de um atol e vivem de pesca e recado. Orlan Vesp foi expulso da vila quando o dom apareceu e agora protege quem a praia recusou. Querem um recife onde ninguém meça o corpo alheio como crime.
-**memberHistory 1 › detail:** Mirella chegou ferida depois de ser caçada na areia, e ficou porque Orlan escondeu o bote dela sem perguntar o dom.
+**memberHistory 1 › detail:** Mirella pediu lugar depois que a vila queimou o barco do pai por causa do dom dela, e ficou porque Orlan lhe deu um beliche e um turno de vigia.
 **memberHistory 2 › detail:** Talia saiu quando Orlan aceitou caçar um menino cujo dom ainda nem tinha nome, pois ela tinha um sobrinho escondido no mesmo atol.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":215,"id":"cr-216","code":"TR-216","name":"Matilha da Névoa #216","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -283,7 +283,7 @@
 ## TR-246 — Matilha do Norte #246
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 9 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
 **História:** Kenji Kael tomou a boca de uma enseada de gelo depois que caçadores da vila levaram as armadilhas do grupo. Quem cruza o canal estreito deixa carne salgada ou lenha, e o barco só segue quando o pagamento chega. Querem um celeiro próprio antes que a geada parta as redes.
-**memberHistory 1 › detail:** Zara entrou trazendo peles e a rota de uma enseada escondida, e ficou porque Kenji a tratou como imediata.
+**memberHistory 1 › detail:** Zara pediu vaga depois que o caçador da vila tomou as armadilhas dela no gelo, e ficou porque Kenji lhe devolveu o trenó e um lugar na primeira guarda.
 **memberHistory 2 › detail:** Ayla saiu quando Kenji mandou furar o trenó de um caçador que recusou o pedágio, pois o pai dela ainda cruzava o gelo naquele trenó.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":245,"id":"cr-246","code":"TR-246","name":"Matilha do Norte #246","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":9,"bounty":135000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -303,7 +303,7 @@
 
 ## TR-264 — Bando da Névoa #264
 `capitão: Nora Renz. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 30 · membros: 3 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
-**História:** Um trio navega quando a névoa fecha o porto e some antes da ronda acordar. Nora Renz aprendeu o ofício com contrabandistas de rum e agora quer uma rota só dela. Querem ouro miúdo e silêncio de taverna.
+**História:** Nora Renz comprou um bote de pesca e passou a levar carta lacrada entre tavernas quando a maré baixa fecha o porto. O trio cobra em moeda miúda e recusa carga que venha com lacre da alfândega. Querem um cais próprio e o direito de escolher o recado.
 **memberHistory 1 › detail:** Mirella trouxe um barril de rum marcado pela alfândega e pediu esconderijo, e ficou porque Nora furou o lacre e partilhou o gole sem cobrar frete.
 **memberHistory 2 › detail:** Haru deixou o trio ao ver Nora usar o barco de núpcias da irmã como isca da ronda, e ele não quis que a festa virasse armadilha.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":263,"id":"cr-264","code":"TR-264","name":"Bando da Névoa #264","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":30,"members":3,"bounty":75000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -443,7 +443,7 @@
 
 ## TR-384 — Bando da Cinza #384
 `capitão: Nora Renz. · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Três despertos rondam a cinza de um atol e vivem de pesca miúda e recado. Nora Renz foi expulsa da vila quando o dom apareceu e agora protege quem a praia recusou. Buscam um recife onde ninguém meça o corpo alheio como crime.
+**História:** Nora Renz juntou dois despertos que um incêndio deixou sem casa e passou a pescar de noite, longe do cais onde o dom ainda vira denúncia. O trio troca peixe por pano e esconde quem chega com marca de caçada. Querem um atol onde a criança com dom cresça sem medo do registro.
 **memberHistory 1 › detail:** Mirella chegou com as mãos queimadas depois que a vila tentou marcar o dom dela a ferro, e ficou porque Nora a escondeu no porão.
 **memberHistory 2 › detail:** Haru saiu quando o grupo falou em invadir o arquivo onde a irmã dele ainda figurava como desaparecida, pois ele temia que o ataque apagasse a chance de tirá-la da lista.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":383,"id":"cr-384","code":"TR-384","name":"Bando da Cinza #384","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -473,7 +473,7 @@
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
 **História:** Três duelistas cortam cabo na névoa e somem antes do tiro da ronda. Ayla Zara perdeu o nome numa rixa de cais e agora vive do temor miúdo das canecas. Buscam cartaz próprio e um beco onde a patrulha hesite em entrar.
 **memberHistory 1 › detail:** Mirella pediu teto depois que um cobrador pintou a porta da tia, e ficou porque Ayla raspou a tinta e enfrentou o homem na rua.
-**memberHistory 2 › detail:** Dante largou o convés quando Ayla topou cortar a mão de um devedor, e ele tinha jurado nunca mais servir a cobrador de carne.
+**memberHistory 2 › detail:** Dante largou o convés quando Ayla aceitou duelar pelo ouro de um agiota, e ele tinha jurado à mãe nunca lutar por quem cobra juro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":407,"id":"cr-408","code":"TR-408","name":"Lâminas da Névoa #408","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-414 — Bando de Prata #414
@@ -514,7 +514,7 @@
 ## TR-444 — Bando do Sino #444
 `capitão: Nora Renz. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 3 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
 **História:** Nora Renz arrematou um casco rachado e passou a cobrar nas mesas quem some com a conta do rum. O trio deixa um nó vermelho na porta de quem atrasa, e volta na noite seguinte se o nó continuar lá. Querem fama de cais e um convés que aguente a primeira tempestade.
-**memberHistory 1 › detail:** Mirella entrou para recuperar o estojo de costura da mãe, leiloado no pátio, e ficou porque Nora achou o lote certo.
+**memberHistory 1 › detail:** Mirella entrou para achar a tesoura da mãe, penhorada numa taverna, e ficou porque Nora resgatou a peça e lhe deu o primeiro corte no pano do trio.
 **memberHistory 2 › detail:** Haru largou o trio depois de se recusar a soar o sino enquanto uma barca de enterro cruzava o cais, e Nora chamou isso de fraqueza.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":443,"id":"cr-444","code":"TR-444","name":"Bando do Sino #444","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":3,"bounty":105000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -563,15 +563,15 @@
 ## TR-486 — Matilha do Norte #486
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 9 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
 **História:** Kenji Kael juntou famílias expulsas pela geada e passou a guardar o canal com redes esticadas entre as pedras. Quem cruza deixa peixe ou lenha, e o grupo devolve o barco quando o pagamento chega. Buscam um teto de madeira e vela içada sem pedir licença.
-**memberHistory 1 › detail:** Zara chegou com peles e a rota de uma enseada escondida, e ficou porque Kenji a tratou como imediata do leme.
+**memberHistory 1 › detail:** Zara pediu vaga depois que a geada partiu o trenó dela e a deixou sem carga, e ficou porque Kenji lhe deu um trenó emprestado e o turno da manhã.
 **memberHistory 2 › detail:** Ayla deixou o convés quando Kenji mandou queimar o celeiro que não pagou, pois a irmã dela guardava o grão da vila.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":485,"id":"cr-486","code":"TR-486","name":"Matilha do Norte #486","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":9,"bounty":105000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-492 — Grimório do Sino #492
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
 **História:** Sora Yuri veio do leilão com um casco partido e passou a cobrar silêncio de quem deve nas mesas do cais. O trio deixa um recado dobrado debaixo da caneca e volta se a dívida continuar aberta. Querem um lugar na mesa dos capitães e um nome que ninguém ouse riscar.
-**memberHistory 1 › detail:** Mirella pediu o baú da mãe, leiloado junto com o barco da família, e ficou porque Sora achou o lote certo no pátio.
-**memberHistory 2 › detail:** Hector largou o trio depois de se recusar a soar o sino numa noite de procissão, e Sora chamou isso de medo de praça.
+**memberHistory 1 › detail:** Mirella chegou com a panela vazia depois que o penhor levou o livro de receitas da mãe, e ficou porque Sora resgatou o livro e lhe deu o primeiro caldo do convés.
+**memberHistory 2 › detail:** Hector saiu quando Sora mandou cobrar o coveiro no dia em que ele enterrou a própria mãe, e ele não quis bater na porta de quem ainda vestia luto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":491,"id":"cr-492","code":"TR-492","name":"Grimório do Sino #492","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-498 — Lâminas de Sal #498
@@ -591,13 +591,13 @@
 ## TR-510 — Piratas de Prata #510
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 9 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
 **História:** Corsários de casaco claro ainda medem cada abordagem pelo tamanho da escolta. Hector Livi desertou de um mercante e juntou gente de cabotagem. Buscam prata miúda e um estreito onde a ronda hesite em entrar.
-**memberHistory 1 › detail:** Zara chegou com a chave de um depósito de cordame, e ficou porque Hector dividiu o primeiro lote por igual no convés.
+**memberHistory 1 › detail:** Zara pediu lugar depois que o depósito a dispensou sem a chave do cadeado, e ficou porque Hector lhe deu a chave reserva e o primeiro turno no porão.
 **memberHistory 2 › detail:** Orlan deixou o grupo quando Hector mandou cortar a corda do poço de uma viúva, pois a aldeia dele ainda tirava água daquele poço.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":509,"id":"cr-510","code":"TR-510","name":"Piratas de Prata #510","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":9,"bounty":60000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-516 — Matilha Sombrios #516
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: D · poder: 30 · membros: 3 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
-**História:** Três lutadores de templo cobram pedágio de ki a quem quer treinar no cais escuro. Orlan Vesp foi barrado no torneio por não ter padrinho e agora mede força longe da arena. Buscam um ringue móvel e um nome que o templo não ignore.
+**História:** Orlan Vesp saiu do templo depois que o mestre vendeu a vaga do torneio a um aluno com padrinho rico. O trio treina no convés e cobra aula de quem quer firmar o fôlego sem pagar dízimo. Querem um pátio próprio e um nome que o templo ainda precise respeitar.
 **memberHistory 1 › detail:** Mirella pediu treino depois que um guarda do templo partiu o bastão de prática dela, e ficou porque Orlan lhe emprestou outro sem taxa.
 **memberHistory 2 › detail:** Talia largou o trio quando Orlan tomou o cesto de ervas de uma parteira, e ela tinha prometido à avó nunca tirar remédio de quem ia a um parto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":515,"id":"cr-516","code":"TR-516","name":"Matilha Sombrios #516","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"D","power":30,"members":3,"bounty":75000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -654,7 +654,7 @@
 ## TR-564 — Bando Sombrios #564
 `capitão: Nora Renz. · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: C · poder: 36 · membros: 3 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
 **História:** Três despertos de porão escuro escondem o barco quando a caçada aperta. Nora Renz foi mandada embora da vila no dia em que o dom surgiu e agora acolhe quem a praia rejeitou. Buscam um recife onde o corpo alheio não seja tratado como crime.
-**memberHistory 1 › detail:** Mirella chegou com o ombro aberto depois da caçada na maré baixa, e ficou porque Nora escondeu o bote dela sem perguntar o dom.
+**memberHistory 1 › detail:** Mirella pediu boleia depois que a caçada fechou a pensão onde ela dormia, e ficou porque Nora lhe deu um canto no porão e um turno de vigia.
 **memberHistory 2 › detail:** Haru saiu quando Nora planejou queimar a cabana do registro, pois a irmã dele ainda esperava sair da lista por petição.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":563,"id":"cr-564","code":"TR-564","name":"Bando Sombrios #564","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"C","power":36,"members":3,"bounty":90000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -688,7 +688,7 @@
 
 ## TR-594 — Bando de Sal #594
 `capitão: Haru Gide. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 9 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Um bando de salina ainda escolhe presa pelo tamanho da escolta e vive do sal que o mangue rende. Haru Gide era mestre de balsa e agora escolta o que o fisco não tomou. Buscam mercado aberto e um cais sem cobrador.
+**História:** Haru Gide perdeu a balsa quando o fisco tomou o mangue da família e passou a secar o sal que ainda resta nas poças altas. O bando numeroso troca o cristal por farinha nas vilas de dentro. Querem um comprador que pague o peso sem o selo do cobrador.
 **memberHistory 1 › detail:** Zara pediu vaga porque o fiscal tomou a vara da balsa do irmão, e ficou quando Haru recomprou a vara no mesmo dia.
 **memberHistory 2 › detail:** Nora saiu ao ver o grupo cobrar da feira o dobro pelo sal grosso, e ela não quis que a mãe pagasse aquele preço no caldo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":593,"id":"cr-594","code":"TR-594","name":"Bando de Sal #594","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":9,"bounty":60000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
