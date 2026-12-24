@@ -5325,303 +5325,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-protetor-vigoroso — Protetor Vigoroso
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Escolta peregrinos exaustos nas trilhas geladas da encosta, carregando água morna e suprimentos de reserva.
+**Aparência:** Homem corpulento de capa de lã branca manchada de lama, escudo largo às costas e barba curta coberta de geada.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Calorosa e constante, chama quem perde o fôlego pelo primeiro nome e nunca apressa o passo. Estende o cantil ainda destampado.
 **Fonte:** lor/set3/03MT060
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Respira pelo nariz e apoia no meu ombro. A curva do vento acaba logo depois daquelas pedras."
 
 ## RUN-CRT-faiscologa-avoada — Faiscóloga Avoada
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Estudiosa atrapalhada que mede a luz de pedras caídas do céu e esquece onde deixou a própria bolsa.
+**Aparência:** Jovem de óculos redondos tortos, manto azul cheio de bolsos estufados e mãos sempre sujas de pó brilhante.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Acelerada e cheia de desvios, muda de assunto no meio da frase quando vê um reflexo novo. Limpa as lentes na manga.
 **Fonte:** lor/set3/03MT062
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Espera, não mexe nesse caco! Ele estava piscando mais rápido antes de você fazer sombra em cima dele."
 
 ## RUN-CRT-sonhaluna — Sonhaluna
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Vigia dos caminhos altos que guia rebanhos e viajantes perdidos durante as noites sem nuvem.
+**Aparência:** Mulher esguia de túnica prateada sob um xale grosso, cabelo longo preso com fios de cobre e lanterna apagada na cintura.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Baixa e cadenciada, fala como quem conta os passos no escuro para não acordar a aldeia. Aponta o cume com o queixo.
 **Fonte:** lor/set3/03MT063
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Quando a lua bate naquela laje, o atalho aparece. Se você correr, perde a trilha antes da meia-noite."
 
 ## RUN-CRT-ibex-de-cristal — Íbex de Cristal
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Besta arisca das escarpas altas cujos chifres claros refletem a luz da manhã e orientam escaladores.
+**Aparência:** Cabra selvagem de patas finas, pelagem acinzentada e chifres translúcidos que brilham como quartzo molhado.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Não fala; responde com um bufo agudo e o estalo seco dos cascos quando alguém pisa perto demais. Inclina os chifres para a luz.
 **Fonte:** lor/set3/03MT067
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "(Solta um assobio curto pelas narinas, raspa o casco na rocha e salta para uma saliência fora de alcance.)"
 
 ## RUN-CRT-viajante-tyari — Viajante Tyari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Escalador determinado que sobe a montanha levando cartas, promessas e dúvidas de quem ficou nas aldeias.
+**Aparência:** Jovem de casaco acolchoado remendado, mochila abarrotada de cordas, cajado de madeira clara e expressão atenta.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Franca e cheia de curiosidade, faz perguntas simples sobre quem encontra na estrada. Ajusta a alça da mochila nos ombros.
 **Fonte:** lor/set3/03MT071
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Todo mundo diz que lá em cima o ar acaba, mas ninguém volta sem mudar o jeito de olhar o mar."
 
 ## RUN-CRT-lunari-portadora-do-anoitecer — Lunari Portadora do Anoitecer
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Batedora noturna da Ordem Lunari que abre passagem segura para irmãos escondidos nas aldeias Rakkor.
+**Aparência:** Guerreira de capuz escuro com borda prateada, duas lâminas curvas nas costas e botas macias que não rangem na pedra.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Contida e direta, mede cada palavra como se houvesse patrulha atrás da parede. Acomoda o capuz antes de sair da sombra.
 **Fonte:** lor/set3/03MT073
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Apague essa tocha antes do portão. Quem anda sob o sol já sabe demais sobre os nossos caminhos."
 
 ## RUN-CRT-sacerdotisa-lunari — Sacerdotisa Lunari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Guardiã dos ritos noturnos que recolhe ervas de altitude e cuida de feridos longe dos olhos Solari.
+**Aparência:** Mulher serena de vestes azul-noite, crescente de prata fina na testa e cesta de vime coberta por pano escuro.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Suave e firme, consola sem prometer milagres e lembra o valor do silêncio. Desata um saquinho de folhas secas.
 **Fonte:** lor/set3/03MT075
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "A lua não pede gritos nem fogueiras. Beba o chá devagar e deixe a febre baixar antes do amanhecer."
 
 ## RUN-CRT-vidente-da-montanha — Vidente da Montanha
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: missing translation).
+**Papel:** Velho leitor de nuvens e ventos que avisa os pastores quando uma nevasca vai fechar o passo.
+**Aparência:** Idoso de barba comprida trançada, manto marrom remendado, cajado torto e olhos quase fechados pelo clarão da neve.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Lenta e seca, raramente repete um aviso e deixa quem duvida aprender no frio. Ergue um dedo molhado para testar a brisa.
 **Fonte:** lor/set3/03MT076
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "O vento virou para o sul com cheiro de granizo. Quem quiser subir hoje vai jantar neve pura."
 
 ## RUN-CRT-pestinha-estelar — Pestinha Estelar
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Criaturinha travessa dos penhascos que rouba fivelas brilhantes das mochilas e troca por pedrinhas luminosas.
+**Aparência:** Bichinho pequeno de orelhas compridas, pelo roxo salpicado de pontos claros e sorriso miúdo cheio de dentes pontudos.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Aguda e saltitante, ri baixinho antes de sumir atrás de uma pedra. Sacode uma moeda roubada entre as patinhas.
 **Fonte:** lor/set3/03MT079
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Você deixou isso cair no caminho! Agora é meu, mas pode ficar com essa pedra que brilha no escuro."
 
 ## RUN-CRT-guardiao-da-nascente — Guardião da Nascente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Zelador das fontes termais da encosta que mantém a água limpa e cobra respeito de quem se banha ali.
+**Aparência:** Homem de meia-idade com túnica úmida arregaçada, colar de seixos lisos e vareta de madeira usada para medir a temperatura.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Tranquila mas inflexível, repreende barulho como quem protege um doente. Afunda a vareta na borda fumegante.
 **Fonte:** lor/set3/03MT080
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Tire as botas sujas antes de chegar perto da bica. Essa água esquenta metade da aldeia no inverno."
 
 ## RUN-CRT-peregrinos-da-montanha — Peregrinos da Montanha
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Grupo de moradores e forasteiros que sobem juntos em fila lenta, dividindo cobertores, sopa rala e coragem.
+**Aparência:** Viajantes de idades variadas com capas gastas, cajados improvisados e rosários de pedra pendurados no pulso.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Alternada entre ofegos e conversas baixas, cheia de incentivo mútuo nos trechos íngremes. Passam uma tigela quente de mão em mão.
 **Fonte:** lor/set3/03MT081
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Se alguém travar na subida, a gente para dez minutos. Ninguém aqui precisa virar estátua de gelo por pressa."
 
 ## RUN-CRT-artista-sonhadora — Artista Sonhadora
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Pintora de muros e estandartes que mistura pó de pedra e tinta mineral para registrar constelações.
+**Aparência:** Moça de avental manchado de ocre e índigo, cabelo preso com dois pincéis e dedos sempre marcados de azul.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Leve e distraída, descreve pessoas pela cor que elas lembram sob a luz do fim de tarde. Limpa o pincel na borda do pote.
 **Fonte:** lor/set3/03MT086
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Fica parado só um instante com o rosto virado para o sol. Esse tom de cobre não dura cinco minutos."
 
 ## RUN-CRT-soldado-solari — Soldado Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Sentinela de rotina dos postos Solari que confere cargas, acende braseiros e mantém a estrada desimpedida.
+**Aparência:** Guarda jovem de couraça bronzeada bem lustrada, lança curta apoiada no ombro e capa dourada poeirenta na barra.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Reta e prática, segue o regulamento sem inventar drama e só engrossa o tom com quem fura fila. Bate o cabo da lança no chão.
 **Fonte:** lor/set3/03MT088
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Abra o fardo devagar e mostre o passe de viagem. Quanto mais rápido a gente conferir, mais cedo você desce."
 
 ## RUN-CRT-guardia-crescente — Guardiã Crescente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Escolta de templos antigos que patrulha os arcos de pedra durante a virada do dia para a noite.
+**Aparência:** Guerreira alta de armadura clara riscada por granizo, escudo em meia-lua e trança grossa caindo sobre o peito.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Firme e comedida, fala pouco e observa as mãos de quem se aproxima antes de responder. Apoia o escudo na perna.
 **Fonte:** lor/set3/03MT089
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Os portões fecham quando a primeira estrela aparece. Se tem recado para o altar, entregue antes da sombra cobrir o pátio."
 
 ## RUN-CRT-cabra-da-montanha — Cabra da Montanha
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Animal de carga teimoso que carrega sacos de sal e lenha por trilhas onde nenhuma carroça passa.
+**Aparência:** Cabra robusta de pelo lanoso sujo de barro, chifres grossos curtos e sininho de latão preso ao pescoço.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Não fala; masca qualquer capim seco que encontra e dá cabeçadas curtas em quem puxa a corda forte demais. Balança o sino.
 **Fonte:** lor/set3/03MT092
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "(Mastiga um tufo de erva dura, bufa na direção da subida e só anda depois de receber uma pitada de sal.)"
 
 ## RUN-CRT-lunari-espreitadora — Lunari Espreitadora
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Informante da Ordem Lunari que escuta conversas nas feiras da encosta e repassa rotas de patrulha.
+**Aparência:** Mulher miúda de xale cinzento comum, cesto de frutas no braço e punhal estreito escondido sob o punho.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Quase um murmúrio, fala sem olhar direto para o interlocutor e muda o tom se um guarda passa perto. Ajeita os figos no cesto.
 **Fonte:** lor/set3/03MT094
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "A troca de turno atrasou no mirante norte. Quem precisar atravessar o desfiladeiro tem meia hora de folga."
 
 ## RUN-CRT-sacerdotisa-solari — Sacerdotisa Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Celebrante das aldeias Rakkor que abençoa casamentos, colheitas secas e partidas antes do inverno.
+**Aparência:** Mulher madura de manto ocre bordado a ouro, tiara simples de latão e incensário pequeno preso à corrente.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Clara e segura, acostumada a falar ao ar livre contra o vento da montanha. Ergue o incensário até a fumaça subir reta.
 **Fonte:** lor/set3/03MT096
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Agradeça o calor que ainda resta no dia e guarde lenha para o frio. Fé nenhuma substitui telhado bem calafetado."
 
 ## RUN-CRT-sombras-celestes — Sombras Celestes
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Dupla de batedores silenciosos que usa técnicas de sombra entre os desfiladeiros altos para vigiar invasores.
+**Aparência:** Figuras magras de mantos escuros salpicados de pó claro, máscaras de pano sobre o nariz e lâminas foscas nos antebraços.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem das Sombras (`chakra`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Seca e entrecortada, trocam poucas sílabas entre si e raramente se dirigem a estranhos. Deslizam para trás de uma coluna.
 **Fonte:** lor/set3/03MT216
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Pegadas frescas de ferro pesado na trilha oeste. Não são peregrinos, e não vamos deixá-los chegar ao santuário."
 
 ## RUN-CRT-a-encruzilhada — A Encruzilhada
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Monte Targon (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Guia sereno que aparece nos entroncamentos de neblina para mostrar a quem duvida qual trilha leva de volta.
+**Aparência:** Vulto alto de manto cor de céu limpo, cajado com duas pontas curvas e rosto calmo iluminado por brilho suave.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Pausada e acolhedora, nunca empurra ninguém para um lado e deixa a escolha inteira nos ombros do viajante. Traça dois riscos na neve.
 **Fonte:** lor/set3/03MT220
-- "Sai da frente que este cais tem espaço para um lado só."
+- "O caminho curto cobra caro nos joelhos, e o longo cobra na paciência. Escolha qual preço você quer pagar hoje."
 
 ## RUN-CRT-as-presas — As Presas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); recupera fôlego enquanto mantém pressão no ataque.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem recupera fôlego enquanto mantém pressão no ataque (estilo: roubo de vida).
+**Papel:** Lobo luminoso das altitudes que ronda acampamentos isolados e afugenta predadores de verdade na madrugada.
+**Aparência:** Fera esguia de pelagem azulada translúcida, presas finas brilhantes e patas que quase não afundam na neve fofa.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Não fala; solta um uivo grave que ecoa pelos rochedos e some quando o fogo da fogueira sobe alto. Senta-se no alto da pedra.
 **Fonte:** lor/set3/03MT221
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "(Rosna baixo para a escuridão do vale, bate a cauda na neve e desaparece sem deixar rastro atrás das nuvens.)"
 
 ## RUN-CRT-tecela-de-runas — Tecelã de Runas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Artesã de guerra que grava marcas de reforço em escudos, correntes e placas antes das marchas noxianas.
+**Aparência:** Mulher de braços marcados por fuligem, avental de couro pesado, cinzel de ferro negro e cabelo preso num coque firme.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Prática e impaciente com quem mexe na bancada sem pedir, fala no compasso das marteladas. Sopra a limalha da placa.
 **Fonte:** lor/set3/03NX001
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Se quiser ferro que aguente lança, espere esfriar direito. Pressa na forja só fabrica escudo partido no meio."
 
 ## RUN-CRT-arrel-a-rastreadora — Arrel, a Rastreadora
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Caçadora de desertores e fugitivos que segue pistas em lama, mata fechada e porto sem perder o rastro.
+**Aparência:** Mulher enxuta de capa curta escura, botas reforçadas de ferro, arco composto às costas e cicatriz fina na sobrancelha.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Raspada e sem rodeios, conversa como quem já calculou todas as saídas da rua. Agacha-se para cheirar um ramo quebrado.
 **Fonte:** lor/set3/03NX002
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Ele passou por aqui faz menos de duas horas e está mancando da esquerda. Pode guardar o suborno, eu prefiro o prêmio inteiro."
 
 ## RUN-CRT-escudeiro-da-lamina — Escudeiro da Lâmina
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Ajudante jovem que carrega espadas reservas, afia gumes no acampamento e sonha com o primeiro comando.
+**Aparência:** Rapaz magro de túnica vermelha folgada, braços cheios de pequenos cortes de pedra de amolar e elmo grande demais no cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Ágil e ansiosa por aprovação, responde rápido e corrige a postura toda vez que um veterano passa. Passa óleo no aço.
 **Fonte:** lor/set3/03NX003
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Já deixei as três lâminas no ponto e conferi as fivelas da sela. Se sobrar vaga na vanguarda, eu estou pronto."
 
 ## RUN-CRT-cacadora-brutal — Caçadora Brutal
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Batedora de fronteira que limpa estradas infestadas de feras e cobra por cabeça entregue no quartel.
+**Aparência:** Mulher musculosa de ombreiras de ferro gasto, facão largo na coxa e pele queimada de sol e vento seco.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Áspera e objetiva, ri de quem reclama de barro na bota e negocia preço antes de sacar a arma. Limpa o gume na capa.
 **Fonte:** lor/set3/03NX005
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Paga metade agora e metade quando eu jogar o couro na mesa. Bicho grande dá trabalho, e eu não caço por elogio."
 
 ## RUN-CRT-cavaleira-colerica — Cavaleira Colérica
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Puxa cargas de cavalaria leve nas encostas pedregosas e resolve impasses derrubando a primeira barricada.
+**Aparência:** Combatente de armadura vermelha amassada nas bordas, lança curta de ferro negro e elmo aberto que mostra o olhar duro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Alta e cortante, fala por cima do barulho dos cascos e detesta espera longa antes do sinal. Puxa as rédeas com firmeza.
 **Fonte:** lor/set3/03NX009
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Se a infantaria ficar parada olhando o muro, a gente abre o buraco primeiro. Saiam da frente dos cavalos!"
 
 ## RUN-CRT-balisticobo — Balísticobô
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
