@@ -76,8 +76,8 @@
 **Autoridade:** Não há Marinha na garganta: o cais se resolve em briga de porto, e o mais forte da noite cobra a atracação.
 **Economia:** O mural de recompensas move o dinheiro, o leilão de domingo esvazia os bolsos e a informação muda de dono antes do meio-dia.
 **Conflito atual:** Uma caçada valiosa lotou a garganta de caçadores rivais, e o leilão foi suspenso depois de um tiro no palanque.
-**História:** A garganta é um corte fundo entre paredões, com pedras amarradas por correntes antigas. A vila cresceu em volta de um estaleiro largado cujo casco-mestre ficou preso na lama. Sem lei de farda, os caçadores transformaram o casco em palco de leilão e de acerto de contas.
-**Boato:** À noite, no casco-mestre, alguém deixa uma lanterna acesa no porão, e quem desce diz ouvir martelo batendo em madeira seca.
+**História:** A garganta é um corte fundo entre paredões, com pedras amarradas por correntes antigas. O mural de recompensas nasceu num barracão de pedra no fundo do corte, onde o trovão ecoa e o grito do cais não chega. Sem lei de farda, os caçadores transformaram o barracão em palco de leilão e de acerto de contas.
+**Boato:** Os meninos da garganta juram que, quando o trovão racha o paredão, uma corrente antiga se solta sozinha e bate na pedra como sino.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1407,"id":1408,"code":"GL-008","name":"Garganta do Trovão Velha","sea":"Grand Line","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":7,"tier":"A","region":"Grand Line","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"sem_lei","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-009 — Escarpada da Serpente Alta
@@ -172,8 +172,8 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** O quartel da baía junta alquimistas do governo, e o círculo riscado no chão da praça vale mais que qualquer discurso.
 **Conflito atual:** O governo passou a recrutar alquimistas à força na baía, e as oficinas fecharam as portas com círculo de recusa no batente.
-**História:** A baía cresceu em volta de um estaleiro largado cujo casco-mestre ficou preso na lama da maré. Minas e oficinas cercam o porto, e cada casa tem círculo riscado no chão. As oficinas sobem a encosta em terraços, e o cheiro de metal quente cobre o de peixe.
-**Boato:** Um aprendiz diz que o casco-mestre ainda guarda, no porão, um círculo intacto que ninguém do quartel conseguiu apagar.
+**História:** A baía do fogo morto é um recorte quieto onde a água guarda cinza de vulcão apagado. Minas e oficinas cercam o porto, e cada casa tem círculo riscado no chão. As oficinas sobem a encosta em terraços, e o cheiro de metal quente cobre o de peixe.
+**Boato:** Um aprendiz diz que, numa mina rasa da baía, há um círculo de troca desenhado no teto, virado para baixo, que o quartel ainda não ousou copiar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1415,"id":1416,"code":"GL-016","name":"Baía do Fogo Morto Solitária","sea":"Grand Line","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-017 — Pontal das Almas Antigo
@@ -237,7 +237,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Autoridade:** O conselho mercante do penedo vende carta e tinta, e o fiscal corrupto segura o selo até a bolsa pesar o bastante.
 **Economia:** Cartógrafos misturam tinta especial, os escribas vendem papel selado e as cartas simples saem do ateliê ainda cheirando a cola.
 **Conflito atual:** O conselho passou a cobrar selo extra em cada carta náutica, e capangas do penedo exigem moeda de quem sai do ateliê com mapa novo.
-**História:** A península do penedo cresceu em volta de um estaleiro largado cujo casco velho ficou deitado na lama. A névoa cobre a pedra, e os cartógrafos trabalham com lamparina mesmo de dia. Quem chega mede o respeito pelo mapa que sabe ler, não pelo ouro que traz no cinto.
+**História:** A península do penedo é um dente de pedra envolto em névoa, e os cartógrafos trabalham com lamparina mesmo de dia. As mesas de tinta ocupam o antigo armazém de sal, onde o papel seca pendurado em corda. Quem chega mede o respeito pelo mapa que sabe ler, não pelo ouro que traz no cinto.
 **Boato:** Um cartógrafo velho guarda uma carta em branco que, segundo ele, desenha sozinha a costa quando a névoa molha o papel.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1423,"id":1424,"code":"GL-024","name":"Península do Penedo Nebulosa","sea":"Grand Line","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -303,7 +303,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante do planalto vende lugar no torneio, e o fiscal já chega cobrando o que o lutador ainda nem ganhou.
 **Conflito atual:** O torneio do planalto foi comprado por um bando de fora, e os monges recusam abençoar o ringue enquanto o juiz novo mandar.
-**História:** O planalto da calmaria sobe em degraus de pedra clara até um templo onde o vento some. A vila cresceu em volta de um estaleiro largado, e o casco velho ainda serve de arquibancada. Peregrinos treinam no pátio, e as apostas do porto pagam o arroz dos monges.
+**História:** O planalto da calmaria sobe em degraus de pedra clara até um templo onde o vento some. O ringue de terra batida fica no pátio de baixo, e as arquibancadas são bancos de pedra cortados na própria encosta. Peregrinos treinam no pátio, e as apostas do porto pagam o arroz dos monges.
 **Boato:** Um monge velho diz que, no fundo do poço do templo, a água fica parada mesmo quando o mar em volta está bravo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1431,"id":1432,"code":"GL-032","name":"Planalto da Calmaria Alto","sea":"Grand Line","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":7,"tier":"A","region":"Grand Line","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -327,7 +327,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-035 — Porto do Tubarão Dourado
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Conflito atual:** As almas do porto dourado ficaram inquietas depois de um naufrágio, e os funerais atrasaram porque a madeira do caixão não chega.
-**História:** O porto do tubarão dourado fica sob a sombra de um dojô, e as lâminas espirituais descansam em suporte de madeira escura. Os pescadores daqui nunca aceitaram dízimo de corsário. A maré comeu o cais de baixo, e a vila subiu para a pedra alta, onde se faz o funeral dos afogados.
+**História:** O porto do tubarão dourado fica sob a sombra de um dojô, e as lâminas espirituais descansam em suporte de madeira escura. Os pescadores daqui nunca aceitaram dízimo de corsário. O funeral dos afogados se faz no pátio alto do dojô, com a lâmina do capitão deitada ao lado do caixão vazio.
 **Boato:** Os coveiros do porto dizem que, nas noites de maré alta, pegadas molhadas aparecem na escada do dojô e somem antes do amanhecer.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1434,"id":1435,"code":"GL-035","name":"Porto do Tubarão Dourado","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":7,"tier":"A","region":"Grand Line","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Capitão do dojô","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -344,7 +344,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O governo da praia, ou o bando que o substitui, fecha o desembarque a pirata forasteiro e cobra o peixe na areia.
 **Conflito atual:** A maré trouxe destroço demais para a praia profunda, e o reparo dos cascos parou porque a madeira boa ficou presa no armazém do governo.
-**História:** A praia profunda desce escura, e o porto hostil só respeita quem paga o peixe na areia ou vence a briga. A maré comeu o porto antigo, e a vila subiu para a pedra. As almas do nome vêm dos naufrágios, e os pescadores ainda deixam comida na areia quando o mar devolve osso.
+**História:** A praia profunda desce escura, e o porto hostil só respeita quem paga o peixe na areia ou vence a briga. As casas de pesca ficam recuadas atrás de um talude de pedra, longe da faixa onde a maré devolve madeira. As almas do nome vêm dos naufrágios, e os pescadores ainda deixam comida na areia quando o mar devolve osso.
 **Boato:** Na maré baixa, os meninos da praia acham conchas com nome riscado por dentro, sempre de gente que o mar levou e não devolveu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1436,"id":1437,"code":"GL-037","name":"Praia das Almas Profunda","sea":"Grand Line","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -368,7 +368,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante do cais místico vende sucata de guerra, e o fiscal corrupto segura o peso até a bolsa convencer.
 **Conflito atual:** Um cerco antigo recomeçou sem que ninguém lembre o motivo, e as muralhas do cais voltaram a ter sentinela de dia e de noite.
-**História:** O cais fica numa enseada de pedra escura, com muralha baixa e cheiro de ferro molhado. A vila cresceu em volta de um estaleiro largado, e a sucata de guerra ainda alimenta a ferraria. Mercenários passam pelo porto como quem passa por casa, e o mistério do nome vem de um poço que ninguém desce.
+**História:** O cais fica numa enseada de pedra escura, com muralha baixa e cheiro de ferro molhado. A ferraria vive da sucata que os mercenários trazem do campo, e o martelo não para nem na hora da sentinela. O mistério do nome vem de um poço no meio da praça, que ninguém desce.
 **Boato:** O poço do cais devolve, de vez em quando, um elmo enferrujado sem marca de dono, e o conselho manda jogar de volta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1439,"id":1440,"code":"GL-040","name":"Cais do Segredo Místico","sea":"Grand Line","culture":"Fortalezas do Ferro Negro (Berserk)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -434,7 +434,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Autoridade:** O conselho mercante do farol vende carta e tinta, e o fiscal corrupto segura o selo até a bolsa pesar.
 **Economia:** Cartógrafos misturam tinta especial, escribas vendem papel selado e as cartas simples saem do ateliê ainda úmidas de cola.
 **Conflito atual:** Um demônio ataca à noite no farol e some de dia, e os cartógrafos recusam trabalhar depois do escuro enquanto ninguém achar o rastro.
-**História:** O farol do crepúsculo fica numa ponta onde a luz demora a morrer, com ateliê de carta na base e glicínias na porta. A vila cresceu em volta de um estaleiro largado. Os caçadores de demônio descem ao cais quando a noite pede, e o faroleiro não apaga a luz nem no meio-dia nublado.
+**História:** O farol do crepúsculo fica numa ponta onde a luz demora a morrer, com ateliê de carta na base e glicínias na porta. As mesas de tinta ocupam o térreo da torre, e o papel seca no corrimão da escada em espiral. Os caçadores de demônio descem ao cais quando a noite pede, e o faroleiro não apaga a luz nem no meio-dia nublado.
 **Boato:** O faroleiro guarda um mapa em que a costa muda de lugar depois do crepúsculo, e ele só mostra a folha a quem traz glicínia fresca.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1447,"id":1448,"code":"GL-048","name":"Farol do Crepúsculo Eterno","sea":"Grand Line","culture":"Serras da Respiração (Demon Slayer)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -565,7 +565,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
 **Autoridade:** A liderança do pico abre abrigo discreto a quem chega em paz, e o acordo se fecha com peixe e aperto de mão.
 **Conflito atual:** Capangas do pico passaram a cobrar passagem na trilha do abismo, e a liderança local finge negociar enquanto os pescadores pagam escondido.
-**História:** O pico antigo desce para um abismo de mar escuro, e a vila se agarra à encosta em casas de pedra. O casario cresceu em volta de um estaleiro largado. O porto mede o homem pelo casco que ele entrega, e a liderança ainda abre abrigo a quem chega em paz.
+**História:** O pico antigo desce para um abismo de mar escuro, e a vila se agarra à encosta em casas de pedra. Os pescadores amarram o barco em argolas cravadas na falésia, porque o cais de baixo some na maré cheia. O porto mede o homem pelo casco que ele entrega, e a liderança ainda abre abrigo a quem chega em paz.
 **Boato:** Os pescadores do pico dizem que, nas noites sem vento, o abismo devolve o reflexo de um barco que não está na superfície.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1463,"id":1464,"code":"GL-064","name":"Pico do Abismo Antigo","sea":"Grand Line","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
