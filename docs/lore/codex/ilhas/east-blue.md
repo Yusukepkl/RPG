@@ -142,7 +142,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O faroleiro e sua gente armada mandam no ilhote e tratam pirata forasteiro como invasor, sem conversa no cais.
 **Conflito atual:** Falta madeira tratada para as lanternas e para os cascos, e o farol ameaça apagar se o próximo barco não trouxer tábua boa.
-**História:** O Ilhote do Faroleiro Vibrante é um pico estreito com a torre no topo e casas grudadas na encosta. O porto antigo foi engolido pela maré, e só a parte alta restou sobre pedra viva. A luz do farol treme de propósito, sinal combinado entre os moradores e quem conhece o código da costa.
+**História:** O Ilhote do Faroleiro Vibrante é um pico estreito com a torre no topo e casas grudadas na encosta. O porto antigo foi engolido pela maré, e só a parte alta restou sobre pedra viva. A luz do farol treme de propósito, sinal combinado entre os moradores e quem conhece o jeito da costa.
 **Boato:** Quando a luz treme em sequência curta, os pescadores fecham as portas, porque dizem que o mar devolve alguém que já tinham dado por morto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":12,"id":13,"code":"EB-013","name":"Ilhote do Faroleiro Vibrante","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
