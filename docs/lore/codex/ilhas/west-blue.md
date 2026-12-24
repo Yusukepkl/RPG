@@ -187,7 +187,7 @@
 
 ## WB-022 — Santuário dos Corvos Sagrado
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Não há Marinha no santuário: o cais muda de dono conforme a briga e o acordo sujo da semana.
+**Autoridade:** Os vigias do telhado do santuário decidem quem amarra no bosque, e o acordo da semana vale mais que qualquer selo de fora.
 **Conflito atual:** Os corvos do santuário passaram a atacar quem tenta içar vela sem deixar oferenda, e o cais já não consegue carregar peixe sem perder cesto.
 **História:** O santuário fica num bosque de pedra onde os corvos cobrem o telhado e o mar entra por uma fenda estreita. Corsários sem bandeira ocuparam o bosque depois de um naufrágio e transformaram o telhado em posto de vigia. Quem chega sem padrinho dorme no convés, porque ninguém garante a noite.
 **Boato:** Dizem que um corvo do santuário guarda no ninho um anel de ouro que ninguém da vila ousa tirar.
@@ -270,15 +270,15 @@
 
 ## WB-032 — Planalto da Serpente Selvagem
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do planalto cobra respeito no cais e só libera o porto depois que o visitante aceita as regras da casa.
-**Conflito atual:** Cartéis brigam pela trilha da serpente enquanto um vigilante sem dono aparece no meio da briga e some na névoa.
+**Autoridade:** O dono do clube do planalto guarda a chave da trilha e só deixa o visitante subir depois que o banco confere o nome.
+**Conflito atual:** A serpente da trilha sumiu do sol do meio-dia e os caçadores de pele acusam o clube de ter fechado o atalho para esconder carga.
 **História:** O planalto é selvagem, com pedra quente e uma trilha onde a serpente da costa toma sol ao meio-dia. Caçadores de pele e donos de clube dividiram o planalto depois que a trilha virou atalho de carga sem selo. A cidade de neblina cobra banco e clube, e o clã cobra o silêncio.
 **Boato:** Caçadores de pele juram que uma serpente branca do planalto só aparece quando um cofre da mansão é aberto sem a chave certa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":381,"id":382,"code":"WB-032","name":"Planalto da Serpente Selvagem","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-033 — Monte do Coral Bravo
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no monte patrulha o coral o dia inteiro e revista todo bote que raspa o recife depois do sino.
+**Autoridade:** A farda do monte fecha o canal quando o coral muda de cor e só libera o cúter depois que o vigia do recife dá o sinal.
 **Economia:** A vila vende tempero raro, óleo de lanterna e vidro soprado para quem precisa de luz e sabor na viagem seguinte.
 **Conflito atual:** O coral bravo avançou sobre o canal da base e já rasgou o casco de um cúter de patrulha na maré baixa.
 **História:** O monte desce até um coral bravo que corta casco se o piloto errar a cor da água. A Marinha plantou a base no monte porque dali se vê o recife inteiro antes do navio ver a pedra. Corsário que tenta furar o recife encontra canhão antes de encontrar cais.
@@ -303,9 +303,9 @@
 
 ## WB-036 — Passagem do Abismo Antiga
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Não há Marinha na passagem: o cais muda de dono conforme a briga e o grimório de quem tem mais gente.
-**Economia:** A passagem vende tinta especial, papel selado e carta simples para quem precisa achar o abismo sem se perder.
-**Conflito atual:** Quem nasceu sem magia é tratado como resto de cais e já fala em tomar a passagem se o grimório continuar mandando sozinho.
+**Autoridade:** As casas de grimório da passagem revezam a chave do cais, e o livro de quem tem mais gente decide o quarto da noite.
+**Economia:** As casas da passagem cobram leitura de grimório, mapa do abismo e o direito de esperar na pedra gasta até o livro decidir.
+**Conflito atual:** O grimório da passagem fechou o mapa do abismo e os cartógrafos não conseguem mais marcar o canal sem o livro da casa.
 **História:** A passagem é antiga, com pedra gasta e um abismo ao lado onde a água some de vista. Casas de grimório ocuparam a pedra depois que o antigo posto de carta ficou sem dono, e o cais passou a viver de tinta e de quem se perde. Sem lei fixa, o grimório decide o quarto e o plebeu carrega a carga.
 **Boato:** Um cartógrafo sem magia jura ter desenhado uma escada no abismo que só aparece quando a tinta é feita com cinza de grimório queimado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":385,"id":386,"code":"WB-036","name":"Passagem do Abismo Antiga","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -354,7 +354,7 @@
 ## WB-042 — Cabo da Maré Distante
 `mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** A mestra de caçada do cabo segura a chave da trilha, e o porto só libera pano depois que ela aceita o nome do barco.
-**Economia:** Tecelões vendem pano impermeável, vela de reserva e alcatrão para quem cruza a maré do cabo sem perder o pano.
+**Economia:** Caçadores do cabo vendem lâmina de treino, carvão de glicínia e o serviço de escolta na trilha quando a maré cobre a pedra.
 **Conflito atual:** Um demônio ataca de noite na trilha do cabo e some antes do sol, sem deixar pegada que a guarda consiga seguir.
 **História:** O cabo avança no mar com maré alta e glicínias plantadas na entrada da vila, atrás da serra. Tecelões e caçadores dividiram o cabo porque o vento da maré seca o pano depressa e a trilha serve de treino. Os ferreiros e os caçadores dividem a palavra, e a lâmina só sai com o nome de quem pediu.
 **Boato:** Um tecelão jura que uma vela costurada com linha de glicínia não rasga no vento do cabo, mesmo quando o mastro range.
@@ -593,7 +593,7 @@
 
 ## WB-071 — Enseada do Crepúsculo Esmeralda
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Não há Marinha na enseada: o cais muda de dono conforme a briga da semana e o suborno do crepúsculo.
+**Autoridade:** Os bandos da enseada revezam o cais quando a água muda de cor, e quem chega no crepúsculo espera o dono da hora.
 **Conflito atual:** A água esmeralda da enseada escureceu de uma vez e os pescadores não acham mais o fundo nem no crepúsculo.
 **História:** A enseada fica esmeralda no crepúsculo, com água que muda de cor e um cais sem lei fixa. Bandos rivais se revezam no cais porque a cor da água denuncia quem chega de longe. Quem desconfia dorme no convés, porque ninguém garante a noite.
 **Boato:** Pescadores juram que a água esmeralda da enseada mostra o fundo só no crepúsculo, e que há um casco lá embaixo com a escotilha aberta.
@@ -742,7 +742,7 @@
 
 ## WB-089 — Costa da Baleia Distante
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha na costa patrulha a baleia o dia inteiro e revista todo bote que passa pelo sopro depois do sino.
+**Autoridade:** A tropa da costa conta o sopro da baleia e só libera o bote depois que o convento confirma que a falésia está quieta.
 **Conflito atual:** A baleia da costa parou de passar pelo sopro e a base teme que a rota do animal tenha mudado por causa de rede demais.
 **História:** A costa é distante, com baleia passando tão perto que o vidro da base treme. A farda e o convento partilham a mesma falésia, e o selo dos becos sobe quando a noite pesa. Quem ignora o sinal da patrulha encontra tiro antes de qualquer caldo.
 **Boato:** O vigia da costa conta que a baleia só sopra três vezes quando um navio sem bandeira se aproxima, e a base já aprendeu a contar.
@@ -777,7 +777,7 @@
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
 **Economia:** A escola do monte vende chá amargo de corvo, erva de vigília e conserva de viagem para quem segue rota sem adoecer.
 **Conflito atual:** Os corvos do monte passaram a roubar talismã do varal da escola e o convento já não consegue manter a vigília sem perder selo.
-**História:** O monte dos corvos parece pacífico, com ave no telhado e escola de feiticeiro no alto da pedra. A água comeu o molhe antigo e a vila se mudou para o alto, com barreira no beco. Quem baixa a voz no toque ganha chá amargo; quem ri da regra dorme do lado de fora.
+**História:** O monte dos corvos parece pacífico, com ave no telhado e escola de feiticeiro no alto da pedra. A escola escolheu o monte porque o corvo avisa quem sobe o beco antes do toque. Quem baixa a voz no toque ganha chá amargo; quem ri da regra dorme do lado de fora.
 **Boato:** Dizem que um corvo do monte deixa uma pena preta na soleira de quem mentiu na escola.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":442,"id":443,"code":"WB-093","name":"Monte dos Corvos Pacífico","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Escola de feiticeiros e sacerdotes","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -792,7 +792,7 @@
 ## WB-095 — Porto do Temporal Cinzento
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Conflito atual:** A chuva longa molhou os paióis de sal e o porto ficou sem conserva para quem chega depois do temporal.
-**História:** O porto enfrenta temporal cinzento quase o ano inteiro, com cais curto e taverna que não pergunta a bandeira. A água comeu o molhe antigo e a vila se mudou para o alto, vivendo de pesca e de quem passa. A farda aparece pouco, e o conselho cobra o peixe na hora do desembarque.
+**História:** O porto enfrenta temporal cinzento quase o ano inteiro, com cais curto e taverna que não pergunta a bandeira. Pescadores ergueram a taverna no alto da pedra para fugir da ressaca e passaram a viver de quem o temporal empurra para dentro. Quem tolera a chuva encontra peixe e caldo; quem pede lei encontra o conselho cobrando o desembarque.
 **Boato:** Dizem que o temporal do porto sempre deixa um barril na praia, e que o barril nunca traz a mesma marca.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":444,"id":445,"code":"WB-095","name":"Porto do Temporal Cinzento","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -807,7 +807,7 @@
 
 ## WB-097 — Praia da Névoa Velha
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha na praia patrulha a névoa o dia inteiro e revista todo bote que sai da bruma depois do sino.
+**Autoridade:** A farda da praia guarda a rampa da falésia e só deixa o bote sair da bruma depois que o convento benze o molhe.
 **Conflito atual:** A névoa velha da praia trouxe um cheiro de maresia podre e a base fechou o desembarque até o convento benzer o molhe.
 **História:** A praia é velha, com névoa baixa e convento que divide a pedra com a farda. O cais antigo sumiu na ressaca e a tropa passou a guardar a rampa da falésia. Barco que fura o sinal da névoa encontra tiro antes de qualquer cabo.
 **Boato:** O vigia da praia conta que a névoa velha às vezes mostra um cais que de dia não existe, e a base já mandou um bote conferir.
@@ -823,7 +823,7 @@
 
 ## WB-099 — Escarpada do Vagalume Sombria
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Na escarpa, quem tem mais talismã e mais ferro cobra o cais da semana, sem farda e sem quartel.
+**Autoridade:** Os ferreiros da escarpa guardam a forja e só abrem o cais depois que o vagalume do caminho acende o nome de quem chega.
 **Economia:** Ferreiros da escarpa temperam aço à sombra do vagalume, vendem minério bruto e cobram lâmina comum de quem chega hostil.
 **Conflito atual:** A forja da escarpa perdeu o fole na última ventania e os ferreiros brigam pela pouca brasa que ainda segura o aço.
 **História:** A escarpa é sombria, com vagalume no caminho e convento sem quartel no alto da pedra. A maré comeu o molhe baixo e a vila subiu, vivendo de forja e de barreira improvisada. Quem chega hostil encontra o ferro da forja antes de qualquer chá.
