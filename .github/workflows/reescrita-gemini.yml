@@ -42,7 +42,7 @@ jobs:
           TAREFAS: ${{ inputs.tarefas }}
           MODELO: ${{ inputs.modelo }}
         run: |
-          set -u
+          set +e
           if [ -z "${GEMINI_API_KEY}" ]; then echo "Falta o segredo GEMINI_API_KEY."; exit 1; fi
           git config user.name "gemini-api[bot]"
           git config user.email "gemini-api@users.noreply.github.com"
@@ -60,7 +60,7 @@ jobs:
             git push -q -f origin "$br"
             estado=$([ "$ok" = "0" ] && echo "completa" || echo "parou no meio")
             corpo=$(printf 'Tarefa %s da reescrita do códex pelo Gemini (%s), %s.\n\nRegras: docs/agentes/reescrita-de-molde.md. Os arquivos gerados do códex ficam de fora; o Claude gera ao juntar.\n\n```\n%s\n```' "$t" "$MODELO" "$estado" "$(tail -25 /tmp/saida-$t.txt)")
-            gh pr create --base main --head "$br" --title "docs(lore): reescrita pelo Gemini, tarefa $t" --body "$corpo" || gh pr edit "$br" --body "$corpo"
+            gh pr create --base main --head "$br" --title "docs(lore): reescrita pelo Gemini, tarefa $t" --body "$corpo" || echo "O Actions não pode abrir PR neste repositório; o branch $br ficou pronto."
             [ "$ok" = "0" ] || falhou=1
             echo "::endgroup::"
           done
