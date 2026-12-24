@@ -47,20 +47,20 @@
 
 ## HP-001 — Ilha dos Homens-Peixe
 `mar: Ilha dos Homens-Peixe · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Ilha dos Homens-Peixe · zona: Submarina · tradição: haki · tipo de ilha: neutra · postura: desconfiada · local: LOC-013 · coleção: ALL_ISLANDS`
-**Autoridade:** Reino dos homens-peixe e sereias sob a Red Line
-**Economia:** Corais, resina de revestimento e guia de descida submarina
-**Conflito atual:** O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.
-**História:** Ilha dos Homens-Peixe fica a dez mil metros abaixo do mar, sob a Red Line, protegida por uma bolha de ar. É a passagem submarina entre a Grand Line e o Novo Mundo; navios descem revestidos de resina e só chegam com correntes favoráveis.
-**Boato:** Conversa de cais em Ilha dos Homens-Peixe (Ilha dos Homens-Peixe): O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.
+**Autoridade:** A dinastia do fundo do oceano governa a partir de seu palácio de coral, apoiada pela guarda real e por conselheiros desconfiados.
+**Economia:** O comércio gira em torno da resina de revestimento para cascos, serviços de guiamento nas correntes turvas e escambo de pérolas raras.
+**Conflito atual:** Rebeldes radicais escondidos no distrito mais sombrio planejam destruir as docas principais para impedir qualquer travessia de navios da superfície.
+**História:** Todo o império permanece envolto por redomas imensas que filtram a luz brilhante e mantêm o peso do mar afastado. Erguida no fosso profundo sob a grande muralha do mundo, a nação submersa atua como o principal portal para os litorais mais cruéis.
+**Boato:** Marinheiros juram que as celebrações na praça central curam mágoas profundas, graças às melodias hipnóticas cantadas por sereias deslumbrantes.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":2200,"id":2201,"code":"HP-001","name":"Ilha dos Homens-Peixe","sea":"Ilha dos Homens-Peixe","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"Ilha dos Homens-Peixe","specialZone":"Submarina","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato","locId":"LOC-013"} -->
 
 ## IF-001 — Inferno (Fenda Profunda)
 `mar: Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 10 · tier: SSS · região: Inferno · zona: Inferno · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · local: LOC-014 · coleção: ALL_ISLANDS`
-**Autoridade:** Nenhuma lei conhecida; maldições, demônios e apóstolos nativos
-**Economia:** Nenhuma: só relíquias, almas presas e o preço de sair
-**Conflito atual:** Algo antigo empurra a fenda de baixo para cima.
-**História:** Inferno (Fenda Profunda) é o mundo abaixo da Fenda Rubra, alcançado apenas pela ilha-portal GL-013. Calor que racha casco, ecos de ameaças antigas e nenhuma lei conhecida; quem desce sem preparo não volta.
-**Boato:** Conversa de cais em Inferno (Fenda Profunda) (Inferno): Algo antigo empurra a fenda de baixo para cima.
+**Autoridade:** Entidades caóticas e monstros ancestrais assumem o controle das sombras, rasgando em pedaços quem tenta impor leis humanas.
+**Economia:** A sobrevivência exige a troca de relíquias corrompidas, enquanto o preço do retorno seguro costuma cobrar a sanidade de quem escapa.
+**Conflito atual:** Fissuras flamejantes devoram velhos altares de sacrifício, instigadas por entidades rastejantes que despertam para trancar os portões de saída.
+**História:** Planícies de puro desespero jazem soterradas no abismo, moldadas por calor ardente e rios de brasa que serpenteiam entre ruínas calcinadas. Acessada somente através de passagens avermelhadas, a prisão imemorial consome cascos blindados e distorce mentes forasteiras.
+**Boato:** Contam que pactos sombrios selados nas cavernas sussurrantes entregam vigor imbatível aos guerreiros dispostos a perder a própria voz.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":2201,"id":2202,"code":"IF-001","name":"Inferno (Fenda Profunda)","sea":"Inferno","culture":"Fortalezas do Ferro Negro (Berserk)","danger":10,"tier":"SSS","region":"Inferno","specialZone":"Inferno","tradition":"ferro_negro","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato","locId":"LOC-014"} -->
 
 ## LOC-013 — Ilha dos Homens-Peixe
