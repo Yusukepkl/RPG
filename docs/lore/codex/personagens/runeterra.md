@@ -5025,303 +5025,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-troll-catador — Troll Catador
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Vasculha campos de batalha gelados depois que as tribos vão embora juntando elmos partidos, machados tortos e restos de comida congelada.
+**Aparência:** Troll magro e curvado de saco imenso pendurado no ombro, capacete furado usado como chapéu e colar cheio de colheres e fivelas amassadas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Raspada e apressada, fareja qualquer peça de metal solto antes mesmo de ouvir teu nome. Sacode o saco nas costas fazendo barulho de panela velha.
 **Fonte:** lor/set3/03FR007
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Se você derrubar esse escudo na neve e sair correndo, já aviso que achado no gelo não tem dono antigo!"
 
 ## RUN-CRT-rostos-dos-ancestrais — Rostos dos Ancestrais
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Pedras antigas talhadas nas encostas frias onde viajantes deixam oferendas de pão seco pedindo passagem limpa na nevasca.
+**Aparência:** Três monólitos cobertos de musgo congelado com feições serenas esculpidas na rocha e pequenas velas apagadas na base.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Apenas um vento grave passando pelas fendas da rocha que soa quase como suspiro lento de aviso. A neve cai devagar sem cobrir os olhos talhados na pedra.
 **Fonte:** lor/set3/03FR010
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "(O vento uiva manso entre as fendas da pedra esculpida, mostrando que a passagem do oeste ainda está aberta.)"
 
 ## RUN-CRT-uzgar-o-anciao — Uzgar, o Ancião
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador, regeneração).
+**Papel:** Velho troll respeitado nos acampamentos do norte por lembrar onde ficam as cavernas secas e resolver brigas por comida antes que virem carnificina.
+**Aparência:** Troll muito alto de barba branca dura de geada, ombros largos cobertos de pele de mamute e bastão grosso de osso gasto na ponta.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Funda e pausada, ri pouco e fala com peso de quem já sobreviveu a invernos piores que qualquer guerra. Bate o bastão de osso na terra congelada.
 **Fonte:** lor/set3/03FR011
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Troll novo acha que bater resolve tudo. Quem não guarda carne seca pra lua fria morre valente e magro."
 
 ## RUN-CRT-pressagio-dos-ancestrais — Presságio dos Ancestrais
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: regeneração, sobrepujar).
+**Papel:** Batedor silencioso dos vales altos que observa rachaduras no gelo e voos de corvos para avisar os clãs quando um inverno fora de época se aproxima.
+**Aparência:** Figura envolta em manto branco sujo de cinza, máscara de madeira gasta no rosto e cajado comprido com sinos de osso silenciosos.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Baixa e seca, solta avisos curtos sem esperar agradecimento nem explicação. Encosta o ouvido no chão congelado antes de erguer dois dedos pro norte.
 **Fonte:** lor/set3/03FR017
-- "Sai da frente que este cais tem espaço para um lado só."
+- "O gelo fundo estalou três vezes hoje cedo. Leva o gado pro abrigo antes que o vento feche o vale."
 
 ## RUN-CRT-guia-feerico — Guia Feérico
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Yordle alegre que acompanha viajantes perdidos pelas matas encantadas de Ionia acendendo luzinhas no mato e cobrando pagamento em bolinho doce.
+**Aparência:** Yordle miúda de cabelo claro cheio de folhas secas, lanterninha de vidro verde pendurada num galho torto e botas leves sujas de pólen.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Cantada e apressada, fala andando depressa e olhando pra trás pra ver se ninguém se perdeu na curva. Balança a lanterninha acendendo um rastro fino no musgo.
 **Fonte:** lor/set3/03IO003
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Não pisa no cogumelo azul nem responde se a árvore chamar teu nome! Segue minha luzinha que a saída tá logo ali."
 
 ## RUN-CRT-trevor-dorminhao — Trevor Dorminhão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: auxiliar).
+**Papel:** Yordle sonolento das clareiras que passa metade do dia cochilando em redes altas e só acorda direito quando alguém ameaça atrapalhar sua soneca.
+**Aparência:** Criatura pequena de touca caída sobre um olho, cobertor remendado amarrado como capa e um pequeno bicho de pano preso debaixo do braço.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Arrastada e bocejada, responde cada pergunta como se fosse voltar a dormir antes do ponto final. Esfrega o olho esquerdo e ajeita a touca torta.
 **Fonte:** lor/set3/03IO007
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Fala mais baixo, ô marinheiro... se você acordar o pessoal da clareira por bobagem, eu te boto pra dormir no chão mesmo."
 
 ## RUN-CRT-jovem-bruxa — Jovem Bruxa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: auxiliar, elusivo).
+**Papel:** Aprendiz curiosa das aldeias de mata que mistura ervas, pétalas e água de rio para curar picadas, espantar insetos e testar pequenos truques de brilho.
+**Aparência:** Moça de chapéu pontudo torto feito de pano grosso, avental manchado de suco verde, trança desfeita e colher de pau presa na cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Animada e um pouco insegura, avisa sinceramente quando uma mistura ainda está em fase de teste. Mexe um frasco pequeno até o líquido ficar azul-claro.
 **Fonte:** lor/set3/03IO010
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Esse chá tira febre em meia hora! Só não garanto que a tua língua não fique meio roxa até amanhã cedo."
 
 ## RUN-CRT-cuidador-felpudo — Cuidador Felpudo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Ionia (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Yordle paciente que cuida de esquilos, corujas e bichinhos assustados nas clareiras, mantendo ninhos secos e expulsando caçadores de pele.
+**Aparência:** Yordle redondo de avental cheio de bolsos com nozes, luvas grossas de pano e dois esquilos empoleirados quietos nos ombros.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Doce e firme com quem respeita os bichos, mas fecha a cara na hora se alguém aponta arco pros galhos. Estende uma noz aberta na palma da mão.
 **Fonte:** lor/set3/03IO018
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Guarda esse facão antes de entrar no bosque. Meus bichinhos já se assustam fácil demais com bota pesada."
 
 ## RUN-CRT-furins-furtivos — Furins Furtivos
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Monte Targon (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Grupo de pequenos bichos ágeis das encostas de Targon que roubam frutas secas e colheres brilhantes das mochilas dos peregrinos distraídos.
+**Aparência:** Quatro criaturinhas peludas de orelhas compridas, caudas fofas listradas e patinhas rápidas cheias de farelo de pão.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Trocam apenas gritinhos agudos e risadas miúdas enquanto passam uma maçã roubada de mão em mão. O menor segura uma colher de prata acima da cabeça.
 **Fonte:** lor/set3/03MT001
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "(Gritinhos animados ecoam atrás da pedra enquanto quatro rabos peludos somem levando o queijo da mochila.)"
 
 ## RUN-CRT-estrelacornio-inexperiente — Estrelacórnio Inexperiente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); recupera fôlego enquanto mantém pressão no ataque.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem recupera fôlego enquanto mantém pressão no ataque (estilo: escudo de feitiço, roubo de vida).
+**Papel:** Potro jovem de chifre brilhante que acompanha pastores pelas trilhas baixas da montanha aprendendo a equilibrar o passo nas pedras soltas.
+**Aparência:** Pequeno unicórnio claro de crina salpicada de pontos luminosos, cascos miúdos desajeitados e olhos grandes curiosos cheirando tudo pela frente.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Solta apenas relinchos finos e batidinhas impacientes de casco quando quer atenção ou cenoura. Abaixa a cabeça encostando o chifre morno na palma aberta.
 **Fonte:** lor/set3/03MT007
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "(O potrinho dá um salto torto sobre a pedra e encosta o focinho no bolso do viajante atrás de açúcar.)"
 
 ## RUN-CRT-arbitro-do-pico — Árbitro do Pico
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Guardião silencioso dos degraus mais altos da montanha que julga quem ainda tem fôlego e coração firme para continuar a escalada até o cume.
+**Aparência:** Guerreiro alto envolto em manto azul-noite gasto pelo vento frio, máscara metálica lisa e lança longa apoiada imóvel diante da trilha.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Serena e curta, não empurra ninguém para cima nem consola quem desiste na metade da pedra. Bate a ponta da lança uma vez na rocha gelada.
 **Fonte:** lor/set3/03MT012
-- "Sai da frente que este cais tem espaço para um lado só."
+- "O ar acima dessa curva cobra cada mentira que você conta pra si mesmo. Sobe só se o passo estiver limpo."
 
 ## RUN-CRT-arauta-dos-dragoes — Arauta dos Dragões
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: missing translation).
+**Papel:** Estudiosa das encostas de Targon que acende fogueiras de sinalização nos penhascos para avisar as aldeias quando grandes dragões cruzam o céu.
+**Aparência:** Mulher magra de capa alaranjada marcada de cinza, flauta curta de osso no pescoço e caderno cheio de rotas de voo no cinto.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Clara e apressada, olha mais para as nuvens do que para o chão enquanto fala. Ergue a mão fazendo sombra sobre os olhos para contar as asas ao longe.
 **Fonte:** lor/set3/03MT014
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Não é tempestade fechando o sol, pessoal — são três asas grandes passando pro oeste. Recolham as ovelhas por uma hora."
 
 ## RUN-CRT-esmagador-assustado — Esmagador Assustado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Gigante tímido das cavernas rochosas que prefere ficar escondido atrás de pedregulhos grandes mas derruba avalanches inteiras quando entra em pânico.
+**Aparência:** Criatura enorme e encolhida de pele pedregosa cinzenta, olhos redondos arregalados e mãos imensas cobrindo o rosto ao menor barulho.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grossa e trêmula, pede desculpa baixinho toda vez que um passo seu faz cair pedras na trilha. Encolhe os ombros gigantes atrás de uma rocha menor que ele.
 **Fonte:** lor/set3/03MT016
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Desculpa, desculpa! Não grita comigo que eu me assusto e acabo quebrando o caminho de novo!"
 
 ## RUN-CRT-estrelacornio-resplandecente — Estrelacórnio Resplandecente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Unicórnio adulto de luz mansa que guia caravanas perdidas na névoa noturna das montanhas mantendo feras afastadas com seu brilho claro.
+**Aparência:** Corcel alto branco-azulado de chifre comprido luminoso, crina flutuando leve na brisa fria e passos limpos que não afundam na neve.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Responde com um relincho limpo e suave que acalma cavalos assustados na estrada escura. Inclina o pescoço iluminando a curva perigosa do penhasco.
 **Fonte:** lor/set3/03MT020
-- "Sai da frente que este cais tem espaço para um lado só."
+- "(Um brilho branco manso abre a neblina na curva da encosta enquanto o animal espera os viajantes alcançarem o passo.)"
 
 ## RUN-CRT-rahvun-a-lanca-da-alvorada — Rahvun, a Lança da Alvorada
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: missing translation).
+**Papel:** Veterano respeitado dos Solari que treina recrutas no pátio do templo e carrega a lança solar na frente das procissões e batalhas da montanha.
+**Aparência:** Homem maduro de barba grisalha bem cuidada, armadura dourada riscada de uso, manto vermelho firme e lança comprida brilhando quente.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Forte, calorosa e segura, fala como professor severo que nunca abandona um aluno no meio da tempestade. Crava o cabo da lança na pedra com firmeza.
 **Fonte:** lor/set3/03MT026
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Mesmo quando a nuvem fecha o céu inteiro, o sol continua lá em cima. Endireita esse escudo e marcha comigo!"
 
 ## RUN-CRT-escudeira-solari — Escudeira Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Soldado disciplinada da guarda do templo que mantém os escudos alinhados nos degraus da montanha garantindo a segurança dos peregrinos diurnos.
+**Aparência:** Mulher firme de cabelos presos sob elmo dourado aberto, escudo redondo polido no braço esquerdo e manto curto ocre sobre cota leve.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Direta e calma, dá instruções simples de fila para quem chega sem fôlego da subida. Bate duas vezes o punho no aro do escudo.
 **Fonte:** lor/set3/03MT028
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Quem trouxe água descansa à direita; quem precisa de curativo segue direto pro pátio interno antes do sol baixar."
 
 ## RUN-CRT-pastora-de-estrelas — Pastora de Estrelas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Cuida de rebanhos de animais celestes mansos nos campos altos da encosta trocando leite morno e lã clara com os viajantes que sobem o caminho.
+**Aparência:** Mulher tranquila de manto azul gasto, cajado curvo simples de madeira clara e pequeno cesto de sal grosso pendurado no braço.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Suave e paciente, fala devagar sem pressa de cidade grande enquanto observa os bichos pastarem. Estala a língua baixinho chamando um potrinho distraído.
 **Fonte:** lor/set3/03MT029
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Se quiser encher o cantil na fonte limpa, pode ir — só não faz barulho perto dos animais que acabaram de deitar."
 
 ## RUN-CRT-contempladora-de-estrelas — Contempladora de Estrelas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Passa as noites frias nos terraços altos anotando constelações e mudanças no céu para orientar navegadores que chegam ao pé da montanha.
+**Aparência:** Jovem magra envolta em xale grosso escuro, astrolábio de latão nas mãos, olhos cansados de vigília e caderno aberto sobre o joelho.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Calma e distraída, às vezes responde olhando para cima antes de lembrar que o visitante está ao lado. Aponta um ponto claro acima do horizonte com o lápis.
 **Fonte:** lor/set3/03MT030
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Aquelas três estrelas sumiram cedo demais hoje. Se o teu navio for cruzar o estreito essa semana, reforça as velas."
 
 ## RUN-CRT-vovo-rumul — Vovô Rumul
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: escudo de feitiço, sobrepujar).
+**Papel:** Velho pastor querido nas aldeias Rakkor que conhece todas as lendas antigas da montanha e oferece sopa quente a qualquer forasteiro congelado.
+**Aparência:** Ancião baixo de rosto cheio de rugas fundas, gorro grosso de lã, manto remendado quente e bengala torta polida por décadas de uso.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Acolhedora, rouca e cheia de paciência, conta histórias compridas enquanto corta pão duro em fatias iguais. Bate leve com a bengala num banquinho vazio convidando a sentar.
 **Fonte:** lor/set3/03MT033
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Senta perto do braseiro, meu filho! A montanha não vai sair do lugar enquanto você toma uma tigela quente."
 
 ## RUN-CRT-brilhoboleta — Brilhoboleta
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem age escondido entre telhados e neblina (estilo: elusivo, roubo de vida).
+**Papel:** Inseto luminoso grande das encostas claras que acompanha viajantes exaustos durante a noite iluminando degraus quebrados sem pedir nada.
+**Aparência:** Mariposa larga de asas translúcidas azul-douradas deixando poeira leve brilhante onde pousa por alguns segundos.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Silenciosa; apenas o bater suave das asas acende pequenos pontos claros diante das botas na trilha escura. Pousa de leve na aba do chapéu do guia.
 **Fonte:** lor/set3/03MT040
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "(As asas claras piscam duas vezes acima da pedra solta, revelando a fenda antes do próximo passo.)"
 
 ## RUN-CRT-mentor-das-pedras — Mentor das Pedras
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Monte Targon (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar, suspiro final).
+**Papel:** Yordle calmo das trilhas rochosas que ensina escaladores novatos a escolher apoios firmes e respeitar o peso da própria mochila na subida.
+**Aparência:** Yordle robusto de barba cinza curta, cajado de escalada com ponta de ferro, botas grossas e duas pedrinhas lisas girando na palma.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Prática e seca, corta ansiedade de alpinista apressado com conselho simples de equilíbrio. Bate uma pedra lisa na outra num estalo curto.
 **Fonte:** lor/set3/03MT041
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Quem sobe correndo escorrega na metade. Testa a pedra com o pé primeiro e deixa o orgulho lá embaixo no acampamento."
 
 ## RUN-CRT-guardiao-do-sol — Guardião do Sol
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Patrulha os portões do templo Solari sob sol forte garantindo que nenhuma briga entre facções da encosta chegue aos degraus sagrados.
+**Aparência:** Guerreiro alto de elmo fechado dourado, capa clara empoeirada, lança curta e escudo redondo grosso preso no antebraço.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Grave e comedida, mantém a postura rígida mas orienta viajantes perdidos com clareza. Dá um passo firme à frente marcando o limite do pátio.
 **Fonte:** lor/set3/03MT044
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Peregrinos entram pela arcada sul. Quem trouxe arma de ferro deixa encostada com a guarda até terminar a prece."
 
 ## RUN-CRT-cygnus-o-cacador-da-lua — Cygnus, o Caçador da Lua
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Batedor noturno dos Lunari que vigia desfiladeiros escuros guiando famílias perseguidas para abrigos seguros longe das patrulhas do sol.
+**Aparência:** Homem esguio de capa azul-noite gasta, rosto meio coberto por lenço prateado, olhos muito atentos e arco curvo silencioso nas costas.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Baixa e firme, fala quase sem mexer os lábios para não quebrar o silêncio da encosta à noite. Ergue dois dedos pedindo parada antes da curva.
 **Fonte:** lor/set3/03MT047
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "A ronda do sol acabou de passar lá embaixo. Apaga essa vela e anda nas pedras secas que eu tiro vocês daqui."
 
 ## RUN-CRT-doadora-de-dadivas — Doadora de Dádivas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Curandeira itinerante das aldeias Rakkor que sobe e desce os caminhos levando água limpa, mel e ataduras para quem caiu no meio da escalada.
+**Aparência:** Mulher serena de avental claro cheio de frascos simples, cabelos presos em lenço colorido e cantil grande de couro cruzado no peito.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Calorosa e objetiva, nunca faz discurso comprido — apenas entrega água e confere se o tornozelo torceu. Destampa o cantil e estende para o viajante cansado.
 **Fonte:** lor/set3/03MT048
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Bebe devagar que o ar aqui em cima engasga fácil. Descansa dez minutos na sombra antes de encarar a próxima escada."
 
 ## RUN-CRT-forjassol-solari — Forjassol Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ferreiro devoto do templo que trabalha perto de fornalhas abertas batendo escudos, pontas de lança e ferraduras resistentes para o frio da montanha.
+**Aparência:** Homem largo de pele queimada pelo calor da forja, avental espesso de couro escuro, barba curta chamuscada e martelo brilhando em brasa na mão.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grave e bem-humorada, diz que ferro bem temperado reza melhor que boca cansada. Mergulha uma chapa quente no balde d'água fazendo subir vapor branco.
 **Fonte:** lor/set3/03MT057
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Aço frio quebra na primeira queda de pedra. Deixa esse machado aqui que eu acerto o gume antes do meio-dia."
 
 ## RUN-CRT-protetor-vigoroso — Protetor Vigoroso
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
