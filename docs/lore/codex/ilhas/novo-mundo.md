@@ -426,208 +426,208 @@
 
 ## NM-051 — Canal do Vento Cinzento
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Canal do Vento Cinzento (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Canal do Vento Cinzento (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O canal vive de peixe seco no varal, sal grosso e cordame torcido para casco que ainda quer subir o vento.
+**Conflito atual:** As oficinas do canal ficaram sem madeira tratada, e o reparo passou a ser cobrado em hora de treino no templo.
+**História:** O canal corta um recife em anéis, e o vento cinzento empurra a névoa contra o templo no alto. Os ranchos nasceram de pescadores que preferiam a fome a pagar pedágio de corsário. Peregrinos sobem a escada com o ki preso no peito e descem com a perna tremendo.
+**Boato:** O vento do canal assobia um nome quando um lutador mente a idade na inscrição do torneio, e o mestre já cancelou luta por isso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1850,"id":1851,"code":"NM-051","name":"Canal do Vento Cinzento","sea":"Novo Mundo","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Mestre do templo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-052 — Planalto do Tubarão Luminoso
 `mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Planalto do Tubarão Luminoso (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Planalto do Tubarão Luminoso (Novo Mundo): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** O conselho mercante manda no planalto, e a corrupção dos fiscais já é conversa aberta na feira.
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto, e as barreiras dos becos já não seguram a noite.
+**História:** O planalto se espalha em ilhotas ligadas por barcas, e o tubarão luminoso brilha nas poças quando a maré baixa. Papel selado fecha as vielas quando a noite engorda, e o toque de recolher vem logo atrás. Nos anos de aperto, o conselho comprou trégua com mapa e farinha.
+**Boato:** O brilho do tubarão de pedra apaga quando a maldição passa perto, e as crianças já apostam em qual poça vai escurecer.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1851,"id":1852,"code":"NM-052","name":"Planalto do Tubarão Luminoso","sea":"Novo Mundo","culture":"Conventos de Barreiras (Jujutsu)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-053 — Monte do Fogo Morto Sereno
 `mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Monte do Fogo Morto Sereno (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Monte do Fogo Morto Sereno (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O monte vive de pergaminho, arma de arremesso e escolta de clã para quem paga sem perguntar o destino.
+**Conflito atual:** Faltou madeira tratada nas oficinas do fogo morto, e o reparo de casco ficou nas mãos de quem tem selo no pulso.
+**História:** O monte se fecha em recife de anéis, e o fogo morto ainda solta fumaça fria pela manhã. A vila do clã se esconde na névoa como se o mar fosse parede. Cascos furados já buscaram abrigo aqui enquanto a tempestade comia o horizonte.
+**Boato:** A fumaça fria do monte desenha um selo no céu quando um desertor passa longe, e o clã já mandou cobrir o mirante.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1852,"id":1853,"code":"NM-053","name":"Monte do Fogo Morto Sereno","sea":"Novo Mundo","culture":"Clãs de Selos (Naruto)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Conselho de anciões do clã","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-054 — Pico das Almas Alto
 `mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Pico das Almas Alto (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Pico das Almas Alto (Novo Mundo): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Caçadores e contrabandistas disputam o pico, e a guilda só aparece quando a recompensa vale a subida.
+**Economia:** O pico vende tecido impermeável, vela de reserva e alcatrão quente para quem desce com o casco cansado.
+**Conflito atual:** Uma caçada valiosa atraiu gente perigosa ao pico, e o mural de recompensas já não cabe mais cartaz.
+**História:** O pico se espalha em ilhotas ligadas por barcas, e as almas do nome antigo ainda assustam quem dorme no cais. A guilda montou arena e leilão onde antes só havia rancho de rede. O fogo das docas deixou as famílias caladas sobre o que viram.
+**Boato:** No alto do pico há um ninho vazio com pena que não é de ave, e o caçador que subiu atrás dela não voltou ao leilão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1853,"id":1854,"code":"NM-054","name":"Pico das Almas Alto","sea":"Novo Mundo","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-055 — Porto das Estrelas Sombrio
 `mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Porto das Estrelas Sombrio (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Porto das Estrelas Sombrio (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Um bando hostil a piratas forasteiros segura o porto sombrio com muralha de ferro negro e mercenário no portão.
+**Conflito atual:** A madeira tratada sumiu dos estaleiros da muralha, e o reparo de casco passou a custar serviço de guarda.
+**História:** O porto se fecha em recife de anéis, e as estrelas só aparecem quando a fumaça da forja baixa. A muralha nasceu para guardar um estreito tomado por guerra. Cascos furados já buscaram sombra aqui enquanto o vento rasgava a vela.
+**Boato:** Quando as estrelas somem de vez, os mercenários dizem que um cerco vai recomeçar, e já limpam a ferrugem das lanças.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1854,"id":1855,"code":"NM-055","name":"Porto das Estrelas Sombrio","sea":"Novo Mundo","culture":"Fortalezas do Ferro Negro (Berserk)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-056 — Passagem da Maré Negra
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Passagem da Maré Negra (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Passagem da Maré Negra (Novo Mundo): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** O conselho mercante manda na passagem, e a corrupção dos fiscais já é preço conhecido de quem atraca.
+**Conflito atual:** Almas de afogados rondam a praia da maré negra, e os pescadores se recusam a puxar rede depois do sino.
+**História:** A passagem se espalha em ilhotas ligadas por barcas, e a maré negra engole a luz antes do meio-dia. O dojô da lâmina divide o muro com as cruzes dos afogados. O casco-mestre do estaleiro morto ainda aponta a proa para os túmulos.
+**Boato:** Na maré negra, uma lanterna do cemitério acende sozinha e aponta para um túmulo que amanhece com areia molhada por dentro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1855,"id":1856,"code":"NM-056","name":"Passagem da Maré Negra","sea":"Novo Mundo","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-057 — Praia do Segredo Dourada
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Praia do Segredo Dourada (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Praia do Segredo Dourada (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A base oficial da Marinha patrulha a praia dourada e revista até cesto de erva.
+**Economia:** A praia vive de erva medicinal, chá amargo e conserva de viagem vendida a navio de passagem.
+**Conflito atual:** Faltou madeira tratada nas docas da base, e o reparo de casco ficou parado na areia dourada.
+**História:** A praia se fecha em recife de anéis, e o segredo do nome antigo está nas dunas atrás do posto. As casas de comércio ainda brigam pelo melhor canto da feira, e a patrulha finge não ver. A ronda só aceita o chá amargo depois da revista.
+**Boato:** Nas dunas da praia há um baú sem fechadura que só aparece quando a maré cobre a areia até o joelho.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1856,"id":1857,"code":"NM-057","name":"Praia do Segredo Dourada","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-058 — Garganta do Salitre Selvagem
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Garganta do Salitre Selvagem (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Garganta do Salitre Selvagem (Novo Mundo): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** Caçadores e contrabandistas disputam a garganta, e o dojô só intervém quando o sangue chega perto do cemitério.
+**Conflito atual:** Almas de afogados rondam a praia da garganta, e o salitre come as cruzes mais rápido do que o dojô consegue trocar.
+**História:** A garganta se espalha em ilhotas ligadas por barcas, e o salitre come a pedra até o osso. O mosteiro de espada fica grudado no cemitério de afogados. Os armazéns ainda cheiram a especiaria de um comércio que a Marinha preferiu esquecer.
+**Boato:** O salitre da garganta desenha pegadas que sobem até o cemitério e param diante de uma cruz sem nome.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1857,"id":1858,"code":"NM-058","name":"Garganta do Salitre Selvagem","sea":"Novo Mundo","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-059 — Escarpada da Cascata Profunda
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Escarpada da Cascata Profunda (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Escarpada da Cascata Profunda (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** As oficinas da escarpada ficaram sem madeira tratada, e o reparo de casco virou privilégio de quem tem contato no cais.
+**História:** A escarpada sobe em degraus de pedra acima de um recife em anéis, e a cascata profunda cai ao lado do canal. Os ranchos nasceram de gente teimosa que recusava taxa de corsário. Quem atraca precisa esperar a maré certa, senão o casco raspa no degrau.
+**Boato:** Atrás da cascata profunda há um vão seco com uma âncora marcada, e a água só abre o vão na maré morta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1858,"id":1859,"code":"NM-059","name":"Escarpada da Cascata Profunda","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-060 — Cais das Gaivotas Esquecido
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Cais das Gaivotas Esquecido (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Cais das Gaivotas Esquecido (Novo Mundo): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** O conselho mercante manda no cais, e a corrupção dos fiscais já é conversa de taverna.
+**Economia:** O cais vive de grão, água potável filtrada e suprimento naval vendido a quem ainda ousa atracar.
+**Conflito atual:** Almas de afogados rondam a praia esquecida, e os pescadores se recusam a sair depois do sino do dojô.
+**História:** O cais se espalha em ilhotas ligadas por barcas, e as gaivotas calam quando um navio grande entra. As lâminas do dojô dormem a um passo das cruzes molhadas. Nos anos de aperto, o conselho comprou trégua com carta náutica e saco de cereal.
+**Boato:** As gaivotas do cais pousam todas no mesmo túmulo quando uma alma passa, e os noviços já sabem a hora pelo voo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1859,"id":1860,"code":"NM-060","name":"Cais das Gaivotas Esquecido","sea":"Novo Mundo","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-061 — Enseada do Abismo Solitária
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Enseada do Abismo Solitária (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Enseada do Abismo Solitária (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Um bando hostil a piratas forasteiros segura a enseada solitária e trata vela estranha como ameaça.
+**Conflito atual:** A madeira tratada sumiu das oficinas da enseada, e o reparo de casco passou a ser cobrado em pólvora.
+**História:** A enseada é um recife em anéis com um canal estreito, e o abismo ao lado engole a luz antes do meio-dia. O píer antigo ficou debaixo da espuma, e as casas se agarraram à laje alta. Quem encara o fundo preto demais volta com a vista embaçada.
+**Boato:** No abismo da enseada há um sino que toca debaixo d'água quando um navio mente a carga, e os pescadores já aprenderam a ouvir.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1860,"id":1861,"code":"NM-061","name":"Enseada do Abismo Solitária","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-062 — Cabo da Bruma Antigo
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo da Bruma Antigo (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo da Bruma Antigo (Novo Mundo): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Caçadores e contrabandistas revezam o cabo, e ninguém segura a bruma por mais de uma maré.
+**Conflito atual:** A Marinha cobrou taxa nova de atracação, e o bando pequeno da bruma passou a vender proteção no mesmo píer.
+**História:** O cabo se espalha em ilhotas ligadas por barcas, e a bruma antiga cobre o cais quase o dia todo. O fogo das docas deixou um juramento calado entre as famílias do porto. Sem guia da bruma, o leme costuma bater na pedra antes do meio-dia.
+**Boato:** Na bruma do cabo, um prático velho cobra caro para molhar um mapa de pedra que só aparece quando a névoa pinga.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1861,"id":1862,"code":"NM-062","name":"Cabo da Bruma Antigo","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-063 — Recife da Baleia Oculto
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Recife da Baleia Oculto (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Recife da Baleia Oculto (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O recife vive de minério bruto, lâmina comum e ferraria pesada que não para nem com a baleia no horizonte.
+**Conflito atual:** Faltou madeira tratada nas oficinas do recife, e o reparo de casco ficou mais caro que a própria carga.
+**História:** O recife se fecha em anéis, e a baleia oculta sopra longe o bastante para molhar o cais. Cascos furados já buscaram sombra aqui enquanto o vento rasgava a vela no mar aberto. A ferraria usa carvão úmido e xinga quem chega sem encomenda.
+**Boato:** Quando a baleia oculta sopra perto do canal, os ferreiros dizem que um casco vai rachar sozinho, e já aconteceu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1862,"id":1863,"code":"NM-063","name":"Recife da Baleia Oculto","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-064 — Ilha de Prata Silenciosa
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: fator_mutante · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Economia:** Pesca, artesanato e contrabando de proteção
-**Conflito atual:** Caçadores de despertos chegaram ao porto.
-**História:** Ilha de Prata Silenciosa (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Ilha de Prata Silenciosa (Novo Mundo): Caçadores de despertos chegaram ao porto.
+**Autoridade:** A liderança local abre acordo e oferece abrigo discreto a quem chega sem bandeira de guerra.
+**Economia:** A ilha vive de pesca, artesanato de prata e contrabando de proteção para quem teme a farda.
+**Conflito atual:** Caçadores de despertos desembarcaram na ilha de prata, e as famílias já escondem quem tem o olhar diferente.
+**História:** A ilha se espalha em ilhotas ligadas por barcas, e a prata das pedras brilha mesmo com o céu fechado. As casas dos despertos ficam atrás das redes, longe da praça. Se a farda aparece na rua, as portas batem antes do apito.
+**Boato:** Um artesão da ilha faz anel de prata que esquenta quando um caçador de despertos entra na taverna.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1863,"id":1864,"code":"NM-064","name":"Ilha de Prata Silenciosa","sea":"Novo Mundo","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-065 — Atol do Crepúsculo Fértil
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Pesca, artesanato e contrabando de proteção
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Atol do Crepúsculo Fértil (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Atol do Crepúsculo Fértil (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A base oficial da Marinha patrulha o atol e revista rede de pescador como se fosse porão de pirata.
+**Economia:** O atol vive de pesca, artesanato de concha e contrabando de proteção que a base finge não ver.
+**Conflito atual:** Faltou madeira tratada nas docas da base, e o reparo de casco ficou parado atrás das redes do crepúsculo.
+**História:** O atol se fecha em recife de anéis, e o crepúsculo fértil pinta a água de cobre antes da noite. As casas dos despertos ficam atrás das redes, longe do posto. A briga antiga entre famílias de comércio ainda marca a rua com olhares tortos.
+**Boato:** No crepúsculo do atol, as conchas do artesanato cantam um nome quando um desperto é levado pela patrulha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1864,"id":1865,"code":"NM-065","name":"Atol do Crepúsculo Fértil","sea":"Novo Mundo","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-066 — Baía do Marinheiro Gelada
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Baía do Marinheiro Gelada (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Baía do Marinheiro Gelada (Novo Mundo): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Caçadores e contrabandistas disputam a baía gelada, e ninguém segura o cais por mais de uma maré.
+**Economia:** A baía vive de madeira de lei, prego forjado e reparo de casco feito na pressa do vento frio.
+**Conflito atual:** A Marinha cobrou taxa nova, e o bando pequeno da baía passou a vender proteção no cais gelado.
+**História:** A baía se espalha em ilhotas ligadas por barcas, e o gelo da água não derrete nem no meio-dia. Os porões ainda guardam saco vazio de um comércio que ninguém mais admite ter feito. Quem atraca precisa raspar o gelo do cabo antes de amarrar.
+**Boato:** Debaixo do gelo da baía há um casco intacto, e o gelo só racha quando alguém mente o nome do navio.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1865,"id":1866,"code":"NM-066","name":"Baía do Marinheiro Gelada","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-067 — Pontal dos Corvos Escarpado
 `mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: respiracao · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Pontal dos Corvos Escarpado (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Pontal dos Corvos Escarpado (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Um bando hostil a piratas forasteiros segura o pontal escarpado e fecha o porto sem aviso.
+**Conflito atual:** A madeira tratada sumiu das oficinas do pontal, e o reparo de casco passou a exigir lâmina solar como garantia.
+**História:** O pontal sobe em pedra cortada, e os corvos pousam nas forjas da serra vulcânica. As moitas de glicínia fecham o caminho da vila, e o cheiro delas denuncia quem chega suado de luta. As lâminas solares brilham mesmo com o céu fechado.
+**Boato:** Os corvos do pontal deixam pena queimada na soleira da casa onde o demônio vai bater, e as mães já varrem a porta ao anoitecer.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1866,"id":1867,"code":"NM-067","name":"Pontal dos Corvos Escarpado","sea":"Novo Mundo","culture":"Serras da Respiração (Demon Slayer)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-068 — Farol dos Pescadores Rochoso
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 10 · tier: SS · região: Ilhas do Céu · zona: Ilha do Céu · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Farol dos Pescadores Rochoso (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Farol dos Pescadores Rochoso (Novo Mundo): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** O conselho mercante manda no farol, e a corrupção dos fiscais já é preço conhecido de quem atraca.
+**Conflito atual:** A luta do céu foi comprada por um nobre ou por um bando, e os lutadores já não sabem para quem sangram.
+**História:** O farol se espalha em ilhotas ligadas por barcas, e a pedra rochosa segura o templo de ki acima das nuvens baixas. O ar rarefeito deixa o peregrino tonto antes da primeira luta. Na semana da luta, o cais vira feira de aposta e maca improvisada.
+**Boato:** No céu do farol, a chama fica azul quando o campeão já vendeu a luta, e o faroleiro apaga a luz de propósito.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1867,"id":1868,"code":"NM-068","name":"Farol dos Pescadores Rochoso","sea":"Novo Mundo","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":10,"tier":"SS","region":"Ilhas do Céu","specialZone":"Ilha do Céu","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-069 — Rocha do Temporal Nebulosa
 `mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Rocha do Temporal Nebulosa (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Rocha do Temporal Nebulosa (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** A rocha vive de tempero raro, óleo de lanterna e vidraria soprada para quem ainda quer ver o caminho na névoa.
+**Conflito atual:** Faltou madeira tratada nas oficinas da rocha, e o reparo de casco passou a exigir círculo de troca no chão.
+**História:** A rocha se fecha em recife de anéis, e o temporal nebuloso cobre o cais quase o dia todo. As oficinas cresceram com círculo de giz em cada porta. O píer antigo ficou na espuma, e as casas se agarraram à pedra alta.
+**Boato:** Uma lanterna da rocha acende sozinha quando um círculo de troca é riscado errado, e os aprendizes já temem a noite de temporal.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1868,"id":1869,"code":"NM-069","name":"Rocha do Temporal Nebulosa","sea":"Novo Mundo","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Quartel com alquimistas do governo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-070 — Vila do Vulcão Eterna
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Vila do Vulcão Eterna (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Vila do Vulcão Eterna (Novo Mundo): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Caçadores e contrabandistas revezam a vila, e ninguém segura o vulcão por mais de uma maré.
+**Conflito atual:** A Marinha cobrou taxa nova de atracação, e o bando pequeno do vulcão passou a vender proteção no mesmo píer.
+**História:** A vila se espalha em ilhotas ligadas por barcas, e o vulcão eterno solta fumaça que nunca acaba. O incêndio antigo das docas ainda cala as famílias quando alguém pergunta demais. Quem chega sem máscara tosse a noite inteira.
+**Boato:** A fumaça do vulcão desenha um navio no céu quando um bando mente a bandeira, e os velhos já sabem ler o desenho.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1869,"id":1870,"code":"NM-070","name":"Vila do Vulcão Eterna","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-071 — Forte da Névoa Soberano
 `mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: alquimia · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Forte da Névoa Soberano (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Forte da Névoa Soberano (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Não há Marinha no forte: o porto vive de briga corrupta entre donos de cais e alquimistas sem patente.
+**Conflito atual:** A madeira tratada acabou nas oficinas do forte, e o reparo de casco ficou parado enquanto a névoa soberana fecha o canal.
+**História:** O forte se fecha em recife de anéis, e a névoa soberana cobre as oficinas até o meio-dia. O giz da troca marca o chão das casas como se fosse tapete. Navios mancos já pediram abrigo aqui enquanto a tempestade rasgava o pano.
+**Boato:** Na névoa do forte, um círculo incompleto brilha no chão do cais, e quem pisa nele ouve metal ranger como se quisesse nascer.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1870,"id":1871,"code":"NM-071","name":"Forte da Névoa Soberano","sea":"Novo Mundo","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-072 — Santuário do Falcão Sagrado
 `mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Santuário do Falcão Sagrado (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Santuário do Falcão Sagrado (Novo Mundo): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** Os mercadores do santuário mandam no porto, e o suborno dos fiscais já entra no preço do peixe.
+**Economia:** O santuário vive de tinta especial, papel selado e cartografia simples vendida a quem ainda confia em mapa.
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto, e as barreiras do falcão já não seguram a noite.
+**História:** O santuário se espalha em ilhotas ligadas por barcas, e o falcão sagrado pousa no telhado quando a maldição cresce. Os becos ganham fita de papel ao anoitecer, e o sino do recolher corta a conversa no meio. O casco-mestre do estaleiro morto ainda aponta a proa para o santuário.
+**Boato:** O falcão do santuário só pousa no telhado da casa onde a maldição vai nascer, e as famílias já vigiam o céu ao anoitecer.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1871,"id":1872,"code":"NM-072","name":"Santuário do Falcão Sagrado","sea":"Novo Mundo","culture":"Conventos de Barreiras (Jujutsu)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-073 — Ilhote do Vagalume Pacífico
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Ilhote do Vagalume Pacífico (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilhote do Vagalume Pacífico (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A base oficial da Marinha patrulha o ilhote e revista rede de pescador como se fosse porão de pirata.
+**Conflito atual:** Faltou madeira tratada nas docas da base, e o reparo de casco ficou parado enquanto os vagalumes acendem.
+**História:** O ilhote se fecha em recife de anéis, e os vagalumes pacíficos acendem nas poças na maré baixa. As famílias de comércio ainda disputam a sombra do toldo, e a ronda finge não ouvir. A patrulha marcha quando a luz dos vagalumes baixa.
+**Boato:** Os vagalumes do ilhote se juntam num ponto do canal quando um navio da Marinha vai afundar sem tiro, e já aconteceu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1872,"id":1873,"code":"NM-073","name":"Ilhote do Vagalume Pacífico","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-074 — Península do Faroleiro Esmeralda
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Península do Faroleiro Esmeralda (Novo Mundo) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Península do Faroleiro Esmeralda (Novo Mundo): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** Caçadores e contrabandistas disputam a península, e o templo de ki só desce quando a aposta do torneio sai do controle.
+**Conflito atual:** O torneio da península foi comprado por um nobre ou por um bando, e os lutadores já não sabem para quem sangram.
+**História:** A península se espalha em ilhotas ligadas por barcas, e o faroleiro esmeralda acende a chama com óleo racionado. O templo fica no alto, e a semana da luta transforma o porto em feira de aposta. Os porões ainda guardam saco vazio de uma rota que ninguém admite ter usado.
+**Boato:** A chama esmeralda do farol apaga quando o campeão mente o próprio nome na areia, e o faroleiro já cancelou luta por isso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1873,"id":1874,"code":"NM-074","name":"Península do Faroleiro Esmeralda","sea":"Novo Mundo","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-075 — Angra do Ouro Velho Cinzenta
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Angra do Ouro Velho Cinzenta (Novo Mundo) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Angra do Ouro Velho Cinzenta (Novo Mundo): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** A angra vive de peixe seco no varal, sal grosso e cordame torcido para casco que ainda quer sair do ouro velho.
+**Conflito atual:** As oficinas da angra ficaram sem madeira tratada, e o reparo de casco passou a ser cobrado em favor, não em moeda.
+**História:** A angra se fecha em recife de anéis, e o ouro velho brilha nas pedras quando a maré recua. Os primeiros ranchos nasceram de gente que preferia a fome a pagar pedágio de corsário. Quem chega precisa esperar o vigia reconhecer a vela antes de amarrar.
+**Boato:** Um ourives da angra jura que o ouro velho das pedras não é metal, e sim escama de um peixe que só sobe na maré morta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1874,"id":1875,"code":"NM-075","name":"Angra do Ouro Velho Cinzenta","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-076 — Refúgio do Trovão Sereno
