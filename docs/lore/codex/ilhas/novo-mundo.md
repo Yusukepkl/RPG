@@ -304,7 +304,7 @@
 ## NM-036 — Baía da Maré Brava
 `mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: respiracao · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** Os caçadores de demônio da baía cobram a descida da serra, e o dono de cais só abre a porta depois que eles passam.
-**Economia:** A baía vive de grão, água potável filtrada e suprimento naval vendido a quem ainda ousa atracar.
+**Economia:** A baía vende caldo de osso da serra, pano de cinza e bota de sola alta para quem desce a maré brava.
 **Conflito atual:** A maré brava levou as glicínias da entrada, e os caçadores da serra recusam descer enquanto a cinza não assenta.
 **História:** A baía bate a maré brava no cais como se quisesse levar as forjas. A serra vulcânica cospe cinza sobre as glicínias da entrada. Os caçadores da serra descem só quando a maré baixa.
 **Boato:** A água filtrada da baía fica turva na manhã seguinte a uma noite sem vento, e as mães já não deixam criança beber do poço.
@@ -328,7 +328,7 @@
 
 ## NM-039 — Rocha da Cascata Antiga
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** A rocha vive de minério bruto, lâmina comum e ferraria pesada que não para nem com a cascata no ouvido.
+**Economia:** A rocha vende carvão da queda, tenaz de ferro e pedra de amolar para quem traz encomenda antes da cheia.
 **Conflito atual:** A cascata da rocha mudou de veia e encharcou o carvão da ferraria, e o ferro passou a sair mole da bigorna.
 **História:** A rocha da cascata antiga é um bloco onde a água cai direto no canal como cortina. Marinheiros feridos já se esconderam atrás dessa água enquanto o mar batia sem trégua. A ferraria usa a força da queda para bater o ferro.
 **Boato:** Atrás da cascata há um vão seco onde alguém deixou uma âncora de ouro, e a água só abre o vão na maré morta.
@@ -479,7 +479,7 @@
 **Economia:** A praia vende tâmara seca das dunas, rede de fibra e cantil de barro para quem atravessa a areia sem sombra.
 **Conflito atual:** As dunas da praia dourada cobriram a feira depois do vento da noite, e a patrulha passou a cobrar para desenterrar o toldo.
 **História:** A praia dourada guarda o segredo do nome antigo nas dunas atrás do posto. A feira nasceu em volta de um poço salobro que só dá água na maré baixa. A ronda só aceita o chá da duna depois da revista.
-**Boato:** Nas dunas da praia há um baú sem fechadura que só aparece quando a maré cobre a areia até o joelho.
+**Boato:** Um velho da praia jura que o poço salobro devolve uma moeda antiga quando a maré baixa sem vento.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1856,"id":1857,"code":"NM-057","name":"Praia do Segredo Dourada","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-058 — Garganta do Salitre Selvagem
@@ -494,7 +494,7 @@
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Conflito atual:** A cascata da escarpada mudou de curso e inundou a ferraria, deixando as lâminas no chão molhado.
 **História:** A escarpada sobe em degraus de pedra, e a cascata profunda cai ao lado do canal. Os ranchos nasceram de gente teimosa que recusava taxa de corsário. Quem atraca precisa esperar a maré certa, senão o casco raspa no degrau.
-**Boato:** Atrás da cascata profunda há um vão seco com uma âncora marcada, e a água só abre o vão na maré morta.
+**Boato:** Na escarpada, um degrau da pedra sua água doce mesmo longe da queda, e os ranchos já cobram para mostrar o vão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1858,"id":1859,"code":"NM-059","name":"Escarpada da Cascata Profunda","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-060 — Cais das Gaivotas Esquecido
@@ -511,7 +511,7 @@
 **Autoridade:** A vigia da enseada solitária guarda a laje alta e só lança corda para quem já encarou o abismo sem tremer.
 **Conflito atual:** O abismo da enseada passou a puxar âncora para o fundo, e os navios acordam à deriva.
 **História:** A enseada olha um abismo que engole a luz antes do meio-dia. O píer antigo ficou debaixo da espuma, e as casas se agarraram à laje alta. Quem encara o fundo preto demais volta com a vista embaçada.
-**Boato:** No abismo da enseada há um sino que toca debaixo d'água quando um navio mente a carga, e os pescadores já aprenderam a ouvir.
+**Boato:** Na enseada, uma corda solta sobe do fundo quando a água fica preta demais, e a vigia já mandou contar os nós.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1860,"id":1861,"code":"NM-061","name":"Enseada do Abismo Solitária","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-062 — Cabo da Bruma Antigo
@@ -524,7 +524,7 @@
 
 ## NM-063 — Recife da Baleia Oculto
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O recife vive de minério bruto, lâmina comum e ferraria pesada que não para nem com a baleia no horizonte.
+**Economia:** O recife vende óleo de baleia, arpão curto e cesto de osso para quem espera o sopro longe do cais.
 **Conflito atual:** O sopro da baleia oculta encharcou o carvão da ferraria do recife, e os ferreiros recusam encomenda enquanto o fogo não seca.
 **História:** O recife da baleia oculta é uma coroa de pedra onde o sopro longe molha o cais. Cascos furados já buscaram sombra aqui enquanto o vento rasgava a vela no mar aberto. A ferraria usa carvão úmido e xinga quem chega sem encomenda.
 **Boato:** No recife, uma escama enorme aparece na areia depois da maré morta, e ninguém da costa admite ter visto o bicho.
@@ -570,7 +570,7 @@
 **Autoridade:** O juiz da luta do céu guarda a areia do farol e só libera a escada depois que o peregrino recupera o fôlego.
 **Conflito atual:** O ar rarefeito do farol deixou metade dos peregrinos de cama, e a luta do céu ficou sem juiz.
 **História:** O farol senta numa pedra rochosa que segura o templo de ki acima das nuvens baixas. O ar rarefeito deixa o peregrino tonto antes da primeira luta. Na semana da luta, o cais vira feira de aposta e maca improvisada.
-**Boato:** No céu do farol, a chama fica azul quando o óleo da noite vem ralo, e o faroleiro apaga a luz de propósito.
+**Boato:** No céu do farol, um peregrino jura que a pedra da escada esquenta quando alguém mente o peso da aposta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1867,"id":1868,"code":"NM-068","name":"Farol dos Pescadores Rochoso","sea":"Novo Mundo","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":10,"tier":"SS","region":"Ilhas do Céu","specialZone":"Ilha do Céu","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-069 — Rocha do Temporal Nebulosa
@@ -624,7 +624,7 @@
 
 ## NM-075 — Angra do Ouro Velho Cinzenta
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** A angra vive de peixe seco no varal, sal grosso e cordame torcido para casco que ainda quer sair do ouro velho.
+**Economia:** A angra vende escama de peixe cinzento, anzol de osso e cesto de junco para quem espera a maré recuar nas pedras.
 **Conflito atual:** O sal grosso da angra cinzenta acabou no varal, e os pescadores passaram a secar peixe só para quem traz cordame.
 **História:** A angra do ouro velho cinzenta brilha nas pedras quando a maré recua. Os primeiros ranchos nasceram de gente que preferia a fome a pagar pedágio de corsário. Quem chega precisa esperar o vigia reconhecer a vela antes de amarrar.
 **Boato:** Um ourives da angra jura que o ouro velho das pedras não é metal, e sim escama de um peixe que só sobe na maré morta.
@@ -722,7 +722,7 @@
 
 ## NM-087 — Praia dos Corvos Silenciosa
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** A praia vive de minério bruto, lâmina comum e ferraria pesada que não para nem com os corvos no telhado.
+**Economia:** A praia vende pena de corvo, prego curto e carvão seco para quem encomenda peça antes do fogo baixar.
 **Conflito atual:** Os corvos da praia silenciosa levaram os pregos da ferraria, e o ferreiro recusa encomenda enquanto o telhado não for limpo.
 **História:** A praia dos corvos silenciosa tem a ferraria onde as aves pousam quando o fogo baixa. Cascos cansados já buscaram o cais enquanto o vento rasgava a vela no largo. O carvão úmido da forja faz o ferreiro xingar quem chega sem encomenda.
 **Boato:** Na praia silenciosa, um ferreiro jura que o carvão da forja desenha um navio quando a maré baixa sem vento.
