@@ -177,177 +177,177 @@
 
 ## TR-156 — Matilha do Sino #156
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha do Sino #156 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Orlan Vesp..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Talia deixou o bando após divergência de rumo.
+**História:** Três corsários tocam o sino do cais só quando a presa já não tem para onde remar. Orlan Vesp veio de um cúter de escolta e cansou de proteger carga que nunca lhe pagava o risco. Querem um sino próprio e o direito de escolher a hora do golpe.
+**memberHistory 1 › detail:** Mirella entrou para recuperar o sino da capela que o antigo patrão derretera, e ficou porque Orlan o achou no porão de um atravessador.
+**memberHistory 2 › detail:** Talia saiu quando o grupo tocou o sino numa noite de enterro, e ela tinha jurado à mãe respeitar o silêncio do cais.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":155,"id":"cr-156","code":"TR-156","name":"Matilha do Sino #156","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-162 — Grimório de Sal #162
 `capitão: Dante Brut. · mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 54 · membros: 9 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório de Sal #162 atua no East Blue (Fortalezas do Ferro Negro (Berserk)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Dante Brut..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Dario deixou o bando após divergência de rumo.
+**História:** Mercenários de muralha passaram a navegar depois que o senhor da guerra recusou pagar o cerco. Dante Brut juntou lanceiros de ferro negro e agora cobra sal e aço de quem cruza o canal. Querem uma fortaleza flutuante e um contrato que não dependa de nobre.
+**memberHistory 1 › detail:** Zara pediu lugar depois que a companhia a dispensou sem soldo, e ficou porque Dante lhe deu escudo e parte igual no primeiro saque.
+**memberHistory 2 › detail:** Dario saiu quando o grupo vendeu o sal misturado com limalha, pois a aldeia dele ainda comprava daquele lote para o inverno.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":161,"id":"cr-162","code":"TR-162","name":"Grimório de Sal #162","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":54,"members":9,"bounty":135000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-168 — Lâminas da Névoa #168
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 3 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas da Névoa #168 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Ayla Zara..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Dante deixou o bando após divergência de rumo.
+**História:** Três duelistas ainda sem fama cortam cabo na névoa e fogem antes do tiro de patrulha. Ayla Zara perdeu o dojô numa briga de taverna e agora vive do que o convés oferece. Querem um nome miúdo e um barco que não vaze.
+**memberHistory 1 › detail:** Mirella pediu carona depois de ser expulsa da estalagem, e ficou porque Ayla lhe ensinou a firmar o pé no convés molhado.
+**memberHistory 2 › detail:** Dante foi embora quando Ayla aceitou lutar por aposta contra um menino, e ele tinha um irmão daquela idade em casa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":167,"id":"cr-168","code":"TR-168","name":"Lâminas da Névoa #168","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":3,"bounty":45000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-174 — Bando de Prata #174
 `capitão: Haru Gide. · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: D · poder: 24 · membros: 9 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Bando de Prata #174 atua no East Blue (Conventos de Barreiras (Jujutsu)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Haru Gide..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Nora deixou o bando após divergência de rumo.
+**História:** Um bando de feiticeiros de beco ergue barreiras curtas para esconder a prata que tomam de cobradores. Haru Gide fugiu da escola depois de recusar um exorcismo pago com a casa de uma viúva. Querem talismã bastante para dormir sem medo da maldição do porto.
+**memberHistory 1 › detail:** Zara entrou depois que a maldição tomou o tear da mãe, e ficou porque Haru fechou o selo sem pedir a última moeda.
+**memberHistory 2 › detail:** Nora saiu ao ver o grupo guardar uma relíquia amaldiçoada como isca, pois o irmão dela tinha morrido por objeto igual.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":173,"id":"cr-174","code":"TR-174","name":"Bando de Prata #174","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"D","power":24,"members":9,"bounty":60000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-180 — Piratas Sombrios #180
 `capitão: Dario Vane. · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: D · poder: 30 · membros: 3 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas Sombrios #180 atua no East Blue (Ilhas-Templo de Ki (Dragon Ball)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Dario Vane..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Kenji deixou o bando após divergência de rumo.
+**História:** Três lutadores de templo cobram pedágio de ki a quem quer treinar no cais. Dario Vane foi barrado no torneio por não ter padrinho e agora mede força no convés. Querem uma arena sem juiz comprado e um nome que o templo não ignore.
+**memberHistory 1 › detail:** Mirella pediu treino depois de perder a bolsa na porta do templo, e ficou porque Dario a aceitou sem dízimo.
+**memberHistory 2 › detail:** Kenji saiu quando Dario cobrou de um peregrino doente, e ele tinha prometido ao mestre nunca lucrar com quem vinha pedir cura.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":179,"id":"cr-180","code":"TR-180","name":"Piratas Sombrios #180","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"D","power":30,"members":3,"bounty":75000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-186 — Matilha do Vento #186
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 9 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha do Vento #186 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Kenji Kael..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Ayla deixou o bando após divergência de rumo.
+**História:** Corsários de vela leve já têm cartaz bastante para a patrulha mudar de rota quando o vento vira. Kenji Kael juntou gente de cabotagem e escolhe presa pelo tamanho da escolta. Querem pano, rum e um estreito onde a bandeira deles baste.
+**memberHistory 1 › detail:** Zara entrou trazendo o conhecimento de um canal raso, e ficou porque Kenji lhe deu o leme na primeira noite de vento forte.
+**memberHistory 2 › detail:** Ayla saiu quando o grupo abordou um barco de parteira, e ela tinha jurado à avó nunca atrasar quem ia a um parto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":185,"id":"cr-186","code":"TR-186","name":"Matilha do Vento #186","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":9,"bounty":90000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-192 — Grimório da Cinza #192
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 3 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório da Cinza #192 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Sora Yuri..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Hector deixou o bando após divergência de rumo.
+**História:** Um trio guarda um caderno de rotas como grimório e cobra silêncio a quem quer cruzar a cinza do porto. Sora Yuri era copista e passou a vender o mapa certo só a quem paga adiantado. Querem ouro bastante para comprar um casco sem sócio.
+**memberHistory 1 › detail:** Mirella entrou para achar a página que o pai tinha escondido, e ficou porque Sora lhe devolveu o caderno sem rasgar a folha.
+**memberHistory 2 › detail:** Hector foi embora depois de descobrir que Sora vendeu o mesmo mapa a uma patrulha, e ele não quis ser o isco da emboscada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":191,"id":"cr-192","code":"TR-192","name":"Grimório da Cinza #192","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":3,"bounty":105000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-198 — Lâminas do Norte #198
 `capitão: Talia Mire. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 9 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas do Norte #198 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Talia Mire..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Sora deixou o bando após divergência de rumo.
+**História:** Lâminas de convés do norte já seguram um cais por uma noite inteira. Talia Mire juntou duelistas de aldeia fria e cobra passagem no canal de gelo. Querem um porto de inverno e o direito de recusar escolta da Marinha.
+**memberHistory 1 › detail:** Zara pediu vaga depois de vencer um duelo de aposta no cais gelado, e ficou porque Talia lhe ofereceu lugar, não só o prêmio.
+**memberHistory 2 › detail:** Sora saiu quando Talia mandou cortar a rede de quem não pagou, pois a família dele ainda vivia daquela pesca.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":197,"id":"cr-198","code":"TR-198","name":"Lâminas do Norte #198","origin":"Original","captain":"Talia Mire.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":9,"bounty":120000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-204 — Bando do Sino #204
 `capitão: Nora Renz. · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: C · poder: 54 · membros: 3 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Bando do Sino #204 atua no East Blue (Ilhas-Templo de Ki (Dragon Ball)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Nora Renz..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Haru deixou o bando após divergência de rumo.
+**História:** Três lutadores de templo já têm fama bastante para o nobre do torneio mandar recado. Nora Renz foi campeã de pátio e cansou de lutar para plateia que apostava contra ela. Querem um ringue no convés e ouro que não passe pelo juiz.
+**memberHistory 1 › detail:** Mirella entrou depois de ser usada como isca no torneio comprado, e ficou porque Nora a tirou da arena sem pedir parte do prêmio.
+**memberHistory 2 › detail:** Haru saiu quando Nora aceitou lutar de novo para o mesmo nobre, e ele tinha jurado nunca mais servir àquela casa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":203,"id":"cr-204","code":"TR-204","name":"Bando do Sino #204","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"C","power":54,"members":3,"bounty":135000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-210 — Piratas de Sal #210
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas de Sal #210 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Hector Livi..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Orlan deixou o bando após divergência de rumo.
+**História:** Um bando numeroso e ainda fraco vive de sal miúdo e de recado entre balsas. Hector Livi juntou gente dispensada da salina e ainda mede cada abordagem pelo risco da patrulha. Querem um armazém próprio antes que o fisco volte.
+**memberHistory 1 › detail:** Zara pediu lugar depois que a salina a dispensou sem o soldo da safra, e ficou porque Hector partilhou o último saco de sal.
+**memberHistory 2 › detail:** Orlan saiu quando o grupo passou a cobrar da própria vila o sal que ela mesma tirava, e ele não quis lucrar com a mesa da mãe.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":209,"id":"cr-210","code":"TR-210","name":"Piratas de Sal #210","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-216 — Matilha da Névoa #216
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha da Névoa #216 atua no East Blue (Atóis dos Despertos (X-Men / Marvel)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Orlan Vesp..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Talia deixou o bando após divergência de rumo.
+**História:** Três despertos se escondem na névoa de um atol e vivem de pesca e recado. Orlan Vesp foi expulso da vila quando o dom apareceu e agora protege quem a praia recusou. Querem um recife onde ninguém meça o corpo alheio como crime.
+**memberHistory 1 › detail:** Mirella chegou ferida depois de ser caçada na areia, e ficou porque Orlan escondeu o bote dela sem perguntar o dom.
+**memberHistory 2 › detail:** Talia saiu quando o grupo falou em atacar um posto de registro, pois ela ainda esperava tirar a irmã da lista de caçadores.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":215,"id":"cr-216","code":"TR-216","name":"Matilha da Névoa #216","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-222 — Grimório de Prata #222
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 30 · membros: 9 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório de Prata #222 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Dante Brut..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Dario deixou o bando após divergência de rumo.
+**História:** Corsários de casaco claro cobram prata de quem cruza o canal sem bandeira amiga. Dante Brut desertou de uma escolta e agora quer o estreito só para o próprio bando. O grupo ainda escolhe presa pelo tamanho do cúter inimigo.
+**memberHistory 1 › detail:** Zara entrou trazendo a chave de um depósito de cordame, e ficou porque Dante dividiu o primeiro lote por igual.
+**memberHistory 2 › detail:** Dario foi embora quando Dante mandou afundar um barco de farinha, pois a aldeia dele esperava aquela carga para o pão.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":221,"id":"cr-222","code":"TR-222","name":"Grimório de Prata #222","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":30,"members":9,"bounty":75000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-228 — Lâminas Sombrios #228
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 3 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas Sombrios #228 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Ayla Zara..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Dante deixou o bando após divergência de rumo.
+**História:** Três duelistas de porão escuro cortam bolsa e orgulho com a mesma pressa. Ayla Zara perdeu o nome numa briga de cais e agora vive do medo miúdo das tavernas. Querem um cartaz próprio e um canto onde a patrulha não entre.
+**memberHistory 1 › detail:** Mirella pediu abrigo depois de ser marcada por um cobrador, e ficou porque Ayla enfrentou o homem na porta da taverna.
+**memberHistory 2 › detail:** Dante saiu quando Ayla aceitou cortar a mão de um devedor, e ele tinha jurado nunca mais servir a cobrador de carne.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":227,"id":"cr-228","code":"TR-228","name":"Lâminas Sombrios #228","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":3,"bounty":90000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-234 — Bando do Vento #234
 `capitão: Haru Gide. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 9 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Bando do Vento #234 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Haru Gide..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Nora deixou o bando após divergência de rumo.
+**História:** Um bando de vela leve já tem nome bastante para os mercadores pagarem escolta sem discutir. Haru Gide juntou marinheiros de cabotagem e escolhe a hora pelo vento. Querem pano fino e um acordo que não passe pelo posto naval.
+**memberHistory 1 › detail:** Zara entrou depois que o navio dela foi tomado e a deixaram no bote, e ficou porque Haru a puxou da água sem perguntar o ofício.
+**memberHistory 2 › detail:** Nora saiu quando o grupo passou a abordar barco de semente, e ela tinha parentes esperando o plantio numa ilha seca.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":233,"id":"cr-234","code":"TR-234","name":"Bando do Vento #234","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":9,"bounty":105000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-240 — Piratas da Cinza #240
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas da Cinza #240 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Dario Vane..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Kenji deixou o bando após divergência de rumo.
+**História:** Três corsários rondam a cinza do cais e recolhem o que os outros bandos deixam. Dario Vane era foguista de navio e cansou de servir capitão que jogava o resto ao mar. Buscam brasa constante e um porão que não peça lâmina para encher.
+**memberHistory 1 › detail:** Mirella pediu lugar depois de ser deixada no cais sem soldo, e ficou porque Dario lhe deu a primeira brasa quente em dias.
+**memberHistory 2 › detail:** Kenji foi embora quando Dario aceitou esconder carga tirada de um asilo, e ele tinha crescido naquela casa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":239,"id":"cr-240","code":"TR-240","name":"Piratas da Cinza #240","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-246 — Matilha do Norte #246
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 9 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha do Norte #246 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Kenji Kael..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Ayla deixou o bando após divergência de rumo.
+**História:** Corsários do norte já têm cartaz alto e um bando numeroso o bastante para fechar um canal. Kenji Kael juntou gente de aldeia fria e cobra passagem com lâmina à mostra. Buscam enseada abrigada no gelo e licença nenhuma para içar pano.
+**memberHistory 1 › detail:** Zara entrou trazendo peles e a rota de uma enseada escondida, e ficou porque Kenji a tratou como imediata.
+**memberHistory 2 › detail:** Ayla saiu quando Kenji mandou queimar um celeiro que não pagou, pois a irmã dela guardava o grão da aldeia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":245,"id":"cr-246","code":"TR-246","name":"Matilha do Norte #246","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":9,"bounty":135000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-252 — Grimório do Sino #252
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 3 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório do Sino #252 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Sora Yuri..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Hector deixou o bando após divergência de rumo.
+**História:** Três corsários ainda sem fama usam o sino do cais como aviso e vivem de carga pequena. Sora Yuri veio de um leilão de cascos quebrados e quer um barco inteiro antes que o nome dela suma. O grupo mede cada golpe pelo risco da patrulha.
+**memberHistory 1 › detail:** Mirella entrou para recuperar o baú da mãe, leiloado junto com o barco, e ficou porque Sora achou o lote certo.
+**memberHistory 2 › detail:** Hector saiu depois de se recusar a tocar o sino numa noite de procissão, e Sora chamou isso de medo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":251,"id":"cr-252","code":"TR-252","name":"Grimório do Sino #252","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":3,"bounty":45000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-258 — Lâminas de Sal #258
 `capitão: Talia Mire. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 9 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas de Sal #258 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Talia Mire..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Sora deixou o bando após divergência de rumo.
+**História:** Lâminas de salina ainda escolhem presa pelo tamanho da escolta e vivem do sal que conseguem tirar do mangue. Talia Mire era mestra de balsa e agora escolta o que o fisco não tomou. Querem mercado aberto e um cais sem cobrador.
+**memberHistory 1 › detail:** Zara pediu vaga porque o irmão foi preso na porta do armazém, e ficou quando Talia o tirou da cela com um suborno curto.
+**memberHistory 2 › detail:** Sora saiu ao descobrir que o grupo vendia o sal mais caro à própria vila, e ele não quis lucrar com a fome de casa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":257,"id":"cr-258","code":"TR-258","name":"Lâminas de Sal #258","origin":"Original","captain":"Talia Mire.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":9,"bounty":60000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-264 — Bando da Névoa #264
 `capitão: Nora Renz. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 30 · membros: 3 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
-**História:** Bando da Névoa #264 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Nora Renz..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Haru deixou o bando após divergência de rumo.
+**História:** Um trio navega quando a névoa fecha o porto e some antes da ronda acordar. Nora Renz aprendeu o ofício com contrabandistas de rum e agora quer uma rota só dela. Querem ouro miúdo e silêncio de taverna.
+**memberHistory 1 › detail:** Mirella pediu carona para fugir de um cobrador, e ficou porque Nora lhe ensinou a ler a maré sem lanterna.
+**memberHistory 2 › detail:** Haru foi embora depois de descobrir que Nora vendia o mesmo mapa a dois bandos, e ele não quis ser o recado da traição.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":263,"id":"cr-264","code":"TR-264","name":"Bando da Névoa #264","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":30,"members":3,"bounty":75000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-270 — Piratas de Prata #270
 `capitão: Hector Livi. · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: C · poder: 36 · membros: 9 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas de Prata #270 atua no East Blue (Dojôs da Lâmina Espiritual (Bleach)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Hector Livi..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Orlan deixou o bando após divergência de rumo.
+**História:** Espadachins de dojô passaram a navegar para guiar almas de afogados que a praia não enterra. Hector Livi carrega a lâmina do mestre e quer um porto onde o funeral não dependa de taxa. O bando é numeroso e dorme longe do sino da igreja.
+**memberHistory 1 › detail:** Zara entrou depois de ver o noivo afogado rondar o cais, e ficou para aprender o corte que acalma o que a água devolve.
+**memberHistory 2 › detail:** Orlan saiu quando Hector recusou um pagamento alto para deixar uma alma presa como guarda, e ele queria o ouro para a mãe doente.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":269,"id":"cr-270","code":"TR-270","name":"Piratas de Prata #270","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"C","power":36,"members":9,"bounty":90000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-276 — Matilha Sombrios #276
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: C · poder: 42 · membros: 3 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha Sombrios #276 atua no East Blue (Dojôs da Lâmina Espiritual (Bleach)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Orlan Vesp..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Talia deixou o bando após divergência de rumo.
+**História:** Três lâminas de mosteiro caçam o que a praia devolve e recusam taxa de funeral. Orlan Vesp foi expulso do dojô depois de enterrar um afogado sem licença. Querem um cemitério próprio e silêncio bastante para o corte.
+**memberHistory 1 › detail:** Mirella pediu abrigo depois de ver a irmã rondar a areia, e ficou porque Orlan fez o rito sem cobrar o anel da família.
+**memberHistory 2 › detail:** Talia saiu quando Orlan aceitou prender uma alma como vigia do barco, pois ela tinha perdido o pai para o mesmo tipo de corrente.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":275,"id":"cr-276","code":"TR-276","name":"Matilha Sombrios #276","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"C","power":42,"members":3,"bounty":105000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-282 — Grimório do Vento #282
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 9 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório do Vento #282 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Dante Brut..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Dario deixou o bando após divergência de rumo.
+**História:** Corsários de vela leve já têm fama bastante para a Marinha mandar cartaz novo. Dante Brut juntou gente de cabotagem e cobra pedágio no canal de través. Buscam tecido fino, barril cheio e um canal onde o nome deles abra caminho.
+**memberHistory 1 › detail:** Zara entrou trazendo o mapa de um canal raso, e ficou porque Dante lhe deu o leme na primeira noite de vento.
+**memberHistory 2 › detail:** Dario saiu quando o grupo abordou um barco de parteira, e ele tinha jurado à avó nunca atrasar quem ia a um parto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":281,"id":"cr-282","code":"TR-282","name":"Grimório do Vento #282","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":9,"bounty":120000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-288 — Lâminas da Cinza #288
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 3 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas da Cinza #288 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Ayla Zara..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Dante deixou o bando após divergência de rumo.
+**História:** Três duelistas de cinza cobram medo miúdo nas tavernas do cais. Ayla Zara perdeu o nome numa briga e agora vive do que o convés oferece. Querem um cartaz próprio e um canto onde a patrulha hesite em entrar.
+**memberHistory 1 › detail:** Mirella pediu abrigo depois de ser marcada por um cobrador, e ficou porque Ayla enfrentou o homem na porta.
+**memberHistory 2 › detail:** Dante foi embora quando Ayla aceitou cortar a mão de um devedor, e ele tinha jurado nunca mais servir a cobrador de carne.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":287,"id":"cr-288","code":"TR-288","name":"Lâminas da Cinza #288","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":3,"bounty":135000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-294 — Bando do Norte #294
 `capitão: Haru Gide. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Bando do Norte #294 atua no East Blue (Corsários (One Piece)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Haru Gide..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Nora deixou o bando após divergência de rumo.
+**História:** Um bando numeroso e ainda fraco vive de recado e de peixe seco entre ilhas pobres. Haru Gide juntou gente dispensada de navios quebrados e ainda não ousa enfrentar patrulha. Querem um casco melhor antes que o frio feche o norte.
+**memberHistory 1 › detail:** Zara pediu vaga depois que o cúter dela encalhou, e ficou porque Haru partilhou o último saco de farinha.
+**memberHistory 2 › detail:** Nora saiu quando o grupo falou em roubar rede de pescador, e ela tinha jurado à mãe nunca viver de quem puxa linha.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":293,"id":"cr-294","code":"TR-294","name":"Bando do Norte #294","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-300 — Piratas do Sino #300
 `capitão: Dario Vane. · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas do Sino #300 atua no East Blue (Conventos de Barreiras (Jujutsu)). Formada por antigos pescadores cansados de pagar taxas injustas. Liderada por Dario Vane..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Kenji deixou o bando após divergência de rumo.
+**História:** Três feiticeiros de beco usam o sino do porto como aviso e erguem barreira curta quando a maldição cresce. Dario Vane fugiu de um convento que cobrava exorcismo em ouro. Querem talismã e silêncio, não fama de praça.
+**memberHistory 1 › detail:** Mirella pediu abrigo depois que uma maldição tomou a casa da tia, e ficou porque Dario fechou o selo sem cobrar o enterro.
+**memberHistory 2 › detail:** Kenji saiu ao descobrir que Dario guardava uma relíquia amaldiçoada no porão, pois ele tinha perdido o irmão para objeto igual.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":299,"id":"cr-300","code":"TR-300","name":"Piratas do Sino #300","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-306 — Matilha de Sal #306
