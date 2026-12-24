@@ -6825,303 +6825,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-quimica-criativa — Química Criativa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Boticária curiosa que mistura pólen, seiva e sais coloridos para fabricar tintas brilhantes e colas de secagem rápida.
+**Aparência:** Yordle de avental respingado de roxo, óculos tortos na ponta do focinho e três frascos borbulhando no cinto.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Empolgada e rápida, avisa sobre cheiros fortes só depois que já destampou o vidro. Balança um frasco contra a luz.
 **Fonte:** lor/set5/05BC073
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Se ficar verde-limão, serve para colar casco de barco! Se ficar roxo, melhor abrir a janela depressa."
 
 ## RUN-CRT-chio — Chio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: aperfeiçoar).
+**Papel:** Bichinho peludo de estimação das clareiras que fareja frutas maduras e segue viajantes atrás de carinho atrás das orelhas.
+**Aparência:** Criaturinha fofa de pelo macio claro, orelhas caídas compridas e focinho úmido sempre mexendo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Não fala; solta pequenos ganidos alegres e rola na grama quando alguém abre uma sacola de lanche. Abana o rabinho curto.
 **Fonte:** lor/set5/05BC084
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "(Fareja a barra da mochila, dá dois pulinhos animados na trilha e deita de barriga para cima esperando biscoito.)"
 
 ## RUN-CRT-sentinato-arruaceiro — Sentinato Arruaceiro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Briguento de taverna baixinho que adora puxar confusão com marinheiros maiores só para testar o próprio capacete.
+**Aparência:** Yordle atarracado de elmo amassado, tapa-olho torto e caneca de estanho quase sempre vazia na mão esquerda.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Rouca e provocadora, ri alto quando derruba uma cadeira e oferece a próxima rodada depois da briga. Bate a caneca na mesa.
 **Fonte:** lor/set5/05BC085
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Quem falou que eu sou baixo demais para essa mesa? Levanta aí para a gente medir na altura do queixo!"
 
 ## RUN-CRT-promoter-da-arena — Promoter da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: robusto).
+**Papel:** Anunciante barulhento que organiza torneios amistosos de queda de braço e corridas de obstáculos nos pátios da Árvore-Mãe.
+**Aparência:** Yordle de cartola colorida, colete listrado bem apertado e megafone de latão pendurado no ombro.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Estrondosa e vendedora, transforma qualquer aposta boba em espetáculo de praça cheia. Bate no megafone para testar o som.
 **Fonte:** lor/set5/05BC091
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Cheguem mais perto, pessoal! Dois desafiantes novos no círculo, e o vencedor leva um barril inteiro de sidra doce!"
 
 ## RUN-CRT-acolito-bulboscuro — Acólito Bulboscuro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: aperfeiçoar).
+**Papel:** Zelador silencioso dos jardins noturnos que cultiva flores luminosas sob sombra densa e detesta barulho de festa.
+**Aparência:** Yordle magro de capuz roxo-escuro, regador pequeno de cobre e dedos manchados de terra úmida.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Sussurrada e melancólica, suspira longo toda vez que alguém pisa no canteiro ou acende uma lanterna forte. Cobre um broto com a mão.
 **Fonte:** lor/set5/05BC094
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Abaixa essa luz e fala mais devagar. Essas pétalas só abrem quando o quintal inteiro decide calar a boca."
 
 ## RUN-CRT-tenor-do-terror — Tenor do Terror
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: impacto).
+**Papel:** Cantor dramático das vielas úmidas que treina notas graves tão altas que assustam corvos e acordam vizinhos de madrugada.
+**Aparência:** Yordle de capa preta exagerada, gola alta engomada e partitura amassada segurada contra o peito.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Teatral e vibrante, estica as vogais até no pedido de pão na padaria. Limpa a garganta com exagero.
 **Fonte:** lor/set5/05BC096
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Ouçam o lamento da noite fria! Não joguem sapatos da janela, eu ainda nem cheguei no refrão!"
 
 ## RUN-CRT-catalisador-desequilibrado — Catalisador Desequilibrado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Inventora elétrica de oficina pequena que sobrecarrega lanternas e bússolas para ver até onde a faísca aguenta.
+**Aparência:** Yordle de cabelo espetado pela estática, luvas grossas de borracha e bobina pequena zumbindo nas costas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Acelerada e risonha, fala dando pequenos choques em tudo o que toca sem nem perceber. Esfrega as luvas uma na outra.
 **Fonte:** lor/set5/05BC098
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Relaxa, o cabelo volta ao normal depois do banho! Segura esse cabo só um segundo enquanto eu viro a chave."
 
 ## RUN-CRT-escoteiro-bombado — Escoteiro Bombado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Instrutor entusiasmado que carrega mochilas com o triplo do peso só para provar que qualquer trilha fica fácil com treino.
+**Aparência:** Yordle compacto e forte de camisa sem mangas, chapéu de escoteiro bem preso e dois troncos equilibrados nos ombros.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Forte e animada, incentiva quem fica para trás contando passos em voz alta. Bate no peito cheio de disposição.
 **Fonte:** lor/set5/05BC099
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Mais vinte flexões antes do almoço, turma! Quem aguenta a mochila cheia na subida não reclama de remo no mar."
 
 ## RUN-CRT-feiticeiro-fastidioso — Feiticeiro Fastidioso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Bibliotecário minucioso que passa o dia revisando fórmulas antigas e reclamando de aprendizes que dobram a ponta das páginas.
+**Aparência:** Yordle de barbas brancas aparadas, manto azul sem um vinco e pena fina atrás da orelha direita.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Seca e impaciente, suspira antes de corrigir qualquer pronúncia errada de feitiço. Fecha o livro com um estalo seco.
 **Fonte:** lor/set5/05BC102
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Você pulou uma vírgula e quase transformou o bule em sapo de novo. Leia a linha inteira antes de mexer a varinha."
 
 ## RUN-CRT-fuzinusculos — Fuzinúsculos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Pelotão mirim de atiradores de estilingue e espoleta que guarda os pomares contra corvos ladrões e bichos curiosos.
+**Aparência:** Cinco yordles pequenos de capacetes grandes demais, bandoleiras de bolinhas de barro e capas verdes remendadas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Em coro desencontrado e cheio de orgulho, gritam ordens militares para espantar passarinhos. Alinham os estilingues.
 **Fonte:** lor/set5/05BC105
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Formação em linha perto da cerca! Nenhum corvo sai daqui levando pera madura enquanto a gente estiver de turno."
 
 ## RUN-CRT-resmunguesma — Resmunguesma
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sintonia).
+**Papel:** Lesma gigante e mal-humorada dos bosques úmidos que atravessa trilhas no próprio ritmo e bloqueia quem tem pressa.
+**Aparência:** Criatura gorda de corpo esverdeado brilhante, antenas caídas e concha manchada de musgo nas costas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Não fala; solta um resmungo grave e úmido e solta uma trilha escorregadia quando alguém tenta empurrá-la. Encolhe as antenas.
 **Fonte:** lor/set5/05BC106
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "(Solta um ronco abafado no meio da estrada de terra, ignora os gritos do carroceiro e segue se arrastando devagar.)"
 
 ## RUN-CRT-yordle-explorador — Yordle Explorador
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cartógrafo entusiasmado que atravessa portais levando bússola, panela e caderno para desenhar costas ainda sem nome.
+**Aparência:** Yordle de chapéu de aba larga, botas enlameadas até o joelho e luneta de cobre pendurada no pescoço.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Alegre e apressada, trata todo desvio de rota como descoberta importante. Abre um mapa cheio de rabiscos.
 **Fonte:** lor/set5/05BC108
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "A gente não se perdeu, só achou uma enseada que ninguém desenhou ainda! Anota essa pedra aí que ela vira referência."
 
 ## RUN-CRT-alpinista-erudito — Alpinista Erudito
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); suporta bem investidas arcanas antes de ceder.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem suporta bem investidas arcanas antes de ceder (estilo: escudo de feitiço).
+**Papel:** Estudioso de rochas e alturas que sobe paredões carregando livros pesados para conferir na prática o que leu na biblioteca.
+**Aparência:** Yordle de óculos presos por cordinha, picareta pequena no cinto e bolsa estufada de cadernos de campo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Calma e professoral, explica o tipo de pedra mesmo pendurado a dez metros do chão. Bate o martelinho na rocha.
 **Fonte:** lor/set5/05BC110
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Veja esse veio claro aqui na fenda! O manual jurava que só existia no norte, mas a pedra não mente."
 
 ## RUN-CRT-prefeito-de-bandopolis — Prefeito de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Administrador incansável que tenta manter pontes, feiras, portais e festas funcionando sem deixar nenhum morador sem resposta.
+**Aparência:** Yordle rechonchudo de faixa oficial atravessada no peito, chapéu elegante e braços cheios de papéis carimbados.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Cordial e ligeiramente sobrecarregada, resolve três pedidos na mesma caminhada sem perder a simpatia. Carimba uma folha no ar.
 **Fonte:** lor/set5/05BC116
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Bom dia, bom dia! Seu pedido de barraca está aprovado, só não monte na frente da passagem dos entregadores."
 
 ## RUN-CRT-tropa — Tropa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Bando unido de aventureiros yordles que aceita qualquer serviço de escolta, resgate ou limpeza de trilha trabalhando em equipe.
+**Aparência:** Quatro yordles com roupas combinando em verde e amarelo, mochilas iguais e ferramentas variadas penduradas na cintura.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Animada e entrosada, completam o plano uns dos outros enquanto checam cordas e cantis. Batem as mãos juntos no centro.
 **Fonte:** lor/set5/05BC119
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Cada um pega uma ponta da corda e ninguém solta antes do sinal! Com a equipe junta, essa travessia vira passeio."
 
 ## RUN-CRT-capitao-yordle — Capitão Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Navegadora experiente de barcos pequenos que conhece marés escondidas e atraca em cais onde navios grandes nem chegam perto.
+**Aparência:** Yordle de chapéu de aba dobrada, casaco azul gasto pelo sal e mapa dobrado no bolso do peito.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Firme e bem-humorada, dá ordens curtas no leme e ri de quem subestima o tamanho do convés. Bate a mão na amurada.
 **Fonte:** lor/set5/05BC120
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Casco pequeno passa por cima do banco de areia sem raspar! Sobe logo que a maré não espera discurso."
 
 ## RUN-CRT-yordle-novato — Yordle Novato
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Recruta animado no primeiro dia de patrulha que carrega equipamento demais e pergunta tudo duas vezes para não errar.
+**Aparência:** Yordle jovem de capacete um pouco folgado, lança de madeira nova e sorriso nervoso de quem acabou de receber uniforme.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Esforçada e ligeiramente ofegante, faz continência até para o padeiro quando passa apressado. Segura o elmo para não cair.
 **Fonte:** lor/set5/05BC122
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Pronto para o serviço, senhor! Eu trouxe corda reserva, apito e dois sanduíches caso a ronda atrase."
 
 ## RUN-CRT-rissu-a-tempestade-silenciosa — Rissu, a Tempestade Silenciosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Combatente discreta que protege trilhas isoladas afastando invasores com golpes rápidos antes que o alarme toque na vila.
+**Aparência:** Yordle esguia de manto azul-escuro, faixa fina na testa e par de lâminas curtas guardadas nas mangas largas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Quieta e objetiva, fala quase em murmúrio e prefere encerrar a conversa assim que o perigo passa. Ajeita a manga do manto.
 **Fonte:** lor/set5/05BC127
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Não precisa acordar a aldeia por causa de dois batedores. Eles já entenderam o recado e pegaram o caminho de volta."
 
 ## RUN-CRT-mandante-da-arena — Mandante da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: ataque rápido).
+**Papel:** Juíza veterana dos combates de exibição que controla apostas, separa brigões teimosos e cobra respeito às regras do círculo.
+**Aparência:** Yordle de postura severa, braçadeiras de cobre, sineta de latão na mão e olhar atento que não deixa trapaça passar.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Seca e impositiva no volume certo, silencia a plateia inteira com uma batida só do sino. Aponta o centro da arena.
 **Fonte:** lor/set5/05BC129
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Sem golpe baixo e sem jogar areia no olho! Quem quebrar a regra perde a bolsa e ainda varre o pátio."
 
 ## RUN-CRT-chapa-quente — Chapa Quente
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ferreiro impaciente de forja pequena que aquece peças na brasa em tempo recorde e xinga quando alguém deixa a porta aberta.
+**Aparência:** Yordle robusto de avental chamuscado, bigode curto sujo de carvão e tenaz pesada sempre na mão direita.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Estourada e calorosa no fundo, reclama gritando mas conserta ferramenta de vizinho sem cobrar um tostão. Mergulha o ferro na água.
 **Fonte:** lor/set5/05BC130
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Fecha essa porta que o vento esfria a brasa! Deixa o machado no banco que em dez minutos eu devolvo novo."
 
 ## RUN-CRT-gambiarreiros — Gambiarreiros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Dupla de sucateiros criativos que conserta carroças, barcos e telhados usando o que sobrou nas oficinas vizinhas.
+**Aparência:** Dois yordles cobertos de graxa carregando caixas de pregos tortos, arame, tábuas curtas e chaves de boca.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Risonha e apressada, garantem que o remendo aguenta viagem longa antes mesmo de apertar o último parafuso. Batem na tábua.
 **Fonte:** lor/set5/05BC138
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Ficou feio, a gente admite, mas não solta nem em tempestade! Só não bate muito forte no lado direito."
 
 ## RUN-CRT-escudeira-yordle — Escudeira Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ajudante dedicada de patrulha que lustra armaduras, cuida das montarias e pratica golpes de espada atrás do estábulo.
+**Aparência:** Yordle jovem de túnica clara remendada, escudo redondo de madeira nos braços e cabelo preso com fita simples.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Polida e determinada, responde com firmeza mesmo quando os veteranos acham que ela ainda é pequena para o posto. Firma o escudo.
 **Fonte:** lor/set5/05BC145
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Eu já escovei as selas e revisei todas as fivelas. Se faltar alguém na escolta de hoje, pode me chamar."
 
 ## RUN-CRT-pintora-de-bandopolis — Pintora de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: aperfeiçoar).
+**Papel:** Muralista alegre que decora fachadas, placas de loja e cascos de barco com cores vivas tiradas de flores locais.
+**Aparência:** Yordle de macacão manchado de amarelo e azul, boina torta e bandeja de tintas equilibrada no antebraço.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Leve e tagarela, opina sobre a cor de qualquer parede que vê pela frente. Gira um pincel largo entre os dedos.
 **Fonte:** lor/set5/05BC146
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Essa madeira cinza está triste demais para um cais tão bonito! Me dá duas horas que eu deixo essa placa brilhando."
 
 ## RUN-CRT-maga-dos-espelhos — Maga dos Espelhos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Ilusionista travessa que usa reflexos de vidro e água parada para confundir perseguidores e divertir crianças na feira.
+**Aparência:** Yordle de manto lilás com pequenos espelhos costurados na barra, cabelo prateado solto e sorriso de quem esconde um truque.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Brincalhona e sinuosa, faz a voz parecer vir do lado oposto de onde está parada. Inclina um espelhinho de mão.
 **Fonte:** lor/set5/05BC151
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Você está falando com a minha cópia da esquerda! Vira devagar para trás antes de dar outro passo."
 
 ## RUN-CRT-viajantes-aborrecidos — Viajantes Aborrecidos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Casal de turistas yordles que já atravessou tantos portais e praias que agora reclama do vento, da comida e da fila em todo porto.
+**Aparência:** Dois yordles de chapéus combinando, malas estufadas de lembranças e expressão cansada de quem anda há horas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Entediada e resmungona, interrompem um ao outro para comparar o lugar atual com alguma praia melhor que visitaram antes. Abanam-se com um folheto.
 **Fonte:** lor/set5/05BC152
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "A vista até que é arrumada, mas o peixe do outro porto era mais fresco. Vamos comer logo que meus pés estão doendo."
 
 ## RUN-CRT-monge-da-brasa — Monge da Brasa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
