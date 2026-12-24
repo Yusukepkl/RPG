@@ -413,7 +413,7 @@
 ## NB-049 — Escarpada do Coral Esmeralda
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** A patrulha da escarpa revista pergaminho de clã como se fosse mapa de fuga e segura a trilha do alto.
-**Economia:** Na escarpa o clã ainda troca pergaminho por peixe de costão, estrela de arremesso por corda e escolta curta por silêncio pago.
+**Economia:** Na escarpa o clã colhe coral seco, lacra carta de névoa e aluga degrau de pedra a quem sobe com recado do alto.
 **Conflito atual:** A Marinha arrancou os selos das portas do clã alegando risco à ordem, e os anciãos fecharam a trilha da escarpa.
 **História:** A escarpa cai sobre um mar verde de coral, com a vila do clã escondida na névoa do alto. O clã subiu para os degraus depois que a maré comeu as casas da praia e deixou só coral à mostra. Quem chega de fora sente o olhar do clã antes mesmo de amarrar o cabo.
 **Boato:** Pescadores juram que o coral esmeralda canta baixo quando um selo novo é pregado numa porta do alto.
@@ -437,7 +437,7 @@
 
 ## NB-052 — Cabo das Sombras Velho
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas racham o cabo, e o conselho só assina o que já foi decidido na sombra.
+**Autoridade:** O dono da gruta do cabo cobra moeda de entrada e deixa a sombra decidir quem dorme no cais curto.
 **Conflito atual:** As sombras do cabo esconderam um carregamento de rum, e os dois bandos já sacaram ferro para acertar a conta.
 **História:** O cabo é velho e escuro, com pedra gasta pelo vento e cais curto demais para navio grande. A vila aguentou cercos vendendo informação e barril, nunca bandeira. Quem chega ao cabo some na sombra e reaparece com outro nome no cais seguinte.
 **Boato:** Dizem que a sombra do cabo, ao meio-dia, aponta para uma gruta onde ninguém entra sem deixar uma moeda na boca da pedra.
@@ -487,7 +487,7 @@
 ## NB-058 — Farol da Maré Bravo
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante manda no farol de dia, e o clã da névoa manda de noite, cada um cobrando o seu silêncio.
-**Economia:** O clã vende tinta de selo, óleo de lanterna e pão de alga a quem espera a maré baixar na ponta.
+**Economia:** O clã do farol vende mecha de lanterna, rede de maré e caldo de peixe a quem espera a água baixar na ponta.
 **Conflito atual:** A lanterna do farol rachou na maré brava, e o clã acusa o conselho de ter economizado o óleo da noite.
 **História:** O farol senta numa ponta brava onde a maré bate sem trégua e a névoa esconde o clã. A rota antiga de comércio passou por aqui até ser riscada dos mapas. O forasteiro sente olho nas costas desde a primeira tábua do cais.
 **Boato:** Dizem que o farol da maré só ilumina o rosto de quem ainda deve uma dívida ao clã.
@@ -504,7 +504,7 @@
 ## NB-060 — Vila do Salitre Mística
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** Caçadores e contrabandistas racham a vila, e o clã só intervém quando o selo é ameaçado.
-**Economia:** O clã da vila sela saco de salitre, vende tinta de porta e troca pão de alga por notícia de rota.
+**Economia:** A vila raspa crosta de salitre, cura carne de viagem e vende giz branco a quem marca porta sem tinta.
 **Conflito atual:** Um desertor do clã pediu asilo no armazém de grão, e os bandos do cais querem vendê-lo a quem pagar mais.
 **História:** A vila vive numa enseada de salitre onde a névoa tem gosto de mistério e o forasteiro é seguido desde o cais. A gente aguentou cercos trocando informação e farinha. Casas baixas, selos nas portas e cheiro de maresia misturado a tinta.
 **Boato:** O salitre das paredes às vezes desenha um selo que ninguém riscou, e some quando o desertor muda de esconderijo.
@@ -579,7 +579,7 @@
 ## NB-069 — Costa das Conchas Misteriosa
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Economia:** Moem tempero das conchas, enchem lanterna de óleo e sopram vidro fino para quem ainda navega no escuro.
-**Conflito atual:** O óleo das lanternas da costa foi adulterado e o cais ficou no breu, com medo do que anda na areia.
+**Conflito atual:** A maré da costa levou o estoque de concha da oficina, e os sopradores acusam o moleiro de tempero de ter aberto o paiol.
 **História:** A costa é um colar de conchas onde as oficinas moem tempero e sopram vidro atrás da duna. O mistério do lugar vem da maré que deixa concha nova toda manhã e leva a velha sem aviso. Tempero quente marca quem trabalha no cais.
 **Boato:** Uma concha grande da costa canta quando alguém esconde tempero roubado, e os velhos já aprenderam a ouvir.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":768,"id":769,"code":"NB-069","name":"Costa das Conchas Misteriosa","sea":"North Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -676,7 +676,7 @@
 
 ## NB-081 — Enseada do Luar Profunda
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A patrulha da enseada profunda revista cesto de alga e trata monge de folga como visita sem licença.
+**Autoridade:** A guarita da enseada cobra taxa de lanterna a quem desce ao fundo e só libera o cais depois do toque da noite.
 **Economia:** Colhem alga de fundo, secam folha de luar e vendem conserva escura a quem desce a enseada sem lanterna.
 **Conflito atual:** A patrulha apreendeu a rede de alga do dojô alegando pesca fora de hora, e os monges recusam o enterro do cabo da guarda.
 **História:** A enseada é funda e quieta, com o luar pintando a água de prata e o dojô no alto. Os monges escolheram o fundo para guardar afogado que a água clara não devolvia. O cemitério fica ao lado do mosteiro, longe da guarita.
@@ -710,7 +710,7 @@
 ## NB-085 — Atol da Baleia Oculto
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** A guarda do atol tranca a barra a vela estranha e trata pedido de água como afronta.
-**Conflito atual:** Uma baleia encalhou no atol e a guarda recusa ajuda de qualquer vela estranha para o salvamento.
+**Conflito atual:** A guarda do atol prendeu o barco de pesca que passou perto da coroa, e os monges recusam benzer a rede até o barco ser solto.
 **História:** O atol é um anel baixo onde a baleia passa perto e o dojô de lâmina guarda os afogados no alto da pedra. Os monges vieram quando a baleia começou a deixar osso na coroa de coral e ninguém da costa quis o enterro. Quem chega sem convite encontra aço.
 **Boato:** Dizem que a mandíbula da baleia, fincada na coroa, range sozinha quando um monge mente no enterro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":784,"id":785,"code":"NB-085","name":"Atol da Baleia Oculto","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -784,7 +784,7 @@
 ## NB-094 — Península do Falcão Sagrada
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O falcoeiro do clã decide quem sobe ao ninho, e o conselho da península só cobra pedágio depois que a ave volta.
-**Economia:** O clã troca pena de falcão por corda, pergaminho por peixe de costão e escolta de ninho por silêncio pago.
+**Economia:** O falcoeiro vende pena de recado, luva de couro e isca de peixe a quem sobe o ninho com licença do clã.
 **Conflito atual:** O ninho do falcão amanheceu vazio, e os anciãos acusam um desertor de ter levado a ave para vender pena no cais.
 **História:** A península é sagrada para o clã, com falcão no alto e névoa baixa no cais. O clã escolheu o alto para criar a ave de recado e vigiar quem chega pela névoa. O falcoeiro mede o forasteiro antes mesmo de ele pisar na areia sagrada.
 **Boato:** Dizem que o falcão da península deixa pena no chapéu de quem esconde recado do clã.
@@ -835,8 +835,8 @@
 ## NB-100 — Estreito do Coral Sombrio
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
 **Autoridade:** Os aliados do estreito recebem ferido sem perguntar bandeira e fecham a cara a cobrador de imposto.
-**Economia:** No estreito o clã vende coral seco, tinta de selo e pão de alga a quem atravessa a passagem com recado verdadeiro.
-**Conflito atual:** Um desertor do clã foi visto no coral do estreito, e os anciãos fecharam a passagem enquanto os aliados exigem o porto aberto.
+**Economia:** No estreito o clã pesca coral de parede, seca alga de passagem e vende caldo quente a quem espera a maré abrir o corte.
+**Conflito atual:** O coral da passagem rachou depois da última maré, e o clã fechou o corte até alguém pagar o reparo da parede.
 **História:** O estreito é um corte escuro entre paredes de coral, com a vila do clã escondida na névoa. A gente segurou o lugar em cercos longos trocando rota e silêncio. O clã mede o visitante antes mesmo de ele pisar no coral.
 **Boato:** O coral do estreito muda de cor quando um selo é quebrado, e os pescadores leem isso como aviso de fuga.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":799,"id":800,"code":"NB-100","name":"Estreito do Coral Sombrio","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
