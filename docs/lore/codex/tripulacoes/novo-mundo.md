@@ -352,177 +352,177 @@
 
 ## TR-305 — Selo Rubros #305
 `capitão: Yuri Haru. · mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · tier: SSS · poder: 93 · membros: 8 · recompensa: 232500000 · coleção: LIVING_CREWS_600`
-**História:** Selo Rubros #305 atua no Novo Mundo (Fortalezas do Ferro Negro (Berserk)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Renzo quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Os guerreiros abandonados forjaram suas próprias armaduras sombrias após seus antigos senhores mercadores os largarem para morrer nas tempestades brutais. Liderados pela fúria de Yuri Haru, eles vagam por rotas sangrentas em busca de vingança contra qualquer caravana rica.
+**memberHistory 1 › detail:** Talia assumiu a função de artilheira porque queria explodir o galeão que afundou seu povoado.
+**memberHistory 2 › detail:** Renzo roubou carruagens de minérios valiosos para comprar a liberdade do irmão escravizado.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":304,"id":"cr-305","code":"TR-305","name":"Selo Rubros #305","origin":"Original","captain":"Yuri Haru.","sea":"Novo Mundo","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"SSS","power":93,"members":8,"bounty":232500000,"clock":0,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 93 (SSS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-311 — Frota da Maré #311
 `capitão: Gideon Sora. · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · tier: A · poder: 71 · membros: 14 · recompensa: 177500000 · coleção: LIVING_CREWS_600`
-**História:** Frota da Maré #311 atua no Novo Mundo (Reinos de Grimórios (Black Clover)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Gideon Sora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Mirella recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Nascidos entre sábios exilados que estudavam tomos proibidos, esses navegadores usam feitiços marítimos para conjurar ventos favoráveis. Guiados por Gideon Sora, eles pretendem desvendar ruínas submersas e recuperar artefatos mágicos perdidos pelas antigas dinastias.
+**memberHistory 1 › detail:** Ayla envenenou rações de oficiais corruptos para garantir a fuga de prisioneiros inocentes.
+**memberHistory 2 › detail:** Mirella costurou velas imbuídas com glifos arcanos para evitar que o navio fosse pego por redemoinhos sobrenaturais.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":310,"id":"cr-311","code":"TR-311","name":"Frota da Maré #311","origin":"Original","captain":"Gideon Sora.","sea":"Novo Mundo","culture":"Reinos de Grimórios (Black Clover)","tier":"A","power":71,"members":14,"bounty":177500000,"clock":1,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 71 (A).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Mirella","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-317 — Corsários de Ferro #317
 `capitão: Vespera Hect. · mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: S · poder: 77 · membros: 8 · recompensa: 192500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários de Ferro #317 atua no Novo Mundo (Atóis dos Despertos (X-Men / Marvel)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Vespera Hect..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Yuri invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Mutantes refugiados de experimentos militares tomaram navios abandonados e forjaram seu lar flutuante impenetrável. Sob o comando rigoroso de Vespera Hect, o bando patrulha águas perigosas para acolher desajustados e punir ferozmente quem persegue os diferentes.
+**memberHistory 1 › detail:** Talia derreteu algemas dos prisioneiros do porão porque não suportava ver ninguém acorrentado.
+**memberHistory 2 › detail:** Yuri manipulou marés revoltas com sua mente instável para afastar as frotas caçadoras que os encurralavam.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":316,"id":"cr-317","code":"TR-317","name":"Corsários de Ferro #317","origin":"Original","captain":"Vespera Hect.","sea":"Novo Mundo","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"S","power":77,"members":8,"bounty":192500000,"clock":2,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 77 (S).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-323 — Veleiros da Fenda #323
 `capitão: Mirella Ayla. · mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: S · poder: 83 · membros: 14 · recompensa: 207500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros da Fenda #323 atua no Novo Mundo (Guildas de Caçadores (Hunter x Hunter)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Kael enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Rastreadores de bestas marinhas romperam laços com a lei quando perceberam que a caça livre rendia lucros abundantes. Seguindo instintos afiados de Mirella Ayla, os tripulantes dedicam a vida a capturar as criaturas raras e perigosas dos oceanos sombrios.
+**memberHistory 1 › detail:** Ayla mapeou correntes das fossas abissais para encontrar esconderijos perfeitos após cometer furtos precisos.
+**memberHistory 2 › detail:** Kael abateu baleias corrompidas usando seu arpão pontiagudo para provar sua bravura perante os veteranos do bando.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":322,"id":"cr-323","code":"TR-323","name":"Veleiros da Fenda #323","origin":"Original","captain":"Mirella Ayla.","sea":"Novo Mundo","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"S","power":83,"members":14,"bounty":207500000,"clock":3,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 83 (S).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-329 — Irmandade do Eclipse #329
 `capitão: Vane Kenj. · mar: Novo Mundo · cultura: Corsários (One Piece) · tier: SS · poder: 89 · membros: 8 · recompensa: 222500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade do Eclipse #329 atua no Novo Mundo (Corsários (One Piece)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vane quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Piratas audaciosos formaram laços de sangue durante noites obscuras onde o céu escureceu por completo. Com a liderança imponente de Vane Kenj, eles saqueiam tesouros esquecidos e pretendem construir a maior frota independente de qualquer bandeira imperial.
+**memberHistory 1 › detail:** Talia roubou mapas secretos do governador tirano para descobrir rotas dos carregamentos repletos de ouro.
+**memberHistory 2 › detail:** Vane derrotou inúmeros espadachins mercenários simultaneamente para defender barris da melhor cachaça do porto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":328,"id":"cr-329","code":"TR-329","name":"Irmandade do Eclipse #329","origin":"Original","captain":"Vane Kenj.","sea":"Novo Mundo","culture":"Corsários (One Piece)","tier":"SS","power":89,"members":8,"bounty":222500000,"clock":4,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 89 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-335 — Selo da Lua #335
 `capitão: Brutus Nora. · mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · tier: SSS · poder: 95 · membros: 14 · recompensa: 237500000 · coleção: LIVING_CREWS_600`
-**História:** Selo da Lua #335 atua no Novo Mundo (Portos de Detetives (DC / Vertigo)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Brutus Nora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Gideon recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Investigadores desacreditados e policiais renegados se uniram a bordo de escunas escuras para resolver mistérios que a coroa sempre ignora. Liderados por Brutus Nora, eles cobram alto por serviços sombrios e buscam desmascarar conspirações da elite governante.
+**memberHistory 1 › detail:** Ayla falsificou registros portuários da capitania para ocultar o desembarque silencioso de contrabandistas aliados.
+**memberHistory 2 › detail:** Gideon interrogou capangas do submundo para descobrir o paradeiro do assassino contratado que perseguia a tripulação.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":334,"id":"cr-335","code":"TR-335","name":"Selo da Lua #335","origin":"Original","captain":"Brutus Nora.","sea":"Novo Mundo","culture":"Portos de Detetives (DC / Vertigo)","tier":"SSS","power":95,"members":14,"bounty":237500000,"clock":0,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 95 (SSS).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Gideon","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-341 — Frota do Corvo #341
 `capitão: Renzo Dant. · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · tier: A · poder: 73 · membros: 8 · recompensa: 182500000 · coleção: LIVING_CREWS_600`
-**História:** Frota do Corvo #341 atua no Novo Mundo (Reinos de Grimórios (Black Clover)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Zara invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Magos renegados por não se dobrarem aos senhores arcanos decidiram levar seus conhecimentos obscuros para os mares agitados. Liderados pela mente afiada de Renzo Dant, esses viajantes buscam desenterrar segredos mágicos soterrados nas profundezas abissais.
+**memberHistory 1 › detail:** Talia conjurou ilusões ardentes no convés inimigo para permitir que seus companheiros saqueassem a carga sem lutar.
+**memberHistory 2 › detail:** Zara desviou feitiços de rastreamento com cristais quebrados para esconder o navio da perseguição implacável da inquisição.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":340,"id":"cr-341","code":"TR-341","name":"Frota do Corvo #341","origin":"Original","captain":"Renzo Dant.","sea":"Novo Mundo","culture":"Reinos de Grimórios (Black Clover)","tier":"A","power":73,"members":8,"bounty":182500000,"clock":1,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 73 (A).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-347 — Corsários do Eco #347
 `capitão: Kael Dari. · mar: Novo Mundo · cultura: Corsários (One Piece) · tier: S · poder: 79 · membros: 14 · recompensa: 197500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do Eco #347 atua no Novo Mundo (Corsários (One Piece)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Brutus enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Rebeldes incansáveis juntaram forças após escaparem das masmorras úmidas de fortalezas implacáveis. Comandados por Kael Dari, os guerreiros vivem em constante festa e procuram descobrir a verdadeira essência da liberdade livre em águas totalmente desconhecidas.
+**memberHistory 1 › detail:** Ayla sabotou canhões das esquadras inimigas para evitar que a marinha destruísse os portos vizinhos.
+**memberHistory 2 › detail:** Brutus atirou-se no mar bravio para resgatar caixas cheias de ingredientes raros perdidos durante o vendaval noturno.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":346,"id":"cr-347","code":"TR-347","name":"Corsários do Eco #347","origin":"Original","captain":"Kael Dari.","sea":"Novo Mundo","culture":"Corsários (One Piece)","tier":"S","power":79,"members":14,"bounty":197500000,"clock":2,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 79 (S).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-353 — Veleiros Rubros #353
 `capitão: Zara Tali. · mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: SS · poder: 85 · membros: 8 · recompensa: 212500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros Rubros #353 atua no Novo Mundo (Dojôs da Lâmina Espiritual (Bleach)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Zara Tali..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vespera quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Mestres espadachins caídos em desgraça forjaram alianças no exílio e adotaram lâminas espirituais como suas únicas bússolas. Orientados pela determinação de Zara Tali, eles purificam monstros oceânicos enquanto procuram por seus mentores desaparecidos misteriosamente.
+**memberHistory 1 › detail:** Talia canalizou energia da sua lâmina para cortar neblinas venenosas que envolviam a embarcação principal.
+**memberHistory 2 › detail:** Vespera abandonou seu dojo ancestral para proteger vilas costeiras dos ataques incessantes de espectros piratas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":352,"id":"cr-353","code":"TR-353","name":"Veleiros Rubros #353","origin":"Original","captain":"Zara Tali.","sea":"Novo Mundo","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"SS","power":85,"members":8,"bounty":212500000,"clock":3,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 85 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-359 — Irmandade da Maré #359
 `capitão: Livia Orla. · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · tier: SS · poder: 91 · membros: 14 · recompensa: 227500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade da Maré #359 atua no Novo Mundo (Conventos de Barreiras (Jujutsu)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Livia Orla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Livia recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Exorcistas banidos criaram frotas defensivas encarregadas de neutralizar maldições que emergem sempre das marés sombrias. Sob a liderança severa de Livia Orla, o grupo sela entidades destrutivas e exige riquezas imensas daqueles que protegem com afinco.
+**memberHistory 1 › detail:** Ayla pintou selos de contenção nos cascos do navio para evitar que entidades subaquáticas invadissem os porões úmidos.
+**memberHistory 2 › detail:** Livia exorcizou o espírito amaldiçoado do antigo capitão para tomar controle absoluto dos melhores galeões da costa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":358,"id":"cr-359","code":"TR-359","name":"Irmandade da Maré #359","origin":"Original","captain":"Livia Orla.","sea":"Novo Mundo","culture":"Conventos de Barreiras (Jujutsu)","tier":"SS","power":91,"members":14,"bounty":227500000,"clock":4,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 91 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-365 — Selo de Ferro #365
 `capitão: Yuri Haru. · mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · tier: A · poder: 69 · membros: 8 · recompensa: 172500000 · coleção: LIVING_CREWS_600`
-**História:** Selo de Ferro #365 atua no Novo Mundo (Clãs de Selos (Naruto)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Renzo invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Descendentes de linhagens quase extintas aplicaram suas técnicas secretas de aprisionamento na navegação arriscada e nos combates navais. Orientados por Yuri Haru, eles capturam criminosos notórios e vendem os segredos de selagem para qualquer comprador rico.
+**memberHistory 1 › detail:** Talia gravou inscrições paralisantes nas âncoras para prender serpentes marinhas gigantes que tentavam virar o barco.
+**memberHistory 2 › detail:** Renzo dominou a técnica de pergaminhos explosivos para abrir cofres blindados sem deixar rastros sonoros pelo caminho.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":364,"id":"cr-365","code":"TR-365","name":"Selo de Ferro #365","origin":"Original","captain":"Yuri Haru.","sea":"Novo Mundo","culture":"Clãs de Selos (Naruto)","tier":"A","power":69,"members":8,"bounty":172500000,"clock":0,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 69 (A).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-371 — Frota da Fenda #371
 `capitão: Gideon Sora. · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · tier: S · poder: 75 · membros: 14 · recompensa: 187500000 · coleção: LIVING_CREWS_600`
-**História:** Frota da Fenda #371 atua no Novo Mundo (Serras da Respiração (Demon Slayer)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Gideon Sora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Mirella enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Praticantes de técnicas respiratórias milenares adaptaram seus movimentos ao ritmo contínuo das ondas furiosas. Seguidos pelo sereno Gideon Sora, os espadachins juram exterminar vampiros dos mares e proteger marinheiros solitários durantes as viagens noturnas.
+**memberHistory 1 › detail:** Ayla dominou a técnica da respiração das águas rasas para deslizar pelo mar e surpreender vigias inimigos adormecidos.
+**memberHistory 2 › detail:** Mirella forjou espadas com minérios absorvedores de luz solar para poder combater monstros imundos do abismo escuro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":370,"id":"cr-371","code":"TR-371","name":"Frota da Fenda #371","origin":"Original","captain":"Gideon Sora.","sea":"Novo Mundo","culture":"Serras da Respiração (Demon Slayer)","tier":"S","power":75,"members":14,"bounty":187500000,"clock":1,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 75 (S).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Mirella","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-377 — Corsários do Eclipse #377
 `capitão: Vespera Hect. · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: S · poder: 81 · membros: 8 · recompensa: 202500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do Eclipse #377 atua no Novo Mundo (Oficinas da Troca (Fullmetal Alchemist)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Vespera Hect..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Yuri quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Alquimistas obcecados pelo princípio da troca equivalente montaram laboratórios náuticos totalmente clandestinos. Comandados pela inteligência de Vespera Hect, eles transmutam cascos destruídos em embarcações de guerra e buscam os materiais puros que concedem vida infinita.
+**memberHistory 1 › detail:** Talia transformou águas salgadas em explosivos potentes para abrir buracos diretos nos cofres reforçados da marinha.
+**memberHistory 2 › detail:** Yuri sacrificou partes corporais em transmutações proibidas para salvar mastros principais durante ciclones violentos.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":376,"id":"cr-377","code":"TR-377","name":"Corsários do Eclipse #377","origin":"Original","captain":"Vespera Hect.","sea":"Novo Mundo","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"S","power":81,"members":8,"bounty":202500000,"clock":2,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 81 (S).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-383 — Veleiros da Lua #383
 `capitão: Mirella Ayla. · mar: Novo Mundo · cultura: Corsários (One Piece) · tier: SS · poder: 87 · membros: 14 · recompensa: 217500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros da Lua #383 atua no Novo Mundo (Corsários (One Piece)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Kael recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Exploradores excêntricos partiram juntos após dividirem as despesas de farras inesquecíveis no porto da capital. Guiados pelo espírito aventureiro de Mirella Ayla, o grupo desafia autoridades monárquicas e busca espalhar um caos divertido por todos os oceanos explorados.
+**memberHistory 1 › detail:** Ayla furtou baús repletos de joias para financiar as maiores festas de comemoração que o convés superior já testemunhou.
+**memberHistory 2 › detail:** Kael assumiu o leme durante tempestades de granizo gigante para salvar remessas raras de rum esquecidas no navio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":382,"id":"cr-383","code":"TR-383","name":"Veleiros da Lua #383","origin":"Original","captain":"Mirella Ayla.","sea":"Novo Mundo","culture":"Corsários (One Piece)","tier":"SS","power":87,"members":14,"bounty":217500000,"clock":3,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 87 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-389 — Irmandade do Corvo #389
 `capitão: Vane Kenj. · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · tier: SSS · poder: 93 · membros: 8 · recompensa: 232500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade do Corvo #389 atua no Novo Mundo (Conventos de Barreiras (Jujutsu)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Vane invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Monges rebeldes abandonaram caminhos pacíficos para usar feitiçaria bruta contra tiranos dos mares gélidos. Sob as ordens inflexíveis de Vane Kenj, eles erguem escudos invisíveis ao redor da embarcação e quebram maldições de antigos impérios para lucrar com os valiosos espólios.
+**memberHistory 1 › detail:** Talia canalizou energia negativa nos próprios punhos para despedaçar couraças reforçadas de monstros marinhos colossais.
+**memberHistory 2 › detail:** Vane estabeleceu domínios territoriais obscuros no porão para aprisionar traidores e mantê-los silenciados eternamente.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":388,"id":"cr-389","code":"TR-389","name":"Irmandade do Corvo #389","origin":"Original","captain":"Vane Kenj.","sea":"Novo Mundo","culture":"Conventos de Barreiras (Jujutsu)","tier":"SSS","power":93,"members":8,"bounty":232500000,"clock":4,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 93 (SSS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-395 — Selo do Eco #395
 `capitão: Brutus Nora. · mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · tier: A · poder: 71 · membros: 14 · recompensa: 177500000 · coleção: LIVING_CREWS_600`
-**História:** Selo do Eco #395 atua no Novo Mundo (Clãs de Selos (Naruto)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Brutus Nora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Gideon enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Herdeiros de técnicas esquecidas pelas guerras uniram forças para preservar sua herança familiar na imensidão salgada. Chefiados por Brutus Nora, esses nômades silenciosos usam armadilhas de papel para dominar adversários maiores e planejam reerguer a honra de suas linhagens ancestrais.
+**memberHistory 1 › detail:** Ayla copiou a assinatura energética de capitães inimigos para confundir guardas armados das ilhas fortificadas.
+**memberHistory 2 › detail:** Gideon invocou corvos mensageiros oriundos de pergaminhos antigos para monitorar movimentações suspeitas da guarda costeira.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":394,"id":"cr-395","code":"TR-395","name":"Selo do Eco #395","origin":"Original","captain":"Brutus Nora.","sea":"Novo Mundo","culture":"Clãs de Selos (Naruto)","tier":"A","power":71,"members":14,"bounty":177500000,"clock":0,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 71 (A).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Gideon","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-401 — Frota Rubros #401
 `capitão: Renzo Dant. · mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: S · poder: 77 · membros: 8 · recompensa: 192500000 · coleção: LIVING_CREWS_600`
-**História:** Frota Rubros #401 atua no Novo Mundo (Dojôs da Lâmina Espiritual (Bleach)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Zara quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Espadachins rejeitados por mestres puristas criaram estilos de luta próprios baseados no balanço impiedoso das marés. Orientados pela determinação ardente de Renzo Dant, eles caçam feras espirituais imensas e purificam águas contaminadas usando o puro poder de suas katanas.
+**memberHistory 1 › detail:** Talia arriscou a própria alma para selar fendas fantasmagóricas que afundavam navios pesqueiros locais constantemente.
+**memberHistory 2 › detail:** Zara defendeu órfãos indefesos de espíritos famintos e acabou perdendo sua lâmina favorita no combate brutal.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":400,"id":"cr-401","code":"TR-401","name":"Frota Rubros #401","origin":"Original","captain":"Renzo Dant.","sea":"Novo Mundo","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"S","power":77,"members":8,"bounty":192500000,"clock":1,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 77 (S).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-407 — Corsários da Maré #407
 `capitão: Kael Dari. · mar: Novo Mundo · cultura: Corsários (One Piece) · tier: S · poder: 83 · membros: 14 · recompensa: 207500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários da Maré #407 atua no Novo Mundo (Corsários (One Piece)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Brutus recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Pescadores sonhadores largaram as redes sujas para hastear bandeiras negras e desafiar ventos violentos. Conduzidos por Kael Dari, os navegantes guerreiros saqueiam caravelas arrogantes e partilham muitas riquezas com vilarejos que sofrem cruelmente na miséria.
+**memberHistory 1 › detail:** Ayla infiltrou-se nas adegas de transatlânticos de luxo para furtar barris da bebida mais cara do continente distante.
+**memberHistory 2 › detail:** Brutus içou âncoras pesadas com as próprias mãos para escapar rapidamente da fúria inesperada de frotas mercenárias agressivas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":406,"id":"cr-407","code":"TR-407","name":"Corsários da Maré #407","origin":"Original","captain":"Kael Dari.","sea":"Novo Mundo","culture":"Corsários (One Piece)","tier":"S","power":83,"members":14,"bounty":207500000,"clock":2,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 83 (S).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-413 — Veleiros de Ferro #413
 `capitão: Zara Tali. · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · tier: SS · poder: 89 · membros: 8 · recompensa: 222500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros de Ferro #413 atua no Novo Mundo (Conventos de Barreiras (Jujutsu)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Zara Tali..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Vespera invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Estudiosos de artes obscuras romperam barreiras dos seus conventos para explorar terrores esquecidos nos oceanos revoltos. Liderados pela astúcia de Zara Tali, a equipe destemida aniquila manifestações amaldiçoadas e cobra fortunas para salvar vilarejos aterrorizados pelas trevas.
+**memberHistory 1 › detail:** Talia traçou símbolos de proteção em toda a extensão do casco forte para atravessar tempestades de energia totalmente corrompida.
+**memberHistory 2 › detail:** Vespera invocou estacas feitas de sombras vivas para prender krakens malditos que ameaçavam rasgar os cascos velozes.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":412,"id":"cr-413","code":"TR-413","name":"Veleiros de Ferro #413","origin":"Original","captain":"Zara Tali.","sea":"Novo Mundo","culture":"Conventos de Barreiras (Jujutsu)","tier":"SS","power":89,"members":8,"bounty":222500000,"clock":3,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 89 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-419 — Irmandade da Fenda #419
 `capitão: Livia Orla. · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: SSS · poder: 95 · membros: 14 · recompensa: 237500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade da Fenda #419 atua no Novo Mundo (Oficinas da Troca (Fullmetal Alchemist)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Livia Orla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Livia enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Pesquisadores radicais aplicaram processos alquímicos aos ventos e correntes, fugindo do cerco imperial que proibia tais estudos grandiosos. Com a liderança fria de Livia Orla, os foragidos consertam a embarcação reaproveitando materiais de alvos destruídos e procuram mares sem leis rígidas.
+**memberHistory 1 › detail:** Ayla desenhou círculos de transmutação no convés agitado para criar catapultas instantâneas usando pedaços de destroços soltos.
+**memberHistory 2 › detail:** Livia alterou rapidamente a densidade da neblina circundante espessa para ocultar o navio de cruzadores bélicos altamente equipados.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":418,"id":"cr-419","code":"TR-419","name":"Irmandade da Fenda #419","origin":"Original","captain":"Livia Orla.","sea":"Novo Mundo","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"SSS","power":95,"members":14,"bounty":237500000,"clock":4,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 95 (SSS).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-425 — Selo do Eclipse #425
 `capitão: Yuri Haru. · mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: A · poder: 73 · membros: 8 · recompensa: 182500000 · coleção: LIVING_CREWS_600`
-**História:** Selo do Eclipse #425 atua no Novo Mundo (Dojôs da Lâmina Espiritual (Bleach)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Renzo quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Combatentes sombrios que treinaram sob noites de eclipse empunham espadas poderosas capazes de cortar almas inquietas. Liderados pelo feroz Yuri Haru, o bando viaja retalhando os piores pesadelos monstruosos profundos e cobrando preços elevadíssimos por um pouco de paz de espírito.
+**memberHistory 1 › detail:** Talia decepou tentáculos invisíveis de leviatãs espirituais furiosos para proteger valiosos carregamentos de remédios da despensa médica.
+**memberHistory 2 › detail:** Renzo purificou antigos faróis de ilhas assombradas sombrias para que frotas aliadas pudessem atracar com tranquilidade sem enfrentar loucuras.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":424,"id":"cr-425","code":"TR-425","name":"Selo do Eclipse #425","origin":"Original","captain":"Yuri Haru.","sea":"Novo Mundo","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"A","power":73,"members":8,"bounty":182500000,"clock":0,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 73 (A).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-431 — Frota da Lua #431
 `capitão: Gideon Sora. · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: S · poder: 79 · membros: 14 · recompensa: 197500000 · coleção: LIVING_CREWS_600`
-**História:** Frota da Lua #431 atua no Novo Mundo (Ilhas-Templo de Ki (Dragon Ball)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Gideon Sora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Mirella recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Lutadores marciais incansáveis embarcaram em busca de adversários formidáveis para testar corpos moldados em templos remotos pacíficos. Guiados pela sabedoria de Gideon Sora, os guerreiros lançam esferas de energia para abater defesas costeiras e almejam provar que são os seres mais fortes do oceano selvagem.
+**memberHistory 1 › detail:** Ayla concentrou todo o chi nas pernas ágeis para saltar incrivelmente alto e interceptar balas pesadas de canhão em pleno ar.
+**memberHistory 2 › detail:** Mirella meditou no topo do mastro altíssimo durante furacões devastadores escuros para aprimorar seu controle emocional sob extrema pressão.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":430,"id":"cr-431","code":"TR-431","name":"Frota da Lua #431","origin":"Original","captain":"Gideon Sora.","sea":"Novo Mundo","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"S","power":79,"members":14,"bounty":197500000,"clock":1,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 79 (S).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Mirella","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-437 — Corsários do Corvo #437
 `capitão: Vespera Hect. · mar: Novo Mundo · cultura: Corsários (One Piece) · tier: SS · poder: 85 · membros: 8 · recompensa: 212500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do Corvo #437 atua no Novo Mundo (Corsários (One Piece)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Vespera Hect..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Yuri invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Saqueadores ágeis se reuniram sob os chamados de pássaros negros que pousaram misteriosamente no mastro principal desgastado. Guiados pela precisão de Vespera Hect, os vigaristas audaciosos adoram interceptar mensagens secretas de navios nobres para roubar carregamentos preciosos antes mesmo da entrega final.
+**memberHistory 1 › detail:** Talia fingiu perfeitamente ser donzela náufraga inofensiva para entrar disfarçada no galeão de almirantes arrogantes e abrir portões internos seguros do convés.
+**memberHistory 2 › detail:** Yuri mergulhou num redemoinho incrivelmente traiçoeiro obscuro para resgatar diários de bordo antigos repletos de localizações exatas de fortunas imensas enterradas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":436,"id":"cr-437","code":"TR-437","name":"Corsários do Corvo #437","origin":"Original","captain":"Vespera Hect.","sea":"Novo Mundo","culture":"Corsários (One Piece)","tier":"SS","power":85,"members":8,"bounty":212500000,"clock":2,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 85 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-443 — Veleiros do Eco #443
 `capitão: Mirella Ayla. · mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · tier: SS · poder: 91 · membros: 14 · recompensa: 227500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros do Eco #443 atua no Novo Mundo (Portos de Detetives (DC / Vertigo)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Kael enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Informantes da vida noturna luxuosa e ex-espiões talentosos se tornaram piratas focados para aplicar golpes brilhantes contra barões de sangue azul. Sob o comando arguto de Mirella Ayla, os investigadores desvendam rotas comerciais camufladas rentáveis e extorquem governadores envolvidos com corrupção ilícita contínua.
+**memberHistory 1 › detail:** Ayla plantou escutas inovadoras discretas em bares movimentados sujos do cais para descobrir cronogramas exatos das patrulhas reais imponentes.
+**memberHistory 2 › detail:** Kael decifrou códigos complexos de telegramas encriptados antigos para antecipar emboscadas violentas encomendadas por sindicatos perigosos cruéis do crime.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":442,"id":"cr-443","code":"TR-443","name":"Veleiros do Eco #443","origin":"Original","captain":"Mirella Ayla.","sea":"Novo Mundo","culture":"Portos de Detetives (DC / Vertigo)","tier":"SS","power":91,"members":14,"bounty":227500000,"clock":3,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 91 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-449 — Irmandade Rubros #449
 `capitão: Vane Kenj. · mar: Novo Mundo · cultura: Corsários (One Piece) · tier: A · poder: 69 · membros: 8 · recompensa: 172500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade Rubros #449 atua no Novo Mundo (Corsários (One Piece)). Começou como escolta mercante e virou bando pirata após traição de contratante. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vane quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Brigões de tavernas lotadas encontraram propósitos grandiosos genuínos quando roubaram escunas avermelhadas velozes durante bebedeiras inesquecíveis animadas. Liderados pela força bruta implacável de Vane Kenj, esses marinheiros indisciplinados barulhentos provocam alvoroço por onde passam e ambicionam viver intensamente sem absolutamente nenhuma restrição externa.
+**memberHistory 1 › detail:** Talia acertou garrafas pesadas vazias nas testas de agiotas truculentos covardes para proteger trocados valiosos guardados por órfãos famintos desesperados.
+**memberHistory 2 › detail:** Vane carregou pesados mastros quebrados sozinho incansavelmente porque queria demonstrar que ostentava orgulhosamente os ombros mais largos do navio inteiro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":448,"id":"cr-449","code":"TR-449","name":"Irmandade Rubros #449","origin":"Original","captain":"Vane Kenj.","sea":"Novo Mundo","culture":"Corsários (One Piece)","tier":"A","power":69,"members":8,"bounty":172500000,"clock":4,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 69 (A).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-455 — Selo da Maré #455
