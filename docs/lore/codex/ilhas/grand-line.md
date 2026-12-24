@@ -213,7 +213,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Economia:** O forte vive de temperos raros, de óleo de lanterna prensado nas oficinas e de vidraria soprada para navios de caçador.
 **Conflito atual:** O salitre comeu as vigas do forte, e as docas pararam porque ninguém vende madeira que ainda não tenha sido tratada contra o sal.
-**História:** O antigo porto do forte foi engolido pela maré, e a parte alta ficou erguida sobre pedra viva. Caçadores mantêm arena, leilão e mural no pátio, mesmo com o mar batendo nas fundações. O cheiro de salitre e de tempero queimado marca quem passou por ali.
+**História:** O forte do salitre sobe em muralha baixa, com pátio de arena e mural de recompensas virado para o mar. Caçadores mantêm leilão no pátio, mesmo com o salitre comendo as vigas. O cheiro de tempero queimado marca quem passou por ali.
 **Boato:** Um vidreiro jura que, numa fornada, o vidro saiu com o desenho de um mapa, e ele escondeu a peça antes do leilão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1420,"id":1421,"code":"GL-021","name":"Forte do Salitre Ardente","sea":"Grand Line","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Guilda de caçadores","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -236,7 +236,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante do penedo vende carta e tinta, e o fiscal corrupto segura o selo até a bolsa pesar o bastante.
 **Economia:** Cartógrafos misturam tinta especial, os escribas vendem papel selado e as cartas simples saem do ateliê ainda cheirando a cola.
-**Conflito atual:** O conselho passou a cobrar selo extra em cada carta náutica, e capangas do penedo exigem moeda de quem sai do ateliê com mapa novo.
+**Conflito atual:** Um recife novo apareceu na entrada do penedo, e os cartógrafos brigam porque cada carta do ateliê mostra um vão diferente.
 **História:** A península do penedo é um dente de pedra envolto em névoa, e os cartógrafos trabalham com lamparina mesmo de dia. As mesas de tinta ocupam o antigo armazém de sal, onde o papel seca pendurado em corda. Quem chega mede o respeito pelo mapa que sabe ler, não pelo ouro que traz no cinto.
 **Boato:** Um cartógrafo velho guarda uma carta em branco que, segundo ele, desenha sozinha a costa quando a névoa molha o papel.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1423,"id":1424,"code":"GL-024","name":"Península do Penedo Nebulosa","sea":"Grand Line","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -286,9 +286,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** No estreito das conchas, caçadores e contrabandistas mandam no cais, e o mago local só intervém quando a briga chega à torre.
 **Economia:** Tecelões vendem pano que não molha, veleiros costuram reserva e os calafates espalham alcatrão nas juntas das barcas.
-**Conflito atual:** Os sem magia do estreito fecharam a feira de conchas e pedem voz no conselho, enquanto os cavaleiros cercam o mercado.
+**Conflito atual:** A maré luminosa cobriu o viveiro de conchas do estreito, e os tecelões ficaram sem madrepérola enquanto as barcas esperam a água baixar.
 **História:** O estreito brilha com conchas na maré baixa, e as torres de grimório vigiam o vão entre as pedras. Os moradores guardam a memória de um fogo nas docas e falam baixo desde então. O grimório ainda decide quem senta à mesa, e o plebeu espera do lado de fora.
-**Boato:** Mergulhadores dizem que, no fundo do estreito, há conchas que guardam o eco de conversa antiga quando se encosta o ouvido.
+**Boato:** Os barqueiros do estreito dizem que, na maré mais lisa, a água do vão brilha sozinha e marca o caminho até a torre.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1429,"id":1430,"code":"GL-030","name":"Estreito das Conchas Luminoso","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-031 — Canal do Horizonte Sereno
@@ -302,7 +302,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-032 — Planalto da Calmaria Alto
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante do planalto vende lugar no torneio, e o fiscal já chega cobrando o que o lutador ainda nem ganhou.
-**Conflito atual:** O torneio do planalto foi comprado por um bando de fora, e os monges recusam abençoar o ringue enquanto o juiz novo mandar.
+**Conflito atual:** A pedra clara do ringue rachou com o calor, e os monges recusam abrir o pátio enquanto o mestre não trouxer areia nova da encosta.
 **História:** O planalto da calmaria sobe em degraus de pedra clara até um templo onde o vento some. O ringue de terra batida fica no pátio de baixo, e as arquibancadas são bancos de pedra cortados na própria encosta. Peregrinos treinam no pátio, e as apostas do porto pagam o arroz dos monges.
 **Boato:** Um monge velho diz que, no fundo do poço do templo, a água fica parada mesmo quando o mar em volta está bravo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1431,"id":1432,"code":"GL-032","name":"Planalto da Calmaria Alto","sea":"Grand Line","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":7,"tier":"A","region":"Grand Line","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -409,7 +409,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Economia:** O atol vive de tempero raro seco ao sol, de óleo de lanterna prensado nas cabanas e de vidraria soprada para navio de passagem.
 **Conflito atual:** A bruma do atol escondeu o canal de entrada, e as docas pararam porque o vidro e o óleo ficaram presos nos barcos que não atracam.
-**História:** O atol escarpado some na bruma desde cedo, e a maré comeu o porto baixo. A vila vive agora na pedra alta, com lanterna acesa mesmo de dia. Quem chega mede o homem pelo jeito de atravessar a bruma sem bater no recife, e o forasteiro é tolerado enquanto pagar o óleo da lanterna.
+**História:** O atol escarpado some na bruma desde cedo, com cabanas de vidreiro na encosta e lanterna acesa mesmo de dia. Quem chega mede o homem pelo jeito de atravessar a bruma sem bater no recife, e o forasteiro é tolerado enquanto pagar o óleo da lanterna.
 **Boato:** Os vidreiros do atol juram que, numa fornada, o vidro saiu com o desenho de um farol que não existe em carta nenhuma.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1444,"id":1445,"code":"GL-045","name":"Atol da Bruma Escarpado","sea":"Grand Line","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -465,9 +465,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-052 — Santuário do Temporal Esmeraldo
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante do santuário vende silêncio e lugar no cais, e o fiscal corrupto já chega cobrando o que ainda nem foi dito.
-**Conflito atual:** Os cartéis brigam pelo santuário do temporal, e um vigilante sem dono derruba capanga de cada lado sem deixar recado.
+**Conflito atual:** O temporal do santuário derrubou o telhado do clube da enseada, e os donos dos becos brigam por quem paga a madeira molhada.
 **História:** O santuário fica numa enseada onde o temporal chega de lado e a água ferve de espuma. Quando os cercos apertaram, a vila vendeu rota e saco de grão em vez de abrir a porta. Becos molhados, mansões fechadas e neblina baixa marcam a cidade, e o forasteiro aprende a não perguntar quem manda.
-**Boato:** Um sacristão do santuário guarda uma vela que não apaga no temporal, e ele só acende essa vela quando o mar vai fechar.
+**Boato:** Um engraxate do santuário diz que, depois da chuva, aparece uma pegada seca no degrau da mansão mais alta, sem marca de sapato.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1451,"id":1452,"code":"GL-052","name":"Santuário do Temporal Esmeraldo","sea":"Grand Line","culture":"Portos de Detetives (DC / Vertigo)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-053 — Ilhote do Vulcão Cinzento
@@ -540,7 +540,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Autoridade:** O conselho de anciões do clã manda no canal, e o quartel dos selos decide quem atravessa depois da revista de pergaminho.
 **Economia:** O canal vende pergaminho selado, arma de arremesso e escolta de clã para quem precisa cruzar o vão sem ser visto.
 **Conflito atual:** Os selos do canal racharam com a maresia, e os anciões fecharam o arquivo enquanto as oficinas recusam lâmina sem marca.
-**História:** O canal do coral bravo corta um recife vermelho, e a vila escondida fica atrás da névoa. O antigo porto foi comido pela maré, e a gente vive agora na pedra alta. O forasteiro é vigiado desde o primeiro passo, e o coral ainda marca o vão de entrada.
+**História:** O canal do coral bravo corta um recife vermelho, e a vila escondida fica atrás da névoa. Os anciões marcaram cada casa com selo na porta, e o arquivo do clã fica numa gruta seca acima do vão. O forasteiro é vigiado desde o primeiro passo, e o coral ainda marca a entrada.
 **Boato:** Os anciões guardam um pergaminho que, segundo eles, esquenta quando um desertor se aproxima do canal.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1460,"id":1461,"code":"GL-061","name":"Canal do Coral Bravo","sea":"Grand Line","culture":"Clãs de Selos (Naruto)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -598,7 +598,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-068 — Garganta do Crepúsculo Ardente
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Ilhas do Céu · zona: Ilha do Céu · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante da garganta vende lugar no cais, e o fiscal corrupto segura o carimbo até a bolsa pesar.
-**Conflito atual:** O conselho da garganta passou a cobrar selo extra na hora em que o céu muda de cor, e capangas do cais exigem moeda de quem já pagou o fiscal.
+**Conflito atual:** A nuvem da garganta fechou o canal do crepúsculo, e os barqueiros recusam atravessar enquanto o prático não marcar de novo o vão entre as pedras.
 **História:** A garganta do crepúsculo fica no alto, onde o céu arde de cor no fim do dia e a nuvem cobre o vão entre as pedras. Nos cercos antigos, a gente daqui comprou trégua com notícia e saco de mantimento. O porto mede o respeito pela bolsa, e o crepúsculo do nome é a hora em que o canal de nuvem fica mais perigoso.
 **Boato:** Barqueiros da garganta dizem que, no crepúsculo mais vermelho, a água do fundo mostra o casco de um navio que nunca subiu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1467,"id":1468,"code":"GL-068","name":"Garganta do Crepúsculo Ardente","sea":"Grand Line","culture":"Corsários (One Piece)","danger":7,"tier":"A","region":"Ilhas do Céu","specialZone":"Ilha do Céu","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -663,9 +663,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-076 — Baía dos Naufragados Esmeralda
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** A polícia de porto da baía já chega comprada, e o quartel dos detetives só abre inquérito quando o cartel deixa.
-**Conflito atual:** Os cartéis brigam pela baía dos naufragados, e um vigilante sem dono derruba capanga de cada lado sem deixar bilhete.
+**Conflito atual:** A neblina da baía escondeu o destroço que os detetives usavam de marco, e o inquérito do porto parou porque ninguém acha o casco certo.
 **História:** A baía recolhe destroço desde que o recife fechou o vão, e a cidade sobe em becos de neblina. Nos cercos antigos, a gente daqui comprou trégua com notícia e mantimento. Mansões fechadas vigiam o porto, e o forasteiro aprende cedo a não perguntar o nome de quem manda.
-**Boato:** Um menino dos becos diz ter visto o vigilante deixar uma luva molhada na porta do quartel, sempre depois de uma noite de tiro.
+**Boato:** Os meninos da baía dizem que, na maré vazia, um relógio de bolso aparece na areia, sempre parado na mesma hora.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1475,"id":1476,"code":"GL-076","name":"Baía dos Naufragados Esmeralda","sea":"Grand Line","culture":"Portos de Detetives (DC / Vertigo)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-077 — Pontal dos Golfinhos Luminoso
@@ -712,8 +712,8 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-082 — Santuário do Horizonte Dourado
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
 **Autoridade:** A liderança do santuário abre abrigo discreto a quem chega em paz, e o acordo se fecha com chá e lâmina guardada.
-**Conflito atual:** Almas de afogados rondam a praia dourada do santuário, e o dojô fechou o cemitério até a barreira da areia ser refeita.
-**História:** O santuário do horizonte fica numa praia clara onde o sol demora a cair. As cartas da Marinha omitem este vão, e só o prático local sabe a hora de entrar. O dojô guarda as lâminas e os nomes dos mortos, e o forasteiro não pisa na areia depois do toque.
+**Conflito atual:** A lâmina cerimonial do dojô rachou no treino da manhã, e o capitão fechou o pátio enquanto os discípulos discutem quem deixou a arma no sereno.
+**História:** O santuário do horizonte fica numa praia clara onde o sol demora a cair. O dojô guarda as lâminas em suporte de madeira clara, e o chá da liderança é servido antes de qualquer conversa de abrigo. O forasteiro em paz ainda acha porta aberta, e o horizonte dourado é a hora em que o dojô fecha o pátio.
 **Boato:** Os coveiros do santuário dizem que, no horizonte dourado, às vezes aparece um barco de luz que some quando alguém aponta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1481,"id":1482,"code":"GL-082","name":"Santuário do Horizonte Dourado","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -745,9 +745,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-086 — Refúgio do Tubarão Solitário
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** No refúgio do tubarão, caçadores e contrabandistas mandam no cais, e a autoridade oficial só aparece para contar o prejuízo.
-**Conflito atual:** Os cartéis brigam pelo refúgio solitário, e um vigilante sem dono derruba gente de cada lado sem deixar recado no cais.
+**Conflito atual:** As tábuas molhadas do cais voltaram a cheirar a fumaça, e os clubes fecharam a porta enquanto o refúgio discute quem deixou brasa no porão.
 **História:** O refúgio é uma enseada funda onde o tubarão passa longe e a neblina fica perto. Depois que o fogo comeu o cais, ninguém nesta enseada levanta a voz perto da água. Becos molhados e mansões fechadas marcam a cidade, e o forasteiro não pergunta quem manda.
-**Boato:** Um barqueiro do refúgio diz ter visto o vigilante deixar uma barbatana de madeira na porta de um clube, sempre depois da meia-noite.
+**Boato:** Um barqueiro do refúgio diz que, nas noites sem neblina, a água da enseada devolve o reflexo de um tubarão que não está na superfície.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1485,"id":1486,"code":"GL-086","name":"Refúgio do Tubarão Solitário","sea":"Grand Line","culture":"Portos de Detetives (DC / Vertigo)","danger":7,"tier":"A","region":"Grand Line","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-087 — Fondeadouro do Fogo Morto Místico
@@ -860,9 +860,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-100 — Cais do Dragão Cinzento
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
 **Autoridade:** A liderança do cais abre abrigo discreto a quem chega em paz, e o acordo se fecha sem alarde, longe da vista do cartel.
-**Conflito atual:** Os cartéis brigam pelo cais do dragão, e um vigilante sem dono derruba capanga de cada lado sem deixar bilhete na porta.
+**Conflito atual:** A sombra do penedo cobriu o cais mais cedo, e a liderança fechou o abrigo enquanto os becos discutem quem apagou a lanterna da entrada.
 **História:** O cais fica na sombra de um penedo cinzento, com becos de neblina e mansões fechadas no alto. Quando o cerco apertou, a liderança pagou a trégua com rota e saco de grão. Quem chega em paz ainda acha porta aberta, e o forasteiro aprende a falar baixo.
-**Boato:** Um menino do cais diz ter visto o vigilante deixar uma escama de pedra na porta de uma mansão, sempre depois de uma noite de tiro.
+**Boato:** Os meninos do cais dizem que o penedo cinzento solta um pó fino ao amanhecer, e quem junta esse pó acha um bilhete sem nome no bolso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1499,"id":1500,"code":"GL-100","name":"Cais do Dragão Cinzento","sea":"Grand Line","culture":"Portos de Detetives (DC / Vertigo)","danger":6,"tier":"B","region":"Grand Line","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-101 — Enseada dos Corvos Serena
