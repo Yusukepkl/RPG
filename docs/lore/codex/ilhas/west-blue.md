@@ -288,9 +288,9 @@
 ## WB-034 — Pico do Luar Esquecido
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** A mestra do mural no pico decide quem atraca, e o governo local só libera corda depois que ela risca ou aceita o nome.
-**Economia:** O mural de recompensas, o leilão e a venda de informação sustentam a espera no pico e o reparo dos botes.
-**Conflito atual:** Uma caçada de preço alto puxou gente perigosa para o luar do pico e o cais já não cabe quem quer o contrato.
-**História:** O pico fica esquecido numa curva onde o luar chega tarde e a guilda marca encontro longe da rota comum. Caçadores escolheram o pico porque o luar denuncia qualquer vela no canal e o contrato rende mais longe da patrulha. Forasteiro hostil encontra caçador armado antes de encontrar taverna.
+**Economia:** Caçadores do pico vendem mapa de canal, corda alcatroada e o direito de esperar o contrato na casa da mestra.
+**Conflito atual:** O luar do pico falhou numa noite de caçada e a mestra do mural perdeu o rastro da presa, e agora cada caçador acusa o outro de ter apagado a lanterna.
+**História:** O pico fica esquecido numa curva onde o luar chega tarde e a guilda marca encontro longe da rota comum. Caçadores escolheram o pico porque o luar denuncia qualquer vela no canal e o contrato rende mais longe da patrulha. Quem chega hostil encontra a porta da guilda fechada e o mural virado para a parede.
 **Boato:** Dizem que, no luar cheio, o mural do pico mostra um nome que de dia está riscado, e ninguém da guilda admite ter escrito.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":383,"id":384,"code":"WB-034","name":"Pico do Luar Esquecido","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -337,10 +337,10 @@
 
 ## WB-040 — Cais do Crepúsculo Ardente
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do cais cobra respeito no crepúsculo e só libera o porto depois que o visitante aceita a barreira da casa.
-**Conflito atual:** A maldição do crepúsculo rachou a barreira do molhe e o convento já não consegue manter o toque de recolher.
+**Autoridade:** O clã do crepúsculo guarda a barreira do molhe e só deixa o visitante atravessar depois que o talismã da casa é conferido no altar.
+**Conflito atual:** O altar no convés encalhado esfriou de vez e o clã não consegue mais conferir talismã de quem quer atravessar o crepúsculo.
 **História:** O cais arde em luz baixa no fim da tarde, com palafitas e pontes de corda entre casas que evitam chama alta. O clã ergueu o altar em cima de um convés encalhado e passou a cobrar talismã de quem quer atravessar o crepúsculo. Quem tolera a regra do clã encontra abrigo; quem zomba da barreira encontra a noite.
-**Boato:** Dizem que o altar no convés encalhado esquenta quando a maldição passa perto, e o clã já não deixa visitante chegar perto.
+**Boato:** Dizem que o convés encalhado do cais range um nome quando a maré cobre a quilha, e o clã mandou calar o assunto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":389,"id":390,"code":"WB-040","name":"Cais do Crepúsculo Ardente","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-041 — Enseada das Estrelas Escarpada
@@ -371,15 +371,15 @@
 
 ## WB-044 — Ilha do Salitre Misteriosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do salitre cobra respeito no cais e só libera água depois que o visitante deixa a arma no posto da casa.
+**Autoridade:** O clã do salitre guarda o portão de pedra branca e só abre o cais depois que o visitante deixa o nome no livro da casa.
 **Conflito atual:** O salitre da ilha comeu as dobradiças do portão do clã, e agora qualquer bote entra no cais sem pedir licença.
-**História:** A ilha cheira a salitre e mistério, com pedra branca que range sob o pé e casas em estacas altas. O clã se instalou ali porque o salitre conserva corda e repele ferrugem, e o cais virou depósito de amarra. Forasteiro hostil encontra o clã armado antes de encontrar a taverna.
+**História:** A ilha cheira a salitre e mistério, com pedra branca que range sob o pé e casas em estacas altas. O clã se instalou ali porque o salitre conserva corda e repele ferrugem, e o cais virou depósito de amarra. Quem chega mandando encontra o portão trancado e o clã de lança no alto da estaca.
 **Boato:** Pescadores juram que o salitre da ilha, misturado a água doce, mostra o desenho de um mapa quando seca ao sol.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":393,"id":394,"code":"WB-044","name":"Ilha do Salitre Misteriosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-045 — Atol da Cascata Soberano
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** O atol vende erva medicinal, chá amargo e conserva de viagem para quem precisa seguir rota sem adoecer.
+**Economia:** O atol vive da erva da cascata, do chá de folha amarga e do ungüento que a comunidade prepara para quem chega ferido.
 **Conflito atual:** A cascata do atol mudou de curso e inundou a horta de erva, e o refúgio ficou sem chá para quem chega ferido.
 **História:** O atol tem uma cascata que cai no mar e deixa a água doce ao alcance do bote, coisa rara na rota. A comunidade de despertos se juntou em volta da cascata porque a água doce atrai quem foge de caçador. Quem tolera o costume local encontra chá; quem pergunta demais encontra silêncio.
 **Boato:** Dizem que a cascata do atol canta um tom diferente quando um desperto novo bebe da água pela primeira vez.
@@ -395,7 +395,7 @@
 
 ## WB-047 — Pontal do Penedo Feroz
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** O pontal vive de pesca, artesanato de pedra e um contrabando discreto de proteção para quem teme caçador.
+**Economia:** Famílias do pontal pescam no pé do penedo, talham pedra para lastro e cobram abrigo de quem foge de caçador.
 **Conflito atual:** O penedo rachou depois da última ressaca e a rede do pé da pedra ficou presa numa fenda que ninguém alcança.
 **História:** O pontal é um penedo feroz que entra no mar, com comunidade no alto e rede no pé da pedra. Famílias de despertos subiram o penedo para ficar longe de caçador e passaram a viver de pesca e de silêncio. O forasteiro é medido, e o neutro encontra peixe se pagar o preço.
 **Boato:** Pescadores contam que o penedo devolve o eco de um grito que ninguém deu, sempre na mesma hora da maré baixa.
@@ -403,11 +403,11 @@
 
 ## WB-048 — Farol dos Naufragados Esmeraldo
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do farol cobra respeito no cais e só libera grão e água depois que o visitante aceita as regras da casa.
-**Economia:** O farol vive de grão, água filtrada e suprimento naval para quem chega de naufrágio sem paiol.
-**Conflito atual:** Uma caçada de preço alto puxou gente perigosa para o farol e o cais já não cabe quem quer o contrato.
-**História:** O farol esmeralda marca a costa onde naufragados ainda aparecem depois da tempestade. Depois do fogo nas docas, a vila jurou calar o nome de quem ateou a chama e passou a viver de grão e água filtrada. A guilda marca encontro longe da rota comum, e o clã cobra o silêncio.
-**Boato:** Dizem que o farol esmeralda às vezes gira ao contrário e aponta para um recife onde ainda há um bote amarrado sem dono.
+**Autoridade:** O clã do farol guarda o paiol de grão e só entrega água de naufrágio depois que o visitante conta de onde veio.
+**Economia:** O farol vive do paiol de naufrágio, da água de cisterna e do grão que o clã guarda para quem chega sem paiol.
+**Conflito atual:** O farol esmeralda parou de girar depois da última tempestade e os naufragados não acham mais a boca do cais.
+**História:** O farol esmeralda marca a costa onde naufragados ainda aparecem depois da tempestade. A guilda escolheu a costa porque o farol denuncia vela perdida e o contrato rende longe da patrulha. O clã cobra o silêncio de quem sobrevive, e o visitante espera no cais até o nome ser aceito.
+**Boato:** Dizem que um bote sem dono aparece amarrado no recife sempre que o farol esmeralda gira ao contrário.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":397,"id":398,"code":"WB-048","name":"Farol dos Naufragados Esmeraldo","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-049 — Rocha dos Golfinhos Luminosa
@@ -420,9 +420,9 @@
 
 ## WB-050 — Vila de Ferro Serena
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Não há Marinha na vila: o cais de ferro muda de dono conforme a briga da semana e o suborno da maré.
+**Autoridade:** Os ferreiros da vila de ferro revezam a guarda do cais, e quem chega sem pagar o reparo dorme no próprio convés.
 **Conflito atual:** As chapas do cais de ferro soltaram rebite e a vila não tem ferreiro bastante para fechar o rombo antes da próxima ressaca.
-**História:** A vila de ferro parece serena de longe, com telhado de chapa e casas em estacas altas acima da ressaca. Ferreiros sem lei juntaram chapa de navio velho e cobriram o cais para aguentar o vento. Quem tolera a bagunça encontra reparo; quem pede lei encontra faca.
+**História:** A vila de ferro parece serena de longe, com telhado de chapa e casas em estacas altas acima da ressaca. Ferreiros sem lei juntaram chapa de navio velho e cobriram o cais para aguentar o vento. Quem paga o reparo encontra martelo e caldo; quem pede ordem encontra a porta da forja fechada.
 **Boato:** Um calafate oferece, por pouco, o caminho até um porão de ferro sob o cais onde ainda há ferramenta que ninguém reclamou.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":399,"id":400,"code":"WB-050","name":"Vila de Ferro Serena","sea":"West Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -436,9 +436,9 @@
 
 ## WB-052 — Santuário do Dragão Sombrio
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do santuário cobra respeito no cais e só libera o porto depois que o visitante deixa a lâmina no altar.
+**Autoridade:** O clã do santuário guarda a grota do dragão de pedra e só libera água doce depois que o visitante deixa oferenda no altar.
 **Conflito atual:** A oferenda do dragão de pedra sumiu do altar e o clã fechou a grota até achar quem tirou o presente.
-**História:** O santuário fica numa grota escura onde o dragão da lenda local é só pedra e sombra, mas a vila ainda deixa oferenda. O clã tomou a grota como templo e passou a cobrar respeito de quem quer água doce no fundo. Quem respeita o clã sai com água; quem desdenha sai sem rumo.
+**História:** O santuário fica numa grota escura onde o dragão da lenda local é só pedra e sombra, mas a vila ainda deixa oferenda. O clã tomou a grota como templo e passou a cobrar respeito de quem quer água doce no fundo. Quem deixa oferenda sai com cantil cheio; quem zomba da pedra sai sem rumo e sem água.
 **Boato:** Pescadores juram que a pedra do dragão esquenta quando um navio sem bandeira entra na grota, mesmo de dia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":401,"id":402,"code":"WB-052","name":"Santuário do Dragão Sombrio","sea":"West Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -460,7 +460,7 @@
 
 ## WB-055 — Angra da Calmaria Selvagem
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O bando da angra fecha o porto a pirata forasteiro e trata visitante armado como ameaça à calmaria que eles cobram.
+**Autoridade:** O bando da angra cobra a calmaria como se fosse propriedade e manda de volta ao mar quem chega com arma à mostra.
 **Conflito atual:** A calmaria da angra durou demais e a água parada apodreceu a rede, e o bando culpa um barco que jogou óleo no meio.
 **História:** A angra parece calma demais, com água parada e um silêncio que a vila trata como aviso. O bando tomou a angra porque a água parada esconde remo e o silêncio denuncia qualquer visita. Visitante armado encontra a ponta da lança antes de qualquer caneca d'água.
 **Boato:** Pescadores contam que, quando a calmaria dura demais, um sino no fundo da angra toca sem vento e sem mão.
@@ -468,17 +468,17 @@
 
 ## WB-056 — Refúgio das Sombras Profundo
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do refúgio cobra respeito na sombra e só libera o porto depois que o visitante aceita as regras da casa.
-**Economia:** O mural de recompensas, o leilão e a venda de informação sustentam a espera no refúgio e o reparo dos botes.
-**Conflito atual:** Uma caçada de preço alto puxou gente perigosa para a sombra do refúgio e o cais já não cabe quem quer o contrato.
-**História:** O refúgio é fundo e escuro, com sombra de falésia cobrindo o cais mesmo ao meio-dia. A guilda escolheu a sombra porque o contrato some da vista de quem não é da casa, e o leilão acontece longe da rota comum. O forasteiro desconfiado encontra caçador armado antes de encontrar taverna.
+**Autoridade:** A caçadora da sombra no refúgio decide quem entra no leilão, e o visitante espera na falésia até o nome ser aceito.
+**Economia:** O refúgio vive do leilão de presa viva, da venda de pista de caçada e do reparo de bote na sombra da falésia.
+**Conflito atual:** A sombra da falésia escondeu um contrato falso no mural, e agora cada caçador desconfia do nome que o vizinho riscou.
+**História:** O refúgio é fundo e escuro, com sombra de falésia cobrindo o cais mesmo ao meio-dia. A guilda escolheu a sombra porque o contrato some da vista de quem não é da casa, e o leilão acontece longe da rota comum. Quem chega desconfiado encontra a caçadora armada antes de qualquer caneca.
 **Boato:** Dizem que um contrato pregado na sombra do refúgio nunca desbota, mesmo com chuva e sal, até a presa ser entregue.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":405,"id":406,"code":"WB-056","name":"Refúgio das Sombras Profundo","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-057 — Fondeadouro do Vento Esquecido
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no fondeadouro patrulha o vento o dia inteiro e revista todo bote que entra depois do sino.
-**Economia:** A vila vende tempero raro, óleo de lanterna e vidro soprado para quem precisa de luz na viagem seguinte.
+**Autoridade:** A farda do fondeadouro revista o bote no vento e só libera o cais da base depois que a comunidade do alto mostra o selo da casa.
+**Economia:** Vidreiros do fondeadouro sopram lanterna, destilam óleo de peixe e vendem tempero de vento para quem segue viagem.
 **Conflito atual:** O vento do fondeadouro rasgou a vela de sinal da base e a patrulha não consegue mais avisar quem entra no canal.
 **História:** O fondeadouro enfrenta vento que não para, e a comunidade de despertos vive no alto, longe do cais da farda. A Marinha plantou a base ali para vigiar o vento, e os despertos ficaram no alto para não cruzar a patrulha. Quem nasceu diferente aprende cedo a esconder o dom quando a patrulha passa.
 **Boato:** Dizem que o vento do fondeadouro muda de direção sozinho quando um desperto novo pisa no cais da base.
@@ -501,8 +501,8 @@
 
 ## WB-060 — Estreito das Almas Oculto
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do estreito cobra respeito no cais e só libera tinta e carta depois que o visitante aceita as regras da casa.
-**Economia:** Oficinas vendem tinta especial, papel selado e carta simples para quem precisa cruzar o estreito das almas.
+**Autoridade:** O clã do estreito guarda o tinteiro da casa e só entrega carta depois que o cartógrafo confere o rumo na tábua.
+**Economia:** Cartógrafos do estreito misturam tinta de alga, selam papel com cera escura e cobram caro por cada carta que sai da oficina.
 **Conflito atual:** O papel selado do estreito umedeceu no porão e as cartas saíram borradas, e o clã acusa o cartógrafo de ter aberto a escotilha.
 **História:** O estreito é oculto, com água escura e um silêncio que a vila trata como presença. Cartógrafos escolheram o estreito porque a água escura não reflete vela e o mapa rende mais longe de olho curioso. Quem tolera o clã sai com mapa; quem zomba sai sem tinta.
 **Boato:** Um cartógrafo oferece uma carta do estreito em que as almas da lenda aparecem como pontos de luz, e a tinta some se alguém mentir o rumo.
@@ -510,7 +510,7 @@
 
 ## WB-061 — Canal das Estrelas Silencioso
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O bando do canal fecha o porto a pirata forasteiro e trata visitante armado como ameaça às estrelas que eles vigiam.
+**Autoridade:** O bando do canal vigia o reflexo das estrelas e fecha o cais a quem chega armado sem baixar a bandeira.
 **Conflito atual:** As estrelas do canal sumiram da água por noites seguidas, e o bando acusa um visitante de ter jogado óleo na superfície.
 **História:** O canal é silencioso, com estrelas refletidas na água parada e um cais curto entre pedras. A água comeu o molhe antigo e a guarda fechou o único caminho de subida. Quem insiste em atracar sem convite encontra ferro antes de qualquer gole.
 **Boato:** Pescadores contam que, em noite sem lua, as estrelas do canal somem da água quando um navio sem bandeira se aproxima.
@@ -519,9 +519,9 @@
 ## WB-062 — Planalto da Maré Fértil
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** As casas de grimório do planalto decidem quem atraca, e o conselho só carimba o barco depois que o livro da torre é aberto.
-**Economia:** O planalto vende livro, pedra de mana e o serviço de cavaleiro para quem paga o preço sem discutir o grimório.
-**Conflito atual:** Quem nasceu sem magia é tratado como resto de cais e já fala em fechar a maré até o grimório deixar de mandar sozinho.
-**História:** O planalto é fértil, com maré que sobe pelos canais e torre de grimório no alto da encosta. Depois do fogo nas docas, a vila jurou calar o nome de quem ateou a chama e passou a medir gente pelo livro. Plebeu sem magia puxa corda no cais; quem abre grimório escolhe a cama.
+**Economia:** Cavaleiros do planalto alugam escolta de canal, vendem pedra de mana rachada e cobram leitura de grimório a quem paga sem pechincha.
+**Conflito atual:** A maré do planalto inundou o porão dos plebeus e o grimório da torre recusou abrir a comporta, deixando a corda do cais sem gente.
+**História:** O planalto é fértil, com maré que sobe pelos canais e torre de grimório no alto da encosta. As casas de livro tomaram a encosta depois que a maré abriu os canais, e o grimório passou a medir quem é alguém. Plebeu sem magia puxa corda no cais; quem abre grimório escolhe a cama.
 **Boato:** Dizem que a maré do planalto sobe mais alto quando um grimório novo é aberto na torre, e os pescadores já aprenderam a olhar o céu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":411,"id":412,"code":"WB-062","name":"Planalto da Maré Fértil","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -535,15 +535,15 @@
 
 ## WB-064 — Pico do Salitre Escarpado
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança do pico abre abrigo discreto a aliado do convento e fecha acordo sem alarde, desde que a barreira seja respeitada.
-**Conflito atual:** A maldição do salitre rachou a barreira do pico e o convento já não consegue manter o toque de recolher.
-**História:** O pico é escarpado e cheira a salitre, com convento no alto e palafitas no pé da pedra. Os feiticeiros escolheram o salitre porque a pedra denuncia rachadura na barreira antes do toque. Aliado encontra chá e cama; forasteiro espera na chuva até alguém decidir.
+**Autoridade:** Os feiticeiros do pico abrem a palafita a aliado do convento e só fecham acordo depois que o círculo de giz é conferido.
+**Conflito atual:** O salitre do pico comeu o giz da barreira e os feiticeiros não conseguem redesenhar o círculo antes da próxima noite.
+**História:** O pico é escarpado e cheira a salitre, com convento no alto e palafitas no pé da pedra. Os feiticeiros escolheram o salitre porque a pedra denuncia rachadura na barreira antes do toque. Aliado encontra chá na palafita; forasteiro espera no pé da pedra até o convento decidir.
 **Boato:** Dizem que o salitre do pico brilha azul quando a barreira do convento está firme, e apaga quando alguém mente no portão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":413,"id":414,"code":"WB-064","name":"Pico do Salitre Escarpado","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-065 — Porto da Cascata Rochoso
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no porto patrulha a cascata o dia inteiro e revista todo bote que sobe o rio depois do sino.
+**Autoridade:** A tropa da cascata guarda a rampa do rio e revista o bote na névoa, enquanto o convento só abençoa quem a farda já liberou.
 **Conflito atual:** A cascata engrossou demais e inundou o paiol de talismã da base, e o convento culpa a tropa por ter desviado o rio.
 **História:** O porto fica ao pé de uma cascata rochosa que cobre o cais de névoa e esconde o movimento da noite. O convento divide a pedra com a farda, e a barreira dos becos sobe quando a maldição cresce. Quem tenta furar a ronda encontra o canhão da base antes de qualquer caneca.
 **Boato:** O vigia da cascata conta que a água às vezes cai para cima por um instante, e o convento manda calar quem viu.
@@ -552,23 +552,23 @@
 ## WB-066 — Passagem das Gaivotas Nebulosa
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** A tecelã-mor da passagem guarda a chave do tear do cais, e o cartel só descarrega pano depois que ela mede o fardo.
-**Economia:** Tecelões vendem pano impermeável, vela de reserva e alcatrão para quem cruza a névoa da passagem sem perder o pano.
-**Conflito atual:** Cartéis brigam pelo pano da passagem enquanto um vigilante sem dono aparece no meio da briga e some na névoa.
-**História:** A passagem é nebulosa, com gaivota no mastro e cidade de neblina atrás do cais. Tecelões escolheram a passagem porque a névoa amacia o pano e a gaivota avisa quando o vento vira. O forasteiro desconfiado encontra o mesmo olhar de volta.
+**Economia:** Tecelões da passagem vendem pano que a névoa amacia, vela de reserva costurada no cais e alcatrão para quem teme a gaivota do mastro.
+**Conflito atual:** A névoa da passagem escondeu um fardo de pano no tear e os cartéis acusam a tecelã-mor de ter vendido a chave.
+**História:** A passagem é nebulosa, com gaivota no mastro e cidade de neblina atrás do cais. Tecelões escolheram a passagem porque a névoa amacia o pano e a gaivota avisa quando o vento vira. Quem chega desconfiado encontra o tear fechado e a tecelã medindo o fardo em silêncio.
 **Boato:** Um tecelão jura que um pano da passagem fica seco mesmo mergulhado, se for cortado na hora em que a gaivota cala.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":415,"id":416,"code":"WB-066","name":"Passagem das Gaivotas Nebulosa","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-067 — Praia do Penedo Eterna
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O bando da praia fecha o porto a pirata forasteiro e trata visitante armado como ameaça ao penedo que eles guardam.
+**Autoridade:** O bando da praia guarda o penedo como altar e manda visitante armado esperar na areia até o sinal da casa ser dado.
 **Conflito atual:** O penedo da praia rachou na base e a maré já entra no altar, e o bando impede qualquer um de tapar a fenda sem rito.
-**História:** A praia parece eterna, com areia que não muda e um penedo que a vila trata como marco e como altar. O bando fincou corrente no molhe depois de expulsar a última família de rede e passou a cobrar o sinal da casa. Visitante sem convite encontra a ponta da lança antes de qualquer gole.
+**História:** A praia parece eterna, com areia que não muda e um penedo que a vila trata como marco e como altar. O bando fincou corrente no molhe depois de expulsar a última família de rede e passou a cobrar o sinal da casa. Quem chega sem convite encontra a corrente do molhe e a lança na areia.
 **Boato:** Dizem que o penedo da praia devolve o eco de um nome antigo sempre que a maré cobre a base da pedra.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":416,"id":417,"code":"WB-067","name":"Praia do Penedo Eterna","sea":"West Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-068 — Garganta dos Naufragados Misteriosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O clã da garganta cobra respeito no cais e só libera água depois que o visitante deixa a arma no posto da casa.
+**Autoridade:** O clã da garganta decide o destino de cada naufragado e só abre o abrigo depois que o visitante conta o nome do último porto.
 **Conflito atual:** Um naufragado chegou sem nome e o clã discute se deve abrigar ou entregar o homem ao primeiro barco que partir.
 **História:** A garganta é misteriosa, com naufragados que ainda aparecem depois da tempestade e casas em estacas altas. O clã se instalou na garganta para recolher quem o mar devolve e cobrar abrigo de quem sobrevive. Quem chega sem pressa encontra peixe; quem chega mandando encontra o clã na porta.
 **Boato:** Naufragados contam que a garganta devolve um bote vazio sempre na mesma lua, amarrado com nó que ninguém da vila sabe fazer.
@@ -576,17 +576,17 @@
 
 ## WB-069 — Escarpada dos Golfinhos Sagrada
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** A escarpa vende erva medicinal, chá amargo e conserva de viagem para quem precisa seguir rota sem adoecer.
+**Economia:** O convento da escarpa vende chá de folha amarga, erva de trilha e conserva de golfinho seco para quem segue rota ferido.
 **Conflito atual:** Os golfinhos da escarpa pararam de entrar no canal e o convento teme que a barreira tenha espantado o cardume junto com a maldição.
-**História:** A escarpa é sagrada, com golfinhos no canal e convento no alto da pedra. Feiticeiros escolheram a escarpa porque o cardume avisa quando algo estranho entra na água. Forasteiro hostil encontra a guarda da trilha antes de encontrar chá.
+**História:** A escarpa é sagrada, com golfinhos no canal e convento no alto da pedra. Feiticeiros escolheram a escarpa porque o cardume avisa quando algo estranho entra na água. Quem chega hostil encontra a guarda da trilha e o convento de porta fechada.
 **Boato:** Dizem que os golfinhos da escarpa cercam um ponto no mar sempre que um talismã cai da falésia, e o convento já mandou mergulhar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":418,"id":419,"code":"WB-069","name":"Escarpada dos Golfinhos Sagrada","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Escola de feiticeiros e sacerdotes","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-070 — Cais de Ferro Pacífico
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** Os cavaleiros do grimório mandam no cais de ferro e só liberam carga depois que o livro da torre confirma o nome do capitão.
-**Economia:** O cais vende livro, pedra de mana e o serviço de cavaleiro para quem paga o preço sem discutir o grimório.
-**Conflito atual:** Quem nasceu sem magia é tratado como resto de ferro e já fala em tomar o cais se o grimório continuar mandando sozinho.
+**Economia:** O cais de ferro vive da leitura de grimório, da pedra de mana guardada no armazém e da escolta de cavaleiro até a torre.
+**Conflito atual:** As chapas do cais de ferro soltaram o selo da torre e os plebeus recusam carregar livro enquanto o grimório continuar fechando o armazém.
 **História:** O cais é de ferro e parece pacífico, com torre de grimório atrás dos armazéns e palafitas no pé da pedra. Ferreiros de grimório ocuparam o cais quando o antigo posto de carga ficou sem dono, e o livro passou a decidir quem é alguém. Quem tolera a regra encontra carga; quem discute encontra a porta fechada.
 **Boato:** Dizem que uma chapa de ferro do cais esquenta quando um livro proibido é aberto no porão, e os cavaleiros já aprenderam a tocar o metal.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":419,"id":420,"code":"WB-070","name":"Cais de Ferro Pacífico","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -601,43 +601,43 @@
 
 ## WB-072 — Cabo do Marinheiro Cinzento
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do cabo cobra respeito no cais e só libera grão e água depois que o visitante aceita as regras da casa.
-**Economia:** O cabo vive de grão, água filtrada e suprimento naval para quem precisa cruzar a rota sem perder o paiol.
-**Conflito atual:** Uma caçada de preço alto puxou gente perigosa para o cabo e o cais já não cabe quem quer o contrato.
-**História:** O cabo é cinzento, com marinheiro velho no farol e guilda marcando encontro longe da rota comum. As docas já arderam uma vez, e desde então a vila vive de grão, água filtrada e silêncio pago. Quem baixa a voz no molhe sai com cantil cheio; quem grita sai sem carta.
-**Boato:** O marinheiro do farol oferece, por uma garrafa, o horário em que o cabo fica sem vento e o atalho aparece entre as pedras.
+**Autoridade:** O marinheiro do farol do cabo guarda o paiol de grão e só entrega água depois que o visitante aceita o silêncio da guilda.
+**Economia:** O cabo vive do paiol do farol, da água de cisterna e do silêncio pago que a guilda cobra de quem marca encontro.
+**Conflito atual:** O atalho entre as pedras do cabo fechou depois da ressaca e os caçadores não conseguem marcar encontro sem cruzar a rota comum.
+**História:** O cabo é cinzento, com marinheiro velho no farol e guilda marcando encontro longe da rota comum. As docas já arderam uma vez, e desde então a vila vive de paiol, cisterna e silêncio pago. Quem respeita o silêncio do farol sai com cantil; quem grita no molhe sai sem carta.
+**Boato:** O marinheiro do farol oferece, por uma garrafa, o horário em que o cabo fica sem vento.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":421,"id":422,"code":"WB-072","name":"Cabo do Marinheiro Cinzento","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-073 — Recife dos Corvos Sereno
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no recife patrulha os corvos o dia inteiro e revista todo bote que raspa o coral depois do sino.
+**Autoridade:** A farda do recife segue o voo dos corvos e revista o bote que raspa o coral, sem esperar o sino da base.
 **Conflito atual:** Os corvos do recife abandonaram o mastro da base e a patrulha teme que alguém tenha envenenado o resto de peixe no telhado.
-**História:** O recife é sereno de longe, com corvo no mastro e coral que corta casco se o piloto errar a cor da água. A Marinha plantou a base no recife porque os corvos denunciam vela estranha antes do vigia. Quem tenta furar a ronda encontra o canhão antes de qualquer amarra.
+**História:** O recife é sereno de longe, com corvo no mastro e coral que corta casco se o piloto errar a cor da água. A Marinha plantou a base no recife porque os corvos denunciam vela estranha antes do vigia. Quem tenta furar a ronda encontra o canhão da base e o coral cortando o casco.
 **Boato:** Dizem que os corvos do recife pousam no mastro de um navio sempre que a base vai revistar, como se avisassem o cais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":422,"id":423,"code":"WB-073","name":"Recife dos Corvos Sereno","sea":"West Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-074 — Ilha dos Pescadores Velha
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O convento da ilha velha fecha o molhe depois do sino e só deixa passar pescador que traz talismã da casa.
-**Conflito atual:** A maldição da ilha velha rachou a barreira do molhe e o convento já não consegue manter o toque de recolher.
+**Conflito atual:** A rede velha da ilha prendeu uma maldição no varal e o convento não consegue benzer o molhe enquanto o pano continuar molhado.
 **História:** A ilha dos pescadores é velha, com rede no varal e convento no alto da pedra. Os pescadores ergueram o convento depois de uma temporada de afogamentos, e a barreira do beco passou a valer mais que a rede. Visitante hostil encontra a barreira do beco antes de qualquer peixe.
 **Boato:** Pescadores contam que uma rede velha da ilha volta sozinha para o varal quando alguém a rouba, ainda molhada de mar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":423,"id":424,"code":"WB-074","name":"Ilha dos Pescadores Velha","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-075 — Atol do Temporal Sombrio
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** As forjas do atol vendem minério bruto, lâmina comum e o serviço pesado de quem tempera aço depois do temporal.
+**Economia:** Ferreiros do atol temperam lâmina depois do temporal, vendem carvão seco e cobram o serviço pesado de quem chega com aço torto.
 **Conflito atual:** O temporal derrubou a chaminé da forja do atol e os ferreiros não conseguem temperar lâmina enquanto o telhado pinga no fole.
-**História:** O atol enfrenta temporal quase o ano inteiro, com céu sombrio e cidade de neblina atrás do cais. Ferreiros e donos de banco se juntaram ali porque o temporal esconde carga e a forja rende quando o vento seca o carvão. A polícia do porto cobra pouco, e o ferreiro cobra o resto.
+**História:** O atol enfrenta temporal quase o ano inteiro, com céu sombrio e cidade de neblina atrás do cais. Ferreiros e donos de banco se juntaram ali porque o temporal esconde carga e a forja rende quando o vento seca o carvão. O banco cobra o silêncio da carga, e a forja cobra o aço de quem chega depois do temporal.
 **Boato:** Dizem que uma lâmina temperada no temporal do atol não enferruja, e o ferreiro só vende a peça depois da terceira trovoada.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":424,"id":425,"code":"WB-075","name":"Atol do Temporal Sombrio","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Polícia de porto comprada","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-076 — Baía do Vulcão Branca
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O quartel do convento manda na baía com escola de feiticeiro e sacerdote, e desconfia de todo mastro que não traz selo da casa.
-**Conflito atual:** A maldição da baía branca rachou a barreira do vulcão e o quartel já não consegue manter o toque de recolher.
-**História:** A baía é branca de cinza e sal, com vulcão atrás e convento no alto da pedra. Palafitas ligam as casas ao cais, e o quartel ocupa o cume como sede da tradição. Quem chega sem o selo da casa espera na cinza até alguém decidir.
-**Boato:** Dizem que a cinza branca da baía esquenta quando a barreira do quartel racha, e os pescadores já evitam a praia nessas horas.
+**Autoridade:** O quartel da baía branca guarda o cume do vulcão e só deixa subir mastro que traz o selo da escola de feiticeiro.
+**Conflito atual:** A cinza do vulcão cobriu o giz da barreira e o quartel não consegue marcar o círculo enquanto o vento continuar soprando cinza.
+**História:** A baía é branca de cinza e sal, com vulcão atrás e convento no alto da pedra. Palafitas ligam as casas ao cais, e o quartel ocupa o cume como sede da tradição. Sem o selo da escola, o visitante fica na praia branca até o sacerdote descer.
+**Boato:** Dizem que a cinza branca da baía desenha um círculo sozinha quando um sacerdote novo sobe o cume.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":425,"id":426,"code":"WB-076","name":"Baía do Vulcão Branca","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-077 — Pontal da Névoa Dourado
@@ -649,7 +649,7 @@
 
 ## WB-078 — Farol do Falcão Perdido
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Não há Marinha no farol: o cais muda de dono conforme a briga da semana e o preço cobrado pelo falcão da costa.
+**Autoridade:** O falcão da costa escolhe o mastro e o dono do estaleiro só libera madeira depois que a ave pousa no casco certo.
 **Economia:** Estaleiros do farol vendem madeira de lei, prego forjado e reparo de casco para quem chega perdido depois da tempestade.
 **Conflito atual:** A luz do farol falhou de novo e um cargueiro raspou a ponta, e agora cada dono de estaleiro acusa o outro de ter apagado o pavio.
 **História:** O farol do falcão está perdido numa ponta onde a luz falha e o casco raspa se o piloto confiar só na carta. Palafitas ligam as casas ao estaleiro, e a vila vive sem lei fixa. Sem padrinho local, o visitante passa a noite no próprio convés e reza para a maré.
@@ -658,25 +658,25 @@
 
 ## WB-079 — Rocha do Vagalume Selvagem
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** As casas de grimório da rocha fecham o porto a pirata forasteiro e tratam plebeu armado como ameaça à torre.
-**Economia:** A rocha vende livro, pedra de mana e o serviço de cavaleiro para quem paga o preço sem discutir o grimório.
+**Autoridade:** A torre da rocha só abre o molhe depois que o grimório da casa lê o nome do visitante à luz dos vagalumes.
+**Economia:** A torre da rocha vende leitura de grimório à luz do vagalume, pedra de mana bruta e escolta de cavaleiro até o alto.
 **Conflito atual:** Os vagalumes da rocha sumiram por noites seguidas e a torre não consegue mais ler o caminho até o molhe.
-**História:** A rocha é selvagem, com vagalume cobrindo o caminho de noite e torre de grimório no alto. Casas de grimório escolheram a rocha porque a luz dos vagalumes denuncia quem sobe sem convite. Visitante sem magia encontra a porta fechada e a lança no molhe.
+**História:** A rocha é selvagem, com vagalume cobrindo o caminho de noite e torre de grimório no alto. Casas de grimório escolheram a rocha porque a luz dos vagalumes denuncia quem sobe sem convite. Plebeu sem livro encontra o molhe fechado e a torre apagada.
 **Boato:** Dizem que os vagalumes da rocha formam um círculo quando um livro proibido é aberto, e a torre já mandou seguir a luz.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":428,"id":429,"code":"WB-079","name":"Rocha do Vagalume Selvagem","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-080 — Vila do Faroleiro Brava
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O clã da vila cobra respeito no farol e só libera o porto depois que o visitante aceita as regras da casa.
-**Conflito atual:** Cartéis brigam pela luz do farol enquanto um vigilante sem dono aparece no meio da briga e some na névoa.
-**História:** A vila do faroleiro é brava, com cidade de neblina atrás do cais e banco que não pergunta a bandeira. Palafitas ligam as casas ao estaleiro, e o clã cobra o silêncio. Quem tolera a regra encontra cama; quem pergunta demais encontra o beco.
-**Boato:** O faroleiro conta que a luz da vila às vezes apaga sozinha quando um cofre do clube é aberto sem a chave certa.
+**Autoridade:** O faroleiro da vila guarda a chave do farol e só libera o porto depois que o clã confere o nome no livro do banco.
+**Conflito atual:** A luz do farol da vila apagou no meio da briga dos cartéis e o vigilante sem dono sumiu com a chave do cofre.
+**História:** A vila do faroleiro é brava, com cidade de neblina atrás do cais e banco que não pergunta a bandeira. Palafitas ligam as casas ao estaleiro, e o clã cobra o silêncio. Quem aceita a regra do farol dorme no alto; quem fuça o cofre encontra o beco sem saída.
+**Boato:** Um investigador jura ter visto a chave do farol no bolso de um homem que ninguém da vila conhece.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":429,"id":430,"code":"WB-080","name":"Vila do Faroleiro Brava","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-081 — Forte do Ouro Velho Esquecido
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no forte patrulha o ouro velho o dia inteiro e revista todo bote que sai da sombra depois do sino.
-**Economia:** O forte vende tempero raro, óleo de lanterna e vidro soprado para quem precisa de luz na viagem seguinte.
+**Autoridade:** A farda do forte guarda o porão do ouro velho e revista o bote que sai da sombra, sem esperar o sino da rampa.
+**Economia:** O forte vende lanterna de vidro soprado, óleo de peixe e tempero de porão para quem precisa de luz na rampa.
 **Conflito atual:** O porão do ouro velho inundou depois da ressaca e a base não consegue abrir a porta sem perder o que ainda resta no fundo.
 **História:** O forte guarda um ouro velho que a vila já nem sabe de onde veio, só que a farda ainda vigia o porão. A água levou o cais antigo e a tropa passou a controlar a única rampa de pedra. Navio que ignora o sinal da base encontra tiro antes de qualquer cabo.
 **Boato:** Dizem que uma lanterna do forte acende sozinha quando alguém desce ao porão do ouro, mesmo sem óleo novo.
@@ -684,35 +684,35 @@
 
 ## WB-082 — Santuário do Trovão Místico
 `mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: respiracao · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança do santuário abre abrigo discreto a aliado da serra e fecha acordo sem alarde, desde que a glicínia seja respeitada.
-**Conflito atual:** Um demônio ataca de noite no santuário e some de dia, e a guarda já não acha rastro nem na pedra molhada.
+**Autoridade:** Os mestres do santuário abrem esteira a aliado da serra e só fecham acordo depois que a glicínia da entrada é respeitada.
+**Conflito atual:** A glicínia do santuário murchou de um lado só e os mestres temem que o demônio tenha achado um caminho sem deixar pegada.
 **História:** O santuário é místico, com trovão na serra e glicínia na entrada da vila. Os mestres de caçada escolheram a serra porque o trovão denuncia passo de demônio na pedra molhada, e os ferreiros ficaram ao lado da glicínia. Quem traz o selo da serra ganha esteira e caldo; quem não traz espera no sereno.
 **Boato:** Dizem que o trovão do santuário responde quando uma lâmina nova é temperada, e os ferreiros já marcam a hora pelo céu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":431,"id":432,"code":"WB-082","name":"Santuário do Trovão Místico","sea":"West Blue","culture":"Serras da Respiração (Demon Slayer)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-083 — Ilhote da Serpente Antigo
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O ilhote vive de pesca, artesanato de pele e um contrabando discreto de proteção para quem teme caçador.
+**Economia:** A comunidade do ilhote pesca na sombra da serpente de pedra, curte pele e cobra abrigo de quem nasceu diferente e foge de caçador.
 **Conflito atual:** A serpente de pedra da entrada rachou depois da última tempestade e a comunidade não consegue mais esconder quem chega pelo lado da areia.
-**História:** O ilhote é antigo, com serpente de pedra na entrada e comunidade que abriga quem nasceu diferente sem alarde. A água comeu o molhe antigo e a vila se mudou para o alto, vivendo de rede e de silêncio. Quem chega sem pressa encontra peixe; quem pergunta demais encontra o olhar da casa.
+**História:** O ilhote é antigo, com serpente de pedra na entrada e comunidade que abriga quem nasceu diferente sem alarde. A comunidade escolheu o ilhote porque a pedra esconde quem chega pela areia e a rede rende longe de caçador. Quem chega sem pressa encontra peixe na sombra da pedra; quem pergunta demais encontra a porta da casa fechada.
 **Boato:** Dizem que uma escama achada só depois da chuva abre a porta da casa para quem nasceu diferente.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":432,"id":433,"code":"WB-083","name":"Ilhote da Serpente Antigo","sea":"West Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Refúgio comunitário","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-084 — Península do Coral Silenciosa
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O clã da península cobra respeito no coral e só libera tinta e carta depois que o visitante aceita as regras da casa.
-**Economia:** Oficinas da península vendem tinta especial, papel selado e carta simples para quem precisa cruzar o silêncio do coral.
-**Conflito atual:** Cartéis brigam pelo papel selado da península enquanto um vigilante sem dono atrapalha as duas pontas da briga.
-**História:** A península é silenciosa, com coral no pé da pedra e cidade de neblina atrás do cais. As casas se equilibram em estacas, e o clã cobra o cumprimento no molhe. Forasteiro hostil encontra o clã armado antes de encontrar tinta.
-**Boato:** Um cartógrafo oferece uma carta da península em que o coral aparece com um canal a mais, e a tinta some se o comprador mentir o rumo.
+**Autoridade:** O clã da península guarda o tinteiro do coral e só entrega carta depois que o visitante aceita o silêncio do molhe.
+**Economia:** Oficinas da península misturam tinta de coral, selam papel com cera e cobram caro por carta que atravessa o silêncio.
+**Conflito atual:** O coral da península cortou a rota do papel selado e os cartéis acusam o clã de ter fechado o canal de propósito.
+**História:** A península é silenciosa, com coral no pé da pedra e cidade de neblina atrás do cais. As casas se equilibram em estacas, e o clã cobra o cumprimento no molhe. Quem chega hostil encontra o clã armado e o tinteiro trancado.
+**Boato:** Dizem que uma carta da península mostra um coral que de dia não existe, e o clã manda queimar o papel se o comprador perguntar demais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":433,"id":434,"code":"WB-084","name":"Península do Coral Silenciosa","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-085 — Angra do Luar Vibrante
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O bando da angra fecha o porto a pirata forasteiro e trata visitante armado como ameaça ao luar que eles cobram.
-**Economia:** A angra vive de pesca, artesanato de concha e um contrabando discreto de proteção para quem teme caçador.
+**Autoridade:** A comunidade da angra fecha o cais a quem não é da casa e trata visitante armado como ameaça ao reflexo do luar.
+**Economia:** Despertos da angra pescam no reflexo da lua, talham concha para lanterna e cobram proteção de quem teme caçador.
 **Conflito atual:** O luar da angra falhou numa noite sem nuvem e a comunidade teme que o dom de alguém tenha apagado o reflexo da água.
-**História:** A angra vibra no luar, com água que parece acesa e comunidade que fecha o cais a quem não é da casa. Despertos escolheram a angra porque o reflexo da lua denuncia qualquer remo no escuro. Visitante sem convite encontra ferro antes de qualquer gole.
+**História:** A angra vibra no luar, com água que parece acesa e comunidade que fecha o cais a quem não é da casa. Despertos escolheram a angra porque o reflexo da lua denuncia qualquer remo no escuro. Quem chega sem convite encontra o cais fechado e o ferro da casa.
 **Boato:** Dizem que o luar da angra acende um caminho na água até uma gruta que some quando a nuvem cobre a lua.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":434,"id":435,"code":"WB-085","name":"Angra do Luar Vibrante","sea":"West Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -734,7 +734,7 @@
 
 ## WB-088 — Abrigo da Bruma Rochoso
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O clã do abrigo cobra respeito na bruma e só libera água depois que o visitante deixa a arma no posto da casa.
+**Autoridade:** O clã do abrigo só guia o visitante na bruma depois que a arma fica pendurada no posto da casa.
 **Conflito atual:** A bruma do abrigo escondeu o posto do clã e um visitante passou sem deixar a arma, e agora o molhe discute quem falhou na guarda.
 **História:** O abrigo é rochoso e coberto de bruma, com cais curto e casas em estacas altas. O clã escolheu a bruma porque o visitante precisa de guia da casa para achar o molhe. Visitante paciente sai com cesto de peixe; visitante mandão encontra a porta do clã fechada.
 **Boato:** Pescadores contam que a bruma do abrigo às vezes abre um corredor até um rochedo onde há uma fogueira sem gente.
@@ -767,15 +767,15 @@
 
 ## WB-092 — Planalto do Marinheiro Soberano
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Não há Marinha no planalto: o cais muda de dono conforme a briga da semana e o talismã de quem tem mais gente.
-**Conflito atual:** A maldição do planalto rachou a barreira do molhe e ninguém consegue manter o toque de recolher sem lei fixa.
-**História:** O planalto do marinheiro é soberano só no nome, com convento sem quartel e cais sem farda. Palafitas ligam as casas ao estaleiro, e a maldição anda solta quando a noite cai. Quem chega sem padrinho dorme no convés, porque ninguém garante a barreira.
+**Autoridade:** No planalto do marinheiro, quem tem mais talismã cobra o cais da semana, e a briga decide o dono sem farda nem quartel.
+**Conflito atual:** O talismã do molhe rachou na última noite e a maldição anda no cais sem ninguém para marcar o toque.
+**História:** O planalto do marinheiro é soberano só no nome, com convento sem quartel e cais sem farda. Palafitas ligam as casas ao estaleiro, e a maldição anda solta quando a noite cai. Quem chega sem talismã fica no convés até o dia, porque ninguém abre a palafita.
 **Boato:** Dizem que um talismã deixado no mastro do planalto esquenta quando a maldição passa, e os marinheiros já usam isso como aviso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":441,"id":442,"code":"WB-092","name":"Planalto do Marinheiro Soberano","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"sem_lei","stance":"neutra","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-093 — Monte dos Corvos Pacífico
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O monte vende erva medicinal, chá amargo e conserva de viagem para quem precisa seguir rota sem adoecer.
+**Economia:** A escola do monte vende chá amargo de corvo, erva de vigília e conserva de viagem para quem segue rota sem adoecer.
 **Conflito atual:** Os corvos do monte passaram a roubar talismã do varal da escola e o convento já não consegue manter a vigília sem perder selo.
 **História:** O monte dos corvos parece pacífico, com ave no telhado e escola de feiticeiro no alto da pedra. A água comeu o molhe antigo e a vila se mudou para o alto, com barreira no beco. Quem baixa a voz no toque ganha chá amargo; quem ri da regra dorme do lado de fora.
 **Boato:** Dizem que um corvo do monte deixa uma pena preta na soleira de quem mentiu na escola.
@@ -798,11 +798,11 @@
 
 ## WB-096 — Passagem do Vulcão Luminosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O clã da passagem cobra respeito no vulcão e só libera grão e água depois que o visitante aceita as regras da casa.
-**Economia:** A passagem vive de grão, água filtrada e suprimento naval para quem cruza a luz do vulcão sem perder o paiol.
+**Autoridade:** O clã da passagem guarda o poço do vulcão e só entrega grão e água depois que o visitante aceita o cumprimento do molhe.
+**Economia:** A passagem vive do poço aquecido pelo vulcão, do grão guardado na palafita e do suprimento naval para quem cruza a luz.
 **Conflito atual:** A luz do vulcão apagou numa noite e o poço da passagem baixou, e o clã raciona água enquanto o cais discute quem fura a fila.
-**História:** A passagem é luminosa por causa do vulcão, que clareia o cais mesmo de noite. Palafitas ligam as casas ao estaleiro, e o clã cobra o cumprimento no molhe. Quem baixa a voz sai com cantil cheio; quem grita sai sem carta.
-**Boato:** Dizem que a luz do vulcão da passagem muda de cor quando um poço da ilha seca, e o clã já mandou vigiar a cratera.
+**História:** A passagem é luminosa por causa do vulcão, que clareia o cais mesmo de noite. O clã escolheu a passagem porque a luz do vulcão mostra o poço mesmo sem lua. Quem respeita o poço sai com grão e água; quem discute o cumprimento sai sem paiol.
+**Boato:** Dizem que a cratera da passagem solta uma fagulha azul quando um poço da ilha é benzido, e o clã já mandou vigiar o alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":445,"id":446,"code":"WB-096","name":"Passagem do Vulcão Luminosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-097 — Praia da Névoa Velha
@@ -823,19 +823,19 @@
 
 ## WB-099 — Escarpada do Vagalume Sombria
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Não há Marinha na escarpa: o cais muda de dono conforme a briga da semana e o talismã de quem tem mais gente.
-**Economia:** As forjas da escarpa vendem minério bruto, lâmina comum e o serviço pesado de quem tempera aço na sombra do vagalume.
+**Autoridade:** Na escarpa, quem tem mais talismã e mais ferro cobra o cais da semana, sem farda e sem quartel.
+**Economia:** Ferreiros da escarpa temperam aço à sombra do vagalume, vendem minério bruto e cobram lâmina comum de quem chega hostil.
 **Conflito atual:** A forja da escarpa perdeu o fole na última ventania e os ferreiros brigam pela pouca brasa que ainda segura o aço.
-**História:** A escarpa é sombria, com vagalume no caminho e convento sem quartel no alto da pedra. A maré comeu o molhe baixo e a vila subiu, vivendo de forja e de barreira improvisada. Forasteiro hostil encontra ferro antes de encontrar chá.
+**História:** A escarpa é sombria, com vagalume no caminho e convento sem quartel no alto da pedra. A maré comeu o molhe baixo e a vila subiu, vivendo de forja e de barreira improvisada. Quem chega hostil encontra o ferro da forja antes de qualquer chá.
 **Boato:** Dizem que os vagalumes da escarpa formam um caminho até uma gruta onde ainda pinga água doce.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":448,"id":449,"code":"WB-099","name":"Escarpada do Vagalume Sombria","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-100 — Cais do Faroleiro Negro
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança do cais abre abrigo discreto a aliado da casa e fecha acordo sem alarde, desde que o farol seja respeitado.
-**Conflito atual:** Cartéis brigam pela luz do faroleiro enquanto um vigilante sem dono aparece no meio da briga e some na névoa negra.
-**História:** O cais do faroleiro é negro de piche e noite, com cidade de neblina atrás dos armazéns. Palafitas ligam as casas ao estaleiro, e a liderança local abre porta a quem chega com nome conhecido. Aliado encontra cama e mapa; forasteiro espera na chuva até alguém decidir.
-**Boato:** O faroleiro negro conta que a luz do cais às vezes aponta para um beco onde um arquivo some, e os investigadores já seguiram o facho.
+**Autoridade:** O faroleiro negro abre o arquivo a aliado da casa e só fecha acordo depois que a luz do cais é conferida.
+**Conflito atual:** O arquivo do cais negro sumiu na névoa e os cartéis acusam o faroleiro de ter apontado a luz para o beco errado.
+**História:** O cais do faroleiro é negro de piche e noite, com cidade de neblina atrás dos armazéns. Palafitas ligam as casas ao estaleiro, e a liderança local abre porta a quem chega com nome conhecido. Aliado encontra cama e mapa no arquivo; forasteiro espera na chuva até o faroleiro decidir.
+**Boato:** O faroleiro negro conta que a luz do cais às vezes aponta para um beco vazio, e os investigadores já seguiram o facho sem achar arquivo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":449,"id":450,"code":"WB-100","name":"Cais do Faroleiro Negro","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-101 — Enseada de Ferro Dourada
