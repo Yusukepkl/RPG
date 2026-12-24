@@ -3525,303 +3525,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-curador-carmesim — Curador Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cuida das obras raras e taças antigas nos salões fechados de Noxus, filtrando quem tem convite de sangue e quem entrou por engano.
+**Aparência:** Homem esguio de luvas claras de seda, colete bordô abotoado até o pescoço, óculos finos sem haste e chave pequena presa ao cordão.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Baixa e afetada, fala de quadros caros e visitas indesejadas com a mesma calma entediada. Passa um lenço seco numa moldura sem olhar para a porta.
 **Fonte:** lor/set1/01NX048
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Se não trouxe convite lacrado, admira o salão pelo lado de fora antes que eu chame os porteiros."
 
 ## RUN-CRT-capitao-farron — Capitão Farron
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Comanda cargas pesadas de ferro e mangual na vanguarda noxiana, preferindo arrombar portões de frente a esperar negociação de cerco.
+**Aparência:** Veterano gigantesco em armadura preta rachada de pancada, rosto cheio de marcas antigas e um mangual colossal apoiado no ombro direito.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grossa e impaciente, ri curto quando alguém propõe cercar um porto sem derrubar o muro primeiro. Gira a corrente pesada do mangual uma volta curta no pulso.
 **Fonte:** lor/set1/01NX051
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Conversa de rendição cansa a garganta. Me dá cinco minutos na porta principal que o prefeito sai andando sozinho."
 
 ## RUN-CRT-barman-do-beco — Barman do Beco
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Mantém uma taberna escondida entre Piltover e o sumidouro, servindo bebida barata, trocando boatos de doca e escondendo fugitivos nos fundos.
+**Aparência:** Homem parrudo de mangas arregaçadas, avental cinza úmido, bigode grosso e um pano encardido sempre limpando o mesmo copo de vidro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Raspada e malandra, responde metade do que sabe e guarda o resto pra quem paga a segunda rodada. Empurra um copo cheio pelo balcão sem fazer barulho.
 **Fonte:** lor/set1/01PZ002
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Aqui ninguém pergunta teu nome nem o que tem no saco. Paga adiantado e não quebra minha porta de trás."
 
 ## RUN-CRT-guardiao-da-praca — Guardião da Praça
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: ataque rápido).
+**Papel:** Faz ronda diária nas pontes comerciais de Piltover conferindo licenças de venda, separando briga de carroceiro e vigiando carteiras apressadas.
+**Aparência:** Guarda jovem de uniforme azul-escuro bem passado, quepe reto, apito de latão no peito e cassetete curto preso à cinta.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Educada mas cansada de repetir as mesmas regras de trânsito o dia inteiro. Bate duas vezes com a ponta dos dedos na aba do quepe.
 **Fonte:** lor/set1/01PZ006
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Carroça de peixe só sobe a ponte depois das seis, cidadão. Desencosta da faixa antes que eu lavre multa."
 
 ## RUN-CRT-carro-alegorico — Carro Alegórico
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: auxiliar).
+**Papel:** Banda de rua e inventores de feira que empurram uma engenhoca musical barulhenta pelas praças de Piltover anunciando festas e leilões.
+**Aparência:** Plataforma sobre rodas enfeitada com bandeirinhas douradas, tubos de latão soltando vapor colorido e três artistas acenando sobre tambores pequenos.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Animada e ruidosa, falam gritando por cima da própria corneta mecânica enquanto distribuem folhetos. Puxam a alavanca do apito espalhando confete pelo cais.
 **Fonte:** lor/set1/01PZ007
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Abre alas na calçada! Hoje tem mostra de invenção na praça alta e bebida pela metade do preço pro primeiro que chegar!"
 
 ## RUN-CRT-aeronauta-amador — Aeronauta Amador
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Testa asas de lona e motores pequenos nos penhascos de Piltover sonhando em cruzar o estreito sem depender de navio.
+**Aparência:** Rapaz magro de óculos grandes de aviador, capacete de couro amassado, asas dobráveis amarradas às costas e joelhos cheios de esparadrapo.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Empolgada e otimista até depois de cair no telhado vizinho, fala de vento ascendente o tempo todo. Solta uma pena ao ar conferindo a direção da rajada.
 **Fonte:** lor/set1/01PZ009
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Dessa vez o parafuso da asa esquerda tá firme! Só afasta o mastro desse barco uns dois metros pro lado!"
 
 ## RUN-CRT-mordidinha-flamejante — Mordidinha Flamejante!
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Engenhocas de mandíbula metálica montadas por Jinx nas oficinas de sucata para morder tornozelos de guardas e soltar faísca nos becos.
+**Aparência:** Duas pequenas armadilhas redondas pintadas com cara de macaco sorridente, dentes de serra e pavios curtos chiando fumaça rosa.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Não têm voz humana; só estalam a mandíbula de metal em compasso rápido antes de disparar. Saltitam duas vezes na tábua do trapiche procurando uma bota.
 **Fonte:** lor/set1/01PZ012
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "(Clac-clac-clac! A mandíbula de lata fecha no ar soltando faísca rosa bem na frente da porta do armazém.)"
 
 ## RUN-CRT-experimentador-aprimorado — Experimentador Aprimorado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Pesquisador obcecado de Piltover que testa lentes e implantes direto no próprio corpo para não esperar aprovação lenta do conselho.
+**Aparência:** Homem esguio de jaleco chamuscado, monóculo metálico preso à têmpora por fios finos e braço direito coberto por tubos de vidro azulado.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Acelerada e nervosa, anota medições em voz alta enquanto o próprio equipamento solta cheiro de ozônio. Ajusta um botão no pulso com um clique seco.
 **Fonte:** lor/set1/01PZ013
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Não encosta na bateria ainda — a última carga fritou minhas duas botas, mas quase dobrou a luz da lanterna!"
 
 ## RUN-CRT-vendedor-de-barris-usados — Vendedor de Barris Usados
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Negocia tambores velhos, sucata química e latas amassadas nos fundos das docas baixas, garantindo sempre que o fundo ainda aguenta mais uma viagem.
+**Aparência:** Comerciante baixo de casaco remendado, chapéu torto, mãos manchadas de graxa escura e uma carroça cheia de barris com cheiro suspeito.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Malandra e apressada, baixa o preço antes mesmo de você reclamar do vazamento. Dá um tapa sonoro na tampa de um barril que responde com eco mole.
 **Fonte:** lor/set1/01PZ017
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Olha que lata firme, capitão! Só não sacode muito nem chega com vela acesa perto que ele aguenta até o próximo porto."
 
 ## RUN-CRT-prodigio-da-academia — Prodígio da Academia
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: ataque rápido).
+**Papel:** Estudante jovem da Academia de Piltover que passa noites montando baterias de bolso e adora corrigir cálculos de marinheiros veteranos.
+**Aparência:** Moça de uniforme estudantil azul-claro desabotoado, lápis preso no coque, luva de isolamento numa mão e caderno grosso cheio de rabiscos.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Rápida, entusiasmada e meio exibida, fala sem vírgula quando encontra alguém interessado em engrenagem. Bate o lápis na capa do caderno apontando um erro.
 **Fonte:** lor/set1/01PZ018
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Esse guindaste tá perdendo força na roldana errada — me empresta uma chave inglesa que eu conserto antes da aula!"
 
 ## RUN-CRT-aprendiz-dedicado — Aprendiz Dedicado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Auxilia mestres de oficina em Piltover limpando lentes, carregando peças de latão e copiando projetos difíceis no fim do expediente.
+**Aparência:** Rapaz tímido de óculos grossos, avental limpo de lona, bolsos estufados de parafusos miúdos e dedos marcados de graxa fresca.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Educada e apressada, pede desculpa quando esbarra em alguém carregando caixa pesada. Ajeita os óculos com o ombro porque as mãos estão ocupadas.
 **Fonte:** lor/set1/01PZ019
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Com licença, tô levando cristal pro segundo andar! Se deixar cair essa caixa eu passo o resto do ano pagando."
 
 ## RUN-CRT-capangas-de-midenstokke — Capangas de Midenstokke
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Quadrilha de rua que cobra proteção nas galerias entre Piltover e Zaun usando porretes de cano e avisando quem entra no bairro sem permissão.
+**Aparência:** Três sujeitos de jaquetas gastas, lenços cobrindo o queixo, botas de bico de ferro e canos curtos enrolados em fita escura.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Seca e provocadora, um faz a cobrança enquanto os outros dois já fecham a saída do beco. Batem os canos na palma da mão em ritmo lento.
 **Fonte:** lor/set1/01PZ021
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Rua errada pra andar de bolsa cheia, forasteiro. Deixa dez moedas pela escolta ou volta pro cais descalço."
 
 ## RUN-CRT-professor-von-yipp — Professor Von Yipp
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (FELINO); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Gato brilhante que tomou o lugar do próprio dono cientista em Piltover e hoje conduz experimentos ousados de engenharia com patinhas impacientes.
+**Aparência:** Gato cinza elegante de coleira alta, óculos redondos equilibrados no focinho e jaleco sob medida cercado por frascos e engrenagens limpas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Esganiçada, orgulhosa e cheia de desprezo gentil pela lentidão dos humanos da academia. Lambe a pata dianteira e empurra um papel errado da mesa.
 **Fonte:** lor/set1/01PZ023
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Humanos demoram três dias pra montar o que eu calculo antes da soneca da tarde. Traz peixe fresco e anota a fórmula!"
 
 ## RUN-CRT-volticista-instavel — Volticista Instável
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Conserta postes elétricos nas pontes altas de Piltover carregando bobinas improvisadas que dão choque em quem encosta perto demais.
+**Aparência:** Homem magro de cabelo todo arrepiado de estática, luvas grossas de borracha queimada, cinto de fios de cobre e sorriso nervoso.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Acelerada e meio trêmula, solta estalinhos curtos quando gesticula empolgado. Bate duas hastes de cobre juntas fazendo pular uma faísca azul.
 **Fonte:** lor/set1/01PZ024
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Não me cumprimenta de mão molhada! O transformador do cais tá quase pronto, só precisa parar de piscar desse jeito."
 
 ## RUN-CRT-comerciante-de-cogumelos — Comerciante de Cogumelos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: imbuir).
+**Papel:** Cultiva e vende cogumelos raros nos becos úmidos sob Piltover, misturando tempero bom para sopa com variedades que nenhum guarda devia provar.
+**Aparência:** Sujeito baixo de chapéu largo manchado, cesta funda forrada de pano escuro, dedos arroxeados de esporo e olhar esperto de feira.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Baixa, amigável e cheia de risadinha, sempre oferece amostra grátis antes de dizer o preço. Levanta um canto do pano da cesta deixando subir cheiro forte de terra.
 **Fonte:** lor/set1/01PZ025
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "O marrom vai bem no ensopado do navio; o roxo só compra se quiser deixar o fiscal do porto rindo sozinho até amanhã."
 
 ## RUN-CRT-benfeitor-ilustre — Benfeitor Ilustre
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Financia oficinas, expedições marítimas e projetos novos em Piltover em troca de participação gorda no lucro e placa com o próprio nome na porta.
+**Aparência:** Senhor bem vestido de colete de veludo claro, bengala de cabo dourado, barba branca aparada e relógio grosso pendurado no bolso.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Calorosa na aparência e fria nos números, elogia o talento do inventor enquanto reduz a parte dele no contrato. Bate a ponta da bengala de leve no tapete.
 **Fonte:** lor/set1/01PZ029
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Adoro gente ousada com boas ideias! Assina aqui que eu pago teu casco novo — e fico com metade de tudo que achar."
 
 ## RUN-CRT-individuo-suspeito — Indivíduo Suspeito
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Yordle malandro que circula pelas docas de Piltover vendendo mapas riscados, chaves falsas e relógios parados como se fossem relíquias raras.
+**Aparência:** Yordle baixinho escondido dentro de um sobretudo grande demais cheio de bolsos internos, chapéu caído nos olhos e sorriso largo demais para ser honesto.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Sussurrada e apressada, olha pros dois lados da rua antes de abrir o casaco. Abre a aba do sobretudo mostrando três bússolas tortas penduradas.
 **Fonte:** lor/set1/01PZ030
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Psst, capitão! Tá precisando de licença de porto carimbada hoje mesmo? Faço precinho de amigo se pagar sem recibo."
 
 ## RUN-CRT-catador-do-sumidouro — Catador do Sumidouro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Garimpa parafusos, vidro intacto e sobras úteis nos canais de esgoto de Zaun para revender nas oficinas pequenas antes que a maré leve tudo.
+**Aparência:** Jovem magro de botas altas remendadas, saco grande de lona nas costas, lenço úmido no pescoço contra o cheiro e gancho curto de ferro na mão.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Rápida e esperta, conhece o valor exato de cada pedaço de cobre que o pessoal lá de cima joga fora. Balança o saco pesado nas costas checando o barulho das peças.
 **Fonte:** lor/set1/01PZ034
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "O pessoal de Piltover joga fora engrenagem inteira só porque arranhou. Melhor pra mim — hoje já garanti o jantar da semana."
 
 ## RUN-CRT-jae-medarda — Jae Medarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Parente aventureiro do Clã Medarda que prefere caçar antiguidades em ruínas distantes e negociar em tavernas a ficar preso em reuniões de conselho.
+**Aparência:** Homem elegante de casaco aberto de viagem, lenço claro no pescoço, luvas gastas de escalada e bolsa de couro cheia de peças embrulhadas em pano.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Descontraída, charmosa e cheia de histórias de porto, fala de perigo como se fosse leilão animado. Tira uma moeda antiga do bolso e gira sobre os dedos.
 **Fonte:** lor/set1/01PZ035
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Minha família prefere mandar sentado em cadeira alta; eu prefiro achar a relíquia primeiro e discutir o preço depois."
 
 ## RUN-CRT-draga-do-sumidouro — Draga do Sumidouro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Operador de máquina pesada que desentope canais químicos e puxa destroços do fundo dos rios de Zaun com garra mecânica barulhenta.
+**Aparência:** Trabalhador largo em máscara de filtro grossa, macacão manchado de óleo preto e uma garra articulada presa ao braço direito fumegando vapor.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Abafada pelo filtro e direta, reclama que todo mundo joga ferro velho no canal e depois cobra passagem limpa. Aciona a garra num chiado alto de pistão.
 **Fonte:** lor/set1/01PZ038
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Afasta da beira do cais que vou puxar um casco velho lá de baixo — e não me pede pra catar chapéu caído!"
 
 ## RUN-CRT-marinheira-intrepida — Marinheira Intrépida
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: auxiliar).
+**Papel:** Pilota barcos de carga rápidos entre as docas de Piltover e Águas de Sentina furando neblina fechada quando os outros capitães ficam ancorados.
+**Aparência:** Mulher bronzeada de cabelo preso sob gorro de lã, casaco impermeável surrado, mapa dobrado no cinto e mãos firmes marcadas de cabo grosso.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Franca e animada, ri do medo de marinheiro de água calma e fala sempre olhando para as nuvens. Dá um nó rápido na corda da amurada sem tirar o olho do horizonte.
 **Fonte:** lor/set1/01PZ042
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Vento atravessado e mar picado? Melhor assim — menos barco lento atrapalhando a entrada do canal hoje."
 
 ## RUN-CRT-ladrao-quimiopunk — Ladrão Quimiopunk
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Batedor de carteiras e depósitos nas galerias de Zaun que sobe canos quentes para sumir com caixas leves antes da sirene tocar.
+**Aparência:** Rapaz ágil de calça cheia de bolsos, óculos verdes na testa, luvas sem dedos e pequena bolsa de lona cruzada no peito.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Zombeteira e ligeira, fala andando de costas já mirando o próximo cano para escalar. Joga uma chave roubada pro alto e guarda no bolso num piscar.
 **Fonte:** lor/set1/01PZ043
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Relaxa, chefe — só levei o que você não tava vigiando direito. Da próxima vez compra um cadeado mais caro!"
 
 ## RUN-CRT-detonador-quimiopunk — Detonador Quimiopunk
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Piltover (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Abre passagens em túneis bloqueados e cofres de fábrica em Zaun usando cilindros químicos baratos que sempre fazem mais barulho do que o combinado.
+**Aparência:** Jovem de cabelo raspado dos lados, máscara pendurada no pescoço, colete cheio de tubos verdes luminosos e sorriso torto de quem adora faísca.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Agitada e irresponsável, promete explosão pequena enquanto acende pavio grande demais. Bate dois cilindros de vidro um no outro fazendo o líquido brilhar.
 **Fonte:** lor/set1/01PZ044
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Prometo que só derruba a fechadura e metade da parede! Tapa o ouvido e conta até três comigo."
 
 ## RUN-CRT-pedinte-zaunita — Pedinte Zaunita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Morador pobre das escadarias baixas de Zaun que pede trocados na saída dos elevadores e vende em segredo tudo que vê passar pelos becos.
+**Aparência:** Homem magro enrolado num cobertor remendado, chapéu velho na mão, tosse curta de fumaça e olhos bem mais atentos do que finge.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Rouca e cansada que muda de pedinte humilde para informante esperto assim que a moeda cai na palma. Olha de relance para a esquina antes de baixar o tom.
 **Fonte:** lor/set1/01PZ045
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Uma moeda pro pão, capitão? Por mais duas eu te conto em qual armazém descarregaram as caixas sem carimbo hoje cedo."
 
 ## RUN-CRT-barril-caustico — Barril Cáustico
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: efêmero, suspiro final).
+**Papel:** Tambor vazando lodo químico abandonado nos trapiches de Zaun que os moradores evitam chutar porque estoura quente ao menor golpe.
+**Aparência:** Barril de ferro corroído e estufado nas costuras, escorrendo espuma verde-ácida por duas rachaduras enquanto chia baixinho.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Sem fala; só o chiado contínuo do metal cedendo e o cheiro forte avisam que está prestes a abrir. A tampa estala de leve soltando uma bolha quente.
 **Fonte:** lor/set1/01PZ047
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "(O ferro estufado chia fino no canto do cais, pingando caldo verde que fumaça assim que encosta na madeira.)"
 
 ## RUN-CRT-corina-veraza — Corina Veraza
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
