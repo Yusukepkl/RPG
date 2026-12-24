@@ -4125,303 +4125,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-matrona-espectral — Matrona Espectral
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Senhora fantasma que governa um casarão arruinado em Helia chamando velhos serviçais da névoa para espantar intrusos do salão.
+**Aparência:** Vulto alto em vestido de gola alta esfarrapado, leque de osso preso aos dedos finos e véu cinzento flutuando sem vento sobre o rosto.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Severa e gelada de governanta antiga, cobra modos rígidos de qualquer marujo que entre sem bater. Bate o leque fechado na palma pálida com um som seco.
 **Fonte:** lor/set1/01SI044
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Ninguém entra neste corredor de bota molhada. Meus criados já estão subindo a escada pra mostrar a saída."
 
 ## RUN-CRT-guardiao-amaldicoado — Guardião Amaldiçoado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: não bloqueia, suspiro final).
+**Papel:** Carcereiro morto-vivo que ainda ronda um portão quebrado das Ilhas das Sombras sem perceber que os prisioneiros fugiram faz gerações.
+**Aparência:** Corpo curvado em armadura enferrujada, molho grande de chaves podres na cintura e lanterna rachada balançando lenta na mão esquerda.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Baixa e arrastada, resmunga sobre turno atrasado enquanto confere cadeados que já viraram pó. Sacode o molho de chaves criando um tilintar abafado na neblina.
 **Fonte:** lor/set1/01SI048
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Quem anda fora da cela depois do toque? Volta pro corredor agora ou passo a noite inteira procurando a chave certa."
 
 ## RUN-CRT-prodigio-atormentado — Prodígio Atormentado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Ex-aprendiz brilhante de Helia cuja mente quebrou na noite da Ruína e hoje perambula murmurando fórmulas incompletas entre os destroços.
+**Aparência:** Jovem pálido de túnica acadêmica rasgada, cabelos desgrenhados, olhos fundos cheios de brilho verde e folhas soltas girando ao redor dos ombros.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Nervosa e entrecortada, repete contas apressadas como se ainda desse tempo de impedir o desastre. Aperta as têmporas com os dedos manchados de cinza fria.
 **Fonte:** lor/set1/01SI051
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Se eu ajustar o terceiro selo antes da maré virar, talvez a torre ainda fique de pé... não mexe naquela pedra!"
 
 ## RUN-CRT-devora-almas — Devora-Almas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); recupera fôlego enquanto mantém pressão no ataque.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem recupera fôlego enquanto mantém pressão no ataque (estilo: roubo de vida).
+**Papel:** Fera alada da Névoa Negra que desce dos penhascos de Helia para caçar espíritos fracos e marinheiros perdidos fora dos botes.
+**Aparência:** Criatura esguia de asas rasgadas cinzentas, bico comprido serrilhado e garras finas deixando fumaça fria onde tocam o mastro.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Apenas um guincho seco rasgando a neblina antes do mergulho sobre o convés. As asas batem sem som enquanto a sombra cobre o barco.
 **Fonte:** lor/set1/01SI055
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "(Um guincho fino corta o silêncio das ruínas quando a fera desce rente às velas atrás da lanterna acesa.)"
 
 ## RUN-CRT-mensageiro-etereo — Mensageiro Etéreo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Carteiro fantasma que cruza as costas das Ilhas das Sombras entregando cartas antigas que nunca chegaram aos parentes vivos no continente.
+**Aparência:** Vulto ágil de bolsa de couro mofada atravessada no peito, capa cinza rasgada e um envelope amarelado intacto seguro entre os dedos frios.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Educada e melancólica, pergunta por nomes de famílias que já desapareceram dos registros do porto. Estende o envelope seco sem encostar na mão de quem recebe.
 **Fonte:** lor/set1/01SI058
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Procuro uma casa perto do trapiche velho em nome de Mara — essa carta tá esperando entrega há muitos invernos."
 
 ## RUN-CRT-o-apavorador — O Apavorador
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: assustador, missing translation).
+**Papel:** Navio-monstro de casco preto ligado a Gangplank que patrulha as rotas de Águas de Sentina espalhando pânico com sua tripulação de ferro e canhões.
+**Aparência:** Galeão imenso de madeira queimada, proa esculpida em mandíbula de serpente marinha e velas rasgadas vermelhas cheirando a pólvora velha.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Fala pela boca do contramestre gritando ordens grossas da proa enquanto as tábuas rangem sob o peso dos canhões. O sino de bronze bate três vezes anunciando abordagem.
 **Fonte:** lor/set2/02BW002
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "Baixa essa vela agora! Quando o casco d'O Apavorador encosta na tua proa, metade da carga já mudou de dono!"
 
 ## RUN-CRT-ajudante-do-apavorador — Ajudante do Apavorador
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Marujo bruto da tripulação de Gangplank que prepara barris de pólvora, carrega munição e limpa o convés depois das abordagens em Águas de Sentina.
+**Aparência:** Sujeito forte de bandana suja, camisa sem manga manchada de fuligem, dente quebrado e dois pequenos barris de pólvora equilibrados nos ombros.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Grossa e apressada, fala sempre preocupado em não levar bronca do capitão por atraso na carga. Pousa um barril no chão com cuidado exagerado.
 **Fonte:** lor/set2/02BW004
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "Tira esse charuto daqui, ô maluco! Se essa pólvora espirrar faísca, o capitão joga o que sobrar de nós pros tubarões."
 
 ## RUN-CRT-assassina-de-aluguel — Assassina de Aluguel
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Pistoleira fria das docas baixas de Águas de Sentina que aceita contratos discretos de dívida de jogo e desaparece na multidão antes do sino tocar.
+**Aparência:** Mulher magra de chapéu de aba baixa, sobretudo escuro curto, luvas de tiro gastas e duas pistolas pequenas escondidas sob a cintura.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Baixa, seca e prática, confirma o preço e o rosto do alvo sem perguntar motivo moral nenhum. Bate duas vezes na borda do chapéu antes de virar a esquina.
 **Fonte:** lor/set2/02BW005
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Metade agora, metade quando o chapéu dele aparecer boiando na baía. E não me manda recado por garoto fofoqueiro."
 
 ## RUN-CRT-magico-mistificador — Mágico Mistificador
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ilusionista de taverna em Águas de Sentina que entretém marujos bêbados com cartas sumindo no ar enquanto o comparsa limpa as bolsas atrás das cadeiras.
+**Aparência:** Homem esguio de colete roxo desbotado, cartola amassada, mangas largas demais e sorriso fácil de quem sabe sair pela janela dos fundos.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Alegre e teatral, fala rápido para manter os olhos da mesa presos na mão errada. Faz uma moeda correr pelos nós dos dedos e sumir no ar.
 **Fonte:** lor/set2/02BW006
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Olha bem pra carta vermelha, meu amigo — quem piscar agora paga a próxima rodada pro salão inteiro!"
 
 ## RUN-CRT-apostadora-audaciosa — Apostadora Audaciosa
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: imprudente).
+**Papel:** Jogadora veterana das casas de aposta de Águas de Sentina que arrisca o próprio barco numa única mão de dados só para ver o adversário suar.
+**Aparência:** Mulher confiante de casaco aberto de corsária, colar de moedas furadas, cicatriz curta no queixo e um copo de couro cheio de dados na mão.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Firme, debochada e tranquila até perdendo alto, lê o rosto dos rivais melhor que as cartas na mesa. Sacode o copo de dados devagar sorrindo de lado.
 **Fonte:** lor/set2/02BW007
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Vai correr só porque eu dobrei a aposta? Bota o documento do teu bote na mesa e deixa o dado decidir."
 
 ## RUN-CRT-suboficial — Suboficial
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (YORDLE); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Yordle durão que serve de imediato em barcos mercantes de Águas de Sentina gritando ordens de manobra e checando nós de marinheiros preguiçosos.
+**Aparência:** Yordle baixinho de quepe naval grande demais, bigode salgado duro, cachimbo apagado no canto da boca e apito metálico pendurado no pescoço.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Esganiçada e mandona, faz marujo com o triplo do seu tamanho obedecer só no grito seco. Sobe num caixote para ficar na altura dos olhos do timoneiro.
 **Fonte:** lor/set2/02BW008
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Esse nó aí solta na primeira onda, seu preguiçoso! Refaz direito antes que a vela caia na cabeça de todo mundo!"
 
 ## RUN-CRT-malandro-da-sinuca — Malandro da Sinuca
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Frequentador das mesas de jogo de Águas de Sentina que finge jogar mal nas primeiras partidas até o forasteiro apostar alto demais.
+**Aparência:** Sujeito magro de colete desabotoado, palito de dente no canto da boca, chapéu inclinado e um taco de madeira polido apoiado no ombro.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Mansa e folgada, finge espanto a cada tacada boa do freguês para puxar aposta maior. Passa giz azul devagar na ponta do taco enquanto pisca pro garçom.
 **Fonte:** lor/set2/02BW009
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Caramba, capitão, você tem mão boa mesmo! Vamos valer vinte moedas na próxima só pra eu tentar recuperar o prejuízo?"
 
 ## RUN-CRT-yordle-vigarista — Yordle Vigarista
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ladrãozinho yordle dos cais de Águas de Sentina que vende mapas falsos de tesouro para capitães novatos e corre pelas vigas antes da descoberta.
+**Aparência:** Yordle esguio de lenço surrado no rosto, mochila tilintando com chaves e bússolas velhas, orelhas rasgadas e sorriso malandro.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Rápida e bajuladora, elogia o navio do freguês enquanto já mede o peso da bolsa no cinto dele. Enrola um mapa rabiscado de tinta fresca e estende rápido.
 **Fonte:** lor/set2/02BW011
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Só porque fui com a tua cara, chefe: esse mapa leva direto pro baú do velho capitão — mas tem que pagar em moeda viva!"
 
 ## RUN-CRT-degoladora-a-espreita — Degoladora à Espreita
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem age escondido entre telhados e neblina (estilo: assustador, elusivo).
+**Papel:** Batedora noturna de gangues portuárias de Águas de Sentina que vigia becos encharcados cobrando dívidas velhas com faca de desossa.
+**Aparência:** Mulher baixa de capa oleada preta contra chuva, cabelo preso molhado, olhos frios e uma faca curva de açougueiro escondida sob o antebraço.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Baixa e raspada, fala perto demais do ouvido de quem passa distraído na curva escura. Limpa a lâmina curta na barra da capa sem fazer barulho.
 **Fonte:** lor/set2/02BW013
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Teu patrão achou que mudar de cais apagava o que ele deve. Avisa que da próxima vez eu não mando só recado."
 
 ## RUN-CRT-criaturas-coralinas — Criaturas Coralinas
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: sintonia).
+**Papel:** Bando de pequenos bichos feitos de coral vivo e água salgada que vivem nos cascos encalhados de Águas de Sentina brincando com moedas caídas.
+**Aparência:** Criaturinhas coloridas de casca rosada e azul, olhos redondos brilhantes e patinhas curtas que deixam poças claras nas tábuas do trapiche.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Fazem apenas borbulhas alegres e estalinhos de concha batendo uma na outra quando encontram algo brilhante. A maior ergue uma moeda enferrujada no alto.
 **Fonte:** lor/set2/02BW014
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "(Estalinhos de concha e borbulhas sobem da beira do píer enquanto três bichinhos de coral disputam um botão de latão.)"
 
 ## RUN-CRT-a-sereia — A Sereia
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); reconhece o terreno e abre o ataque sem perder posição.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem reconhece o terreno e abre o ataque sem perder posição (estilo: patrulheiro).
+**Papel:** Tripulação e navio principal de Miss Fortune em Águas de Sentina, famoso pelo casco veloz, canhões afinados e disciplina seca sob o comando da capitã.
+**Aparência:** Fragata elegante de velas vermelhas limpas, proa talhada em figura de sereia dourada e marujos atentos cuidando das cordas sem folga.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Fala pela vigia da gávea dando aviso claro e firme a qualquer embarcação que tente atravessar a proa. A bandeira vermelha sobe esticada no mastro principal.
 **Fonte:** lor/set2/02BW015
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Abre canal pro navio da capitã! Quem tentar furar a fila do cais principal responde pros nossos canhões de proa!"
 
 ## RUN-CRT-cassinobo — Cassinobô
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Máquina de apostas construída com sucata de Piltover e instalada nas tavernas de Águas de Sentina que mastiga moedas e raramente solta prêmio inteiro.
+**Aparência:** Autômato quadrado de latão amassado com três rolos pintados no peito, alavanca enferrujada no ombro e olhos piscando luz amarela torta.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Metálica e alegre de feira, convida bêbados a puxar a alavanca mais uma vez enquanto engole as moedas. Faz barulho de engrenagem rodando e solta um sino seco.
 **Fonte:** lor/set2/02BW016
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "Quase lá, amigo! Só mais uma moedinha na fenda que o prêmio grande tá na ponta da próxima volta!"
 
 ## RUN-CRT-caixeiro-citrico — Caixeiro Cítrico
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: saquear).
+**Papel:** Vendedor de frutas frescas das docas de Águas de Sentina que fornece laranjas e limões contra escorbuto para tripulações antes de zarpar.
+**Aparência:** Homem corpulento de avental claro manchado de suco, cesto enorme de laranjas equilibrado no quadril e faca curta para cortar amostras.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Forte e simpática de feirante antigo, sabe de cor qual navio volta sem dente se economizar em fruta fresca. Joga uma laranja madura no ar e pega com a mesma mão.
 **Fonte:** lor/set2/02BW017
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "Leva duas caixas de laranja antes de sair pro mar aberto, capitão! Sal grosso conserva carne, mas não segura a gengiva da tua gente."
 
 ## RUN-CRT-bolhurso — Bolhurso
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo, sintonia).
+**Papel:** Urso marinho enorme e tranquilo das costas de Águas de Sentina que vive em poças fundas soltando bolhas grandes e espantando tubarões menores.
+**Aparência:** Fera gorda de pele azulada lisa, bigodes grossos molhados e dezenas de bolhas transparentes subindo leves ao redor do focinho redondo.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Responde só com bufos graves e estalos de bolha d'água estourando quando fica curioso com um bote. Senta na água rasa balançando a cabeça redonda.
 **Fonte:** lor/set2/02BW019
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "(Um bufo fundo levanta uma nuvem de bolhas brilhantes em volta do casco enquanto o bicho fareja o cesto de peixe.)"
 
 ## RUN-CRT-cacador-de-escamaminas — Caçador de Escamâminas
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); reconhece o terreno e abre o ataque sem perder posição.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem reconhece o terreno e abre o ataque sem perder posição (estilo: patrulheiro).
+**Papel:** Arpoador experiente das Docas do Matadouro que sai em barcos rasos atrás de serpentes marinhas para vender couro, óleo e carne no mercado.
+**Aparência:** Homem bronzeado cheio de cicatrizes de anzol nos braços, botas de borracha grossa, colete de couro salgado e arpão comprido apoiado no ombro.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Seca e experiente, conta histórias de monstros sem exagero porque já limpou bicho maior antes do café. Testa a ponta farpada do arpão com o polegar.
 **Fonte:** lor/set2/02BW021
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "Se o rabo da serpente bater na água duas vezes, firma o pé no banco — ela vai tentar virar o bote na terceira."
 
 ## RUN-CRT-frota-cacadora — Frota Caçadora
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Esquadrilha de botes rápidos das Docas do Matadouro que trabalha junta cercando monstros grandes com redes pesadas e cordas duplas.
+**Aparência:** Três barcos curtos de proa reforçada em ferro, marinheiros gritando em sincronia e ganchos largos pendurados nas amuradas molhadas.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Coordenada e apressada, o timoneiro da frente dita o giro enquanto os outros já jogam a rede na água. Acenam com bandeiras curtas de pano amarelo.
 **Fonte:** lor/set2/02BW027
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Fecha o cerco por bombordo! Se essa fera mergulhar com a nossa rede, a gente perde o lucro do mês inteiro!"
 
 ## RUN-CRT-rex-correnteza — Rex Correnteza
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: saquear).
+**Papel:** Monstro tubarão armado com baterias de canhão presas nas costas que patrulha baías perigosas de Águas de Sentina a serviço de capitães piratas ricos.
+**Aparência:** Fera gigantesca de pele cinza-azulada, mandíbula cheia de dentes tortos e seis canhões curtos de bronze amarrados por correntes sobre o dorso.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Rugida e pesada, mistura barulho de mandíbula estalando com o chiado de pavios acesos nas costas. Abre a boca enorme enquanto a fumaça sobe dos canhões.
 **Fonte:** lor/set2/02BW028
-- "Sai da frente que este cais tem espaço para um lado só."
+- "(Seis pavios chiam juntos no dorso da fera antes do primeiro estrondo sacudir todas as janelas do trapiche.)"
 
 ## RUN-CRT-mercador-clandestino — Mercador Clandestino
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: saquear).
+**Papel:** Contrabandista discreto dos armazéns de fundo em Águas de Sentina que compra carga sem nota fiscal e revende peças roubadas de outros mares.
+**Aparência:** Homem magro de casaco longo cinza, lanterna coberta por pano escuro para dar pouca luz e um livro pequeno de contas escondido no peito.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Baixa, calma e desconfiada, nunca repete o preço duas vezes e odeia gente que faz pergunta sobre a origem da caixa. Fecha a tampa do baú assim que ouve passo na rua.
 **Fonte:** lor/set2/02BW033
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Não pergunto de qual navio isso caiu e você não pergunta pra quem eu vendo. Pega teu ouro e sai pela porta dos fundos."
 
 ## RUN-CRT-xerife-lariette-rose — Xerife Lariette Rose
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Caçadora de recompensas elegante que mantém ordem própria nos cais de Águas de Sentina cobrando fianças, prendendo trapaceiros e fazendo parceria com capitães confiáveis.
+**Aparência:** Mulher firme de chapéu largo claro com fita vermelha, casaco comprido bem cortado, botas limpas e um revólver longo de cabo perolado no coldre.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Firme, irônica e educada de um jeito seco, avisa uma única vez antes de puxar a arma. Gira a fivela do coldre com o dedo e encara o procurado sem piscar.
 **Fonte:** lor/set2/02BW035
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Teu cartaz tá pregado em três tavernas daqui, rapaz. Ou você vem andando bonito comigo, ou vai amarrado no carrinho de peixe."
 
 ## RUN-CRT-narval-dourado — Narval Dourado
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo, vulnerável).
+**Papel:** Baleia ágil de chifre dourado que cruza os canais fundos perto de Águas de Sentina servindo de presságio de pesca farta para marinheiros antigos.
+**Aparência:** Grande animal marinho de dorso azul-escuro liso, barriga clara e presa comprida espiralada brilhando dourada quando corta a superfície da onda.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Apenas um canto fundo e suave atravessando o casco de madeira quando passa perto da proa. Saltando leve fora d'água, espalha espuma clara sobre o convés.
 **Fonte:** lor/set2/02BW036
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "(Um canto grave sobe debaixo do casco enquanto o chifre dourado rasga a onda e aponta o canal sem recife.)"
 
 ## RUN-CRT-zap-nadajato — Zap Nadajato
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
