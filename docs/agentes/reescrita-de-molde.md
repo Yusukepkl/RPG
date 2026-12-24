@@ -38,3 +38,9 @@ diz o arquivo e o primeiro e o último ID do bloco.
    mudanças nos arquivos gerados (`git checkout -- public/js`), porque o Claude gera esses arquivos ao juntar.
 4. Abra um PR para a `main` com o arquivo, o primeiro e o último ID feitos.
 5. Se a cota estiver acabando, pare no último grupo de 25 completo, faça o commit, abra o PR e diga em qual ID parou.
+
+## Pela API do Gemini (sem agente)
+O workflow `.github/workflows/reescrita-gemini.yml` faz o mesmo trabalho com o segredo `GEMINI_API_KEY`: em Actions,
+"Reescrita do códex pelo Gemini", "Run workflow", com os números das tarefas (1 a 22, lista em
+`scripts/codex/reescrever-molde.mjs`). Cada tarefa vira um branch `gemini-api/tarefa-N` e um PR. O script confere cada
+entrada (rótulos iguais, sem número, sem frase repetida no arquivo) e devolve ao Gemini o que não passar.

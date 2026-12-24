@@ -1,0 +1,67 @@
+# Reescreve o texto de modelo das ilhas e tripulações do códex com a API do Gemini.
+# Precisa do segredo GEMINI_API_KEY (Settings > Secrets and variables > Actions).
+# Cada tarefa (1 a 22, lista em scripts/codex/reescrever-molde.mjs) sai num branch e num PR próprios.
+name: Reescrita do códex pelo Gemini
+
+on:
+  workflow_dispatch:
+    inputs:
+      tarefas:
+        description: 'Números das tarefas, separados por vírgula (ex.: 1 ou 1,4,7)'
+        required: true
+        default: '1'
+      modelo:
+        description: 'Modelo do Gemini'
+        required: true
+        default: 'gemini-flash-latest'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: reescrita-gemini
+  cancel-in-progress: false
+
+jobs:
+  reescrever:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Reescrever e abrir os PRs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          TAREFAS: ${{ inputs.tarefas }}
+          MODELO: ${{ inputs.modelo }}
+        run: |
+          set -u
+          if [ -z "${GEMINI_API_KEY}" ]; then echo "Falta o segredo GEMINI_API_KEY."; exit 1; fi
+          git config user.name "gemini-api[bot]"
+          git config user.email "gemini-api@users.noreply.github.com"
+          falhou=0
+          for t in $(echo "$TAREFAS" | tr ',' ' '); do
+            echo "::group::Tarefa $t"
+            git checkout -q main && git pull -q origin main
+            br="gemini-api/tarefa-$t"
+            git checkout -q -B "$br"
+            node scripts/codex/reescrever-molde.mjs --tarefa "$t" --modelo "$MODELO" --commit 2>&1 | tee /tmp/saida-$t.txt
+            ok=${PIPESTATUS[0]}
+            npm run -s codex >/dev/null && node scripts/test-codex-unico.mjs | tail -1 | tee -a /tmp/saida-$t.txt
+            git checkout -q -- public/js
+            if [ "$(git rev-list --count main..HEAD)" = "0" ]; then echo "Nada para abrir na tarefa $t."; falhou=1; echo "::endgroup::"; continue; fi
+            git push -q -f origin "$br"
+            estado=$([ "$ok" = "0" ] && echo "completa" || echo "parou no meio")
+            corpo=$(printf 'Tarefa %s da reescrita do códex pelo Gemini (%s), %s.\n\nRegras: docs/agentes/reescrita-de-molde.md. Os arquivos gerados do códex ficam de fora; o Claude gera ao juntar.\n\n```\n%s\n```' "$t" "$MODELO" "$estado" "$(tail -25 /tmp/saida-$t.txt)")
+            gh pr create --base main --head "$br" --title "docs(lore): reescrita pelo Gemini, tarefa $t" --body "$corpo" || gh pr edit "$br" --body "$corpo"
+            [ "$ok" = "0" ] || falhou=1
+            echo "::endgroup::"
+          done
+          exit $falhou
