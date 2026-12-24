@@ -82,8 +82,8 @@
 **Autoridade:** O sargento da rocha branca decide a revista e só libera o cais depois de conferir âncora, cesto de tempero e o motivo da visita.
 **Economia:** A rocha vive de temperos raros, óleo de lanterna e vidraria soprada nas oficinas junto ao quartel.
 **Conflito atual:** As âncoras da falésia soltaram com a ressaca e estão batendo no cais, e a patrulha fechou a atracação até a pedra ser escorada.
-**História:** A rocha é clara como osso, e o antigo porto baixo foi engolido pela maré, restando só a parte alta sobre pedra viva. A Marinha instalou a base ali porque o canal é estreito e fácil de vigiar. Os naufragados deram nome ao lugar, e ainda há âncoras cravadas na falésia.
-**Boato:** Quando a maré baixa de verdade, aparece uma escada de vidro quebrado que desce até o porto antigo, e ninguém voltou de lá com as mãos vazias.
+**História:** A rocha é clara como osso e sobe em degraus até o quartel, com o canal estreito passando rente à falésia. Os naufragados deram nome ao lugar depois de uma temporada de casco partido, e as famílias ficaram para viver do que o mar devolve. Ainda há âncoras cravadas na pedra, e a Marinha escolheu o alto porque dali se vê quem entra sem carta.
+**Boato:** Quando o sol bate de lado na falésia, o vidro quebrado das oficinas desenha um mapa na pedra branca, e os velhos dizem que ele aponta para um baú de tempero esquecido numa fenda seca.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1058,"id":1059,"code":"SB-009","name":"Rocha dos Naufragados Branca","sea":"South Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-010 — Vila dos Golfinhos Dourada
@@ -594,11 +594,11 @@
 
 ## SB-072 — Santuário das Almas Sagrado
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** A guardiã das cisternas do santuário decide quem bebe primeiro, e o porto só abre depois de medir água, grão e o respeito às glicínias.
-**Economia:** O santuário vive de grãos, água potável filtrada e suprimento naval, com cisternas junto às glicínias.
-**Conflito atual:** As cisternas do santuário racharam e a água filtrada está vazando para a horta, e a vila raciona o que resta enquanto a pedra não for vedada.
-**História:** O santuário guarda as almas no nome e a água no fato, com serra vulcânica, forjas e glicínias na entrada. O santuário comprou trégua em cercos antigos com água filtrada e com o que sabia das rotas. Quem chega pede água antes de pedir cama.
-**Boato:** Uma cisterna do santuário, dizem, devolve o reflexo de quem já morreu, e os caçadores evitam beber dela depois do pôr do sol.
+**Autoridade:** O mestre das forjas do santuário decide quem entra no adro, e a porta só abre depois que o visitante deixa a lâmina junto às glicínias e espera o chá da casa.
+**Economia:** O santuário vive de carvão de serra, lâmina de caçador e chá de glicínia seca, com forjas baixas atrás do adro.
+**Conflito atual:** O chá de glicínia azedou nos potes do adro, e o santuário recusa servir visita enquanto ninguém achar a folha estragada.
+**História:** O santuário guarda as almas no nome e o fogo no fato, com serra vulcânica, forjas e glicínias na entrada. Os caçadores escolheram o alto porque a flor doce marca a trilha e esconde a forja de olho apressado. Quem chega pede licença no adro antes de pedir cama.
+**Boato:** No adro do santuário, dizem, uma pedra de amolar canta sozinha quando alguém mente diante das glicínias, e os caçadores evitam afiar lâmina ali depois do pôr do sol.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1121,"id":1122,"code":"SB-072","name":"Santuário das Almas Sagrado","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-073 — Ilhote das Estrelas Pacífico
@@ -619,15 +619,15 @@
 
 ## SB-075 — Angra do Segredo Cinzenta
 `mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** A angra vive de minério bruto, lâminas comuns e ferraria pesada, com o cinza da pedra grudado em toda corda.
+**Economia:** A angra vive de espada de treino, pano de luto e peixe de água cinzenta, com o mosteiro cobrando o feitio de cada lâmina que sai do cais.
 **Conflito atual:** A maré cobriu o cemitério de afogados da angra, e o dojô fechou o cais enquanto as lápides não voltarem a aparecer.
 **História:** A angra é cinzenta e guarda um mosteiro de espada ao lado de um cemitério de afogados. A angra cinzenta recebeu gente quebrada pelo temporal e o mosteiro ficou com o costume de abrir a porta. O capitão do dojô ainda mede quem pode levar lâmina para fora da angra.
-**Boato:** No cemitério de afogados da angra há uma lâmina comum que ninguém reclama, e ela some e volta conforme a maré.
+**Boato:** No mosteiro da angra, dizem, uma espada de treino vibra sozinha quando alguém mente diante do capitão do dojô.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1124,"id":1125,"code":"SB-075","name":"Angra do Segredo Cinzenta","sea":"South Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Capitão do dojô","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-076 — Refúgio do Salitre Sereno
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O quartel das Oficinas da Troca manda no refúgio, com alquimistas do governo vigiando mina, prótese e cada círculo no chão.
+**Autoridade:** O conselho de círculo do refúgio manda no alto seco, e o quartel só abre a porta interna depois que um mestre de prótese responde pelo visitante.
 **Conflito atual:** O salitre comeu as dobradiças do quartel, e as portas internas não fecham bem justamente quando a lista oficial volta a circular.
 **História:** O refúgio é sereno só no nome: o salitre cobre as pedras e o quartel ocupa o alto. O quartel se ergueu quando o governo escolheu o alto seco para vigiar mina e círculo sem descer à lama. A postura desconfiada vem de anos de lista oficial e de porta batida de madrugada.
 **Boato:** No porão do quartel há um círculo de giz que ninguém apaga, e os alquimistas dizem que ele marca uma câmara ainda seca sob o salitre.
@@ -789,11 +789,11 @@
 
 ## SB-096 — Baía do Coral Pacífica
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** A guardiã das cisternas do coral decide quem bebe na baía, e o porto só abre depois de medir água filtrada, grão e a sede de quem chega.
-**Economia:** A baía vive de grãos, água potável filtrada e suprimento naval, com cisternas junto ao coral da maré baixa.
-**Conflito atual:** O coral da maré baixa branqueou de vez, e a água filtrada da baía está saindo turva bem quando os navios mais pedem suprimento.
-**História:** A baía é pacífica de água e rica de coral, e a água doce vale mais que o peixe. A baía do coral atravessou cercos vendendo água e grão, e aprendeu a desconfiar de quem pede demais. A postura desconfiada vem de navio demais pedindo água e pagando pouco.
-**Boato:** No coral da baía há uma cisterna natural que nunca seca, e os velhos dizem que ela se alimenta de uma nascente no fundo.
+**Autoridade:** Os mestres de rede do coral decidem quem atraca na baía, e o cais só abre depois que o visitante ajuda a puxar a rede e respeita a água rasa.
+**Economia:** A baía vive de peixe de coral, rede fina e sal de maré baixa, com varais junto às pedras que a água deixa descobertas.
+**Conflito atual:** A rede fina do coral rasgou na ressaca, e a baía ficou sem peixe bom bem quando os barcos de passagem pedem carga.
+**História:** A baía é pacífica de água e rica de coral, e o peixe de pedra vale mais que a pressa. Os primeiros moradores eram gente de rede que escolheu a água rasa porque o coral segura casco pequeno. A postura desconfiada vem de visita demais pedindo peixe e pagando pouco.
+**Boato:** No coral da baía, os velhos dizem haver uma gruta rasa onde o peixe de pedra brilha sem lua, e ninguém da baía pesca ali depois da maré virar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1145,"id":1146,"code":"SB-096","name":"Baía do Coral Pacífica","sea":"South Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-097 — Pontal do Luar Feroz
@@ -806,11 +806,11 @@
 
 ## SB-098 — Farol do Naufrágio Cinzento
 `mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** A guardiã do farol do naufrágio decide quem sobe a ponta, e qualquer farda espera no cais até alguém da casa responder pelo visitante.
-**Economia:** O farol vive de pesca, artesanato e contrabando de proteção, com redes e oficinas escondidas na névoa cinzenta.
-**Conflito atual:** Caçadores de despertos atracaram no porto e passaram a perguntar nomes nas tavernas, e a guardiã do farol fechou as portas internas.
-**História:** O farol fica numa ponta de naufrágio, atol isolado ou bairro escondido conforme a maré deixa ver. O fogo no farol do naufrágio terminou num voto: ninguém aponta quem deixou a chama chegar às redes. No farol do naufrágio, uniforme fica no cais, e o visitante comum só sobe com um nome da comunidade.
-**Boato:** Entre os cascos do naufrágio, dizem, há um porão seco onde os despertos guardam artesanato que nenhum caçador conseguiu achar.
+**Autoridade:** O conselho da ponta cinzenta decide quem sobe o farol, e uniforme espera na névoa até um nome da casa responder pelo visitante.
+**Economia:** O farol vive de rede de névoa, cesto de vime e remédio de erva salgada, com oficinas escondidas entre os cascos.
+**Conflito atual:** Caçadores de despertos atracaram no porto e passaram a perguntar nomes nas tavernas, e o conselho da ponta fechou as portas internas.
+**História:** O farol fica numa ponta de naufrágio, com a maré mudando o desenho da pedra conforme a água sobe. A comunidade escolheu o alto porque a névoa esconde casa e rede de olho cobrador. No farol do naufrágio, uniforme fica no cais, e o visitante comum só sobe com um nome da comunidade.
+**Boato:** Entre os cascos do naufrágio, dizem, há uma rede de névoa que nunca molha, e a comunidade a usa para achar caminho quando a luz do farol falha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1147,"id":1148,"code":"SB-098","name":"Farol do Naufrágio Cinzento","sea":"South Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-099 — Rocha do Abismo Luminosa
