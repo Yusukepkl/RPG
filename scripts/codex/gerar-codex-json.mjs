@@ -1,8 +1,11 @@
 #!/usr/bin/env node
 // Gera os dados que o jogo lê a partir do códex único (docs/lore/codex).
 // Uso (na raiz do repositório): node scripts/codex/gerar-codex-json.mjs [--check]   (ou: npm run codex)
-// Saída: public/js/00-codex-dados.js, que define window.UVP_CODEX_DADOS antes dos módulos do jogo.
-// Com --check, só confere se a saída está em dia com docs/lore/codex (sai com 1 se não estiver).
+// Saída, em dois arquivos:
+// - public/js/00-codex-dados.js (window.UVP_CODEX_DADOS): o que o jogo precisa para abrir.
+// - public/js/codex/textos.js (window.UVP_CODEX_TEXTOS): a leitura da enciclopédia (Runeterra, as 12 culturas e o
+//   índice de tudo). O jogo só baixa este quando alguém abre a enciclopédia ou quando a IA vai narrar.
+// Com --check, só confere se as saídas estão em dia com docs/lore/codex (sai com 1 se não estiver).
 //
 // Como o códex é lido:
 // - Cada "## " abre uma entrada. Na forma "## ID — Nome", o ID vem antes do travessão.
@@ -20,6 +23,7 @@ import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
 const OUT = path.join(ROOT, 'public', 'js', '00-codex-dados.js');
+const OUT_TEXTOS = path.join(ROOT, 'public', 'js', 'codex', 'textos.js');
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/];
 const culturaNome = (s) => (CULTURAS.find(c => c[0] === s) || [])[2] || '';
@@ -143,25 +147,30 @@ export function gerar() {
   const d = lerCodex();
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
-  const json = JSON.stringify(corpo);
-  const hash = crypto.createHash('sha256').update(json).digest('hex').slice(0, 16);
+  // O hash é do códex inteiro e vai nos dois arquivos: o jogo recusa um par de versões diferentes.
+  const hash = crypto.createHash('sha256').update(JSON.stringify(corpo)).digest('hex').slice(0, 16);
+  const base = JSON.stringify({ colecoes: d.colecoes, lore: d.lore, referencias: d.referencias });
+  const leitura = JSON.stringify({ hash, loreMestre: d.loreMestre, entradas: d.entradas, textos: d.textos });
   const contagem = Object.fromEntries(Object.entries(d.colecoes).map(([k, v]) => [k, v.length]));
-  const js = '// Gerado por scripts/codex/gerar-codex-json.mjs a partir de docs/lore/codex. Não edite à mão: edite o códex e rode npm run codex.\n' +
-    `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(${json}, { versao: 2, hash: '${hash}' }));\n`;
-  return { js, hash, contagem, total: d.entradas.length + d.textos.length };
+  const aviso = '// Gerado por scripts/codex/gerar-codex-json.mjs a partir de docs/lore/codex. Não edite à mão: edite o códex e rode npm run codex.\n';
+  const js = aviso + `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(${base}, { versao: 3, hash: '${hash}' }));\n`;
+  const jsTextos = aviso + `window.UVP_CODEX_TEXTOS = Object.freeze(${leitura});\n`;
+  return { js, jsTextos, hash, contagem, total: d.entradas.length + d.textos.length };
 }
 
 function main() {
   let r;
   try { r = gerar(); } catch (e) { console.error(e.message); process.exit(1); }
   if (process.argv.includes('--check')) {
-    const atual = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
-    if (atual !== r.js) { console.error('Códex fora de dia: rode npm run codex (node scripts/codex/gerar-codex-json.mjs)'); process.exit(1); }
+    const ler = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '');
+    if (ler(OUT) !== r.js || ler(OUT_TEXTOS) !== r.jsTextos) { console.error('Códex fora de dia: rode npm run codex (node scripts/codex/gerar-codex-json.mjs)'); process.exit(1); }
     console.log(`Códex em dia: ${r.total} entradas, hash ${r.hash}`);
     return;
   }
   fs.writeFileSync(OUT, r.js);
-  console.log(JSON.stringify({ total: r.total, hash: r.hash, bytes: Buffer.byteLength(r.js), colecoes: r.contagem }));
+  fs.mkdirSync(path.dirname(OUT_TEXTOS), { recursive: true });
+  fs.writeFileSync(OUT_TEXTOS, r.jsTextos);
+  console.log(JSON.stringify({ total: r.total, hash: r.hash, bytes: Buffer.byteLength(r.js), bytesTextos: Buffer.byteLength(r.jsTextos), colecoes: r.contagem }));
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main();

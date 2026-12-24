@@ -630,13 +630,13 @@
       '<div class="card p-4 space-y-3 border-slate-700/80 text-xs">' +
         '<div class="flex flex-wrap items-center justify-between gap-3">' +
           '<div>' +
-            '<div class="text-[11px] text-slate-400">Relógio Mundial · Era Única · Idades travadas</div>' +
-            '<h3 class="font-display text-base font-semibold text-amber-200">Simulação Off-Screen e Manchetes</h3>' +
+            '' +
+            '<h3 class="font-display text-base font-semibold text-amber-200">Notícias do mundo</h3>' +
           '</div>' +
           '<div class="flex flex-wrap items-center gap-2">' +
             '<span class="font-mono tabular-nums text-slate-200 px-2 py-1 border border-slate-700 rounded">Dia ' + v.worldSim.day + '</span>' +
-            '<button type="button" id="v6-ws-day1" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100 whitespace-nowrap">Avançar 1 dia</button>' +
-            '<button type="button" id="v6-ws-day3" class="px-3 py-1.5 rounded bg-slate-800 border border-slate-600 text-slate-200 whitespace-nowrap">Avançar 3 dias</button>' +
+            '<button type="button" id="v6-ws-day1" class="gm-only px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100 whitespace-nowrap">Avançar 1 dia</button>' +
+            '<button type="button" id="v6-ws-day3" class="gm-only px-3 py-1.5 rounded bg-slate-800 border border-slate-600 text-slate-200 whitespace-nowrap">Avançar 3 dias</button>' +
           '</div>' +
         '</div>' +
         '<div class="grid md:grid-cols-3 gap-3">' +
@@ -650,22 +650,22 @@
             ).join('') +
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
-            '<div class="font-semibold text-slate-200">Eventos ativos (' + activeEvts.length + ') · Próximos (' + pendingEvts.length + ')</div>' +
+            '<div class="font-semibold text-slate-200">Acontecendo agora (' + activeEvts.length + ')<span class="gm-only"> · Próximos (' + pendingEvts.length + ')</span></div>' +
             (activeEvts.length
               ? activeEvts.slice(0, 4).map(e =>
                   '<div class="text-[11px] text-slate-300">' +
-                    '<strong>' + escHtml(e.id) + '</strong> · ' + escHtml(e.title) +
-                    '<div class="text-slate-400">' + escHtml(e.sea) + ' · ' + (e.offScreen ? 'Fora de tela' : 'No local') + ' · Dia ' + e.firedDay + '</div>' +
+                    '<strong>' + escHtml(e.title) + '</strong>' +
+                    '<div class="text-slate-400">' + escHtml(e.sea) + ' · ' + (e.offScreen ? 'Longe daqui' : 'Aqui perto') + ' · Dia ' + e.firedDay + '</div>' +
                   '</div>'
                 ).join('')
-              : '<div class="text-[11px] text-slate-400">Nenhum evento ativo ainda. Avance o relógio para simular EVT-001..010.</div>') +
+              : '<div class="text-[11px] text-slate-400">Nada grande no mar por enquanto.</div>') +
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
-            '<div class="font-semibold text-slate-200">Economia & Rivais em movimento</div>' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">Porto atual: <strong>' + escHtml(econBrief ? econBrief.name : (state.meta.location || '')) + '</strong> · índice ' + (econBrief ? econBrief.effectiveMult : 1) + '×' + (v.econ.strikeActiveEvt004 ? ' · Aço +25% (EVT-004)' : '') + '</div>' +
+            '<div class="font-semibold text-slate-200">Preços e viajantes</div>' +
+            '<div class="text-[11px] text-slate-300 tabular-nums">Porto atual: <strong>' + escHtml(econBrief ? econBrief.name : (state.meta.location || '')) + '</strong> · preços ' + (econBrief && econBrief.effectiveMult !== 1 ? econBrief.effectiveMult + '×' : 'normais') + (v.econ.strikeActiveEvt004 ? ' · Aço 25% mais caro pela greve' : '') + '</div>' +
             (activeNpcTrips.length
-              ? activeNpcTrips.map(a => '<div class="text-[11px] text-slate-400">' + escHtml(a.id + ' ' + a.name) + ': ' + escHtml(a.locationId) + ' → ' + escHtml(a.destinationId) + ' (' + a.travelDaysLeft + 'd)</div>').join('')
-              : '<div class="text-[11px] text-slate-400">16 agentes acompanhando metas locais nos portos.</div>') +
+              ? activeNpcTrips.map(a => '<div class="text-[11px] text-slate-400">' + escHtml(a.name) + ': de ' + escHtml(a.locationId) + ' para ' + escHtml(a.destinationId) + ', ' + a.travelDaysLeft + (a.travelDaysLeft === 1 ? ' dia' : ' dias') + '</div>').join('')
+              : '<div class="text-[11px] text-slate-400">Nenhum conhecido viajando agora.</div>') +
           '</div>' +
         '</div>' +
       '</div>';
@@ -872,9 +872,15 @@
       const defGear = def.id === 'PLAYER' ? getGearBoost() : null;
       const weaponPower = atkGear ? atkGear.weaponPower : 0;
       const armorMult = defGear ? armorDamageMult(defGear.armor) : 1;
+      // Quem responde ao capitão sempre pesa: o piso vem do rank, varia a cada golpe e cresce com o cansaço dele.
+      const replyDamage = p.reply && def.id === 'PLAYER'
+        ? Math.round((COMBAT_FLOW.replyByRank[actorRankFromScores(atk.scores)] || COMBAT_FLOW.replyByRank.E)
+          * (1 - COMBAT_FLOW.replySwing + 2 * COMBAT_FLOW.replySwing * detRand('revide|' + atk.id + '|' + v.worldSim.day + '|' + v.combat.turnCount))
+          * (1 + v.combat.playerFatigue * COMBAT_FLOW.replyPerFatigue) * (p.retreating ? COMBAT_FLOW.retreatMult : 1) * armorMult)
+        : 0;
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
-        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore));
+        : Math.max(replyDamage, p.retreating ? 1 : 0) || Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore));
 
       // Weapon wear reflects real physical clash (inventor a bordo cuida das armas)
       if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', Math.max(1, Math.round(2 * (crewMods ? crewMods.weaponWearMult : 1))));
@@ -955,6 +961,9 @@
           v.npcs[def.id].lastAction = (p.lethal ? 'Abatido' : 'Derrotado') + ' em combate por ' + atk.id + ' no Dia ' + v.worldSim.day + '.';
           if (!p.lethal) { v.npcs[def.id].status = 'recuperação'; v.npcs[def.id].recoverUntil = v.worldSim.day + 3; }
         }
+        // Gente do dossiê também some da rua por uns dias depois de apanhar.
+        const fallenRec = def.id !== 'PLAYER' && !p.lethal ? findKnownNpc(def.id) : null;
+        if (fallenRec) fallenRec.beatenUntil = v.worldSim.day + COMBAT_FLOW.beatenDays;
         if (p.lethal && def.id !== 'PLAYER' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.executeNpcDeath === 'function') {
           const deathRes = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({
             npcId: def.id,
@@ -969,7 +978,7 @@
       if (defenderDefeated && byPlayer) {
         const ps = ensurePowerSheet();
         const gate = ps && ps.affinityId ? POWER_GATES[stageForXp(ps.mastery[ps.affinityId]).stage + 1] : null;
-        const withPower = powerUse || v.combat.history.slice(0, 6).some(h => h.defenderId === def.id && h.powerSystemId);
+        const withPower = powerUse || v.combat.history.slice(0, 12).some(h => h.defenderId === def.id && h.powerSystemId);
         if (gate && withPower && rankIndex(actorRankFromScores(def.scores)) >= rankIndex(gate.minRank)) noteFeat(ps, 'vitoria', tx);
       }
       // Arco 1: vencer o antagonista local é um marco (a cena decide o que vem depois).
@@ -1031,7 +1040,8 @@
       v.combat.history.unshift(record);
       if (v.combat.history.length > 20) v.combat.history.length = 20;
 
-      if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 18);
+      // O revide faz parte da mesma troca: o ritmo da história conta a troca uma vez só.
+      if (window.UVP_DIRECTOR_ENGINE && !p.reply) window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 18);
       safeLedger('COMBATE-V6', `Turno ${record.turn}: ${atk.id}→${def.id} (${record.technique}) · físico=${physicalDamageApplied} (preservado) · HP alvo=${defVital.hp}/${defVital.maxHp} · fluxo cancelado=${sourceCancelled ? 'sim' : 'não'}.`);
       recordCauseSafe('COMBAT_TURN', `Turno ${record.turn}: ${atk.id}→${def.id} (físico ${physicalDamageApplied}, HP ${defVital.hp}/${defVital.maxHp})`, v.worldSim.day, [atk.id, def.id, tech && tech.id].filter(Boolean), ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_DIRECTOR_ENGINE']);
       if (tx) tx.queueEvent('COMBAT_TURN_RESOLVED', { turn: record.turn, attackerId: atk.id, defenderId: def.id, physicalDamageApplied, totalDamage, defenderHpAfter: defVital.hp, defenderDefeated, defenderKilled, sourceCancelled }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
@@ -1040,10 +1050,109 @@
     });
   }
 
+  /** Golpe de quem enfrenta o capitão, com o poder que ele tem no dossiê. */
+  function foeStrikes(foeId, retreating) {
+    const prof = defenderProfile(foeId);
+    const own = prof ? prof.systems.find(x => x !== 'akuma_no_mi') || prof.systems[0] : null;
+    const sys = Object.keys(LEGACY_SYS_TO_POWER).find(k => own && LEGACY_SYS_TO_POWER[k] === own) || 'SYS-008';
+    return resolveTurn({ attackerId: foeId, defenderId: 'PLAYER', techniqueId: 'TEC-001', attackerSystem: sys, reply: true, retreating: Boolean(retreating) });
+  }
+
+  /**
+   * O capitão cai (COMBAT_FLOW.defeat): perde parte do dinheiro, ganha uma lesão de poucos dias e acorda
+   * com pouca vida. A história não acaba aqui; quem conta as horas é a cena.
+   */
+  function captainFalls(foeId, tx) {
+    const D = COMBAT_FLOW.defeat;
+    const v = ensureState();
+    const vit = v.combat.actorVitals.PLAYER;
+    const purse = Math.max(0, Number(state.meta.berries) || 0);
+    const lost = Math.min(D.berriesLossMax, Math.round(purse * D.berriesLossPct / 100));
+    vit.hp = Math.max(1, Math.round(vit.maxHp * D.wakeHpPct / 100));
+    vit.status = 'ativo';
+    v.combat.opening = null;
+    state.meta.berries = purse - lost;
+    const foe = findKnownNpc(foeId);
+    const foeName = foe ? foe.name : String(foeId);
+    addInjury('Capitão', D.injury.label, { part: D.injury.part, severity: D.injury.severity, days: D.injury.days, cause: 'COMBAT_DEFEAT' });
+    if (foe) npcHistory(foe, v.worldSim.day, 'Derrubou ' + captainDisplayName() + ' numa briga.');
+    safeLedger('DERROTA', foeName + ' derrubou o capitão' + (lost ? ': -' + formatBerries(lost) : '') + '.');
+    recordCauseSafe('CAPTAIN_DEFEATED', foeName + ' derrubou o capitão', v.worldSim.day, ['PLAYER', String(foeId)], ['UVP_COMBAT_RESOLVER']);
+    if (tx) tx.queueEvent('CAPTAIN_DEFEATED', { foeId: String(foeId), berriesLost: lost, hpAfter: vit.hp }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+    return { foeId: String(foeId), foeName, berriesLost: lost, hours: D.hours, hpAfter: vit.hp, maxHp: vit.maxHp };
+  }
+
+  /**
+   * Uma troca de golpes de cena: o capitão bate e, se o outro ficou de pé e com a guarda fechada, leva a
+   * resposta. Tudo numa transação só.
+   * @param {object} input o mesmo de resolveTurn, com o capitão atacando
+   * @returns {{ok: boolean, result?: object, reply?: object|null, fallen?: object|null, msg?: string}}
+   */
+  function exchange(input) {
+    const p = Object.assign({}, input, { attackerId: 'PLAYER' });
+    return runTx('Troca de golpes', ['UVP_COMBAT_RESOLVER'], (tx) => {
+      getActorVitals('PLAYER');
+      const hit = resolveTurn(p);
+      if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
+      const r = hit.result;
+      if (r.defenderDefeated || r.openedGuard) return { ok: true, result: r, reply: null, fallen: null };
+      const back = foeStrikes(r.defenderId, false);
+      const reply = back && back.ok ? back.result : null;
+      return { ok: true, result: r, reply, fallen: reply && reply.defenderDefeated ? captainFalls(r.defenderId, tx) : null };
+    });
+  }
+
+  /** O capitão não bate: ou recua (o outro acerta mal, de longe) ou perde a vez tentando outra coisa. */
+  function takeBlow(foeId, retreating) {
+    const blocked = playerGate(retreating ? 'combat_retreat' : 'combat_turn');
+    if (blocked) return blocked;
+    return runTx(retreating ? 'Recuo do capitão' : 'Vez perdida na luta', ['UVP_COMBAT_RESOLVER'], (tx) => {
+      const v = ensureState();
+      const id = String(foeId || '').toUpperCase();
+      const open = v.combat.opening && v.combat.opening.targetId === id;
+      v.combat.opening = null;
+      getActorVitals('PLAYER');
+      // Guarda aberta deixa sair sem levar nada.
+      const back = open ? null : foeStrikes(id, retreating);
+      const reply = back && back.ok ? back.result : null;
+      return { ok: true, result: null, reply, foe: getActorVitals(id), fallen: reply && reply.defenderDefeated ? captainFalls(id, tx) : null };
+    });
+  }
+
+  /**
+   * Quem o capitão pode encarar numa briga de rua: gente que luta, viva e de pé, que não é candidata ao
+   * bando, amiga nem do bando rival (esse tem os próprios atos).
+   */
+  function canFace(actorId) {
+    const rec = findKnownNpc(actorId);
+    if (npcIsDead(actorId) || isBeaten(actorId)) return false;
+    // Gente das obras tem história própria: só vira inimigo pelos marcos dela, nunca numa briga de rua.
+    const bank = npcBankById(actorId);
+    if ((rec && rec.origin === 'Canônico') || (bank && bank.origin === 'Canônico')) return false;
+    const id = String(actorId || '').toUpperCase();
+    if (id === 'PLAYER' || window.UVP_CREW_ENGINE.isCrewMember(id) || (rec && window.UVP_CREW_ENGINE.isCrewMember(rec.name))) return false;
+    if ((state.recruitCandidates || []).some(c => c && (String(c.id).toUpperCase() === id || (rec && c.name === rec.name)))) return false;
+    const rc = state.rivalCrew;
+    if (rc && String(rc.captainNpcId).toUpperCase() === id && rc.estado !== 'inimiga') return false;
+    return !rec || (rec.kind !== 'civil' && rec.ageGroup !== 'crianca' && !(Number(rec.relationScore) > 0));
+  }
+
+  /** Caiu numa luta e ainda não voltou à rua. */
+  function isBeaten(actorId) {
+    const v = ensureState();
+    const id = String(actorId || '').toUpperCase();
+    const vit = v && v.combat.actorVitals ? v.combat.actorVitals[id] : null;
+    const brain = v && v.npcs ? v.npcs[id] : null;
+    const rec = findKnownNpc(id);
+    return Boolean((vit && (vit.status === 'derrotado' || vit.hp <= 0)) || (brain && brain.status === 'recuperação') || (rec && Number(rec.beatenUntil) > Number(state.worldDay)));
+  }
+
   function restPlayer() {
     const v = ensureState();
     if (!v) return;
     runTx('Descanso do capitão', ['UVP_COMBAT_RESOLVER', 'UVP_DIRECTOR_ENGINE'], (tx) => {
+      const vit = v.combat.actorVitals && v.combat.actorVitals.PLAYER;
+      if (vit && vit.status !== 'morto') vit.hp = clamp(vit.hp + Math.round(vit.maxHp * COMBAT_FLOW.restHpPct / 100), 0, vit.maxHp);
       v.combat.playerFatigue = clamp(v.combat.playerFatigue - 30, 0, 100);
       v.combat.playerStamina = clamp(v.combat.playerStamina + 30, 0, 100);
       v.combat.playerMental = clamp(v.combat.playerMental + 25, 0, 100);
@@ -1071,6 +1180,10 @@
     getActorAxes,
     getActorVitals,
     resolveTurn,
+    exchange,
+    takeBlow,
+    canFace,
+    isBeaten,
     restPlayer,
     takeRest,
     getHistory: () => { const v = ensureState(); return v ? v.combat.history.slice() : []; }
@@ -1613,7 +1726,7 @@
       const bad = quotes.find(q => !q.ok);
       if (bad) return bad;
       const buy = quotes.filter(q => q.units > 0);
-      if (!buy.length) return { ok: false, msg: quotes.every(q => q.stock === 0) ? 'O porto está sem estoque.' : 'O navio já está cheio.' };
+      if (!buy.length) return { ok: false, msg: quotes.every(q => q.stock === 0) ? 'O porto está sem estoque.' : 'Não cabe mais nada na despensa.' };
       const cost = buy.reduce((a, q) => a + q.cost, 0);
       if ((Number(state.meta.berries) || 0) < cost) return { ok: false, msg: 'Berries insuficientes (' + cost.toLocaleString('pt-BR') + ' B$).', cost };
       buy.forEach(applyProvision);
@@ -1682,7 +1795,7 @@
       const val = Math.max(10000, Number(cargoValueBerries || 100000));
       const ratePct = econ.insuranceRatePct; // strictly 2%..6%
       const premium = Math.round(val * (ratePct / 100));
-      if ((state.meta.berries || 0) < premium) return { ok: false, msg: 'Saldo insuficiente para prêmio ORG-001 (' + premium.toLocaleString('pt-BR') + ' B$).' };
+      if ((state.meta.berries || 0) < premium) return { ok: false, msg: 'Falta dinheiro para o seguro (' + premium.toLocaleString('pt-BR') + ' B$).' };
       state.meta.berries -= premium;
       const policy = {
         id: 'SEG-' + (v.econ.insurancePolicies.length + 1),
@@ -1742,9 +1855,9 @@
       const detected = isFake && (useExpert !== false || detRand('fake|' + v.worldSim.day) > 0.35);
       const msg = isFake
         ? (detected
-            ? 'Falsificação detectada! ITEM-015 ("Fruta Pintada") — lacre incompatível vinculado à rede ORG-003.'
-            : 'Exame inconclusivo sem perito; recomenda-se nova checagem em ORG-001 (LOC-002).')
-        : 'Item ' + key + ' autenticado sem vestígios da rede ORG-003.';
+            ? 'Fruta pintada: o lacre não bate, e a cera é de contrabandista.'
+            : 'Sem um perito, não dá para ter certeza. Num porto maior, alguém saberia dizer.')
+        : 'O lacre confere. Nada de falso aqui.';
       const rec = { day: v.worldSim.day, itemId: key, isFake, detected, msg };
       v.econ.counterfeitChecks.unshift(rec);
       if (detected && window.UVP_MYSTERY_ENGINE) {
@@ -1962,6 +2075,53 @@
     return list;
   }
 
+  /** Preço de um lugar no barco dos outros. Sem dinheiro para pagar, o capitão trabalha no convés. */
+  function passageFor(days) {
+    const price = Math.round(days) * SHIP_RULES.passagePerDay;
+    return { price, work: (Number(state.meta.berries) || 0) < price };
+  }
+
+  /** Entrega um navio a quem não tem (dentro da transação de quem chama). Devolve o nome, ou null. */
+  function gainShip(how, hull, tx) {
+    if (hasOwnShip()) return null;
+    const v = ensureState();
+    const name = SHIP_RULES.names[Math.floor(detRand('navio|' + (state.meta.campaignSeed || state.meta.captainName || '')) * SHIP_RULES.names.length)];
+    state.meta.shipName = name;
+    v.craft.wear.hull = hull;
+    safeLedger('NAVIO', 'O bando tem navio: ' + name + ' (' + how + ', casco ' + hull + '%).');
+    recordCauseSafe('SHIP_GAINED', name + ': ' + how, v.worldSim.day, [state.islandCode || ''], ['UVP_VOYAGE_ENGINE']);
+    if (tx) tx.queueEvent('SHIP_GAINED', { name, how, hull }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+    return name;
+  }
+
+  /** Compra um barco usado no porto. */
+  function buyBoat() {
+    const blocked = playerGate('buy_boat');
+    if (blocked) return blocked;
+    if (hasOwnShip()) return { ok: false, code: 'HAS_SHIP', msg: 'O bando já tem navio: ' + shipDisplayName() + '.' };
+    if ((Number(state.meta.berries) || 0) < SHIP_RULES.boatPrice) {
+      return { ok: false, code: 'COST-BERRIES', msg: 'O barco mais barato do porto sai por ' + formatBerries(SHIP_RULES.boatPrice) + ', e a bolsa tem ' + formatBerries(Number(state.meta.berries) || 0) + '.' };
+    }
+    return runTx('Compra de barco', ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      state.meta.berries -= SHIP_RULES.boatPrice;
+      const name = gainShip('comprado no porto', SHIP_RULES.boughtHull, tx);
+      if (!tx) safeSave();
+      return { ok: true, name, cost: SHIP_RULES.boatPrice, prose: 'O vendedor jura que o ' + name + ' boia. Boia mesmo, um pouco torto para a esquerda.', note: 'Navio: ' + name + ' (-' + formatBerries(SHIP_RULES.boatPrice) + ', casco ' + SHIP_RULES.boughtHull + '%).' };
+    });
+  }
+
+  /** Save de antes desta regra: quem já navegou ou já fechou o arco 1 tinha navio, só faltava o nome. */
+  function grantOldSaveShip() {
+    const v = ensureState();
+    if (!v || !state.started || hasOwnShip()) return false;
+    // Viagem gravada sem passage é de antes da regra: agora toda viagem diz se foi de carona (objeto) ou não (null).
+    const sailed = [v.voyage.active].concat(v.voyage.completed).some(t => t && t.passage === undefined);
+    const arc = v.arc1 && v.arc1.milestones;
+    if (!sailed && !(arc && (arc.gancho || arc.tesouro))) return false;
+    state.meta.shipName = SHIP_RULES.names[Math.floor(detRand('navio|' + (state.meta.campaignSeed || state.meta.captainName || '')) * SHIP_RULES.names.length)];
+    return true;
+  }
+
   /**
    * Plano de viagem entre duas ilhas do atlas (dias e riscos por região, VOYAGE_TUNING),
    * ajustado pelas funções a bordo (CREW_CLASSES).
@@ -2013,6 +2173,8 @@
       weatherRiskPct: Math.round(leg.weatherRiskPct * (cm ? cm.weatherRiskMult : 1)),
       ambushRiskPct: Math.round(leg.ambushRiskPct * (cm ? cm.ambushRiskMult : 1)),
       crewEffects: cm ? cm.activeClasses.map(a => a.label) : [],
+      block: voyageBlockFor(leg, hasOwnShip()),
+      passage: hasOwnShip() ? null : passageFor(days),
       suggestedInsurancePct: econ ? econ.insuranceRatePct : 3
     };
   }
@@ -2041,7 +2203,7 @@
     const here = atlasIsland(state.islandCode);
     const asked = fromRef ? atlasIsland(fromRef) : here;
     if (!asked || !here || asked.code !== here.code) {
-      return { ok: false, code: 'NOT_HERE', msg: 'O navio está em ' + (here ? here.name : 'lugar desconhecido') + '; a viagem parte daqui.' };
+      return { ok: false, code: 'NOT_HERE', msg: 'O capitão está em ' + (here ? here.name : 'lugar desconhecido') + '; a viagem parte daqui.' };
     }
     // Frente extrema fecha o porto de saída enquanto durar (o mundo decide o tempo, Pacote V).
     const wOut = weatherIn(regionOfPlace(here));
@@ -2055,6 +2217,8 @@
       }
       const plan = planVoyage(fromRef, toRef);
       if (!plan.ok) return plan;
+      if (plan.block) return { ok: false, code: plan.block.code, msg: plan.block.msg };
+      if (plan.passage && !plan.passage.work) state.meta.berries -= plan.passage.price;
       // O seguro é pago no porto, antes de soltar as amarras.
       if (withInsurance) {
         const insRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001(plan.fromLocId, 120000);
@@ -2071,15 +2235,17 @@
         path: plan.path,
         totalDays: plan.days,
         daysRemaining: plan.days,
-        waterPerDay: Math.max(3, Math.round(plan.waterNeeded / plan.days)),
-        foodPerDay: Math.max(3, Math.round(plan.foodNeeded / plan.days)),
+        // Passageiro come a comida do barco que o leva.
+        waterPerDay: plan.passage ? 0 : Math.max(3, Math.round(plan.waterNeeded / plan.days)),
+        foodPerDay: plan.passage ? 0 : Math.max(3, Math.round(plan.foodNeeded / plan.days)),
+        passage: plan.passage,
         weatherRiskPct: plan.weatherRiskPct,
         ambushRiskPct: plan.ambushRiskPct,
         insured: Boolean(withInsurance),
         incidents: [],
         startedDay: v.worldSim.day
       };
-      safeLedger('VIAGEM-V6', `Partida: ${plan.fromName} → ${plan.toName} (${plan.days} dias · risco clima ${plan.weatherRiskPct}%).`);
+      safeLedger('VIAGEM-V6', `Partida: ${plan.fromName} → ${plan.toName} (${plan.days} dias · risco clima ${plan.weatherRiskPct}%${plan.passage ? (plan.passage.work ? ' · passagem paga com trabalho no convés' : ' · passagem ' + formatBerries(plan.passage.price)) : ''}).`);
       recordCauseSafe('VOYAGE_DEPARTED', `Partida ${plan.fromName} → ${plan.toName}`, v.worldSim.day, [plan.fromLocId, plan.toLocId], ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE']);
       if (tx) tx.queueEvent('VOYAGE_DEPARTED', { fromLocId: plan.fromLocId, toLocId: plan.toLocId, fromCode: plan.fromCode, toCode: plan.toCode, days: plan.days }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
       else safeSave();
@@ -2100,25 +2266,27 @@
       // Tempo do dia no trecho em que o navio está (frente da região; Navegador e Vigia aliviam).
       const region = voyageRegionNow(vg);
       const wx = weatherSeaEffect(weatherFrontAt(region, v.worldSim.day, livingSeed()).kind, cm);
-      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)) + wx.fatigue, 0, 100);
+      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)) + wx.fatigue + (vg.passage && vg.passage.work ? SHIP_RULES.workFatigue : 0), 0, 100);
       if (wx.water && state.survivalState) state.survivalState.water = clamp(state.survivalState.water + wx.water, 0, 100);
-      if (wx.spoil && state.meta) state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - wx.spoil, 0, 100);
+      if (wx.spoil && state.meta && !vg.passage) state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - wx.spoil, 0, 100);
       const wearOf = (n) => Math.max(1, Math.round(n * (cm ? cm.incidentWearMult : 1)));
 
       const incidents = [];
-      if (wx.hullWear > 0) {
+      // No barco dos outros, casco e velame são problema do dono.
+      if (vg.passage && (wx.hullWear > 0 || wx.riggingWear > 0)) incidents.push(wx.label);
+      if (wx.hullWear > 0 && !vg.passage) {
         window.UVP_CRAFT_ENGINE.applyWear('hull', wearOf(wx.hullWear));
         incidents.push(wx.label + ' (-' + wearOf(wx.hullWear) + '% casco)');
       }
-      if (wx.riggingWear > 0) {
+      if (wx.riggingWear > 0 && !vg.passage) {
         window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(wx.riggingWear));
         incidents.push(wx.label + ' (-' + wearOf(wx.riggingWear) + '% velame)');
       }
       // Emboscada: risco da rota mais o que a frente esconde (nevoeiro), com o Vigia de olho.
       const aRoll = Math.floor(detRand('va|' + vg.toLocId + '|' + v.worldSim.day) * 100);
       if (aRoll < Math.round(vg.ambushRiskPct + wx.ambushAdd)) {
-        incidents.push('Tentativa de emboscada (-' + wearOf(3) + '% velame)');
-        window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
+        incidents.push('Tentativa de emboscada' + (vg.passage ? '' : ' (-' + wearOf(3) + '% velame)'));
+        if (!vg.passage) window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
       }
       const incident = incidents.join(' · ');
       if (incident) vg.incidents.push({ day: v.worldSim.day, text: incident, weather: wx.kind, region });
@@ -2155,7 +2323,8 @@
 
   /**
    * Destinos sugeridos para o seletor de viagem: as ilhas vizinhas no mesmo mar, as ilhas de marco
-   * e as já visitadas, sem a ilha atual nem as destruídas, em ordem de dias de viagem.
+   * e as já visitadas, sem a ilha atual, as destruídas nem as que o capitão não alcança hoje
+   * (voyageBlockFor), em ordem de dias de viagem.
    * @param {number} [nearCount] quantas vizinhas do mesmo mar entram (padrão 8)
    * @returns {{code:string, name:string, sea:string, days:number, landmark:boolean, visited:boolean}[]}
    */
@@ -2172,7 +2341,7 @@
       if (isl.code === here.code || pool.has(isl.code)) return;
       if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(isl)) return;
       const leg = voyageLegBetween(here, isl);
-      if (!leg.ok) return;
+      if (!leg.ok || voyageBlockFor(leg, hasOwnShip())) return;
       pool.set(isl.code, { code: isl.code, name: isl.name, sea: isl.sea, region: isl.region, days: leg.days, landmark: Boolean(isl.locId), visited: visited.has(isl.code) });
     });
     return Array.from(pool.values()).sort((a, b) => a.days - b.days || a.name.localeCompare(b.name));
@@ -2185,6 +2354,8 @@
     planVoyage,
     startVoyage,
     advanceVoyageDay,
+    buyBoat,
+    grantOldSaveShip,
     getState: () => { const v = ensureState(); return v ? v.voyage : null; }
   });
 
@@ -2296,27 +2467,29 @@
       '<div class="card p-4 mt-4 border-slate-700/80 space-y-3 text-xs">' +
         '<div class="flex flex-wrap items-center justify-between gap-2">' +
           '<div>' +
-            '<div class="text-[11px] text-slate-400">Economia Portuária · ORG-001 · ORG-003 · Logística de Rotas</div>' +
+            '' +
             '<h3 class="font-display text-sm font-semibold text-amber-200">Porto ' + escHtml(econ.name) + '</h3>' +
           '</div>' +
-          '<div class="font-mono tabular-nums text-[11px] text-slate-300">' + escHtml(econ.sea) + ' · ' + econ.effectiveMult + '× · Seguro ORG-001 ' + econ.insuranceRatePct + '% · Imposto ' + econ.tariffPct + '%</div>' +
+          '<div class="font-mono tabular-nums text-[11px] text-slate-300">' + escHtml(econ.sea) + ' · ' + 'preços ' + econ.effectiveMult + '× · Seguro ' + econ.insuranceRatePct + '% · Imposto ' + econ.tariffPct + '%</div>' +
         '</div>' +
         '<div class="grid md:grid-cols-2 gap-3">' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
-            '<div class="font-semibold text-slate-200">Estoque, Aduana e Falsificação (ITEM-015)</div>' +
+            '<div class="font-semibold text-slate-200">Estoque e alfândega</div>' +
             '<div class="text-[11px] text-slate-300 tabular-nums">Água ' + econ.stocks.water + ' · Rações ' + econ.stocks.rations + ' · Aço ' + econ.stocks.steel + ' · Pólvora ' + econ.stocks.powder + ' · Resina ' + econ.stocks.resin + '</div>' +
-            '<div class="text-[11px] text-slate-400">Risco inspeção naval: ' + econ.inspectionRiskPct + '% · Presença ORG-003: ' + econ.org003Presence + '% · Calor: ' + v.econ.contrabandHeat + '%</div>' +
+            '<div class="text-[11px] text-slate-400">Chance de inspeção: ' + econ.inspectionRiskPct + '% · Contrabandistas no cais: ' + econ.org003Presence + '% · Suspeita sobre o bando: ' + v.econ.contrabandHeat + '%</div>' +
             '<div class="flex flex-wrap gap-1.5">' +
-              '<button type="button" id="v6-econ-ins" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Seguro ORG-001 (' + econ.insuranceRatePct + '%)</button>' +
+              '<button type="button" id="v6-econ-ins" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Fazer seguro da carga (' + econ.insuranceRatePct + '%)</button>' +
               '<button type="button" id="v6-econ-insp" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Passar inspeção</button>' +
-              '<button type="button" id="v6-econ-fake" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Autenticar ITEM-015</button>' +
+              '<button type="button" id="v6-econ-fake" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Conferir o lacre de uma fruta à venda</button>' +
             '</div>' +
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
-            '<div class="font-semibold text-slate-200">Planejamento e Viagem Real</div>' +
+            '<div class="font-semibold text-slate-200">Viagem</div>' +
             (activeV
               ? '<div class="text-[11px] text-emerald-200">Em viagem: ' + escHtml((activeV.fromName || activeV.fromLocId) + ' → ' + (activeV.toName || activeV.toLocId)) + ' (' + Math.ceil(activeV.daysRemaining) + 'd restantes · ' + escHtml(weatherHere().label) + ' · fadiga ' + v.voyage.crewFatigue + '%)</div>' +
                 '<button type="button" id="v6-voy-step" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Avançar 1 dia de viagem</button>'
+              : !hasOwnShip()
+              ? '<div class="text-[11px] text-slate-400">Sem navio, o bando viaja de passagem. O cais oferece as saídas na aba Jogar.</div>'
               : '<div class="flex flex-wrap items-center gap-2">' +
                   '<select id="v6-voy-dest" aria-label="Destino da viagem" class="bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-200">' + routeOpts + '</select>' +
                   '<button type="button" id="v6-voy-start" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Iniciar viagem</button>' +
@@ -2331,7 +2504,7 @@
     const bFake = host.querySelector('#v6-econ-fake');
     const bStart = host.querySelector('#v6-voy-start');
     const bStep = host.querySelector('#v6-voy-step');
-    if (bIns) bIns.onclick = () => { const r = buyInsuranceOrg001(econ.locId, 120000); safeToast(r.ok ? ('Seguro ' + r.policy.id + ' ativo (' + r.policy.ratePct + '%).') : r.msg, r.ok ? 'ok' : 'err'); renderLocalV6Panel(container); };
+    if (bIns) bIns.onclick = () => { const r = buyInsuranceOrg001(econ.locId, 120000); safeToast(r.ok ? ('Carga segurada a ' + r.policy.ratePct + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderLocalV6Panel(container); };
     if (bInsp) bInsp.onclick = () => { const r = runNavalInspection(econ.locId, true); safeToast(r.ok ? 'Inspeção: ' + (r.result.caught ? 'multa aplicada.' : 'carga liberada.') : r.msg, r.ok && !r.result.caught ? 'ok' : 'err'); renderLocalV6Panel(container); };
     if (bFake) bFake.onclick = () => { const r = inspectItemForCounterfeit('ITEM-015', true); safeToast(r.ok ? r.result.msg : r.msg, r.ok && r.result.detected ? 'ok' : 'info'); renderLocalV6Panel(container); };
     if (bStart) bStart.onclick = () => {
@@ -3508,7 +3681,15 @@
 
   function crewClassText(m) {
     const c = memberClass(m);
-    return c ? (c.classLabel + (c.subclass ? '/' + c.subclass : '')) : '';
+    if (!c) return '';
+    const known = m.gender ? null : findKnownNpc(m.id) || findKnownNpc(m.name);
+    return classWordFor(c.classLabel + (c.subclass ? '/' + c.subclass : ''), m.gender || (known && known.gender));
+  }
+
+  /** A pessoa já é do bando? Vale pelo id ou pelo nome, porque o save antigo guarda só um deles. */
+  function isCrewMember(idOrName) {
+    const key = String(idOrName || '').trim().toUpperCase();
+    return Boolean(key) && (state.crew || []).some(m => m && (String(m.id).toUpperCase() === key || String(m.name).toUpperCase() === key));
   }
 
   function memberWeight(m) {
@@ -3638,6 +3819,7 @@
       const member = {
         id: rc.id, name: rc.name, role: rc.role, classId: cls.classId, subclass: cls.subclass || '',
         affinityId: rc.affinityId || (lore ? lore.affinityId : null), age, lockedAge: age, combatant: Boolean(rc.combatant),
+        gender: rc.gender || (findKnownNpc(rc.id) || {}).gender || 'x',
         voiceActor: rc.voiceActor, timbre: rc.timbre, culture: rc.culture || '', popInspiration: rc.popInspiration || '',
         joinedDay: (state.worldDay || 1), stamina: 100
       };
@@ -3769,7 +3951,7 @@
       names.ferido = inj.target === 'Capitão' ? ((state.meta && state.meta.captainName) || 'quem comanda') : inj.target;
       got.push('ferimento de ' + names.ferido + ' sara um dia antes');
     }
-    if (g.watch) { crewLifeState().watchUntilScene = ctx.scene + 1; got.push('a ronda perde a pista do navio até a próxima cena'); }
+    if (g.watch) { crewLifeState().watchUntilScene = ctx.scene + 1; got.push('a ronda perde a pista do bando até a próxima cena'); }
     if (g.training) {
       const cl = crewLifeState();
       const key = String(member.id);
@@ -3794,7 +3976,7 @@
       got.push(heard && heard.ok ? 'um nome novo no dossiê: ' + heard.npc.name : 'nenhum nome novo');
     }
     if (g.rep) {
-      noteIslandStanding(state.islandCode, g.rep, member.name + (act.id === 'dar_comida' ? ' repartiu comida do navio no cais.' : ' ajudou moradores perto do cais.'));
+      noteIslandStanding(state.islandCode, g.rep, member.name + (act.id === 'dar_comida' ? ' repartiu a comida do bando no cais.' : ' ajudou moradores perto do cais.'));
       got.push('a ilha vê o bando com olhos melhores');
     }
     if (g.berries) {
@@ -3843,7 +4025,7 @@
           continue;
         }
         const ctx = {
-          scene, hull: Number(state.meta.hull) || 0, supplies: Number(state.meta.supplies) || 0, berries: Number(state.meta.berries) || 0,
+          scene, hasShip: hasOwnShip(), hull: Number(state.meta.hull) || 0, supplies: Number(state.meta.supplies) || 0, berries: Number(state.meta.berries) || 0,
           morale: state.crewMorale ? Number(state.crewMorale.morale) || 0 : 100, fatigue: state.crewMorale ? Number(state.crewMorale.fatigue) || 0 : 0,
           heat: region ? presenceIn(region).reduce((s, p) => s + p.heat, 0) : 0,
           tip: getScaledPrice(T.tipBerries), bet: getScaledPrice(T.betBerries),
@@ -3861,7 +4043,10 @@
         if (act.defies) touchCrewRelation(capName, m.name, { tension: T.tensionPerDefiance, note: temperament.disagree });
         const fill = (t) => t.replace('{ferido}', out.names.ferido).replace('{peca}', out.names.peca);
         const cost = (spent ? [spent + '% de estamina'] : []).concat(out.paid, act.defies ? ['mais tensão com o capitão'] : []);
-        const rec = Object.assign(base, { actId: act.id, mark: act.mark, defies: act.defies, action: fill(act.action[Math.floor(rnd() * act.action.length)]), why: act.why, result: out.got.join('; ') || (act.id === 'reclamar' ? 'o convés inteiro ouviu' : 'nada ganho'), cost: cost.join(', ') });
+        const place = placeNow();
+        const ways = act.action.filter(x => placeFits(x, place));
+        const said = ways.length ? ways : act.action;
+        const rec = Object.assign(base, { actId: act.id, mark: act.mark, defies: act.defies, action: fill(said[Math.floor(rnd() * said.length)]), why: act.why, result: out.got.join('; ') || (act.id === 'reclamar' ? 'o bando inteiro ouviu' : 'nada ganho'), cost: cost.join(', ') });
         made.push(rec);
         if (!Array.isArray(m.historyLog)) m.historyLog = [];
         m.historyLog.unshift({ day: rec.day, text: 'Por conta própria: ' + rec.action });
@@ -3886,7 +4071,8 @@
     const b = others[Math.floor(rnd() * others.length)];
     const rel = crewRelationOf(a.name, b.name);
     const morale = state.crewMorale ? Number(state.crewMorale.morale) || 0 : 100;
-    const pool = CREW_LIFE_SCENES.filter(s => rel.affinity >= (s.minAffinity || 0) && morale <= (s.maxMorale || 100));
+    const place = placeNow();
+    const pool = CREW_LIFE_SCENES.map(s => Object.assign({}, s, { text: s.text.filter(x => placeFits(x, place)) })).filter(s => s.text.length && rel.affinity >= (s.minAffinity || 0) && morale <= (s.maxMorale || 100));
     const pick = pool[Math.floor(rnd() * pool.length)];
     const text = pick.text[Math.floor(rnd() * pick.text.length)].split('{a}').join(a.name).split('{b}').join(b.name);
     touchCrewRelation(a.name, b.name, { affinity: pick.affinity, tension: pick.tension, note: text });
@@ -3914,6 +4100,7 @@
     classifyRole,
     memberClass,
     crewClassText,
+    isCrewMember,
     getCrewModifiers,
     crewRoster,
     canJoin,
@@ -4855,10 +5042,10 @@
     // Quem tem cargo público é visto pela farda, não pelo jeito de lutar.
     if (n.office) return String(n.role || '').replace(/^./, c => c.toLowerCase());
     if (n.kind === 'civil') return String(n.profession || '').toLowerCase();
-    const job = String(n.subclass || n.crewClass || '').toLowerCase();
+    const job = classWordFor(n.subclass || n.crewClass, n.gender).toLowerCase();
     // A prosa fala da tradição da ilha, nunca do nome da obra de origem entre parênteses.
-    const culture = String(n.culture || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
-    return job + (culture && culture !== 'Sem tradição' ? ' de ' + culture : '');
+    const from = traditionPhrase(n.culture);
+    return job + (from ? ' ' + from : '');
   }
 
   /** Pessoas na cena como "Nome (descrição)" para o pedido de narração (sem rank nem números). */
@@ -5297,7 +5484,7 @@
     if (weatherHere().region && portClosedIn(weatherHere().region)) return null;
     const plan = planVoyage(null, m.code);
     const untilDay = m.day + STRAW_HAT_SCENE.daysAfter;
-    if (!plan.ok || livingDay() + plan.days > untilDay) return null;
+    if (!plan.ok || plan.block || livingDay() + plan.days > untilDay) return null;
     return { n: m.n, title: m.title, code: m.code, name: atlasIsland(m.code).name, region: m.region, untilDay, days: plan.days, invited: ally };
   }
 
@@ -5630,6 +5817,7 @@
     if (!a || !a.antagonist || a.milestones.antagonista) return;
     if (String(defenderId || '').toUpperCase() !== String(a.antagonist.npcId).toUpperCase()) return;
     arc1AntagonistFalls(a, lethal ? 'abatido' : 'derrotado', tx);
+    if (!lethal) arc1AntagonistLeaves(a, 'Perdeu a briga e o cais, e foi embora de bote.');
     arc1Journal(a.antagonist.name + ' caiu. O porto respira, e o que ele guardava ficou sem dono.');
   }
 
@@ -5871,9 +6059,12 @@
         data = { kind: 'item', ref: item.id, text: item.name };
         arc1Journal('No cofre de ' + owner + ', ' + item.name + '. A peça parece feita para a mão do capitão.');
       }
+      // O barco de quem mandava no cais fica sem dono, e o capitão não.
+      const ship = gainShip('era de ' + owner, SHIP_RULES.bossHull, tx);
+      if (ship) arc1Journal('O barco amarrado atrás do armazém também não tem mais dono. Na popa, alguém pinta um nome: ' + ship + '.');
       arc1Mark(a, 'tesouro', data, tx);
       arc1CloseIfDone(a, tx);
-      return Object.assign({ ok: true }, data);
+      return Object.assign({ ok: true, ship }, data);
     });
   }
 
@@ -8385,7 +8576,7 @@
       met = meetNpc(bank.id, at);
     } else {
       const side = CONSPIRATOR_DATA.sides.find(x => x.id === path.side) || pickOne(CONSPIRATOR_DATA.sides, rnd);
-      const profile = rollProceduralNpc(rnd, { place: 'Grand Line', forceKind: 'combatente', classId: pickOne(side.classes, rnd), rankMin: 'A', rankMax: 'S' });
+      const profile = rollProceduralNpc(rnd, { place: 'Grand Line', forceKind: 'combatente', classId: pickOne(side.classes, rnd), rankMin: 'A', rankMax: 'S', avoidName: state.meta.captainName });
       ladder = side.ladder.map(r => arcsFeminine(r, profile.gender));
       met = meetNpc(profile, Object.assign({ id: 'PROC-NPC-ARCO-' + (n + 1) }, at));
     }
@@ -9443,7 +9634,7 @@
       const code = culturePlace(m);
       if (!code || code === state.islandCode) continue;
       const plan = planVoyage(null, code);
-      if (plan.ok && day + plan.days < m.day) return { key: m.key, culture: m.culture, code, name: atlasIsland(code).name, region: m.region, days: plan.days, friend };
+      if (plan.ok && !plan.block && day + plan.days < m.day) return { key: m.key, culture: m.culture, code, name: atlasIsland(code).name, region: m.region, days: plan.days, friend };
     }
     return null;
   }

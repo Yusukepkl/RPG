@@ -33,6 +33,8 @@ const codexMd = mdFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
 function boot() {
   const r = bootGameInIsolatedVm(html);
   assert.deepEqual(r.runtimeErrors, [], 'boot sem erros');
+  // No navegador, a leitura chega sob demanda (UVP_CODEX_UNICO.carregar); aqui ela é posta à mão.
+  vm.runInContext(fs.readFileSync(path.join(ROOT, 'public/js/codex/textos.js'), 'utf8'), r.sandbox);
   return r.sandbox;
 }
 const sb = boot();
@@ -138,7 +140,7 @@ await t('CU-07 a tela do códex desenha a categoria Códex Único', () => {
   assert.ok(cats.includes('unico'));
   vm.runInContext(`UVP_CODEX_HUB.ui.cat = 'unico'; UVP_CODEX_HUB.ui.unicoCat = 'personagens'; renderCodex()`, sb);
   const htmlCodex = String(vm.runInContext(`(function c(el){ if(!el) return ''; let s = el.innerHTML || ''; if (Array.isArray(el.children)) for (const ch of el.children) s += c(ch); return s; })(document.getElementById('tab-codex'))`, sb));
-  assert.match(htmlCodex, /Códex Único/);
+  assert.match(htmlCodex, /Enciclopédia/);
   assert.match(htmlCodex, /resultado\(s\)/);
 });
 

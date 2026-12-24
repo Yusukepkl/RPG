@@ -318,6 +318,7 @@ test('8. Viagem V6 chega pelo local único (state.islandCode) e bloqueia ilhas d
 test('9. Casco do navio sincroniza nas 4 representações + prontidão naval', () => {
   const s = vm.runInContext('state', sb);
   s.meta.berries = 200000;
+  s.meta.shipName = 'Maré Alta'; // conserto pede navio próprio
   sb.window.UVP_CRAFT_ENGINE.applyWear('hull', 26);
   const worn = s.enginesV6.craft.wear.hull;
   assert.equal(s.meta.hull, worn);

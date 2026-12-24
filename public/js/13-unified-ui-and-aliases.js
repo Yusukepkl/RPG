@@ -13,12 +13,12 @@
   // ---------------------------------------------------------------------------
   const PILLAR_ROUTES = Object.freeze({
     jogar: { pillar: 'jogar', label: 'Jogar', defaultTab: 'jogar', tabs: ['jogar', 'local'] },
-    campanha: { pillar: 'campanha', label: 'Campanha', defaultTab: 'missoes', tabs: ['missoes'] },
+    campanha: { pillar: 'campanha', label: 'Missões', defaultTab: 'missoes', tabs: ['missoes'] },
     mundo: { pillar: 'mundo', label: 'Mundo', defaultTab: 'mundo', tabs: ['mundo'] },
-    tripulacao: { pillar: 'tripulacao', label: 'Tripulação', defaultTab: 'tripulacao', tabs: ['tripulacao'] },
+    tripulacao: { pillar: 'tripulacao', label: 'Bando', defaultTab: 'tripulacao', tabs: ['tripulacao'] },
     poderes: { pillar: 'poderes', label: 'Poderes', defaultTab: 'poderes', tabs: ['poderes'] },
-    enciclopedia: { pillar: 'enciclopedia', label: 'Enciclopédia', defaultTab: 'codex', tabs: ['codex', 'dossie', 'banco', 'mecanicas'] },
-    mesa: { pillar: 'mesa', label: 'Mesa Mestre', defaultTab: 'mesa', tabs: ['mesa'] }
+    enciclopedia: { pillar: 'enciclopedia', label: 'Códex', defaultTab: 'codex', tabs: ['codex', 'dossie', 'banco', 'mecanicas'] },
+    mesa: { pillar: 'mesa', label: 'Mesa', defaultTab: 'mesa', tabs: ['mesa'] }
   });
 
   const LEGACY_TAB_ALIASES = Object.freeze({
@@ -190,7 +190,7 @@
       const mysList = window.UVP_MYSTERY_ENGINE ? window.UVP_MYSTERY_ENGINE.listPublicMysteries() : [];
       bodyHtml =
         '<div class="space-y-2">' +
-          '<div class="text-[11px] text-slate-400">Névoa de guerra ativa (antiSpoilerFogOfWar) — Verdade do Autor permanece isolada na Mesa Mestre.</div>' +
+          '<div class="text-[11px] text-slate-400">O que o bando já juntou sobre cada caso.</div>' +
           '<div class="grid md:grid-cols-2 gap-2">' +
             mysList.map(m =>
               '<div class="p-2.5 rounded bg-slate-950 border border-slate-800 flex items-center justify-between gap-2">' +
@@ -230,8 +230,8 @@
       '<div class="card p-4 space-y-3 border-slate-700/80 text-xs">' +
         '<div class="flex flex-wrap items-center justify-between gap-2">' +
           '<div>' +
-            '<div class="text-[11px] text-slate-400">Painel único · Motores de resolução, forja, mistérios e resumo sistêmico</div>' +
-            '<h3 class="font-display text-sm font-semibold text-slate-100">Mecânicas Operacionais</h3>' +
+            '<div class="text-[11px] text-slate-400">O estado do bando para a próxima briga</div>' +
+            '<h3 class="font-display text-sm font-semibold text-slate-100">Combate, forja e pistas</h3>' +
           '</div>' +
           '<div class="flex flex-wrap gap-1.5" role="group" aria-label="Seções de mecânicas">' +
             '<button type="button" data-uni-mec="combate" aria-pressed="' + (active === 'combate') + '" class="' + segBtnClass(active === 'combate') + '">Combate & Regras</button>' +

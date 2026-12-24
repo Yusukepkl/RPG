@@ -109,6 +109,7 @@ t('01. saveState() retorna true no sucesso e false quando localStorage falha (ro
 });
 
 t('02. Todos os 9 motores e UVP_SYSTEMIC_ENGINES executam via núcleo transacional e causal', () => {
+  vm.runInContext("state.meta.shipName = 'Maré Alta'", sb); // conserto pede navio próprio
   const tx0 = sb.window.UVP_TRANSACTION_ENGINE.getStats().committed;
   const ev0 = sb.window.UVP_EVENT_BUS.getHistory().length;
   const cause0 = sb.window.UVP_CAUSALITY_ENGINE.verifyIntegrity().nodeCount;

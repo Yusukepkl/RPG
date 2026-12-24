@@ -108,9 +108,9 @@ await t('UI-03 a fonte muda de verdade e fica guardada', () => {
   assert.deepEqual(r, { a: 'G', live: 'G', b: 'G', c: 'M', saved: 'M' });
 });
 
-await t('UI-04 Jogador Limpo é um modo só, na Banco e no painel de conforto', () => {
+await t('UI-04 modo mestre é um modo só: a preferência e a tela mudam juntas', () => {
   const sb = boot();
-  const r = run(sb, `(() => { UVP_A11Y.setCleanMode(true); const a = playerCleanMode; UVP.actions.dispatch('ui:toggleCleanPlayer'); return { a, b: playerCleanMode, saved: UVP_STORE.loadPrefs().cleanMode }; })()`);
+  const r = run(sb, `(() => { UVP_A11Y.setMasterMode(true); const a = gmMode; UVP.actions.dispatch('ui:toggleGmMode'); return { a, b: gmMode, saved: UVP_STORE.loadPrefs().gmMode }; })()`);
   assert.deepEqual(r, { a: true, b: false, saved: false });
 });
 
@@ -815,11 +815,11 @@ const ENGINE_PROOF = {
   UVP_CODEX: `UVP_CODEX.toggleFavorite('LOC-002'), UVP_CODEX.isFavorite('LOC-002') && UVP_CODEX.listFavorites().includes('LOC-002')`,
   UVP_CODEX_HUB: `UVP_CODEX_HUB.getCategories().length >= 8`,
   // Sem servidor o códex único não busca arquivo: a prova injeta uma entrada e acha por texto (test-codex-unico usa o arquivo de verdade).
-  UVP_CODEX_DADOS: `Object.isFrozen(UVP_CODEX_DADOS) && UVP_CODEX_DADOS.versao === 2 && UVP_CODEX_DADOS.colecoes.ALL_ISLANDS === ALL_ISLANDS && UVP_CODEX_DADOS.colecoes.FRUITS_CATALOG === FRUITS_CATALOG`,
+  UVP_CODEX_DADOS: `Object.isFrozen(UVP_CODEX_DADOS) && UVP_CODEX_DADOS.versao === 3 && UVP_CODEX_DADOS.colecoes.ALL_ISLANDS === ALL_ISLANDS && UVP_CODEX_DADOS.colecoes.FRUITS_CATALOG === FRUITS_CATALOG`,
   UVP_CODEX_UNICO: `UVP_CODEX_UNICO.carregarDados(null, [[{ id: 'prova-ilha', nome: 'Ilha da Prova', cat: 'ilhas', arq: 'ilhas/east-blue.md', cultura: '', mar: 'East Blue', texto: 'sal e vento frio' }]]) >= 1 && UVP_CODEX_UNICO.buscar('vento frio')[0].id === 'prova-ilha'`,
   UVP_COMBAT: `UVP_COMBAT.calcEscalationRisk(3).damageRiskPct === 45`,
   UVP_COMBAT_RESOLVER: `UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001' }).result.physicalDamageApplied > 0`,
-  UVP_CRAFT_ENGINE: `(() => { state.meta.hull = 60; const r = UVP_CRAFT_ENGINE.repairPart('hull'); return r.ok ? state.meta.hull > 60 : r.msg; })()`,
+  UVP_CRAFT_ENGINE: `(() => { state.meta.shipName = 'Maré Alta'; state.meta.hull = 60; const r = UVP_CRAFT_ENGINE.repairPart('hull'); return r.ok ? state.meta.hull > 60 : r.msg; })()`,
   UVP_CREW: `UVP_CREW.classifyShipCondition(20) === 'Crítico'`,
   UVP_CREW_ENGINE: `UVP_CREW_ENGINE.openClassSlots().length > 0 && UVP_CREW_ENGINE.listClasses().length >= 8`,
   UVP_CULTURE_ENGINE: `UVP_CULTURE_ENGINE.view().length === 12 && UVP_CULTURE_ENGINE.schedule().length === 66 && UVP_CULTURE_ENGINE.act('ajudar').ok === false`,
@@ -840,7 +840,7 @@ const ENGINE_PROOF = {
   UVP_LOCATION_PRESENCE_ENGINE: `UVP_LOCATION_PRESENCE_ENGINE.auditPresenceConsistency().ok !== false && !!UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot()`,
   UVP_LORE_ATLAS: `UVP_LORE_ATLAS.auditAntiSpoiler().ok && !!UVP_LORE_ATLAS.getIslandLore(state.islandCode)`,
   UVP_MEGA_UPGRADE: `UVP_MEGA_UPGRADE.areBaselineLocksIntact() && !!UVP_MEGA_UPGRADE.getIslandLiveState(state.islandCode)`,
-  UVP_MEGA_UPGRADE_V2: `UVP_MEGA_UPGRADE_V2.runVerificationSuiteV2().ok !== false && UVP_MEGA_UPGRADE_V2.buildSceneStageSvg(state.currentScene).includes('<svg')`,
+  UVP_MEGA_UPGRADE_V2: `UVP_MEGA_UPGRADE_V2.runVerificationSuiteV2().ok !== false`,
   UVP_MOBILE: `UVP_MOBILE.setHandedness('left'), true`,
   UVP_MYSTERY_ENGINE: `(() => { const v = state.enginesV6.mysteries['MYS-002']; const n = v.discoveredClues.length; return UVP_MYSTERY_ENGINE.collectClue('MYS-002', 'pista de prova', 'prova').ok && v.discoveredClues.length === n + 1 && !('authorTruth' in UVP_MYSTERY_ENGINE.getPublicMysteryView('MYS-002')); })()`,
   UVP_NARRATIVE_ENGINE: `(() => { const s = UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext(state); return !!s.captain; })()`,
@@ -882,6 +882,7 @@ await t('ENG-01 cada motor UVP_* tem uma prova, e a prova passa', () => {
   const names = run(sb, `Object.keys(window).filter(k => /^UVP/.test(k)).sort()`);
   assert.deepEqual(names.filter(n => !ENGINE_PROOF[n] && !ENGINE_NO_PROOF.includes(n)), [], 'motor sem prova');
   assert.deepEqual(Object.keys(ENGINE_PROOF).filter(n => !names.includes(n)), [], 'prova de motor que saiu');
+  vm.runInContext(fs.readFileSync(path.join(ROOT, 'public/js/codex/textos.js'), 'utf8'), sb); // a leitura do códex vem sob demanda
   run(sb, `(() => { H.start('provas'); advanceScene('Olhar o porto', ''); })()`);
   const bad = [];
   Object.entries(ENGINE_PROOF).forEach(([n, code]) => {

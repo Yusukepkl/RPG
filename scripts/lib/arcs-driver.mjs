@@ -13,6 +13,7 @@ export const ARCS_DRIVER = String.raw`(() => {
     if (!st.ok) throw new Error(JSON.stringify(st));
     const a1 = state.enginesV6.arc1;
     a1.status = 'concluido'; a1.completedDay = state.worldDay;
+    state.meta.shipName = 'Maré Alta'; // o arco 1 termina com navio próprio
     (p.crew === undefined ? ['combatente', 'navegador', 'medico'] : p.crew).forEach((c, i) => H.join(c, i));
     return st;
   };

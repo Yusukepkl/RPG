@@ -70,6 +70,7 @@
     
     const btnTopQf = document.getElementById('btn-top-qf');
     if (btnTopQf) btnTopQf.onclick = () => { if (typeof openQuickFinderModal === 'function') openQuickFinderModal(); };
+    document.getElementById('btn-options').onclick = openOptionsModal;
     document.getElementById('btn-audit-top').onclick = () => {
       const res = runAudit();
       openModal('Conferência de Integridade', `<div class="text-xs space-y-2"><p><strong>${res.errors.length} erros</strong> · ${res.warnings.length} avisos · ${res.islands} ilhas · ${res.uniqueVoices} vozes únicas.</p>${res.warnings.map(w => `<div class="text-amber-300">• ${esc(w)}</div>`).join('')}</div>`);
@@ -107,16 +108,16 @@
       hydrateGameState();
       window.UVP_STORE.applyPrefs();
       bindUiBootstrapEvents();
+      watchScreenText();
       mobProBindLifecycle();
       mobProEnsureThumbBar();
       adb50EnsureTopButton();
+      checkAiNarrator();
+      checkLocalTtsStatus();
       if (typeof updateHeader === 'function') updateHeader();
       if (typeof renderAll === 'function') renderAll();
       if (window.UVP_ARCH_CORE && typeof window.UVP_ARCH_CORE.syncPillarNav === 'function' && typeof _uvpGetActiveTab === 'function') {
         window.UVP_ARCH_CORE.syncPillarNav(_uvpGetActiveTab());
-      }
-      if (window.UVP_HUB && typeof window.UVP_HUB.renderUvpHub === 'function') {
-        window.UVP_HUB.renderUvpHub();
       }
       // Auto-recuperação transparente via IndexedDB caso localStorage tenha sido limpo ou corrompido
       if (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.attemptBootAutoRecovery === 'function') {

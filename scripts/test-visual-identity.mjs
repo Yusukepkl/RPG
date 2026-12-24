@@ -197,7 +197,7 @@ try {
 
   await test('7. [Chromium Real] Registro do diário de bordo usa as classes da marca', async () => {
     const src = fs.readFileSync(path.join(ROOT, 'public/js/08-ui-renderers.js'), 'utf8');
-    assert.ok(src.includes('class="uvp-logbook '), '08 deve usar .uvp-logbook');
+    assert.ok(/class="[^"]*\buvp-logbook /.test(src), '08 deve usar .uvp-logbook');
     const r = await cdp.eval(`(() => { const d = document.createElement('div'); d.className = 'uvp-logbook-title'; document.body.appendChild(d); const f = getComputedStyle(d).fontFamily; d.remove(); return f; })()`);
     assert.ok(/Cinzel/.test(r), 'título do registro em Cinzel');
   });

@@ -380,6 +380,13 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
 /** Nomes de recrutas de ordem fixa (retirados): vozes reservadas a eles em saves antigos são liberadas. */
 const RETIRED_RESERVED_VOICE_OWNERS = Object.freeze(['Kaelen Vento-Cortado', 'Tavio Mira-Certa', 'Sora Maré-Alta', 'Mina Forja-Fina']);
 
+/** Quem lê a cena de verdade: o servidor de voz do jogo, a voz do aparelho, ou ninguém. */
+function voiceReadyLabel() {
+  if (ttsServerStatus.online) return 'Pronto para ler com as vozes do jogo.';
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) return 'Pronto para ler com a voz deste aparelho.';
+  return 'Este aparelho não tem voz para ler a cena.';
+}
+
 function stopVoice() {
   if (typeof stopActiveTtsAudio === 'function') stopActiveTtsAudio();
   else {
@@ -387,7 +394,7 @@ function stopVoice() {
   }
   speechSynthState.playing = false; speechSynthState.paused = false; speechSynthState.index = 0;
   const st = document.getElementById('voice-status');
-  if (st) st.textContent = `Pronto · ${state.meta.voiceStage}`;
+  if (st) st.textContent = voiceReadyLabel();
 }
 function speakNextChunk() {
   if (!speechSynthState.playing || speechSynthState.paused) return;
@@ -914,7 +921,9 @@ function checkLocalTtsStatus() {
         ttsServerStatus = { checked: true, online: false, engine: 'web-speech-pt-br' };
       }
       const badge = document.getElementById('tts-engine-label');
-      if (badge) badge.textContent = ttsServerStatus.online ? 'Motor local WAV PT-BR ativo (+1.054 perfis)' : 'Modo navegador PT-BR (fallback imediato)';
+      if (badge) badge.textContent = voiceReadyLabel();
+      const ready = document.getElementById('voice-status');
+      if (ready && !speechSynthState.playing) ready.textContent = voiceReadyLabel();
       return ttsServerStatus;
     })
     .catch(() => {
@@ -1289,7 +1298,7 @@ function speakActiveSceneOrOpening() {
   const m = typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(isl) : isl;
   const raw = sc
     ? `${sc.title || 'Cena atual'}. ${sc.premise || ''}`
-    : (typeof composeSensoryOpening === 'function' ? composeSensoryOpening(m, state.weather || 'Céu aberto', 14) : '');
+    : (typeof composeSensoryOpening === 'function' ? composeSensoryOpening(m, state.weather || 'Céu aberto', parseInt(state.sceneTimeHour, 10)) : '');
   const clean = typeof sanitizeTtsText === 'function' ? sanitizeTtsText(raw) : raw;
   if (clean && typeof speakPtBr === 'function') {
     const nv = typeof getNarratorVoice === 'function' ? getNarratorVoice() : null;
@@ -1339,17 +1348,17 @@ function renderVoiceAndRulesSection() {
     <div class="card p-4 space-y-4 border-amber-500/35">
       <div class="flex flex-wrap items-start justify-between gap-2">
         <div class="space-y-1">
-          <h2 class="font-display text-base font-bold text-amber-200">Estúdio de Vozes PT-BR & Regras</h2>
-          <p class="text-[11px] text-slate-400">Catálogo único com ${VOICE_LIBRARY_PTBR.length.toLocaleString('pt-BR')} vozes brasileiras · ${maleCount} masculinas · ${femaleCount} femininas · ${usedCount} vinculadas · ${freeCount.toLocaleString('pt-BR')} livres</p>
+          <h2 class="font-display text-base font-bold text-amber-200">Vozes</h2>
+          <p class="text-[11px] text-slate-400">Quem fala com qual voz. ${usedCount} já têm dono.</p>
         </div>
         <div class="text-[11px] text-slate-300">
-          <span id="tts-engine-label">${ttsServerStatus.online ? 'Motor local WAV PT-BR ativo' : 'Motor híbrido local + navegador'}</span>
+          <span id="tts-engine-label">${esc(voiceReadyLabel())}</span>
         </div>
       </div>
 
       <div class="grid md:grid-cols-2 gap-3 text-xs">
         <div class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2">
-          <div class="font-bold text-amber-200">Narrador Principal (Masculino · Títulos e Cenas)</div>
+          <div class="font-bold text-amber-200">Voz de quem conta a história</div>
           <div class="text-[11px] text-slate-400">Ativo: <strong class="text-slate-100">${esc(narrVoice.name)}</strong> · ${esc(narrVoice.style)}</div>
           <div class="flex flex-wrap items-center gap-2">
             <select id="cfg-narrator-select" aria-label="Voz do narrador" class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
@@ -1358,7 +1367,7 @@ function renderVoiceAndRulesSection() {
             <button id="btn-test-narrator" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 font-semibold whitespace-nowrap">Ouvir título</button>
           </div>
         </div>
-        <div class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2">
+        <div class="gm-only p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2">
           <div class="font-bold text-amber-200">Prioridade da Tripulação</div>
           <div class="text-[11px] text-slate-400">Capitão prioriza <strong>Jhon</strong> · Tripulante chave prioriza <strong>Hiro</strong> · Demais personagens são pareados pela ficha.</div>
           <div class="flex flex-wrap gap-2">
@@ -1369,16 +1378,16 @@ function renderVoiceAndRulesSection() {
         </div>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs border-y border-slate-800 py-3">
+      <div class="gm-only"><div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs border-y border-slate-800 py-3">
         <div><div class="font-bold text-slate-100 tabular-nums">${VOICE_LIBRARY_PTBR.length.toLocaleString('pt-BR')}</div><div class="text-[11px] text-slate-400">vozes pt-BR únicas</div></div>
         <div><div class="font-bold text-slate-100 tabular-nums">${maleCount} M · ${femaleCount} F</div><div class="text-[11px] text-slate-400">gêneros balanceados</div></div>
         <div><div class="font-bold text-slate-100 tabular-nums">${flagshipCount} destaque</div><div class="text-[11px] text-slate-400">Jhon, Hiro, Kokoro, Piper</div></div>
         <div><div class="font-bold text-amber-200 tabular-nums">${ADVENTURE_RULES_33.length} regras</div><div class="text-[11px] text-slate-400">trava anti-duplicação ativa</div></div>
-      </div>
+      </div></div>
 
       <div class="space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <h3 class="text-xs font-bold text-amber-200">Catálogo Completo (${filteredVoices.length.toLocaleString('pt-BR')} exibidas)</h3>
+          <h3 class="text-xs font-bold text-amber-200">Todas as vozes (${filteredVoices.length.toLocaleString('pt-BR')} exibidas)</h3>
           <div class="flex flex-wrap items-center gap-2">
             <select id="voice-age-filter" aria-label="Faixa de idade da voz" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
               <option value="todas" ${voiceLibAgeFilter === 'todas' ? 'selected' : ''}>Todas as idades</option>
@@ -1430,13 +1439,13 @@ function renderVoiceAndRulesSection() {
       </div>
 
       <details class="rounded-xl bg-slate-950/90 border border-slate-800 p-3" open>
-        <summary class="cursor-pointer text-xs font-bold text-rose-300">Histórico de Casting e Travas (${(state.voiceRecastLog || []).length})</summary>
+        <summary class="cursor-pointer text-xs font-bold text-rose-300">Trocas de voz (${(state.voiceRecastLog || []).length})</summary>
         <div class="mt-2 space-y-1 max-h-32 overflow-y-auto scroll-thin text-[11px]" tabindex="0" role="region" aria-label="Histórico de vozes">
           ${(state.voiceRecastLog || []).length ? state.voiceRecastLog.map(l => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(l.msg)} · <span class="text-slate-500">${esc(l.ts)}</span></div>`).join('') : '<div class="text-slate-400">Nenhuma alteração manual registrada ainda.</div>'}
         </div>
       </details>
 
-      <details class="rounded-xl bg-slate-950/90 border border-slate-800 p-3" open>
+      <details class="gm-only rounded-xl bg-slate-950/90 border border-slate-800 p-3">
         <summary class="cursor-pointer text-xs font-bold text-amber-200">Regras e Travas da Aventura (${ADVENTURE_RULES_33.length})</summary>
         <div class="mt-2 grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-96 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Regras da aventura">
           ${ADVENTURE_RULES_33.map(r => `
@@ -1452,7 +1461,7 @@ function renderVoiceAndRulesSection() {
         </div>
       </details>
 
-      <details class="rounded-xl bg-slate-950/90 border border-slate-800 p-3">
+      <details class="gm-only rounded-xl bg-slate-950/90 border border-slate-800 p-3">
         <summary class="cursor-pointer text-xs font-bold text-sky-200">Funções do Aplicativo (${APP_FUNCTIONS_9.length})</summary>
         <div class="mt-2 grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
           ${APP_FUNCTIONS_9.map(fn => `
@@ -1472,10 +1481,10 @@ function renderVoiceAndRulesSection() {
             <label class="font-bold text-slate-100">Frase de teste da biblioteca</label>
             <input id="cfg-test-phrase" aria-label="Frase de teste da voz" type="text" value="${esc(state.appConfig.testPhrase)}" class="w-full px-2.5 py-1.5 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100">
           </div>
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
+          <div class="gm-only"><div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
             <div><strong class="text-slate-100">Motor WAV local (/api/tts)</strong><div class="text-[10px] text-slate-400">Síntese offline com filtros de timbre por personagem</div></div>
             <button id="cfg-toggle-local-tts" class="px-3 py-1 rounded text-[11px] font-bold border ${state.appConfig.useLocalNeuralServer !== false ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200' : 'bg-slate-950 border-slate-700 text-slate-300'}">${state.appConfig.useLocalNeuralServer !== false ? 'Ativo' : 'Navegador'}</button>
-          </div>
+          </div></div>
           <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
             <div><strong class="text-slate-100">Falas expressivas pt-BR</strong><div class="text-[10px] text-slate-400">Modulação automática por emoção da cena</div></div>
             <button id="cfg-toggle-exp" class="px-3 py-1 rounded text-[11px] font-bold border ${state.appConfig.expressivePtBrSpeech ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200' : 'bg-slate-950 border-slate-700 text-slate-300'}">${state.appConfig.expressivePtBrSpeech ? 'Sim' : 'Não'}</button>

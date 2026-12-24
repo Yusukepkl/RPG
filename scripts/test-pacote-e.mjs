@@ -21,6 +21,7 @@ const HELPERS = String.raw`(() => {
     const st = cc.startCampaign({ age: 22, description: 'Arpoador.', name: 'Rui Maré', classId: 'vigia', subclass: 'Batedor', mode: 'so_afinidade', affinityId: 'haki', seed: seed || 'pacote-e' }, cc.drawFruitOptions(() => 0.3));
     if (!st.ok) throw new Error(JSON.stringify(st));
     state.meta.berries = 5000000;
+    state.meta.shipName = 'Maré Alta';
     return st;
   };
   /** Zarpa de verdade para a primeira sugestão de destino. */
@@ -91,7 +92,7 @@ await t('REG-01: a tabela é congelada, e toda ação citada no código existe n
   assert.equal(r.frozen, true);
   assert.equal(r.unknown.blockedByRule, 'ACTION_UNKNOWN');
   const used = new Set(r.scene);
-  for (const f of fs.readdirSync(path.join(ROOT, 'public/js'))) {
+  for (const f of fs.readdirSync(path.join(ROOT, 'public/js')).filter(x => x.endsWith('.js'))) {
     const src = fs.readFileSync(path.join(ROOT, 'public/js', f), 'utf8');
     if (/playerGate\(kind === 'repair' \? 'repair_ship' : 'naval_maneuver'\)/.test(src)) used.add('naval_maneuver');
     for (const m of src.matchAll(/(?:playerGate|RULES_AUTHORITY\.gate|uiGate)\('([a-z_]+)'/g)) used.add(m[1]);

@@ -173,9 +173,9 @@ t('IJ-09: cena inteira: o cartão mostra os atos do motor, sem ato inventado, e 
   });
 });
 
-t('IJ-09b: cartão com bando vazio e com ninguém livre diz isso em vez de inventar', () => {
+t('IJ-09b: cartão some com o bando vazio e, com ninguém livre, diz isso em vez de inventar', () => {
   const r = run(boot(), `H.start('IJ-09b', { crew: [] }); const a = crewActsCardHtml({ autonomousActions: [] }); H.join('vigia', 0); return { a, b: crewActsCardHtml({}) };`);
-  assert.match(r.a, /ainda não tem tripulação/);
+  assert.equal(r.a, '', 'sem bando, o cartão não ocupa a tela');
   assert.match(r.b, /Ninguém agiu sozinho/);
 });
 
