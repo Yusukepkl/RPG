@@ -385,15 +385,15 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CAM-ekko — Ekko
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Jovem inventor das fendas de Zaun que lidera os Fogolumes e usa um relógio de bolso alterado para voltar alguns segundos atrás e corrigir erros caros.
+**Papel:** Jovem inventor das fendas de Zaun que lidera os Fogolumes e usa um relógio de oficina para calcular e ensaiar cada passo antes da ação.
 **Aparência:** Rapaz magro de moicano branco curto, pintura clara em ampulheta no rosto, cachecol vermelho gasto, relógio metálico no cinto e um bastão luminoso de oficina.
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Fogolumes de Zaun
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Ligações diretas com Zaun, aliados de Fogolumes de Zaun e rivais do mar de West Blue.
-**Voz:** Rápida, esperta e cheia de ritmo de rua, fala de tempo perdido como quem conta moeda curta. Dá corda no dispositivo do pulso e olha por cima do ombro já prevendo a saída.
+**Voz:** Rápida, esperta e cheia de ritmo de rua, conta segundos de folga como quem conta moeda curta. Dá corda no relógio do pulso e olha por cima do ombro já prevendo a saída.
 **Fonte:** lol-ddragon/16.24.1/Ekko
-- "Já tentei entrar por aquela porta duas vezes — na terceira eu aviso logo: o guarda tá escondido atrás do barril."
+- "Já ensaiei a entrada nessa doca na cabeça antes de descer a escada: o guarda sempre cochila atrás do terceiro barril."
 - "Não importa quanto tempo você tem, e sim o que faz antes do apito tocar no sumidouro."
 
 ## RUN-CAM-elise — Elise
@@ -2218,16 +2218,16 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CAM-zilean — Zilean
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Sábio antigo sobrevivente da queda de Icathia que vigia sua torre de engrenagens buscando nos ecos do passado e do futuro uma brecha para salvar sua cidade.
+**Papel:** Sábio antigo sobrevivente da queda de Icathia que vigia sua torre de engrenagens pressentindo tempestades e invasões antes que cheguem ao cais.
 **Aparência:** Ancião flutuante de barba branca comprida esvoaçante, manto azul gasto, olhos brilhando claros e um grande relógio metálico de ponteiros vivos preso atrás das costas.
 **Ilha:** Torre do Eco de Zilean (Vigia Temporal)
 **Facção:** Vigília da Fenda de Icathia
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Vigília da Fenda de Icathia e rivais do mar de Portal do Vazio.
-**Voz:** Apressada, distraída e gentil, mistura lembranças antigas com avisos sobre o que ainda vai acontecer no cais. Toca um ponteiro do relógio nas costas fazendo a poeira parar no ar.
+**Voz:** Apressada, distraída e gentil, mistura lembranças antigas com pressentimentos curtos sobre o que vem pela frente. Toca o aro do relógio nas costas enquanto observa o horizonte fechar.
 **Fonte:** lol-ddragon/16.24.1/Zilean
-- "Cuidado com aquele degrau solto — você vai tropeçar nele daqui a quatro passos, como já tropeçou da outra vez."
-- "Icathia caiu num piscar de olhos; desde então eu conto cada segundo procurando um caminho que deixe o porto inteiro."
+- "Cuidado com aquele degrau solto — meu pressentimento diz que você vai torcer o pé ali em quatro passos."
+- "Icathia caiu num piscar de olhos; desde então eu vigio cada sinal tentando avisar o porto antes da maré virar."
 
 ## RUN-CAM-zoe — Zoe
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
@@ -2325,1203 +2325,1203 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-porta-estandarte-da-vanguarda — Porta-Estandarte da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Soldado da Vanguarda de Demacia encarregado de carregar a bandeira pesada do pelotão nas marchas e manter a fileira alinhada no cais.
+**Aparência:** Homem de ombros calejados em cota de malha sob tabardo azul gasto, botas empoeiradas e uma haste comprida de madeira segurando o estandarte dobrado.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Rouca de tanto gritar passo em marcha, fala sempre conferindo se a tropa não ficou para trás. Crava a ponta da haste no assoalho e limpa o suor da testa.
 **Fonte:** lor/set1/01DE001
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Pano molhado pesa o dobro no braço, mas enquanto a bandeira tá de pé ninguém do pelotão perde o rumo."
 
 ## RUN-CRT-tianna-stemmaguarda — Tianna Stemmaguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: robusto).
+**Papel:** Marechal severa da Casa Stemmaguarda que controla nomeações, portões e alianças políticas na Grande Cidade de Demacia com pulso de ferro.
+**Aparência:** Mulher alta de cabelos escuros presos em coque rígido, capa branca impecável sobre armadura escura polida e olhar duro de quem não aceita atraso.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Seca, formal e cortante, trata qualquer desvio de protocolo como risco direto à coroa. Bate dois dedos sobre a mesa de despachos sem levantar a voz.
 **Fonte:** lor/set1/01DE002
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Ordem assinada pela minha casa não vira debate de taverna. Cumpre o despacho ou devolve o distintivo hoje."
 
 ## RUN-CRT-espadeiro-dos-laurent — Espadeiro dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Artesão de lâminas finas a serviço da Casa Laurent que afia floretes, ajusta guardas e reclama quando nobres jovens voltam com o fio lascado.
+**Aparência:** Homem magro de avental de couro manchado de óleo, óculos pequenos na ponta do nariz, mãos finas cheias de pequenos cortes e um pano de polir no bolso.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Meticulosa e rabugenta, julga o caráter de qualquer duelista pelo estado da espada que entrega na bancada. Passa a unha de leve na lâmina conferindo o fio.
 **Fonte:** lor/set1/01DE003
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Florete bom não foi feito pra abrir caixa de vinho. Traz a peça inteira da próxima vez ou paga o dobro do conserto."
 
 ## RUN-CRT-vanguarda-de-rapinas-prateadas — Vanguarda de Rapinas Prateadas
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Demacia (AVE, ELITE); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Esquadrão montado em aves grandes de Demacia que patrulha penhascos, avisa sobre barcos suspeitos e desce em rasante quando o alarme toca.
+**Aparência:** Batedores em armadura leve azul-clara, luvas grossas de couro até o cotovelo e grandes rapinas de penas cinzentas empoleiradas perto das selas.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Curta e acostumada a gritar contra o vento alto, troca sinais rápidos antes de dar recado completo. Ajusta a correia do peitoral e assovia baixo para a ave.
 **Fonte:** lor/set1/01DE004
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Vimos duas velas sem bandeira dobrando a ponta norte. O cais tem vinte minutos pra fechar a corrente."
 
 ## RUN-CRT-sargento-da-vanguarda — Sargento da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Suboficial experiente da guarda de Demacia que treina recrutas no pátio, confere rações e segura o nervosismo da fila antes da revista.
+**Aparência:** Homem maduro de bigode aparado, elmo debaixo do braço, cinto cheio de anotações molhadas e cicatriz velha no queixo.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Firme, impaciente e protetora no fundo, ralha com recruta distraído mas divide o próprio cantil na ronda fria. Dá um toque seco na fivela do cinto.
 **Fonte:** lor/set1/01DE006
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Endireita esse escudo, menino! A chuva já tá molhando a bota e a patrulha ainda nem chegou no trapiche."
 
 ## RUN-CRT-protetora-aciaria — Protetora Aciária
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ferreira-soldado de Demacia que forja placas extras para escudos de infantaria e entra na barricada quando falta gente na porta oeste.
+**Aparência:** Mulher forte de trança grossa presa atrás, avental pesado sobre cota curta, braços marcados de cinza e martelo curto preso à cintura.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Franca e prática, fala de rebite frouxo com a mesma seriedade de quem fala de invasão. Bate com o nó dos dedos numa chapa de aço testando o som.
 **Fonte:** lor/set1/01DE009
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Esse escudo tá com o rebite folgado — deixa aqui dez minutos que eu aperto antes do teu turno começar."
 
 ## RUN-CRT-lanceiro-de-rapina — Lanceiro de Rapina
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Demacia (AVE, ELITE); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador, suspiro final).
+**Papel:** Cavaleiro aéreo jovem da guarda costeira de Demacia que carrega lança comprida de madeira leve para interceptar contrabandistas nas falésias.
+**Aparência:** Rapaz magro de capa curta presa no ombro, óculos de vento no capacete e lança fina apoiada ao lado da sela de couro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Ansiosa e animada, fala rápido demais quando conta a própria ronda como se ainda quisesse provar serviço. Checa a ponta da lança com o polegar.
 **Fonte:** lor/set1/01DE010
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Se o vento firmar pro sul eu cruzo a enseada num rasante só e já trago o nome daquele barco."
 
 ## RUN-CRT-protegido-dos-laurent — Protegido dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Aprendiz de esgrima bancado pela Casa Laurent que passa o dia treinando estocada no pátio de pedra sonhando com o primeiro duelo oficial.
+**Aparência:** Jovem de camisa branca suada sob colete azul, florete de treino sem ponta na mão direita e joelho esquerdo arranhado de escorregão.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Orgulhosa e um pouco afobada, tenta imitar a postura seca dos duelistas mais velhos mas entrega a pressa no tom. Endireita o colarinho e ergue o queixo.
 **Fonte:** lor/set1/01DE011
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Não me chama de novato na frente dos convidados! Semana passada eu já arranquei o florete do instrutor duas vezes."
 
 ## RUN-CRT-guardia-radiante — Guardiã Radiante
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Veterana da guarda de Demacia que patrulha estradas escuras protegendo comboios de feridos e viajantes perdidos fora das muralhas.
+**Aparência:** Mulher alta de cabelos curtos claros, manto branco sujo de lama na barra, espada reta limpa e lanterna de latão presa ao peito.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Calma e resoluta, acalma civil assustado sem esconder o tamanho do risco na estrada. Ergue a lanterna alta para iluminar a curva do caminho.
 **Fonte:** lor/set1/01DE015
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Fica junto da carroça e não olha pro mato. Enquanto eu tiver fôlego, ninguém toca nos feridos daqui."
 
 ## RUN-CRT-defensora-da-vanguarda — Defensora da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: robusto).
+**Papel:** Soldado de linha de frente de Demacia especializada em segurar portões estreitos com escudo grande durante tumultos e cercos curtos.
+**Aparência:** Mulher robusta de rosto sardento, cicatriz fina na sobrancelha, elmo aberto e escudo retangular alto cheio de marcas de flecha.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Baixa, teimosa e bem-humorada de um jeito seco, brinca com o peso do escudo para acalmar quem divide a guarita. Crava a borda do escudo na pedra.
 **Fonte:** lor/set1/01DE020
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Pode empurrar à vontade — eu almocei bem hoje e esse portão não abre antes da troca de guarda."
 
 ## RUN-CRT-investigadora-dos-cacadores-de-magos — Investigadora dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Agente dos Caçadores de Magos que vasculha registros de carga, cartas e casas suspeitas em Demacia atrás de qualquer traço de magia proibida.
+**Aparência:** Mulher magra de capa cinza fechada até o pescoço, luvas escuras, caderneta fina e um pequeno fragmento de petricita pendurado no cinto.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Educada de um jeito frio que faz qualquer comerciante suar, faz a mesma pergunta duas vezes mudando só uma palavra. Folheia o caderno sem olhar para o rosto de quem responde.
 **Fonte:** lor/set1/01DE023
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Engraçado você dizer que essa caixa veio vazia de Ionia, porque a pedra no meu cinto acabou de esquentar."
 
 ## RUN-CRT-tutor-dos-cacadores-de-magos — Tutor dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Instrutor veterano que ensina jovens recrutas dos Caçadores de Magos a reconhecer runas escondidas, amuletos falsos e nervosismo de testemunha.
+**Aparência:** Homem grisalho de rosto magro, casaco cinzento rígido sem enfeite, corrente curta de petricita no pulso e postura sempre ereta.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Seca e professoral, corrige cada passo dos alunos como se estivesse dando aula dentro de um quartel. Aponta a bancada com uma vareta de madeira lisa.
 **Fonte:** lor/set1/01DE024
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Quem só procura faísca no ar deixa o contrabandista passar pela frente. Olha pra mão que treme, não pro chapéu."
 
 ## RUN-CRT-cavalaria-da-vanguarda — Cavalaria da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: robusto).
+**Papel:** Companhia de cavaleiros comuns de Demacia que escolta caravanas de grãos, fecha estradas alagadas e corre recados urgentes entre portos.
+**Aparência:** Soldados em selas altas com capas azuis molhadas de garoa, lanças curtas presas aos estribos e cavalos grandes bufando vapor no frio.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Acelerada e prática, falam quase sem desmontar porque a patrulha ainda tem metade da costa para rodar. Dão um puxão leve na rédea para segurar o cavalo.
 **Fonte:** lor/set1/01DE028
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Desocupa o meio da ponte, pessoal! Temos carga de farinha atrás e ordem pra chegar antes do portão fechar."
 
 ## RUN-CRT-oradores-da-alvorada — Oradores da Alvorada
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Grupo de pregadores civis e guardas devotos de Demacia que canta hinos matinais na praça e incentiva moradores a se voluntariar na defesa local.
+**Aparência:** Homens e mulheres de túnicas brancas simples sobre botas gastas, carregando sinetas pequenas e estandartes claros de pano grosso.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Forte e ritmada, acostumada a falar em praça cheia sem perder o fôlego. Tocam uma sineta clara chamando quem passa apressado pela calçada.
 **Fonte:** lor/set1/01DE031
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "O dia clareou e a muralha continua inteira. Quem puder carregar um saco de areia pro dique, a fila começa aqui."
 
 ## RUN-CRT-ferreiro-de-batalha — Ferreiro de Batalha
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ferreiro de campanha que acompanha os pelotões de Demacia numa carroça com fole portátil desamassando elmos e trocando ferraduras no meio da estrada.
+**Aparência:** Homem largo de braços queimados de brasa, barba curta cheia de fuligem, avental grosso rachado e tenaz comprida pendurada no quadril.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Grossa e bem-humorada, reclama que soldado novo trata armadura pior que panela velha. Enxuga a testa com o antebraço escuro de carvão.
 **Fonte:** lor/set1/01DE034
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Se você continuar bloqueando machado com o ombro desse jeito, da próxima vez eu soldo uma tampa de barril aí."
 
 ## RUN-CRT-escudeira-da-vanguarda — Escudeira da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Jovem escudeira que cuida das armas, limpa armaduras, prepara café cedo no acampamento e sonha em ganhar o próprio escudo da Vanguarda.
+**Aparência:** Moça baixa de cabelo castanho preso às pressas, túnica cinza larga demais nos ombros e braços cheios de correias, bainhas e panos de óleo.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Esforçada, rápida e um pouco tímida, anota cada recado para não trocar o equipamento de nenhum soldado. Ajeita um elmo pesado sob o braço quase derrubando a cantimplora.
 **Fonte:** lor/set1/01DE036
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Tô indo, sargento! Só falta engraxar a bota do terceiro pelotão e eu já levo as lanças pro pátio."
 
 ## RUN-CRT-senna-sentinela-da-luz — Senna, Sentinela da Luz
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: ataque rápido).
+**Papel:** Senna em seus primeiros anos como Sentinela da Luz ao lado de Lucian, caçando espectros soltos nas costas de Demacia antes da prisão na lanterna.
+**Aparência:** Mulher jovem de olhar vivo, cabelo trançado curto, capa branca limpa de viagem e uma pistola relíquia de pedra clara segura com firmeza.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Ágil, decidida e mais leve do que nos anos depois da névoa, faz piada curta para quebrar a tensão antes do tiro. Gira a trava da arma relíquia checando a luz.
 **Fonte:** lor/set1/01DE038
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Fica de olho naquela janela quebrada que eu cubro o cais. Se sair fumaça fria dali, ninguém espera convite."
 
 ## RUN-CRT-cithria-de-campinuvem — Cithria de Campinuvem
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Recruta recém-chegada da vila de Campinuvem que entrou na guarda de Demacia cheia de vontade de aprender e ainda se assusta com o tamanho da capital.
+**Aparência:** Garota jovem de rosto aberto, cabelo castanho curto sob elmo novo brilhando demais, cota bem ajustada e espada curta limpa na cintura.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Sincera, educada e cheia de entusiasmo de primeiro turno, pergunta tudo com medo de errar o passo. Endireita os ombros e bate continência certinha.
 **Fonte:** lor/set1/01DE039
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Cheguei ontem de Campinuvem, senhor! Se precisar de alguém pra vigiar o cais na chuva, pode botar meu nome."
 
 ## RUN-CRT-doutrinador-dos-cacadores-de-magos — Doutrinador dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Oficial de escritório dos Caçadores de Magos que redige editais de busca, interroga vizinhos e cobra denúncias nos bairros pobres de Demacia.
+**Aparência:** Homem magro de túnica cinza abotoada até o queixo, cabelo lambido para trás, pena de tinta manchando os dedos e selo de cera pesada na pasta.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Monótona e insistente, repete artigos de lei como se a vida no porto coubesse toda num formulário. Carimba uma folha seca antes mesmo de ouvir a explicação.
 **Fonte:** lor/set1/01DE040
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Quem não deve nada não fecha a cortina quando a patrulha passa. Assina aqui que viu tudo quieto ontem à noite."
 
 ## RUN-CRT-chefs-de-guerra — Chefs de Guerra
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Cozinheiros de campanha da guarda de Demacia que tocam panelões de sopa grossa no cais e mantêm o humor da tropa de pé no frio.
+**Aparência:** Dupla robusta de aventais manchados de caldo, gorros brancos tortos, conchas de ferro enormes e facas de corte presas em cintos de pano.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Mandona e carinhosa ao mesmo tempo, tratam general e recruta igual quando o assunto é fila da comida. Batem a concha na borda do caldeirão chamando o turno.
 **Fonte:** lor/set1/01DE043
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Larga o escudo no canto e lava essa mão antes de pegar o pão! Ninguém segura muralha de barriga vazia."
 
 ## RUN-CRT-vigia-da-vanguarda — Vigia da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ELITE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Sentinela de torre costeira de Demacia que passa a madrugada contando lanternas no horizonte e tocando o sino quando algum casco encosta sem aviso.
+**Aparência:** Soldado magro enrolado em capa grossa de lã azul, olhos cansados de vigília, luneta simples de latão no pescoço e caneca de chá frio na guarita.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Baixa e atenta, acostumada a falar pouco para não perder o som das ondas batendo na pedra. Aponta a luneta para a barra antes de responder.
 **Fonte:** lor/set1/01DE046
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Aquele bote tá remando sem lanterna há dez minutos. Chama o cabo antes que eles encostem atrás do armazém."
 
 ## RUN-CRT-instigador-dos-cacadores-de-magos — Instigador dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Agitador pago pelos Caçadores de Magos que circula nas feiras de Demacia espalhando desconfiança contra forasteiros e apontando vizinhos diferentes.
+**Aparência:** Homem inquieto de casaco escuro curto, botas sujas de mercado, panfletos dobrados no bolso e olhar rápido procurando quem reage primeiro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Alta e teatral de vendedor de praça, transforma qualquer acidente de porto em culpa de magia escondida. Sobe num caixote vazio e agita um papel dobrado.
 **Fonte:** lor/set1/01DE048
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "O poço secou ontem e hoje aparece barco estranho no cais — abre o olho, vizinho, que coincidência não existe!"
 
 ## RUN-CRT-cithria-a-audaciosa — Cithria, a Audaciosa
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cithria anos depois de deixar Campinuvem, já promovida a líder de esquadrão da Vanguarda que inspira soldados novos marchando sempre na frente.
+**Aparência:** Mulher firme de armadura azul e dourada riscada de campanha, cabelo preso atrás, capa rasgada na ponta e espada longa erguida com segurança.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Clara, calorosa e sem arrogância, lembra o nome de cada recruta do pelotão e divide o peso da marcha. Bate o punho no peitoral e sorri para a fileira.
 **Fonte:** lor/set1/01DE051
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Eu também tremi na minha primeira ronda, pessoal. Respira fundo, fecha o passo comigo e ninguém fica pra trás."
 
 ## RUN-CRT-formacao-aciaria — Formação Aciária
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Pelotão fechado de lanceiros e escudeiros de Demacia treinado para avançar em parede única bloqueando praças e pontes durante ataques.
+**Aparência:** Fileira alinhada de soldados em cota pesada e escudos retangulares encostados lado a lado, com pontas de lança saindo retas pelas frestas.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Curta e sincronizada em coro de marcha, responde só com confirmações secas ao comando do cabo. Batem os escudos juntos no chão num único estrondo.
 **Fonte:** lor/set1/01DE052
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Escudo no ombro, passo curto! Ninguém quebra a linha nem pra ajudar quem caiu fora do alinhamento."
 
 ## RUN-CRT-cavaleiro-dos-laurent — Cavaleiro dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Demacia (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Escolta montado da Casa Laurent que acompanha carruagens nobres pelas estradas de Demacia e desafia bandidos de beira de estrada em nome da família.
+**Aparência:** Homem esguio em armadura polida azul-clara com penacho pequeno no elmo, capa bem dobrada e florete longo preso à sela.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Polida e um pouco empinada, trata qualquer briga de estrada como questão de boas maneiras mal aprendidas. Inclina o elmo de leve antes de puxar a luva.
 **Fonte:** lor/set1/01DE053
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Se os senhores pretendem cobrar pedágio nesta ponte, sugiro ao menos escolher uma lâmina limpa pro duelo."
 
 ## RUN-CRT-redentora-da-vanguarda — Redentora da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Veterana de campo da Vanguarda que recolhe companheiros feridos no meio do tumulto e reorganiza esquadrões desfeitos depois de uma emboscada.
+**Aparência:** Mulher madura de cabelo grisalho preso curto, armadura amassada nos ombros, bolsa de ataduras cruzada no peito e espada curta gasta.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Firme e sem drama, dá ordens curtas para estancar sangue e botar quem ainda anda de volta no muro. Amarrou um pano limpo no antebraço e já aponta a brecha.
 **Fonte:** lor/set1/01DE054
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Quem ainda segura espada levanta agora; quem tá sangrando senta atrás da carroça que eu amarro o curativo já."
 
 ## RUN-CRT-duelista-dos-laurent — Duelista dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Competidora regular dos salões de esgrima da Casa Laurent que ganha a vida dando aulas caras e aceitando desafios de honra nas docas altas.
+**Aparência:** Mulher ágil de camisa clara justa, colete bordado fino, luva de couro só na mão direita e florete leve descansando sobre o ombro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Irônica e competitiva, observa os pés do adversário enquanto faz aposta baixa sobre em quantos segundos acaba a luta. Risca um círculo pequeno na terra com a ponta da lâmina.
 **Fonte:** lor/set1/01DE055
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Cinquenta moedas dizem que eu arranco esse teu sabre pesado antes do relógio da torre bater a próxima hora."
 
 ## RUN-CRT-primeira-espada-da-vanguarda — Primeira-Espada da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ELITE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Instrutor veterano de esgrima militar da Vanguarda que abre as cargas de infantaria e testa novatos no pátio de areia de Demacia.
+**Aparência:** Homem alto de cicatriz antiga na testa, armadura simples sem ouro nenhum, ombros largos e um montante gasto de aço cinzento.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Grave, paciente e direta, dispensa discurso bonito e cobra só postura firme e olho aberto. Apoia o cabo da espada no chão e aponta o queixo para a arena.
 **Fonte:** lor/set1/01DE056
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Primeiro você aprende a não tropeçar no próprio pé; depois a gente conversa sobre glória e medalha."
 
 ## RUN-CRT-vigilante-avarosiano — Vigilante Avarosiano
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Batedor da tribo Avarosana que vigia desfiladeiros nevados em Freljord avisando aldeias quando saqueadores ou tempestades se aproximam.
+**Aparência:** Homem magro envolto em peles cinzentas espessas, gorro de lã cobrindo as orelhas, arco curto nas costas e barba congelada de geada fina.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Curta e baixa para não chamar eco na neve, fala sempre conferindo a direção do vento. Esfrega as mãos enluvadas perto da boca antes de apontar o vale.
 **Fonte:** lor/set1/01FR003
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Tem fumaça de acampamento novo atrás da segunda crista. Acorda o chefe que hoje a noite não vai ser quieta."
 
 ## RUN-CRT-bjerg-balbuciador — Bjerg Balbuciador
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Velho pescador e contador de causos de Freljord que jura ter visto criaturas gigantes sob o gelo e vive avisando viajantes nas tavernas do norte.
+**Aparência:** Ancião encurvado de barba branca enorme emaranhada, casaco de pele remendado com barbante, olhos arregalados e caneca de madeira sempre vazia na mão.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Agitada, ofegante e cheia de exageros que às vezes acertam bem perto da verdade. Puxa a manga de quem passa perto da lareira com dedos trêmulos de frio.
 **Fonte:** lor/set1/01FR007
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Pode rir, marujo! Mas quando o gelo rachar e uma perna do tamanho de um mastro passar lá fora, lembra do velho Bjerg!"
 
 ## RUN-CRT-arqueiro-do-vale-de-gelo — Arqueiro do Vale de Gelo
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Freljord (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Caçador habilidoso dos vales frios de Freljord que usa pontas geladas para imobilizar feras grandes e segurar invasores antes que alcancem as cabanas.
+**Aparência:** Rapaz de rosto corado pelo vento, capa branca de camuflagem na neve, aljava cheia de flechas de ponta azulada e arco recurvo bem encerado.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Calma e econômica, fala devagar como quem prende a respiração antes de soltar a corda. Testa a pena da flecha contra a bochecha medindo a brisa.
 **Fonte:** lor/set1/01FR011
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Fica parado atrás da pedra. Uma flecha fria no joelho daquele bruto já compra tempo pro resto da vila correr."
 
 ## RUN-CRT-vrynna-mae-das-cicatrizes — Vrynna, Mãe das Cicatrizes
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Chefe veterana do clã das Cicatrizes em Freljord que respeita apenas quem sobrevive ao golpe e volta mais duro para a próxima rodada.
+**Aparência:** Mulher alta e musculosa de cabelos grisalhos trançados, braços cheios de cicatrizes antigas descobertos mesmo na neve e machado largo apoiado no ombro.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grossa, orgulhosa e cheia de risada seca, elogia ferida bem curada como outros elogiam colar de ouro. Bate no próprio braço marcado exibindo o corte mais fundo.
 **Fonte:** lor/set1/01FR013
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Cicatriz bonita é prova de que o golpe não te derrubou. Traz teu melhor lutador pra roda e deixa o frio julgar."
 
 ## RUN-CRT-tarkaz-o-desgarrado — Tarkaz, o Desgarrado
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Guerreiro solitário expulso do próprio clã em Freljord que vende a força do seu martelo em portos gelados e não recua nem quando sangra.
+**Aparência:** Homem imenso de pele cinzenta de frio, barba desalinhada, pele de urso velha amarrada nos ombros e clava pesada de pedra lascada.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Raspada e mal-humorada, responde em resmungos curtos até o sangue esquentar na briga. Cospe na neve e aperta o cabo da clava com as duas mãos.
 **Fonte:** lor/set1/01FR021
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Não preciso de clã nem de fogueira compartilhada. Paga em carne seca que eu seguro essa ponte até amanhecer."
 
 ## RUN-CRT-pastor-de-poros — Pastor de Poros
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Criador pacato das colinas nevadas de Freljord que guia bandos inteiros de poros atrás de pasto seco e vende lã quentinha nos portos do norte.
+**Aparência:** Homem corado de casaco redondo de lã grossa, cajado curvo simples, bolsa cheia de biscoitos esfarelados e dois poros dormindo no seu capuz.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Mansa, alegre e paciente, fala com marinheiros do mesmo jeito doce com que chama os bichinhos na neve. Joga um farelo de biscoito no chão e assobia baixo.
 **Fonte:** lor/set1/01FR025
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Devagar com essa bota perto dos pequenos! Quem dá um pedacinho de pão pra eles ganha lã seca pro inverno inteiro."
 
 ## RUN-CRT-vidente-constelado — Vidente Constelado
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: imbuir).
+**Papel:** Sábio nômade das estepes de Freljord que lê mudanças de clima e rotas de migração nas estrelas frias para orientar barcos e caravanas no escuro.
+**Aparência:** Homem magro de capuz azul-escuro bordado com pontos claros, cajado com aros de osso na ponta e barba curta salpicada de gelo.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Pausada e tranquila, fala de nuvem, maré e estrela sem mistério exagerado, como ofício antigo de guia. Ergue o cajado alinhando os aros de osso com o céu limpo.
 **Fonte:** lor/set1/01FR032
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "A estrela do norte baixou atrás da nuvem cinza. Se largarem o cais hoje, levam nevasca de frente antes da meia-noite."
 
 ## RUN-CRT-pedras-destinadas — Pedras Destinadas
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Círculo de guardiões silenciosos de Freljord que mantém marcos de pedra erguidos nas trilhas geladas para guiar viajantes perdidos na nevasca.
+**Aparência:** Pequeno grupo de vigias envoltos em capas cinzas de lã grossa, cajados de pinheiro e pequenas pedras gravadas penduradas nos cintos.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Grave e econômica, falam só o necessário para indicar o caminho seguro antes do vento fechar a visibilidade. Limpam a neve de uma pedra alta com a luva.
 **Fonte:** lor/set1/01FR033
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Segue os marcos de pedra até o pinheiro torto. Se perder o segundo marco na bruma, acende fogo e espera o sol."
 
 ## RUN-CRT-aqueles-que-perduram — Aqueles que Perduram
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Gigantes de gelo antigo que vagam pelas geleiras mais afastadas de Freljord sobrevivendo a invernos que apagam vilas inteiras.
+**Aparência:** Vultos altíssimos de pedra coberta de geada espessa, chifres congelados e passos lentos que deixam marcas fundas no gelo duro.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Profunda e arrastada como vento uivando em caverna gelada, falam devagar como quem não mede o tempo em dias. Apoiam a mão enorme numa rocha fazendo o gelo estalar.
 **Fonte:** lor/set1/01FR034
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Muitos barcos passam na costa e somem no primeiro temporal. Só fica aqui quem aguenta o frio sem reclamar."
 
 ## RUN-CRT-rapinadora-incolume — Rapinadora Incólume
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Saqueadora experiente da Garra do Inverno que entra na linha de frente levando pancada sem recuar até abrir espaço para o resto do bando.
+**Aparência:** Mulher forte de pele marcada pelo vento, cota grossa de ferro gasto sob pele de lobo, machadinha curta e sorriso torto de quem já quebrou o nariz duas vezes.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Áspera e debochada, ri quando alguém acerta um golpe fraco no seu ombro. Bate o punho no peitoral amassado e cospe de lado.
 **Fonte:** lor/set1/01FR035
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Só isso que teu imediato tem no braço? Na minha vila criança bate mais forte pra quebrar lenha congelada."
 
 ## RUN-CRT-atirador-avarosiano — Atirador Avarosiano
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Freljord (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Vigia de arco da tribo Avarosana que cobre a retirada de pescadores e acerta cordas de vela à distância quando piratas tentam fugir sem pagar.
+**Aparência:** Homem esguio de manto azul desbotado, luva de tiro só em três dedos, olhos estreitos acostumados ao reflexo da neve e arco longo nas costas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Calma e seca, mede distância e vento antes de responder qualquer pergunta. Puxa a corda dois dedos só para testar a tensão no frio.
 **Fonte:** lor/set1/01FR036
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Não preciso acertar teu timoneiro pra parar o barco — uma flecha bem posta na corda da vela já resolve."
 
 ## RUN-CRT-batedores-avarosianos — Batedores Avarosianos
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Patrulha jovem de batedores de Freljord que abre trilha na neve funda, marca poços de gelo fino e avisa o porto quando comboios chegam.
+**Aparência:** Três jovens agasalhados em casacos de pele clara, raquetes de neve amarradas nas mochilas, lanças curtas e rostos vermelhos de caminhada longa.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Animada e meio ofegante, um completa a frase do outro enquanto apontam o rastro no chão. Sacodem a neve das botas batendo os pés na tábua do cais.
 **Fonte:** lor/set1/01FR037
-- "Sai da frente que este cais tem espaço para um lado só."
+- "O canal leste tá limpo até a curva das pedras, chefe! Só não encosta na margem esquerda que o gelo tá fino."
 
 ## RUN-CRT-xama-das-glacipresas — Xamã das Glacipresas
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Curandeira e xamã dos clãs das geleiras que lê o humor dos lobos brancos e prepara chás fortes de raiz para baixar febre de congelamento.
+**Aparência:** Mulher madura de manto branco gasto, colar de presas de lobo no peito, rosto pintado com cinza clara e cajado curto cheio de fitas secas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Baixa e firme, fala de bichos e remédios como quem trata de vizinhos velhos. Esfrega folhas secas na palma soltando cheiro forte de hortelã do gelo.
 **Fonte:** lor/set1/01FR040
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Toma esse chá quente de uma vez e para de fazer careta. Sem esquentar o sangue, teus dedos não seguram remo amanhã."
 
 ## RUN-CRT-guarda-termestre-avarosiano — Guarda Termestre Avarosiano 
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Líder de guarnição da tribo Avarosana responsável por manter lareiras acesas, estoques de lenha secos e muralhas vigiadas durante o auge do inverno.
+**Aparência:** Homem largo de barba ruiva salpicada de branco, cota de malha sob casaco pesado de pele e grande machado de lenha e guerra apoiado no ombro.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Firme e acolhedora sem perder o rigor de chefe de posto, sempre pergunta se a tropa já comeu. Joga uma tora grossa na fogueira e ajeita o cinturão.
 **Fonte:** lor/set1/01FR041
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Porta aberta pra quem traz comércio honesto e lenha seca. Quem vier arrumar confusão dorme do lado de fora na neve."
 
 ## RUN-CRT-steffen-tano-das-cicatrizes — Steffen, Tano das Cicatrizes
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Veterano calejado do clã das Cicatrizes que organiza provas de resistência no gelo e julga quem merece sentar na mesa principal do salão.
+**Aparência:** Homem alto de tronco largo cheio de marcas antigas, cabelos claros compridos presos atrás, calça de pele grossa e machado curto no cinto.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Rouca e direta, respeita pouco conversa bonita e muito quem aguenta o frio sem tremer o queixo. Cruza os braços largos e encara quem chega no salão.
 **Fonte:** lor/set1/01FR045
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Aqui ninguém ganha respeito falando alto. Aguenta cinco minutos na roda de treino e a gente conversa sobre aliança."
 
 ## RUN-CRT-mistico-selvagem — Místico Selvagem
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Eremita andarilho das matas nevadas de Freljord que conversa com alces e corujas e troca previsões de degelo por sal grosso e anzóis.
+**Aparência:** Homem magro de barba emaranhada com galhos secos, manto de pele costurada à mão, bolsa de ervas e olhos muito claros sob sobrancelhas grossas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Solta e meio desconexa, mistura aviso sério de tempestade com comentários sobre o humor dos bichos do mato. Aponta um corvo no mastro e solta uma risadinha curta.
 **Fonte:** lor/set1/01FR047
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Os alces já desceram pro vale hoje cedo. Se você for esperto, amarra esse casco com corda dupla antes do sol cair."
 
 ## RUN-CRT-armadilheiro-avarosiano — Armadilheiro Avarosiano
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Caçador prático de Freljord que arma laços de corda e armadilhas de neve nas trilhas de lobos para proteger os rebanhos e o cais da vila.
+**Aparência:** Homem de meia-idade com casaco curto de couro engraxado, gorro de pele gasto, faca de caça limpa e molas de ferro presas na mochila.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Prática e desconfiada, odeia quando marinheiro desavisado pisa onde ele acabou de marcar aviso. Enfia uma vara com pano vermelho na neve ao lado do caminho.
 **Fonte:** lor/set1/01FR048
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Tá vendo esse pano vermelho? Significa que tem armadilha embaixo. Pisa fora da trilha e eu não pago tua bota nova."
 
 ## RUN-CRT-taverneiro-gentil — Taverneiro Gentil
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Dono de estalagem aquecida nos portos de Freljord que serve caldo gordo, seca casacos encharcados e aparta briga antes que quebrem suas cadeiras.
+**Aparência:** Homem corpulento de avental grosso limpo, bochechas vermelhas do calor do fogão, bigode farto e uma jarra fumegante equilibrada no antebraço.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Calorosa, alta e bem-humorada, trata todo viajante cansado como freguês antigo assim que deixa as armas na porta. Limpa o balcão com um pano e empurra uma caneca quente.
 **Fonte:** lor/set1/01FR050
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Pendura esse casaco molhado perto do fogo e senta aí! Caldo de carne sai em dois minutos e briga aqui dentro custa o dobro."
 
 ## RUN-CRT-aquela-que-vaga — Aquela que Vaga
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: regeneração).
+**Papel:** Colosso solitário de pedra e gelo que atravessa as planícies congeladas de Freljord sem clã nem destino, desviando apenas de montanhas maiores que ela.
+**Aparência:** Vulto gigantesco curvo coberto por placas de neve dura, braços compridos quase tocando o solo e olhos azul-pálidos brilhando sob névoa fina.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Lenta e funda como gelo partindo no meio do lago, quase um suspiro comprido que faz as árvores balançarem. Inclina a cabeça enorme olhando o pequeno barco no canal.
 **Fonte:** lor/set1/01FR052
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Caminhos de gente pequena mudam todo verão. A neve continua igual depois que as velas somem."
 
 ## RUN-CRT-rapinadora-cicatrizela — Rapinadora Cicatrizela
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: regeneração, sobrepujar).
+**Papel:** Guerreira jovem do clã das Cicatrizes que corre na frente das incursões de Freljord tentando provar que aguenta tanto frio e ferro quanto os veteranos.
+**Aparência:** Moça forte de cabelo loiro raspado nas laterais, pele de carneiro nos ombros, braços marcados de treino e duas machadinhas curtas na cintura.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Rápida, teimosa e cheia de desafio, não aceita ficar na retaguarda tomando conta das carroças. Gira uma machadinha na mão e sorri de canto.
 **Fonte:** lor/set1/01FR054
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Quem disse que eu vou ficar cuidando dos cavalos? Abre a fila que eu derrubo a primeira barricada sozinha."
 
 ## RUN-CRT-dupla-da-clareira-verdejante — Dupla da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Par de guardiões ágeis das florestas de Ionia que vigia trilhas cobertas de neblina afastando lenhadores gananciosos sem fazer barulho.
+**Aparência:** Dois jovens de mantos verdes leves, máscaras simples de madeira clara e bastões finos de bambu que somem fácil entre os galhos.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Baixa e afinada, um começa o aviso no lado esquerdo da trilha e o outro termina atrás da árvore. Trocando um olhar rápido, deslizam para a sombra das folhas.
 **Fonte:** lor/set1/01IO006
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Você passou da pedra de aviso sem pedir licença — dá meia-volta agora enquanto ainda lembramos onde deixaste teu bote."
 
 ## RUN-CRT-ren-lamina-sombria — Ren Lâmina Sombria
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: ataque rápido).
+**Papel:** Artesão e instrutor silencioso de Ionia que forja máscaras de sombra e treina batedores noturnos para vigiar portos sem serem vistos.
+**Aparência:** Homem magro de vestes escuras simples, máscara de madeira preta erguida na testa, mãos manchadas de tinta e adaga fina presa nas costas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Calma e sussurrada, fala como quem prefere ensinar pelo exemplo do que repetir lição duas vezes. Ajeita a máscara no rosto devagar antes de dar um passo para o escuro.
 **Fonte:** lor/set1/01IO007
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Sombra não serve pra assustar criança; serve pra vigiar o cais sem deixar o invasor saber quantos olhos existem aqui."
 
 ## RUN-CRT-fada-das-laminas — Fada das Lâminas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: ataque rápido).
+**Papel:** Yordle brincalhona das clareiras de Ionia que encanta armas comuns com brilho curto e troca travessuras por frutas doces nos portos.
+**Aparência:** Yordle miúda de asas finas translúcidas nas costas, roupas verdes feitas de folhas costuradas e um pequeno punhal brilhando claro na mão.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Leve, cantada e curiosa, ri de marinheiros sérios demais enquanto rodeia suas espadas. Bate as asas rápido jogando pó brilhante sobre o cabo da lâmina.
 **Fonte:** lor/set1/01IO008
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Essa tua espada tá com cara de sono! Deixa eu soprar um pouquinho de brilho nela antes da tua próxima briga?"
 
 ## RUN-CRT-anciao-da-clareira-verdejante — Ancião da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Velho guardião das matas antigas de Ionia que negocia acordos de corte consciente de madeira com carpinteiros navais e expulsa quem abusa.
+**Aparência:** Idoso sereno de barba branca comprida, quimono verde gasto remendado com cuidado, sandálias de palha e cajado torto com broto vivo na ponta.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Mansa e firme, fala devagar como quem já viu três gerações de construtores de barcos passarem pelo mesmo bosque. Bate o cajado uma vez na raiz exposta.
 **Fonte:** lor/set1/01IO014
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Árvore caída no temporal pode virar mastro bom. Mas quem levantar machado contra tronco vivo sai desta clareira de mão vazia."
 
 ## RUN-CRT-batedor-navori — Batedor Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Yordle batedor da Irmandade Navori que corre pelos telhados e muros do porto levando recados rápidos e avisando quando navios estranhos ancoram.
+**Aparência:** Yordle ágil de lenço vermelho amarrado no pescoço, jaqueta leve de couro gasto, orelhas atentas e um gancho pequeno preso ao cinto.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Rápida, esperta e cheia de gíria de cais, entrega a notícia quase sem parar de correr. Dá um salto curto sobre um barril e aponta a barra.
 **Fonte:** lor/set1/01IO017
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Escuta rápido que eu já tô atrasado: dois barcos noxianos encostaram na enseada sul e ninguém lá tá descarregando peixe!"
 
 ## RUN-CRT-defensora-da-clareira-verdejante — Defensora da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Patrulheira das florestas de Ionia que escolta aldeões entre o porto e as aldeias do interior mantendo a trilha livre de salteadores.
+**Aparência:** Mulher esguia de cabelos pretos em coque baixo, túnica verde e creme prática, braçadeiras de bambu trançado e lança curta na mão.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Clara e atenta, confere cada curva da estrada antes de deixar o grupo avançar. Apoia a lança na transversal bloqueando a passagem até reconhecer o rosto.
 **Fonte:** lor/set1/01IO019
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Calma aí, viajante. Diz pra qual aldeia tá levando essas caixas e deixa eu ver o que tem debaixo da lona."
 
 ## RUN-CRT-guardia-das-mascaras — Guardiã das Máscaras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Artesã respeitada em Ionia que entalha máscaras rituais de madeira para festas, vigílias e viajantes que precisam esconder o rosto nas estradas.
+**Aparência:** Mulher madura de avental claro coberto de serragem fina, cabelos grisalhos presos com alfinete de osso e várias máscaras pintadas penduradas no cinto.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Serena e observadora, diz que o rosto de madeira revela mais do dono do que a cara limpa. Passa uma lixa fina na borda de uma máscara nova.
 **Fonte:** lor/set1/01IO020
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Cada máscara guarda uma calma diferente. Escolhe a que combina com o teu passo, não a mais cara da prateleira."
 
 ## RUN-CRT-cria-do-vento — Cria do Vento
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Jovem aprendiz da escola do vento em Ionia que treina passos leves sobre telhados e ajuda pescadores a ler viradas súbitas de brisa.
+**Aparência:** Rapaz magro de túnica azul-clara folgada, faixa amarrada na testa, sandálias gastas e espada de madeira presa à cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Leve e empolgada, fala de corrente de ar como marinheiro velho fala de maré. Segura um graveto no alto observando para que lado as folhas viram.
 **Fonte:** lor/set1/01IO021
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "O vento acabou de girar pro oeste — se vocês soltarem a vela agora, dobram o cabo antes da chuva cair."
 
 ## RUN-CRT-protetora-adornada — Protetora Adornada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Guardiã cerimonial dos santuários de Navori que recebe visitantes nos degraus do templo e barra quem tenta entrar armado ou bêbado.
+**Aparência:** Mulher alta de vestes brancas e douradas bem cuidadas, faixa larga vermelha na cintura, cabelo preso com pentes de madeira e bastão polido.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Cortês mas inabalável, nunca perde a compostura mesmo diante de capitão barulhento. Inclina a cabeça numa saudação breve e estende o bastão diante do portão.
 **Fonte:** lor/set1/01IO023
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "O pátio está aberto pra quem busca descanso e água limpa. Armas ficam no suporte da entrada até a hora de partir."
 
 ## RUN-CRT-mentor-inspirador — Mentor Inspirador
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Velho instrutor de pátio em Ionia que ensina postura, respiração e paciência para jovens aprendizes antes que encostem numa espada de verdade.
+**Aparência:** Homem idoso magro de túnica creme simples, mãos calejadas atrás das costas, bigode fino branco e expressão tranquila de quem já viu todo erro possível.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Pausada e gentil, corrige o aluno com humor manso sem nunca humilhar ninguém na frente da turma. Bate palmas duas vezes marcando o ritmo do exercício.
 **Fonte:** lor/set1/01IO026
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Não tenta cortar a pedra no primeiro dia, rapaz. Aprende a ficar de pé sem balançar que o resto vem no tempo certo."
 
 ## RUN-CRT-vidente-taciturna — Vidente Taciturna
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: efêmero, elusivo).
+**Papel:** Observadora calada dos caminhos de Ionia que passa horas sentada perto das pontes percebendo mentiras e intenções escondidas antes de qualquer briga.
+**Aparência:** Mulher magra envolta em xale cinza-azulado, olhos quase fechados sob chapéu largo de palha e mãos quietas dentro das mangas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Quase um sussurro seco, solta uma frase curta e certeira depois de minutos inteiros sem dizer nada. Inclina a aba do chapéu revelando apenas o canto da boca.
 **Fonte:** lor/set1/01IO027
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "O mercador que sorriu mais largo pra vocês na entrada é o mesmo que já vendeu teu rumo pro vizinho."
 
 ## RUN-CRT-sorvedor-de-nuvens — Sorvedor de Nuvens
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: missing translation).
+**Papel:** Monge andarilho das serras altas de Ionia que pratica respiração funda no nevoeiro e carrega ervas de montanha para as boticas costeiras.
+**Aparência:** Homem corpulento de cabeça raspada, manto cinza claro amarrado num ombro só, colar de contas grandes e cesto de vime nas costas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Funda e pausada, fala devagar soltando fumaça branca de vapor no ar frio da serra. Puxa o ar fundo pelo nariz antes de responder.
 **Fonte:** lor/set1/01IO031
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Lá em cima o ar é fino e a cabeça fica limpa. Desci hoje só pra trocar raiz seca por sal de cozinha."
 
 ## RUN-CRT-minah-pes-ligeiros — Minah Pés Ligeiros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: ataque rápido).
+**Papel:** Lutadora experiente dos caminhos de Ionia que desmonta brigas de porto com chutes rápidos e limpa estradas de salteadores sem usar lâmina.
+**Aparência:** Mulher atlética de cabelos escuros curtos, roupa prática azul e branca sem mangas, faixas firmes nos tornozelos e sorriso confiante de quem confia na própria base.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Direta, ágil e cheia de humor seco, avisa exatamente onde vai acertar se o valentão não recuar. Dá dois saltinhos curtos aquecendo os pés na pedra.
 **Fonte:** lor/set1/01IO033
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Dá um passo pra trás enquanto ainda tá de pé. Meu chute esquerdo sempre chega antes da tua desculpa."
 
 ## RUN-CRT-vigia-da-clareira-verdejante — Vigia da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Yordle sentinela das copas de Ionia que vigia trilhas de cima dos galhos altos tocando apito de madeira quando enxerga fogo ou invasor.
+**Aparência:** Yordle pequeno de capuz feito de folha larga, olhos redondos alertas, apito de bambu no pescoço e pequena funda presa na cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Fininha e alerta, fala olhando para todos os lados ao mesmo tempo como esquilo desconfiado. Bate duas vezes no galho avisando que já viu quem chegou.
 **Fonte:** lor/set1/01IO036
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Ei, aí embaixo! Apaga esse cachimbo perto do mato seco ou eu toco o apito e chamo a clareira inteira!"
 
 ## RUN-CRT-monja-solitaria — Monja Solitária
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Discípula errante de Ionia que viaja sozinha entre templos pequenos fugindo de barulho de porto e treinando foco em pontes desertas.
+**Aparência:** Mulher magra de manto simples cinza-claro, cabelo preto preso baixo, bolsa pequena de pano e sandálias muito gastas de estrada.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Baixa, polida e distante, responde com educação mas deixa claro que prefere seguir caminho sem companhia. Junta as mãos num cumprimento breve e desvia o passo.
 **Fonte:** lor/set1/01IO038
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Agradeço a oferta de carona no barco, mas prefiro caminhar pela trilha — convés cheio demais cansa a cabeça."
 
 ## RUN-CRT-lamina-vital-kinkou — Lâmina Vital Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo, roubo de vida).
+**Papel:** Patrulheira treinada da Ordem Kinkou que combina agilidade silenciosa com conhecimento de pontos vitais para derrubar ameaças sem derramar sangue à toa.
+**Aparência:** Mulher ágil em túnica azul-escura justa, máscara leve no queixo, cabelos presos firme e duas adagas curtas sem brilho na cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem Kinkou (`chakra`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Calma e precisa, explica o risco de entrar em território fechado como quem lê um aviso simples de estrada. Ajeita a máscara cobrindo o nariz antes de saltar pro muro.
 **Fonte:** lor/set1/01IO040
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Não precisa sacar espada no meio da vila. Deixa o assunto comigo que eu resolvo sem acordar ninguém."
 
 ## RUN-CRT-aluno-em-treinamento — Aluno em Treinamento
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Garoto aprendiz de dojô em Ionia que varre o pátio de manhã, carrega baldes d'água à tarde e tenta copiar os golpes dos mais velhos escondido.
+**Aparência:** Menino magro de túnica branca grande demais, faixa amarrada torta na cintura, joelhos sujos de terra e um bastão de madeira lascado na mão.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Empolgada e sincera, fala tropeçando nas palavras quando vê um capitão ou lutador famoso chegando no porto. Limpa a palma suada na calça antes de perguntar.
 **Fonte:** lor/set1/01IO042
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "O mestre mandou eu varrer o pátio três vezes hoje, mas juro que já sei defender um golpe lateral — quer ver?"
 
 ## RUN-CRT-moldador-de-rios — Moldador de Rios
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Artesão fluvial de Ionia que usa disciplina e calma para guiar correntezas pequenas, destravar canais de irrigação e ajudar barcas encalhadas.
+**Aparência:** Homem sereno de mangas enroladas até o cotovelo, calça molhada na barra, chapéu cônico de palha e mãos sempre frias de água doce.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Mansa e paciente, fala de água como se fosse um bicho teimoso que só obedece quem não grita. Desliza a palma aberta sobre a superfície do canal.
 **Fonte:** lor/set1/01IO043
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Empurrar o barco na força bruta só afunda o casco na lama. Espera a onda pequena subir que eu guio vocês pro canal fundo."
 
 ## RUN-CRT-conspirador-navori — Conspirador Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Articulador discreto da Irmandade Navori que negocia armas, rotas escondidas e favores nos fundos das tavernas de Ionia longe dos anciões.
+**Aparência:** Homem esguio de casaco escuro comum, olhar atento demais nos cantos do salão, lenço dobrado no bolso e mãos sempre limpas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Baixa, rápida e cheia de subtexto, nunca diz o nome de ninguém em voz alta perto de mesa cheia. Empurra uma xícara de chá pela mesa para puxar conversa.
 **Fonte:** lor/set1/01IO044
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Fala baixo que o taverneiro ouve bem demais. Se teu barco tiver espaço seco no porão, tenho carga que paga o triplo do frete."
 
 ## RUN-CRT-arauto-da-primavera — Arauto da Primavera
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Jovem mensageira de Ionia que percorre aldeias costeiras levando sementes novas, cartas de parentes e notícias do fim das chuvas.
+**Aparência:** Moça sorridente de roupas claras com flores secas presas na trança, bolsa de lona cheia de envelopes e botas leves de caminhada.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Alegre e tagarela, sempre chega trazendo fofoca boa da ilha vizinha antes mesmo de entregar a carta. Tira uma flor pequena da cesta e ajeita a alça no ombro.
 **Fonte:** lor/set1/01IO045
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Trouxe carta da tua irmã em Weh'le e um saco de semente boa! O inverno acabou cedo lá pro norte esse ano."
 
 ## RUN-CRT-yusari — Yusari
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: desafiador, elusivo).
+**Papel:** Duelista noturno de Ionia que aceita desafios discretos nos cais vazios para testar velocidade contra forasteiros sem envolver o templo.
+**Aparência:** Homem magro de túnica roxo-escura gasta, faixa cobrindo metade do rosto, olhos atentos e lâmina estreita curva presa nas costas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Fria e sucinta, mede o alcance do braço do adversário antes de aceitar qualquer conversa. Passa o polegar no punho da espada mantendo o passo lateral leve.
 **Fonte:** lor/set1/01IO048
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Se quiser atravessar a ponte depois da meia-noite, paga o pedágio ou mostra se tua guarda aguenta um passo rápido."
 
 ## RUN-CRT-desbravadora-kinkou — Desbravadora Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Exploradora da Ordem Kinkou que abre trilhas novas pelas matas fechadas de Ionia mapeando fendas, pontes caídas e esconderijos de bandidos.
+**Aparência:** Mulher firme de botas altas enlameadas, capa curta azul-escura, mapa enrolado num tubo de bambu e facão curto de mato no cinto.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem Kinkou (`chakra`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Prática e confiante, sempre sabe qual trilha encurta duas horas de viagem na chuva. Desenrola um canto do mapa sobre um caixote e aponta com o dedo.
 **Fonte:** lor/set1/01IO050
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "A estrada principal desabou ontem perto do riacho. Me segue pelo atalho das pedras que a gente chega no cais antes do escuro."
 
 ## RUN-CRT-salteador-navori — Salteador Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Membro arruaceiro da Irmandade Navori que cobra pedágio nas estradas secundárias de Ionia e invade comboios de suprimentos estrangeiros.
+**Aparência:** Homem magro de bandagem suja no antebraço, roupa escura remendada, facão curto gasto e sorriso malandro de quem conhece cada atalho do cais.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Provocadora e apressada, negocia como ladrão de estrada que prefere levar metade sem briga. Bate a lâmina curta na bota esperando a resposta.
 **Fonte:** lor/set1/01IO052
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Ninguém aqui precisa sair machucado hoje. Deixa duas caixas de mantimento na curva e teu grupo passa sem arranhão."
 
 ## RUN-CRT-evocador-esmeralda — Evocador Esmeralda
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); recupera fôlego enquanto mantém pressão no ataque.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem recupera fôlego enquanto mantém pressão no ataque (estilo: roubo de vida).
+**Papel:** Curandeiro de pátio em Ionia que mantém ervas verdes frescas e acalma febres de marinheiros cansados usando disciplina calma em vez de remédio caro.
+**Aparência:** Homem sereno de vestes verde-claras simples, pulseira de contas lisas, bolsa cheia de folhas secas e olhar tranquilo de quem não se assusta com ferida.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Calma e reconfortante, fala baixo enquanto limpa cortes com água morna. Fecha os dedos sobre uma folha verde soltando aroma fresco de mato molhado.
 **Fonte:** lor/set1/01IO053
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Senta direito e respira devagar. Esse corte parece feio por causa do sal, mas em dois dias já fecha direito."
 
 ## RUN-CRT-yone-o-perseguidor-de-ventos — Yone, o Perseguidor de Ventos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Yone em seus últimos anos vivo em Ionia, quando perseguia o irmão fugitivo Yasuo carregando o peso do dever da escola do vento.
+**Aparência:** Espadachim austero de cabelos pretos presos atrás, vestes azuis e escuras alinhadas, rosto cansado de estrada e duas espadas comuns presas à cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Severa, cansada e cheia de dor contida, responde curto quando alguém menciona rumores sobre seu irmão. Mantém a mão firme no cabo sem puxar a lâmina.
 **Fonte:** lor/set1/01IO056
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Se viu um espadachim de flauta passando por essa taverna, me diz pra qual porto ele embarcou e não se mete no assunto."
 
 ## RUN-CRT-assassina-das-sombras — Assassina das Sombras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Batedora silenciosa da Ordem das Sombras que corre pelos beirais de Ionia recolhendo mensagens inimigas e cortando cordas de alarme antes da invasão.
+**Aparência:** Mulher esguia em couro preto sem brilho, capuz baixo cobrindo a testa, luvas finas e duas adagas curtas escondidas nas mangas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem das Sombras (`chakra`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Quase inaudível e sem emoção, fala de missões noturnas como quem confere a fechadura antes de sair de casa. Recua meio passo para a sombra da coluna.
 **Fonte:** lor/set1/01IO057
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Os vigias do telhado oeste já dormiram cedo hoje. Se o teu bando for entrar no depósito, vai agora."
 
 ## RUN-CRT-agente-de-apostas-da-arena — Agente de Apostas da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Yordle esperto das arquibancadas de Noxus que anota apostas de lutadores, empresta moedas com juros altos e some quando o favorito cai cedo demais.
+**Aparência:** Yordle baixinho de colete vinho apertado, pena atrás da orelha, caderno gorduroso cheio de números e bolsa de moedas presa firme no cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Acelerada e malandra de cambista de arena, fala mais rápido que o sino do combate. Molha a ponta do lápis na língua e já abre o caderno na sua frente.
 **Fonte:** lor/set1/01NX003
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Três pra um no grandalhão de machado! Bota a moeda na mesa logo que o portão de ferro já tá abrindo!"
 
 ## RUN-CRT-aristocrata-carmesim — Aristocrata Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Nobre fútil da corte de Noxus ligado aos salões de Vladimir que financia festas caras, coleciona fofocas e trata sangue alheio como diversão de tarde.
+**Aparência:** Jovem pálido de casaco vermelho-escuro bordado, gola alta engomada, taça fina na mão e sorriso entediado de quem nunca pegou no pesado.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Afetada, lenta e esnobe, faz pausas dramáticas para olhar as roupas gastas dos marinheiros. Gira o vinho na taça sem nem erguer os olhos direito.
 **Fonte:** lor/set1/01NX005
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Que botas horríveis pra entrar num salão desses. Fala rápido o que quer vender antes que o cheiro de peixe pegue nas cortinas."
 
 ## RUN-CRT-apresentador-da-arena — Apresentador da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Locutor de voz trovejante das arenas de Noxus que esquenta a plateia antes das lutas, anuncia os nomes dos duelistas e sabe vender drama até em empate.
+**Aparência:** Homem corpulento de capa vermelha chamativa, peito estufado, megafone simples de latão na mão e barba aparada com capricho.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Altíssima, teatral e animada, fala até em mesa de taverna como se houvesse mil pessoas ouvindo na arquibancada. Ergue o megafone de latão e aponta o dedo pro alto.
 **Fonte:** lor/set1/01NX007
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Senhoras e senhores do cais! Puxem os bancos que esse capitão chegou com cara de quem não foge de briga boa!"
 
 ## RUN-CRT-basilisqueiro — Basilisqueiro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cavaleiro noxiano de patrulha que monta grandes lagartos blindados pelas estradas pedregosas escoltando carroças de ferro e cobrando pedágio imperial.
+**Aparência:** Soldado sujo de poeira em elmo aberto, lança curta na sela, botas reforçadas e um basilisco pesado bufando perto das rodas da carroça.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Áspera e impaciente, grita por cima do barulho das escamas raspando no chão. Dá um puxão firme na rédea grossa segurando a montaria inquieta.
 **Fonte:** lor/set1/01NX008
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Afasta os cavalos da estrada! Meu bicho ainda não comeu hoje e não gosta de dividir espaço com burro assustado."
 
 ## RUN-CRT-favorito-do-publico — Favorito do Público
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Gladiador veterano das arenas de Noxus que ganha pão e fama provocando a plateia e derrubando adversários maiores com força bruta e sorriso largo.
+**Aparência:** Homem musculoso de peito cheio de marcas antigas, ombreira única de ferro lascado, cinturão largo de campeão e mãos grossas enfaixadas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Alta, vaidosa e bem-humorada, fala metade pro adversário e metade pra quem tá assistindo no bar. Abre os braços pedindo aplauso antes de fechar o punho.
 **Fonte:** lor/set1/01NX009
-- "Sai da frente que este cais tem espaço para um lado só."
+- "A plateia pagou pra ver madeira quebrando, não dança bonita! Vem logo que eu tenho outra luta depois do almoço."
 
 ## RUN-CRT-general-da-legiao — General da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Oficial de campo da Legião de Noxus que comanda pelotões de infantaria nos portos conquistados cuidando de logística, quartéis e punições curtas.
+**Aparência:** Homem maduro de armadura cinza-escura cheia de arranhões, capa vermelha gasta, cabelo grisalho curto e espada curta funcional no cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Reta, cansada e prática, trata invasão e manutenção de cais com o mesmo rigor burocrático. Bate a luva de couro sobre o mapa dobrado na mesa.
 **Fonte:** lor/set1/01NX010
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Quero os barris de água embarcados até o meio-dia. Quem atrasar a saída da fragata limpa o convés a viagem inteira."
 
 ## RUN-CRT-retaguarda-da-legiao — Retaguarda da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: não bloqueia).
+**Papel:** Soldado comum de segunda linha da Legião de Noxus que carrega suprimentos, monta barracas e entra na briga quando a linha da frente abre brecha.
+**Aparência:** Rapaz robusto de capacete simples sem enfeite, túnica escura suada, mochila pesada de lona nas costas e espada curta barata na mão.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Prática e meio reclamona de praça cansado de marcha longa, fala de bota furada e soldo atrasado. Ajeita a alça da mochila pesada soltando um suspiro curto.
 **Fonte:** lor/set1/01NX012
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "A frente leva a glória e a gente carrega os sacos de farinha — mas se alguém tentar roubar a carroça, leva ferro igual."
 
 ## RUN-CRT-shiraza-a-lamina — Shiraza, a Lâmina
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Duelista ágil das arenas de Noxus que forma dupla famosa com Kato, confiando na velocidade das próprias lâminas curvas para derrubar gigantes.
+**Aparência:** Mulher atlética de cabelo escuro curto, roupas leves vermelhas e pretas sem armadura pesada, cicatriz fina no ombro e duas espadas curvas afiadas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Confiante, rápida e bem-humorada com o parceiro, provoca adversários lentos antes do primeiro corte. Cruza as duas lâminas no peito num clique limpo.
 **Fonte:** lor/set1/01NX014
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "O Kato segura o bruto e eu corto as cordas. Se piscar durante o giro, acorda olhando pro teto da arena."
 
 ## RUN-CRT-aspirante-a-trifariano — Aspirante a Trifariano
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Recruta jovem de Noxus que treina até sangrar as mãos no pátio do quartel tentando passar nos testes duros da Legião Trifariana.
+**Aparência:** Rapaz magro de armadura emprestada larga nos ombros, hematomas recentes no braço, rosto determinado e lança de treino apoiada no ombro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Tensa e esforçada, fala firme demais tentando esconder que ainda tá sem fôlego da última corrida. Limpa o sangue do lábio com as costas da mão.
 **Fonte:** lor/set1/01NX016
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Ainda aguento mais uma volta no pátio, instrutor! Não vim da fronteira pra desistir antes da primeira prova."
 
 ## RUN-CRT-percussionista-da-legiao — Percussionista da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Batedor de tambor de marcha da Legião de Noxus que dita o ritmo dos remos e das fileiras de infantaria para que ninguém desacelere na subida.
+**Aparência:** Soldado largo de braços fortes, colete simples escuro, tambor grande de madeira e ferro pendurado na cintura e duas baquetas grossas gastas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Forte e cadenciada, fala quase no compasso das batidas de marcha. Dá dois toques secos no couro do tambor testando a afinação no ar úmido.
 **Fonte:** lor/set1/01NX017
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Enquanto o couro bater firme, o passo não cai! Acerta a remada no ritmo ou vai ficar pra trás na maré."
 
 ## RUN-CRT-saqueador-da-legiao — Saqueador da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Soldado de incursão costeira de Noxus especializado em pular primeiro em docas inimigas, abrir armazéns no pé-de-cabra e garantir espólio rápido.
+**Aparência:** Homem sujo de cinza de porto em couro reforçado escuro, bandana presa na testa, machadinha curta num lado e gancho de carga no outro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Bruta e apressada, avalia o preço de qualquer mercadoria num olhar só. Bate o gancho de ferro na palma aberta olhando pros caixotes.
 **Fonte:** lor/set1/01NX021
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Seda boa, óleo seco e barril de rum — carrega pro bote antes que a guarda local ache a chave do portão!"
 
 ## RUN-CRT-kato-o-braco — Kato, o Braço
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Lutador gigantesco das arenas de Noxus e parceiro de Shiraza que aguenta pancada pesada sorrindo enquanto abre brecha para os golpes rápidos da companheira.
+**Aparência:** Homem enorme e largo de pele bronzeada, cabelo raspado, braçadeiras pesadas de ferro gasto nos antebraços e sorriso aberto de quem gosta de luta honesta.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grossa, calma e companheira, fala pouco e deixa o tamanho dos ombros convencer quem tenta furar a fila. Bate um antebraço blindado no outro com barulho surdo.
 **Fonte:** lor/set1/01NX024
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Relaxa, Shiraza — eu empurro os três maiores pra parede e você escolhe qual deles cai primeiro."
 
 ## RUN-CRT-trifariano-imprudente — Trifariano Imprudente
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: não bloqueia).
+**Papel:** Soldado de choque da Legião Trifariana que se joga de cabeça contra muralhas e barricadas sem ligar pra escudo, contando só com peso e ferocidade.
+**Aparência:** Guerreiro alto de elmo rachado sem viseira, armadura escura cheia de amassados, sem escudo nenhum e uma lança grossa pesada nas duas mãos.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Exaltada e bruta, ri de quem sugere flanquear em vez de arrombar a porta da frente. Bate a ponta da lança na madeira do trapiche.
 **Fonte:** lor/set1/01NX026
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Escudo só serve pra quem planeja recuar! Abre espaço que eu entro pela porta principal mesmo trancada."
 
 ## RUN-CRT-veterano-da-legiao — Veterano da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cabo velho de guerra de Noxus que sobreviveu a três campanhas e hoje cuida para que os novatos do pelotão não morram por besteira na primeira emboscada.
+**Aparência:** Homem grisalho de rosto marcado por sol e cicatrizes, armadura remendada com tiras de couro novo, cantil amassado e espada curta muito usada.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Rouca, seca e prática, corta bravata de recruta com conselho simples de sobrevivência. Ajeita o capacete velho e aponta a curva escura do cais.
 **Fonte:** lor/set1/01NX029
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Abaixa a cabeça quando passar na ponte, garoto. Herói morto não recebe soldo nem bebe cerveja no fim do mês."
 
 ## RUN-CRT-discipula-carmesim — Discípula Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Jovem aprendiz dos salões escarlates de Noxus que estuda magia de sangue por fascínio e ambição, sem medo de se cortar para provar coragem.
+**Aparência:** Moça pálida de vestido escuro justo com detalhes vermelhos, luvas finas rasgadas nos nós dos dedos e olhar intenso de quem busca atenção dos mestres.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Animada de um jeito inquieto, ri baixo quando sente dor pequena como se fosse elogio. Passa o dedo num arranhão recente na palma sem desviar o olhar.
 **Fonte:** lor/set1/01NX030
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Um corte pequeno abre portas grandes em Noxus. Se você tem medo de manchar a camisa, escolheu a festa errada."
 
 ## RUN-CRT-trifariana-ambiciosa — Trifariana Ambiciosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador, não bloqueia).
+**Papel:** Oficial jovem da Legião Trifariana que busca duelo contra os adversários mais fortes do porto para ganhar promoção rápida diante dos generais.
+**Aparência:** Mulher firme de cabelos presos rentes, armadura negra bem cuidada sem arranhão antigo, capa curta carmesim e machado leve de haste comprida.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Seca, ambiciosa e impaciente, escolhe logo o alvo mais perigoso da sala ignorando capangas menores. Gira o cabo do machado e aponta o queixo pro capitão.
 **Fonte:** lor/set1/01NX031
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Não vou perder tempo com teus marinheiros de convés. Chama quem manda nesse barco pra ver se aguenta três golpes."
 
 ## RUN-CRT-evocador-carmesim — Evocador Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Estudioso de rituais escarlates de Noxus que mantém arquivos de feitiços de sangue em porões fechados e troca pequenos favores proibidos por ouro.
+**Aparência:** Homem magro de casaco longo vinho-escuro, olheiras marcadas, anéis de ferro nos dedos finos e pequeno frasco de vidro escuro preso ao colete.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Baixa, polida e um pouco teatral, trata qualquer pacto arriscado como simples negócio entre adultos. Segura o frasco contra a luz da vela conferindo a cor.
 **Fonte:** lor/set1/01NX032
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Tudo que vale a pena custa algumas gotas de esforço real. Me diz o que precisa e eu anoto o preço na conta."
 
 ## RUN-CRT-avaliadora-trifariana — Avaliadora Trifariana
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Inspetora rigorosa de recrutamento da Legião Trifariana que observa lutas de cais e quartéis escolhendo quem tem fibra para subir de posto.
+**Aparência:** Mulher madura de postura reta, sobretudo escuro militar sobre peitoral liso, cabelo grisalho curto e prancheta de madeira presa ao cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Fria, direta e sem elogio fácil, mede cada golpe como quem confere peso de mercadoria. Faz uma marca curta no papel com carvão sem sorrir.
 **Fonte:** lor/set1/01NX033
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Boa base, mas ainda abre o ombro esquerdo quando cansa. Se corrigir isso até sexta, talvez sirva pra nossa guarda."
 
 ## RUN-CRT-fa-numero-1-do-draven — Fã Número 1 do Draven
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Torcedor fanático das arenas de Noxus que segue Draven de porto em porto usando bigode pintado e vendendo bandeirinhas baratas na arquibancada.
+**Aparência:** Rapaz magro de camisa larga pintada à mão, bigode falso torto colado no rosto, braços cheios de bandeirinhas vermelhas e garganta sempre rouca.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Esganiçada, entusiasmada e sem freio, consegue encaixar o nome do ídolo até numa conversa sobre peixe salgado. Agita duas bandeirinhas pequenas quase acertando quem passa.
 **Fonte:** lor/set1/01NX035
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Ei, você viu o giro de machado ontem?! Compra uma flâmula aí — é sorte garantida até pra barco furado!"
 
 ## RUN-CRT-desafiador-minotauro — Desafiador Minotauro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Lutador minotauro das arenas de Noxus que entra no ringue por contrato alto testando a coragem de capitães e soldados na base do encontro de ombro.
+**Aparência:** Minotauro alto de pelagem marrom-escura, anel grosso de ferro no nariz, ombreiras presas por correias largas e punhos enormes cheios de calos.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grave e bufada, fala curto e desafia quem olha torto para uma queda de braço valendo a rodada da mesa. Abaixa a cabeça mostrando os chifres largos.
 **Fonte:** lor/set1/01NX036
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Aposta o barril inteiro ou sai da frente! Eu já derrubei dois vigias desse cais só com o ombro hoje."
 
 ## RUN-CRT-granadeiro-da-legiao — Granadeiro da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Artificieiro da Legião de Noxus que fabrica cargas curtas de pólvora para abrir portões de madeira e assustar cavalaria inimiga nas docas.
+**Aparência:** Homem baixinho de sobrancelhas chamuscadas, avental grosso de couro queimado, cinto cheio de esferas metálicas pequenas e isqueiro de pavio pendurado no pescoço.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Agitada e meio surda de tanto estouro perto do ouvido, pede sempre para os outros falarem mais alto. Sacode uma esfera de pólvora perto da orelha checando a carga.
 **Fonte:** lor/set1/01NX037
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Fala mais alto que o ouvido esquerdo ainda tá apitando! Só afasta o barril de óleo que eu abro essa tranca já."
 
 ## RUN-CRT-sabotadora-da-legiao — Sabotadora da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Batedora de demolição da Legião de Noxus que se infiltra em portos inimigos à noite para furar barris, soltar amarras e plantar cargas curtas nos guindastes.
+**Aparência:** Mulher ágil de cabelo preso sob gorro escuro, rosto sujo de carvão para não refletir luz, ferramentas finas no cinto e pequeno saco de pólvora seca.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Rápida, baixa e bem-humorada de um jeito seco, adora estragar o plano de guardas confiantes demais. Acende um pavio curto entre os dedos e já olha a escada de fuga.
 **Fonte:** lor/set1/01NX040
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Não precisa afundar o navio inteiro pra vencer o cerco — basta quebrar o leme certo na hora da maré cheia."
 
 ## RUN-CRT-quebra-escudos-trifariano — Quebra-escudos Trifariano
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Soldado pesado da Legião Trifariana treinado especificamente para rachar escudos de infantaria inimiga com martelo de guerra de cabo longo.
+**Aparência:** Homem largo de ombros enormes em armadura escura gasta, barba curta fechada, luvas reforçadas e uma marreta de aço comprida apoiada no chão.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Seca e pesada, fala pouco e mede a espessura da madeira alheia antes de dar o primeiro passo. Gira o cabo da marreta testando o peso nas mãos.
 **Fonte:** lor/set1/01NX041
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Escudo bonito esse teu de Demacia. Pena que carvalho seco racha igual quando a marreta pega no meio."
 
 ## RUN-CRT-ariete — Aríete
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Equipe de engenharia pesada de Noxus que opera um aríete blindado sobre rodas para derrubar portões de pedra e barricadas de porto.
+**Aparência:** Quatro soldados suados em capacetes simples empurrando uma viga imensa de carvalho com ponta de ferro em forma de cabeça de carneiro sob cobertura de tábuas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Gritada em coro curto de esforço físico, só param para tomar água quando o portão finalmente cede. Firmam os pés na lama puxando as cordas laterais juntos.
 **Fonte:** lor/set1/01NX044
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Um, dois e empurra! Mais duas pancadas nessa dobradiça e a gente entra no armazém sem precisar de chave!"
 
 ## RUN-CRT-desafiador-selvagem — Desafiador Selvagem
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador, sobrepujar).
+**Papel:** Guerreiro de fronteira alistado em Noxus que luta fora de formação buscando sempre o rival mais forte do campo para provar seu valor no mano a mano.
+**Aparência:** Homem alto de pele marcada pelo sol, capa de pelo rasgada no ombro, cabelo comprido solto e machado pesado preso por tira de couro gasto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Rouca e impaciente com ordens de fila, prefere resolver qualquer impasse num duelo curto no meio da rua. Crava o machado num caixote vazio e aponta o dedo.
 **Fonte:** lor/set1/01NX045
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Deixa os sargentos gritarem fila lá atrás. Eu vim pra ver se esse teu grandalhão aguenta segurar meu machado."
 
 ## RUN-CRT-vigia-aracnidea — Vigia Aracnídea
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ARANHA); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Espiã ligada aos cultos de Elise em Noxus que vigia becos e navios mercantes usando aranhas pequenas treinadas para ouvir conversas atrás das portas.
+**Aparência:** Mulher magra de capa escura fechada, cabelo preto liso preso alto, olhos atentos sem piscar e duas aranhas pequenas andando quietas pela manga.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Sussurrada e calma, relata tudo que descobriu sem demonstrar pressa nem simpatia. Estende o pulso deixando uma aranha descer por um fio fino até a mesa.
 **Fonte:** lor/set1/01NX046
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Minhas pequenas já contaram quantas armas vocês esconderam no porão. Fica quieto e escuta o recado da minha senhora."
 
 ## RUN-CRT-curador-carmesim — Curador Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
