@@ -100,7 +100,7 @@
 
 ## TR-090 — Piratas do Vento #90
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 9 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários de vela leve aproveitam o vento de través para abordar barcos lentos de cabotagem. Hector Livi juntou marinheiros dispensados e ainda mede cada ataque pelo risco da patrulha. Querem carga de pano e rum, sem guerra de bandeira.
+**História:** Hector Livi tirou marinheiros de um patacho cujo armador vendeu a carga e deixou a gente no cais. Esperam o través para alcançar barco lento e somem antes do tiro. O porão deles pede pano e rum, longe de guerra de bandeira.
 **memberHistory 1 › detail:** Zara pediu lugar depois que o navio dela foi tomado e a deixaram no bote, e ficou porque Hector a puxou da água sem perguntar o nome.
 **memberHistory 2 › detail:** Orlan saiu quando o grupo passou a abordar barco de remédio, e ele tinha um irmão esperando quinino numa ilha sem farmácia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":89,"id":"cr-090","code":"TR-090","name":"Piratas do Vento #90","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":9,"bounty":60000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -114,7 +114,7 @@
 
 ## TR-102 — Grimório do Norte #102
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 9 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do norte guardam um caderno de rotas como se fosse grimório e cobram passagem no estreito frio. Dante Brut desertou de uma escolta mercante e agora quer o canal só para o próprio bando. O grupo é grande o bastante para segurar um cais por uma noite.
+**História:** Dante Brut largou a escolta mercante e passou a tratar o estreito frio como quintal próprio. Um caderno de rotas decide quem paga passagem e quem volta de mãos vazias. Já conseguem segurar um cais por uma noite inteira sem pedir licença.
 **memberHistory 1 › detail:** Zara entrou trazendo a chave do farol que o antigo capitão escondia, e ficou porque Dante lhe deu o leme na primeira noite de névoa.
 **memberHistory 2 › detail:** Dario saiu quando Dante fechou o estreito a barcos de pesca, pois a aldeia dele vivia do peixe que não chegou.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":101,"id":"cr-102","code":"TR-102","name":"Grimório do Norte #102","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":9,"bounty":90000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -142,14 +142,14 @@
 
 ## TR-126 — Matilha de Prata #126
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Um bando numeroso e ainda fraco vive de prata miúda e de recado entre ilhas pobres. Kenji Kael juntou gente dispensada de navios quebrados e ainda não ousa enfrentar patrulha de verdade. Querem um casco melhor antes que o inverno feche o norte.
+**História:** Depois que o estaleiro recusou crédito, Kenji Kael juntou calafates sem navio e passou a viver de conserto clandestino. Cobram em peixe seco e evitam o posto naval. Querem madeira nova antes que a próxima maré parta o que ainda flutua.
 **memberHistory 1 › detail:** Zara pediu vaga depois que o cúter dela encalhou, e ficou porque Kenji partilhou o último saco de farinha.
 **memberHistory 2 › detail:** Ayla saiu quando o grupo falou em roubar rede de pescador, e ela tinha jurado à mãe nunca viver de quem puxa linha.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":125,"id":"cr-126","code":"TR-126","name":"Matilha de Prata #126","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-132 — Grimório Sombrios #132
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários de porão escuro guardam um livro de dívidas e cobram à noite. Sora Yuri era copista de cartório e passou a vender o próprio silêncio. Querem ouro bastante para sumir do registro do porto.
+**História:** Sora Yuri furtou o livro de um agiota morto e passou a cobrar as dívidas como se fossem dela. O trio visita tavernas depois do toque de recolher. Querem comprar o silêncio do escrivão antes que o cartório descubra o furto.
 **memberHistory 1 › detail:** Mirella entrou para apagar o nome do pai no livro, e ficou porque Sora riscou a linha sem pedir o anel da família.
 **memberHistory 2 › detail:** Hector foi embora quando Sora acrescentou o nome de uma criança à lista, e ele se recusou a cobrar herdeiro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":131,"id":"cr-132","code":"TR-132","name":"Grimório Sombrios #132","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -170,14 +170,14 @@
 
 ## TR-150 — Piratas do Norte #150
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 9 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do norte já têm nome bastante para a Marinha mandar cúter atrás deles. Hector Livi juntou gente de aldeia fria e cobra passagem no canal de gelo fino. Querem um porto de inverno e o direito de recusar bandeira alheia.
+**História:** Hector Livi cansou de escoltar trenós de pele e passou a tomar o canal quando a geada fecha o porto. O grupo guarda um farol apagado como ponto de encontro. Querem celeiro cheio e nenhum cúter no horizonte.
 **memberHistory 1 › detail:** Zara entrou trazendo peles e um mapa de enseada, e ficou porque Hector a tratou como imediata, não como carga.
 **memberHistory 2 › detail:** Orlan saiu quando Hector mandou queimar um celeiro que não pagou a passagem, pois a irmã dele guardava o grão da aldeia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":149,"id":"cr-150","code":"TR-150","name":"Piratas do Norte #150","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":9,"bounty":105000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-156 — Matilha do Sino #156
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários tocam o sino do cais só quando a presa já não tem para onde remar. Orlan Vesp veio de um cúter de escolta e cansou de proteger carga que nunca lhe pagava o risco. Querem um sino próprio e o direito de escolher a hora do golpe.
+**História:** Orlan Vesp abandonou a escolta depois que o armador ficou com o soldo de uma viagem inteira. O trio marca o cais com um sino rachado e espera a presa cansar. Querem bronze sem rachadura e o direito de escolher a hora.
 **memberHistory 1 › detail:** Mirella entrou para recuperar o sino da capela que o antigo patrão derretera, e ficou porque Orlan o achou no porão de um atravessador.
 **memberHistory 2 › detail:** Talia saiu quando o grupo tocou o sino numa noite de enterro, e ela tinha jurado à mãe respeitar o silêncio do cais.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":155,"id":"cr-156","code":"TR-156","name":"Matilha do Sino #156","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -212,7 +212,7 @@
 
 ## TR-186 — Matilha do Vento #186
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 9 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários de vela leve já têm cartaz bastante para a patrulha mudar de rota quando o vento vira. Kenji Kael juntou gente de cabotagem e escolhe presa pelo tamanho da escolta. Querem pano, rum e um estreito onde a bandeira deles baste.
+**História:** Kenji Kael tomou um patacho de cabotagem e passou a vender escolta falsa a quem teme a patrulha. O grupo some quando o vento vira e reaparece no outro lado do canal. Querem um estreito onde o nome deles baste para abrir caminho.
 **memberHistory 1 › detail:** Zara entrou trazendo o conhecimento de um canal raso, e ficou porque Kenji lhe deu o leme na primeira noite de vento forte.
 **memberHistory 2 › detail:** Ayla saiu quando o grupo abordou um barco de parteira, e ela tinha jurado à avó nunca atrasar quem ia a um parto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":185,"id":"cr-186","code":"TR-186","name":"Matilha do Vento #186","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":9,"bounty":90000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -240,7 +240,7 @@
 
 ## TR-210 — Piratas de Sal #210
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Um bando numeroso e ainda fraco vive de sal miúdo e de recado entre balsas. Hector Livi juntou gente dispensada da salina e ainda mede cada abordagem pelo risco da patrulha. Querem um armazém próprio antes que o fisco volte.
+**História:** Hector Livi ocupou balsas abandonadas depois que o fisco lacrou a salina. O grupo troca sal úmido por corda e evita o posto. Querem um armazém seco antes que a próxima chuva estrague o estoque.
 **memberHistory 1 › detail:** Zara pediu lugar depois que a salina a dispensou sem o soldo da safra, e ficou porque Hector partilhou o último saco de sal.
 **memberHistory 2 › detail:** Orlan saiu quando o grupo passou a cobrar da própria vila o sal que ela mesma tirava, e ele não quis lucrar com a mesa da mãe.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":209,"id":"cr-210","code":"TR-210","name":"Piratas de Sal #210","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -275,21 +275,21 @@
 
 ## TR-240 — Piratas da Cinza #240
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários rondam a cinza do cais e recolhem o que os outros bandos deixam. Dario Vane era foguista de navio e cansou de servir capitão que jogava o resto ao mar. Buscam brasa constante e um porão que não peça lâmina para encher.
+**História:** Dario Vane saiu da fornalha de um mercante com as mãos queimadas e passou a recolher carvão esquecido no cais. O trio vende brasa a quem não pode pagar lenha. Querem um fogão próprio e um porão que não peça lâmina.
 **memberHistory 1 › detail:** Mirella pediu lugar depois de ser deixada no cais sem soldo, e ficou porque Dario lhe deu a primeira brasa quente em dias.
 **memberHistory 2 › detail:** Kenji foi embora quando Dario aceitou esconder carga tirada de um asilo, e ele tinha crescido naquela casa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":239,"id":"cr-240","code":"TR-240","name":"Piratas da Cinza #240","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-246 — Matilha do Norte #246
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 9 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do norte já têm cartaz alto e um bando numeroso o bastante para fechar um canal. Kenji Kael juntou gente de aldeia fria e cobra passagem com lâmina à mostra. Buscam enseada abrigada no gelo e licença nenhuma para içar pano.
+**História:** Kenji Kael fechou o canal de gelo depois que a vila recusou vender pele ao grupo. O bando cobra passagem com lâmina à mostra e guarda a enseada. Querem abrigo de inverno sem licença naval.
 **memberHistory 1 › detail:** Zara entrou trazendo peles e a rota de uma enseada escondida, e ficou porque Kenji a tratou como imediata.
 **memberHistory 2 › detail:** Ayla saiu quando Kenji mandou queimar um celeiro que não pagou, pois a irmã dela guardava o grão da aldeia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":245,"id":"cr-246","code":"TR-246","name":"Matilha do Norte #246","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":9,"bounty":135000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-252 — Grimório do Sino #252
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 3 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários ainda sem fama usam o sino do cais como aviso e vivem de carga pequena. Sora Yuri veio de um leilão de cascos quebrados e quer um barco inteiro antes que o nome dela suma. O grupo mede cada golpe pelo risco da patrulha.
+**História:** Sora Yuri comprou um casco furado no leilão e ainda remenda a madeira com pano. O trio vive de carga pequena e mede cada golpe pelo risco. Querem um barco sem remendo antes que o nome dela suma das tavernas.
 **memberHistory 1 › detail:** Mirella entrou para recuperar o baú da mãe, leiloado junto com o barco, e ficou porque Sora achou o lote certo.
 **memberHistory 2 › detail:** Hector saiu depois de se recusar a tocar o sino numa noite de procissão, e Sora chamou isso de medo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":251,"id":"cr-252","code":"TR-252","name":"Grimório do Sino #252","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":3,"bounty":45000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -324,7 +324,7 @@
 
 ## TR-282 — Grimório do Vento #282
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 9 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários de vela leve já têm fama bastante para a Marinha mandar cartaz novo. Dante Brut juntou gente de cabotagem e cobra pedágio no canal de través. Buscam tecido fino, barril cheio e um canal onde o nome deles abra caminho.
+**História:** Dante Brut tomou o canal de través depois que os mercadores recusaram pagar escolta. O grupo cobra tecido e barril e some quando o cúter aparece. Querem um acordo que ignore o posto naval.
 **memberHistory 1 › detail:** Zara entrou trazendo o mapa de um canal raso, e ficou porque Dante lhe deu o leme na primeira noite de vento.
 **memberHistory 2 › detail:** Dario saiu quando o grupo abordou um barco de parteira, e ele tinha jurado à avó nunca atrasar quem ia a um parto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":281,"id":"cr-282","code":"TR-282","name":"Grimório do Vento #282","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":9,"bounty":120000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -338,7 +338,7 @@
 
 ## TR-294 — Bando do Norte #294
 `capitão: Haru Gide. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Um bando numeroso e ainda fraco vive de recado e de peixe seco entre ilhas pobres. Haru Gide juntou gente dispensada de navios quebrados e ainda não ousa enfrentar patrulha. Querem um casco melhor antes que o frio feche o norte.
+**História:** Haru Gide recolheu gente dispensada depois que o inverno partiu cascos no mesmo recife. O grupo vive de peixe seco e recado curto. Querem tábua nova antes que o frio feche o norte.
 **memberHistory 1 › detail:** Zara pediu beliche depois que o galpão de seca dela ardeu, e ficou porque Haru partilhou o último barril de salmoura.
 **memberHistory 2 › detail:** Nora largou o bando quando passaram a tomar rede de viúva, e ela tinha prometido à mãe nunca viver de linha furtada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":293,"id":"cr-294","code":"TR-294","name":"Bando do Norte #294","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -373,14 +373,14 @@
 
 ## TR-324 — Bando Sombrios #324
 `capitão: Nora Renz. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários de porão escuro guardam lista de dívidas e cobram à noite, longe do lampião do cais. Nora Renz era escrivã e passou a vender o próprio silêncio a quem teme o cartório. Buscam ouro bastante para sumir do registro do porto.
+**História:** Nora Renz copiou a lista de dívidas do cartório e passou a cobrar por conta própria. O trio trabalha longe do lampião e some antes da ronda. Querem ouro bastante para apagar o próprio nome do registro.
 **memberHistory 1 › detail:** Mirella entrou para apagar o nome do pai na lista, e ficou porque Nora riscou a linha sem pedir o anel da família.
 **memberHistory 2 › detail:** Haru largou o trio quando Nora pôs o neto de uma viúva na lista de cobrança, e ele se recusou a bater na porta daquela casa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":323,"id":"cr-324","code":"TR-324","name":"Bando Sombrios #324","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-330 — Piratas do Vento #330
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 9 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários de vela leve já fecham um canal quando o vento vira e a escolta atrasa. Hector Livi juntou marinheiros de cabotagem e cobra pedágio com lâmina à mostra. Buscam tecido fino, barril cheio e um acordo que ignore o posto naval.
+**História:** Hector Livi espera a escolta atrasar e então fecha o canal com botes atravessados. O grupo cobra pedágio com lâmina à mostra. Querem tecido fino e um acordo sem posto naval.
 **memberHistory 1 › detail:** Zara chegou com a marca de um banco de areia escondido, e ficou porque Hector lhe confiou a vigia da noite.
 **memberHistory 2 › detail:** Orlan deixou o convés quando o bando tomou o bote de uma curandeira, e ele tinha jurado nunca atrasar quem levava erva a um parto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":329,"id":"cr-330","code":"TR-330","name":"Piratas do Vento #330","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":9,"bounty":135000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -394,7 +394,7 @@
 
 ## TR-342 — Grimório do Norte #342
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 9 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do norte ainda medem cada abordagem pelo risco da ronda e vivem de peixe seco e recado. Dante Brut desertou de uma escolta mercante e juntou gente dispensada. Buscam um casco melhor antes que o frio feche o canal.
+**História:** Dante Brut desertou da escolta mercante e passou a vender peixe seco sem nota. O grupo mede cada abordagem pelo risco da ronda. Querem um casco melhor antes que o frio feche o canal.
 **memberHistory 1 › detail:** Zara pediu beliche depois que a Marinha tomou os varais de seca dela, e ficou porque Dante devolveu os varais na mesma noite.
 **memberHistory 2 › detail:** Dario saiu quando o grupo falou em roubar rede de pescador, e ele tinha jurado à mãe nunca viver de quem puxa linha.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":341,"id":"cr-342","code":"TR-342","name":"Grimório do Norte #342","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":9,"bounty":60000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -415,7 +415,7 @@
 
 ## TR-360 — Piratas da Névoa #360
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 3 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários somem na névoa antes da ronda acordar e vivem de rum e de recado. Dario Vane aprendeu o ofício com contrabandistas e agora quer uma rota só dele. Buscam ouro miúdo e silêncio de taverna.
+**História:** Dario Vane aprendeu com contrabandistas a cruzar o porto quando a névoa fecha o farol. O trio vive de rum e de recado pago. Querem uma rota só dele e boca fechada na taverna.
 **memberHistory 1 › detail:** Mirella pediu esconderijo depois de uma rixa de taverna que ela não começou, e ficou porque Dario lhe mostrou os sinais da névoa.
 **memberHistory 2 › detail:** Kenji deixou o trio ao descobrir que Dario vendeu a mesma janela de maré a um escrivão da ronda, e ele não quis servir de isca.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":359,"id":"cr-360","code":"TR-360","name":"Piratas da Névoa #360","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":3,"bounty":105000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -429,14 +429,14 @@
 
 ## TR-372 — Grimório Sombrios #372
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 3 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários de porão escuro já têm fama bastante para o cartório mandar recado. Sora Yuri era copista e passou a vender silêncio a quem teme o registro. Buscam ouro alto e um cais onde o nome delas não apareça em lista.
+**História:** Sora Yuri passou a vender o silêncio de quem teme o registro, e o cartório já mandou recado. O trio cobra alto e some antes da lista nova. Querem um cais onde o nome delas não apareça em papel.
 **memberHistory 1 › detail:** Mirella pediu que o nome do pai sumisse da lista de cobrança, e ficou porque Sora o riscou sem exigir a aliança da casa.
 **memberHistory 2 › detail:** Hector saiu quando Sora acrescentou o nome de uma criança à lista, e ele se recusou a cobrar herdeiro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":371,"id":"cr-372","code":"TR-372","name":"Grimório Sombrios #372","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":3,"bounty":135000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-378 — Lâminas do Vento #378
 `capitão: Talia Mire. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Um bando numeroso e ainda fraco aproveita o vento de través para abordar barco lento e fugir. Talia Mire juntou duelistas sem navio próprio e ainda mede cada golpe pelo risco da patrulha. Buscam fama de cais, longe de guerra de frota.
+**História:** Talia Mire juntou duelistas sem navio próprio e ainda foge antes do tiro. O grupo aborda barco lento quando o través ajuda. Querem fama de cais, longe de guerra de frota.
 **memberHistory 1 › detail:** Zara entrou depois de perder o duelo para Talia numa taverna, e ficou porque a capitã lhe ofereceu revanche no mar.
 **memberHistory 2 › detail:** Sora deixou o convés quando o bando cortou o cabo de um barco de casamento, e ele tinha primos naquela celebração.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":377,"id":"cr-378","code":"TR-378","name":"Lâminas do Vento #378","origin":"Original","captain":"Talia Mire.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -450,14 +450,14 @@
 
 ## TR-390 — Piratas do Norte #390
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 30 · membros: 9 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do norte ainda escolhem presa pelo tamanho da escolta e vivem de pele e peixe seco. Hector Livi juntou gente de aldeia fria e mede cada abordagem pelo risco da ronda. Buscam um casco melhor antes que o gelo feche o canal.
+**História:** Hector Livi juntou caçadores de pele dispensados e passou a vender o couro sem nota. O grupo escolhe presa pelo tamanho da escolta. Querem um casco melhor antes que o gelo feche o canal.
 **memberHistory 1 › detail:** Zara pediu vaga depois que o cúter dela encalhou no gelo fino, e ficou porque Hector partilhou a última pele.
 **memberHistory 2 › detail:** Orlan saiu quando o grupo falou em tomar trenó de caçador, e ele tinha jurado nunca viver do ofício do pai.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":389,"id":"cr-390","code":"TR-390","name":"Piratas do Norte #390","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":30,"members":9,"bounty":75000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-396 — Matilha do Sino #396
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 3 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários soam o sino do cais quando a presa já não tem remo de fuga. Orlan Vesp serviu em cúter de escolta e cansou de guardar carga que nunca lhe pagava o risco. Buscam bronze próprio e o instante certo da abordagem.
+**História:** Orlan Vesp cansou de guardar carga que nunca pagava o risco e passou a abordar quem atrasa no cais. O trio soa o sino só quando a presa já não tem remo de fuga. Querem bronze próprio e o instante certo do golpe.
 **memberHistory 1 › detail:** Mirella quis de volta o sino da capela que o antigo patrão fundira, e ficou porque Orlan o achou no porão de um atravessador.
 **memberHistory 2 › detail:** Talia largou o trio quando o sino soou numa noite de velório, e ela tinha jurado à mãe guardar o silêncio do cais.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":395,"id":"cr-396","code":"TR-396","name":"Matilha do Sino #396","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":3,"bounty":90000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -485,7 +485,7 @@
 
 ## TR-420 — Piratas Sombrios #420
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 3 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários de porão escuro ainda não têm fama e vivem de bolsa miúda. Dario Vane perdeu o nome numa briga de cais e agora mede cada golpe pelo risco da ronda. Buscam um canto escuro e um barco que não vaze.
+**História:** Dario Vane perdeu o nome numa briga de cais e passou a viver de bolsa miúda. O trio mede cada golpe pelo risco da ronda. Querem um canto escuro e madeira que não vaze.
 **memberHistory 1 › detail:** Mirella pediu canto depois que um trapaceiro de dados marcou o casaco dela, e ficou porque Dario devolveu o casaco sem cobrar parte.
 **memberHistory 2 › detail:** Kenji largou o trio quando Dario vendeu o barquinho de madeira de uma criança para pagar conta de taverna, e ele não quis lucrar com brinquedo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":419,"id":"cr-420","code":"TR-420","name":"Piratas Sombrios #420","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":3,"bounty":45000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -513,7 +513,7 @@
 
 ## TR-444 — Bando do Sino #444
 `capitão: Nora Renz. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 3 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários tocam o sino do porto e cobram medo miúdo nas tavernas. Nora Renz veio de um leilão de cascos quebrados e quer um barco inteiro. Buscam cartaz próprio e silêncio de cais.
+**História:** Nora Renz veio de um leilão de cascos quebrados e passou a cobrar medo miúdo nas tavernas. O trio toca o sino do porto quando a conta atrasa. Querem cartaz próprio e um barco inteiro.
 **memberHistory 1 › detail:** Mirella entrou para recuperar o estojo de costura da mãe, leiloado no pátio, e ficou porque Nora achou o lote certo.
 **memberHistory 2 › detail:** Haru largou o trio depois de se recusar a soar o sino enquanto uma barca de enterro cruzava o cais, e Nora chamou isso de fraqueza.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":443,"id":"cr-444","code":"TR-444","name":"Bando do Sino #444","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":3,"bounty":105000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -534,7 +534,7 @@
 
 ## TR-462 — Grimório de Prata #462
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Um bando numeroso e ainda sem dente vive de recado e de prata miúda entre ilhas pobres. Dante Brut juntou gente dispensada de cascos quebrados e ainda evita qualquer cúter da ronda. Buscam madeira boa antes que a próxima tempestade parta o convés.
+**História:** Dante Brut juntou gente de cascos quebrados e ainda evita qualquer cúter. O grupo vive de recado e de prata miúda. Querem madeira boa antes que a tempestade parta o convés.
 **memberHistory 1 › detail:** Zara pediu tábua e lugar depois que o bote dela rachou no recife, e ficou porque Dante partilhou o último prego.
 **memberHistory 2 › detail:** Dario deixou o grupo quando falaram em furtar vela de pescador, e ele tinha jurado nunca viver do pano alheio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":461,"id":"cr-462","code":"TR-462","name":"Grimório de Prata #462","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -555,21 +555,21 @@
 
 ## TR-480 — Piratas da Cinza #480
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 3 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários fuçam cinza de cais e vivem do que a maré devolve depois do incêndio. Dario Vane era foguista e cansou de ver o capitão jogar o resto pela amurada. Buscam brasa estável e um porão que encha sem lâmina.
+**História:** Dario Vane cansou de ver o capitão jogar o resto pela amurada e passou a fuçar a cinza do cais. O trio vive do que a maré devolve depois do incêndio. Querem brasa estável e um porão sem lâmina.
 **memberHistory 1 › detail:** Mirella pediu lugar depois de ser deixada sem soldo na areia, e ficou porque Dario lhe deu a primeira tigela quente da semana.
 **memberHistory 2 › detail:** Kenji largou o trio quando Dario aceitou esconder saco tirado de um orfanato, e ele tinha crescido naquela casa de pedra.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":479,"id":"cr-480","code":"TR-480","name":"Piratas da Cinza #480","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":3,"bounty":90000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-486 — Matilha do Norte #486
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 9 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do norte já têm cartaz bastante para a ronda mudar de enseada. Kenji Kael juntou gente de vila gelada e cobra passagem com lâmina à mostra. Buscam abrigo de inverno e o direito de içar pano sem licença naval.
+**História:** Kenji Kael juntou gente de vila gelada e a ronda já muda de enseada quando o grupo aparece. Cobram passagem com lâmina à mostra. Querem abrigo de inverno e o direito de içar pano.
 **memberHistory 1 › detail:** Zara chegou com peles e a rota de uma enseada escondida, e ficou porque Kenji a tratou como imediata do leme.
 **memberHistory 2 › detail:** Ayla deixou o convés quando Kenji mandou queimar o celeiro que não pagou, pois a irmã dela guardava o grão da vila.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":485,"id":"cr-486","code":"TR-486","name":"Matilha do Norte #486","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":9,"bounty":105000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-492 — Grimório do Sino #492
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários soam o sino do porto e cobram silêncio a quem atrasa a conta. Sora Yuri veio de um leilão de cascos partidos e quer um barco inteiro. Buscam cartaz próprio e um cais onde o nome dela ainda pese.
+**História:** Sora Yuri veio de um leilão de cascos partidos e passou a cobrar silêncio a quem atrasa a conta. O trio soa o sino do porto ao cair da noite. Querem um cais onde o nome dela ainda pese.
 **memberHistory 1 › detail:** Mirella pediu o baú da mãe, leiloado junto com o barco da família, e ficou porque Sora achou o lote certo no pátio.
 **memberHistory 2 › detail:** Hector largou o trio depois de se recusar a soar o sino numa noite de procissão, e Sora chamou isso de medo de praça.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":491,"id":"cr-492","code":"TR-492","name":"Grimório do Sino #492","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -632,14 +632,14 @@
 
 ## TR-546 — Matilha de Sal #546
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Um bando numeroso e ainda sem dente vive de sal miúdo e de recado entre balsas. Kenji Kael juntou gente dispensada da salina e ainda mede cada abordagem pelo risco da ronda. Buscam um armazém próprio antes que o fisco volte.
+**História:** Kenji Kael juntou gente dispensada da salina e ainda mede cada abordagem pelo risco da ronda. O grupo vive de sal miúdo e de recado entre balsas. Querem um armazém antes que o fisco volte a lacrar as portas.
 **memberHistory 1 › detail:** Zara pediu lugar depois que um bando rival alagou os tanques de sal dela, e ficou porque Kenji partilhou o último saco seco.
 **memberHistory 2 › detail:** Ayla deixou o grupo quando passaram a cobrar da própria vila o sal que ela mesma tirava, e ela não quis lucrar com a mesa da mãe.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":545,"id":"cr-546","code":"TR-546","name":"Matilha de Sal #546","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-552 — Grimório da Névoa #552
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários somem na névoa e cobram silêncio a quem quer cruzar o porto fechado. Sora Yuri copiava cartas de marear e agora só entrega o rumo certo a quem paga antes. Buscam casco próprio e distância da ronda da manhã.
+**História:** Sora Yuri copiava cartas de marear e agora só entrega o rumo certo a quem paga antes. O trio some na névoa e cobra silêncio de quem cruza o porto fechado. Querem casco próprio e distância da ronda da manhã.
 **memberHistory 1 › detail:** Mirella quis o caderno de rotas que o pai empenhara na taverna, e ficou porque Sora o tirou do prego sem juro.
 **memberHistory 2 › detail:** Hector largou o trio depois de descobrir que Sora vendeu o mesmo mapa a uma ronda, e ele não quis ser o isco da emboscada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":551,"id":"cr-552","code":"TR-552","name":"Grimório da Névoa #552","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -660,7 +660,7 @@
 
 ## TR-570 — Piratas do Vento #570
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 9 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários de vela leve já têm cartaz bastante para os mercadores pagarem escolta sem discutir. Hector Livi juntou gente de cabotagem e escolhe a hora pelo vento. Buscam tecido fino e um acordo que ignore o posto naval.
+**História:** Hector Livi juntou gente de cabotagem e os mercadores já pagam escolta sem discutir o preço. O grupo escolhe a hora pelo vento. Querem pano fino e um trato que ignore o posto naval.
 **memberHistory 1 › detail:** Zara pediu lugar depois que o navio dela foi tomado e a deixaram no bote, e ficou porque Hector a puxou da água sem perguntar o ofício.
 **memberHistory 2 › detail:** Orlan deixou o grupo quando passaram a abordar barco de semente, e ele tinha parentes esperando o plantio numa ilha seca.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":569,"id":"cr-570","code":"TR-570","name":"Piratas do Vento #570","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":9,"bounty":105000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -674,7 +674,7 @@
 
 ## TR-582 — Grimório do Norte #582
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 9 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do norte já carregam cartaz alto e gente bastante para trancar um canal. Dante Brut juntou gente de vila gelada e cobra passagem com lâmina à mostra. Buscam enseada de gelo e licença nenhuma para içar pano.
+**História:** Dante Brut juntou gente de vila gelada e já tem braço bastante para trancar um canal. O grupo cobra passagem com lâmina à mostra. Querem enseada de gelo e licença nenhuma para içar pano.
 **memberHistory 1 › detail:** Zara chegou com uma bússola gelada e uma lista de passagens no gelo, e ficou porque Dante a deixou ficar com a bússola.
 **memberHistory 2 › detail:** Dario deixou o convés quando Dante mandou queimar o celeiro que não pagou, pois a irmã dele guardava o grão da vila.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":581,"id":"cr-582","code":"TR-582","name":"Grimório do Norte #582","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":9,"bounty":135000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -695,7 +695,7 @@
 
 ## TR-600 — Piratas da Névoa #600
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 30 · membros: 3 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
-**História:** Três corsários somem na névoa antes da ronda acordar e vivem de rum e de recado miúdo. Dario Vane aprendeu o ofício com contrabandistas de caneca e quer uma rota só dele. Buscam moeda curta e boca fechada nas mesas do cais.
+**História:** Dario Vane aprendeu o ofício com contrabandistas de caneca e quer uma rota só dele. O trio cruza o porto quando a névoa cobre o farol. Querem moeda curta e boca fechada nas mesas do cais.
 **memberHistory 1 › detail:** Mirella pediu para esconder um barril de rum de um agiota, e ficou porque Dario lhe ensinou o apito da névoa.
 **memberHistory 2 › detail:** Kenji deixou o trio ao descobrir que Dario vendeu a mesma janela de névoa a um escrivão da alfândega, e ele não quis servir de isca.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":599,"id":"cr-600","code":"TR-600","name":"Piratas da Névoa #600","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":30,"members":3,"bounty":75000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
