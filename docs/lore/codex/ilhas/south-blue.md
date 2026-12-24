@@ -277,7 +277,7 @@
 ## SB-033 — Recife do Marinheiro Negro
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** O oficial do recife negro decide a patrulha junto às forjas da serra, e o cais só libera quem aceita revista de lanterna e óleo.
-**Economia:** O recife vive de temperos raros, óleo de lanterna e vidraria, com oficinas que trabalham à luz das forjas.
+**Economia:** O recife vive de brasa de forja, pano de treino e chá de glicínia, com oficinas junto à pedra negra.
 **Conflito atual:** As forjas da serra racharam o vidro das oficinas, e o recife ficou sem lanterna boa bem quando a pedra negra engole a luz do cais.
 **História:** O recife é negro de pedra vulcânica, com serra ao fundo, forjas e glicínias na entrada da vila. A água comeu o porto de baixo, e a patrulha passou a viver no recife alto, onde a pedra não cede. O marinheiro do nome deu fama ao lugar depois de um naufrágio que ninguém esqueceu.
 **Boato:** No casco do naufrágio antigo, os vidreiros dizem haver um frasco de óleo que nunca esvazia, preso entre as costelas de madeira.
@@ -399,7 +399,7 @@
 ## SB-048 — Abrigo do Abismo Soberano
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** A chave das cisternas do abismo fica com a guardiã da falésia, e o abrigo só libera água depois de medir sede, grão e o motivo da visita.
-**Economia:** O abrigo vive de grãos, água potável filtrada e suprimento naval, com cisternas junto ao abismo da falésia.
+**Economia:** O abrigo vive de calha de cobre, pedra de moinho e corda de descida, com oficinas penduradas na falésia do abismo.
 **Conflito atual:** A queda d'água do abismo mudou de fio e deixou as cisternas pela metade, e o porto está racionando o filtro bem na semana de mais sede.
 **História:** O abrigo fica na beira de um abismo onde a água doce cai e some. Quando frotas fecharam o abrigo, o porto negociou água filtrada e segredo em troca de não ser tomado. No abrigo do abismo, ninguém diz em voz alta quem segura a chave das cisternas.
 **Boato:** No fundo do abismo, dizem, a água filtrada forma um lago que nunca baixa, e quem desce com corda volta com sede curada e memória falha.
@@ -423,7 +423,7 @@
 
 ## SB-051 — Canal de Prata Esmeraldo
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** O canal vive de minério bruto, lâminas comuns e ferraria pesada, com o verde da água misturado ao pó das minas.
+**Economia:** O canal vive de lingote de margem, carroça de beira e giz de círculo, com as oficinas ocupando as duas beiras da água estreita.
 **Conflito atual:** A água esmeralda do canal ficou turva de pó de mina, e as ferrarias das duas margens brigam pelo pouco veio que ainda dá para fundir.
 **História:** O canal é estreito e esmeralda, e as ferrarias ocupam as duas margens como dentes de serra. O canal esmeralda acolheu tripulações feridas quando o sul inteiro ficou semanas sob temporal. Os círculos no chão das casas ainda dizem quem pode fundir metal e quem só empurra carroça.
 **Boato:** No fundo do canal, dizem, há um veio de minério que brilha verde mesmo de noite, e os mergulhadores cobram caro para apontar o lugar.
@@ -676,7 +676,7 @@
 
 ## SB-082 — Planalto de Ferro Selvagem
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Os ferreiros do planalto decidem o abrigo, e a cama só aparece depois que o visitante deixa a arma no ferro e ajuda a segurar o cais.
+**Autoridade:** O conselho das traves do planalto recebe aliado sem revista de guerra, e o porto só abre depois que o visitante saúda o ferro e aceita a regra da casa.
 **Conflito atual:** A chuva de ferro oxidou as traves do porto, e os aliados da vila não têm prego bom para segurar o cais antes da próxima ressaca.
 **História:** O planalto é selvagem e o ferro aparece nas pedras e nas traves do porto. O fogo no planalto de ferro uniu as casas num voto: o culpado ficou sem nome e sem túmulo marcado. Quem pede abrigo encontra cama; quem chega armado demais encontra o planalto fechado.
 **Boato:** No planalto há uma âncora de ferro cravada na pedra, longe do mar, e os velhos dizem que ela marca um poço de água doce.
@@ -717,7 +717,7 @@
 
 ## SB-087 — Praia da Calmaria Silenciosa
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** A praia vive de peixe seco, sal marinho e cordame grosso, com varais que quase não balançam na calmaria.
+**Economia:** A praia vive de rede de espera, isca de maré e vela de pano fino, com casas baixas na orla lisa.
 **Conflito atual:** A calmaria prendeu o cheiro do sal na praia, e os moradores não conseguem dormir nas casas da orla enquanto o vento não voltar.
 **História:** A praia é silenciosa e a calmaria deixa o mar liso demais. A praia silenciosa juntou quem fugia de pedágio, e o sal virou a moeda do lugar. O porto neutro ainda vive do sal e de quem aceita esperar o vento voltar.
 **Boato:** Na calmaria da praia, os pescadores dizem ver redes cheias boiando sozinhas, sem barco e sem dono.
@@ -766,7 +766,7 @@
 
 ## SB-093 — Recife do Ouro Velho Nebuloso
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O recife vive de ervas medicinais, chá amargo e conservas de viagem, com hortas nas pedras onde o ouro velho mancha a rocha.
+**Economia:** O recife vive de resina de pedra, cera de vedação e pano de horta, com casas nas pedras nebulosas.
 **Conflito atual:** O ouro velho das pedras começou a manchar as conservas, e as casas recusam vender viagem enquanto a resina não for raspada.
 **História:** O recife é nebuloso e o ouro velho das pedras engana quem chega achando tesouro fácil. No recife nebuloso, a rixa pelo ouro velho das pedras deixou dois bairros que não dividem o mesmo chá. No recife nebuloso, recusar o chá amargo é o mesmo que dizer que não se pretende demorar.
 **Boato:** O ouro velho do recife, dizem, não é metal: é uma resina de erva que os herbanários pagam em conserva boa.
@@ -819,7 +819,7 @@
 **Economia:** A rocha vive de minério bruto, lâminas comuns e ferraria pesada, com o brilho da pedra enganando quem chega de noite.
 **Conflito atual:** O brilho do mineral ofuscou as ferrarias da beira, e os ferreiros não conseguem trabalhar de noite enquanto o veio não for coberto.
 **História:** A rocha é luminosa de mineral e funda de abismo, com ferrarias na beira. Cascos furados acharam a rocha luminosa no meio de uma temporada de tempestade e alguns ferreiros ficaram. Sem lei firme, quem manda é quem segura o minério e o cais da semana.
-**Boato:** No abismo da rocha, o minério brilha mesmo sem lua, e os mergulhadores cobram caro para apontar o veio.
+**Boato:** No abismo da rocha, os ferreiros dizem ouvir um martelo batendo sozinho debaixo da água, sem oficina à vista.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1148,"id":1149,"code":"SB-099","name":"Rocha do Abismo Luminosa","sea":"South Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-100 — Vila da Bruma Velha
