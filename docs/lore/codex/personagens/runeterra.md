@@ -9525,303 +9525,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-balen-o-benevolente — Balen, o Benevolente
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: formidável).
+**Papel:** Ancião generoso das aldeias rurais que abriga viajantes sob chuva forte e divide provisões de inverno com vizinhos sem reserva.
+**Aparência:** Idoso corpulento de barba branca farta, casaco grosso azul gasto nos cotovelos e sorriso tranquilo ao abrir o portão.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Calorosa e pausada, insiste que ninguém siga viagem com a roupa molhada e pergunta sempre pelos parentes. Puxa uma cadeira perto do fogão.
 **Fonte:** lor/set7b/07DE016
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Entra logo antes de pegar friagem nessa varanda! A panela é grande e sempre cabe mais um prato na mesa."
 
 ## RUN-CRT-ingvar-a-jovem — Ingvar, a Jovem
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Guerreira jovem das terras geladas que lidera pequenas rondas de caça para provar aos veteranos que já segura o machado sozinha.
+**Aparência:** Moça forte de tranças loiras grossas, capa de pele clara amarrada no peito e machado curto recém-afiado na cintura.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Direta e orgulhosa, responde rápido a qualquer dúvida sobre sua idade e caminha sempre na ponta da fila. Ajusta a luva de couro.
 **Fonte:** lor/set7b/07FR015
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Eu já atravessei esse passo de gelo três invernos seguidos. Se quiser acompanhar meu ritmo, aperta o passo."
 
 ## RUN-CRT-oraculo-que-tudo-ve — Oráculo Que Tudo Vê
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Eremita serena dos picos úmidos de Navori que observa o movimento das aves e das nuvens para aconselhar pescadores e monges.
+**Aparência:** Mulher madura de manto azul-claro fluido, olhos calmos voltados para longe e colar simples de pedras lisas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Suave e econômica, responde com uma observação concreta do dia em vez de falar por enigmas longos. Aponta o horizonte claro.
 **Fonte:** lor/set7b/07IO043
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "As garças voltaram cedo para a lagoa hoje. Sinal de vento forte no canal antes de o sol baixar."
 
 ## RUN-CRT-airis — Airis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Aprendiz atenta dos jardins de Navori que cuida de mudas medicinais e entrega chás frescos aos moradores mais velhos da vila.
+**Aparência:** Jovem esguia de túnica clara manchada de terra úmida, cesta de vime no braço e flor pequena presa na trança.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Leve e cuidadosa, explica o preparo de cada erva com paciência para ninguém ferver demais a folha. Separa um ramo verde.
 **Fonte:** lor/set7b/07IO049
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Basta água quente e cinco minutos tampado, sem ferver junto! Assim tira a tosse sem amargar a língua."
 
 ## RUN-CRT-amantes-desafortunados — Amantes Desafortunados
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Casal teimoso de aldeias rivais na encosta que se encontra escondido perto dos mirantes trocando cartas e promessas apressadas.
+**Aparência:** Dois jovens de mantos diferentes — um claro de sol, outro azul-noite — segurando as mãos frias perto de um muro baixo.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Baixa e ofegante, alternam risadas nervosas com olhares rápidos para a estrada caso alguma patrulha apareça. Ajeitam o capuz um do outro.
 **Fonte:** lor/set7b/07MT006
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Se meu tio souber que eu subi até aqui hoje, fecha a porta por um mês. Vale a pena só por esses dez minutos."
 
 ## RUN-CRT-capitao-kalrix — Capitão Kalrix
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Comandante pragmático de navios de transporte noxianos que prioriza casco inteiro, carga entregue no prazo e tripulação alimentada.
+**Aparência:** Homem alto de casaco militar escuro desbotado pelo sal, barba curta aparada e mapa náutico enrolado sob o braço esquerdo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Seca e organizada, não tolera briga a bordo nem conversa longa enquanto a âncora está subindo. Bate o mapa contra a palma.
 **Fonte:** lor/set7b/07NX028
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Quem quiser discutir política faz isso no cais. No meu convés todo mundo puxa cabo e obedece ao leme."
 
 ## RUN-CRT-lagartuagem-quimtec — Lagartuagem Quimtec
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: ataque rápido).
+**Papel:** Lagarto urbano alterado por respingos de alquimia que corre pelas paredes de metal de Zaun caçando insetos luminosos.
+**Aparência:** Réptil ágil de escamas verde-ácidas brilhantes, patas largas aderentes e cauda fina que solta fagulhas fracas no escuro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Não fala; estala a língua depressa contra o cano quente e dispara teto acima quando alguém tenta agarrá-lo. Pisca os olhos grandes.
 **Fonte:** lor/set7b/07PZ019
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "(Corre de cabeça para baixo pelo duto de vapor, agarra uma mariposa luminosa no ar e some atrás da válvula.)"
 
 ## RUN-CRT-furtivista-de-dirigivel — Furtivista de Dirigível
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Ladrão aéreo atrevido que sobe clandestino em balões de carga sobre o deserto para surrupiar encomendas caras antes do pouso.
+**Aparência:** Rapaz magro de óculos de vento rachados, luvas gastas de corda e bolsa leve presa às costas com fivelas rápidas.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Risonha e apressada, fala como quem já calculou o lugar exato onde vai saltar com a corda. Confere o nó no cinto.
 **Fonte:** lor/set7b/07SH003
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Eu só levei a caixa pequena que estava sobrando no canto! Relaxa que o balão fica até mais leve para subir."
 
 ## RUN-CRT-magnata-magnanimo — Magnata Magnânimo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Mercador rico dos bazares de Shurima que banca poços públicos, paga músicos na praça e adora ser cumprimentado por toda a rua.
+**Aparência:** Homem corpulento de túnica dourada bem cortada, anéis chamativos nos dedos e leque grande abanado sem pressa.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Calorosa e expansiva, negocia com sorriso largo e gosta de fechar acordo com brinde de chá gelado. Estala os dedos para o ajudante.
 **Fonte:** lor/set7b/07SH005
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Dinheiro parado no baú não constrói sombra nem traz freguês! Aceita um copo de tâmara gelada enquanto a gente conversa."
 
 ## RUN-CRT-vingador-vastayes — Vingador Vastayês
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); suporta bem investidas arcanas antes de ceder.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem suporta bem investidas arcanas antes de ceder (estilo: escudo de feitiço).
+**Papel:** Caçador solitário de orelhas felinas que persegue saqueadores de caravanas nas bordas secas para cobrar dívidas antigas do seu clã.
+**Aparência:** Guerreiro esguio de pele queimada de sol, capa curta empoeirada e lança dupla amarrada transversalmente nas costas.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Grave e contida, não desperdiça ameaça longa e só pergunta se o alvo está dentro do acampamento. Ajeita a faixa no pulso.
 **Fonte:** lor/set7b/07SH009
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Não tenho briga com quem só carrega água e sal. Me diga em qual tenda o chefe dorme e siga em paz."
 
 ## RUN-CRT-soldado-adaptavel — Soldado Adaptável
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Infante experiente das guarnições do deserto que troca de arma, rota ou turno conforme o terreno muda sem reclamar do calor.
+**Aparência:** Homem enxuto de armadura leve bronzeada, lenço claro no pescoço e escudo pequeno cheio de arranhões de areia.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Prática e calma, resolve imprevisto com o que tem na mochila e nunca espera ordem perfeita para agir. Aperta a correia do escudo.
 **Fonte:** lor/set7b/07SH039
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Se o atalho do cânion desabou, a gente contorna pela duna baixa. O importante é chegar antes de a água esquentar."
 
 ## RUN-CRT-porcourico — Porcouriço
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Roedor espinhoso das moitas secas que se enrola numa bola dura quando sente passos de caçador e rola morro abaixo.
+**Aparência:** Bicho rechonchudo de espinhos claros arrepiados, focinho pequeno farejador e patinhas curtas sujas de barro seco.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Não fala; solta um assobio irritado e sacode os espinhos fazendo barulho seco quando alguém chega perto da toca. Encolhe-se na areia.
 **Fonte:** lor/set7b/07SH040
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "(Solta um grunhido curto, vira bola de espinhos rente ao arbusto e rola depressa para dentro de uma fenda na pedra.)"
 
 ## RUN-CRT-parofante-grandioso — Parofante Grandioso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Elefante de carga enfeitado das grandes caravanas de Shurima que puxa carroções pesados de pedra e água sem perder o passo.
+**Aparência:** Animal enorme de pele cinzenta poeirenta, mantas coloridas sobre o lombo, presas grossas e sinos grandes balançando nas laterais.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Não fala; responde ao toque do condutor com um barrito grave que faz a praça inteira abrir caminho na hora. Balança a tromba.
 **Fonte:** lor/set7b/07SH043
-- "Sai da frente que este cais tem espaço para um lado só."
+- "(Ergue a tromba soltando um som profundo, pisa firme na estrada batida e puxa a carroça carregada sem esforço.)"
 
 ## RUN-CRT-espectreva-proliferante — Espectreva Proliferante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Criatura feita de névoa escura que se divide em vultos menores ao ser golpeada, cercando vigias descuidados nos becos de Helia.
+**Aparência:** Massa esguia de fumaça negra com olhos pálidos múltiplos e garras finas que se desfazem e se juntam outra vez.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Não fala; emite um chiado abafado em coro que vem de três cantos diferentes da parede ao mesmo tempo. Escorre pelo chão úmido.
 **Fonte:** lor/set7b/07SI013
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "(Parte-se em duas sombras menores ao tocar a luz da lanterna e avança pelos dois lados do corredor sem fazer barulho.)"
 
 ## RUN-CRT-skip-o-rei-do-recife — Skip, o "Rei do Recife"
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Sapo pescador falastrão das lagoas costeiras que usa coroa de conchas tortas e se declara dono de cada pedra onde o barco encosta.
+**Aparência:** Anfíbio gordo de pele verde pintada, coroa improvisada de estrelas-do-mar secas e vara curta de pesca apoiada na barriga.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Gargarejada e metida a importante, cobra pedágio em biscoito ou minhoca de qualquer bote que passe perto da sua pedra. Estufa o papo.
 **Fonte:** lor/set8/08BC002
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Ei, você está remando nas minhas águas sem licença! Deixa dois peixinhos na pedra que eu assino sua passagem."
 
 ## RUN-CRT-pioneira-dos-portais — Pioneira dos Portais
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sintonia).
+**Papel:** Exploradora yordle corajosa que testa passagens recém-abertas levando corda de segurança, lanterna forte e biscoito no bolso.
+**Aparência:** Yordle ágil de botas enlameadas, chapéu preso com elástico no queixo e mapa dobrado saindo do bolso da jaqueta.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Animada e confiante, sempre entra primeiro para conferir o chão do outro lado antes de chamar o resto do grupo. Testa o nó da corda.
 **Fonte:** lor/set8/08BC006
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Se eu der dois puxões na corda, pode vir que o chão é firme! Se eu der três, puxa de volta depressa!"
 
 ## RUN-CRT-timoneiro-experiente — Timoneiro Experiente
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Piloto veterano dos canais traiçoeiros de Sentina que conhece cada banco de areia pelo cheiro da água e nunca raspa o casco.
+**Aparência:** Homem grisalho de pele curtida pelo sal, capa impermeável remendada e mãos enormes firmes acostumadas ao leme pesado.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Calma e rouca, dá ordens curtas para as velas sem tirar os olhos da espuma à frente. Gira a roda do leme meia volta.
 **Fonte:** lor/set8/08BW009
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Fica quieto no convés e deixa comigo. Eu passo nesse canal de olhos fechados desde antes desse cais existir."
 
 ## RUN-CRT-o-dancarino-das-mares — O Dançarino das Marés
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Acrobata e espadachim de convés que pula entre mastros, cordas e botes em movimento rindo das ondas que lavam a prancha.
+**Aparência:** Jovem atlético de camisa larga aberta na gola, faixa azul na cintura e sabre leve sempre equilibrado na mão direita.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Leve e provocadora, fala no embalo do barco como se o balanço do mar fosse pista de dança. Gira o sabre no pulso.
 **Fonte:** lor/set8/08BW015
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "Quem tenta firmar o pé contra a onda sempre cai de bunda! Acompanha o balanço do casco que fica fácil."
 
 ## RUN-CRT-vikrash-o-exuberante — Vikrash, o Exuberante
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo, sintonia).
+**Papel:** Marujo espalhafatoso de língua afiada que transforma toda chegada ao porto em espetáculo e negocia saques com sorriso largo.
+**Aparência:** Homem alto de casaco colorido cheio de medalhões de latão, bigode bem cuidado e chapéu inclinado com pena vistosa.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Cantada e cheia de confiança, faz piada até quando o navio volta com vela rasgada e porão quase vazio. Ajeita a gola do casaco.
 **Fonte:** lor/set8/08BW023
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "A tempestade levou metade das velas, mas trouxe história boa para três tavernas! Serve a rodada que hoje eu pago."
 
 ## RUN-CRT-mestre-vigia — Mestre Vigia
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Olheiro veterano de cesto da gávea que enxerga bandeira falsa a léguas de distância e acorda o convés antes de qualquer emboscada.
+**Aparência:** Homem magro de casaco curto gasto pelo vento, luneta longa de cobre no cinto e olhos semicerrados acostumados ao reflexo do sol.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Clara e seca, grita direção e distância do alto do mastro sem perder tempo com adjetivo. Encosta a luneta no olho.
 **Fonte:** lor/set8/08BW025
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "Dois saveiros sem bandeira saindo de trás da ilha a bombordo! Acorda o imediato que eles vêm rápido."
 
 ## RUN-CRT-devoto-do-desafio — Devoto do Desafio
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Lutador incansável dos torneios de cais que aceita qualquer aposta de braço, corrida ou duelo só pelo gosto de testar o próprio limite.
+**Aparência:** Homem musculoso de braços cheios de cicatrizes pequenas, camisa sem mangas suada e sorriso aberto antes de cada disputa.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Alta e bem-humorada, bate palma para bom adversário e nunca reclama quando perde uma rodada limpa. Estala os nós dos dedos.
 **Fonte:** lor/set8/08BW026
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Se fosse fácil não tinha graça nenhuma! Marca o risco no chão que a gente decide isso agora mesmo."
 
 ## RUN-CRT-polvaventureiro — Polvaventureiro
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Polvo esperto de chapéu torto que ajuda tripulações portuárias a segurar cordas, abrir baús trancados e roubar petiscos da cozinha.
+**Aparência:** Criatura marinha avermelhada com chapéu de marinheiro pequeno, cinto de ferramentas miúdas e tentáculos sempre ocupados.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Não fala; estala os tentáculos na madeira para pedir comida e entrega a chave certa antes mesmo de o carpinteiro pedir. Enrola um tentáculo na aba do chapéu.
 **Fonte:** lor/set8/08BW028
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "(Segura o remo com dois tentáculos, abre a tampa do barril de biscoitos com o terceiro e pisca satisfeito para o marujo.)"
 
 ## RUN-CRT-crupie-honesto — Crupiê Honesto
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: imprudente).
+**Papel:** Banca rara das tavernas de Sentina que embaralha limpo, paga na hora e expulsa trapaceiros antes que a mesa vire briga de faca.
+**Aparência:** Mulher tranquila de colete escuro abotoado, mangas presas com elástico e olhar rápido que acompanha cada dedo sobre o pano verde.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Seca e justa, anuncia as cartas em tom claro e corta reclamação de perdedor sem levantar a voz. Bate o baralho na mesa.
 **Fonte:** lor/set8/08BW037
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "Aqui a carta vira limpa e o pagamento sai na hora. Se eu pegar alguém escondendo ás na manga, perde a aposta e a cadeira."
 
 ## RUN-CRT-dancarina-dos-chakrans — Dançarina dos Chakrans
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: missing translation).
+**Papel:** Combatente ágil das docas que usa aros metálicos afiados em giros curtos para abrir espaço contra bandos em vielas apertadas.
+**Aparência:** Mulher esguia de vestes leves azuis e douradas, duas lâminas circulares presas aos pulsos e postura solta de quem se move sem esforço.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Rápida e risonha, provoca perseguidores pesados enquanto contorna pilhas de caixotes sem perder o fôlego. Faz o aro girar no dedo.
 **Fonte:** lor/set8/08BW038
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "Vocês correm feito barril rolando na ladeira! Tenta cercar de novo que agora eu já mudei de lado."
 
 ## RUN-CRT-pioneiro-erudito — Pioneiro Erudito
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Estudioso de campo de Demacia que cataloga pontes antigas, relevos de fronteira e plantas úteis para os batedores do reino.
+**Aparência:** Homem jovem de óculos presos com cordão, capa azul empoeirada, mochila estufada de cadernos e bússola na mão direita.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Curiosa e metódica, anota medidas antes de descansar e adora conversar com fazendeiros locais sobre nomes antigos de estrada. Folheia o diário.
 **Fonte:** lor/set8/08DE006
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "O mapa da capital dizia que essa estrada acabava no rio, mas há uma ponte intacta aqui! Deixa eu desenhar o arco."
 
 ## RUN-CRT-aliado-dos-dragoes — Aliado dos Dragões
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
