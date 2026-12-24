@@ -285,7 +285,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-030 — Estreito das Conchas Luminoso
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** No estreito das conchas, caçadores e contrabandistas mandam no cais, e o mago local só intervém quando a briga chega à torre.
-**Economia:** Tecelões vendem pano que não molha, veleiros costuram reserva e os calafates espalham alcatrão nas juntas das barcas.
+**Economia:** O estreito vende madrepérola raspada na maré baixa, rede fina para o viveiro e cesto de vime para quem leva concha à torre.
 **Conflito atual:** A maré luminosa cobriu o viveiro de conchas do estreito, e os tecelões ficaram sem madrepérola enquanto as barcas esperam a água baixar.
 **História:** O estreito brilha com conchas na maré baixa, e as torres de grimório vigiam o vão entre as pedras. Os moradores guardam a memória de um fogo nas docas e falam baixo desde então. O grimório ainda decide quem senta à mesa, e o plebeu espera do lado de fora.
 **Boato:** Os barqueiros do estreito dizem que, na maré mais lisa, a água do vão brilha sozinha e marca o caminho até a torre.
@@ -333,7 +333,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-036 — Passagem do Fogo Morto Perdida
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha na passagem, o cais se resolve em disputa corrupta, e cada ponta do canal tem um cobrador diferente.
+**Autoridade:** Na passagem do fogo morto, o atravessador da pedra preta decide quem cruza o vão, e o desconfiado só solta o cabo depois de ver o barril cheio.
 **Economia:** A passagem vive de grão ensacado para a frota, de água filtrada em pedra e de suprimento naval vendido a quem paga adiantado.
 **Conflito atual:** Mesmo sem posto no local, cobradores passaram a exigir papel de passagem, e um grupo armado do canal pede moeda de quem já pagou o atravessador.
 **História:** A passagem do fogo morto corta um mar onde a água parece cinza e o vento some. Quando a guerra apertou, a gente daqui fechou o vão e só soltou barril depois do acordo. O fogo morto do nome vem de um vulcão que apagou e deixou a pedra preta, e o porto mede o respeito pelo barril que se entrega cheio.
@@ -410,7 +410,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Economia:** O atol vive de tempero raro seco ao sol, de óleo de lanterna prensado nas cabanas e de vidraria soprada para navio de passagem.
 **Conflito atual:** A bruma do atol escondeu o canal de entrada, e as docas pararam porque o vidro e o óleo ficaram presos nos barcos que não atracam.
 **História:** O atol escarpado some na bruma desde cedo, com cabanas de vidreiro na encosta e lanterna acesa mesmo de dia. Quem chega mede o homem pelo jeito de atravessar a bruma sem bater no recife, e o forasteiro é tolerado enquanto pagar o óleo da lanterna.
-**Boato:** Os vidreiros do atol juram que, numa fornada, o vidro saiu com o desenho de um farol que não existe em carta nenhuma.
+**Boato:** Os barqueiros do atol dizem que uma peça guardada na cabana mais alta fica fria mesmo ao sol, e ninguém a vende.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1444,"id":1445,"code":"GL-045","name":"Atol da Bruma Escarpado","sea":"Grand Line","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-046 — Baía da Baleia Rochosa
@@ -448,7 +448,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-050 — Vila dos Corvos Sagrada
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha na vila dos corvos, o cais se resolve em disputa corrupta, e cada beco tem um cobrador com nome diferente.
+**Autoridade:** Na vila dos corvos, o guardião da pedra sagrada escolhe quem amarra no fundeadouro, e o forasteiro só fica se um morador responder pelo nome dele.
 **Conflito atual:** Capangas da vila passaram a cobrar passagem em cada beco, e os corvos do telhado seguem quem não paga, como se alguém os tivesse ensinado.
 **História:** A vila sagrada se agarra a uma encosta onde os corvos cobrem o céu ao entardecer. Os pescadores daqui ainda usam o fundeadouro que a patrulha não desenha. O porto mede o respeito pela bolsa e pela briga, e o santuário do nome é uma pedra onde ninguém senta.
 **Boato:** Os velhos da vila dizem que um corvo branco pousa só no mastro de quem vai embora para não voltar, e ninguém gosta de vê-lo.
@@ -538,7 +538,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-061 — Canal do Coral Bravo
 `mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho de anciões do clã manda no canal, e o quartel dos selos decide quem atravessa depois da revista de pergaminho.
-**Economia:** O canal vende pergaminho selado, arma de arremesso e escolta de clã para quem precisa cruzar o vão sem ser visto.
+**Economia:** O canal vende coral seco para tinta de selo, rede de vão estreito e peixe de recife para quem espera a revista dos anciões.
 **Conflito atual:** Os selos do canal racharam com a maresia, e os anciões fecharam o arquivo enquanto as oficinas recusam lâmina sem marca.
 **História:** O canal do coral bravo corta um recife vermelho, e a vila escondida fica atrás da névoa. Os anciões marcaram cada casa com selo na porta, e o arquivo do clã fica numa gruta seca acima do vão. O forasteiro é vigiado desde o primeiro passo, e o coral ainda marca a entrada.
 **Boato:** Os anciões guardam um pergaminho que, segundo eles, esquenta quando um desertor se aproxima do canal.
@@ -605,7 +605,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-069 — Escarpada do Marinheiro Escarpada
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** A escarpa vive de tempero raro seco ao vento, de óleo de lanterna e de vidraria soprada para navio que atravessa o canal.
+**Economia:** A escarpa vende escada de corda para a falésia, peixe de poça alta e cabo grosso para quem sobe a escada molhada.
 **Conflito atual:** O marinheiro da escarpa perdeu o caminho na névoa, e as docas pararam porque o óleo e o vidro ficaram nos barcos que não atracam.
 **História:** A escarpa cai reta no mar, com casas altas e lanterna acesa mesmo de dia. A água levou o cais de baixo, e o casario ficou pendurado na rocha viva. Quem chega mede o homem pelo jeito de subir a escada molhada sem cair.
 **Boato:** Os vidreiros da escarpa juram que uma peça soprada ali guarda o reflexo do mar mesmo longe da costa.
@@ -638,7 +638,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-073 — Recife da Cascata Soberano
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no recife patrulha sem folga, e o cais só abre depois da revista de bandeira e de carga.
+**Autoridade:** No recife da cascata, o sargento da rampa confere a carga na pedra seca, e o pescador local só puxa o barco depois dessa conferência.
 **Conflito atual:** A cascata do recife mudou de curso e alagou o estaleiro da Marinha, e os pescadores ficaram sem rampa para puxar o barco.
 **História:** O recife soberano cerca uma cascata que cai direto no mar, e a base fica no alto, seca. As casas de comércio brigaram tanto pela água doce que ainda há beco fechado a vizinho. A Marinha pôs canhão onde antes havia só um marco de pedra.
 **Boato:** Dizem que, atrás da cascata do recife, há uma gruta seca onde a patrulha nunca entrou, e os meninos deixam marca na pedra.
@@ -654,7 +654,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-075 — Atol do Penedo Feroz
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** O atol vive de peixe seco nas pedras, de sal marinho raspado na maré baixa e de cordame grosso para navio que atravessa o vão.
+**Economia:** O atol vende isca viva do canal estreito, anzol forjado no penedo e rede de vão para navio que pede passagem.
 **Conflito atual:** O penedo feroz rachou com a maré e fechou metade do canal, e os pescadores ficaram com o peixe preso do lado de dentro.
 **História:** O atol cerca um penedo alto que corta o vento, e o canal estreito obriga todo navio a pedir passagem. Os ranchos daqui nasceram recusando dízimo de corsário e ainda vivem do peixe miúdo. Quem erra o vão rasga a madeira na pedra, e o calafate nunca fica sem serviço.
 **Boato:** Os pescadores do atol dizem que, na sombra do penedo, a água fica parada mesmo com o mar bravo, e ali o peixe dorme.
@@ -686,7 +686,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-079 — Rocha da Alvorada Alta
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O bando da rocha trata pirata forasteiro como inimigo, e o desembarque só acontece se o chefe da alvorada autorizar.
+**Autoridade:** Na rocha da alvorada, o vigia da primeira luz cobra o desembarque em peixe, e o forasteiro só pisa em terra com um homem da taverna ao lado.
 **Conflito atual:** A alvorada na rocha atrasou a saída dos barcos, e o reparo dos cascos parou porque a madeira boa ficou no armazém do bando.
 **História:** A rocha alta recebe o sol primeiro, e o porto hostil só respeita quem paga o desembarque ou vence a briga da alvorada. Feridos de uma estação brava ficaram na areia e nunca mais pediram passagem. O recife aperta a entrada num vão só, e a taverna abre antes do resto da vila.
 **Boato:** Os pescadores da rocha dizem que, na alvorada mais clara, dá para ver no fundo um casco inteiro que nunca foi puxado.
@@ -711,7 +711,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-082 — Santuário do Horizonte Dourado
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança do santuário abre abrigo discreto a quem chega em paz, e o acordo se fecha com chá e lâmina guardada.
+**Autoridade:** No santuário do horizonte, o capitão do dojô recebe o visitante no pátio, e o abrigo só abre depois que a lâmina do hóspede fica no suporte.
 **Conflito atual:** A lâmina cerimonial do dojô rachou no treino da manhã, e o capitão fechou o pátio enquanto os discípulos discutem quem deixou a arma no sereno.
 **História:** O santuário do horizonte fica numa praia clara onde o sol demora a cair. O dojô guarda as lâminas em suporte de madeira clara, e o chá da liderança é servido antes de qualquer conversa de abrigo. O forasteiro em paz ainda acha porta aberta, e o horizonte dourado é a hora em que o dojô fecha o pátio.
 **Boato:** Os coveiros do santuário dizem que, no horizonte dourado, às vezes aparece um barco de luz que some quando alguém aponta.
@@ -736,7 +736,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-085 — Angra do Vento Esquecida
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O bando da angra esquecida trata pirata forasteiro como presa, e o desembarque só acontece com escolta armada.
+**Autoridade:** Na angra esquecida, o mestre das velas decide quem entra no cais, e o vento só deixa atracar quem amarra o cabo em dobro sob o olhar dele.
 **Conflito atual:** O vento da angra rasgou as velas no cais, e o reparo parou porque a lona boa ficou presa no armazém do bando.
 **História:** A angra esquecida recebe vento de lado o ano inteiro, e o porto hostil só respeita quem paga o desembarque ou vence a briga. A água levou o porto de baixo, e o casario ficou na pedra. A taverna abre cedo, e o forasteiro aprende a amarrar o cabo em dobro.
 **Boato:** Os veleiros da angra dizem que, numa gruta do vento, a lona velha não rasga, e quem dorme lá acorda com o cabelo cheio de sal.
@@ -744,7 +744,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-086 — Refúgio do Tubarão Solitário
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** No refúgio do tubarão, caçadores e contrabandistas mandam no cais, e a autoridade oficial só aparece para contar o prejuízo.
+**Autoridade:** No refúgio do tubarão, o dono do clube da enseada guarda a chave do cais, e a neblina só deixa atracar quem ele reconhece pelo passo.
 **Conflito atual:** As tábuas molhadas do cais voltaram a cheirar a fumaça, e os clubes fecharam a porta enquanto o refúgio discute quem deixou brasa no porão.
 **História:** O refúgio é uma enseada funda onde o tubarão passa longe e a neblina fica perto. Depois que o fogo comeu o cais, ninguém nesta enseada levanta a voz perto da água. Becos molhados e mansões fechadas marcam a cidade, e o forasteiro não pergunta quem manda.
 **Boato:** Um barqueiro do refúgio diz que, nas noites sem neblina, a água da enseada devolve o reflexo de um tubarão que não está na superfície.
@@ -752,7 +752,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-087 — Fondeadouro do Fogo Morto Místico
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** O fondeadouro vive de minério bruto da encosta, de lâmina comum batida na forja e de ferraria pesada para navio de caçador.
+**Economia:** O fondeadouro vende carvão de pedra preta, tenaz de caçador e água de têmpera para quem traz lâmina ao mural.
 **Conflito atual:** O fogo morto do fondeadouro esfriou as forjas de vez, e o minério ficou parado porque ninguém tem carvão para reacender.
 **História:** O fondeadouro fica num vão de água quieta, com pedra preta de um fogo que apagou e forjas no alto. Feridos de uma estação brava ficaram nas cabanas e ensinaram o ofício do ferro. O recife aperta a entrada num vão só, e o mural de caçador fica longe da maresia.
 **Boato:** Os ferreiros do fondeadouro dizem que, debaixo da pedra preta, ainda há calor, e uma lâmina deixada ali não enferruja.
@@ -801,9 +801,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-093 — Monte da Cascata Rochoso
 `mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O monte vive de tempero raro seco na pedra, de óleo de lanterna e de vidraria soprada para navio que sobe a cascata.
+**Economia:** O monte vende farinha de pedra moída na cascata, cesto de fibra para a trilha e peixe de poço fundo para quem espera a água baixar.
 **Conflito atual:** A cascata do monte mudou de curso e alagou as oficinas de vidro, e as docas pararam porque o óleo ficou preso no barro.
-**História:** O monte sobe atrás de uma cascata que cai em degraus de pedra, com casas altas e lanterna acesa. A água levou o cais de baixo, e o casario ficou na rocha. Quem chega mede o homem pelo jeito de subir a trilha molhada sem escorregar.
+**História:** O monte sobe atrás de uma cascata que cai em degraus de pedra, com casas altas e lanterna acesa. Os moleiros da queda guardam a farinha em talha, longe do barro da margem. Quem chega mede o homem pelo jeito de subir a trilha molhada sem escorregar.
 **Boato:** Os vidreiros do monte juram que uma peça soprada perto da cascata guarda o som da água quando se encosta o ouvido.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1492,"id":1493,"code":"GL-093","name":"Monte da Cascata Rochoso","sea":"Grand Line","culture":"Corsários (One Piece)","danger":8,"tier":"S","region":"Grand Line","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -859,7 +859,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-100 — Cais do Dragão Cinzento
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança do cais abre abrigo discreto a quem chega em paz, e o acordo se fecha sem alarde, longe da vista do cartel.
+**Autoridade:** No cais do dragão, o porteiro da mansão baixa decide quem sobe o beco, e o acordo se fecha com chave emprestada, longe da neblina do penedo.
 **Conflito atual:** A sombra do penedo cobriu o cais mais cedo, e a liderança fechou o abrigo enquanto os becos discutem quem apagou a lanterna da entrada.
 **História:** O cais fica na sombra de um penedo cinzento, com becos de neblina e mansões fechadas no alto. Quando o cerco apertou, a liderança pagou a trégua com rota e saco de grão. Quem chega em paz ainda acha porta aberta, e o forasteiro aprende a falar baixo.
 **Boato:** Os meninos do cais dizem que o penedo cinzento solta um pó fino ao amanhecer, e quem junta esse pó acha um bilhete sem nome no bolso.
