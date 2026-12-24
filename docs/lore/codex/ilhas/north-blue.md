@@ -176,7 +176,7 @@
 **Autoridade:** A autoridade do cais é fraca: caçador e contrabandista disputam a prancha, e o povo só quer maré mansa.
 **Conflito atual:** A calmaria longa prendeu navios no porto, e um bando passou a cobrar água doce de quem já não pode zarpar.
 **História:** O cais fica numa enseada tão quieta que a vela cai e o remo vira lei. A vila aguentou cercos vendendo informação e barril, nunca orgulho. Quando o vento some, o cheiro de peixe e de corda molhada fica parado sobre as tábuas.
-**Boato:** Na calmaria, um reflexo de navio aparece na água sem navio em cima, e os velhos dizem que é aviso de visita indesejada.
+**Boato:** Dizem que na calmaria a água do cais fica tão lisa que mostra o fundo, e o desenho some se alguém fala alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":719,"id":720,"code":"NB-020","name":"Cais da Calmaria Distante","sea":"North Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-021 — Enseada do Vulcão Nebulosa
@@ -224,7 +224,7 @@
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho da baía cobra pedágio em moeda gasta e finge não ver o contrabando que paga em silêncio.
 **Conflito atual:** O sino do cais foi roubado, e quem atraca depois do escuro passou a ser cobrado por um bando que se diz dono da hora.
-**História:** A baía tem água verde-escura e fundo de cascalho onde ainda se acha moeda gasta de rota antiga. Prosperou quando o comércio do norte passava por aqui, antes de a Marinha riscar o canal dos mapas. Hoje o cais vive de memória de riqueza e de briga por migalha.
+**História:** A baía tem água verde-escura e fundo de cascalho onde ainda se acha moeda gasta de rota antiga. Os mergulhadores da baía vivem de raspar cascalho e de guardar o que a maré baixa deixa à mostra. Hoje o cais vive de memória de riqueza e de briga por migalha.
 **Boato:** Mergulhadores juram que no fundo da baía há um baú de ouro esverdeado que só sobe quando a água fica parada demais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":725,"id":726,"code":"NB-026","name":"Baía do Ouro Velho Esmeralda","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -290,8 +290,8 @@
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante finge ordem na península e deixa a baleia e os corsários resolverem o resto.
 **Conflito atual:** Uma baleia encalhou na ponta e os bandos brigam pela gordura enquanto a Marinha ameaça cobrar taxa do óleo.
-**História:** A península avança fundo no mar, com água escura onde a baleia passa perto da costa. A rota antiga de comércio enriqueceu o lugar até a Marinha riscar o canal. Hoje o cais cheira a óleo e a briga, e a confiança se compra caro.
-**Boato:** Os ossos da última baleia foram fincados como postes, e os velhos dizem que eles cantam quando vem temporal grande.
+**História:** A península avança fundo no mar, com água escura onde a baleia passa perto da costa. Os pescadores da ponta aprenderam a ler o sopro da baleia antes de lançar a rede. Hoje o cais cheira a óleo e a briga, e a confiança se compra caro.
+**Boato:** Dizem que os ossos da última baleia, fincados como postes, rangem quando a água da ponta fica quente demais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":733,"id":734,"code":"NB-034","name":"Península da Baleia Profunda","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-035 — Angra de Prata Brava
@@ -341,7 +341,7 @@
 **Autoridade:** A autoridade do estreito é fraca: caçador e contrabandista disputam a prancha enquanto o temporal decide o resto.
 **Conflito atual:** O temporal derrubou o armazém de corda e os bandos brigam pelo estoque molhado antes que a Marinha chegue para taxar o salvamento.
 **História:** O estreito é um funil de vento onde a terra fértil da margem some sob a maresia. A vila plantou horta atrás da duna e passou a viver de corda, espera e conta acertada quando o temporal prende o navio. Corsários usam o funil para esperar o tempo abrir.
-**Boato:** Quando o temporal amaina de súbito, aparece um arco de espuma sobre o estreito, e os velhos dizem que é porta de sorte ou de perda.
+**Boato:** Dizem que o funil do estreito assobia um nome quando o vento vira de súbito, e o som some se alguém responde.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":739,"id":740,"code":"NB-040","name":"Estreito do Temporal Fértil","sea":"North Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-041 — Canal do Vulcão Gelado
@@ -365,7 +365,7 @@
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O bando do monte fecha a trilha a pirata forasteiro e trata pedido de água como insulto.
 **Conflito atual:** Os falcões do monte foram envenenados e a guarda culpa qualquer vela estranha, fechando o porto até achar o culpado.
-**História:** O monte é rocha nua com ninho de falcão no alto e cais curto na base. Pescadores o tomaram para recusar taxa de corsário, e depois um bando hostil ficou. O vento traz grito de ave e cheiro de pedra quente ao sol raro do norte.
+**História:** O monte é rocha nua com ninho de falcão no alto e cais curto na base. O bando hostil tomou o ninho para vigiar quem sobe a trilha e passou a cobrar pouso em carne de caça. O vento traz grito de ave e cheiro de pedra quente ao sol raro do norte.
 **Boato:** Um falcão de pena cinza só caça peixe na frente de navio que vai ter sorte, e some quando a sorte vira.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":742,"id":743,"code":"NB-043","name":"Monte do Falcão Rochoso","sea":"North Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -431,7 +431,7 @@
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Economia:** Na enseada serena secam posta de peixe, raspam sal de poça rasa e trançam cabo para quem ainda enfrenta o norte.
 **Conflito atual:** Caçadores independentes cercaram um barco de carga parado na calmaria, e o dojô recusa abrir o cemitério para esconderijo.
-**História:** A enseada é um espelho de água quieta onde a vela cai e o remo vira lei. Pescadores a tomaram para recusar taxa de corsário, e o dojô de lâmina chegou depois para guardar os afogados. O silêncio do lugar deixa ouvir o sino do mosteiro até o alto-mar.
+**História:** A enseada é um espelho de água quieta onde a vela cai e o remo vira lei. O dojô desceu à enseada para guardar os afogados que a calmaria não devolvia à costa. O silêncio do lugar deixa ouvir o sino do mosteiro até o alto-mar.
 **Boato:** Na calmaria mais longa, um reflexo de monge aparece na água sem ninguém na margem, e some quando alguém reza alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":750,"id":751,"code":"NB-051","name":"Enseada da Calmaria Serena","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Capitão do dojô","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -497,7 +497,7 @@
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Economia:** Na rocha esquecida vendem pergaminho lacrado, lâmina de arremesso e escolta até a boca do canal.
 **Conflito atual:** Um mapa selado sumiu do arquivo do clã, e os anciãos trancaram a rocha até alguém devolver o papel.
-**História:** A rocha é um bloco isolado onde o segredo vale mais que o peixe e a névoa nunca sobe de todo. Pescadores a ocuparam para recusar taxa de corsário, e o clã chegou depois para guardar o arquivo. Quem chega de fora é medido antes de pisar em terra.
+**História:** A rocha é um bloco isolado onde o segredo vale mais que o peixe e a névoa nunca sobe de todo. O clã fincou o arquivo no bloco porque a névoa esconde a porta e a maré corta a visita. O forasteiro espera na pedra molhada até alguém do clã descer.
 **Boato:** Há quem diga que a rocha tem uma fenda que devolve, em eco, o nome verdadeiro de quem mente no cais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":758,"id":759,"code":"NB-059","name":"Rocha do Segredo Esquecida","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Conselho de anciões do clã","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -564,7 +564,7 @@
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** A tropa da alvorada tranca a barra a vela estranha e só libera quem já pagou sangue ou dívida antiga.
 **Conflito atual:** A alvorada revelou um navio encalhado na barra, e a guarda recusa ajuda de qualquer vela estranha para o salvamento.
-**História:** O fundeadouro é uma baía onde a primeira luz pinta o ferro de vermelho e o vento não deixa bandeira quieta. Pescadores o tomaram para recusar taxa de corsário, e depois a tropa hostil ficou. Mercenários enchem a taverna até tarde.
+**História:** O fundeadouro é uma baía onde a primeira luz pinta o ferro de vermelho e o vento não deixa bandeira quieta. A tropa hostil fincou o quartel na baía para vigiar a primeira luz e cobrar pouso de quem espera o vento cair. Mercenários enchem a taverna até tarde.
 **Boato:** Na alvorada, a sombra da muralha desenha um estandarte que ninguém hasteou, e some quando o sol sobe de vez.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":766,"id":767,"code":"NB-067","name":"Fondeadouro da Alvorada Distante","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -587,7 +587,7 @@
 ## NB-070 — Estreito do Horizonte Soberano
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho do estreito finge mandar, cobra taxa por baixo da mesa e deixa a briga de rua para os corsários.
-**Conflito atual:** A corrente do estreito foi cortada de noite, e os barqueiros acusam um cobrador de ter pago alguém para fechar a passagem.
+**Conflito atual:** A corrente do estreito amanheceu sem os elos do meio, e os barqueiros acusam o dono da travessia de ter escondido o ferro para cobrar o dobro.
 **História:** O estreito é um corte soberano na pedra, com o horizonte aberto e o vento empurrando o casco contra a parede. A vila cresceu cobrando travessia de quem vinha do mar aberto e depois passou a viver de dado, murro e bolsa. No cais, quem senta primeiro ainda se decide na mesa.
 **Boato:** Dizem que no horizonte do estreito aparece um navio de vela dourada que nunca chega ao cais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":769,"id":770,"code":"NB-070","name":"Estreito do Horizonte Soberano","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -621,7 +621,7 @@
 `mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante do pico cobra taxa de torneio e deixa o templo cuidar só do alto, desde que pague o aluguel da arena.
 **Conflito atual:** O torneio do porto foi vendido a um nobre de passagem, e os discípulos do templo fecharam a escada até o combate voltar a ser limpo.
-**História:** O pico sobe sobre um mar onde o tubarão ronda a água rasa e o templo fica no alto, longe do cais. O comércio antigo encheu o pico de moeda até a Marinha riscar o canal das cartas oficiais. Peregrinos sobem a trilha, e a arena do porto ainda decide fama.
+**História:** O pico sobe sobre um mar onde o tubarão ronda a água rasa e o templo fica no alto, longe do cais. Os discípulos escolheram o alto para treinar longe do cais e passaram a descer só na véspera do combate. Peregrinos sobem a trilha de pedra, e o vento do pico não deixa bandeira quieta.
 **Boato:** Dizem que o tubarão luminoso da costa só aparece na véspera do torneio, e some se o combate for comprado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":773,"id":774,"code":"NB-074","name":"Pico do Tubarão Luminoso","sea":"North Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -686,8 +686,8 @@
 ## NB-082 — Cabo do Naufrágio Esquecido
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
 **Autoridade:** Os salvadores do cabo abrem a cabana a quem o mar devolve e fecham a porta a quem chega cobrando dízimo.
-**Conflito atual:** A corda de salvamento do cabo foi cortada, e os mestres acusam um cobrador de ter pago alguém para impedir o resgate.
-**História:** O cabo é um osso de pedra onde muito casco já abriu o fundo e a vila aprendeu a viver de salvamento. O comércio antigo passou por aqui até a Marinha riscar o canal das cartas. A gente troca abrigo por silêncio e por um par de mãos no cabo.
+**Conflito atual:** A corda de salvamento do cabo amanheceu sem o gancho, e os mestres acusam o vigia da cabana de ter vendido o ferro a um barco de fora.
+**História:** O cabo é um osso de pedra onde muito casco já abriu o fundo e a vila aprendeu a viver de salvamento. Os salvadores fincaram cabana na ponta depois que a ressaca passou a devolver gente viva junto com tábua. A gente troca abrigo por silêncio e por um par de mãos no cabo.
 **Boato:** Dizem que o osso de pedra do cabo guarda, numa fenda, um sino de navio que toca sozinho quando vem ressaca.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":781,"id":782,"code":"NB-082","name":"Cabo do Naufrágio Esquecido","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -802,7 +802,7 @@
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** Caçador e contrabandista disputam o refúgio, e o faroleiro só consegue guardar a própria escada.
 **Economia:** Moem pigmento verde de alga, lacram carta em cera e vendem vidro de farol a quem ainda navega sem luneta boa.
-**Conflito atual:** O vidro do farol foi rachado de noite, e os oficineiros acusam um cobrador de ter pago alguém para apagar a luz.
+**Conflito atual:** O vidro do farol rachou na madrugada, e os oficineiros acusam o faroleiro de ter deixado a escada aberta a quem queria a luz apagada.
 **História:** O refúgio fica numa enseada onde o farol pinta a água de verde e o cheiro de tinta marca o cais. Os oficineiros vieram porque a enseada era abrigo certo para navio de carta e de contrabando. Corsários esperam o tempo abrir nas tábuas molhadas.
 **Boato:** Dizem que o farol esmeraldo só acende de verdade quando um navio amigo se aproxima sem bandeira falsa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":795,"id":796,"code":"NB-096","name":"Refúgio do Faroleiro Esmeraldo","sea":"North Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
