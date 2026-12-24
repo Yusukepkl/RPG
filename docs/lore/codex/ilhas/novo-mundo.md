@@ -73,7 +73,7 @@
 **Autoridade:** Os mestres das oficinas de troca decidem quem atraca no farol, e o dono de cais que discorda perde a chave do armazém.
 **Conflito atual:** As oficinas do farol passaram a esconder o metal de troca, e os donos de cais acusam uns aos outros de vender o estoque.
 **História:** O farol senta numa ponta de pedra onde o luar deixa o metal das oficinas com um brilho doentio. As oficinas nasceram quando um alquimista sem patente comprou o estaleiro falido e riscou o primeiro círculo no chão da casa. O giz ainda mancha o umbral até a porta.
-**Boato:** Um aprendiz sumido deixou um círculo incompleto no porão do estaleiro, e quem pisa nele ouve o casco-mestre ranger como se quisesse zarpar.
+**Boato:** Um aprendiz sumido deixou um círculo incompleto no porão do estaleiro, e quem pisa nele ouve metal ranger como se a forja quisesse acordar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1807,"id":1808,"code":"NM-008","name":"Farol do Luar Sombrio","sea":"Novo Mundo","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"sem_lei","stance":"desconhecida","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-009 — Rocha do Naufrágio Negra
@@ -251,8 +251,8 @@
 
 ## NM-030 — Cais do Abismo Velho
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas revezam o cais velho, e ninguém segura o abismo por mais de uma maré.
-**Economia:** O cais vende tecido impermeável, vela de reserva e alcatrão quente para casco que ainda quer sair do abismo.
+**Autoridade:** A viúva do cais velho guarda a chave do paiol de alcatrão e só libera corda para quem já pagou a última maré.
+**Economia:** O cais velho vive de breu raspado do casco encalhado, pano de saco costurado e gancho de ferro batido na pedra.
 **Conflito atual:** O alcatrão do cais velho acabou, e os cascos passaram a vazar antes de sair do abismo.
 **História:** O cais se agarra à beira do abismo, e a água preta engole a luz antes do meio-dia. O fogo antigo das docas deixou um juramento calado entre as famílias do porto. Quem olha demais para a água preta volta com o olho úmido.
 **Boato:** Um calafate jura que a água preta do abismo deixa marca de mão no casco, e ninguém do cais velho admite ter descido até lá.
@@ -269,8 +269,8 @@
 
 ## NM-032 — Cabo do Tubarão Branco
 `mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda no cabo, e a corrupção dos fiscais já é preço conhecido de quem atraca.
-**Economia:** O cabo vive de livro, pedra de mana e serviço de cavaleiro alugado a quem mostra grimório aberto.
+**Autoridade:** O castelão do cabo branco decide quem senta à mesa, e o fiscal da torre só carimba livro depois que o grimório é aberto.
+**Economia:** O cabo vive de tinta de grimório, fivela de prata e aluguel de cavalo de guerra para quem mostra página aberta.
 **Conflito atual:** O castelo branco fechou a padaria do cais, e quem não tem grimório passou a comer pão velho no porão.
 **História:** O cabo tem o castelo branco acima de um casco que nunca saiu da lama. Aqui o grimório decide quem senta à mesa, e quem não tem livro come no cais. O tubarão de pedra na ponta do cabo vigia a entrada.
 **Boato:** Um padeiro sem magia guarda uma pedra de mana rachada que brilha quando um nobre mente o preço do pão.
@@ -279,16 +279,16 @@
 ## NM-033 — Recife do Fogo Morto Negro
 `mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: respiracao · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** A capitã do recife do fogo morto revista o cesto de erva na porta do posto e só então libera a forja.
-**Economia:** O recife vive de erva medicinal, chá amargo e conserva de viagem vendida a navio de passagem.
+**Economia:** O recife vende raiz seca da serra, unguento de glicínia e caldo grosso para quem desce da forja com a garganta fechada.
 **Conflito atual:** A fumaça fria da serra apagou as forjas do recife, e os caçadores da respiração recusam descer enquanto o chá não volta a ferver.
 **História:** O recife do fogo morto é uma laje negra onde a serra ainda solta fumaça fria pela manhã. As glicínias da vila marcam o caminho até as forjas, e o posto foi plantado no meio delas. O chá amargo é o único calor que a ronda aceita.
-**Boato:** Os soldados do recife evitam a ronda da madrugada, porque dizem que o chá amargo azeda na caneca de quem vai cair.
+**Boato:** Os soldados do recife evitam a ronda da madrugada, porque dizem que a glicínia da porta murcha na véspera de quem vai cair.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1832,"id":1833,"code":"NM-033","name":"Recife do Fogo Morto Negro","sea":"Novo Mundo","culture":"Serras da Respiração (Demon Slayer)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-034 — Ilha das Almas Perdida
 `mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a ilha, e o clã só aparece quando o selo da vila é ameaçado.
-**Economia:** A ilha vive de pergaminho, arma de arremesso e escolta de clã para quem paga sem fazer pergunta.
+**Autoridade:** O vigia-chefe da ilha das almas fecha a névoa quando o selo da vila é tocado e só então deixa o clã descer.
+**Economia:** A ilha vende máscara de névoa, corda selada e mapa de trilha para quem paga sem perguntar o nome do guia.
 **Conflito atual:** O clã passou a selar as redes da ilha, e os pescadores ficaram sem poder puxar peixe depois do sino.
 **História:** A ilha some na névoa como se o mar fosse parede, e a vila do clã fica atrás dessa cortina. Os ganchos do cais ainda lembram um comércio que a Marinha preferiu apagar. Quem pisa no cais sente o olhar do vigia antes de amarrar a corda.
 **Boato:** Um pescador achou um kunai com selo raspado na rede, e o clã já ofereceu escolta de graça a quem devolver a peça.
@@ -336,10 +336,10 @@
 
 ## NM-040 — Vila das Gaivotas Silenciosa
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda na vila, e a corrupção dos fiscais já é conversa aberta na feira.
+**Autoridade:** A mestra do guindaste torto manda na feira silenciosa e cobra o toldo de quem fala alto demais no cais.
 **Conflito atual:** As gaivotas da vila passaram a roubar peixe do varal, e o conselho culpa os forasteiros pelo sumiço.
 **História:** A vila cala quando um navio grande entra, e as gaivotas pousam no mastro como sentinela. O mercado da vila nasceu em volta de um guindaste torto que ninguém conserta. Quem fala alto no cais é olhado como se tivesse quebrado um voto.
-**Boato:** As gaivotas da vila pousam todas no mesmo mastro quando um fiscal recebe suborno, e os mercadores já aprenderam a olhar o céu.
+**Boato:** Os mercadores da vila já aprenderam a olhar o guindaste torto, porque o ferro range sozinho quando um fiscal esconde moeda no bolso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1839,"id":1840,"code":"NM-040","name":"Vila das Gaivotas Silenciosa","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-041 — Forte do Penedo Vibrante
@@ -352,8 +352,8 @@
 
 ## NM-042 — Santuário dos Naufragados Fértil
 `mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam o santuário, e o clã só desce da névoa quando o selo é tocado.
-**Economia:** O santuário vive de madeira de lei, prego forjado e reparo de casco feito na pressa da chuva.
+**Autoridade:** O hortelão-chefe do santuário guarda a chave da horta e só chama o clã quando a cerca de selo é mexida.
+**Economia:** O santuário vende muda de horta, cesto de vime e enxada forjada para quem chega com semente e paciência.
 **Conflito atual:** A horta do santuário secou de um lado, e o clã passou a racionar o grão de quem chega sem selo.
 **História:** O santuário cresce onde os naufragados plantaram a primeira horta, e a vila fértil cheira a terra molhada. Os ganchos enferrujados do cais lembram um comércio antigo que a vila não nomeia. Quem chega de fora sente o olhar do clã nas costas.
 **Boato:** No cais do santuário, um gancho enferrujado ainda prende uma corda que ninguém da vila admite ter amarrado.
@@ -361,7 +361,7 @@
 
 ## NM-043 — Ilhote dos Golfinhos Ardente
 `mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O governo local e o bando das oficinas tratam pirata forasteiro como inimigo e fecham o ilhote sem aviso.
+**Autoridade:** A mestra da forja ardente fecha o ilhote quando o círculo de troca racha e só reabre depois que o giz seca.
 **Conflito atual:** A forja do ilhote rachou o círculo de troca, e as próteses passaram a sair tortas da oficina.
 **História:** O ilhote tem golfinhos ardentes que saltam no canal quando a forja esquenta. Os pescadores ergueram o entreposto jurando não pagar taxa a corsário. O giz da troca mancha o umbral de cada casa do ilhote.
 **Boato:** Um golfinho deixou uma escama de metal na praia, e a oficina jura que a peça não saiu de nenhuma bancada da ilha.
@@ -369,7 +369,7 @@
 
 ## NM-044 — Península de Ferro Escarpada
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda na península, e a corrupção dos fiscais já é conversa de taverna.
+**Autoridade:** O ferreiro-mor da península guarda a chave do cemitério de ferro e cobra lâmina de quem quer cruzar a praia vermelha.
 **Conflito atual:** A ferrugem da costa comeu as cruzes do cemitério, e o dojô passou a cobrar lâmina para guardar o que restou.
 **História:** A península tem costa de ferro que tinge a água de ferrugem. O mosteiro de espada fica ao lado do cemitério de afogados. A ferrugem deixa o cais vermelho depois da chuva.
 **Boato:** A ferrugem da praia desenha pegadas molhadas que sobem até o mosteiro e param diante de uma porta sem nome.
@@ -377,10 +377,10 @@
 
 ## NM-045 — Angra da Alvorada Distante
 `mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** A angra vive de tempero raro, óleo de lanterna e vidraria soprada para quem ainda quer ver o caminho na névoa.
+**Economia:** A angra vende pavio de junco, vidro fosco e mel de flor da névoa para quem ainda quer achar o portão do clã.
 **Conflito atual:** O óleo de lanterna da alvorada acabou, e o clã passou a escoltar só quem traz o próprio vidro aceso.
-**História:** A angra da alvorada pinta a névoa de rosa antes do clã abrir o portão. O píer antigo ficou debaixo d'água, e as casas se agarraram à pedra onde a maré não chega. Quem desembarca sente o olhar do vigia antes de amarrar a corda.
-**Boato:** Na alvorada da angra, o vidro de uma janela do clã fica rosa por dentro mesmo com a casa fechada, e os vigias já cobram para mostrar.
+**História:** A angra da alvorada pinta a névoa de rosa antes do clã abrir o portão. As casas nasceram em volta de um poço de água doce que a maré nunca alcançou. Quem desembarca sente o olhar do vigia antes de amarrar a corda.
+**Boato:** Na alvorada da angra, o musgo da pedra fica rosa mesmo com a casa fechada, e os vigias já cobram para mostrar o vão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1844,"id":1845,"code":"NM-045","name":"Angra da Alvorada Distante","sea":"Novo Mundo","culture":"Clãs de Selos (Naruto)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Conselho de anciões do clã","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-046 — Refúgio do Dragão Nebuloso
@@ -401,8 +401,8 @@
 
 ## NM-048 — Abrigo do Horizonte Soberano
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda no abrigo, e a corrupção dos fiscais já é preço conhecido de quem atraca.
-**Economia:** O abrigo vive de tinta especial, papel selado e cartografia simples vendida a quem ainda confia em mapa.
+**Autoridade:** A cartógrafa-chefe do abrigo guarda o risco da praça e só libera mapa para quem já errou o horizonte uma vez.
+**Economia:** O abrigo vende pena de gaivota, tinta de polvo e régua de osso para quem ainda confia em traço feito à mão.
 **Conflito atual:** O conselho passou a vender mapa falso a quem pergunta demais, e um navio já bateu no horizonte errado.
 **História:** O abrigo olha um horizonte que parece mais longe do que é. O mapa da praça marca o mar aberto com um risco que ninguém da vila explica. O casario dos despertos fica numa rua de trás, longe da praça.
 **Boato:** Um cartógrafo do abrigo desenhou uma ilha que só aparece no papel quando um desperto segura a pena.
@@ -434,7 +434,7 @@
 
 ## NM-052 — Planalto do Tubarão Luminoso
 `mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda no planalto, e a corrupção dos fiscais já é conversa aberta na feira.
+**Autoridade:** A zeladora das poças do planalto acende o papel das vielas e manda a feira fechar quando o brilho do tubarão baixa.
 **Conflito atual:** O toque de recolher do planalto passou a soar no meio da tarde, e os mercadores fecharam a feira antes da hora.
 **História:** O planalto tem poças onde o tubarão luminoso brilha quando a maré baixa. Papel selado fecha as vielas quando a noite engorda, e o toque de recolher vem logo atrás. A feira do planalto fecha quando o papel molha.
 **Boato:** O brilho do tubarão de pedra apaga quando a maré baixa demais, e as crianças já apostam em qual poça vai escurecer.
@@ -442,17 +442,17 @@
 
 ## NM-053 — Monte do Fogo Morto Sereno
 `mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O monte vive de pergaminho, arma de arremesso e escolta de clã para quem paga sem perguntar o destino.
+**Economia:** O monte vende chá de raiz fria, luva de couro e lanterna de sebo para quem sobe o mirante sem guia.
 **Conflito atual:** A fumaça fria do monte cobriu o mirante do clã, e a escolta passou a recusar saída enquanto o selo do céu não some.
-**História:** O monte do fogo morto ainda solta fumaça fria pela manhã. A vila do clã se esconde na névoa como se o mar fosse parede. Cascos furados já buscaram abrigo aqui enquanto a tempestade comia o horizonte.
-**Boato:** No sopé do monte, um pergaminho selado aparece pendurado numa raiz quando a névoa pinga, e o clã já ofereceu escolta a quem devolver sem abrir.
+**História:** O monte do fogo morto ainda solta fumaça fria pela manhã. A vila do clã nasceu em volta de uma fonte que nunca congela. Quem sobe o mirante deixa o nome escrito na pedra da entrada.
+**Boato:** No sopé do monte, um pergaminho selado aparece pendurado numa raiz quando a névoa pinga, e os ranchos já cobram para guardar o papel.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1852,"id":1853,"code":"NM-053","name":"Monte do Fogo Morto Sereno","sea":"Novo Mundo","culture":"Clãs de Selos (Naruto)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Conselho de anciões do clã","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-054 — Pico das Almas Alto
 `mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam o pico, e a guilda só aparece quando a recompensa vale a subida.
-**Economia:** O pico vende tecido impermeável, vela de reserva e alcatrão quente para quem desce com o casco cansado.
-**Conflito atual:** O pico passou a cobrar subida em vela de reserva, e quem não tem pano fica preso no cais.
+**Autoridade:** A mestra do leilão do pico guarda o martelo da arena e só deixa subir quem já pagou a taxa da escada.
+**Economia:** O pico vende sola de couro, cajado de osso e cantil forrado para quem desce a pedra com o joelho ralado.
+**Conflito atual:** A escada do pico desmoronou num trecho, e a guilda passou a cobrar corda de quem ainda quer chegar ao leilão.
 **História:** O pico sobe em pedra alta, e as almas do nome antigo ainda assustam quem dorme no cais. A guilda montou arena e leilão onde antes só havia rancho de rede. O vento do pico leva o cartaz embora se ninguém pregar direito.
 **Boato:** No alto do pico há um ninho vazio com pena que não é de ave, e o caçador que subiu atrás dela não voltou ao leilão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1853,"id":1854,"code":"NM-054","name":"Pico das Almas Alto","sea":"Novo Mundo","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -467,7 +467,7 @@
 
 ## NM-056 — Passagem da Maré Negra
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda na passagem, e a corrupção dos fiscais já é preço conhecido de quem atraca.
+**Autoridade:** A abadessa da passagem negra guarda a chave do muro das cruzes e decide quem pode pisar a areia depois da maré.
 **Conflito atual:** A maré negra cobriu o cemitério, e o dojô passou a enterrar os mortos no alto da passagem.
 **História:** A passagem some na maré negra que engole a luz antes do meio-dia. O dojô da lâmina divide o muro com as cruzes dos afogados. A água da passagem deixa sal preto na corda depois da maré.
 **Boato:** Na passagem, uma lanterna do dojô acende sozinha e aponta para um túmulo que amanhece com areia molhada por dentro.
@@ -476,15 +476,15 @@
 ## NM-057 — Praia do Segredo Dourada
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** A tenente da praia dourada revista o cesto de erva na areia e só então libera a feira das dunas.
-**Economia:** A praia vive de erva medicinal, chá amargo e conserva de viagem vendida a navio de passagem.
+**Economia:** A praia vende tâmara seca das dunas, rede de fibra e cantil de barro para quem atravessa a areia sem sombra.
 **Conflito atual:** As dunas da praia dourada cobriram a feira depois do vento da noite, e a patrulha passou a cobrar para desenterrar o toldo.
-**História:** A praia dourada guarda o segredo do nome antigo nas dunas atrás do posto. As casas de comércio ainda brigam pelo melhor canto da feira, e a patrulha finge não ver. A ronda só aceita o chá amargo depois da revista.
+**História:** A praia dourada guarda o segredo do nome antigo nas dunas atrás do posto. A feira nasceu em volta de um poço salobro que só dá água na maré baixa. A ronda só aceita o chá da duna depois da revista.
 **Boato:** Nas dunas da praia há um baú sem fechadura que só aparece quando a maré cobre a areia até o joelho.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1856,"id":1857,"code":"NM-057","name":"Praia do Segredo Dourada","sea":"Novo Mundo","culture":"Corsários (One Piece)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-058 — Garganta do Salitre Selvagem
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a garganta, e o dojô só intervém quando o sangue chega perto do cemitério.
+**Autoridade:** O monge do salitre guarda a porta do mosteiro e só intervém quando o sangue chega à soleira do cemitério.
 **Conflito atual:** O salitre da garganta comeu a porta do mosteiro, e o dojô passou a guardar a lâmina no porão molhado.
 **História:** A garganta tem pedra comida de salitre até o osso. O mosteiro de espada fica grudado no cemitério de afogados. Os armazéns ainda cheiram a especiaria de um comércio antigo que a garganta não nomeia.
 **Boato:** O salitre da garganta desenha pegadas que sobem até o cemitério e param diante de uma cruz sem nome.
@@ -499,11 +499,11 @@
 
 ## NM-060 — Cais das Gaivotas Esquecido
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda no cais, e a corrupção dos fiscais já é conversa de taverna.
-**Economia:** O cais vive de grão, água potável filtrada e suprimento naval vendido a quem ainda ousa atracar.
+**Autoridade:** A sineira do cais esquecido marca a hora em que a feira esvazia e cobra o poço de quem atraca depois do sino.
+**Economia:** O cais esquecido vende bolacha de bordo, vinagre de bordo e pano de vela remendado para quem ainda ousa amarrar.
 **Conflito atual:** O poço do cais secou, e o conselho passou a vender água filtrada só a quem paga o fiscal.
-**História:** O cais cala quando um navio grande entra, e as gaivotas pousam no mastro como sentinela. As lâminas do dojô dormem a um passo das cruzes molhadas. O sino do dojô marca a hora em que o cais esvazia.
-**Boato:** As gaivotas do cais pousam todas no mesmo mastro quando o sino atrasa, e os noviços já sabem a hora pelo voo.
+**História:** O cais esquecido tem as lâminas do dojô a um passo das cruzes molhadas. A vila nasceu em volta de um poço que agora está seco. O sino do dojô marca a hora em que o cais esvazia.
+**Boato:** Os noviços do cais esquecido já sabem a hora pelo voo, porque as gaivotas circulam o poço seco quando o sino atrasa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1859,"id":1860,"code":"NM-060","name":"Cais das Gaivotas Esquecido","sea":"Novo Mundo","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":10,"tier":"SSS","region":"Novo Mundo","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-061 — Enseada do Abismo Solitária
@@ -532,8 +532,8 @@
 
 ## NM-064 — Ilha de Prata Silenciosa
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: fator_mutante · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança local abre acordo e oferece abrigo discreto a quem chega sem bandeira de guerra.
-**Economia:** A ilha vive de pesca, artesanato de prata e contrabando de proteção para quem teme a farda.
+**Autoridade:** A ourives-chefe da ilha de prata recebe quem chega sem alarde e guarda o nome do hóspede longe da praça.
+**Economia:** A ilha vende fio de prata, fecho de concha e capa de chuva para quem teme a revista da rua.
 **Conflito atual:** A prata das pedras da ilha escureceu de vez, e os artesãos acusam o abrigo de ter escondido o minério bom.
 **História:** A ilha tem pedras de prata que brilham mesmo com o céu fechado. As casas dos despertos ficam atrás de um muro baixo de concha, longe da praça. Se a farda aparece na rua, as portas batem antes do apito.
 **Boato:** Um artesão da ilha faz anel de prata que esquenta quando alguém mente o preço na taverna.
@@ -550,8 +550,8 @@
 
 ## NM-066 — Baía do Marinheiro Gelada
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a baía gelada, e ninguém segura o cais por mais de uma maré.
-**Economia:** A baía vive de madeira de lei, prego forjado e reparo de casco feito na pressa do vento frio.
+**Autoridade:** O raspador-chefe da baía gelada guarda o ferro de raspar cabo e decide quem pode amarrar depois do gelo.
+**Economia:** A baía gelada vende sebo de foca, luva de pele e gancho curto para quem raspa o cabo antes de amarrar.
 **Conflito atual:** O gelo da baía fechou o cais, e os calafates passaram a cobrar o dobro para raspar o cabo.
 **História:** A baía tem água que não derrete nem no meio-dia. Quem atraca precisa raspar o gelo do cabo antes de amarrar. O gelo da baía deixa o cais branco até o fim da tarde.
 **Boato:** Debaixo do gelo da baía há um casco intacto, e o gelo só racha quando alguém mente o nome do navio.
@@ -567,7 +567,7 @@
 
 ## NM-068 — Farol dos Pescadores Rochoso
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 10 · tier: SS · região: Ilhas do Céu · zona: Ilha do Céu · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda no farol, e a corrupção dos fiscais já é preço conhecido de quem atraca.
+**Autoridade:** O juiz da luta do céu guarda a areia do farol e só libera a escada depois que o peregrino recupera o fôlego.
 **Conflito atual:** O ar rarefeito do farol deixou metade dos peregrinos de cama, e a luta do céu ficou sem juiz.
 **História:** O farol senta numa pedra rochosa que segura o templo de ki acima das nuvens baixas. O ar rarefeito deixa o peregrino tonto antes da primeira luta. Na semana da luta, o cais vira feira de aposta e maca improvisada.
 **Boato:** No céu do farol, a chama fica azul quando o óleo da noite vem ralo, e o faroleiro apaga a luz de propósito.
@@ -575,15 +575,15 @@
 
 ## NM-069 — Rocha do Temporal Nebulosa
 `mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** A rocha vive de tempero raro, óleo de lanterna e vidraria soprada para quem ainda quer ver o caminho na névoa.
+**Economia:** A rocha vende giz colorido, cadinho de barro e capa encerada para quem atravessa o temporal sem círculo seco.
 **Conflito atual:** O temporal da rocha apagou o giz das portas, e as oficinas recusam troca enquanto o círculo não pode ser riscado de novo.
-**História:** A rocha do temporal nebuloso cobre o cais quase o dia todo. As oficinas cresceram com círculo de giz em cada porta. O píer antigo ficou na espuma, e as casas se agarraram à pedra alta.
+**História:** A rocha do temporal nebuloso cobre o cais quase o dia todo. As oficinas nasceram em volta de uma cisterna que nunca seca. As casas se agarraram à pedra alta depois que a primeira oficina desabou na espuma.
 **Boato:** Uma lanterna da rocha acende sozinha quando a névoa entra pela fresta da oficina, e os aprendizes já temem essa hora.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1868,"id":1869,"code":"NM-069","name":"Rocha do Temporal Nebulosa","sea":"Novo Mundo","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Quartel com alquimistas do governo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-070 — Vila do Vulcão Eterna
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas revezam a vila, e ninguém segura o vulcão por mais de uma maré.
+**Autoridade:** A máscara-chefe da vila do vulcão guarda o estoque de pano e decide quem pode cruzar a feira sem tossir.
 **Conflito atual:** A fumaça do vulcão fechou a feira da vila, e os moradores passaram a vender máscara a preço de ouro.
 **História:** A vila vive debaixo da fumaça do vulcão eterno que nunca acaba. Quem chega sem máscara tosse a noite inteira. A fumaça do vulcão deixa o pano do cais cinza antes do meio-dia.
 **Boato:** A fumaça do vulcão desenha um navio no céu quando um bando mente a bandeira, e os velhos já sabem ler o desenho.
@@ -599,8 +599,8 @@
 
 ## NM-072 — Santuário do Falcão Sagrado
 `mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Os mercadores do santuário mandam no porto, e o suborno dos fiscais já entra no preço do peixe.
-**Economia:** O santuário vive de tinta especial, papel selado e cartografia simples vendida a quem ainda confia em mapa.
+**Autoridade:** A guardiã do falcão sagrado fecha os becos ao anoitecer e cobra a fita de papel de quem quer atravessar o santuário.
+**Economia:** O santuário vende pena de falcão, lacre de cera e fita nova para quem ainda confia em porta selada.
 **Conflito atual:** O falcão do santuário parou de pousar nos telhados, e os feiticeiros acusam o conselho de ter quebrado a barreira.
 **História:** O santuário tem o falcão sagrado no telhado quando a maldição cresce. Os becos ganham fita de papel ao anoitecer, e o sino do recolher corta a conversa no meio. O telhado do santuário range quando o falcão pousa.
 **Boato:** No santuário, o papel selado de uma porta amanhece molhado por dentro, e as famílias já vigiam essa porta ao anoitecer.
@@ -616,7 +616,7 @@
 
 ## NM-074 — Península do Faroleiro Esmeralda
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a península, e o templo de ki só desce quando a aposta do torneio sai do controle.
+**Autoridade:** O faroleiro esmeralda guarda o óleo da chama e só desce quando a aposta da luta sai da areia.
 **Conflito atual:** O faroleiro esmeralda apagou a chama no meio da luta, e o torneio parou sem campeão.
 **História:** A península tem o faroleiro esmeralda que acende a chama com óleo racionado. O templo fica no alto, e a semana da luta transforma o porto em feira de aposta. O óleo esmeralda deixa a pedra do cais verde depois da chuva.
 **Boato:** O faroleiro da península guarda um frasco de óleo que nunca acaba, e cobra caro para deixar alguém cheirar o gargalo.
@@ -632,7 +632,7 @@
 
 ## NM-076 — Refúgio do Trovão Sereno
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Os mercadores do refúgio mandam no porto, e o suborno dos fiscais já entra no preço do peixe.
+**Autoridade:** O vigia do refúgio sereno reconhece a vela de longe e só libera o cais quando o céu para de roncar.
 **Conflito atual:** O trovão sereno passou a roncar em cima do refúgio, e os navios recusam atracar enquanto o céu não cala.
 **História:** O refúgio ouve o trovão sereno roncar longe sem nunca chegar à praia. Quem chega precisa esperar o vigia reconhecer a vela. O cais do refúgio fica quieto mesmo com o céu roncando.
 **Boato:** Os velhos do refúgio dizem que um navio sem bandeira entra quando o céu fica quieto demais, e já limpam o cais nessa hora.
@@ -648,7 +648,7 @@
 ## NM-078 — Abrigo do Coral Sombrio
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** O mestre do dojô do abrigo fecha a praia do coral e decide quem pode andar na areia preta.
-**Economia:** O abrigo vende tecido impermeável, vela de reserva e alcatrão quente para casco que ainda quer sair do coral.
+**Economia:** O abrigo vende sandália de sola grossa, pomada de coral e pano de limpar corte para quem ainda quer cruzar a areia preta.
 **Conflito atual:** O coral sombrio cortou o pé de metade dos pescadores, e o dojô fechou a praia até a maré baixar.
 **História:** O abrigo tem coral sombrio que corta o pé de quem anda descalço. As lâminas do dojô dormem junto das cruzes molhadas. O coral deixa a areia preta depois da maré.
 **Boato:** As crianças do abrigo apostam em qual pedra preta vai soltar bolha quando a maré vira, e o dojô já mandou contar as pedras.
@@ -664,7 +664,7 @@
 
 ## NM-080 — Estreito do Naufrágio Dourado
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Os mercadores do estreito mandam no porto, e o suborno dos fiscais já entra no preço da passagem.
+**Autoridade:** A ourives-mor do estreito guarda a marca velha da pedra e cobra a passagem de quem sai com saco pesado.
 **Conflito atual:** O ouro do naufrágio sumiu das pedras, e o conselho passou a revistar todo navio que sai do estreito.
 **História:** O estreito tem ouro de naufrágio que brilha nas pedras quando a maré recua. O dojô da lâmina fica grudado no cemitério de afogados. A marca velha na pedra do estreito serve de guia para quem entra de noite.
 **Boato:** Os ourives do estreito cobram para mostrar a marca velha na pedra, e dizem que ali a pedra esquenta mesmo com o céu fechado.
@@ -673,7 +673,7 @@
 ## NM-081 — Canal do Abismo Perdido
 `mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** A sacerdotisa do canal perdido confere a fita de papel dos becos antes de a patrulha aceitar o chá.
-**Economia:** O canal vive de erva medicinal, chá amargo e conserva de viagem vendida a navio de passagem.
+**Economia:** O canal vende folha seca do brejo, mel escuro e faixa de pano para quem atravessa o abismo depois da revista.
 **Conflito atual:** O abismo do canal passou a soltar fita de papel na água, e a patrulha fechou o cais até achar a origem.
 **História:** O canal olha um abismo perdido que engole a luz antes do meio-dia. Os becos ganham fita de papel ao anoitecer. Depois da revista, a patrulha aceita o chá amargo sem reclamar.
 **Boato:** No canal, uma concha sobe da água quando a maré vira, e os erveiros já cobram para dizer de que fundo ela veio.
@@ -681,8 +681,8 @@
 
 ## NM-082 — Planalto da Bruma Profundo
 `mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: chakra · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Os anciãos do planalto abrem acordo e oferecem abrigo discreto a quem chega sem bandeira de guerra.
-**Economia:** O planalto vive de pergaminho, arma de arremesso e escolta de clã para quem paga sem perguntar o destino.
+**Autoridade:** A anciã da bruma profunda recebe quem chega molhado e guarda o nome do hóspede longe da horta.
+**Economia:** O planalto vende capa de bruma, chá de folha escura e bota de sola alta para quem atravessa a horta sem guia.
 **Conflito atual:** A bruma do planalto fechou a horta, e o clã passou a racionar pergaminho de escolta.
 **História:** O planalto some na bruma profunda que cobre a vila como cobertor molhado. Os ferros do cais ainda lembram um comércio que ninguém da Marinha quer nomear. Quem desembarca sente o vigia nas costas antes de amarrar.
 **Boato:** Na bruma do planalto, uma corrente do cais range sozinha quando o vento para, e os anciãos já mandaram contar os elos.
@@ -697,8 +697,8 @@
 
 ## NM-084 — Pico de Prata Esquecido
 `mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Os mercadores do pico mandam no porto, e o suborno dos fiscais já entra no preço do grão.
-**Economia:** O pico vive de grão, água potável filtrada e suprimento naval vendido a quem ainda ousa subir.
+**Autoridade:** O leiloeiro do pico de prata guarda o martelo da arena e cobra a subida de quem chega sem cantil.
+**Economia:** O pico de prata vende carne seca, pão duro e corda de escalada para quem ainda ousa subir a pedra.
 **Conflito atual:** O leilão do pico passou a aceitar lance em água filtrada, e os caçadores ficaram sem cantil no cais.
 **História:** O pico tem prata esquecida que brilha nas pedras quando a maré recua. A arena e o leilão ocuparam o rancho onde antes só se secava rede. A subida do pico deixa o joelho doendo antes do leilão.
 **Boato:** No alto do pico de prata há um cartaz sem nome, e o desenho mostra a presa que ainda nem chegou ao porto.
@@ -714,7 +714,7 @@
 
 ## NM-086 — Passagem do Marinheiro Antiga
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a passagem, e ninguém segura o cais por mais de uma maré.
+**Autoridade:** O prático-chefe da passagem antiga guarda o risco da pedra e decide quem pode entrar quando a bruma baixa.
 **Conflito atual:** A estátua do marinheiro caiu no cais, e a passagem ficou sem marco para quem chega na bruma.
 **História:** A passagem tem a estátua sem cabeça do marinheiro antigo no cais. Sem guia da passagem, o leme costuma bater na pedra antes do meio-dia. A estátua serve de marco para quem chega na bruma.
 **Boato:** Os práticos da passagem cobram para olhar um risco na pedra que só aparece quando a bruma baixa até o joelho.
@@ -730,7 +730,7 @@
 
 ## NM-088 — Garganta dos Pescadores Vibrante
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda na garganta, e a corrupção dos fiscais já é conversa de taverna.
+**Autoridade:** A mestra do eco da garganta manda baixar a voz na feira e cobra o toldo de quem grita o próprio nome.
 **Conflito atual:** O eco da garganta passou a devolver ordem falsa, e os pescadores já não sabem em quem confiar.
 **História:** A garganta devolve o eco da água, e os pescadores falam baixo por isso. O casco velho do estaleiro ainda aponta a proa para as bancas. O eco da garganta chega antes do navio.
 **Boato:** Na garganta vibrante, uma banca do mercado treme sozinha quando o casco velho do estaleiro range, e os mercadores já mudaram o toldo de lugar.
@@ -746,8 +746,8 @@
 
 ## NM-090 — Cais do Vulcão Ardente
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: SS · região: Novo Mundo · zona: Ilha Secreta · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas revezam o cais secreto, e ninguém segura o vulcão por mais de uma maré.
-**Economia:** O cais vive de madeira de lei, prego forjado e reparo de casco feito na pressa do calor.
+**Autoridade:** O guarda do cais secreto reconhece quem já atracou e só libera o píer quando a fumaça baixa.
+**Economia:** O cais secreto vende pano molhado, cantil de barro e sola de cortiça para quem atravessa o calor sem queimar o pé.
 **Conflito atual:** O calor do vulcão rachou o píer secreto, e os navios passaram a atracar longe da fumaça.
 **História:** O cais secreto vive debaixo do calor do vulcão ardente que racha o lábio. Sem pano no rosto, quem chega tosse a noite inteira. A fumaça do vulcão esconde o cais das cartas comuns.
 **Boato:** Viajantes juram que o calor do cais secreto derrete a cera do mapa, e que só quem já atracou guarda o risco certo.
@@ -771,7 +771,7 @@
 
 ## NM-093 — Recife dos Naufragados Nebuloso
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O recife vive de tempero raro, óleo de lanterna e vidraria soprada para quem ainda quer ver o caminho na névoa.
+**Economia:** O recife vende pavio de algodão, vidro verde e xarope de gengibre para quem ainda quer ver o canal na névoa.
 **Conflito atual:** A névoa dos naufragados fechou o recife, e as lanternas passaram a falhar no meio do canal.
 **História:** O recife dos naufragados some na névoa quase o dia todo. Os vidreiros ergueram a vila depois que um comboio de lanternas encalhou na pedra e ninguém veio buscar a carga. O vidro das lanternas deixa o canal amarelo quando a noite cai.
 **Boato:** Um vidreiro do recife jura que um copo amarelo mostra um náufrago que ainda não chegou, e já cobrou para repetir o truque.
@@ -779,7 +779,7 @@
 
 ## NM-094 — Ilha dos Golfinhos Misteriosa
 `mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a ilha, e a muralha de ferro negro só abre para quem traz carta de um capitão conhecido.
+**Autoridade:** A guarda da muralha misteriosa só abre a escada para quem traz carta molhada de um capitão já conhecido da forja.
 **Conflito atual:** Os golfinhos da ilha pararam de saltar no canal, e os mercenários acusam o cerco de ter envenenado a água.
 **História:** A ilha tem golfinhos misteriosos que saltam no canal quando a forja esquenta. Mercenários ainda cobram pedágio na escada da muralha. A forja da ilha esquenta a água do canal ao entardecer.
 **Boato:** Os mercenários da ilha dizem que há um túnel no vão da muralha que a guarda nunca achou, e cobram caro para mostrar a entrada.
@@ -787,16 +787,16 @@
 
 ## NM-095 — Atol de Ferro Soberano
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** O atol vive de pesca, artesanato de ferro e contrabando de proteção para quem teme a farda.
+**Economia:** O atol vende anzol de ferro, rede de arame e capa de lona para quem teme a revista da água vermelha.
 **Conflito atual:** A ferrugem do atol soberano comeu as redes de ferro, e os artesãos recusam peça nova enquanto a água não clarear.
-**História:** O atol de ferro soberano tinge a água de ferrugem. As casas dos despertos ficam atrás das redes, longe do cais. Barcos mancos já pediram sombra aqui enquanto a tempestade rasgava o pano.
+**História:** O atol de ferro soberano tinge a água de ferrugem. As casas dos despertos ficam atrás de um muro baixo de sucata, longe do cais. Barcos mancos já pediram sombra aqui enquanto a tempestade rasgava o pano.
 **Boato:** O artesanato de ferro do atol esquenta quando um caçador de despertos entra na taverna, e as famílias já escondem as peças.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1894,"id":1895,"code":"NM-095","name":"Atol de Ferro Soberano","sea":"Novo Mundo","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Refúgio comunitário","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NM-096 — Baía da Alvorada Pacífica
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Os mercadores da baía mandam no porto, e o suborno dos fiscais já entra no preço do papel.
-**Economia:** A baía vive de tinta especial, papel selado e cartografia simples vendida a quem ainda confia em mapa.
+**Autoridade:** A cartógrafa da alvorada guarda o papel da baía e só abre o posto depois que a água perde a cor rosa.
+**Economia:** A baía vende pena de garça, tinta rosa e estojo de madeira para quem ainda confia em rota desenhada ao amanhecer.
 **Conflito atual:** A alvorada da baía não veio, e os despertos acusam o conselho de ter coberto o céu com fumaça de papel.
 **História:** A baía pinta a água de rosa na alvorada pacífica, antes do posto abrir. O posto da alvorada abre só depois que a água perde a cor rosa. As casas dos despertos ficam numa rua de trás, longe do cais.
 **Boato:** Um cartógrafo da alvorada desenhou uma rota que só aparece no papel quando a tinta ainda está molhada.
@@ -812,8 +812,8 @@
 
 ## NM-098 — Farol das Conchas Cinzento
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam o farol, e o refúgio dos despertos só abre para quem chega sem farda.
-**Economia:** O farol vive de pesca, artesanato de concha e contrabando de proteção para quem teme a revista.
+**Autoridade:** A ouvinte-chefe do farol cinzento só abre o refúgio para quem chega sem farda e sabe esperar a maré cantar.
+**Economia:** O farol vende colar de concha, rede fina e capa de lã para quem teme a revista da noite.
 **Conflito atual:** As conchas do farol pararam de cantar, e as famílias acusam a revista de ter levado quem sabia ouvir.
 **História:** O farol tem conchas cinzentas que cantam quando a maré vira. Quando a farda aparece, as portas batem antes do apito. As conchas do farol servem de sino para quem chega de noite.
 **Boato:** Uma concha do farol guarda o nome de um navio que nunca atracou, e quem encosta o ouvido ouve o casco raspar a pedra.
@@ -822,9 +822,9 @@
 ## NM-099 — Rocha do Horizonte Luminosa
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Os mestres de torneio da rocha luminosa decidem quem pisa na areia do poente, e o dono de cais só amarra depois da luta.
-**Economia:** A rocha vive de peixe seco no varal, sal grosso e cordame torcido para casco que ainda quer sair do horizonte.
+**Economia:** A rocha luminosa vende pano de sombra, água de coco e sandália de palha para quem sobe a escada com o olho ardendo.
 **Conflito atual:** O horizonte luminoso da rocha cegou o juiz do torneio, e a luta passou a ser marcada só depois que o poente baixa.
-**História:** A rocha do horizonte luminosa cega quem olha demais para o poente. Os primeiros ranchos nasceram de gente teimosa que recusava taxa de corsário. Peregrinos sobem a escada do templo com o ki preso no peito.
+**História:** A rocha do horizonte luminosa cega quem olha demais para o poente. Os primeiros ranchos nasceram em volta de uma cisterna coberta de pano. Peregrinos sobem a escada do templo com o ki preso no peito.
 **Boato:** A luz do poente da rocha desenha um lutador que ainda não chegou, e os peregrinos já reservam o degrau mais alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1898,"id":1899,"code":"NM-099","name":"Rocha do Horizonte Luminosa","sea":"Novo Mundo","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
