@@ -49,823 +49,823 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-002 — Cabo da Baleia Velho
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo da Baleia Velho (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo da Baleia Velho (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Ninguém segura o cabo por muito tempo: arpoadores velhos cobram pedágio de um lado e contrabandistas do outro, e o acordo muda conforme o vento.
+**Conflito atual:** Os barris de óleo saíram da enseada sem carimbo molhado, e a ronda da noite passou a furar o bote de quem recusa mostrar o selo.
+**História:** O Cabo da Baleia Velho é uma língua de pedra escura com o esqueleto de um cetáceo antigo servindo de arco na boca da enseada. Os arpoadores do cabo ficaram na enseada depois de recusar o óleo às frotas do continente. Hoje as casas se apoiam nas costelas daquele animal, e o cheiro de gordura queimada marca o vento da tarde.
+**Boato:** Nas noites sem lua o osso da baleia range como se o bicho ainda respirasse debaixo da areia, e quem encosta a orelha jura ouvir o mar de outro tempo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1,"id":2,"code":"EB-002","name":"Cabo da Baleia Velho","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-003 — Recife de Prata Alto
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Recife de Prata Alto (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Recife de Prata Alto (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** Os recifes altos rendem peixe seco em varais, sal raspado das poças e cordame grosso trançado com fibra de alga.
+**Conflito atual:** O cargueiro encalhado fechou o corredor de água funda, e os varais de peixe seco apodrecem enquanto ninguém consegue puxar o casco para fora.
+**História:** O Recife de Prata Alto ergue cristas claras que brilham quando a maré baixa e obrigam o navio a um único corredor de água funda. Os pescadores subiram para o alto da pedra depois que um corsário da costa vizinha passou a cobrar o peixe ainda na rede. As casas ficam no alto da pedra, ligadas por escadas de corda que o vento balança.
+**Boato:** Um mergulhador jurou ter visto, no fundo do corredor, um baú de prata preso numa âncora que ninguém consegue puxar sem cortar a corrente.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":2,"id":3,"code":"EB-003","name":"Recife de Prata Alto","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-004 — Ilha do Crepúsculo Branca
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Ilha do Crepúsculo Branca (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilha do Crepúsculo Branca (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** O conselho mercante da ilha branca manda no cais, mas os fiscais aceitam envelope e fecham o olho para quem chega ao crepúsculo.
+**Conflito atual:** O sal da ilha branca encareceu porque a balança do cais cobra um adicional de quem não tem padrinho no conselho.
+**História:** A Ilha do Crepúsculo Branca tem falésias de calcário que ficam cor de osso quando o sol desce. Quando a seca apertou, os mercadores abriram um poço comum e venderam água só a quem pagasse em prata. Os becos descem em degraus até um porto estreito onde as velas brancas se confundem com a pedra.
+**Boato:** Há quem diga que, no alto da falésia, uma janela sem dono acende sozinha sempre que um navio sem bandeira cruza o horizonte.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":3,"id":4,"code":"EB-004","name":"Ilha do Crepúsculo Branca","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-005 — Atol do Marinheiro Negro
 `mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Atol do Marinheiro Negro (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Atol do Marinheiro Negro (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O atol vive de grimórios copiados à mão, pedras de mana lapidadas na lagoa e contratos de cavaleiros que escoltam barcos de carga.
+**Conflito atual:** O mercado de pedras da lagoa passou a vender só para quem mostra grimório aberto, e os aprendizes sem livro ameaçam virar as bancas se o estoque continuar fechado.
+**História:** O Atol do Marinheiro Negro é um anel de coral escuro com uma torre baixa no centro, onde o grimório decide quem senta à mesa. A torre nasceu quando um copista naufragado secou o primeiro livro no coral e passou a cobrar página em troca de abrigo. Cavaleiros de capa curta patrulham a lagoa enquanto copistas secam páginas ao sol.
+**Boato:** Dizem que uma pedra de mana caiu no fundo da lagoa e acende sozinha quando alguém mente em voz alta perto da torre.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":4,"id":5,"code":"EB-005","name":"Atol do Marinheiro Negro","sea":"East Blue","culture":"Reinos de Grimórios (Black Clover)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Nobreza maga e esquadrões de cavaleiros","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-006 — Baía dos Corvos Perdida
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Baía dos Corvos Perdida (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Baía dos Corvos Perdida (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Caçadores de recompensa e contrabandistas disputam a baía; o posto mais próximo fica longe demais para impor ordem.
+**Economia:** Tecelões da baía vendem pano impermeável, velas de reserva costuradas à pressa e alcatrão fervido em tachos de ferro.
+**Conflito atual:** Cada rolo de vela passou a exigir um carimbo caro, e as tecelãs que recusam o selo amanhecem com o pano cortado no varal.
+**História:** A Baía dos Corvos Perdida é um saco de água escura cercado de pinheiros tortos, onde os pássaros pousam nos mastros como sentinelas. Depois que o armazém de pano ardeu numa noite de vento, as tecelãs juraram nunca mais dizer de quem era o fogo e passaram a trabalhar de porta fechada. As oficinas cheiram a piche, e ninguém pergunta de onde veio o tecido da última leva.
+**Boato:** Um corvo branco apareceu no mastro do cais velho e só levanta voo quando alguém esconde carga debaixo do pano molhado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":5,"id":6,"code":"EB-006","name":"Baía dos Corvos Perdida","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-007 — Pontal dos Pescadores Selvagem
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Pontal dos Pescadores Selvagem (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pontal dos Pescadores Selvagem (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** O pontal obedece a um chefe de pescadores armados que trata forasteiro como ameaça e manda embora quem não traz peixe ou notícia útil.
+**Conflito atual:** Os reparos de casco pararam porque a madeira boa foi confiscada para as paliçadas, e os calafates cobram o dobro pelo pouco que restou.
+**História:** O Pontal dos Pescadores Selvagem avança no mar como um dedo de pedra, com redes secando em estacas e cães soltos na areia. Um comboio de pesca se perdeu no temporal, e os sobreviventes fincaram rancho ali em vez de voltar à costa de onde tinham saído. A vila desconfia de vela estranha e resolve briga no arpão.
+**Boato:** À noite, luzes fracas andam no recife externo, e os velhos dizem que são lanternas de um barco que nunca achou a entrada do pontal.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":6,"id":7,"code":"EB-007","name":"Pontal dos Pescadores Selvagem","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-008 — Farol do Temporal Bravo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Farol do Temporal Bravo (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Farol do Temporal Bravo (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Não há Marinha no farol: o cais muda de dono conforme o bando que ganha a briga da semana, e o faroleiro só acende a luz se pagarem o óleo.
+**Conflito atual:** Dois grupos cobram pedágio no mesmo píer, e quem atraca sem escolher lado perde a carga antes do amanhecer.
+**História:** O Farol do Temporal Bravo fica numa ilhota batida por vento, com a torre rachada e o vidro remendado com lona. Os carpinteiros ficaram na ilhota porque o casco inacabado emperrou na rampa e ninguém quis abandonar a madeira já cortada. As casas são de tábua salgada, e o sino do farol toca sozinho quando a ressaca aperta.
+**Boato:** Na maré alta o casco inacabado range na rampa, e um menino jura ter visto uma mão acenando pela escotilha enferrujada.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":7,"id":8,"code":"EB-008","name":"Farol do Temporal Bravo","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"desconhecida","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-009 — Rocha do Vulcão Esquecida
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Rocha do Vulcão Esquecida (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Rocha do Vulcão Esquecida (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A base da Marinha ocupa o alto da rocha e manda patrulha constante; o sargento do porto decide quem desembarca e quem fica no bote.
+**Economia:** Hortas de pedra rendem ervas medicinais, chá amargo e conservas de viagem vendidas aos navios que passam pela patrulha.
+**Conflito atual:** As oficinas civis ficaram sem tábua boa porque o depósito da base fechou a porta para quem não traz ordem de serviço militar.
+**História:** A Rocha do Vulcão Esquecida é um cone apagado com fumaça fina saindo de fendas mornas. Duas casas de chá brigaram pelo direito de secar erva na cratera, e a vila ainda compra de um lado ou do outro conforme o humor do dia. A Marinha chegou depois e plantou o mastro no ponto mais alto, de onde se vê o mar inteiro.
+**Boato:** Nas fendas mornas cresce uma folha azul que, dizem, cura febre de mar se colhida antes do galo cantar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":8,"id":9,"code":"EB-009","name":"Rocha do Vulcão Esquecida","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-010 — Vila da Névoa Mística
 `mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: nen · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Vila da Névoa Mística (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Vila da Névoa Mística (East Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** A liderança da vila recebe quem respeita o mural da guilda, oferece quarto na névoa e fecha a porta para quem puxa arma na passarela.
+**Economia:** O porto vive de recompensas afixadas, leilões de achados e venda de informação cochichada atrás do balcão.
+**Conflito atual:** O mural da névoa ganhou um cartaz sem retrato e com valor alto demais, e a guilda já não consegue separar quem caça de quem foge.
+**História:** A Vila da Névoa Mística some e aparece entre bancos de neblina, com passarelas de madeira sobre água rasa. Os mercadores escolheram o atalho da névoa porque a carga chegava sem revista, e a guilda ficou para cobrar o mural. A arena fica no centro, o leilão no cais, e o mural de papéis molhados nunca seca direito.
+**Boato:** Um cartaz sem retrato apareceu no mural com um valor que ninguém ousa ler em voz alta, e o papel não rasga nem com chuva.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":9,"id":10,"code":"EB-010","name":"Vila da Névoa Mística","sea":"East Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-011 — Forte do Falcão Antigo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Forte do Falcão Antigo (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Forte do Falcão Antigo (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** O pátio do forte ficou sem tábua para calafetar, e um remendo simples já come o lucro de uma semana de pesca.
+**História:** O Forte do Falcão Antigo é uma muralha baixa sobre recife, com ninhos de falcão nas ameias e um canal estreito na entrada. Pescadores ergueram a muralha com pedra de recife para não entregar o dízimo a um corsário da enseada vizinha. Hoje o pátio serve de mercado de peixe, e as pedras ainda guardam marcas de garras.
+**Boato:** O falcão mais velho do forte só pousa no ombro de quem chega sem mentira no bolso, ou pelo menos é o que os pescadores juram.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":10,"id":11,"code":"EB-011","name":"Forte do Falcão Antigo","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-012 — Santuário do Vagalume Oculto
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Santuário do Vagalume Oculto (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Santuário do Vagalume Oculto (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** O conselho mercante do santuário cobra pedágio na água doce e faz vista grossa quando o envelope chega antes do fiscal.
+**Economia:** A ilha vende grãos secos, água filtrada em cisternas de pedra e suprimento naval empacotado para viagem longa.
+**Conflito atual:** A cisterna grande passou a cobrar por tonel, e os carregadores de barril agora exigem moeda extra para levar água até o cais.
+**História:** O Santuário do Vagalume Oculto fica numa enseada onde insetos luminosos cobrem os arbustos depois do pôr do sol. Quando a seca apertou, o templo abriu as cisternas só para quem trazia grão, e essa troca virou o costume da ilha. As cisternas ficam atrás do templo baixo, e o caminho até elas é marcado por potes de vidro com vagalumes.
+**Boato:** Quem bebe da cisterna mais funda sonha com o mapa de um poço que não existe em carta nenhuma, e acorda com sede de novo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":11,"id":12,"code":"EB-012","name":"Santuário do Vagalume Oculto","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-013 — Ilhote do Faroleiro Vibrante
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Ilhote do Faroleiro Vibrante (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilhote do Faroleiro Vibrante (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** O faroleiro e sua gente armada mandam no ilhote e tratam pirata forasteiro como invasor, sem conversa no cais.
+**Conflito atual:** O óleo e a tábua do farol acabaram juntos, e a torre ameaça apagar se o próximo barco não trouxer material de verdade.
+**História:** O Ilhote do Faroleiro Vibrante é um pico estreito com a torre no topo e casas grudadas na encosta. A maré comeu o cais de baixo numa ressaca antiga, e a gente subiu a encosta levando porta, rede e sino. A luz do farol treme de propósito, sinal combinado entre os moradores e quem conhece o jeito da costa.
+**Boato:** Quando a luz treme em sequência curta, os pescadores fecham as portas, porque dizem que o mar devolve alguém que já tinham dado por morto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":12,"id":13,"code":"EB-013","name":"Ilhote do Faroleiro Vibrante","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-014 — Península do Ouro Velho Fértil
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Península do Ouro Velho Fértil (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Península do Ouro Velho Fértil (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Caçadores e contrabandistas dividem a península fértil; o acordo dura até a próxima carga de ouro velho mudar de mão.
+**Conflito atual:** A revista das carroças de grão atrás de pepitas atrasou a feira, e quem quer furar a fila agora paga escolta no cais.
+**História:** A Península do Ouro Velho Fértil tem terra escura, pomares baixos e um rio raso onde ainda se acha palheta no fundo. O celeiro grande pegou fogo numa noite de festa, e desde então ninguém comenta quem estava de guarda naquela hora. As casas misturam celeiro e oficina, e o cheiro é de fruta madura com piche.
+**Boato:** Um menino achou uma pepita no formato de dente e, desde então, o rio amanhece turvo mesmo sem chuva.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":13,"id":14,"code":"EB-014","name":"Península do Ouro Velho Fértil","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-015 — Angra do Trovão Ardente
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Angra do Trovão Ardente (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Angra do Trovão Ardente (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Na angra não há Marinha: ferreiros e capangas de porto disputam o cais, e o martelo mais pesado costuma ganhar a discussão.
+**Economia:** A angra vive de minério bruto tirado das encostas, lâminas comuns e ferraria pesada que trabalha até tarde.
+**Conflito atual:** Os foles das forjas racharam por falta de tábua seca, e o ferro parado no cais já não vira lâmina nem reparo.
+**História:** A Angra do Trovão Ardente ecoa trovão mesmo em céu limpo, porque as paredes de pedra devolvem cada martelada. Ferreiros fugidos de uma frota derrotada acenderam a primeira forja na caverna e nunca mais pediram licença para ficar. As forjas ficam em cavernas rasas, e o céu da noite fica laranja de brasa.
+**Boato:** Dizem que uma lâmina esquecida na bigorna mais velha esquenta sozinha quando um temporal se aproxima, mesmo sem fogo aceso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":14,"id":15,"code":"EB-015","name":"Angra do Trovão Ardente","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-016 — Refúgio da Serpente Escarpado
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Refúgio da Serpente Escarpado (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Refúgio da Serpente Escarpado (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No refúgio escarpado, o carregador da rampa cobra a subida em rede seca, e o fiscal da crosta só aparece quando o casco preso da rampa range.
+**Conflito atual:** Cada rede do refúgio passou a precisar de um selo novo, e quem recusa o selo encontra a rede rasgada no varal da manhã.
+**História:** O Refúgio da Serpente Escarpado sobe em ziguezague por pedra úmida, com casas encaixadas como escamas. O primeiro cais foi um estaleiro falido, e o casco que ficou preso na rampa virou depósito de rede e ferramenta. As ruas são estreitas demais para carroça, e o comércio sobe nas costas de carregadores.
+**Boato:** No casco preso da rampa alguém deixou uma muda de pele de serpente do tamanho de um homem, e ela não apodrece com a maresia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":15,"id":16,"code":"EB-016","name":"Refúgio da Serpente Escarpado","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-017 — Fondeadouro do Coral Distante
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Fondeadouro do Coral Distante (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Fondeadouro do Coral Distante (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A base da Marinha no fondeadouro mantém patrulha constante e revista todo casco que cruza o coral.
+**Conflito atual:** A última carga de tábua ficou trancada no paiol da base, e os pescadores civis esperam na fila com o casco rachado ao sol.
+**História:** O Fondeadouro do Coral Distante é uma lagoa fechada por coral vivo, longe das rotas cheias. Um rancho de pesca rachou quando o coral mais alto passou a ser o único ponto seguro de amarra, e cada família ficou com um cais. A bandeira da base ficou nesse coral, onde a água muda de cor, e a revista começa no casco ainda na lagoa.
+**Boato:** Um coral vermelho no fundo da lagoa pulsa como coração quando um navio de guerra se aproxima, e os mergulhadores evitam tocá-lo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":16,"id":17,"code":"EB-017","name":"Fondeadouro do Coral Distante","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-018 — Abrigo do Luar Nebuloso
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Abrigo do Luar Nebuloso (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Abrigo do Luar Nebuloso (East Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** Caçadores de torneio e contrabandistas de madeira disputam o abrigo; o mestre do templo quase não desce até o cais.
+**Economia:** O abrigo vende madeira de lei cortada na névoa, pregos forjados à mão e reparo de casco feito de madrugada.
+**Conflito atual:** O prêmio do torneio do porto foi desviado para um nobre de fora, e os lutadores locais ameaçam quebrar o ringue se a taça não voltar ao templo.
+**História:** O Abrigo do Luar Nebuloso fica numa enseada onde a névoa segura a luz da lua até tarde. Os cortadores de madeira da névoa ergueram o primeiro ringue no porto para resolver briga sem descer o templo. O templo fica no alto, o ringue no porto, e os peregrinos dormem em esteiras debaixo das árvores molhadas.
+**Boato:** Na noite de lua cheia, marcas de pés descalços aparecem na areia do ringue e somem antes do sol, sem deixar dono.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":17,"id":18,"code":"EB-018","name":"Abrigo do Luar Nebuloso","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-019 — Costa do Naufrágio Misteriosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Costa do Naufrágio Misteriosa (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Costa do Naufrágio Misteriosa (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A costa obedece a um bando de saqueadores de naufrágio que odeia pirata forasteiro e trata sobrevivente como presa.
+**Conflito atual:** Os saqueadores levaram a última pilha de tábua da praia, e os cascos furados ficam na areia preta enquanto o salvado apodrece ao sol.
+**História:** A Costa do Naufrágio Misteriosa é uma faixa de areia preta pontilhada de costelas de navio. Pescadores fartos de dízimo corsário montaram o primeiro rancho ali, até o mar começar a devolver casco demais e o lugar virar ofício de salvado. Hoje a gente vive do que a maré traz e desconfia de quem chega inteiro.
+**Boato:** Um sino de navio toca debaixo d'água quando a maré vaza, e ninguém achou o campanário de onde ele vem.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":18,"id":19,"code":"EB-019","name":"Costa do Naufrágio Misteriosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-020 — Estreito do Abismo Soberano
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Pesca, artesanato e contrabando de proteção
-**Conflito atual:** Caçadores de despertos chegaram ao porto.
-**História:** Estreito do Abismo Soberano (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Estreito do Abismo Soberano (East Blue): Caçadores de despertos chegaram ao porto.
+**Autoridade:** No estreito, o conselho do corte fundo cobra o peixe da boca e esconde o desperto nos becos quando a farda nova pisa a rua.
+**Economia:** O estreito vive de pesca miúda, artesanato de concha e contrabando de proteção para quem não quer ser visto pela farda.
+**Conflito atual:** Caçadores de despertos chegaram ao porto com correntes e cartazes, e o conselho ainda não decidiu se os entrega ou os esconde.
+**História:** O Estreito do Abismo Soberano é um corte fundo entre duas paredes de pedra, onde a água fica quase preta. Quando navios de guerra fecharam as duas bocas do corte, o povo do fundo vendeu peixe e notícia para quem pagasse primeiro e assim atravessou o bloqueio. Os despertos moram em casas baixas atrás do mercado, e qualquer farda nova faz a rua esvaziar.
+**Boato:** No fundo do estreito há um brilho que não é peixe nem lanterna, e quem mergulha demais volta falando de vozes sem boca.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":19,"id":20,"code":"EB-020","name":"Estreito do Abismo Soberano","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-021 — Canal da Bruma Pacífico
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Canal da Bruma Pacífico (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Canal da Bruma Pacífico (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O canal vende temperos raros secos na bruma, óleo de lanterna perfumado e vidraria soprada nas oficinas da margem.
+**Conflito atual:** As caixas de vidro racham no cais porque o engradado secou demais, e os mercadores já cobram o dobro por cada peça inteira.
+**História:** O Canal da Bruma Pacífico é um corredor de água quieta onde a névoa não levanta nem ao meio-dia. As oficinas de vidro passaram a trabalhar na margem alta depois que a cheia cobriu o corredor e o engradado da margem baixa rachou. As lanternas ficam acesas o dia inteiro, e o comércio se faz em voz baixa para não perder o rumo.
+**Boato:** Uma lanterna sem dono aparece no meio do canal quando a bruma fecha, e quem a segue acha um cais que de manhã não está lá.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":20,"id":21,"code":"EB-021","name":"Canal da Bruma Pacífico","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-022 — Planalto da Baleia Feroz
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Planalto da Baleia Feroz (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Planalto da Baleia Feroz (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No planalto não há Marinha: o cais muda de dono na briga, e o mais forte da semana cobra o peixe e o silêncio.
+**Conflito atual:** A patrulha distante inventou pedágio de passagem no alto, e quem desce ao cais agora paga de novo para o mesmo peixe.
+**História:** O Planalto da Baleia Feroz é um topo de pedra batido por vento, com ossadas enormes fincadas como cercas. As famílias do alto fecharam o armazém de baixo depois que o fogo comeu a cerca de ossada e ninguém apontou culpado. As casas são baixas para não oferecer vela ao temporal, e o caminho até o mar é uma rampa de pedra solta.
+**Boato:** Uma costela de baleia no alto do planalto aponta sempre para o mesmo ponto do horizonte, mesmo quando o vento vira.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":21,"id":22,"code":"EB-022","name":"Planalto da Baleia Feroz","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-023 — Monte de Prata Esmeraldo
 `mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Monte de Prata Esmeraldo (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Monte de Prata Esmeraldo (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O monte vive de livros copiados, pedras de mana tiradas das fendas verdes e contratos de cavaleiros que descem a escoltar carga.
+**Conflito atual:** Plebeus sem grimório foram expulsos da feira de pedras, e as carroças de carga já não acham tábua para descer a encosta.
+**História:** O Monte de Prata Esmeraldo tem encostas verdes e veios claros que brilham depois da chuva. Magos de uma companhia derrotada subiram o monte com feridos nas costas e ficaram para cuidar da torre e da feira. A torre fica no alto, o mercado no meio, e quem não tem grimório carrega peso.
+**Boato:** Uma pedra de mana rolou sozinha até a porta da torre e só para de brilhar quando alguém lê em voz alta o nome gravado nela.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":22,"id":23,"code":"EB-023","name":"Monte de Prata Esmeraldo","sea":"East Blue","culture":"Reinos de Grimórios (Black Clover)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Nobreza maga e esquadrões de cavaleiros","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-024 — Pico do Crepúsculo Luminoso
 `mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Pico do Crepúsculo Luminoso (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Pico do Crepúsculo Luminoso (East Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** No pico do crepúsculo, o cartógrafo do andaime cobra o cartaz à luz laranja, e o caçador do cais paga a inscrição antes de dormir com o papel debaixo da lona.
+**Economia:** O pico vende tinta especial, papel selado e cartografia simples desenhada à luz do crepúsculo.
+**Conflito atual:** O mural do pico encheu de caçadores atrás de um cartaz novo, e o conselho já não sabe quem veio caçar e quem veio se esconder.
+**História:** O Pico do Crepúsculo Luminoso acende em laranja quando o sol desce, e o mural de recompensas fica visível de longe. Os cartógrafos ocuparam o galpão de um casco largado na maré baixa e nunca desmontaram o andaime que virou varanda. Os cartógrafos trabalham nas varandas, e os caçadores dormem no cais com o cartaz debaixo do travesseiro de lona.
+**Boato:** Um mapa sem ilha apareceu na banca do cartógrafo, com um X que muda de lugar cada vez que alguém aponta o dedo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":23,"id":24,"code":"EB-024","name":"Pico do Crepúsculo Luminoso","sea":"East Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-025 — Porto do Marinheiro Sereno
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Porto do Marinheiro Sereno (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Porto do Marinheiro Sereno (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No porto sereno, o oficial de dia chama a ordem de atracação pelo sino do posto, e o mastro alinhado como cerca decide quem amarra primeiro.
+**Conflito atual:** O estaleiro da base ficou com a tábua boa, e os barcos civis apodrecem no cais enquanto o preço de um remendo sobe.
+**História:** O Porto do Marinheiro Sereno tem água quieta demais para o East Blue, como se o vento respeitasse o quebra-mar. As famílias da praça do peixe passaram a vender cada uma no próprio lado depois que o marinheiro de pedra virou o chapéu para o mar. Os mastros da base ficaram alinhados como cerca, e o sino do posto marca a troca da guarda.
+**Boato:** Um marinheiro de pedra no quebra-mar tem o chapéu virado para o mar, e dizem que o chapéu muda de lado na véspera de tempestade.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":24,"id":25,"code":"EB-025","name":"Porto do Marinheiro Sereno","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-026 — Passagem dos Corvos Alta
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Passagem dos Corvos Alta (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Passagem dos Corvos Alta (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na passagem alta, caçadores de corvo e contrabandistas de rede se revezam no corte, e nenhum grupo segura o pedágio tempo bastante para virar lei.
+**Conflito atual:** A passagem alta passou a cobrar pedágio de dia e de noite, e quem tenta cruzar no escuro encontra o canal fechado por cabo esticado.
+**História:** A Passagem dos Corvos Alta é um corte estreito entre falésias, com ninhos pretos nas pedras e vento que assobia. Os contrabandistas usaram o corte por gerações porque o vento escondia o barulho do remo, até a Marinha riscar o canal das folhas de bordo. Os barcos passam em fila, e os corvos acompanham cada vela como se cobrassem pedágio em migalha.
+**Boato:** Quando os corvos calam todos de uma vez, os barqueiros esperam, porque dizem que o desfiladeiro engole quem insiste em passar no silêncio.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":25,"id":26,"code":"EB-026","name":"Passagem dos Corvos Alta","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-027 — Praia dos Pescadores Sombria
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Praia dos Pescadores Sombria (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Praia dos Pescadores Sombria (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** Na praia sombria secam peixe em varal baixo, raspam sal das pedras e trançam cordame grosso para quem ainda ousa sair de noite.
+**Conflito atual:** Os calafates ficaram sem tábua tratada depois que a última jangada de madeira virou no recife, e cada remendo de casco agora custa uma rede inteira.
+**História:** A Praia dos Pescadores Sombria tem areia quase negra e um paredão que segura o sol até tarde. Os primeiros ranchos foram de gente que recusou pagar dízimo a corsários da enseada vizinha. As canoas ficam viradas de boca para baixo, e o cheiro de peixe seco gruda na roupa de quem pisa o cais.
+**Boato:** Dizem que, quando a maré vaza demais, aparecem pegadas molhadas saindo do mar e parando na porta da casa do último pescador que sumiu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":26,"id":27,"code":"EB-027","name":"Praia dos Pescadores Sombria","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-028 — Garganta do Temporal Negra
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** O governo está recrutando alquimistas à força.
-**História:** Garganta do Temporal Negra (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Garganta do Temporal Negra (East Blue): O governo está recrutando alquimistas à força.
+**Autoridade:** A liderança da garganta recebe forasteiro que não risca círculo no chão alheio, oferece teto na mina e cobra respeito pelo veio.
+**Conflito atual:** Oficiais de fora estão levando alquimistas embora à força, e as oficinas fecham a porta quando o tambor do recrutamento ecoa no vale.
+**História:** A Garganta do Temporal Negra é um vale fundo onde o trovão fica preso entre as paredes e a chuva desce em lençol. Quando tropas fecharam a boca do vale, as oficinas venderam reparo e metal para os dois lados e assim mantiveram a mina aberta. As casas têm círculos riscados no chão da cozinha, e o ar cheira a limalha e chuva velha.
+**Boato:** Um círculo apagado no fundo da mina volta a brilhar quando alguém mente sobre o peso do minério, e os mineiros já evitam aquele túnel.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":27,"id":28,"code":"EB-028","name":"Garganta do Temporal Negra","sea":"East Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-029 — Escarpada do Vulcão Dourada
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Escarpada do Vulcão Dourada (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Escarpada do Vulcão Dourada (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Na escarpada dourada não há farda: os donos de forja cobram o desembarque de dia, e os capangas do cais cobram de novo quando o sol some.
+**Conflito atual:** Os andaimes da mina dourada racharam depois do último tremor, e o minério fica parado no ombro do vulcão enquanto as forjas esperam escora.
+**História:** A Escarpada do Vulcão Dourada tem pedra amarela de enxofre e um vapor fino que sai das fendas quentes. As oficinas acharam fenda seca no ombro do vulcão depois que a ressaca levou o mercado da praia, e a vila acompanhou o minério para cima. As oficinas ficam em patamares, e o ouro do nome vem do reflexo do sol na pedra, não de pepita.
+**Boato:** Uma forja abandonada no alto acende sozinha nas noites de tremor, e quem sobe encontra a bigorna quente sem carvão nenhum.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":28,"id":29,"code":"EB-029","name":"Escarpada do Vulcão Dourada","sea":"East Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-030 — Cais da Névoa Selvagem
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Cais da Névoa Selvagem (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Cais da Névoa Selvagem (East Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** No cais enevoado, o discípulo do ringue cobra a corda de luta, e o peregrino do templo acima da névoa só desce com testemunha quando o véu branco fecha o porto.
+**Economia:** O cais enevoado vende pano costurado atrás do véu branco, corda de ringue molhada e piche grosso para quem treina no porto que some da vista.
+**Conflito atual:** O ringue do cais enevoado amanheceu sem as cordas de luta, e os discípulos do templo recusam o torneio enquanto a madeira molhada não voltar ao lugar.
+**História:** O Cais da Névoa Selvagem some atrás de um véu branco que não levanta nem com vento forte. O armazém de pano pegou fogo numa noite sem lua, e as famílias do cais passaram a trabalhar só com testemunha do templo. O templo fica acima da névoa, e o ringue de madeira fica no único trecho de cais que ainda se vê do mar.
+**Boato:** Na véspera do torneio, marcas de luta aparecem no ringue vazio, como se alguém tivesse treinado a noite inteira sem deixar pegada na lama.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":29,"id":30,"code":"EB-030","name":"Cais da Névoa Selvagem","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-031 — Enseada do Penedo Profunda
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Enseada do Penedo Profunda (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Enseada do Penedo Profunda (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A enseada profunda obedece a um chefe de penedo que trata pirata de fora como invasor e manda flecha antes de pergunta.
+**Conflito atual:** A madeira boa foi gasta nas paliçadas, e os barcos furados esperam na água escura enquanto o preço do calafeto dispara.
+**História:** A Enseada do Penedo Profunda é um poço de água entre paredes altas, onde o sol só entra no meio do dia. Marinheiros feridos de um comboio perdido acharam o poço e transformaram as fendas em enfermaria, depois em casa. As casas grudam na pedra como ninhos, e o eco de um remo chega antes do barco.
+**Boato:** No fundo da enseada há um sino de pedra que só se ouve quando alguém desce de olhos fechados, e os mergulhadores voltam com o ouvido zumbindo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":30,"id":31,"code":"EB-031","name":"Enseada do Penedo Profunda","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-032 — Cabo dos Naufragados Bravo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo dos Naufragados Bravo (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo dos Naufragados Bravo (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No cabo bravo, o dono do casco encalhado cobra o salvado em tábua, e o náufrago só desce à areia depois de deixar o nome da embarcação na porta.
+**Conflito atual:** A Marinha passou a taxar cada rede de salvamento, e o bando do cais cobra proteção de quem ainda puxa gente da água.
+**História:** O Cabo dos Naufragados Bravo é uma ponta de pedra onde o mar devolve tábua, barril e às vezes gente viva. O povoado cresceu em volta de um casco que encalhou e nunca mais saiu da areia. As casas usam madeira de navio, e cada porta tem um nome de embarcação raspado na tinta.
+**Boato:** Uma garrafa sem rolha aparece na ponta do cabo sempre que um navio some da rota, e dentro dela só há areia seca.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":31,"id":32,"code":"EB-032","name":"Cabo dos Naufragados Bravo","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-033 — Recife dos Golfinhos Solitário
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Recife dos Golfinhos Solitário (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Recife dos Golfinhos Solitário (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No recife, a farda da boca da lagoa pesa o olhar sobre quem esconde um dom, e o bote de erva só entra depois que a praia de dentro esvazia.
+**Economia:** O recife vende chá de folha marcada pelo golfinho, conserva de lagoa fechada e erva seca só no lado de dentro, longe da bandeira.
+**Conflito atual:** A patrulha passou a revistar cada bote de erva na boca da lagoa, e os pescadores despertos escondem o chá amargo debaixo da rede molhada.
+**História:** O Recife dos Golfinhos Solitário é um anel de pedra clara onde golfinhos acompanham os botes até a boca da lagoa. A vila rachou quando um rancho passou a lançar rede só do lado de dentro, e o outro ficou com a praia de fora. Os despertos vivem no lado de dentro do recife, longe da bandeira, e qualquer uniforme novo faz a praia esvaziar.
+**Boato:** Um golfinho de dorso marcado acompanha só os botes de quem tem dom escondido, e some quando a patrulha se aproxima.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":32,"id":33,"code":"EB-033","name":"Recife dos Golfinhos Solitário","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-034 — Ilha de Ferro Mística
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Ilha de Ferro Mística (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Ilha de Ferro Mística (East Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** Na ilha de ferro, o apostador do porto cobra a chave da arena, e o templo no alto fecha o portão de pedra quando o ki demais faz o sino esquentar.
+**Conflito atual:** O torneio foi comprado por um bando de fora, e os discípulos ameaçam abandonar o ringue se o mestre não recuperar a chave da arena.
+**História:** A Ilha de Ferro Mística tem o chão escuro de minério e um templo no alto que parece enferrujado de longe. Enricou numa rota de metal que as cartas oficiais deixaram de desenhar. Peregrinos sobem a escada de pedra, e no porto as apostas correm mais alto que o sino do templo.
+**Boato:** Dizem que o sino do templo só toca quando um lutador de fora pisa a ilha com ki demais no corpo, e o bronze esquenta na mão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":33,"id":34,"code":"EB-034","name":"Ilha de Ferro Mística","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-035 — Atol da Alvorada Oculto
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Atol da Alvorada Oculto (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Atol da Alvorada Oculto (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** A fibra das estacas do atol apodreceu na maresia da alvorada, e as casas rangem enquanto a pesca espera corda nova para amarrar o rancho.
+**História:** O Atol da Alvorada Oculto só aparece direito quando o sol nasce atrás do anel de coral, e some na claridade do meio-dia. Os pescadores fincaram estaca ali porque a rota principal cobrava o peixe ainda vivo, e a lagoa rasa escondia o rancho. A lagoa é rasa e clara, e as casas ficam sobre estacas para a maré não entrar na cozinha.
+**Boato:** Quem dorme na lagoa na hora da alvorada acorda com o cabelo cheio de sal e a lembrança de uma ilha que não está em carta nenhuma.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":34,"id":35,"code":"EB-035","name":"Atol da Alvorada Oculto","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-036 — Baía do Dragão Silenciosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Baía do Dragão Silenciosa (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Baía do Dragão Silenciosa (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na baía silenciosa não há Marinha: quem ganha a briga do cais cobra o grão e o silêncio até a próxima luta.
+**Economia:** A baía vive de grãos secos em tulha baixa, água filtrada em cisterna de pedra e fardos de suprimento naval.
+**Conflito atual:** A patrulha distante inventou cobrança sobre cada saco de grão, e quem quer comprar no cais agora paga o selo e ainda a escolta.
+**História:** A Baía do Dragão Silenciosa tem água parada e um rochedo na entrada com feitio de cabeça de dragão. Os tulheiros cresceram vendendo grão seco a quem não queria atracar no porto barulhento da costa vizinha. Ninguém grita no cais, porque o eco volta alto demais e denuncia quem chegou.
+**Boato:** Quando o vento entra pela boca do dragão de pedra, ouve-se um sopro longo, e o tulheiro da baía trata o sopro como escolha de quem pode atracar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":35,"id":36,"code":"EB-036","name":"Baía do Dragão Silenciosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-037 — Pontal das Conchas Fértil
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Pontal das Conchas Fértil (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pontal das Conchas Fértil (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No pontal fértil, o marisqueiro armado cobra a madrepérola no cesto, e a vela estranha só encosta depois de deixar a concha grande na banca do alto.
+**Conflito atual:** As bancas de concha do pontal desabaram com o vento, e a mariscada espera no cesto enquanto o mercado procura estaca firme na pedra molhada.
+**História:** O Pontal das Conchas Fértil avança no mar coberto de conchas que estalam debaixo do pé. A vila recuou para o alto do pontal quando a água comeu o mercado de baixo e as bancas de madrepérola precisaram de chão seco. As casas são enfeitadas com madrepérola, e o chão do mercado brilha depois da chuva.
+**Boato:** Uma concha grande demais para o pontal aparece na maré nova e canta quando alguém a encosta no ouvido, mesmo longe do mar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":36,"id":37,"code":"EB-037","name":"Pontal das Conchas Fértil","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-038 — Farol do Horizonte Gelado
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Farol do Horizonte Gelado (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Farol do Horizonte Gelado (East Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** No farol gelado, o faroleiro libera o cais só depois de cobrar o óleo da torre, e o mestre do templo manda recado pelo ringue de pedra sem descer a escada.
+**Conflito atual:** O prêmio do torneio gelado foi parar na mão de um nobre, e os peregrinos recusam o ringue enquanto a taça ficar longe do templo atrás do farol.
+**História:** O Farol do Horizonte Gelado fica numa ponta onde o vento corta e a maresia vira crosta branca na torre. O templo se instalou atrás do farol porque o frio endurecia o ringue e afastava quem só vinha apostar. O templo fica atrás do farol, e o ringue de pedra racha com o frio da madrugada.
+**Boato:** A luz do farol às vezes aponta para o mar aberto sem ninguém mexer no mecanismo, e os pescadores seguem o facho até achar cardume.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":37,"id":38,"code":"EB-038","name":"Farol do Horizonte Gelado","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-039 — Rocha da Calmaria Escarpada
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Rocha da Calmaria Escarpada (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Rocha da Calmaria Escarpada (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** A rocha vende minério bruto arrancado da escarpa, lâminas comuns e serviço de ferraria pesada até tarde.
+**Conflito atual:** Os foles da escarpa racharam no ar parado da calmaria, e o ferro da enseada esfria na bigorna sem virar lâmina nem reparo.
+**História:** A Rocha da Calmaria Escarpada fica num trecho de mar parado demais, onde a vela cai e o barco precisa de remo. Ferreiros de um navio encalhado na calmaria montaram a primeira forja na fenda e ensinaram o ofício aos filhos. As oficinas ocupam fendas da escarpa, e o silêncio do mar deixa cada martelada ecoar.
+**Boato:** Na calmaria, uma bigorna no fundo da enseada soa sozinha, e os ferreiros dizem que é o mar pedindo lâmina nova.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":38,"id":39,"code":"EB-039","name":"Rocha da Calmaria Escarpada","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-040 — Vila das Sombras Rochosa
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** O governo está recrutando alquimistas à força.
-**História:** Vila das Sombras Rochosa (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Vila das Sombras Rochosa (East Blue): O governo está recrutando alquimistas à força.
+**Autoridade:** Na vila rochosa, o mestre de oficina mais antigo libera a galeria da mina, e o fiscal só desce quando o tambor do recrutamento já passou.
+**Conflito atual:** O governo está arrastando alquimistas para fora da vila, e as famílias escondem os aprendizes nas galerias da mina.
+**História:** A Vila das Sombras Rochosa fica num vale onde a pedra tapa o sol cedo e as oficinas acendem candeia antes da tarde. Os mineiros ocuparam o galpão de casco largado quando a pedra do vale passou a render minério só de um lado. As oficinas marcam o chão da cozinha com risco de giz, e o ar tem gosto de metal molhado.
+**Boato:** Uma sombra sem dono atravessa a praça quando um alquimista é levado, e os cães uivam mesmo sem ver ninguém.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":39,"id":40,"code":"EB-040","name":"Vila das Sombras Rochosa","sea":"East Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-041 — Forte do Vento Nebuloso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Forte do Vento Nebuloso (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Forte do Vento Nebuloso (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No forte nebuloso, o sargento do mastro alto solta o cabo de amarra só depois de ouvir o vento da muralha, e a névoa decide quem entra no pátio sem passe.
+**Conflito atual:** O vento comeu as tábuas do cais civil, e o forte só libera ripa para quem tem passe da guarda.
+**História:** O Forte do Vento Nebuloso fica num alto onde a névoa passa como fumaça e o vento nunca para. Os pátios de ancoragem se partiram quando o mastro alto virou o único cabo que o vento não arrancava, e cada pátio ficou com a própria amarra. A Marinha plantou a bandeira no ponto mais ventoso, e o mastro range o dia inteiro.
+**Boato:** Quando a névoa fecha no forte, ouve-se um tambor que não é da guarda, e os soldados novos juram que o som vem de dentro da muralha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":40,"id":41,"code":"EB-041","name":"Forte do Vento Nebuloso","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-042 — Santuário do Tubarão Eterno
 `mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Santuário do Tubarão Eterno (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Santuário do Tubarão Eterno (East Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Caçadores e contrabandistas disputam o santuário; a polícia do porto aceita envelope e some quando o cartel chama.
+**Economia:** O santuário vende envelope de clube, ficha de banco molhada de neblina e carga de porão que só sai pelos fundos depois do sino da orla.
+**Conflito atual:** Os cartéis brigam pelo cais, e um vigilante mascarado aparece nos becos sem que ninguém consiga prendê-lo nem comprá-lo.
+**História:** O Santuário do Tubarão Eterno é uma cidade baixa de neblina, com mansões no alto e becos que cheiram a peixe e pólvora. Enricou numa rota antiga que as cartas oficiais apagaram. O santuário de pedra no centro guarda um dente enorme, e os clubes da orla nunca fecham a porta de verdade.
+**Boato:** O dente do santuário some do altar em noites de acerto de contas e volta de manhã com uma mancha escura que ninguém consegue lavar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":41,"id":42,"code":"EB-042","name":"Santuário do Tubarão Eterno","sea":"East Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-043 — Ilhote do Fogo Morto Misterioso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Ilhote do Fogo Morto Misterioso (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilhote do Fogo Morto Misterioso (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No ilhote do fogo morto, o vigia das crateras cobra a brasa da fenda, e o pirata de fora só pisa a cinza depois de deixar a bandeira no barco.
+**Conflito atual:** As fogueiras da vigília apagam cedo porque a tábua da cratera acabou, e o casco furado da enseada já vale mais que a carga.
+**História:** O Ilhote do Fogo Morto Misterioso tem crateras frias e cinza que o vento espalha como neve suja. Pescadores que fugiram de um corsário da costa vizinha fincaram rancho nas crateras frias e nunca mais aceitaram bandeira de fora. À noite só se vê o brilho fraco das brasas nas fendas, e as portas ficam encostadas na cinza.
+**Boato:** Uma cratera que ninguém acende há gerações solta fumaça quando um estranho mente no cais, e os moradores já aprenderam a olhar para o alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":42,"id":43,"code":"EB-043","name":"Ilhote do Fogo Morto Misterioso","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-044 — Península das Almas Sagrada
 `mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Península das Almas Sagrada (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Península das Almas Sagrada (East Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Na península das almas, o banqueiro do istmo libera o clube só com nome no livro molhado, e a polícia do porto some quando o sino do cemitério toca sem vento.
+**Conflito atual:** A guerra dos cartéis fechou dois becos, e o vigilante que ninguém controla passou a deixar recado pregado nas portas dos bancos.
+**História:** A Península das Almas Sagrada tem cemitério de marinheiro na ponta e mansões de pedra no istmo. Os clubes do istmo nasceram quando um banqueiro comprou o silêncio do cemitério e passou a receber carga de noite. A neblina sobe do mar ao entardecer, e os sinos do cemitério tocam sem vento.
+**Boato:** No cemitério da ponta, uma lápide sem nome amanhece com flores frescas sempre que um cartel perde um homem no cais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":43,"id":44,"code":"EB-044","name":"Península das Almas Sagrada","sea":"East Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-045 — Angra das Estrelas Pacífica
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Angra das Estrelas Pacífica (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Angra das Estrelas Pacífica (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** A angra vende espelho de água quieta para oficina, caco de vidro escolhido a dedo e peça soprada só de noite, quando o céu se copia na baía.
+**Conflito atual:** O engradado das oficinas rachou, e cada caixa de vidro agora sai mais cara que um dia inteiro de sopro.
+**História:** A Angra das Estrelas Pacífica tem água tão quieta que o céu noturno se copia inteiro na baía. Os vidreiros passaram a soprar na pedra quando o reflexo da água virou o único espelho seco e as oficinas da orla perderam o chão. As oficinas de vidro trabalham de noite para aproveitar o reflexo, e o chão fica cheio de caco brilhante.
+**Boato:** Numa noite sem lua, as estrelas da água formam um desenho que não está no céu, e os vidreiros copiam o risco antes que a maré apague.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":44,"id":45,"code":"EB-045","name":"Angra das Estrelas Pacífica","sea":"East Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Quartel com alquimistas do governo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-046 — Refúgio da Maré Esmeraldo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Refúgio da Maré Esmeraldo (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Refúgio da Maré Esmeraldo (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** A liderança do refúgio aceita acordo e abrigo discreto, desde que o visitante respeite a maré e não puxe arma no cais.
+**Conflito atual:** Cada rede de maré passou a pagar um selo no cais, e os pescadores de madrugada já não sabem se saem ou se escondem a rede.
+**História:** O Refúgio da Maré Esmeraldo tem água verde-clara e um cais de pedra que some e aparece com a maré. O armazém da maré ardeu durante a festa da maré cheia, e as famílias passaram a guardar rede só depois que a água cobre o cais. As casas são pintadas de verde-água, e o mercado abre só quando a maré deixa o cais à mostra.
+**Boato:** Quando a maré some demais, aparece no fundo uma estrada de pedra que leva a uma porta fechada, e ninguém ainda achou a chave.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":45,"id":46,"code":"EB-046","name":"Refúgio da Maré Esmeraldo","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-047 — Fondeadouro do Segredo Cinzento
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Fondeadouro do Segredo Cinzento (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Fondeadouro do Segredo Cinzento (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** Os calafates do fondeadouro perderam a tábua seca da enseada, e o casco furado já come o lucro do treino e das apostas.
+**História:** O Fondeadouro do Segredo Cinzento é uma enseada de pedra cor de cinza, onde o templo fica escondido atrás de um paredão. Lutadores de um torneio cancelado acharam a enseada e ficaram para cuidar do templo e do ringue de terra. Os hóspedes dormem em esteiras, e o ringue de terra batida fica no único trecho plano da enseada.
+**Boato:** Atrás do paredão há uma porta de pedra que só aparece quando o templo fica em silêncio absoluto, e some se alguém falar alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":46,"id":47,"code":"EB-047","name":"Fondeadouro do Segredo Cinzento","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Mestre do templo","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-048 — Abrigo do Salitre Sereno
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Abrigo do Salitre Sereno (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Abrigo do Salitre Sereno (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No abrigo de salitre, o arquivista do casco encalhado libera carta só depois de secar o papel ao sol, e o fiscal da crosta branca cobra o selo na porta do arquivo.
+**Economia:** O abrigo vende tinta que aguenta o vento salgado, papel de crosta branca e carta desenhada com salitre na mesa, porque a maresia come o traço comum.
+**Conflito atual:** O arquivo do casco encalhado recusou carta sem selo de salitre, e os cartógrafos agora desenham rota escondida no verso do papel úmido.
+**História:** O Abrigo do Salitre Sereno tem paredes brancas de crosta e um cais quieto onde o sal range debaixo da bota. Os cartógrafos ocuparam o casco encalhado quando a crosta branca passou a secar o papel melhor que o sol da praia. Os cartógrafos trabalham de janela aberta, e o vento salgado enruga o papel.
+**Boato:** Um mapa antigo no arquivo mostra uma ilha que some quando o papel molha de salitre, e volta a aparecer quando seca ao sol.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":47,"id":48,"code":"EB-048","name":"Abrigo do Salitre Sereno","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-049 — Costa da Cascata Velha
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Costa da Cascata Velha (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Costa da Cascata Velha (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Na costa da cascata, o cabo da foz tranca a ponte quando o templo pede silêncio, e o peregrino só sobe a trilha depois de deixar o barril vazio na foz.
+**Conflito atual:** A tábua da cascata foi requisitada para a trilha da guarda, e os barcos civis apodrecem enquanto o reparo e o desembarque encarecem juntos.
+**História:** A Costa da Cascata Velha tem um véu d'água caindo direto no mar e um templo no alto da queda. As famílias da ponte passaram a encher barril cada uma no próprio lado do rio depois que a queda passou a render água só de um lado. A Marinha plantou o posto na foz, e o barulho da cascata cobre a troca da guarda.
+**Boato:** Atrás da cascata há uma gruta onde o chão fica seco, e quem entra jura ouvir o torneio de um ano que ainda não chegou.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":48,"id":49,"code":"EB-049","name":"Costa da Cascata Velha","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-050 — Estreito das Gaivotas Sombrio
 `mar: East Blue · cultura: Clãs de Selos (Naruto) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: chakra · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
-**Conflito atual:** Um desertor com segredos do clã está solto no mar.
-**História:** Estreito das Gaivotas Sombrio (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Estreito das Gaivotas Sombrio (East Blue): Um desertor com segredos do clã está solto no mar.
+**Autoridade:** No estreito sombrio não há Marinha: o clã da margem fecha a névoa quando quer, e o vigia do cais pede o selo de quem cruza a passagem.
+**Economia:** O estreito vende pergaminhos selados, armas de arremesso e escolta armada para quem precisa cruzar a névoa.
+**Conflito atual:** O arquivo de pergaminhos do estreito amanheceu aberto e vazio, e os anciões fecharam a névoa enquanto cada barco é virado do avesso.
+**História:** O Estreito das Gaivotas Sombrio é um corredor de água escura onde as gaivotas gritam mesmo de noite. O clã escolheu a margem porque o grito das gaivotas cobre o treino e a névoa esconde o arquivo. Quem chega de fora sente o olhar da margem desde o primeiro passo no cais, e a conversa vem depois da revista.
+**Boato:** Uma gaivota de asa marcada pousa só no ombro de quem carrega pergaminho roubado, e os vigias já olham para o céu antes de olhar o cais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":49,"id":50,"code":"EB-050","name":"Estreito das Gaivotas Sombrio","sea":"East Blue","culture":"Clãs de Selos (Naruto)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"sem_lei","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-051 — Canal do Penedo Branco
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Canal do Penedo Branco (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Canal do Penedo Branco (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O canal vende peixe seco em varal branco, sal marinho e cordame grosso para os botes que cruzam o penedo.
+**Conflito atual:** As passarelas do canal racharam, e muitos pescadores deixaram o barco em terra porque o reparo já não cabe no lucro.
+**História:** O Canal do Penedo Branco corta uma pedra clara que ofusca ao meio-dia e guia os barcos como farol de dia. Os pescadores da pedra clara passaram a secar peixe no varal branco quando o canal ficou estreito demais para rede grande. O ringue de pedra branca racha com o sol, e o templo do penedo guarda o peixe seco na sombra da queda.
+**Boato:** Quando o penedo fica branco demais, uma sombra de barco aparece na pedra sem haver vela no canal, e some quando alguém aponta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":50,"id":51,"code":"EB-051","name":"Canal do Penedo Branco","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Mestre do templo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-052 — Planalto dos Naufragados Negro
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Planalto dos Naufragados Negro (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Planalto dos Naufragados Negro (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No planalto negro, os salvadores de casco elegem um capataz por maré, e o envelope do fiscal só muda quem sobe primeiro na pilha de tábua.
+**Conflito atual:** A patrulha passou a marcar cada tábua de salvado do planalto, e o grupo do alto ameaça queimar o estoque de quem esconde madeira sem marca.
+**História:** O Planalto dos Naufragados Negro é um topo de pedra escura onde o vento empilha resto de casco como cerca. O povo do alto ficou na pedra porque o vento empurrava casco demais para a encosta e o salvado virava cerca e casa. As paredes do alto são tábua de naufrágio, e o chão do mercado é feito de tábuas com nomes raspados.
+**Boato:** Uma tábua com um nome ainda fresco aparece no planalto depois de uma semana sem tempestade, e a tinta some se alguém tenta ler o nome em voz alta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":51,"id":52,"code":"EB-052","name":"Planalto dos Naufragados Negro","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-053 — Monte dos Golfinhos Perdido
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Monte dos Golfinhos Perdido (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Monte dos Golfinhos Perdido (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** A última carga de fibra do monte apodreceu na chuva, e os botes ficam na enseada rasa enquanto a pesca da semana espera corda nova.
+**História:** O Monte dos Golfinhos Perdido sobe do mar como um dorso, e os golfinhos rodeiam a base sem nunca entrar na enseada rasa. A vila ficou no ombro porque a enseada rasa não segurava cais fundo, e as trilhas estreitas viraram o único caminho seco. As trilhas são estreitas, e o canto dos golfinhos chega antes do sino do cais.
+**Boato:** Os golfinhos somem da base do monte por um dia inteiro antes de um barco não voltar, e os pescadores já tratam o silêncio como aviso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":52,"id":53,"code":"EB-053","name":"Monte dos Golfinhos Perdido","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-054 — Pico de Ferro Selvagem
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Caçadores de despertos chegaram ao porto.
-**História:** Pico de Ferro Selvagem (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Pico de Ferro Selvagem (East Blue): Caçadores de despertos chegaram ao porto.
+**Autoridade:** Caçadores de despertos e contrabandistas de pano disputam o pico; o refúgio comunitário se esconde nas fendas e evita a farda.
+**Economia:** O pico vende tecido guardado nas fendas altas, vela costurada longe do ímã e piche que não gruda na ferramenta solta.
+**Conflito atual:** Os caçadores de dom chegaram ao pico com ferro e cartaz, e o refúgio fechou as trilhas enquanto decide se esconde alguém.
+**História:** O Pico de Ferro Selvagem tem pedra escura e um ímã natural que puxa ferramenta solta da mão. Os despertos passaram a guardar o tecido nas fendas altas depois que o depósito do cais amanheceu em cinza e a trilha ficou sem pano. Os despertos moram nas fendas altas, e a trilha fecha quando a farda aparece no cais de baixo.
+**Boato:** Uma bússola deixada no alto do pico gira sem parar, e dizem que só aponta o norte quando um desperto a segura.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":53,"id":54,"code":"EB-054","name":"Pico de Ferro Selvagem","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-055 — Porto da Alvorada Bravo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Porto da Alvorada Bravo (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Porto da Alvorada Bravo (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No porto bravo, o dono da muralha baixa cobra o desembarque com lâmina no cais, e o forasteiro só conversa depois de pagar o piche ainda quente.
+**Conflito atual:** Os cascos da alvorada racharam no sol de frente, e a pesca não sai enquanto o cais bravo não achar fibra e piche para o fundo dos barcos.
+**História:** O Porto da Alvorada Bravo acorda com o sol batendo de frente no cais, e o mar ali nunca parece manso. A gente de pedra ficou no cais quando um temporal prendeu feridos ali e eles preferiram a muralha baixa ao mar aberto. A briga do cais se resolve antes do café, e o sol de frente seca o piche ainda quente.
+**Boato:** Na alvorada, uma vela vermelha aparece no horizonte e some quando o sol sobe de vez, sem deixar esteira na água.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":54,"id":55,"code":"EB-055","name":"Porto da Alvorada Bravo","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-056 — Passagem do Dragão Esquecida
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Passagem do Dragão Esquecida (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Passagem do Dragão Esquecida (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** O conselho mercante da passagem cobra pedágio de quem cruza o canal e deixa o fiscal embolsar a diferença.
+**Conflito atual:** O pedágio da passagem dobrou sem aviso, e quem tenta cruzar de noite encontra a espinha de pedra fechada por corrente.
+**História:** A Passagem do Dragão Esquecida é um corte entre pedras com feitio de espinha, e o vento assobia como fôlego. O pedágio nasceu quando um barqueiro cansado de remar contra o vento cobrou migalha de quem pedia guia no corte. Cada barco espera o ronco da pedra acabar, e as pedras guardam marcas de corda antiga.
+**Boato:** Quando o vento para de vez na passagem, ouve-se um ronco debaixo d'água, e os barqueiros esperam o ronco acabar antes de remar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":55,"id":56,"code":"EB-056","name":"Passagem do Dragão Esquecida","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-057 — Praia das Conchas Mística
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Praia das Conchas Mística (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Praia das Conchas Mística (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Na praia mística, o posto da duna conta cada cesto de concha pelo brilho, e o marisqueiro civil espera na areia até o sargento marcar o trecho da maré baixa.
+**Economia:** A praia vende concha que brilha de dia nublado, madrepérola da maré baixa e cesto de marisco contado pelo posto da duna.
+**Conflito atual:** Cada cesto de concha passou a ficar retido na duna até a revista acabar, e os marisqueiros civis escondem o melhor trecho da maré baixa debaixo de pano molhado.
+**História:** A Praia das Conchas Mística tem areia clara e conchas que brilham mesmo de dia nublado. Os marisqueiros se espalharam em ranchos separados depois que a maré baixa passou a revelar um trecho mais rico só de um lado. O posto da duna conta o brilho das conchas antes do sol nascer, e a revista começa na areia ainda molhada.
+**Boato:** Uma concha azul aparece só na maré da patrulha e, se alguém a abrir, encontra areia seca de uma praia que não é esta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":56,"id":57,"code":"EB-057","name":"Praia das Conchas Mística","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-058 — Garganta do Horizonte Antiga
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Garganta do Horizonte Antiga (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Garganta do Horizonte Antiga (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na garganta antiga, caçadores de atalho e contrabandistas de vale se revezam no caminho, e o pedágio muda de dono antes da semana acabar.
+**Conflito atual:** A garganta antiga passou a cobrar passagem no vale, e quem recusa o pedágio encontra o caminho da linha do mar fechado por pedra rolada.
+**História:** A Garganta do Horizonte Antiga é um vale estreito que mostra o mar como uma linha fina no fundo. Os mercadores de outrora usavam o vale porque o eco avisava a chegada de tropa antes da tropa aparecer. As casas se penduram nas paredes, e o eco de um grito chega ao cais antes da pessoa.
+**Boato:** No fundo da garganta há uma pedra lisa onde o horizonte aparece desenhado, e o desenho muda quando um navio novo entra na rota.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":57,"id":58,"code":"EB-058","name":"Garganta do Horizonte Antiga","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-059 — Escarpada da Calmaria Silenciosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Escarpada da Calmaria Silenciosa (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Escarpada da Calmaria Silenciosa (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** Os cascos da escarpada silenciosa racharam na calmaria, e o calafeto parou porque o piche da enseada azedou no calor parado.
+**História:** A Escarpada da Calmaria Silenciosa ocupa um mar que quase não se mexe, e a vela cai sem vento nenhum. Os pescadores fincaram rancho na pedra clara porque o mar parado escondia o barco de quem cobrava dízimo na rota. Até o mercado fala baixo, para não quebrar a calmaria que segura o lugar.
+**Boato:** Na calmaria mais funda, ouve-se um remo que não é de barco nenhum, e os pescadores recolhem a rede antes do som chegar perto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":58,"id":59,"code":"EB-059","name":"Escarpada da Calmaria Silenciosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-060 — Cais das Sombras Vibrante
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cais das Sombras Vibrante (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cais das Sombras Vibrante (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No cais das sombras, o tendeiro mais antigo escolhe quem abre lona primeiro, e o cobrador da sombra só aparece quando o sol do meio-dia some atrás do toldo.
+**Economia:** O cais das sombras vende grão torrado debaixo da lona, água de pote tampado e fardo de viagem que só sai quando a sombra cobre o meio-dia.
+**Conflito atual:** Cada saco de grão passou a pagar selo no cais, e os carregadores agora exigem escolta paga para atravessar as tendas.
+**História:** O Cais das Sombras Vibrante tem toldos escuros e um mercado que não para nem no calor. Os tendeiros escolheram o cais porque a sombra das lonas segura o grão seco mesmo no sol do meio-dia. As sombras das tendas dançam no chão, e o cais cheira a grão torrado e maresia.
+**Boato:** Uma sombra no cais anda contra o sol do meio-dia, e os mercadores juram que ela só aparece quando alguém esconde saco de grão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":59,"id":60,"code":"EB-060","name":"Cais das Sombras Vibrante","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-061 — Enseada da Névoa Gelada
 `mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: mana · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Reinos de Grimórios (Black Clover): nobreza maga e esquadrões de cavaleiros
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Enseada da Névoa Gelada (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Enseada da Névoa Gelada (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** A nobreza maga da enseada gelada manda no cais, e os esquadrões de cavaleiros fecham o portão quando a névoa aperta.
+**Economia:** A enseada gelada vende página copiada no gelo, pedra de mana tirada do bloco coberto e escolta de trenó quando a névoa fecha o portão.
+**Conflito atual:** O mercado de pedras da enseada gelada trancou o portão para quem chega sem grimório aberto, e os trenós de carga ficam no gelo enquanto o reparo espera cavaleiro de escolta.
+**História:** A Enseada da Névoa Gelada tem água fria e uma torre baixa coberta de geada mesmo fora do inverno. A nobreza maga escolheu a torre porque o gelo guardava as pedras de mana melhor que qualquer porão úmido. Cavaleiros de capa grossa patrulham a margem, e o plebeu sem livro puxa caixa no gelo.
+**Boato:** Uma pedra de mana presa no gelo da enseada acende quando alguém sem magia encosta a mão, e os nobres já mandaram cobrir o bloco.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":60,"id":61,"code":"EB-061","name":"Enseada da Névoa Gelada","sea":"East Blue","culture":"Reinos de Grimórios (Black Clover)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-062 — Cabo do Falcão Ardente
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo do Falcão Ardente (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo do Falcão Ardente (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No cabo ardente, o vigia dos ninhos libera a carga só quando o falcão pousa no mastro certo, e o mercador de pena queimada paga a amarra em peixe ainda vivo.
+**Conflito atual:** Os ninhos de carga do cabo passaram a ficar trancados quando o falcão velho pousa no mastro, e quem quer furar o manifesto espera a pena queimada esfriar.
+**História:** O Cabo do Falcão Ardente tem pedra avermelhada e falcões que circulam o alto o dia inteiro. Um fogo antigo comeu as docas, e ninguém até hoje aponta o culpado em voz alta. O vento empurra as portas para dentro, e o mercado cheira a pena queimada e peixe.
+**Boato:** O falcão mais velho do cabo só pousa no mastro de um navio quando a carga de baixo não é a que o manifesto diz.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":61,"id":62,"code":"EB-062","name":"Cabo do Falcão Ardente","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-063 — Recife do Vagalume Escarpado
 `mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Recife do Vagalume Escarpado (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Recife do Vagalume Escarpado (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O recife vende minério da escarpa, lâmina de dojô e martelo de ferraria, além de aço fino temperado na água da pedra.
+**Conflito atual:** Os andaimes do recife racharam, e o preço de um casco remendado subiu junto com o das lâminas do dojô.
+**História:** O Recife do Vagalume Escarpado tem pedra úmida e insetos luminosos que cobrem a parede depois do pôr do sol. Espadachins feridos de um comboio perdido ficaram na escarpa e ensinaram o ofício da lâmina aos filhos dos pescadores. O dojô fica ao lado de um cemitério de afogados, e o aço é temperado na água da pedra.
+**Boato:** Os vagalumes do recife formam o desenho de uma lâmina no ar quando um afogado não descansa, e o dojô fecha o portão nessa noite.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":62,"id":63,"code":"EB-063","name":"Recife do Vagalume Escarpado","sea":"East Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Capitão do dojô","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-064 — Ilha do Faroleiro Distante
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Ilha do Faroleiro Distante (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilha do Faroleiro Distante (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na ilha distante, o faroleiro recebe quem chega com a luz acesa e manda embora quem mente sobre a vela, sem pedir arma nem senha no cais.
+**Conflito atual:** O óleo do farol passou a sair mais caro, e quem volta de noite já não sabe se a luz vai estar acesa.
+**História:** A Ilha do Faroleiro Distante fica longe das rotas cheias, com a torre no alto e poucas casas em volta. Um casco largado virou depósito de óleo, e a gente da ilha passou a viver da luz e da pesca miúda. A luz do farol é a única coisa que se vê de longe, e o faroleiro conhece cada vela pelo jeito de chegar.
+**Boato:** Quando o faroleiro apaga a luz de propósito, os moradores sabem que um navio amigo está chegando sem querer ser visto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":63,"id":64,"code":"EB-064","name":"Ilha do Faroleiro Distante","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-065 — Atol do Ouro Velho Nebuloso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Atol do Ouro Velho Nebuloso (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Atol do Ouro Velho Nebuloso (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No atol nebuloso, o sargento do anel de coral segura cada saco na névoa até a palheta aparecer, e a revista começa na praia antes do barco encostar.
+**Conflito atual:** Cada saco da lagoa passou a ficar retido no anel de coral até a revista acabar, e o ouro velho some das praias enquanto os civis esperam na fila.
+**História:** O Atol do Ouro Velho Nebuloso tem lagoa rasa e névoa que segura o ouro no fundo como se fosse areia. Os peneiradores se partiram quando uma praia passou a render palheta e a outra só areia, e cada lado ficou com a sua. O sargento do anel de coral espera a névoa abrir para contar os sacos, e a palheta some quando a farda pisa a praia.
+**Boato:** Na névoa da lagoa, palhetas de ouro sobem à tona sozinhas e afundam de novo se alguém da farda se aproxima.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":64,"id":65,"code":"EB-065","name":"Atol do Ouro Velho Nebuloso","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-066 — Baía do Trovão Misteriosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Baía do Trovão Misteriosa (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Baía do Trovão Misteriosa (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na baía do trovão, o martelo mais antigo escolhe quem usa a caverna seca, e o posto da Marinha fica longe demais para ouvir a briga.
+**Economia:** As cavernas da baía vendem canto seco para calafetar, prego ainda quente da forja e reparo de fundo só quando o trovão dá trégua.
+**Conflito atual:** As oficinas das cavernas pararam quando o carimbo da tábua ficou mais caro que o prego, e o trovão seco cobre o martelo parado.
+**História:** A Baía do Trovão Misteriosa guarda o estrondo nas paredes mesmo quando o céu está limpo, e cada martelada volta maior do que saiu. Os calafates escolheram as cavernas porque o eco escondia o martelo de quem cobrava o reparo na costa aberta. As oficinas ocupam buracos fundos na parede, e o relâmpago seco clareia a baía sem nuvem.
+**Boato:** Um trovão sem nuvem soa sempre no mesmo ponto da baía, e os calafates dizem que ali o fundo guarda um casco que ainda não apodreceu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":65,"id":66,"code":"EB-066","name":"Baía do Trovão Misteriosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-067 — Pontal da Serpente Soberano
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Pontal da Serpente Soberano (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pontal da Serpente Soberano (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No pontal das escamas, o chefe dos serpenteiros só deixa atracar quem traz notícia da costa vizinha, e o arpão fica na mão até a conversa acabar.
+**Conflito atual:** As paliçadas do pontal comeram a última madeira boa, e os barcos rachados esperam na ponta enquanto o calafeto fica para depois da cerca.
+**História:** O Pontal da Serpente Soberano avança no mar como um corpo longo, com pedras que parecem escamas. Os serpenteiros fincaram casa na ponta porque o dízimo da costa vizinha comia a pesca, e a ponta dava vista de qualquer vela. Vela estranha é recebida com arpão na mão, e a conversa vem depois.
+**Boato:** Na maré baixa, um rastro de escamas aparece na areia do pontal e some na água, sem deixar bicho à vista.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":66,"id":67,"code":"EB-067","name":"Pontal da Serpente Soberano","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-068 — Farol do Coral Pacífico
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Farol do Coral Pacífico (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Farol do Coral Pacífico (East Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** No farol pacífico, o templo atrás da torre cobra a inscrição do torneio em coral vivo, e o lutador local só entra no ringue depois de deixar a chave da arena no altar.
+**Conflito atual:** A inscrição do torneio do coral foi comprada por um visitante rico, e os lutadores da ponta ameaçam largar o ringue se a chave da arena não voltar ao templo.
+**História:** O Farol do Coral Pacífico fica numa ponta de coral vivo, com a torre pintada de branco e o templo atrás. O templo ficou atrás do farol porque a luz guiava peregrino e o coral raso afastava navio de guerra. Peregrinos dormem na areia, e a arena de luta ocupa o lado da torre voltado para o coral.
+**Boato:** O coral debaixo do farol muda de cor na véspera do torneio, e os lutadores leem a cor como sinal de quem vai ganhar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":67,"id":68,"code":"EB-068","name":"Farol do Coral Pacífico","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-069 — Rocha do Luar Feroz
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Rocha do Luar Feroz (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Rocha do Luar Feroz (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** A rocha vende temperos raros, óleo de lanterna e vidraria, além de proteção discreta para despertos que não querem farda por perto.
+**Conflito atual:** As caixas de vidro da rocha racharam no calor do luar, e as oficinas das fendas agora cobram a peça inteira em óleo de lanterna.
+**História:** A Rocha do Luar Feroz acende de noite como se a pedra guardasse a lua, e o mar em volta fica claro demais para esconder barco. Os despertos escolheram as fendas altas porque o brilho da pedra denunciava qualquer farda na trilha de baixo. Os despertos moram nas fendas, e a trilha fecha quando o luar mostra uniforme na pedra.
+**Boato:** No luar mais forte, a rocha mostra um desenho de porta, e quem cola o ouvido na pedra jura ouvir gente falando do outro lado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":68,"id":69,"code":"EB-069","name":"Rocha do Luar Feroz","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Refúgio comunitário","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-070 — Vila do Naufrágio Cinzenta
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Vila do Naufrágio Cinzenta (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Vila do Naufrágio Cinzenta (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Caçadores de salvados e contrabandistas disputam a vila cinzenta; ninguém segura o cais por uma estação inteira.
+**Conflito atual:** A farda passou a revistar cada salvado da praia cinzenta, e o bando local cobra proteção de quem ainda vive do que o mar devolve.
+**História:** A Vila do Naufrágio Cinzenta tem casas de tábua lavada e um cemitério de cascos na praia. Depois que as docas arderam, as famílias juraram não contar quem viu o fogo nascer. A gente vive do que o mar devolve e desconfia de quem chega com o casco inteiro.
+**Boato:** Um casco sem nome encalha sempre no mesmo ponto da praia cinzenta e, de manhã, já não está mais lá.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":69,"id":70,"code":"EB-070","name":"Vila do Naufrágio Cinzenta","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-071 — Forte do Abismo Luminoso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Forte do Abismo Luminoso (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Forte do Abismo Luminoso (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No forte do abismo, quem segura a tocha da muralha decide quem atraca no escuro, e a luz do fundo vale mais que qualquer bandeira no cais.
+**Conflito atual:** As tochas do forte apagam cedo porque o óleo do abismo azedou, e o cais fica no escuro enquanto os cascos esperam piche novo.
+**História:** O Forte do Abismo Luminoso fica numa boca de pedra onde a água é funda e clara, e o fundo brilha de noite. Os feridos de um temporal ficaram no forte porque a luz do fundo dispensava lanterna e o abrigo já tinha muralha. As muralhas são baixas, e a luz que sai do abismo dispensa lanterna no cais.
+**Boato:** A luz do abismo às vezes sobe até a muralha e desenha um mapa no chão, que some quando alguém tenta copiar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":70,"id":71,"code":"EB-071","name":"Forte do Abismo Luminoso","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-072 — Santuário da Bruma Velho
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Santuário da Bruma Velho (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Santuário da Bruma Velho (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No santuário da bruma, o arquivista do casco largado libera carta só depois de conferir a tinta, e o fiscal molhado pede o selo úmido antes de abrir o templo.
+**Economia:** O santuário vende tinta que não borra na bruma, papel encerado e carta desenhada de candeia, porque o sol quase nunca seca a mesa.
+**Conflito atual:** O arquivo de cartas do santuário passou a exigir selo úmido em cada folha, e quem desenha rota sem o selo encontra o papel confiscado na bruma.
+**História:** O Santuário da Bruma Velho ocupa uma enseada onde a névoa não levanta, e o templo de pedra parece sempre molhado. Os cartógrafos guardaram as cartas num casco largado porque a bruma estragava o papel nas casas abertas. Os cartógrafos trabalham de candeia acesa, e o papel enruga com a umidade.
+**Boato:** Um mapa do arquivo mostra a bruma como se fosse terra, e quem segue o risco some da enseada por um dia inteiro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":71,"id":72,"code":"EB-072","name":"Santuário da Bruma Velho","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-073 — Ilhote da Baleia Alto
 `mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Ilhote da Baleia Alto (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Ilhote da Baleia Alto (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No ilhote alto, o sargento do cais de baixo revista o grimório na escada, e os cavaleiros magos da torre só descem quando a bandeira já voltou ao barco.
+**Economia:** O ilhote vende cópia feita no alto da torre, pedra de mana guardada na costela de baleia e escolta de cavaleiro só até o cais de baixo.
+**Conflito atual:** A guarda do ilhote passou a abrir cada grimório na escada, e os copistas civis escondem página nova debaixo da costela de baleia.
+**História:** O Ilhote da Baleia Alto é um pico estreito com uma torre de grimório no topo e ossadas de cetáceo na base. As casas de cópia se partiram quando a pedra de mana passou a sair só de um patamar, e cada casa ficou com a própria escada. A patrulha ficou no cais de baixo, e a torre no alto finge não ver a bandeira.
+**Boato:** Uma costela de baleia na base do ilhote vibra quando um grimório novo é aberto, e os copistas já tratam o tremor como aviso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":72,"id":73,"code":"EB-073","name":"Ilhote da Baleia Alto","sea":"East Blue","culture":"Reinos de Grimórios (Black Clover)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-074 — Península de Prata Sombria
 `mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Península de Prata Sombria (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Península de Prata Sombria (East Blue): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** Na península sombria, o capitão do dojô fecha a praia depois do pôr do sol e só libera a lâmina temperada para quem enterra o afogado de madrugada.
+**Conflito atual:** Almas de afogados rondam a praia depois do pôr do sol, e os pescadores recusam sair enquanto o dojô não fechar o cemitério.
+**História:** A Península de Prata Sombria tem areia cinzenta e um dojô de lâmina ao lado das covas da ponta. Os espadachins da ponta ficaram depois que o funeral de madrugada passou a pedir lâmina temperada na água cinzenta. As lâminas são temperadas na água da ponta, e os funerais acontecem de madrugada.
+**Boato:** Uma lâmina sem dono aparece fincada na areia depois de cada funeral, e some antes do sol se ninguém a tocar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":73,"id":74,"code":"EB-074","name":"Península de Prata Sombria","sea":"East Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-075 — Angra do Crepúsculo Negra
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Angra do Crepúsculo Negra (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Angra do Crepúsculo Negra (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** A angra negra vende peixe curado na sombra, sal da água escura e corda grossa para os botes que treinam no paredão.
+**Conflito atual:** As passarelas da angra negra racharam sem madeira seca, e o casco furado já prende metade dos botes em terra.
+**História:** A Angra do Crepúsculo Negra escurece cedo, porque o paredão tapa o sol antes da hora. Os ranchos da sombra passaram a treinar no único trecho claro depois que o paredão comeu o sol da tarde. O ringue de pedra ocupa o único trecho claro da angra, e o templo da sombra guarda a esteira no paredão.
+**Boato:** No crepúsculo, a água da angra fica preta demais e devolve o reflexo de um templo que não está no alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":74,"id":75,"code":"EB-075","name":"Angra do Crepúsculo Negra","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Mestre do templo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-076 — Refúgio do Marinheiro Dourado
 `mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Dojôs da Lâmina Espiritual (Bleach): capitão do dojô
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Refúgio do Marinheiro Dourado (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Refúgio do Marinheiro Dourado (East Blue): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** O capitão do dojô manda no refúgio dourado e tranca o portão diante de visitante sem nome e sem lâmina.
+**Conflito atual:** Os mortos da praia dourada voltam a andar depois do sino da madrugada, e o dojô já não dá conta de guardar as covas e o cais ao mesmo tempo.
+**História:** O Refúgio do Marinheiro Dourado tem areia clara e um mosteiro de espada ao lado das covas da praia. O mosteiro fechou o portão quando a areia dourada passou a devolver lâmina sem dono e o cais pediu guarda de noite. Os discípulos varrem a praia de madrugada, e as lâminas ficam penduradas no corredor de pedra.
+**Boato:** Uma pegada molhada sobe do mar até a porta do dojô e para ali, como se alguém pedisse para entrar e não pudesse.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":75,"id":76,"code":"EB-076","name":"Refúgio do Marinheiro Dourado","sea":"East Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-077 — Fondeadouro dos Corvos Selvagem
 `mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Fondeadouro dos Corvos Selvagem (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Fondeadouro dos Corvos Selvagem (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** Os estaleiros do fondeadouro perderam a última pilha de tábua seca, e os clubes da orla fecham cedo porque o reparo dos cascos comeu o caixa da noite.
+**História:** O Fondeadouro dos Corvos Selvagem é uma enseada de neblina onde os corvos cobram migalha em cada mastro. As mansões acharam chão seco no alto depois que a orla virou lama de maré, e os clubes ficaram embaixo para receber carga de noite. Mansões no alto e clubes na orla dividem a mesma rua molhada, e a polícia do porto raramente sobe até lá.
+**Boato:** Um corvo com anel no pé entra nos clubes pela janela e só sai quando alguém esconde um envelope debaixo da mesa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":76,"id":77,"code":"EB-077","name":"Fondeadouro dos Corvos Selvagem","sea":"East Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Polícia de porto comprada","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-078 — Abrigo dos Pescadores Profundo
 `mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: respiracao · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
-**História:** Abrigo dos Pescadores Profundo (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Abrigo dos Pescadores Profundo (East Blue): Um demônio ataca à noite e ninguém o acha de dia.
+**Autoridade:** No abrigo profundo não há Marinha: o ferreiro da encosta e o capanga da enseada disputam o desembarque, e o mestre de caçadores só intervém quando a noite aperta.
+**Economia:** O abrigo profundo vende carvão da encosta, lâmina temperada na forja da serra e pano de glicínia para quem fecha a porta antes da noite.
+**Conflito atual:** Um demônio ataca quando a luz some da enseada e desaparece antes do amanhecer, e ninguém da serra consegue seguir o rastro até o esconderijo.
+**História:** O Abrigo dos Pescadores Profundo fica numa enseada funda, com glicínias na entrada da vila e forjas na encosta. Os caçadores da serra fincaram a primeira forja quando a glicínia da entrada murchou de um lado e o rastro da noite parou na enseada. De dia a gente pesca e martela; de noite as portas fecham cedo.
+**Boato:** As glicínias da entrada murcham de um lado só quando o demônio passou perto, e os caçadores seguem a flor murcha até a trilha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":77,"id":78,"code":"EB-078","name":"Abrigo dos Pescadores Profundo","sea":"East Blue","culture":"Serras da Respiração (Demon Slayer)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"sem_lei","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-079 — Costa do Temporal Esquecida
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Costa do Temporal Esquecida (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Costa do Temporal Esquecida (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Na costa do temporal, o bando do paredão só abre a enseada para barco que chega com rede cheia, e vela estranha espera no vento até a ressaca passar.
+**Conflito atual:** Os cascos da costa esquecida racharam na última ressaca, e a pesca brava não sai enquanto o paredão não soltar tábua seca para o fundo dos barcos.
+**História:** A Costa do Temporal Esquecida é uma faixa de pedra batida onde o vento não dá trégua e as casas se agacham atrás do paredão. Os pescadores de ressaca ergueram o primeiro rancho quando a âncora sem corrente apareceu no buraco da pedra e o caminho da costa vizinha tinha virado espuma. A gente vive de pesca brava e desconfia de vela que chega inteira.
+**Boato:** Depois de cada temporal, aparece na costa uma âncora sem corrente, sempre no mesmo buraco da pedra.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":78,"id":79,"code":"EB-079","name":"Costa do Temporal Esquecida","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-080 — Estreito do Vulcão Solitário
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Estreito do Vulcão Solitário (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Estreito do Vulcão Solitário (East Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** No estreito do vulcão, o conselho da trilha quente guarda a chave da arena numa caixa de pedra, e o fiscal cobra a inscrição antes do peregrino subir.
+**Conflito atual:** Um bando de fora levou a chave da arena do vulcão, e os discípulos recusam o ringue enquanto o mestre não trouxer a caixa de pedra de volta.
+**História:** O Estreito do Vulcão Solitário corta a água entre um cone apagado e um paredão, e o templo fica no ombro do vulcão. Os peregrinos usaram um casco largado como arquibancada porque a pedra quente do ombro não segurava banco de madeira. Peregrinos sobem a trilha quente, e as apostas correm no cais de baixo.
+**Boato:** O vulcão solta um anel de fumaça no dia do torneio, e os velhos leem o anel como sinal de quem vai cair primeiro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":79,"id":80,"code":"EB-080","name":"Estreito do Vulcão Solitário","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-081 — Canal da Névoa Antigo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Canal da Névoa Antigo (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Canal da Névoa Antigo (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No canal antigo, a patrulha da boca revista o bote antes da névoa fechar, e o sargento decide quem sobe a trilha da erva e quem volta ao mar.
+**Economia:** As margens do canal vendem folha amarga seca na névoa, chá escuro em pote de barro e conserva de viagem temperada com a maresia do corredor.
+**Conflito atual:** A névoa azedou o chá das margens, e a base só libera folha seca a quem aceita a revista na boca do canal.
+**História:** O Canal da Névoa Antigo guarda o cheiro de chá e maresia numa água que quase não se mexe. Os herbanários se espalharam em trilhas separadas depois que uma margem passou a dar folha mais amarga que a outra. A patrulha da boca fecha o corredor quando a névoa engrossa, e o chá das margens só sai depois da revista.
+**Boato:** Uma erva azul só nasce na névoa do canal quando um navio de guerra está para chegar, e os herbanários já avisam o mercado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":80,"id":81,"code":"EB-081","name":"Canal da Névoa Antigo","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-082 — Planalto do Falcão Oculto
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Planalto do Falcão Oculto (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Planalto do Falcão Oculto (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No planalto oculto, o mercador dos ninhos recebe quem traz notícia verdadeira e fecha a trilha quando o falcão avisa vela estranha no horizonte.
+**Conflito atual:** Cada ninho de carga no planalto passou a pagar selo, e quem sobe a trilha já não sabe se desce com a carga inteira.
+**História:** O Planalto do Falcão Oculto fica acima da névoa, com ninhos nas pedras e um mercado que só se vê de perto. Os mercadores subiram o alto porque os falcões avisavam a chegada de vela antes de qualquer vigia no cais de baixo. Os ninhos ocupam as pedras do alto, e os falcões avisam quando uma vela nova aparece no horizonte.
+**Boato:** Um falcão do planalto só desce ao cais quando o visitante traz notícia verdadeira, e os mercadores já leem o voo como resposta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":81,"id":82,"code":"EB-082","name":"Planalto do Falcão Oculto","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-083 — Monte do Vagalume Silencioso
 `mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Monte do Vagalume Silencioso (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Monte do Vagalume Silencioso (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** As forjas do monte ficaram sem carvão seco, e as lâminas saem moles enquanto o lucro da semana espera fogo de verdade.
+**História:** O Monte do Vagalume Silencioso tem encosta escura e insetos luminosos que cobrem as glicínias depois do pôr do sol. Os ferreiros subiram o monte porque a costa cobrava dízimo da lâmina, e as glicínias marcavam a entrada da vila. As forjas trabalham de dia, e de noite a vila fecha as portas cedo.
+**Boato:** Os vagalumes do monte formam um caminho até uma forja apagada, e quem segue o caminho acha a bigorna ainda morna.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":82,"id":83,"code":"EB-083","name":"Monte do Vagalume Silencioso","sea":"East Blue","culture":"Serras da Respiração (Demon Slayer)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Mestre de caçadores e ferreiros","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-084 — Pico do Faroleiro Fértil
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Pico do Faroleiro Fértil (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pico do Faroleiro Fértil (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** No pico fértil, o faroleiro libera a cisterna só para quem sobe a trilha com barril vazio, e o hortelão do patamar cobra a água antes do fiscal chegar.
+**Economia:** O pico vende grãos secos, água filtrada e fardos de suprimento naval para quem sobe a trilha do farol.
+**Conflito atual:** A cisterna do pico fechou depois que o farol piscou fora de hora, e o hortelão do patamar só enche barril de quem sobe com a terra ainda molhada.
+**História:** O Pico do Faroleiro Fértil tem terra escura no alto e um farol que guia os barcos até a enseada de baixo. O povo do pico passou a guardar água e grão no alto quando a torre precisou de óleo e a enseada de baixo ficou sem cisterna. As hortas ocupam os patamares, e o faroleiro lê a chegada de cada barco pelo rumo da vela.
+**Boato:** A terra do pico amanhece molhada mesmo sem chuva quando o farol pisca fora de hora, e os hortelões já tratam isso como aviso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":83,"id":84,"code":"EB-084","name":"Pico do Faroleiro Fértil","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-085 — Porto do Ouro Velho Gelado
 `mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: nen · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Porto do Ouro Velho Gelado (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Porto do Ouro Velho Gelado (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No porto gelado, o bando do mural só mostra o cartaz depois de cobrar o desembarque no gelo, e forasteiro sem lâmina espera na rampa até a geada ceder.
+**Economia:** O porto gelado vende cartaz endurecido pelo frio, achado de porão leiloado na pedra alta e cochicho de rota pago em pepita que o gelo devolve.
+**Conflito atual:** Os cascos do porto gelado racharam na geada, e a caçada não sai enquanto o mural endurecido não liberar cartaz e o cais não achar fibra seca.
+**História:** O Porto do Ouro Velho Gelado tem cais coberto de geada e um mural de papéis que o frio endurece. A guilda escolheu o alto da pedra porque o mural precisava de parede seca e o gelo de baixo estragava o cartaz. Os caçadores dormem no gelo com a mão no cartaz endurecido, e o nome dourado do porto vem das pepitas que o frio às vezes devolve.
+**Boato:** Um cartaz no mural gelado não desgruda nem com fogo, e o retrato muda de cara cada vez que alguém tenta arrancá-lo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":84,"id":85,"code":"EB-085","name":"Porto do Ouro Velho Gelado","sea":"East Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-086 — Passagem do Trovão Escarpada
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Passagem do Trovão Escarpada (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Passagem do Trovão Escarpada (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na passagem escarpada, caçadores de eco e contrabandistas de pedra se revezam no corte, e o dono do pedágio troca antes do trovão da tarde.
+**Conflito atual:** O desfiladeiro do trovão passou a cobrar passagem nas duas bocas, e o barco que não paga encontra o corte fechado por pedra solta.
+**História:** A Passagem do Trovão Escarpada é um corte entre pedras onde o trovão fica preso e o eco volta alto. Os barqueiros do corte passaram a esperar o eco da tarde depois que a pedra solta fechou a boca de baixo e o trovão avisou o desmoronamento. O corte só abre quando o eco volta baixo, e o trovão avisa quando a pedra vai soltar.
+**Boato:** Quando o trovão da passagem soa sem nuvem, o barqueiro segura o remo, porque a pedra pode fechar o corte por um tempo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":85,"id":86,"code":"EB-086","name":"Passagem do Trovão Escarpada","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-087 — Praia da Serpente Rochosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Praia da Serpente Rochosa (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Praia da Serpente Rochosa (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** A praia rochosa vende ferro que a maré deixa nas fendas, lâmina ainda morna da forja da cobra e reparo de arpão feito antes do cair da noite.
+**Conflito atual:** Os foles da praia rochosa racharam no vento, e o ferro da maré endurece na bigorna sem virar lâmina para o cais.
+**História:** A Praia da Serpente Rochosa tem pedras longas como corpo de cobra e oficinas encaixadas nas fendas. Os ferreiros da maré montaram a primeira forja quando o ferro das fendas esquentou sozinho numa noite sem vento. A limalha gruda na maresia, e as lâminas saem ainda mornas para o cais.
+**Boato:** Uma pedra em feitio de cabeça de serpente na praia esquenta quando uma lâmina mal temperada sai da forja.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":86,"id":87,"code":"EB-087","name":"Praia da Serpente Rochosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-088 — Garganta do Coral Nebulosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Garganta do Coral Nebulosa (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Garganta do Coral Nebulosa (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na garganta de coral, o piloto local cobra o guia em peixe ou moeda, e o fiscal da névoa fica com a diferença quando o barco raspa a pedra viva.
+**Conflito atual:** O coral da garganta fechou o corte depois que um barco raspou a pedra viva, e o piloto local só guia quem espera a névoa mudar de cor.
+**História:** A Garganta do Coral Nebulosa é um corte de coral vivo onde a névoa segura a cor da pedra. O pedágio nasceu quando um piloto local passou a guiar barco pelo coral e cobrou o serviço em peixe ou moeda. Os barcos passam devagar para não rasgar o casco, e o coral range quando a maré muda.
+**Boato:** O coral da garganta muda de cor quando um barco passa com carga escondida, e os vigias já leem a cor como denúncia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":87,"id":88,"code":"EB-088","name":"Garganta do Coral Nebulosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-089 — Escarpada do Luar Eterna
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Escarpada do Luar Eterna (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Escarpada do Luar Eterna (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Na escarpada eterna, o oficial da rampa conta o minério no cais de baixo, e o alquimista do patamar só abre a oficina quando o círculo do chão apaga.
+**Conflito atual:** O recrutamento de alquimistas apertou na escarpa, e as oficinas fecham o círculo quando o tambor da guarda sobe os patamares.
+**História:** A Escarpada do Luar Eterna clareia de noite com um brilho frio na pedra, e as oficinas ficam em patamares. As casas de minério se partiram quando o veio mais claro passou a render só de um lado, e cada oficina ficou com o próprio risco no chão. A guarda desceu para o cais da rampa, e o risco de giz nas casas denuncia quem trabalha com troca.
+**Boato:** No luar mais forte, um círculo no chão da escarpa acende sozinho e só apaga quando alguém completa o risco que falta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":88,"id":89,"code":"EB-089","name":"Escarpada do Luar Eterna","sea":"East Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-090 — Cais do Naufrágio Soberano
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: B · região: East Blue · zona: Ilha Secreta · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cais do Naufrágio Soberano (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Rumor em circulação (East Blue): viajantes dizem que Cais do Naufrágio Soberano existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+**Autoridade:** No cais soberano, o calafate mais velho escolhe quem pega a tábua da maré, e o contrabandista de madeira só entra quando a névoa esconde o porto.
+**Economia:** O cais soberano vende tábua de naufrágio escolhida a dedo, prego tirado de casco velho e reparo feito com madeira que a maré ainda não comeu.
+**Conflito atual:** Cada tábua de salvado do cais soberano passou a ficar retida na revista da névoa, e o calafate do porto esconde a madeira boa debaixo de lona molhada.
+**História:** O Cais do Naufrágio Soberano é um porto largo onde cascos encalhados viram oficina e depósito. Os calafates ficaram no porto porque a maré trazia casco demais e o reparo pagava melhor que a pesca. A gente vive do reparo e do salvado da maré, e o piche molhado gruda na madeira do mercado.
+**Boato:** Viajantes juram que o cais soberano some das cartas quando a névoa fecha, e só reaparece para quem já esteve lá uma vez.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":89,"id":90,"code":"EB-090","name":"Cais do Naufrágio Soberano","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"B","region":"East Blue","specialZone":"Ilha Secreta","tradition":"haki","rumorOnly":true,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-091 — Enseada das Sombras Sagrada
 `mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Fortalezas do Ferro Negro (Berserk): senhor da guerra ou companhia mercenária
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Enseada das Sombras Sagrada (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Enseada das Sombras Sagrada (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** O senhor da guerra da enseada sagrada manda nas muralhas, e a companhia mercenária cobra o desembarque em aço ou em moeda.
+**Conflito atual:** As paliçadas da enseada racharam na umidade, e o soldo da semana vai para estaca nova enquanto os cascos do cais esperam a cerca fechar.
+**História:** A Enseada das Sombras Sagrada tem muralha baixa, campo de treino e sucata de guerra empilhada no cais. Os mercenários ergueram a muralha atrás da enseada porque o dízimo da pesca vizinha comia o soldo e o pátio dava campo de treino. Mercenários dormem no pátio, e o sino da companhia marca a troca da guarda.
+**Boato:** Uma espada fincada no campo de treino só sai do chão quando alguém da companhia quebra a palavra, e os mercenários evitam passar perto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":90,"id":91,"code":"EB-091","name":"Enseada das Sombras Sagrada","sea":"East Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-092 — Cabo do Vento Feroz
 `mar: East Blue · cultura: Clãs de Selos (Naruto) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: chakra · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
-**Conflito atual:** Um desertor com segredos do clã está solto no mar.
-**História:** Cabo do Vento Feroz (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Cabo do Vento Feroz (East Blue): Um desertor com segredos do clã está solto no mar.
+**Autoridade:** No cabo feroz, o clã do paredão abre o portão só com vento a favor, e o capanga da ponta cobra a travessia de quem chega sem selo no pulso.
+**Economia:** O cabo vende pergaminho de travessia lacrado no vento, lâmina curta de arremesso e guia armado que só anda com o portão aberto.
+**Conflito atual:** O baú lacrado do cabo amanheceu sem os pergaminhos de escolta, e os anciões fecharam a ponta enquanto o vento espalha caçador em cada trilha.
+**História:** O Cabo do Vento Feroz é uma ponta onde a rajada não para e a vila se esconde atrás de um paredão. O clã ficou atrás do paredão porque o vento escondia o treino e o portão via qualquer vela antes dela atracar. O portão pede o selo no pulso antes da conversa, e os pergaminhos ficam em baú lacrado.
+**Boato:** Um pergaminho sem selo aparece no cabo sempre que o vento vira de vez, e ninguém consegue abrir o lacre sem cortar o dedo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":91,"id":92,"code":"EB-092","name":"Cabo do Vento Feroz","sea":"East Blue","culture":"Clãs de Selos (Naruto)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"sem_lei","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-093 — Recife do Tubarão Esmeraldo
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Recife do Tubarão Esmeraldo (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Recife do Tubarão Esmeraldo (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Economia:** O recife vende esteira de treino da lagoa, faixa de peregrino e aposta do ringue molhado, cobrada só depois que o tubarão rodeia o anel.
+**Conflito atual:** O vidro das oficinas da lagoa trincou na água verde, e o peregrino do recife agora paga a peça inteira em faixa de treino.
+**História:** O Recife do Tubarão Esmeraldo tem água verde e um templo erguido sobre a pedra clara. O templo ficou no ombro do recife porque a lagoa rasa servia de pátio de treino e o anel de coral afastava tubarão da água rasa. Peregrinos treinam na lagoa, e os tubarões rodeiam o anel sem entrar na água rasa.
+**Boato:** Um tubarão de dorso verde segue só o bote de quem treina no templo, e some quando um estranho pega o remo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":92,"id":93,"code":"EB-093","name":"Recife do Tubarão Esmeraldo","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Mestre do templo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-094 — Ilha do Fogo Morto Cinzenta
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Ilha do Fogo Morto Cinzenta (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilha do Fogo Morto Cinzenta (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na ilha cinzenta, o dono do depósito de cinza mais fundo decide quem carrega saco, e o acordo dura só até a próxima nuvem de farinha suja cobrir o mercado.
+**Conflito atual:** A revista dos depósitos de cinza atrasou o mercado da ilha, e o carregador que tenta passar na frente esconde saco de carvão debaixo de pano molhado.
+**História:** A Ilha do Fogo Morto Cinzenta tem crateras apagadas e um pó cinzento que o vento joga nas portas. As docas arderam numa noite antiga, e o nome do culpado ainda não sai da boca de ninguém. As portas ficam escuras de cinza, e o carvão apagado cobre o peixe do mercado como farinha suja.
+**Boato:** A cinza da ilha às vezes desenha um nome no chão do mercado, e o nome some quando alguém tenta lê-lo em voz alta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":93,"id":94,"code":"EB-094","name":"Ilha do Fogo Morto Cinzenta","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-095 — Atol das Almas Sereno
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Atol das Almas Sereno (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Atol das Almas Sereno (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** O sino do cemitério do atol rachou e ninguém acha bronze para o reparo, enquanto a pesca da lagoa espera enterro e rede no mesmo cais.
+**História:** O Atol das Almas Sereno tem lagoa quieta e um cemitério de marinheiro no anel de coral. As famílias das estacas chegaram depois de um enterro seco na lagoa e ficaram porque a água quieta dava cova longe da ressaca. As casas ficam sobre estacas, e o sino do cemitério range sozinho quando a lagoa fica quieta demais.
+**Boato:** Na lagoa serena, luzes fracas andam sobre a água nas noites de enterro, e as estacas do cais rangem sozinhas até as luzes voltarem ao coral.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":94,"id":95,"code":"EB-095","name":"Atol das Almas Sereno","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-096 — Baía das Estrelas Velha
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Baía das Estrelas Velha (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Baía das Estrelas Velha (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Na baía das estrelas, o cartógrafo-chefe libera a mesa só depois do céu fechar, e o fiscal da noite cobra o selo da carta antes da tinta secar.
+**Economia:** A baía vende tinta que só aparece no escuro, papel seco de arquivo e carta desenhada quando o céu se copia inteiro na água.
+**Conflito atual:** Os cartógrafos da baía velha passaram a vender só carta com selo da patrulha, e quem desenha rota por conta própria encontra o papel rasgado ao amanhecer.
+**História:** A Baía das Estrelas Velha tem água escura onde o céu se copia inteiro, e os cartógrafos trabalham de noite. Um casco encalhado virou arquivo, e as cartas velhas ainda cheiram a maresia e tinta. As estrelas guiam os barcos até a boca da baía, e o mercado abre quando o céu fecha.
+**Boato:** Uma estrela a mais aparece no reflexo da baía quando um mapa novo é desenhado errado, e os cartógrafos já conferem o céu antes de vender.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":95,"id":96,"code":"EB-096","name":"Baía das Estrelas Velha","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-097 — Pontal da Maré Sombrio
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Pontal da Maré Sombrio (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pontal da Maré Sombrio (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** No pontal sombrio, o oficial da ponta espera a maré cobrir o cais para contar as redes, e o pescador civil só desce a ponta quando o posto apaga a lanterna da guarda.
+**Conflito atual:** O posto da ponta levou a última tábua boa do pontal, e os barcos civis esperam na maré baixa com o casco rachado ao vento.
+**História:** O Pontal da Maré Sombrio avança no mar escuro, e a maré cobre o cais duas vezes por dia. Os pescadores se espalharam em ranchos porque só um trecho da ponta fica seco tempo bastante para puxar a rede. O oficial da ponta conta as redes quando a água cobre o cais, e o rancho civil espera a lanterna da guarda apagar.
+**Boato:** Quando a maré some demais no pontal, aparece uma escada de pedra que desce para o fundo, e some antes que alguém chegue ao último degrau.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":96,"id":97,"code":"EB-097","name":"Pontal da Maré Sombrio","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-098 — Farol do Segredo Branco
 `mar: East Blue · cultura: Clãs de Selos (Naruto) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
-**Conflito atual:** Um desertor com segredos do clã está solto no mar.
-**História:** Farol do Segredo Branco (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Farol do Segredo Branco (East Blue): Um desertor com segredos do clã está solto no mar.
+**Autoridade:** No farol branco, o ancião do clã desce só quando a luz aponta para terra, e o faroleiro cobra o óleo à parte de quem pede abrigo na névoa da base.
+**Economia:** O farol vende pergaminho de névoa com lacre branco, lâmina curta de vigia e escolta que só sai quando a luz aponta para o mar.
+**Conflito atual:** Um pergaminho sem lacre sumiu do arquivo do farol, e os vigias fecharam a trilha branca enquanto a névoa esconde revista em cada barco.
+**História:** O Farol do Segredo Branco tem torre clara e uma vila escondida na névoa da base. O clã ficou na base porque a luz da torre denunciava vela nova e a névoa escondia o arquivo de pergaminhos. A névoa da base pede licença antes do cais, e o facho da torre às vezes aponta para terra em vez de mar.
+**Boato:** A luz do farol branco às vezes desenha um selo na névoa, e os vigias leem o selo como aviso de visita que não pediu licença.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":97,"id":98,"code":"EB-098","name":"Farol do Segredo Branco","sea":"East Blue","culture":"Clãs de Selos (Naruto)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-099 — Rocha do Salitre Dourada
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Rocha do Salitre Dourada (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Rocha do Salitre Dourada (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Autoridade:** Na rocha dourada não há Marinha: os donos de salina cobram o desembarque na crosta, e o vigia da rampa pede o sal da viagem de quem sobe no vento.
+**Economia:** A rocha vende peixe seco, sal da crosta amarela e corda de fibra para quem ainda ousa sair no mar bravo.
+**Conflito atual:** As bancas de sal da rocha desabaram no vento, e a crosta dourada fica sem mercado enquanto ninguém acha madeira seca para erguer as bancas de novo.
+**História:** A Rocha do Salitre Dourada tem crosta amarela de sal e um cais batido por vento. Os ranchos da pedra dourada nasceram quando o dízimo da enseada vizinha comeu o peixe seco ainda no varal, e o sal da crosta pagava a viagem. As salinas ocupam os patamares, e o chão range de sal debaixo da bota.
+**Boato:** O sal da rocha às vezes brilha de noite como ouro, e quem junta esse sal jura que ele não derrete na água doce.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":98,"id":99,"code":"EB-099","name":"Rocha do Salitre Dourada","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-100 — Vila da Cascata Perdida
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Vila da Cascata Perdida (East Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Vila da Cascata Perdida (East Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** A liderança da vila perdida recebe quem respeita a cascata, oferece teto atrás da queda e manda embora quem puxa arma no cais escondido.
+**Conflito atual:** Cada rede da cascata passou a dever selo no cais escondido, e quem pesca de madrugada agora escolhe entre o selo e a rede vazia.
+**História:** A Vila da Cascata Perdida fica atrás de um véu d'água que esconde o cais de quem passa longe. As casas subiram para trás da queda quando a água doce da pedra bastou para encher os potes sem descer ao mar aberto. O mercado abre atrás da queda, e o barulho da água cobre a conversa.
+**Boato:** Atrás da cascata perdida, um pote de barro aparece cheio de água doce mesmo quando o mercado fecha, e some se alguém tentar levá-lo para o mar aberto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":99,"id":100,"code":"EB-100","name":"Vila da Cascata Perdida","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-101 — Forte das Gaivotas Profundo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Forte das Gaivotas Profundo (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Forte das Gaivotas Profundo (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** Os cascos do forte profundo racharam na água escura, e o reparo parou porque o piche do cais estreito azedou na maresia.
+**História:** O Forte das Gaivotas Profundo é uma muralha sobre água funda, com gaivotas no alto e um cais estreito. A gente do forte ficou na muralha porque a água funda não dava praia, e as gaivotas passaram a avisar a vela antes do sino. As gaivotas gritam quando uma vela nova cruza a boca, e a pena molhada gruda na maresia do cais estreito.
+**Boato:** As gaivotas do forte calam todas de uma vez quando um barco desce demais na água funda, e a pena molhada gruda no cais estreito nesse silêncio.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":100,"id":101,"code":"EB-101","name":"Forte das Gaivotas Profundo","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-102 — Santuário do Penedo Bravo
