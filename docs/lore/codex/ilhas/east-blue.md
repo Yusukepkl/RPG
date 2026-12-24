@@ -370,7 +370,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-041 — Forte do Vento Nebuloso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no forte nebuloso mantém patrulha constante e revista cada vela que entra no vento.
+**Autoridade:** No forte nebuloso, o sargento do mastro alto solta o cabo de amarra só depois de ouvir o vento da muralha, e a névoa decide quem entra no pátio sem passe.
 **Conflito atual:** O vento comeu as tábuas do cais civil, e o forte só libera ripa para quem tem passe da guarda.
 **História:** O Forte do Vento Nebuloso fica num alto onde a névoa passa como fumaça e o vento nunca para. Dois pátios de ancoragem brigaram pelo direito de amarrar cabo no mastro alto, e a vila ainda usa lados separados. A Marinha plantou a bandeira no ponto mais ventoso, e o mastro range o dia inteiro.
 **Boato:** Quando a névoa fecha no forte, ouve-se um tambor que não é da guarda, e os soldados novos juram que o som vem de dentro da muralha.
@@ -428,14 +428,14 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** No abrigo de salitre, o arquivista do casco encalhado libera carta só depois de secar o papel ao sol, e o fiscal da crosta branca cobra o selo na porta do arquivo.
 **Economia:** O abrigo vende tinta que aguenta o vento salgado, papel de crosta branca e carta desenhada com salitre na mesa, porque a maresia come o traço comum.
-**Conflito atual:** A Marinha passou a exigir selo em cada mapa, e o bando do cais cobra proteção de quem ainda desenha rota sem o carimbo.
+**Conflito atual:** O arquivo do casco encalhado recusou carta sem selo de salitre, e os cartógrafos agora desenham rota escondida no verso do papel úmido.
 **História:** O Abrigo do Salitre Sereno tem paredes brancas de crosta e um cais quieto onde o sal range debaixo da bota. O povoado cresceu em volta de um casco encalhado que virou arquivo de cartas. Os cartógrafos trabalham de janela aberta, e o vento salgado enruga o papel.
 **Boato:** Um mapa antigo no arquivo mostra uma ilha que some quando o papel molha de salitre, e volta a aparecer quando seca ao sol.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":47,"id":48,"code":"EB-048","name":"Abrigo do Salitre Sereno","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-049 — Costa da Cascata Velha
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha na costa da cascata mantém patrulha constante e revista quem sobe a trilha do templo.
+**Autoridade:** Na costa da cascata, o cabo da foz tranca a ponte quando o templo pede silêncio, e o peregrino só sobe a trilha depois de deixar o barril vazio na foz.
 **Conflito atual:** A tábua da cascata foi requisitada para a trilha da guarda, e os barcos civis apodrecem enquanto o reparo e o desembarque encarecem juntos.
 **História:** A Costa da Cascata Velha tem um véu d'água caindo direto no mar e um templo no alto da queda. Dois lados do rio brigaram pelo direito de encher barril na queda, e a vila ainda atravessa a ponte pelo lado de cada família. A Marinha plantou o posto na foz, e o barulho da cascata cobre a troca da guarda.
 **Boato:** Atrás da cascata há uma gruta onde o chão fica seco, e quem entra jura ouvir o torneio de um ano que ainda não chegou.
@@ -500,7 +500,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-057 — Praia das Conchas Mística
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha na praia mística mantém patrulha constante e revista cada cesto de concha que sobe ao mercado.
+**Autoridade:** Na praia mística, o posto da duna conta cada cesto de concha pelo brilho, e o marisqueiro civil espera na areia até o sargento marcar o trecho da maré baixa.
 **Economia:** A praia vende ervas medicinais, chá amargo e conservas de viagem para os navios da patrulha e para quem aceita a revista.
 **Conflito atual:** Cada cesto de concha passou a ficar retido na duna até a revista acabar, e os marisqueiros civis escondem o melhor trecho da maré baixa debaixo de pano molhado.
 **História:** A Praia das Conchas Mística tem areia clara e conchas que brilham mesmo de dia nublado. Os marisqueiros se espalharam em ranchos separados depois que a maré baixa passou a revelar um trecho mais rico só de um lado. A Marinha plantou o posto no ponto mais alto da duna, de onde se vê a praia inteira.
@@ -542,8 +542,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-062 — Cabo do Falcão Ardente
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam o cabo ardente; o acordo dura até a próxima carga mudar de mão.
-**Conflito atual:** A Marinha passou a revistar os ninhos de carga no cabo, e o bando do cais cobra proteção de quem quer furar a revista.
+**Autoridade:** No cabo ardente, o vigia dos ninhos libera a carga só quando o falcão pousa no mastro certo, e o mercador de pena queimada paga a amarra em peixe ainda vivo.
+**Conflito atual:** Os ninhos de carga do cabo passaram a ficar trancados quando o falcão velho pousa no mastro, e quem quer furar o manifesto espera a pena queimada esfriar.
 **História:** O Cabo do Falcão Ardente tem pedra avermelhada e falcões que circulam o alto o dia inteiro. Um fogo antigo comeu as docas, e ninguém até hoje aponta o culpado em voz alta. As casas são baixas para o vento, e o mercado cheira a pena queimada e peixe.
 **Boato:** O falcão mais velho do cabo só pousa no mastro de um navio quando a carga de baixo não é a que o manifesto diz.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":61,"id":62,"code":"EB-062","name":"Cabo do Falcão Ardente","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -641,7 +641,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-074 — Península de Prata Sombria
 `mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a península sombria; o capitão do dojô só desce quando a praia fica cheia demais.
+**Autoridade:** Na península sombria, o capitão do dojô fecha a praia depois do pôr do sol e só libera a lâmina temperada para quem enterra o afogado de madrugada.
 **Conflito atual:** Almas de afogados rondam a praia depois do pôr do sol, e os pescadores recusam sair enquanto o dojô não fechar o cemitério.
 **História:** A Península de Prata Sombria tem areia cinzenta e um dojô de lâmina ao lado de um cemitério de afogados. O comércio de outrora usava a ponta como escala, até as cartas oficiais deixarem o lugar de fora. As lâminas são temperadas na água da ponta, e os funerais acontecem de madrugada.
 **Boato:** Uma lâmina sem dono aparece fincada na areia depois de cada funeral, e some antes do sol se ninguém a tocar.
@@ -683,7 +683,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Na costa do temporal, o bando do paredão só abre a enseada para barco que chega com rede cheia, e vela estranha espera no vento até a ressaca passar.
 **Conflito atual:** Os cascos da costa esquecida racharam na última ressaca, e a pesca brava não sai enquanto o paredão não soltar tábua seca para o fundo dos barcos.
-**História:** A Costa do Temporal Esquecida é uma faixa de pedra batida onde o vento não dá trégua e as casas se agacham atrás do paredão. Os feridos de um temporal ficaram ali porque o paredão cortava o vento e o caminho de volta tinha sumido na ressaca. A gente vive de pesca brava e desconfia de vela que chega inteira.
+**História:** A Costa do Temporal Esquecida é uma faixa de pedra batida onde o vento não dá trégua e as casas se agacham atrás do paredão. Os pescadores de ressaca ergueram o primeiro rancho quando a âncora sem corrente apareceu no buraco da pedra e o caminho da costa vizinha tinha virado espuma. A gente vive de pesca brava e desconfia de vela que chega inteira.
 **Boato:** Depois de cada temporal, aparece na costa uma âncora sem corrente, sempre no mesmo buraco da pedra.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":78,"id":79,"code":"EB-079","name":"Costa do Temporal Esquecida","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -723,7 +723,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** No pico fértil, o faroleiro libera a cisterna só para quem sobe a trilha com barril vazio, e o hortelão do patamar cobra a água antes do fiscal chegar.
 **Economia:** O pico vende grãos secos, água filtrada e fardos de suprimento naval para quem sobe a trilha do farol.
-**Conflito atual:** A Marinha taxou cada tonel de água do pico, e o bando do cais cobra proteção de quem quer encher o barril.
+**Conflito atual:** A cisterna do pico fechou depois que o farol piscou fora de hora, e o hortelão do patamar só enche barril de quem sobe com a terra ainda molhada.
 **História:** O Pico do Faroleiro Fértil tem terra escura no alto e um farol que guia os barcos até a enseada de baixo. Nos cercos antigos, o povo do pico vendeu água e grão para os dois lados e assim manteve a torre acesa. As hortas ocupam os patamares, e o faroleiro conhece cada vela pelo jeito de chegar.
 **Boato:** A terra do pico amanhece molhada mesmo sem chuva quando o farol pisca fora de hora, e os hortelões já tratam isso como aviso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":83,"id":84,"code":"EB-084","name":"Pico do Faroleiro Fértil","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -749,7 +749,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Economia:** A praia rochosa vende ferro que a maré deixa nas fendas, lâmina ainda morna da forja da cobra e reparo de arpão feito antes do cair da noite.
 **Conflito atual:** Os foles da praia rochosa racharam no vento, e o ferro da maré esfria na bigorna sem virar lâmina para o cais.
-**História:** A Praia da Serpente Rochosa tem pedras longas como corpo de cobra e oficinas encaixadas nas fendas. Os feridos de um temporal ficaram na praia e aprenderam a martelar o ferro que a maré deixava nas fendas. O mercado cheira a limalha e maresia, e as lâminas saem ainda mornas para o cais.
+**História:** A Praia da Serpente Rochosa tem pedras longas como corpo de cobra e oficinas encaixadas nas fendas. Os ferreiros da maré montaram a primeira forja quando o ferro das fendas esquentou sozinho numa noite sem vento. O mercado cheira a limalha e maresia, e as lâminas saem ainda mornas para o cais.
 **Boato:** Uma pedra em feitio de cabeça de serpente na praia esquenta quando uma lâmina mal temperada sai da forja.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":86,"id":87,"code":"EB-087","name":"Praia da Serpente Rochosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -814,7 +814,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-095 — Atol das Almas Sereno
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Conflito atual:** O sino do cemitério do atol rachou e ninguém acha bronze para o reparo, enquanto a pesca da lagoa espera enterro e rede no mesmo cais.
-**História:** O Atol das Almas Sereno tem lagoa quieta e um cemitério de marinheiro no anel de coral. Os feridos de um temporal ficaram no atol porque a lagoa quieta dava enterro seco e o caminho de volta tinha sumido. As casas ficam sobre estacas, e o sino do cemitério toca sem vento.
+**História:** O Atol das Almas Sereno tem lagoa quieta e um cemitério de marinheiro no anel de coral. As famílias das estacas chegaram depois de um enterro seco na lagoa e ficaram porque a água quieta dava cova longe da ressaca. As casas ficam sobre estacas, e o sino do cemitério toca sem vento.
 **Boato:** Na lagoa serena, luzes fracas andam sobre a água nas noites de enterro, e os pescadores recolhem a rede antes que as luzes cheguem perto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":94,"id":95,"code":"EB-095","name":"Atol das Almas Sereno","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -829,7 +829,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-097 — Pontal da Maré Sombrio
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no pontal sombrio mantém patrulha constante e revista cada rede que sobe com a maré.
+**Autoridade:** No pontal sombrio, o oficial da ponta espera a maré cobrir o cais para contar as redes, e o pescador civil só desce a ponta quando o posto apaga a lanterna da guarda.
 **Conflito atual:** O posto da ponta levou a última tábua boa do pontal, e os barcos civis esperam na maré baixa com o casco rachado ao vento.
 **História:** O Pontal da Maré Sombrio avança no mar escuro, e a maré cobre o cais duas vezes por dia. Os pescadores se espalharam em ranchos porque só um trecho da ponta fica seco tempo bastante para puxar a rede. A Marinha plantou o posto na ponta, de onde se vê a maré chegar.
 **Boato:** Quando a maré some demais no pontal, aparece uma escada de pedra que desce para o fundo, e some antes que alguém chegue ao último degrau.
