@@ -128,7 +128,7 @@
 
 ## SB-015 — Angra do Horizonte Mística
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Os donos dos varais da angra se revezam no cais, e quem segura o sal da semana decide atracação, corda e o preço do peixe seco.
+**Autoridade:** Na angra mística, os donos dos varais mandam no sal e na corda, e a atracação segue quem pagou o cais da semana.
 **Economia:** A angra vive de peixe seco, sal marinho e cordame grosso, com varais que cobrem quase toda a orla.
 **Conflito atual:** A maresia comeu os varais da orla, e o peixe seco está caindo na areia enquanto ninguém tem cordame bom para rearmar a fileira.
 **História:** A angra começou como pouso de rede, quando gente de sal fugiu de um cais caro e armou varal na orla larga. Sem lei firme, o pouso virou praça de quem paga o cais da semana. O horizonte largo engana: a barra é rasa e cobra casco de quem entra distraído.
@@ -156,7 +156,7 @@
 **Autoridade:** O mestre dos galpões de vela segura a chave do abrigo e só libera o porto depois de cheirar o breu e conferir o pano do visitante.
 **Economia:** O abrigo vive de tecidos impermeáveis, velas de reserva e alcatrão, com cheiro de breu em toda viela.
 **Conflito atual:** O breu dos galpões coalhou e as velas novas não secam, enquanto o vento fértil sopra pano úmido para dentro das oficinas.
-**História:** O abrigo fica a sotavento de uma serra baixa, onde o vento perde força e as oficinas secam pano e corda. Quando o fogo tomou os galpões de vela, as famílias juraram calar o nome de quem começou o incêndio. Os círculos no chão das casas ainda dizem quem pode mexer em metal.
+**História:** O abrigo fica a sotavento de uma serra baixa, onde o vento perde força e as oficinas secam pano e corda. Quando o fogo tomou os galpões de vela, as famílias juraram calar o nome de quem começou o incêndio. O cheiro de breu nas vielas ainda diz quem trabalha pano e quem só pede abrigo.
 **Boato:** Um rolo de tecido impermeável guarda, segundo os tecelões, o desenho do pacto queimado, visível só quando o pano é molhado em água do poço.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1067,"id":1068,"code":"SB-018","name":"Abrigo do Vento Fértil","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -180,7 +180,7 @@
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Economia:** O canal vive de ervas medicinais, chá amargo e conservas de viagem, com hortas em socalcos de pedra.
 **Conflito atual:** Uma das hortas do canal secou de vez, e as duas margens brigam pela pouca erva que ainda serve para chá e conserva.
-**História:** O canal é um corredor de pedra entre duas margens de horta e oficina. Cada margem guarda uma receita de chá, e a briga antiga pelo direito de secar erva ainda separa as mesas. Os círculos no chão das casas marcam quem pode preparar remédio e quem só embala conserva.
+**História:** O canal é um corredor de pedra entre duas margens de horta e oficina. Cada margem guarda uma receita de chá, e a briga antiga pelo direito de secar erva ainda separa as mesas. As receitas de chá ainda separam quem prepara remédio de quem só embala conserva.
 **Boato:** O chá amargo de uma das margens, dizem, faz o bebedor lembrar o caminho de uma nascente escondida onde as ervas nunca secam.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1070,"id":1071,"code":"SB-021","name":"Canal das Almas Rochoso","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Quartel com alquimistas do governo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -219,9 +219,9 @@
 
 ## SB-026 — Passagem da Cascata Pacífica
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** A guardiã da cascata segura a passagem e só libera o porto quando a água baixa o tom e o visitante espera sem pressa.
+**Autoridade:** Na passagem da cascata, a guardiã segura o vão e espera a água baixar o tom antes de deixar o visitante seguir.
 **Conflito atual:** Pedras soltas da cascata fecharam metade do canal, e as oficinas não conseguem escoar metal enquanto o vão não for aberto.
-**História:** A passagem é um corredor de pedra molhada onde a cascata cobre a boca do porto. O fogo nas oficinas da cascata terminou num juramento: ninguém conta o que viu naquela noite. Os círculos no chão das casas ainda dizem quem pode trabalhar metal e quem só carrega lenha.
+**História:** A passagem é um corredor de pedra molhada onde a cascata cobre a boca do porto. O fogo nas oficinas da cascata terminou num juramento: ninguém conta o que viu naquela noite. O juramento daquela noite ainda separa quem trabalha metal de quem só carrega lenha.
 **Boato:** Quando a cascata afina no fim da tarde, aparece uma inscrição de ferro na parede molhada, e as oficinas leem nela o nome de quem quebrou o pacto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1075,"id":1076,"code":"SB-026","name":"Passagem da Cascata Pacífica","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -243,7 +243,7 @@
 
 ## SB-029 — Escarpada dos Naufragados Luminosa
 `mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** As duas casas de talismã se revezam no cais luminoso, e quem segura o poço da semana decide barreira, pedágio e toque de recolher.
+**Autoridade:** Na escarpada luminosa, as duas casas de talismã mandam no poço do cais, e a barreira, o pedágio e o toque de recolher seguem a casa da semana.
 **Conflito atual:** As barreiras dos becos racharam depois de uma noite de maldição alta, e os sacerdotes recusam abrir o cais enquanto os talismãs não forem refeitos.
 **História:** A escarpada desce em degraus luminosos até um porto sem lei, com barreiras nos becos e toque de recolher quando a maldição cresce. Duas casas de talismã brigaram pelo poço do cais, e a vila ainda se olha de lado. O brilho da pedra engana: de noite o lugar fica mais perigoso, não mais claro.
 **Boato:** Quando a pedra da escarpada acende sozinha, os sacerdotes dizem que uma relíquia antiga está pedindo para ser tirada do fundo do poço do cais.
@@ -425,7 +425,7 @@
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Economia:** O canal vive de lingote de margem, carroça de beira e giz de círculo, com as oficinas ocupando as duas beiras da água estreita.
 **Conflito atual:** A água esmeralda do canal ficou turva de pó de mina, e as ferrarias das duas margens brigam pelo pouco veio que ainda dá para fundir.
-**História:** O canal é estreito e esmeralda, e as ferrarias ocupam as duas margens como dentes de serra. O canal esmeralda acolheu tripulações feridas quando o sul inteiro ficou semanas sob temporal. Os círculos no chão das casas ainda dizem quem pode fundir metal e quem só empurra carroça.
+**História:** O canal é estreito e esmeralda, e as ferrarias ocupam as duas margens como dentes de serra. O canal esmeralda acolheu tripulações feridas quando o sul inteiro ficou semanas sob temporal. O giz nas portas das oficinas ainda diz quem pode fundir metal e quem só empurra carroça.
 **Boato:** No fundo do canal, dizem, há um veio de minério que brilha verde mesmo de noite, e os mergulhadores cobram caro para apontar o lugar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1100,"id":1101,"code":"SB-051","name":"Canal de Prata Esmeraldo","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Quartel com alquimistas do governo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -458,7 +458,7 @@
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Os mestres das oficinas de prótese fecham o porto sombrio e só deixam atracar quem aceita revista de círculo e ferramenta.
 **Conflito atual:** O metal quente das oficinas empenou as próteses do cais, e o porto hostil não tem peça boa para quem chega ferido.
-**História:** O porto é sombrio e cheira a metal quente, com minas e oficinas atrás das casas de pescador. Nasceu como entreposto de quem recusava taxa a corsários locais, e depois endureceu. Os círculos no chão ainda marcam quem pode trabalhar e quem só espera no cais.
+**História:** O porto é sombrio e cheira a metal quente, com minas e oficinas atrás das casas de pescador. Nasceu como entreposto de quem recusava taxa a corsários locais, e depois endureceu. A revista de círculo e ferramenta ainda separa quem trabalha nas oficinas de quem só espera no cais.
 **Boato:** Uma prótese abandonada no cais sombrio, dizem, aponta sozinha para o mar quando um navio ferido se aproxima da barra.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1104,"id":1105,"code":"SB-055","name":"Porto dos Pescadores Sombrio","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -709,7 +709,7 @@
 
 ## SB-086 — Passagem do Horizonte Antiga
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O guarda das galerias da passagem decide quem entra e só libera o porto depois de revistar círculo, picareta e o nome do visitante.
+**Autoridade:** Na passagem antiga, o guarda das galerias decide quem entra e revista círculo, picareta e o nome de quem pede o vão.
 **Conflito atual:** Uma galeria antiga cedeu e fechou o caminho da mina, e as oficinas estão sem minério enquanto o escoramento não fica pronto.
 **História:** A passagem é antiga e o horizonte some atrás das minas, com círculos riscados no chão das casas. A passagem cresceu quando mineiros cobravam pedágio de quem precisava atravessar o vão com carroça de minério. Os mineiros da passagem desconfiam de visita e de lista oficial.
 **Boato:** Nas galerias antigas da passagem há um círculo no teto, e os mineiros dizem que ele aponta para um veio ainda intacto.
@@ -758,7 +758,7 @@
 
 ## SB-092 — Cabo do Faroleiro Distante
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O faroleiro do cabo e os donos de armazém se revezam no cais, e quem segurou o ouro da última maré decide óleo, atracação e água.
+**Autoridade:** No cabo distante, o faroleiro e os donos de armazém dividem o cais, e o ouro da última maré decide óleo, atracação e água.
 **Conflito atual:** A torre do faroleiro rachou com o vento, e o cabo ficou sem luz justamente na semana em que a corrente puxa mais forte.
 **História:** O cabo é distante e o faroleiro ainda sobe a torre mesmo sem Marinha por perto. A vila nasceu em volta dessa torre, quando barcos perdidos passaram a pagar óleo e comida em troca de luz. No cabo distante, o dono do cais é quem segurou o ouro da última maré.
 **Boato:** Os marinheiros do cabo dizem que, em noite clara, ainda se ouve um sino de bordo vindo do horizonte, sem vela nenhuma à vista.
@@ -774,7 +774,7 @@
 
 ## SB-094 — Ilha do Trovão Misteriosa
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O vigia das pedras altas da ilha decide a atracação e só libera o porto depois de revistar o visitante no alto, longe da água.
+**Autoridade:** Na ilha do trovão, o vigia das pedras altas decide a atracação e revista o visitante no alto, longe da água.
 **Conflito atual:** O trovão rachou o cais da ilha, e os barcos não têm onde amarrar enquanto a pedra solta não for retirada da água.
 **História:** A ilha é misteriosa e o trovão cai nas pedras altas com frequência. O vigia da ilha ainda lê as marcas da pedra alta para saber quando o céu vai fechar. Na ilha do trovão, o vigia trata curiosidade apressada como ameaça, e o porto responde com cara fechada.
 **Boato:** Nas pedras altas da ilha, os velhos leem um conjunto de marcas antigas como aviso de trovão, mesmo quando o céu parece limpo.
@@ -815,7 +815,7 @@
 
 ## SB-099 — Rocha do Abismo Luminosa
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Os ferreiros da rocha luminosa se revezam no cais, e quem segura o minério da semana decide pedágio, lâmina e atracação.
+**Autoridade:** Na rocha luminosa, os ferreiros mandam no cais da beira, e o minério da semana decide pedágio, lâmina e atracação.
 **Economia:** A rocha vive de minério bruto, lâminas comuns e ferraria pesada, com o brilho da pedra enganando quem chega de noite.
 **Conflito atual:** O brilho do mineral ofuscou as ferrarias da beira, e os ferreiros não conseguem trabalhar de noite enquanto o veio não for coberto.
 **História:** A rocha é luminosa de mineral e funda de abismo, com ferrarias na beira. Cascos furados acharam a rocha luminosa no meio de uma temporada de tempestade e alguns ferreiros ficaram. Sem lei firme, quem manda é quem segura o minério e o cais da semana.
