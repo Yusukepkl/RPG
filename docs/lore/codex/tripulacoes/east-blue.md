@@ -235,7 +235,7 @@
 `capitão: Nora Renz. · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: C · poder: 54 · membros: 3 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
 **História:** Três lutadores de templo já têm fama bastante para o nobre do torneio mandar recado. Nora Renz foi campeã de pátio e cansou de lutar para plateia que apostava contra ela. Querem um ringue no convés e ouro que não passe pelo juiz.
 **memberHistory 1 › detail:** Mirella entrou depois de ser usada como isca no torneio comprado, e ficou porque Nora a tirou da arena sem pedir parte do prêmio.
-**memberHistory 2 › detail:** Haru saiu quando Nora aceitou lutar de novo para o mesmo nobre, e ele tinha jurado nunca mais servir àquela casa.
+**memberHistory 2 › detail:** Haru saiu quando Nora aceitou treinar o filho do nobre em troca de ouro, e ele tinha jurado nunca ensinar quem pagava para humilhar aluno pobre.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":203,"id":"cr-204","code":"TR-204","name":"Bando do Sino #204","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"C","power":54,"members":3,"bounty":135000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-210 — Piratas de Sal #210
@@ -270,14 +270,14 @@
 `capitão: Haru Gide. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 9 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
 **História:** Um bando de vela leve já tem nome bastante para os mercadores pagarem escolta sem discutir. Haru Gide juntou marinheiros de cabotagem e escolhe a hora pelo vento. Querem pano fino e um acordo que não passe pelo posto naval.
 **memberHistory 1 › detail:** Zara pediu lugar depois que o mestre de vela a deixou sem mapa numa ilha sem água, e ficou porque Haru lhe mostrou o través que leva ao poço.
-**memberHistory 2 › detail:** Nora saiu quando o grupo passou a abordar barco de semente, e ela tinha parentes esperando o plantio numa ilha seca.
+**memberHistory 2 › detail:** Nora saiu quando o grupo passou a cobrar pedágio de uma balsa de escola, e ela tinha um sobrinho naquela travessia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":233,"id":"cr-234","code":"TR-234","name":"Bando do Vento #234","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":9,"bounty":105000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-240 — Piratas da Cinza #240
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
 **História:** Dario Vane saiu da fornalha de um mercante com as mãos queimadas e passou a recolher carvão esquecido no cais. O trio vende brasa a quem não pode pagar lenha. Querem um fogão próprio e um porão que não peça lâmina.
 **memberHistory 1 › detail:** Mirella pediu lugar depois que o foguista a acusou de roubar carvão, e ficou porque Dario queimou a acusação junto com a cinza da fornalha.
-**memberHistory 2 › detail:** Kenji foi embora quando Dario aceitou esconder carga tirada de um asilo, e ele tinha crescido naquela casa.
+**memberHistory 2 › detail:** Kenji foi embora quando Dario aceitou vender carvão molhado como se fosse seco, e ele não quis enganar o padeiro da própria rua.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":239,"id":"cr-240","code":"TR-240","name":"Piratas da Cinza #240","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-246 — Matilha do Norte #246
@@ -331,7 +331,7 @@
 
 ## TR-288 — Lâminas da Cinza #288
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 54 · membros: 3 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Três duelistas de cinza cobram medo miúdo nas tavernas do cais. Ayla Zara perdeu o nome numa briga e agora vive do que o convés oferece. Querem um cartaz próprio e um canto onde a patrulha hesite em entrar.
+**História:** Ayla Zara tomou um viveiro abandonado e passou a vender isca viva a quem pesca de noite. O trio guarda os tanques com rede e só entrega o lote a quem paga antes da maré. Querem um tanque próprio e o direito de recusar o atravessador do cais.
 **memberHistory 1 › detail:** Mirella pediu abrigo depois que um agiota marcou a porta da pensão dela, e ficou porque Ayla pagou a dívida com o próprio anel.
 **memberHistory 2 › detail:** Dante foi embora quando Ayla aceitou queimar a oficina de um ferreiro endividado, e ele tinha aprendido o ofício naquela forja.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":287,"id":"cr-288","code":"TR-288","name":"Lâminas da Cinza #288","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":54,"members":3,"bounty":135000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 54 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -451,15 +451,15 @@
 ## TR-390 — Piratas do Norte #390
 `capitão: Hector Livi. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 30 · membros: 9 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
 **História:** Hector Livi juntou caçadores que a companhia de peles dispensou no degelo e passou a vender couro nas feiras de terra. O grupo numeroso escolhe a presa pelo tamanho da guarda e deixa o trenó vazio quando a escolta é grande. Buscam um armazém seco e o direito de negociar sem intermediário.
-**memberHistory 1 › detail:** Zara pediu vaga depois que o cúter dela encalhou no gelo fino, e ficou porque Hector partilhou a última pele.
+**memberHistory 1 › detail:** Zara pediu vaga depois que o caçador a deixou sem luva no degelo, e ficou porque Hector lhe ensinou a firmar o arpão no gelo.
 **memberHistory 2 › detail:** Orlan saiu quando o grupo falou em tomar trenó de caçador, e ele tinha jurado nunca viver do ofício do pai.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":389,"id":"cr-390","code":"TR-390","name":"Piratas do Norte #390","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":30,"members":9,"bounty":75000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-396 — Matilha do Sino #396
 `capitão: Orlan Vesp. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 3 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
 **História:** Orlan Vesp cansou de guardar carga que nunca pagava o risco e passou a abordar quem atrasa no cais. O trio soa o sino só quando a presa já não tem remo de fuga. Querem bronze próprio e o instante certo do golpe.
-**memberHistory 1 › detail:** Mirella quis de volta o sino da capela que o antigo patrão fundira, e ficou porque Orlan o achou no porão de um atravessador.
-**memberHistory 2 › detail:** Talia largou o trio quando o sino soou numa noite de velório, e ela tinha jurado à mãe guardar o silêncio do cais.
+**memberHistory 1 › detail:** Mirella pediu vaga depois que o sineiro a acusou de rachar o bronze da torre, e ficou porque Orlan provou que a rachadura já estava lá.
+**memberHistory 2 › detail:** Talia largou o trio quando Orlan mandou tomar o barco de um casamento, e ela tinha uma prima naquela festa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":395,"id":"cr-396","code":"TR-396","name":"Matilha do Sino #396","origin":"Original","captain":"Orlan Vesp.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":3,"bounty":90000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-402 — Grimório de Sal #402
@@ -472,7 +472,7 @@
 ## TR-408 — Lâminas da Névoa #408
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 3 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
 **História:** Três duelistas cortam cabo na névoa e somem antes do tiro da ronda. Ayla Zara perdeu o nome numa rixa de cais e agora vive do temor miúdo das canecas. Buscam cartaz próprio e um beco onde a patrulha hesite em entrar.
-**memberHistory 1 › detail:** Mirella pediu teto depois que um cobrador pintou a porta da tia, e ficou porque Ayla raspou a tinta e enfrentou o homem na rua.
+**memberHistory 1 › detail:** Mirella pediu lugar depois que o ferreiro a mandou embora sem a parte do carvão, e ficou porque Ayla lhe deu luva e o primeiro turno na forja do convés.
 **memberHistory 2 › detail:** Dante largou o convés quando Ayla aceitou duelar pelo ouro de um agiota, e ele tinha jurado à mãe nunca lutar por quem cobra juro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":407,"id":"cr-408","code":"TR-408","name":"Lâminas da Névoa #408","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":3,"bounty":120000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -493,7 +493,7 @@
 ## TR-426 — Matilha do Vento #426
 `capitão: Kenji Kael. · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 24 · membros: 9 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
 **História:** Espadachins de dojô aproveitam o vento para guiar almas de afogados e fugir da patrulha. Kenji Kael carrega a lâmina do mestre e quer um porto onde o funeral não dependa de taxa. O bando ainda escolhe enseada pelo tamanho da ronda.
-**memberHistory 1 › detail:** Zara pediu lugar depois de ver o noivo afogado rondar a areia, e ficou para aprender o corte que acalma o que a maré devolve.
+**memberHistory 1 › detail:** Zara pediu lugar depois que o dojô a expulsou por recusar o corte de um aluno rico, e ficou porque Kenji lhe deu a lâmina de treino e um turno de vigia.
 **memberHistory 2 › detail:** Ayla saiu quando Kenji mandou o grupo cortar a corda de uma barca de enterro, e ela tinha prometido à mãe nunca atrapalhar quem leva um morto ao túmulo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":425,"id":"cr-426","code":"TR-426","name":"Matilha do Vento #426","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":24,"members":9,"bounty":60000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -535,14 +535,14 @@
 ## TR-462 — Grimório de Prata #462
 `capitão: Dante Brut. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
 **História:** Dante Brut juntou gente de cascos quebrados e ainda evita qualquer cúter. O grupo vive de recado e de prata miúda. Querem madeira boa antes que a tempestade parta o convés.
-**memberHistory 1 › detail:** Zara pediu tábua e lugar depois que o bote dela rachou no recife, e ficou porque Dante partilhou o último prego.
+**memberHistory 1 › detail:** Zara pediu vaga depois que a chuva levou o telhado da oficina dela, e ficou porque Dante lhe cedeu o beliche seco e o turno da madrugada.
 **memberHistory 2 › detail:** Dario deixou o grupo quando falaram em furtar vela de pescador, e ele tinha jurado nunca viver do pano alheio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":461,"id":"cr-462","code":"TR-462","name":"Grimório de Prata #462","origin":"Original","captain":"Dante Brut.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-468 — Lâminas Sombrios #468
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
 **História:** Três lâminas de porão cobram medo curto nas tavernas e ainda escolhem beco pelo tamanho da ronda. Ayla Zara perdeu o nome numa noite de dados e agora vive do convés. Buscam cartaz miúdo e um canto sem lampião.
-**memberHistory 1 › detail:** Mirella pediu teto depois de ser apontada por um agiota, e ficou porque Ayla barrou o homem no vão da porta.
+**memberHistory 1 › detail:** Mirella pediu lugar depois que o mestre de lâmina a expulsou da sala sem a arma, e ficou porque Ayla lhe devolveu a lâmina e um beliche.
 **memberHistory 2 › detail:** Dante largou o trio quando Ayla topou marcar o braço de um devedor, e ele tinha jurado nunca mais servir a cobrador de pele.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":467,"id":"cr-468","code":"TR-468","name":"Lâminas Sombrios #468","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -550,21 +550,21 @@
 `capitão: Haru Gide. · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: D · poder: 30 · membros: 9 · recompensa: 75000000 · coleção: LIVING_CREWS_600`
 **História:** Lutadores de templo aproveitam o vento de través para treinar no convés e fugir de juiz pago. Haru Gide foi barrado no torneio por falta de padrinho e agora mede ki longe da arena. Buscam um pátio móvel e ouro que não passe pelo nobre.
 **memberHistory 1 › detail:** Zara pediu treino depois que um monge a expulsou do pátio por não pagar o chá, e ficou porque Haru a ensinou a firmar o fôlego no convés, sem dízimo.
-**memberHistory 2 › detail:** Nora deixou o bando quando Haru cobrou de um peregrino febril, e ela tinha prometido ao mestre nunca lucrar com quem pedia cura.
+**memberHistory 2 › detail:** Nora deixou o bando quando Haru cobrou aula de uma criança sem moeda, e ela tinha prometido ao mestre nunca negar treino a quem chegava sem nada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":473,"id":"cr-474","code":"TR-474","name":"Bando do Vento #474","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"D","power":30,"members":9,"bounty":75000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 30 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-480 — Piratas da Cinza #480
 `capitão: Dario Vane. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 3 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
 **História:** Dario Vane cansou de ver o capitão jogar o resto pela amurada e passou a fuçar a cinza do cais. O trio vive do que a maré devolve depois do incêndio. Querem brasa estável e um porão sem lâmina.
 **memberHistory 1 › detail:** Mirella pediu lugar depois que o cozinheiro a deixou sem a parte da sopa, e ficou porque Dario lhe deu a panela e a primeira concha da noite.
-**memberHistory 2 › detail:** Kenji largou o trio quando Dario aceitou esconder saco tirado de um orfanato, e ele tinha crescido naquela casa de pedra.
+**memberHistory 2 › detail:** Kenji largou o trio quando Dario mandou fuçar a cinza de uma casa ainda com gente dentro, e ele não quis lucrar com o incêndio da vizinha.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":479,"id":"cr-480","code":"TR-480","name":"Piratas da Cinza #480","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":3,"bounty":90000000,"clock":0,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-486 — Matilha do Norte #486
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 9 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
 **História:** Kenji Kael juntou famílias expulsas pela geada e passou a guardar o canal com redes esticadas entre as pedras. Quem cruza deixa peixe ou lenha, e o grupo devolve o barco quando o pagamento chega. Buscam um teto de madeira e vela içada sem pedir licença.
 **memberHistory 1 › detail:** Zara pediu vaga depois que a geada partiu o trenó dela e a deixou sem carga, e ficou porque Kenji lhe deu um trenó emprestado e o turno da manhã.
-**memberHistory 2 › detail:** Ayla deixou o convés quando Kenji mandou queimar o celeiro que não pagou, pois a irmã dela guardava o grão da vila.
+**memberHistory 2 › detail:** Ayla deixou o convés quando Kenji mandou esvaziar o defumador de uma família atrasada, e a irmã dela ainda secava peixe naquele fogo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":485,"id":"cr-486","code":"TR-486","name":"Matilha do Norte #486","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":9,"bounty":105000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-492 — Grimório do Sino #492
@@ -584,8 +584,8 @@
 ## TR-504 — Bando da Névoa #504
 `capitão: Nora Renz. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 3 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
 **História:** Um trio ainda sem dente some na névoa antes da ronda acordar e vive de rum miúdo. Nora Renz aprendeu o ofício com contrabandistas de caneca e quer uma rota só dela. Buscam ouro curto e silêncio de taverna.
-**memberHistory 1 › detail:** Mirella pediu boleia para fugir de um agiota, e ficou porque Nora lhe ensinou a ler a maré sem lampião.
-**memberHistory 2 › detail:** Haru largou o trio depois de descobrir que Nora vendia a mesma hora de maré a um cúter e a um contrabandista, e ele não quis remar até o encontro marcado.
+**memberHistory 1 › detail:** Mirella pediu lugar depois que a taverna a acusou de trocar o rum do barril, e ficou porque Nora provou a inocência dela diante do dono.
+**memberHistory 2 › detail:** Haru largou o trio quando Nora aceitou esconder um baú de cartas alheias, e ele tinha a irmã esperando uma dessas cartas na vila.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":503,"id":"cr-504","code":"TR-504","name":"Bando da Névoa #504","origin":"Original","captain":"Nora Renz.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":3,"bounty":45000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-510 — Piratas de Prata #510
@@ -611,16 +611,16 @@
 
 ## TR-528 — Lâminas da Cinza #528
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 42 · membros: 3 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
-**História:** Três duelistas fuçam cinza de cais e cobram medo curto nas canecas. Ayla Zara perdeu o nome numa rixa e agora vive do que o convés oferece. Buscam cartaz próprio e um beco onde a ronda hesite.
+**História:** Ayla Zara reuniu o trio depois que o mestre de armas fechou a sala e ficou com o soldo do mês. O grupo escolta barca de pesca quando a névoa cobre o canal e cobra em peixe. Querem um contrato escrito com os pescadores e um cais onde o nome delas ainda pese.
 **memberHistory 1 › detail:** Mirella pediu canto depois de ser cobrada por um agiota de beco, e ficou porque Ayla fechou a porta na cara do homem.
-**memberHistory 2 › detail:** Dante saiu do trio quando Ayla aceitou marcar o pulso de um devedor, e ele tinha jurado nunca mais viver de cobrador de pele.
+**memberHistory 2 › detail:** Dante saiu do trio quando Ayla aceitou vender o mapa de um poço de água doce, e ele tinha a mãe esperando aquele poço na seca.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":527,"id":"cr-528","code":"TR-528","name":"Lâminas da Cinza #528","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":42,"members":3,"bounty":105000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-534 — Bando do Norte #534
 `capitão: Haru Gide. · mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 48 · membros: 9 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
 **História:** Mercenários de muralha já têm cartaz bastante para o senhor da guerra mandar recado. Haru Gide juntou lanceiros de ferro negro e cobra passagem no canal frio. Buscam aço, celeiro e um contrato que ignore o nobre.
 **memberHistory 1 › detail:** Zara pediu lugar depois que a companhia a deixou sem ração na estrada de gelo, e ficou porque Haru partilhou o cobertor e o último pedaço de carne seca.
-**memberHistory 2 › detail:** Nora deixou o bando quando o grupo vendeu o grão misturado com limalha, pois a vila dela ainda comprava daquele lote.
+**memberHistory 2 › detail:** Nora deixou o bando quando o grupo vendeu cota amassada como se fosse aço novo, e a vila dela ainda comprava aquela armadura para a guarda.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":533,"id":"cr-534","code":"TR-534","name":"Bando do Norte #534","origin":"Original","captain":"Haru Gide.","sea":"East Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":48,"members":9,"bounty":120000000,"clock":4,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-540 — Piratas do Sino #540
