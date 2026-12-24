@@ -88,10 +88,10 @@
 
 ## SB-010 — Vila dos Golfinhos Dourada
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** As mães de rede da vila dourada decidem quem atraca, e o abrigo só abre depois que o visitante ajuda a puxar a canoa e respeita o caldo da casa.
+**Autoridade:** Na vila dourada, as mães de rede decidem quem atraca, e o caldo da casa e a canoa puxada juntos marcam quem pode ficar.
 **Conflito atual:** Os golfinhos sumiram da boca do porto, e os pescadores acusam redes novas demais de terem espantado o cardume que guiava as canoas.
 **História:** A vila fica numa enseada de areia clara onde golfinhos acompanhavam as canoas até o cais. Os fundadores eram famílias de rede que escolheram o lugar porque a água rasa protegia criança e barco. Quem respeita a regra da casa encontra cama e caldo; quem grita no cais encontra a porta fechada.
-**Boato:** Os golfinhos às vezes empurram tábuas com marcas antigas até a praia, e os velhos dizem que são pedaços de um barco de festa que nunca voltou.
+**Boato:** Tábuas com marcas de festa aparecem na praia depois da maré alta, e as mães de rede guardam cada uma longe do fogo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1059,"id":1060,"code":"SB-010","name":"Vila dos Golfinhos Dourada","sea":"South Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-011 — Forte de Ferro Perdido
@@ -222,7 +222,7 @@
 **Autoridade:** A guardiã da cascata segura a passagem e só libera o porto quando a água baixa o tom e o visitante espera sem pressa.
 **Conflito atual:** Pedras soltas da cascata fecharam metade do canal, e as oficinas não conseguem escoar metal enquanto o vão não for aberto.
 **História:** A passagem é um corredor de pedra molhada onde a cascata cobre a boca do porto. O fogo nas oficinas da cascata terminou num juramento: ninguém conta o que viu naquela noite. Os círculos no chão das casas ainda dizem quem pode trabalhar metal e quem só carrega lenha.
-**Boato:** Quando a cascata afina no fim da tarde, aparece uma inscrição de ferro na parede molhada, e os velhos dizem que ela nomeia quem quebrou o pacto.
+**Boato:** Quando a cascata afina no fim da tarde, aparece uma inscrição de ferro na parede molhada, e as oficinas leem nela o nome de quem quebrou o pacto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1075,"id":1076,"code":"SB-026","name":"Passagem da Cascata Pacífica","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-027 — Praia das Gaivotas Esmeralda
@@ -252,7 +252,7 @@
 ## SB-030 — Cais dos Golfinhos Velho
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** O mestre das cordas do cais velho decide a atracação, e o visitante só amarra depois de saudar a oficina e mostrar o nó da casa.
-**Economia:** O cais vive de madeira de lei, pregos forjados e reparo de casco, com estaleiros baixos junto à água mansa.
+**Economia:** O cais vive de nó de casa, sebo de corda e tábua de enseada, com oficinas baixas junto à água mansa.
 **Conflito atual:** Um lote de madeira chegou podre por dentro, e os cascos recém-fechados estão abrindo água antes mesmo de sair da barra.
 **História:** O cais velho guarda madeira escura e prego grosso, e os golfinhos ainda acompanham as barcaças até a boca do porto. Os estaleiros cresceram quando carpinteiros acharam água mansa e madeira boa na mesma enseada. O mestre das cordas tolera visita, mas não tolera pressa nem pergunta demais.
 **Boato:** Um prego forjado no cais velho nunca enferruja, e os carpinteiros dizem que ele veio da quilha de uma barcaça de festa que o mar não devolveu.
@@ -361,12 +361,12 @@
 **Autoridade:** A chefe das pedras do trovão manda no ilhote e recebe visita sem senha com lança e sede, com vigia no alto quando o céu fecha.
 **Conflito atual:** O trovão partiu a única ponte de pedra do ilhote, e o bando ficou separado do cais enquanto o vão não for fechado.
 **História:** O ilhote é pequeno e ardente de sol, e o trovão cai nas pedras altas com frequência. Marinheiros feridos pelo trovão se arrastaram até o ilhote e, com o tempo, viraram donos hostis da pedra. No ilhote do trovão, visita sem senha é recebida com ponta de lança e sede.
-**Boato:** Depois de cada trovão, aparece na pedra alta uma marca nova, e os velhos dizem que o conjunto das marcas forma um mapa.
+**Boato:** Depois de cada trovão, aparece na pedra alta uma marca nova, e o conjunto das marcas, dizem no cais, forma um mapa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1092,"id":1093,"code":"SB-043","name":"Ilhote do Trovão Ardente","sea":"South Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-044 — Península da Serpente Escarpada
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Os donos das minas da serpente decidem o vão da península, e o porto hostil só abre depois de revistar picareta e círculo.
+**Autoridade:** Na península da serpente, os donos das minas mandam no vão e revistam picareta e círculo de quem pede passagem.
 **Conflito atual:** A lama da escarpa escorregou e cobriu a boca das minas, e as oficinas não conseguem tirar minério enquanto o vão não for aberto.
 **História:** A península é um dorso de pedra que lembra serpente, com oficinas nas escarpas e o porto no vão. As oficinas nasceram quando mineiros acharam veio na curva da pedra e montaram casa no vão abrigado. O confisco antigo das famílias ainda pesa no vão, e ordem oficial encontra a escarpa fechada.
 **Boato:** No vão da serpente de pedra haveria um ovo de metal, e os mineiros dizem que ele esquenta quando um círculo é riscado perto demais.
@@ -398,7 +398,7 @@
 
 ## SB-048 — Abrigo do Abismo Soberano
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** A chave das cisternas do abismo fica com a guardiã da falésia, e o abrigo só libera água depois de medir sede, grão e o motivo da visita.
+**Autoridade:** No abrigo do abismo, a guardiã da falésia segura a chave das cisternas e mede sede e grão de quem pede água.
 **Economia:** O abrigo vive de calha de cobre, pedra de moinho e corda de descida, com oficinas penduradas na falésia do abismo.
 **Conflito atual:** A queda d'água do abismo mudou de fio e deixou as cisternas pela metade, e o porto está racionando o filtro bem na semana de mais sede.
 **História:** O abrigo fica na beira de um abismo onde a água doce cai e some. Quando frotas fecharam o abrigo, o porto negociou água filtrada e segredo em troca de não ser tomado. No abrigo do abismo, ninguém diz em voz alta quem segura a chave das cisternas.
@@ -448,7 +448,7 @@
 ## SB-054 — Pico dos Corvos Alto
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O capataz dos estaleiros do pico manda no alto e só libera descida ao porto depois de revistar ferramenta e conferir a madeira.
-**Economia:** O pico vive de madeira de lei, pregos forjados e reparo de casco, com estaleiros pendurados na pedra.
+**Economia:** O pico vive de estoque alto, trilho de pedra e amuleto de prego, com os estaleiros pendurados longe da maresia.
 **Conflito atual:** Os corvos derrubaram as traves do estaleiro alto, e os cascos pela metade ficaram pendurados sem jeito de descer à água.
 **História:** O pico é alto e os corvos fazem ninho nas traves do estaleiro. A madeira do pico desce por um trilho de pedra até o porto, e o alto guarda o estoque longe da maresia. No pico dos corvos, pressa é ofensa, e o capataz fecha a cara para quem chega perguntando demais.
 **Boato:** Os corvos do pico às vezes deixam cair pregos de um metal que não enferruja, e os carpinteiros guardam cada um como amuleto.
@@ -537,7 +537,7 @@
 
 ## SB-065 — Atol das Conchas Fértil
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** O oficial do banco de pedra decide quem sobe no atol, e o cais fértil só libera depois de conferir papel, rede e o motivo da visita.
+**Autoridade:** No atol fértil, o oficial do banco de pedra decide quem sobe, e papel e rede ficam conferidos no cais antes da ronda.
 **Conflito atual:** A horta rasa do atol foi comida pela maré viva, e a base está sem verdura enquanto o banco de concha não secar de novo.
 **História:** O atol é fértil de concha e de horta rasa, e a maré já levou o cais antigo da beira. A patrulha ficou no banco de pedra mais alto, de onde o canal se vê inteiro. No atol das conchas, visitante sem papel fica no cais até o oficial da ronda mandar subir ou voltar.
 **Boato:** Nas conchas grandes do atol, dizem, às vezes se ouve o mar de outro lugar, como se a concha guardasse uma rota.
@@ -578,7 +578,7 @@
 
 ## SB-070 — Vila do Tubarão Eterna
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho das oficinas da vila decide a atracação e só abre o porto depois de revistar círculo, ferramenta e o motivo da visita.
+**Autoridade:** Na vila do tubarão, o conselho das oficinas decide a atracação e revista círculo e ferramenta de quem pede cais.
 **Conflito atual:** Um veio da mina da vila inundou, e os aprendizes estão sem pedra para treinar enquanto a água não baixa.
 **História:** A vila é eterna no nome e antiga nas oficinas, com minas e círculos riscados no chão das casas. As oficinas da vila nasceram quando mineiros acharam veio junto às pedras do tubarão e ficaram para fundir no próprio cais. O conselho das oficinas tolera visita, mas não tolera pressa nem confisco.
 **Boato:** Nas pedras do tubarão há um círculo antigo que ninguém da vila riscou, e ele brilha quando a maré cobre a praia.
@@ -643,7 +643,7 @@
 ## SB-078 — Abrigo das Gaivotas Sombrio
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** Os mestres de obra do abrigo sombrio guardam a madeira e o cais, e quem segura a trave da semana decide reparo, prego e atracação.
-**Economia:** O abrigo vive de madeira de lei, pregos forjados e reparo de casco, com gaivotas pousadas nas traves escuras.
+**Economia:** O abrigo vive de trave da semana, calafetagem escura e corda de gaivota, com o cais mudando de dono conforme a obra.
 **Conflito atual:** As gaivotas passaram a rasgar vela no varal, e os estaleiros não têm pano bom para entregar o casco prometido.
 **História:** O abrigo é sombrio e as gaivotas gritam mais alto que os mestres de obra. O abrigo cortava madeira para uma linha de navios que os mapas oficiais já não registram. Sem lei firme, quem manda é quem segura a madeira e o cais da semana.
 **Boato:** No fundo do abrigo, os mestres de obra falam de um bosque de madeira de lei que não existe nas cartas do sul.
@@ -679,7 +679,7 @@
 **Autoridade:** No planalto de ferro, o conselho das traves recebe aliado sem revista de guerra, e a saudação ao ferro vale mais que a pressa de quem chega.
 **Conflito atual:** A chuva de ferro oxidou as traves do porto, e os aliados da vila não têm prego bom para segurar o cais antes da próxima ressaca.
 **História:** O planalto é selvagem e o ferro aparece nas pedras e nas traves do porto. O fogo no planalto de ferro uniu as casas num voto: o culpado ficou sem nome e sem túmulo marcado. Quem pede abrigo encontra cama; quem chega armado demais encontra o planalto fechado.
-**Boato:** No planalto há uma âncora de ferro cravada na pedra, longe do mar, e os velhos dizem que ela marca um poço de água doce.
+**Boato:** No planalto há uma âncora de ferro cravada na pedra, longe do mar, e as casas aliadas juram que ela marca um poço de água doce.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1131,"id":1132,"code":"SB-082","name":"Planalto de Ferro Selvagem","sea":"South Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-083 — Monte da Alvorada Bravo
@@ -692,7 +692,7 @@
 
 ## SB-084 — Pico do Dragão Esquecido
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** No vão do dragão, os cartógrafos guardam o papel e o cais, e mapa, tinta e o motivo da visita passam pelo vão antes de qualquer trato.
+**Autoridade:** No vão do dragão, os cartógrafos guardam o papel e o cais, e mapa e tinta passam pelo vão antes de qualquer trato.
 **Economia:** O pico vive de pedra de amolar, couro de bainha e água de sombra, vendidos a quem precisa atravessar o vão do dragão.
 **Conflito atual:** A tinta do pico acabou no meio da estação, e os cartógrafos estão cobrando mapa velho como se fosse desenho novo.
 **História:** O pico tem o feitio de um dragão de pedra, e o porto fica no vão da boca. Os cartógrafos escolheram o vão porque a sombra da pedra protegia o papel do sol forte. Mapa levado e dívida deixada por visita oficial ainda fazem o vão receber gente de fora com papel conferido e conversa curta.
@@ -704,7 +704,7 @@
 **Autoridade:** O chefe do muro de valvas manda no porto das conchas e cobra pedágio de quem chega sem ter sido chamado.
 **Conflito atual:** O muro de conchas desabou com a ressaca, e o bando ficou sem defesa no cais enquanto as valvas não forem reempilhadas.
 **História:** O porto é místico no nome e duro no trato, com conchas empilhadas como muro. No porto das conchas, a briga pelo muro de valvas partiu a vila em metades que ainda cobram pedágio uma da outra. No porto das conchas, o bando tomou o cais e passou a cobrar o que as casas rivais nunca quiseram pagar.
-**Boato:** Uma concha do porto, quando posta no ouvido, deixa ouvir um canto que os velhos dizem ser de um templo afundado.
+**Boato:** Uma concha do porto, quando posta no ouvido, deixa ouvir um canto de templo afundado, e o bando cobra para deixar alguém escutar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1134,"id":1135,"code":"SB-085","name":"Porto das Conchas Místico","sea":"South Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-086 — Passagem do Horizonte Antiga
@@ -793,7 +793,7 @@
 **Economia:** A baía vive de peixe de coral, rede fina e sal de maré baixa, com varais junto às pedras que a água deixa descobertas.
 **Conflito atual:** A rede fina do coral rasgou na ressaca, e a baía ficou sem peixe bom bem quando os barcos de passagem pedem carga.
 **História:** A baía é pacífica de água e rica de coral, e o peixe de pedra vale mais que a pressa. Os primeiros moradores eram gente de rede que escolheu a água rasa porque o coral segura casco pequeno. A postura desconfiada vem de visita demais pedindo peixe e pagando pouco.
-**Boato:** No coral da baía, os velhos dizem haver uma gruta rasa onde o peixe de pedra brilha sem lua, e ninguém da baía pesca ali depois da maré virar.
+**Boato:** No coral da baía há uma gruta rasa onde o peixe de pedra brilha sem lua, e ninguém da baía pesca ali depois da maré virar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1145,"id":1146,"code":"SB-096","name":"Baía do Coral Pacífica","sea":"South Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-097 — Pontal do Luar Feroz
@@ -827,7 +827,7 @@
 **Autoridade:** As famílias de rede da vila velha decidem o abrigo da bruma, e a cama só aparece depois que o visitante aceita silêncio e ajuda a puxar a canoa.
 **Conflito atual:** A bruma engrossou e não larga o cais, e os barcos aliados estão batendo uns nos outros sem conseguir ver a ponta do píer.
 **História:** A vila é velha e a bruma não larga o cais, por isso o abrigo vale mais que a fama. Os fundadores eram gente de rede que escolheu a enseada porque a névoa escondia barco pequeno de olho cobrador. Quem pede abrigo encontra cama; quem chega armado demais encontra a bruma fechada.
-**Boato:** Na bruma da vila, os velhos dizem ver um casco antigo zarpar sozinho e voltar ao mesmo lugar antes da alvorada.
+**Boato:** Na bruma da vila, um casco antigo zarpa sozinho e volta ao mesmo lugar antes da alvorada, e as famílias de rede deixam o píer vazio para ele.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1149,"id":1150,"code":"SB-100","name":"Vila da Bruma Velha","sea":"South Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-101 — Forte da Baleia Alto
