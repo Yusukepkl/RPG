@@ -282,7 +282,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** Caçadores de prêmio e contrabandistas de pano disputam o cais enevoado; o mestre do templo só desce quando o torneio ameaça sair do controle.
 **Economia:** O cais vende tecido impermeável costurado na névoa, velas de reserva e alcatrão grosso para quem treina no porto molhado.
-**Conflito atual:** A taça do torneio anual foi parar na mão de um nobre de fora, e os lutadores do templo juram quebrar o ringue se o prêmio não voltar para a ilha.
+**Conflito atual:** O ringue do cais enevoado amanheceu sem as cordas de luta, e os discípulos do templo recusam o torneio enquanto a madeira molhada não voltar ao lugar.
 **História:** O Cais da Névoa Selvagem some atrás de um véu branco que não levanta nem com vento forte. O armazém de pano pegou fogo numa noite sem lua, e as famílias do cais passaram a trabalhar só com testemunha do templo. O templo fica acima da névoa, e o ringue de madeira fica no único trecho de cais que ainda se vê do mar.
 **Boato:** Na véspera do torneio, marcas de luta aparecem no ringue vazio, como se alguém tivesse treinado a noite inteira sem deixar pegada na lama.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":29,"id":30,"code":"EB-030","name":"Cais da Névoa Selvagem","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -362,7 +362,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-040 — Vila das Sombras Rochosa
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante da vila rochosa cobra taxa de oficina e faz vista grossa quando o envelope chega antes do fiscal.
+**Autoridade:** Na vila rochosa, o mestre de oficina mais antigo libera a galeria da mina, e o fiscal só desce quando o tambor do recrutamento já passou.
 **Conflito atual:** O governo está levando alquimistas embora à força, e as famílias escondem os aprendizes nas galerias da mina.
 **História:** A Vila das Sombras Rochosa fica num vale onde a pedra tapa o sol cedo e as oficinas acendem candeia antes da tarde. O povoado cresceu em volta de um galpão de casco largado, que virou depósito de minério. Círculos riscados marcam o chão das casas, e o ar tem gosto de metal molhado.
 **Boato:** Uma sombra sem dono atravessa a praça quando um alquimista é levado, e os cães uivam mesmo sem ver ninguém.
@@ -403,7 +403,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-045 — Angra das Estrelas Pacífica
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** A angra pacífica vende temperos raros, óleo de lanterna e vidraria soprada nas oficinas da margem.
+**Economia:** A angra vende espelho de água quieta para oficina, caco de vidro escolhido a dedo e peça soprada só de noite, quando o céu se copia na baía.
 **Conflito atual:** O engradado das oficinas rachou, e cada caixa de vidro agora sai mais cara que um dia inteiro de sopro.
 **História:** A Angra das Estrelas Pacífica tem água tão quieta que o céu noturno se copia inteiro na baía. Uma cheia antiga levou o cais de baixo, e os vidreiros subiram as oficinas para a pedra, onde o reflexo da água ainda serve de espelho. As oficinas de vidro trabalham de noite para aproveitar o reflexo, e o chão fica cheio de caco brilhante.
 **Boato:** Numa noite sem lua, as estrelas da água formam um desenho que não está no céu, e os vidreiros copiam o risco antes que a maré apague.
@@ -426,8 +426,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-048 — Abrigo do Salitre Sereno
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do abrigo cobra taxa de carta náutica e deixa o fiscal embolsar o troco.
-**Economia:** O abrigo vende tinta especial, papel selado e cartografia simples desenhada com salitre na mesa.
+**Autoridade:** No abrigo de salitre, o arquivista do casco encalhado libera carta só depois de secar o papel ao sol, e o fiscal da crosta branca cobra o selo na porta do arquivo.
+**Economia:** O abrigo vende tinta que aguenta o vento salgado, papel de crosta branca e carta desenhada com salitre na mesa, porque a maresia come o traço comum.
 **Conflito atual:** A Marinha passou a exigir selo em cada mapa, e o bando do cais cobra proteção de quem ainda desenha rota sem o carimbo.
 **História:** O Abrigo do Salitre Sereno tem paredes brancas de crosta e um cais quieto onde o sal range debaixo da bota. O povoado cresceu em volta de um casco encalhado que virou arquivo de cartas. Os cartógrafos trabalham de janela aberta, e o vento salgado enruga o papel.
 **Boato:** Um mapa antigo no arquivo mostra uma ilha que some quando o papel molha de salitre, e volta a aparecer quando seca ao sol.
@@ -524,7 +524,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-060 — Cais das Sombras Vibrante
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do cais vibrante cobra taxa de sombra e deixa o fiscal embolsar o que sobra da conta.
+**Autoridade:** No cais das sombras, o tendeiro mais antigo escolhe quem abre lona primeiro, e o cobrador da sombra só aparece quando o sol do meio-dia some atrás do toldo.
 **Economia:** O cais vive de grãos secos, água filtrada em cisterna e fardos de suprimento naval empilhados atrás das tendas.
 **Conflito atual:** Cada saco de grão passou a pagar selo no cais, e os carregadores agora exigem escolta paga para atravessar as tendas.
 **História:** O Cais das Sombras Vibrante tem toldos escuros e um mercado que não para nem no calor. Os tendeiros escolheram o cais porque a sombra das lonas segura o grão seco mesmo no sol do meio-dia. As sombras das tendas dançam no chão, e o cais cheira a grão torrado e maresia.
@@ -534,7 +534,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-061 — Enseada da Névoa Gelada
 `mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: mana · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** A nobreza maga da enseada gelada manda no cais, e os esquadrões de cavaleiros fecham o portão quando a névoa aperta.
-**Economia:** A enseada vive de grimórios copiados, pedras de mana guardadas no gelo e contratos de cavaleiros que escoltam carga.
+**Economia:** A enseada gelada vende página copiada no gelo, pedra de mana tirada do bloco coberto e escolta de trenó quando a névoa fecha o portão.
 **Conflito atual:** O mercado de pedras da enseada gelada fechou a porta para quem não abre grimório, e os trenós de carga ficam no gelo enquanto o reparo espera cavaleiro de escolta.
 **História:** A Enseada da Névoa Gelada tem água fria e uma torre baixa coberta de geada mesmo fora do inverno. A nobreza maga escolheu a torre porque o gelo guardava as pedras de mana melhor que qualquer porão úmido. Cavaleiros de capa grossa patrulham a margem, e quem não tem grimório carrega caixa no gelo.
 **Boato:** Uma pedra de mana presa no gelo da enseada acende quando alguém sem magia encosta a mão, e os nobres já mandaram cobrir o bloco.
@@ -615,7 +615,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-071 — Forte do Abismo Luminoso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** No forte luminoso não há Marinha: o cais muda de dono na briga, e o vencedor cobra a luz e o silêncio.
+**Autoridade:** No forte do abismo, quem segura a tocha da muralha decide quem atraca no escuro, e a luz do fundo vale mais que qualquer bandeira no cais.
 **Conflito atual:** As tochas do forte apagam cedo porque o óleo do abismo azedou, e o cais fica no escuro enquanto os cascos esperam piche novo.
 **História:** O Forte do Abismo Luminoso fica numa boca de pedra onde a água é funda e clara, e o fundo brilha de noite. Os feridos de um temporal ficaram no forte porque a luz do fundo dispensava lanterna e o abrigo já tinha muralha. As muralhas são baixas, e a luz que sai do abismo dispensa lanterna no cais.
 **Boato:** A luz do abismo às vezes sobe até a muralha e desenha um mapa no chão, que some quando alguém tenta copiar.
@@ -633,7 +633,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-073 — Ilhote da Baleia Alto
 `mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** A base da Marinha no ilhote alto mantém patrulha constante, e os cavaleiros magos da torre ainda assim fecham o portão quando a farda sobe.
-**Economia:** O ilhote vive de grimórios copiados, pedras de mana e contratos de cavaleiros que escoltam os barcos da patrulha.
+**Economia:** O ilhote vende cópia feita no alto da torre, pedra de mana guardada na costela de baleia e escolta de cavaleiro só até o cais de baixo.
 **Conflito atual:** A patrulha passou a revistar cada grimório que desce a escada do ilhote, e os copistas civis escondem página nova debaixo da costela de baleia.
 **História:** O Ilhote da Baleia Alto é um pico estreito com uma torre de grimório no topo e ossadas de cetáceo na base. Duas casas de cópia brigaram pelo direito de vender pedra de mana no cais de baixo, e a vila ainda usa patamares separados. A patrulha ficou no cais de baixo, e a torre no alto finge não ver a bandeira.
 **Boato:** Uma costela de baleia na base do ilhote vibra quando um grimório novo é aberto, e os copistas já tratam o tremor como aviso.
@@ -721,7 +721,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-084 — Pico do Faroleiro Fértil
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do pico fértil cobra taxa de cisterna e deixa o fiscal embolsar o troco.
+**Autoridade:** No pico fértil, o faroleiro libera a cisterna só para quem sobe a trilha com barril vazio, e o hortelão do patamar cobra a água antes do fiscal chegar.
 **Economia:** O pico vende grãos secos, água filtrada e fardos de suprimento naval para quem sobe a trilha do farol.
 **Conflito atual:** A Marinha taxou cada tonel de água do pico, e o bando do cais cobra proteção de quem quer encher o barril.
 **História:** O Pico do Faroleiro Fértil tem terra escura no alto e um farol que guia os barcos até a enseada de baixo. Nos cercos antigos, o povo do pico vendeu água e grão para os dois lados e assim manteve a torre acesa. As hortas ocupam os patamares, e o faroleiro conhece cada vela pelo jeito de chegar.
@@ -797,7 +797,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-093 — Recife do Tubarão Esmeraldo
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** O recife esmeraldo vende temperos raros, óleo de lanterna e vidraria soprada nas oficinas da lagoa.
+**Economia:** O recife vende esteira de treino da lagoa, faixa de peregrino e aposta do ringue molhado, cobrada só depois que o tubarão rodeia o anel.
 **Conflito atual:** O vidro das oficinas da lagoa trincou na água verde, e cada peça inteira agora sai mais cara que um dia de sopro no recife.
 **História:** O Recife do Tubarão Esmeraldo tem água verde e um templo no alto da pedra clara. O templo ficou no ombro do recife porque a lagoa rasa servia de pátio de treino e o anel de coral afastava tubarão da água rasa. Peregrinos treinam na lagoa, e os tubarões rodeiam o anel sem entrar na água rasa.
 **Boato:** Um tubarão de dorso verde acompanha só os botes de quem treina no templo, e some quando um estranho pega o remo.
@@ -805,7 +805,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-094 — Ilha do Fogo Morto Cinzenta
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a ilha cinzenta; o acordo dura até a próxima carga de cinza mudar de mão.
+**Autoridade:** Na ilha cinzenta, o dono do depósito de cinza mais fundo decide quem carrega saco, e o acordo dura só até a próxima nuvem de farinha suja cobrir o mercado.
 **Conflito atual:** A revista dos depósitos de cinza atrasou o mercado da ilha, e quem quer furar a fila esconde saco de carvão debaixo de pano molhado.
 **História:** A Ilha do Fogo Morto Cinzenta tem crateras frias e cinza que o vento espalha como farinha suja. As docas arderam numa noite antiga, e o nome do culpado ainda não sai da boca de ninguém. As casas são baixas e escuras, e o mercado cheira a carvão apagado e peixe.
 **Boato:** A cinza da ilha às vezes desenha um nome no chão do mercado, e o nome some quando alguém tenta lê-lo em voz alta.
