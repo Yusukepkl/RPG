@@ -109,16 +109,17 @@ async function gemini(prompt, modelo) {
     });
     if (r.status === 429 || r.status >= 500) {
       let espera = Math.min(120, 10 * 2 ** (tentativa - 1));
-      let cota = '';
+      let cota = ''; let msg = '';
       if (r.status === 429) {
         const corpo = await r.json().catch(() => ({}));
         const det = corpo.error?.details || [];
+        msg = String(corpo.error?.message || '').split('\n')[0].slice(0, 160);
         cota = det.flatMap(d => d.violations || []).map(v => v.quotaId).filter(Boolean).join(', ');
         const atraso = det.map(d => d.retryDelay).find(Boolean);
         if (atraso) espera = Math.min(300, Math.ceil(parseFloat(atraso)) + 5);
         if (/PerDay/i.test(cota)) throw new Error(`Cota do dia do Gemini acabou (${cota}).`);
       }
-      console.log(`  Gemini respondeu ${r.status}${cota ? ' (' + cota + ')' : ''}; esperando ${espera}s.`);
+      console.log(`  Gemini respondeu ${r.status}${cota ? ' (' + cota + ')' : ''}${msg ? ': ' + msg : ''}; esperando ${espera}s.`);
       await new Promise(res => setTimeout(res, espera * 1000));
       continue;
     }
