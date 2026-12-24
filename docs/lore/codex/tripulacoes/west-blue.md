@@ -4,7 +4,7 @@
 `capitão: Renzo Dant. · mar: West Blue · cultura: Corsários (One Piece) · tier: E · poder: 19 · membros: 4 · recompensa: 47500000 · coleção: LIVING_CREWS_600`
 **História:** Renzo Dant reuniu marinheiros dispensados de um cais de cobre depois que o patrão vendeu o casco a um cobrador. O bando é pequeno e ainda mede cada abordagem pelo medo de perder o mastro. Querem um ancoradouro próprio onde ninguém cobre pedágio da bandeira deles.
 **memberHistory 1 › detail:** Talia pediu vaga no convés porque o antigo imediato a deixou para trás numa briga de cais, e ela precisava de um barco que não a entregasse à guarda.
-**memberHistory 2 › detail:** Zara tirou o livro de contas de um estaleiro para apagar o nome do irmão, e o feito rendeu ao bando um casco de segunda mão.
+**memberHistory 2 › detail:** Zara tirou o livro de contas de um estaleiro para apagar o nome do irmão, e o feito rendeu ao bando um casco usado ainda capaz de navegar.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":0,"id":"cr-001","code":"TR-001","name":"Frota Rubros #1","origin":"Original","captain":"Renzo Dant.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"E","power":19,"members":4,"bounty":47500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 19 (E).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-007 — Corsários da Maré #7
@@ -81,7 +81,7 @@
 `capitão: Kael Dari. · mar: West Blue · cultura: Corsários (One Piece) · tier: C · poder: 43 · membros: 10 · recompensa: 107500000 · coleção: LIVING_CREWS_600`
 **História:** Kael Dari desertou de uma escolta de comboio quando o comandante mandou abandonar o último barco da fila. Recolheu os atrasados e passou a escoltar quem paga em mantimento, não em medo. Querem uma rota em que o último da fila nunca fique para trás.
 **memberHistory 1 › detail:** Ayla ficou no barco atrasado e o guiou até o bando, porque conhecia o canal raso que a escolta oficial tinha recusado entrar.
-**memberHistory 2 › detail:** Brutus segurou a retaguarda com dois arpéus enquanto o comboio improvisado cruzava o estreito, motivo pelo qual os mercadores passaram a pedir o nome dele.
+**memberHistory 2 › detail:** Brutus segurou a retaguarda com arpéus enquanto o comboio improvisado cruzava o estreito, motivo pelo qual os mercadores passaram a pedir o nome dele.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":66,"id":"cr-067","code":"TR-067","name":"Corsários da Fenda #67","origin":"Original","captain":"Kael Dari.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"C","power":43,"members":10,"bounty":107500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 43 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-073 — Veleiros do Eclipse #73
@@ -93,14 +93,14 @@
 
 ## TR-079 — Irmandade da Lua #79
 `capitão: Livia Orla. · mar: West Blue · cultura: Corsários (One Piece) · tier: B · poder: 55 · membros: 10 · recompensa: 137500000 · coleção: LIVING_CREWS_600`
-**História:** Livia Orla reuniu contrabandistas de sal e um imediato cansado da Marinha depois que o monopólio fechou as salinas da costa. O grupo numeroso troca sal por pólvora e nunca ancora duas noites no mesmo farol. Querem quebrar o preço imposto pelos cobradores do estreito.
+**História:** Livia Orla reuniu contrabandistas de sal e um imediato cansado da Marinha depois que o monopólio fechou as salinas da costa. O grupo numeroso troca sal por pólvora e nunca ancora noites seguidas no mesmo farol. Querem quebrar o preço imposto pelos cobradores do estreito.
 **memberHistory 1 › detail:** Ayla trouxe as chaves do depósito de sal porque o irmão, guarda do armazém, as deixou com ela antes de ser preso.
 **memberHistory 2 › detail:** Livia negociou com um faroleiro o apagar da luz na hora certa, motivo pelo qual o bando saiu carregado sem cruzar com a ronda.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":78,"id":"cr-079","code":"TR-079","name":"Irmandade da Lua #79","origin":"Original","captain":"Livia Orla.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"B","power":55,"members":10,"bounty":137500000,"clock":4,"maxClock":5,"status":"Ativa no West Blue · Poder 55 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-085 — Selo do Corvo #85
 `capitão: Yuri Haru. · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: E · poder: 19 · membros: 4 · recompensa: 47500000 · coleção: LIVING_CREWS_600`
-**História:** Yuri Haru fugiu de um convento de barreiras levando três noviços que recusavam o voto de silêncio. O bando pequeno ergue muro curto no convés e fala alto de propósito. Querem um porto onde rezar e discutir caibam no mesmo cais.
+**História:** Yuri Haru fugiu de um convento de barreiras levando noviços que recusavam o voto de silêncio. O bando pequeno ergue muro curto no convés e fala alto de propósito. Querem um porto onde rezar e discutir caibam no mesmo cais.
 **memberHistory 1 › detail:** Talia abriu o portão lateral do convento com a chave da cozinha, porque as irmãs tinham trancado os noviços depois da recusa do voto.
 **memberHistory 2 › detail:** Renzo segurou a porta do barco enquanto as noviças embarcavam, já que a guarda do convento já descia a escadaria com lanternas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":84,"id":"cr-085","code":"TR-085","name":"Selo do Corvo #85","origin":"Original","captain":"Yuri Haru.","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"E","power":19,"members":4,"bounty":47500000,"clock":0,"maxClock":5,"status":"Ativa no West Blue · Poder 19 (E).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -184,16 +184,16 @@
 
 ## TR-157 — Corsários de Ferro #157
 `capitão: Vespera Hect. · mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: B · poder: 49 · membros: 4 · recompensa: 122500000 · coleção: LIVING_CREWS_600`
-**História:** Vespera Hect saiu de uma guilda de caçadores levando um ferreiro e dois rastreadores depois que o leilão vendeu a presa viva a um circo. O bando é pequeno e caça o que o mural ainda não precificou. Querem devolver ao ofício a regra de não vender o que respira.
+**História:** Vespera Hect saiu de uma guilda de caçadores levando um ferreiro e rastreadores depois que o leilão vendeu a presa viva a um circo. O bando é pequeno e caça o que o mural ainda não precificou. Querem devolver ao ofício a regra de não vender o que respira.
 **memberHistory 1 › detail:** Talia abriu a jaula do circo na calada da noite, porque a presa era um animal de recife que a guilda tinha marcado como troféu.
 **memberHistory 2 › detail:** Yuri enfrentou o leiloeiro no palco e rasgou o contrato de venda, motivo pelo qual o nome dele sumiu da lista de caçadores licenciados.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":156,"id":"cr-157","code":"TR-157","name":"Corsários de Ferro #157","origin":"Original","captain":"Vespera Hect.","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"B","power":49,"members":4,"bounty":122500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 49 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-163 — Veleiros da Fenda #163
 `capitão: Mirella Ayla. · mar: West Blue · cultura: Corsários (One Piece) · tier: B · poder: 55 · membros: 10 · recompensa: 137500000 · coleção: LIVING_CREWS_600`
-**História:** Mirella Ayla juntou pilotos de fenda e um carpinteiro depois que o terremoto abriu um canal novo entre duas ilhas. O grupo numeroso mapeia o vão antes que a Marinha o feche com corrente. Querem passagem livre pelo canal enquanto ele ainda for de todos.
+**História:** Mirella Ayla juntou pilotos de fenda e um carpinteiro depois que o terremoto abriu um canal novo entre ilhas vizinhas. O grupo numeroso mapeia o vão antes que a Marinha o feche com corrente. Querem passagem livre pelo canal enquanto ele ainda for de todos.
 **memberHistory 1 › detail:** Ayla desceu de corda até a fenda e mediu a profundidade com o prumo, porque nenhum mapa antigo mostrava aquele vão.
-**memberHistory 2 › detail:** Kael fincou estacas de sinal nas duas margens, já que sem marca visível o primeiro comboio se espatifaria na pedra nova.
+**memberHistory 2 › detail:** Kael fincou estacas de sinal em cada margem, já que sem marca visível o primeiro comboio se espatifaria na pedra nova.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":162,"id":"cr-163","code":"TR-163","name":"Veleiros da Fenda #163","origin":"Original","captain":"Mirella Ayla.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"B","power":55,"members":10,"bounty":137500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 55 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-169 — Irmandade do Eclipse #169
@@ -254,7 +254,7 @@
 
 ## TR-217 — Corsários do Eclipse #217
 `capitão: Vespera Hect. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: D · poder: 25 · membros: 4 · recompensa: 62500000 · coleção: LIVING_CREWS_600`
-**História:** Vespera Hect deixou uma mesa de investigadores quando o eclipse foi usado para sumir com um corpo e um dossiê. O bando é pequeno e segue pista mesmo quando a luz some. Querem o arquivo e o nome de quem apagou as duas coisas na mesma noite.
+**História:** Vespera Hect deixou uma mesa de investigadores quando o eclipse foi usado para sumir com um corpo e um dossiê. O bando é pequeno e segue pista mesmo quando a luz some. Querem o arquivo e o nome de quem apagou corpo e dossiê na mesma noite.
 **memberHistory 1 › detail:** Talia recolheu a cinza do dossiê queimado e guardou os pedaços legíveis, porque ali ainda dava para ler o nome da vítima.
 **memberHistory 2 › detail:** Yuri seguiu o cheiro de querosene até o armazém do cais, motivo pelo qual o bando achou o lampião usado para apagar o arquivo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":216,"id":"cr-217","code":"TR-217","name":"Corsários do Eclipse #217","origin":"Original","captain":"Vespera Hect.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"D","power":25,"members":4,"bounty":62500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 25 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -268,7 +268,7 @@
 
 ## TR-229 — Irmandade do Corvo #229
 `capitão: Vane Kenj. · mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: C · poder: 37 · membros: 4 · recompensa: 92500000 · coleção: LIVING_CREWS_600`
-**História:** Vane Kenj saiu de uma guilda de caçadores levando um falcoeiro e dois aprendizes depois que o mural passou a premiar corvo mensageiro. O bando é pequeno e protege as aves que levam carta entre ilhas. Querem um céu em que recado não vire troféu.
+**História:** Vane Kenj saiu de uma guilda de caçadores levando um falcoeiro e aprendizes depois que o mural passou a premiar corvo mensageiro. O bando é pequeno e protege as aves que levam carta entre ilhas. Querem um céu em que recado não vire troféu.
 **memberHistory 1 › detail:** Talia soltou os corvos presos na gaiola do leilão, porque cada ave levava carta de família que ninguém mais entregaria.
 **memberHistory 2 › detail:** Vane enfrentou o caçador que atirava nas aves no cais, motivo pelo qual os mensageiros voltaram a cruzar o porto sem medo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":228,"id":"cr-229","code":"TR-229","name":"Irmandade do Corvo #229","origin":"Original","captain":"Vane Kenj.","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"C","power":37,"members":4,"bounty":92500000,"clock":4,"maxClock":5,"status":"Ativa no West Blue · Poder 37 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -296,7 +296,7 @@
 
 ## TR-253 — Veleiros de Ferro #253
 `capitão: Zara Tali. · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: E · poder: 19 · membros: 4 · recompensa: 47500000 · coleção: LIVING_CREWS_600`
-**História:** Zara Tali deixou um dojo de lâmina espiritual com uma ferreira e dois alunos depois que o mestre vendeu as espadas de treino a um colecionador. O bando é pequeno e treina com madeira até recuperar o aço. Querem as lâminas de volta ao tatame, não à vitrine.
+**História:** Zara Tali deixou um dojo de lâmina espiritual com uma ferreira e alunos depois que o mestre vendeu as espadas de treino a um colecionador. O bando é pequeno e treina com madeira até recuperar o aço. Querem as lâminas de volta ao tatame, não à vitrine.
 **memberHistory 1 › detail:** Talia seguiu o carro do colecionador até o armazém do porto, porque ela reconheceu o brasão gravado no cabo das espadas.
 **memberHistory 2 › detail:** Vespera abriu o caixote e devolveu as lâminas aos alunos, já que deixar o aço na vitrine mataria o dojo de vez.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":252,"id":"cr-253","code":"TR-253","name":"Veleiros de Ferro #253","origin":"Original","captain":"Zara Tali.","sea":"West Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"E","power":19,"members":4,"bounty":47500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 19 (E).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -352,7 +352,7 @@
 
 ## TR-301 — Frota de Ferro #301
 `capitão: Renzo Dant. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: D · poder: 25 · membros: 4 · recompensa: 62500000 · coleção: LIVING_CREWS_600`
-**História:** Renzo Dant deixou uma mesa de investigadores com um ferreiro e dois copistas depois que o chefe vendeu o arquivo de um caso de ferro adulterado. O bando é pequeno e segue o rastro do metal até o forno. Querem o laudo original antes que o lote ruim mate gente no mar.
+**História:** Renzo Dant deixou uma mesa de investigadores com um ferreiro e copistas depois que o chefe vendeu o arquivo de um caso de ferro adulterado. O bando é pequeno e segue o rastro do metal até o forno. Querem o laudo original antes que o lote ruim mate gente no mar.
 **memberHistory 1 › detail:** Talia recolheu as limalhas do cais onde o ferro falso tinha sido descarregado, porque sem essa prova o laudo novo não se sustentaria.
 **memberHistory 2 › detail:** Zara enfrentou o ferreiro cúmplice na oficina e tomou o caderno de ligas, já que ali estava a receita do metal que partia no primeiro temporal.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":300,"id":"cr-301","code":"TR-301","name":"Frota de Ferro #301","origin":"Original","captain":"Renzo Dant.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"D","power":25,"members":4,"bounty":62500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 25 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -436,7 +436,7 @@
 
 ## TR-373 — Veleiros do Corvo #373
 `capitão: Zara Tali. · mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: B · poder: 55 · membros: 4 · recompensa: 137500000 · coleção: LIVING_CREWS_600`
-**História:** Zara Tali saiu de uma guilda de caçadores com um falcoeiro e dois rastreadores depois que o mural passou a premiar corvo de recado. O bando é pequeno e escolta as aves entre ilhas. Querem o ofício de caça longe da guerra de cartas.
+**História:** Zara Tali saiu de uma guilda de caçadores com um falcoeiro e rastreadores depois que o mural passou a premiar corvo de recado. O bando é pequeno e escolta as aves entre ilhas. Querem o ofício de caça longe da guerra de cartas.
 **memberHistory 1 › detail:** Talia soltou as aves presas no viveiro da guilda, porque cada corvo levava notícia que família nenhuma receberia de outro jeito.
 **memberHistory 2 › detail:** Vespera enfrentou o caçador do mural no telhado do correio, já que ele já tinha a mira nas aves soltas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":372,"id":"cr-373","code":"TR-373","name":"Veleiros do Corvo #373","origin":"Original","captain":"Zara Tali.","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"B","power":55,"members":4,"bounty":137500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 55 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -464,7 +464,7 @@
 
 ## TR-397 — Corsários de Ferro #397
 `capitão: Vespera Hect. · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 37 · membros: 4 · recompensa: 92500000 · coleção: LIVING_CREWS_600`
-**História:** Vespera Hect deixou uma fortaleza de ferro negro com um ferreiro e dois escudeiros depois que o senhor mandou a guarnição caçar aldeia, não inimigo. O bando é pequeno e veste placa escura sem brasão. Querem um ferro que defenda gente, não que cobre medo.
+**História:** Vespera Hect deixou uma fortaleza de ferro negro com um ferreiro e escudeiros depois que o senhor mandou a guarnição caçar aldeia, não inimigo. O bando é pequeno e veste placa escura sem brasão. Querem um ferro que defenda gente, não que cobre medo.
 **memberHistory 1 › detail:** Talia tirou as placas do arsenal antes da revista, porque sem armadura os fugitivos não aguentariam a primeira abordagem.
 **memberHistory 2 › detail:** Yuri segurou o portão da fortaleza enquanto os outros embarcavam, já que a guarnição já descia a rampa com lanças.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":396,"id":"cr-397","code":"TR-397","name":"Corsários de Ferro #397","origin":"Original","captain":"Vespera Hect.","sea":"West Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":37,"members":4,"bounty":92500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 37 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -492,7 +492,7 @@
 
 ## TR-421 — Frota do Corvo #421
 `capitão: Renzo Dant. · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: E · poder: 19 · membros: 4 · recompensa: 47500000 · coleção: LIVING_CREWS_600`
-**História:** Renzo Dant deixou uma fortaleza de ferro negro com um falcoeiro e dois recrutas depois que o senhor mandou abater os corvos que avisavam ataque. O bando é pequeno e trata as aves como vigias. Querem um céu que ainda possa gritar perigo.
+**História:** Renzo Dant deixou uma fortaleza de ferro negro com um falcoeiro e recrutas depois que o senhor mandou abater os corvos que avisavam ataque. O bando é pequeno e trata as aves como vigias. Querem um céu que ainda possa gritar perigo.
 **memberHistory 1 › detail:** Talia soltou os corvos do viveiro da fortaleza, porque sem eles a aldeia abaixo não teria aviso da próxima marcha.
 **memberHistory 2 › detail:** Zara enfrentou o besteiro da muralha que atirava nas aves, já que deixar o besteiro vivo calaria o aviso para sempre.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":420,"id":"cr-421","code":"TR-421","name":"Frota do Corvo #421","origin":"Original","captain":"Renzo Dant.","sea":"West Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"E","power":19,"members":4,"bounty":47500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 19 (E).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -506,7 +506,7 @@
 
 ## TR-433 — Veleiros Rubros #433
 `capitão: Zara Tali. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: D · poder: 31 · membros: 4 · recompensa: 77500000 · coleção: LIVING_CREWS_600`
-**História:** Zara Tali deixou uma mesa de investigadores com um tintureiro e dois copistas depois que um inocente foi marcado de vermelho na porta. O bando é pequeno e raspa marca antes de rasgar processo. Querem o nome limpo antes que o porto esqueça o rosto.
+**História:** Zara Tali deixou uma mesa de investigadores com um tintureiro e copistas depois que um inocente foi marcado de vermelho na porta. O bando é pequeno e raspa marca antes de rasgar processo. Querem o nome limpo antes que o porto esqueça o rosto.
 **memberHistory 1 › detail:** Talia guardou lascas da tinta da porta, porque a cor batia com um lote vendido só ao escritório do acusador.
 **memberHistory 2 › detail:** Vespera levou as lascas e o recibo da tinta ao juiz, já que sem essa prova a marca continuaria valendo como culpa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":432,"id":"cr-433","code":"TR-433","name":"Veleiros Rubros #433","origin":"Original","captain":"Zara Tali.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"D","power":31,"members":4,"bounty":77500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 31 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -520,7 +520,7 @@
 
 ## TR-445 — Selo de Ferro #445
 `capitão: Yuri Haru. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: C · poder: 43 · membros: 4 · recompensa: 107500000 · coleção: LIVING_CREWS_600`
-**História:** Yuri Haru deixou uma mesa de investigadores com um ferreiro e dois copistas depois que o laudo de um naufrágio foi trocado por ferro bom. O bando é pequeno e segue o metal até o estaleiro. Querem o laudo verdadeiro antes que outro casco parta no temporal.
+**História:** Yuri Haru deixou uma mesa de investigadores com um ferreiro e copistas depois que o laudo de um naufrágio foi trocado por ferro bom. O bando é pequeno e segue o metal até o estaleiro. Querem o laudo verdadeiro antes que outro casco parta no temporal.
 **memberHistory 1 › detail:** Talia recolheu rebites partidos do casco naufragado, porque o ferro ruim ainda estava preso na madeira.
 **memberHistory 2 › detail:** Renzo achou o lote gêmeo no depósito do estaleiro, já que o mesmo ferro tinha sido vendido como se fosse de primeira.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":444,"id":"cr-445","code":"TR-445","name":"Selo de Ferro #445","origin":"Original","captain":"Yuri Haru.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"C","power":43,"members":4,"bounty":107500000,"clock":0,"maxClock":5,"status":"Ativa no West Blue · Poder 43 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -632,7 +632,7 @@
 
 ## TR-541 — Frota de Ferro #541
 `capitão: Renzo Dant. · mar: West Blue · cultura: Corsários (One Piece) · tier: B · poder: 55 · membros: 4 · recompensa: 137500000 · coleção: LIVING_CREWS_600`
-**História:** Renzo Dant juntou rebitadores depois que o estaleiro passou a usar ferro de segunda e pintar por cima. O bando é pequeno e raspa a tinta antes de aceitar casco. Querem um rebite que aguente o primeiro temporal, não só a vistoria.
+**História:** Renzo Dant juntou rebitadores depois que o estaleiro passou a usar ferro ruim e pintar por cima. O bando é pequeno e raspa a tinta antes de aceitar casco. Querem um rebite que aguente o primeiro temporal, não só a vistoria.
 **memberHistory 1 › detail:** Talia raspou a pintura de um casco novo e mostrou o ferro furado, porque a vistoria tinha passado só o olho na tinta.
 **memberHistory 2 › detail:** Zara levou a chapa furada ao juiz do cais, já que sem essa prova o estaleiro continuaria a pintar ferrugem.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":540,"id":"cr-541","code":"TR-541","name":"Frota de Ferro #541","origin":"Original","captain":"Renzo Dant.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"B","power":55,"members":4,"bounty":137500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 55 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
@@ -676,7 +676,7 @@
 `capitão: Vespera Hect. · mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: B · poder: 49 · membros: 4 · recompensa: 122500000 · coleção: LIVING_CREWS_600`
 **História:** Vespera Hect desertou da patrulha com um grupo de caçadores depois que o capitão mandou queimar a mata para expulsar presa. O bando é pequeno e caça sem fogo. Querem a mata de pé, porque cinza não alimenta aldeia.
 **memberHistory 1 › detail:** Talia apagou o rastilho antes que a mata pegasse, porque o fogo já lambia a cerca da aldeia.
-**memberHistory 2 › detail:** Yuri enfrentou o capitão da patrulha no aceiro, já que ele já tinha a tocha na mão para a segunda tentativa.
+**memberHistory 2 › detail:** Yuri enfrentou o capitão da patrulha no aceiro, já que ele já tinha a tocha na mão para tentar de novo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":576,"id":"cr-577","code":"TR-577","name":"Corsários Rubros #577","origin":"Original","captain":"Vespera Hect.","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"B","power":49,"members":4,"bounty":122500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 49 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-583 — Veleiros da Maré #583
