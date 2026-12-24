@@ -305,8 +305,8 @@
 ## NB-036 — Refúgio do Crepúsculo Solitário
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** Sem Marinha no refúgio, o crepúsculo entrega o cais a quem tiver mais gente armada naquela hora.
-**Economia:** Guardam grão em tulha de pedra, filtram água de degelo e vendem saco a navio que ainda confia no lugar.
-**Conflito atual:** Um desertor do clã pediu asilo no armazém de grão, e os bandos do cais querem vendê-lo a quem pagar mais.
+**Economia:** A vila mística guarda cereal em tulha úmida, coa água de degelo e troca saco fechado por corda e notícia.
+**Conflito atual:** Um fugitivo do clã se escondeu entre os sacos de cereal, e os bandos do cais já discutem o preço da entrega.
 **História:** O refúgio fica numa enseada onde o sol some cedo atrás do penhasco e a névoa toma o lugar da luz. A vila aguentou cercos trocando informação e farinha. O clã se esconde nas casas altas, e o forasteiro é medido antes de pisar em terra.
 **Boato:** No crepúsculo, uma sombra sem dono atravessa o cais e deixa cheiro de pergaminho queimado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":735,"id":736,"code":"NB-036","name":"Refúgio do Crepúsculo Solitário","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -429,208 +429,208 @@
 
 ## NB-051 — Enseada da Calmaria Serena
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Enseada da Calmaria Serena (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Enseada da Calmaria Serena (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Economia:** Na enseada serena secam posta de peixe, raspam sal de poça rasa e trançam cabo para quem ainda enfrenta o norte.
+**Conflito atual:** Caçadores independentes cercaram um barco de carga parado na calmaria, e o dojô recusa abrir o cemitério para esconderijo.
+**História:** A enseada é um espelho de água quieta onde a vela cai e o remo vira lei. Pescadores a tomaram para recusar taxa de corsário, e o dojô de lâmina chegou depois para guardar os afogados. O silêncio do lugar deixa ouvir o sino do mosteiro até o alto-mar.
+**Boato:** Na calmaria mais longa, um reflexo de monge aparece na água sem ninguém na margem, e some quando alguém reza alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":750,"id":751,"code":"NB-051","name":"Enseada da Calmaria Serena","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Capitão do dojô","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-052 — Cabo das Sombras Velho
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo das Sombras Velho (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo das Sombras Velho (North Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Caçadores e contrabandistas racham o cabo, e o conselho só assina o que já foi decidido na sombra.
+**Conflito atual:** As sombras do cabo esconderam um carregamento de rum, e os dois bandos já sacaram ferro para acertar a conta.
+**História:** O cabo é velho e escuro, com pedra gasta pelo vento e cais curto demais para navio grande. A vila aguentou cercos vendendo informação e barril, nunca bandeira. Quem chega ao cabo some na sombra e reaparece com outro nome no cais seguinte.
+**Boato:** Dizem que a sombra do cabo, ao meio-dia, aponta para uma gruta onde ninguém entra sem deixar uma moeda na boca da pedra.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":751,"id":752,"code":"NB-052","name":"Cabo das Sombras Velho","sea":"North Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-053 — Recife do Vento Sombrio
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Recife do Vento Sombrio (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Recife do Vento Sombrio (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Conflito atual:** O vento sombrio derrubou o mastro de um mercante no recife, e os corsários brigam pelo direito de saquear o que a maré ainda não levou.
+**História:** O recife é uma lâmina de pedra onde o vento não para e a água ferve em volta das pontas. O porto velho foi engolido, e a gente subiu para o alto, levando taverna e dívida. Quem aporta ouve dado rolando antes de ouvir o próprio nome.
+**Boato:** Quando o vento some de súbito no recife, os velhos dizem que um navio invisível passou e deixou cheiro de vela molhada.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":752,"id":753,"code":"NB-053","name":"Recife do Vento Sombrio","sea":"North Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-054 — Ilha do Tubarão Branca
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Ilha do Tubarão Branca (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Ilha do Tubarão Branca (North Blue): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** O conselho mercante da ilha cobra taxa de vela e deixa o dojô cuidar só do cemitério, desde que pague o aluguel da praia.
+**Economia:** Passam óleo em lona branca, costuram vela de reserva e fervem alcatrão para casco mordido pelo gelo.
+**Conflito atual:** O conselho vendeu o direito de enterrar na praia a um mercador, e o dojô fechou o portão até o contrato ser rasgado.
+**História:** A ilha é clara de areia e escura de fama, com o tubarão rondando a água rasa e o dojô no alto. O pacto antigo ainda cala o nome de quem ateou fogo nas docas, e quem fala demais perde o direito de enterrar. O cheiro de alcatrão mistura-se ao de incenso do funeral.
+**Boato:** Um tubarão de dorso branco aparece quando alguém quebra o pacto de silêncio, e os pescadores recolhem a rede na hora.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":753,"id":754,"code":"NB-054","name":"Ilha do Tubarão Branca","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-055 — Atol do Fogo Morto Negro
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Atol do Fogo Morto Negro (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Atol do Fogo Morto Negro (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Autoridade:** O bando do atol fecha a barra a pirata estranho e trata pedido de água como provocação.
+**Conflito atual:** O fogo morto do atol voltou a soltar fumaça, e a guarda culpa qualquer vela estranha, fechando o porto até achar o culpado.
+**História:** O atol é um anel negro de pedra queimada, com água rasa e cais de tábua amarrada em estaca. Serviu de abrigo a feridos numa temporada de temporal, e depois o bando hostil tomou o lugar. O cheiro de cinza fria não sai das cabanas.
+**Boato:** Dizem que a cinza do atol, jogada na água, desenha o rumo de quem vai trair o bando na próxima maré.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":754,"id":755,"code":"NB-055","name":"Atol do Fogo Morto Negro","sea":"North Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-056 — Baía das Almas Perdida
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
-**História:** Baía das Almas Perdida (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Baía das Almas Perdida (North Blue): Um cerco antigo que ninguém lembra por que começou.
+**Autoridade:** Caçadores e contrabandistas disputam a baía, e o senhor de ferro só aparece quando o soldo atrasa.
+**Conflito atual:** A muralha da baía amanheceu com um buraco novo, e as companhias mercenárias se acusam de ter vendido a pedra ao inimigo.
+**História:** A baía é funda e quieta, com o casco-mestre do estaleiro velho ainda preso na lama. Cresceu em volta desse navio morto, e a tropa ficou para guardar o que restou. Mercenários rezam pouco e cobram muito.
+**Boato:** Nas noites sem lua, luzes de alma correm sobre a água da baía e param sobre o casco-mestre, como se esperassem embarque.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":755,"id":756,"code":"NB-056","name":"Baía das Almas Perdida","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-057 — Pontal das Estrelas Selvagem
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Pontal das Estrelas Selvagem (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Pontal das Estrelas Selvagem (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Autoridade:** A base da Marinha patrulha o pontal e revista cesto de erva como se fosse pólvora.
+**Economia:** Colhem erva nas fendas do pontal, secam chá amargo e fecham conserva para viagem longa no frio.
+**Conflito atual:** A patrulha confiscou o chá da vila alegando que a erva esconde pó de fuga, e os monges do dojô ameaçam parar os enterros dos soldados.
+**História:** O pontal avança no mar sob um céu que parece mais baixo, com estrelas demais e pouco abrigo. A briga antiga das casas de comércio ainda divide o pontal, e a Marinha fincou a bandeira bem no meio dessa rachadura. O dojô fica no alto, ao lado das cruzes dos afogados.
+**Boato:** Quando as estrelas somem de vez sobre o pontal, os pescadores dizem que um morto vai pedir nome no cemitério da praia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":756,"id":757,"code":"NB-057","name":"Pontal das Estrelas Selvagem","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-058 — Farol da Maré Bravo
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
-**Conflito atual:** Um desertor com segredos do clã está solto no mar.
-**História:** Farol da Maré Bravo (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Farol da Maré Bravo (North Blue): Um desertor com segredos do clã está solto no mar.
+**Autoridade:** O conselho mercante manda no farol de dia, e o clã da névoa manda de noite, cada um cobrando o seu silêncio.
+**Economia:** O clã troca pergaminho por óleo de farol, estrela de arremesso por corda e escolta curta por silêncio pago.
+**Conflito atual:** Um desertor do clã foi visto no alto do farol, e os anciãos apagaram a luz enquanto os mercadores exigem o porto aberto.
+**História:** O farol senta numa ponta brava onde a maré bate sem trégua e a névoa esconde o clã. A rota antiga de comércio passou por aqui até ser riscada dos mapas. O forasteiro sente olho nas costas desde a primeira tábua do cais.
+**Boato:** Dizem que o farol da maré só ilumina o rosto de quem ainda deve uma dívida ao clã.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":757,"id":758,"code":"NB-058","name":"Farol da Maré Bravo","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-059 — Rocha do Segredo Esquecida
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Rocha do Segredo Esquecida (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Rocha do Segredo Esquecida (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Economia:** Na rocha esquecida vendem pergaminho lacrado, lâmina de arremesso e escolta até a boca do canal.
+**Conflito atual:** Um mapa selado sumiu do arquivo do clã, e os anciãos trancaram a rocha até alguém devolver o papel.
+**História:** A rocha é um bloco isolado onde o segredo vale mais que o peixe e a névoa nunca sobe de todo. Pescadores a ocuparam para recusar taxa de corsário, e o clã chegou depois para guardar o arquivo. Quem chega de fora é medido antes de pisar em terra.
+**Boato:** Há quem diga que a rocha tem uma fenda que devolve, em eco, o nome verdadeiro de quem mente no cais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":758,"id":759,"code":"NB-059","name":"Rocha do Segredo Esquecida","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Conselho de anciões do clã","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-060 — Vila do Salitre Mística
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Um desertor com segredos do clã está solto no mar.
-**História:** Vila do Salitre Mística (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Vila do Salitre Mística (North Blue): Um desertor com segredos do clã está solto no mar.
+**Autoridade:** Caçadores e contrabandistas racham a vila, e o clã só intervém quando o selo é ameaçado.
+**Economia:** Guardam grão em tulha de pedra, filtram água de degelo e vendem saco a navio que ainda confia no lugar.
+**Conflito atual:** Um desertor do clã pediu asilo no armazém de grão, e os bandos do cais querem vendê-lo a quem pagar mais.
+**História:** A vila vive numa enseada de salitre onde a névoa tem gosto de mistério e o forasteiro é seguido desde o cais. A gente aguentou cercos trocando informação e farinha. Casas baixas, selos nas portas e cheiro de maresia misturado a tinta.
+**Boato:** O salitre das paredes às vezes desenha um selo que ninguém riscou, e some quando o desertor muda de esconderijo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":759,"id":760,"code":"NB-060","name":"Vila do Salitre Mística","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-061 — Forte da Cascata Antigo
 `mar: North Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: nen · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Guildas de Caçadores (Hunter x Hunter): guilda de caçadores
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Forte da Cascata Antigo (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Forte da Cascata Antigo (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Autoridade:** A guilda de caçadores manda no forte, com o mural de recompensas no pátio e a arena logo atrás da cascata.
+**Economia:** O forte vive de leilão de presa, taxa de recompensa e venda de mapa de rota para quem paga em silêncio.
+**Conflito atual:** Um lote de cartazes premiados sumiu do mural da cascata, e cada caçador acusa o vizinho de ter vendido o nome certo.
+**História:** O forte ocupa um degrau de pedra atrás de uma cascata antiga, com o pátio sempre úmido de maresia. O porto velho foi engolido, e a guilda subiu para a pedra, levando leilão e arena. O barulho da água cobre conversa baixa e também briga.
+**Boato:** Atrás da cascata haveria um nicho seco onde alguém deixou um cartaz premiado com o rosto raspado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":760,"id":761,"code":"NB-061","name":"Forte da Cascata Antigo","sea":"North Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-062 — Santuário das Gaivotas Silencioso
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Santuário das Gaivotas Silencioso (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Santuário das Gaivotas Silencioso (North Blue): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** O conselho mercante do santuário cobra pedágio de quem quer rezar ou comprar lâmina.
+**Conflito atual:** As gaivotas passaram a pousar só nas cruzes novas, e o dojô fechou o cemitério até descobrir quem anda mexendo nas covas.
+**História:** O santuário é quieto demais, com gaivotas no telhado e o dojô de lâmina ao lado dos túmulos de afogados. O silêncio depois do incêndio das docas ainda pesa no pátio, e ninguém nomeia o culpado em voz alta. O vento corta o pátio e faz as lanternas de papel tremerem.
+**Boato:** Uma gaivota muda pousa no ombro de quem vai morrer afogado naquela semana, e os monges já aprenderam a não espantá-la.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":761,"id":762,"code":"NB-062","name":"Santuário das Gaivotas Silencioso","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-063 — Ilhote do Penedo Vibrante
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Ilhote do Penedo Vibrante (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Ilhote do Penedo Vibrante (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Economia:** Tiram minério do penedo, batem lâmina comum e alugam forja pesada a quem paga adiantado.
+**Conflito atual:** O penedo começou a vibrar de madrugada e rachou o cadinho da forja, e os ferreiros do clã acusam um comprador de ter mexido no veio.
+**História:** O ilhote é uma pedra que treme de leve quando o mar bate, com fumaça de forja subindo mesmo na neblina. Feridos de um temporal longo deixaram cruzes na pedra, e o clã ficou para vigiar o veio. Quem chega de fora sente o olhar do clã antes de amarrar o cabo.
+**Boato:** Dizem que a vibração do penedo aumenta quando alguém enterra mentira junto com minério.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":762,"id":763,"code":"NB-063","name":"Ilhote do Penedo Vibrante","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Conselho de anciões do clã","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-064 — Península dos Naufragados Fértil
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Península dos Naufragados Fértil (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Península dos Naufragados Fértil (North Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** A liderança da península abre abrigo a quem chega ferido e fecha a cara a quem chega cobrando imposto.
+**Conflito atual:** Um cobrador da Marinha apareceu com escolta curta e um bando miúdo passou a pedir moeda na trilha dos naufragados.
+**História:** A península é fértil atrás da duna e traiçoeira na ponta, onde muito casco já abriu o fundo. Cresceu em volta de um estaleiro morto cujo navio principal nunca deixou a água. A vila aprendeu a negociar abrigo em troca de silêncio.
+**Boato:** Dizem que os naufragados da ponta ainda deixam bota molhada na areia quando um navio amigo se aproxima.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":763,"id":764,"code":"NB-064","name":"Península dos Naufragados Fértil","sea":"North Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-065 — Angra dos Golfinhos Ardente
 `mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Angra dos Golfinhos Ardente (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Angra dos Golfinhos Ardente (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Autoridade:** A base da Marinha vigia a angra e trata feiticeiro de folga como suspeito até prova em contrário.
+**Conflito atual:** A patrulha rasgou as barreiras de papel dos becos alegando risco à ordem, e o convento ameaça parar de selar o porto.
+**História:** A angra é quente de vapor e fria de olhar, com golfinhos na boca da baía e o convento no alto. As casas de comércio brigaram pelo pedágio da angra até a Marinha fincar a guarita no meio do cais. Os papéis de selo nos becos tremem quando a água da baía fica pesada demais.
+**Boato:** Os golfinhos da angra saltam em círculo quando uma maldição nova pisa na areia, e os monges já leem isso como aviso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":764,"id":765,"code":"NB-065","name":"Angra dos Golfinhos Ardente","sea":"North Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-066 — Refúgio de Ferro Escarpado
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Refúgio de Ferro Escarpado (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Refúgio de Ferro Escarpado (North Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** O conselho mercante do refúgio cobra taxa de ferro e finge não ver o contrabando que paga bem.
+**Economia:** Cortam madeira de lei na encosta escarpada, forjam prego e remendam casco para quem paga adiantado.
+**Conflito atual:** A névoa escondeu um carregamento de prego e o conselho acusou os carpinteiros de terem vendido estoque a um bando rival.
+**História:** O refúgio é uma parede de pedra com casas grudadas no degrau e o porto lá embaixo. A rota antiga de comércio passou por aqui até a Marinha riscar o canal. Quem sobe a trilha ainda encontra corsário de folga, e o respeito se ganha com bolsa cheia ou com murro limpo.
+**Boato:** Dizem que o ferro da encosta canta quando um navio com casco rachado se aproxima, e os carpinteiros já saem com a ferramenta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":765,"id":766,"code":"NB-066","name":"Refúgio de Ferro Escarpado","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-067 — Fondeadouro da Alvorada Distante
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Fondeadouro da Alvorada Distante (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Fondeadouro da Alvorada Distante (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Autoridade:** A tropa da alvorada tranca a barra a vela estranha e só libera quem já pagou sangue ou dívida antiga.
+**Conflito atual:** A alvorada revelou um navio encalhado na barra, e a guarda recusa ajuda de qualquer vela estranha para o salvamento.
+**História:** O fundeadouro é uma baía onde a primeira luz pinta o ferro de vermelho e o vento não deixa bandeira quieta. Pescadores o tomaram para recusar taxa de corsário, e depois a tropa hostil ficou. Mercenários enchem a taverna até tarde.
+**Boato:** Na alvorada, a sombra da muralha desenha um estandarte que ninguém hasteou, e some quando o sol sobe de vez.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":766,"id":767,"code":"NB-067","name":"Fondeadouro da Alvorada Distante","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-068 — Abrigo do Dragão Nebuloso
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
-**História:** Abrigo do Dragão Nebuloso (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Abrigo do Dragão Nebuloso (North Blue): Um cerco antigo que ninguém lembra por que começou.
+**Autoridade:** Caçadores e contrabandistas disputam o abrigo, e o senhor de ferro só aparece quando o soldo atrasa.
+**Conflito atual:** A névoa do dragão escondeu o paiol, e as companhias mercenárias se acusam de ter vendido a pólvora ao inimigo.
+**História:** O abrigo é uma enseada nebulosa com uma pedra em forma de dragão na ponta e muralha de ferro atrás. O povo segurou o abrigo em cercos longos trocando rota e saco de farinha, nunca lealdade. Mercenários rezam pouco e cobram muito, e o vento traz cheiro de ferrugem.
+**Boato:** Dizem que a pedra do dragão esquenta quando alguém jura falso diante da muralha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":767,"id":768,"code":"NB-068","name":"Abrigo do Dragão Nebuloso","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-069 — Costa das Conchas Misteriosa
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Costa das Conchas Misteriosa (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Costa das Conchas Misteriosa (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Economia:** Moem tempero das conchas, enchem lanterna de óleo e sopram vidro fino para quem ainda navega no escuro.
+**Conflito atual:** O óleo das lanternas da costa foi adulterado e o cais ficou no breu, com medo do que anda na areia.
+**História:** A costa é um colar de conchas onde o porto velho foi engolido e as oficinas subiram para a pedra. O lugar guarda mistério de maré e cheiro de tempero quente. Corsários tratam o cais como casa: cheio, caro e sem perdão fácil.
+**Boato:** Uma concha grande da costa canta quando alguém esconde tempero roubado, e os velhos já aprenderam a ouvir.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":768,"id":769,"code":"NB-069","name":"Costa das Conchas Misteriosa","sea":"North Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-070 — Estreito do Horizonte Soberano
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Estreito do Horizonte Soberano (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Estreito do Horizonte Soberano (North Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** O conselho mercante do estreito finge mandar, mas cobra taxa por baixo da mesa e deixa a briga para os corsários.
+**Conflito atual:** Um cobrador da Marinha tentou taxar o estreito e um bando miúdo aproveitou para pedir proteção a quem já pagava o outro.
+**História:** O estreito é um corte soberano na pedra, com o horizonte aberto e o vento empurrando o casco contra a parede. O silêncio depois do fogo nas docas ainda vale, e quem nomeia o culpado perde o direito de atracar. No cais, o dado e o murro ainda decidem quem senta primeiro.
+**Boato:** Dizem que no horizonte do estreito aparece um navio de vela dourada que nunca chega ao cais.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":769,"id":770,"code":"NB-070","name":"Estreito do Horizonte Soberano","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-071 — Canal da Calmaria Pacífico
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Canal da Calmaria Pacífico (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Canal da Calmaria Pacífico (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Autoridade:** Sem Marinha no canal, a calmaria entrega o cais a quem tiver mais gente armada naquela hora.
+**Conflito atual:** A calmaria longa prendeu os barcos da tropa no canal, e um bando passou a cobrar água doce de quem já não pode zarpar.
+**História:** O canal é quieto demais para o nome que carrega, com muralha de ferro nas margens e água parada. Serviu de abrigo a feridos numa temporada de temporal, e depois a tropa ficou sem lei clara. O cheiro de ferrugem e de caldo ralo marca o lugar.
+**Boato:** Na calmaria do canal, um reflexo de muralha aparece na água sem muralha em cima, e os velhos dizem que é aviso de cerco.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":770,"id":771,"code":"NB-071","name":"Canal da Calmaria Pacífico","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-072 — Planalto das Sombras Feroz
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Almas de afogados que não descansam rondam a praia.
-**História:** Planalto das Sombras Feroz (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Planalto das Sombras Feroz (North Blue): Almas de afogados que não descansam rondam a praia.
+**Autoridade:** Caçadores e contrabandistas disputam o planalto, e o dojô só consegue guardar o cemitério com aço.
+**Economia:** Moem tinta de sombra, selam papel e desenham carta simples para quem ainda confia em costa e estrela.
+**Conflito atual:** Ladrões levaram o papel selado dos funerais do planalto, e as famílias recusam enterrar enquanto o dojô não recuperar o estoque.
+**História:** O planalto é feroz de vento e escuro de fama, com o dojô no alto e o cemitério de afogados na encosta. O casco-mestre do estaleiro velho ainda apodrece na água rasa, e ninguém conseguiu desencalhá-lo. O povo trata a sombra longa do lugar como bênção e como aviso.
+**Boato:** Dizem que a sombra mais longa do planalto aponta, ao entardecer, para uma laje oca onde alguém escondeu um sino de funeral.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":771,"id":772,"code":"NB-072","name":"Planalto das Sombras Feroz","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-073 — Monte do Vento Cinzento
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Monte do Vento Cinzento (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Monte do Vento Cinzento (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Autoridade:** A base da Marinha patrulha o monte e trata corsário de passagem como suspeito até prova em contrário.
+**Conflito atual:** O vento cinzento derrubou o mastro da patrulha, e os soldados prenderam os carpinteiros da vila por sabotagem.
+**História:** O monte é uma corcova cinza onde o vento não para e a Marinha plantou a bandeira depois da briga das famílias mercantes. O cais é curto, e o respeito ainda se compra com moeda ou com vitória. O cheiro de maresia gruda na farda.
+**Boato:** Quando o vento cinzento some de súbito, os pescadores dizem que um navio sem bandeira vai pedir abrigo e trazer dívida.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":772,"id":773,"code":"NB-073","name":"Monte do Vento Cinzento","sea":"North Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-074 — Pico do Tubarão Luminoso
 `mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Conselho mercante local (corrupção moderada)
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Pico do Tubarão Luminoso (North Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Pico do Tubarão Luminoso (North Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** O conselho mercante do pico cobra taxa de torneio e deixa o templo cuidar só do alto, desde que pague o aluguel da arena.
+**Conflito atual:** O torneio do porto foi vendido a um nobre de passagem, e os discípulos do templo fecharam a escada até o combate voltar a ser limpo.
+**História:** O pico sobe sobre um mar onde o tubarão ronda a água rasa e o templo fica no alto, longe do cais. O comércio antigo encheu o pico de moeda até a Marinha riscar o canal das cartas oficiais. Peregrinos sobem a trilha, e a arena do porto ainda decide fama.
+**Boato:** Dizem que o tubarão luminoso da costa só aparece na véspera do torneio, e some se o combate for comprado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":773,"id":774,"code":"NB-074","name":"Pico do Tubarão Luminoso","sea":"North Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-075 — Porto do Fogo Morto Sereno
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
-**História:** Porto do Fogo Morto Sereno (North Blue) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Porto do Fogo Morto Sereno (North Blue): Rumor de carga valiosa desviada atrai olhos de caçadores independentes.
+**Economia:** No porto sereno secam peixe em varal, raspam sal da pedra e trançam cabo grosso para navio que ainda enfrenta o norte.
+**Conflito atual:** Caçadores independentes cercaram um barco de carga no porto, e o dojô recusa abrir o cemitério para esconderijo.
+**História:** O porto fica numa enseada onde o fogo morto da ponta ainda solta cinza fria e o dojô guarda os afogados. Pescadores o tomaram para recusar taxa de corsário, e o mosteiro chegou depois. O silêncio do lugar deixa ouvir o sino até o alto-mar.
+**Boato:** Dizem que a cinza do fogo morto, jogada na água, desenha o nome de quem vai pedir funeral naquela semana.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":774,"id":775,"code":"NB-075","name":"Porto do Fogo Morto Sereno","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Capitão do dojô","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-076 — Passagem das Almas Alta
