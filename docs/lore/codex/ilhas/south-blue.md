@@ -832,205 +832,205 @@
 
 ## SB-101 — Forte da Baleia Alto
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Forte da Baleia Alto (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Forte da Baleia Alto (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Conflito atual:** Um estivador sumiu entre o turno da tarde e o da noite, e agora o forte fecha o portão do cais antes de o sol baixar.
+**História:** O forte foi levantado no alto de um rochedo em forma de dorso de baleia, e as muralhas acompanham a curva da pedra até o mar. Corsários aposentados ocuparam as casamatas vazias e transformaram os canhões em balcões de taverna. Ali se mede o forasteiro pelo olhar, e quem baixa a vista na porta não bebe na mesa de dentro.
+**Boato:** Os velhos do forte juram que, nas noites de lua cheia, o rochedo inteiro solta um esguicho de água pelo alto, como baleia viva.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1150,"id":1151,"code":"SB-101","name":"Forte da Baleia Alto","sea":"South Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-102 — Santuário de Prata Sombrio
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
-**História:** Santuário de Prata Sombrio (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Santuário de Prata Sombrio (South Blue): Um demônio ataca à noite e ninguém o acha de dia.
+**Autoridade:** Uma ordem de espadachins de respiração guarda o santuário e só libera o porto a quem se curva no portão de glicínias.
+**Economia:** Aço de serra para lâminas, carvão de forja e madeira para reparo de casco.
+**Conflito atual:** Algo caça pescadores depois do anoitecer e some antes da alvorada, deixando pegadas que terminam na beira dos cânions.
+**História:** O santuário fica no fundo de cânions estreitos onde o vento assobia como o fôlego de gente cansada. Os monges forjam espadas com o minério prateado da serra e ensinam os jovens a respirar no compasso das rajadas. A sombra dos paredões faz a noite chegar cedo, e por isso as glicínias florescem em todas as soleiras.
+**Boato:** Um ferreiro do santuário diz ter forjado uma lâmina que escurece na mão de quem já matou um demônio, e procura alguém disposto a testá-la.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1151,"id":1152,"code":"SB-102","name":"Santuário de Prata Sombrio","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-103 — Ilhote do Crepúsculo Negro
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Ilhote do Crepúsculo Negro (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Ilhote do Crepúsculo Negro (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Autoridade:** Um caçador de demônios renegado manda no ilhote e expulsa qualquer barco que atraque depois do pôr do sol.
+**Conflito atual:** O renegado acusa os forasteiros de trazer demônios escondidos na carga e já queimou um bote mercante inteiro no cais.
+**História:** O ilhote é uma pedra escura onde o crepúsculo parece durar mais que em qualquer outro canto do sul. Uma casa de caçadores se fechou ali depois de perder metade dos seus numa só noite, e nunca mais abriu o portão a estranhos. Lanternas de óleo ardem nas pedras do contorno, porque o povo acredita que o escuro é a porta por onde o mal entra.
+**Boato:** Pescadores contam que, do mar, dá para ver uma figura de espada correndo sobre as rochas do ilhote no instante exato em que o sol some.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1152,"id":1153,"code":"SB-103","name":"Ilhote do Crepúsculo Negro","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-104 — Península do Marinheiro Dourada
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
-**História:** Península do Marinheiro Dourada (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Península do Marinheiro Dourada (South Blue): Um demônio ataca à noite e ninguém o acha de dia.
+**Autoridade:** Um conselho portuário rachado entre a lei e os acordos de bastidor, onde cada assinatura tem preço escondido.
+**Conflito atual:** Marinheiros aparecem secos e pálidos nas trilhas da encosta, e o conselho proíbe que se fale disso em voz alta.
+**História:** A península é uma língua de areia dourada presa ao continente por uma garganta de pedra que só se cruza na maré baixa. Mestres de respiração treinavam ali os guardas das rotas de ouro, até o conselho trocá-los por mercenários mais baratos. Os moradores ainda acordam cedo para correr na areia em silêncio, por um costume que ninguém tem coragem de largar.
+**Boato:** Uma velha mestra de respiração mora numa cabana no fim da península e, dizem, só aceita como aluno quem chega até ela a nado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1153,"id":1154,"code":"SB-104","name":"Península do Marinheiro Dourada","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-105 — Angra dos Corvos Selvagem
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Angra dos Corvos Selvagem (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Angra dos Corvos Selvagem (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Autoridade:** Um posto da Marinha com patrulha a cada maré e um comandante que lê o forasteiro pela postura.
+**Economia:** Especiarias colhidas no mato, óleo para lanterna e vidro soprado nas oficinas da praia.
+**Conflito atual:** Uma sentinela sumiu da torre de vigia, e o comandante passou a revistar todo barco que entra na angra.
+**História:** A angra é cercada de mata fechada onde bandos de corvos gritam do amanhecer ao fim da tarde. A Marinha ergueu o posto para vigiar contrabandistas, mas os soldados aprenderam com os corsários locais a sentir a intenção antes do golpe. Ninguém ali atira em corvo, porque se diz que eles avisam quando um navio inimigo dobra o cabo.
+**Boato:** Um corvo branco pousa às vezes no mastro de quem vai morrer no mar, e o povo da angra já sabe reconhecer o barco marcado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1154,"id":1155,"code":"SB-105","name":"Angra dos Corvos Selvagem","sea":"South Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-106 — Refúgio dos Pescadores Profundo
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Refúgio dos Pescadores Profundo (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Refúgio dos Pescadores Profundo (South Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Sem Marinha à vista, quem tem mais faca no cais decide o preço do atracadouro.
+**Conflito atual:** Um coletor da Marinha apareceu cobrando taxa nova, e no mesmo dia um bando pequeno passou a vender proteção contra ele.
+**História:** O refúgio é uma vila de pescadores no fundo de uma baía tão funda que a água fica preta a poucos passos da praia. Gente fugida de dívida e de forca foi chegando aos poucos e trocou a rede pela faca quando o peixe rareou. A vontade de cada um é medida nas brigas de cais, e quem cai sem levantar perde o barco.
+**Boato:** No fundo escuro da baía estaria o cofre do fundador do refúgio, e quem desce até ele volta sem fôlego e sem lembrança do caminho.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1155,"id":1156,"code":"SB-106","name":"Refúgio dos Pescadores Profundo","sea":"South Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-107 — Fondeadouro do Temporal Esquecido
 `mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Fondeadouro do Temporal Esquecido (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Fondeadouro do Temporal Esquecido (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Conflito atual:** Um lutador do templo sumiu durante o treino na arrebentação, e os mestres desconfiam de um barco que fundeou à noite e partiu antes do sol.
+**História:** O fondeadouro é uma bacia de águas calmas rodeada de rochedos que seguram as tempestades do lado de fora. Um templo de artes marciais foi erguido ali por mestres que treinavam socando ondas durante os temporais. Os navegantes esqueceram o lugar nas cartas, e os monges preferem assim.
+**Boato:** Na estação das tempestades, um velho de barba branca medita em pé sobre a maior onda da barra e sai dela sem se molhar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1156,"id":1157,"code":"SB-107","name":"Fondeadouro do Temporal Esquecido","sea":"South Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Mestre do templo","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-108 — Abrigo do Vulcão Solitário
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** O governo está recrutando alquimistas à força.
-**História:** Abrigo do Vulcão Solitário (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Abrigo do Vulcão Solitário (South Blue): O governo está recrutando alquimistas à força.
+**Autoridade:** Um intendente que assina a lei de dia e os contratos de contrabando à noite.
+**Economia:** Tinta de cinza vulcânica, papel selado com enxofre e mapas da costa.
+**Conflito atual:** Soldados do governo chegaram com listas de nomes e levam à força quem sabe traçar um círculo de transmutação.
+**História:** O abrigo se esconde numa enseada ao pé de um vulcão adormecido, onde as rochas ainda soltam vapor nas manhãs frias. Alquimistas fugidos encontraram ali enxofre, sal e calor de sobra para trabalhar sem ser vistos. A regra da troca vale até no mercado, e quem leva algo da forja deixa coisa de igual valor no lugar.
+**Boato:** Há quem diga que o vulcão só dorme porque um alquimista selou a cratera com um círculo enorme, e que o selo começou a rachar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1157,"id":1158,"code":"SB-108","name":"Abrigo do Vulcão Solitário","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-109 — Costa da Névoa Antiga
 `mar: South Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: nen · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Costa da Névoa Antiga (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Costa da Névoa Antiga (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Autoridade:** Uma guilda de caçadores fechada, que trata pirata forasteiro como presa com cartaz.
+**Economia:** Recompensas por cabeça, leilão de troféus e venda de pistas.
+**Conflito atual:** Um caçador novato sumiu na névoa da costa, e a guilda culpa os piratas que ancoraram na mesma noite.
+**História:** A costa vive coberta por uma névoa espessa que nunca se levanta antes do meio-dia. A guilda nasceu ali para caçar as feras escondidas nesse branco, e com o tempo passou a caçar gente também. Os caçadores treinam a aura de olhos vendados, porque na névoa enxergar não adianta.
+**Boato:** Dentro da névoa haveria uma torre de pedra onde a guilda guarda as licenças dos caçadores mortos, e nenhuma porta dela tem tranca.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1158,"id":1159,"code":"SB-109","name":"Costa da Névoa Antiga","sea":"South Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-110 — Estreito do Falcão Oculto
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
-**História:** Estreito do Falcão Oculto (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Estreito do Falcão Oculto (South Blue): Um demônio ataca à noite e ninguém o acha de dia.
+**Autoridade:** Um clã de espadachins que pede reverência no ancoradouro antes de deixar a carga descer.
+**Conflito atual:** Rebanhos inteiros amanhecem mortos nas encostas do estreito, e os rastreadores do clã não acham a toca do que os matou.
+**História:** O estreito corre entre paredes altas onde falcões fazem ninho em fendas que não se veem do mar. O clã aprendeu com essas aves a respirar curto e descer rápido, e suas espadas golpeiam de cima como mergulho de rapina. O povo aceita quem passa, desde que ninguém suba às fendas.
+**Boato:** Um falcão treinado pelo clã leva recados até barcos amigos, e quem recebe uma pena dele atravessa o estreito sem pagar pedágio.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1159,"id":1160,"code":"SB-110","name":"Estreito do Falcão Oculto","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-111 — Canal do Vagalume Silencioso
 `mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Canal do Vagalume Silencioso (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Canal do Vagalume Silencioso (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Economia:** Peixe salgado, sal de evaporação e corda grossa trançada à mão.
+**Conflito atual:** Uma menina que brilhava no escuro desapareceu da beira do canal, e os vizinhos agora olham torto para cada barco que passa à noite.
+**História:** O canal atravessa um mangue onde vagalumes cobrem as árvores e iluminam a água em silêncio. Famílias de despertos se fixaram ali porque a luz dos insetos disfarça os dons que nascem nos filhos. Ninguém fala alto no canal depois do anoitecer, por medo de chamar quem caça gente diferente.
+**Boato:** Dizem que os vagalumes do canal se apagam quando um desperto corre perigo, e que um barqueiro aprendeu a ler esse sinal de longe.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1160,"id":1161,"code":"SB-111","name":"Canal do Vagalume Silencioso","sea":"South Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Refúgio comunitário","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-112 — Planalto do Faroleiro Fértil
 `mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Pesca, artesanato e contrabando de proteção
-**Conflito atual:** Caçadores de despertos chegaram ao porto.
-**História:** Planalto do Faroleiro Fértil (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Planalto do Faroleiro Fértil (South Blue): Caçadores de despertos chegaram ao porto.
+**Autoridade:** Um conselho de faroleiros que aplica a lei no porto e fecha os olhos para a trilha dos fundos.
+**Economia:** Pesca de costão, cerâmica pintada e passagem escondida para quem precisa fugir.
+**Conflito atual:** Caçadores de despertos desembarcaram com correntes e ordem de compra, e o conselho ainda não decidiu se os deixa subir o planalto.
+**História:** O planalto se ergue acima do mar com terra preta tão fértil que se colhe em todas as estações ao redor do farol. O velho faroleiro que fundou a vila era um desperto capaz de enxergar no escuro, e guiou para cá muitos iguais a ele. A luz do farol ainda serve de aviso para quem precisa sumir antes da patrulha.
+**Boato:** O farol tem um quarto selado no topo, e quem já subiu lá conta que a luz sai dos olhos de alguém sentado numa cadeira.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1161,"id":1162,"code":"SB-112","name":"Planalto do Faroleiro Fértil","sea":"South Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-113 — Monte do Ouro Velho Gelado
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Monte do Ouro Velho Gelado (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Monte do Ouro Velho Gelado (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Autoridade:** Um quartel da Marinha com alquimista de farda e ronda nas trilhas geladas.
+**Conflito atual:** Um mineiro sumiu numa galeria congelada, e o quartel fechou as minas até achar o culpado entre os forasteiros.
+**História:** O monte vive coberto de gelo em qualquer estação, e por baixo dele correm veios de um ouro escuro que os antigos davam por esgotado. A Marinha subiu a encosta quando um alquimista provou que o metal velho ainda servia para círculos de transmutação. Os mineiros acendem braseiros em cada curva da trilha e cobram lenha de quem passa.
+**Boato:** Numa galeria abandonada, o gelo teria guardado um alquimista inteiro, de mão espalmada sobre um círculo que nunca terminou de brilhar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1162,"id":1163,"code":"SB-113","name":"Monte do Ouro Velho Gelado","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-114 — Pico do Trovão Escarpado
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Pico do Trovão Escarpado (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pico do Trovão Escarpado (South Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um clã de velhos corsários que exige respeito antes de deixar barco atracar sob o pico.
+**Economia:** Lona encerada, velas de reserva e piche fervido nas caldeiras do porto.
+**Conflito atual:** A Marinha subiu a taxa de ancoragem, e um bando de rapazes do porto passou a cobrar proteção dos mesmos barcos.
+**História:** O pico rasga as nuvens acima do porto, e os raios caem nele com tanta frequência que as pedras do topo viraram vidro. Corsários do clã sobem até lá para provar coragem no meio da tempestade e voltam com a presença endurecida. O porto ao pé da escarpa não sorri para estranho, e quem fala alto demais aprende rápido o peso de um olhar.
+**Boato:** Um corsário velho afirma que, quando o raio cai com alguém de pé no topo, a vontade dessa pessoa fica gravada no vidro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1163,"id":1164,"code":"SB-114","name":"Pico do Trovão Escarpado","sea":"South Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-115 — Porto da Serpente Rochoso
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Porto da Serpente Rochoso (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Porto da Serpente Rochoso (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Autoridade:** Um senhor alquimista que trata pirata como matéria-prima e cobra a entrada em sangue ou ouro.
+**Conflito atual:** Marujos de passagem sumiram nas oficinas do porto, e o senhor nega tudo enquanto fecha as portas com círculos novos.
+**História:** O porto foi cavado numa costa de rocha retorcida que, vista do alto, parece o corpo de uma serpente dormindo. Os alquimistas dali moldam a pedra com as mãos e mudam os becos de lugar quando querem prender alguém. Estrangeiro que entra sem guia costuma sair por outra rua, quando sai.
+**Boato:** Dizem que a serpente de pedra já foi um animal de verdade, transmutado inteiro, e que as escamas se mexem quando o porto dorme.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1164,"id":1165,"code":"SB-115","name":"Porto da Serpente Rochoso","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-116 — Passagem do Coral Nebulosa
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
-**História:** Passagem do Coral Nebulosa (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Passagem do Coral Nebulosa (South Blue): Um demônio ataca à noite e ninguém o acha de dia.
+**Autoridade:** Um governador de porto que segue a lei no papel e negocia passagem no escuro.
+**Conflito atual:** Um demônio usa a névoa do coral para atacar os barcos ancorados, e de manhã só restam os cascos vazios.
+**História:** A passagem é um corredor de coral raso coberto de nevoeiro, onde só pilotos da terra levam um navio sem rasgar o fundo. Uma escola de respiração ensina esses pilotos a prender o fôlego e sentir a correnteza com o corpo inteiro. O povo desconfia de quem chega sem piloto, porque ninguém honesto entraria ali sozinho.
+**Boato:** No meio da névoa cresce um coral vermelho em forma de espada, e os pilotos garantem que quem o arranca ganha fôlego de demônio.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1165,"id":1166,"code":"SB-116","name":"Passagem do Coral Nebulosa","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-117 — Praia do Luar Eterna
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Praia do Luar Eterna (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Praia do Luar Eterna (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Economia:** Ervas de cura, chá amargo de raiz e conservas para viagem longa.
+**Conflito atual:** Uma curandeira desapareceu ao colher ervas na duna, e o povo agora só sai em grupo depois do entardecer.
+**História:** A praia é uma faixa de areia branca onde o luar parece claro mesmo nas noites sem lua. Curandeiros da tradição de respiração cultivam ervas nas dunas e cuidam dos espadachins feridos que chegam do mar. As glicínias na beira das casas são regadas todo fim de tarde, como quem reza.
+**Boato:** Os curandeiros guardam um chá que deixa a pessoa acordada sem cansaço por noites a fio, e há caçadores pagando o peso dele em prata.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1166,"id":1167,"code":"SB-117","name":"Praia do Luar Eterna","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Mestre de caçadores e ferreiros","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-118 — Garganta do Naufrágio Soberana
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Garganta do Naufrágio Soberana (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Garganta do Naufrágio Soberana (South Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Uma capitã de porto que acolhe piratas amigos e esconde navio procurado no fundo da garganta.
+**Conflito atual:** A Marinha cobra taxa nova na boca da garganta, e um bando pequeno se aproveita para extorquir os barcos que vêm se abrigar.
+**História:** A garganta é um rasgo profundo entre falésias, com o fundo atulhado de cascos encalhados ao longo de gerações. Corsários que perderam o navio ali fizeram casa dentro dos destroços e juraram repartir o pouco que o mar devolvesse. Quem chega como amigo ganha rede para dormir e lugar na mesa do casco grande.
+**Boato:** Um dos navios afundados ainda tem o porão lacrado, e a capitã só conta o que há dentro a quem ela considera da família.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1167,"id":1168,"code":"SB-118","name":"Garganta do Naufrágio Soberana","sea":"South Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-119 — Escarpada do Abismo Sagrada
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Escarpada do Abismo Sagrada (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Escarpada do Abismo Sagrada (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Conflito atual:** Um peregrino sumiu na escadaria do abismo, e os guardiões passaram a barrar quem sobe sem licença do mosteiro.
+**História:** A escarpa desce reta até um abismo marinho tão fundo que a água fica azul-escura ao meio-dia. Um mosteiro de respiração foi talhado na parede de pedra, e os monges descem a escadaria sem corda para treinar o fôlego. Estranho que olha o abismo com cobiça é empurrado de volta para o barco.
+**Boato:** Na plataforma mais baixa da escadaria haveria um altar onde as lâminas sagradas do mosteiro são temperadas em água do abismo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1168,"id":1169,"code":"SB-119","name":"Escarpada do Abismo Sagrada","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Mestre de caçadores e ferreiros","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-120 — Cais da Bruma Feroz
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cais da Bruma Feroz (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cais da Bruma Feroz (South Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Ninguém manda de verdade, e os donos de armazém compram a ordem do cais dia após dia.
+**Economia:** Grão ensacado, água de cisterna filtrada e abastecimento para navio de guerra.
+**Conflito atual:** Um fiscal da Marinha passou a exigir taxa nova, e um bando pequeno cobra em dobro de quem não paga o fiscal.
+**História:** O cais fica numa baía onde a bruma é tão grossa e furiosa que o vento atira os barcos contra os pilares. Piratas grandes param ali para encher o porão antes de seguir para mar aberto, e a vila aprendeu a tolerá-los pelo dinheiro. As disputas de presença na taverna decidem quem é atendido antes.
+**Boato:** Um capitão que perdeu a voz numa disputa de presença vende, no fundo da taverna, o mapa de uma rota que atravessa a bruma sem bater em pilar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1169,"id":1170,"code":"SB-120","name":"Cais da Bruma Feroz","sea":"South Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-121 — Enseada do Tubarão Esmeralda
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Enseada do Tubarão Esmeralda (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Enseada do Tubarão Esmeralda (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Autoridade:** Uma guarnição da Marinha com barcos de patrulha e um capitão que conhece cada pescador pelo nome.
+**Conflito atual:** Um barqueiro sumiu com o bote e a carga, e a guarnição desconfia de corsários escondidos nas ilhotas de fora.
+**História:** A enseada tem água verde-esmeralda e cardumes de tubarões miúdos que caçam no raso sem atacar gente. A Marinha se instalou para cortar a rota de contrabando que passava por ali e acabou casando os soldados com filhas de pescadores. Os pescadores ensinam os recrutas a mergulhar entre os tubarões para perder o medo.
+**Boato:** Um tubarão enorme de dorso verde entra na enseada uma vez por estação, e quem consegue tocá-lo nunca mais sente medo de nada.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1170,"id":1171,"code":"SB-121","name":"Enseada do Tubarão Esmeralda","sea":"South Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-122 — Cabo do Fogo Morto Cinzento
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo do Fogo Morto Cinzento (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo do Fogo Morto Cinzento (South Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um clã de corsários antigos que pede respeito antes de liberar o atracadouro do cabo.
+**Conflito atual:** A Marinha instalou um posto de cobrança no cabo, e um bando de jovens passou a cobrar pedágio por conta própria.
+**História:** O cabo é uma ponta de terra cinzenta coberta pelas cinzas de um incêndio que ninguém viu apagar. O clã cresceu sobre os restos do fogo e ensina os filhos a encarar o mar sem piscar até o adversário desviar o olhar. Barco que passa recebe água e pão, e em troca deixa notícias de fora.
+**Boato:** No ponto mais alto do cabo ainda haveria uma brasa acesa sob as cinzas, e quem a sopra, dizem os velhos, fala com os mortos do incêndio.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1171,"id":1172,"code":"SB-122","name":"Cabo do Fogo Morto Cinzento","sea":"South Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-123 — Recife das Almas Sereno
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Recife das Almas Sereno (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Recife das Almas Sereno (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Economia:** Minério bruto, lâminas de serviço e ferraria pesada para âncora e corrente.
+**Conflito atual:** Um ferreiro sumiu durante a noite, e a forja dele amanheceu fria com a porta trancada por dentro.
+**História:** O recife é uma fileira de rochas calmas onde a maré bate devagar e os náufragos costumam dar na areia. Forjadores de espadas de respiração ergueram ali uma oficina para aproveitar o ferro dos navios afundados. O povo fala pouco com quem chega, e ninguém sabe dizer de que lado ficaria numa briga.
+**Boato:** O povo do recife jura que as almas dos afogados ajudam a bater o ferro nas noites sem vento, e que as lâminas dessas noites cantam.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1172,"id":1173,"code":"SB-123","name":"Recife das Almas Sereno","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Mestre de caçadores e ferreiros","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-124 — Ilha das Estrelas Velha
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Ilha das Estrelas Velha (South Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilha das Estrelas Velha (South Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um governador que faz lei de manhã e acordo com contrabandista à tarde.
+**Conflito atual:** A Marinha baixou uma taxa nova sobre o porto, e um bando pequeno já cobra proteção dos navios que não pagaram.
+**História:** A ilha é velha e gasta pelo vento, com um morro careca de onde os navegadores antigos liam as estrelas para cruzar o sul. Corsários tomaram o observatório e o usam para enxergar navios de presa antes de serem vistos. A cidade recebe mal os de fora, que sempre chegam perguntando pelo mapa do céu.
+**Boato:** O mapa estelar gravado no teto do observatório mostraria uma estrela que já não existe, e ela apontaria para um tesouro afundado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1173,"id":1174,"code":"SB-124","name":"Ilha das Estrelas Velha","sea":"South Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"South Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-125 — Atol da Maré Sombrio
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Conflito atual:** Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
-**História:** Atol da Maré Sombrio (South Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Atol da Maré Sombrio (South Blue): Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.
+**Conflito atual:** Um aprendiz de alquimia sumiu na maré alta, e o mestre dele acusa os forasteiros de roubar seus cadernos.
+**História:** O atol é um anel de areia que some quase todo debaixo da maré, deixando só as palafitas acima da água escura. Alquimistas do sal fixaram ali suas bancadas porque a água muda de composição a cada maré. Forasteiro é tolerado desde que pague o que leva com algo do mesmo valor.
+**Boato:** Na maré mais baixa da estação surge no centro do atol um círculo de pedra que nenhum alquimista vivo diz ter desenhado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1174,"id":1175,"code":"SB-125","name":"Atol da Maré Sombrio","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":3,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Quartel com alquimistas do governo","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-126 — Baía do Segredo Branca
