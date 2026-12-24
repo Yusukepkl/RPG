@@ -445,7 +445,7 @@
 
 ## NB-053 — Recife do Vento Sombrio
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** O vento sombrio derrubou o mastro de um mercante no recife, e os corsários brigam pelo direito de saquear o que a maré ainda não levou.
+**Conflito atual:** O vento sombrio arrancou o telhado da taverna do recife, e os corsários brigam por quem paga a palha nova antes da próxima ressaca.
 **História:** O recife é uma lâmina de pedra onde o vento não para e a água ferve em volta das pontas. Pescadores fincaram taverna na lâmina porque o vento espantava cobrador e atraía navio perdido. O dado da taverna bate na mesa antes de o recém-chegado dizer o nome.
 **Boato:** Quando o vento some de súbito no recife, os velhos dizem que um navio invisível passou e deixou cheiro de vela molhada.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":752,"id":753,"code":"NB-053","name":"Recife do Vento Sombrio","sea":"North Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -487,8 +487,8 @@
 ## NB-058 — Farol da Maré Bravo
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho mercante manda no farol de dia, e o clã da névoa manda de noite, cada um cobrando o seu silêncio.
-**Economia:** O clã troca pergaminho por óleo de farol, estrela de arremesso por corda e escolta curta por silêncio pago.
-**Conflito atual:** Um desertor do clã foi visto no alto do farol, e os anciãos apagaram a luz enquanto os mercadores exigem o porto aberto.
+**Economia:** O clã vende tinta de selo, óleo de lanterna e pão de alga a quem espera a maré baixar na ponta.
+**Conflito atual:** A lanterna do farol rachou na maré brava, e o clã acusa o conselho de ter economizado o óleo da noite.
 **História:** O farol senta numa ponta brava onde a maré bate sem trégua e a névoa esconde o clã. A rota antiga de comércio passou por aqui até ser riscada dos mapas. O forasteiro sente olho nas costas desde a primeira tábua do cais.
 **Boato:** Dizem que o farol da maré só ilumina o rosto de quem ainda deve uma dívida ao clã.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":757,"id":758,"code":"NB-058","name":"Farol da Maré Bravo","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -504,7 +504,7 @@
 ## NB-060 — Vila do Salitre Mística
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** Caçadores e contrabandistas racham a vila, e o clã só intervém quando o selo é ameaçado.
-**Economia:** Guardam grão em tulha de pedra, filtram água de degelo e vendem saco a navio que ainda confia no lugar.
+**Economia:** O clã da vila sela saco de salitre, vende tinta de porta e troca pão de alga por notícia de rota.
 **Conflito atual:** Um desertor do clã pediu asilo no armazém de grão, e os bandos do cais querem vendê-lo a quem pagar mais.
 **História:** A vila vive numa enseada de salitre onde a névoa tem gosto de mistério e o forasteiro é seguido desde o cais. A gente aguentou cercos trocando informação e farinha. Casas baixas, selos nas portas e cheiro de maresia misturado a tinta.
 **Boato:** O salitre das paredes às vezes desenha um selo que ninguém riscou, e some quando o desertor muda de esconderijo.
@@ -660,7 +660,7 @@
 
 ## NB-079 — Escarpada do Segredo Dourada
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O bando da escarpa odeia pirata forasteiro e trata pedido de água como insulto.
+**Autoridade:** O capitão da escarpa cobra mica em pedaço a quem quer atracar e recusa conversa com bandeira que ele não reconhece.
 **Conflito atual:** Um mapa dourado sumiu do cofre da guarda, e qualquer vela estranha passou a ser revistada como se fosse o ladrão.
 **História:** A escarpa cai a pique sobre um mar que brilha de mica ao sol raro do norte. Feridos de um temporal longo deixaram cruzes na pedra, e depois o bando hostil tomou o cais. O vento traz cheiro de maresia forte e de pólvora.
 **Boato:** Dizem que a mica da escarpa guarda o reflexo de quem escondeu o mapa, e só aparece ao meio-dia.
@@ -742,7 +742,7 @@
 
 ## NB-089 — Rocha dos Corvos Escarpada
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha patrulha a rocha e trata monge de folga como suspeito até prova em contrário.
+**Autoridade:** A guarita da rocha exige nome escrito no livro da patrulha e só deixa monge descer ao cais com escolta de farda.
 **Conflito atual:** Os corvos da rocha foram espantados pela patrulha, e o dojô ameaça parar de benzer os enterros dos soldados.
 **História:** A rocha é escarpada, com corvos no alto e o dojô de lâmina ao lado dos túmulos de afogados. As casas de comércio ainda brigam pela rocha, e a Marinha plantou a guarita bem no meio dessa rachadura. O vento corta o pátio e faz as lanternas tremerem.
 **Boato:** Um corvo de olho claro segue quem mente na rocha e só vai embora quando a verdade é dita em voz alta.
@@ -835,7 +835,7 @@
 ## NB-100 — Estreito do Coral Sombrio
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
 **Autoridade:** Os aliados do estreito recebem ferido sem perguntar bandeira e fecham a cara a cobrador de imposto.
-**Economia:** No estreito sombrio vendem pergaminho lacrado, lâmina de arremesso e escolta até a boca do canal de coral.
+**Economia:** No estreito o clã vende coral seco, tinta de selo e pão de alga a quem atravessa a passagem com recado verdadeiro.
 **Conflito atual:** Um desertor do clã foi visto no coral do estreito, e os anciãos fecharam a passagem enquanto os aliados exigem o porto aberto.
 **História:** O estreito é um corte escuro entre paredes de coral, com a vila do clã escondida na névoa. A gente segurou o lugar em cercos longos trocando rota e silêncio. O clã mede o visitante antes mesmo de ele pisar no coral.
 **Boato:** O coral do estreito muda de cor quando um selo é quebrado, e os pescadores leem isso como aviso de fuga.
