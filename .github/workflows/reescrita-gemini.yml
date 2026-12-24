@@ -37,7 +37,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 2
       matrix:
         t: ${{ fromJson(needs.lista.outputs.tarefas) }}
     concurrency:

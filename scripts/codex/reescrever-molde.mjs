@@ -101,15 +101,24 @@ ${linhas}`;
 async function gemini(prompt, modelo) {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('Falta GEMINI_API_KEY.');
-  for (let tentativa = 1; tentativa <= 6; tentativa++) {
+  for (let tentativa = 1; tentativa <= 10; tentativa++) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
       body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 1 } })
     });
     if (r.status === 429 || r.status >= 500) {
-      const espera = Math.min(120, 10 * 2 ** (tentativa - 1));
-      console.log(`  Gemini respondeu ${r.status}; esperando ${espera}s.`);
+      let espera = Math.min(120, 10 * 2 ** (tentativa - 1));
+      let cota = '';
+      if (r.status === 429) {
+        const corpo = await r.json().catch(() => ({}));
+        const det = corpo.error?.details || [];
+        cota = det.flatMap(d => d.violations || []).map(v => v.quotaId).filter(Boolean).join(', ');
+        const atraso = det.map(d => d.retryDelay).find(Boolean);
+        if (atraso) espera = Math.min(300, Math.ceil(parseFloat(atraso)) + 5);
+        if (/PerDay/i.test(cota)) throw new Error(`Cota do dia do Gemini acabou (${cota}).`);
+      }
+      console.log(`  Gemini respondeu ${r.status}${cota ? ' (' + cota + ')' : ''}; esperando ${espera}s.`);
       await new Promise(res => setTimeout(res, espera * 1000));
       continue;
     }
@@ -118,7 +127,7 @@ async function gemini(prompt, modelo) {
     const txt = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
     return JSON.parse(txt.replace(/^```json\s*|\s*```$/g, ''));
   }
-  throw new Error('Gemini sem resposta depois de 6 tentativas (cota do dia?).');
+  throw new Error('Gemini sem resposta depois de 10 tentativas (cota do dia?).');
 }
 
 function aplicar(e, novos) {
