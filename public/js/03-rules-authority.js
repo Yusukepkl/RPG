@@ -949,7 +949,7 @@ function run10SceneAuditBattery(reason = 'manual') {
 
   function getSlotMeta(slotNum) {
     const all = UVP.storage.getJson(SLOT_META_KEY, {});
-    return all[String(slotNum)] || { slot: Number(slotNum), name: `Slot ${slotNum}`, desc: '', updatedAt: null };
+    return all[String(slotNum)] || { slot: Number(slotNum), name: `Espaço ${slotNum}`, desc: '', updatedAt: null };
   }
   function setSlotMeta(slotNum, meta) {
     const all = UVP.storage.getJson(SLOT_META_KEY, {});

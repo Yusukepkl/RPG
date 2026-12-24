@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Correções do diagnóstico de 2026-12-24: luta com resposta, ação livre, navio, narração no lugar
 // certo e sem repetir, telas curtas no celular e botão de prosa que some sem servidor.
-// LUT, LIV, NAV, LUG e REP rodam em VM; TEL e PRO, no Chromium real com o servidor na porta 3000.
+// LUT, LIV, NAV, LUG, REP e TXT rodam em VM; TEL, PRO, MES e ENC, no Chromium real com o servidor na porta 3000.
 // DG_ONLY=ID[,ID] roda só os testes com esses prefixos.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -153,6 +153,233 @@ await t('LUT-08 um capitão novo de qualquer classe vence o chefe do cais no aç
     assert.ok(r.me < 0.75, cls + ' ' + JSON.stringify(r));
   }
 });
+
+// ---------------------------------------------------------------------------
+// Ação livre
+// ---------------------------------------------------------------------------
+
+/** Lê a frase e, quando ela vira ação, joga. Devolve o que o motor entendeu e o que mudou. */
+const FREE = `T.free = (text) => { const n = state.meta.sceneNumber; const r = UVP_NARRATIVE_ENGINE.readFreeMove(text);
+  if (r.ok) T.pick(Object.assign({}, r.meta, { label: r.label, outcome: r.outcome }));
+  return { ok: r.ok, ask: r.ask || '', understood: Boolean(r.understood), type: r.ok && r.meta.engineAction ? r.meta.engineAction.type : '', moved: state.meta.sceneNumber - n, prose: T.prose(), notes: state.currentScene.mechanicalNotes }; };`;
+
+await t('LIV-01 frase comum do jogador vira a ação de verdade, com o motor certo', () => {
+  const cases = [
+    ['Vou descansar um pouco', ['rest_respiro']],
+    ['Treinar meu poder atrás do cais', ['train_power']],
+    ['Procurar alguém para o bando', ['seek_companion', 'recruit']],
+    ['Investigar os boatos da taverna', ['clue', 'scout_place']],
+    ['Subir a trilha e explorar a ilha', ['scout_place']]
+  ];
+  cases.forEach(([text, types]) => {
+    const sb = boot('livre');
+    const r = run(sb, `(() => { ${FREE} return T.free(${JSON.stringify(text)}); })()`);
+    assert.equal(r.ok, true, text + ': ' + r.ask);
+    assert.equal(r.understood, true, text);
+    assert.ok(types.includes(r.type), text + ' virou ' + r.type);
+    assert.equal(r.moved, 1);
+  });
+});
+
+await t('LIV-02 zarpar para uma ilha escrita começa a viagem; sem dizer para onde, o jogo pergunta e a cena não anda', () => {
+  const sb = boot('livre');
+  const r = run(sb, `(() => { ${FREE} state.meta.berries = 50000; const ask = T.free('Quero zarpar'); const d = UVP_VOYAGE_ENGINE.suggestDestinations()[0]; const go = T.free('Zarpar para ' + d.name);
+    return { ask, go, to: d.code, v: state.enginesV6.voyage.active && state.enginesV6.voyage.active.toCode }; })()`);
+  assert.equal(r.ask.ok, false);
+  assert.equal(r.ask.moved, 0);
+  assert.match(r.ask.ask, /para onde/i);
+  assert.equal(r.go.ok, true, r.go.ask);
+  assert.equal(r.v, r.to);
+});
+
+await t('LIV-03 o que o capitão diz que não quer fazer não acontece, e frase solta não mexe em número', () => {
+  const sb = boot('livre');
+  const r = run(sb, `(() => { ${FREE} const m = () => [state.meta.berries, T.hp('PLAYER'), state.meta.hull];
+    const no = UVP_NARRATIVE_ENGINE.readFreeMove('Não vou atacar ninguém'); const a = m(); const f = T.free('Assobiar uma música triste'); return { no: no.ok && no.meta.engineAction ? no.meta.engineAction.type : '', f, same: JSON.stringify(a) === JSON.stringify(m()) }; })()`);
+  assert.notEqual(r.no, 'combat');
+  assert.deepEqual([r.f.ok, r.f.understood, r.f.type, r.same], [true, false, '', true]);
+  assert.match(r.f.prose, /Assobiar uma música triste/);
+});
+
+await t('LIV-04 no meio da briga, a frase vira golpe, recuo ou tempo perdido', () => {
+  const act = (text) => run(boot('luta'), `(() => { ${FREE} T.hit(T.boss()); return T.free(${JSON.stringify(text)}); })()`);
+  assert.equal(act('Bato nele com tudo').type, 'combat');
+  assert.equal(act('Fugir daqui').type, 'combat_retreat');
+  const idle = act('Contar uma piada');
+  assert.equal(idle.type, 'combat_stall');
+  assert.equal(idle.moved, 1);
+});
+
+// ---------------------------------------------------------------------------
+// Navio e viagem
+// ---------------------------------------------------------------------------
+
+await t('NAV-01 capitão novo não tem navio: viaja de passagem no próprio mar, e nunca cruza para outro', () => {
+  const sb = boot('mar');
+  const r = run(sb, `(() => { state.meta.berries = 50000; const V = UVP_VOYAGE_ENGINE; const near = V.suggestDestinations(); const hull = state.enginesV6.craft.wear.hull;
+    const gl = V.startVoyage(null, 'GL-010'); const hell = V.startVoyage(null, ALL_ISLANDS.find(i => i.sea === 'Inferno').code);
+    const ok = V.startVoyage(null, near[0].code); const p = state.enginesV6.voyage.active; for (let i = 0; i < 30 && state.enginesV6.voyage.active; i++) V.advanceVoyageDay();
+    return { own: hasOwnShip(), seas: near.map(d => d.sea), gl: [gl.ok, gl.code], hell: [hell.ok, hell.code], ok: ok.ok, passage: Boolean(p && p.passage), hullLost: hull - state.enginesV6.craft.wear.hull, here: state.islandCode === near[0].code }; })()`);
+  assert.equal(r.own, false);
+  assert.ok(r.seas.length && r.seas.every(s => s === 'East Blue'), r.seas.join());
+  assert.deepEqual(r.gl, [false, 'NO_SHIP']);
+  assert.deepEqual(r.hell, [false, 'HELL_GATE']);
+  assert.deepEqual([r.ok, r.passage, r.hullLost, r.here], [true, true, 0, true]);
+});
+
+await t('NAV-02 comprar o barco cobra o preço e abre os outros mares; o Inferno continua só pelo portal', () => {
+  const sb = boot('mar');
+  const r = run(sb, `(() => { state.meta.berries = SHIP_RULES.boatPrice + 90000; const V = UVP_VOYAGE_ENGINE; T.act({ type: 'buy_boat' }, 'Comprar um barco');
+    const plan = V.planVoyage(null, 'GL-010'); const hell = V.startVoyage(null, ALL_ISLANDS.find(i => i.sea === 'Inferno').code);
+    return { own: hasOwnShip(), left: state.meta.berries, block: plan.block, hell: hell.code }; })()`);
+  assert.equal(r.own, true);
+  assert.ok(r.left <= 90000);
+  assert.equal(r.block, null);
+  assert.equal(r.hell, 'HELL_GATE');
+});
+
+await t('NAV-03 viagem jogada pela cena chega ao porto, com o nome dele na prosa', () => {
+  for (const ship of [false, true]) {
+    const sb = boot('mar');
+    const r = run(sb, `(() => { state.meta.berries = 50000; if (${ship}) state.meta.shipName = 'Maré Alta'; const d = UVP_VOYAGE_ENGINE.suggestDestinations()[0]; T.act({ type: 'set_sail', toCode: d.code }, 'Zarpar'); const out = [];
+      for (let i = 0; i < 30 && state.enginesV6.voyage.active; i++) { state.meta.supplies = 90; T.pick(state.currentScene.options.find(o => o.engineAction && o.engineAction.type === 'voyage_day')); out.push(state.currentScene.premise); }
+      return { here: state.islandCode === d.code, last: out[out.length - 1], out, name: d.name }; })()`);
+    assert.equal(r.here, true, JSON.stringify(r));
+    assert.ok(r.last.includes(r.name), r.last);
+    assert.equal(new Set(r.out).size, r.out.length, 'dia de mar repetido: ' + r.out.join(' | '));
+  }
+});
+
+await t('NAV-04 save antigo de quem já navegou ganha navio; o de quem nunca saiu, não', () => {
+  const r = run(boot('mar'), `(() => { const g = UVP_VOYAGE_ENGINE.grantOldSaveShip; const none = g(); state.enginesV6.voyage.completed.push({ toCode: 'EB-002' }); const had = g(); return { none, had, own: hasOwnShip() }; })()`);
+  assert.deepEqual(r, { none: false, had: true, own: true });
+});
+
+// ---------------------------------------------------------------------------
+// Lugar certo e sem repetir
+// ---------------------------------------------------------------------------
+
+const PLAY = (n) => `(() => { const rnd = T.rnd(7); const out = []; for (let i = 0; i < ${n}; i++) { const opts = state.currentScene.options; const s = T.pick(opts[Math.floor(rnd() * opts.length)]);
+  out.push({ sea: Boolean(state.enginesV6.voyage.active), ship: hasOwnShip(), text: s.paragraphs.filter(p => p.speaker === 'Narrador').map(p => p.text), all: s.paragraphs.map(p => p.text).join(' ') }); } return out; })()`;
+
+await t('LUG-01 em 60 cenas, a prosa não põe convés próprio em terra nem mostra código', () => {
+  ['lugar', 'mar-3'].forEach(seed => {
+    const r = run(boot(seed), PLAY(60));
+    r.forEach((s, i) => {
+      assert.doesNotMatch(s.all, /\b(?:LOC|NPC|GL|EB|ORG|MYS|ITEM|SYS)-\d{3}\b|undefined|\bnull\b|NaN/, 'cena ' + i);
+      if (!s.ship && !s.sea) assert.doesNotMatch(s.all, /\bnosso navio\b|\bconvés do bando\b|\bporão do bando\b/i, 'cena ' + i + ': ' + s.all);
+      if (s.sea) assert.doesNotMatch(s.text.join(' '), /\bna taverna\b|\brua do mercado\b/i, 'cena ' + i);
+    });
+  });
+});
+
+await t('REP-01 em 60 cenas, nenhum parágrafo do narrador volta antes de 9 cenas', () => {
+  const r = run(boot('repete'), PLAY(60));
+  const last = new Map(); const bad = [];
+  r.forEach((s, i) => s.text.filter(x => x.length > 40).forEach(x => { if (last.has(x) && i - last.get(x) < 9) bad.push([last.get(x), i, x.slice(0, 90)]); last.set(x, i); }));
+  assert.deepEqual(bad, []);
+});
+
+// ---------------------------------------------------------------------------
+// Texto para quem joga
+// ---------------------------------------------------------------------------
+
+await t('TXT-01 código vira nome, e nota de bastidor some; frase comum fica igual', () => {
+  const r = run(boot(), `(() => { const isl = ALL_ISLANDS.find(i => i.code === 'GL-013'); return { name: isl.name, a: textForPlayer('Rota até GL-013'), b: textForPlayer(isl.name + ' (GL-013)'), plain: textForPlayer('O vento muda duas vezes.'), dot: textForPlayer(' · preços normais'), glossary: glossaryForPlayer([{ term: 'Correio', def: 'x' }].concat(state.glossary)).map(g => g.term) }; })()`);
+  assert.equal(r.a, 'Rota até ' + r.name);
+  assert.equal(r.b, r.name);
+  assert.equal(r.plain, 'O vento muda duas vezes.');
+  assert.equal(r.dot, ' · preços normais');
+  assert.ok(r.glossary.includes('Correio'));
+  assert.deepEqual(r.glossary.filter(x => /engine|vetorial|transa[cç]|pipeline/i.test(x)), []);
+});
+
+// ---------------------------------------------------------------------------
+// Celular de verdade
+// ---------------------------------------------------------------------------
+
+const wantsBrowser = !ONLY.length || ONLY.some(id => /^(TEL|PRO|MES|ENC)/.test(id));
+if (wantsBrowser) {
+  const { page, close } = await openRealBrowser();
+  const pause = (ms) => new Promise(ok => setTimeout(ok, ms));
+  const TABS = ['jogar', 'local', 'missoes', 'mundo', 'tripulacao', 'poderes', 'codex', 'dossie', 'banco', 'mecanicas'];
+  try {
+    await page.size(390, 844, true);
+    await page.openGame();
+    await page.eval('localStorage.clear()');
+
+    await t('TEL-01 criar a campanha: o nome vem na primeira tela, e sem ele o foco vai para lá', async () => {
+      const r = await page.eval(`(() => { window.scrollTo(0, 0); const top = document.getElementById('init-cap-only').getBoundingClientRect().top; document.getElementById('btn-start-campaign').click(); return { top, focus: document.activeElement.id, started: state.started }; })()`);
+      assert.ok(r.top < 844, 'nome a ' + r.top + 'px');
+      assert.equal(r.focus, 'init-cap-only');
+      assert.ok(!r.started);
+    });
+
+    await page.eval(start('tela') + ', renderAll(true), 1');
+    await pause(300);
+
+    await t('TEL-02 nenhuma aba passa de 7 telas de celular, nem vaza da largura', async () => {
+      const r = [];
+      for (const tab of TABS) {
+        await page.eval(`jumpToTab('${tab}')`);
+        await pause(180);
+        r.push([tab, ...await page.eval(`[document.documentElement.scrollHeight / innerHeight, document.documentElement.scrollWidth]`)]);
+      }
+      assert.deepEqual(r.filter(x => x[1] > 7 || x[2] > 391), [], JSON.stringify(r));
+    });
+
+    await t('TEL-03 parte dobrada abre com um toque e continua aberta depois de redesenhar', async () => {
+      const r = await page.eval(`(async () => { jumpToTab('mundo'); await new Promise(ok => setTimeout(ok, 120)); const shut = [...document.querySelectorAll('#tab-mundo details.uvp-fold:not([open]) > summary')].find(e => e.getClientRects().length);
+        const title = shut.textContent; shut.click(); await new Promise(ok => setTimeout(ok, 120)); renderMundo(); await new Promise(ok => setTimeout(ok, 120));
+        return [...document.querySelectorAll('#tab-mundo details.uvp-fold')].some(d => d.open && d.querySelector('summary').textContent === title); })()`);
+      assert.equal(r, true);
+    });
+
+    await t('TEL-04 um recado por vez na tela', async () => {
+      assert.deepEqual(await page.eval(`(() => { showToast('um'); showToast('dois'); const b = document.getElementById('toast-box'); return [b.children.length, b.textContent]; })()`), [1, 'dois']);
+    });
+
+    await t('TEL-05 nenhuma aba mostra código nem palavra de bastidor', async () => {
+      const bad = [];
+      for (const tab of TABS) {
+        await page.eval(`(() => { jumpToTab('${tab}'); document.querySelectorAll('#tab-${tab} details').forEach(d => { d.open = true; }); })()`);
+        await pause(150);
+        const text = await page.eval(`document.getElementById('tab-${tab}').innerText`);
+        (text.match(/\b(?:LOC|NPC|GL|EB|WB|NB|SB|ORG|MYS|ITEM|SYS|TEC|EVT)-\d{3}\b|\bUVP_\w+|\bpipeline\b|\bvetorial\b|\bplugável\b|\bundefined\b|\bNaN\b/gi) || []).forEach(x => bad.push(tab + ': ' + x));
+      }
+      assert.deepEqual(bad, []);
+    });
+
+    await t('PRO-01 sem servidor de IA, o botão de enriquecer a prosa não aparece', async () => {
+      const r = await page.eval(`(async () => { const real = window.fetch; window.fetch = (u, o) => String(u).includes('/api/narrate') ? Promise.reject(new TypeError('fora do ar')) : real(u, o); jumpToTab('jogar'); const on = await checkAiNarrator(); window.fetch = real; const b = document.getElementById('btn-ai-enrich-scene'); return [on, !b || b.getClientRects().length === 0]; })()`);
+      assert.deepEqual(r, [false, true]);
+    });
+
+    await t('MES-01 a Mesa do Mestre só existe com o modo mestre ligado, e desligar tira o jogador dela', async () => {
+      const r = await page.eval(`(() => { const tabs = () => [...document.querySelectorAll('[data-tab="mesa"], [data-pillar="mesa"]')].filter(e => e.getClientRects().length).length; const seen = () => [...document.querySelectorAll('.gm-only')].filter(e => e.getClientRects().length).length;
+        jumpToTab('jogar'); const off = [tabs(), seen()]; jumpToTab('mesa'); const refused = _uvpGetActiveTab(); UVP_A11Y.setMasterMode(true); jumpToTab('mesa'); const on = _uvpGetActiveTab(); UVP_A11Y.setMasterMode(false); return { off, refused, on, after: _uvpGetActiveTab() }; })()`);
+      assert.deepEqual(r.off, [0, 0]);
+      assert.notEqual(r.refused, 'mesa');
+      assert.deepEqual([r.on, r.after], ['mesa', 'jogar']);
+    });
+
+    await t('ENC-01 a leitura da enciclopédia só é baixada quando se abre, e a falha oferece tentar de novo', async () => {
+      await page.openGame();
+      const r = await page.eval(`(async () => {
+        const wait = async (f) => { for (let i = 0; i < 100; i++) { if (f()) return true; await new Promise(ok => setTimeout(ok, 100)); } return false; };
+        const asked = () => performance.getEntriesByType('resource').some(e => e.name.includes('codex/textos.js')) || Boolean(window.UVP_CODEX_TEXTOS);
+        const atStart = asked(); const add = document.head.appendChild.bind(document.head);
+        document.head.appendChild = (s) => { if (s.src && s.src.includes('textos.js')) { setTimeout(() => s.onerror && s.onerror(new Event('error')), 10); return s; } return add(s); };
+        jumpToTab('codex'); UVP_CODEX_HUB.ui.cat = 'unico'; renderCodex();
+        const failed = await wait(() => document.getElementById('hub-codex-retry')); delete document.head.appendChild;
+        if (failed) document.getElementById('hub-codex-retry').click();
+        const came = await wait(() => UVP_CODEX_UNICO.estado().disponivel);
+        return { atStart, failed, came, found: UVP_CODEX_UNICO.buscar('farol', {}).length > 0 };
+      })()`);
+      assert.deepEqual(r, { atStart: false, failed: true, came: true, found: true });
+    });
+  } finally { close(); }
+}
 
 console.log(`[test-diagnostico] ${passed}/${total}`);
 if (passed !== total) process.exit(1);

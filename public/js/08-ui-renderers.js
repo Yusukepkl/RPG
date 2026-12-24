@@ -1547,7 +1547,7 @@ function wireSavesPanel(root, redraw) {
   }));
   root.querySelectorAll('.bname-in').forEach(inp => inp.addEventListener('change', () => {
     const slotNum = Number(inp.dataset.bname);
-    window.UVP_STORE.setSlotMeta(slotNum, { name: inp.value.trim() || `Slot ${slotNum}` });
+    window.UVP_STORE.setSlotMeta(slotNum, { name: inp.value.trim() || `Espaço ${slotNum}` });
     showToast('Nome guardado.', 'ok');
   }));
   root.querySelectorAll('.bcopy-btn').forEach(b => b.addEventListener('click', async () => {
@@ -3984,7 +3984,9 @@ function textForPlayer(text, near = '') {
   }
   PLAYER_PHRASES.forEach(([rx, to]) => { out = out.replace(rx, to); });
   // O nome que entrou no lugar do código pode ficar colado nele mesmo: "Fenda Rubra (Fenda Rubra)".
-  return out.replace(/([^()\s][^()]{3,60}) \(\1\)/g, '$1').replace(LABEL_RX, '').replace(/^\s*·\s*/, '');
+  out = out.replace(/([^()\s][^()]{3,60}) \(\1\)/g, '$1').replace(LABEL_RX, '');
+  // Ponto que sobrou no começo sai; o que já estava ali separa este trecho do que vem antes na tela.
+  return /^\s*·/.test(text) ? out : out.replace(/^\s*·\s*/, '');
 }
 
 /** @param {Node} root parte recém-desenhada da tela */

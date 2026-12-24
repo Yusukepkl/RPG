@@ -6,24 +6,24 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "78ce7656e6b78b690717592eb1a31a5b8f90646571407a64bc9460380f84a877",
-      "size": 63262
+      "sha256": "04e02b761881e09472188a6f72c79ac7c4a2426678185ada11fcd574e83c191d",
+      "size": 63251
     },
     "src/App.tsx": {
       "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
       "size": 398
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "c6eb958c40f5a08f748f059a87ef11b9bb7928b31e79ae68b6ccbb18e7b42339",
-      "size": 155808
+      "sha256": "af42102782f458c8f5b2779b8441d677dfe3af5152fd6005d3b8c0540aae9a00",
+      "size": 155826
     },
     "public/js/02-rules-and-power-catalogs.js": {
       "sha256": "2ee04e5ac11644a5551473b85397e3837eff7525d285cc9cae76711952b2da8b",
       "size": 389117
     },
     "public/js/03-rules-authority.js": {
-      "sha256": "5dd622bab999a9d3002590f6cfe7e98b927870cd057a86f5ff9d9573da15c9d0",
-      "size": 88332
+      "sha256": "c19a96e9c8478fed3b5211243ee2ce37f22c1accf2b6f93a12a83182243a4fac",
+      "size": 88335
     },
     "public/js/04-core-engines.js": {
       "sha256": "40fd3ae9fbbc6b31c9a6251945f45cb2a7d0894dc37dcdca3ca228d43286438c",
@@ -38,16 +38,16 @@
       "size": 86691
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "a79544c34b4f9b9a52723fbb9d058f398e2806cbbcaa3d2d29eba85fb470f96c",
-      "size": 194211
+      "sha256": "d7c5040e8dc04181fb1349d67be40286cc1445b5beae389961e3898e8978c08d",
+      "size": 194117
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "679f10a027c17d51cc11fb212bfe735d2b182b8e06c8f9759675423c30e478a5",
-      "size": 295980
+      "sha256": "2002a88266e85f867c211dc7a3074d5d8f1cda5758ab9de053e6ea9cdffe8dab",
+      "size": 296301
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "90229b435ee83b5ab5a792d598c76f42b3a09c22c7583b72686d5eed1886a35e",
-      "size": 204626
+      "sha256": "947c72e47b60d7f03afd7a939438fc191ac6f0a13d059a52241378bf94805875",
+      "size": 197418
     },
     "public/js/10-app-bootstrap.js": {
       "sha256": "c22b4e8b2e3ada237e8d61572dd94d5872325ac69cd5c405e003160a4622f107",
