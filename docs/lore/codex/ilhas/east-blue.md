@@ -240,7 +240,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-025 — Porto do Marinheiro Sereno
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no porto sereno mantém patrulha constante e decide a ordem de atracação pelo livro do oficial de dia.
+**Autoridade:** No porto sereno, o oficial de dia chama a ordem de atracação pelo sino do posto, e o mastro alinhado como cerca decide quem amarra primeiro.
 **Conflito atual:** O estaleiro da base ficou com a tábua boa, e os barcos civis apodrecem no cais enquanto o preço de um remendo sobe.
 **História:** O Porto do Marinheiro Sereno tem água quieta demais para o East Blue, como se o vento respeitasse o quebra-mar. Duas casas de comércio brigaram pela praça do peixe, e a vila ainda atravessa a praça pelo lado de cada família. A Marinha chegou depois e alinhou os mastros como cerca, e o sino do posto marca a troca da guarda.
 **Boato:** Um marinheiro de pedra no quebra-mar tem o chapéu virado para o mar, e dizem que o chapéu muda de lado na véspera de tempestade.
@@ -305,7 +305,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-033 — Recife dos Golfinhos Solitário
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no recife mantém patrulha constante, e o olhar da farda pesa ainda mais sobre quem esconde um dom.
+**Autoridade:** No recife, a farda da boca da lagoa pesa o olhar sobre quem esconde um dom, e o bote de erva só entra depois que a praia de dentro esvazia.
 **Economia:** O recife vende ervas medicinais, chá amargo e conservas de viagem para navios que aceitam atracar sob vigilância.
 **Conflito atual:** A patrulha passou a revistar cada bote de erva na boca da lagoa, e os pescadores despertos escondem o chá amargo debaixo da rede molhada.
 **História:** O Recife dos Golfinhos Solitário é um anel de pedra clara onde golfinhos acompanham os botes até a boca da lagoa. A vila rachou quando um rancho passou a lançar rede só do lado de dentro, e o outro ficou com a praia de fora. Os despertos vivem no lado de dentro do recife, longe da bandeira, e qualquer uniforme novo faz a praia esvaziar.
@@ -389,7 +389,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O ilhote do fogo morto obedece a um bando que trata pirata forasteiro como presa e não aceita bandeira de fora.
 **Conflito atual:** As fogueiras da vigília apagam cedo por falta de tábua seca, e um casco remendado já vale mais que a carga.
-**História:** O Ilhote do Fogo Morto Misterioso tem crateras frias e cinza que o vento espalha como neve suja. Pescadores que fugiram de um corsário da costa vizinha fincaram rancho nas crateras frias e nunca mais aceitaram bandeira de fora. As casas são baixas e escuras, e à noite só se vê o brilho fraco das brasas nas fendas.
+**História:** O Ilhote do Fogo Morto Misterioso tem crateras frias e cinza que o vento espalha como neve suja. Pescadores que fugiram de um corsário da costa vizinha fincaram rancho nas crateras frias e nunca mais aceitaram bandeira de fora. À noite só se vê o brilho fraco das brasas nas fendas, e as portas ficam encostadas na cinza.
 **Boato:** Uma cratera que ninguém acende há gerações solta fumaça quando um estranho mente no cais, e os moradores já aprenderam a olhar para o alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":42,"id":43,"code":"EB-043","name":"Ilhote do Fogo Morto Misterioso","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -486,7 +486,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O porto bravo obedece a um bando de alvorada que recebe pirata de fora com lâmina no cais e cobra o desembarque antes de qualquer conversa.
 **Conflito atual:** Os cascos da alvorada racharam no sol de frente, e a pesca não sai enquanto o cais bravo não achar fibra e piche para o fundo dos barcos.
-**História:** O Porto da Alvorada Bravo acorda com o sol batendo de frente no cais, e o mar ali nunca parece manso. A gente de pedra ficou no cais quando um temporal prendeu feridos ali e eles preferiram a muralha baixa ao mar aberto. As casas são baixas, e a gente do cais resolve briga antes do café.
+**História:** O Porto da Alvorada Bravo acorda com o sol batendo de frente no cais, e o mar ali nunca parece manso. A gente de pedra ficou no cais quando um temporal prendeu feridos ali e eles preferiram a muralha baixa ao mar aberto. A briga do cais se resolve antes do café, e o sol de frente seca o piche ainda quente.
 **Boato:** Na alvorada, uma vela vermelha aparece no horizonte e some quando o sol sobe de vez, sem deixar esteira na água.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":54,"id":55,"code":"EB-055","name":"Porto da Alvorada Bravo","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -503,7 +503,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** Na praia mística, o posto da duna conta cada cesto de concha pelo brilho, e o marisqueiro civil espera na areia até o sargento marcar o trecho da maré baixa.
 **Economia:** A praia vende ervas medicinais, chá amargo e conservas de viagem para os navios da patrulha e para quem aceita a revista.
 **Conflito atual:** Cada cesto de concha passou a ficar retido na duna até a revista acabar, e os marisqueiros civis escondem o melhor trecho da maré baixa debaixo de pano molhado.
-**História:** A Praia das Conchas Mística tem areia clara e conchas que brilham mesmo de dia nublado. Os marisqueiros se espalharam em ranchos separados depois que a maré baixa passou a revelar um trecho mais rico só de um lado. A Marinha plantou o posto no ponto mais alto da duna, de onde se vê a praia inteira.
+**História:** A Praia das Conchas Mística tem areia clara e conchas que brilham mesmo de dia nublado. Os marisqueiros se espalharam em ranchos separados depois que a maré baixa passou a revelar um trecho mais rico só de um lado. O posto da duna conta o brilho das conchas antes do sol nascer, e a revista começa na areia ainda molhada.
 **Boato:** Uma concha azul aparece só na maré da patrulha e, se alguém a abrir, encontra areia seca de uma praia que não é esta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":56,"id":57,"code":"EB-057","name":"Praia das Conchas Mística","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -544,7 +544,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** No cabo ardente, o vigia dos ninhos libera a carga só quando o falcão pousa no mastro certo, e o mercador de pena queimada paga a amarra em peixe ainda vivo.
 **Conflito atual:** Os ninhos de carga do cabo passaram a ficar trancados quando o falcão velho pousa no mastro, e quem quer furar o manifesto espera a pena queimada esfriar.
-**História:** O Cabo do Falcão Ardente tem pedra avermelhada e falcões que circulam o alto o dia inteiro. Um fogo antigo comeu as docas, e ninguém até hoje aponta o culpado em voz alta. As casas são baixas para o vento, e o mercado cheira a pena queimada e peixe.
+**História:** O Cabo do Falcão Ardente tem pedra avermelhada e falcões que circulam o alto o dia inteiro. Um fogo antigo comeu as docas, e ninguém até hoje aponta o culpado em voz alta. O vento empurra as portas para dentro, e o mercado cheira a pena queimada e peixe.
 **Boato:** O falcão mais velho do cabo só pousa no mastro de um navio quando a carga de baixo não é a que o manifesto diz.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":61,"id":62,"code":"EB-062","name":"Cabo do Falcão Ardente","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -568,7 +568,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** No atol nebuloso, o sargento do anel de coral segura cada saco na névoa até a palheta aparecer, e a revista começa na praia antes do barco encostar.
 **Conflito atual:** Cada saco da lagoa passou a ficar retido no anel de coral até a revista acabar, e o ouro velho some das praias enquanto os civis esperam na fila.
-**História:** O Atol do Ouro Velho Nebuloso tem lagoa rasa e névoa que segura o ouro no fundo como se fosse areia. Os peneiradores se partiram quando uma praia passou a render palheta e a outra só areia, e cada lado ficou com a sua. A Marinha plantou o posto no anel de coral, e a revista começa antes do desembarque.
+**História:** O Atol do Ouro Velho Nebuloso tem lagoa rasa e névoa que segura o ouro no fundo como se fosse areia. Os peneiradores se partiram quando uma praia passou a render palheta e a outra só areia, e cada lado ficou com a sua. O sargento do anel de coral espera a névoa abrir para contar os sacos, e a palheta some quando a farda pisa a praia.
 **Boato:** Na névoa da lagoa, palhetas de ouro sobem à tona sozinhas e afundam de novo se alguém da farda se aproxima.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":64,"id":65,"code":"EB-065","name":"Atol do Ouro Velho Nebuloso","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -632,7 +632,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-073 — Ilhote da Baleia Alto
 `mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no ilhote alto mantém patrulha constante, e os cavaleiros magos da torre ainda assim fecham o portão quando a farda sobe.
+**Autoridade:** No ilhote alto, o sargento do cais de baixo revista o grimório na escada, e os cavaleiros magos da torre só descem quando a bandeira já voltou ao barco.
 **Economia:** O ilhote vende cópia feita no alto da torre, pedra de mana guardada na costela de baleia e escolta de cavaleiro só até o cais de baixo.
 **Conflito atual:** A patrulha passou a revistar cada grimório que desce a escada do ilhote, e os copistas civis escondem página nova debaixo da costela de baleia.
 **História:** O Ilhote da Baleia Alto é um pico estreito com uma torre de grimório no topo e ossadas de cetáceo na base. Duas casas de cópia brigaram pelo direito de vender pedra de mana no cais de baixo, e a vila ainda usa patamares separados. A patrulha ficou no cais de baixo, e a torre no alto finge não ver a bandeira.
@@ -700,7 +700,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** No canal antigo, a patrulha da boca revista o bote antes da névoa fechar, e o sargento decide quem sobe a trilha da erva e quem volta ao mar.
 **Economia:** As margens do canal vendem folha amarga seca na névoa, chá escuro em pote de barro e conserva de viagem temperada com a maresia do corredor.
 **Conflito atual:** A névoa azedou o chá das margens, e a base só libera folha seca a quem aceita a revista na boca do canal.
-**História:** O Canal da Névoa Antigo é um corredor de água quieta onde a névoa guarda o cheiro de chá e maresia. Os herbanários se espalharam em trilhas separadas depois que uma margem passou a dar folha mais amarga que a outra. A Marinha plantou o posto na boca do canal, e a revista começa antes do desembarque.
+**História:** O Canal da Névoa Antigo é um corredor de água quieta onde a névoa guarda o cheiro de chá e maresia. Os herbanários se espalharam em trilhas separadas depois que uma margem passou a dar folha mais amarga que a outra. A patrulha da boca fecha o corredor quando a névoa engrossa, e o chá das margens só sai depois da revista.
 **Boato:** Uma erva azul só nasce na névoa do canal quando um navio de guerra está para chegar, e os herbanários já avisam o mercado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":80,"id":81,"code":"EB-081","name":"Canal da Névoa Antigo","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -708,7 +708,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
 **Autoridade:** No planalto oculto, o mercador dos ninhos recebe quem traz notícia verdadeira e fecha a trilha quando o falcão avisa vela estranha no horizonte.
 **Conflito atual:** Cada ninho de carga no planalto passou a pagar selo, e quem sobe a trilha já não sabe se desce com a carga inteira.
-**História:** O Planalto do Falcão Oculto fica acima da névoa, com ninhos nas pedras e um mercado que só se vê de perto. Os mercadores subiram o alto porque os falcões avisavam a chegada de vela antes de qualquer vigia no cais de baixo. As casas são baixas, e os falcões avisam quando uma vela nova aparece no horizonte.
+**História:** O Planalto do Falcão Oculto fica acima da névoa, com ninhos nas pedras e um mercado que só se vê de perto. Os mercadores subiram o alto porque os falcões avisavam a chegada de vela antes de qualquer vigia no cais de baixo. Os ninhos ocupam as pedras do alto, e os falcões avisam quando uma vela nova aparece no horizonte.
 **Boato:** Um falcão do planalto só desce ao cais quando o visitante traz notícia verdadeira, e os mercadores já leem o voo como resposta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":81,"id":82,"code":"EB-082","name":"Planalto do Falcão Oculto","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -749,7 +749,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Economia:** A praia rochosa vende ferro que a maré deixa nas fendas, lâmina ainda morna da forja da cobra e reparo de arpão feito antes do cair da noite.
 **Conflito atual:** Os foles da praia rochosa racharam no vento, e o ferro da maré esfria na bigorna sem virar lâmina para o cais.
-**História:** A Praia da Serpente Rochosa tem pedras longas como corpo de cobra e oficinas encaixadas nas fendas. Os ferreiros da maré montaram a primeira forja quando o ferro das fendas esquentou sozinho numa noite sem vento. O mercado cheira a limalha e maresia, e as lâminas saem ainda mornas para o cais.
+**História:** A Praia da Serpente Rochosa tem pedras longas como corpo de cobra e oficinas encaixadas nas fendas. Os ferreiros da maré montaram a primeira forja quando o ferro das fendas esquentou sozinho numa noite sem vento. A limalha gruda na maresia, e as lâminas saem ainda mornas para o cais.
 **Boato:** Uma pedra em feitio de cabeça de serpente na praia esquenta quando uma lâmina mal temperada sai da forja.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":86,"id":87,"code":"EB-087","name":"Praia da Serpente Rochosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -774,7 +774,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** No cais soberano, o calafate mais velho escolhe quem pega a tábua da maré, e o contrabandista de madeira só entra quando a névoa esconde o porto.
 **Economia:** O cais soberano vende tábua de naufrágio escolhida a dedo, prego tirado de casco velho e reparo feito com madeira que a maré ainda não comeu.
 **Conflito atual:** Cada tábua de salvado do cais soberano passou a ficar retida até a revista acabar, e quem vive do que o mar devolve esconde a madeira boa debaixo de lona molhada.
-**História:** O Cais do Naufrágio Soberano é um porto largo onde cascos encalhados viram oficina e depósito. Os calafates ficaram no porto porque a maré trazia casco demais e o reparo pagava melhor que a pesca. A gente vive do reparo e do que a maré traz, e o mercado cheira a piche e madeira molhada.
+**História:** O Cais do Naufrágio Soberano é um porto largo onde cascos encalhados viram oficina e depósito. Os calafates ficaram no porto porque a maré trazia casco demais e o reparo pagava melhor que a pesca. A gente vive do reparo e do que a maré traz, e o piche molhado gruda na madeira do mercado.
 **Boato:** Viajantes juram que o cais soberano some das cartas quando a névoa fecha, e só reaparece para quem já esteve lá uma vez.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":89,"id":90,"code":"EB-090","name":"Cais do Naufrágio Soberano","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"B","region":"East Blue","specialZone":"Ilha Secreta","tradition":"haki","rumorOnly":true,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -807,7 +807,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Na ilha cinzenta, o dono do depósito de cinza mais fundo decide quem carrega saco, e o acordo dura só até a próxima nuvem de farinha suja cobrir o mercado.
 **Conflito atual:** A revista dos depósitos de cinza atrasou o mercado da ilha, e quem quer furar a fila esconde saco de carvão debaixo de pano molhado.
-**História:** A Ilha do Fogo Morto Cinzenta tem crateras frias e cinza que o vento espalha como farinha suja. As docas arderam numa noite antiga, e o nome do culpado ainda não sai da boca de ninguém. As casas são baixas e escuras, e o mercado cheira a carvão apagado e peixe.
+**História:** A Ilha do Fogo Morto Cinzenta tem crateras frias e cinza que o vento espalha como farinha suja. As docas arderam numa noite antiga, e o nome do culpado ainda não sai da boca de ninguém. As portas ficam escuras de cinza, e o carvão apagado cobre o peixe do mercado como farinha suja.
 **Boato:** A cinza da ilha às vezes desenha um nome no chão do mercado, e o nome some quando alguém tenta lê-lo em voz alta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":93,"id":94,"code":"EB-094","name":"Ilha do Fogo Morto Cinzenta","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -831,7 +831,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** No pontal sombrio, o oficial da ponta espera a maré cobrir o cais para contar as redes, e o pescador civil só desce a ponta quando o posto apaga a lanterna da guarda.
 **Conflito atual:** O posto da ponta levou a última tábua boa do pontal, e os barcos civis esperam na maré baixa com o casco rachado ao vento.
-**História:** O Pontal da Maré Sombrio avança no mar escuro, e a maré cobre o cais duas vezes por dia. Os pescadores se espalharam em ranchos porque só um trecho da ponta fica seco tempo bastante para puxar a rede. A Marinha plantou o posto na ponta, de onde se vê a maré chegar.
+**História:** O Pontal da Maré Sombrio avança no mar escuro, e a maré cobre o cais duas vezes por dia. Os pescadores se espalharam em ranchos porque só um trecho da ponta fica seco tempo bastante para puxar a rede. O oficial da ponta conta as redes quando a água cobre o cais, e o rancho civil espera a lanterna da guarda apagar.
 **Boato:** Quando a maré some demais no pontal, aparece uma escada de pedra que desce para o fundo, e some antes que alguém chegue ao último degrau.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":96,"id":97,"code":"EB-097","name":"Pontal da Maré Sombrio","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -864,7 +864,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-101 — Forte das Gaivotas Profundo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Conflito atual:** Os cascos do forte profundo racharam na água escura, e o calafeto parou porque o piche do cais estreito azedou na maresia.
-**História:** O Forte das Gaivotas Profundo é uma muralha sobre água funda, com gaivotas no alto e um cais estreito. A gente do forte ficou na muralha porque a água funda não dava praia, e as gaivotas passaram a avisar a vela antes do sino. As gaivotas avisam quando uma vela nova aparece, e o mercado cheira a pena e maresia.
+**História:** O Forte das Gaivotas Profundo é uma muralha sobre água funda, com gaivotas no alto e um cais estreito. A gente do forte ficou na muralha porque a água funda não dava praia, e as gaivotas passaram a avisar a vela antes do sino. As gaivotas avisam quando uma vela nova aparece, e a pena molhada gruda na maresia do cais estreito.
 **Boato:** As gaivotas do forte calam todas de uma vez quando um barco desce demais na água funda, e os pescadores recolhem a rede nesse silêncio.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":100,"id":101,"code":"EB-101","name":"Forte das Gaivotas Profundo","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
