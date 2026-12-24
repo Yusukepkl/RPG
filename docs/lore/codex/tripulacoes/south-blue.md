@@ -352,177 +352,177 @@
 
 ## TR-303 — Veleiros da Lua #303
 `capitão: Mirella Ayla. · mar: South Blue · cultura: Corsários (One Piece) · tier: D · poder: 27 · membros: 6 · recompensa: 67500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros da Lua #303 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Kael deixou o bando após divergência de rumo.
+**História:** Formados por duelistas falidos e artesãos endividados, eles se uniram para buscar glória genuína além das águas gélidas de origem. Sob o comando de Mirella Ayla, a equipe almeja fama imediata através de saques ousados a embarcações mercantes.
+**memberHistory 1 › detail:** Ayla assumiu a liderança após orquestrar rebelião silenciosa, pois não aguentava mais a covardia do antigo líder.
+**memberHistory 2 › detail:** Kael abandonou o convés por discordar do excesso de violência nas abordagens recentes.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":302,"id":"cr-303","code":"TR-303","name":"Veleiros da Lua #303","origin":"Original","captain":"Mirella Ayla.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"D","power":27,"members":6,"bounty":67500000,"clock":3,"maxClock":5,"status":"Ativa no South Blue · Poder 27 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-309 — Irmandade do Corvo #309
 `capitão: Vane Kenj. · mar: South Blue · cultura: Corsários (One Piece) · tier: D · poder: 33 · membros: 12 · recompensa: 82500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade do Corvo #309 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Vane deixou o bando após divergência de rumo.
+**História:** Reunindo desertores e curiosos que buscavam notoriedade fora de sua região pacata, essa trupe forjou laços de lealdade inquebrável. Guiados pelas ordens implacáveis de Vane Kenj, eles pilham rotas comerciais para construir frota temida por todos.
+**memberHistory 1 › detail:** Talia conquistou seu espaço ao resgatar marinheiros à deriva, transformando os sobreviventes em vigias extremamente fiéis à sua causa.
+**memberHistory 2 › detail:** Vane retirou seu nome dos registros do navio quando percebeu que seus métodos não se alinhavam mais com a ganância da tripulação.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":308,"id":"cr-309","code":"TR-309","name":"Irmandade do Corvo #309","origin":"Original","captain":"Vane Kenj.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"D","power":33,"members":12,"bounty":82500000,"clock":4,"maxClock":5,"status":"Ativa no South Blue · Poder 33 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-315 — Selo do Eco #315
 `capitão: Brutus Nora. · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: C · poder: 39 · membros: 6 · recompensa: 97500000 · coleção: LIVING_CREWS_600`
-**História:** Selo do Eco #315 atua no South Blue (Oficinas da Troca (Fullmetal Alchemist)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Brutus Nora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Gideon deixou o bando após divergência de rumo.
+**História:** Nascidos entre laboratórios alquímicos clandestinos e becos poeirentos, esses pesquisadores renegados anseiam por descobertas que quebrem tabus. Brutus Nora os conduz através de tempestades caóticas para encontrar diagramas perdidos e provar o valor de suas teorias hereges.
+**memberHistory 1 › detail:** Ayla provou seu talento no leme ao despistar perseguidores fardados durante nevoeiro denso para proteger o esconderijo de suprimentos.
+**memberHistory 2 › detail:** Gideon partiu sozinho em bote clandestino, recusando as constantes quebras de contratos de proteção firmados pela liderança.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":314,"id":"cr-315","code":"TR-315","name":"Selo do Eco #315","origin":"Original","captain":"Brutus Nora.","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"C","power":39,"members":6,"bounty":97500000,"clock":0,"maxClock":5,"status":"Ativa no South Blue · Poder 39 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Gideon","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-321 — Frota Rubros #321
 `capitão: Renzo Dant. · mar: South Blue · cultura: Corsários (One Piece) · tier: C · poder: 45 · membros: 12 · recompensa: 112500000 · coleção: LIVING_CREWS_600`
-**História:** Frota Rubros #321 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Zara deixou o bando após divergência de rumo.
+**História:** Compostos por exilados de pequenas ilhas comerciais, eles se juntaram com o intuito de acumular riquezas e renome internacional. As diretrizes severas de Renzo Dant mantêm o grupo focado na caça de tesouros afundados antes que as autoridades intervenham.
+**memberHistory 1 › detail:** Talia lamenta profundamente a perda de aliado tático brilhante durante emboscada traiçoeira de mercenários independentes que queriam a recompensa do grupo.
+**memberHistory 2 › detail:** Zara despediu os antigos colegas ao notar que as contendas diárias ameaçavam sua sanidade.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":320,"id":"cr-321","code":"TR-321","name":"Frota Rubros #321","origin":"Original","captain":"Renzo Dant.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"C","power":45,"members":12,"bounty":112500000,"clock":1,"maxClock":5,"status":"Ativa no South Blue · Poder 45 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-327 — Corsários da Maré #327
 `capitão: Kael Dari. · mar: South Blue · cultura: Corsários (One Piece) · tier: B · poder: 51 · membros: 6 · recompensa: 127500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários da Maré #327 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Brutus deixou o bando após divergência de rumo.
+**História:** Herdeiros de tradições antigas em alto mar, os marujos juntaram forças para deixar suas marcas nas histórias de pirataria moderna. Kael Dari os orienta na pilhagem de navios nobres, buscando humilhar aristocratas pomposos.
+**memberHistory 1 › detail:** Ayla arquitetou a queda do antigo chefe em plena madrugada porque acreditava que a rota atual os levaria à ruína.
+**memberHistory 2 › detail:** Brutus arrumou suas malas e desertou, não suportando a falta de ambição das novas campanhas marítimas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":326,"id":"cr-327","code":"TR-327","name":"Corsários da Maré #327","origin":"Original","captain":"Kael Dari.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"B","power":51,"members":6,"bounty":127500000,"clock":2,"maxClock":5,"status":"Ativa no South Blue · Poder 51 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-333 — Veleiros de Ferro #333
 `capitão: Zara Tali. · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · tier: B · poder: 57 · membros: 12 · recompensa: 142500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros de Ferro #333 atua no South Blue (Serras da Respiração (Demon Slayer)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Zara Tali..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Vespera deixou o bando após divergência de rumo.
+**História:** Guerreiros forjados no frio das montanhas de origem decidiram levar suas técnicas de lâmina e respiração para o horizonte salgado. Guiada pela disciplina rígida de Zara Tali, a equipe aniquila feras e piratas rivais para estabelecer a superioridade de seu estilo marcial.
+**memberHistory 1 › detail:** Talia ganhou o respeito de todos após salvar passageiros de naufrágio iminente, garantindo gratidão eterna e sentinelas leais para o mastro.
+**memberHistory 2 › detail:** Vespera desceu no cais mais próximo, frustrada com as ordens rigorosas de treinamento impiedoso.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":332,"id":"cr-333","code":"TR-333","name":"Veleiros de Ferro #333","origin":"Original","captain":"Zara Tali.","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","tier":"B","power":57,"members":12,"bounty":142500000,"clock":3,"maxClock":5,"status":"Ativa no South Blue · Poder 57 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-339 — Irmandade da Fenda #339
 `capitão: Livia Orla. · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: D · poder: 21 · membros: 6 · recompensa: 52500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade da Fenda #339 atua no South Blue (Oficinas da Troca (Fullmetal Alchemist)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Livia Orla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Livia deixou o bando após divergência de rumo.
+**História:** Estudiosos rejeitados por academias tradicionais de alquimia, eles montaram laboratórios no balanço das ondas. Livia Orla chefia a embarcação com mão de ferro, caçando minérios raros nas ilhas isoladas para tentar criar ligas metálicas supremas.
+**memberHistory 1 › detail:** Ayla usou correntes marítimas desconhecidas para fugir de navios da lei em meio a neblina espessa, preservando a carga ilegal de reagentes.
+**memberHistory 2 › detail:** Livia largou o avental e o posto de imediato por achar que as experiências estavam ficando letais demais para a sanidade geral.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":338,"id":"cr-339","code":"TR-339","name":"Irmandade da Fenda #339","origin":"Original","captain":"Livia Orla.","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"D","power":21,"members":6,"bounty":52500000,"clock":4,"maxClock":5,"status":"Ativa no South Blue · Poder 21 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-345 — Selo do Eclipse #345
 `capitão: Yuri Haru. · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: D · poder: 27 · membros: 12 · recompensa: 67500000 · coleção: LIVING_CREWS_600`
-**História:** Selo do Eclipse #345 atua no South Blue (Oficinas da Troca (Fullmetal Alchemist)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Renzo deixou o bando após divergência de rumo.
+**História:** Artesãos excomungados e pensadores hereges formaram aliança inusitada para expandir suas mentes longe da civilização ortodoxa. A curiosidade de Yuri Haru direciona a proa rumo a lendas antigas, na esperança de decifrar códigos que lhes deem controle sobre o clima local.
+**memberHistory 1 › detail:** Talia viu seu parceiro mais próximo tombar vítima de ataque surpresa de caçadores furtivos, motivando seu constante estado de alerta.
+**memberHistory 2 › detail:** Renzo pediu desligamento da tripulação, desgostoso com a distribuição injusta dos saques após os confrontos intensos.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":344,"id":"cr-345","code":"TR-345","name":"Selo do Eclipse #345","origin":"Original","captain":"Yuri Haru.","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"D","power":27,"members":12,"bounty":67500000,"clock":0,"maxClock":5,"status":"Ativa no South Blue · Poder 27 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-351 — Frota da Lua #351
 `capitão: Gideon Sora. · mar: South Blue · cultura: Corsários (One Piece) · tier: D · poder: 33 · membros: 6 · recompensa: 82500000 · coleção: LIVING_CREWS_600`
-**História:** Frota da Lua #351 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Gideon Sora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Mirella deixou o bando após divergência de rumo.
+**História:** Sobreviventes de ataques brutais às suas vilas natais, os tripulantes encontraram na pirataria meio de retribuição veloz. Sob as diretrizes cautelosas de Gideon Sora, o barco intercepta remessas valiosas para financiar sua ascensão política no submundo.
+**memberHistory 1 › detail:** Ayla tomou a cabine de comando após rebelião pacífica, pois as mentiras do antigo gestor já causavam fome entre os grumetes.
+**memberHistory 2 › detail:** Mirella desembarcou amargurada e sem se despedir, acreditando que a bússola moral de seus parceiros havia afundado.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":350,"id":"cr-351","code":"TR-351","name":"Frota da Lua #351","origin":"Original","captain":"Gideon Sora.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"D","power":33,"members":6,"bounty":82500000,"clock":1,"maxClock":5,"status":"Ativa no South Blue · Poder 33 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Mirella","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-357 — Corsários do Corvo #357
 `capitão: Vespera Hect. · mar: South Blue · cultura: Corsários (One Piece) · tier: C · poder: 39 · membros: 12 · recompensa: 97500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do Corvo #357 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Vespera Hect..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Yuri deixou o bando após divergência de rumo.
+**História:** Cansados da pobreza extrema de suas províncias litorâneas, esses marinheiros ergueram a bandeira negra em busca de riqueza ilimitada. Com as manobras brilhantes de Vespera Hect, a equipe cerca galeões endinheirados para extrair tributos exorbitantes de passageiros nobres.
+**memberHistory 1 › detail:** Talia retirou marujos agonizantes do mar gélido após confronto terrível, tornando-os olheiros obcecados por retribuir a salvação.
+**memberHistory 2 › detail:** Yuri cortou seus laços com a irmandade quando as pilhagens começaram a atingir vilarejos indefesos de pescadores.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":356,"id":"cr-357","code":"TR-357","name":"Corsários do Corvo #357","origin":"Original","captain":"Vespera Hect.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"C","power":39,"members":12,"bounty":97500000,"clock":2,"maxClock":5,"status":"Ativa no South Blue · Poder 39 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-363 — Veleiros do Eco #363
 `capitão: Mirella Ayla. · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · tier: C · poder: 45 · membros: 6 · recompensa: 112500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros do Eco #363 atua no South Blue (Reinos de Grimórios (Black Clover)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Kael deixou o bando após divergência de rumo.
+**História:** Conjuradores sem linhagem nobre que roubaram tomos de magia para provar seu potencial formidável longe dos elitistas. A capitã Mirella Ayla canaliza a vontade do grupo para assaltar cofres mágicos, esperando acumular feitiços capazes de reescrever suas histórias apagadas.
+**memberHistory 1 › detail:** Ayla despistou cruzadores governamentais aproveitando a cerração do crepúsculo, assegurando que o grimório recém-descoberto continuasse a salvo.
+**memberHistory 2 › detail:** Kael abandonou a camaradagem do convés por discordar abertamente do uso de encantamentos sombrios nas invasões.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":362,"id":"cr-363","code":"TR-363","name":"Veleiros do Eco #363","origin":"Original","captain":"Mirella Ayla.","sea":"South Blue","culture":"Reinos de Grimórios (Black Clover)","tier":"C","power":45,"members":6,"bounty":112500000,"clock":3,"maxClock":5,"status":"Ativa no South Blue · Poder 45 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-369 — Irmandade Rubros #369
 `capitão: Vane Kenj. · mar: South Blue · cultura: Corsários (One Piece) · tier: B · poder: 51 · membros: 12 · recompensa: 127500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade Rubros #369 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vane deixou o bando após divergência de rumo.
+**História:** Especialistas em emboscadas navais que deixaram para trás suas carreiras como seguranças portuários em troca da verdadeira liberdade e ouro. A liderança astuta de Vane Kenj garante ataques precisos, focando exclusivamente na carga para evitar baixas desnecessárias entre os oponentes.
+**memberHistory 1 › detail:** Talia sofreu perda irreparável quando colega próximo foi executado por predadores marinhos autônomos, passando a planejar vingança minuciosa.
+**memberHistory 2 › detail:** Vane retirou sua parcela do tesouro e partiu para o continente, exausto das constantes traições internas durante a divisão de recursos.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":368,"id":"cr-369","code":"TR-369","name":"Irmandade Rubros #369","origin":"Original","captain":"Vane Kenj.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"B","power":51,"members":12,"bounty":127500000,"clock":4,"maxClock":5,"status":"Ativa no South Blue · Poder 51 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-375 — Selo da Maré #375
 `capitão: Brutus Nora. · mar: South Blue · cultura: Corsários (One Piece) · tier: B · poder: 57 · membros: 6 · recompensa: 142500000 · coleção: LIVING_CREWS_600`
-**História:** Selo da Maré #375 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Brutus Nora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Gideon deixou o bando após divergência de rumo.
+**História:** Piratas experientes que decidiram unir suas habilidades em bote veloz para desafiar as potências navais emergentes. O punho firme de Brutus Nora impulsiona campanhas audaciosas contra fortalezas marítimas para expor a vulnerabilidade dos poderosos.
+**memberHistory 1 › detail:** Ayla liderou levante sem derramamento de sangue contra mestre tirano, assumindo o controle antes da ruína financeira do bando.
+**memberHistory 2 › detail:** Gideon se afastou na escuridão da noite, buscando metas pessoais que não combinavam mais com os saques organizados do bando.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":374,"id":"cr-375","code":"TR-375","name":"Selo da Maré #375","origin":"Original","captain":"Brutus Nora.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"B","power":57,"members":6,"bounty":142500000,"clock":0,"maxClock":5,"status":"Ativa no South Blue · Poder 57 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Gideon","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-381 — Frota de Ferro #381
 `capitão: Renzo Dant. · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · tier: D · poder: 21 · membros: 12 · recompensa: 52500000 · coleção: LIVING_CREWS_600`
-**História:** Frota de Ferro #381 atua no South Blue (Serras da Respiração (Demon Slayer)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Zara deixou o bando após divergência de rumo.
+**História:** Espadachins rejeitados por antigos mestres encontraram no vasto oceano campo de treinamento para suas técnicas respiratórias incompletas. Renzo Dant comanda as manobras e a disciplina diária, almejando provar o valor de sua equipe através da caça a criaturas monstruosas abissais.
+**memberHistory 1 › detail:** Talia resgatou náufragos que flutuavam em destroços, recrutando os sobreviventes para que pudessem aprender a empunhar espadas com honra.
+**memberHistory 2 › detail:** Zara desistiu do caminho da espada e abandonou o agrupamento, abalada pelas cicatrizes profundas das batalhas contra feras marítimas colossais.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":380,"id":"cr-381","code":"TR-381","name":"Frota de Ferro #381","origin":"Original","captain":"Renzo Dant.","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","tier":"D","power":21,"members":12,"bounty":52500000,"clock":1,"maxClock":5,"status":"Ativa no South Blue · Poder 21 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-387 — Corsários da Fenda #387
 `capitão: Kael Dari. · mar: South Blue · cultura: Corsários (One Piece) · tier: D · poder: 27 · membros: 6 · recompensa: 67500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários da Fenda #387 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Brutus deixou o bando após divergência de rumo.
+**História:** Corsários renegados que perderam suas licenças oficiais e agora navegam em águas obscuras para manter riquezas e orgulho intactos. Kael Dari guia o navio modificado com precisão, pilhando antigas colônias que outrora defendia para sustentar estilo de vida luxuoso.
+**memberHistory 1 › detail:** Ayla esquivou o barco de cerco militar mortal usando tempestade como cobertura, salvando a pele de todos no último instante.
+**memberHistory 2 › detail:** Brutus cortou sua lealdade com o comandante, não vendo sentido em roubar pessoas que já viveram sob sua proteção formal.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":386,"id":"cr-387","code":"TR-387","name":"Corsários da Fenda #387","origin":"Original","captain":"Kael Dari.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"D","power":27,"members":6,"bounty":67500000,"clock":2,"maxClock":5,"status":"Ativa no South Blue · Poder 27 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-393 — Veleiros do Eclipse #393
 `capitão: Zara Tali. · mar: South Blue · cultura: Corsários (One Piece) · tier: D · poder: 33 · membros: 12 · recompensa: 82500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros do Eclipse #393 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Zara Tali..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vespera deixou o bando após divergência de rumo.
+**História:** Criminosos apaixonados pelas lendas de pirataria heroica que formaram coalizão para recriar as baladas que ouviam nas tavernas de infância. Pela liderança implacável de Zara Tali, interceptam cargueiros valiosos buscando glórias efêmeras que ecoem em canções populares.
+**memberHistory 1 › detail:** Talia lidou com a dor de perder parceiro tático formidável em incursão fracassada contra caçadores selvagens de recompensa.
+**memberHistory 2 › detail:** Vespera desceu em arquipélago desconhecido e desertou, farta do comportamento irresponsável da tripulação após grandes bebedeiras.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":392,"id":"cr-393","code":"TR-393","name":"Veleiros do Eclipse #393","origin":"Original","captain":"Zara Tali.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"D","power":33,"members":12,"bounty":82500000,"clock":3,"maxClock":5,"status":"Ativa no South Blue · Poder 33 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-399 — Irmandade da Lua #399
 `capitão: Livia Orla. · mar: South Blue · cultura: Corsários (One Piece) · tier: C · poder: 39 · membros: 6 · recompensa: 97500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade da Lua #399 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Livia Orla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Livia deixou o bando após divergência de rumo.
+**História:** Mercadores arruinados que decidiram retomar perdas através do roubo direto e descarado das companhias que os faliram. A mente estratégica de Livia Orla estrutura emboscadas noturnas perfeitas, garantindo fonte de renda rápida para tentar recomprar portos perdidos.
+**memberHistory 1 › detail:** Ayla orquestrou a destituição pacífica do superior hierárquico, assumindo as finanças em perigo e restaurando os suprimentos básicos do barco.
+**memberHistory 2 › detail:** Livia cedeu seu cargo por motivos de saúde mental, desgastada pela pressão de planejar cada detalhe dos assaltos arriscados.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":398,"id":"cr-399","code":"TR-399","name":"Irmandade da Lua #399","origin":"Original","captain":"Livia Orla.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"C","power":39,"members":6,"bounty":97500000,"clock":4,"maxClock":5,"status":"Ativa no South Blue · Poder 39 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-405 — Selo do Corvo #405
 `capitão: Yuri Haru. · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · tier: C · poder: 45 · membros: 12 · recompensa: 112500000 · coleção: LIVING_CREWS_600`
-**História:** Selo do Corvo #405 atua no South Blue (Reinos de Grimórios (Black Clover)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Renzo deixou o bando após divergência de rumo.
+**História:** Pesquisadores do oculto e magos desertores uniram tomos antigos a táticas marítimas inovadoras para fugir do controle da inquisição clerical. Motivados pela sede de sabedoria de Yuri Haru, exploram grutas místicas para extrair artefatos raros e ampliar feitiços elementais de defesa.
+**memberHistory 1 › detail:** Talia arriscou a própria vida para pescar civis de redemoinho sombrio, transformando-os em seguidores fiéis de suas crenças mágicas recém-formadas.
+**memberHistory 2 › detail:** Renzo abdicou de seu assento no convés principal, horrorizado com as mutações arcanas que certos amigos começaram a desenvolver misteriosamente.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":404,"id":"cr-405","code":"TR-405","name":"Selo do Corvo #405","origin":"Original","captain":"Yuri Haru.","sea":"South Blue","culture":"Reinos de Grimórios (Black Clover)","tier":"C","power":45,"members":12,"bounty":112500000,"clock":0,"maxClock":5,"status":"Ativa no South Blue · Poder 45 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-411 — Frota do Eco #411
 `capitão: Gideon Sora. · mar: South Blue · cultura: Corsários (One Piece) · tier: B · poder: 51 · membros: 6 · recompensa: 127500000 · coleção: LIVING_CREWS_600`
-**História:** Frota do Eco #411 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Gideon Sora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Mirella deixou o bando após divergência de rumo.
+**História:** Navegadores outrora oprimidos por aristocratas tiranos se juntaram em aliança mortal para destruir a credibilidade das grandes rotas de comércio naval. Sob o comando sombrio de Gideon Sora, a equipe sabota faróis e devasta transportes, provando que a fúria das classes baixas é perigosa.
+**memberHistory 1 › detail:** Ayla manobrou habilmente pelos recifes durante fuga de cruzadores oficiais, usando bruma densa a favor do esconderijo perfeito.
+**memberHistory 2 › detail:** Mirella jogou suas armas no mar e pediu para desembarcar, pois sua fé na moralidade dos novos saques havia se esgotado completamente.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":410,"id":"cr-411","code":"TR-411","name":"Frota do Eco #411","origin":"Original","captain":"Gideon Sora.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"B","power":51,"members":6,"bounty":127500000,"clock":1,"maxClock":5,"status":"Ativa no South Blue · Poder 51 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Mirella","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-417 — Corsários Rubros #417
 `capitão: Vespera Hect. · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: B · poder: 57 · membros: 12 · recompensa: 142500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários Rubros #417 atua no South Blue (Conventos de Barreiras (Jujutsu)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Vespera Hect..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Yuri deixou o bando após divergência de rumo.
+**História:** Exorcistas dissidentes que utilizaram técnicas de barreiras místicas em seus barcos para cruzar mares assombrados por maldições. Orientada pelas táticas brutais de Vespera Hect, a equipe purifica navios fantasmas na tentativa de libertar as águas de presenças nocivas do além.
+**memberHistory 1 › detail:** Talia chora até hoje a morte do aliado que se sacrificou contra captores mercenários cruéis, passando a usar amuletos protetores para honrá-lo.
+**memberHistory 2 › detail:** Yuri decidiu deixar os exorcismos marítimos, temendo que a energia amaldiçoada atraída pelas lutas recentes estivesse apodrecendo a madeira do próprio barco.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":416,"id":"cr-417","code":"TR-417","name":"Corsários Rubros #417","origin":"Original","captain":"Vespera Hect.","sea":"South Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"B","power":57,"members":12,"bounty":142500000,"clock":2,"maxClock":5,"status":"Ativa no South Blue · Poder 57 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-423 — Veleiros da Maré #423
 `capitão: Mirella Ayla. · mar: South Blue · cultura: Corsários (One Piece) · tier: D · poder: 21 · membros: 6 · recompensa: 52500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros da Maré #423 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Kael deixou o bando após divergência de rumo.
+**História:** Sonhadores de periferias esquecidas que construíram embarcação improvisada com restos de naufrágios para alcançar notoriedade. Com a visão ousada de Mirella Ayla, almejam provar o valor dos indesejados explorando rotas e lendas ignoradas pelos navios de grande porte.
+**memberHistory 1 › detail:** Ayla depôs o comandante beberrão sem levantar espadas, reorganizando a rota para que os membros não padecessem de sede.
+**memberHistory 2 › detail:** Kael desertou furtivamente pelas vielas de porto distante, recusando-se a dividir porções de comida com marinheiros novatos sem experiência de vida.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":422,"id":"cr-423","code":"TR-423","name":"Veleiros da Maré #423","origin":"Original","captain":"Mirella Ayla.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"D","power":21,"members":6,"bounty":52500000,"clock":3,"maxClock":5,"status":"Ativa no South Blue · Poder 21 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-429 — Irmandade de Ferro #429
 `capitão: Vane Kenj. · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: D · poder: 27 · membros: 12 · recompensa: 67500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade de Ferro #429 atua no South Blue (Oficinas da Troca (Fullmetal Alchemist)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Vane deixou o bando após divergência de rumo.
+**História:** Inventores banidos e engenheiros teimosos que transformaram velho pesqueiro em laboratório móvel a vapor de alta performance. Os olhos visionários de Vane Kenj buscam componentes complexos para criar maravilhas mecânicas capazes de revolucionar as defesas do continente local.
+**memberHistory 1 › detail:** Talia içou náufragos para o convés após colapso de ponte flutuante, ganhando lealdade e braços fortes para os trabalhos pesados de manutenção.
+**memberHistory 2 › detail:** Vane retirou-se das oficinas flutuantes em tarde chuvosa, entendendo que as diferenças ideológicas dos cientistas a bordo inviabilizariam invenções cruciais futuras.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":428,"id":"cr-429","code":"TR-429","name":"Irmandade de Ferro #429","origin":"Original","captain":"Vane Kenj.","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"D","power":27,"members":12,"bounty":67500000,"clock":4,"maxClock":5,"status":"Ativa no South Blue · Poder 27 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-435 — Selo da Fenda #435
 `capitão: Brutus Nora. · mar: South Blue · cultura: Corsários (One Piece) · tier: D · poder: 33 · membros: 6 · recompensa: 82500000 · coleção: LIVING_CREWS_600`
-**História:** Selo da Fenda #435 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Brutus Nora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Gideon deixou o bando após divergência de rumo.
+**História:** Guardas litorâneos corruptos que decidiram abraçar inteiramente a criminalidade e roubar aqueles que antes eram pagos para proteger. Através dos planos ríspidos de Brutus Nora, assediam vilas pacatas, estorquindo riquezas sem atrair a fúria esmagadora das patrulhas maiores.
+**memberHistory 1 › detail:** Ayla iludiu navios da guarda costeira conduzindo o barco por atalhos traiçoeiros enquanto a neblina mascarava seus rastros, assegurando saque gigantesco.
+**memberHistory 2 › detail:** Gideon pediu desligamento da tripulação, não tolerando as extorsões sistemáticas feitas contra os comerciantes indefesos dos litorais pobres.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":434,"id":"cr-435","code":"TR-435","name":"Selo da Fenda #435","origin":"Original","captain":"Brutus Nora.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"D","power":33,"members":6,"bounty":82500000,"clock":0,"maxClock":5,"status":"Ativa no South Blue · Poder 33 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Gideon","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-441 — Frota do Eclipse #441
 `capitão: Renzo Dant. · mar: South Blue · cultura: Corsários (One Piece) · tier: C · poder: 39 · membros: 12 · recompensa: 97500000 · coleção: LIVING_CREWS_600`
-**História:** Frota do Eclipse #441 atua no South Blue (Corsários (One Piece)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Zara deixou o bando após divergência de rumo.
+**História:** Aventureiros sedentos por espetáculo que tornam suas invasões verdadeiras performances caóticas para ganhar fama imediata. As orientações audazes de Renzo Dant focam em ataques teatrais contra navios burgueses ricos, visando ostentação em vez de mero lucro tático.
+**memberHistory 1 › detail:** Talia presenciou o massacre de sua tropa de vanguarda pelas mãos de assassinos soltos, mudando sua personalidade extrovertida para paranoia tática sem volta.
+**memberHistory 2 › detail:** Zara abandonou a farra e as vestes de bucaneira, sentindo que os constantes espetáculos colocavam a sobrevivência coletiva em alto risco.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":440,"id":"cr-441","code":"TR-441","name":"Frota do Eclipse #441","origin":"Original","captain":"Renzo Dant.","sea":"South Blue","culture":"Corsários (One Piece)","tier":"C","power":39,"members":12,"bounty":97500000,"clock":1,"maxClock":5,"status":"Ativa no South Blue · Poder 39 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-447 — Corsários da Lua #447
 `capitão: Kael Dari. · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · tier: C · poder: 45 · membros: 6 · recompensa: 112500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários da Lua #447 atua no South Blue (Serras da Respiração (Demon Slayer)). Uniu duelistas e artesãos atrás de fama real fora dos Blues. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Brutus deixou o bando após divergência de rumo.
+**História:** Combatentes navais exilados de dojo de prestígio, eles adaptaram o corte e o vento aos balanços do oceano hostil. Com a precisão incansável de Kael Dari, cortam mastros de adversários com golpe limpo, na esperança de fundar nova escola flutuante de excelência marcial.
+**memberHistory 1 › detail:** Ayla reuniu insatisfeitos e executou golpe silencioso contra líder corrupto, assumindo o timão para evitar colapso iminente do bando armado.
+**memberHistory 2 › detail:** Brutus guardou suas espadas e sumiu na multidão da feira portuária, cansado do peso emocional deixado pela violência de seus treinos extremistas diários.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":446,"id":"cr-447","code":"TR-447","name":"Corsários da Lua #447","origin":"Original","captain":"Kael Dari.","sea":"South Blue","culture":"Serras da Respiração (Demon Slayer)","tier":"C","power":45,"members":6,"bounty":112500000,"clock":2,"maxClock":5,"status":"Ativa no South Blue · Poder 45 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-453 — Veleiros do Corvo #453
