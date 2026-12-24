@@ -305,10 +305,20 @@ body.pro-high-contrast p, body.pro-high-contrast span, body.pro-high-contrast di
 }
 
 #adb50-top-btn { position: fixed; bottom: 18px; right: 18px; z-index: 60; }
-/* Recados ficam acima do botão Topo e, com a barra do polegar na tela, acima dela também. */
-#toast-box { bottom: 62px; z-index: 75; }
-body.mob-thumb-on #toast-box { bottom: calc(122px + env(safe-area-inset-bottom, 0px)); }
-@media (min-width: 1024px) { body:not(.mob-force-bar) #toast-box { bottom: 62px; } }
+#toast-box { bottom: 62px; z-index: 75; pointer-events: none; }
+/* No celular o recado aparece por cima da linha da marca: ali ele não tapa a narração nem as escolhas. */
+@media (max-width: 1023px) {
+  #toast-box { top: calc(6px + env(safe-area-inset-top, 0px)); bottom: auto; left: 12px; right: 12px; max-width: none; }
+  /* Tocar no pilar aberto, na barra de baixo, já leva ao alto da tela. */
+  html body #adb50-top-btn { display: none; }
+  html body #main-nav { display: none; }
+}
+body:not(.uvp-gm-mode) .gm-only { display: none; }
+/* Bloco que abre e fecha (criação, mais escolhas, partes longas das abas). */
+.uvp-fold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 44px; }
+.uvp-fold > summary::-webkit-details-marker { display: none; }
+.uvp-fold > summary::after { content: ''; flex: none; width: 0.5rem; height: 0.5rem; margin-right: 0.25rem; border-right: 2px solid var(--uvp-gold); border-bottom: 2px solid var(--uvp-gold); transform: rotate(45deg); }
+.uvp-fold[open] > summary::after { transform: rotate(-135deg); }
 
 
 /* === Celular === */
@@ -324,7 +334,7 @@ img { max-width: 100%; height: auto; }
   background: rgba(11, 14, 20, 0.96);
   border-top: 1px solid rgba(212, 166, 74, 0.35);
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
-  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px;
+  display: grid; gap: 4px;
 }
 #mob-thumb-bar button {
   min-height: 44px; font-size: 0.75rem; border-radius: 8px;
@@ -346,7 +356,6 @@ body.mob-thumb-on { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)
 
 
 .tabular-nums, strong, .pill { font-variant-numeric: tabular-nums; }
-html body.player-clean-mode .eng-panel-hideable { display: none; }
 #skip-to-main { position: absolute; left: -9999px; top: 8px; z-index: 100; background: var(--uvp-brass); color: #0b0e14; padding: 6px 12px; border-radius: 6px; font-weight: 700; }
 #skip-to-main:focus { left: 8px; }
 
@@ -1157,6 +1166,7 @@ html, body {
 @media (max-width: 760px) {
   .uvp-subnav-inner { padding: 6px 12px; }
   .uvp-subnav-context { display: none; }
+  .uvp-subnav-bar.is-single { display: none; }
   .uvp-subnav-btn { min-height: 36px; padding: 6px 10px; }
 }
 
@@ -1253,12 +1263,12 @@ html body #uvp-legacy-tab-proxies { display: none; }
     <!-- Zone 2: 7 Consolidated Pillars -->
     <nav class="uvp-pillar-nav" id="main-nav" aria-label="Navegação principal">
       <button type="button" data-pillar="jogar" class="uvp-pillar-btn active">Jogar</button>
-      <button type="button" data-pillar="campanha" class="uvp-pillar-btn">Campanha</button>
+      <button type="button" data-pillar="campanha" class="uvp-pillar-btn">Missões</button>
       <button type="button" data-pillar="mundo" class="uvp-pillar-btn">Mundo</button>
-      <button type="button" data-pillar="tripulacao" class="uvp-pillar-btn">Tripulação</button>
+      <button type="button" data-pillar="tripulacao" class="uvp-pillar-btn">Bando</button>
       <button type="button" data-pillar="poderes" class="uvp-pillar-btn">Poderes</button>
-      <button type="button" data-pillar="enciclopedia" class="uvp-pillar-btn">Enciclopédia</button>
-      <button type="button" data-pillar="mesa" class="uvp-pillar-btn">Mesa Mestre</button>
+      <button type="button" data-pillar="enciclopedia" class="uvp-pillar-btn">Códex</button>
+      <button type="button" data-pillar="mesa" class="uvp-pillar-btn gm-only">Mesa</button>
     </nav>
 
     <!-- Zone 3: Search & Primary Integrity Action -->
@@ -1269,7 +1279,8 @@ html body #uvp-legacy-tab-proxies { display: none; }
           class="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700/70 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-amber-400/70">
       </div>
       <button type="button" id="btn-sound-top" aria-pressed="true" title="Ligar ou desligar o som (Alt+M)" class="uvp-sound-btn">Som ligado</button>
-      <button type="button" id="btn-top-qf" class="uvp-cta-primary" title="Busca Rápida Global (Ctrl/Cmd+K)">Busca rápida</button>
+      <button type="button" id="btn-top-qf" class="uvp-cta-primary" title="Buscar no jogo (Ctrl/Cmd+K)">Buscar</button>
+      <button type="button" id="btn-options" class="uvp-cta-primary" title="Campanhas salvas, som, leitura e modo mestre">Opções</button>
     </div>
   </div>
 
@@ -1278,7 +1289,7 @@ html body #uvp-legacy-tab-proxies { display: none; }
     <div class="uvp-subnav-inner">
       <div class="uvp-subnav-group" id="uvp-pillar-subnav" role="tablist" aria-label="Subseções do pilar ativo"></div>
       <div class="uvp-subnav-context tabular-nums">
-        <span id="hdr-crew">Sem tripulação</span> · <span id="hdr-chapter">Cena 0</span> · Dia <span id="hdr-day">1</span> · <button type="button" id="btn-audit-top" class="hover:text-amber-200 transition-colors cursor-pointer bg-transparent border-0 p-0 text-inherit"><span id="hdr-audit-badge">0 erros</span></button>
+        <span id="hdr-crew">Sem tripulação</span> · <span id="hdr-chapter">Cena 0</span> · Dia <span id="hdr-day">1</span> <button type="button" id="btn-audit-top" class="gm-only hover:text-amber-200 transition-colors cursor-pointer bg-transparent border-0 p-0 text-inherit"><span id="hdr-audit-badge">0 erros</span></button>
       </div>
       <span id="pro-autosave-badge" class="hidden pill bg-rose-500/20 border-rose-400/40 text-rose-200 shrink-0">Auto-save pronto</span>
     </div>
@@ -1296,7 +1307,7 @@ html body #uvp-legacy-tab-proxies { display: none; }
     <button type="button" data-tab="local" class="tab-btn">Local Atual</button>
     <button type="button" data-tab="mecanicas" class="tab-btn">Mecânicas</button>
     <button type="button" data-tab="dossie" class="tab-btn">Dossiês</button>
-    <button type="button" data-tab="mesa" class="tab-btn">Mesa Mestre</button>
+    <button type="button" data-tab="mesa" class="tab-btn gm-only">Mesa Mestre</button>
   </div>
 </header>
 
@@ -1331,18 +1342,7 @@ html body #uvp-legacy-tab-proxies { display: none; }
     <div>
       <span class="font-display text-amber-200/90 font-semibold">Uma Vida de Pirata</span>
       <span aria-hidden="true"> · </span>
-      <span>Atlas Narrativo &amp; Mundo Vivo</span>
-    </div>
-    <div class="flex flex-wrap items-center gap-2 tabular-nums">
-      <span>7 Pilares</span>
-      <span aria-hidden="true">·</span>
-      <span>5 Bancos de Poder</span>
-      <span aria-hidden="true">·</span>
-      <span>2.200 Ilhas</span>
-      <span aria-hidden="true">·</span>
-      <span>1.054 Vozes PT-BR</span>
-      <span aria-hidden="true">·</span>
-      <span>Salvamento local</span>
+      <span>A campanha fica salva neste aparelho.</span>
     </div>
   </div>
 </footer>

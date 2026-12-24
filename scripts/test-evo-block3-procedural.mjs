@@ -327,10 +327,10 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
       if (btnExplore) btnExplore.click();
       const afterCount = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot().presentOnIsland.length;
 
-      // 2. Aba Missões -> card de recrutamento pela narração, sem ordem fixa
+      // 2. Aba Missões -> nenhum nome nem ordem fixa de recrutamento
       jumpToTab('missoes');
       const missoesText = document.getElementById('tab-missoes')?.textContent || '';
-      const missoesShowsFree4 = /Recrutamento pela narração/i.test(missoesText) && !/Kaelen|Ordem Livre/i.test(missoesText);
+      const missoesShowsFree4 = /Missões e consequências/i.test(missoesText) && !/Kaelen|Ordem Livre/i.test(missoesText);
 
       // 3. Aba Tripulação -> teto de 12 e nenhum nome ou ordem fixa
       jumpToTab('tripulacao');
@@ -338,7 +338,7 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
       const tripShowsTop3AndFree = /[/][^0-9a-zA-Z]{0,12}12/.test(tripText) && !/Kaelen|Lavender|Fantasma das Chamas|Ordem travada/i.test(tripText);
 
       // 4. Mesa Mestre -> gera candidato + contrato pelos botões reais
-      jumpToTab('mesa');
+      UVP_A11Y.setMasterMode(true); jumpToTab('mesa');
       const btnCrew = document.getElementById('uni-proc-crew');
       const btnQst = document.getElementById('uni-proc-qst');
       if (btnCrew) btnCrew.click();
@@ -358,7 +358,7 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
     })()`);
 
     assert.ok(check.afterCount >= check.beforeCount + 1, 'Botão Explorar ponto (Procedural) deve adicionar NPC físico na ilha');
-    assert.equal(check.missoesShowsFree4, true, 'Aba Missões deve mostrar recrutamento pela narração');
+    assert.equal(check.missoesShowsFree4, true, 'Aba Missões abre sem nome nem ordem fixa de recrutamento');
     assert.equal(check.tripShowsTop3AndFree, true, 'Aba Tripulação deve mostrar o teto de 12 sem nomes ou ordem fixa');
     assert.equal(check.mesaShowsProc, true, 'Mesa Mestre exibe painel ao vivo do Motor Procedural');
     assert.ok(check.generatedTotal >= 3, 'Gerações reais registradas no Motor Procedural: ' + check.generatedTotal);

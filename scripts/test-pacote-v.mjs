@@ -43,6 +43,7 @@ function campaign(sb, extra) {
   const input = Object.assign({ name: 'Capitã Vento', age: 24, description: 'Arpoadora.', classId: 'vigia', subclass: 'Batedor', mode: 'so_afinidade', affinityId: 'haki', seed: SEED }, extra || {});
   const st = run(sb, `(() => { const cc = window.UVP_CHARACTER_CREATION; const draw = cc.drawFruitOptions(() => 0.3); const r = cc.startCampaign(${JSON.stringify(input)}, draw); return { ok: r && r.ok, msg: r && r.msg }; })()`);
   assert.equal(st.ok, true, 'campanha criada: ' + st.msg);
+  run(sb, `state.meta.shipName = 'Maré Alta'; true`); // o mar desta suíte é o de quem tem navio
 }
 
 /** Primeiro dia (a partir de `from`) em que a frente de `kind` começa na região, pela semente. */

@@ -404,11 +404,12 @@ async function runTests() {
           cq.dispatchEvent(new Event('input', { bubbles: true }));
         }
         const codexTxt = document.getElementById('tab-codex')?.innerText || '';
-        const codexHasVec = codexTxt.includes('Memória Vetorial Semântica');
+        const codexHasVec = codexTxt.includes('O que o bando viveu');
         const codexLeak = codexTxt.includes('segredo_ui_gm_restrito_42');
 
         // 2. Dossiê: busca vetorial pública funciona e não vaza segredo GM
         jumpToTab('dossie');
+        document.querySelectorAll('#tab-dossie details').forEach(d => { d.open = true; });
         const dq = document.getElementById('dossie-vec-q');
         const dgo = document.getElementById('dossie-vec-go');
         let dosLeak = false, dosFoundManopla = false;
@@ -427,7 +428,7 @@ async function runTests() {
         const locVecOk = /Memórias relevantes deste local/i.test(locVecTxt) && !locVecTxt.includes('0 registro(s)');
 
         // 4. Mesa Mestre -> Saúde & Códex: painel UVP_VECTOR_MEMORY (Público vs GM + Reindexar Agora)
-        jumpToTab('mesa');
+        UVP_A11Y.setMasterMode(true); jumpToTab('mesa');
         const btnSaude = document.querySelector('[data-uni-mesa="saude"]');
         if (btnSaude) btnSaude.click();
         const mq = document.getElementById('uni-vec-q');
@@ -468,7 +469,7 @@ async function runTests() {
       await new Promise(r => setTimeout(r, 250));
       const overflowMobile = await cdp.eval('document.documentElement.scrollWidth - window.innerWidth');
 
-      assert.equal(resDesktop.codexHasVec, true, 'Códex deve renderizar grupo Memória Vetorial Semântica');
+      assert.equal(resDesktop.codexHasVec, true, 'A busca da enciclopédia deve trazer o grupo O que o bando viveu');
       assert.equal(resDesktop.codexLeak, false, 'Códex não pode vazar segredo GM');
       assert.equal(resDesktop.dosLeak, false, 'Dossiê não pode vazar segredo GM');
       assert.equal(resDesktop.dosFoundManopla, true, 'Dossiê deve encontrar Manopla Arcana');

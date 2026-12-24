@@ -347,7 +347,7 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
 
       // Restaura docked e checa Mesa Mestre
       state.enginesV6.voyage.active = null;
-      if (typeof jumpToTab === 'function') jumpToTab('mesa');
+      UVP_A11Y.setMasterMode(true); jumpToTab('mesa');
       const mesaText = document.getElementById('tab-mesa')?.textContent || '';
       return {
         rumorsLeakedToPhysical,

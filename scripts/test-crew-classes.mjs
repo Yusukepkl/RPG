@@ -98,6 +98,7 @@ t('CC-03: carpinteiro naval barateia o reparo e recupera mais casco', () => {
     window.UVP_WORLD_SIM.getState(); // garante state.enginesV6
     const v = state.enginesV6;
     state.meta.berries = 1000000;
+    state.meta.shipName = 'Maré Alta';
     v.craft.wear.hull = 40;
     state.crew = [];
     const plain = window.UVP_CRAFT_ENGINE.repairPart('hull');

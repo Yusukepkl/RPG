@@ -314,7 +314,7 @@ runCase(suite.persistenceTests, 'CP6-PERS-02', 'Slot de backup (.bsave/.bload) s
 
 runCase(suite.persistenceTests, 'CP6-PERS-03', 'Botão Zerar tudo exige 2 cliques, gera uvp_pre_reset_backup e re-hidrata travas canônicas', () => {
   const res = vm.runInContext(`(() => {
-    renderMesa();
+    openOptionsModal();
     const btn = document.getElementById('btn-reset-campaign');
     state.worldDay = 15;
     btn.onclick();

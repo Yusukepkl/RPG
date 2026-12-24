@@ -120,7 +120,7 @@ t('CRE-03: startCampaign cria ficha neutra (sem bando, navio ou recrutas), idade
       first: first.ok, second: second.ok, duplicate: Boolean(second.duplicate),
       captainName: state.meta.captainName, crewName: state.meta.crewName, shipName: state.meta.shipName,
       crewLabel: crewDisplayName(), shipLabel: shipDisplayName(),
-      crew: (state.crew || []).length, hasShip: state.captainCanon.hasShip,
+      crew: (state.crew || []).length, hasShip: hasOwnShip(),
       ageAfterTamper: state.captainCanon.age, metaAgeAfterTamper: state.meta.captainAge,
       description: state.captainCanon.description, powerMode: state.captainCanon.powerMode,
       affinity: ps && ps.affinityId, fruitName: ps && ps.fruit && ps.fruit.name,

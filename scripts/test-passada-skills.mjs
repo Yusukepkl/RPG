@@ -195,7 +195,7 @@ if (!ONLY.length || ONLY.some(id => BROWSER_IDS.some(b => id.startsWith(b) || b.
         return { failed, after: seen()[0] };
       })()`);
       assert.deepEqual(r.failed.slice(0, 2), [true, 'Não salvo: sem espaço']);
-      assert.match(r.failed[2], /Exportar JSON/);
+      assert.match(r.failed[2], /abra Opções e guarde a campanha em um arquivo/);
       assert.equal(r.after, false, 'o selo some quando volta a salvar');
     });
 
@@ -264,7 +264,7 @@ if (!ONLY.length || ONLY.some(id => BROWSER_IDS.some(b => id.startsWith(b) || b.
       await page.size(1280, 800);
       const lost = [];
       for (const tab of TABS) {
-        const ids = await page.eval(`(() => { jumpToTab('${tab}'); return [...document.querySelectorAll('#tab-${tab} input, #tab-${tab} select')].filter(e => e.id && e.getClientRects().length && (e.tagName === 'SELECT' || ['text', 'search'].includes(e.type))).map(e => [e.id, e.tagName]); })()`);
+        const ids = await page.eval(`(async () => { jumpToTab('${tab}'); document.querySelectorAll('#tab-${tab} details').forEach(d => { d.open = true; }); await new Promise(ok => setTimeout(ok, 60)); return [...document.querySelectorAll('#tab-${tab} input, #tab-${tab} select')].filter(e => e.id && e.getClientRects().length && (e.tagName === 'SELECT' || ['text', 'search'].includes(e.type))).map(e => [e.id, e.tagName]); })()`);
         for (const [id, tag] of ids) {
           if (tag === 'SELECT') {
             await page.eval(`(() => { const e = document.getElementById('${id}'); e.focus(); const was = e.selectedIndex; e.selectedIndex = Math.min(1, e.options.length - 1); e.dispatchEvent(new Event('change', { bubbles: true })); const n = document.getElementById('${id}'); window.__was = was; return Boolean(n); })()`);

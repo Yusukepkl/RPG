@@ -208,6 +208,40 @@ function playAndShowScene(label, outcome, meta) {
   if (title) title.focus({ preventScroll: true });
 }
 
+/** Escolhas à vista de uma vez; o resto abre em "Mais escolhas". Na luta aparecem todas. */
+const OPTIONS_AT_ONCE = 5;
+
+/** O servidor do jogo tem o narrador por IA? Sem resposta, o botão de reescrever não aparece. */
+let aiNarratorOnline = false;
+/** @returns {Promise<boolean>} */
+async function checkAiNarrator() {
+  try {
+    const r = await fetch('/api/narrate/status');
+    const data = r.ok ? await r.json() : null;
+    aiNarratorOnline = Boolean(data && data.ok && data.available);
+  } catch (e) { aiNarratorOnline = false; }
+  const btn = document.getElementById('btn-ai-enrich-scene');
+  if (btn) btn.hidden = !aiNarratorOnline;
+  // A IA escreve com trechos da enciclopédia: só quem tem a IA ligada baixa a leitura sem abrir o códex.
+  if (aiNarratorOnline) window.UVP_CODEX_UNICO.carregar();
+  return aiNarratorOnline;
+}
+
+/** Placar da luta: a vida dos dois lados e o que a última troca tirou de cada um. */
+function fightCardHtml(f) {
+  const bar = (name, hp, max, lost, color) => {
+    const pct = Math.max(0, Math.min(100, Math.round((Number(hp) / Math.max(1, Number(max))) * 100)));
+    return `<div><div class="flex justify-between gap-2 text-xs"><strong class="text-slate-100">${esc(name)}</strong><span class="tabular-nums text-slate-300">${Number(hp)}/${Number(max)}${lost > 0 ? ` <span class="text-rose-300">−${Number(lost)}</span>` : ''}</span></div>
+      <div class="h-2 rounded-full bg-slate-800 overflow-hidden" role="meter" aria-label="Vida de ${esc(name)}" aria-valuemin="0" aria-valuemax="${Number(max)}" aria-valuenow="${Number(hp)}"><div class="h-full ${color}" style="width:${pct}%"></div></div></div>`;
+  };
+  const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou' };
+  return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
+    <div class="text-xs font-bold text-rose-200">${esc(f.active ? `Luta, rodada ${f.round}` : RESULTS[f.result] || 'Fim da luta')}</div>
+    ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
+    ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
+  </div>`;
+}
+
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (!state.started) {
@@ -228,34 +262,21 @@ function renderJogar() {
     if (pickedClass && pickedClass.subclassRequired && !draft.subclass) draft.subclass = pickedClass.subclasses[0];
     const withFruit = rules.powerModes[draft.mode] && rules.powerModes[draft.mode].fruit;
     if (withFruit && !draft.fruit) draft.fruit = draft.draw.Paramecia && draft.draw.Paramecia[0] ? draft.draw.Paramecia[0].value : '';
-    const worldBg = (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.getWorldOverviewBackground === 'function')
-      ? window.UVP_BACKGROUND_ENGINE.getWorldOverviewBackground({ forGm: false })
-      : null;
+    const affinity = affinities.find(a => a.id === draft.affinityId) || null;
+    const pickedPath = paths.find(p => p.id === draft.path) || null;
+    const pickedFruit = rules.fruitTypes.flatMap(type => draft.draw[type] || []).find(fr => fr.value === draft.fruit) || null;
+    /** Bloco que fecha: no celular a criação cabe em poucas telas, e a escolha de agora aparece no título. */
+    const fold = (key, title, picked, body) => `
+        <details class="uvp-fold" data-fold="${key}" ${draft.open && draft.open[key] ? 'open' : ''}>
+          <summary><span><span class="text-[11px] font-bold uppercase text-amber-200">${title}</span><strong class="block text-sm text-slate-100">${esc(picked)}</strong></span></summary>
+          <div class="space-y-2 pt-2">${body}</div>
+        </details>`;
     el.innerHTML = `
-      <div class="card overflow-hidden relative">
-        <img src="${HERO_BANNER_URI}" alt="Mar vivo" class="w-full h-44 sm:h-52 object-cover opacity-55" decoding="async" loading="lazy">
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
-        <div class="relative sm:absolute sm:inset-x-0 sm:bottom-0 p-4 sm:p-5">
-          <div class="flex flex-wrap gap-1.5 mb-1.5">
-            <span class="pill bg-amber-500/20 border-amber-400/40 text-amber-200">Criação rápida</span>
-            <span class="pill bg-sky-500/20 border-sky-400/40 text-sky-200">Bando, navio e tripulação vêm da história</span>
-            ${worldBg ? `<span class="pill bg-violet-500/20 border-violet-400/40 text-violet-200">${esc(worldBg.archetypesTotal)} Tradições Anime/HQ · Único Oceano</span>` : ''}
-          </div>
+      <div class="card p-4 sm:p-5 space-y-3 border-amber-500/35 text-xs">
+        <div>
           <h1 class="font-display text-xl sm:text-2xl font-bold text-white">Seu capitão</h1>
-          <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-3xl">Nome, idade, uma descrição curta, a classe e um poder. O resto (bando, navio, quem entra na tripulação e em qual função) acontece na narração.</p>
+          <p class="text-xs text-slate-300 mt-1">Bando, navio e tripulação vêm da história.</p>
         </div>
-      </div>
-
-      ${worldBg ? `
-      <div id="uvp-app-world-bg-banner" class="card p-4 border-violet-500/30 bg-slate-950/90 space-y-1.5 text-xs">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <span class="font-display text-xs font-bold uppercase tracking-wider text-violet-200">Crônica do Mundo Vivo · Era Única (${esc(worldBg.sea)})</span>
-          <span class="text-[10px] text-amber-300">${esc(worldBg.atmospherePalette.motif)}</span>
-        </div>
-        <p class="text-[11px] text-slate-300 leading-relaxed">${esc(worldBg.loreSummary)}</p>
-      </div>` : ''}
-
-      <div class="card p-4 sm:p-5 space-y-4 border-amber-500/35 text-xs">
         <div class="grid sm:grid-cols-[2fr_1fr] gap-3">
           <div>
             <label for="init-cap-only" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">1. Nome</label>
@@ -266,14 +287,15 @@ function renderJogar() {
             <input id="init-age" type="number" min="${rules.ageMin}" max="${rules.ageMax}" value="${esc(String(draft.age))}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">
           </div>
         </div>
+        <p id="init-errors" role="alert" class="text-xs text-rose-300 empty:hidden"></p>
         <div>
-          <label for="init-desc" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">3. Descrição rápida <span class="normal-case font-normal text-slate-400">(aparência, jeito, de onde vem · até ${rules.descriptionMax} caracteres)</span></label>
+          <label for="init-desc" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">3. Descrição rápida <span class="normal-case font-normal text-slate-400">(aparência, jeito, de onde vem)</span></label>
           <textarea id="init-desc" rows="2" maxlength="${rules.descriptionMax}" placeholder="Ex.: Pescadora de olhar duro, cicatriz no queixo, fala pouco e não foge de briga." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">${esc(draft.description)}</textarea>
         </div>
 
-        <fieldset class="space-y-2">
-          <legend class="text-[11px] font-bold uppercase text-emerald-200">4. Classe <span class="normal-case font-normal text-slate-400">(o capitão é o cargo; a classe é o que ele faz a bordo)</span></legend>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+        ${fold('classe', '4. Classe', pickedClass ? pickedClass.label + (draft.subclass ? ', ' + draft.subclass : '') : 'Escolha uma', `
+          <p class="text-slate-400">O capitão é o cargo; a classe é o que ele faz a bordo.</p>
+          <div role="radiogroup" aria-label="Classe" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
             ${classes.map(c => `
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.classId === c.id ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
                 <input type="radio" name="init-class" value="${esc(c.id)}" ${draft.classId === c.id ? 'checked' : ''} class="mt-0.5">
@@ -290,8 +312,7 @@ function renderJogar() {
               ${pickedClass.subclassRequired ? '' : `<option value="" ${draft.subclass ? '' : 'selected'}>Nenhuma</option>`}
               ${pickedClass.subclasses.map(sub => `<option value="${esc(sub)}" ${draft.subclass === sub ? 'selected' : ''}>${esc(sub)}</option>`).join('')}
             </select>
-          </div>` : ''}
-        </fieldset>
+          </div>` : ''}`)}
 
         <fieldset class="space-y-2">
           <legend class="text-[11px] font-bold uppercase text-violet-200">5. Poder</legend>
@@ -304,9 +325,9 @@ function renderJogar() {
         </fieldset>
 
         ${withFruit ? `
-        <div class="space-y-2">
+        ${fold('fruta', 'Akuma no Mi', pickedFruit ? pickedFruit.name : 'Escolha uma', `
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="text-[11px] font-bold uppercase text-violet-200">Akuma no Mi (sorteio: ${rules.fruitDrawPerType} de cada tipo) <span class="normal-case font-normal text-slate-400">· o capitão só a encontra no fim do arco 1; até lá luta com a afinidade</span></div>
+            <p class="text-slate-400">O capitão só a encontra no fim do primeiro arco. Até lá, luta com a afinidade.</p>
             <button id="btn-reroll-mythic" type="button" class="px-2.5 py-1 rounded-lg bg-violet-500/20 border border-violet-400/50 text-violet-200 text-[10px] font-semibold">↻ Sortear de novo</button>
           </div>
           <div class="grid md:grid-cols-3 gap-2.5">
@@ -324,26 +345,23 @@ function renderJogar() {
                     </div>
                   </label>`).join('')}
               </div>`).join('')}
-          </div>
-        </div>` : ''}
+          </div>`)}` : ''}
 
-        <div class="space-y-2">
-          <div class="text-[11px] font-bold uppercase text-sky-200">Afinidade (um dos 12 sistemas de poder)</div>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+        ${fold('afinidade', 'Afinidade de poder', affinity ? affinity.label : 'Escolha uma', `
+          <div role="radiogroup" aria-label="Afinidade de poder" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
             ${affinities.map(af => `
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.affinityId === af.id ? 'border-sky-400/70' : 'border-slate-800'} hover:border-sky-400/50 cursor-pointer flex items-start gap-2">
                 <input type="radio" name="init-affinity" value="${esc(af.id)}" ${draft.affinityId === af.id ? 'checked' : ''} class="mt-0.5">
                 <div>
-                  <strong class="text-slate-100">${esc(af.label)}</strong> <span class="text-[10px] text-violet-300">${esc(af.universe)}</span>
+                  <strong class="text-slate-100">${esc(af.label)}</strong>
                   <div class="text-[10px] text-slate-400 leading-snug">${esc(af.summary)}</div>
                 </div>
               </label>`).join('')}
-          </div>
-        </div>
+          </div>`)}
 
-        <fieldset id="init-paths" class="space-y-2">
-          <legend class="text-[11px] font-bold uppercase text-sky-200">Caminho do poder <span class="normal-case font-normal text-slate-400">(três sorteados para esta afinidade; ninguém nasce com todos)</span></legend>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+        ${fold('caminho', 'Caminho do poder', pickedPath ? pickedPath.name : 'Escolha um', `
+          <p class="text-slate-400">Três caminhos sorteados para esta afinidade. Ninguém nasce com todos.</p>
+          <div id="init-paths" role="radiogroup" aria-label="Caminho do poder" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
             ${paths.map(p => `
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.path === p.id ? 'border-sky-400/70' : 'border-slate-800'} hover:border-sky-400/50 cursor-pointer flex items-start gap-2">
                 <input type="radio" name="init-path" value="${esc(p.id)}" ${draft.path === p.id ? 'checked' : ''} class="mt-0.5">
@@ -353,15 +371,14 @@ function renderJogar() {
                   <div class="text-[10px] text-slate-400 leading-snug"><strong>Limite:</strong> ${esc(p.limit)}</div>
                 </div>
               </label>`).join('')}
-          </div>
-        </fieldset>
+          </div>`)}
 
-        <p id="init-errors" role="alert" class="text-[11px] text-rose-300"></p>
         <button id="btn-start-campaign" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">Começar a aventura</button>
       </div>
     `;
 
     const readDraft = () => {
+      draft.open = Object.fromEntries([...el.querySelectorAll('details[data-fold]')].map(d => [d.dataset.fold, d.open]));
       const g = (id) => document.getElementById(id);
       draft.name = (g('init-cap-only') && g('init-cap-only').value) || '';
       draft.age = (g('init-age') && g('init-age').value) || draft.age;
@@ -383,12 +400,16 @@ function renderJogar() {
     };
     el.querySelectorAll('input[name="init-power-mode"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
     // O caminho depende da afinidade: a lista muda, e o foco volta para a opção tocada.
-    ['init-affinity', 'init-path'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
+    ['init-class', 'init-affinity', 'init-path'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
       readDraft(); renderJogar();
       const again = document.querySelector(`input[name="${name}"]:checked`);
       if (again) again.focus({ preventScroll: true });
     })));
-    el.querySelectorAll('input[name="init-class"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
+    el.querySelectorAll('input[name="init-fruit"], #init-subclass').forEach(r => r.addEventListener('change', () => {
+      readDraft(); renderJogar();
+      const again = r.id ? document.getElementById(r.id) : document.querySelector('input[name="init-fruit"]:checked');
+      if (again) again.focus({ preventScroll: true });
+    }));
     const btnReroll = document.getElementById('btn-reroll-mythic');
     if (btnReroll) btnReroll.onclick = () => { readDraft(); draft.draw = CC.drawFruitOptions(); draft.fruit = ''; renderJogar(); };
     document.getElementById('btn-start-campaign').onclick = () => {
@@ -397,6 +418,15 @@ function renderJogar() {
       if (!res.ok) {
         const errEl = document.getElementById('init-errors');
         if (errEl) errEl.textContent = (res.errors || [res.msg]).join(' ');
+        // O capitão cai direto no campo que falta, em vez de só ler o aviso.
+        const age = Number(draft.age);
+        const field = !String(draft.name).trim() ? 'init-cap-only' : (!Number.isInteger(age) || age < rules.ageMin || age > rules.ageMax) ? 'init-age' : '';
+        if (field) {
+          const input = document.getElementById(field);
+          input.setAttribute('aria-invalid', 'true');
+          input.scrollIntoView({ block: 'center', behavior: 'instant' });
+          input.focus();
+        }
         return showToast(res.msg, 'err');
       }
       if (res.duplicate) return;
@@ -409,62 +439,33 @@ function renderJogar() {
   }
 
   if (!hasPlayableScene()) {
-    el.innerHTML = '<div class="card p-4 text-sm text-slate-300">A cena atual não abriu. Carregue o save de novo ou escolha outro na Mesa Mestre.</div>';
+    el.innerHTML = '<div class="card p-4 text-sm text-slate-300">A cena atual não abriu. Abra Opções e carregue uma campanha salva.</div>';
     return;
   }
   const s = state.currentScene;
   const jq = (state.quests || []).find(q => q.id === state.trackedQuestId) || (state.quests || []).find(q => q.isMain);
-  const jqPct = jq ? Math.max(0, Math.min(100, Number(jq.progressPct || 0))) : 0;
-  const jqBanner = jq ? `
-    <div class="card p-3 border-amber-500/35 flex flex-wrap items-center justify-between gap-2 text-xs">
-      <div class="flex flex-wrap items-center gap-2 min-w-0">
-        <span class="pill !py-0 !px-2 bg-amber-500/20 text-amber-200 border-amber-400/40">Missão seguida</span>
-        <strong class="text-slate-100 truncate">${esc(jq.title)}</strong>
-        <span class="text-[10px] text-violet-200">Fase: ${esc(jq.arcPhase || 'Começo')}</span>
-      </div>
-      <div class="flex items-center gap-2 min-w-[140px]">
-        <div class="w-24 h-1.5 rounded-full bg-slate-900 overflow-hidden"><div class="h-full bg-gradient-to-r from-amber-400 to-emerald-400" style="width:${jqPct}%"></div></div>
-        <strong class="text-amber-300 tabular-nums text-[11px]">${jqPct}%</strong>
-      </div>
-    </div>` : '';
-
-  const capDisplay = state.meta.captainName || 'Capitão';
-  const capMotto = (typeof window !== 'undefined' && window.UVP_NARRATIVE_ENGINE && typeof window.UVP_NARRATIVE_ENGINE.getCaptainMotto === 'function')
-    ? window.UVP_NARRATIVE_ENGINE.getCaptainMotto(s)
-    : 'O mar pertence aos que têm coragem de içar as velas. Quem navega com coragem não recua diante de tempestade alguma.';
   const curIslandForSea = (typeof getCurrentIslandInfo === 'function') ? getCurrentIslandInfo() : null;
   const currentSeaLabel = (curIslandForSea && curIslandForSea.sea)
     || (state.currentIsland && state.currentIsland.sea)
     || (state.meta && (state.meta.sea || state.meta.startingSea))
     || 'East Blue';
-  const vidDialoguePreview = `
-    <div class="card p-4 space-y-2.5 border-slate-700/80">
-      <div class="flex items-center justify-between">
-        <span class="text-[10px] uppercase tracking-wider font-bold text-amber-300">Vozes da Tripulação · Diálogo Vivo</span>
-        <span class="text-[10px] text-slate-400">Dia ${state.worldDay || 1} · Cena ${state.meta.sceneNumber || 1}</span>
-      </div>
-      <p class="text-xs text-slate-300 leading-relaxed">${esc((s && s.premise) || 'O mar segue em movimento enquanto o grupo decide o próximo passo.')}</p>
-      <div class="space-y-2">
-        ${buildNarrativeBubbleHtml(capDisplay, capMotto, ['Capitão', state.captainCanon && state.captainCanon.crewClass, state.captainCanon && state.captainCanon.age ? state.captainCanon.age + ' anos' : ''].filter(Boolean).join(' · '))}
-        ${(state.crew || []).slice(0, 2).map(m => buildNarrativeBubbleHtml(m.name, m.lastActivity || 'Observando as correntes e atento a qualquer movimentação suspeita.', m.role)).join('')}
-      </div>
-      <div class="p-2.5 rounded-lg bg-slate-900/90 border border-amber-400/35 text-[11px] text-amber-100 flex items-center justify-between gap-2">
-        <div><strong class="text-amber-300">Rumo Estratégico:</strong> ${esc(state.meta.objective || 'Explorar as águas da enseada e consolidar a tripulação.')}</div>
-        <span id="jogar-current-sea-label" class="text-[10px] text-slate-400 tabular-nums shrink-0">${esc(currentSeaLabel)}</span>
-      </div>
-    </div>`;
+  // O que cada um do bando fez por último. Sem bando, o cartão não aparece.
+  const crewNow = (state.crew || []).filter(m => m.alive !== false && m.lastActivity).slice(0, 3);
+  const crewCard = crewNow.length ? `
+    <div class="card p-4 space-y-2">
+      <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">O bando agora</h2>
+      ${crewNow.map(m => buildNarrativeBubbleHtml(m.name, m.lastActivity, m.role)).join('')}
+    </div>` : '';
   const arcCard = renderArcsCard() || renderArc1Card();
   const rumoCard = `
-    <div class="card p-3 border-amber-500/35 space-y-1.5 text-xs">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div><span class="text-amber-300 font-bold uppercase tracking-wider">Rumo Atual:</span> <span class="text-slate-100">${esc(state.meta.objective)}</span></div>
-        <span class="flex items-center gap-1.5"><span class="pill bg-sky-500/15 text-sky-200 border-sky-400/35">Dia ${state.worldDay} · ${esc(state.sceneTimeHour || "06:00")}</span><button id="btn-ai-enrich-scene" type="button" class="pill bg-violet-500/15 hover:bg-violet-500/25 border-violet-400/40 text-violet-200 cursor-pointer" title="Enriquece apenas a prosa literária desta cena via servidor sem alterar regras ou recursos">${s && s._aiEnriched ? 'Prosa IA ativa' : 'Enriquecer prosa'}</button><button id="btn-prev-scenes" class="pill bg-slate-800 hover:bg-slate-700 border-slate-600 text-slate-200 cursor-pointer">Histórico (${(state.sceneHistory || []).length})</button></span>
+    <div class="card p-3 border-amber-500/35 space-y-2 text-xs">
+      <div><strong class="text-amber-300">Rumo:</strong> <span class="text-slate-100">${esc(state.meta.objective)}</span></div>
+      ${jq ? `<div><strong class="text-amber-300">Missão seguida:</strong> <span class="text-slate-100">${esc(jq.title)}</span></div>` : ''}
+      <div class="flex flex-wrap items-center gap-1.5">
+        <span id="jogar-current-sea-label" class="pill bg-sky-500/15 text-sky-200 border-sky-400/35">${esc(currentSeaLabel)}</span>
+        <button id="btn-prev-scenes" type="button" class="pill bg-slate-800 border-slate-600 text-slate-200 cursor-pointer">Cenas anteriores (${(state.sceneHistory || []).length})</button>
+        <button id="btn-ai-enrich-scene" type="button" ${aiNarratorOnline ? '' : 'hidden'} class="pill bg-violet-500/15 border-violet-400/40 text-violet-200 cursor-pointer">${s._aiEnriched ? 'Texto reescrito' : 'Reescrever o texto com IA'}</button>
       </div>
-      <div class="text-[11px] text-amber-200/90 border-t border-slate-800/80 pt-1.5 flex flex-wrap gap-x-4 gap-y-1">
-        <span><strong>Instinto (DE):</strong> ${state.meta.hull < 70 ? 'O casco sente cada pancada — cuidado antes de provocar guerra.' : 'O mar está calmo demais; alguém se move fora do campo de visão.'}</span>
-        <span><strong>Briefing (ME):</strong> Ameaça local ${getCurrentIslandInfo() ? getTierByDanger(getCurrentIslandInfo().danger) : 'E'} · Rota de fuga: ${state.meta.supplies >= 30 ? 'Viável' : 'Crítica (pouca comida)'}.</span>
-      </div>
-      ${s.readSnapshot ? `<div class="text-[10px] text-slate-400/80 border-t border-slate-800/80 pt-1 flex items-center justify-between"><span>Ecossistema Marítimo: Sincronizado</span><span class="tabular-nums text-slate-500">${s.readSnapshot.factionsCount} facções ativas · ${s.readSnapshot.rumorsCount} rumores em circulação</span></div>` : ''}
     </div>`;
   // Em mar aberto não há ilha para mostrar: o topo fica com o mar.
   const sceneIsland = state.meta.mode === 'sea' ? null : curIslandForSea;
@@ -472,14 +473,10 @@ function renderJogar() {
   const told = (s.paragraphs.find(p => p.speaker === 'Narrador') || {}).text;
   const scenePicture = { name: s.title, look: [s.premise, told].filter(Boolean).join(' '), sea: (curIslandForSea || {}).sea };
   const sceneKey = s.title ? illustrationSubject('cena', scenePicture).key : '';
-  // O botão fica no alto da narração: no celular ele já aparece na primeira tela (JOG-02 segura a narração no alto).
-  const sceneCall = s.title ? `
-          <div class="flex items-center justify-between gap-2">
-            <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Narração</h2>
-            <button type="button" data-ilu-abrir="${esc(sceneKey)}" data-ilu-rotulo="${esc(sceneKey)}" class="ilu-chamar px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(sceneKey) ? 'Ver imagem' : 'Gerar imagem'}</button>
-          </div>` : '';
+  // O botão divide a linha com a situação do capitão: aparece na primeira tela sem empurrar a narração.
+  const sceneCall = s.title ? `<button type="button" data-ilu-abrir="${esc(sceneKey)}" data-ilu-rotulo="${esc(sceneKey)}" class="ilu-chamar ml-auto px-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(sceneKey) ? 'Ver imagem' : 'Gerar imagem'}</button>` : '';
   const castStrip = s.title ? `
-          <div id="cena-imagens" class="pt-3 border-t border-slate-800 space-y-1.5">
+          <div id="cena-imagens" class="card p-3 space-y-1.5">
             <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Nesta cena</h2>
             <div class="flex gap-3 overflow-x-auto scroll-thin pb-1" tabindex="0" role="region" aria-label="Imagens desta cena">
               <div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('cena', scenePicture, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover')}<span class="block mt-1 leading-snug">A cena</span></div>
@@ -488,6 +485,20 @@ function renderJogar() {
             </div>
           </div>` : '';
   // No celular a premissa não aparece duas vezes seguidas: se a narração já a conta, o topo só mostra o título.
+  const whenAndWhere = [`Cena ${s.id}`, `dia ${state.worldDay}`, state.sceneTimeHour || '06:00', sceneIsland ? sceneIsland.name : 'em alto-mar'].join(' · ');
+  // Quem não tem navio não tem casco nem porão para vigiar.
+  const statusChips = [['Caixa', fmtBerries(state.meta.berries)]]
+    .concat(hasOwnShip() ? [['Casco', `${state.meta.hull}%`], ['Comida', `${state.meta.supplies}%`]] : [])
+    .concat(state.meta.totalBounty > 0 ? [['Cartaz', fmtBerries(state.meta.totalBounty)]] : []);
+  const notes = Array.isArray(s.mechanicalNotes) ? s.mechanicalNotes : [];
+  const fight = s.combatState && s.combatState.round ? s.combatState : null;
+  const shownOptions = fight && fight.active ? s.options : s.options.slice(0, OPTIONS_AT_ONCE);
+  const moreOptions = s.options.slice(shownOptions.length);
+  const optionHtml = (o) => `
+            <button data-opt="${esc(o.id)}" class="opt-btn w-full text-left p-3 rounded-xl bg-slate-900/90 border border-slate-700 hover:border-amber-400/70 transition">
+              <div class="text-sm font-bold text-amber-100">${esc(o.label)}</div>
+              <div class="text-xs text-slate-300 mt-0.5"><span class="text-rose-300">Risco:</span> ${esc(o.risco)} <span class="text-amber-300">Preço:</span> ${esc(o.preco)}</div>
+            </button>`;
   const premiseInNarration = !!s.premise && s.paragraphs.some(p => String(p.text || '').includes(s.premise));
   // Ordem da tela: a cena, a narração e a decisão primeiro; o resto apoia a história, embaixo.
   // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
@@ -495,63 +506,68 @@ function renderJogar() {
     <div id="cena-atual" class="card overflow-hidden relative">
       ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'hidden md:block w-full h-48 object-cover opacity-55', { auto: true, placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="hidden md:block w-full h-48 object-cover opacity-55" decoding="async" loading="lazy">`}
       <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
-      <div class="relative md:absolute md:inset-x-0 md:bottom-0 p-4 flex flex-col md:flex-row md:items-end justify-between gap-3">
+      <div class="relative md:absolute md:inset-x-0 md:bottom-0 md:p-4 flex flex-col md:flex-row md:items-end justify-between gap-2">
         <div>
-          <span class="pill bg-amber-500/20 border-amber-400/40 text-amber-200 mb-1">Cap. ${state.meta.chapter} · Cena ${s.id} · ${esc(state.arc.name)}</span>
+          <p class="text-xs text-amber-200/90">${esc(whenAndWhere)}</p>
           <h1 id="cena-titulo" tabindex="-1" class="font-display text-lg sm:text-2xl font-bold text-white">${esc(s.title)}</h1>
           <p class="${premiseInNarration ? 'hidden md:block ' : ''}text-xs text-slate-300 mt-1 max-w-2xl">${esc(s.premise)}</p>
         </div>
-        <div class="grid grid-cols-4 gap-2 text-center shrink-0">
-          <div class="px-2 py-1 rounded-lg bg-slate-950/80 border border-slate-700"><div class="text-[10px] text-slate-400">Caixa</div><div class="text-xs font-bold text-amber-300">${fmtBerries(state.meta.berries)}</div></div>
-          <div class="px-2 py-1 rounded-lg bg-slate-950/80 border border-slate-700"><div class="text-[10px] text-slate-400">Casco</div><div class="text-xs font-bold text-sky-300">${state.meta.hull}%</div></div>
-          <div class="px-2 py-1 rounded-lg bg-slate-950/80 border border-slate-700"><div class="text-[10px] text-slate-400">Comida</div><div class="text-xs font-bold text-emerald-300">${state.meta.supplies}%</div></div>
-          <div class="px-2 py-1 rounded-lg bg-slate-950/80 border border-slate-700"><div class="text-[10px] text-slate-400">Cartaz</div><div class="text-xs font-bold text-rose-300">${fmtBerries(state.meta.totalBounty)}</div></div>
+        <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+          ${statusChips.map(([k, v]) => `<span class="pill bg-slate-950/80 border-slate-700 text-slate-300">${k} <strong class="text-amber-200">${esc(v)}</strong></span>`).join('')}
+          ${sceneCall}
         </div>
       </div>
     </div>
 
     <div class="grid lg:grid-cols-3 lg:grid-rows-[auto_auto_1fr] gap-4">
         <div id="cena-narracao" class="card p-4 space-y-3 lg:col-span-2">
-          ${sceneCall}
+          <h2 class="sr-only">Narração</h2>
+          ${fight ? fightCardHtml(fight) : ''}
           <div class="space-y-3 text-sm leading-relaxed text-slate-200">
-            ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p class="${p.speaker === 'Narrador' ? 'uvp-narration prose-narrative' : 'uvp-line'}">${esc(p.text)}</p></div>`).join('')}
+            ${s.paragraphs.map(p => p.speaker === 'Narrador'
+              ? `<p class="uvp-narration prose-narrative">${esc(p.text)}</p>`
+              : `<div class="pl-3 border-l-2 border-amber-400"><div class="text-xs font-bold text-amber-300 mb-0.5">${esc(p.speaker)}</div><p class="uvp-line">${esc(p.text)}</p></div>`).join('')}
           </div>
-          ${Array.isArray(s.mechanicalNotes) && s.mechanicalNotes.length ? `<div class="uvp-logbook mt-3 p-2.5 text-[12px] space-y-0.5"><div class="uvp-logbook-title text-[11px] font-bold">Registro do diário de bordo</div>${s.mechanicalNotes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : ''}
-          ${castStrip}
-          <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-800">
-            <div class="flex items-center gap-2"><i data-lucide="volume-2" class="w-4 h-4 text-amber-400"></i><span class="text-xs font-semibold text-amber-200">Ouvir a cena</span><span id="voice-status" class="text-[11px] text-slate-400">Pronto · ${esc(state.meta.voiceStage)}</span></div>
-            <div class="flex flex-wrap items-center gap-1.5">
-              <button id="btn-voice-title" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-amber-500/40 text-amber-200 text-[11px] font-semibold">Ouvir título</button>
-              <button id="btn-voice-play" class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[11px] font-semibold">Ouvir</button>
-              <button id="btn-voice-pause" class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px]">Pausar</button>
-              <button id="btn-voice-resume" class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px]">Continuar</button>
-              <button id="btn-voice-play-queue" class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[11px] font-semibold">Fila pt-BR</button><button id="btn-voice-skip" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-[11px]">Pular</button><button id="btn-voice-stop" class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px]">Parar</button>
-              <select id="voice-rate" aria-label="Velocidade da narração" class="px-1.5 py-1 rounded-lg bg-slate-900 border border-slate-700 text-[11px]"><option value="1">1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select>
-            </div>
-          </div>
+          ${notes.length ? `<details class="uvp-fold uvp-logbook text-xs"><summary><span class="uvp-logbook-title">Diário de bordo: ${notes.length === 1 ? '1 anotação' : notes.length + ' anotações'}</span></summary><div class="space-y-0.5 pt-1">${notes.map(n => `<div>${esc(n)}</div>`).join('')}</div></details>` : ''}
         </div>
 
       <div id="cena-decisao" class="card p-4 space-y-3 border-amber-500/40 lg:col-start-3 lg:row-start-1 lg:row-span-3 lg:self-start">
         <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Decisão do Capitão</h2>
         <div class="space-y-2">
-          ${s.options.map(o => `
-            <button data-opt="${o.id}" class="opt-btn w-full text-left p-3 rounded-xl bg-slate-900/90 border border-slate-700 hover:border-amber-400/70 transition space-y-1">
-              <div class="text-sm font-bold text-amber-100">${esc(o.label)}</div>
-              <div class="text-[11px] text-slate-300"><span class="text-sky-300 font-semibold">Rumo:</span> ${esc(o.rumo)} · <span class="text-emerald-300 font-semibold">Prioridade:</span> ${esc(o.prioridade)}</div>
-              <div class="text-[11px] text-rose-300"><span class="font-semibold">Risco:</span> ${esc(o.risco)}</div>
-              <div class="text-[11px] text-amber-300/90"><span class="font-semibold">Preço:</span> ${esc(o.preco)}</div>
-            </button>
-          `).join('')}
+          ${shownOptions.map(optionHtml).join('')}
+          ${moreOptions.length ? `<details class="uvp-fold"><summary><span class="text-sm font-semibold text-amber-200">Mais escolhas (${moreOptions.length})</span></summary><div class="space-y-2 pt-2">${moreOptions.map(optionHtml).join('')}</div></details>` : ''}
         </div>
         <div class="pt-2 border-t border-slate-800 space-y-2">
-          <textarea id="free-move-input" aria-label="Ação livre do capitão" rows="2" placeholder="Ação livre do capitão..." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
-          <button id="btn-submit-free-move" class="w-full py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Publicar cena (e pulsar mundo)</button>
+          <label for="free-move-input" class="block text-xs font-semibold text-amber-200">Ou escreva o que o capitão faz</label>
+          <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: recuo até o beco' : 'Ex.: pergunto ao estivador sobre o farol'}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
+          <p id="free-move-ask" role="status" class="text-xs text-amber-200 empty:hidden"></p>
+          <button id="btn-submit-free-move" class="w-full py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Fazer isso</button>
         </div>
       </div>
         ${crewActsCardHtml(s)}
         <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
-          ${jqBanner}${s.arcMoment ? '' : arcCard}${rumoCard}${vidDialoguePreview}
-          <div id="jogar-tempo"></div>
+          ${s.arcMoment ? '' : arcCard}${rumoCard}
+          ${castStrip}
+          <div class="card p-3 space-y-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <strong class="text-xs text-amber-200">Ouvir a cena</strong>
+              <button id="btn-voice-play" class="px-3 py-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-200 text-xs font-semibold">Ouvir</button>
+              <button id="btn-voice-pause" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs">Pausar</button>
+              <button id="btn-voice-resume" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs">Continuar</button>
+              <button id="btn-voice-stop" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs">Parar</button>
+            </div>
+            <p id="voice-status" class="text-xs text-slate-400">${esc(voiceReadyLabel())}</p>
+            <details class="uvp-fold"><summary><span class="text-xs text-slate-300">Mais controles de voz</span></summary>
+              <div class="flex flex-wrap items-center gap-1.5 pt-2">
+                <button id="btn-voice-title" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs">Ouvir o título</button>
+                <button id="btn-voice-play-queue" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs">Uma voz para cada pessoa</button>
+                <button id="btn-voice-skip" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs">Pular fala</button>
+                <select id="voice-rate" aria-label="Velocidade da narração" class="px-1.5 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs"><option value="1">1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select>
+              </div>
+            </details>
+          </div>
+          ${crewCard}
+          <div id="jogar-tempo" class="gm-only"></div>
         </div>
     </div>
   `;
@@ -559,13 +575,13 @@ function renderJogar() {
   const histBtn = document.getElementById('btn-prev-scenes');
   if (histBtn) histBtn.onclick = () => {
     const hs = state.sceneHistory || [];
-    openModal('Histórico de Cenas Anteriores', hs.length ? hs.map(h => `<div class="p-2.5 rounded bg-slate-900 border border-slate-800 text-xs"><strong>Cena ${h.id} (Dia ${h.day}) — ${esc(h.title)}</strong><div class="text-slate-300 mt-0.5">${esc(h.premise)}</div></div>`).join('') : '<div class="text-xs text-slate-400">Nenhuma cena anterior ainda.</div>');
+    openModal('Cenas anteriores', hs.length ? hs.map(h => `<div class="p-2.5 rounded bg-slate-900 border border-slate-800 text-xs"><strong>Cena ${h.id} (Dia ${h.day}) — ${esc(h.title)}</strong><div class="text-slate-300 mt-0.5">${esc(h.premise)}</div></div>`).join('') : '<div class="text-xs text-slate-400">Nenhuma cena anterior ainda.</div>');
   };
   const aiEnrichBtn = document.getElementById('btn-ai-enrich-scene');
   if (aiEnrichBtn) aiEnrichBtn.onclick = async () => {
     if (aiEnrichBtn.disabled) return;
     if (!(typeof window !== 'undefined' && window.UVP_NARRATIVE_ENGINE && typeof window.UVP_NARRATIVE_ENGINE.requestAiEnrichment === 'function')) {
-      return showToast('Motor narrativo indisponível.', 'err');
+      return showToast('O texto não pôde ser reescrito agora.', 'info');
     }
     const prevLabel = aiEnrichBtn.textContent;
     aiEnrichBtn.disabled = true;
@@ -573,16 +589,16 @@ function renderJogar() {
     try {
       const res = await window.UVP_NARRATIVE_ENGINE.requestAiEnrichment(state.currentScene);
       if (!res || !res.ok) {
-        showToast((res && res.error) || 'Prosa IA indisponível no momento.', 'info');
+        showToast((res && res.error) || 'O texto não pôde ser reescrito agora.', 'info');
         return;
       }
       if (typeof saveState === 'function') saveState();
       renderJogar();
-      showToast('Prosa literária da cena enriquecida sem alterar estado mecânico.', 'ok');
+      showToast('Texto da cena reescrito. Nada mais mudou.', 'ok');
     } finally {
       if (document.body && document.body.contains(aiEnrichBtn)) {
         aiEnrichBtn.disabled = false;
-        aiEnrichBtn.textContent = (state.currentScene && state.currentScene._aiEnriched) ? 'Prosa IA ativa' : prevLabel;
+        aiEnrichBtn.textContent = (state.currentScene && state.currentScene._aiEnriched) ? 'Texto reescrito' : prevLabel;
       }
     }
   };
@@ -618,7 +634,7 @@ function renderJogar() {
   const btnSkipV = document.getElementById('btn-voice-skip');
   if (btnSkipV) btnSkipV.onclick = skipSceneAudioItem;
   const btnQueueV = document.getElementById('btn-voice-play-queue');
-  if (btnQueueV) btnQueueV.onclick = () => { const n = playSceneAudioQueue(); showToast(`Fila de áudio pt-BR iniciada (${n} falas).`, 'ok'); };
+  if (btnQueueV) btnQueueV.onclick = () => { const n = playSceneAudioQueue(); showToast(`Lendo ${n} falas, uma voz para cada pessoa.`, 'ok'); };
   document.getElementById('btn-voice-stop').onclick = () => { stopVoice(); stopSceneAudioQueue(); };
   el.querySelectorAll('.opt-btn').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -635,32 +651,29 @@ function renderJogar() {
     });
   });
   document.getElementById('btn-submit-free-move').onclick = () => {
-    const val = document.getElementById('free-move-input').value.trim();
-    if (!val) return showToast('Escreva uma ação primeiro.', 'err');
-    const curNum = (state && state.meta) ? state.meta.sceneNumber : 0;
-    playAndShowScene(val, `${state.meta.captainName} age: "${val}". Sem dados, com consequência real e mundo vivo andando em paralelo.`, {
+    const input = document.getElementById('free-move-input');
+    const move = window.UVP_NARRATIVE_ENGINE.readFreeMove(input.value);
+    // Falta dizer alguma coisa, ou a regra não deixa: a pergunta fica ao lado do campo e a cena não anda.
+    if (!move.ok) {
+      document.getElementById('free-move-ask').textContent = move.ask;
+      input.focus();
+      return;
+    }
+    const curNum = state.meta.sceneNumber;
+    playAndShowScene(move.label, move.outcome, Object.assign({}, move.meta, {
       expectedSceneNumber: curNum,
-      idempotencyKey: 'ui-free-' + curNum + '-' + val.slice(0, 32)
-    });
+      idempotencyKey: 'ui-free-' + curNum + '-' + move.label.slice(0, 32)
+    }));
   };
   const support = document.getElementById('jogar-apoio');
   const timeHost = document.getElementById('jogar-tempo');
   renderJogarExperienceOverlay(support);
   if (typeof window !== 'undefined' && state.started) {
-    if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.buildParallaxStageV3 === 'function') {
-      const holder = document.createElement('div');
-      holder.innerHTML = window.UVP_VISUAL_DIRECTOR_V3.buildParallaxStageV3();
-      if (holder.firstElementChild) support.insertBefore(holder.firstElementChild, timeHost);
-    } else if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.buildSceneStageSvg === 'function') {
-      const holder = document.createElement('div');
-      holder.innerHTML = window.UVP_MEGA_UPGRADE_V2.buildSceneStageSvg();
-      if (holder.firstElementChild) support.insertBefore(holder.firstElementChild, timeHost);
-    }
     if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') {
       window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar(timeHost, 'uvp-time-control-jogar');
     }
     if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderJogarV6Strip === 'function') {
-      window.UVP_ENGINES_V6.renderJogarV6Strip(support);
+      window.UVP_ENGINES_V6.renderJogarV6Strip(timeHost);
     }
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.applyVisualAtmosphere === 'function') window.UVP_MEGA_UPGRADE.applyVisualAtmosphere();
     if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.syncAtmosphere === 'function') window.UVP_VISUAL_DIRECTOR_V3.syncAtmosphere();
@@ -713,12 +726,10 @@ function renderMissoes() {
     <div class="card p-4 sm:p-5 space-y-4 border-amber-500/35">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="font-display text-lg font-bold text-amber-200">Quadro de Missões & Consequências da História</h2>
-          <p class="text-[11px] text-slate-400">Tudo aqui nasce e evolui organicamente dos acontecimentos do mundo vivo — vinculado a ilhas, NPCs, itens, facções, dívidas, cartazes e Marinha.</p>
+          <h2 class="font-display text-lg font-bold text-amber-200">Missões e consequências</h2>
+          <p class="text-[11px] text-slate-400">O que o bando aceitou, o que deve e o que ainda vem cobrar.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
-          <span class="pill bg-slate-900 border-amber-400/40 text-amber-200"><i data-lucide="lock" class="w-3 h-3"></i>Somente Leitura (Narrador)</span>
-          <span class="pill ${state.arc.grandLineUnlocked ? 'bg-emerald-500/20 text-emerald-200 border-emerald-500/40' : 'bg-rose-500/20 text-rose-200 border-rose-500/40'}">Grand Line: Aberta (Dif. Extrema)</span>
         </div>
       </div>
 
@@ -731,17 +742,17 @@ function renderMissoes() {
         <div class="p-3 rounded-xl bg-slate-950/70 border border-rose-500/30">
           <div class="text-[10px] uppercase text-rose-300 font-semibold">Consequências</div>
           <div class="text-xl font-bold text-rose-100 tabular-nums mt-0.5">${state.delayedConsequences.length}</div>
-          <div class="text-[10px] text-slate-400">${dcActive} ativas · ${dcWaiting} em gestação</div>
+          <div class="text-[10px] text-slate-400">${dcActive} ativas · ${dcWaiting} a caminho</div>
         </div>
         <div class="p-3 rounded-xl bg-slate-950/70 border border-sky-500/30">
-          <div class="text-[10px] uppercase text-sky-300 font-semibold">Fios Integrados</div>
+          <div class="text-[10px] uppercase text-sky-300 font-semibold">Cartazes e dívidas</div>
           <div class="text-xl font-bold text-sky-100 tabular-nums mt-0.5">${totalThreads}</div>
           <div class="text-[10px] text-slate-400">${activeBounties.length} cartazes · ${activeDebts.length} dívidas</div>
         </div>
         <div class="p-3 rounded-xl bg-slate-950/70 border border-emerald-500/30">
           <div class="text-[10px] uppercase text-emerald-300 font-semibold">Tripulação / Navio</div>
-          <div class="text-sm font-bold text-emerald-100 truncate mt-1">Capitão${state.captainCanon && state.captainCanon.age ? ' ' + Number(state.captainCanon.age) + 'a' : ''} · ${state.captainCanon && state.captainCanon.hasShip ? esc(shipDisplayName()) : 'Sem navio próprio'}</div>
-          <div class="text-[10px] text-slate-400">Máx. 12 tripulantes incluindo o capitão</div>
+          <div class="text-sm font-bold text-emerald-100 truncate mt-1">Capitão${state.captainCanon && state.captainCanon.age ? ' ' + Number(state.captainCanon.age) + 'a' : ''} · ${esc(shipDisplayName())}</div>
+          <div class="text-[10px] text-slate-400">Cabem 12 no bando, contando com você</div>
         </div>
       </div>
 
@@ -769,15 +780,15 @@ function renderMissoes() {
 
       <div class="p-2.5 rounded-lg bg-slate-950/75 border border-emerald-500/35 space-y-0.5 text-[11px]">
         <div class="flex items-center justify-between gap-1">
-          <strong class="text-emerald-200">Recrutamento pela narração</strong>
+          <strong class="text-emerald-200">Gente no bando</strong>
           <span class="pill py-0 px-1 text-[9px] bg-emerald-500/20 text-emerald-200">${(state.crew || []).length + 1}/12</span>
         </div>
-        <div class="text-[10px] text-slate-400 leading-snug">Sem ordem fixa: cada tripulante entra quando a história o trouxer, na classe e subclasse que fizer sentido. Teto de 12 incluindo o capitão.</div>
+        <div class="text-[10px] text-slate-400 leading-snug">Quem entra, entra pela história: alguém que o capitão conheceu e que quis vir.</div>
       </div>
 
       <div class="flex flex-wrap items-center gap-1.5 pt-1">
         ${['Todas', 'Ativas', 'Concluídas', 'Falhadas'].map(st => `<button data-mst="${st}" class="ms-filter-btn px-2.5 py-1 rounded-full text-[11px] border ${missoesFilter.status === st ? 'bg-amber-500/25 border-amber-400/60 text-amber-100 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${st}</button>`).join('')}
-        <input id="ms-search" type="text" value="${esc(missoesFilter.q)}" aria-label="Filtrar por missão, ilha, NPC, item ou facção" placeholder="Filtrar por missão, ilha, NPC, item ou facção..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[220px]">
+        <input id="ms-search" type="text" value="${esc(missoesFilter.q)}" aria-label="Filtrar por missão, ilha, pessoa ou item" placeholder="Filtrar por missão, ilha, pessoa ou item..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[220px]">
       </div>
     </div>
 
@@ -786,7 +797,6 @@ function renderMissoes() {
       <div class="lg:col-span-2 card p-4 space-y-3">
         <div class="flex items-center justify-between">
           <h3 class="font-display text-base font-bold text-amber-200">Registro de Missões (${filteredQuests.length})</h3>
-          <span class="text-[10px] text-slate-400">Nenhuma criação manual permitida</span>
         </div>
         <div class="space-y-2.5 max-h-[520px] overflow-y-auto scroll-thin pr-1">
           ${filteredQuests.length ? filteredQuests.map(q => `
@@ -825,9 +835,8 @@ function renderMissoes() {
       <div class="card p-4 space-y-3 border-rose-500/30">
         <div class="flex items-center justify-between">
           <h3 class="font-display text-base font-bold text-rose-200">Consequências da História</h3>
-          <span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-900 text-rose-200 border-rose-500/30">Automático</span>
         </div>
-        <p class="text-[10px] text-slate-400">O jogador não agenda consequências. Elas brotam de escolhas, dívidas, prisioneiros, boatos e vigilância da Marinha.</p>
+        <p class="text-[10px] text-slate-400">O que o bando fez e ainda não voltou para cobrar.</p>
         <div class="space-y-2 max-h-[320px] overflow-y-auto scroll-thin">
           ${state.delayedConsequences.length ? state.delayedConsequences.map(dc => `
             <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-1">
@@ -840,7 +849,7 @@ function renderMissoes() {
                 <span>${esc(dc.origin || dc.linkedSystem || 'Evento do mundo vivo')}</span>
               </div>
             </div>
-          `).join('') : '<div class="text-slate-400">Nenhuma consequência em gestação no momento.</div>'}
+          `).join('') : '<div class="text-slate-400">Nada a caminho, que se saiba.</div>'}
         </div>
       </div>
     </div>
@@ -1052,12 +1061,11 @@ function renderMundo() {
   el.innerHTML = `
     <div class="card p-4 flex flex-wrap items-center justify-between gap-3 border-sky-500/40">
       <div>
-        <h2 class="font-display text-base font-bold text-sky-200">Motor do Mundo Vivo · Dia ${state.worldDay}</h2>
-        <p class="text-xs text-slate-400">Facções, Marinha, caçadores, outras tripulações e culturas de animes evoluem sozinhos com ou sem o jogador.</p>
+        <h2 class="font-display text-base font-bold text-sky-200">O mundo no dia ${state.worldDay}</h2>
+        <p class="text-xs text-slate-400">Marinha, facções e outros bandos seguem a própria vida, com ou sem você por perto.</p>
       </div>
       <div class="flex flex-wrap items-center gap-2">
-        <span class="pill bg-slate-900 border-slate-700 text-slate-300">Somente leitura · Narrador controla eventos</span>
-        <span class="pill bg-amber-500/15 border-amber-400/35 text-amber-200">Jornal retido: ${pendingNews}</span>
+        <span class="pill bg-amber-500/15 border-amber-400/35 text-amber-200">${pendingNews ? `${pendingNews} notícia${pendingNews > 1 ? 's' : ''} por sair no jornal` : 'Jornal em dia'}</span>
       </div>
     </div>
 
@@ -1069,12 +1077,13 @@ function renderMundo() {
 
     <div class="grid lg:grid-cols-2 gap-4 text-xs">
       <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-rose-300">Saúde & Ferimentos Reais (${(state.injuries || []).length})</h3>
+        <h3 class="font-bold uppercase tracking-wider text-rose-300">Ferimentos (${(state.injuries || []).length})</h3>
         ${(state.injuries || []).length ? state.injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.target || inj.who || 'Capitão')}:</strong> ${esc(inj.label || inj.name || inj.type || 'Ferimento')}${inj.part && inj.part !== 'corpo' ? ` <span class="text-slate-400">· ${esc(inj.part)}</span>` : ''} <span class="text-amber-300">(${inj.permanent ? 'permanente' : esc(String(inj.daysRemaining != null ? inj.daysRemaining : (inj.recovery || '?'))) + ' dia(s)'})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}
       </div>
       <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-sky-300">Estaleiro & Partes do Navio</h3>
-        <div class="grid grid-cols-3 gap-2 text-center">
+        <h3 class="font-bold uppercase tracking-wider text-sky-300">Navio do bando</h3>
+        ${hasOwnShip() ? '' : '<div class="text-[11px] text-slate-400">O bando ainda não tem navio.</div>'}
+        <div class="grid grid-cols-3 gap-2 text-center"${hasOwnShip() ? '' : ' hidden'}>
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Casco</div><div class="font-bold text-sky-200">${(state.shipParts || {}).casco ?? state.meta.hull}%</div></div>
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Mastro</div><div class="font-bold text-sky-200">${(state.shipParts || {}).mastro ?? 100}%</div></div>
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Leme</div><div class="font-bold text-sky-200">${(state.shipParts || {}).leme ?? 100}%</div></div>
@@ -1094,7 +1103,7 @@ function renderMundo() {
 
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-2.5">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Facções com agenda (mesmo mundo)</h3>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">O que as facções querem</h3>
         ${livingFactionsPanelHtml()}
       </div>
 
@@ -1102,26 +1111,26 @@ function renderMundo() {
         ${strawHatPanelHtml()}
         ${culturesPanelHtml()}
         <div class="card p-4 space-y-2">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Rumores que distorcem (verdade × espalhado)</h3>
-          <div class="space-y-2 max-h-56 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Rumores que distorcem">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Boatos do porto</h3>
+          <div class="space-y-2 max-h-56 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Boatos do porto">
             ${state.rumors.length ? state.rumors.map(r => `
               <div class="p-2.5 rounded bg-slate-900 border border-slate-800 space-y-0.5">
                 <div class="text-[10px] text-amber-300 font-semibold">Dia ${r.day} · ${esc(r.source)}</div>
-                <div class="text-slate-300"><strong class="text-emerald-300">Verdade:</strong> ${esc(r.trueVersion)}</div>
-                <div class="text-slate-400"><strong class="text-rose-300">Espalhado:</strong> ${esc(r.spreadVersion)}</div>
+                <div class="text-slate-300">${esc(r.spreadVersion)}</div>
+                <div class="gm-only text-slate-400"><strong class="text-emerald-300">Verdade:</strong> ${esc(r.trueVersion)}</div>
               </div>
-            `).join('') : '<div class="text-slate-400">Clique em "Avançar 1 dia mundial" para ver rumores nascendo e distorcendo.</div>'}
+            `).join('') : '<div class="text-slate-400">Nenhum boato chegou ao bando ainda.</div>'}
           </div>
         </div>
 
         <div class="card p-4 space-y-2">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Clima Dinâmico & Rotas</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Tempo nas rotas</h3>
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-[11px] pb-2">
             ${(state.routeWeather || []).map(rw => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong class="text-slate-200">${esc(rw.sea)}</strong><div class="text-sky-300">${esc(rw.weather)}</div><div class="text-[10px] text-slate-400">${esc(rw.effect)}</div></div>`).join('')}
           </div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300 pt-1">Alcunhas Vivas (${(state.epithets || []).length})</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300 pt-1">Alcunhas (${(state.epithets || []).length})</h3>
           <div class="text-[11px] text-slate-400 pb-2">${(state.epithets || []).length ? state.epithets.map(ep => `<span class="pill bg-amber-500/20 text-amber-200 mr-1">${esc(ep)}</span>`).join('') : 'Nenhuma alcunha pública ainda — o Jornal do Morgans cria conforme seus feitos.'}</div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-300">Economia viva</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-emerald-300">Preços do porto</h3>
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
             ${state.economy.map(e => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-300 truncate">${esc(e.item)}</div><div class="font-bold text-amber-300">${e.price} B$ <span class="text-[10px] font-normal ${e.trend === 'subindo' ? 'text-rose-300' : e.trend === 'caindo' ? 'text-emerald-300' : 'text-slate-400'}">(${e.trend})</span></div></div>`).join('')}
           </div>
@@ -1137,8 +1146,7 @@ function renderMundo() {
       </div>
       <div class="card p-4 space-y-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Tripulações vivas (${state.otherCrews.length})</h3>
-          <span class="text-[10px] text-slate-400">Confrontos ocorrem sozinhos</span>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Outros bandos (${state.otherCrews.length})</h3>
         </div>
         <div class="space-y-1.5 max-h-60 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Tripulações vivas">
           ${state.otherCrews.map(c => `
@@ -1159,8 +1167,7 @@ function renderMundo() {
     </div>
     <div class="card p-4 space-y-2.5">
       <div class="flex items-center justify-between">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-violet-300">Eventos aleatórios vivos (${(state.rareEvents || []).length})</h3>
-        <span class="text-[11px] text-slate-400">Combate · Inimigo · Tripulante · Aliado · Contratempo (curto no arco) · Recompensa boa e item novo (raros)</span>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-violet-300">Acontecidos no caminho (${(state.rareEvents || []).length})</h3>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-60 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Eventos aleatórios vivos">
         ${(state.rareEvents || []).length ? state.rareEvents.map(ev => `
@@ -1173,14 +1180,14 @@ function renderMundo() {
             <div class="text-[11px] text-slate-400">${esc(ev.desc || ev.note || '')}</div>
             ${ev.result ? `<div class="text-[11px] text-amber-300 font-semibold">${esc(ev.result)}</div>` : ''}
           </div>
-        `).join('') : '<div class="text-slate-400">Clique em "Sortear evento vivo" para disparar recompensas boas, ruins, inimigos, aliados ou candidatos.</div>'}
+        `).join('') : '<div class="text-slate-400">Nada fora do comum por enquanto.</div>'}
       </div>
     </div>
     <div class="grid lg:grid-cols-3 gap-4">
       <div class="card p-4 space-y-2 lg:col-span-2">
         <div class="flex flex-wrap items-center justify-between gap-x-3">
           <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Shichibukai (7 assentos)</h3>
-          <span class="text-[10px] text-amber-300/90">Cargos mudam sozinhos · aviso via Jornal ou proximidade</span>
+          <span class="text-[10px] text-amber-300/90">O jornal conta quando um assento muda de dono</span>
         </div>
         <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Yonkou</strong> muda para quem o vence de perto. O assento de <strong>Shichibukai</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
         ${playerSeatHtml()}
@@ -1218,8 +1225,8 @@ function renderMundo() {
     <div class="card p-4 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 class="font-display text-base font-bold text-sky-200">Catálogo de Tripulações Vivas (${state.otherCrews.length + LIVING_CREWS_600.length})</h3>
-          <p class="text-[11px] text-slate-400">6 destaques + 600 bandos vivos com background, evolução e histórico de membros. Clique em qualquer tripulação.</p>
+          <h3 class="font-display text-base font-bold text-sky-200">Bandos conhecidos (${state.otherCrews.length + LIVING_CREWS_600.length})</h3>
+          <p class="text-[11px] text-slate-400">Toque num bando para ver quem são e o que já fizeram.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <select id="cr-sea" aria-label="Mar dos bandos" class="px-2 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
@@ -1346,7 +1353,7 @@ function renderBanco() {
 
   el.innerHTML = `
     ${renderVideoBancoIndexCard()}
-    <div class="card p-4 space-y-3 border-amber-500/40">
+    <div class="card gm-only p-4 space-y-3 border-amber-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-display text-base font-bold text-amber-200">Raio-X do Banco</h2>
@@ -1370,7 +1377,7 @@ function renderBanco() {
       </div>
     </div>
 
-    <div class="card p-4 space-y-3 border-sky-500/40">
+    <div class="card gm-only p-4 space-y-3 border-sky-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h3 class="font-display text-base font-bold text-sky-200">Bateria de continuidade (a cada 10 cenas)</h3>
@@ -1382,7 +1389,7 @@ function renderBanco() {
       </div>
       ${(state.auditBatteryLogs || []).length ? `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-emerald-500/35 text-[11px] space-y-1"><div class="flex justify-between"><strong class="text-emerald-300">Última Bateria (10 cenas): ${esc(state.auditBatteryLogs[0].when)}</strong><span class="text-amber-200 font-bold">${state.auditBatteryLogs[0].passed}/${state.auditBatteryLogs[0].total} OK</span></div><div class="grid sm:grid-cols-3 gap-1">${state.auditBatteryLogs[0].checks.map(ck => `<div class="${ck.ok ? 'text-emerald-200' : 'text-rose-300'}">${ck.ok ? '✓' : '✗'} ${esc(ck.name)}</div>`).join('')}</div></div>` : '<div class="text-[11px] text-slate-400">Nenhuma bateria ainda. Ela roda automaticamente a cada 10 cenas (ou clique em <strong>Rodar Bateria Agora</strong>).</div>'}
     </div>
-    <div class="card p-4 space-y-2.5 border-amber-500/30">
+    <div class="card gm-only p-4 space-y-2.5 border-amber-500/30">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <h3 class="font-display text-base font-bold text-amber-200">Background Global — ${esc(MASSIVE_WORLD_LORE.era)}</h3>
         <span class="pill bg-amber-500/15 text-amber-200">Lido antes de cada cena</span>
@@ -1396,7 +1403,7 @@ function renderBanco() {
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <h2 class="font-display text-base font-bold text-amber-200">Memória, Aliados & Inimigos (${state.npcs.length})</h2>
+          <h2 class="font-display text-base font-bold text-amber-200">Aliados e inimigos (${state.npcs.length})</h2>
           <div class="flex flex-wrap gap-1 text-[10px]">
             <span class="pill bg-emerald-500/20 text-emerald-200">Aliados: ${allies}</span>
             <span class="pill bg-rose-500/20 text-rose-200">Inimigos: ${enemies}</span>
@@ -1406,7 +1413,6 @@ function renderBanco() {
         <div class="flex flex-wrap gap-1.5">
           ${['todos','aliado','inimigo','neutro','morto'].map(k => `<button data-nf="${k}" class="nf-btn px-2.5 py-1 rounded text-[11px] font-semibold border ${npcFilter === k ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${k}</button>`).join('')}
         </div>
-        <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> não é possível criar memórias, amigos ou aliados manualmente — todos surgem apenas no decorrer da história.</div>
         <div class="space-y-2 max-h-96 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Pessoas conhecidas">
           ${shownNpcs.length ? shownNpcs.map(n => {
             const isDead = n.alive === false;
@@ -1416,19 +1422,19 @@ function renderBanco() {
               <div class="flex flex-wrap items-center justify-between gap-1">
                 <span class="flex items-center gap-1"><strong>${esc(n.name)}</strong><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(n.tier || 'D')}">${esc(n.tier || 'D')}</span></span>
                 <span class="flex items-center gap-1">
-                  <span class="pill !py-0 !px-1.5 !text-[9px] ${isDead ? 'bg-slate-800 text-slate-400' : rel === 'aliado' ? 'bg-emerald-500/20 text-emerald-200' : rel === 'inimigo' ? 'bg-rose-500/20 text-rose-200' : 'bg-slate-800 text-slate-300'}">${isDead ? 'Morto (sem retorno)' : rel}</span>
+                  <span class="pill !py-0 !px-1.5 !text-[9px] ${isDead ? 'bg-slate-800 text-slate-400' : rel === 'aliado' ? 'bg-emerald-500/20 text-emerald-200' : rel === 'inimigo' ? 'bg-rose-500/20 text-rose-200' : 'bg-slate-800 text-slate-300'}">${isDead ? 'Morto' : rel}</span>
                   <span class="pill !py-0 !px-1.5 !text-[9px] ${n.origin && n.origin.includes('Original') ? 'bg-sky-500/20 text-sky-200' : 'bg-amber-500/20 text-amber-200'}">${esc(n.origin || 'Original')}</span>
                 </span>
               </div>
               <div class="text-[11px] text-slate-400">${esc(n.role)} · <span class="text-violet-300">${esc(n.culture)}</span> · Voz: ${esc(n.voiceActor)}</div>
               <div class="text-[11px] text-slate-300">${esc(n.memoryNote || n.summary || '')}</div>
-              <div class="text-[10px] ${isDead ? 'text-rose-400' : 'text-emerald-300/90'}">${isDead ? 'Travado contra retorno.' : `Vivo — elegível para retorno (último registro: Dia ${n.lastSeenDay || 1}).`}</div>
+              <div class="text-[10px] ${isDead ? 'text-rose-400' : 'text-emerald-300/90'}">${isDead ? 'Não volta.' : `Notícia mais recente: dia ${n.lastSeenDay || 1}.`}</div>
             </div>`;
           }).join('') : '<div class="text-slate-400">Nenhum personagem neste filtro.</div>'}
         </div>
       </div>
 
-      <div class="card p-4 space-y-3">
+      <div class="card gm-only p-4 space-y-3">
         <h2 class="font-display text-base font-bold text-sky-200">Pipeline de Voz & Story Cards</h2>
         <div class="flex flex-wrap gap-1.5">${VOICE_STAGES.map(st => `<button data-vstage="${st}" class="vstage-btn px-3 py-1.5 rounded-lg border text-xs font-semibold ${state.meta.voiceStage === st ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${st}</button>`).join('')}</div>
         <div class="space-y-1.5 text-xs">
@@ -1455,7 +1461,182 @@ function renderBanco() {
     renderBanco();
     showToast(res.ok ? `Bateria concluída: ${res.result.passed}/${res.result.total} OK!` : 'A bateria não terminou.', res.ok ? 'ok' : 'err');
   };
-  if (window.UVP_HUB && typeof window.UVP_HUB.renderUvpHub === 'function') window.UVP_HUB.renderUvpHub();
+}
+
+/** Campanhas guardadas neste aparelho, cópia em arquivo, livros e recomeço (janela Opções). */
+function savesPanelHtml() {
+  const small = 'px-3 py-2 rounded-lg border text-xs font-semibold';
+  const undo = window.UVP_STORE.readPreReset();
+  return `
+    <div class="space-y-3 text-xs">
+      <h3 class="text-sm font-semibold text-amber-200">Campanhas guardadas</h3>
+      <p class="text-slate-400">O jogo se salva sozinho a cada cena. Aqui ficam até três cópias suas.</p>
+      ${listSaveSlots().map(({ slot: sl, occupied, info }) => `
+        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-2">
+          <input data-bname="${sl}" value="${esc(window.UVP_STORE.getSlotMeta(sl).name)}" maxlength="40" aria-label="Nome do espaço ${sl}" class="bname-in w-full px-2 py-1 rounded bg-slate-950 border border-slate-700 text-slate-100">
+          <div class="text-slate-400">${occupied ? `Dia ${info.day}, cena ${info.scene}` : 'Vazio'}</div>
+          <div class="flex flex-wrap gap-1.5">
+            <button data-bsave="${sl}" class="bsave-btn ${small} bg-slate-800 border-slate-700">Guardar aqui</button>
+            ${occupied ? `<button data-bload="${sl}" class="bload-btn ${small} bg-sky-500/20 border-sky-400/40 text-sky-200">Abrir</button>
+            ${[1, 2, 3].filter(to => to !== sl).map(to => `<button data-bcopy="${sl}" data-bto="${to}" class="bcopy-btn ${small} bg-slate-900 border-slate-700 text-slate-300">Copiar para o ${to}</button>`).join('')}` : ''}
+          </div>
+        </div>`).join('')}
+      <div class="flex flex-wrap gap-1.5">
+        <button id="btn-export-json" class="${small} bg-slate-800 border-slate-700 text-slate-200">Guardar em arquivo</button>
+        <button id="btn-import-json" class="${small} bg-sky-500/20 border-sky-400/50 text-sky-200">Abrir de um arquivo</button>
+        <button data-action="save:exportSlots" class="${small} bg-slate-800 border-slate-700 text-slate-200">Guardar as três em arquivo</button>
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        <button id="btn-export-md" class="${small} bg-slate-800 border-slate-700 text-slate-200">Baixar o diário</button>
+        <button id="btn-export-chronicle" class="${small} bg-slate-800 border-slate-700 text-slate-200">Baixar a crônica</button>
+        <button id="btn-export-enc" class="${small} bg-slate-800 border-slate-700 text-slate-200">Baixar a enciclopédia</button>
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        <button id="btn-reset-campaign" class="${small} bg-rose-500/15 border-rose-500/40 text-rose-200">Recomeçar do zero</button>
+        ${undo ? `<button data-action="save:undoReset" class="${small} bg-slate-800 border-slate-700 text-slate-200">Trazer de volta a campanha anterior</button>` : ''}
+      </div>
+    </div>`;
+}
+
+/**
+ * Liga os botões das campanhas guardadas.
+ * @param {HTMLElement} root onde savesPanelHtml foi desenhado
+ * @param {() => void} redraw redesenha o painel depois de uma mudança
+ */
+function wireSavesPanel(root, redraw) {
+  const expEnc = document.getElementById('btn-export-enc');
+  if (expEnc) expEnc.onclick = () => {
+    const lines = [
+      '# Enciclopédia — Uma Vida de Pirata',
+      `Dia Mundial: ${state.worldDay} | Tripulação: ${state.meta.crewName || 'Sem bando'} | Cena: ${state.meta.sceneNumber}`,
+      '',
+      '## Background Geral',
+      WORLD_LORE_GENERAL.summary,
+      '',
+      `## Tripulação (${state.crew.length})`,
+      ...state.crew.map(c => `- ${c.name} (${c.role}, ${c.age} anos) — Voz: ${c.voiceActor}`),
+      '',
+      `## NPCs & Figuras (${state.npcs.length})`,
+      ...state.npcs.map(n => `- ${n.name} [${n.tier || 'D'}] (${n.relation || 'neutro'}, ${n.alive === false ? 'morto' : 'vivo'}) — ${n.culture}`),
+      '',
+      `## Akuma no Mi em Circulação (${(state.fruits || []).length})`,
+      ...(state.fruits || []).map(f => `- ${f.name} [${f.tier || 'C'}] (${f.type}, ${f.sea}, ${f.status})`),
+      '',
+      `## Diário (${state.journal.length})`,
+      ...state.journal.map(j => `- Cena ${j.scene}: ${j.decision} → ${j.consequence}`)
+    ];
+    const blob = new Blob([lines.join('\n')], { type: 'text/markdown' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = 'enciclopedia-uma-vida-de-pirata.md'; a.click();
+    URL.revokeObjectURL(url); showToast('Enciclopédia guardada em arquivo.', 'ok');
+  };
+  root.querySelectorAll('.bsave-btn').forEach(b => b.addEventListener('click', async () => {
+    const slotNum = Number(b.dataset.bsave || 1);
+    const res = saveToCampaignSlot(slotNum);
+    // Sem espaço no localStorage, o slot só está salvo quando o IndexedDB confirma.
+    if (res.ok && !res.localStorageOk && !(await res.idbPromise)) {
+      res.ok = false;
+      res.error = 'falta espaço neste aparelho. Use "Guardar em arquivo" para não perder a campanha.';
+    }
+    if (res.ok) {
+      showToast(`Campanha guardada no espaço ${slotNum}.`, 'ok');
+      redraw();
+    } else {
+      showToast('Não deu para guardar: ' + (res.error || 'o aparelho recusou'), 'err');
+    }
+  }));
+  root.querySelectorAll('.bname-in').forEach(inp => inp.addEventListener('change', () => {
+    const slotNum = Number(inp.dataset.bname);
+    window.UVP_STORE.setSlotMeta(slotNum, { name: inp.value.trim() || `Espaço ${slotNum}` });
+    showToast('Nome guardado.', 'ok');
+  }));
+  root.querySelectorAll('.bcopy-btn').forEach(b => b.addEventListener('click', async () => {
+    const from = Number(b.dataset.bcopy);
+    const to = Number(b.dataset.bto);
+    const busy = listSaveSlots().find(x => x.slot === to);
+    // Copiar por cima de um slot ocupado apaga o que está nele: pede um segundo clique.
+    if (busy && busy.occupied && b.dataset.armed !== '1') {
+      b.dataset.armed = '1';
+      b.textContent = `Apaga o que está no ${to}. Toque de novo`;
+      return;
+    }
+    const r = await window.UVP_STORE.duplicateSlot(from, to);
+    showToast(r.ok ? `Campanha do espaço ${from} copiada para o ${to}.` : 'Não deu para copiar.', r.ok ? 'ok' : 'err');
+    redraw();
+  }));
+  root.querySelectorAll('.bload-btn').forEach(b => b.addEventListener('click', async () => {
+    const slotNum = Number(b.dataset.bload || 1);
+    try {
+      if (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.loadSlot === 'function') {
+        const res = await window.UVP_PERSISTENCE.loadSlot(slotNum);
+        if (!res || !res.ok) {
+          showToast((res && res.error) || `Não deu para abrir a campanha ${slotNum}.`, 'err');
+          return;
+        }
+        const suffix = res.recoveredFromCorruption ? ', recuperada da segunda cópia deste aparelho' : '';
+        closeDialog(document.getElementById('modal-overlay'));
+        showToast(`Campanha ${slotNum} aberta${suffix}.`, 'ok');
+        return;
+      }
+      showToast('O jogo não achou o lugar onde as campanhas ficam. Recarregue a página.', 'err');
+    } catch (e) {
+      if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:slot-load', e);
+      showToast('Não deu para abrir a campanha.', 'err');
+    }
+  }));
+  const expMd = document.getElementById('btn-export-md');
+  if (expMd) expMd.onclick = () => {
+    const lines = [`# Uma Vida de Pirata — Diário de Bordo`, `Tripulação: ${state.meta.crewName || 'N/A'} | Dia Mundial: ${state.worldDay}`, ''];
+    state.journal.forEach(j => { lines.push(`## Cena ${j.scene}`, `**Decisão:** ${j.decision}`, `**Consequência:** ${j.consequence}`, ''); });
+    const blob = new Blob([lines.join('\n')], { type: 'text/markdown' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = 'diario-uma-vida-de-pirata.md'; a.click();
+    URL.revokeObjectURL(url); showToast('Diário guardado em arquivo.', 'ok');
+  };
+  document.getElementById('btn-export-chronicle').onclick = () => {
+    const url = URL.createObjectURL(new Blob([exportChronicleMarkdown()], { type: 'text/markdown' }));
+    const a = document.createElement('a'); a.href = url; a.download = 'cronica-uma-vida-de-pirata.md'; a.click();
+    URL.revokeObjectURL(url); showToast('Crônica guardada em arquivo.', 'ok');
+  };
+  document.getElementById('btn-export-json').onclick = () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = `uma-vida-de-pirata-dia-${state.worldDay}.json`; a.click();
+    URL.revokeObjectURL(url); showToast('Campanha guardada em arquivo.', 'ok');
+  };
+  document.getElementById('btn-import-json').onclick = () => { closeDialog(document.getElementById('modal-overlay')); document.getElementById('import-json-file').click(); };
+  const btnResetCampaign = document.getElementById('btn-reset-campaign');
+  if (btnResetCampaign) {
+    let resetArmTimer = null;
+    btnResetCampaign.onclick = () => {
+      if (btnResetCampaign.dataset.armed !== '1') {
+        btnResetCampaign.dataset.armed = '1';
+        btnResetCampaign.dataset.origLabel = btnResetCampaign.textContent;
+        btnResetCampaign.textContent = 'Toque de novo para recomeçar';
+        if (typeof showToast === 'function') showToast('Toque de novo em até 5 segundos. A campanha de agora fica guardada por sete dias.', 'info');
+        if (resetArmTimer) clearTimeout(resetArmTimer);
+        resetArmTimer = setTimeout(() => {
+          btnResetCampaign.dataset.armed = '0';
+          if (btnResetCampaign.dataset.origLabel) btnResetCampaign.textContent = btnResetCampaign.dataset.origLabel;
+        }, 5000);
+        return;
+      }
+      if (resetArmTimer) clearTimeout(resetArmTimer);
+      btnResetCampaign.dataset.armed = '0';
+      window.UVP_PERSISTENCE.resetCampaignTransactional();
+      closeDialog(document.getElementById('modal-overlay'));
+      showToast('Campanha recomeçada. A anterior fica guardada por sete dias, em Opções.', 'ok');
+    };
+  }
+}
+
+/** Janela Opções: campanhas guardadas, conforto, som, imagens e modo mestre. */
+function openOptionsModal() {
+  openModal('Opções', '<div id="opcoes-saves"></div><div id="uvp-hub-v41-host"></div>');
+  const host = document.getElementById('opcoes-saves');
+  const draw = () => { host.innerHTML = savesPanelHtml(); wireSavesPanel(host, draw); };
+  draw();
+  window.UVP_HUB.renderUvpHub();
 }
 
 function renderMesa() {
@@ -1486,11 +1667,6 @@ function renderMesa() {
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-2 text-xs">
         <h3 class="font-bold uppercase text-sky-300">Conferência: ${audit.errors.length} erros · ${audit.warnings.length} avisos</h3>
-        <div class="flex flex-wrap gap-2 pt-2">
-          <button id="btn-export-json" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200">Exportar JSON</button>
-          <button id="btn-import-json" class="px-3 py-1.5 rounded-lg bg-sky-500/20 border border-sky-400/50 text-sky-200">Importar JSON</button>
-          <button id="btn-reset-campaign" class="px-3 py-1.5 rounded-lg bg-rose-500/15 border border-rose-500/40 text-rose-200">Zerar tudo</button>
-        </div>
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="text-xs font-bold uppercase text-violet-300">Linha do Tempo / Auditoria (a cada 10 cenas)</h3>
@@ -1513,118 +1689,9 @@ function renderMesa() {
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Tripulação</div><div class="font-bold text-violet-200">${state.crew.length}/12</div></div>
         </div>
       </div>
-      <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase text-emerald-300">Campanhas salvas e livro</h3>
-        <div class="space-y-1.5">
-          ${listSaveSlots().map(({ slot: sl, occupied, info }) => `
-            <div class="flex flex-wrap items-center gap-1.5">
-              <input data-bname="${sl}" value="${esc(window.UVP_STORE.getSlotMeta(sl).name)}" maxlength="40" aria-label="Nome do slot ${sl}" class="bname-in flex-1 min-w-[110px] px-2 py-1 rounded bg-slate-900 border border-slate-700 text-[11px] text-slate-100">
-              <button data-bsave="${sl}" class="bsave-btn px-2 py-1 rounded bg-slate-800 border border-slate-700 hover:bg-slate-700 text-[10px]">Salvar S${sl}</button>
-              ${occupied ? `<button data-bload="${sl}" class="bload-btn px-2 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 text-[10px]">Carregar S${sl}</button>
-              ${[1, 2, 3].filter(to => to !== sl).map(to => `<button data-bcopy="${sl}" data-bto="${to}" class="bcopy-btn px-2 py-1 rounded bg-slate-900 border border-slate-700 text-slate-300 text-[10px]">Copiar para S${to}</button>`).join('')}
-              <span class="text-[10px] text-slate-400 w-full">Dia ${info.day} · cena ${info.scene} · ${info.kb} KB</span>` : '<span class="text-[10px] text-slate-500">Vazio</span>'}
-            </div>`).join('')}
-        </div>
-        <button id="btn-export-md" class="w-full py-1.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-semibold text-[11px]">Exportar Diário em Livro (.md)</button>
-        <button id="btn-export-chronicle" class="w-full py-1.5 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 font-semibold text-[11px]">Exportar Crônica (.md)</button>
-        <button id="btn-export-enc" class="w-full py-1.5 rounded bg-violet-500/20 border border-violet-400/40 text-violet-100 font-semibold text-[11px]">Exportar Enciclopédia (.md)</button>
-      </div>
     </div>
 
   `;
-  const expEnc = document.getElementById('btn-export-enc');
-  if (expEnc) expEnc.onclick = () => {
-    const lines = [
-      '# Enciclopédia — Uma Vida de Pirata',
-      `Dia Mundial: ${state.worldDay} | Tripulação: ${state.meta.crewName || 'Sem bando'} | Cena: ${state.meta.sceneNumber}`,
-      '',
-      '## Background Geral',
-      WORLD_LORE_GENERAL.summary,
-      '',
-      `## Tripulação (${state.crew.length})`,
-      ...state.crew.map(c => `- ${c.name} (${c.role}, ${c.age} anos) — Voz: ${c.voiceActor}`),
-      '',
-      `## NPCs & Figuras (${state.npcs.length})`,
-      ...state.npcs.map(n => `- ${n.name} [${n.tier || 'D'}] (${n.relation || 'neutro'}, ${n.alive === false ? 'morto' : 'vivo'}) — ${n.culture}`),
-      '',
-      `## Akuma no Mi em Circulação (${(state.fruits || []).length})`,
-      ...(state.fruits || []).map(f => `- ${f.name} [${f.tier || 'C'}] (${f.type}, ${f.sea}, ${f.status})`),
-      '',
-      `## Diário (${state.journal.length})`,
-      ...state.journal.map(j => `- Cena ${j.scene}: ${j.decision} → ${j.consequence}`)
-    ];
-    const blob = new Blob([lines.join('\n')], { type: 'text/markdown' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a'); a.href = url; a.download = 'enciclopedia-uma-vida-de-pirata.md'; a.click();
-    URL.revokeObjectURL(url); showToast('Enciclopédia exportada (.md)!', 'ok');
-  };
-  el.querySelectorAll('.bsave-btn').forEach(b => b.addEventListener('click', async () => {
-    const slotNum = Number(b.dataset.bsave || 1);
-    const res = saveToCampaignSlot(slotNum);
-    // Sem espaço no localStorage, o slot só está salvo quando o IndexedDB confirma.
-    if (res.ok && !res.localStorageOk && !(await res.idbPromise)) {
-      res.ok = false;
-      res.error = 'falta espaço neste aparelho. Use Exportar JSON para guardar a campanha em arquivo.';
-    }
-    if (res.ok) {
-      showToast(`Backup salvo no Slot ${slotNum} (${res.kb} KB · ${res.checksum || 'OK'})!`, 'ok');
-      renderMesa();
-    } else {
-      showToast('Erro ao salvar slot: ' + (res.error || 'falha de armazenamento'), 'err');
-    }
-  }));
-  el.querySelectorAll('.bname-in').forEach(inp => inp.addEventListener('change', () => {
-    const slotNum = Number(inp.dataset.bname);
-    window.UVP_STORE.setSlotMeta(slotNum, { name: inp.value.trim() || `Slot ${slotNum}` });
-    showToast(`Nome do Slot ${slotNum} guardado.`, 'ok');
-  }));
-  el.querySelectorAll('.bcopy-btn').forEach(b => b.addEventListener('click', async () => {
-    const from = Number(b.dataset.bcopy);
-    const to = Number(b.dataset.bto);
-    const busy = listSaveSlots().find(x => x.slot === to);
-    // Copiar por cima de um slot ocupado apaga o que está nele: pede um segundo clique.
-    if (busy && busy.occupied && b.dataset.armed !== '1') {
-      b.dataset.armed = '1';
-      b.textContent = `Trocar o S${to}? Clique de novo`;
-      return;
-    }
-    const r = await window.UVP_STORE.duplicateSlot(from, to);
-    showToast(r.ok ? `Slot ${from} copiado para o Slot ${to}.` : 'Não deu para copiar o slot.', r.ok ? 'ok' : 'err');
-    renderMesa();
-  }));
-  el.querySelectorAll('.bload-btn').forEach(b => b.addEventListener('click', async () => {
-    const slotNum = Number(b.dataset.bload || 1);
-    try {
-      if (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.loadSlot === 'function') {
-        const res = await window.UVP_PERSISTENCE.loadSlot(slotNum);
-        if (!res || !res.ok) {
-          showToast((res && res.error) || `Erro ao restaurar Slot ${slotNum}.`, 'err');
-          return;
-        }
-        const suffix = res.recoveredFromCorruption ? ' (recuperado do espelho IndexedDB após corrupção!)' : ` (${res.source})`;
-        showToast(`Slot ${slotNum} restaurado com travas verificadas${suffix}`, 'ok');
-        return;
-      }
-      showToast('Controlador UVP_PERSISTENCE indisponível.', 'err');
-    } catch (e) {
-      if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:slot-load', e);
-      showToast('Erro ao restaurar slot.', 'err');
-    }
-  }));
-  const expMd = document.getElementById('btn-export-md');
-  if (expMd) expMd.onclick = () => {
-    const lines = [`# Uma Vida de Pirata — Diário de Bordo`, `Tripulação: ${state.meta.crewName || 'N/A'} | Dia Mundial: ${state.worldDay}`, ''];
-    state.journal.forEach(j => { lines.push(`## Cena ${j.scene}`, `**Decisão:** ${j.decision}`, `**Consequência:** ${j.consequence}`, ''); });
-    const blob = new Blob([lines.join('\n')], { type: 'text/markdown' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a'); a.href = url; a.download = 'diario-uma-vida-de-pirata.md'; a.click();
-    URL.revokeObjectURL(url); showToast('Diário exportado em Markdown (.md)!', 'ok');
-  };
-  document.getElementById('btn-export-chronicle').onclick = () => {
-    const url = URL.createObjectURL(new Blob([exportChronicleMarkdown()], { type: 'text/markdown' }));
-    const a = document.createElement('a'); a.href = url; a.download = 'cronica-uma-vida-de-pirata.md'; a.click();
-    URL.revokeObjectURL(url); showToast('Crônica exportada (.md)!', 'ok');
-  };
   document.getElementById('btn-vec-search').onclick = () => {
     const q = document.getElementById('vec-query').value.trim();
     const res = vectorSearch(q, { includeHiddenTruth: true });
@@ -1633,35 +1700,6 @@ function renderMesa() {
       : 'Nenhum resultado.';
   };
   wireVideoMesaEvents(el);
-  document.getElementById('btn-export-json').onclick = () => {
-    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a'); a.href = url; a.download = `uma-vida-de-pirata-dia-${state.worldDay}.json`; a.click();
-    URL.revokeObjectURL(url); showToast('Save exportado.', 'ok');
-  };
-  document.getElementById('btn-import-json').onclick = () => document.getElementById('import-json-file').click();
-  const btnResetCampaign = document.getElementById('btn-reset-campaign');
-  if (btnResetCampaign) {
-    let resetArmTimer = null;
-    btnResetCampaign.onclick = () => {
-      if (btnResetCampaign.dataset.armed !== '1') {
-        btnResetCampaign.dataset.armed = '1';
-        btnResetCampaign.dataset.origLabel = btnResetCampaign.textContent;
-        btnResetCampaign.textContent = 'Confirmar reset (salva snapshot)';
-        if (typeof showToast === 'function') showToast('Clique novamente em até 5s para zerar a campanha. Um snapshot pré-reset será salvo.', 'info');
-        if (resetArmTimer) clearTimeout(resetArmTimer);
-        resetArmTimer = setTimeout(() => {
-          btnResetCampaign.dataset.armed = '0';
-          if (btnResetCampaign.dataset.origLabel) btnResetCampaign.textContent = btnResetCampaign.dataset.origLabel;
-        }, 5000);
-        return;
-      }
-      if (resetArmTimer) clearTimeout(resetArmTimer);
-      btnResetCampaign.dataset.armed = '0';
-      window.UVP_PERSISTENCE.resetCampaignTransactional();
-      showToast('Campanha zerada com snapshot pré-reset salvo.', 'ok');
-    };
-  }
   window.UVP_UNIFIED_PANELS.renderMesa(el);
 }
 
@@ -1677,19 +1715,14 @@ function renderMecanicas() {
   const bmOpen = isAtBlackMarket();
 
   el.innerHTML = `
-    <div class="card p-3.5 text-[11px] text-slate-300 border-slate-700/80 flex flex-wrap items-center justify-between gap-2">
-      <span><strong class="text-amber-200">Nota de Automação:</strong> o <strong>Combate Naval</strong> ocorre 100% automaticamente na narração; <strong>Moral/Motim</strong> foi removido desta aba; o <strong>Convés Noturno</strong> acontece sozinho entre a tripulação.</span>
-      <span class="pill !py-0.5 bg-slate-900 border-slate-700 text-slate-300">8 painéis ativos</span>
-    </div>
 
     <div class="grid lg:grid-cols-2 gap-4 text-xs">
       <!-- 1. CONVÉS NOTURNO AUTOMÁTICO (Somente Leitura) -->
       <div class="card p-4 space-y-3 border-emerald-500/35">
         <div class="flex items-center justify-between gap-2">
-          <h2 class="font-display text-base font-bold text-emerald-200">Convés Noturno (Automático)</h2>
-          <span class="pill !py-0 !px-2 bg-emerald-500/15 text-emerald-200 border-emerald-500/30">Somente Leitura</span>
+          <h2 class="font-display text-base font-bold text-emerald-200">Noite no convés</h2>
         </div>
-        <p class="text-[11px] text-slate-400">A tripulação decide sozinha se conversa, descansa ou não faz nada à noite — guiada pela personalidade e pelos acontecimentos do dia.</p>
+        <p class="text-[11px] text-slate-400">Quem conversa, quem dorme e quem fica olhando a água quando o dia acaba.</p>
         <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Vida a bordo">
           ${state.crewLife.length ? state.crewLife.slice(0, 6).map(cl => `<div class="p-2 rounded bg-slate-950 border border-slate-800 text-[11px]"><span class="text-emerald-300 font-semibold">[${esc(cl.stage)}]</span> ${esc(cl.detail)}</div>`).join('') : '<div class="text-slate-400">Nenhum registro noturno ainda — acontece automaticamente quando a tripulação se formar.</div>'}
         </div>
@@ -1737,7 +1770,7 @@ function renderMecanicas() {
       <!-- 3. CARTAZES DE PROCURADOS (Somente Leitura) -->
       <div class="card p-4 space-y-3 border-amber-500/35">
         <div class="flex items-center justify-between gap-2">
-          <h2 class="font-display text-base font-bold text-amber-200">Procurados & Rumores (Somente Leitura)</h2>
+          <h2 class="font-display text-base font-bold text-amber-200">Procurados</h2>
           <span class="pill bg-amber-500/20 text-amber-200">${state.bountyBoard.filter(b => b.status !== 'capturado').length} em circulação</span>
         </div>
         <p class="text-[10px] text-slate-400">Sem botão de entregar: só vira encontro se houver rumor de um alvo perto e você decidir caçar (ou derrotar/matar na cena).</p>
@@ -1762,7 +1795,7 @@ function renderMecanicas() {
       <div class="card p-4 space-y-3 border-sky-500/35">
         <div class="flex items-center justify-between">
           <h2 class="font-display text-base font-bold text-sky-200">Prisioneiros & Interrogatório</h2>
-          <span class="pill bg-slate-800 border border-amber-500/40 text-amber-200 text-[10px] font-semibold">🔒 Automático pela história</span>
+          <span class="pill bg-slate-800 border border-amber-500/40 text-amber-200 text-[10px] font-semibold">Pela história</span>
         </div>
         <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Prisioneiros">
           ${(state.prisonersList || []).length ? state.prisonersList.map(pr => `
@@ -1774,9 +1807,9 @@ function renderMecanicas() {
                 <button data-pr="${pr.id}" class="pr-deliver-btn px-2 py-0.5 rounded bg-sky-500/20 text-sky-200 text-[10px]" title="Só no porto, com a Marinha neste mar">Entregar à Marinha</button>
               </div>
             </div>
-          `).join('') : '<div class="text-slate-400">Nenhum prisioneiro a bordo. Capturas só são registradas automaticamente quando ocorrem em cena na história (sem registro manual). Manter presos consome comida e aumenta risco de fuga.</div>'}
+          `).join('') : '<div class="text-slate-400">Nenhum prisioneiro a bordo. Preso come da mesma comida e passa o dia procurando saída.</div>'}
         </div>
-        <div class="text-[10px] text-slate-400">Fama: ${rep.fame} · Infâmia: ${rep.infamy} · Street Cred: ${rep.streetCred} · Honra: ${rep.honor}</div>
+        <div class="text-[10px] text-slate-400">Fama: ${rep.fame} · Infâmia: ${rep.infamy} · Respeito na rua: ${rep.streetCred} · Honra: ${rep.honor}</div>
       </div>
     </div>
 
@@ -1821,14 +1854,14 @@ function renderMecanicas() {
     <div class="grid lg:grid-cols-2 gap-4 text-xs">
       <!-- 7. BESTIÁRIO VIVO -->
       <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase text-amber-300">Bestiário Vivo (Witcher 3)</h3>
+        <h3 class="font-bold uppercase text-amber-300">Bichos do mar</h3>
         ${(state.bestiary || []).map(b => `<div class="p-2 rounded bg-slate-900 border border-slate-800 flex justify-between"><div><strong>${esc(b.name)}</strong><div class="text-[10px] text-slate-400">${esc(b.sea)} · Fraqueza: ${esc(b.weakness)}</div></div><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(b.tier)}">${b.tier}</span></div>`).join('')}
       </div>
       <!-- 8. GLOSSÁRIO -->
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-violet-300">Glossário do Mundo</h3>
         <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Glossário do mundo">
-          ${(state.glossary || []).map(g => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(g.term)}:</strong> <span class="text-slate-300">${esc(g.def)}</span></div>`).join('')}
+          ${glossaryForPlayer(state.glossary).map(g => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(g.term)}:</strong> <span class="text-slate-300">${esc(g.def)}</span></div>`).join('')}
         </div>
       </div>
     </div>
@@ -2112,7 +2145,7 @@ function renderDossie() {
     return `${x.title} ${x.subtitle} ${x.background} ${x.powers}`.toLowerCase().includes(q);
   });
 
-  const pageSize = 18;
+  const pageSize = 6;
   const totalPages = Math.max(1, Math.ceil(npcFiltered.length / pageSize));
   if (dossiePage > totalPages) dossiePage = totalPages;
   const npcSlice = npcFiltered.slice((dossiePage - 1) * pageSize, dossiePage * pageSize);
@@ -2132,11 +2165,10 @@ function renderDossie() {
     <div class="card p-4 sm:p-5 space-y-3 border-amber-500/35">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="font-display text-base font-bold text-amber-200">Dossiê de Pessoas (Somente Leitura)</h2>
+          <h2 class="font-display text-base font-bold text-amber-200">Pessoas</h2>
           <p class="text-[11px] text-slate-400">Só entra aqui quem o capitão encontrou ou ouviu falar. A ficha completa aparece depois do encontro; boato mostra só o que se conta no porto.</p>
         </div>
         <div class="flex flex-wrap gap-1.5">
-          <span class="pill bg-slate-900 border-amber-400/40 text-amber-200"><i data-lucide="lock" class="w-3 h-3"></i>Somente Leitura</span>
           <span class="pill bg-emerald-500/20 text-emerald-200 tabular-nums">${knownCount} conhecidos · ${npcCards.length - knownCount} boatos</span>
         </div>
       </div>
@@ -2147,9 +2179,9 @@ function renderDossie() {
       </div>
       <div class="pt-2 border-t border-slate-800/80 space-y-2">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="text-[11px] font-semibold text-violet-300">Memória Vetorial Semântica (Anti-Spoiler):</span>
+          <span class="text-[11px] font-semibold text-violet-300">Procurar no que o bando já viveu:</span>
           <input id="dossie-vec-q" type="text" aria-label="Buscar na memória da campanha" placeholder="Ex.: espadachim, manopla arcana, East Blue, facção..." class="flex-1 min-w-[180px] px-2.5 py-1 rounded-lg bg-slate-950 border border-violet-500/40 text-xs text-slate-100">
-          <button type="button" id="dossie-vec-go" class="px-2.5 py-1 rounded-lg bg-violet-500/25 border border-violet-400/50 text-violet-100 text-xs font-semibold">Buscar na Memória</button>
+          <button type="button" id="dossie-vec-go" class="px-2.5 py-1 rounded-lg bg-violet-500/25 border border-violet-400/50 text-violet-100 text-xs font-semibold">Procurar</button>
         </div>
         <div id="dossie-vec-results" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2"></div>
       </div>
@@ -2197,9 +2229,9 @@ function renderDossie() {
                 <span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(e.kind)}</span>
               </div>
               <div class="text-[10px] text-slate-400">${esc(e.subtitle)}</div>
-              <div class="text-[11px] text-slate-300"><strong class="text-amber-300">Background:</strong> ${esc(e.background)}</div>
+              <div class="text-[11px] text-slate-300">${esc(e.background)}</div>
               <div class="text-[11px] text-slate-300"><strong class="text-sky-300">Propriedades:</strong> ${esc(e.powers)}</div>
-              ${e.bgMeta ? `<div class="text-[10px] text-violet-300"><strong>Gancho:</strong> ${esc(e.bgMeta.hook)}</div>` : ''}
+              ${e.bgMeta ? `<div class="text-[10px] text-violet-300"><strong>O que se comenta:</strong> ${esc(e.bgMeta.hook)}</div>` : ''}
             </div>
           `).join('')}
         </div>
@@ -2228,8 +2260,8 @@ function renderDossie() {
       ? window.UVP_VECTOR_MEMORY.search(qv, { forGm: false, topK: 6 })
       : [];
     out.innerHTML = hits.length
-      ? hits.map(h => `<div class="p-2 rounded-lg bg-slate-950/90 border border-violet-500/30 text-[11px] space-y-0.5"><div class="flex items-center justify-between gap-1 text-[10px] text-violet-300"><span>${esc(h.kind)} · ${esc(h.domain)}</span><span class="tabular-nums">${h.score.toFixed(2)}</span></div><div class="font-semibold text-slate-100 truncate">${esc(h.title)}</div><div class="text-[10px] text-slate-400 line-clamp-2">${esc(h.text)}</div></div>`).join('')
-      : '<div class="col-span-full text-[11px] text-slate-400">Nenhuma memória pública correspondente encontrada.</div>';
+      ? hits.map(h => `<div class="p-2 rounded-lg bg-slate-950/90 border border-violet-500/30 text-[11px] space-y-0.5"><div class="flex items-center justify-between gap-1 text-[10px] text-violet-300"><span>${esc(h.kind)}</span><span class="gm-only tabular-nums">${h.score.toFixed(2)}</span></div><div class="font-semibold text-slate-100 truncate">${esc(h.title)}</div><div class="text-[10px] text-slate-400 line-clamp-2">${esc(h.text)}</div></div>`).join('')
+      : '<div class="col-span-full text-[11px] text-slate-400">Ninguém no bando lembra de nada assim.</div>';
   };
   const dVecBtn = el.querySelector('#dossie-vec-go');
   const dVecIn = el.querySelector('#dossie-vec-q');
@@ -2247,6 +2279,7 @@ function jumpToTab(tabId) {
   const resolved = (window.UVP_ARCH_CORE && typeof window.UVP_ARCH_CORE.resolveRoute === 'function')
     ? window.UVP_ARCH_CORE.resolveRoute(tabId).tab
     : tabId;
+  if (resolved === 'mesa' && !gmMode) return showToast('A Mesa Mestre só abre com o modo mestre ligado, em Opções.', 'info');
   if (typeof _uvpActivateTab === 'function') {
     _uvpActivateTab(resolved);
   } else {
@@ -2280,13 +2313,13 @@ function renderVideoBancoIndexCard() {
     ['Itens & Armas', `${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}`, 'codex'],
     ['Cartazes vivos', `${(state.bountyBoard || []).length}`, 'dossie'],
     ['Diário de bordo', `${(state.journal || []).length}`, 'tripulacao'],
-    ['Conferência e travas', 'auditoria', 'mesa']
+    ...(gmMode ? [['Conferência e travas', 'auditoria', 'mesa']] : [])
   ];
   return `
     <div class="card p-4 space-y-3 border-amber-500/35">
       <div>
-        <h2 class="font-display text-base font-bold text-amber-200 uppercase tracking-wide">Todos os Sistemas — Índice Geral Clicável</h2>
-        <p class="text-[11px] text-slate-400">Contagem real ao vivo — toque em qualquer card para ir direto ao sistema.</p>
+        <h2 class="font-display text-base font-bold text-amber-200 uppercase tracking-wide">Índice do jogo</h2>
+        <p class="text-[11px] text-slate-400">Toque em um cartão para ir direto a ele.</p>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 text-xs">
         ${tiles.map(([title, sub, tab]) => `
@@ -2402,11 +2435,12 @@ function crewActsCardHtml(scene) {
   const crew = all.filter(a => a.link !== 'Mundo Vivo');
   const empty = (state.crew || []).some(c => c && c.alive !== false)
     ? 'Ninguém agiu sozinho nesta cena: estavam com as tarefas do capitão ou sem fôlego.'
-    : 'O navio ainda não tem tripulação. Quem entrar no bando vai agir por vontade própria.';
+    : '';
+  if (!crew.length && !world.length && !empty) return '';
   return `<div id="crew-acts-card" class="card p-4 space-y-2 lg:col-span-2 lg:self-start">
-          <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">A tripulação agiu por conta própria</h2>
-          ${crew.length ? `<div class="grid sm:grid-cols-2 gap-2">${crew.map(crewActHtml).join('')}</div>` : `<div class="text-xs text-slate-400">${esc(empty)}</div>`}
-          ${world.length ? `<div class="text-[11px] text-slate-400 font-semibold pt-1">Enquanto isso, em volta</div><div class="grid sm:grid-cols-2 gap-2">${world.map(crewActHtml).join('')}</div>` : ''}
+          ${crew.length || empty ? '<h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">A tripulação agiu por conta própria</h2>' : ''}
+          ${crew.length ? `<div class="grid sm:grid-cols-2 gap-2">${crew.map(crewActHtml).join('')}</div>` : empty ? `<div class="text-xs text-slate-400">${esc(empty)}</div>` : ''}
+          ${world.length ? `<h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">Enquanto isso, em volta</h2><div class="grid sm:grid-cols-2 gap-2">${world.map(crewActHtml).join('')}</div>` : ''}
         </div>`;
 }
 
@@ -2507,12 +2541,12 @@ function renderIslandDeepBackgroundHtml(m, opts) {
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200">Região:</strong> ${esc(m.sea)}</div>
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200">Governo:</strong> ${esc(m.gov)}</div>
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200">Cultura:</strong> ${esc(m.culture || m.sea)}</div>
-        <div class="p-2 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200">Condição:</strong> ${m.visited ? 'Visitada · background fundo' : (m.revealed ? 'Conhecida' : 'Sem spoiler')}</div>
+        <div class="p-2 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200">Condição:</strong> ${m.visited ? 'Visitada' : (m.revealed ? 'Conhecida' : 'Na neblina')}</div>
       </div>
       ${opts && opts.history === false ? '' : renderIslandHistoryHtml(m)}
       ${m.visited || m.revealed ? `
       <details class="rounded-lg bg-slate-950/80 border border-amber-500/30 p-2.5">
-        <summary class="cursor-pointer font-bold text-amber-200 text-[11px]">⚓ Background fundo da ilha (${m.visited ? 'já pisada' : 'registrada'})</summary>
+        <summary class="cursor-pointer font-bold text-amber-200 text-[11px]">⚓ História da ilha (${m.visited ? 'já pisada' : 'registrada'})</summary>
         <div class="mt-2 space-y-2 text-[11px] text-slate-300 leading-relaxed">
           <div><strong class="text-slate-100">Quem manda de verdade:</strong> ${esc(m.whoRules)}</div>
           <div><strong class="text-slate-100">Quem lucra:</strong> ${esc(m.whoProfits)}</div>
@@ -2523,10 +2557,10 @@ function renderIslandDeepBackgroundHtml(m, opts) {
           <div><strong class="text-slate-100">Regras da casa desta ilha:</strong> ${esc(m.houseRules)}</div>
           ${m.popInspiration ? `
           <div class="pt-2 border-t border-slate-800/80 space-y-1">
-            <div><strong class="text-violet-300">Linhagem Pop/Oceano Único:</strong> ${esc(m.popInspiration)}</div>
-            <div><strong class="text-amber-200">Origem na Era Única:</strong> ${esc(m.bgOrigin || '')}</div>
-            <div><strong class="text-emerald-300">Marca Assinatura:</strong> ${esc(m.signatureTrait || '')}</div>
-            <div><strong class="text-sky-300">Gancho Vivo:</strong> ${esc(m.bgHook || '')}</div>
+            <div><strong class="text-violet-300">Tradição:</strong> ${esc(m.popInspiration)}</div>
+            <div><strong class="text-amber-200">Origem:</strong> ${esc(m.bgOrigin || '')}</div>
+            <div><strong class="text-emerald-300">Marca:</strong> ${esc(m.signatureTrait || '')}</div>
+            <div><strong class="text-sky-300">O que se comenta:</strong> ${esc(m.bgHook || '')}</div>
           </div>` : ''}
         </div>
       </details>
@@ -2535,7 +2569,7 @@ function renderIslandDeepBackgroundHtml(m, opts) {
         <div class="flex flex-wrap gap-1.5">
           ${m.places.map(pl => `<span class="pill !text-[10px] bg-slate-900 border border-slate-700 text-slate-200">${esc(pl.name || pl)}</span>`).join('')}
         </div>
-      </div>` : `<div class="p-2 rounded bg-slate-950/80 border border-slate-800 text-[11px] text-slate-400">🔒 <strong>Anti-spoiler ativo:</strong> detalhes internos, quem manda de verdade e segredos só abrem após visitar a ilha ou ler no Jornal do Morgans.</div>`}
+      </div>` : `<div class="p-2 rounded bg-slate-950/80 border border-slate-800 text-[11px] text-slate-400">O bando ainda não pisou aqui. O resto se aprende chegando, ou lendo o jornal.</div>`}
     </div>
   `;
 }
@@ -2577,8 +2611,8 @@ function renderMundoAtlasSection() {
   return `
     <div class="card p-4 space-y-3 border-amber-500/35">
       <div class="space-y-1">
-        <h2 class="font-display text-base font-bold text-amber-200 uppercase tracking-wide">Atlas de Ilhas & Background Vivo (${islands.length.toLocaleString('pt-BR')} únicas)</h2>
-        <p class="text-[11px] text-slate-400">Filtre por estado, mar, perigo, postura, Marinha, governo, corrupção e prosperidade. Respeita a trava anti-spoiler.</p>
+        <h2 class="font-display text-base font-bold text-amber-200 uppercase tracking-wide">Atlas de ilhas (${islands.length.toLocaleString('pt-BR')})</h2>
+        <p class="text-[11px] text-slate-400">Procure uma ilha pelo mar, pelo perigo ou por quem manda nela.</p>
       </div>
       <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center text-xs">
         ${seas.map(s => `<div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-sm font-bold text-amber-200 tabular-nums">${seaCounts[s] || 0}</div><div class="text-[10px] text-slate-400">${esc(s)}</div></div>`).join('')}
@@ -2761,7 +2795,7 @@ function renderLocalV2() {
               <div class="text-[10px] uppercase text-emerald-300 font-semibold">Presentes agora neste ponto — ${esc(activeSub.name)} (${npcsInSub.length})</div>
               ${npcsInSub.length
                 ? `<div class="grid sm:grid-cols-2 gap-1.5">${npcsInSub.map(n => renderPresenceCard(n, n.status || 'em campo')).join('')}</div>`
-                : '<div class="text-xs text-slate-400">Nenhum NPC confirmado fisicamente neste ponto agora.</div>'}
+                : '<div class="text-xs text-slate-400">Ninguém conhecido neste ponto agora.</div>'}
             </div>
             <div class="space-y-1.5" data-presence-section="away-now">
               <div class="text-[10px] uppercase text-slate-400 font-semibold">Conhecidos fora agora (${awayNow.length})</div>
@@ -2773,7 +2807,7 @@ function renderLocalV2() {
               <div class="text-[10px] uppercase text-slate-400 font-semibold">Presentes em outros pontos de ${esc(m.name)} (${npcsElsewhere.length})</div>
               ${npcsElsewhere.length
                 ? `<div class="grid sm:grid-cols-2 gap-1.5">${npcsElsewhere.map(n => renderPresenceCard(n, n.subPlaceName || 'outro setor')).join('')}</div>`
-                : '<div class="text-xs text-slate-500">Nenhum outro NPC registrado nos demais setores desta ilha.</div>'}
+                : '<div class="text-xs text-slate-500">Ninguém conhecido no resto da ilha.</div>'}
             </div>
           `}
 
@@ -2823,7 +2857,7 @@ function renderLocalV2() {
             ? `<button id="loc-explore-next" class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[11px] font-semibold">+ Visitar próximo lugar (${discInfo.hiddenCount} oculto${discInfo.hiddenCount > 1 ? 's' : ''})</button>`
             : `<span class="pill bg-emerald-900/50 text-emerald-200 text-[10px]">Todos os lugares visitados</span>`}
         </div>
-        <p class="text-[11px] text-slate-400">Cada ilha possui locais próprios. Novos pontos vão sendo adicionados aqui à medida que você os visita, todos com background único.</p>
+        <p class="text-[11px] text-slate-400">Cada ilha possui locais próprios. Novos pontos vão sendo adicionados aqui à medida que você os visita, cada um com a sua história.</p>
         <div class="flex flex-wrap gap-1.5">
           ${subPlaces.map((pl, idx) => `<button data-subp="${idx}" class="loc-subp-btn px-2.5 py-1.5 rounded-lg border text-xs ${idx === activeSubPlaceIdx ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(pl.name)}${bustle[String(pl.id)] ? ` <span class="pill !py-0 !px-1 !text-[9px] ml-1 ${bustleCls[bustle[String(pl.id)]] || ''}" data-bustle="${esc(bustle[String(pl.id)])}">${esc(bustle[String(pl.id)])}</span>` : ''}</button>`).join('')}
         </div>
@@ -2836,9 +2870,9 @@ function renderLocalV2() {
             </div>
           </div>
           <div class="w-full h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full bg-sky-400" style="width:${Math.round((subPlaces.length / Math.max(1, discInfo.all.length)) * 100)}%"></div></div>
-          <div class="text-[11px] text-slate-300 leading-relaxed"><strong>Background:</strong> ${esc(activeSub.background || activeSub.desc || m.dailyLife)}</div>
-          ${activeSub.popInspiration ? `<div class="text-[10px] text-violet-300"><strong>Linhagem Cultural:</strong> ${esc(activeSub.popInspiration)} · <strong class="text-sky-300">Gancho:</strong> ${esc(activeSub.bgHook || '')}</div>` : ''}
-          <div class="text-[10px] text-amber-200/85"><strong>Sensório da cena:</strong> ${esc(composeSensoryOpening(m, state.weather || 'Céu aberto', 14))}</div>
+          <div class="text-[11px] text-slate-300 leading-relaxed"><strong>O lugar:</strong> ${esc(activeSub.background || activeSub.desc || m.dailyLife)}</div>
+          ${activeSub.popInspiration ? `<div class="text-[10px] text-violet-300"><strong>Tradição:</strong> ${esc(activeSub.popInspiration)} · <strong class="text-sky-300">O que se comenta:</strong> ${esc(activeSub.bgHook || '')}</div>` : ''}
+          <div class="text-[10px] text-amber-200/85"><strong>Agora:</strong> ${esc(composeSensoryOpening(m, state.weather || 'Céu aberto', parseInt(state.sceneTimeHour, 10)))}</div>
           <div class="text-[10px] text-slate-400"><strong>Descoberto:</strong> Dia ${activeSub.visitedDay || state.worldDay || 1} (${esc(activeSub.source || 'Chegada')}) · <strong>Visitas:</strong> ${activeSub.visits || 1} · <strong>Atmosfera:</strong> ${esc(activeSub.atmosphere || m.culture || 'Costeira')}</div>
           <div class="flex flex-wrap items-center gap-2 pt-1">
             <div class="flex flex-wrap gap-1" role="group" aria-label="Etiqueta de ${esc(activeSub.name)}">
@@ -2847,7 +2881,7 @@ function renderLocalV2() {
                 return `<button data-ptag="${id}" aria-pressed="${on}" class="loc-tag-btn px-2 py-0.5 rounded border text-[10px] ${on ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(label)}</button>`;
               }).join('')}
             </div>
-            <button id="loc-speak-bg" class="px-2 py-0.5 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[10px]">🔊 Ouvir background</button>
+            <button id="loc-speak-bg" class="px-2 py-0.5 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[10px]">🔊 Ouvir</button>
             <input id="loc-place-note" value="${esc((state.placeNotes && state.placeNotes[activeSub.id]) || '')}" aria-label="Anotação pessoal sobre este lugar" placeholder="Anotação pessoal sobre este lugar..." class="flex-1 min-w-[160px] px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-100 text-[10px]">
           </div>
         </div>
@@ -2873,7 +2907,7 @@ function renderLocalV2() {
           ? window.UVP_VECTOR_MEMORY.search(`${m.name} ${m.sea} ${m.culture || ''}`, { topK: 3, locationId: m.code, sea: m.sea, forGm: false })
           : [];
         return `
-          <div id="loc-vector-memories" class="card p-4 space-y-2 text-xs border-violet-500/30">
+          <div id="loc-vector-memories" class="card gm-only p-4 space-y-2 text-xs border-violet-500/30">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h3 class="text-xs font-bold uppercase tracking-wider text-violet-200">Memórias relevantes deste local (Vetorial · Anti-Spoiler)</h3>
               <span class="text-[10px] text-slate-400 tabular-nums">${vecHits.length} registro(s) recuperado(s)</span>
@@ -2905,7 +2939,7 @@ function renderLocalV2() {
   el.querySelectorAll('[data-open-npc]').forEach(b => b.addEventListener('click', () => { dossieFilter.q = b.dataset.openNpc; dossieFilter.kind = 'Todos'; dossiePage = 1; jumpToTab('dossie'); }));
   const expBtn = el.querySelector('#loc-explore-next');
   const spkBtn = el.querySelector('#loc-speak-bg');
-  if (spkBtn) spkBtn.onclick = () => { const ok = speakPlaceBackground(activeSub); if (typeof showToast === 'function') showToast(ok ? 'Narrando background...' : 'TTS indisponível neste dispositivo.', ok ? 'ok' : 'info'); };
+  if (spkBtn) spkBtn.onclick = () => { const ok = speakPlaceBackground(activeSub); if (typeof showToast === 'function') showToast(ok ? 'Lendo em voz alta.' : 'Este aparelho não tem voz para ler.', ok ? 'ok' : 'info'); };
   const noteIn = el.querySelector('#loc-place-note');
   if (noteIn) noteIn.addEventListener('change', e => { savePlacePersonalNote(activeSub.id, e.target.value); if (typeof showToast === 'function') showToast('Anotação do local salva!', 'ok'); });
   if (expBtn) expBtn.onclick = () => {
@@ -3342,7 +3376,7 @@ function renderTripulacaoV2() {
     const picked = selectedCrewSheetName ? members.find(m => m.name === selectedCrewSheetName) : null;
     bodyHtml = `
       <input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" aria-label="Buscar por nome, função, estado" placeholder="Buscar por nome, função, estado..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
-      <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> novos tripulantes entram pela narração, na ordem e na função que a história trouxer. Teto: 12 incluindo o capitão.</div>
+      <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200">Gente nova entra pela história. Cabem 12 no bando, contando com você.</div>
       ${renderCrewClassesPanelHtml()}
       ${renderCrewClassFormHtml()}
       ${picked ? renderCrewFullSheetHtml(picked) : ''}
@@ -3388,7 +3422,7 @@ function renderTripulacaoV2() {
             <div class="flex flex-wrap justify-between gap-2"><strong class="text-slate-100">${esc(k.replace(' | ', ' × '))}</strong>${renderRelDotsHtml(Math.round((r.affinity - 50) / 10))}</div>
             <div class="text-[11px] text-slate-400">${r.note ? esc(r.note) + ' ' : ''}Afinidade ${r.affinity}/100 · Tensão ${r.tension}/100</div>
           </div>
-        `).join('') : '<div class="text-slate-400 text-xs">As relações entre tripulantes e NPCs surgem e evoluem cena a cena.</div>'}
+        `).join('') : '<div class="text-slate-400 text-xs">Quem se entende, quem se estranha: aparece aqui conforme a história anda.</div>'}
       </div>
     `;
   } else if (tripSubTab === 'treinos') {
@@ -3596,62 +3630,28 @@ function renderJogarExperienceOverlay(el) {
   const old = el.querySelector('#jogar-exp-bar');
   if (old && old.remove) old.remove();
 
-  const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'East Blue', sea: 'East Blue', code: 'ISL-1' });
-  const m = typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(isl) : isl;
-  const pend = typeof getPendingLivingWorldSummary === 'function' ? getPendingLivingWorldSummary() : { promisesOpen: 0, prisoners: 0, delayed: 0 };
-  const pendTotal = pend.promisesOpen + pend.delayed;
   const recap = typeof getPreviousEpisodeRecap === 'function' ? getPreviousEpisodeRecap() : '';
-  const sensory = typeof composeSensoryOpening === 'function' ? composeSensoryOpening(m, state.weather || 'Céu aberto', 14) : '';
-
   const bar = document.createElement('div');
   bar.id = 'jogar-exp-bar';
-  bar.className = 'card p-3.5 mb-3 space-y-2 border-amber-500/40 bg-slate-950/90';
+  bar.className = 'card p-3 space-y-2';
   bar.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
-      <div class="flex flex-wrap items-center gap-1.5 tabular-nums">
-        <span class="pill bg-slate-800 text-amber-200">Dia ${state.worldDay || 1}</span>
-        <span class="pill bg-slate-800 text-sky-200">Cena ${state.meta.sceneNumber || 0}</span>
-        <span class="pill bg-slate-800 text-slate-200">${esc(m.name || state.meta.location || 'East Blue')}</span>
-        <span class="pill bg-slate-800 text-emerald-200">${esc(shipDisplayName())} · ${state.meta.hull || 100}% casco</span>
-        <span class="pill bg-slate-800 text-amber-300">${typeof formatBerries === 'function' ? formatBerries(state.meta.berries || 0) : (state.meta.berries || 0) + ' B$'}</span>
-        <span class="pill bg-slate-800 text-rose-200">Pendências: ${pendTotal}</span>
-      </div>
-      <div class="flex flex-wrap gap-1.5">
-        <button id="jg-speak-scene" class="px-2 py-1 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[10px]">🔊 Ouvir cena</button>
-        <button id="jg-go-local" class="px-2 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200 text-[10px]">🗺️ Locais da ilha</button>
-        <button id="jg-clean-toggle" class="px-2 py-1 rounded bg-amber-900/40 border border-amber-400/40 text-amber-200 text-[10px]">${typeof playerCleanMode !== 'undefined' && playerCleanMode ? 'Modo Mestre' : 'Leitura Limpa'}</button>
-        <button id="jg-cine-toggle" class="px-2 py-1 rounded bg-purple-900/45 border border-purple-400/45 text-purple-200 text-[10px]">${typeof cinematicReadingMode !== 'undefined' && cinematicReadingMode ? '🎬 Sair do Modo Cinema' : '🎬 Leitura Cinematográfica'}</button>
-      </div>
+    <div class="flex flex-wrap gap-1.5">
+      <button id="jg-go-local" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-600 text-slate-200 text-xs">Lugares da ilha</button>
+      <button id="jg-cine-toggle" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-600 text-slate-200 text-xs">${cinematicReadingMode ? 'Sair da leitura em tela cheia' : 'Leitura em tela cheia'}</button>
     </div>
-    <div class="text-[11px] text-slate-300 leading-relaxed">
-      <strong class="text-amber-200">Anteriormente:</strong> ${esc(recap)}
-    </div>
-    <div class="text-[11px] text-slate-400 italic leading-snug">${esc(sensory)}</div>
+    ${recap ? `<p class="text-xs text-slate-300 leading-relaxed"><strong class="text-amber-200">Antes disso:</strong> ${esc(recap)}</p>` : ''}
   `;
 
   if (el.firstChild) el.insertBefore(bar, el.firstChild);
   else el.appendChild(bar);
 
-  const sp = bar.querySelector('#jg-speak-scene');
   const gl = bar.querySelector('#jg-go-local');
-  const cl = bar.querySelector('#jg-clean-toggle');
-  if (sp) sp.onclick = () => {
-    const ok = speakActiveSceneOrOpening();
-    if (typeof showToast === 'function') showToast(ok ? 'Narrando cena atual...' : 'TTS indisponível neste dispositivo.', ok ? 'ok' : 'info');
-  };
   if (gl) gl.onclick = () => { if (typeof jumpToTab === 'function') jumpToTab('local'); };
   const cn = bar.querySelector('#jg-cine-toggle');
   if (cn) cn.onclick = () => {
     const on = toggleCinematicReadingMode();
-    if (typeof showToast === 'function') showToast(on ? 'Leitura Cinematográfica ativada (tecla F para sair).' : 'Modo padrão restaurado.', 'info');
+    if (typeof showToast === 'function') showToast(on ? 'Leitura em tela cheia. Para sair, toque no mesmo botão.' : 'Leitura normal.', 'info');
     renderJogar();
-  };
-  if (cl) cl.onclick = () => {
-    if (typeof togglePlayerCleanMode === 'function') {
-      const on = togglePlayerCleanMode();
-      if (typeof showToast === 'function') showToast(on ? 'Modo Leitura Limpa ativado!' : 'Modo Mestre restaurado.', 'info');
-      renderJogar();
-    }
   };
   return true;
 }
@@ -3764,14 +3764,14 @@ function renderAtlasInteractiveSvgMap(container) {
   card.innerHTML = `
     <div class="flex flex-wrap items-center justify-between gap-2">
       <div>
-        <h3 class="font-display text-sm font-bold text-amber-300">Mapa Náutico Interativo (Atlas SVG · Neblina de Guerra)</h3>
-        <p class="text-[11px] text-slate-400">Reveladas: <strong class="text-emerald-300">${data.revealed.length}</strong> · Ocultas na neblina: <strong class="text-amber-200">${data.hiddenCount.toLocaleString('pt-BR')}</strong> (anti-spoiler ativo).</p>
+        <h3 class="font-display text-sm font-bold text-amber-300">Carta náutica</h3>
+        <p class="text-[11px] text-slate-400">Ilhas na carta: <strong class="text-emerald-300">${data.revealed.length}</strong> · ainda na neblina: <strong class="text-amber-200">${data.hiddenCount.toLocaleString('pt-BR')}</strong>.</p>
       </div>
       <div class="flex flex-wrap gap-1 text-[10px]">
         ${['Todos', 'East Blue', 'Grand Line', 'Novo Mundo'].map(s => `<button data-msea="${esc(s)}" class="px-2 py-1 rounded border ${atlasSvgState.sea === s ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${s}</button>`).join('')}
         <button id="map-zoom-in" class="px-2 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">+</button>
         <button id="map-zoom-out" class="px-2 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">−</button>
-        <button id="map-zoom-reset" class="px-2 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Reset</button>
+        <button id="map-zoom-reset" class="px-2 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Recentrar</button>
       </div>
     </div>
     <div class="rounded-xl overflow-hidden border border-amber-500/30 bg-[#070b12]">
@@ -3865,6 +3865,44 @@ function renderAtlasInteractiveSvgMap(container) {
   return true;
 }
 
+/** Partes das abas longas que o jogador abriu; valem até fechar o jogo. A chave é a aba e o título da parte. */
+const _openFolds = new Set();
+/** Abas longas demais para o celular: cada parte vira um bloco que abre com um toque, e só estas já vêm abertas. */
+const FOLDED_TABS = Object.freeze({ mundo: 1, local: 2, banco: 1, dossie: 1, mecanicas: 1, poderes: 1, mesa: 1 });
+
+/**
+ * Fecha as partes de uma aba longa, deixando o título à vista. Mexe só na tela, sem redesenhar o conteúdo.
+ * @param {string} tab
+ */
+function foldTab(tab) {
+  const root = document.getElementById('tab-' + tab);
+  if (!root || !root.querySelectorAll || !(tab in FOLDED_TABS)) return;
+  const cards = [...root.querySelectorAll('.card, .uvp-hub-card')].filter(c => !(c.parentElement && c.parentElement.closest('.card, .uvp-hub-card, .uvp-fold')));
+  // Mudar a parte de lugar tira o foco de quem estava digitando ou escolhendo nela: guarda e devolve.
+  const restore = rememberFocus(document.activeElement);
+  let order = 0;
+  cards.forEach(card => {
+    const title = card.querySelector('h1, h2, h3');
+    if (!title || card.tagName === 'DETAILS' || title.closest('details')) return;
+    const key = tab + '|' + title.textContent.replace(/[\d.,/()%]+/g, '').trim();
+    const fold = document.createElement('details');
+    fold.className = 'uvp-fold';
+    fold.open = _openFolds.has(key) || (!card.classList.contains('gm-only') && order++ < FOLDED_TABS[tab] && !_openFolds.has('!' + key));
+    const summary = document.createElement('summary');
+    summary.appendChild(title);
+    const body = document.createElement('div');
+    body.className = 'space-y-3 pt-2';
+    body.append(...card.childNodes);
+    fold.append(summary, body);
+    card.appendChild(fold);
+    fold.addEventListener('toggle', () => {
+      _openFolds.delete(fold.open ? '!' + key : key);
+      _openFolds.add(fold.open ? key : '!' + key);
+    });
+  });
+  restore();
+}
+
 const _uvpDirtyTabs = new Set(['jogar','missoes','mundo','tripulacao','poderes','codex','banco','local','mecanicas','dossie','mesa']);
 function _uvpGetActiveTab() {
   if (typeof document === 'undefined' || !document.querySelector) return 'jogar';
@@ -3872,6 +3910,144 @@ function _uvpGetActiveTab() {
   return (btn && btn.dataset && btn.dataset.tab) ? btn.dataset.tab : 'jogar';
 }
 function _uvpRenderTabById(tab) {
+  const out = _uvpRenderTab(tab);
+  foldTab(tab);
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+// TEXTO PARA QUEM JOGA
+// O códex e os motores se falam por códigos (LOC-002, GL-013). Os dados e os atributos ficam como
+// estão, porque as ligações dependem deles: só o texto desenhado na tela troca o código pelo nome.
+// ---------------------------------------------------------------------------
+const CODE_RX = /\b(?:LOC|NPC|CHAR|SYS|SKL|TEC|ITEM|ORG|EVT|MYS|EB|WB|NB|SB|GL|NM|HP|IF|SK|JJ)-\d{3}\b/;
+const CODE_ANY_RX = new RegExp(CODE_RX.source, 'g');
+const CODE_IN_PARENS_RX = new RegExp('\\s*\\((' + CODE_RX.source + ')\\)', 'g');
+const CODE_THEN_PARENS_RX = new RegExp('(' + CODE_RX.source + ') \\(([^()]+)\\)', 'g');
+const CODE_LABEL_RX = new RegExp('(^\\s*|\\s*·\\s*)(' + CODE_RX.source + ')(\\s*[·:—]\\s*|\\s*$)', 'g');
+/** O nome da obra entre parênteses no fim de uma cultura: "Guildas de Caçadores (Hunter x Hunter)". */
+const WORK_NAMES = 'One Piece|Naruto|Jujutsu(?: Kaisen)?|Black Clover|Bleach|Hunter x Hunter|Demon Slayer|Dragon Ball|Berserk|Fullmetal Alchemist|X-Men(?: \\/ Marvel)?|Marvel|DC(?: \\/ Vertigo)?';
+const WORK_TAG_RX = new RegExp('\\s*\\((?:(?:Espírito|Tradição) [^)]*|' + WORK_NAMES + ')\\)', 'g');
+const WORK_ALONE_RX = new RegExp('(^\\s*|· )(' + WORK_NAMES + ')(?=\\s*(?:·|$))', 'g');
+/** Etiquetas de catálogo (bst-01, HK-03, CAN-NOME) soltas no começo, no meio ou no fim de uma linha de ficha. */
+const LABEL_RX = /(^|\s*·)\s*(?:[A-Z]{2,4}-\d{2,4}|(?:bst|rel|leg|ant|mys|oath|sec|era)-\d{2}|CAN-[A-Z0-9-]+)(?=\s*(?:·|$))/g;
+/** Notas de quem escreveu o códex para o programa, dentro do próprio texto. */
+const PLAYER_PHRASES = Object.freeze([
+  [/\((?:Expansão direta da|Corresponde diretamente à) [^)]*\)\s*/g, ''],
+  [/,? conforme [A-Z][A-Z0-9_]{6,}/g, ''],
+  [/ — trava canônica absoluta/g, ''],
+  [/\bNa Era Única, /g, ''],
+  [/ (?:da|na) Era Única\b/g, ''],
+  [/^Era Única$/, 'Mundo'],
+  [/^Canônic[oa]$/, 'Das obras'],
+  [/\bNPCs\b/g, 'pessoas'], [/\bNPC\b/g, 'pessoa']
+]);
+
+/** @param {string} code @returns {string} o nome por trás do código, ou '' se ninguém o conhece */
+function nameOfCode(code) {
+  const isl = UVP_SLICES.findIsland(code);
+  if (isl && isl.name) return String(isl.name);
+  const cx = window.UVP_WORLD_CODEX;
+  const hit = cx ? cx.getEntry(code) : null;
+  return hit && hit.name && hit.name !== code ? String(hit.name).replace(CODE_IN_PARENS_RX, '') : '';
+}
+
+/**
+ * Troca códigos por nomes e tira da frase o que só interessa ao programa.
+ * @param {string} text
+ * @param {string} [near] texto em volta: um código sozinho some quando o nome já está ao lado
+ * @returns {string}
+ */
+function textForPlayer(text, near = '') {
+  let out = String(text).replace(WORK_TAG_RX, '');
+  out = out.replace(WORK_ALONE_RX, (all, before, work) => {
+    const culture = CULTURES.find(c => c.includes('(' + work));
+    return culture ? before + culture.replace(WORK_TAG_RX, '') : all;
+  });
+  if (CODE_RX.test(out)) {
+    // Etiqueta de ficha ("LOC-002 · West Blue"): some se o nome já está à vista, vira o nome se não está.
+    out = out.replace(CODE_LABEL_RX, (all, before, code, after) => {
+      const n = nameOfCode(code);
+      if (n && !near.includes(n) && !out.includes(n)) return before + n + after;
+      return before && after ? ' · ' : '';
+    });
+    // "NPC-001 (Dário Mendonça, mercador)": o parêntese já diz quem é.
+    out = out.replace(CODE_THEN_PARENS_RX, (all, code, inner) => {
+      const n = nameOfCode(code);
+      return n && inner.includes(n.split(' ')[0]) ? inner : all;
+    });
+    out = out.replace(CODE_IN_PARENS_RX, (all, code) => {
+      const n = nameOfCode(code);
+      return !n || code.startsWith('MYS') || out.includes(n) ? '' : ` (${n})`;
+    });
+    out = out.replace(CODE_ANY_RX, code => (code.startsWith('MYS') ? 'um mistério sem resposta' : nameOfCode(code) || 'algo sem nome'));
+  }
+  PLAYER_PHRASES.forEach(([rx, to]) => { out = out.replace(rx, to); });
+  // O nome que entrou no lugar do código pode ficar colado nele mesmo: "Fenda Rubra (Fenda Rubra)".
+  out = out.replace(/([^()\s][^()]{3,60}) \(\1\)/g, '$1').replace(LABEL_RX, '');
+  // Ponto que sobrou no começo sai; o que já estava ali separa este trecho do que vem antes na tela.
+  return /^\s*·/.test(text) ? out : out.replace(/^\s*·\s*/, '');
+}
+
+/** @param {Node} root parte recém-desenhada da tela */
+function dressForPlayer(root) {
+  if (gmMode || !root) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const found = [];
+  for (let n = root.nodeType === 3 ? root : walker.nextNode(); n; n = walker.nextNode()) {
+    if (n.data.trim()) found.push(n);
+  }
+  found.forEach(n => {
+    const box = n.parentElement;
+    if (!box || /^(SCRIPT|STYLE|TEXTAREA)$/.test(box.tagName)) return;
+    const around = CODE_RX.test(n.data) && box.parentElement && box.parentElement.textContent.length < 900 ? box.parentElement.textContent.replace(n.data, ' ') : '';
+    const next = textForPlayer(n.data, around);
+    if (next === n.data) return;
+    // O filtro lê o valor da opção: ele fica como era, e só o que se lê muda.
+    if (box.tagName === 'OPTION' && !box.hasAttribute('value')) box.setAttribute('value', n.data);
+    n.data = next;
+  });
+}
+
+const LONG_TABS = Object.freeze(['codex', 'poderes', 'dossie']);
+const CARDS_AT_ONCE = 8;
+/** Uma lista comprida mostra os primeiros cartões e guarda o resto atrás de um botão. @param {string} tab */
+function trimLongLists(tab) {
+  const root = LONG_TABS.includes(tab) ? document.getElementById('tab-' + tab) : null;
+  if (!root) return;
+  root.querySelectorAll('.grid').forEach(grid => {
+    if (grid.dataset.trimmed || grid.children.length <= CARDS_AT_ONCE + 2 || !grid.querySelector(':scope > .uvp-hub-card, :scope > .uvp-pwr-card, :scope > .dossier-card')) return;
+    grid.dataset.trimmed = '1';
+    const rest = [...grid.children].slice(CARDS_AT_ONCE);
+    rest.forEach(c => { c.style.display = 'none'; });
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'uvp-hub-btn mt-2 w-full';
+    const label = () => { more.textContent = `Mostrar mais (${rest.length})`; };
+    label();
+    more.addEventListener('click', () => {
+      rest.splice(0, CARDS_AT_ONCE * 2).forEach(c => { c.style.display = ''; });
+      if (rest.length) label(); else more.remove();
+    });
+    grid.after(more);
+  });
+}
+
+/** Tudo o que entra na tela passa por aqui antes de ser pintado, venha de qual painel vier. */
+function watchScreenText() {
+  if (typeof MutationObserver !== 'function') return;
+  dressForPlayer(document.body);
+  new MutationObserver(list => {
+    const tabs = new Set();
+    list.forEach(m => {
+      m.addedNodes.forEach(n => { if (n.isConnected) dressForPlayer(n); });
+      const tab = m.target.closest && m.target.closest('[id^="tab-"]');
+      if (tab) tabs.add(tab.id.slice(4));
+    });
+    tabs.forEach(tab => { foldTab(tab); trimLongLists(tab); });
+  }).observe(document.body, { childList: true, subtree: true });
+}
+function _uvpRenderTab(tab) {
   switch (tab) {
     case 'jogar': return renderJogar();
     case 'missoes': return renderMissoes();

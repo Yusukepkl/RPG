@@ -231,6 +231,7 @@ try {
 
   await t('NAV-08 todo cartão de imagem do códex, dos poderes e das telas do mundo tem botão; um toque gera', async () => {
     await fresh({}, 'toque');
+    await page.eval('UVP_CODEX_UNICO.carregar().then(() => 1)'); // a leitura vem sob demanda
     const tabs = await page.eval(`(() => {
       const out = {};
       const count = id => { const el = document.getElementById(id); return el.querySelectorAll('[data-ilu-abrir]').length; };
@@ -354,18 +355,18 @@ try {
     await fresh({ code: 'mar-aberto-77' }, 'toque');
     const seen = await page.eval(`(() => {
       jumpToTab('jogar'); window.scrollTo(0, 0);
-      const b = document.querySelector('#cena-narracao .ilu-chamar');
+      const b = document.querySelector('#tab-jogar .ilu-chamar');
       const r = b.getBoundingClientRect();
       return { label: b.textContent, h: r.height, right: r.right <= innerWidth, before: r.bottom <= document.querySelector('#cena-narracao p').getBoundingClientRect().top && r.bottom < 600, thumb: getComputedStyle(document.querySelector('#cena-imagens .ilu-botao:not(.ilu-pronta)'), '::after').content };
     })()`);
     assert.equal(seen.label, 'Gerar imagem');
     assert.deepEqual([seen.right, seen.before, seen.thumb], [true, true, '"Gerar"']);
-    await page.eval(`(document.querySelector('#cena-narracao .ilu-chamar').click(), 1)`);
+    await page.eval(`(document.querySelector('#tab-jogar .ilu-chamar').click(), 1)`);
     await until(`Boolean(document.getElementById('ilu-codigo'))`, 'campo do código');
     await page.eval(`(() => { const f = document.getElementById('ilu-codigo'); f.elements.codigo.value = 'mar-aberto-77'; f.requestSubmit(); })()`);
-    await until(`document.querySelector('#cena-narracao .ilu-chamar').textContent === 'Ver imagem'`, 'imagem sai logo depois do código');
+    await until(`document.querySelector('#tab-jogar .ilu-chamar').textContent === 'Ver imagem'`, 'imagem sai logo depois do código');
     await page.eval(`(UVP_A11Y.setImageMode('nunca'), 1)`);
-    assert.equal(await page.eval(`getComputedStyle(document.querySelector('#cena-narracao .ilu-chamar')).display`), 'none');
+    assert.equal(await page.eval(`getComputedStyle(document.querySelector('#tab-jogar .ilu-chamar')).display`), 'none');
     await page.eval(`(UVP_A11Y.setImageMode('toque'), 1)`);
     assert.deepEqual(page.exceptions, []);
   });

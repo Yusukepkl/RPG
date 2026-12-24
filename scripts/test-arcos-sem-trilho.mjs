@@ -139,7 +139,7 @@ t('ST-05: a fama muda como o mundo reage aos cartazes, e serviço não entregue 
 
 t('ST-06: dá para sair do mar inicial com o arco 1 aberto; o marco da partida vale e o arco segue', () => {
   const r = run(boot(), `
-    H.start1('t06'); H.toAntagonist(); state.meta.berries = 500000; const from = state.islandCode;
+    H.start1('t06'); H.toAntagonist(); state.meta.shipName = 'Maré Alta'; state.meta.berries = 500000; const from = state.islandCode;
     let v = null; for (let i = 0; i < 15; i++) { v = UVP_VOYAGE_ENGINE.startVoyage(from, 'GL-010'); if (v.ok || v.code === 'ARC1_ACTIVE') break; H.days(1); }
     H.go('GL-010'); const n = H.scene1(); const early = Boolean(H.a1().milestones.gancho && H.a1().milestones.gancho.early);
     delete H.a1().homeSea; H.a1().milestones.gancho = null; H.scene1(); const legacy = Boolean(H.a1().milestones.gancho);

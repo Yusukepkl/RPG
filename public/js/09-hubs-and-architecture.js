@@ -250,7 +250,7 @@
     const isl = getActiveIslandObj();
     const islSt = getIslandLiveState(isl && isl.name);
     const phase = getDayPhase(state.sceneTimeHour);
-    const livingLocalNpcs = safeArray(state.npcs).filter(n => n && n.alive !== false && isl && n.island === isl.name);
+    const livingLocalNpcs = safeArray(state.npcs).filter(n => n && n.alive !== false && isl && n.island === isl.name && !window.UVP_CREW_ENGINE.isCrewMember(n.id) && !window.UVP_CREW_ENGINE.isCrewMember(n.name) && !window.UVP_COMBAT_RESOLVER.isBeaten(n.id));
     const overduePromises = safeArray(state.promises).filter(p => p && !p.done && typeof p.dueDay === 'number' && p.dueDay <= (state.worldDay || 1));
     const gauntletCount = safeArray(state.shipInventory).filter(i => String(i.item || i.name || '').toLowerCase().includes('manopla')).length;
     return {
@@ -305,7 +305,7 @@
     // A ilha pelo que se vê (guia do narrador): sem "tensão x/100" nem porcentagem de estrago.
     // Clima e ferimentos já estão na abertura da cena; aqui entra só o humor da ilha.
     // Na crise e na fuga dos arcos a cena já é toda sobre a ilha; no mar, a ilha ficou para trás.
-    const onIsland = !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive);
+    const onIsland = !s.arcMoment && !s.closeUp && !(s.liveContext && s.liveContext.voyageActive);
     const say = list => window.UVP_NARRATIVE_ENGINE.freshLine(list, s.id);
     const envBits = !onIsland ? [] : [
       brief.tension >= 60 ? say([
@@ -349,25 +349,25 @@
     // Organic NPC reencounter ONLY for living NPCs on the SAME island
     // Só quem ainda não apareceu na cena; o mesmo nome duas vezes vira repetição.
     const alreadyNamed = s.paragraphs.map(p => String(p && p.text || '')).join(' ');
-    const others = brief.localNpcs.filter(nm => nm && !alreadyNamed.includes(nm)).slice(0, 2);
-    if (others.length && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
+    const others = brief.localNpcs.filter(nm => nm && !alreadyNamed.includes(nm) && !(s.combatState && s.combatState.enemy === nm)).slice(0, 2);
+    if (others.length && !s.arcMoment && !s.closeUp && !(s.liveContext && s.liveContext.voyageActive)) {
       const who = others.join(' e ');
       const many = others.length > 1;
       const seen = window.UVP_NARRATIVE_ENGINE.freshLine([
         { key: 'na-ilha-1', text: `${who} também ${many ? 'andam' : 'anda'} pela ilha; alguém viu passar pela rua do mercado hoje cedo.` },
-        { key: 'na-ilha-2', text: `Na taverna, a cadeira de ${who} ainda tá quente.` },
+        { key: 'na-ilha-2', text: `Na taverna, ${many ? 'as cadeiras' : 'a cadeira'} de ${who} ainda ${many ? 'tão quentes' : 'tá quente'}.` },
         { key: 'na-ilha-3', text: `${who} ${many ? 'compraram' : 'comprou'} corda e fósforo hoje, e não ${many ? 'disseram' : 'disse'} para quê.` }
       ], s.id);
       if (seen) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Na ilha', text: seen });
     }
     // Overdue promises echo
-    if (brief.overduePromises.length && !s.arcMoment) {
-      const owed = window.UVP_NARRATIVE_ENGINE.freshLine(brief.overduePromises.map(p => ({ key: 'promessa|' + p, text: `Uma promessa em aberto pesa no ambiente: ${p}.` })), s.id);
+    if (brief.overduePromises.length && !s.arcMoment && !s.closeUp) {
+      const owed = window.UVP_NARRATIVE_ENGINE.freshLine([brief.overduePromises[(s.id || 0) % brief.overduePromises.length]].map(p => ({ key: 'molde-promessa', text: `Uma promessa em aberto pesa no ambiente: ${p}.` })), s.id, { rest: 12 });
       if (owed) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Dívida de Palavra', text: owed });
     }
     // Ensure 4 tactical situational choices anchored to tracked quest / island war state
     // Na crise e na fuga valem só as saídas que o diretor dos arcos deu.
-    if (s.options.length < 4 && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
+    if (s.options.length < 4 && !s.arcMoment && !s.closeUp && !(s.liveContext && s.liveContext.voyageActive)) {
       const jq = safeArray(state.quests).find(q => q.id === state.trackedQuestId) || safeArray(state.quests).find(q => q.isMain);
       const atWar = brief.warStatus === 'conflito ativo';
       const isl = brief.islandName;
@@ -445,46 +445,6 @@
     pill.innerHTML = `<span>${label} · ${esc(String(state.sceneTimeHour || '06:00'))}${warDot}</span>`;
   }
 
-  function buildSceneStageSvg() {
-    const brief = buildNarratorBrief();
-    const skyTop = brief.phase === 'dawn' ? '#1e293b' : brief.phase === 'day' ? '#0c2340' : brief.phase === 'dusk' ? '#2c1824' : '#050814';
-    const skyBot = brief.phase === 'dawn' ? '#c26b36' : brief.phase === 'day' ? '#1d4f7a' : brief.phase === 'dusk' ? '#b45309' : '#0f172a';
-    const glow = brief.warStatus === 'conflito ativo' ? '#f43f5e' : brief.tension >= 60 ? '#f59e0b' : '#38bdf8';
-    const safeTitle = (typeof esc === 'function') ? esc(brief.islandName) : brief.islandName;
-    const safeWeather = (typeof esc === 'function') ? esc(brief.weather) : brief.weather;
-    return `
-      <div id="uvp-scene-stage" class="card overflow-hidden border-slate-700/80 mb-3">
-        <div class="relative h-24 sm:h-28 w-full">
-          <svg viewBox="0 0 960 120" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="uvpStSky" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="${skyTop}"/>
-                <stop offset="100%" stop-color="${skyBot}"/>
-              </linearGradient>
-              <radialGradient id="uvpStGlow" cx="78%" cy="62%" r="36%">
-                <stop offset="0%" stop-color="${glow}" stop-opacity="0.38"/>
-                <stop offset="100%" stop-color="${glow}" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <rect width="960" height="120" fill="url(#uvpStSky)"/>
-            <rect width="960" height="120" fill="url(#uvpStGlow)"/>
-            <path d="M0 84 Q120 62 250 78 T520 74 T790 80 L960 72 L960 120 L0 120Z" fill="#07101f" opacity="0.88"/>
-            <path d="M0 98 Q180 90 360 100 T720 96 T960 102 L960 120 L0 120Z" fill="#040812"/>
-          </svg>
-          <div class="absolute inset-0 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 bg-gradient-to-r from-slate-950/75 via-transparent to-slate-950/60">
-            <div>
-              <div class="text-[10px] uppercase tracking-wider font-bold text-amber-300">Palco Dinâmico · ${brief.phaseLabel} (${brief.hour})</div>
-              <div class="font-display text-sm sm:text-base font-bold text-white">${safeTitle} <span class="text-xs font-normal text-sky-200">· ${brief.sea}</span></div>
-            </div>
-            <div class="flex flex-wrap gap-1.5 text-[10px]">
-              <span class="pill bg-slate-950/80 border-slate-600 text-sky-200">${safeWeather}</span>
-              <span class="pill bg-slate-950/80 ${brief.warStatus === 'conflito ativo' ? 'border-rose-500/60 text-rose-200' : 'border-emerald-500/40 text-emerald-200'}">${brief.warStatus} · Tensão ${brief.tension}</span>
-            </div>
-          </div>
-        </div>
-      </div>`;
-  }
-
   function injectLocalLiveStateCard(el) {
     if (!el) return;
     const islSt = getIslandLiveState();
@@ -495,14 +455,14 @@
     div.className = 'card p-4 mb-3 border-sky-500/35 space-y-2 text-xs';
     div.innerHTML = `
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <strong class="font-display text-sm text-sky-200">Estado Vivo da Ilha (Somente Leitura)</strong>
+        <strong class="font-display text-sm text-sky-200">Como está a ilha</strong>
         <span class="pill ${islSt.warStatus === 'conflito ativo' ? 'bg-rose-500/20 text-rose-200 border-rose-400/40' : 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40'}">${esc(islSt.warStatus)}</span>
       </div>
       <div class="grid sm:grid-cols-4 gap-2 text-[11px]">
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-slate-400 block">Tensão local</span><strong class="text-amber-300 tabular-nums">${islSt.tension}/100</strong></div>
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-slate-400 block">Estrago acumulado</span><strong class="text-rose-300 tabular-nums">${islSt.destructionLevel}%</strong></div>
-        <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-slate-400 block">Clima unificado</span><strong class="text-sky-200">${esc(state.weather || 'Céu Aberto')}</strong></div>
-        <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-slate-400 block">Desvio econômico</span><strong class="text-violet-200 tabular-nums">${islSt.economyShift >= 0 ? '+' : ''}${islSt.economyShift}%</strong></div>
+        <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-slate-400 block">Tempo</span><strong class="text-sky-200">${esc(state.weather || 'Céu Aberto')}</strong></div>
+        <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-slate-400 block">Preços</span><strong class="text-violet-200 tabular-nums">${islSt.economyShift >= 0 ? '+' : ''}${islSt.economyShift}%</strong></div>
       </div>
       ${islSt.scars.length ? `<div class="text-[11px] text-rose-200/90"><strong>Cicatrizes:</strong> ${islSt.scars.slice(0, 3).map(esc).join(' · ')}</div>` : '<div class="text-[11px] text-slate-400">Nenhuma cicatriz de grande conflito registrada nesta ilha ainda.</div>'}
     `;
@@ -527,8 +487,8 @@
     wrap.className = 'card p-4 mb-3 border-amber-500/35 space-y-3';
     wrap.innerHTML = `
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="font-display text-sm font-bold text-amber-200">Mural de Procurados (Somente Leitura)</h3>
-        <span class="pill bg-amber-500/15 text-amber-200 border-amber-400/30">Apenas fatos registrados</span>
+        <h3 class="font-display text-sm font-bold text-amber-200">Cartazes do porto</h3>
+        <span class="pill bg-amber-500/15 text-amber-200 border-amber-400/30">O que o Governo paga</span>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
         ${posters.map(p => `
@@ -583,7 +543,7 @@
       e.preventDefault();
       if (typeof showToast === 'function') showToast('Neblina de Guerra: ilha ainda não revelada na jornada.', 'info');
       if (typeof openModal === 'function') {
-        openModal(`${code} — Área Oculta (Neblina de Guerra)`, '<div class="p-3 rounded-lg bg-slate-900 border border-amber-500/30 text-xs text-slate-300 leading-relaxed">Os detalhes desta ilha permanecem protegidos contra spoilers até que a tripulação ou um rumor confiável do Jornal do Morgans revelem sua localização.</div>');
+        openModal(`${code} na neblina`, '<div class="p-3 rounded-lg bg-slate-900 border border-amber-500/30 text-xs text-slate-300 leading-relaxed">Os detalhes desta ilha permanecem protegidos contra spoilers até que a tripulação ou um rumor confiável do Jornal do Morgans revelem sua localização.</div>');
       }
     }, true);
   }
@@ -642,7 +602,6 @@
   window.UVP_MEGA_UPGRADE_V2 = Object.freeze({
     version: '2.0.0',
     enrichSceneDeepV2,
-    buildSceneStageSvg,
     runVerificationSuiteV2
   });
 
@@ -994,15 +953,17 @@
     }));
     if (b.marineHeatLevel >= 4) notes.push({ key: 'patrulha-4', text: 'Patrulha dobrada no porto, e os soldados olham rosto por rosto.' });
     else if (b.marineHeatLevel >= 3) notes.push({ key: 'patrulha-3', text: 'Os cartazes da Marinha no cais são novos, e a tinta ainda borra.' });
-    b.activeOaths.forEach(o => notes.push({ key: 'palavra|' + o, text: `A palavra dada ainda pesa: ${o}.` }));
-    b.overdueDeadlines.forEach(d => notes.push({ key: 'prazo|' + d, text: `Tem prazo vencendo: ${d}.` }));
-    b.openMysteries.forEach(m => notes.push({
-      key: 'misterio|' + m,
-      text: /\?$/.test(m) ? `Numa mesa de canto, a pergunta volta: ${m.charAt(0).toLowerCase() + m.slice(1)}` : `Por aqui, ninguém esqueceu ${m}.`
-    }));
-    if (!s.arcMoment) {
-      // Uma notícia por cena, e nenhuma volta antes de o porto ter tempo de esquecer.
-      const news = window.UVP_NARRATIVE_ENGINE.freshLine(notes, s.id, { rest: 15 });
+    // Cada molde tem uma chave só: trocar o nome no fim da frase não faz dela uma frase nova.
+    const turn = (list) => (list.length ? [list[(s.id || 0) % list.length]] : []);
+    // Juramentos do mundo são dos outros; o capitão só ouve falar.
+    if (!placeNow().atSea) turn(b.activeOaths).forEach(o => notes.push({ key: 'molde-juramento', text: `Um bêbado jura pelo ${o}, e ninguém na mesa ri.` }));
+    turn(b.overdueDeadlines).forEach(d => notes.push({ key: 'molde-prazo', text: `Tem prazo vencendo: ${d}.` }));
+    const atSea = Boolean(s.liveContext && s.liveContext.voyageActive);
+    const N = window.UVP_NARRATIVE_ENGINE;
+    // Notícia do mar não é obrigação de toda cena, e nenhuma volta antes de o porto ter tempo de esquecer.
+    if (!s.arcMoment && !s.closeUp && N.freshLine([{ key: 'ritmo-mundo', text: 'mundo' }], s.id, { rest: 2 })) {
+      const news = N.freshLine(notes.filter(n => placeFits(n.text, { atSea, ship: hasOwnShip() })), s.id, { rest: 15 })
+        || (atSea ? '' : N.mysteryTalk(turn(b.openMysteries)[0], s.id));
       if (news) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: news });
     }
     s._v3Enriched = true;
@@ -1195,59 +1156,6 @@
     }
   }
 
-  function buildParallaxStageV3() {
-    const b = buildNarratorBriefV3();
-    const pal = biomePalette(b.biome, b.phase);
-    const safeIsl = typeof esc === 'function' ? esc(b.islandName) : b.islandName;
-    const safeFac = typeof esc === 'function' ? esc(b.controllingFaction) : b.controllingFaction;
-    const safeW = typeof esc === 'function' ? esc(b.weather) : b.weather;
-    const smokeOpacity = b.destructionLevel > 0 ? Math.min(0.65, 0.15 + b.destructionLevel / 140) : 0;
-    return `
-      <div id="uvp-scene-stage" class="card overflow-hidden border-amber-500/35 mb-3">
-        <div class="relative w-full">
-          <svg viewBox="0 0 1120 160" class="absolute inset-0 w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="uvpV3Sky" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="${pal.top}"/>
-                <stop offset="56%" stop-color="${pal.mid}"/>
-                <stop offset="100%" stop-color="${pal.bot}"/>
-              </linearGradient>
-              <radialGradient id="uvpV3Orb" cx="80%" cy="54%" r="30%">
-                <stop offset="0%" stop-color="${pal.accent}" stop-opacity="0.52"/>
-                <stop offset="100%" stop-color="${pal.accent}" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <rect width="1120" height="160" fill="url(#uvpV3Sky)"/>
-            <rect width="1120" height="160" fill="url(#uvpV3Orb)"/>
-            <circle cx="900" cy="86" r="${b.phase === 'night' ? 22 : 34}" fill="${pal.accent}" fill-opacity="0.24"/>
-            <path d="M0 108 Q160 66 320 98 T640 86 T960 102 L1120 84 L1120 160 L0 160Z" fill="#091220" opacity="0.72"/>
-            ${b.biome === 'vulcanica' ? '<path d="M760 118 L818 48 L842 48 L902 118Z" fill="#170a0d"/><circle cx="830" cy="48" r="18" fill="#f97316" opacity="0.45"/>' : ''}
-            ${b.biome === 'flutuante' ? '<ellipse cx="260" cy="56" rx="84" ry="18" fill="#1e293b" opacity="0.7"/><ellipse cx="620" cy="44" rx="54" ry="12" fill="#1e293b" opacity="0.55"/>' : ''}
-            ${b.biome === 'fortificada' ? '<rect x="780" y="72" width="120" height="54" fill="#0b1322"/><path d="M780 72 h18 v-10 h14 v10 h18 v-10 h14 v10 h18 v-10 h18 v10" fill="#0b1322"/>' : ''}
-            ${smokeOpacity > 0 ? `<ellipse cx="460" cy="96" rx="95" ry="26" fill="#0f172a" opacity="${smokeOpacity}"/><ellipse cx="520" cy="78" rx="60" ry="18" fill="#f43f5e" opacity="${smokeOpacity * 0.45}"/>` : ''}
-            <path d="M0 124 Q190 110 380 128 T760 120 T1120 128 L1120 160 L0 160Z" fill="#050a14" opacity="0.92"/>
-            <path d="M0 140 Q240 132 480 142 T960 138 L1120 144 L1120 160 L0 160Z" fill="#03060d"/>
-          </svg>
-          <div class="relative min-h-28 sm:min-h-36 px-4 py-3 flex flex-wrap items-end content-end justify-between gap-2 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent">
-            <div class="space-y-0.5">
-              <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
-                <span class="pill uvp-biome-badge !py-0 !px-2">${b.biomeLabel}</span>
-                <span class="pill bg-slate-950/80 border-slate-600 text-sky-200 !py-0 !px-2">${b.phaseLabel} · ${b.hour}</span>
-                <span class="text-slate-300">${safeFac}</span>
-              </div>
-              <div class="font-display text-base sm:text-lg font-bold text-white">${safeIsl} <span class="text-xs font-normal text-amber-200/90">· ${b.sea}</span></div>
-            </div>
-            <div class="flex flex-wrap gap-1.5 text-[10px]">
-              <span class="pill bg-slate-950/80 border-slate-600 text-sky-200">${safeW}</span>
-              <span class="pill bg-slate-950/80 border-amber-400/45 text-amber-200">Marinha ★${b.marineHeatLevel}</span>
-              <span class="pill bg-slate-950/80 ${b.warStatus === 'conflito ativo' ? 'border-rose-500/70 text-rose-200' : b.warStatus === 'bloqueio' ? 'border-amber-500/70 text-amber-200' : 'border-emerald-500/40 text-emerald-200'}">${b.warStatus} · T${b.tension}</span>
-              ${b.destructionLevel > 0 ? `<span class="pill bg-rose-950/80 border-rose-500/50 text-rose-200">Dano ${b.destructionLevel}%</span>` : ''}
-            </div>
-          </div>
-        </div>
-      </div>`;
-  }
-
   // ---------------- FASE 5: VERIFICAÇÃO & SIMULAÇÃO V3 ----------------
 
   function simulate100ScenesV3() {
@@ -1365,7 +1273,6 @@
     version: '3.0.0',
     stampWantedMuralV3,
     syncAtmosphere,
-    buildParallaxStageV3,
     regionKeyV3
   });
 
@@ -2011,7 +1918,7 @@
       const hasSecret = Object.keys(f).some(key => /^Segredo/i.test(key));
       bodyHtml = (ent.harmonizationNote ? '<div class="p-2.5 mb-3 rounded-lg border border-amber-500/40 bg-slate-950 text-xs text-amber-100">' + esc(ent.harmonizationNote) + '</div>' : '') +
         '<table class="uvp-exp-table"><tbody>' + rows + '</tbody></table>' +
-        ((!showTruth && hasSecret) ? '<p class="mt-3 text-[11px] text-slate-400">Segredos internos ocultos nesta ficha pública (anti-spoiler). Disponíveis apenas na Mesa Mestre.</p>' : '');
+        ((!showTruth && hasSecret) ? '<p class="mt-3 text-[11px] text-slate-400">Há mais nesta história do que se conta no porto.</p>' : '');
     }
 
     const pic = entityPicture(ent);
@@ -2142,7 +2049,7 @@
     (state && Array.isArray(state.glossary) ? state.glossary : []).forEach(g => add(g.term, g.def || g.note, g.category));
     (lore && Array.isArray(lore.glossaryExt) ? lore.glossaryExt : []).forEach(g => add(g[0], g[2], g[1]));
     (db.glossary || []).forEach(g => add(g.term, g.def, 'Era Única'));
-    return [...map.values()].sort((a, b) => a.term.localeCompare(b.term, 'pt-BR'));
+    return glossaryForPlayer([...map.values()]).sort((a, b) => a.term.localeCompare(b.term, 'pt-BR'));
   }
 
   function getFactionsList(lore) {
@@ -2159,17 +2066,17 @@
     const glCount = getMergedGlossary().length;
     return [
       { id: 'overview',  label: 'Visão Geral',         count: '' },
-      { id: 'unico',     label: 'Códex Único (tudo)',  count: (window.UVP_CODEX_UNICO && window.UVP_CODEX_UNICO.estado().total) || '' },
+      { id: 'unico',     label: 'Tudo o que se conta',  count: (window.UVP_CODEX_UNICO && window.UVP_CODEX_UNICO.estado().total) || '' },
       { id: 'islands',   label: 'Ilhas e Rotas',       count: db.locations.length + islands.length },
-      { id: 'people',    label: 'Personagens e NPCs',  count: coreChars.length + metOriginals.length },
+      { id: 'people',    label: 'Personagens',  count: coreChars.length + metOriginals.length },
       { id: 'bestiary',  label: 'Bestiário',           count: bestCount },
-      { id: 'factions',  label: 'Facções e Orgs',      count: facCount },
+      { id: 'factions',  label: 'Facções',      count: facCount },
       { id: 'cultures',  label: 'Culturas',            count: CULTURES.length },
       { id: 'powers',    label: 'Poderes e Técnicas',  count: db.powerSystems.length + db.passives.length + db.techniques.length },
       { id: 'items',     label: 'Itens e Relíquias',   count: relCount },
       { id: 'mysteries', label: 'Mistérios e Segredos',count: mysCount },
       { id: 'moments',   label: 'Momentos e Drama',    count: db.events.length + db.antagonists.length },
-      { id: 'lore',      label: 'Era Única e Glossário', count: glCount },
+      { id: 'lore',      label: 'Memórias e glossário', count: glCount },
       { id: 'scenes',    label: 'Cenas vividas',       count: window.UVP_JOGAR.searchSceneArchive().length },
       { id: 'favorites', label: 'Favoritos',           count: window.UVP_CODEX.listFavorites().length }
     ];
@@ -2186,16 +2093,16 @@
     const groups = [];
 
     const locHits = db.locations.filter(l => seaOk(l.sea) && hit(l.id + ' ' + l.name + ' ' + l.summary + ' ' + l.culture))
-      .map(l => ({ kind: 'Ilha-Âncora', id: l.id, title: l.name, meta: l.id + ' · ' + l.sea + ' · Tier ' + l.tier, text: l.summary, openId: l.id }));
+      .map(l => ({ kind: 'Ilha-Âncora', id: l.id, title: l.name, meta: l.id + ' · ' + l.sea + ' · Rank ' + l.tier, text: l.summary, openId: l.id }));
     const islHits = islands.filter(i => seaOk(i.sea) && hit(i.code + ' ' + i.name + ' ' + i.culture + ' ' + i.sea)).slice(0, 12)
-      .map(i => ({ kind: 'Ilha', id: i.code, title: i.name, meta: i.code + ' · ' + i.sea + ' · Tier ' + i.tier + ' · ' + i.culture, text: i.islandType || '', islCode: i.code }));
+      .map(i => ({ kind: 'Ilha', id: i.code, title: i.name, meta: i.code + ' · ' + i.sea + ' · Rank ' + i.tier + ' · ' + i.culture, text: i.islandType || '', islCode: i.code }));
     if (locHits.length || islHits.length) groups.push({ cat: 'islands', title: 'Ilhas e Rotas', items: [...locHits, ...islHits] });
 
     const peopleHits = [
-      ...coreChars.filter(c => hit(c.id + ' ' + c.name + ' ' + c.culture + ' ' + c.background)).map(c => ({ kind: 'Canônico', id: c.id, title: c.name, meta: c.id + ' · ' + c.culture + ' · Tier ' + c.tier, text: c.background })),
+      ...coreChars.filter(c => hit(c.id + ' ' + c.name + ' ' + c.culture + ' ' + c.background)).map(c => ({ kind: 'Canônico', id: c.id, title: c.name, meta: c.id + ' · ' + c.culture + ' · Rank ' + c.tier, text: c.background })),
       ...metOriginals.filter(n => hit(n.id + ' ' + n.name + ' ' + n.role + ' ' + n.publicSummary)).map(n => ({ kind: n.type === 'CHAR' ? 'Personagem' : 'NPC', id: n.id, title: n.name, meta: n.id + ' · ' + n.role, text: n.publicSummary, openId: n.id }))
     ];
-    if (peopleHits.length) groups.push({ cat: 'people', title: 'Personagens e NPCs', items: peopleHits.slice(0, 18) });
+    if (peopleHits.length) groups.push({ cat: 'people', title: 'Personagens', items: peopleHits.slice(0, 18) });
 
     if (lore && lore.bestiary) {
       const bHits = lore.bestiary.filter(b => seaOk(b.sea) && hit(b.id + ' ' + b.name + ' ' + b.family + ' ' + b.rumorSummary))
@@ -2242,8 +2149,8 @@
 
     if (window.UVP_CODEX_UNICO) {
       const uHits = window.UVP_CODEX_UNICO.buscar(rawQuery, { mar: sea === 'Todos' ? '' : sea, topK: 12 })
-        .map(h => ({ kind: 'Códex Único · ' + h.cat, id: h.id, title: h.nome, meta: [h.cultura, h.mar, h.rank].filter(Boolean).join(' · '), text: plainCodex(h.texto) }));
-      if (uHits.length) groups.push({ cat: 'unico', title: 'Códex Único (toda a lore)', items: uHits });
+        .map(h => ({ kind: 'Enciclopédia · ' + h.cat, id: h.id, title: h.nome, meta: [h.cultura, h.mar, h.rank].filter(Boolean).join(' · '), text: plainCodex(h.texto) }));
+      if (uHits.length) groups.push({ cat: 'unico', title: 'Enciclopédia', items: uHits });
     }
 
     if (window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.search === 'function') {
@@ -2253,14 +2160,14 @@
         sea: sea === 'Todos' ? '' : sea,
         topK: 9
       }).map(h => ({
-        kind: 'Memória Vetorial · ' + h.kind,
+        kind: h.kind,
         id: h.id,
         title: h.title,
-        meta: h.domain + ' · score ' + Number(h.score || 0).toFixed(2),
+        meta: h.domain,
         text: h.text
       }));
       if (vecHits.length) {
-        groups.push({ cat: 'overview', title: 'Memória Vetorial Semântica (UVP_VECTOR_MEMORY · Anti-Spoiler)', items: vecHits });
+        groups.push({ cat: 'overview', title: 'O que o bando viveu', items: vecHits });
       }
     }
 
@@ -2283,15 +2190,35 @@
   const UNICO_CAT_LABELS = { todas: 'Todas as categorias', ilhas: 'Ilhas', personagens: 'Personagens', itens: 'Itens e relíquias', poderes: 'Poderes e técnicas', culturas: 'Culturas', bestiario: 'Bestiário', misterios: 'Mistérios', faccoes: 'Facções', tripulacoes: 'Tripulações', eventos: 'Eventos', mundo: 'Mundo' };
   const UNICO_CULTURAS = ['Corsários (One Piece)', 'Clãs de Selos (Naruto)', 'Conventos de Barreiras (Jujutsu)', 'Reinos de Grimórios (Black Clover)', 'Dojôs da Lâmina Espiritual (Bleach)', 'Guildas de Caçadores (Hunter x Hunter)', 'Serras da Respiração (Demon Slayer)', 'Ilhas-Templo de Ki (Dragon Ball)', 'Fortalezas do Ferro Negro (Berserk)', 'Oficinas da Troca (Fullmetal Alchemist)', 'Atóis dos Despertos (X-Men / Marvel)', 'Portos de Detetives (DC / Vertigo)'];
 
+  /** Enquanto a leitura da enciclopédia não chega. @param {{carregando: boolean, erro: string}} st */
+  function codexWaitHtml(st) {
+    return '<div class="uvp-hub-card py-8 text-center text-xs text-slate-300 space-y-2" role="status">' +
+      (st.erro
+        ? '<p>A enciclopédia não chegou. Veja a conexão e tente de novo.</p><button type="button" id="hub-codex-retry" class="uvp-hub-btn">Tentar de novo</button>'
+        : '<p>Abrindo a enciclopédia…</p>') +
+    '</div>';
+  }
+
+  /** Quem abre a enciclopédia pede a leitura dela; a tela se refaz quando chega, se ainda for a que está aberta. */
+  function askForCodex(el) {
+    const cu = window.UVP_CODEX_UNICO;
+    if (!cu || cu.estado().disponivel) return;
+    cu.carregar().then(ok => {
+      const typing = document.activeElement && /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName) && el.contains(document.activeElement);
+      if (_uvpGetActiveTab() === 'codex' && !typing && (ok || ui.cat === 'unico')) renderUnifiedCodex(el, { ask: false });
+    });
+  }
+
   function renderUnicoBody() {
     const cu = window.UVP_CODEX_UNICO;
     const st = cu ? cu.estado() : { disponivel: false, total: 0, categorias: {}, entradasCarregadas: 0 };
     const cats = ['todas'].concat(Object.keys(st.categorias || {}));
+    if (!st.disponivel) return codexWaitHtml(st);
     const res = cu ? cu.listar({ cat: ui.unicoCat, cultura: ui.unicoCult === 'Todas' ? '' : ui.unicoCult, mar: ui.sea === 'Todos' ? '' : ui.sea, texto: ui.unicoQ, pagina: ui.unicoPage, porPagina: 24 }) : { total: 0, pagina: 1, paginas: 1, itens: [] };
     const head =
       '<div class="uvp-hub-card mb-3 space-y-2">' +
-        '<div class="text-xs font-bold text-slate-100">Códex Único: toda a lore do mundo num lugar só</div>' +
-        '<div class="uvp-hub-meta">' + (st.disponivel ? (st.total + ' entradas no códex · ' + st.colecoes + ' catálogos do jogo lidos daqui') : 'O códex único não foi carregado (public/js/00-codex-dados.js).') + '</div>' +
+        '<div class="text-xs font-bold text-slate-100">Tudo o que se conta no oceano</div>' +
+        '<div class="uvp-hub-meta">' + (st.total.toLocaleString('pt-BR') + ' registros') + '</div>' +
         '<div class="flex flex-wrap gap-2">' +
           '<select id="hub-unico-cat" aria-label="Categoria do códex único" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
             cats.map(c => '<option value="' + esc(c) + '" ' + (ui.unicoCat === c ? 'selected' : '') + '>' + esc(UNICO_CAT_LABELS[c] || c) + (st.categorias && st.categorias[c] ? ' (' + st.categorias[c] + ')' : '') + '</option>').join('') +
@@ -2333,9 +2260,9 @@
       const groups = runGlobalSearch(ui.q, ui.sea);
       const totalHits = groups.reduce((acc, g) => acc + g.items.length, 0);
       if (!groups.length) {
-        return '<div class="py-10 text-center text-xs text-slate-400">Nenhum resultado público encontrado para "' + esc(ui.q) + '". Tente outro nome, ID (ex.: LOC-001, MYS-001) ou mude o filtro de mar.</div>';
+        return '<div class="py-10 text-center text-xs text-slate-400">Nenhum resultado público encontrado para "' + esc(ui.q) + '". Tente outro nome ou mude o mar.</div>';
       }
-      return '<div class="uvp-hub-meta mb-3">Busca global anti-spoiler · ' + totalHits + ' resultado(s) em ' + groups.length + ' categoria(s)</div>' +
+      return '<div class="uvp-hub-meta mb-3">' + totalHits + ' resultado(s) em ' + groups.length + ' categoria(s)</div>' +
         groups.map(g =>
           '<div class="mb-5">' +
             '<div class="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-800">' +
@@ -2370,26 +2297,24 @@
       const bgOverviewCard = worldBg
         ? '<div class="uvp-hub-card mb-4 border-violet-500/30 space-y-1.5">' +
             '<div class="flex flex-wrap items-center justify-between gap-2">' +
-              '<span class="text-xs font-bold text-violet-200">Background Vivo Multiculturas · 12 Tradições Anime & HQ no Único Oceano</span>' +
-              '<span class="uvp-hub-meta">Linhagem: ' + esc(worldBg.popInspiration) + '</span>' +
+              '<span class="text-xs font-bold text-violet-200">As doze tradições do oceano</span>' +
+              
             '</div>' +
             '<div class="text-[11px] text-slate-300 leading-relaxed">' + esc(worldBg.loreSummary) + '</div>' +
-            '<div class="text-[11px] text-sky-300/90"><strong>Gancho:</strong> ' + esc(worldBg.hook) + '</div>' +
+            '<div class="text-[11px] text-sky-300/90"><strong>O que se comenta:</strong> ' + esc(worldBg.hook) + '</div>' +
             (archs.length ? '<div class="flex flex-wrap gap-1 pt-1">' + archs.map(a => '<span class="px-1.5 py-0.5 rounded bg-slate-900 border border-slate-700/80 text-[10px] text-slate-300">' + esc(a.label) + '</span>').join('') + '</div>' : '') +
           '</div>'
         : '';
       return '<div class="grid sm:grid-cols-3 gap-3 mb-4">' +
-        '<div class="uvp-hub-card"><div class="uvp-hub-meta">Expansão Colossal</div><div class="text-lg font-bold text-slate-100 tabular-nums mt-0.5">' + aud.discoveredCount + ' / ' + aud.totalEntities + '</div><div class="uvp-hub-meta">Entidades descobertas (' + aud.discoveryPct + '%)</div></div>' +
-        '<div class="uvp-hub-card"><div class="uvp-hub-meta">Crônicas do Oceano</div><div class="text-lg font-bold text-slate-100 tabular-nums mt-0.5">' + lStats.discovered + ' / ' + lStats.totalTrackable + '</div><div class="uvp-hub-meta">Registros revelados (' + lStats.pct + '%)</div></div>' +
-        '<div class="uvp-hub-card"><div class="uvp-hub-meta">Tempo e Proteção</div><div class="text-lg font-bold text-emerald-300 mt-0.5">Era Única</div><div class="uvp-hub-meta">Sem datas · Anti-spoiler ativo</div></div>' +
+        '<div class="uvp-hub-card"><div class="uvp-hub-meta">O que o bando descobriu</div><div class="text-lg font-bold text-slate-100 tabular-nums mt-0.5">' + aud.discoveredCount + ' / ' + aud.totalEntities + '</div><div class="uvp-hub-meta">descobertos (' + aud.discoveryPct + '%)</div></div>' +
+        '<div class="uvp-hub-card"><div class="uvp-hub-meta">Crônicas do Oceano</div><div class="text-lg font-bold text-slate-100 tabular-nums mt-0.5">' + lStats.discovered + ' / ' + lStats.totalTrackable + '</div><div class="uvp-hub-meta">conhecidas (' + lStats.pct + '%)</div></div>' +
       '</div>' +
       bgOverviewCard +
-      '<h3 class="text-xs font-semibold text-slate-300 mb-2">Categorias organizadas (zero duplicatas)</h3>' +
+      '<h3 class="text-xs font-semibold text-slate-300 mb-2">Por onde começar</h3>' +
       '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
         cats.map(c =>
           '<button data-hub-jump="' + esc(c.id) + '" class="uvp-hub-card text-left w-full">' +
             '<div class="flex items-center justify-between gap-2"><span class="text-xs font-bold text-slate-100">' + esc(c.label) + '</span><span class="uvp-hub-meta">' + esc(c.count) + '</span></div>' +
-            '<div class="text-[11px] text-slate-400 mt-1">Abrir seção dedicada</div>' +
           '</button>'
         ).join('') +
       '</div>';
@@ -2417,10 +2342,10 @@
           anchors.map(l => {
             const lbg = (bgEngIsl && typeof bgEngIsl.enrichEntity === 'function') ? bgEngIsl.enrichEntity('island', l, { forGm: false }) : null;
             return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('ilha', anchorPicture(l)) + '' +
-              '<div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.region && l.region !== l.sea ? l.region + ' (' + l.sea + ')' : l.sea) + ' · Tier ' + esc(l.tier) + (l.linkedLore ? ' · ' + esc(l.linkedLore) : '') + '</div>' +
+              '<div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.region && l.region !== l.sea ? l.region + ' (' + l.sea + ')' : l.sea) + ' · Rank ' + esc(l.tier) + (l.linkedLore ? ' · ' + esc(l.linkedLore) : '') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(l.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(l.summary) + '</div>' +
-              (lbg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(lbg.popInspiration) + '</div><div class="text-[10px] text-slate-400 line-clamp-1"><strong>Gancho:</strong> ' + esc(lbg.hook) + '</div>' : '') +
+              (lbg ? '<div class="text-[10px] text-violet-300"><strong>Tradição:</strong> ' + esc(lbg.popInspiration) + '</div><div class="text-[10px] text-slate-400 line-clamp-1"><strong>O que se comenta:</strong> ' + esc(lbg.hook) + '</div>' : '') +
               '<button data-hub-open="' + esc(l.id) + '" class="uvp-hub-btn mt-1">Abrir ficha</button>' +
             '</div>';
           }).join('') +
@@ -2433,7 +2358,7 @@
         '</div>' +
         '<div class="uvp-hub-divider">' +
           '<div class="flex flex-wrap items-center justify-between gap-2 mb-3">' +
-            '<h3 class="font-display text-sm font-bold text-slate-100">Atlas de ilhas procedurais (' + filtIsl.length.toLocaleString('pt-BR') + ')</h3>' +
+            '<h3 class="font-display text-sm font-bold text-slate-100">Atlas de ilhas (' + filtIsl.length.toLocaleString('pt-BR') + ')</h3>' +
             '<div class="flex flex-wrap gap-2">' +
               '<select id="hub-isl-tier" aria-label="Rank da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option>Todos</option>' + tiers.map(t => '<option ' + (ui.islandTier === t ? 'selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>' +
               '<select id="hub-isl-kind" aria-label="Tipo da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todos tipos</option>' + kinds.map(k => '<option value="' + esc(k.key) + '" ' + (ui.islandKind === k.key ? 'selected' : '') + '>' + esc(k.label) + '</option>').join('') + '</select>' +
@@ -2464,15 +2389,15 @@
           coreChars.map(c => {
             const cbg = (bgEngP && typeof bgEngP.enrichEntity === 'function') ? bgEngP.enrichEntity('npc', c, { forGm: false }) : null;
             return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('pessoa', { id: c.id, name: c.name }) + '' +
-              '<div class="uvp-hub-meta">' + esc(c.id) + ' · ' + esc(c.culture) + ' · Tier ' + esc(c.tier) + '</div>' +
+              '<div class="uvp-hub-meta">' + esc(c.id) + ' · ' + esc(c.culture) + ' · Rank ' + esc(c.tier) + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(c.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-3">' + esc(c.background) + '</div>' +
-              (cbg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(cbg.popInspiration) + '</div>' : '') +
+              (cbg ? '<div class="text-[10px] text-violet-300"><strong>Tradição:</strong> ' + esc(cbg.popInspiration) + '</div>' : '') +
             '</div>';
           }).join('') +
         '</div>' +
         '<div class="uvp-hub-divider">' +
-          '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Personagens originais e NPCs independentes que o capitão conhece (' + metOriginals.length + ')</h3>' +
+          '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Gente que o capitão conheceu (' + metOriginals.length + ')</h3>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
             metOriginals.map(n => {
               const nbg = (bgEngP && typeof bgEngP.enrichEntity === 'function') ? bgEngP.enrichEntity('npc', n, { forGm: false }) : null;
@@ -2481,7 +2406,7 @@
                 '<div class="text-xs font-bold text-slate-100">' + esc(n.name) + '</div>' +
                 '<div class="text-[11px] text-amber-200 line-clamp-1">' + esc(n.role) + '</div>' +
                 '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(n.publicSummary) + '</div>' +
-                (nbg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(nbg.popInspiration) + '</div><div class="text-[10px] text-slate-400 line-clamp-1"><strong>Gancho:</strong> ' + esc(nbg.hook) + '</div>' : '') +
+                (nbg ? '<div class="text-[10px] text-violet-300"><strong>Tradição:</strong> ' + esc(nbg.popInspiration) + '</div><div class="text-[10px] text-slate-400 line-clamp-1"><strong>O que se comenta:</strong> ' + esc(nbg.hook) + '</div>' : '') +
                 (n.linkedCrewCanon ? '<div class="text-[11px] text-emerald-300">Mentora de ' + esc(n.linkedCrewCanon) + '</div>' : '') +
                 '<button data-hub-open="' + esc(n.id) + '" class="uvp-hub-btn mt-1">Abrir ficha</button>' +
               '</div>';
@@ -2492,7 +2417,7 @@
 
     if (ui.cat === 'bestiary') {
       const list = lore && lore.bestiary ? lore.bestiary.filter(b => seaOk(b.sea)) : [];
-      return '<div class="uvp-hub-meta mb-3">Bestiário ecológico (' + list.length + '/60 criaturas) · visão pública anti-spoiler</div>' +
+      return '<div class="uvp-hub-meta mb-3">Bichos do mar (' + list.length + '/60 criaturas)</div>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
           list.map(b => {
             const pv = lore.getPublicView(b);
@@ -2596,7 +2521,7 @@
               '<div class="uvp-hub-meta">' + esc(it.id) + ' · ' + esc(it.rarity) + (it.uniqueCanonLock ? ' · Única ' + esc(it.uniqueCanonLock) : '') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(it.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(it.summary) + '</div>' +
-              (ibg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(ibg.popInspiration) + '</div><div class="text-[10px] text-slate-400 line-clamp-1"><strong>Gancho:</strong> ' + esc(ibg.hook) + '</div>' : '') +
+              (ibg ? '<div class="text-[10px] text-violet-300"><strong>Tradição:</strong> ' + esc(ibg.popInspiration) + '</div><div class="text-[10px] text-slate-400 line-clamp-1"><strong>O que se comenta:</strong> ' + esc(ibg.hook) + '</div>' : '') +
               (it.availableDay1 === false ? '<div class="text-[11px] text-amber-200">Projeto futuro · indisponível pronta</div>' : '') +
               '<button data-hub-open="' + esc(it.id) + '" class="uvp-hub-btn mt-1">Abrir ficha</button>' +
             '</div>';
@@ -2617,7 +2542,7 @@
             relics.map(r => {
               const pv = lore.getPublicView(r);
               const rbg = (bgEngIt && typeof bgEngIt.enrichEntity === 'function') ? bgEngIt.enrichEntity('item', r, { forGm: false }) : null;
-              return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('item', { name: pv.title, kind: r.category, bg: pv.summary }) + '<div class="uvp-hub-meta">' + esc(r.id) + ' · ' + esc(r.category) + ' · ' + esc(r.sea) + '</div><div class="text-xs font-bold text-slate-100">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div>' + (rbg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(rbg.popInspiration) + '</div>' : '') + '</div>';
+              return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('item', { name: pv.title, kind: r.category, bg: pv.summary }) + '<div class="uvp-hub-meta">' + esc(r.id) + ' · ' + esc(r.category) + ' · ' + esc(r.sea) + '</div><div class="text-xs font-bold text-slate-100">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div>' + (rbg ? '<div class="text-[10px] text-violet-300"><strong>Tradição:</strong> ' + esc(rbg.popInspiration) + '</div>' : '') + '</div>';
             }).join('') +
           '</div>' +
         '</div>';
@@ -2625,13 +2550,13 @@
 
     if (ui.cat === 'mysteries') {
       const seeds = lore ? [...lore.mysteriesSeed, ...lore.oathsSeed, ...lore.secretsSeed].filter(x => seaOk(x.sea)) : [];
-      return '<div class="uvp-hub-meta mb-3">Camada pública anti-spoiler — a Verdade do Autor é exibida apenas na aba Mesa Mestre.</div>' +
+      return '<div class="uvp-hub-meta mb-3">O que se conta por aí. A resposta, só investigando.</div>' +
         '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Rede principal de mistérios (' + db.mysteries.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           db.mysteries.map(m => {
             const pv = exp.getPublicMystery(m);
             return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: pv.question, look: pv.knowledge }) + '' +
-              '<div class="uvp-hub-meta">' + esc(pv.id) + ' · ' + esc(pv.statusLabel) + (pv.linkedLoreId ? ' · Elo: ' + esc(pv.linkedLoreId) : '') + '</div>' +
+              '<div class="uvp-hub-meta">' + esc(pv.id) + ' · ' + esc(pv.statusLabel) + (pv.linkedLoreId ? '<span class="gm-only"> · Elo: ' + esc(pv.linkedLoreId) + '</span>' : '') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(pv.question) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.knowledge) + '</div>' +
               '<button data-hub-open="' + esc(pv.id) + '" class="uvp-hub-btn mt-1">Abrir registro</button>' +
@@ -2696,7 +2621,7 @@
           evts.map(e => {
             const on = exp.isEventActivated(e.id);
             return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: e.title, look: e.consequences, sea: e.sea }) + '' +
-              '<div class="uvp-hub-meta">' + esc(e.id) + ' · ' + (on ? 'Em andamento · mundo vivo' : 'Aguardando ciclo do mundo') + '</div>' +
+              '<div class="uvp-hub-meta">' + esc(e.id) + ' · ' + (on ? 'Acontecendo agora' : 'Ainda por vir') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(e.consequences) + '</div>' +
               '<div class="flex flex-wrap gap-1.5 pt-1">' +
@@ -2717,12 +2642,12 @@
     // ui.cat === 'lore' (Era Única + Lendas + Religiões + Propaganda anti-spoiler + Economia + Glossário único)
     const gl = getMergedGlossary();
     const legends = lore && lore.legends ? lore.legends.filter(l => seaOk(l.sea)) : [];
-    return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Memórias da Era Única (sem datas)</h3>' +
+    return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Memórias do oceano</h3>' +
       '<div class="grid md:grid-cols-2 gap-2.5">' +
         db.eras.map(e => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: e.title, look: e.summary }) + '<div class="uvp-hub-meta">' + esc(e.span) + '</div><div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-3">' + esc(e.details.slice(0, 2).join(' ')) + '</div></div>').join('') +
       '</div>' +
       '<div class="uvp-hub-divider">' +
-        '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Tradições, mitos oficiais (anti-spoiler) e lendas (' + legends.length + ')</h3>' +
+        '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Tradições, mitos e lendas (' + legends.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5 mb-3">' +
           db.religions.map(r => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: r.name, look: r.doctrine }) + '<div class="uvp-hub-meta">' + esc(r.region) + '</div><div class="text-xs font-semibold text-amber-200">' + esc(r.name) + '</div><div class="text-[11px] text-slate-300">' + esc(r.doctrine) + '</div></div>').join('') +
           db.propaganda.map(p => { const pv = exp.getPublicPropaganda(p); return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: pv.officialMyth, look: pv.officialMyth }) + '<div class="uvp-hub-meta">Mito oficial · Verdade protegida</div><div class="text-xs font-semibold text-slate-100">"' + esc(pv.officialMyth) + '"</div><div class="text-[11px] text-slate-400">' + esc(pv.publicHint) + '</div></div>'; }).join('') +
@@ -2739,15 +2664,17 @@
         '</tbody></table></div>' +
       '</div>' +
       '<div class="uvp-hub-divider">' +
-        '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Glossário único consolidado (' + gl.length + ' verbetes sem duplicatas)</h3>' +
+        '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Glossário (' + gl.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">' +
           gl.map(g => '<div class="uvp-hub-card space-y-0.5"><div class="flex items-center justify-between gap-2"><strong class="text-xs text-amber-200">' + esc(g.term) + '</strong><span class="uvp-hub-meta">' + esc(g.category) + '</span></div><div class="text-[11px] text-slate-300">' + esc(g.def) + '</div></div>').join('') +
         '</div>' +
       '</div>';
   }
 
-  function renderUnifiedCodex(el) {
+  /** @param {HTMLElement} el @param {{ask?: boolean}} [opts] ask: false quando a leitura acabou de responder */
+  function renderUnifiedCodex(el, opts) {
     if (!el) return;
+    if (!opts || opts.ask !== false) askForCodex(el);
     const { exp } = getSources();
     const cats = getCategories();
     const root = document.createElement('div');
@@ -2756,11 +2683,11 @@
     root.innerHTML =
       '<div class="card p-4 border-slate-700 flex flex-wrap items-center justify-between gap-3">' +
         '<div>' +
-          '<h2 class="font-display text-lg font-bold text-slate-100">Códex Unificado</h2>' +
-          '<p class="uvp-hub-meta">Tudo o que o bando sabe, por categoria · Era Única sem datas · anti-spoiler ativo</p>' +
+          '<h2 class="font-display text-lg font-bold text-slate-100">Enciclopédia</h2>' +
+          '<p class="uvp-hub-meta">Tudo o que o bando sabe do mundo.</p>' +
         '</div>' +
         '<div class="flex flex-wrap gap-2 flex-1 max-w-xl justify-end">' +
-          '<input id="hub-global-q" type="text" value="' + esc(ui.q) + '" aria-label="Buscar em todo o Códex (nome, ID ou tema)" placeholder="Buscar em todo o Códex (nome, ID ou tema)..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<input id="hub-global-q" type="text" value="' + esc(ui.q) + '" aria-label="Buscar na enciclopédia" placeholder="Buscar nome ou assunto..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
           '<select id="hub-global-sea" aria-label="Mar" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
             ['Todos'].concat(MAP_SEAS).map(s => '<option ' + (ui.sea === s ? 'selected' : '') + '>' + s + '</option>').join('') +
           '</select>' +
@@ -2779,6 +2706,8 @@
     el.appendChild(root);
     lastCodexEl = el;
 
+    const retry = root.querySelector('#hub-codex-retry');
+    if (retry) retry.addEventListener('click', () => renderUnifiedCodex(el));
     const ucat = root.querySelector('#hub-unico-cat');
     if (ucat) ucat.addEventListener('change', () => { ui.unicoCat = ucat.value; ui.unicoPage = 1; renderUnifiedCodex(el); });
     const ucult = root.querySelector('#hub-unico-cult');
@@ -2859,7 +2788,7 @@
       '</div>';
     } else if (ui.mundoTab === 'ancoras') {
       inner = '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
-        db.locations.map(l => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('ilha', anchorPicture(l)) + '<div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.sea) + ' · Tier ' + esc(l.tier) + '</div><div class="text-xs font-bold text-slate-100">' + esc(l.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(l.summary) + '</div><button data-m-open="' + esc(l.id) + '" class="uvp-hub-btn mt-1">Ver ilha</button></div>').join('') +
+        db.locations.map(l => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('ilha', anchorPicture(l)) + '<div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.sea) + ' · Rank ' + esc(l.tier) + '</div><div class="text-xs font-bold text-slate-100">' + esc(l.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(l.summary) + '</div><button data-m-open="' + esc(l.id) + '" class="uvp-hub-btn mt-1">Ver ilha</button></div>').join('') +
       '</div>';
     } else {
       inner = '<div class="overflow-x-auto"><table class="uvp-hub-table"><thead><tr><th>Origem</th><th>Destino</th><th>Travessia</th><th>Risco</th><th>Carga</th></tr></thead><tbody>' +
@@ -2868,7 +2797,7 @@
     }
     box.innerHTML =
       '<div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">' +
-        '<div><h3 class="font-display text-sm font-bold text-slate-100">Era Única do Oceano e Ilhas-Âncora</h3><p class="uvp-hub-meta">Tempo contínuo sem datas · coexiste com as 2.200 ilhas procedurais</p></div>' +
+        '<div><h3 class="font-display text-sm font-bold text-slate-100">Ilhas de referência</h3><p class="uvp-hub-meta">Portos que todo navegante sabe apontar</p></div>' +
         '<div class="flex flex-wrap gap-1.5">' +
           [['memorias','Memórias'],['ancoras','12 Ilhas-Âncora'],['rotas','Rotas (9)']].map(([k, lbl]) => '<button data-m-tab="' + k + '" class="uvp-hub-btn ' + (ui.mundoTab === k ? 'active' : '') + '">' + lbl + '</button>').join('') +
         '</div>' +
@@ -2895,11 +2824,11 @@
     box.className = 'card p-4 mt-4 border-slate-700 space-y-3 text-xs';
     box.innerHTML =
       '<div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">' +
-        '<div><h3 class="font-display text-sm font-bold text-slate-100">Contexto Regional · ' + esc(sea) + '</h3><p class="uvp-hub-meta">Era Única · lore local, ilhas-âncora e momentos naturais do mundo vivo</p></div>' +
+        '<div><h3 class="font-display text-sm font-bold text-slate-100">Contexto Regional · ' + esc(sea) + '</h3><p class="uvp-hub-meta">O que se conta deste mar</p></div>' +
         '<button data-loc-evt="' + esc(ev.id) + '" class="uvp-hub-btn ' + (on ? 'active' : '') + '">' + (on ? 'Momento ativo' : 'Ativar momento') + '</button>' +
       '</div>' +
       (il ? '<div class="text-slate-300"><strong>Memória local:</strong> ' + esc(il.foundingEra || 'Era Única') + (il.localBeast ? ' · criatura comentada: ' + esc(lore.getPublicView(il.localBeast).title) : '') + '</div>' : '') +
-      '<div class="text-slate-300"><strong>Momento regional (' + esc(ev.id) + '):</strong> ' + esc(ev.title) + ' — ' + (on ? 'Em andamento · mundo vivo' : 'Aguardando ciclo do mundo') + '</div>' +
+      '<div class="text-slate-300"><strong>Neste mar:</strong> ' + esc(ev.title) + ' — ' + (on ? 'Acontecendo agora' : 'Ainda por vir') + '</div>' +
       '<div class="flex flex-wrap gap-2">' + anchors.map(a => '<button data-loc-open="' + esc(a.id) + '" class="uvp-hub-btn">' + esc(a.id + ' · ' + a.name) + '</button>').join('') + '</div>';
     el.appendChild(box);
     box.querySelectorAll('[data-loc-open]').forEach(b => b.addEventListener('click', () => { if (exp) exp.openEntityModal(b.getAttribute('data-loc-open'), false); }));
@@ -2931,7 +2860,7 @@
     box.className = 'card p-4 mt-4 border-slate-700 space-y-3';
     box.innerHTML =
       '<div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">' +
-        '<div><h3 class="font-display text-sm font-bold text-slate-100">Diretório de Dossiês (anti-spoiler)</h3><p class="uvp-hub-meta">Personagens, NPCs, organizações e facções unificados</p></div>' +
+        '<div><h3 class="font-display text-sm font-bold text-slate-100">Quem é quem</h3><p class="uvp-hub-meta">Pessoas, organizações e facções</p></div>' +
         '<div class="flex flex-wrap gap-1.5">' +
           [['orgs','Organizações (10)'],['facs','Facções (6)']].map(([k, lbl]) => '<button data-d-tab="' + k + '" class="uvp-hub-btn ' + (ui.dossieTab === k ? 'active' : '') + '">' + lbl + '</button>').join('') +
         '</div>' +
@@ -3088,16 +3017,18 @@
     {
       id: 'jogar',
       label: 'Jogar',
+      icon: 'swords',
       desc: 'Sessão ativa, narrativa e local atual',
       defaultTab: 'jogar',
       subtabs: [
-        { tab: 'jogar', label: 'Cena e Diálogo' },
-        { tab: 'local', label: 'Local Atual' }
+        { tab: 'jogar', label: 'Cena' },
+        { tab: 'local', label: 'Onde estou' }
       ]
     },
     {
       id: 'campanha',
-      label: 'Campanha',
+      label: 'Missões',
+      icon: 'scroll-text',
       desc: 'Missões, contratos e progressão',
       defaultTab: 'missoes',
       subtabs: [
@@ -3107,6 +3038,7 @@
     {
       id: 'mundo',
       label: 'Mundo',
+      icon: 'map',
       desc: 'Atlas, 2.200 ilhas, rotas e facções vivas',
       defaultTab: 'mundo',
       subtabs: [
@@ -3115,7 +3047,8 @@
     },
     {
       id: 'tripulacao',
-      label: 'Tripulação',
+      label: 'Bando',
+      icon: 'anchor',
       desc: 'Capitão, equipe, vozes e navio',
       defaultTab: 'tripulacao',
       subtabs: [
@@ -3125,6 +3058,7 @@
     {
       id: 'poderes',
       label: 'Poderes',
+      icon: 'zap',
       desc: 'Bancos independentes ligados por contrato',
       defaultTab: 'poderes',
       subtabs: [
@@ -3133,19 +3067,21 @@
     },
     {
       id: 'enciclopedia',
-      label: 'Enciclopédia',
+      label: 'Códex',
+      icon: 'book-open',
       desc: 'Acervo unificado, dossiês, vozes e regras',
       defaultTab: 'codex',
       subtabs: [
-        { tab: 'codex', label: 'Códex e Relíquias' },
-        { tab: 'dossie', label: 'Dossiês e NPCs' },
-        { tab: 'banco', label: 'Banco e Vozes PT-BR' },
-        { tab: 'mecanicas', label: 'Regras e Mecânicas' }
+        { tab: 'codex', label: 'Enciclopédia' },
+        { tab: 'dossie', label: 'Pessoas' },
+        { tab: 'banco', label: 'Catálogo e vozes' },
+        { tab: 'mecanicas', label: 'Regras' }
       ]
     },
     {
       id: 'mesa',
-      label: 'Mesa Mestre',
+      label: 'Mesa',
+      icon: 'sliders-horizontal',
       desc: 'Núcleo operacional e administração',
       defaultTab: 'mesa',
       subtabs: [
@@ -3238,7 +3174,7 @@
         });
       });
     }
-    if (subWrap) subWrap.classList.remove('hidden');
+    if (subWrap) subWrap.classList.toggle('is-single', !pillar || pillar.subtabs.length < 2);
     showActiveInRow(document.getElementById('main-nav'), '.uvp-pillar-btn.active');
     showActiveInRow(subHost && subHost.parentElement, '.uvp-subnav-btn.active');
   }

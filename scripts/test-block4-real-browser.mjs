@@ -276,6 +276,7 @@ try {
   // -----------------------------------------------------------------------
   const beforeReload = await cdp.eval(`(() => {
     state.meta.berries = 950000;
+    state.meta.shipName = 'Maré Alta'; // conserto pede navio próprio
     state.meta.hull = 74;
     state.meta.supplies = 50; // navio cheio não compra (economia viva)
     const tx0 = window.UVP_TRANSACTION_ENGINE.getStats().committed;

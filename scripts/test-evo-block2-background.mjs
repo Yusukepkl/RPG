@@ -334,8 +334,7 @@ await test('B2-05: [Chromium Real] Banner inicial, Local, Códex Unificado (vis�
     const desktopCheck = await cdp.eval(`(() => {
       localStorage.clear();
       if (typeof jumpToTab === 'function') jumpToTab('jogar');
-      const startBanner = document.getElementById('uvp-app-world-bg-banner');
-      const startText = startBanner ? startBanner.textContent : '';
+      const startText = document.getElementById('tab-jogar')?.textContent || '';
       const desktopOverflowJogar = document.documentElement.scrollWidth > window.innerWidth + 2;
 
       if (typeof jumpToTab === 'function') jumpToTab('local');
@@ -344,7 +343,7 @@ await test('B2-05: [Chromium Real] Banner inicial, Local, Códex Unificado (vis�
 
       if (typeof jumpToTab === 'function') jumpToTab('codex');
       const codexOverviewText = document.getElementById('tab-codex')?.textContent || '';
-      const codexOverviewHasBg = /Background Vivo Multiculturas|12 Tradições/i.test(codexOverviewText) && /Linhagem/i.test(codexOverviewText);
+      const codexOverviewHasBg = /Enciclopédia/i.test(codexOverviewText) && !/Background Vivo|Multicultura/i.test(codexOverviewText);
 
       // Clica na categoria Itens do Códex Unificado
       const itemsBtn = document.querySelector('#tab-codex [data-hub-cat="items"]');
@@ -361,15 +360,15 @@ await test('B2-05: [Chromium Real] Banner inicial, Local, Códex Unificado (vis�
       const playerLeaksSecret = /secretLayer|authorTruth|trueVersion/i.test(playerTabsText);
 
       // Checa Mesa Mestre segmento verdade via clique real no botão
-      if (typeof jumpToTab === 'function') jumpToTab('mesa');
+      UVP_A11Y.setMasterMode(true); jumpToTab('mesa');
       const verdadeBtn = document.querySelector('#tab-mesa [data-uni-mesa="verdade"]');
       if (verdadeBtn) verdadeBtn.click();
       const mesaText = document.getElementById('tab-mesa')?.textContent || '';
       const mesaShowsBgAudit = /Background Vivo|Multiculturas|12 tradições/i.test(mesaText);
 
       return {
-        hasStartBanner: Boolean(startBanner && startText.length > 40),
-        startShowsSingleOcean: /12 Tradições|Único Oceano|Anime/i.test(startText),
+        startDrawn: startText.length > 40,
+        startHasBackstage: /Background|Multicultura|Lineage/i.test(startText),
         desktopOverflowJogar,
         localHasLineage,
         codexOverviewHasBg,
@@ -391,11 +390,11 @@ await test('B2-05: [Chromium Real] Banner inicial, Local, Códex Unificado (vis�
       return { ovJogar, ovLocal };
     })()`);
 
-    assert.equal(desktopCheck.hasStartBanner, true, 'Tela inicial deve renderizar #uvp-app-world-bg-banner');
-    assert.equal(desktopCheck.startShowsSingleOcean, true, 'Banner inicial deve destacar 12 tradições Anime/HQ no único oceano');
+    assert.equal(desktopCheck.startDrawn, true, 'Tela inicial deve ter conteúdo');
+    assert.equal(desktopCheck.startHasBackstage, false, 'Tela inicial não fala do sistema de backgrounds');
     assert.equal(desktopCheck.desktopOverflowJogar, false, 'Sem overflow horizontal em Desktop (1440px)');
     assert.equal(desktopCheck.localHasLineage, true, 'Aba Local deve exibir linhagem/background cultural vivo');
-    assert.equal(desktopCheck.codexOverviewHasBg, true, 'Aba Códex Unificado (visão geral) deve exibir Background Vivo Multiculturas');
+    assert.equal(desktopCheck.codexOverviewHasBg, true, 'A enciclopédia abre sem falar do sistema de backgrounds');
     assert.equal(desktopCheck.codexItemsHasLineage, true, 'Aba Códex Unificado (itens/armas) deve exibir Linhagem e Gancho');
     assert.equal(desktopCheck.dossieHasLineage, true, 'Aba Dossiê deve exibir backgrounds enriquecidos');
     assert.equal(desktopCheck.playerLeaksSecret, false, 'Zero vazamento de secretLayer/authorTruth nas abas do jogador');

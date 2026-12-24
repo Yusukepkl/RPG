@@ -1356,7 +1356,7 @@ function fullRereadIntegration() {
     domainType: 'Fonte de Poder Biológica/Mística',
     energySource: 'Física / Vigor (fraqueza: água do mar e Kairoseki)',
     schemaFields: ['name', 'type', 'tier', 'origin', 'owner', 'status', 'bmPrice', 'rarity'],
-    rulesSummary: 'Uma fruta por usuário (salvo exceção canônica). Não pode ser adicionada manualmente sem evento/origem válida.',
+    rulesSummary: 'Uma fruta por pessoa. Quem come perde o mar para sempre.',
     filterALabel: 'Tipo',
     filterBLabel: 'Origem',
     isBuiltIn: true,
@@ -1426,7 +1426,7 @@ function fullRereadIntegration() {
           rankBadge(codexRank('ability', r)) +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
-          '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
+          '<span class="gm-only font-mono">' + escHtml(r.id) + '</span><span class="gm-only" aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.category) + '</span><span aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.nature || 'Neutra') + '</span>' +
         '</div>' +
@@ -1470,7 +1470,7 @@ function fullRereadIntegration() {
           '<span class="flex items-center gap-1 shrink-0"><span class="font-mono text-[10px] text-amber-300">' + escHtml(r.grade || '-') + '</span>' + rankBadge(codexRank('ability', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
-          '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
+          '<span class="gm-only font-mono">' + escHtml(r.id) + '</span><span class="gm-only" aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.category) + '</span><span aria-hidden="true">·</span>' +
           '<span>Acerto garantido: ' + escHtml(r.sureHit || 'Não') + '</span>' +
         '</div>' +
@@ -1514,7 +1514,7 @@ function fullRereadIntegration() {
           '<span class="flex items-center gap-1 shrink-0"><span class="text-[10px] text-emerald-300">' + escHtml(r.rank || '') + '</span>' + rankBadge(codexRank('ability', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
-          '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
+          '<span class="gm-only font-mono">' + escHtml(r.id) + '</span><span class="gm-only" aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.system) + '</span><span aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.sub) + '</span>' +
         '</div>' +
@@ -1566,7 +1566,7 @@ function fullRereadIntegration() {
           '<span class="flex items-center gap-1 shrink-0"><span class="text-[11px] text-amber-300">' + escHtml(r.kind) + '</span>' + (r.kind === 'Técnica Ativa' ? rankBadge(codexRank('martial_technique', r)) : r.kind === 'Passiva' ? rankBadge(codexRank('passive', r)) : '') + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
-          '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
+          '<span class="gm-only font-mono">' + escHtml(r.id) + '</span><span class="gm-only" aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.group || 'Geral') + '</span>' +
         '</div>' +
         '<div class="text-xs text-slate-300 leading-relaxed">' + escHtml(r.desc || r.effect || r.summary || '') + '</div>' +
@@ -1627,7 +1627,7 @@ function fullRereadIntegration() {
           '<span class="flex items-center gap-1 shrink-0"><span class="font-mono text-[10px] text-amber-300">Estágio ' + escHtml(String(r.stage)) + '</span>' + rankBadge(codexRank('technique', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
-          '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
+          '<span class="gm-only font-mono">' + escHtml(r.id) + '</span><span class="gm-only" aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.systemLabel) + '</span><span aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.universe) + '</span><span aria-hidden="true">·</span>' +
           '<span>' + escHtml(r.kind) + '</span>' +
@@ -1644,14 +1644,13 @@ function fullRereadIntegration() {
     const totalRecords = list.reduce((sum, p) => sum + p.count, 0);
     return '' +
       '<div class="uvp-pwr-kpi-strip">' +
-        '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Sistemas Independentes</div><div class="uvp-pwr-kpi-value">' + list.length + '</div></div>' +
-        '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Registros Totais</div><div class="uvp-pwr-kpi-value">' + totalRecords.toLocaleString('pt-BR') + '</div></div>' +
+        '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Tradições de poder</div><div class="uvp-pwr-kpi-value">' + list.length + '</div></div>' +
+        '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Técnicas e frutas</div><div class="uvp-pwr-kpi-value">' + totalRecords.toLocaleString('pt-BR') + '</div></div>' +
         '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Naturezas de Energia</div><div class="uvp-pwr-kpi-value">' + Object.keys(POWER_NATURES).length + '</div></div>' +
-        '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Contrato Plugável</div><div class="uvp-pwr-kpi-value text-emerald-400">Ativo</div></div>' +
       '</div>' +
       '<div class="space-y-2">' +
-        '<h3 class="font-display text-base font-bold text-slate-100">Bancos Independentes Registrados</h3>' +
-        '<p class="text-xs text-slate-400">Cada sistema preserva seus próprios campos, custos e limitações. Combate, Fichas e Mesa Mestre consomem os dados através do adaptador comum, pronto para receber novos sistemas sem desmontar o aplicativo.</p>' +
+        '<h3 class="font-display text-base font-bold text-slate-100">Escolha uma tradição</h3>' +
+        '<p class="text-xs text-slate-400">Cada uma tem seu preço e seu limite. Toque para ver o que ela oferece.</p>' +
         '<div class="uvp-pwr-grid">' +
           list.map(p =>
             '<button type="button" data-pwr-open="' + escHtml(p.id) + '" class="uvp-pwr-card text-left hover:border-amber-400/50 transition-colors cursor-pointer">' +
@@ -1661,7 +1660,7 @@ function fullRereadIntegration() {
               '</div>' +
               '<div class="uvp-pwr-meta">' + escHtml(p.domainType) + '</div>' +
               '<div class="text-xs text-slate-300">' + escHtml(p.rulesSummary) + '</div>' +
-              '<div class="text-[11px] text-slate-400 pt-1 border-t border-slate-800/70">Energia: ' + escHtml(p.energySource) + ' · Campos: <span class="font-mono">' + p.schemaFields.length + '</span></div>' +
+              '<div class="text-[11px] text-slate-400 pt-1 border-t border-slate-800/70">Energia: ' + escHtml(p.energySource) + '</div>' +
             '</button>'
           ).join('') +
         '</div>' +
@@ -1738,7 +1737,7 @@ function fullRereadIntegration() {
         '<div class="uvp-pwr-header">' +
           '<div>' +
             '<h2 class="font-display text-2xl font-bold text-amber-200">Sistemas de Poder</h2>' +
-            '<p class="text-xs text-slate-400 mt-1">Bancos independentes conectados por contrato único ao combate, às fichas e à Mesa Mestre.</p>' +
+            '<p class="text-xs text-slate-400 mt-1">Todo poder que se conhece no oceano, de onde vem e o que cobra.</p>' +
           '</div>' +
           '<div class="uvp-pwr-tabs" role="group" aria-label="Banco de poderes">' +
             '<button type="button" data-pwr-tab="overview" aria-pressed="' + (uiState.activeProvider === 'overview') + '" class="uvp-pwr-tab' + (uiState.activeProvider === 'overview' ? ' active' : '') + '">Visão Geral</button>' +

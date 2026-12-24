@@ -78,6 +78,12 @@ function shipDisplayName(st) {
   return (s && s.meta && String(s.meta.shipName || '').trim()) || 'Sem navio próprio';
 }
 
+/** O capitão tem navio próprio? A fonte é o nome do navio (state.meta.shipName), escrito por UVP_VOYAGE_ENGINE. */
+function hasOwnShip(st) {
+  const s = st || (typeof state !== 'undefined' ? state : null);
+  return Boolean(s && s.meta && String(s.meta.shipName || '').trim());
+}
+
 let _uvpCanonLocksExpected = 0;
 /**
  * Quantas travas canônicas um estado completo deve ter: as do estado vazio, as de campanha longa
@@ -207,7 +213,7 @@ const RANDOM_EVENTS_POOL = [
     // Gente de verdade do lugar (gerador do Pacote N), não "Aliado #n": nome, ofício e relação +4.
     const seq = (st.npcs || []).length + 1;
     const rnd = npcRng('aliado|' + st.worldDay + '|' + seq);
-    const prof = rollProceduralNpc(rnd, { place: (st.currentIsland && st.currentIsland.sea) || st.meta.sea || 'East Blue', forceKind: 'civil', ageGroup: 'adulto' });
+    const prof = rollProceduralNpc(rnd, { place: (st.currentIsland && st.currentIsland.sea) || st.meta.sea || 'East Blue', forceKind: 'civil', ageGroup: 'adulto', avoidName: st.meta.captainName });
     const rec = npcRecordFrom(prof, { id: 'PROC-NPC-ALIADO-' + st.worldDay + '-' + seq, day: st.worldDay, island: st.meta.location || '', memoryNote: `Passou informação útil ao bando no dia ${st.worldDay}; pode voltar.` });
     rec.relationScore = 4; rec.relation = npcRelationLabel(4); rec.role = 'Informante';
     st.npcs.push(rec);
@@ -612,6 +618,26 @@ function voyageLegBetween(from, to, tuning) {
 }
 
 /**
+ * O que impede uma viagem (função pura). Sem navio, passageiro só cruza dentro do próprio mar, porque
+ * nenhum barco de carreira muda de mar; e no Inferno só se entra pelo portal (GL-013).
+ * @param {{ok:boolean, path:string[]}} leg trecho de voyageLegBetween
+ * @param {boolean} ownShip o capitão tem navio próprio
+ * @returns {null|{code:string, msg:string}} null = pode zarpar
+ */
+function voyageBlockFor(leg, ownShip) {
+  if (!leg || !leg.ok) return null;
+  const from = leg.path[0];
+  const to = leg.path[leg.path.length - 1];
+  if (to === 'Inferno' && from !== 'Inferno' && from !== 'Portal do Inferno') {
+    return { code: 'HELL_GATE', msg: 'Não existe rota de mar para o Inferno. A única entrada é o portal, na Grand Line, e é preciso estar lá.' };
+  }
+  if (!ownShip && leg.path.length > 1) {
+    return { code: 'NO_SHIP', msg: 'Nenhum barco de passagem sai de um mar para outro. Para cruzar daqui até ' + to + ', o capitão precisa de navio próprio.' };
+  }
+  return null;
+}
+
+/**
  * Região de dificuldade de um lugar (ilha do códex, local LOC-xxx ou nome de mar).
  * @param {object|string} place ilha ({code, sea, specialZone}), local ({id, sea, meta}) ou nome do mar
  * @returns {string} chave de REGION_DIFFICULTY.regions (padrão: 'East Blue')
@@ -809,7 +835,7 @@ function _uvpSetSaveHealth(health) {
   if (typeof document === 'undefined' || !document.getElementById) return;
   updateLastSavedBadge();
   if (health === 'failed' && before !== 'failed' && document.getElementById('toast-box')) {
-    showToast('Não deu para salvar neste aparelho: falta espaço. Antes de fechar o jogo, use Exportar JSON na aba Mesa Mestre.', 'err');
+    showToast('Não deu para salvar neste aparelho: falta espaço. Antes de fechar o jogo, abra Opções e guarde a campanha em um arquivo.', 'err');
   }
 }
 
@@ -967,6 +993,8 @@ function showToast(msg, kind = 'info') {
     : 'bg-slate-900/95 border-amber-500/50 text-amber-100';
   el.className = `px-3.5 py-2.5 rounded-xl border text-xs shadow-xl scene-fade ${colors}`;
   el.textContent = msg;
+  // Um recado por vez: o novo toma o lugar do anterior.
+  box.innerHTML = '';
   box.appendChild(el);
   setTimeout(() => el.remove(), 3800);
 }
@@ -2204,6 +2232,7 @@ function hydrateGameState() {
   window.UVP_PROCEDURAL_ENGINE.ensureState();
   ensureTripV2State();
   window.UVP_WORLD_SYNC.reconcileAll();
+  window.UVP_VOYAGE_ENGINE.grantOldSaveShip();
   if (state.currentIsland) recordIslandArrival(state.currentIsland);
   hydrateAllProfiles();
   if (state.started && !hasPlayableScene()) restoreOpeningScene();

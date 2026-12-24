@@ -187,6 +187,8 @@
     CREW_ACTED_ALONE: ev('UVP_CREW_ENGINE', ['memberId', 'actId', 'scene', 'defies'], [], 'Tripulante agiu por conta própria (custo e efeito reais).'),
     CREW_ACTIVITY_DONE: ev('UVP_SYSTEMIC_ENGINES', ['memberId', 'activityId'], [], 'Tripulante fez uma atividade de bordo.'),
     COMBAT_TURN_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['turn', 'attackerId', 'defenderId', 'physicalDamageApplied', 'defenderHpAfter', 'defenderDefeated', 'sourceCancelled'], [], 'Um turno de combate foi resolvido.'),
+    CAPTAIN_DEFEATED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'berriesLost', 'hpAfter'], [], 'O capitão caiu numa luta e pagou o preço.'),
+    SHIP_GAINED: ev('UVP_VOYAGE_ENGINE', ['name', 'how', 'hull'], [], 'O capitão passou a ter navio próprio.'),
     PLAYER_RESTED: ev('UVP_COMBAT_RESOLVER', ['fatigue', 'stamina'], ['UVP_POWER_ENGINE'], 'O capitão descansou.'),
     NAVAL_ATTACK_RESOLVED: ev('UVP_CAUSALITY_ENGINE', ['orgId', 'day', 'physicalDamage'], [], 'Ataque naval contra uma organização.'),
     NAVAL_ACTION_EXECUTED: ev('UVP_SYSTEMIC_ENGINES', ['kind', 'hull'], [], 'Ação naval (reparo, manobra) feita.'),
@@ -2915,7 +2917,7 @@
         ? register(bankPick, at)
         : register(rollProceduralNpc(rng, {
           place: ctx.place || ctx.sea, culture: ctx.islandCulture, forceKind: o.forceKind, profession: o.profession, professionPool: professionPoolHere(ctx, o),
-          classId: o.classId, subclass: o.subclass, subclassPool: o.subclassPool, rankMin: o.rankMin, rankMax: o.rankMax
+          classId: o.classId, subclass: o.subclass, subclassPool: o.subclassPool, rankMin: o.rankMin, rankMax: o.rankMax, avoidName: state.meta.captainName
         }),
           Object.assign({ id: 'PROC-NPC-' + ctx.islandCode + '-' + pw.seq }, at));
       if (!met || !met.ok) return { ok: false, reason: (met && met.msg) || 'Falha ao registrar o NPC.' };
@@ -4267,7 +4269,7 @@
 })();
 
 // =============================================================================
-// CÓDEX ÚNICO (docs/lore/codex → public/js/00-codex-dados.js)
+// CÓDEX ÚNICO (docs/lore/codex → public/js/00-codex-dados.js e public/js/codex/textos.js)
 // Toda a lore do jogo num lugar só: ilhas, personagens, itens, poderes, culturas,
 // bestiário, mistérios, facções, tripulações e mundo. Os catálogos do jogo (01, 02
 // e 09) já leem as coleções deste arquivo; aqui fica a busca por texto, a lista da
@@ -4283,8 +4285,41 @@
   const COLECAO_MESTRE = new Set(['SECRETS_SEED_20', 'CULTURE_MILESTONES', 'CULTURE_EVENTS', 'POWER_PACTS']);
   const PROSA_MIN = 40;
   const store = { entradas: null, porId: new Map(), df: null, avgLen: 1, erro: '' };
+  /** @type {Promise<boolean>|null} */
+  let pedido = null;
 
   function dados() { return (typeof window !== 'undefined' && window.UVP_CODEX_DADOS) || null; }
+  /** A leitura da enciclopédia (public/js/codex/textos.js), se já chegou e se é da mesma versão do códex. */
+  function textos() {
+    const D = dados();
+    const T = (typeof window !== 'undefined' && window.UVP_CODEX_TEXTOS) || null;
+    return D && T && T.hash === D.hash ? T : null;
+  }
+
+  /**
+   * Baixa a leitura da enciclopédia, uma vez só. O arquivo pesa mais que o resto do jogo e quase ninguém o abre
+   * no primeiro minuto: por isso ele não entra na abertura.
+   * @returns {Promise<boolean>} true quando a enciclopédia está pronta para ler
+   */
+  function carregar() {
+    if (textos()) return Promise.resolve(true);
+    if (pedido) return pedido;
+    const base = document.querySelector('script[src*="00-codex-dados.js"]');
+    if (!base) return Promise.resolve(false);
+    pedido = new Promise(done => {
+      const tag = document.createElement('script');
+      const end = ok => {
+        store.erro = ok ? '' : 'falhou';
+        if (!ok) { pedido = null; tag.remove(); }
+        done(ok);
+      };
+      tag.onload = () => end(Boolean(textos()));
+      tag.onerror = () => end(false);
+      tag.src = base.getAttribute('src').replace('00-codex-dados.js', 'codex/textos.js');
+      document.head.appendChild(tag);
+    });
+    return pedido;
+  }
   function norm(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   function tokens(s) { return norm(s).split(/[^a-z0-9]+/).filter(t => t.length > 2 && !STOP.has(t)); }
   function plain(s) { return String(s || '').replace(/\*\*/g, '').replace(/`/g, '').replace(/\s*\n\s*/g, ' ').trim(); }
@@ -4320,21 +4355,22 @@
   /** Monta as entradas (uma vez): objetos dos catálogos, textos do códex e a lore livre de cada ID. */
   function montar() {
     if (store.entradas) return store.entradas;
-    store.entradas = [];
     const D = dados();
-    if (!D) { store.erro = 'Códex único não carregado (public/js/00-codex-dados.js).'; return store.entradas; }
+    const T = textos();
+    if (!T) return [];
+    store.entradas = [];
     try {
-      for (const [id, nome, cat, arq, cultura, mar, rank, col, ord] of D.entradas || []) {
+      for (const [id, nome, cat, arq, cultura, mar, rank, col, ord] of T.entradas) {
         if (store.porId.has(id)) continue;
         const obj = D.colecoes[col] ? D.colecoes[col][ord] : null;
         const partes = prosaPublica(obj, col);
         if (D.lore && D.lore[id]) partes.push(D.lore[id]);
-        const e = { id, nome, cat, arq, cultura: cultura || '', mar: mar || '', rank: rank || '', col, ord, texto: partes.join('\n'), mestre: (D.loreMestre && D.loreMestre[id]) || '' };
+        const e = { id, nome, cat, arq, cultura: cultura || '', mar: mar || '', rank: rank || '', col, ord, texto: partes.join('\n'), mestre: T.loreMestre[id] || '' };
         indexar(e);
         store.entradas.push(e);
         store.porId.set(id, e);
       }
-      for (const t of D.textos || []) {
+      for (const t of T.textos) {
         if (!t || !t.id || store.porId.has(t.id)) continue;
         const e = { id: t.id, nome: t.nome, cat: t.cat, arq: t.arq, cultura: t.cultura || '', mar: t.mar || '', rank: '', texto: t.mestre ? '' : String(t.texto || ''), mestre: t.mestre ? String(t.texto || '') : '', nota: !!t.nota };
         if (!e.texto && !e.mestre) continue;
@@ -4419,13 +4455,13 @@
   function listar(opcoes) {
     const o = opcoes || {};
     const porPagina = Number(o.porPagina || 30);
-    montar();
+    const todas = montar();
     let base;
     if (o.texto && o.texto.trim()) {
       base = buscar(o.texto, { cats: o.cat && o.cat !== 'todas' ? [o.cat] : null, cultura: o.cultura, mar: o.mar, topK: 400 })
         .map(h => store.porId.get(h.id));
     } else {
-      base = store.entradas.filter(e => e.texto && (!o.cat || o.cat === 'todas' || e.cat === o.cat) && (!o.cultura || e.cultura === o.cultura) && (!o.mar || !e.mar || e.mar === o.mar));
+      base = todas.filter(e => e.texto && (!o.cat || o.cat === 'todas' || e.cat === o.cat) && (!o.cultura || e.cultura === o.cultura) && (!o.mar || !e.mar || e.mar === o.mar));
     }
     const total = base.length;
     const pagina = Math.max(1, Number(o.pagina || 1));
@@ -4456,7 +4492,8 @@
     for (const e of lista) if (e.texto) categorias[e.cat] = (categorias[e.cat] || 0) + 1;
     const D = dados();
     return {
-      disponivel: !!D,
+      disponivel: !!textos(),
+      carregando: !!pedido && !textos(),
       versao: D ? D.versao : 0,
       hash: D ? D.hash : '',
       total: Object.values(categorias).reduce((a, n) => a + n, 0),
@@ -4469,7 +4506,7 @@
 
   /** Para testes e ferramentas: acrescenta entradas no formato { id, nome, cat, texto, cultura, mar }. */
   function carregarDados(_indice, listas) {
-    montar();
+    if (!montar().length) return 0;
     for (const l of [].concat(listas || [])) for (const t of (Array.isArray(l) ? l : [])) {
       if (!t || !t.id || store.porId.has(t.id)) continue;
       const e = { id: t.id, nome: t.nome || t.id, cat: t.cat || 'mundo', cultura: t.cultura || '', mar: t.mar || '', rank: t.rank || '', texto: String(t.texto || ''), mestre: String(t.mestre || '') };
@@ -4483,6 +4520,6 @@
 
   window.UVP_CODEX_UNICO = Object.freeze({
     version: '2.0.0',
-    buscar, trechosParaCena, listar, obter, loreDe, estado, carregarDados
+    carregar, buscar, trechosParaCena, listar, obter, loreDe, estado, carregarDados
   });
 })();

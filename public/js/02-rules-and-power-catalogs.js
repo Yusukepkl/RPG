@@ -146,24 +146,131 @@ const CREW_ACT_TUNING = Object.freeze({
   tensionCalm: 1
 });
 
+/** Palavras que só cabem em terra e palavras que só cabem num navio (placeFits). */
+const LAND_WORDS = /(^|[^\p{L}])(cais|docas?|portos?|tavernas?|ruas?|balc[ãa]o|telhados?|becos?|pra[çc]as?|mercados?|feira|armaz[ée]m|armaz[ée]ns|esquina|calçada|muros?|cidade|chaminés|toldos?|mureta|areia|bairro|beira do cais|pedra|falésias?|porta da)(?![\p{L}])/iu;
+const SHIP_WORDS = /(^|[^\p{L}])(navios?|conv[ée]s|leme|casco|costado|proa|popa|por[ãa]o|bombordo|estibordo|cordame|calafet\p{L}*|mastros?|remando|remar|bombeando|amarras?|gávea|âncora|a bordo|canh[ãa]o|canh[õo]es|velas?|vela)(?![\p{L}])/iu;
+
+/**
+ * A frase cabe onde o capitão está? Em alto-mar não há cais nem taverna; quem não tem navio não fala do
+ * próprio convés.
+ * @param {string} text
+ * @param {{atSea: boolean, ship: boolean}} place ship = há navio debaixo dos pés ou no nome do capitão
+ */
+function placeFits(text, place) {
+  const t = String(text || '');
+  return !(place.atSea && LAND_WORDS.test(t)) && !(!place.atSea && !place.ship && SHIP_WORDS.test(t));
+}
+
+/** Frases que só valem com a luz certa (hourFits). Quem não tem marca de hora serve o dia inteiro. */
+const HOUR_WORDS = Object.freeze([
+  { hours: [5, 12], re: /antes do almoço|hoje cedo/i },
+  { hours: [12, 21], re: /desde o almoço|cega quem olhar/i },
+  { hours: [7, 18], re: /limonada|casamento|lava a calçada|ferreiro para|feira do cais|preço da sardinha|criança[s]? (?:correndo|andam)|roupa estendida|seca ao sol|dona da banca|na banca|florista|moleques? brigam|debaixo do mesmo toldo|abelhas|faz sol|escurecer|conta os mastros|martelo de forja|a carga não para|céu amarelado|a neve cobre a rua|compraram? corda|comprou corda|janta no meio da rua|carroça passa/i },
+  { hours: [18, 29], re: /lampi[ãa]o|lanternas?|pelas estrelas|cantoria/i }
+]);
+
+/**
+ * A frase combina com a hora? Feira e casamento não acontecem de madrugada.
+ * @param {string} text
+ * @param {number} hour hora do dia (0 a 23)
+ */
+function hourFits(text, hour) {
+  const h = Number(hour);
+  if (!Number.isFinite(h)) return true;
+  const inside = ([from, to]) => (h >= from && h < to) || (h + 24 >= from && h + 24 < to);
+  return HOUR_WORDS.every(w => inside(w.hours) || !w.re.test(String(text || '')));
+}
+
+/** Põe um texto no meio de outra frase: só o artigo ou a preposição do começo perde a maiúscula. */
+function midSentence(text) {
+  return String(text || '').trim().replace(/^(O|A|Os|As|Um|Uma|Uns|Umas|Em|No|Na|Nos|Nas|De|Do|Da|Dos|Das|Quem|Que|Todo|Toda|Todos|Todas|Alguém|Ninguém|Dois|Duas|Há|Tem|Por|Para|Com|Sem|Depois|Antes|Quando|Onde)(?=\s)/, w => w.charAt(0).toLowerCase() + w.slice(1));
+}
+
+/** Feminino das classes e subclasses do bando; o que não muda não está aqui. */
+const CLASS_WORDS_F = Object.freeze({
+  'Capitão': 'Capitã', 'Diplomata': 'Diplomata', 'Carismático': 'Carismática', 'Espadachim': 'Espadachim', 'Atirador': 'Atiradora', 'Lutador': 'Lutadora',
+  'Arqueiro': 'Arqueira', 'Arcano': 'Arcana', 'Artilheiro': 'Artilheira', 'Canhoneiro': 'Canhoneira', 'Mestre': 'Mestra', 'Sabotador': 'Sabotadora',
+  'Engenheiro': 'Engenheira', 'Navegador': 'Navegadora', 'Cartógrafo': 'Cartógrafa', 'Astrônomo': 'Astrônoma', 'Inventor': 'Inventora', 'Armeiro': 'Armeira',
+  'Carpinteiro': 'Carpinteira', 'Forjador': 'Forjadora', 'Cozinheiro': 'Cozinheira', 'Mercador': 'Mercadora', 'Médico': 'Médica', 'Boticário': 'Boticária',
+  'Cirurgião': 'Cirurgiã', 'Curandeiro': 'Curandeira', 'Timoneiro': 'Timoneira', 'Amarrador': 'Amarradora', 'Abordador': 'Abordadora', 'Batedor': 'Batedora',
+  'Infiltrador': 'Infiltradora', 'Caçador': 'Caçadora', 'Músico': 'Música', 'Arqueólogo': 'Arqueóloga', 'Selador': 'Seladora', 'Domador': 'Domadora', 'Naval': 'Naval'
+});
+
+/**
+ * Classe ou subclasse no gênero da pessoa ("Arcano" vira "Arcana"). Só para mostrar: as regras usam o nome do catálogo.
+ * @param {string} label
+ * @param {string} [gender] 'f' muda; qualquer outro valor deixa como está
+ */
+function classWordFor(label, gender) {
+  const t = String(label || '');
+  if (gender !== 'f') return t;
+  return t.split('/').map(part => {
+    const [first, ...rest] = part.split(' ');
+    const w = CLASS_WORDS_F[first] || first;
+    return [w].concat(rest.map(r => (first === 'Curandeiro' || first === 'Carpinteiro' ? (CLASS_WORDS_F[r] || r) : r))).join(' ');
+  }).join('/');
+}
+
+/** A tradição com a preposição certa: "dos Corsários", "das Guildas de Caçadores". */
+function traditionPhrase(culture) {
+  const name = String(culture || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+  if (!name || name === 'Sem tradição') return '';
+  return (/^(Guildas|Serras|Ilhas|Fortalezas|Oficinas)\b/.test(name) ? 'das ' : /^\S*s\b/.test(name) ? 'dos ' : 'de ') + name;
+}
+
+/** Verbetes que explicam o programa, não o mundo: só o modo mestre mostra. */
+const BACKSTAGE_TERMS = Object.freeze(['Ledger Encadeado', 'Arquivo de Arcos', 'Voz Única pt-BR', 'Estratégia sem Dados', 'Sem Plot Armor', 'Dossiê Factual', 'Autonomia de Tripulação', 'Era Única', 'Pista Confirmada']);
+/** Verbetes do mundo com definição escrita em termos de regra: o jogador lê esta versão. */
+const PLAYER_GLOSSARY = Object.freeze({
+  'Era Única do Oceano': { term: 'Oceano sem calendário', def: 'Ninguém no mar conta os anos. O passado vive em memória, lenda e cicatriz.' },
+  'Haki (Arco Avançado)': { term: 'Haki', def: 'Domínio raro da vontade e da presença. Só se firma em quem já atravessou muita coisa.' },
+  'Pior Geração (Supernovas)': { term: 'Pior Geração', def: 'Os estreantes que o Governo Mundial mais queria presos. Cada bando cresce no seu canto do oceano.' },
+  'Tropa de Patrulha': { term: 'Tropa de Patrulha', def: 'Navios menores da Marinha. Quanto mais procurado o bando, mais deles na água.' },
+  'Buster Call': { term: 'Buster Call', def: 'A ordem que a Marinha guarda para o fim: uma frota inteira contra uma ilha só.' },
+  'Reputação em 4 Eixos': { term: 'Reputação', def: 'O que se diz do bando: fama, infâmia, respeito na rua e honra.' },
+  'Prisioneiro de Bordo': { term: 'Prisioneiro de bordo', def: 'Quem o bando tomou e ainda não soltou. Come, escuta e procura uma chance.' },
+  'Fator Mutante': { term: 'Fator Mutante', def: 'Traço de nascença, raro, que nada tem com Akuma no Mi.' },
+  'B$ (Belli-Prata)': { term: 'B$ (Belli-Prata)', def: 'A moeda que passa em todo porto. O que ela compra muda de mar para mar.' },
+  'Soberania do Oceano': { term: 'Soberania do Oceano', def: 'Trono nenhum se toma de longe: é preciso estar lá e vencer.' },
+  'Eco de Escolha': { term: 'Eco de escolha', def: 'O que o bando fez e que volta dias depois, pela mão de outra pessoa.' }
+});
+/**
+ * O glossário como o jogador deve ler: sem verbetes do programa e sem repetir termo.
+ * @param {Array<{term: string, def?: string, note?: string, category?: string}>} list
+ * @returns {Array<{term: string, def: string, category: string}>}
+ */
+function glossaryForPlayer(list) {
+  const seen = new Set();
+  return (Array.isArray(list) ? list : []).filter(g => g && g.term && !BACKSTAGE_TERMS.includes(String(g.term).trim())).map(g => {
+    const own = PLAYER_GLOSSARY[String(g.term).trim()];
+    return { term: own ? own.term : String(g.term), def: own ? own.def : String(g.def || g.note || ''), category: String(g.category || '') };
+  }).filter(g => { const k = g.term.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+}
+
+/** Onde o capitão está agora, para placeFits. */
+function placeNow() {
+  const voyage = state.enginesV6 && state.enginesV6.voyage;
+  return { atSea: Boolean(voyage && voyage.active), ship: hasOwnShip() };
+}
+
 /**
  * Atos que um tripulante faz sem ninguém pedir. activity = custo de estamina (CREW_ACTIVITIES);
  * classes = funções que puxam o ato; need(c) = 0 (não cabe agora) a 3 (urgente); where: 'mar', 'ilha' ou 'todos'.
  * gain = o que muda no jogo; defies = contraria a ordem do dia. action e why entram na cena: sem números.
  */
 const CREW_FREE_ACTS = Object.freeze([
-  { id: 'consertar_casco', mark: 'Reparo', activity: 'manutencao_casco', where: 'todos', classes: ['carpinteiro', 'inventor'], need: c => (c.hull >= 100 ? 0 : c.hull < 50 ? 3 : 1), gain: { hull: 3, supplies: -1 }, action: ['Trocou as tábuas gastas do costado antes que alguém reclamasse do barulho.', 'Passou a manhã no costado, tapando fresta com estopa e piche.'], why: 'O casco rangeu de noite, e só um deles levantou.' },
+  { id: 'consertar_casco', mark: 'Reparo', activity: 'manutencao_casco', where: 'todos', classes: ['carpinteiro', 'inventor'], need: c => (!c.hasShip || c.hull >= 100 ? 0 : c.hull < 50 ? 3 : 1), gain: { hull: 3, supplies: -1 }, action: ['Trocou as tábuas gastas do costado antes que alguém reclamasse do barulho.', 'Passou a manhã no costado, tapando fresta com estopa e piche.'], why: 'O casco rangeu de noite, e só um deles levantou.' },
   { id: 'pescar', mark: 'Mantimentos', activity: 'pescar_conves', where: 'todos', classes: ['cozinheiro', 'timoneiro', 'vigia'], need: c => (c.supplies >= 95 ? 0 : c.supplies < 40 ? 3 : 1), gain: { supplies: 3 }, action: ['Jogou a rede pela popa e voltou com o balde pesado.', 'Pescou até a linha cortar a mão e encheu a salmoura.'], why: 'Contou os barris e não gostou da conta.' },
   { id: 'cozinhar', mark: 'Moral', activity: 'cozinhar_banquete', where: 'todos', classes: ['cozinheiro'], need: c => (c.morale >= 95 || c.supplies < 25 ? 0 : c.morale < 60 ? 3 : 1), gain: { morale: 3, supplies: -2, calm: 3 }, action: ['Fez ensopado para todo mundo e não deixou ninguém comer em pé.', 'Abriu o tempero guardado e encheu a mesa do convés.'], why: 'Viu gente demais comendo de cabeça baixa.' },
   { id: 'cuidar_feridos', mark: 'Cuidado', activity: 'ajudar_moradores', where: 'todos', classes: ['medico'], need: c => (c.hurt ? 3 : 0), gain: { heal: 1, supplies: -1 }, action: ['Trocou os curativos de {ferido} e passou a noite ao lado da rede.', 'Ferveu água, lavou o corte de {ferido} e proibiu o convés por um dia.'], why: 'O ferimento cheirava pior do que ontem.' },
-  { id: 'conferir_rota', mark: 'Rota', activity: 'mapear_rotas', where: 'todos', classes: ['navegador', 'timoneiro'], need: c => (c.fatigue > 40 ? 2 : c.fatigue > 0 ? 1 : 0), gain: { fatigue: -3 }, action: ['Refez a carta das correntes e dividiu melhor os turnos do leme.', 'Mediu o sol, riscou a rota velha e marcou outra, mais curta para os braços.'], why: 'A última vigília acabou com gente dormindo no cordame.' },
-  { id: 'vigiar', mark: 'Vigia', activity: 'vigiar_horizonte', where: 'todos', classes: ['vigia', 'artilheiro'], need: c => (c.heat > 0 ? 3 : 1), gain: { watch: 1 }, action: ['Subiu na gávea antes do sol e marcou o caminho de cada vela à vista.', 'Seguiu a ronda de longe e mudou o navio de lugar antes da volta dela.'], why: 'Viu a mesma vela duas vezes no mesmo dia.' },
-  { id: 'tocar_musica', mark: 'Moral', activity: 'cozinhar_banquete', where: 'todos', classes: ['musico'], need: c => (c.morale >= 95 ? 0 : c.morale < 60 ? 3 : 1), gain: { morale: 2, calm: 5 }, action: ['Puxou uma cantiga no convés e não parou até o último sentar.', 'Escreveu a história da semana em verso e cantou errado de propósito.'], why: 'O silêncio do convés estava ficando comprido.' },
+  { id: 'conferir_rota', mark: 'Rota', activity: 'mapear_rotas', where: 'todos', classes: ['navegador', 'timoneiro'], need: c => (c.fatigue > 40 ? 2 : c.fatigue > 0 ? 1 : 0), gain: { fatigue: -3 }, action: ['Refez a carta das correntes e dividiu melhor os turnos do leme.', 'Mediu o sol, riscou a rota velha e marcou outra, mais curta para os braços.'], why: 'A última vigília acabou com gente dormindo em pé.' },
+  { id: 'vigiar', mark: 'Vigia', activity: 'vigiar_horizonte', where: 'todos', classes: ['vigia', 'artilheiro'], need: c => (c.heat > 0 ? 3 : 1), gain: { watch: 1 }, action: ['Subiu na gávea antes do sol e marcou o caminho de cada vela à vista.', 'Seguiu a ronda de longe e mudou o navio de lugar antes da volta dela.', 'Seguiu a ronda de longe e decorou a hora em que ela passa.', 'Passou a noite em claro, contando luz no horizonte.'], why: 'Viu a mesma bandeira duas vezes no mesmo dia.' },
+  { id: 'tocar_musica', mark: 'Moral', activity: 'cozinhar_banquete', where: 'todos', classes: ['musico'], need: c => (c.morale >= 95 ? 0 : c.morale < 60 ? 3 : 1), gain: { morale: 2, calm: 5 }, action: ['Puxou uma cantiga no convés e não parou até o último sentar.', 'Escreveu a história da semana em verso e cantou errado de propósito.'], why: 'O silêncio estava ficando comprido.' },
   { id: 'treinar', mark: 'Treino', activity: 'treinar_tecnica', where: 'todos', classes: ['combatente', 'artilheiro', 'especialista'], need: c => (c.trained ? 0 : 1), gain: { training: 1 }, action: ['Repetiu o mesmo movimento até a camisa pingar.', 'Amarrou peso nos braços e fez o trabalho do dia assim.'], why: 'Lembrou de uma falha que ninguém mais viu.' },
-  { id: 'estudar_peca', mark: 'Procedência', activity: 'estudar_item', where: 'todos', classes: ['inventor', 'especialista', 'artilheiro'], need: c => (c.unknownPiece ? 3 : 0), gain: { study: 1 }, action: ['Virou {peca} do avesso até achar a marca de quem fez.', 'Comparou as marcas de {peca} com um caderno velho e anotou o que faltava.'], why: 'Ninguém a bordo sabia dizer de onde aquilo veio.' },
+  { id: 'estudar_peca', mark: 'Procedência', activity: 'estudar_item', where: 'todos', classes: ['inventor', 'especialista', 'artilheiro'], need: c => (c.unknownPiece ? 3 : 0), gain: { study: 1 }, action: ['Virou {peca} do avesso até achar a marca de quem fez.', 'Comparou as marcas de {peca} com um caderno velho e anotou o que faltava.'], why: 'Ninguém do bando sabia dizer de onde aquilo veio.' },
   { id: 'ouvir_rumor', mark: 'Boato', activity: 'investigar_rumor', where: 'ilha', classes: ['vigia', 'especialista', 'musico', 'navegador'], need: c => (c.berries >= c.tip ? 1 : 0), gain: { rumor: 1, berries: 'tip' }, action: ['Pagou uma rodada na taverna e voltou com um nome.', 'Sentou perto dos estivadores e deixou que falassem.'], why: 'Uma conversa parou quando o bando passou.' },
   { id: 'ajudar_moradores', mark: 'Ilha', activity: 'ajudar_moradores', where: 'ilha', classes: ['medico', 'carpinteiro', 'cozinheiro'], need: c => (c.supplies < 20 ? 0 : 1), gain: { rep: 2, supplies: -1 }, action: ['Consertou o telhado de uma viúva perto do cais e não cobrou.', 'Passou a tarde carregando água com os moradores da rua de cima.'], why: 'Pediram ajuda a quem estava mais perto.' },
-  { id: 'dar_comida', mark: 'Contra a ordem', activity: 'negociar_suprimentos', where: 'ilha', classes: [], need: c => (c.supplies < 40 ? 0 : 1), gain: { rep: 4, supplies: -4 }, defies: true, action: ['Tirou comida do porão e distribuiu no cais sem pedir licença.'], why: 'Havia criança olhando para os barris.' },
+  { id: 'dar_comida', mark: 'Contra a ordem', activity: 'negociar_suprimentos', where: 'ilha', classes: [], need: c => (c.supplies < 40 ? 0 : 1), gain: { rep: 4, supplies: -4 }, defies: true, action: ['Tirou comida da despensa do bando e distribuiu no cais sem pedir licença.'], why: 'Havia criança olhando para os barris.' },
   { id: 'apostar', mark: 'Contra a ordem', activity: 'explorar_porto', where: 'ilha', classes: [], need: c => (c.berries >= c.bet * 10 ? 1 : 0), gain: { berries: 'bet' }, defies: true, action: ['Entrou numa mesa de dados com dinheiro do cofre.'], why: 'Jurou que a mesa estava com cara de sorte.' },
   { id: 'reclamar', mark: 'Discordância', activity: null, where: 'todos', classes: [], need: c => (c.morale < 45 || c.supplies < 20 ? 3 : c.morale < 65 || c.tension > 25 ? 1 : 0), gain: { morale: -2 }, defies: true, action: ['Disse na frente de todo mundo que não concorda com o rumo do bando.', 'Largou o serviço no meio e foi falar com o capitão, sem baixar a voz.'], why: 'Guardou a queixa por dias, até não caber mais.' }
 ].map(a => Object.freeze(Object.assign({ defies: false }, a, { classes: Object.freeze(a.classes), gain: Object.freeze(a.gain), action: Object.freeze(a.action) }))));
@@ -580,7 +687,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   buy_provisions: { label: 'Abastecer o navio', port: true },
   buy_insurance: { label: 'Contratar seguro de carga', port: true },
   naval_inspection: { label: 'Passar pela inspeção do porto', port: true },
-  repair_ship: { label: 'Reparar o navio', port: true },
+  repair_ship: { label: 'Reparar o navio', port: true, ship: true },
+  buy_boat: { label: 'Comprar um barco', port: true },
   buy_item: { label: 'Comprar equipamento', port: true },
   sell_item: { label: 'Vender equipamento', port: true },
   repair_item: { label: 'Reparar equipamento', port: true },
@@ -597,6 +705,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   free_prisoner: { label: 'Libertar preso' },
   // Capitão, equipamento e bando
   combat_turn: { label: 'Lutar' },
+  combat_retreat: { label: 'Recuar de uma luta' },
   rest: { label: 'Descansar' },
   train_power: { label: 'Treinar poder' },
   eat_fruit: { label: 'Comer a Akuma no Mi' },
@@ -627,8 +736,9 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   evolve_gauntlet: { label: 'Evoluir a manopla' },
   // Mar e história
   voyage_day: { label: 'Seguir viagem' },
-  naval_maneuver: { label: 'Manobrar o navio' },
-  naval_attack: { label: 'Atacar um navio' },
+  naval_maneuver: { label: 'Manobrar o navio', ship: true },
+  set_sail: { label: 'Zarpar', port: true },
+  naval_attack: { label: 'Atacar um navio', ship: true },
   rival_act: { label: 'Lidar com o bando rival' },
   claim_treasure: { label: 'Tomar o tesouro' },
   wait_tide: { label: 'Esperar a maré' },
@@ -642,13 +752,14 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
 const SCENE_ACTION_RULES = Object.freeze({
-  combat: 'combat_turn', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest',
+  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest',
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
+  buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -656,15 +767,16 @@ const SCENE_ACTION_RULES = Object.freeze({
 /**
  * Confere uma ação contra ACTION_RULES. Conta pura: recebe os fatos, não lê nem escreve estado.
  * @param {string} actionId
- * @param {{atSea?: boolean, destroyed?: boolean, blackMarket?: boolean, supplies?: number, day?: number, lastDay?: number|null, done?: boolean}} facts
+ * @param {{atSea?: boolean, hasShip?: boolean, destroyed?: boolean, blackMarket?: boolean, supplies?: number, day?: number, lastDay?: number|null, done?: boolean}} facts
  * @returns {Array<{code: string, msg: string}>} violações (vazio = pode)
  */
 function checkActionRule(actionId, facts) {
   const rule = Object.prototype.hasOwnProperty.call(ACTION_RULES, actionId) ? ACTION_RULES[actionId] : null;
   if (!rule) return [{ code: 'ACTION_UNKNOWN', msg: 'Ação sem regra cadastrada: ' + String(actionId) + '.' }];
   const f = facts || {};
-  if (rule.port && f.atSea) return [{ code: 'NEEDS_PORT', msg: rule.label + ' só com o navio no porto.' }];
+  if (rule.port && f.atSea) return [{ code: 'NEEDS_PORT', msg: rule.label + ' só em terra, no porto.' }];
   if ((rule.port || rule.island) && !f.atSea && f.destroyed) return [{ code: 'CAUSALITY-LOC-DESTROYED', msg: rule.label + ': não sobrou nada de pé nesta ilha.' }];
+  if (rule.ship && !f.hasShip) return [{ code: 'NEEDS_SHIP', msg: rule.label + ': o capitão ainda não tem navio.' }];
   const out = [];
   if (rule.blackMarket && !f.blackMarket) out.push({ code: 'LOCK-BLACK-MARKET', msg: rule.label + ' só num porto sem lei.' });
   if (rule.minSupplies && !(Number(f.supplies) >= rule.minSupplies)) out.push({ code: 'COST-SUPPLIES', msg: rule.label + ' gasta ' + rule.minSupplies + '% dos mantimentos, e o porão tem ' + (Number(f.supplies) || 0) + '%.' });
@@ -862,7 +974,7 @@ function buildOpenShipSlots12() {
  */
 function hydrateCanonRulesAndSupernovas() {
   if (!state.captainCanon || typeof state.captainCanon !== 'object') {
-    state.captainCanon = { age: null, role: 'Capitão', hasShip: false, isSupernova: false, maxCrewIncludingCaptain: 12 };
+    state.captainCanon = { age: null, role: 'Capitão', isSupernova: false, maxCrewIncludingCaptain: 12 };
   }
   const cc = state.captainCanon;
   RETIRED_CAPTAIN_CANON_KEYS.forEach(k => { if (k in cc) delete cc[k]; });
@@ -1538,8 +1650,9 @@ function pro50SeaInflationIndex(sea) {
 function pro50DistortRumor(text, hop) {
   const h = Math.max(1, Number(hop || 1));
   if (h === 1) return text;
-  if (h === 2) return `Dizem no cais que ${String(text || '').toLowerCase()}`;
-  return `Boato exagerado nas tavernas: "${String(text || '').slice(0, 72)}..."`;
+  if (h === 2) return `Dizem no cais que ${midSentence(text)}`;
+  const t = String(text || '').trim();
+  return `Boato exagerado nas tavernas: "${t.length > 72 ? t.slice(0, 72).replace(/\s+\S*$/, '') + '...' : t}"`;
 }
 function pro50BountyResponseTier(totalBounty) {
   const b = Number(totalBounty || 0);
@@ -1580,7 +1693,7 @@ function pro50InitKeyboardNav() {
     if (e.key === '?' && !/input|textarea|select/i.test((e.target && e.target.tagName) || '')) { if (typeof openShortcutsModal === 'function') openShortcutsModal(); return; }
     if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey && !/input|textarea|select/i.test((e.target && e.target.tagName) || '')) { if (typeof toggleCinematicReadingMode === 'function') { toggleCinematicReadingMode(); if (typeof renderJogar === 'function') renderJogar(); } return; }
     if (e.altKey && /^[1-9]$/.test(e.key)) {
-      const tabs = document.querySelectorAll('.tab-btn');
+      const tabs = document.querySelectorAll('.tab-btn:not(.gm-only)');
       const idx = parseInt(e.key, 10) - 1;
       if (tabs[idx] && tabs[idx].click) tabs[idx].click();
     }
@@ -1671,42 +1784,42 @@ function mobProSetFontSize(size) {
   return s;
 }
 
-/** Marca na barra do polegar a aba aberta (chamado sempre que a aba troca). */
+/** Marca na barra de baixo o pilar da aba aberta (chamado sempre que a aba troca). */
 function mobProSyncThumbBar(tabId) {
   const bar = document.getElementById('mob-thumb-bar');
   if (!bar || !bar.querySelectorAll) return;
+  const pillarOf = (tab) => (window.UVP_ARCH_CORE ? window.UVP_ARCH_CORE.resolveRoute(tab).pillar : tab);
   bar.querySelectorAll('button').forEach(b => {
-    const on = b.dataset.mobtab === tabId;
+    const on = pillarOf(b.dataset.mobtab) === pillarOf(tabId);
     b.classList.toggle('mob-active', on);
     if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   });
 }
 
+/** Desenha a barra de baixo com os mesmos pilares e nomes do topo (UVP_ARCH_CORE.PILLARS). */
 function mobProEnsureThumbBar() {
-  if (typeof document === 'undefined' || !document.body) return false;
+  if (typeof document === 'undefined' || !document.body || !window.UVP_ARCH_CORE) return false;
   let bar = document.getElementById('mob-thumb-bar');
   if (!mobProState.showThumbBar) { if (bar && bar.remove) bar.remove(); return false; }
+  const pillars = window.UVP_ARCH_CORE.pillars.filter(p => gmMode || p.id !== 'mesa');
+  const drawn = pillars.map(p => p.id).join(' ');
   if (!bar) {
     bar = document.createElement('nav');
     bar.id = 'mob-thumb-bar';
-    bar.setAttribute('aria-label', 'Navegação rápida mobile');
-    const items = [
-      ['jogar', 'swords', 'Jogar'],
-      ['mundo', 'map', 'Mundo'],
-      ['tripulacao', 'anchor', 'Bando'],
-      ['codex', 'book-open', 'Códex'],
-      ['banco', 'database', 'Banco']
-    ];
-    bar.innerHTML = items.map(([id, ico, lbl]) =>
-      `<button type="button" data-mobtab="${id}" aria-label="${lbl}"><i data-lucide="${ico}" class="w-4 h-4" aria-hidden="true"></i><span>${lbl}</span></button>`
-    ).join('');
+    bar.setAttribute('aria-label', 'Navegação principal');
     document.body.appendChild(bar);
-    bar.querySelectorAll('button').forEach(btn => {
-      btn.addEventListener('click', () => jumpToTab(btn.dataset.mobtab));
-    });
     document.body.classList.add('mob-thumb-on');
-    mobProSyncThumbBar('jogar');
   }
+  if (bar.dataset.pillars === drawn) return true;
+  bar.dataset.pillars = drawn;
+  bar.style.gridTemplateColumns = `repeat(${pillars.length}, minmax(0, 1fr))`;
+  bar.innerHTML = pillars.map(p =>
+    `<button type="button" data-mobtab="${p.defaultTab}"><i data-lucide="${p.icon}" class="w-4 h-4" aria-hidden="true"></i><span>${p.label}</span></button>`
+  ).join('');
+  // Tocar no pilar já aberto leva ao alto da tela (jumpToTab rola para o topo).
+  bar.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => jumpToTab(btn.dataset.mobtab)));
+  mobProSyncThumbBar(_uvpGetActiveTab());
+  if (window.lucide) lucide.createIcons();
   return true;
 }
 
@@ -1871,14 +1984,16 @@ function validateAllPowerCostsAndLimits() {
   return { ...missing, totalMissing: missing.jutsus + missing.jujutsu + missing.powers4, ok: (missing.jutsus + missing.jujutsu + missing.powers4) === 0 };
 }
 
-// Bloco 8: Modo Jogador Limpo vs. Modo Mestre + Modal de Atalhos (?)
-let playerCleanMode = false;
-function togglePlayerCleanMode(forceVal) {
-  playerCleanMode = typeof forceVal === 'boolean' ? forceVal : !playerCleanMode;
-  if (typeof document !== 'undefined' && document.body && document.body.classList) {
-    document.body.classList.toggle('player-clean-mode', playerCleanMode);
-  }
-  return playerCleanMode;
+/** Modo mestre: mostra a Mesa Mestre e os comandos que mexem no mundo por fora da história. Quem joga não vê nada disso. */
+let gmMode = false;
+/** @param {boolean} on @returns {boolean} o valor aceito */
+function setGmMode(on) {
+  gmMode = Boolean(on);
+  if (typeof document === 'undefined' || !document.body || !document.body.classList) return gmMode;
+  document.body.classList.toggle('uvp-gm-mode', gmMode);
+  mobProEnsureThumbBar();
+  if (!gmMode && _uvpGetActiveTab() === 'mesa') jumpToTab('jogar');
+  return gmMode;
 }
 function openShortcutsModal() {
   if (typeof document === 'undefined' || !document.body) return false;
@@ -2032,8 +2147,9 @@ function composeSensoryOpening(m, weather, hour) {
   const lore = getIslandDeepLore3Layers(m || {});
   const w = weather || (state.weather || 'Céu aberto');
   const phase = typeof getLocalTimePhase === 'function' ? getLocalTimePhase(hour ?? 12) : 'Tarde';
-  const light = phase === 'Madrugada' ? 'lampiões baixos e sombras longas' : phase === 'Manhã' ? 'luz fria rasgando a neblina' : phase === 'Noite' ? 'reflexos dourados na água escura' : 'sol direto sobre madeira e pedra';
-  return `[${phase} · ${w}] Em ${m.name || 'porto desconhecido'}, ${light}. O ar traz ${lore.layer2Details.smell}, enquanto ${lore.layer2Details.sound}.`;
+  const gray = /chuva|tempest|névoa|nevoeiro|neblina|borrasca|nublad|neve/i.test(w);
+  const light = gray && (phase === 'Manhã' || phase === 'Tarde') ? 'a luz chega cinza e sem sombra' : phase === 'Madrugada' ? 'lampiões baixos e sombras longas' : phase === 'Manhã' ? 'luz fria rasgando a neblina' : phase === 'Noite' ? 'reflexos dourados na água escura' : 'sol direto sobre madeira e pedra';
+  return `[${phase} · ${w}] Em ${m.name || 'porto desconhecido'}, ${light}. O ar traz ${lore.layer2Details.smell}, e dá para ouvir ${lore.layer2Details.sound}.`;
 }
 
 // Bloco 6: Diálogo, Escolhas & Tensão Dramática (5 abordagens distintas)
@@ -2240,6 +2356,44 @@ const COMBAT_RECOVERY_TUNING = Object.freeze({
   fatiguePerHour: 3,
   staminaPerHour: 3,
   mentalPerHour: 2
+});
+
+/**
+ * A luta de cena vai e volta: quem apanha e fica de pé responde (UVP_COMBAT_RESOLVER.exchange).
+ * replyByRank: peso do revide pelo rank de quem bate; varia replySwing para cima e para baixo e cresce
+ * replyPerFatigue por ponto de fadiga do capitão. retreatMult: o golpe em quem já está saindo pega pior.
+ * restHpPct: vida que um respiro devolve.
+ * beatenDays: dias que quem perdeu para o capitão passa longe da rua.
+ * defeat: o preço de cair. Nunca encerra a campanha.
+ */
+const COMBAT_FLOW = Object.freeze({
+  replyByRank: Object.freeze({ E: 5, D: 7, C: 10, B: 14, A: 20, S: 28, SS: 38, SSS: 50 }),
+  replySwing: 0.3,
+  replyPerFatigue: 0.004,
+  retreatMult: 0.6,
+  restHpPct: 25,
+  beatenDays: 3,
+  defeat: Object.freeze({
+    wakeHpPct: 30,
+    hours: 8,
+    berriesLossPct: 30,
+    berriesLossMax: 50000,
+    injury: Object.freeze({ label: 'Surra mal curada', part: 'tronco', severity: 'moderada', days: 2 })
+  })
+});
+
+/**
+ * Navio e passagem (UVP_VOYAGE_ENGINE). O capitão começa sem navio: até ter um, viaja como passageiro
+ * dentro do próprio mar, pagando por dia ou trabalhando no convés (workFatigue a mais por dia).
+ * O barco do chefe do cais vem com o tesouro do arco 1 (bossHull); antes disso, dá para comprar um usado.
+ */
+const SHIP_RULES = Object.freeze({
+  passagePerDay: 400,
+  workFatigue: 6,
+  boatPrice: 30000,
+  boughtHull: 70,
+  bossHull: 85,
+  names: Object.freeze(['Andorinha Torta', 'Maré Teimosa', 'Dona Ferrugem', 'Caranguejo Manco', 'Vela Remendada', 'Três Goteiras', 'Sal Grosso', 'Pato Bravo', 'Última Prestação', 'Boa Sorte de Segunda'])
 });
 
 // =========================================================
@@ -3084,7 +3238,11 @@ function rollProceduralNpc(rnd, ctx) {
   let kind = c.forceKind || (c.classId ? 'combatente' : (rnd() * 100 < npcCivilChanceForAdults() ? 'civil' : 'combatente'));
   if (group.civilOnly || forcedProf) kind = 'civil';
   const names = NPC_NAME_POOLS[(tradition && NPC_NAME_GROUP_BY_SYSTEM[tradition.systemId]) || 'porto'];
-  const name = npcPick(rnd, names[gender]) + ' ' + npcPick(rnd, names.last);
+  // Ninguém nasce com o primeiro nome do capitão: a cena ficaria sem saber de quem fala.
+  const taken = String(c.avoidName || '').trim().split(/\s+/)[0].toLowerCase();
+  const rolled = npcPick(rnd, names[gender]);
+  const first = rolled.toLowerCase() === taken ? names[gender][(names[gender].indexOf(rolled) + 1) % names[gender].length] : rolled;
+  const name = first + ' ' + npcPick(rnd, names.last);
   const out = {
     origin: 'Procedural', kind, combatant: kind !== 'civil', gender, name, age, ageGroup: group.id,
     culture: culture || 'Sem tradição', region: range.region,
@@ -3716,7 +3874,7 @@ const ARC1_RULES = Object.freeze({
   }),
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
-    default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
+    default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,

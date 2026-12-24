@@ -304,16 +304,20 @@ t('PC-17: equilíbrio: por estágio, nenhuma via passa de 1,6x outra', () => {
 t('PC-18: a cena oferece e executa técnica, guarda aberta, água, cura, segunda via e pacto, em prosa limpa', () => {
   const r = run(boot(), `
     H.campaign('cena', 'haki'); H.sheet('haki', 4); H.calm();
-    H.meet('CAN-CROCODILE'); const seen = {}, prose = [], fails = [];
+    state.enginesV6.arc1.status = 'concluido'; // sem o dono do cais, a briga é com quem está por perto
+    // Gente das obras não entra em briga de rua: quem tem o corpo de areia aqui é um desconhecido.
+    Object.assign(H.meet('CAN-CROCODILE'), { id: 'NPC-T-AREIA', name: 'Brás Duna', origin: 'Original' }); const seen = {}, prose = [], fails = [];
     const kind = (o) => { const e = o.engineAction || {}; return e.inWater ? 'agua' : e.overexert ? 'forcar' : e.powerTechniqueId ? (o.id.endsWith('-guarda') ? 'guarda' : 'tecnica') : ['heal_power', 'second_path', 'seal_pact', 'train_power'].includes(e.type) ? e.type : null; };
     for (let i = 0; i < 60; i++) {
       state.enginesV6.combat.actorVitals = {}; state.meta.supplies = 100;
       state.enginesV6.combat.playerFatigue = i > 20 ? 80 : 0;
-      if (i <= 20) { state.injuries = []; H.ps().energy.haki = 200; }
+      if (i <= 20) { state.injuries = []; H.ps().energy.haki = 200; } else H.ps().energy.haki = 0;
       const opts = (state.currentScene.options || []).filter(o => kind(o));
       const o = opts.sort((a, b) => (seen[kind(a)] || 0) - (seen[kind(b)] || 0))[0];
-      const next = o || { label: 'Olhar em volta', outcome: 'O capitão olha em volta.' };
-      if (o) { seen[kind(o)] = (seen[kind(o)] || 0) + 1; prose.push(o.label, o.prioridade || '', o.risco || '', o.preco || ''); }
+      // A briga prende a cena: de tempos em tempos o capitão recua, para sobrar vez ao resto.
+      const leave = i % 4 === 3 && state.currentScene.options.find(x => x.id.endsWith('-luta-recuar'));
+      const next = leave || o || { label: 'Olhar em volta', outcome: 'O capitão olha em volta.' };
+      if (o && !leave) { seen[kind(o)] = (seen[kind(o)] || 0) + 1; prose.push(o.label, o.prioridade || '', o.risco || '', o.preco || ''); }
       const x = H.play(next); if (!x || x.ok === false) fails.push([next.label, x]);
       prose.push(...state.currentScene.paragraphs.map(p => p.text));
     }
@@ -347,7 +351,7 @@ t('PC-19: opções de luta do poder existem na cena e o golpe acontece como prom
       if (o) seen[o.id.split('-').pop()] = (seen[o.id.split('-').pop()] || 0) + 1;
       const before = state.enginesV6.combat.turnCount;
       H.play(o || { label: 'Olhar em volta', outcome: 'O capitão olha em volta.' });
-      if (o) { const h = state.enginesV6.combat.history[0]; if (state.enginesV6.combat.turnCount === before || (i % 5 !== 4 && o.engineAction.powerTechniqueId && !h.technique.startsWith(o.engineAction.powerTechniqueId))) log.push(o.id); }
+      if (o) { const h = state.enginesV6.combat.history.find(x => x.attackerId === 'PLAYER') || { technique: '' }; if (state.enginesV6.combat.turnCount === before || (i % 5 !== 4 && o.engineAction.powerTechniqueId && !h.technique.startsWith(o.engineAction.powerTechniqueId))) log.push(o.id); }
     }
     return { seen, log };`);
   assert.ok(r.seen.tecnica && r.seen.guarda, JSON.stringify(r.seen));

@@ -245,8 +245,9 @@ t('13. Descoberta de segredo registra causa sem vazar Verdade do Autor', () => {
 
 // 14. Ataque naval multi-motor (combate + desgaste + social + econ + mundo)
 t('14. Ataque naval aciona 7 motores em uma única transação atômica', () => {
+  vm.runInContext("state.meta.shipName = 'Maré Alta'", sb); // briga de navio pede navio
   const r = sb.window.UVP_CAUSALITY_ENGINE.executeNavalAttack({ orgId: 'ORG-001', locId: 'LOC-002' });
-  assert.equal(r.ok, true);
+  assert.equal(r.ok, true, r.msg || r.error);
   assert.ok(r.result.combat.physicalDamageApplied > 0);
   const chain = sb.window.UVP_CAUSALITY_ENGINE.getChain(r.result.causeNodeId);
   assert.ok(chain && chain.descendants.length >= 1);
