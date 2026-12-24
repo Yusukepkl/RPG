@@ -7,252 +7,252 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 
 ## RUN-BST-plumageiro-rastreador — Plumageiro Rastreador
 `família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de West Blue, caçadores falam de Plumageiro Rastreador aparecendo perto de planicie ao cair da tarde.
-**Lore confirmada:** Criatura de Demacia (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de planicie.
-**Sinais de alerta:** Rastros frescos em terreno de planicie e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Batedores das estradas de West Blue dizem que onde um plumageiro pousa em silêncio, há caça grande ou emboscada escondida no capim alto.
+**Lore confirmada:** Ave corredor-rapinante do tamanho de um cão magro, coberta de penas claras riscadas de azul e bico curvo curto, comum nos arredores de Demacia.
+**Ecologia:** Faz ninho em moitas secas nas planícies ventosas e corre rápido pelo chão para encurralar roedores antes de levantar voos baixos.
+**Sinais de alerta:** Penas azuis presas em cercas de madeira e um estalo seco de bico vindo do capim rasteiro.
+**Fraqueza:** Redes leves jogadas contra o vento prendem suas asas curtas e barulho metálico alto a faz recuar.
+**Espólio e risco:** Penas firmes ótimas para flechas de precisão; o risco se limita a bicadas rápidas nas mãos de quem tenta agarrá-la viva.
 **Fonte:** lor/set1/01DE029
 
 ## RUN-BST-precursora-de-rapina — Precursora de Rapina
 `família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de West Blue, caçadores falam de Precursora de Rapina aparecendo perto de planicie ao cair da tarde.
-**Lore confirmada:** Criatura de Demacia (Fauna de Runeterra), de porte médio: move-se em silêncio por alto ou sob neblina.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de planicie.
-**Sinais de alerta:** Rastros frescos em terreno de planicie e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Fazendeiros das colinas de Demacia fecham os galinheiros cedo quando veem uma sombra larga cruzando duas vezes a mesma lavoura.
+**Lore confirmada:** Ave de rapina robusta, maior que uma águia comum, treinada por cavaleiros de fronteira mas feroz quando cresce solta nas planícies.
+**Ecologia:** Aninha em paredões que cercam os campos abertos e caça ovelhas desgarradas mergulhando em rasante silencioso contra o sol.
+**Sinais de alerta:** Rebanhos amontoados junto às cercas e sombras circulares deslizando rápido sobre o trigo.
+**Fraqueza:** Fumaça espessa atrapalha sua visão aguda e lanças longas fincadas em ângulo barram o rasante.
+**Espólio e risco:** Garras curvas e penas largas muito valorizadas por armeiros; um ataque mal aparado abre cortes fundos nos ombros.
 **Fonte:** lor/set1/01DE030
 
 ## RUN-BST-poro-valente — Poro Valente
 `família: Poros · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em West Blue contam que Poro Valente rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Demacia (Poros), pequeno e ágil: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de planicie.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Guardas de portão juram que uma bolinha peluda de elmo torto já marchou ao lado de um pelotão inteiro até a taberna sem perder o passo.
+**Lore confirmada:** Poro pequeno e redondo de pelo branco espesso, chifrinhos curtos e um escudo de madeira de brinquedo amarrado ao flanco por recrutas.
+**Ecologia:** Acompanha acampamentos militares nas planícies de West Blue vivendo de migalhas de pão, queijo duro e carinho de sentinelas entediados.
+**Sinais de alerta:** Passinhos apressados atrás da barraca e uma língua rosada enorme lambendo botas recém-engraxadas.
+**Fraqueza:** Qualquer biscoito doce ou fruta madura desvia sua atenção na hora e encerra toda a bravura.
+**Espólio e risco:** Apenas tufos de lã macia soltos na muda; o único risco real é tropeçar nele no escuro ou ficar sem o lanche.
 **Fonte:** lor/set1/01DE049
 
 ## RUN-BST-poro-solitario — Poro Solitário
 `família: Poros · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em North Blue contam que Poro Solitário rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Freljord (Poros), pequeno e ágil: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Viajantes do North Blue contam que se você dividir a fogueira com um poro desgarrado na neve, ele traz sorte — e outros cinco amigos no dia seguinte.
+**Lore confirmada:** Poro miúdo de pelo cinza-claro arrepiado pelo frio, que perdeu o bando numa nevasca e segue qualquer pessoa que cheire a comida quente.
+**Ecologia:** Vaga pelas trilhas nevadas de Freljord cavando tocas rasas na neve fofa para escapar do vento cortante.
+**Sinais de alerta:** Pegadas redondas minúsculas circulando a tenda e fungadas baixas perto da mochila de provisões.
+**Fraqueza:** Um punhado de carne seca ou pão morno o transforma imediatamente em companheiro dócil.
+**Espólio e risco:** Não vale abater um bicho inofensivo; se for bem tratado, aquece os pés na barraca sem oferecer perigo algum.
 **Fonte:** lor/set1/01FR008
 
 ## RUN-BST-filhote-de-yeti — Filhote de Yeti
 `família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Filhote de Yeti aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Yetis do Norte), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Caçadores do norte avisam que quem encontrar um filhote peludo brincando sozinho na neve deve olhar imediatamente para a crista atrás dele.
+**Lore confirmada:** Cria jovem de yeti do tamanho de um bezerro gordo, coberta de pelo branco grosso, quatro braços desengonçados e curiosidade barulhenta.
+**Ecologia:** Vive em cavernas abrigadas nas encostas nevadas do North Blue e aprende a caçar rolando bolas de neve sobre tocas de lebres.
+**Sinais de alerta:** Gritos agudos brincalhões ecoando no vale e trilhas largas de neve amassada onde ele escorregou de barriga.
+**Fraqueza:** Assusta-se fácil com tochas acesas e corre de volta para a toca ao ouvir cornetas graves.
+**Espólio e risco:** Nenhum espólio compensa atrair a mãe adulta; mesmo sozinho, um empurrão desajeitado do filhote já derruba um viajante.
 **Fonte:** lor/set1/01FR014
 
 ## RUN-BST-tropa-de-elnuks — Tropa de Elnuks
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Tropa de Elnuks aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Fauna de Runeterra), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Carroceiros das rotas geladas dizem que quando a manada de elnuks decide atravessar o vale, até capitão teimoso para o cavalo e espera.
+**Lore confirmada:** Manada compacta de bovinos peludos de chifres largos curvos, acostumados a marchar ombro a ombro contra ventanias e lobos.
+**Ecologia:** Percorre pastos congelados do North Blue raspando a neve com os cascos pesados para alcançar líquens e capim duro.
+**Sinais de alerta:** O chão vibrando num ritmo surdo e uma nuvem baixa de vapor branco subindo da respiração de dezenas de animais.
+**Fraqueza:** Gritos coordenados e fogueiras nos flancos desviam a rota da manada antes que ela embale na corrida.
+**Espólio e risco:** Couro espesso de inverno, chifre resistente e carne farta; ficar no caminho de uma disparada esmaga carroças inteiras.
 **Fonte:** lor/set1/01FR017
 
 ## RUN-BST-lobo-das-glacipresas — Lobo das Glacipresas
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Lobo das Glacipresas aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Fauna de Runeterra), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Pastores avarosanos juram que o uivo desse lobo gela o suor nas costas antes mesmo de o bicho aparecer entre os pinheiros.
+**Lore confirmada:** Predador magro e comprido de pelagem cinza-azulada e presas claras frias que deixam queimadura de gelo onde mordem.
+**Ecologia:** Caça em pares nas matas nevadas do North Blue, cercando presas cansadas pela neve funda até que percam o fôlego.
+**Sinais de alerta:** Rastros estreitos com bordas congeladas e um silêncio súbito dos corvos nos galhos altos.
+**Fraqueza:** Fogo vivo em círculo e óleo quente derretem o gelo das presas e quebram a coragem da matilha.
+**Espólio e risco:** Pele térmica valiosa e presas usadas por ferreiros do norte; mordidas mal tratadas necrosam rápido no frio.
 **Fonte:** lor/set1/01FR018
 
 ## RUN-BST-falcao-dos-pressagios — Falcão dos Presságios
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Falcão dos Presságios aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Videntes do gelo afirmam que quando essa ave pálida pousa no mastro de um barco antes da partida, a travessia vai ter vento cortante.
+**Lore confirmada:** Ave esguia de penas brancas com pontas azul-gelo, pouco maior que um corvo, comum nas escarpas ventosas de Freljord.
+**Ecologia:** Voa alto sobre tundras nevadas aproveitando correntes frias para localizar carniça e pequenos roedores na neve aberta.
+**Sinais de alerta:** Um piado metálico agudo vindo das nuvens baixas e penas brancas caindo em espiral sobre o acampamento.
+**Fraqueza:** Não aguenta rajadas de pedras ou redes leves quando desce baixo para roubar peixe seco.
+**Espólio e risco:** Penas claras procuradas por adivinhos e fabricantes de flechas; oferece risco mínimo além de arranhões nos dedos.
 **Fonte:** lor/set1/01FR022
 
 ## RUN-BST-garreroz-alfa — Garreroz Alfa
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Garreroz Alfa aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Fauna de Runeterra), enorme e pesado: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Lenhadores do norte contam que um único garreroz adulto já partiu uma paliçada de toras ao meio para alcançar o depósito de carne salgada.
+**Lore confirmada:** Fera quadrúpede enorme, parecida com um urso encouraçado de chifres grossos e garras capazes de rasgar pinheiro congelado.
+**Ecologia:** Domina territórios amplos nas encostas nevadas do North Blue, hibernando pouco e caçando elnuks desgarrados no auge do inverno.
+**Sinais de alerta:** Troncos altos marcados por sulcos profundos de garra e um cheiro forte de almíscar misturado à neve remexida.
+**Fraqueza:** Lanças pesadas fincadas contra a investida e bombas de fumaça irritante forçam o animal a expor o ventre menos protegido.
+**Espólio e risco:** Couro duríssimo, gordura isolante e garras cobiçadas para armas; uma patada direta quebra escudos e costelas sem esforço.
 **Fonte:** lor/set1/01FR026
 
 ## RUN-BST-elnuk-bovino — Elnuk Bovino
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Elnuk Bovino aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Fauna de Runeterra), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Criadores do North Blue brincam que um elnuk teimoso puxa duas carroças na subida, desde que ninguém tente apressá-lo com chicote.
+**Lore confirmada:** Bovino maciço de pelagem marrom felpuda, corcova musculosa e chifres grossos que usa para cavar neve e afastar lobos.
+**Ecologia:** Pasta em pequenos grupos nas planícies geladas de Freljord e se abriga atrás de paredões rochosos durante tempestades.
+**Sinais de alerta:** Bufadas grossas soltando vapor no ar frio e o bater impaciente dos cascos na crosta de gelo.
+**Fraqueza:** Movimentos lentos nas curvas permitem contorná-lo pelos flancos, e laços grossos nos chifres contêm o avanço.
+**Espólio e risco:** Carne abundante, sebo para lamparinas e pele grossa; uma chifrada de perto lança um adulto a vários passos.
 **Fonte:** lor/set1/01FR027
 
 ## RUN-BST-yeti-ancestral — Yeti Ancestral
 `família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Yeti Ancestral aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Yetis do Norte), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Anciãos das tribos geladas falam baixo sobre gigantes brancos de quatro braços que lembram caminhos antigos de antes de qualquer vila existir.
+**Lore confirmada:** Yeti imenso e velho, com pelo quase azulado nas costas, chifres grossos rachados e força capaz de arremessar blocos de gelo.
+**Ecologia:** Habita picos isolados e geleiras fundas do North Blue, descendo aos vales apenas quando o inverno aperta ou invasores violam suas cavernas.
+**Sinais de alerta:** Avalanches curtas sem vento e pegadas fundas do tamanho de um escudo atravessando a crista nevada.
+**Fraqueza:** Fogo intenso com piche, projéteis perfurantes nas juntas dos joelhos e terreno aberto longe de rochas para arremesso.
+**Espólio e risco:** Pele rara resistente ao frio extremo e fragmentos de gelo antigo; enfrentar um desses sem grupo preparado termina em esmagamento.
 **Fonte:** lor/set1/01FR031
 
 ## RUN-BST-coracao-da-fofuteia — Coração da Fofuteia
 `família: Poros · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em North Blue contam que Coração da Fofuteia rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Freljord (Poros), de porte médio: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Bêbados de taverna no North Blue juram ter visto uma montanha viva de poros grudados rolando ladeira abaixo atrás de um saco de biscoitos.
+**Lore confirmada:** Aglomerado gigante e barulhento formado por dezenas de poros unidos por calor e teimosia, rolando como uma bola peluda descomunal.
+**Ecologia:** Surge nos invernos mais rigorosos de Freljord quando muitos poros se juntam para conservar calor e acabam arrastando tudo no caminho.
+**Sinais de alerta:** Um coro desafinado de dezenas de linguinhas estalando e uma bola branca crescente descendo a encosta.
+**Fraqueza:** Jogar comida em direções opostas desfaz o aglomerado na hora, separando os bichinhos em segundos.
+**Espólio e risco:** Sobra apenas uma nuvem de pelos macios pelo caminho; o perigo real é ser soterrado vivo por uma avalanche de fofura pesada.
 **Fonte:** lor/set1/01FR043
 
 ## RUN-BST-lobo-espreitador — Lobo Espreitador
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Lobo Espreitador aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Sentinela que cochila no turno da madrugada no North Blue acorda sem o saco de carne e com marcas de pata bem perto da bota.
+**Lore confirmada:** Lobo magro de pelagem branca suja de cinza, menor que um glacipresa mas muito mais silencioso ao circular acampamentos.
+**Ecologia:** Vive nas bordas das estradas nevadas seguindo caravanas à distância para roubar restos e atacar animais feridos.
+**Sinais de alerta:** Olhos amarelos piscando além da borda da fogueira e o estalo quase inaudível da neve fina cedendo.
+**Fraqueza:** Luz forte súbita, sinos de alarme em cordas baixas e qualquer contra-ataque firme o colocam em fuga.
+**Espólio e risco:** Pele simples para forro de casaco e dentes comuns; morde tornozelos desprotegidos mas foge se encontrar resistência.
 **Fonte:** lor/set1/01FR049
 
 ## RUN-BST-poro-poderoso — Poro Poderoso
 `família: Poros · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em North Blue contam que Poro Poderoso rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Freljord (Poros), de porte médio: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Ferroviários e carregadores do norte contam que um poro musculoso e carrancudo já venceu uma queda de cabeçada contra um bode adulto.
+**Lore confirmada:** Poro incomumente largo e pesado, com bigode espesso, chifres grossos e orgulho desproporcional ao tamanho do próprio corpo.
+**Ecologia:** Costuma liderar bandos pequenos de poros nas terras geladas, defendendo os filhotes de raposas e cães curiosos.
+**Sinais de alerta:** Patas curtas raspando a neve com força e um bufo grave surpreendente vindo da altura dos joelhos.
+**Fraqueza:** Uma coçada atrás das orelhas ou um biscoito quente derrete a pose brava antes da segunda investida.
+**Espólio e risco:** Lã densa de boa qualidade se escovado com calma; uma cabeçada direta nas canelas deixa hematoma feio por dias.
 **Fonte:** lor/set1/01FR053
 
 ## RUN-BST-yeti-gelido — Yeti Gélido
 `família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de North Blue, caçadores falam de Yeti Gélido aparecendo perto de nevada ao cair da tarde.
-**Lore confirmada:** Criatura de Freljord (Yetis do Norte), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de North Blue em ambiente de nevada.
-**Sinais de alerta:** Rastros frescos em terreno de nevada e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Batedores que cruzam as fendas do norte dizem que o ar esfria dez graus antes de um yeti gélido aparecer na curva do desfiladeiro.
+**Lore confirmada:** Yeti adulto feroz de pelo rígido coberto de estalactites de gelo, mandíbula pesada e sopro capaz de congelar couro molhado.
+**Ecologia:** Caça nas geleiras mais altas do North Blue, derrubando grandes presas com pancadas que racham a crosta de neve.
+**Sinais de alerta:** Geada fina formando-se de repente nas armas de metal e um rugido oco rebatendo entre os paredões de gelo.
+**Fraqueza:** Chamas contínuas de óleo, golpes nos tendões das patas traseiras e emboscadas em terreno que limite seus saltos.
+**Espólio e risco:** Presas maciças, couro gélido e cristais de gelo duro para oficinas; um combate despreparado custa membros congelados ou a vida.
 **Fonte:** lor/set1/01FR056
 
 ## RUN-BST-poro-parrudo — Poro Parrudo
 `família: Poros · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em Grand Line contam que Poro Parrudo rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Ionia (Poros), pequeno e ágil: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Monges das clareiras de Ionia riem de um poro atarracado que imita golpes de treino no pátio até cansar e cair dormindo no sol.
+**Lore confirmada:** Poro compacto de pelo claro bem cuidado, faixa vermelha amarrada na testa por aprendizes e postura cheia de marra.
+**Ecologia:** Mora perto de dojôs e vilas florestais da Grand Line, comendo bolinhos de arroz e correndo atrás de folhas caídas.
+**Sinais de alerta:** Pequenos saltos barulhentos no assoalho de madeira e batidas entusiasmadas de cabeça contra sacos de areia.
+**Fraqueza:** Bolinho doce, sombra fresca ou qualquer brincadeira com graveto encerram o desafio imediatamente.
+**Espólio e risco:** Nenhum motivo para caçar; no máximo arranca risadas e dá um encontrão leve no tornozelo de visitantes distraídos.
 **Fonte:** lor/set1/01IO005
 
 ## RUN-BST-demonio-da-sombra — Demônio da Sombra
 `família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Demônio da Sombra aparecendo perto de floresta ao cair da tarde.
-**Lore confirmada:** Criatura de Ionia (Fauna de Runeterra), de porte médio: surto passageiro de vida curta em enxame.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Rastros frescos em terreno de floresta e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Guardas noturnos de Navori evitam andar sozinhos sob árvores muito fechadas porque dizem que algumas sombras se levantam e puxam a barra da capa.
+**Lore confirmada:** Espírito menor nascido de medo e técnicas de sombra desgarradas, do tamanho de um cão magro, feito de névoa escura e garras finas.
+**Ecologia:** Esconde-se em becos úmidos e raízes ocas nas florestas da Grand Line, atacando apenas viajantes cansados ou distraídos.
+**Sinais de alerta:** A sombra da própria lanterna esticando para o lado errado e um chiado seco vindo das folhas baixas.
+**Fraqueza:** Luz direta de tocha, fogo de óleo ou um golpe firme dissipam sua forma fina em poucos segundos.
+**Espólio e risco:** Deixa apenas poeira cinza de valor quase nulo; o perigo é levar arranhões frios e entrar em pânico no escuro.
 **Fonte:** lor/set1/01IO013
 
 ## RUN-BST-sabio-do-zefiro — Sábio do Zéfiro
 `família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Sábio do Zéfiro aparecendo perto de floresta ao cair da tarde.
-**Lore confirmada:** Criatura de Ionia (Fauna de Runeterra), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Rastros frescos em terreno de floresta e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Pescadores das ilhas arborizadas contam que ouvir o canto calmo dessa ave branca no topo dos bambus garante brisa limpa até o porto.
+**Lore confirmada:** Espírito alado em forma de coruja longa e serena de penas verde-claras, capaz de erguer rajadas fortes com um bater de asas.
+**Ecologia:** Repousa nas copas mais altas das florestas da Grand Line e afasta incêndios ou caçadores barulhentos de seus bosques antigos.
+**Sinais de alerta:** Bambus dobrando todos para o mesmo lado sem tempestade no céu e um piado grave que vibra no peito.
+**Fraqueza:** Cobertura fechada sob rochas anula sua vantagem aérea, e flechas pesadas rompem o fluxo de vento ao redor das asas.
+**Espólio e risco:** Penas leves usadas em velas finas e talismãs de vento; irritá-lo no alto de um penhasco pode jogar o invasor ladeira abaixo.
 **Fonte:** lor/set1/01IO016
 
 ## RUN-BST-escamossauro — Escamossauro
 `família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Escamossauro aparecendo perto de floresta ao cair da tarde.
-**Lore confirmada:** Criatura de Ionia (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Rastros frescos em terreno de floresta e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Carpinteiros de Ionia reclamam de lagartos grandes de dorso rígido que derrubam pilhas de madeira procurando besouros gordos.
+**Lore confirmada:** Réptil pesado do tamanho de um cavalo baixo, coberto por escamas grossas esverdeadas e cauda maciça usada como porrete.
+**Ecologia:** Habita clareiras úmidas e margens de rio nas florestas da Grand Line, tomando sol nas pedras de manhã e forrageando à tarde.
+**Sinais de alerta:** Galhos grossos estalando rente ao chão e rastros largos de barriga arrastada na lama da margem.
+**Fraqueza:** É lento para virar o corpo comprido e vulnerável sob a garganta e nas dobras atrás das patas dianteiras.
+**Espólio e risco:** Escamas duras aproveitadas em escudos leves e carne firme; uma chicotada da cauda quebra pernas com facilidade.
 **Fonte:** lor/set1/01IO028
 
 ## RUN-BST-o-empireo — O Empíreo
 `família: Dragões e Serpes · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** O céu sobre Grand Line fecha de fumaça quando O Empíreo risca as nuvens baixas.
-**Lore confirmada:** Criatura de Ionia (Dragões e Serpes), enorme e pesado: move-se em silêncio por alto ou sob neblina.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Cinza morna na vela e cheiro de enxofre antes da chuva.
-**Fraqueza:** Ataque rápido nos flancos antes do sopro ou abrigo em pedra grossa.
-**Espólio e risco:** Escamas e ossos procurados por ferreiros veteranos; risco extremo.
+**Rumor:** Marinheiros da Grand Line juram ter visto uma serpente alada de fogo pálido cruzando entre nuvens de tempestade acima das florestas de Ionia.
+**Lore confirmada:** Dragão esguio e antigo de corpo serpentino, escamas iridescentes e rajadas de vento quente que incendeiam copas secas.
+**Ecologia:** Vive nos cumes enevoados acima das matas da Grand Line e desce raramente para caçar grandes feras ou expulsar frotas invasoras.
+**Sinais de alerta:** O ar ficando subitamente seco e quente e nuvens abrindo em espiral no alto do céu limpo.
+**Fraqueza:** Arpões pesados com correntes para limitar seu voo e ataques concentrados na base das asas quando desce para rasante.
+**Espólio e risco:** Escamas raras resistentes ao calor e tendões flexíveis para arcos de elite; enfrentá-lo em campo aberto quase sempre termina em chamas.
 **Fonte:** lor/set1/01IO030
 
 ## RUN-BST-cria-preciosa — Cria Preciosa
 `família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Cria Preciosa aparecendo perto de rochosa ao cair da tarde.
-**Lore confirmada:** Criatura de Noxus (Aranhas das Sombras), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de rochosa.
-**Sinais de alerta:** Rastros frescos em terreno de rochosa e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Soldados acampados nos paredões rochosos sacodem as botas toda manhã porque uma aranha do tamanho de um punho já estragou marchas inteiras.
+**Lore confirmada:** Aranha jovem de carapaça escura lustrosa e pernas finas velozes, criada em ninhadas numerosas perto de covis maiores.
+**Ecologia:** Esconde-se em fendas de pedra e rachaduras de muros na Grand Line, saindo à noite para caçar insetos e roedores pequenos.
+**Sinais de alerta:** Fios pegajosos na altura do tornozelo e cliques miúdos de quelíceras vindo debaixo de pedras soltas.
+**Fraqueza:** Botas grossas, fogo de tocha e golpes secos esmagam a carapaça fina sem dificuldade.
+**Espólio e risco:** Gota pequena de peçonha útil em oficina de venenos; a picada arde forte e causa febre leve, pior quando atacam em grupo.
 **Fonte:** lor/set1/01NX015
 
 ## RUN-BST-anfitria-aracnidea — Anfitriã Aracnídea
 `família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Anfitriã Aracnídea aparecendo perto de rochosa ao cair da tarde.
-**Lore confirmada:** Criatura de Noxus (Aranhas das Sombras), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de rochosa.
-**Sinais de alerta:** Rastros frescos em terreno de rochosa e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Batedores que exploram cavernas rochosas dizem que matar a aranha grande no fundo do túnel é só metade do problema quando o abdômen dela se abre.
+**Lore confirmada:** Aranha corpulenta do tamanho de uma carroça pequena, de abdômen inchado pálido que carrega dezenas de crias prontas para saltar.
+**Ecologia:** Tece redes grossas como corda de navio em grutas rochosas da Grand Line, emboscando animais de carga e patrulhas descuidadas.
+**Sinais de alerta:** Teias brancas espessas bloqueando a boca da caverna e ossos limpos pendurados no teto de pedra.
+**Fraqueza:** Fogo de óleo queima as teias e impede a saída das crias; lâminas longas mantêm distância das presas venenosas.
+**Espólio e risco:** Seda duríssima para cordas e bolsas grandes de veneno; ser envolvido pela teia no meio das crias raramente tem volta.
 **Fonte:** lor/set1/01NX023
 
 ## RUN-BST-poro-carinhoso — Poro Carinhoso
 `família: Poros · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em Grand Line contam que Poro Carinhoso rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Noxus (Poros), pequeno e ágil: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de rochosa.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Soldados veteranos nos postos rochosos fingem não ligar, mas sempre guardam um pedaço de pão duro para o poro que dorme perto da guarita.
+**Lore confirmada:** Poro gorducho de pelo macio claro e expressão dócil que se aproxima de qualquer pessoa ferida ou cansada para encostar o focinho.
+**Ecologia:** Vive entre pedreiras e acampamentos da Grand Line acompanhando comboios lentos e dormindo ao lado dos cavalos.
+**Sinais de alerta:** Um ronronado baixinho e um empurrão suave de cabeça na altura da coxa pedindo atenção.
+**Fraqueza:** Um carinho rápido no queixo já o faz rolar de barriga para cima sem nenhuma intenção de briga.
+**Espólio e risco:** Zero motivo para machucá-lo; não oferece risco nenhum e ainda acalma montarias assustadas no acampamento.
 **Fonte:** lor/set1/01NX034
 
 ## RUN-BST-aranha-domestica — Aranha Doméstica
 `família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Aranha Doméstica aparecendo perto de rochosa ao cair da tarde.
-**Lore confirmada:** Criatura de Noxus (Aranhas das Sombras), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de rochosa.
-**Sinais de alerta:** Rastros frescos em terreno de rochosa e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Estalajadeiros de cidades rochosas contam que algumas casas velhas não têm rato nenhum porque uma aranha grande demais tomou conta do porão.
+**Lore confirmada:** Aranha do porte de um gato grande, de patas peludas cinzentas e comportamento territorial dentro de depósitos e adegas escuras.
+**Ecologia:** Instala-se em vigas altas de armazéns e fendas de pedra da Grand Line, descendo por um único fio quando sente vibração no piso.
+**Sinais de alerta:** Sacos de grãos vazios sem sinal de roedores e fios esticados cruzando o vão das portas internas.
+**Fraqueza:** Fumaça de ervas secas a obriga a abandonar o teto, e golpes secos com cabo de ferro quebram suas patas dianteiras.
+**Espólio e risco:** Fio resistente usado em suturas e remendos; a picada deixa o braço dormente por horas se não for limpa logo.
 **Fonte:** lor/set1/01NX055
 
 ## RUN-BST-robo-de-montagem — Robô de Montagem
 `família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de West Blue, caçadores falam de Robô de Montagem aparecendo perto de portuaria ao cair da tarde.
-**Lore confirmada:** Criatura de Piltover (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de portuaria.
-**Sinais de alerta:** Rastros frescos em terreno de portuaria e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Estivadores do West Blue avisam para não mexer num autômato de oficina fora de serviço porque ele ainda tenta parafusar quem passa perto.
+**Lore confirmada:** Construto atarracado de latão e ferro com dois braços articulados de pinça, montado em Piltover para erguer caixas e soldar chapas.
+**Ecologia:** Circula por pátios portuários e depósitos abandonados do West Blue repetindo rotinas antigas enquanto a caldeira hextec tiver carga.
+**Sinais de alerta:** Zumbido rítmico de engrenagens atrás dos caixotes e estalos de faísca azul escapando das juntas gastas.
+**Fraqueza:** Água salgada jogada nas válvulas abertas provoca curto rápido, e golpes pesados na dobradiça traseira travam seus braços.
+**Espólio e risco:** Engrenagens de latão, molas boas e núcleo alquímico reaproveitável; uma pinça fechada no braço esmaga ossos com facilidade.
 **Fonte:** lor/set1/01PZ003
 
 ## RUN-BST-poro-audacioso — Poro Audacioso
