@@ -165,7 +165,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-016 — Refúgio da Serpente Escarpado
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do refúgio cobra taxa de atracação e deixa os fiscais embolsarem o troco, desde que o cais não pare.
+**Autoridade:** No refúgio escarpado, o carregador da rampa cobra a subida em rede seca, e o fiscal da crosta só aparece quando o casco preso da rampa range.
 **Conflito atual:** Cada rede do refúgio passou a precisar de um selo novo, e quem recusa o selo encontra a rede rasgada no varal da manhã.
 **História:** O Refúgio da Serpente Escarpado sobe em ziguezague por pedra úmida, com casas encaixadas como escamas. O primeiro cais foi um estaleiro falido, e o casco que ficou preso na rampa virou depósito de rede e ferramenta. As ruas são estreitas demais para carroça, e o comércio sobe nas costas de carregadores.
 **Boato:** No casco preso da rampa alguém deixou uma muda de pele de serpente do tamanho de um homem, e ela não apodrece com a maresia.
@@ -198,7 +198,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-020 — Estreito do Abismo Soberano
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do estreito cobra pedágio e faz vista grossa, enquanto o refúgio dos despertos se esconde nos becos.
+**Autoridade:** No estreito, o conselho do corte fundo cobra o peixe da boca e esconde o desperto nos becos quando a farda nova pisa a rua.
 **Economia:** O estreito vive de pesca miúda, artesanato de concha e contrabando de proteção para quem não quer ser visto pela farda.
 **Conflito atual:** Caçadores de despertos chegaram ao porto com correntes e cartazes, e o conselho ainda não decidiu se os entrega ou os esconde.
 **História:** O Estreito do Abismo Soberano é um corte fundo entre duas paredes de pedra, onde a água fica quase preta. Quando navios de guerra fecharam as duas bocas do corte, o povo do fundo vendeu peixe e notícia para quem pagasse primeiro e assim atravessou o bloqueio. Os despertos moram em casas baixas atrás do mercado, e qualquer farda nova faz a rua esvaziar.
@@ -209,7 +209,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Economia:** O canal vende temperos raros secos na bruma, óleo de lanterna perfumado e vidraria soprada nas oficinas da margem.
 **Conflito atual:** As caixas de vidro racham no cais porque o engradado secou demais, e os mercadores já cobram o dobro por cada peça inteira.
-**História:** O Canal da Bruma Pacífico é um corredor de água quieta onde a névoa não levanta nem ao meio-dia. Uma cheia antiga levou o cais de baixo, e as oficinas de vidro subiram para a margem alta, onde a pedra não cede. As lanternas ficam acesas o dia inteiro, e o comércio se faz em voz baixa para não perder o rumo.
+**História:** O Canal da Bruma Pacífico é um corredor de água quieta onde a névoa não levanta nem ao meio-dia. As oficinas de vidro passaram a trabalhar na margem alta depois que a cheia cobriu o corredor e o engradado da margem baixa rachou. As lanternas ficam acesas o dia inteiro, e o comércio se faz em voz baixa para não perder o rumo.
 **Boato:** Uma lanterna sem dono aparece no meio do canal quando a bruma fecha, e quem a segue acha um cais que de manhã não está lá.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":20,"id":21,"code":"EB-021","name":"Canal da Bruma Pacífico","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -217,7 +217,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** No planalto não há Marinha: o cais muda de dono na briga, e o mais forte da semana cobra o peixe e o silêncio.
 **Conflito atual:** A patrulha distante inventou pedágio de passagem no alto, e quem desce ao cais agora paga de novo para o mesmo peixe.
-**História:** O Planalto da Baleia Feroz é um topo de pedra batido por vento, com ossadas enormes fincadas como cercas. O armazém de baixo ardeu numa noite de vento, e as famílias do alto juraram não apontar culpado enquanto a ossada servir de cerca. As casas são baixas para não oferecer vela ao temporal, e o caminho até o mar é uma rampa de pedra solta.
+**História:** O Planalto da Baleia Feroz é um topo de pedra batido por vento, com ossadas enormes fincadas como cercas. As famílias do alto fecharam o armazém de baixo depois que o fogo comeu a cerca de ossada e ninguém apontou culpado. As casas são baixas para não oferecer vela ao temporal, e o caminho até o mar é uma rampa de pedra solta.
 **Boato:** Uma costela de baleia no alto do planalto aponta sempre para o mesmo ponto do horizonte, mesmo quando o vento vira.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":21,"id":22,"code":"EB-022","name":"Planalto da Baleia Feroz","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -231,7 +231,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-024 — Pico do Crepúsculo Luminoso
 `mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do pico cobra taxa de inscrição no mural e deixa os fiscais ficarem com a diferença.
+**Autoridade:** No pico do crepúsculo, o cartógrafo do andaime cobra o cartaz à luz laranja, e o caçador do cais paga a inscrição antes de dormir com o papel debaixo da lona.
 **Economia:** O pico vende tinta especial, papel selado e cartografia simples desenhada à luz do crepúsculo.
 **Conflito atual:** O mural do pico encheu de caçadores atrás de um cartaz novo, e o conselho já não sabe quem veio caçar e quem veio se esconder.
 **História:** O Pico do Crepúsculo Luminoso acende em laranja quando o sol desce, e o mural de recompensas fica visível de longe. Os cartógrafos ocuparam o galpão de um casco largado na maré baixa e nunca desmontaram o andaime que virou varanda. Os cartógrafos trabalham nas varandas, e os caçadores dormem no cais com o cartaz debaixo do travesseiro de lona.
@@ -242,7 +242,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** No porto sereno, o oficial de dia chama a ordem de atracação pelo sino do posto, e o mastro alinhado como cerca decide quem amarra primeiro.
 **Conflito atual:** O estaleiro da base ficou com a tábua boa, e os barcos civis apodrecem no cais enquanto o preço de um remendo sobe.
-**História:** O Porto do Marinheiro Sereno tem água quieta demais para o East Blue, como se o vento respeitasse o quebra-mar. Duas casas de comércio brigaram pela praça do peixe, e a vila ainda atravessa a praça pelo lado de cada família. A Marinha chegou depois e alinhou os mastros como cerca, e o sino do posto marca a troca da guarda.
+**História:** O Porto do Marinheiro Sereno tem água quieta demais para o East Blue, como se o vento respeitasse o quebra-mar. As famílias da praça do peixe passaram a vender cada uma no próprio lado depois que o marinheiro de pedra virou o chapéu para o mar. A Marinha chegou depois e alinhou os mastros como cerca, e o sino do posto marca a troca da guarda.
 **Boato:** Um marinheiro de pedra no quebra-mar tem o chapéu virado para o mar, e dizem que o chapéu muda de lado na véspera de tempestade.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":24,"id":25,"code":"EB-025","name":"Porto do Marinheiro Sereno","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -280,8 +280,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-030 — Cais da Névoa Selvagem
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores de prêmio e contrabandistas de pano disputam o cais enevoado; o mestre do templo só desce quando o torneio ameaça sair do controle.
-**Economia:** O cais vende tecido impermeável costurado na névoa, velas de reserva e alcatrão grosso para quem treina no porto molhado.
+**Autoridade:** No cais enevoado, o discípulo do ringue cobra a corda de luta, e o peregrino do templo acima da névoa só desce com testemunha quando o véu branco fecha o porto.
+**Economia:** O cais enevoado vende pano costurado atrás do véu branco, corda de ringue molhada e piche grosso para quem treina no porto que some da vista.
 **Conflito atual:** O ringue do cais enevoado amanheceu sem as cordas de luta, e os discípulos do templo recusam o torneio enquanto a madeira molhada não voltar ao lugar.
 **História:** O Cais da Névoa Selvagem some atrás de um véu branco que não levanta nem com vento forte. O armazém de pano pegou fogo numa noite sem lua, e as famílias do cais passaram a trabalhar só com testemunha do templo. O templo fica acima da névoa, e o ringue de madeira fica no único trecho de cais que ainda se vê do mar.
 **Boato:** Na véspera do torneio, marcas de luta aparecem no ringue vazio, como se alguém tivesse treinado a noite inteira sem deixar pegada na lama.
@@ -297,7 +297,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-032 — Cabo dos Naufragados Bravo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do cabo cobra taxa de quem traz náufrago e deixa o fiscal embolsar o que sobra da conta.
+**Autoridade:** No cabo bravo, o dono do casco encalhado cobra o salvado em tábua, e o náufrago só desce à areia depois de deixar o nome da embarcação na porta.
 **Conflito atual:** A Marinha passou a taxar cada rede de salvamento, e o bando do cais cobra proteção de quem ainda puxa gente da água.
 **História:** O Cabo dos Naufragados Bravo é uma ponta de pedra onde o mar devolve tábua, barril e às vezes gente viva. O povoado cresceu em volta de um casco que encalhou e nunca mais saiu da areia. As casas usam madeira de navio, e cada porta tem um nome de embarcação raspado na tinta.
 **Boato:** Uma garrafa sem rolha aparece na ponta do cabo sempre que um navio some da rota, e dentro dela só há areia seca.
@@ -306,7 +306,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-033 — Recife dos Golfinhos Solitário
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** No recife, a farda da boca da lagoa pesa o olhar sobre quem esconde um dom, e o bote de erva só entra depois que a praia de dentro esvazia.
-**Economia:** O recife vende ervas medicinais, chá amargo e conservas de viagem para navios que aceitam atracar sob vigilância.
+**Economia:** O recife vende chá de folha marcada pelo golfinho, conserva de lagoa fechada e erva seca só no lado de dentro, longe da bandeira.
 **Conflito atual:** A patrulha passou a revistar cada bote de erva na boca da lagoa, e os pescadores despertos escondem o chá amargo debaixo da rede molhada.
 **História:** O Recife dos Golfinhos Solitário é um anel de pedra clara onde golfinhos acompanham os botes até a boca da lagoa. A vila rachou quando um rancho passou a lançar rede só do lado de dentro, e o outro ficou com a praia de fora. Os despertos vivem no lado de dentro do recife, longe da bandeira, e qualquer uniforme novo faz a praia esvaziar.
 **Boato:** Um golfinho de dorso marcado acompanha só os botes de quem tem dom escondido, e some quando a patrulha se aproxima.
@@ -314,7 +314,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-034 — Ilha de Ferro Mística
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores de aposta e contrabandistas de ferro disputam a ilha; o mestre do templo fecha o portão quando a briga desce ao porto.
+**Autoridade:** Na ilha de ferro, o apostador do porto cobra a chave da arena, e o templo no alto fecha o portão de pedra quando o ki demais faz o sino esquentar.
 **Conflito atual:** O torneio foi comprado por um bando de fora, e os discípulos ameaçam abandonar o ringue se o mestre não recuperar a chave da arena.
 **História:** A Ilha de Ferro Mística tem o chão escuro de minério e um templo no alto que parece enferrujado de longe. Enricou numa rota de metal que as cartas oficiais deixaram de desenhar. Peregrinos sobem a escada de pedra, e no porto as apostas correm mais alto que o sino do templo.
 **Boato:** Dizem que o sino do templo só toca quando um lutador de fora pisa a ilha com ki demais no corpo, e o bronze esquenta na mão.
@@ -338,7 +338,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-037 — Pontal das Conchas Fértil
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O pontal fértil obedece a um bando de marisqueiros armados que odeia forasteiro e trata vela estranha como ameaça.
+**Autoridade:** No pontal fértil, o marisqueiro armado cobra a madrepérola no cesto, e a vela estranha só encosta depois de deixar a concha grande na banca do alto.
 **Conflito atual:** As bancas de concha do pontal desabaram com o vento, e a mariscada espera no cesto enquanto o mercado procura estaca firme na pedra molhada.
 **História:** O Pontal das Conchas Fértil avança no mar coberto de conchas que estalam debaixo do pé. A vila recuou para o alto do pontal quando a água comeu o mercado de baixo e as bancas de madrepérola precisaram de chão seco. As casas são enfeitadas com madrepérola, e o chão do mercado brilha depois da chuva.
 **Boato:** Uma concha grande demais para o pontal aparece na maré nova e canta quando alguém a encosta no ouvido, mesmo longe do mar.
@@ -372,7 +372,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** No forte nebuloso, o sargento do mastro alto solta o cabo de amarra só depois de ouvir o vento da muralha, e a névoa decide quem entra no pátio sem passe.
 **Conflito atual:** O vento comeu as tábuas do cais civil, e o forte só libera ripa para quem tem passe da guarda.
-**História:** O Forte do Vento Nebuloso fica num alto onde a névoa passa como fumaça e o vento nunca para. Dois pátios de ancoragem brigaram pelo direito de amarrar cabo no mastro alto, e a vila ainda usa lados separados. A Marinha plantou a bandeira no ponto mais ventoso, e o mastro range o dia inteiro.
+**História:** O Forte do Vento Nebuloso fica num alto onde a névoa passa como fumaça e o vento nunca para. Os pátios de ancoragem se partiram quando o mastro alto passou a ser o único ponto seguro de amarra, e cada lado ficou com o próprio cabo. A Marinha plantou a bandeira no ponto mais ventoso, e o mastro range o dia inteiro.
 **Boato:** Quando a névoa fecha no forte, ouve-se um tambor que não é da guarda, e os soldados novos juram que o som vem de dentro da muralha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":40,"id":41,"code":"EB-041","name":"Forte do Vento Nebuloso","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -387,7 +387,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-043 — Ilhote do Fogo Morto Misterioso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O ilhote do fogo morto obedece a um bando que trata pirata forasteiro como presa e não aceita bandeira de fora.
+**Autoridade:** No ilhote do fogo morto, o vigia das crateras cobra a brasa da fenda, e o pirata de fora só pisa a cinza depois de deixar a bandeira no barco.
 **Conflito atual:** As fogueiras da vigília apagam cedo por falta de tábua seca, e um casco remendado já vale mais que a carga.
 **História:** O Ilhote do Fogo Morto Misterioso tem crateras frias e cinza que o vento espalha como neve suja. Pescadores que fugiram de um corsário da costa vizinha fincaram rancho nas crateras frias e nunca mais aceitaram bandeira de fora. À noite só se vê o brilho fraco das brasas nas fendas, e as portas ficam encostadas na cinza.
 **Boato:** Uma cratera que ninguém acende há gerações solta fumaça quando um estranho mente no cais, e os moradores já aprenderam a olhar para o alto.
@@ -405,7 +405,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Economia:** A angra vende espelho de água quieta para oficina, caco de vidro escolhido a dedo e peça soprada só de noite, quando o céu se copia na baía.
 **Conflito atual:** O engradado das oficinas rachou, e cada caixa de vidro agora sai mais cara que um dia inteiro de sopro.
-**História:** A Angra das Estrelas Pacífica tem água tão quieta que o céu noturno se copia inteiro na baía. Uma cheia antiga levou o cais de baixo, e os vidreiros subiram as oficinas para a pedra, onde o reflexo da água ainda serve de espelho. As oficinas de vidro trabalham de noite para aproveitar o reflexo, e o chão fica cheio de caco brilhante.
+**História:** A Angra das Estrelas Pacífica tem água tão quieta que o céu noturno se copia inteiro na baía. Os vidreiros passaram a soprar na pedra quando o reflexo da água virou o único espelho seco e as oficinas da orla perderam o chão. As oficinas de vidro trabalham de noite para aproveitar o reflexo, e o chão fica cheio de caco brilhante.
 **Boato:** Numa noite sem lua, as estrelas da água formam um desenho que não está no céu, e os vidreiros copiam o risco antes que a maré apague.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":44,"id":45,"code":"EB-045","name":"Angra das Estrelas Pacífica","sea":"East Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Quartel com alquimistas do governo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -437,7 +437,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** Na costa da cascata, o cabo da foz tranca a ponte quando o templo pede silêncio, e o peregrino só sobe a trilha depois de deixar o barril vazio na foz.
 **Conflito atual:** A tábua da cascata foi requisitada para a trilha da guarda, e os barcos civis apodrecem enquanto o reparo e o desembarque encarecem juntos.
-**História:** A Costa da Cascata Velha tem um véu d'água caindo direto no mar e um templo no alto da queda. Dois lados do rio brigaram pelo direito de encher barril na queda, e a vila ainda atravessa a ponte pelo lado de cada família. A Marinha plantou o posto na foz, e o barulho da cascata cobre a troca da guarda.
+**História:** A Costa da Cascata Velha tem um véu d'água caindo direto no mar e um templo no alto da queda. As famílias da ponte passaram a encher barril cada uma no próprio lado do rio depois que a queda passou a render água só de um lado. A Marinha plantou o posto na foz, e o barulho da cascata cobre a troca da guarda.
 **Boato:** Atrás da cascata há uma gruta onde o chão fica seco, e quem entra jura ouvir o torneio de um ano que ainda não chegou.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":48,"id":49,"code":"EB-049","name":"Costa da Cascata Velha","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -476,15 +476,15 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-054 — Pico de Ferro Selvagem
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Caçadores de despertos e contrabandistas de pano disputam o pico; o refúgio comunitário se esconde nas fendas e evita a farda.
-**Economia:** O pico vende tecido impermeável, velas de reserva e alcatrão, além de proteção discreta para quem não quer ser visto.
+**Economia:** O pico vende tecido guardado nas fendas altas, vela costurada longe do ímã e piche que não gruda na ferramenta solta.
 **Conflito atual:** Os caçadores de despertos chegaram ao porto com correntes, e o pico fechou as trilhas enquanto o refúgio decide se esconde alguém.
-**História:** O Pico de Ferro Selvagem tem pedra escura e um ímã natural que puxa ferramenta solta da mão. O depósito de pano do cais ardeu numa noite de vento, e os despertos passaram a guardar tecido só nas fendas altas. Os despertos moram nas fendas altas, e qualquer uniforme novo faz a trilha esvaziar.
+**História:** O Pico de Ferro Selvagem tem pedra escura e um ímã natural que puxa ferramenta solta da mão. Os despertos passaram a guardar o tecido nas fendas altas depois que o depósito do cais amanheceu em cinza e a trilha ficou sem pano. Os despertos moram nas fendas altas, e qualquer uniforme novo faz a trilha esvaziar.
 **Boato:** Uma bússola deixada no alto do pico gira sem parar, e dizem que só aponta o norte quando um desperto a segura.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":53,"id":54,"code":"EB-054","name":"Pico de Ferro Selvagem","sea":"East Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-055 — Porto da Alvorada Bravo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O porto bravo obedece a um bando de alvorada que recebe pirata de fora com lâmina no cais e cobra o desembarque antes de qualquer conversa.
+**Autoridade:** No porto bravo, o dono da muralha baixa cobra o desembarque com lâmina no cais, e o pirata de fora só conversa depois de pagar o piche ainda quente.
 **Conflito atual:** Os cascos da alvorada racharam no sol de frente, e a pesca não sai enquanto o cais bravo não achar fibra e piche para o fundo dos barcos.
 **História:** O Porto da Alvorada Bravo acorda com o sol batendo de frente no cais, e o mar ali nunca parece manso. A gente de pedra ficou no cais quando um temporal prendeu feridos ali e eles preferiram a muralha baixa ao mar aberto. A briga do cais se resolve antes do café, e o sol de frente seca o piche ainda quente.
 **Boato:** Na alvorada, uma vela vermelha aparece no horizonte e some quando o sol sobe de vez, sem deixar esteira na água.
@@ -501,7 +501,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-057 — Praia das Conchas Mística
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** Na praia mística, o posto da duna conta cada cesto de concha pelo brilho, e o marisqueiro civil espera na areia até o sargento marcar o trecho da maré baixa.
-**Economia:** A praia vende ervas medicinais, chá amargo e conservas de viagem para os navios da patrulha e para quem aceita a revista.
+**Economia:** A praia vende concha que brilha de dia nublado, madrepérola da maré baixa e cesto de marisco contado pelo posto da duna.
 **Conflito atual:** Cada cesto de concha passou a ficar retido na duna até a revista acabar, e os marisqueiros civis escondem o melhor trecho da maré baixa debaixo de pano molhado.
 **História:** A Praia das Conchas Mística tem areia clara e conchas que brilham mesmo de dia nublado. Os marisqueiros se espalharam em ranchos separados depois que a maré baixa passou a revelar um trecho mais rico só de um lado. O posto da duna conta o brilho das conchas antes do sol nascer, e a revista começa na areia ainda molhada.
 **Boato:** Uma concha azul aparece só na maré da patrulha e, se alguém a abrir, encontra areia seca de uma praia que não é esta.
@@ -591,7 +591,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-068 — Farol do Coral Pacífico
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do farol pacífico cobra a inscrição do torneio no coral e deixa o fiscal ficar com o troco da taça.
+**Autoridade:** No farol pacífico, o templo atrás da torre cobra a inscrição do torneio em coral vivo, e o lutador local só entra no ringue depois de deixar a chave da arena no altar.
 **Conflito atual:** A inscrição do torneio do coral foi comprada por um nobre de fora, e os lutadores locais ameaçam largar o ringue se a chave da arena não voltar ao templo.
 **História:** O Farol do Coral Pacífico fica numa ponta de coral vivo, com a torre pintada de branco e o templo atrás. O templo ficou atrás do farol porque a luz guiava peregrino e o coral raso afastava navio de guerra. Peregrinos dormem na areia, e o ringue de madeira fica ao lado do farol.
 **Boato:** O coral debaixo do farol muda de cor na véspera do torneio, e os lutadores leem a cor como sinal de quem vai ganhar.
@@ -635,7 +635,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** No ilhote alto, o sargento do cais de baixo revista o grimório na escada, e os cavaleiros magos da torre só descem quando a bandeira já voltou ao barco.
 **Economia:** O ilhote vende cópia feita no alto da torre, pedra de mana guardada na costela de baleia e escolta de cavaleiro só até o cais de baixo.
 **Conflito atual:** A patrulha passou a revistar cada grimório que desce a escada do ilhote, e os copistas civis escondem página nova debaixo da costela de baleia.
-**História:** O Ilhote da Baleia Alto é um pico estreito com uma torre de grimório no topo e ossadas de cetáceo na base. Duas casas de cópia brigaram pelo direito de vender pedra de mana no cais de baixo, e a vila ainda usa patamares separados. A patrulha ficou no cais de baixo, e a torre no alto finge não ver a bandeira.
+**História:** O Ilhote da Baleia Alto é um pico estreito com uma torre de grimório no topo e ossadas de cetáceo na base. As casas de cópia se partiram quando a pedra de mana passou a sair só de um patamar, e cada casa ficou com a própria escada. A patrulha ficou no cais de baixo, e a torre no alto finge não ver a bandeira.
 **Boato:** Uma costela de baleia na base do ilhote vibra quando um grimório novo é aberto, e os copistas já tratam o tremor como aviso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":72,"id":73,"code":"EB-073","name":"Ilhote da Baleia Alto","sea":"East Blue","culture":"Reinos de Grimórios (Black Clover)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -673,7 +673,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-078 — Abrigo dos Pescadores Profundo
 `mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: respiracao · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** No abrigo profundo não há Marinha: ferreiros e capangas de cais disputam o desembarque, e o mestre de caçadores só intervém quando a noite aperta.
-**Economia:** O abrigo vende tecido impermeável, velas de reserva e alcatrão, além de carvão e lâmina para quem enfrenta a serra.
+**Economia:** O abrigo profundo vende carvão da encosta, lâmina temperada na forja da serra e pano de glicínia para quem fecha a porta antes da noite.
 **Conflito atual:** Um demônio ataca depois do pôr do sol e some antes do amanhecer, e ninguém da serra consegue seguir o rastro até o esconderijo.
 **História:** O Abrigo dos Pescadores Profundo fica numa enseada funda, com glicínias na entrada da vila e forjas na encosta. Um fogo antigo comeu as docas, e as famílias ainda se calam sobre aquela noite. De dia a gente pesca e martela; de noite as portas fecham cedo.
 **Boato:** As glicínias da entrada murcham de um lado só quando o demônio passou perto, e os caçadores seguem a flor murcha até a trilha.
@@ -765,7 +765,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** Na escarpada eterna, o sargento do cais de baixo revista o minério na rampa, e o alquimista do patamar só abre a oficina quando o círculo do chão apaga.
 **Conflito atual:** O recrutamento de alquimistas apertou na escarpa, e as oficinas fecham o círculo quando o tambor da guarda sobe os patamares.
-**História:** A Escarpada do Luar Eterna clareia de noite como se a pedra guardasse a lua, e as oficinas ficam em patamares. Duas casas de minério brigaram pelo veio mais claro da escarpa, e a vila ainda compra de um lado ou do outro. A patrulha ficou no cais de baixo, e os círculos riscados no chão das casas denunciam quem trabalha com troca.
+**História:** A Escarpada do Luar Eterna clareia de noite como se a pedra guardasse a lua, e as oficinas ficam em patamares. As casas de minério se partiram quando o veio mais claro passou a render só de um lado, e cada lado ficou com o próprio círculo no chão. A patrulha ficou no cais de baixo, e os círculos riscados no chão das casas denunciam quem trabalha com troca.
 **Boato:** No luar mais forte, um círculo no chão da escarpa acende sozinho e só apaga quando alguém completa o risco que falta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":88,"id":89,"code":"EB-089","name":"Escarpada do Luar Eterna","sea":"East Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
