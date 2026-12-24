@@ -1666,832 +1666,832 @@
 
 ## WB-201 — Forte do Vagalume Oculto
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Forte do Vagalume Oculto (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Forte do Vagalume Oculto (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um comandante da Marinha divide o forte com a madre do convento, que decide onde se ergue cada barreira.
+**Economia:** Vivem de óleo de vagalume para as lanternas de vigia, de talismãs de papel encerado e da ração que a frota paga.
+**Conflito atual:** Uma barreira do muro norte trincou e os vagalumes do fosso começaram a morrer em fileira, sempre perto da guarita do sargento.
+**História:** O forte foi levantado sobre uma gruta onde vagalumes cobrem o teto como um céu falso, e a Marinha só ficou depois que as freiras provaram que aquela luz espantava o mal. Hoje farda e hábito revezam a ronda, e o toque de recolher soa quando o brilho do fosso enfraquece.
+**Boato:** Marujos contam que, numa cela esquecida do porão, os vagalumes formam letras na parede e soletram o nome de quem vai morrer naquela semana.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":550,"id":551,"code":"WB-201","name":"Forte do Vagalume Oculto","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-202 — Santuário do Faroleiro Vibrante
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Santuário do Faroleiro Vibrante (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Santuário do Faroleiro Vibrante (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um faroleiro velho guarda a chave da torre e, com ela, a última palavra sobre quem atraca depois do pôr do sol.
+**Conflito atual:** Um capitão de bando miúdo cobra pedágio na escada do farol, e o faroleiro já não sabe se apaga a luz ou paga para mantê-la acesa.
+**História:** O santuário cresceu ao redor de um farol pintado de cores berrantes, feito para ser visto até em noite de chuva grossa. Piratas, contrabandistas e mercadores honestos dividem o mesmo pátio porque ninguém quer levar a culpa de deixar a torre às escuras.
+**Boato:** Na taverna do pátio se diz que a lente do farol foi lapidada do olho de um rei-do-mar, e que quem encara a luz por tempo demais passa a enxergar o vento.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":551,"id":552,"code":"WB-202","name":"Santuário do Faroleiro Vibrante","sea":"West Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-203 — Ilhote do Ouro Velho Fértil
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Ilhote do Ouro Velho Fértil (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilhote do Ouro Velho Fértil (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Uma praga de besouros devorou as roças de batata-doce, e os lavradores começaram a vender as moedas antigas que escondiam sob o chão das casas.
+**História:** O ilhote é uma colina de terra preta tão fértil que se conta ter sido adubada com o ouro de um tesouro derretido num incêndio. Os lavradores recebem pouca gente, e corsários que desembarcam para cavar costumam sair com sacas de inhame em vez de joias.
+**Boato:** Um ladrão de covas jura que a mangueira mais velha do ilhote tem raízes enroladas num cofre, e que os frutos daquele galho têm gosto de moeda.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":552,"id":553,"code":"WB-203","name":"Ilhote do Ouro Velho Fértil","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-204 — Península do Trovão Ardente
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Península do Trovão Ardente (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Península do Trovão Ardente (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Ninguém governa a península; vale a palavra do caçador que derrubou a presa mais perigosa da estação.
+**Economia:** Couro de feras elétricas, presas vendidas em leilão de beira de praia e apostas sobre quem volta inteiro da trilha.
+**Conflito atual:** Uma fera de pelo azulado anda derrubando os para-raios da encosta, e os caçadores brigam entre si para ver quem fica com a cabeça dela.
+**História:** A península atrai raio como ímã, e a vegetação queimada dá à terra um cheiro permanente de cinza e metal. Caçadores sem licença transformaram o lugar em terreno de prova, onde a aura de cada um se mede pela tempestade que consegue atravessar.
+**Boato:** Dizem que um velho caçador vive no topo da pedra mais alta, bebendo a água das nuvens e ensinando quem chega a segurar um relâmpago com a mão aberta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":553,"id":554,"code":"WB-204","name":"Península do Trovão Ardente","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-205 — Angra da Serpente Escarpada
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Angra da Serpente Escarpada (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Angra da Serpente Escarpada (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um exorcista expulso do convento cuida da angra sozinho e não deixa ninguém pisar na areia sem antes jogar sal na proa.
+**Conflito atual:** Pescadores de fora pisaram num círculo de cordas trançadas, e desde então a angra amanhece coberta de escamas mortas.
+**História:** A angra é uma fenda estreita entre paredões, e a água lá dentro gira como se uma serpente se enrolasse no fundo. O ermitão da encosta acredita que a maldição dorme sob o lodo e trata cada visitante como alguém capaz de acordá-la.
+**Boato:** Moleques do porto vizinho apostam quem tem coragem de remar até lá para ver a pele de cobra gigante estendida no varal do ermitão.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":554,"id":555,"code":"WB-205","name":"Angra da Serpente Escarpada","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-206 — Refúgio do Coral Distante
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Refúgio do Coral Distante (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Refúgio do Coral Distante (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** A mulher que manda no estaleiro de coral decide quem dorme no refúgio e quem precisa zarpar antes do anoitecer.
+**Conflito atual:** Um barco de patrulha encalhou no recife, e os moradores temem que o resgate da Marinha descubra o depósito de rum escondido no coral.
+**História:** Longe das rotas, o refúgio é um punhado de cabanas sobre coral morto, onde marujos foragidos aprendem a viver de pesca e silêncio. Estranhos são recebidos com sorriso curto e perguntas longas sobre o porto de onde saíram.
+**Boato:** Um pescador deixou escapar que o coral do lado leste cresce em forma de âncora, apontando sempre para o mesmo ponto do mar aberto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":555,"id":556,"code":"WB-206","name":"Refúgio do Coral Distante","sea":"West Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-207 — Fondeadouro do Luar Nebuloso
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Fondeadouro do Luar Nebuloso (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Fondeadouro do Luar Nebuloso (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Vendem amuletos de casca de ostra, pouso para navios presos na neblina e vigia paga contra assombração.
+**Conflito atual:** A neblina da lua cheia trouxe um choro de criança que ninguém consegue localizar, e os viajantes estão levantando âncora no meio da noite.
+**História:** O fondeadouro fica numa baía rasa onde a bruma nasce da própria água quando a lua aparece. As monjas do lugar estendem fios de papel entre os mastros e mantêm a névoa do lado de fora enquanto o porto dorme.
+**Boato:** Um contramestre garante ter visto, atrás da cortina de névoa, um templo inteiro flutuando sem tocar a água, com sinos que badalavam sem vento.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":556,"id":557,"code":"WB-207","name":"Fondeadouro do Luar Nebuloso","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Escola de feiticeiros e sacerdotes","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-208 — Abrigo do Naufrágio Misterioso
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Abrigo do Naufrágio Misterioso (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Abrigo do Naufrágio Misterioso (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Uma capitã aposentada comanda o abrigo do convés de um galeão encalhado e recebe os aliados como família.
+**Conflito atual:** Caçadores de recompensa rondam a entrada atrás de um rapaz que a casa protege, e a capitã precisa decidir entre esconder o garoto ou negociar.
+**História:** O abrigo nasceu dentro de um galeão que bateu na praia e nunca mais saiu, com a proa servindo de salão e o porão de dormitório. Tripulações amigas deixam ali remédio, pólvora e cartas, e quem precisa leva sem ter de pedir.
+**Boato:** Contam que o camarote do galeão guarda um diário de bordo trancado, escrito numa língua que só os papagaios da praia parecem entender.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":557,"id":558,"code":"WB-208","name":"Abrigo do Naufrágio Misterioso","sea":"West Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-209 — Costa do Abismo Soberana
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Costa do Abismo Soberana (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Costa do Abismo Soberana (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um vice-almirante de luvas brancas governa a costa de uma torre de observação cravada à beira do precipício.
+**Conflito atual:** Um bando com recompensa alta foi visto escalando o abismo de madrugada, e a Marinha reforçou o turno sem ter gente para isso.
+**História:** A costa termina num precipício que cai direto no mar escuro, e a Marinha ergueu ali um posto que enxerga a rota inteira. Os oficiais tratam a vigilância como questão de honra, e todo recruta aprende a sentir a presença de um navio antes de avistá-lo.
+**Boato:** Os guardas da torre cochicham que, no fundo do abismo, uma luz se move contra a corrente e que o vice-almirante proíbe qualquer um de anotá-la.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":558,"id":559,"code":"WB-209","name":"Costa do Abismo Soberana","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-210 — Estreito da Bruma Pacífico
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Estreito da Bruma Pacífico (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Estreito da Bruma Pacífico (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Uma confraria de pilotos de bruma controla a passagem e cobra por cada casco que guia.
+**Economia:** Vivem de pilotagem paga, de lanternas de sinal e de mapas de correnteza que precisam ser refeitos a cada estação.
+**Conflito atual:** Um piloto da confraria apareceu amarrado ao próprio barco, e a suspeita de traição deixou o estreito sem guia por dias.
+**História:** O estreito parece manso, mas a bruma esconde pedras afiadas e redemoinhos capazes de engolir uma nau. Piratas e mercadores aceitam o preço dos pilotos porque sabem que o mar calmo é a armadilha mais antiga do lugar.
+**Boato:** Um piloto bêbado jura que, no ponto mais apertado, a bruma se abre de repente e mostra um navio fantasma fundeado, sempre com a mesa posta para o jantar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":559,"id":560,"code":"WB-210","name":"Estreito da Bruma Pacífico","sea":"West Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-211 — Canal da Baleia Feroz
 `mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Dojôs da Lâmina Espiritual (Bleach): capitão do dojô
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Canal da Baleia Feroz (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Conversa de cais em Canal da Baleia Feroz (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** A ordem de espadachins de alma mantém ali o seu salão principal, e o mestre do dojô decide quem atravessa o canal.
+**Conflito atual:** A baleia espiritual que protegia o canal ficou agitada, e os discípulos discutem se aquilo é fúria ou luto pela morte do velho mestre.
+**História:** O canal é guardado pelo espírito de uma baleia que encalhou ali há gerações e cujo esqueleto virou o portal do dojô. Os espadachins treinam sobre as costelas, suportando a pressão espiritual do animal como prova de disciplina.
+**Boato:** Novatos garantem que à meia-noite o esqueleto da baleia canta, e que quem entende a canção aprende o nome verdadeiro da própria espada.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":560,"id":561,"code":"WB-211","name":"Canal da Baleia Feroz","sea":"West Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-212 — Planalto de Prata Esmeraldo
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Planalto de Prata Esmeraldo (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Planalto de Prata Esmeraldo (West Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Um delegado de chapéu largo e um conselho de mineiros dividem a ordem no planalto.
+**Conflito atual:** Lingotes de prata somem do cofre da mina sem a fechadura ser forçada, e o delegado mandou buscar um investigador de fora.
+**História:** O planalto é coberto de musgo verde que esconde veios de prata, e as galerias da mina passam por baixo das casas. A chuva constante e o vapor das minas fizeram do lugar um ninho de detetives, cada qual com sua lanterna e sua teoria.
+**Boato:** Um informante da taverna vende por uma moeda a história de que a prata roubada está sendo derretida numa capela que ninguém admite existir.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":561,"id":562,"code":"WB-212","name":"Planalto de Prata Esmeraldo","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-213 — Monte do Crepúsculo Luminoso
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Monte do Crepúsculo Luminoso (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Monte do Crepúsculo Luminoso (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Ganham com vidro de lanterna, com aluguel de mirantes e com recompensas pagas por pistas de fugitivos.
+**Conflito atual:** Alguém anda quebrando os lampiões da encosta ao entardecer, e no escuro os furtos passaram a acontecer debaixo do nariz dos vigias.
+**História:** No alto do monte, o pôr do sol tinge as paredes de vidro de um laranja tão forte que a vila parece pegar fogo todas as tardes. Vigilantes mascarados patrulham os telhados, e o povo aprendeu a não perguntar quem eles são durante o dia.
+**Boato:** Um vidreiro diz que um dos vigilantes perdeu a máscara no beco do sino, e que o rosto por baixo era igual ao do prefeito desaparecido.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":562,"id":563,"code":"WB-213","name":"Monte do Crepúsculo Luminoso","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Polícia de porto comprada","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-214 — Pico do Marinheiro Sereno
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Pico do Marinheiro Sereno (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Pico do Marinheiro Sereno (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** A guilda local manda no pico e trata qualquer navio estranho como presa até prova em contrário.
+**Economia:** Vendem ovos de águia-do-mar, guiam escaladas pagas e cobram licença de caça de quem quer subir.
+**Conflito atual:** Um grupo de caçadores rivais fincou acampamento na trilha do cume e se recusa a pagar a taxa da guilda.
+**História:** O pico tem um marinheiro de olhos fechados esculpido na rocha, voltado para o mar como quem espera alguém. Caçadores fizeram dali uma escola dura, onde aprendizes sobem sem corda para treinar o controle da própria aura.
+**Boato:** Escaladores contam que, ao tocar a mão da estátua no cume, sente-se uma pulsação quente, como se o marinheiro de pedra ainda respirasse.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":563,"id":564,"code":"WB-214","name":"Pico do Marinheiro Sereno","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-215 — Porto dos Corvos Alto
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Porto dos Corvos Alto (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Porto dos Corvos Alto (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** O porto vive de penas de corvo para flechas, de mensageiros alados e de um mercado de informações sobre recompensas.
+**Conflito atual:** Os corvos mensageiros começaram a entregar recados trocados, e caçadores estão chegando armados a encontros com aliados.
+**História:** Torres altas de madeira abrigam bandos de corvos treinados para levar bilhetes entre as ilhas. A guilda tolera forasteiros porque precisa do dinheiro deles, mas guarda as melhores aves para os próprios membros.
+**Boato:** Diz-se que um corvo branco pousa às vezes na torre mais alta trazendo bilhetes de um caçador que todos acreditavam morto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":564,"id":565,"code":"WB-215","name":"Porto dos Corvos Alto","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Guilda de caçadores","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-216 — Passagem dos Pescadores Sombria
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Passagem dos Pescadores Sombria (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Passagem dos Pescadores Sombria (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Um patriarca de pescadores com licença de caçador decide quem cruza a passagem.
+**Economia:** Peixes de águas escuras, óleo de enguia venenosa e contratos de escolta pelos trechos estreitos.
+**Conflito atual:** Algo grande arrasta as redes para o fundo todas as madrugadas, e os pescadores juram que a criatura aprendeu a cortar corda.
+**História:** A passagem corre entre penhascos tão altos que o sol só toca a água ao meio-dia. Os pescadores locais aprenderam a sentir as feras sob o casco, e esse dom atraiu caçadores que pagam caro para aprender.
+**Boato:** Um menino jura ter visto um olho do tamanho de uma porta se abrir sob o barco do pai, e que o olho piscou antes de afundar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":565,"id":566,"code":"WB-216","name":"Passagem dos Pescadores Sombria","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-217 — Praia do Temporal Negra
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Praia do Temporal Negra (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Praia do Temporal Negra (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um tenente da Marinha comanda o posto da praia, sempre acompanhado de um caçador contratado como batedor.
+**Economia:** Areia negra para vidro, carvão de madeira arrastada pela maré e o soldo da guarnição sustentam a vila.
+**Conflito atual:** As tempestades arrancaram o telhado do quartel, e os marinheiros dormem em tendas enquanto o vento carrega os mantimentos.
+**História:** A praia é de areia vulcânica escura e recebe temporais tão seguidos que os moradores contam os dias pelas tormentas. A Marinha manteve ali um posto pequeno, e os caçadores contratados viraram os verdadeiros olhos do lugar.
+**Boato:** Depois de cada temporal surgem na areia pegadas de um bicho de patas largas que seguem até o mar e não voltam.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":566,"id":567,"code":"WB-217","name":"Praia do Temporal Negra","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-218 — Garganta do Vulcão Dourada
 `mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Garganta do Vulcão Dourada (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Garganta do Vulcão Dourada (West Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** Não há governo; quem vence o desafio de luta na borda da cratera fala mais alto até perder.
+**Conflito atual:** Um lutador forasteiro derrubou todos os campeões locais e agora exige tributo em ouro de quem quer treinar na garganta.
+**História:** A garganta corta o flanco de um vulcão adormecido, e as paredes douradas de enxofre brilham com o calor da rocha. Lutadores sem mestre vêm treinar a energia do corpo no ar quente, e o lugar virou um ringue aberto sem juiz nem regra.
+**Boato:** Os velhos da garganta dizem que quem medita tempo suficiente à beira da lava ouve uma voz ensinando um golpe que ninguém conseguiu repetir.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":567,"id":568,"code":"WB-218","name":"Garganta do Vulcão Dourada","sea":"West Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"sem_lei","stance":"desconhecida","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-219 — Escarpada da Névoa Selvagem
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Escarpada da Névoa Selvagem (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Escarpada da Névoa Selvagem (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Vendem ervas medicinais colhidas no penhasco, couro de cabra selvagem e pólvora caseira.
+**Conflito atual:** Um bando que se diz dono da escarpada começou a afundar qualquer bote que ancora sem bandeira conhecida.
+**História:** A escarpada é uma parede de pedra coberta de névoa e mato, onde cabras e piratas são igualmente desconfiados. Quem consegue subir encontra vilarejos pendurados no penhasco, onde a lei é a vontade de quem segura o cabo da roldana.
+**Boato:** Um contrabandista diz que no topo há uma bandeira pirata tão velha que ninguém lembra de quem era, e que ela tremula mesmo sem vento.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":568,"id":569,"code":"WB-219","name":"Escarpada da Névoa Selvagem","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-220 — Cais do Falcão Profundo
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cais do Falcão Profundo (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cais do Falcão Profundo (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** O mestre do cais, um falcoeiro de perna de pau, cobra a ancoragem e resolve briga com o próprio bastão.
+**Conflito atual:** Os falcões do cais começaram a rasgar velas de navios da Marinha, e o mestre teme uma represália que acabe com o porto.
+**História:** O cais desce por uma escada de pedra até um porto escondido entre rochas, onde falcões fazem ninho nos mastros abandonados. Piratas são aceitos desde que respeitem as aves, que caçam ratos e vigiam a entrada com olhos melhores que qualquer luneta.
+**Boato:** Um marujo conta que o falcão mais velho do cais já trouxe no bico um anel de ouro com o selo de um nobre afogado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":569,"id":570,"code":"WB-220","name":"Cais do Falcão Profundo","sea":"West Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-221 — Enseada dos Naufragados Brava
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Enseada dos Naufragados Brava (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Enseada dos Naufragados Brava (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Destroços de um navio mercante trouxeram sobreviventes feridos, e a vila discute se os abriga ou os entrega aos caçadores que já perguntam por eles.
+**História:** A enseada recebe todo resto de naufrágio que a correnteza arrasta, e as casas foram montadas com tábuas de cascos de muitas bandeiras. O povo descende de sobreviventes e desconfia de qualquer vela nova no horizonte.
+**Boato:** Dizem que a correnteza da enseada sempre devolve o capitão de cada navio afundado, vivo, mas sem lembrar o próprio nome.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":570,"id":571,"code":"WB-221","name":"Enseada dos Naufragados Brava","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-222 — Cabo dos Golfinhos Solitário
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo dos Golfinhos Solitário (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo dos Golfinhos Solitário (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Uma faroleira solitária e o conselho de pescadores dividem a palavra no cabo, cada um de um lado da ponta.
+**Economia:** Pesca guiada por golfinhos, sal de rocha e reparo de casco para quem vai enfrentar o mar aberto.
+**Conflito atual:** Os golfinhos sumiram da baía, e sem eles os pescadores perderam o rumo dos cardumes e começam a passar fome.
+**História:** O cabo é a última terra antes de uma faixa de mar aberto onde poucos navios se arriscam. Golfinhos guiavam os barcos até os cardumes, e a amizade com eles virou o orgulho de quem mora na ponta.
+**Boato:** A faroleira insiste que os golfinhos foram embora seguindo um navio de casco negro, e que ainda vê a luz dele piscando no horizonte.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":571,"id":572,"code":"WB-222","name":"Cabo dos Golfinhos Solitário","sea":"West Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-223 — Recife de Ferro Místico
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Recife de Ferro Místico (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Recife de Ferro Místico (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um vigilante mascarado que ninguém viu de perto impõe a ordem no recife com armadilhas e sinais.
+**Conflito atual:** Barcos de contrabando apareceram rasgados nas pontas de ferro do recife, e o vigilante não diz se foi a maré ou ele.
+**História:** O recife é um campo de vigas enferrujadas que despontam do mar como lanças, restos de uma fortaleza afundada. Um justiceiro solitário fez do lugar o seu esconderijo e trata qualquer visita como suspeita.
+**Boato:** Pescadores juram ter visto, na maré baixa, uma porta de aço no meio do recife com uma fechadura que muda de forma.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":572,"id":573,"code":"WB-223","name":"Recife de Ferro Místico","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-224 — Ilha da Alvorada Oculta
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Ilha da Alvorada Oculta (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Ilha da Alvorada Oculta (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Uma caçadora de tesouros e seu clã de aprendizes mandam na ilha e não gostam de visitas.
+**Economia:** Vivem da venda de mapas falsos, de guias pagos e da caça de pássaros de penas cor de aurora.
+**Conflito atual:** Um caçador expulso voltou com comparsas para tomar a trilha secreta do clã, e a ilha está em pé de guerra.
+**História:** A ilha só aparece entre as brumas quando o sol nasce, e no resto do dia parece apenas outra rocha no mar. Caçadores de tesouro descobriram que a luz da manhã revela trilhas escondidas e montaram ali uma escola fechada.
+**Boato:** Um aprendiz fugido conta que a última trilha da alvorada leva a uma caverna com paredes riscadas por caçadores que nunca voltaram.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":573,"id":574,"code":"WB-224","name":"Ilha da Alvorada Oculta","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-225 — Atol do Dragão Silencioso
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Atol do Dragão Silencioso (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Atol do Dragão Silencioso (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma capitã da Marinha administra o atol como posto de quarentena e de controle de cargas.
+**Economia:** Vivem de inspeção de navios, de multas de carga e do comércio de algas secas.
+**Conflito atual:** Um carregamento apreendido de frutas estranhas desapareceu do armazém da base, e a capitã suspeita da própria tropa.
+**História:** O atol tem a forma de um dragão enrolado, e a lagoa interna fica tão parada que parece vidro. A Marinha instalou ali um posto de inspeção, mas o silêncio da lagoa deixa nervosos até os soldados mais duros.
+**Boato:** Marinheiros de guarda dizem que nas noites sem vento a lagoa do atol solta bolhas no ritmo de uma respiração.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":574,"id":575,"code":"WB-225","name":"Atol do Dragão Silencioso","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-226 — Baía das Conchas Fértil
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Portos de Detetives (DC / Vertigo): polícia de porto comprada
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Baía das Conchas Fértil (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Baía das Conchas Fértil (West Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Uma liga de vigilantes ocupa o antigo mercado de conchas, e o chefe da liga responde pela baía inteira.
+**Conflito atual:** Um informante da liga foi achado afogado num tanque de ostras, e os vigilantes desconfiam de um traidor entre os próprios membros.
+**História:** A baía é um viveiro de ostras e mexilhões tão farto que alimentava ilhas vizinhas muito antes de os vigilantes chegarem. A liga fez do mercado de conchas o seu quartel e guarda nos porões fichas sobre cada contrabandista do mar.
+**Boato:** Corre entre os catadores que uma pérola negra tirada do viveiro tem gravado por dentro o rosto do traidor que a liga procura.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":575,"id":576,"code":"WB-226","name":"Baía das Conchas Fértil","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-227 — Pontal do Horizonte Gelado
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Pontal do Horizonte Gelado (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Pontal do Horizonte Gelado (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Um alquimista tentou derreter o gelo do pontal com um círculo mal traçado, e metade da vila amanheceu presa numa parede de cristal.
+**História:** O pontal avança sobre um mar que congela nas bordas, e as oficinas de troca ficam encostadas em fornos que nunca se apagam. Os artesãos repetem que nada nasce do nada e cobram de cada cliente o mesmo peso em cobre do que pedem em ferro.
+**Boato:** Um aprendiz das oficinas diz que, sob o gelo do horizonte, há um círculo de transmutação do tamanho de uma praça, ainda brilhando.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":576,"id":577,"code":"WB-227","name":"Pontal do Horizonte Gelado","sea":"West Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Quartel com alquimistas do governo","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-228 — Farol da Calmaria Escarpado
 `mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
-**História:** Farol da Calmaria Escarpado (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Farol da Calmaria Escarpado (West Blue): Um demônio ataca à noite e ninguém o acha de dia.
+**Autoridade:** Um mestre caçador de demônios mantém o farol e ensina os vigias a respirar no ritmo da luz.
+**Economia:** Vendem flores de glicínia secas, lâminas temperadas na brasa do farol e escolta noturna pelas trilhas.
+**Conflito atual:** Os vigias encontraram marcas de garra no alto da escarpa, e o mestre suspeita que um demônio aprendeu a se esconder da luz.
+**História:** O farol se ergue numa escarpa cercada de um mar tão parado que os navios passam dias à espera de vento. Caçadores de demônios assumiram a torre porque a calmaria atrai criaturas que só caçam quando o mar silencia.
+**Boato:** Os pescadores contam que, nas noites mais quietas, uma figura de quimono vermelho dança na borda da escarpa sem nunca cair.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":577,"id":578,"code":"WB-228","name":"Farol da Calmaria Escarpado","sea":"West Blue","culture":"Serras da Respiração (Demon Slayer)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-229 — Rocha das Sombras Rochosa
 `mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: respiracao · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Rocha das Sombras Rochosa (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Rocha das Sombras Rochosa (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma família de lenhadores armados guarda a rocha e não deixa estranho subir antes do amanhecer.
+**Conflito atual:** Um lenhador mordido na véspera se trancou na cabana, e a família não sabe se o protege ou acende a fogueira de glicínia em volta.
+**História:** A rocha é uma ilha de pedra escura coberta de pinheiros, onde as sombras parecem mais compridas do que o sol permite. A família que vive ali aprendeu a respiração de combate com um caçador ferido e desde então trata todo visitante noturno como possível demônio.
+**Boato:** Dizem que no centro da rocha há uma árvore de galhos negros onde um demônio foi pregado com uma lâmina, e que o aço ainda treme quando alguém se aproxima.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":578,"id":579,"code":"WB-229","name":"Rocha das Sombras Rochosa","sea":"West Blue","culture":"Serras da Respiração (Demon Slayer)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-230 — Vila do Vento Nebulosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Vila do Vento Nebulosa (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Vila do Vento Nebulosa (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um velho moleiro preside o conselho da vila e aceita piratas desde que paguem a farinha que comem.
+**Conflito atual:** Os moinhos pararam porque alguém roubou as velas de lona para remendar um navio pirata, e o pão da vila acabou.
+**História:** A vila fica numa colina onde o vento nunca dá trégua, e uma fileira de moinhos gira sob uma névoa fina. Corsários descobriram que ali se compra farinha barata, e a vila aprendeu a fingir que não vê as bandeiras.
+**Boato:** O moleiro mais novo jura que um dos moinhos gira ao contrário nas noites de neblina, moendo algo que não é trigo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":579,"id":580,"code":"WB-230","name":"Vila do Vento Nebulosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-231 — Forte do Tubarão Eterno
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Forte do Tubarão Eterno (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Forte do Tubarão Eterno (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Vivem de cartilagem de tubarão, de dentes vendidos como amuleto e de contratos para limpar a baía de feras.
+**Conflito atual:** Um tubarão branco que os caçadores deram por morto voltou a nadar na baía com as mesmas cicatrizes, e ninguém quer reabrir a temporada.
+**História:** O forte é uma ruína de pedra tomada por uma guilda de caçadores especializada em feras marinhas. Os moradores medem o valor de alguém pelos dentes que traz no colar e desconfiam de quem chega com o pescoço nu.
+**Boato:** Na taverna do forte corre que o tubarão eterno é protegido por um caçador que selou um pacto de aura com ele.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":580,"id":581,"code":"WB-231","name":"Forte do Tubarão Eterno","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Guilda de caçadores","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-232 — Santuário do Fogo Morto Misterioso
 `mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Santuário do Fogo Morto Misterioso (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Santuário do Fogo Morto Misterioso (West Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** Ninguém dá ordens no santuário; os lutadores mais antigos apenas apagam brigas com um olhar.
+**Conflito atual:** Bandidos começaram a usar as celas de meditação como esconderijo de carga roubada, e os monges não têm força para expulsá-los.
+**História:** O santuário guarda um braseiro apagado há gerações, e dizem que o fogo morreu quando o último grão-mestre partiu sem herdeiro. Sem mestre e sem lei, o templo virou abrigo de lutadores errantes e de quem foge de outras ilhas.
+**Boato:** Peregrinos juram que quem acender o braseiro apenas com a energia das mãos herdará as técnicas do grão-mestre.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":581,"id":582,"code":"WB-232","name":"Santuário do Fogo Morto Misterioso","sea":"West Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"sem_lei","stance":"neutra","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-233 — Ilhote das Almas Sagrado
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Ilhote das Almas Sagrado (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilhote das Almas Sagrado (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um contra-almirante devoto guarda o ilhote e só libera desembarque para enterros e inspeções.
+**Conflito atual:** Saqueadores de túmulos vêm atrás das espadas enterradas com os heróis da Marinha, e a guarnição não dá conta de vigiar a encosta inteira.
+**História:** O ilhote é um cemitério onde a Marinha sepulta oficiais caídos em combate, com cruzes de ferro alinhadas até a praia. A guarnição trata a vigilância como dever sagrado e reza antes de cada troca de turno.
+**Boato:** Recrutas dizem que a cruz do almirante mais famoso do cemitério amanhece virada para o lado onde vai haver batalha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":582,"id":583,"code":"WB-233","name":"Ilhote das Almas Sagrado","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-234 — Península das Estrelas Pacífica
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Península das Estrelas Pacífica (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Península das Estrelas Pacífica (West Blue): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** Um conclave de feiticeiros de barreira controla a península e expulsa quem atravessa os pilares sem convite.
+**Economia:** Vivem da venda de selos estelares, de cartas celestes e da guarda de relíquias amaldiçoadas para quem paga.
+**Conflito atual:** Uma relíquia guardada no observatório quebrou o selo durante uma chuva de meteoros, e a maldição solta já levou vigias.
+**História:** A península tem o céu mais limpo do mar e foi escolhida pelos feiticeiros para ler as estrelas e prender maldições. O povo parece calmo, mas cada casa tem a sua barreira e cada viajante é medido com olhos frios.
+**Boato:** Astrônomos do conclave cochicham que uma estrela nova surge no céu sempre que uma maldição foge da península.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":583,"id":584,"code":"WB-234","name":"Península das Estrelas Pacífica","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-235 — Angra da Maré Esmeralda
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Angra da Maré Esmeralda (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Angra da Maré Esmeralda (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma pirata de casaco verde manda na angra e trata quem entra como refém até ouvir o valor do resgate.
+**Conflito atual:** A tripulação dela ficou sem pólvora depois de um ataque fracassado, e agora ela sequestra barcos de pesca para trocar por munição.
+**História:** A água da angra tem um verde tão vivo que parece tingida, por causa das algas que crescem no fundo de areia clara. Uma pirata de pouca fama fez dali seu covil e ganha a vida pondo medo nos barcos que passam perto.
+**Boato:** Os pescadores dizem que a pirata enterrou na praia um cofre de esmeraldas e que só ela sabe qual onda aponta o lugar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":584,"id":585,"code":"WB-235","name":"Angra da Maré Esmeralda","sea":"West Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-236 — Refúgio do Segredo Cinzento
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Refúgio do Segredo Cinzento (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Refúgio do Segredo Cinzento (West Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Uma arquivista cega comanda o refúgio a partir da biblioteca e conhece o segredo de cada morador.
+**Conflito atual:** Páginas inteiras do arquivo foram arrancadas numa madrugada de chuva, e a arquivista acha que o ladrão ainda dorme na ilha.
+**História:** O refúgio é uma vila de pedra cinza onde detetives aposentados se escondem dos inimigos que fizeram. A biblioteca guarda relatórios de casos antigos, e quem chega precisa contar um segredo para ganhar um teto.
+**Boato:** Um bibliotecário garante que existe uma pasta sem nome no arquivo, e que todos que a abriram sumiram pouco depois.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":585,"id":586,"code":"WB-236","name":"Refúgio do Segredo Cinzento","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-237 — Fondeadouro do Salitre Sereno
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Fondeadouro do Salitre Sereno (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Fondeadouro do Salitre Sereno (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Extração de salitre para pólvora, venda de barris prontos e reparo de canhões.
+**Conflito atual:** Uma explosão no galpão de salitre matou o mestre polvorista, e ninguém mais sabe a mistura certa.
+**História:** O fondeadouro fica numa baía de águas mornas onde o salitre forma crostas brancas nas pedras. Qualquer bandeira compra pólvora ali, e a paz do lugar depende de ninguém querer explodir o próprio fornecedor.
+**Boato:** O pessoal do galpão diz que o mestre polvorista deixou a receita escrita dentro de um barril, e que o barril foi vendido a um capitão desconhecido.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":586,"id":587,"code":"WB-237","name":"Fondeadouro do Salitre Sereno","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-238 — Abrigo da Cascata Velho
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Abrigo da Cascata Velho (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Abrigo da Cascata Velho (West Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Um inspetor aposentado decide as questões do abrigo junto com a dona da hospedaria.
+**Conflito atual:** Um corpo apareceu preso nas pedras da cascata, e cada hóspede tem uma versão diferente de quem viu a vítima por último.
+**História:** O abrigo é uma hospedaria de madeira escura ao pé de uma cascata, onde o barulho da água cobre qualquer conversa. Gente que quer sumir costuma passar por ali, e o inspetor gosta de ouvir histórias que não fecham.
+**Boato:** Os hóspedes antigos contam que atrás da cascata existe uma sala onde o inspetor guarda o retrato de todos que já se hospedaram.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":587,"id":588,"code":"WB-238","name":"Abrigo da Cascata Velho","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-239 — Costa das Gaivotas Sombria
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Costa das Gaivotas Sombria (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Costa das Gaivotas Sombria (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Quem tem o navio mais armado no ancoradouro dita a regra até alguém afundá-lo.
+**Conflito atual:** Bandos rivais disputam o único poço de água doce, e as gaivotas já se alimentam dos derrotados largados na praia.
+**História:** A costa é uma faixa de rocha escura onde gaivotas cobrem os telhados e grasnam sem parar. Não há lei nem bandeira fixa, e quem desembarca precisa mostrar força de vontade antes de pedir qualquer coisa.
+**Boato:** Piratas veteranos dizem que as gaivotas da costa seguem quem carrega ouro, e que um bando inteiro sumiu depois de ser perseguido por elas.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":588,"id":589,"code":"WB-239","name":"Costa das Gaivotas Sombria","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-240 — Estreito do Penedo Branco
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Estreito do Penedo Branco (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Estreito do Penedo Branco (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um capitão pirata aposentado e respeitado cobra o pedágio do estreito com uma corrente de ferro.
+**Economia:** Pedágio de passagem, guarda de navios em reparo e venda de cal tirada do penedo.
+**Conflito atual:** Um navio da Marinha cortou a corrente do pedágio, e o velho capitão convoca piratas amigos para vingar a ofensa.
+**História:** O estreito passa ao lado de um penedo de calcário tão branco que serve de marco até de noite. O velho capitão que domina a passagem tolera qualquer bandeira que pague, e sua corrente virou o sinal de que ali quem manda é ele.
+**Boato:** Marinheiros contam que o capitão mantém o antigo cartaz de recompensa pregado na porta, rasgado ao meio por alguém que ele nunca quis nomear.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":589,"id":590,"code":"WB-240","name":"Estreito do Penedo Branco","sea":"West Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-241 — Canal dos Naufragados Negro
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Guildas de Caçadores (Hunter x Hunter): guilda de caçadores
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Canal dos Naufragados Negro (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Canal dos Naufragados Negro (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma associação de caçadores de naufrágios tem sede no canal, e o presidente dela decide quem mergulha.
+**Economia:** Vivem do resgate de cargas afundadas, da venda de mapas de destroços e de licenças de mergulho.
+**Conflito atual:** Um caçador da associação vendeu a um estranho a posição de um navio rico, e a ilha inteira caça o traidor.
+**História:** O canal é escuro de tanto lodo, e o fundo esconde mais cascos afundados do que qualquer carta registra. Caçadores montaram ali a sede de uma associação que vive de mergulhar nos destroços e desconfia de quem pergunta demais.
+**Boato:** Mergulhadores garantem que no fundo do canal há um navio intacto, com as velas ainda içadas, como se navegasse debaixo d'água.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":590,"id":591,"code":"WB-241","name":"Canal dos Naufragados Negro","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-242 — Planalto dos Golfinhos Perdido
 `mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
-**História:** Planalto dos Golfinhos Perdido (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Planalto dos Golfinhos Perdido (West Blue): Um cerco antigo que ninguém lembra por que começou.
+**Autoridade:** Um capitão mercenário de armadura escura governa o planalto em troca da proteção que as vilas pagam.
+**Conflito atual:** Os mercenários estão sem soldo há meses, e os aldeões temem que a proteção vire saque.
+**História:** O planalto tem lagos de água salgada onde golfinhos ficaram presos depois de um terremoto, e a fortaleza negra foi erguida à beira dessas águas. Mercenários de ferro guardam o lugar desde então, mais por dinheiro do que por honra.
+**Boato:** Os aldeões dizem que os golfinhos do lago choram à noite e que o capitão mercenário desce sozinho para ouvi-los.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":591,"id":592,"code":"WB-242","name":"Planalto dos Golfinhos Perdido","sea":"West Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-243 — Monte de Ferro Selvagem
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Monte de Ferro Selvagem (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Monte de Ferro Selvagem (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Minério de ferro, pregos benzidos para barreiras e lâminas de exorcismo feitas sob encomenda.
+**Conflito atual:** Mineradores cavaram fundo demais e abriram uma galeria selada, e desde então ninguém consegue dormir na vila.
+**História:** O monte é feito de ferro bruto coberto de mata fechada, e as maldições parecem grudar no metal como ferrugem. Os ferreiros do convento forjam pregos de selo que abastecem barreiras pelo mar afora.
+**Boato:** Um minerador fugido afirma que na galeria selada existe uma estátua de ferro que vira a cabeça quando alguém passa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":592,"id":593,"code":"WB-243","name":"Monte de Ferro Selvagem","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Escola de feiticeiros e sacerdotes","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-244 — Pico da Alvorada Bravo
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Pico da Alvorada Bravo (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Pico da Alvorada Bravo (West Blue): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** A abadessa do pico recebe aliados como irmãos e coordena as barreiras com a ajuda deles.
+**Conflito atual:** Uma tempestade derrubou os mastros de selo do cume, e a abadessa pede ajuda a quem tenha força para erguê-los antes da lua nova.
+**História:** O pico recebe o sol da manhã antes de qualquer outro ponto do mar, e o convento aproveita essa luz para renovar as barreiras. Tripulações amigas trazem papel, tinta e ferro, e em troca ganham abrigo seguro e talismãs.
+**Boato:** Os noviços dizem que, no sino mais alto do pico, uma maldição presa badala de manhã cedo pedindo para sair.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":593,"id":594,"code":"WB-244","name":"Pico da Alvorada Bravo","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-245 — Porto do Dragão Esquecido
 `mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Porto do Dragão Esquecido (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Porto do Dragão Esquecido (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Um caçador de demônios desapareceu durante a ronda, e a única pista é a lâmina dele, encontrada partida perto do cais.
+**História:** O porto fica numa baía guardada pela estátua de um dragão sem cabeça, cujo nome ninguém mais recorda. Caçadores de demônios usam o lugar para descansar entre caçadas e toleram mercadores que vendem glicínia e remédio.
+**Boato:** Uma velha vendedora jura que a cabeça do dragão está no fundo da baía e que os olhos dela acendem quando um demônio entra no porto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":594,"id":595,"code":"WB-245","name":"Porto do Dragão Esquecido","sea":"West Blue","culture":"Serras da Respiração (Demon Slayer)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"respiracao","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Mestre de caçadores e ferreiros","economy":"Lâminas solares, carvão e ervas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-246 — Passagem das Conchas Mística
 `mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
-**História:** Passagem das Conchas Mística (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Passagem das Conchas Mística (West Blue): O torneio foi comprado por um nobre ou por um bando.
+**Autoridade:** Um campeão de luta sem mestre controla a passagem e só deixa seguir quem aguenta os golpes dele.
+**Economia:** Vivem de conchas que acumulam energia, de apostas em lutas e de pedágio cobrado à força.
+**Conflito atual:** Uma escola de luta rival chegou para tomar a passagem, e o campeão terá de enfrentar os discípulos dela um atrás do outro.
+**História:** A passagem é forrada de conchas que guardam energia vital, e lutadores vêm de longe para meditar sobre elas. Sem lei e sem paciência, o lugar virou uma arena onde a desconfiança se resolve no punho.
+**Boato:** Os lutadores contam que existe uma concha gigante no fim da passagem, e que dentro dela dorme um mestre que não acorda há gerações.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":595,"id":596,"code":"WB-246","name":"Passagem das Conchas Mística","sea":"West Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-247 — Praia do Horizonte Antiga
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Praia do Horizonte Antiga (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Praia do Horizonte Antiga (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um bando de piratas jovens se diz dono da praia e cobra pedágio até de quem só quer água.
+**Conflito atual:** O capitão do bando foi preso numa ilha vizinha, e os marujos que sobraram atacam qualquer barco por desespero.
+**História:** A praia é longa e vazia, com ruínas de um porto antigo meio enterradas na areia. Um bando de piratas iniciantes fez dali sua base, e a falta de experiência os torna mais nervosos do que perigosos.
+**Boato:** Os piratas da praia juram que as ruínas escondem um mapa entalhado numa coluna, mas nenhum deles sabe ler.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":596,"id":597,"code":"WB-247","name":"Praia do Horizonte Antiga","sea":"West Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-248 — Garganta da Calmaria Silenciosa
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Garganta da Calmaria Silenciosa (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Garganta da Calmaria Silenciosa (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Uma caçadora de ervas raras mora na garganta e responde por quem passa, junto com seus aprendizes.
+**Economia:** Ervas medicinais, venenos sob encomenda e guias para caçadores atrás de plantas raras.
+**Conflito atual:** Alguém envenenou o poço da garganta com uma das ervas da caçadora, e todos os olhares se voltam para ela.
+**História:** A garganta é uma fenda verde onde o vento não entra e o silêncio pesa como água. Uma caçadora que conhece cada folha venenosa vive ali, ensinando aprendizes a controlar a aura na quietude absoluta.
+**Boato:** Os aprendizes dizem que existe uma flor na garganta que só desabrocha quando ninguém respira perto dela.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":597,"id":598,"code":"WB-248","name":"Garganta da Calmaria Silenciosa","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-249 — Escarpada das Sombras Vibrante
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Escarpada das Sombras Vibrante (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Escarpada das Sombras Vibrante (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um major da Marinha comanda a bateria de canhões da escarpada e anota cada vela que cruza a costa.
+**Economia:** O soldo da guarnição, o peixe vendido à tropa e a pintura de velas de sinal sustentam a vila.
+**Conflito atual:** Os canhões da escarpada falharam numa noite de ataque, e o major suspeita que alguém molhou a pólvora de propósito.
+**História:** A escarpada é pintada em faixas coloridas para orientar os navios, mas as sombras das rochas escondem enseadas traiçoeiras. A Marinha montou ali uma bateria de vigia, e os moradores convivem com o estrondo dos testes de canhão.
+**Boato:** Pescadores dizem que, nas sombras da escarpada, um barco pintado de preto entra e sai sem nunca disparar o alarme.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":598,"id":599,"code":"WB-249","name":"Escarpada das Sombras Vibrante","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-250 — Cais do Vento Gelado
 `mar: West Blue · cultura: Clãs de Selos (Naruto) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
-**Conflito atual:** Um desertor com segredos do clã está solto no mar.
-**História:** Cais do Vento Gelado (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Cais do Vento Gelado (West Blue): Um desertor com segredos do clã está solto no mar.
+**Autoridade:** O chefe do clã do cais, mestre em selos de vento, decide quem atraca e quem volta para o mar.
+**Economia:** Vendem pergaminhos de selo, cordas tratadas com chakra e escolta de ninjas para cargas valiosas.
+**Conflito atual:** Um pergaminho proibido do clã foi roubado, e o vento gelado do cais passou a soprar fora de época.
+**História:** O cais fica numa ilha de rochas frias onde o vento corta como lâmina e congela as cordas dos navios. O clã que vive ali aprendeu a guiar o vento com selos de mão e tolera estrangeiros desde que respeitem suas regras.
+**Boato:** Ninjas jovens do clã contam que o pergaminho roubado ensina a prender uma tempestade dentro de um barril.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":599,"id":600,"code":"WB-250","name":"Cais do Vento Gelado","sea":"West Blue","culture":"Clãs de Selos (Naruto)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-251 — Enseada do Falcão Ardente
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Enseada do Falcão Ardente (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Enseada do Falcão Ardente (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Um incêndio no armazém de breu destruiu o estoque de reparo, e os moradores acusam um navio forasteiro que partiu na mesma noite.
+**História:** A enseada é cercada por falésias avermelhadas onde falcões de penas cor de brasa fazem ninho. O povo vive de calafetar cascos e só abre o estaleiro para quem traz recomendação de alguém conhecido.
+**Boato:** Um calafate jura que um dos falcões da falésia carrega uma chama de verdade no bico e já incendiou a vela de um caçador de piratas.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":600,"id":601,"code":"WB-251","name":"Enseada do Falcão Ardente","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-252 — Cabo do Vagalume Escarpado
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Cabo do Vagalume Escarpado (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Cabo do Vagalume Escarpado (West Blue): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** Uma sacerdotisa de barreira e o mestre do cais governam juntos, ela de noite e ele de dia.
+**Economia:** Vendem lanternas de vagalume seladas, guarda de relíquias e passagem segura ao redor do cabo.
+**Conflito atual:** Uma maldição grande se aninhou nas grutas da escarpa e devora os vagalumes, deixando o cabo cada vez mais escuro.
+**História:** O cabo é uma língua de rocha alta coberta de vagalumes que acendem a encosta como brasa viva. A sacerdotisa sela cada lanterna com um fio da própria energia, e esse ofício mantém as maldições longe dos barcos que dobram a ponta.
+**Boato:** Viajantes contam que uma lanterna roubada do cabo nunca se apaga, mas grita o nome do ladrão toda vez que é acesa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":601,"id":602,"code":"WB-252","name":"Cabo do Vagalume Escarpado","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-253 — Recife do Faroleiro Distante
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Recife do Faroleiro Distante (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Recife do Faroleiro Distante (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um faroleiro desconfiado, armado de armadilhas e luneta, é a única lei do recife.
+**Conflito atual:** Náufragos resgatados pelo faroleiro foram trancados na torre, e ele exige que confessem crimes que diz ter visto pela luneta.
+**História:** O recife fica longe de tudo, com uma torre de pedra no meio das ondas onde um faroleiro vive sozinho há muitos anos. De tanto vigiar o mar, ele passou a anotar tudo num caderno e se convenceu de que cada vela esconde um criminoso.
+**Boato:** Quem já esteve na torre conta que o caderno do faroleiro descreve, sem erro, crimes que ninguém mais sabia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":602,"id":603,"code":"WB-253","name":"Recife do Faroleiro Distante","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-254 — Ilha do Ouro Velho Nebulosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Ilha do Ouro Velho Nebulosa (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilha do Ouro Velho Nebulosa (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um ourives desconfiado preside o conselho da ilha e manda afastar navios com tiros de aviso.
+**Conflito atual:** Uma tripulação de caçadores de tesouro desembarcou à força e começou a escavar as ruas atrás de ouro antigo.
+**História:** A ilha vive coberta de neblina quase o ano todo, e o pouco ouro que restou das minas antigas é guardado como relíquia. Os moradores aprenderam a desconfiar de qualquer navio porque todo forasteiro chega perguntando pelo tesouro.
+**Boato:** O ourives guarda num cofre uma moeda que, dizem, foi cunhada por um rei pirata e brilha mesmo no meio da neblina.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":603,"id":604,"code":"WB-254","name":"Ilha do Ouro Velho Nebulosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-255 — Atol do Trovão Misterioso
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Atol do Trovão Misterioso (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Atol do Trovão Misterioso (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Caça de aves elétricas, venda de penas que guardam carga e contratos de guia pela lagoa.
+**Conflito atual:** Um relâmpago caiu na lagoa e acordou algo grande, que agora espreita os barcos dos caçadores.
+**História:** O atol é um anel de areia em torno de uma lagoa onde trovões caem sem aviso mesmo de céu limpo. Caçadores se instalaram ali atrás de aves que guardam energia nas penas e toleram quem respeita a trilha da caça.
+**Boato:** Velhos caçadores dizem que a lagoa do atol esconde um ovo luminoso que estala como trovão quando alguém se aproxima.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":604,"id":605,"code":"WB-255","name":"Atol do Trovão Misterioso","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Guilda de caçadores","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-256 — Baía da Serpente Soberana
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Reinos de Grimórios (Black Clover): nobreza maga e esquadrões de cavaleiros
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
-**História:** Baía da Serpente Soberana (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Baía da Serpente Soberana (West Blue): Plebeus sem magia são desprezados e falam em rebelião.
+**Autoridade:** Uma ordem de cavaleiros mágicos tem ali sua sede, e o capitão da ordem governa a baía de grimório na mão.
+**Economia:** Vivem de escolta mágica, de pedras de mana vendidas aos navios e do tributo que as vilas pagam à ordem.
+**Conflito atual:** Um grimório de capa de escamas sumiu da biblioteca da ordem, e o capitão desconfia de um escudeiro recém-chegado.
+**História:** A baía tem a forma de uma serpente enrolada, e as águas brilham de mana nas noites de maré alta. Cavaleiros de grimório fizeram dali seu quartel e tratam visitantes com educação gelada e muitas perguntas.
+**Boato:** Escudeiros juram que o grimório desaparecido foi visto boiando na baía, aberto numa página que ninguém consegue ler.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":605,"id":606,"code":"WB-256","name":"Baía da Serpente Soberana","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-257 — Pontal do Coral Pacífico
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Pontal do Coral Pacífico (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Pontal do Coral Pacífico (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um comodoro da Marinha divide o comando do pontal com uma maga contratada para proteger o porto.
+**Economia:** Soldo da base, venda de coral encantado e reparo de cascos com feitiço de reforço.
+**Conflito atual:** A barreira mágica do porto falhou durante uma tempestade, e a maga foi encontrada desmaiada e sem o grimório.
+**História:** O pontal é um porto de coral tranquilo onde a Marinha mantém uma base de vigia apoiada por magia. A parceria entre farda e grimório é recente e ainda gera atrito, mas até agora nenhum navio pirata rompeu a defesa do porto.
+**Boato:** Marinheiros cochicham que a maga desmaiada murmurou durante o sono o nome de um feitiço proibido que ninguém da base conhecia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":606,"id":607,"code":"WB-257","name":"Pontal do Coral Pacífico","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-258 — Farol do Luar Feroz
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Farol do Luar Feroz (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Farol do Luar Feroz (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Uma pirata veterana guarda o farol e só acende a luz para quem paga com histórias de batalha.
+**Economia:** Pedágio de luz para navios em noite escura, venda de rum e abrigo para tripulações feridas.
+**Conflito atual:** Lobos-do-mar enormes passaram a uivar ao redor do farol nas noites de lua cheia, e a pirata já perdeu marujos para eles.
+**História:** O farol fica num rochedo onde a lua cheia parece maior do que em qualquer outro lugar do mar. A pirata que mora ali foi temida em outros tempos e hoje vive cercada de feras que só ela parece saber enfrentar.
+**Boato:** Corre que a pirata do farol arrancou o colar de dentes de um rei-do-mar com as próprias mãos e que ainda o usa por baixo da camisa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":607,"id":608,"code":"WB-258","name":"Farol do Luar Feroz","sea":"West Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-259 — Rocha do Naufrágio Cinzenta
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Rocha do Naufrágio Cinzenta (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Rocha do Naufrágio Cinzenta (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um ex-policial expulso da corporação comanda a rocha com um grupo de informantes armados.
+**Conflito atual:** Um navio de patrulha naufragou na rocha, e o ex-policial se recusa a soltar os sobreviventes sem uma confissão.
+**História:** A rocha é cinzenta e coberta de destroços que a maré joga contra as pedras. O homem que manda ali foi afastado do cargo por métodos duros e continua investigando casos que ninguém mais quer abrir.
+**Boato:** Pescadores juram que o ex-policial esconde na rocha uma lista de oficiais corruptos e que alguns deles já vieram buscá-la.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":608,"id":609,"code":"WB-259","name":"Rocha do Naufrágio Cinzenta","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Contrabando, bancos e clubes","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-260 — Vila do Abismo Luminosa
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Vila do Abismo Luminosa (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Vila do Abismo Luminosa (West Blue): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** Não há lei; um feiticeiro preguiçoso que vive à beira do abismo é chamado quando a coisa aperta.
+**Conflito atual:** Uma luz que sobe do abismo atrai maldições menores, e a vila não tem quem as exorcize sem cobrar caro.
+**História:** A vila fica à beira de um buraco no chão de onde sobe uma luz azulada que ninguém sabe explicar. Gente sem rumo se instalou ali porque o lugar não tem dono, e todos toleram o feiticeiro que cobra para afastar as maldições.
+**Boato:** Uma menina da vila diz que desceu uma escada no abismo e encontrou um templo com portas pintadas de selos ainda frescos.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":609,"id":610,"code":"WB-260","name":"Vila do Abismo Luminosa","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"sem_lei","stance":"tolera","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-261 — Forte da Bruma Velho
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Forte da Bruma Velho (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Forte da Bruma Velho (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Vivem de pólvora velha, de canhões reformados e de guardar carga sem perguntar quem é o dono.
+**Conflito atual:** Um carregamento guardado no forte foi reclamado por capitães rivais ao mesmo tempo, e o guardião precisa escolher antes que a discussão vire tiroteio.
+**História:** O forte é uma ruína de pedra coberta de bruma que já pertenceu à Marinha e hoje guarda cargas de quem paga. O guardião desconfia de todos e só abre o portão para quem diz a senha combinada.
+**Boato:** Corre que existe uma sala no forte que ninguém abriu desde a saída da Marinha, com o lacre do almirante ainda intacto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":610,"id":611,"code":"WB-261","name":"Forte da Bruma Velho","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-262 — Santuário da Baleia Alto
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Santuário da Baleia Alto (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Santuário da Baleia Alto (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um velho pirata gigante cuida do santuário e recebe as tripulações amigas como netos.
+**Conflito atual:** Uma baleia branca que o santuário protege foi ferida por arpoadores, e o velho pede ajuda para caçar os culpados.
+**História:** O santuário fica num platô de onde se vê a baía das baleias, e o velho pirata que vive ali jurou protegê-las. Tripulações aliadas passam para descansar, comer e ouvir as histórias dele sobre mares distantes.
+**Boato:** Os piratas que passam por ali dizem que a baleia branca conversa com o velho e conhece o caminho para uma ilha que não está em mapa nenhum.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":611,"id":612,"code":"WB-262","name":"Santuário da Baleia Alto","sea":"West Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-263 — Ilhote de Prata Sombrio
 `mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 5 · tier: A · região: West Blue · zona: Ilha Lendária · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Ilhote de Prata Sombrio (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
-**Boato:** Rumor em circulação (West Blue): viajantes dizem que Ilhote de Prata Sombrio existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+**Conflito atual:** As almas presas no ilhote começaram a escapar pelas frestas do selo, e espadachins de toda parte vieram tentar fechar a passagem antes que ela se rasgue.
+**História:** O ilhote é uma lenda contada por espadachins de alma: uma rocha de prata escurecida onde o mundo dos mortos encosta no dos vivos. Poucos o encontraram, e os que voltaram trouxeram lâminas que cortam o que os olhos não veem.
+**Boato:** Diz a lenda que no centro do ilhote existe um portão de prata guardado por um espadachim sem rosto, que só deixa passar quem já morreu uma vez.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":612,"id":613,"code":"WB-263","name":"Ilhote de Prata Sombrio","sea":"West Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":5,"tier":"A","region":"West Blue","specialZone":"Ilha Lendária","tradition":"reiatsu","rumorOnly":true,"islandType":"neutra","stance":"desconhecida","authority":"Capitão do dojô","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-264 — Península do Crepúsculo Negra
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Península do Crepúsculo Negra (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Península do Crepúsculo Negra (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Um clã de caçadores de recompensa manda na península e ataca qualquer navio sem salvo-conduto.
+**Economia:** Cabeças de criminosos procurados, venda de informações e treinamento caro para caçadores novatos.
+**Conflito atual:** Uma fera que só sai ao crepúsculo matou caçadores do clã, e o chefe ofereceu metade do tesouro a quem trouxer o couro dela.
+**História:** A península escurece mais cedo que o resto do mar, como se o sol se escondesse atrás das montanhas negras. Caçadores de recompensa se instalaram ali porque a penumbra facilita emboscadas, e não gostam de quem chega sem ser chamado.
+**Boato:** Dizem que um caçador de olhos vermelhos vive sozinho na montanha mais alta e caça apenas outros caçadores.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":613,"id":614,"code":"WB-264","name":"Península do Crepúsculo Negra","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-265 — Angra do Marinheiro Dourada
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Angra do Marinheiro Dourada (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Angra do Marinheiro Dourada (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma sargento da Marinha comanda o posto da angra com apoio de caçadores licenciados.
+**Economia:** Soldo, coleta de algas douradas e pagamentos pela captura de criminosos miúdos.
+**Conflito atual:** Um caçador licenciado sumiu com o dinheiro das recompensas, e a sargento precisa encontrá-lo antes que o quartel-general descubra.
+**História:** A angra tem areia dourada e água rasa, e a Marinha mantém ali um posto modesto que vigia a rota costeira. Caçadores licenciados trabalham ao lado dos soldados, e essa parceria é motivo de orgulho e de briga.
+**Boato:** Pescadores dizem que, na maré baixa, aparece na areia o contorno de um navio enterrado com o casco banhado a ouro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":614,"id":615,"code":"WB-265","name":"Angra do Marinheiro Dourada","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-266 — Refúgio dos Corvos Selvagem
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
-**História:** Refúgio dos Corvos Selvagem (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Refúgio dos Corvos Selvagem (West Blue): Plebeus sem magia são desprezados e falam em rebelião.
+**Autoridade:** Uma bruxa de grimório negro protege o refúgio e decide quem pode dormir sob suas árvores.
+**Economia:** Ervas mágicas, penas de corvo encantadas e feitiços simples vendidos a viajantes.
+**Conflito atual:** Cavaleiros de uma ordem vizinha vieram confiscar o grimório da bruxa, alegando que a magia dela é proibida.
+**História:** O refúgio é uma mata fechada onde corvos de olhos brilhantes vivem em bandos enormes. Uma bruxa expulsa de um reino distante se instalou ali e aprendeu a falar com as aves através da mana.
+**Boato:** Moradores contam que os corvos da bruxa já roubaram a coroa de um nobre e que ela a mantém escondida no ninho mais alto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":615,"id":616,"code":"WB-266","name":"Refúgio dos Corvos Selvagem","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-267 — Fondeadouro dos Pescadores Profundo
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Fondeadouro dos Pescadores Profundo (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Fondeadouro dos Pescadores Profundo (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Não há governo; os capitães de pesca resolvem tudo na roda da taverna, à base de grito e rum.
+**Economia:** Pesca de profundidade, venda de peixes raros e contrabando escondido no meio do pescado.
+**Conflito atual:** Um capitão de pesca achou um cardume raro e se recusa a dividir a rota, e a taverna já virou campo de batalha.
+**História:** O fondeadouro fica sobre uma fossa de onde peixes estranhos sobem à superfície durante a noite. Sem lei, os pescadores aprenderam a resolver tudo entre si e aceitam qualquer bandeira que respeite o acordo da taverna.
+**Boato:** Um pescador velho jura que já puxou da fossa um peixe de olhos humanos e que o bicho falou antes de morrer.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":616,"id":617,"code":"WB-267","name":"Fondeadouro dos Pescadores Profundo","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-268 — Abrigo do Temporal Esquecido
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: C · região: West Blue · zona: Ilha Secreta · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Abrigo do Temporal Esquecido (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Rumor em circulação (West Blue): viajantes dizem que Abrigo do Temporal Esquecido existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+**Autoridade:** Uma timoneira cega guarda o segredo do abrigo e só conduz até lá quem ela mesma escolhe.
+**Conflito atual:** Um caçador de recompensas seguiu um dos navios e agora ronda o temporal à procura da entrada.
+**História:** O abrigo só pode ser alcançado atravessando uma tempestade que nunca cessa, e por isso nenhuma carta náutica o registra. Corsários usam o lugar para esconder feridos e tesouros, e a timoneira é a única que sabe guiar pelo meio dos raios.
+**Boato:** Os poucos que conhecem o abrigo dizem que o olho do temporal guarda uma ilha de céu limpo e um navio de ouro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":617,"id":618,"code":"WB-268","name":"Abrigo do Temporal Esquecido","sea":"West Blue","culture":"Corsários (One Piece)","danger":4,"tier":"C","region":"West Blue","specialZone":"Ilha Secreta","tradition":"haki","rumorOnly":true,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-269 — Costa do Vulcão Solitária
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Costa do Vulcão Solitária (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Costa do Vulcão Solitária (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** O vulcão voltou a soltar fumaça, e os moradores culpam um navio estrangeiro que roubou a pedra sagrada da cratera.
+**História:** A costa é uma faixa de lava endurecida ao pé de um vulcão solitário, onde o povo vive de pesca e de minério quente. Forasteiros já trouxeram desgraça demais, e os moradores preferem afundar um barco a deixá-lo atracar.
+**Boato:** Os moradores mais velhos acreditam que quem devolver a pedra à cratera ganhará o direito de pedir um desejo à montanha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":618,"id":619,"code":"WB-269","name":"Costa do Vulcão Solitária","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-270 — Estreito da Névoa Antigo
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Estreito da Névoa Antigo (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Estreito da Névoa Antigo (West Blue): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** Um velho mestre de barreiras e seus discípulos mantêm a ordem no estreito e cobram passagem.
+**Economia:** Passagem protegida, talismãs contra névoa amaldiçoada e exorcismo para navios infestados.
+**Conflito atual:** Um navio chegou ao estreito com a tripulação inteira possuída, e a barreira da passagem ameaça ruir com a pressão.
+**História:** O estreito é coberto por uma névoa tão antiga que se acredita ter nascido de uma maldição mais velha que qualquer mapa. O mestre de barreiras e seus discípulos mantêm a névoa presa entre selos e toleram viajantes desde que obedeçam às ordens de silêncio.
+**Boato:** Discípulos contam que a névoa forma rostos quando alguém mente dentro do estreito.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":619,"id":620,"code":"WB-270","name":"Estreito da Névoa Antigo","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-271 — Canal do Falcão Oculto
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Conventos de Barreiras (Jujutsu): escola de feiticeiros e sacerdotes
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Canal do Falcão Oculto (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Canal do Falcão Oculto (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma escola de feiticeiros tem sede no canal, e a diretora decide quem passa dos muros.
+**Conflito atual:** Um aluno da escola invocou uma maldição em forma de falcão e perdeu o controle dela.
+**História:** O canal esconde uma escola de feiticeiros entre falésias, onde os alunos aprendem a lidar com maldições desde crianças. Os mestres desconfiam de visitantes porque a escola guarda segredos que muita gente gostaria de roubar.
+**Boato:** Alunos fugidos dizem que há uma ala proibida na escola onde maldições são criadas, e não combatidas.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":620,"id":621,"code":"WB-271","name":"Canal do Falcão Oculto","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-272 — Planalto do Vagalume Silencioso
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Pesca, artesanato e contrabando de proteção
-**Conflito atual:** Caçadores de despertos chegaram ao porto.
-**História:** Planalto do Vagalume Silencioso (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Planalto do Vagalume Silencioso (West Blue): Caçadores de despertos chegaram ao porto.
+**Autoridade:** Uma professora desperta comanda a escola do planalto e responde por todos que vivem ali.
+**Economia:** Ensino de jovens despertos, venda de remédios e serviço de cura para viajantes.
+**Conflito atual:** Um aluno novo acendeu o planalto inteiro sem querer, e caçadores de despertos já fazem perguntas no porto.
+**História:** O planalto é um refúgio para gente que nasceu com dons estranhos e foi expulsa de casa por isso. A professora que fundou a escola ensina a controlar os poderes no silêncio dos campos de vagalume.
+**Boato:** Viajantes dizem que um dos alunos consegue fazer os vagalumes desenharem mapas no céu noturno.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":621,"id":622,"code":"WB-272","name":"Planalto do Vagalume Silencioso","sea":"West Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-273 — Monte do Faroleiro Fértil
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Monte do Faroleiro Fértil (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Monte do Faroleiro Fértil (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um capitão da Marinha comanda o farol do monte e as plantações que alimentam a frota.
+**Economia:** Pomares que abastecem a frota, soldo dos guardas e venda de mudas.
+**Conflito atual:** Piratas famintos saquearam a horta do farol, e a Marinha precisa caçá-los antes que a frota fique sem fruta fresca.
+**História:** O monte tem as terras mais férteis da região, e a Marinha transformou as encostas numa grande horta para abastecer os navios. O farol no topo serve de vigia e de símbolo da ordem que protege a colheita.
+**Boato:** Um jardineiro jura que uma das árvores do monte dá frutos de cor estranha que fazem quem os come flutuar por alguns instantes.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":622,"id":623,"code":"WB-273","name":"Monte do Faroleiro Fértil","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-274 — Pico do Ouro Velho Gelado
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Pico do Ouro Velho Gelado (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pico do Ouro Velho Gelado (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um bando de mineradores armados governa o pico na força bruta.
+**Conflito atual:** Uma avalanche soterrou a entrada da mina, e os mineradores culpam piratas que explodiram a encosta.
+**História:** O pico é uma montanha gelada onde ainda resta ouro velho nos veios da rocha. Sem lei, mineradores violentos dominam a região e atacam qualquer um que pareça interessado no metal.
+**Boato:** Os mineradores contam que, no fundo da mina, há um cadáver congelado segurando o mapa de outras jazidas.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":623,"id":624,"code":"WB-274","name":"Pico do Ouro Velho Gelado","sea":"West Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-275 — Porto do Trovão Escarpado
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Porto do Trovão Escarpado (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Porto do Trovão Escarpado (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Pedras de mana carregadas de raio, grimórios usados e reparo de navios com magia.
+**Conflito atual:** Os raios do porto passaram a cair sempre no mesmo telhado, e o dono da casa jura que alguém o amaldiçoou.
+**História:** O porto fica numa escarpa onde as tempestades descarregam raios como chuva, e os magos locais aprenderam a guardar essa energia em pedras. Mercadores de mana toleram piratas porque precisam vender a qualquer um.
+**Boato:** Um mago de feira garante que um grimório escondido na escarpa ensina a invocar o trovão sem nuvem nenhuma.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":624,"id":625,"code":"WB-275","name":"Porto do Trovão Escarpado","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Nobreza maga e esquadrões de cavaleiros","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-276 — Passagem da Serpente Rochosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Passagem da Serpente Rochosa (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Passagem da Serpente Rochosa (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um conselho de práticos veteranos controla a passagem e examina cada capitão antes de deixá-lo entrar.
+**Economia:** Praticagem, reboque de navios presos nas pedras e venda de cabos de cânhamo grosso.
+**Conflito atual:** Uma serpente marinha gigante fez ninho nas rochas da passagem, e os práticos se recusam a guiar navios até que alguém a expulse.
+**História:** A passagem serpenteia entre rochas pontudas que lembram o dorso de uma cobra adormecida. Os práticos locais conhecem cada pedra pelo nome e desconfiam de capitães que acham que podem passar sozinhos.
+**Boato:** Um prático velho jura que a serpente das rochas usa uma coroa de coral na cabeça, que já pertenceu a um rei afogado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":625,"id":626,"code":"WB-276","name":"Passagem da Serpente Rochosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-277 — Praia do Coral Nebulosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Praia do Coral Nebulosa (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Praia do Coral Nebulosa (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um pirata caolho de pouca fama governa a praia com seus marujos e uma pistola enferrujada.
+**Conflito atual:** Os marujos do caolho brigam pela partilha de um saque pequeno, e qualquer visitante pode virar bode expiatório.
+**História:** A praia é forrada de coral quebrado e de uma névoa que sobe do mar nas manhãs frias. Um bando de piratas fracassados fez dali seu esconderijo e trata qualquer estranho como ameaça ao pouco que tem.
+**Boato:** O caolho jura que enterrou na praia um baú roubado de um nobre, mas esqueceu o lugar depois de uma noite de rum.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":626,"id":627,"code":"WB-277","name":"Praia do Coral Nebulosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-278 — Garganta do Luar Eterna
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Garganta do Luar Eterna (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Garganta do Luar Eterna (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Um caçador ancião, que ninguém nunca viu dormir, vigia a garganta e escolhe quem pode atravessá-la.
+**Economia:** Caça noturna, venda de pelagem prateada e guias pela trilha clareada pela lua.
+**Conflito atual:** Caçadores jovens desapareceram na trilha noturna, e o ancião diz apenas que eles não estavam prontos.
+**História:** A garganta é tão funda e estreita que o luar parece escorrer pelas paredes de pedra clara até o amanhecer. O ancião guarda o caminho e usa a trilha como prova para quem quer aprender a sentir a própria aura.
+**Boato:** Os vizinhos da garganta dizem que o ancião caçou uma raposa de prata lá no fundo e usa o couro dela como manto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":627,"id":628,"code":"WB-278","name":"Garganta do Luar Eterna","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-279 — Escarpada do Naufrágio Soberana
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Economia:** Peixe seco, sal marinho e cordame grosso
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Escarpada do Naufrágio Soberana (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Escarpada do Naufrágio Soberana (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Vivem de saquear naufrágios, de revender madeira de casco e de cobrar resgate por sobreviventes.
+**Conflito atual:** Um navio nobre se despedaçou aos pés da escarpada, e os moradores disputam entre si quem fica com a carga e com os passageiros.
+**História:** A escarpada se ergue sobre um mar de rochas onde navios se partem com frequência. O povo do alto aprendeu a viver dos destroços e trata qualquer barco intacto como uma afronta.
+**Boato:** Os saqueadores dizem que um baú de um navio real caiu entre as rochas e que só pode ser alcançado na maré mais baixa do ano.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":628,"id":629,"code":"WB-279","name":"Escarpada do Naufrágio Soberana","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-280 — Cais do Abismo Sagrado
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Cais do Abismo Sagrado (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Cais do Abismo Sagrado (West Blue): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** Um monge de barreira e sua comunidade recebem os aliados com festa e protegem o cais com orações.
+**Conflito atual:** Uma maldição antiga acordou no abismo junto ao cais, e o monge pede aos aliados que ajudem a reforçar o selo.
+**História:** O cais é uma plataforma de madeira sobre um abismo marinho que os monges de barreira tratam como sagrado. Tripulações amigas sabem que ali encontram abrigo, comida e proteção contra o que sobe das profundezas.
+**Boato:** Os monges cochicham que, no fundo do abismo, há um templo submerso onde uma maldição foi presa por um mestre esquecido.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":629,"id":630,"code":"WB-280","name":"Cais do Abismo Sagrado","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-281 — Enseada do Vento Feroz
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Enseada do Vento Feroz (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Enseada do Vento Feroz (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma vice-almirante comanda a base da enseada e não perdoa piratas que entram em suas águas.
+**Conflito atual:** Um vendaval destruiu parte da frota da base, e a vice-almirante teme que os piratas aproveitem a fraqueza.
+**História:** A enseada é varrida por ventos tão violentos que só os marinheiros mais experientes conseguem atracar. A Marinha transformou o lugar numa base de treinamento, e a vigilância é tão dura quanto o clima.
+**Boato:** Recrutas juram que a vice-almirante sente a vontade de um pirata antes de ele aparecer no horizonte.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":630,"id":631,"code":"WB-281","name":"Enseada do Vento Feroz","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-282 — Cabo do Tubarão Esmeraldo
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Cabo do Tubarão Esmeraldo (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Cabo do Tubarão Esmeraldo (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um mercador rico, ex-pirata, comanda o cabo com dinheiro e uma guarda particular.
+**Economia:** Comércio de esmeraldas brutas, venda de dentes de tubarão e taxa de proteção para navios mercantes.
+**Conflito atual:** Tubarões verdes começaram a atacar os barcos de pesca, e o mercador suspeita que alguém os atrai com sangue de propósito.
+**História:** O cabo é cercado por águas verdes onde tubarões de pele cor de esmeralda nadam em cardume. O mercador que manda ali enriqueceu vendendo pedras preciosas e mantém a paz entre piratas e marinheiros à custa de muito ouro.
+**Boato:** Dizem que um dos tubarões verdes engoliu uma esmeralda do tamanho de um punho e que o mercador pagaria uma fortuna a quem o pescasse.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":631,"id":632,"code":"WB-282","name":"Cabo do Tubarão Esmeraldo","sea":"West Blue","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-283 — Recife do Fogo Morto Cinzento
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Recife do Fogo Morto Cinzento (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Recife do Fogo Morto Cinzento (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um caçador amargo, que perdeu a licença, comanda o recife com aprendizes fugitivos.
+**Economia:** Venda de carvão de coral queimado, caça de feras miúdas e contrabando de armas.
+**Conflito atual:** A guilda mandou caçadores para prender o ex-licenciado, e o recife se prepara para uma emboscada.
+**História:** O recife é feito de coral queimado por um incêndio antigo, e a paisagem cinza parece morta mesmo debaixo do sol. Um caçador expulso da guilda transformou o lugar em esconderijo e ensina a aprendizes rebeldes técnicas que a guilda proibiu.
+**Boato:** Os aprendizes dizem que o caçador amargo aprendeu a acender o coral morto com a própria aura.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":632,"id":633,"code":"WB-283","name":"Recife do Fogo Morto Cinzento","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-284 — Ilha das Almas Serena
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Ilha das Almas Serena (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Ilha das Almas Serena (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Uma família de caçadores de fantasmas manda na ilha e espanta visitantes com histórias e armadilhas.
+**Economia:** Caça de criaturas espectrais, venda de amuletos e guia para quem quer ver as almas.
+**Conflito atual:** Um grupo de curiosos ricos desembarcou à força para ver as almas, e a família teme que eles acordem algo pior.
+**História:** A ilha parece calma, com campos de flores brancas e lagos parados, mas à noite figuras pálidas caminham pela margem. Uma família de caçadores aprendeu a lidar com essas presenças e não gosta de quem vem perturbar o silêncio.
+**Boato:** A filha caçula da família garante que uma das almas da ilha conversa com ela e sabe onde há um tesouro enterrado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":633,"id":634,"code":"WB-284","name":"Ilha das Almas Serena","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-285 — Atol das Estrelas Velho
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** Ervas medicinais, chá amargo e conservas de viagem
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Atol das Estrelas Velho (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Atol das Estrelas Velho (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Venda de mapas estelares, conserto de sextantes e abrigo para navegadores de passagem.
+**Conflito atual:** Um navegador vendeu um mapa estelar falso que levou um navio pirata ao naufrágio, e o capitão sobrevivente quer vingança.
+**História:** O atol é um lugar de navegadores velhos que leem as estrelas melhor do que qualquer bússola. Piratas e mercadores são tolerados desde que paguem pelos mapas e não questionem os métodos dos velhos.
+**Boato:** Os navegadores mais antigos dizem que existe uma estrela que só aparece sobre o atol e aponta para uma ilha que ninguém achou.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":634,"id":635,"code":"WB-285","name":"Atol das Estrelas Velho","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-286 — Baía da Maré Sombria
 `mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: mana · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da tradição Reinos de Grimórios (Black Clover): nobreza maga e esquadrões de cavaleiros
-**Economia:** Livros, pedras de mana e serviço de cavaleiros
-**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
-**História:** Baía da Maré Sombria (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Baía da Maré Sombria (West Blue): Plebeus sem magia são desprezados e falam em rebelião.
+**Autoridade:** Uma ordem de magos das sombras tem sede na baía, e a capitã decide quem pode atracar.
+**Economia:** Vivem de espionagem mágica, de venda de informações e de tributos pagos pelas vilas protegidas.
+**Conflito atual:** Um espião da ordem foi capturado por uma ordem rival, e a capitã precisa resgatá-lo sem revelar onde fica a sede.
+**História:** A baía fica escura mesmo de dia por causa de uma névoa de mana que as marés trazem. Magos de grimório de sombras fizeram dali seu esconderijo e tratam qualquer estranho como possível espião.
+**Boato:** Dizem que a capitã consegue entrar nas sombras da baía e sair do outro lado do mar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":635,"id":636,"code":"WB-286","name":"Baía da Maré Sombria","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-287 — Pontal do Segredo Branco
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Pontal do Segredo Branco (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Pontal do Segredo Branco (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Uma tripulação desconhecida comprou todas as velas brancas do pontal, e ninguém sabe para quê.
+**História:** O pontal tem rochas de calcário branco e uma vila de veleiros que costuram velas para a região inteira. Os moradores guardam segredo sobre os clientes e não se metem nos negócios dos piratas.
+**Boato:** Uma costureira conta que um capitão encomendou uma vela branca com um desenho escondido que só aparece sob o luar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":636,"id":637,"code":"WB-287","name":"Pontal do Segredo Branco","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-288 — Farol do Salitre Dourado
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
-**Economia:** Grãos, água potável filtrada e suprimento naval
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Farol do Salitre Dourado (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Farol do Salitre Dourado (West Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Não há lei; um detetive particular que mora no farol é chamado para os casos que ninguém mais quer.
+**Economia:** Salitre para pólvora, venda de informações e investigação para quem paga bem.
+**Conflito atual:** Uma onda de assassinatos atinge os donos das minas de salitre, e o detetive desconfia de uma rede maior por trás.
+**História:** O farol fica sobre uma colina de salitre que brilha dourada ao pôr do sol. Sem governo, a ilha virou abrigo de contrabandistas e de um detetive que vive de resolver crimes que a lei nunca alcança.
+**Boato:** Corre que o detetive do farol guarda num cofre provas contra um almirante e que já recusou fortunas para queimá-las.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":637,"id":638,"code":"WB-288","name":"Farol do Salitre Dourado","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"sem_lei","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-289 — Rocha da Cascata Perdida
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Rocha da Cascata Perdida (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Rocha da Cascata Perdida (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um cabo da Marinha comanda o pequeno posto da rocha e sonha com uma promoção que nunca chega.
+**Conflito atual:** A cascata que abastece o posto secou, e os marinheiros precisam buscar água em ilhas vizinhas cheias de piratas.
+**História:** A rocha tem uma cascata que cai direto no mar, e a Marinha montou ali um posto esquecido pelos superiores. Os marinheiros vigiam a rota com pouca comida e muita teimosia, esperando o dia em que alguém se lembre deles.
+**Boato:** Os marinheiros dizem que a água secou porque alguém roubou uma pedra azul da nascente no alto da rocha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":638,"id":639,"code":"WB-289","name":"Rocha da Cascata Perdida","sea":"West Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-290 — Vila das Gaivotas Profunda
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Vila das Gaivotas Profunda (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Vila das Gaivotas Profunda (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** O mestre caçador da vila resolve as disputas e aceita forasteiros que pagam a taxa da guilda.
+**Economia:** Caça de aves marinhas, venda de ovos e treinamento de caçadores iniciantes.
+**Conflito atual:** Um caçador novato matou por engano a gaivota mascote da vila, e os moradores exigem que ele seja expulso.
+**História:** A vila fica no fundo de uma baía profunda onde gaivotas fazem ninho em bandos sem fim. Caçadores aprendem ali a mirar aves em pleno voo, e a guilda tolera estranhos que respeitam o ritmo da caça.
+**Boato:** Dizem que uma gaivota gigante aparece de vez em quando no alto do penhasco, e que quem a capturar será aceito em qualquer guilda.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":639,"id":640,"code":"WB-290","name":"Vila das Gaivotas Profunda","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-291 — Forte do Penedo Bravo
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** Minério bruto, lâminas comuns e ferraria pesada
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Forte do Penedo Bravo (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Forte do Penedo Bravo (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Economia:** Vivem de guarda de navios, de reparo de canhões e da venda de pólvora a quem tem recomendação.
+**Conflito atual:** Um capitão desconhecido tentou comprar o forte inteiro, e os moradores desconfiam que ele quer transformá-lo em base pirata.
+**História:** O forte foi construído num penedo batido por ondas bravas, e as paredes estão cobertas de musgo e sal. O povo que vive ali é desconfiado e só faz negócio com quem tem nome conhecido no mar.
+**Boato:** Os moradores falam de um túnel secreto que liga o forte a uma caverna marinha, usado por contrabandistas em noites de tempestade.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":640,"id":641,"code":"WB-291","name":"Forte do Penedo Bravo","sea":"West Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-292 — Santuário dos Naufragados Esquecido
 `mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
-**História:** Santuário dos Naufragados Esquecido (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
-**Boato:** Conversa de cais em Santuário dos Naufragados Esquecido (West Blue): Um cerco antigo que ninguém lembra por que começou.
+**Autoridade:** Um cavaleiro de armadura negra, sem nome, guarda o santuário e dá abrigo a náufragos.
+**Conflito atual:** Criaturas deformadas começaram a sair do mar à noite, e o cavaleiro já não consegue proteger todos os náufragos.
+**História:** O santuário é uma capela de pedra negra erguida para os mortos do mar, onde náufragos de toda parte encontram abrigo. O cavaleiro que o guarda carrega uma espada enorme e cicatrizes cuja origem ninguém ousa perguntar.
+**Boato:** Os náufragos sussurram que o cavaleiro foi marcado por um demônio e que as criaturas do mar vêm atrás dele.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":641,"id":642,"code":"WB-292","name":"Santuário dos Naufragados Esquecido","sea":"West Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-293 — Ilhote dos Golfinhos Místico
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Ilhote dos Golfinhos Místico (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Ilhote dos Golfinhos Místico (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Uma maldição em forma de golfinho começou a afundar barcos, e os feiticeiros do ilhote não sabem como exorcizar algo que parece tão inofensivo.
+**História:** O ilhote é cercado por golfinhos que nadam em círculos, como se guardassem algo no fundo da lagoa. Feiticeiros de barreira vivem ali em silêncio e preferem não contar a forasteiros o que estão vigiando.
+**Boato:** Os pescadores contam que os golfinhos do ilhote desenham um selo na água nas noites de lua cheia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":642,"id":643,"code":"WB-293","name":"Ilhote dos Golfinhos Místico","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Escola de feiticeiros e sacerdotes","economy":"Talismãs, relíquias e exorcismo pago","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-294 — Península de Ferro Antiga
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo portuário dividido entre legalidade e acordo clandestino
-**Economia:** Madeira de lei, pregos forjados e reparo de casco
-**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
-**História:** Península de Ferro Antiga (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Península de Ferro Antiga (West Blue): Uma maldição nasceu de uma tragédia recente no porto.
+**Autoridade:** Uma linhagem de feiticeiros do ferro domina a península e expulsa estranhos com maldições.
+**Economia:** Armas de ferro amaldiçoadas, selos forjados e exorcismo pesado sob encomenda.
+**Conflito atual:** Um herdeiro da linhagem rompeu um selo antigo e libertou uma maldição presa no ferro, que agora caça os parentes dele.
+**História:** A península é coberta de ruínas de ferro de um povo esquecido, e as maldições parecem nascer da ferrugem. A linhagem que domina o lugar aprendeu a prender as maldições no metal e não aceita forasteiros perto dos seus segredos.
+**Boato:** Dizem que no centro da península há uma porta de ferro que ninguém da linhagem consegue abrir, e que ela sussurra à noite.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":643,"id":644,"code":"WB-294","name":"Península de Ferro Antiga","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-295 — Angra da Alvorada Silenciosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Governo ou bando hostil a piratas forasteiros
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Angra da Alvorada Silenciosa (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Angra da Alvorada Silenciosa (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Uma pirata muda comanda a angra por gestos e com um bando de marujos que obedecem sem perguntar.
+**Conflito atual:** Um navio de caçadores de recompensas está fundeado na boca da angra, esperando a pirata sair.
+**História:** A angra é tão quieta que o barulho do mar parece sumir ao amanhecer, e o sol nasce sobre a água sem vento. Uma pirata que perdeu a voz em batalha fez dali seu covil e ataca quem chega sem avisar.
+**Boato:** Corre que a pirata perdeu a voz numa luta contra uma sereia e que a sereia ainda canta com a voz dela.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":644,"id":645,"code":"WB-295","name":"Angra da Alvorada Silenciosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-296 — Refúgio do Dragão Vibrante
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
-**História:** Refúgio do Dragão Vibrante (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Refúgio do Dragão Vibrante (West Blue): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**Autoridade:** Um velho pintor de navios preside o conselho e só confia em quem tem tinta nas mãos.
+**Conflito atual:** Alguém pintou dragões vermelhos nas velas de navios piratas durante a noite, e a Marinha acusa o pintor.
+**História:** O refúgio é uma vila de artesãos que pintam dragões coloridos nos cascos dos navios para dar sorte. Os moradores desconfiam de estranhos porque já tiveram problemas tanto com piratas quanto com marinheiros.
+**Boato:** Um aprendiz de pintor jura que um dos dragões pintados pelo velho se mexe nas velas quando o vento sopra forte.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":645,"id":646,"code":"WB-296","name":"Refúgio do Dragão Vibrante","sea":"West Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-297 — Fondeadouro das Conchas Gelado
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 3 · tier: D · região: West Blue · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Base oficial da Marinha e patrulha constante
-**Economia:** Temperos raros, óleo de lanterna e vidraria
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Fondeadouro das Conchas Gelado (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Fondeadouro das Conchas Gelado (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Autoridade:** Um comandante da Marinha controla o fondeadouro e vigia os despertos da região.
+**Economia:** Soldo da base, coleta de conchas geladas e inspeção de navios.
+**Conflito atual:** Um desperto que congela a água fugiu da custódia da base, e o fondeadouro está congelando pouco a pouco.
+**História:** O fondeadouro tem águas geladas e conchas que brilham com o frio, e a Marinha mantém ali uma base de vigilância de despertos. Muitos moradores escondem os próprios dons para não chamar a atenção dos oficiais.
+**Boato:** Dizem que o desperto fugitivo ergueu um castelo de gelo numa ilha próxima e que outros como ele estão indo para lá.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":646,"id":647,"code":"WB-297","name":"Fondeadouro das Conchas Gelado","sea":"West Blue","culture":"Atóis dos Despertos (X-Men / Marvel)","danger":3,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"fator_mutante","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-298 — Abrigo do Horizonte Ardente
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 4 · tier: D · região: West Blue · zona: Superfície · tradição: nen · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** Liderança local aberta a acordo e abrigo discreto
-**Economia:** Recompensas, leilões e venda de informação
-**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
-**História:** Abrigo do Horizonte Ardente (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Abrigo do Horizonte Ardente (West Blue): Uma caçada valiosa está atraindo gente perigosa.
+**Autoridade:** Uma caçadora veterana mantém o abrigo para aliados e organiza caçadas conjuntas.
+**Economia:** Venda de carne de caça, treinamento de caçadores e troca de informações entre aliados.
+**Conflito atual:** Uma fera de fogo devastou as matas próximas, e a caçadora reúne aliados para uma grande caçada.
+**História:** O abrigo fica numa ilha onde o pôr do sol parece incendiar o horizonte inteiro. A caçadora que o fundou recebe tripulações aliadas como companheiras de caça e divide com elas tudo o que tem.
+**Boato:** Os caçadores dizem que a fera de fogo nasceu do próprio horizonte em brasa e que só pode ser vencida ao amanhecer.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":647,"id":648,"code":"WB-298","name":"Abrigo do Horizonte Ardente","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":4,"tier":"D","region":"West Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-299 — Costa da Calmaria Rochosa
 `mar: West Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Conflito atual:** Inverno úmido comprometeu estoques de sal e conservas secas.
-**História:** Costa da Calmaria Rochosa (West Blue) é cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Costa da Calmaria Rochosa (West Blue): Inverno úmido comprometeu estoques de sal e conservas secas.
+**Conflito atual:** Um navio pirata ficou preso na calmaria, e os moradores decidiram cobrar caro pela água e pela comida.
+**História:** A costa é cheia de rochas e de mar parado, onde navios ficam presos dias sem vento. Os moradores aprenderam a tirar proveito da calmaria e tratam os presos com desprezo e preços altos.
+**Boato:** Os moradores mais velhos dizem que a calmaria existe porque um vento foi preso numa garrafa e enterrado na costa.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":648,"id":649,"code":"WB-299","name":"Costa da Calmaria Rochosa","sea":"West Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"West Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"Posto da Marinha ou conselho mercante","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-300 — Estreito das Sombras Distante
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Clã discreto que cobra respeito antes de liberar o porto
-**Economia:** Tinta especial, papel selado e cartografia simples
-**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
-**História:** Estreito das Sombras Distante (West Blue) é erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Estreito das Sombras Distante (West Blue): Guerra de cartéis e um vigilante que ninguém controla.
+**Autoridade:** Uma rede de informantes controla o estreito, e a chefe dela nunca mostra o rosto.
+**Economia:** Venda de informações, guarda de segredos e escolta de navios por rotas escondidas.
+**Conflito atual:** Um informante foi assassinado no estreito, e a chefe da rede desconfia de um detetive recém-chegado.
+**História:** O estreito fica longe das rotas principais e é escuro de tantas rochas e sombras. Uma rede de informantes fez dali seu esconderijo e tolera visitantes que pagam bem e falam pouco.
+**Boato:** Dizem que a chefe da rede tem um arquivo com o segredo de cada capitão de West Blue.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":649,"id":650,"code":"WB-300","name":"Estreito das Sombras Distante","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","danger":6,"tier":"B","region":"West Blue","specialZone":"Superfície","tradition":"arsenal_vigilante","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## WB-301 — Canal do Vento Eterno
