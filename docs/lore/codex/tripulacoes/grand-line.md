@@ -527,175 +527,175 @@
 
 ## TR-454 — Bando do Norte #454
 `capitão: Haru Gide. · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · tier: A · poder: 60 · membros: 13 · recompensa: 150000000 · coleção: LIVING_CREWS_600`
-**História:** Bando do Norte #454 atua no Grand Line (Serras da Respiração (Demon Slayer)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Haru Gide..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Nora perdeu o imediato após emboscada de caçadores independentes.
+**História:** Haru Gide saiu de uma serra de respiração com discípulos depois que os mestres passaram a cobrar o treino em noites de vigia na falésia. O grupo numeroso treina o fôlego no convés ao entardecer. Querem a aula aberta a quem não pode passar a noite na pedra.
+**memberHistory 1 › detail:** Zara tirou os alunos da lista de vigia da falésia, porque os mestres já tinham separado quem dormiria no vento.
+**memberHistory 2 › detail:** Nora enfrentou o instrutor que tentava reconduzir os alunos à pedra, já que sem essa briga eles voltariam à vigia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":453,"id":"cr-454","code":"TR-454","name":"Bando do Norte #454","origin":"Original","captain":"Haru Gide.","sea":"Grand Line","culture":"Serras da Respiração (Demon Slayer)","tier":"A","power":60,"members":13,"bounty":150000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 60 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-460 — Piratas do Sino #460
 `capitão: Dario Vane. · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: A · poder: 66 · membros: 7 · recompensa: 165000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas do Sino #460 atua no Grand Line (Dojôs da Lâmina Espiritual (Bleach)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Dario Vane..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Kenji trocou o capitão após motim silencioso no convés.
+**História:** Dario Vane deixou um dojo de lâmina espiritual com alunos depois que o mestre passou a vender o nome do golpe a quem pagasse. O bando é médio e ensina o corte no convés sem cobrar nome. Querem a técnica circulando no mar, não trancada atrás de bolsa.
+**memberHistory 1 › detail:** Mirella copiou a sequência dos golpes num caderno de bordo, porque o mestre já tinha mandado queimar as notas dos alunos.
+**memberHistory 2 › detail:** Kenji enfrentou o instrutor que tentava recolher os cadernos, motivo pelo qual a sequência chegou intacta ao navio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":459,"id":"cr-460","code":"TR-460","name":"Piratas do Sino #460","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"A","power":66,"members":7,"bounty":165000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 66 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-466 — Matilha de Sal #466
 `capitão: Kenji Kael. · mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: A · poder: 72 · membros: 13 · recompensa: 180000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha de Sal #466 atua no Grand Line (Guildas de Caçadores (Hunter x Hunter)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Kenji Kael..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Ayla resgatou náufragos que depois viraram vigias leais.
+**História:** Kenji Kael saiu de uma guilda de caçadores com rastreadores depois que o mestre passou a vender a licença de caça por temporada. O grupo numeroso caça para comer, sem papel de temporada. Querem a mata aberta a quem precisa da presa, não a quem compra licença.
+**memberHistory 1 › detail:** Zara escondeu os rastreadores sem licença no porão, porque a guilda já tinha mandado prendê-los.
+**memberHistory 2 › detail:** Ayla enfrentou o fiscal da guilda na boca da mata, motivo pelo qual os rastreadores puderam entrar sem papel.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":465,"id":"cr-466","code":"TR-466","name":"Matilha de Sal #466","origin":"Original","captain":"Kenji Kael.","sea":"Grand Line","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"A","power":72,"members":13,"bounty":180000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 72 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-472 — Grimório da Névoa #472
 `capitão: Sora Yuri. · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: S · poder: 78 · membros: 7 · recompensa: 195000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório da Névoa #472 atua no Grand Line (Atóis dos Despertos (X-Men / Marvel)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Sora Yuri..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Hector escapou de uma patrulha da Marinha sob neblina pesada.
+**História:** Sora Yuri acolheu despertos de um atol depois que a milícia passou a cobrar taxa para quem quisesse esconder a própria marca. O bando é médio e recusa taxa sobre nascença. Querem o atol livre de pedágio sobre o corpo.
+**memberHistory 1 › detail:** Mirella rasgou a lista de cobrança da milícia, porque cada nome ali viraria dívida ou cela.
+**memberHistory 2 › detail:** Hector levou as famílias marcadas até o casco, já que a milícia já vinha recolher a taxa daquela noite.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":471,"id":"cr-472","code":"TR-472","name":"Grimório da Névoa #472","origin":"Original","captain":"Sora Yuri.","sea":"Grand Line","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"S","power":78,"members":7,"bounty":195000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 78 (S).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-478 — Lâminas de Prata #478
 `capitão: Talia Mire. · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · tier: B · poder: 50 · membros: 13 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas de Prata #478 atua no Grand Line (Portos de Detetives (DC / Vertigo)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Talia Mire..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Sora perdeu o imediato após emboscada de caçadores independentes.
+**História:** Talia Mire deixou uma mesa de investigadores depois que o chefe passou a vender o nome da testemunha a quem pagasse. O grupo numeroso esconde testemunha no porão até o julgamento. Querem o nome da testemunha fora do balcão do porto.
+**memberHistory 1 › detail:** Zara trocou a lista de testemunhas por uma folha em branco, porque o comprador já vinha buscar os nomes.
+**memberHistory 2 › detail:** Sora levou a lista verdadeira ao juiz, motivo pelo qual o comprador recebeu papel vazio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":477,"id":"cr-478","code":"TR-478","name":"Lâminas de Prata #478","origin":"Original","captain":"Talia Mire.","sea":"Grand Line","culture":"Portos de Detetives (DC / Vertigo)","tier":"B","power":50,"members":13,"bounty":125000000,"clock":3,"maxClock":5,"status":"Ativa no Grand Line · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-484 — Bando Sombrios #484
 `capitão: Nora Renz. · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · tier: B · poder: 56 · membros: 7 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
-**História:** Bando Sombrios #484 atua no Grand Line (Fortalezas do Ferro Negro (Berserk)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Nora Renz..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Haru trocou o capitão após motim silencioso no convés.
+**História:** Nora Renz deixou uma fortaleza de ferro negro com ferreiros depois que o senhor passou a cobrar a armadura em dias de trabalho na mina. O bando é médio e forja placa sem cobrar mina. Querem ferro no peito de quem guarda o muro, sem dívida de picareta.
+**memberHistory 1 › detail:** Mirella tirou as placas inacabadas do arsenal, porque sem elas os fugitivos não teriam com que se cobrir.
+**memberHistory 2 › detail:** Haru segurou o portão da oficina enquanto os ferreiros embarcavam, já que a guarda já descia a rampa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":483,"id":"cr-484","code":"TR-484","name":"Bando Sombrios #484","origin":"Original","captain":"Nora Renz.","sea":"Grand Line","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"B","power":56,"members":7,"bounty":140000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-490 — Piratas do Vento #490
 `capitão: Hector Livi. · mar: Grand Line · cultura: Corsários (One Piece) · tier: A · poder: 62 · membros: 13 · recompensa: 155000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas do Vento #490 atua no Grand Line (Corsários (One Piece)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Hector Livi..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Orlan resgatou náufragos que depois viraram vigias leais.
+**História:** Hector Livi juntou práticos depois que o porto passou a cobrar o rumo da barra em dias de trabalho no cais. O grupo numeroso guia de graça quem chega perdido. Querem o rumo da barra fora do livro de dívida.
+**memberHistory 1 › detail:** Zara redesenhou a carta da barra de memória, porque o original tinha sido trancado até o pagamento.
+**memberHistory 2 › detail:** Orlan guiou um comboio miúdo pela entrada sem cobrar dia de trabalho, motivo pelo qual os pescadores passaram a pedir o nome dele.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":489,"id":"cr-490","code":"TR-490","name":"Piratas do Vento #490","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"A","power":62,"members":13,"bounty":155000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 62 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-496 — Matilha da Cinza #496
 `capitão: Orlan Vesp. · mar: Grand Line · cultura: Corsários (One Piece) · tier: A · poder: 68 · membros: 7 · recompensa: 170000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha da Cinza #496 atua no Grand Line (Corsários (One Piece)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Orlan Vesp..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Talia escapou de uma patrulha da Marinha sob neblina pesada.
+**História:** Orlan Vesp reuniu tintureiros depois que o cartel tingiu de vermelho as velas de quem atrasava a taxa. O bando é médio e hasteia lona crua. Querem um mar em que atraso de pagamento não vire caçada de pano.
+**memberHistory 1 › detail:** Mirella esfregou as velas com cinza e limão até o vermelho ceder, porque o próximo porto já tinha ordem de prender pano marcado.
+**memberHistory 2 › detail:** Talia trocou o pano restante na calada do estaleiro, já que de manhã o cartel viria conferir quem ainda ostentava a dívida.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":495,"id":"cr-496","code":"TR-496","name":"Matilha da Cinza #496","origin":"Original","captain":"Orlan Vesp.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"A","power":68,"members":7,"bounty":170000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 68 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-502 — Grimório do Norte #502
 `capitão: Dante Brut. · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: S · poder: 74 · membros: 13 · recompensa: 185000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório do Norte #502 atua no Grand Line (Atóis dos Despertos (X-Men / Marvel)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Dante Brut..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Dario perdeu o imediato após emboscada de caçadores independentes.
+**História:** Dante Brut acolheu despertos de um atol depois que a milícia passou a marcar com ferro quente quem mudava de forma. O grupo numeroso trata a queimadura no convés. Querem o fim da marca a ferro, não só o fim da caçada.
+**memberHistory 1 › detail:** Zara escondeu os marcados no porão e tratou as queimaduras, porque a milícia já vasculhava as casas atrás deles.
+**memberHistory 2 › detail:** Dario afastou a lancha da milícia com o bote, motivo pelo qual os marcados subiram a bordo sem nova ferida.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":501,"id":"cr-502","code":"TR-502","name":"Grimório do Norte #502","origin":"Original","captain":"Dante Brut.","sea":"Grand Line","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"S","power":74,"members":13,"bounty":185000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 74 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-508 — Lâminas do Sino #508
 `capitão: Ayla Zara. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: S · poder: 80 · membros: 7 · recompensa: 200000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas do Sino #508 atua no Grand Line (Reinos de Grimórios (Black Clover)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Ayla Zara..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Dante trocou o capitão após motim silencioso no convés.
+**História:** Ayla Zara saiu de um reino de grimórios depois que a corte passou a cobrar o direito de copiar livro com um dedo do copista. O bando é médio e copia sem mutilar ninguém. Querem a cópia livre, sem pedágio de carne no ofício.
+**memberHistory 1 › detail:** Mirella escondeu os copistas marcados para a cobrança, porque a corte já tinha separado a mesa do corte.
+**memberHistory 2 › detail:** Dante enfrentou o guarda da biblioteca e levou os originais, já que sem os originais o bando não teria o que copiar.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":507,"id":"cr-508","code":"TR-508","name":"Lâminas do Sino #508","origin":"Original","captain":"Ayla Zara.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"S","power":80,"members":7,"bounty":200000000,"clock":3,"maxClock":5,"status":"Ativa no Grand Line · Poder 80 (S).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-514 — Bando de Sal #514
 `capitão: Haru Gide. · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: B · poder: 52 · membros: 13 · recompensa: 130000000 · coleção: LIVING_CREWS_600`
-**História:** Bando de Sal #514 atua no Grand Line (Dojôs da Lâmina Espiritual (Bleach)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Haru Gide..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Nora resgatou náufragos que depois viraram vigias leais.
+**História:** Haru Gide deixou um dojo de lâmina espiritual depois que o mestre passou a cobrar a aula em noites de vigia no telhado. O grupo numeroso treina no convés sem vigia paga. Querem a aula livre, sem noite roubada do sono do aluno.
+**memberHistory 1 › detail:** Zara tirou os alunos da vigia na calada, porque o mestre já tinha a lista de quem dormiria no telhado.
+**memberHistory 2 › detail:** Nora enfrentou o instrutor que tentava reconduzir os alunos ao telhado, motivo pelo qual o grupo chegou inteiro ao navio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":513,"id":"cr-514","code":"TR-514","name":"Bando de Sal #514","origin":"Original","captain":"Haru Gide.","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"B","power":52,"members":13,"bounty":130000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 52 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-520 — Piratas da Névoa #520
 `capitão: Dario Vane. · mar: Grand Line · cultura: Corsários (One Piece) · tier: B · poder: 58 · membros: 7 · recompensa: 145000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas da Névoa #520 atua no Grand Line (Corsários (One Piece)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Dario Vane..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Kenji escapou de uma patrulha da Marinha sob neblina pesada.
+**História:** Dario Vane juntou pescadores depois que o porto passou a cobrar a licença de rede em peixe, não em moeda. O bando é médio e pesca sem entregar o melhor do cesto. Querem a licença paga em moeda justa, não no peixe da família.
+**memberHistory 1 › detail:** Mirella escondeu o melhor do cesto no porão, porque o fiscal já vinha escolher o peixe da taxa.
+**memberHistory 2 › detail:** Kenji enfrentou o fiscal no cais e mostrou o cesto vazio de taxa, motivo pelo qual os pescadores passaram a recusar a cobrança em peixe.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":519,"id":"cr-520","code":"TR-520","name":"Piratas da Névoa #520","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"B","power":58,"members":7,"bounty":145000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 58 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-526 — Matilha de Prata #526
 `capitão: Kenji Kael. · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · tier: A · poder: 64 · membros: 13 · recompensa: 160000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha de Prata #526 atua no Grand Line (Conventos de Barreiras (Jujutsu)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Kenji Kael..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Ayla perdeu o imediato após emboscada de caçadores independentes.
+**História:** Kenji Kael acolheu noviças de barreira depois que o convento passou a cobrar o lacre de casa em dias de jejum. O grupo numeroso lacra porta de graça para quem teme ladrão. Querem o lacre de volta ao serviço da casa, não ao jejum forçado.
+**memberHistory 1 › detail:** Zara copiou o traço do lacre de porta antes da fuga, porque sem ele as casas ficariam abertas.
+**memberHistory 2 › detail:** Ayla lacrou as portas da aldeia na mesma noite, motivo pelo qual o convento não pôde cobrar o jejum atrasado.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":525,"id":"cr-526","code":"TR-526","name":"Matilha de Prata #526","origin":"Original","captain":"Kenji Kael.","sea":"Grand Line","culture":"Conventos de Barreiras (Jujutsu)","tier":"A","power":64,"members":13,"bounty":160000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 64 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-532 — Grimório Sombrios #532
 `capitão: Sora Yuri. · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · tier: A · poder: 70 · membros: 7 · recompensa: 175000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório Sombrios #532 atua no Grand Line (Fortalezas do Ferro Negro (Berserk)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Sora Yuri..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Hector trocou o capitão após motim silencioso no convés.
+**História:** Sora Yuri deixou uma fortaleza de ferro negro depois que o senhor passou a cobrar a vigia do muro em filhos de aldeão. O bando é médio e guarda o muro sem levar criança. Querem a vigia feita por adulto pago, não por filho tomado.
+**memberHistory 1 › detail:** Mirella tirou as crianças da lista de vigia, porque o senhor já tinha mandado buscá-las.
+**memberHistory 2 › detail:** Hector levou as crianças até o casco, já que a guarda já batia nas portas da aldeia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":531,"id":"cr-532","code":"TR-532","name":"Grimório Sombrios #532","origin":"Original","captain":"Sora Yuri.","sea":"Grand Line","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"A","power":70,"members":7,"bounty":175000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 70 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-538 — Lâminas do Vento #538
 `capitão: Talia Mire. · mar: Grand Line · cultura: Corsários (One Piece) · tier: S · poder: 76 · membros: 13 · recompensa: 190000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas do Vento #538 atua no Grand Line (Corsários (One Piece)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Talia Mire..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Sora resgatou náufragos que depois viraram vigias leais.
+**História:** Talia Mire juntou corsários depois que o almirantado passou a cobrar o alvará de corso em refém de família. O grupo numeroso navega sem alvará e sem refém. Querem o corso sem corrente no pulso de quem fica em terra.
+**memberHistory 1 › detail:** Zara tirou os reféns do porão do almirantado, porque a lista de troca já estava na mesa.
+**memberHistory 2 › detail:** Sora levou os reféns de volta às famílias, motivo pelo qual o almirantado perdeu a garantia do alvará.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":537,"id":"cr-538","code":"TR-538","name":"Lâminas do Vento #538","origin":"Original","captain":"Talia Mire.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"S","power":76,"members":13,"bounty":190000000,"clock":3,"maxClock":5,"status":"Ativa no Grand Line · Poder 76 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-544 — Bando da Cinza #544
 `capitão: Nora Renz. · mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: B · poder: 48 · membros: 7 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
-**História:** Bando da Cinza #544 atua no Grand Line (Guildas de Caçadores (Hunter x Hunter)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Nora Renz..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Haru escapou de uma patrulha da Marinha sob neblina pesada.
+**História:** Nora Renz saiu de uma guilda de caçadores depois que o mestre passou a cobrar a licença em presa viva entregue ao circo. O bando é médio e caça sem entregar vivo. Querem a licença fora do comércio de jaula.
+**memberHistory 1 › detail:** Mirella abriu as jaulas do circo, porque cada presa ali tinha sido cobrada como licença.
+**memberHistory 2 › detail:** Haru enfrentou o tratador do circo, já que ele já vinha recolher as presas soltas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":543,"id":"cr-544","code":"TR-544","name":"Bando da Cinza #544","origin":"Original","captain":"Nora Renz.","sea":"Grand Line","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"B","power":48,"members":7,"bounty":120000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 48 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-550 — Piratas do Norte #550
 `capitão: Hector Livi. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: B · poder: 54 · membros: 13 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas do Norte #550 atua no Grand Line (Reinos de Grimórios (Black Clover)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Hector Livi..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Orlan perdeu o imediato após emboscada de caçadores independentes.
+**História:** Hector Livi reuniu copistas depois que o reino passou a cobrar o empréstimo de grimório em hora de trabalho na mina. O grupo numeroso empresta cópia sem mandar ninguém à mina. Querem o livro fora da dívida de picareta do reino.
+**memberHistory 1 › detail:** Zara copiou os grimórios mais pedidos, porque os originais já estavam trancados até o pagamento em hora de mina.
+**memberHistory 2 › detail:** Orlan levou as cópias ao cais, motivo pelo qual o povo deixou de pedir livro ao reino.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":549,"id":"cr-550","code":"TR-550","name":"Piratas do Norte #550","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"B","power":54,"members":13,"bounty":135000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 54 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-556 — Matilha do Sino #556
 `capitão: Orlan Vesp. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: A · poder: 60 · membros: 7 · recompensa: 150000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha do Sino #556 atua no Grand Line (Reinos de Grimórios (Black Clover)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Orlan Vesp..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Talia trocou o capitão após motim silencioso no convés.
+**História:** Orlan Vesp saiu de um reino de grimórios depois que a corte passou a cobrar a leitura em voz alta com um dente do leitor. O bando é médio e lê no convés sem mutilar ninguém. Querem a leitura livre, sem pedágio de dente.
+**memberHistory 1 › detail:** Mirella escondeu os leitores marcados para a cobrança, porque a corte já tinha separado a cadeira do corte.
+**memberHistory 2 › detail:** Talia enfrentou o guarda da sala de leitura e levou os livros, já que sem os livros o bando não teria o que ler.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":555,"id":"cr-556","code":"TR-556","name":"Matilha do Sino #556","origin":"Original","captain":"Orlan Vesp.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"A","power":60,"members":7,"bounty":150000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 60 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-562 — Grimório de Sal #562
 `capitão: Dante Brut. · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: A · poder: 66 · membros: 13 · recompensa: 165000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório de Sal #562 atua no Grand Line (Dojôs da Lâmina Espiritual (Bleach)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Dante Brut..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Dario resgatou náufragos que depois viraram vigias leais.
+**História:** Dante Brut deixou um dojo de lâmina espiritual depois que o mestre passou a cobrar a faixa em cicatriz no braço do aluno. O grupo numeroso entrega a faixa sem corte. Querem a faixa no braço inteiro, não no braço marcado.
+**memberHistory 1 › detail:** Zara escondeu os alunos marcados para a cicatriz, porque o mestre já tinha separado a lâmina do rito.
+**memberHistory 2 › detail:** Dario enfrentou o instrutor que tentava reconduzir os alunos ao rito, motivo pelo qual o grupo chegou inteiro ao navio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":561,"id":"cr-562","code":"TR-562","name":"Grimório de Sal #562","origin":"Original","captain":"Dante Brut.","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"A","power":66,"members":13,"bounty":165000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 66 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-568 — Lâminas da Névoa #568
 `capitão: Ayla Zara. · mar: Grand Line · cultura: Corsários (One Piece) · tier: A · poder: 72 · membros: 7 · recompensa: 180000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas da Névoa #568 atua no Grand Line (Corsários (One Piece)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Ayla Zara..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Dante escapou de uma patrulha da Marinha sob neblina pesada.
+**História:** Ayla Zara juntou mercadores miúdos depois que o consórcio passou a cobrar o frete em filho de marinheiro como garantia. O bando é médio e escolta carga sem tomar criança. Querem o frete pago em moeda, não em filho.
+**memberHistory 1 › detail:** Mirella tirou as crianças do depósito de garantia, porque a lista de troca já estava na mesa do consórcio.
+**memberHistory 2 › detail:** Dante levou as crianças de volta às famílias, motivo pelo qual o consórcio perdeu a garantia do frete.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":567,"id":"cr-568","code":"TR-568","name":"Lâminas da Névoa #568","origin":"Original","captain":"Ayla Zara.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"A","power":72,"members":7,"bounty":180000000,"clock":3,"maxClock":5,"status":"Ativa no Grand Line · Poder 72 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-574 — Bando de Prata #574
 `capitão: Haru Gide. · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · tier: S · poder: 78 · membros: 13 · recompensa: 195000000 · coleção: LIVING_CREWS_600`
-**História:** Bando de Prata #574 atua no Grand Line (Serras da Respiração (Demon Slayer)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Haru Gide..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Nora perdeu o imediato após emboscada de caçadores independentes.
+**História:** Haru Gide deixou uma serra de respiração depois que os mestres passaram a cobrar o treino em noite de caça sem lua. O grupo numeroso treina o fôlego de dia, no convés. Querem a aula fora da caçada noturna da serra.
+**memberHistory 1 › detail:** Zara tirou os alunos da lista de caça noturna, porque os mestres já tinham separado as presas daquela noite.
+**memberHistory 2 › detail:** Nora enfrentou o caçador que tentava reconduzir os alunos à mata, já que sem essa briga eles voltariam à caçada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":573,"id":"cr-574","code":"TR-574","name":"Bando de Prata #574","origin":"Original","captain":"Haru Gide.","sea":"Grand Line","culture":"Serras da Respiração (Demon Slayer)","tier":"S","power":78,"members":13,"bounty":195000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 78 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-580 — Piratas Sombrios #580
 `capitão: Dario Vane. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: B · poder: 50 · membros: 7 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
-**História:** Piratas Sombrios #580 atua no Grand Line (Reinos de Grimórios (Black Clover)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Dario Vane..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
-**memberHistory 2 › detail:** Kenji trocou o capitão após motim silencioso no convés.
+**História:** Dario Vane saiu de um reino de grimórios depois que a corte passou a cobrar o silêncio do leitor com a língua. O bando é médio e lê em voz alta no convés. Querem a leitura falada, sem medo de perder a fala.
+**memberHistory 1 › detail:** Mirella escondeu os leitores marcados para o corte, porque a corte já tinha separado a mesa.
+**memberHistory 2 › detail:** Kenji enfrentou o guarda da sala e levou os livros, motivo pelo qual o bando ainda tinha o que ler em voz alta.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":579,"id":"cr-580","code":"TR-580","name":"Piratas Sombrios #580","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"B","power":50,"members":7,"bounty":125000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-586 — Matilha do Vento #586
 `capitão: Kenji Kael. · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: B · poder: 56 · membros: 13 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
-**História:** Matilha do Vento #586 atua no Grand Line (Ilhas-Templo de Ki (Dragon Ball)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Kenji Kael..
-**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
-**memberHistory 2 › detail:** Ayla resgatou náufragos que depois viraram vigias leais.
+**História:** Kenji Kael saiu de um templo de ki depois que os mestres passaram a cobrar o treino em jejum de vários dias. O grupo numeroso treina alimentado, no convés. Querem o fôlego forte sem fome imposta.
+**memberHistory 1 › detail:** Zara levou comida escondida aos alunos em jejum, porque o templo já tinha trancado a despensa.
+**memberHistory 2 › detail:** Ayla enfrentou o porteiro do templo para tirar os alunos famintos, já que sem essa briga eles ficariam no jejum.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":585,"id":"cr-586","code":"TR-586","name":"Matilha do Vento #586","origin":"Original","captain":"Kenji Kael.","sea":"Grand Line","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"B","power":56,"members":13,"bounty":140000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-592 — Grimório da Cinza #592
 `capitão: Sora Yuri. · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: A · poder: 62 · membros: 7 · recompensa: 155000000 · coleção: LIVING_CREWS_600`
-**História:** Grimório da Cinza #592 atua no Grand Line (Atóis dos Despertos (X-Men / Marvel)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Sora Yuri..
-**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
-**memberHistory 2 › detail:** Hector escapou de uma patrulha da Marinha sob neblina pesada.
+**História:** Sora Yuri acolheu despertos de um atol depois que a milícia passou a cobrar o silêncio da marca com a voz. O bando é médio e deixa os despertos falar no convés. Querem a voz de volta, sem pedágio de silêncio.
+**memberHistory 1 › detail:** Mirella escondeu os despertos marcados para o corte da voz, porque a milícia já tinha separado a mesa.
+**memberHistory 2 › detail:** Hector levou os despertos até o casco, motivo pelo qual a milícia achou as casas vazias.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":591,"id":"cr-592","code":"TR-592","name":"Grimório da Cinza #592","origin":"Original","captain":"Sora Yuri.","sea":"Grand Line","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"A","power":62,"members":7,"bounty":155000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 62 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-598 — Lâminas do Norte #598
 `capitão: Talia Mire. · mar: Grand Line · cultura: Corsários (One Piece) · tier: A · poder: 68 · membros: 13 · recompensa: 170000000 · coleção: LIVING_CREWS_600`
-**História:** Lâminas do Norte #598 atua no Grand Line (Corsários (One Piece)). Surgiu de um acordo clandestino entre contrabandistas de porto. Liderada por Talia Mire..
-**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
-**memberHistory 2 › detail:** Sora perdeu o imediato após emboscada de caçadores independentes.
+**História:** Talia Mire juntou marinheiros depois que o consórcio passou a cobrar a passagem de estreito em ano de serviço no navio deles. O grupo numeroso cruza o estreito sem servir a ninguém. Querem a passagem livre, sem ano roubado da vida.
+**memberHistory 1 › detail:** Zara escondeu os marinheiros marcados para o serviço, porque o consórcio já tinha a lista de embarque forçado.
+**memberHistory 2 › detail:** Sora guiou o casco pelo estreito na vazante, motivo pelo qual o consórcio não alcançou os fugitivos.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":597,"id":"cr-598","code":"TR-598","name":"Lâminas do Norte #598","origin":"Original","captain":"Talia Mire.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"A","power":68,"members":13,"bounty":170000000,"clock":3,"maxClock":5,"status":"Ativa no Grand Line · Poder 68 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
