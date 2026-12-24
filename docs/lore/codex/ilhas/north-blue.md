@@ -354,10 +354,10 @@
 
 ## NB-042 — Planalto da Névoa Escarpado
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do planalto cobra taxa de névoa e finge não ver o contrabando que paga bem.
-**Economia:** Cortam madeira de lei na encosta, forjam prego e remendam casco para quem paga adiantado.
-**Conflito atual:** A névoa escondeu um carregamento de madeira e o conselho acusou os carpinteiros de terem vendido tábua a um bando rival.
-**História:** O planalto é escarpado, com a vila no alto e o porto lá embaixo, sempre enrolado em névoa. O comércio antigo passou por aqui até a Marinha riscar o canal dos mapas. Corsários ainda sobem a trilha, e o respeito se mede na bolsa ou no murro.
+**Autoridade:** O mestre da trilha do planalto cobra passagem em tábua seca e deixa o contrabando passar só se a névoa estiver fechada.
+**Economia:** Serram pinho da encosta, calafetam junta de casco e vendem cunha de madeira a quem desce a trilha com o navio torto.
+**Conflito atual:** A serraria do alto amanheceu sem as serras grandes, e os carpinteiros acusam o mestre da trilha de ter escondido a ferramenta para cobrar o dobro.
+**História:** O planalto é escarpado, com a vila no alto e o porto lá embaixo, sempre enrolado em névoa. A gente subiu a pedra para fugir do vento raso do cais e passou a viver de madeira e de corda. A trilha molhada decide quem chega antes do escuro.
 **Boato:** Na névoa do planalto, uma escada de pedra aparece e some, e quem a sobe volta com lasca de madeira que não existe na ilha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":741,"id":742,"code":"NB-042","name":"Planalto da Névoa Escarpado","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -453,9 +453,9 @@
 ## NB-054 — Ilha do Tubarão Branca
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** O conselho da ilha cobra taxa de vela e deixa o dojô cuidar só do cemitério, desde que pague o aluguel da praia.
-**Economia:** As oficinas da ilha passam óleo em lona branca, costuram vela de reserva e fervem alcatrão para casco mordido pelo gelo.
+**Economia:** Defumam posta de tubarão, curtem couro de peixe e vendem anzol de osso a quem pesca na água rasa.
 **Conflito atual:** O conselho vendeu o direito de enterrar na praia a um mercador, e o dojô fechou o portão até o contrato ser rasgado.
-**História:** A ilha é clara de areia e escura de fama, com o tubarão rondando a água rasa e o dojô no alto. Os monges vieram guardar os afogados que o tubarão não levou e ficaram quando a praia virou cemitério. Alcatrão e incenso de funeral dividem o mesmo ar.
+**História:** A ilha é clara de areia e escura de fama, com o tubarão rondando a água rasa e o dojô no alto. Os monges vieram guardar os afogados que o tubarão não levou e ficaram quando a praia virou cemitério. Couro de peixe e incenso de funeral dividem o mesmo ar.
 **Boato:** Um tubarão de dorso branco aparece quando alguém mente no funeral, e os pescadores recolhem a rede na hora.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":753,"id":754,"code":"NB-054","name":"Ilha do Tubarão Branca","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -469,18 +469,18 @@
 
 ## NB-056 — Baía das Almas Perdida
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a baía, e o senhor de ferro só aparece quando o soldo atrasa.
-**Conflito atual:** A muralha da baía amanheceu com um buraco novo, e as companhias mercenárias se acusam de ter vendido a pedra ao inimigo.
+**Autoridade:** O mestre de mergulho da baía decide quem desce ao paiol afundado, e o senhor de ferro só assina o que já foi pago em soldo.
+**Conflito atual:** A corda de descida do paiol foi cortada de noite, e as companhias mercenárias se acusam de ter vendido o mapa do fundo.
 **História:** A baía é funda e quieta, com água escura onde a tropa treina mergulho de resgate. A muralha foi erguida para guardar o paiol da baía depois que um comboio de ferro afundou na boca. O treino de mergulho começa antes do sol e termina quando a água fica preta.
 **Boato:** Nas noites sem lua, luzes pálidas correm sobre a água da baía e param sobre a laje do paiol afundado, como se esperassem embarque.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":755,"id":756,"code":"NB-056","name":"Baía das Almas Perdida","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-057 — Pontal das Estrelas Selvagem
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha patrulha o pontal e revista cesto de erva como se fosse pólvora.
-**Economia:** Colhem erva nas fendas do pontal, secam chá amargo e fecham conserva para viagem longa no frio.
-**Conflito atual:** A patrulha confiscou o chá da vila alegando que a erva esconde pó de fuga, e os monges do dojô ameaçam parar os enterros dos soldados.
-**História:** O pontal avança no mar sob um céu que parece mais baixo, com estrelas demais e pouco abrigo. A briga antiga das casas de comércio ainda divide o pontal, e a Marinha fincou a bandeira bem no meio dessa rachadura. O dojô fica no alto, ao lado das cruzes dos afogados.
+**Autoridade:** A guarnição do pontal revista cesto de raiz amarga e trata monge de folga como visita sem licença.
+**Economia:** Secam raiz de falésia, moem farinha de alga e vendem chá de estrela a quem enfrenta noite longa no mar.
+**Conflito atual:** A patrulha lacrou o forno de chá do dojô alegando fumaça fora de hora, e os monges recusam benzer o enterro do sargento.
+**História:** O pontal avança no mar sob um céu que parece mais baixo, com estrelas demais e pouco abrigo. O dojô se instalou no alto para ler o céu e guardar os afogados que a maré deixa na pedra. A guarita da Marinha ficou na ponta depois de um naufrágio de patrulha.
 **Boato:** Quando as estrelas somem de vez sobre o pontal, os pescadores dizem que um morto vai pedir nome no cemitério da praia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":756,"id":757,"code":"NB-057","name":"Pontal das Estrelas Selvagem","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -513,17 +513,17 @@
 ## NB-061 — Forte da Cascata Antigo
 `mar: North Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: nen · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** A guilda de caçadores manda no forte, com o mural de recompensas no pátio e a arena logo atrás da cascata.
-**Economia:** O forte vive de leilão de presa, taxa de recompensa e venda de mapa de rota para quem paga em silêncio.
-**Conflito atual:** Um lote de cartazes premiados sumiu do mural da cascata, e cada caçador acusa o vizinho de ter vendido o nome certo.
+**Economia:** A arena cobra ingresso em presa viva, e o pátio vende corda de captura e mapa de toca para quem paga sem plateia.
+**Conflito atual:** A chave da arena sumiu na véspera do combate, e cada caçador acusa o vizinho de ter vendido o horário do duelo.
 **História:** O forte ocupa um degrau de pedra atrás de uma cascata antiga, com o pátio sempre úmido de maresia. A guilda escolheu o degrau porque a cascata cobre conversa de leilão e esconde a arena. O estrondo da água engole conversa baixa e também o grito da arena.
 **Boato:** Atrás da cascata haveria um nicho seco onde alguém deixou um cartaz premiado com o rosto raspado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":760,"id":761,"code":"NB-061","name":"Forte da Cascata Antigo","sea":"North Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-062 — Santuário das Gaivotas Silencioso
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do santuário cobra pedágio de quem quer rezar ou comprar lâmina.
-**Conflito atual:** As gaivotas passaram a pousar só nas cruzes novas, e o dojô fechou o cemitério até descobrir quem anda mexendo nas covas.
-**História:** O santuário é quieto demais, com gaivotas no telhado e o dojô de lâmina ao lado dos túmulos de afogados. O silêncio depois do incêndio das docas ainda pesa no pátio, e ninguém nomeia o culpado em voz alta. O vento corta o pátio e faz as lanternas de papel tremerem.
+**Autoridade:** O zelador do santuário guarda a chave do portão e cobra pedágio em vela de cera a quem quer rezar junto às gaivotas.
+**Conflito atual:** As gaivotas derrubaram o telhado do ossuário, e o dojô fechou o pátio até descobrir quem anda alimentando as aves com resto de funeral.
+**História:** O santuário é quieto demais, com gaivotas no telhado e o dojô de lâmina ao lado dos túmulos de afogados. Os monges vieram porque a enseada devolvia corpos demais e as aves já disputavam a praia. O vento corta o pátio e faz as lanternas de papel tremerem.
 **Boato:** Uma gaivota muda pousa no ombro de quem vai morrer afogado naquela semana, e os monges já aprenderam a não espantá-la.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":761,"id":762,"code":"NB-062","name":"Santuário das Gaivotas Silencioso","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -553,10 +553,10 @@
 
 ## NB-066 — Refúgio de Ferro Escarpado
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do refúgio cobra taxa de ferro e finge não ver o contrabando que paga bem.
-**Economia:** Cortam madeira de lei na encosta escarpada, forjam prego e remendam casco para quem paga adiantado.
-**Conflito atual:** A névoa escondeu um carregamento de prego e o conselho acusou os carpinteiros de terem vendido estoque a um bando rival.
-**História:** O refúgio é uma parede de pedra com casas grudadas no degrau e o porto lá embaixo. A rota antiga de comércio passou por aqui até a Marinha riscar o canal. Quem sobe a trilha ainda encontra corsário de folga, e o respeito se ganha com bolsa cheia ou com murro limpo.
+**Autoridade:** O ferreiro-mor do refúgio segura a chave da forja da encosta e só abre o portão a quem traz ferro limpo.
+**Economia:** Batem ferradura de trenó, temperam gancho de cais e vendem sucata de âncora a quem sobe a trilha escarpada.
+**Conflito atual:** O fole da forja grande rasgou no meio da noite, e os ferreiros acusam o ferreiro-mor de ter vendido o couro a um bando rival.
+**História:** O refúgio é uma parede de pedra com casas grudadas no degrau e o porto lá embaixo. A forja nasceu para consertar âncora de navio que batia na parede, e a vila cresceu em volta do fole. Quem sobe a trilha ainda encontra martelo quente e conversa curta.
 **Boato:** Dizem que o ferro da encosta canta quando um navio com casco rachado se aproxima, e os carpinteiros já saem com a ferramenta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":765,"id":766,"code":"NB-066","name":"Refúgio de Ferro Escarpado","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -570,9 +570,9 @@
 
 ## NB-068 — Abrigo do Dragão Nebuloso
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam o abrigo, e o senhor de ferro só aparece quando o soldo atrasa.
-**Conflito atual:** A névoa do dragão escondeu o paiol, e as companhias mercenárias se acusam de ter vendido a pólvora ao inimigo.
-**História:** O abrigo é uma enseada nebulosa com uma pedra em forma de dragão na ponta e muralha de ferro atrás. O povo segurou o abrigo em cercos longos trocando rota e saco de farinha, nunca lealdade. Mercenários rezam pouco e cobram muito, e o vento traz cheiro de ferrugem.
+**Autoridade:** O guarda da pedra do dragão decide quem acampa na enseada, e o senhor de ferro só aparece para cobrar o aluguel da muralha.
+**Conflito atual:** A pedra do dragão amanheceu rachada na boca, e as companhias mercenárias se acusam de ter usado pólvora demais no treino.
+**História:** O abrigo é uma enseada nebulosa com uma pedra em forma de dragão na ponta e muralha de ferro atrás. A tropa fincou o quartel ali para vigiar a boca da enseada e cobrar pouso de quem espera a névoa abrir. O vento traz cheiro de ferrugem e de pedra molhada.
 **Boato:** Dizem que a pedra do dragão esquenta quando alguém jura falso diante da muralha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":767,"id":768,"code":"NB-068","name":"Abrigo do Dragão Nebuloso","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -594,17 +594,17 @@
 
 ## NB-071 — Canal da Calmaria Pacífico
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha no canal, a calmaria entrega o cais a quem tiver mais gente armada naquela hora.
-**Conflito atual:** A calmaria longa prendeu os barcos da tropa no canal, e um bando passou a cobrar água doce de quem já não pode zarpar.
-**História:** O canal é quieto demais para o nome que carrega, com muralha de ferro nas margens e água parada. Feridos de um temporal longo deixaram cruzes nas margens, e depois a tropa ficou sem lei clara. O cheiro de ferrugem e de caldo ralo marca o lugar.
-**Boato:** Na calmaria do canal, um reflexo de muralha aparece na água sem muralha em cima, e os velhos dizem que é aviso de cerco.
+**Autoridade:** O dono da balsa do canal decide quem cruza a água parada, e a tropa sem farda cobra escolta a quem não quer remar sozinho.
+**Conflito atual:** A balsa do canal foi furada de noite, e os barqueiros acusam a tropa de ter prendido a travessia para vender água doce.
+**História:** O canal é quieto demais para o nome que carrega, com muralha de ferro nas margens e água parada. A tropa ficou nas margens depois que a balsa virou o único jeito de cruzar sem encalhar. O cheiro de ferrugem e de caldo ralo marca o lugar.
+**Boato:** Dizem que a água parada do canal guarda, no fundo, o sino de uma balsa que nunca chegou à outra margem.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":770,"id":771,"code":"NB-071","name":"Canal da Calmaria Pacífico","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-072 — Planalto das Sombras Feroz
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** Caçadores e contrabandistas disputam o planalto, e o dojô só consegue guardar o cemitério com aço.
-**Economia:** Moem tinta de sombra, selam papel e desenham carta simples para quem ainda confia em costa e estrela.
-**Conflito atual:** Ladrões levaram o papel selado dos funerais do planalto, e as famílias recusam enterrar enquanto o dojô não recuperar o estoque.
+**Economia:** Moem carvão de sombra, prensam papel de luto e vendem giz de encosta a quem ainda desenha rota sem luneta.
+**Conflito atual:** O sino do cemitério foi arrancado da torre, e as famílias recusam o enterro enquanto o dojô não achar o metal.
 **História:** O planalto é feroz de vento e escuro de fama, com o dojô no alto e o cemitério de afogados na encosta. Os monges subiram o planalto para enterrar longe da maresia e ficaram quando a sombra longa virou sinal de vigília. O povo trata essa sombra como bênção e como aviso.
 **Boato:** Dizem que a sombra mais longa do planalto aponta, ao entardecer, para uma laje oca onde alguém escondeu um sino de funeral.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":771,"id":772,"code":"NB-072","name":"Planalto das Sombras Feroz","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -627,18 +627,18 @@
 
 ## NB-075 — Porto do Fogo Morto Sereno
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Economia:** No porto sereno secam peixe em varal, raspam sal da pedra e trançam cabo grosso para navio que ainda enfrenta o norte.
-**Conflito atual:** Caçadores independentes cercaram um barco de carga no porto, e o dojô recusa abrir o cemitério para esconderijo.
-**História:** O porto fica numa enseada onde o fogo morto da ponta ainda solta cinza fria e o dojô guarda os afogados. Pescadores o tomaram para recusar taxa de corsário, e o mosteiro chegou depois. O silêncio do lugar deixa ouvir o sino até o alto-mar.
+**Economia:** Defumam peixe na cinza fria da ponta, raspam sal de poça rasa e vendem rede curta a quem pesca junto ao dojô.
+**Conflito atual:** O defumador do porto pegou fogo de madrugada, e o dojô acusa os caçadores de terem usado o cemitério como esconderijo da carga.
+**História:** O porto fica numa enseada onde o fogo morto da ponta ainda solta cinza fria e o dojô guarda os afogados. Os monges chegaram para enterrar quem a cinza não deixava reconhecer e ficaram quando o sino virou lei do cais. O silêncio do lugar deixa ouvir o sino até o alto-mar.
 **Boato:** Dizem que a cinza do fogo morto, jogada na água, desenha o nome de quem vai pedir funeral naquela semana.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":774,"id":775,"code":"NB-075","name":"Porto do Fogo Morto Sereno","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"Capitão do dojô","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-076 — Passagem das Almas Alta
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** O capitão do dojô manda na passagem alta, com a lâmina como lei e o cemitério como fronteira.
-**Conflito atual:** Os monges da passagem fecharam o cemitério da encosta depois que marcas de pé molhado apareceram nas lajes sem dono vivo.
-**História:** A passagem é um corte alto na pedra, com o dojô de um lado e túmulos de afogados do outro. A gente segurou o lugar em cercos longos trocando rota e água, nunca lealdade. As lanternas de papel da passagem tremem mesmo quando o céu está limpo.
-**Boato:** Um monge jura ter visto uma lâmina sem mão riscar o gelo da passagem e sumir antes do sino da manhã.
+**Conflito atual:** A ponte de corda da passagem foi cortada, e os monges acusam um desertor de ter aberto o cemitério da encosta para fuga.
+**História:** A passagem é um corte alto na pedra, com o dojô de um lado e túmulos de afogados do outro. A ponte de corda nasceu para ligar o mosteiro ao cemitério sem descer ao fundo do corte. As lanternas de papel da passagem tremem mesmo quando o céu está limpo.
+**Boato:** Dizem que a ponte de corda da passagem range sozinha quando um morto sem nome tenta atravessar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":775,"id":776,"code":"NB-076","name":"Passagem das Almas Alta","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-077 — Praia das Estrelas Sombria
@@ -651,10 +651,10 @@
 
 ## NB-078 — Garganta da Maré Negra
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha na garganta, a maré negra entrega o cais a quem tiver mais faca naquela noite.
-**Economia:** Passam óleo em lona escura, costuram vela de reserva e fervem alcatrão para casco mordido pelo gelo.
-**Conflito atual:** O dojô rachou ao meio porque o capitão da lâmina recusou funeral a um desertor e a família dele armou vigília armada na areia negra.
-**História:** A garganta é um corte fundo onde a água parece tinta e o dojô guarda os afogados. Ninguém nomeia o culpado do incêndio antigo, e o silêncio ainda pesa nas casas da garganta. Alcatrão e incenso se misturam no ar úmido do funeral.
+**Autoridade:** O barqueiro da maré negra decide quem atravessa o corte, e a faca da noite só vale depois que a água baixa.
+**Economia:** Tingem rede com tinta de maré, vendem vela preta de funeral e alugam bote raso a quem precisa cruzar o corte.
+**Conflito atual:** O bote do funeral virou na maré negra, e a família do morto acusa o barqueiro de ter cobrado travessia sem lanterna.
+**História:** A garganta é um corte fundo onde a água parece tinta e o dojô guarda os afogados. Os monges desceram o corte para recolher corpo que a maré negra não devolvia à praia. Tinta de rede e incenso se misturam no ar úmido do funeral.
 **Boato:** Dizem que a maré negra devolve, na vazante, um sapato de quem ainda não foi enterrado com nome.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":777,"id":778,"code":"NB-078","name":"Garganta da Maré Negra","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"sem_lei","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -668,19 +668,19 @@
 
 ## NB-080 — Cais do Salitre Selvagem
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam o cais do salitre, e o senhor de ferro só aparece quando o soldo atrasa.
+**Autoridade:** O mestre do salitre cobra crosta branca por saco e deixa a muralha nas mãos de quem aceita vigiar o portão enferrujado.
 **Conflito atual:** O salitre comeu as dobradiças do portão da muralha, e as companhias mercenárias se acusam de ter atrasado o reparo de propósito.
-**História:** O cais é uma faixa branca de crosta onde a onda deixa sal e o ferro da muralha enferruja rápido. Um casco velho ainda apodrece junto ao cais, e ninguém teve força para tirá-lo. A tropa cobra caro e reza pouco diante do ferro.
+**História:** O cais é uma faixa branca de crosta onde a onda deixa sal e o ferro da muralha enferruja rápido. A tropa ficou para raspar salitre e vender a crosta a quem cura carne de viagem. O portão range mesmo em dia sem vento.
 **Boato:** O salitre das pedras às vezes desenha um cerco que ninguém viveu, e some na maré seguinte.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":779,"id":780,"code":"NB-080","name":"Cais do Salitre Selvagem","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-081 — Enseada do Luar Profunda
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha patrulha a enseada profunda e revista cesto de erva como se fosse pólvora.
-**Economia:** Colhem erva nas fendas fundas, secam chá amargo e fecham conserva para viagem longa no frio.
-**Conflito atual:** A patrulha confiscou o chá da enseada alegando que a erva esconde pó de fuga, e os monges do dojô ameaçam parar os enterros dos soldados.
-**História:** A enseada é funda e quieta, com o luar pintando a água de prata e o dojô no alto. A briga antiga das casas de comércio ainda divide a vila, e a Marinha fincou a bandeira no meio. O cemitério de afogados fica ao lado do mosteiro.
-**Boato:** No luar cheio, um reflexo de monge aparece na água profunda sem ninguém na margem, e some quando alguém reza alto.
+**Autoridade:** A patrulha da enseada profunda revista cesto de alga e trata monge de folga como visita sem licença.
+**Economia:** Colhem alga de fundo, secam folha de luar e vendem conserva escura a quem desce a enseada sem lanterna.
+**Conflito atual:** A patrulha apreendeu a rede de alga do dojô alegando pesca fora de hora, e os monges recusam o enterro do cabo da guarda.
+**História:** A enseada é funda e quieta, com o luar pintando a água de prata e o dojô no alto. Os monges escolheram o fundo para guardar afogado que a água clara não devolvia. O cemitério fica ao lado do mosteiro, longe da guarita.
+**Boato:** Dizem que a alga do fundo da enseada brilha no luar cheio e apaga se alguém a arranca sem rezar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":780,"id":781,"code":"NB-081","name":"Enseada do Luar Profunda","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-082 — Cabo do Naufrágio Esquecido
@@ -693,18 +693,18 @@
 
 ## NB-083 — Recife do Abismo Solitário
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Conflito atual:** Caçadores independentes cercaram um barco de carga no recife, e o dojô recusa abrir o cemitério para esconderijo.
-**História:** O recife é uma lâmina solitária onde a água some em abismo logo depois da pedra. Pescadores o tomaram para recusar taxa de corsário, e o dojô de lâmina chegou depois para guardar os afogados. O sino do mosteiro atravessa o abismo e chega longe no mar aberto.
+**Conflito atual:** A corda do sino do recife foi cortada, e o dojô fechou a lâmina de pedra até descobrir quem desceu ao abismo sem licença.
+**História:** O recife é uma lâmina solitária onde a água some em abismo logo depois da pedra. O dojô se instalou na lâmina para guardar afogado que o abismo não devolvia. O sino do mosteiro atravessa o abismo e chega longe no mar aberto.
 **Boato:** Dizem que no abismo do recife há um sino que toca sozinho quando um afogado pede nome.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":782,"id":783,"code":"NB-083","name":"Recife do Abismo Solitário","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Capitão do dojô","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-084 — Ilha da Bruma Antiga
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a ilha da bruma, e o dojô só consegue guardar o cemitério com aço.
-**Economia:** Guardam cereal em tulha úmida, coam água de degelo e trocam saco fechado por corda e notícia.
-**Conflito atual:** A bruma escondeu um carregamento de grão e o dojô acusou os mercadores de terem vendido o estoque a um bando rival.
-**História:** A ilha some e aparece conforme a bruma, com o dojô no alto e o cemitério de afogados na praia. A gente segurou o lugar em cercos longos trocando rota e farinha. O cheiro de maresia pesada gruda na roupa.
-**Boato:** Na bruma mais fechada, um lampião flutua sobre a água sem barco, e quem o segue encontra o cemitério ou o cais, nunca o meio.
+**Autoridade:** O moleiro da bruma guarda a chave da tulha e deixa o dojô cuidar só do cemitério, desde que pague o aluguel da praia.
+**Economia:** Moem cereal úmido, defumam peixe na bruma e trocam saco de farinha por corda e por notícia de rota.
+**Conflito atual:** A tulha da bruma amanheceu vazia, e o dojô acusa o moleiro de ter vendido o grão a um bando que chegou sem lanterna.
+**História:** A ilha some e aparece conforme a bruma, com o dojô no alto e o cemitério de afogados na praia. O moinho nasceu para aproveitar o vento úmido e alimentar quem esperava a bruma abrir. O cheiro de maresia pesada gruda na roupa.
+**Boato:** Dizem que o moinho da bruma gira sozinho quando um saco de farinha some da tulha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":783,"id":784,"code":"NB-084","name":"Ilha da Bruma Antiga","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-085 — Atol da Baleia Oculto
@@ -712,32 +712,32 @@
 **Autoridade:** A guarda do atol tranca a barra a vela estranha e trata pedido de água como afronta.
 **Conflito atual:** Uma baleia encalhou no atol e a guarda recusa ajuda de qualquer vela estranha para o salvamento.
 **História:** O atol é um anel baixo onde a baleia passa perto e o dojô de lâmina guarda os afogados no alto da pedra. Os monges vieram quando a baleia começou a deixar osso na coroa de coral e ninguém da costa quis o enterro. Quem chega sem convite encontra aço.
-**Boato:** Os ossos da última baleia foram fincados como postes no atol, e os velhos dizem que eles cantam quando vem temporal grande.
+**Boato:** Dizem que a mandíbula da baleia, fincada na coroa, range sozinha quando um monge mente no enterro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":784,"id":785,"code":"NB-085","name":"Atol da Baleia Oculto","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"reiatsu","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Lâminas, funerais e guarda de almas","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-086 — Baía de Prata Silenciosa
 `mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante da baía cobra taxa de oficina e finge não ver o contrabando que paga bem.
-**Conflito atual:** Soldados chegaram com lista de alquimistas e já levaram o mestre da baía, deixando os círculos do chão pela metade.
-**História:** A baía é quieta e prateada, com oficinas grudadas na encosta e círculos riscados no chão das casas. O incêndio antigo das docas ainda é assunto proibido nas mesas da baía. Metal quente e carvão marcam quem trabalha com troca.
-**Boato:** Dizem que um círculo incompleto na oficina mais funda da baía ainda brilha quando alguém mente sobre o preço do reparo.
+**Autoridade:** O mestre de círculo da baía decide quem usa a oficina funda, e o conselho só cobra taxa depois que o metal esfria.
+**Conflito atual:** O molde de prótese da oficina funda rachou, e os aprendizes acusam o mestre de ter escondido o metal bom.
+**História:** A baía é quieta e prateada, com oficinas grudadas na encosta e círculos riscados no chão das casas. Os alquimistas vieram porque a água prateada ajuda a temperar metal sem forno alto. Metal quente e carvão marcam quem trabalha com troca.
+**Boato:** Dizem que a água prateada da baía mancha a mão de quem esconde metal roubado na oficina.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":785,"id":786,"code":"NB-086","name":"Baía de Prata Silenciosa","sea":"North Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-087 — Pontal do Crepúsculo Fértil
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** Tiram minério do pontal, batem lâmina comum e alugam forja pesada a quem paga adiantado.
-**Conflito atual:** O crepúsculo escondeu um carregamento de minério e os corsários acusam o vigia de ter aberto o paiol para um rival.
-**História:** O pontal é fértil atrás da duna e duro na ponta, com fumaça de forja subindo mesmo na neblina. Feridos de um temporal longo deixaram cruzes na pedra, e depois os corsários ficaram. Cada golpe do martelo grande faz a tábua do cais vibrar.
+**Economia:** Lavam minério no riacho do pontal, batem cravo de ferradura e vendem carvão de turfa a quem chega no crepúsculo.
+**Conflito atual:** O riacho do pontal amanheceu vermelho de ferrugem, e os ferreiros acusam o vigia de ter aberto a comporta do rejeito.
+**História:** O pontal é fértil atrás da duna e duro na ponta, com fumaça de forja subindo mesmo na neblina. A forja nasceu para aproveitar o minério raso da ponta e o vento do crepúsculo. Cada golpe do martelo grande faz a tábua do cais vibrar.
 **Boato:** Dizem que o minério do pontal esquenta no crepúsculo quando alguém mente perto da forja.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":786,"id":787,"code":"NB-087","name":"Pontal do Crepúsculo Fértil","sea":"North Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-088 — Farol do Marinheiro Gelado
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas racham o farol gelado, e o clã só intervém quando o selo é ameaçado.
-**Economia:** No farol gelado o clã vende pergaminho, lâmina miúda e escolta curta a quem paga sem perguntar o caminho.
-**Conflito atual:** Um desertor do clã foi visto no alto do farol gelado, e os anciãos apagaram a luz enquanto os bandos do cais discutem o preço da entrega.
-**História:** O farol senta numa ponta onde o gelo nunca derrete de todo e a névoa esconde o clã. Um casco antigo ainda range no gelo raso junto ao farol, preso demais para sair. O forasteiro é medido pelo clã antes mesmo de pisar na pedra.
-**Boato:** Dizem que o farol gelado só ilumina o rosto de quem ainda deve uma dívida ao clã.
+**Autoridade:** O faroleiro do clã segura a chave da lanterna gelada, e os bandos do cais só discutem o preço depois que a luz acende.
+**Economia:** O clã troca pergaminho por óleo de baleia, lâmina miúda por corda gelada e escolta curta por silêncio na ponta.
+**Conflito atual:** O óleo da lanterna gelada foi trocado por água, e os anciãos acusam um desertor de ter apagado o farol para cobrir a fuga.
+**História:** O farol senta numa ponta onde o gelo nunca derrete de todo e a névoa esconde o clã. O clã acendeu a lanterna para guiar os seus entre as pedras geladas e ficou quando a ponta virou posto de vigia. O forasteiro é medido pelo clã antes mesmo de pisar na pedra.
+**Boato:** Dizem que o gelo da ponta racha em desenho de selo quando o faroleiro mente sobre a hora da luz.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":787,"id":788,"code":"NB-088","name":"Farol do Marinheiro Gelado","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":6,"tier":"B","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-089 — Rocha dos Corvos Escarpada
@@ -750,19 +750,19 @@
 
 ## NB-090 — Vila dos Pescadores Rochosa
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 4 · tier: C · região: North Blue · zona: Ilha Secreta · tradição: ferro_negro · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante da vila secreta cobra taxa de madeira e finge não ver o contrabando que paga bem.
-**Economia:** Cortam madeira de lei na encosta rochosa, forjam prego e remendam casco para quem paga adiantado.
-**Conflito atual:** A muralha da vila amanheceu com um buraco novo, e os carpinteiros se acusam de ter vendido a tábua ao inimigo.
-**História:** A vila se esconde atrás de um véu de pedra e névoa, fora das cartas comuns da Marinha. O comércio antigo passou por aqui até o canal ser riscado. Mercenários ainda descem à praia, e o respeito se ganha com bolsa ou com murro.
+**Autoridade:** O carpinteiro-mor da vila secreta guarda a chave do galpão de tábua e só abre a porta a quem traz madeira seca.
+**Economia:** Serram tábua de encosta, calafetam junta de bote e vendem cavilha de madeira a quem chega pela névoa.
+**Conflito atual:** O galpão de tábua amanheceu sem as tábuas do telhado, e os carpinteiros acusam o carpinteiro-mor de ter vendido a madeira a um bando de fora.
+**História:** A vila se esconde atrás de um véu de pedra e névoa, fora das cartas comuns da Marinha. A gente ficou ali para serrar madeira longe da rota e vender bote a quem não quer ser visto. A fumaça da serra às vezes denuncia o esconderijo.
 **Boato:** Pescadores de outras costas juram ter visto fumaça de forja numa ilha que o mapa teima em deixar em branco.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":789,"id":790,"code":"NB-090","name":"Vila dos Pescadores Rochosa","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":4,"tier":"C","region":"North Blue","specialZone":"Ilha Secreta","tradition":"ferro_negro","rumorOnly":true,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-091 — Forte do Temporal Nebuloso
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: qg_faccao · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O senhor da guerra do forte manda no temporal, e a companhia mercenária executa a ordem sem discutir na frente dele.
-**Conflito atual:** O temporal derrubou o paiol do forte e as companhias se acusam de ter deixado a porta aberta de propósito.
-**História:** O forte ocupa um cabo nebuloso onde o vento não para e a muralha de ferro range. Pescadores o tomaram para recusar taxa de corsário, e depois a tropa ficou. O cheiro de ferrugem e de caldo ralo marca o quartel.
-**Boato:** Quando o temporal amaina de súbito no forte, aparece um arco de espuma sobre o cabo, e os velhos dizem que é porta de sorte ou de perda.
+**Autoridade:** O senhor do forte nebuloso decide quem entra no pátio, e a companhia só discute soldo depois que o temporal passa.
+**Conflito atual:** O para-raios do forte foi arrancado, e as companhias se acusam de ter deixado o paiol aberto ao raio de propósito.
+**História:** O forte ocupa um cabo nebuloso onde o vento não para e a muralha de ferro range. A tropa fincou o quartel no cabo para vigiar o temporal e cobrar pouso de quem não consegue seguir. O cheiro de ferrugem e de caldo ralo marca o quartel.
+**Boato:** Dizem que o para-raios do forte, quando some, deixa no pátio um cheiro de ozônio e de dívida antiga.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":790,"id":791,"code":"NB-091","name":"Forte do Temporal Nebuloso","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"qg_faccao","stance":"desconfiada","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-092 — Santuário do Vulcão Eterno
@@ -775,33 +775,33 @@
 
 ## NB-093 — Ilhote da Névoa Soberano
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Economia:** Moem tempero da névoa, enchem lanterna de óleo e sopram vidro fino para quem ainda navega no escuro.
-**Conflito atual:** O óleo das lanternas do ilhote foi adulterado e o cais ficou no breu, com medo do que anda na areia.
+**Economia:** Defumam peixe na névoa, enchem candeia de óleo de foca e vendem vidro fosco a quem navega sem estrela.
+**Conflito atual:** O forno de vidro do ilhote rachou na névoa, e os vidreiros acusam o dono do defumador de ter molhado o carvão de propósito.
 **História:** O ilhote some e aparece conforme a névoa, com oficinas de vidro no alto da pedra. Os vidreiros escolheram o ilhote porque a névoa guarda o calor do forno e esconde o fumo. Tempero moído e óleo quente denunciam quem trabalha ali.
 **Boato:** Um vidreiro do ilhote jura ter soprado uma lanterna que mostra, no vidro, o rosto de quem vai bater à porta naquela noite.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":792,"id":793,"code":"NB-093","name":"Ilhote da Névoa Soberano","sea":"North Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"Posto da Marinha ou conselho mercante","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-094 — Península do Falcão Sagrada
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante da península manda de dia, e o clã da névoa manda de noite, cada um cobrando o seu silêncio.
-**Economia:** Na península sagrada ainda se troca pergaminho por pena de falcão, estrela de arremesso por corda e escolta curta por silêncio pago.
-**Conflito atual:** Um desertor do clã foi visto no ninho do falcão, e os anciãos fecharam a trilha enquanto os mercadores exigem o porto aberto.
-**História:** A península é sagrada para o clã, com falcão no alto e névoa baixa no cais. O fogo antigo das docas ainda é assunto que ninguém nomeia na península. O clã mede o forasteiro antes mesmo de ele pisar na areia sagrada.
-**Boato:** Um falcão de peito branco só pousa no mastro de quem traz notícia verdadeira, e some se o capitão mente.
+**Autoridade:** O falcoeiro do clã decide quem sobe ao ninho, e o conselho da península só cobra pedágio depois que a ave volta.
+**Economia:** O clã troca pena de falcão por corda, pergaminho por peixe de costão e escolta de ninho por silêncio pago.
+**Conflito atual:** O ninho do falcão amanheceu vazio, e os anciãos acusam um desertor de ter levado a ave para vender pena no cais.
+**História:** A península é sagrada para o clã, com falcão no alto e névoa baixa no cais. O clã escolheu o alto para criar a ave de recado e vigiar quem chega pela névoa. O falcoeiro mede o forasteiro antes mesmo de ele pisar na areia sagrada.
+**Boato:** Dizem que o falcão da península deixa pena no chapéu de quem esconde recado do clã.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":793,"id":794,"code":"NB-094","name":"Península do Falcão Sagrada","sea":"North Blue","culture":"Clãs de Selos (Naruto)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-095 — Angra do Vagalume Pacífica
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O senhor da guerra manda na angra e a companhia mercenária cobra o silêncio dos pescadores.
+**Autoridade:** O mestre da forja da angra decide quem trabalha de noite, e a companhia cobra silêncio só de quem chega perto do fole.
 **Conflito atual:** Os vagalumes da angra foram espantados pela fumaça da forja de tropa, e os pescadores ameaçam parar de abastecer o quartel.
-**História:** A angra é pacífica de nome e dura de fato, com muralha de ferro atrás das cabanas e vagalumes na noite. Feridos de um temporal longo deixaram cruzes na pedra, e depois a tropa ficou. Quem grita na angra perde o direito de trabalhar no dia seguinte.
+**História:** A angra é pacífica de nome e dura de fato, com muralha de ferro atrás das cabanas e vagalumes na noite. A forja da tropa nasceu para temperar ferro longe do vento do alto. Quem grita na angra perde o direito de trabalhar no dia seguinte.
 **Boato:** Os vagalumes da angra às vezes formam um caminho até uma fenda na muralha, e quem segue o caminho volta com ferrugem nos bolsos.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":794,"id":795,"code":"NB-095","name":"Angra do Vagalume Pacífica","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-096 — Refúgio do Faroleiro Esmeraldo
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** Caçador e contrabandista disputam o refúgio, e o faroleiro só consegue guardar a própria escada.
-**Economia:** As oficinas do refúgio vendem tinta esmeralda, papel lacrado e carta costeira desenhada à mão para quem ainda navega sem luneta boa.
+**Economia:** Moem pigmento verde de alga, lacram carta em cera e vendem vidro de farol a quem ainda navega sem luneta boa.
 **Conflito atual:** O vidro do farol foi rachado de noite, e os oficineiros acusam um cobrador de ter pago alguém para apagar a luz.
 **História:** O refúgio fica numa enseada onde o farol pinta a água de verde e o cheiro de tinta marca o cais. Os oficineiros vieram porque a enseada era abrigo certo para navio de carta e de contrabando. Corsários esperam o tempo abrir nas tábuas molhadas.
 **Boato:** Dizem que o farol esmeraldo só acende de verdade quando um navio amigo se aproxima sem bandeira falsa.
@@ -809,26 +809,26 @@
 
 ## NB-097 — Fondeadouro do Ouro Velho Cinzento
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 3 · tier: D · região: North Blue · zona: Superfície · tradição: ferro_negro · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha vigia o fundeadouro e trata mercenário de folga como suspeito até prova em contrário.
-**Conflito atual:** A patrulha derrubou o campo de treino da companhia, e os contratados juraram deixar o próximo comboio da base sem escolta.
-**História:** O fundeadouro é uma baía cinzenta onde o ouro velho da pedra ainda aparece na maré baixa. As casas de comércio ainda brigam pelo cais, e a Marinha plantou a guarita no meio dessa rachadura. Terra úmida e óleo de arma marcam o ar do quartel.
-**Boato:** Na maré baixa aparece um círculo de pedras douradas na areia, e quem dorme dentro dele sonha com batalha que nunca lutou.
+**Autoridade:** A guarnição do fundeadouro revista saco de areia dourada e trata mercenário de folga como visita sem licença.
+**Conflito atual:** A patrulha confiscou a peneira de ouro da companhia, e os contratados juraram deixar o próximo comboio da base sem escolta.
+**História:** O fundeadouro é uma baía cinzenta onde o ouro velho da pedra ainda aparece na maré baixa. A Marinha fincou a guarita para controlar a peneira e cobrar o pó que a maré deixa. Terra úmida e óleo de arma marcam o ar do quartel.
+**Boato:** Dizem que a areia dourada do fundeadouro gruda só na bota de quem peneirou ouro sem pagar a guarita.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":796,"id":797,"code":"NB-097","name":"Fondeadouro do Ouro Velho Cinzento","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","danger":3,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"ferro_negro","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Aço, mercenários e sucata de guerra","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-098 — Abrigo do Trovão Sereno
 `mar: North Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: North Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do abrigo finge mandar, mas cobra taxa por baixo da mesa e deixa a briga para os corsários.
-**Conflito atual:** O trovão rachou o depósito de corda do abrigo e os corsários acusam o vigia de ter aberto a porta para um rival na tempestade.
-**História:** O abrigo é uma enseada quieta de nome e brava de céu, com o trovão batendo mesmo em dia claro. O comércio antigo passou por aqui até o canal ser riscado das cartas. No abrigo, quem quer respeito ainda precisa ganhar no dado ou no murro.
-**Boato:** Quando o trovão estala sobre o abrigo, os velhos dizem que um navio sem lanterna vai pedir pouso e trazer dívida.
+**Autoridade:** O sineiro do abrigo decide quem atraca quando o trovão fecha o céu, e o conselho só cobra taxa depois que o sino cala.
+**Conflito atual:** O sino do abrigo foi rachado pelo raio, e os corsários acusam o vigia de ter deixado o depósito de corda aberto na tempestade.
+**História:** O abrigo é uma enseada quieta de nome e brava de céu, com o trovão batendo mesmo em dia claro. O sino nasceu para avisar quem estava no mar quando o céu fechava. No abrigo, quem quer respeito ainda precisa ganhar no dado ou no murro.
+**Boato:** Dizem que o sino rachado do abrigo ainda toca sozinho quando um raio cai longe da enseada.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":797,"id":798,"code":"NB-098","name":"Abrigo do Trovão Sereno","sea":"North Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"North Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## NB-099 — Costa da Serpente Velha
 `mar: North Blue · cultura: Reinos de Grimórios (Black Clover) · perigo: 5 · tier: C · região: North Blue · zona: Superfície · tradição: mana · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Sem Marinha na costa, a serpente de pedra entrega o cais a quem tiver mais gente armada naquela hora.
-**Economia:** Na costa velha secam peixe em varal, raspam sal da pedra e trançam cabo grosso para navio que ainda enfrenta o norte.
-**Conflito atual:** Caçadores independentes cercaram um barco de carga na costa, e a torre de grimório recusa abrir o porão para esconderijo.
-**História:** A costa é um colar de pedra onde a serpente esculpida vigia o cais e a torre baixa guarda os grimórios. Pescadores a tomaram para recusar taxa de corsário, e os magos chegaram depois. O grimório ainda decide quem senta à mesa.
+**Autoridade:** O mago da torre decide quem pisa no cais da serpente, e a gente armada só discute a lei depois que o grimório fecha.
+**Economia:** Copiam página de grimório, vendem tinta de serpente e alugam banco da torre a plebeu que paga em peixe seco.
+**Conflito atual:** A página-mestra da torre sumiu da estante, e os plebeus acusam o mago de ter vendido o texto a um caçador de fora.
+**História:** A costa é um colar de pedra onde a serpente esculpida vigia o cais e a torre baixa guarda os grimórios. Os magos chegaram para copiar texto longe da capital e ficaram quando a torre virou lei do cais. O grimório ainda decide quem senta à mesa.
 **Boato:** Dizem que a serpente de pedra da costa vira a cabeça quando alguém abre grimório sem ter direito.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":798,"id":799,"code":"NB-099","name":"Costa da Serpente Velha","sea":"North Blue","culture":"Reinos de Grimórios (Black Clover)","danger":5,"tier":"C","region":"North Blue","specialZone":"Superfície","tradition":"mana","rumorOnly":false,"islandType":"sem_lei","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
