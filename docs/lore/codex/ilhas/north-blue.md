@@ -2927,9 +2927,9 @@
 ## NB-351 — Arquipélago de Névoa-Tinta
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · local: LOC-003 · coleção: ALL_ISLANDS`
 **Economia:** Pergaminhos impermeáveis e escolta discreta
-**Conflito atual:** Pergaminhos selados somem na noite da tinta e o clã fecha os fiordes.
-**História:** Arquipélago de Névoa-Tinta (North Blue): Fiordes negros, pontes de madeira petrificada e vilas esculpidas nos paredões. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
-**Boato:** Conversa de cais em Arquipélago de Névoa-Tinta (North Blue): Pergaminhos selados somem na noite da tinta e o clã fecha os fiordes.
+**Conflito atual:** Pergaminhos selados somem na noite da tinta, e o clã fechou os fiordes até achar quem os leva.
+**História:** Fiordes negros cortam o arquipélago, cruzados por pontes de madeira petrificada e vilas cavadas nos paredões. A neblina baixa esconde os canais, e o forasteiro é seguido de perto desde o momento em que amarra o barco. Os clãs vivem de selar o que não pode ser roubado e de escoltar quem paga calado.
+**Boato:** Um escoltador bêbado garantiu que existe um fiorde que não aparece em mapa nenhum, onde a tinta dos selos é feita com a própria névoa.
 **Atlas (lore nova):**
 **North Blue** · faixa D–B · tradição: Clãs de Selos & Névoa Costeira (Naruto)  
 Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02`  

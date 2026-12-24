@@ -2883,9 +2883,9 @@
 ## SB-351 — Cidadela da Forja Salgada
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: hostil · local: LOC-004 · coleção: ALL_ISLANDS`
 **Economia:** Canhões, correntes de âncora e chapas navais
-**Conflito atual:** A greve dos operários parou metade das fornalhas.
-**História:** Cidadela da Forja Salgada (South Blue): Cratera aterrada com escória de ferro, cais de basalto e trilhos de minério. O ar tem gosto de metal. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
-**Boato:** Conversa de cais em Cidadela da Forja Salgada (South Blue): A greve dos operários parou metade das fornalhas.
+**Conflito atual:** Os operários entraram em greve e metade das fornalhas esfriou, atrasando canhões encomendados por frotas inteiras.
+**História:** A cidadela ocupa uma cratera aterrada com escória de ferro, com cais de basalto e trilhos de minério descendo até o mar. O ar tem gosto de metal, e glicínias plantadas na entrada lembram que ali se treina o fôlego tanto quanto o martelo. Forasteiro curioso demais com as forjas é escoltado de volta ao barco.
+**Boato:** Os aprendizes contam que a fornalha mais antiga nunca apagou, nem na greve, porque alguém lá dentro continua batendo ferro sozinho à noite.
 **Atlas (lore nova):**
 **South Blue** · faixa D–B · tradição: Serras da Respiração & Forja Solar (Demon Slayer)  
 Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-009`, `CHAR-002`  

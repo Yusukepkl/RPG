@@ -3345,9 +3345,9 @@
 ## NM-401 — Bastilha de Escória
 `mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: nen · tipo de ilha: hostil · postura: hostil · local: LOC-010 · coleção: ALL_ISLANDS`
 **Economia:** Reparos de frota, informação de combate e resgate naval
-**Conflito atual:** Na bastilha, manda quem aguenta: cada desafio na arena muda quem dá as ordens.
-**História:** Bastilha de Escória (Novo Mundo): Fortaleza portuária sobre restos de navios afundados e concreto vulcânico. Primeiro porto de quem sobe do fundo do mar. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
-**Boato:** Conversa de cais em Bastilha de Escória (Novo Mundo): Na bastilha, manda quem aguenta: cada desafio na arena muda quem dá as ordens.
+**Conflito atual:** Cada desafio na arena troca quem dá as ordens na bastilha, e nenhum chefe dura o bastante para consertar o cais.
+**História:** A fortaleza portuária se apoia em navios afundados e concreto vulcânico, primeiro porto de quem sobe do fundo do mar. Arena, leilão e mural de recompensas dividem a praça principal, e quem chega armado deixa a lâmina na porta. A lei é simples: manda quem aguenta, e quem perde paga a conta da estalagem.
+**Boato:** No mural de recompensas apareceu um cartaz sem rosto nem nome, só com o desenho de uma chave, e a recompensa é maior que a de qualquer capitão.
 **Atlas (lore nova):**
 **Novo Mundo** · faixa A–SSS · tradição: Guildas de Caçadores & Contratos (Hunter x Hunter)  
 Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`  

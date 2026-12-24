@@ -15,9 +15,9 @@
 ## EB-001 — Enseada da Bruma Serena
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: qg_marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
-**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
-**História:** Enseada da Bruma Serena (East Blue) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Enseada da Bruma Serena (East Blue): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**Conflito atual:** Faltou madeira tratada no estaleiro do quartel, e o preço do reparo nas docas subiu para todo capitão que atraca.
+**História:** A enseada se esconde atrás de anéis de recife que obrigam cada navio a entrar por um canal estreito, vigiado da torre do quartel. A vila cresceu dividida entre famílias mercantes rivais, e até hoje cada bairro tem seu próprio cais. Na taverna da praça, quem paga a rodada ou vence a queda de braço ganha a palavra.
+**Boato:** Um velho estivador jura que o quartel guarda pranchas de madeira tratada num depósito lacrado e só solta para quem tem amigo de farda.
 **Atlas (lore nova):**
 **East Blue** · faixa E–C · tradição: Corsários dos Mares Indomáveis (One Piece)  
 Códex: `ANT-01`, `MYS-005`  
@@ -2911,9 +2911,9 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · local: LOC-001 · coleção: ALL_ISLANDS`
 **Autoridade:** Conselho de cinco salineiros sob supervisão de um tenente da Marinha
 **Economia:** Sal marinho, conservas de peixe e taxa de ancoragem
-**Conflito atual:** A inspeção extraordinária da Marinha aperta o porto e os salineiros falam em revolta.
-**História:** Ilha de Sal-Frio (East Blue): Falésias brancas de sal ao norte, baía abrigada ao sul e salinas em terraços. Neblina salina toda manhã. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Ilha de Sal-Frio (East Blue): A inspeção extraordinária da Marinha aperta o porto e os salineiros falam em revolta.
+**Conflito atual:** Uma inspeção da Marinha fora de época trava o porto, e os salineiros já falam em largar as pás e fechar o cais.
+**História:** Falésias brancas de sal fecham o norte da ilha, e ao sul uma baía abrigada recebe os cargueiros de conserva. Toda manhã uma neblina salgada cobre as salinas em terraços, e os trabalhadores só começam quando o sol queima o véu. Na taverna do cais, a moeda que corre é a do respeito: paga quem deve, apanha quem provoca.
+**Boato:** Dizem que um tenente guarda debaixo da guarita um saco de sal rosado que só se forma na lagoa velha, e que vale mais que ouro em certos portos.
 **Atlas (lore nova):**
 **East Blue** · faixa E–C · tradição: Corsários dos Mares Indomáveis (One Piece)  
 Códex: `NPC-001`, `NPC-004`, `EVT-001`, `LOC-001`, `ORG-003`, `ITEM-018`, `MYS-004`  
@@ -2948,9 +2948,9 @@ Códex: `NPC-001`, `NPC-004`, `EVT-001`, `LOC-001`, `ORG-003`, `ITEM-018`, `MYS-
 ## EB-352 — Baía dos Cascos Mortos
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · local: LOC-012 · coleção: ALL_ISLANDS`
 **Autoridade:** Mestre sucateiro do desmanche, sem Marinha no cais
-**Conflito atual:** Sucateiros e bandos disputam cada casco que encalha na baía.
-**História:** Baía dos Cascos Mortos (East Blue): Areia escura, mangues baixos e dezenas de cascos apodrecendo meio submersos. Abrigo de barcos avariados. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
-**Boato:** Conversa de cais em Baía dos Cascos Mortos (East Blue): Sucateiros e bandos disputam cada casco que encalha na baía.
+**Conflito atual:** Sucateiros e bandos sem bandeira brigam por cada casco que encalha, e ninguém respeita mais a trégua da quilha.
+**História:** Areia escura e mangues baixos cercam a baía, onde cascos partidos apodrecem meio afundados entre palafitas. Barcos avariados entram ali porque nenhuma farda aparece para cobrar nada. Quem manda é o mestre do desmanche, que decide em voz alta qual navio vira casa e qual vira lenha.
+**Boato:** Corre entre os catadores que a corrente de outono trouxe um galeão sem tripulação, ainda com o porão trancado e o leme amarrado.
 **Atlas (lore nova):**
 **East Blue** · faixa E–C · tradição: Corsários dos Mares Indomáveis (One Piece)  
 Códex: `sn-10`, `LOC-012`, `MYS-008`, `ITEM-001`, `CHAR-002`  

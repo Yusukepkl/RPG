@@ -50,7 +50,7 @@
 **Autoridade:** A dinastia do fundo do oceano governa a partir de seu palácio de coral, apoiada pela guarda real e por conselheiros desconfiados.
 **Economia:** O comércio gira em torno da resina de revestimento para cascos, serviços de guiamento nas correntes turvas e escambo de pérolas raras.
 **Conflito atual:** Rebeldes radicais escondidos no distrito mais sombrio planejam destruir as docas principais para impedir qualquer travessia de navios da superfície.
-**História:** Todo o império permanece envolto por redomas imensas que filtram a luz brilhante e mantêm o peso do mar afastado. Erguida no fosso profundo sob a grande muralha do mundo, a nação submersa atua como o principal portal para os litorais mais cruéis.
+**História:** Todo o império permanece envolto por redomas imensas que filtram a luz brilhante e mantêm o peso do mar afastado. Erguida no fosso profundo sob a Red Line, a grande muralha do mundo, a nação submersa atua como o principal portal para os litorais mais cruéis.
 **Boato:** Marinheiros juram que as celebrações na praça central curam mágoas profundas, graças às melodias hipnóticas cantadas por sereias deslumbrantes.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":2200,"id":2201,"code":"HP-001","name":"Ilha dos Homens-Peixe","sea":"Ilha dos Homens-Peixe","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"Ilha dos Homens-Peixe","specialZone":"Submarina","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato","locId":"LOC-013"} -->
 
