@@ -432,7 +432,7 @@
 ## SB-052 — Planalto do Crepúsculo Luminoso
 `mar: South Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** Os donos da arena do crepúsculo mandam no planalto e só acendem o mural depois de conferir o preço e o nome de quem entra.
-**Economia:** O planalto vive de recompensas, leilões e venda de informação, com arena iluminada até tarde.
+**Economia:** O planalto vive de ficha de arquibancada, hospedagem de lutador e taxa de tocha, com o alto aceso até o crepúsculo fechar a praça.
 **Conflito atual:** A arena do planalto rachou o piso na última luta, e o leilão parou enquanto ninguém aceita pagar o conserto sozinho.
 **História:** O planalto acende no crepúsculo, e o porto neutro cresceu em volta da arena e do mural de recompensas. Os primeiros leiloeiros escolheram o alto porque dali se via quem chegava e quem mentia no preço. Aqui a informação circula mais rápido que o vento.
 **Boato:** No porão da arena há um baú de fichas antigas, e dizem que cada ficha traz o nome de um caçador que nunca voltou a cobrar o prêmio.
@@ -473,7 +473,7 @@
 ## SB-057 — Praia do Vulcão Dourada
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** O oficial do ombro de pedra decide a revista na praia dourada, e o cais de tempero só abre depois de conferir cesto, óleo e carta.
-**Economia:** A praia vive de temperos raros, óleo de lanterna e vidraria, com oficinas junto à areia dourada.
+**Economia:** A praia vive de enxofre do vulcão, sal grosso e corda alcatroada, com barrações junto à areia dourada.
 **Conflito atual:** O vapor do vulcão azedou os cestos de tempero, e a praia ficou sem carga boa bem quando o quartel pede suprimento.
 **História:** A praia fica dourada ao sol, aos pés de um vulcão que há gerações só solta vapor. A maré cobriu o cais antigo da praia, e o quartel subiu para o ombro de pedra junto ao vulcão. O ouro do nome é a cor da areia, não tesouro fácil.
 **Boato:** Quando o vulcão solta vapor ao amanhecer, a areia dourada mostra pegadas que não são de gente nem de bicho conhecido.
@@ -668,7 +668,7 @@
 ## SB-081 — Canal dos Golfinhos Perdido
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** O oficial do canal alto decide quem espera na água estreita, e o cais perdido só libera depois que a patrulha aponta o rumo.
-**Economia:** O canal vive de temperos raros, óleo de lanterna e vidraria, com oficinas junto à água estreita.
+**Economia:** O canal vive de peixe de água estreita, rede de curral e madeira de remendo, com oficinas junto ao cais alto.
 **Conflito atual:** A corrente do canal arrastou as oficinas de vidro, e a base ficou sem lanterna enquanto o cais não for puxado de volta à pedra.
 **História:** O canal é perdido nas cartas menores, e os golfinhos ainda guiam quem conhece a barra. A água estreita engoliu o porto de baixo, e a base ficou no canal alto, onde a corrente não entra. No canal perdido, quem não traz carta espera na água até a patrulha apontar o rumo.
 **Boato:** Os golfinhos do canal às vezes levam uma lanterna acesa até um recife onde há vidro soprado de oficina antiga.
@@ -693,7 +693,7 @@
 ## SB-084 — Pico do Dragão Esquecido
 `mar: South Blue · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Os cartógrafos do vão do dragão guardam o papel e o cais, e o porto hostil só abre depois de conferir mapa, tinta e o motivo da visita.
-**Economia:** O pico vive de tinta especial, papel selado e cartografia simples, vendidos a quem precisa achar o dragão de pedra.
+**Economia:** O pico vive de pedra de amolar, couro de bainha e água de sombra, vendidos a quem precisa atravessar o vão do dragão.
 **Conflito atual:** A tinta do pico acabou no meio da estação, e os cartógrafos estão cobrando mapa velho como se fosse desenho novo.
 **História:** O pico tem o feitio de um dragão de pedra, e o porto fica no vão da boca. Os cartógrafos escolheram o vão porque a sombra da pedra protegia o papel do sol forte. A postura hostil vem de visita oficial que levou mapa e deixou dívida.
 **Boato:** Um mapa do pico desenhado com tinta especial, dizem, mostra uma caverna na boca do dragão que de dia parece só sombra.
