@@ -227,7 +227,7 @@
 ## TR-198 — Lâminas do Norte #198
 `capitão: Talia Mire. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 48 · membros: 9 · recompensa: 120000000 · coleção: LIVING_CREWS_600`
 **História:** Lâminas de convés do norte já seguram um cais por uma noite inteira. Talia Mire juntou duelistas de aldeia fria e cobra passagem no canal de gelo. Querem um porto de inverno e o direito de recusar escolta da Marinha.
-**memberHistory 1 › detail:** Zara pediu vaga depois de vencer um duelo de aposta no cais gelado, e ficou porque Talia lhe ofereceu lugar, não só o prêmio.
+**memberHistory 1 › detail:** Zara pediu vaga depois que o mestre de gelo a deixou sem lâmina numa travessia, e ficou porque Talia lhe deu uma lâmina nova e o turno da noite.
 **memberHistory 2 › detail:** Sora saiu quando Talia mandou cortar a rede de quem não pagou, pois a família dele ainda vivia daquela pesca.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":197,"id":"cr-198","code":"TR-198","name":"Lâminas do Norte #198","origin":"Original","captain":"Talia Mire.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":48,"members":9,"bounty":120000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 48 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -359,7 +359,7 @@
 
 ## TR-312 — Grimório da Névoa #312
 `capitão: Sora Yuri. · mar: East Blue · cultura: Corsários (One Piece) · tier: C · poder: 36 · membros: 3 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Um trio navega na névoa com um caderno de rotas e cobra silêncio a quem quer cruzar o porto fechado. Sora Yuri era copista de cartório e passou a vender o mapa certo só a quem paga adiantado. Buscam casco próprio e distância da patrulha da manhã.
+**História:** Sora Yuri comprou um bote furado e passou a levar recado entre faróis quando a névoa fecha o canal. O trio cobra em peixe seco e só aceita carta sem lacre da alfândega. Querem um farol próprio e o direito de recusar carga da ronda.
 **memberHistory 1 › detail:** Mirella pediu o caderno de rotas que o pai deixara empenhado, e ficou porque Sora o resgatou sem cobrar juro de taverna.
 **memberHistory 2 › detail:** Hector foi embora depois de ver Sora entregar a mesma carta de marear a um informante do cais, e ele não quis guiar o barco até a cilada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":311,"id":"cr-312","code":"TR-312","name":"Grimório da Névoa #312","origin":"Original","captain":"Sora Yuri.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"C","power":36,"members":3,"bounty":90000000,"clock":2,"maxClock":5,"status":"Ativa no East Blue · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -543,7 +543,7 @@
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: D · poder: 24 · membros: 3 · recompensa: 60000000 · coleção: LIVING_CREWS_600`
 **História:** Três lâminas de porão cobram medo curto nas tavernas e ainda escolhem beco pelo tamanho da ronda. Ayla Zara perdeu o nome numa noite de dados e agora vive do convés. Buscam cartaz miúdo e um canto sem lampião.
 **memberHistory 1 › detail:** Mirella pediu lugar depois que o mestre de lâmina a expulsou da sala sem a arma, e ficou porque Ayla lhe devolveu a lâmina e um beliche.
-**memberHistory 2 › detail:** Dante largou o trio quando Ayla topou marcar o braço de um devedor, e ele tinha jurado nunca mais servir a cobrador de pele.
+**memberHistory 2 › detail:** Dante largou o trio quando Ayla mandou apagar o farol numa noite de temporal, e ele tinha um tio guiando um barco de pesca naquela barra.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":467,"id":"cr-468","code":"TR-468","name":"Lâminas Sombrios #468","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"D","power":24,"members":3,"bounty":60000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 24 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-474 — Bando do Vento #474
@@ -633,7 +633,7 @@
 ## TR-546 — Matilha de Sal #546
 `capitão: Kenji Kael. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 9 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
 **História:** Kenji Kael juntou trabalhadores que a salina mandou embora sem o soldo da safra. O bando numeroso ainda é fraco e leva o cristal miúdo em cestos até as vilas que o fisco esqueceu. Querem um depósito seco antes que a chuva derreta o que ainda resta.
-**memberHistory 1 › detail:** Zara pediu lugar depois que um bando rival alagou os tanques de sal dela, e ficou porque Kenji partilhou o último saco seco.
+**memberHistory 1 › detail:** Zara pediu vaga depois que a maré levou a balsa dela para o mangue, e ficou porque Kenji lhe ensinou a remar de volta sem perder o cesto.
 **memberHistory 2 › detail:** Ayla deixou o grupo quando Kenji mandou secar o poço de uma vizinha para forçar a compra, e ela não quis ver a mãe sem água na panela.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":545,"id":"cr-546","code":"TR-546","name":"Matilha de Sal #546","origin":"Original","captain":"Kenji Kael.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":9,"bounty":45000000,"clock":1,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -681,7 +681,7 @@
 
 ## TR-588 — Lâminas do Sino #588
 `capitão: Ayla Zara. · mar: East Blue · cultura: Corsários (One Piece) · tier: E · poder: 18 · membros: 3 · recompensa: 45000000 · coleção: LIVING_CREWS_600`
-**História:** Três duelistas ainda sem dente soam o sino do cais como desafio e fogem antes do tiro. Ayla Zara perdeu o pátio de treino numa rixa de caneca e agora vive do convés. Buscam nome curto e madeira que aguente a próxima ressaca.
+**História:** Ayla Zara juntou o trio depois que o estaleiro fechou a oficina e ficou com as ferramentas. O grupo calafeta casco de pesca de madrugada e cobra em peixe. Querem um martelo próprio e um canto seco no cais.
 **memberHistory 1 › detail:** Mirella pediu boleia depois que a dona da pensão a pôs na rua com a trouxa molhada, e ficou porque Ayla lhe ensinou a amarrar a rede sem escorregar no convés.
 **memberHistory 2 › detail:** Dante saiu do convés quando Ayla aceitou apostar a lâmina contra um aprendiz do estaleiro, e ele tinha um sobrinho aprendendo o ofício naquela bancada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":587,"id":"cr-588","code":"TR-588","name":"Lâminas do Sino #588","origin":"Original","captain":"Ayla Zara.","sea":"East Blue","culture":"Corsários (One Piece)","tier":"E","power":18,"members":3,"bounty":45000000,"clock":3,"maxClock":5,"status":"Ativa no East Blue · Poder 18 (E).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
