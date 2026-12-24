@@ -98,7 +98,7 @@ Reescreva estas ${lote.length} entradas. Responda só com JSON: uma lista de obj
 ${linhas}`;
 }
 
-export const USO = { chamadas: 0, entrada: 0, saida: 0, pensamento: 0 };
+export const USO = { chamadas: 0, entrada: 0, saida: 0, pensamento: 0, versao: '' };
 
 async function gemini(prompt, modelo) {
   const key = process.env.GEMINI_API_KEY;
@@ -127,7 +127,7 @@ async function gemini(prompt, modelo) {
     }
     const j = await r.json();
     const u = j.usageMetadata || {};
-    USO.chamadas++; USO.entrada += u.promptTokenCount || 0; USO.saida += u.candidatesTokenCount || 0; USO.pensamento += u.thoughtsTokenCount || 0;
+    USO.chamadas++; USO.entrada += u.promptTokenCount || 0; USO.saida += u.candidatesTokenCount || 0; USO.pensamento += u.thoughtsTokenCount || 0; USO.versao = j.modelVersion || USO.versao;
     if (!r.ok) throw new Error(`Gemini ${r.status}: ${JSON.stringify(j.error || j).slice(0, 300)}`);
     const txt = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
     return JSON.parse(txt.replace(/^```json\s*|\s*```$/g, ''));
@@ -191,7 +191,7 @@ async function main() {
     }
   }
   console.log(`Feito: ${feitas} entradas, até ${ultimo}.`);
-  console.log(`USO: ${USO.chamadas} chamadas, ${USO.entrada} tokens de entrada, ${USO.saida} de saída, ${USO.pensamento} de raciocínio.`);
+  console.log(`USO: ${USO.chamadas} chamadas, ${USO.entrada} tokens de entrada, ${USO.saida} de saída, ${USO.pensamento} de raciocínio (modelo ${USO.versao || modelo}).`);
 }
 
 if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1]))) {
