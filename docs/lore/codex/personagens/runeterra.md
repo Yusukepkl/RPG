@@ -3825,303 +3825,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-corina-veraza — Corina Veraza
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cultiva flores tóxicas raras em estufas fechadas no topo de Zaun enquanto controla rotas de contrabando químico com luvas de seda e sorrisos frios.
+**Aparência:** Mulher elegante de cabelo branco preso em coque alto, vestido verde-escuro bordado, leque de metal fino e pétalas roxas presas à lapela.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Polida, pausada e ameaçadora sem jamais levantar o tom, fala de venenos como se fossem perfumes de gala. Fecha o leque devagar e inclina o queixo para o convidado.
 **Fonte:** lor/set1/01PZ048
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Uma flor bonita exige adubo caro e paciência. Se o teu bando atrasar a entrega de novo, vira adubo antes do verão."
 
 ## RUN-CRT-malucanica — Malucânica
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: missing translation).
+**Papel:** Monta engenhocas tortas e pistões barulhentos nos fundos das oficinas de Zaun, testando ideias perigosas antes mesmo de terminar de apertar os parafusos.
+**Aparência:** Moça suja de fuligem com óculos tortos de lente grossa, cabelo preso com chave de fenda, avental remendado e um aparelho fumegante debaixo do braço.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Rápida, risonha e cheia de entusiasmo meio inconsequente, muda o projeto no meio da frase. Dá dois tapas na lateral da caixa metálica até ela parar de apitar.
 **Fonte:** lor/set1/01PZ051
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Se fizer um barulho fino quer dizer que tá funcionando; se ficar tudo quieto, corre pro outro lado do cais!"
 
 ## RUN-CRT-bando-de-raxinins — Bando de Raxinins
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Três guaxinins espertos e barulhentos que moram sob os trapiches de Piltover roubando comida quente, chaves soltas e ferramentas de bolso.
+**Aparência:** Pequeno trio de bichos peludos de máscara escura natural nos olhos, patas ágeis cheias de farelo e um chapéu velho de marinheiro dividido entre eles.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Só guinchos rápidos, chiados e batidas de pata em lata vazia enquanto um distrai e o outro abre a mochila. O maior segura uma chave inglesa nos dentes e pisca.
 **Fonte:** lor/set1/01PZ053
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "(Três guinchos agudos sobem do caixote enquanto duas patas peludas somem com o pão doce do vigia.)"
 
 ## RUN-CRT-bombardeiro-novato — Bombardeiro Novato
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Piltover (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Acabou de entrar numa oficina de explosivos de Zaun e carrega cargas frescas de entrega com medo de tropeçar em cada degrau molhado.
+**Aparência:** Rapaz magro de capacete grande demais caindo nos olhos, caixa de madeira abraçada firme contra o peito e gotas de suor descendo pela testa.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Trêmula e apressada, pede passagem com educação desesperada antes de encostar em qualquer parede. Segura o fôlego e caminha na ponta dos pés pelas tábuas soltas.
 **Fonte:** lor/set1/01PZ054
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Com licença, abre caminho! O mestre disse que se eu derrubar essa caixa, nem o meu sapato sobra inteiro!"
 
 ## RUN-CRT-academica-astuta — Acadêmica Astuta
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Resolve problemas técnicos e disputas de patente em Piltover achando atalhos simples que economizam metade do orçamento dos professores.
+**Aparência:** Jovem de blazer azul-marinho limpo, régua de cálculo enfiada no bolso, cabelo preso em rabo curto e sorriso satisfeito de quem já achou a falha.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Clara, ágil e um pouco impaciente com explicação comprida demais, resume tudo em duas contas. Desenha um esquema rápido no ar com a ponta da régua.
 **Fonte:** lor/set1/01PZ055
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Vocês gastaram três dias tentando erguer esse mastro na força quando uma roldana extra resolve em dez minutos."
 
 ## RUN-CRT-raxinim-grandona — Raxinim Grandona
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Yordle engenheira que anda montada num guaxinim mecânico enorme pelas ruas baixas de Piltover coletando sucata pesada e espantando valentões.
+**Aparência:** Yordle de óculos de solda sentada no topo de um grande construto peludo e metálico de garras largas e caldeira apitando nas costas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Animada e protetora com a própria máquina, fala dela como se fosse bicho de estimação teimoso. Dá um carinho na orelha de lata fazendo o motor ronronar.
 **Fonte:** lor/set1/01PZ058
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Segura a emoção, grandona! Deixa o moço devolver o saco de parafusos antes de você mastigar o barril dele."
 
 ## RUN-CRT-esmagobo-dourado — Esmagobô Dourado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (TECNOLÓGICO); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Autômato pesado de latão polido usado em feiras de Piltover para carregar cofres, levantar cascos secos e assustar invasores de galpão.
+**Aparência:** Golem largo de chapas douradas brilhantes, pistões grossos nos ombros, visor único aceso em âmbar e punhos quadrados feitos para demolir parede.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Grave, curta e mecânica, responde só a comandos claros sem entender sarcasmo. Fecha as duas mãos pesadas num estalo alto de engrenagem travando.
 **Fonte:** lor/set1/01PZ059
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Carga identificada. Desocupa a rampa do cais em cinco segundos ou o obstáculo será removido junto com o caixote."
 
 ## RUN-CRT-perdicao-das-aguas-sombrias — Perdição das Águas Sombrias
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); recupera fôlego enquanto mantém pressão no ataque.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem recupera fôlego enquanto mantém pressão no ataque (estilo: efêmero, roubo de vida).
+**Papel:** Espectro de naufrágio das Ilhas das Sombras que surge na maré alta puxando barcos descuidados contra os recifes quebrados de Helia.
+**Aparência:** Corpo translúcido envolto em algas podres e trapos encharcados, lanterna quebrada presa ao pulso e água negra pingando sem parar no convés.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Molhada e arrastada como alguém falando de boca cheia de água fria, chama o nome de navios afundados faz tempo. Aponta o recife com dedos pálidos inchados.
 **Fonte:** lor/set1/01SI004
-- "Sai da frente que este cais tem espaço para um lado só."
+- "O canal raso mudou ontem à noite, marujo. Vem mais pra perto da pedra que a água aqui tá bem quietinha."
 
 ## RUN-CRT-crustageist — Crustageist
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Caranguejo gigante possuído pela Névoa Negra que arrasta restos de casco e âncoras quebradas pelas praias mortas das Ilhas das Sombras.
+**Aparência:** Casca cinzenta rachada cheia de brilho verde-pálido nas juntas, pinça direita maior que um escudo e cracas espectrais brilhando no dorso.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Não articula palavras; apenas estala a pinça grossa fazendo eco seco na névoa parada. Enterra as patas na areia molhada bloqueando a saída da praia.
 **Fonte:** lor/set1/01SI005
-- "Sai da frente que este cais tem espaço para um lado só."
+- "(A pinça gigante fecha num estalo seco que corta um remo velho ao meio sob a neblina verde.)"
 
 ## RUN-CRT-espiritos-agitados — Espíritos Agitados
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: auxiliar).
+**Papel:** Bando de almas perdidas de antigos moradores de Helia que vagam pelas ruínas repetindo tarefas do dia em que a Névoa Negra engoliu a ilha.
+**Aparência:** Três vultos esverdeados sem peso carregando baldes vazios, chaves gastas e panos rasgados enquanto flutuam um palmo acima da calçada.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Sussurrada em coro fora de compasso, misturando avisos de tempestade com pedidos simples que ninguém mais responde. Apontam para portas que já caíram faz tempo.
 **Fonte:** lor/set1/01SI009
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Fecha as janelas! A neblina tá entrando pela fresta da porta — alguém viu onde ficaram as crianças?"
 
 ## RUN-CRT-acougueiro-voraz — Açougueiro Voraz
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Fera morta-viva de boca larga que ronda os becos arruinados das Ilhas das Sombras devorando restos de bichos e viajantes que perdem a lanterna.
+**Aparência:** Criatura corcunda de pele cinza rasgada, costelas expostas, garras sujas de lama preta e mandíbula aberta pingando fumaça fria.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Gutural e ofegante, fala em pedaços curtos sobre cheiro de carne quente no meio do frio morto. Raspa as garras na pedra molhada salivando fumaça.
 **Fonte:** lor/set1/01SI011
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Cheiro quente... vivo andando perto do muro! Fica parado que o frio aqui nunca enche a barriga!"
 
 ## RUN-CRT-pescador-distraido — Pescador Distraído
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Velho pescador que continua sentado no mesmo píer podre das Ilhas das Sombras jogando anzol sem isca na água negra sem notar que já morreu.
+**Aparência:** Vulto calmo de capa de chuva rasgada, chapéu molhado de abas caídas, vara de bambu rachada e balde furado cheio de fumaça verde.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Mansa e sonolenta, conversa sobre maré boa e peixe magro como se o sol fosse nascer daqui a pouco. Dá um puxão leve na linha vazia e sorri.
 **Fonte:** lor/set1/01SI012
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Hoje o peixe tá manhoso, rapaz. Senta aí na tábua comigo que daqui a pouco a maré traz coisa boa."
 
 ## RUN-CRT-evocadora-de-espectros — Evocadora de Espectros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Feiticeira da névoa que chama marinheiros afogados de volta à praia usando sinos quebrados e cordas salgadas para reforçar cercos costeiros.
+**Aparência:** Mulher pálida de capuz esfarrapado cinza-esverdeado, sino pequeno rachado preso à mão direita e fios luminosos saindo dos dedos até a água.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Baixa e cadenciada, parece cantar uma chamada de turno que só os mortos entendem direito. Balança o sino rachado soltando um som abafado sobre as ondas.
 **Fonte:** lor/set1/01SI016
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Acorda, marujada — o casco novo já encostou na praia e tá precisando de braço frio nos cabos."
 
 ## RUN-CRT-escriba-das-lamentacoes — Escriba das Lamentações
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Copista fantasma das antigas bibliotecas de Helia que anota em pergaminhos úmidos o último suspiro de cada tripulação perdida na costa.
+**Aparência:** Figura curvada de túnica preta roída de traça, pena comprida pingando tinta esverdeada e livro grosso flutuando aberto diante do peito.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Seca e cansada de cartório antigo, pede nome e porto de origem antes mesmo de avisar do perigo. Molha a pena no ar frio preparando uma nova linha.
 **Fonte:** lor/set1/01SI018
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Diz logo o nome do navio e quantos estão a bordo. Odeio deixar o registro da noite incompleto."
 
 ## RUN-CRT-o-reacendedor — O Reacendedor
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Artífice espectral que recolhe restos de almas quebradas nas Ilhas das Sombras para trazê-las de volta à forma de combate com brasa fria.
+**Aparência:** Vulto alto de máscara metálica estreita, manto escuro furado nas bordas e um braseiro verde-pálido balançando numa corrente curta.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Grave e paciente, fala de morte como quem comenta uma ferramenta que só precisa voltar para a forja. Balança o braseiro espalhando faíscas frias no chão.
 **Fonte:** lor/set1/01SI020
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Cair uma vez não encerra serviço nenhum nesta ilha. Levanta o ferro que o teu turno ainda nem passou da metade."
 
 ## RUN-CRT-carruagem-de-tubaroes — Carruagem de Tubarões
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: efêmero, não bloqueia, suspiro final).
+**Papel:** Parelha de tubarões espectrais atrelados a um casco partido que rasga a neblina das praias de Helia atropelando quem tenta correr para os botes.
+**Aparência:** Dois grandes tubarões translúcidos esverdeados nadando no ar baixo presos por correntes enferrujadas a uma carruagem de madeira podre.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Apenas o rugido surdo da água cortada no ar seco e o rangido das rodas quebradas sobre a areia. As barbatanas brilham forte antes do avanço.
 **Fonte:** lor/set1/01SI021
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "(O casco podre range alto enquanto dois tubarões de névoa rasgam a praia levantando areia gelada.)"
 
 ## RUN-CRT-pastora-de-almas — Pastora de Almas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Guia solitária das estradas enevoadas de Helia que reúne espíritos perdidos com lanterna baixa tentando impedi-los de cair nas mãos de carcereiros cruéis.
+**Aparência:** Mulher envolta em xale escuro rasgado, cajado fino com lanterna verde mansa na ponta e pequenas luzes flutuando quietas atrás da barra do manto.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Suave e fatigada, fala com ternura triste como quem acalma crianças assustadas no escuro. Ergue a lanterna baixa iluminando só dois passos adiante.
 **Fonte:** lor/set1/01SI023
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Fica perto da luz mansa e não olha pros corvos no muro. Se perder a trilha agora, ninguém te acha antes da maré subir."
 
 ## RUN-CRT-presa-do-guardiao — Presa do Guardião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Prisioneiro recém-escapado das criptas de Thresh que corre pelas ruínas de Helia tentando avisar viajantes antes que as correntes o puxem de volta.
+**Aparência:** Vulto magro de roupas rasgadas, algema partida balançando no pulso esquerdo e rosto tenso olhando sempre por cima do ombro.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Ofegante e desesperada, solta o aviso rápido já procurando um esconderijo atrás da parede. Segura a corrente partida com a mão para não fazer barulho.
 **Fonte:** lor/set1/01SI026
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Se ouvir metal arrastando na pedra, não acende lanterna! Corre pro barco e corta o cabo antes dele achar vocês!"
 
 ## RUN-CRT-precursor-de-ferro — Precursor de Ferro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: assustador).
+**Papel:** Cavaleiro encouraçado de uma guarda antiga de Helia que marcha sem descanso pelas estradas quebradas caçando qualquer invasor vivo que pise na costa.
+**Aparência:** Armadura pesada esverdeada pela ferrugem e pela névoa, escudo partido ao meio e maça curta arrastando faíscas frias na pedra.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Raspada e metálica dentro do elmo fechado, repete ordens de patrulha de um reino que já virou pó. Bate a maça uma vez no escudo quebrado.
 **Fonte:** lor/set1/01SI031
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Toque de recolher está em vigor nesta praça. Larga a carga no chão ou enfrenta a ronda do portão."
 
 ## RUN-CRT-cronista-da-ruina — Cronista da Ruína
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Estudioso obstinado que ficou nas Ilhas das Sombras depois da queda para registrar como a Névoa Negra transforma carne, pedra e memória.
+**Aparência:** Homem magro de casaco longo úmido, óculos rachados, bolsa cheia de cadernos impermeabilizados com cera e lupa presa no pescoço.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Curiosa e fria demais para o lugar onde está, anota cada susto como se fosse descoberta rara. Abre o caderno encerado mesmo debaixo da garoa gelada.
 **Fonte:** lor/set1/01SI032
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Que achado raro! Esse espectro ainda lembra o nome do próprio barco — segura a lanterna mais perto pra eu anotar o detalhe."
 
 ## RUN-CRT-comandante-ledros — Comandante Ledros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ilhas das Sombras (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: assustador, suspiro final).
+**Papel:** Antigo capitão da guarda real que tenta há séculos despertar a consciência perdida de Kalista enquanto carrega o escudo pesado de um reino morto.
+**Aparência:** Guerreiro colossal espectral em armadura rachada azul-esverdeada, escudo largo marcado de batalhas antigas e espada longa brilhando frio.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grave, sofrida e nobre apesar da maldição, fala com o peso de quem nunca conseguiu salvar quem jurou proteger. Apoia a testa na borda do escudo por um segundo antes de erguer o olhar.
 **Fonte:** lor/set1/01SI033
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Já morri tentando quebrar essa maldição mais vezes do que conto. Se não vier ajudar a encerrar a névoa, sai da costa enquanto respira."
 
 ## RUN-CRT-rhasa-o-ruptor — Rhasa, o Ruptor
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ilhas das Sombras (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: assustador).
+**Papel:** Demônio-espectro gigantesco que surge quando há massacre nas praias das Ilhas das Sombras para ceifar sobreviventes feridos com foice dupla.
+**Aparência:** Corpo enorme de pele cinzenta esticada sobre ossos largos, chifres quebrados, correntes penduradas nos braços e duas lâminas curvas pesadas.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Profunda e seca como osso rachando no gelo, ri baixo quando sente cheiro de medo no fim da luta. Arrasta as duas lâminas na pedra levantando neblina densa.
 **Fonte:** lor/set1/01SI035
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Quando o primeiro companheiro teu cair no convés, eu chego pra levar os dois que sobrarem tremendo."
 
 ## RUN-CRT-fantasma-travessa — Fantasma Travessa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ilhas das Sombras (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Espírito de criança sapeca que assombra barcos ancorados perto das Ilhas das Sombras escondendo bússolas, desamarrando nós e rindo no escuro.
+**Aparência:** Menina translúcida pequena flutuando de cabeça para baixo perto das velas, cabelo solto no ar sem vento e sorriso banguela brilhando verde-claro.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Fininha e cheia de risadinha abafada, brinca sem perceber que quase mata o vigia do coração. Puxa a aba do chapéu de quem passa e some atrás do mastro.
 **Fonte:** lor/set1/01SI038
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Escondi teu leme reserva no cesto da gávea! Se achar antes do sino bater, eu devolvo tua bússola!"
 
 ## RUN-CRT-o-imortal — O Imortal
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: não bloqueia, suspiro final).
+**Papel:** Soldado amaldiçoado que nunca consegue ficar morto nas Ilhas das Sombras, voltando mais duro e teimoso toda vez que alguém o derruba na praia.
+**Aparência:** Guerreiro magro de armadura furada em dez lugares, espada torta na mão direita e brilho verde teimoso fechando um corte antigo no ombro.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Raspada e irônica de quem já se acostumou a levar golpe mortal antes do almoço. Arranca uma flecha velha do peito e joga fora no chão.
 **Fonte:** lor/set1/01SI041
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Pode bater com tudo, capitão — amanhã de manhã eu levanto de novo e você ainda vai estar cansado dessa briga."
 
 ## RUN-CRT-aristocrata-azarado — Aristocrata Azarado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Nobre teimoso que desembarcou nas Ilhas das Sombras atrás de herança antiga e hoje corre das ruínas tentando salvar ao menos as próprias botas.
+**Aparência:** Homem de casaco caro todo rasgado de espinho, peruca torta na cabeça, mala vazia debaixo do braço e rosto branco de susto.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Agitada e cheia de reclamação fina, promete mundos e fundos pra qualquer barqueiro que o tire da praia agora mesmo. Sacode uma bolsa quase vazia de moedas.
 **Fonte:** lor/set1/01SI043
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Me tira desta ilha horrível agora! Pago o dobro da passagem assim que a gente encostar num porto com gente viva!"
 
 ## RUN-CRT-matrona-espectral — Matrona Espectral
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
