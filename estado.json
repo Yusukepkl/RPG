@@ -1,7 +1,12 @@
 {
  "ativo": false,
- "parte": 1,
- "atual": null,
+ "parte": 2,
+ "atual": {
+  "nome": "teste-002",
+  "inicio": "2026-12-26T16:14Z",
+  "qtd": 14,
+  "teste": true
+ },
  "feitos": [],
  "falhas": 1,
  "historico": [
