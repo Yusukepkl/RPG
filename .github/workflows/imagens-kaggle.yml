@@ -1,0 +1,79 @@
+name: Imagens do códex no Kaggle
+
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "teste (2 de cada tipo), iniciar (lote todo), pausar ou ciclo"
+        required: true
+        default: teste
+        type: choice
+        options: [teste, iniciar, pausar, ciclo]
+      lote:
+        description: "Imagens por parte (cada parte roda até ~10 h no Kaggle)"
+        required: false
+        default: "2400"
+  schedule:
+    - cron: "17,47 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imagens-kaggle
+  cancel-in-progress: false
+
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - name: Sem segredos do Kaggle, não faz nada
+        id: tem
+        run: |
+          if [ -z "$KAGGLE_USERNAME" ] || { [ -z "$KAGGLE_KEY" ] && [ -z "$KAGGLE_API_TOKEN" ]; }; then
+            echo "Faltam os segredos KAGGLE_USERNAME e KAGGLE_API_TOKEN (ou KAGGLE_KEY)."
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.tem.outputs.ok == '1'
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/checkout@v4
+        if: steps.tem.outputs.ok == '1'
+        with:
+          ref: fila-imagens
+          path: fila
+      - uses: actions/setup-python@v5
+        if: steps.tem.outputs.ok == '1'
+        with:
+          python-version: "3.12"
+      - name: Ciclo
+        if: steps.tem.outputs.ok == '1'
+        run: |
+          [ -z "$KAGGLE_API_TOKEN" ] && unset KAGGLE_API_TOKEN
+          [ -z "$KAGGLE_KEY" ] && unset KAGGLE_KEY
+          pip install -q -U kaggle
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ACAO="${{ github.event.inputs.acao }}"
+          [ -z "$ACAO" ] && ACAO=ciclo
+          LOTE="${{ github.event.inputs.lote }}"
+          [ -z "$LOTE" ] && LOTE=2400
+          python scripts/kaggle-imagens/ciclo.py --acao "$ACAO" --lote "$LOTE"
+      - name: Guardar o estado
+        if: steps.tem.outputs.ok == '1' && always()
+        working-directory: fila
+        run: |
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Estado das imagens do Kaggle"
+            git push origin HEAD:fila-imagens
+          fi
