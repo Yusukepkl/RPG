@@ -1,12 +1,7 @@
 {
  "ativo": false,
  "parte": 2,
- "atual": {
-  "nome": "teste-002",
-  "inicio": "2026-12-26T16:14Z",
-  "qtd": 14,
-  "teste": true
- },
+ "atual": null,
  "feitos": [],
  "falhas": 1,
  "historico": [
@@ -14,6 +9,11 @@
    "parte": "teste-001",
    "fim": "2026-12-26T15:48Z",
    "erro": "error"
+  },
+  {
+   "parte": "teste-002",
+   "fim": "2026-12-26T17:02Z",
+   "erro": "fila T4 x2 longa; trocado para P100"
   }
  ]
 }
