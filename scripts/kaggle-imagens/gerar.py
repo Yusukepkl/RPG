@@ -226,8 +226,25 @@ with open(manifesto, "a", encoding="utf-8") as man:
 '''
 
 
+def checar_ambiente():
+    """Para logo se faltar GPU ou internet, em vez de gastar a cota esperando."""
+    gpus = subprocess.run(["nvidia-smi", "-L"], capture_output=True, text=True).stdout.strip()
+    try:
+        urllib.request.urlopen("https://huggingface.co", timeout=15)
+        internet = True
+    except Exception:
+        internet = False
+    log(f"GPU: {gpus or 'nenhuma'} | internet: {'sim' if internet else 'não'}")
+    if not gpus or not internet:
+        raise SystemExit(
+            "SEM_GPU_OU_INTERNET: confirme o celular em kaggle.com/settings (Phone Verification); "
+            "sem isso o Kaggle não libera GPU nem internet."
+        )
+
+
 def main():
     log("início", json.dumps({k: len(v) for k, v in IDS.items()}))
+    checar_ambiente()
     pip("-U", "diffusers>=0.31", "accelerate", "safetensors")
     import torch
 
