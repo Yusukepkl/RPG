@@ -34,7 +34,7 @@ IDS = PARAMS.get("ids", {})  # {"personagens": [...], ...}
 PASSOS = int(PARAMS.get("passos", 24))
 CFG = float(PARAMS.get("cfg", 5))
 MODELO_IMG = PARAMS.get("modelo_imagem", "cagliostrolab/animagine-xl-4.0")
-MODELO_TXT = PARAMS.get("modelo_texto", "Qwen/Qwen2.5-3B-Instruct")
+MODELO_TXT = PARAMS.get("modelo_texto", "Qwen/Qwen2.5-7B-Instruct")
 TRABALHO = "/kaggle/working"
 SAIDA = os.path.join(TRABALHO, "saida")
 
@@ -76,25 +76,45 @@ NEGATIVO = (
     "nsfw, nudity, cleavage, blood, gore, worst quality, low quality, low score, bad score, "
     "jpeg artifacts, blurry"
 )
+NEGATIVO_TIPO = {
+    "personagens": "multiple people, 2girls, 2boys, crowd, group",
+    "ilhas": "people, crowd, character focus",
+    "itens": "multiple objects, many swords, collection, hands, holding, person, character",
+    "bestiario": "human, person, chibi, plush",
+    "tripulacoes": "people, person, crowd, character, group, multiple flags",
+    "faccoes": "people, person, crowd, character, group, multiple flags",
+    "poderes": "face, eyes, close-up face, multiple people",
+}
 ENQUADRAMENTO = {
     "personagens": "upper body, solo, looking at viewer, simple background of where they live",
     "ilhas": "scenery, wide shot from the sea, one main landmark, sky and weather, no humans",
-    "itens": "still life, single object, whole object, centered, on parchment or dark wood, no humans, no hands",
-    "bestiario": "solo, full body, creature, in its habitat, no humans",
-    "tripulacoes": "single cloth pirate flag in the wind, simple bold symbol, no text, sky background",
-    "faccoes": "single cloth banner flag, simple bold emblem, no text, plain background",
-    "poderes": "magic effect, close-up, energy in action, faceless figure, dynamic",
+    "itens": "still life, one single object, whole object, centered, on parchment or dark wood, no humans",
+    "bestiario": "solo, full body, wild animal, creature, in its natural habitat, no humans",
+    "tripulacoes": "flag, one pirate flag on a pole, waving in the wind, simple bold symbol, no humans, sky background",
+    "faccoes": "flag, one banner on a pole, simple bold emblem, no humans, plain background",
+    "poderes": "magic effect, energy in action, glowing aura, hands only, no face",
 }
-
+FOCO = {
+    "personagens": "one person: age group, body, hair, face details, clothes, colors, one or two items they carry, background place",
+    "ilhas": "the place: landmark, buildings, nature, sea, light, weather",
+    "itens": "only the single object: shape, material, colors, details. Nothing else",
+    "bestiario": "only the creature: body shape, size, skin or fur, colors, habitat",
+    "tripulacoes": "only the flag: the symbol drawn on it and its colors. No people",
+    "faccoes": "only the banner: the emblem drawn on it and its colors. No people",
+    "poderes": "only the visual effect: element, color, shape of the energy, movement",
+}
 SISTEMA = (
     "You turn Portuguese descriptions from a fantasy pirate RPG into Danbooru-style English tags "
-    "for an anime image model. Use only what can be seen: body, age group, clothes, colors, "
-    "object shape and material, place, light, weather. Never write proper names, ranks, story, "
-    "secrets or names of existing works. 12 to 25 short tags, comma separated, most important first. "
-    "Answer with one JSON object and nothing else: "
-    '{"subject":"1boy|1girl|1other|none","young":true|false,"tags":"tag, tag, ..."}. '
-    'Use "young" true only if the text says the person is a child or teenager.'
+    "for an anime image model. Write only what can be seen. Never write names of people, places, "
+    "ships, groups or existing works, ranks, story, or secrets. English only, lowercase, "
+    "10 to 20 short tags separated by commas, most important first.\n"
+    "Answer in exactly three lines:\n"
+    "SUBJECT: 1boy or 1girl or none\n"
+    "YOUNG: yes or no (yes only if the text says child or teenager)\n"
+    "TAGS: tag, tag, tag"
 )
+EXEMPLO_USER = "Kind: item\nFocus: only the single object\nDescription: Pistola de pederneira com cabo de nogueira escuro e detalhes de latão gasto, usada pelos marujos da Baía do Corvo."
+EXEMPLO_RESP = "SUBJECT: none\nYOUNG: no\nTAGS: flintlock pistol, dark walnut grip, worn brass details, antique firearm, polished metal barrel, side view"
 
 
 def texto_do_item(it):
@@ -107,51 +127,80 @@ def gerar_tags(itens):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
-    tok = AutoTokenizer.from_pretrained(MODELO_TXT)
+    modelo = MODELO_TXT
+    if torch.cuda.device_count() < 2 and "7B" in modelo:
+        modelo = modelo.replace("7B", "3B")  # uma placa só não cabe o 7B
+    log("modelo de texto:", modelo)
+    tok = AutoTokenizer.from_pretrained(modelo)
     tok.padding_side = "left"
-    mod = AutoModelForCausalLM.from_pretrained(MODELO_TXT, torch_dtype=torch.float16).to("cuda:0")
+    mod = AutoModelForCausalLM.from_pretrained(modelo, dtype=torch.float16, device_map="auto")
     mod.eval()
-    lote = 24
+    lote = 16
     for i in range(0, len(itens), lote):
         parte = itens[i : i + lote]
         conversas = [
             tok.apply_chat_template(
                 [
                     {"role": "system", "content": SISTEMA},
-                    {"role": "user", "content": f"Kind: {it['_arq']}\nDescription: {texto_do_item(it)}"},
+                    {"role": "user", "content": EXEMPLO_USER},
+                    {"role": "assistant", "content": EXEMPLO_RESP},
+                    {"role": "user", "content": f"Kind: {it['_arq']}\nFocus: {FOCO[it['_arq']]}\n"
+                                                f"Description: {texto_do_item(it)}"},
                 ],
                 tokenize=False,
                 add_generation_prompt=True,
             )
             for it in parte
         ]
-        ent = tok(conversas, return_tensors="pt", padding=True).to("cuda:0")
+        ent = tok(conversas, return_tensors="pt", padding=True).to(mod.device)
         with torch.no_grad():
-            out = mod.generate(**ent, max_new_tokens=160, do_sample=False)
+            out = mod.generate(**ent, max_new_tokens=120, do_sample=False)
         for it, seq in zip(parte, out[:, ent["input_ids"].shape[1] :]):
             bruto = tok.decode(seq, skip_special_tokens=True)
-            it["_tags"], it["_sujeito"], it["_jovem"] = ler_tags(bruto)
+            it["_bruto"] = bruto[:500]
+            it["_tags"], it["_sujeito"], it["_jovem"] = ler_tags(bruto, it.get("nome", ""))
         log(f"tags {min(i + lote, len(itens))}/{len(itens)}")
     del mod
     torch.cuda.empty_cache()
 
 
-def ler_tags(bruto):
-    m = re.search(r"\{.*\}", bruto, re.S)
-    try:
-        d = json.loads(m.group(0)) if m else {}
-    except Exception:
-        d = {}
-    tags = d.get("tags") or re.sub(r"[{}\"]", " ", bruto)
-    tags = ", ".join(t.strip() for t in re.split(r"[,\n]", tags) if 1 < len(t.strip()) < 40)[:400]
-    sujeito = d.get("subject") if d.get("subject") in ("1boy", "1girl", "1other") else ""
-    return tags, sujeito, bool(d.get("young"))
+PROIBIDAS = re.compile(r"^(1boy|1girl|1other|2girls|2boys|solo|multiple|group|crowd|subject|young|tags)\b", re.I)
+
+
+def ler_tags(bruto, nome=""):
+    sujeito, jovem, tags = "", False, ""
+    for linha in bruto.splitlines():
+        k, _, v = linha.partition(":")
+        k = k.strip().upper()
+        if k == "SUBJECT":
+            v = v.strip().lower()
+            sujeito = v if v in ("1boy", "1girl") else ""
+        elif k == "YOUNG":
+            jovem = v.strip().lower().startswith("y")
+        elif k == "TAGS":
+            tags = v
+    if not tags:
+        tags = bruto
+    palavras_nome = {w.lower() for w in re.findall(r"\w{3,}", nome)}
+    limpas = []
+    for t in re.split(r"[,\n]", tags):
+        t = t.strip().strip(".").replace("_", " ")
+        if not (1 < len(t) < 40) or PROIBIDAS.match(t) or ":" in t or "|" in t:
+            continue
+        if any(ch.isupper() for ch in t[:1]) and t.lower() not in ("red", "blue"):
+            t = t.lower()
+        if palavras_nome & set(re.findall(r"\w{3,}", t.lower())):
+            continue
+        if not re.fullmatch(r"[a-z0-9 '\-]+", t.lower()):
+            continue
+        limpas.append(t.lower())
+    return ", ".join(dict.fromkeys(limpas))[:350], sujeito, jovem
 
 
 def montar_prompt(it):
     partes = []
     if it["_arq"] == "personagens":
-        partes.append(it.get("_sujeito") or "1other")
+        partes.append(it.get("_sujeito") or "1boy")
     partes.append(ENQUADRAMENTO[it["_arq"]])
     if it.get("_tags"):
         partes.append(it["_tags"])
@@ -159,6 +208,10 @@ def montar_prompt(it):
         partes.append("casual clothes, fully clothed, everyday pose")
     partes += [ESTILO, QUALIDADE]
     return ", ".join(partes)
+
+
+def negativo_de(it):
+    return NEGATIVO + ", " + NEGATIVO_TIPO[it["_arq"]]
 
 
 # ---------------------------------------------------------------- imagens
@@ -211,14 +264,14 @@ with open(manifesto, "a", encoding="utf-8") as man:
             break
         try:
             g = torch.Generator(device=f"cuda:{gpu}").manual_seed(it["semente"])
-            img = pipe(prompt=it["prompt"], negative_prompt=negativo, width=it["gw"], height=it["gh"],
+            img = pipe(prompt=it["prompt"], negative_prompt=it.get("neg", negativo), width=it["gw"], height=it["gh"],
                        guidance_scale=cfg, num_inference_steps=passos, generator=g).images[0]
             img = recortar(img, it["fw"], it["fh"])
             destino = os.path.join(saida, "public", it["arquivo"])
             os.makedirs(os.path.dirname(destino), exist_ok=True)
             img.save(destino, "WEBP", quality=80, method=6)
             r = {"id": it["id"], "arq": it["arq"], "arquivo": it["arquivo"], "nome": it["nome"],
-                 "prompt": it["prompt"], "semente": it["semente"], "bytes": os.path.getsize(destino)}
+                 "prompt": it["prompt"], "bruto": it.get("bruto", ""), "semente": it["semente"], "bytes": os.path.getsize(destino)}
         except Exception as e:
             r = {"id": it["id"], "arq": it["arq"], "erro": str(e)[:300]}
         man.write(json.dumps(r, ensure_ascii=False) + "\n")
@@ -273,7 +326,7 @@ def main():
         for it in itens[g::n_gpu]:
             (gw, gh), (fw, fh) = tamanhos(it)
             lote.append({"id": it["id"], "arq": it["_arq"], "arquivo": it["arquivo"], "nome": it["nome"],
-                         "prompt": montar_prompt(it), "semente": semente(it),
+                         "prompt": montar_prompt(it), "neg": negativo_de(it), "bruto": it.get("_bruto", ""), "semente": semente(it),
                          "gw": gw, "gh": gh, "fw": fw, "fh": fh})
         entrada = os.path.join(TRABALHO, f"lote_gpu{g}.json")
         json.dump(lote, open(entrada, "w", encoding="utf-8"), ensure_ascii=False)

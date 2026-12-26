@@ -20,6 +20,6 @@ O estado fica em `estado.json` no branch `fila-imagens`, com o log e o manifesto
 existente (anime, mangá, quadrinhos, League of Legends). Hoje: 4.821 imagens.
 
 ## Como cada imagem é feita (`gerar.py`)
-1. O Qwen2.5-3B tira da descrição em português só o que se vê e escreve tags em inglês.
+1. O Qwen2.5-7B tira da descrição em português só o que se vê e escreve tags em inglês.
 2. O Animagine desenha (Euler a, 24 passos, CFG 5), 1024x1024 ou 1344x768 nas ilhas.
 3. Corte para o tamanho da fila e WebP qualidade 80, no caminho `public/assets/img/...`.
