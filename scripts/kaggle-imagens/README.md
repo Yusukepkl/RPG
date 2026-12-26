@@ -1,0 +1,25 @@
+# Imagens do códex no Kaggle
+
+Gera as imagens do códex de graça, na GPU do Kaggle (T4 x2), com o Animagine XL 4.0.
+Quem comanda é `.github/workflows/imagens-kaggle.yml`, a cada 30 minutos.
+
+## O que precisa existir
+Segredos do repositório: `KAGGLE_USERNAME` e `KAGGLE_API_TOKEN` (ou `KAGGLE_KEY`, do kaggle.json antigo).
+A conta do Kaggle precisa de celular confirmado, para liberar GPU e internet.
+
+## Como usar
+Actions > "Imagens do códex no Kaggle" > Run workflow:
+- `teste`: 2 imagens de cada tipo, vão para o branch `imagens/teste-NNN`.
+- `iniciar`: liga o lote todo; cada parte (até 2.400 imagens, ~10 h) vai para `imagens/parte-NNN`.
+- `pausar`: para de mandar partes novas.
+
+O estado fica em `estado.json` no branch `fila-imagens`, com o log e o manifesto de cada parte em `partes/`.
+
+## O que entra
+`filtro.py`: só criação do jogo. Fica de fora personagem, técnica, objeto e símbolo de obra
+existente (anime, mangá, quadrinhos, League of Legends). Hoje: 4.821 imagens.
+
+## Como cada imagem é feita (`gerar.py`)
+1. O Qwen2.5-3B tira da descrição em português só o que se vê e escreve tags em inglês.
+2. O Animagine desenha (Euler a, 24 passos, CFG 5), 1024x1024 ou 1344x768 nas ilhas.
+3. Corte para o tamanho da fila e WebP qualidade 80, no caminho `public/assets/img/...`.
