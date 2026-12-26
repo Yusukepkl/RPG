@@ -124,7 +124,9 @@ def empurrar(ids, horas):
         "model_sources": [],
     }
     json.dump(meta, open(os.path.join(pasta, "kernel-metadata.json"), "w"), indent=1)
-    code, out = sh("kaggle", "kernels", "push", "-p", pasta, "--accelerator", "NvidiaTeslaT4")
+    acel = os.environ.get("ACELERADOR", "NvidiaTeslaT4").strip()
+    extra = ["--accelerator", acel] if acel and acel != "padrao" else []
+    code, out = sh("kaggle", "kernels", "push", "-p", pasta, *extra)
     ok = code == 0 and "error" not in out.lower()
     return ok, out
 
