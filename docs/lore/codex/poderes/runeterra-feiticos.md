@@ -1932,176 +1932,176 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-tempo-engarrafado — Tempo Engarrafado
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manipula ou derruba marcos e defesas do lugar; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O guardião do relógio destrava a rolha de um frasco de vidro grosso cheio de areia dourada em suspensão. Ao virar a ampola sobre a mesa, ecos adiantados mostram três caminhos próximos antes de o pó quente escorrer direto para as fendas de um monumento antigo, apressando sua contagem com um clique metálico. Um cheiro seco de bronze aquecido acompanha o avanço das engrenagens.
+**Custo e limite:** Gesto súbito que lê o terreno e acelera a estrutura antes que qualquer rival consiga impedir. Cobra mana moderado e rende pouco quando não existe monumento ativo esperando para acordar no mesmo campo.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH066
 
 ## RUN-FEI-predador-desumano — Predador Desumano
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um rosnado baixo rasga o calor da duna enquanto o aliado ganha ombros tensos, garras prontas e olhar fixo num único alvo marcado. Do outro lado, uma mancha rubra de poeira expõe as costas do inimigo apontado, impedindo qualquer cobertura discreta quando o predador soltar a corrida. É caçada de crocodilo do deserto: cheiro de couro velho e presa cercada.
+**Custo e limite:** Sinal súbito que escolhe presa e caçador sem brecha para fuga imediata. Só dura até o cair daquela investida e perde a vantagem se o rival tiver escudo para aparar o salto direto.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH069
 
 ## RUN-FEI-indigno — Indigno
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O disco no topo de uma torre de arenito acende um foco branco quase cego e julga a postura do adversário sem dizer uma palavra. Quem não carrega reserva suficiente ou firmeza para encarar o sol imperial é atravessado por um raio dourado que queima armadura e coragem até apagar a figura da linha de combate. O silêncio quente depois do feixe lembra tribunal sem apelação.
+**Custo e limite:** Ação lenta porque exige que o foco do sol carregue sobre o chão, deixando o alvo livre para tentar se esquivar ou gastar proteção antes do veredito. Falha em cheio contra combatentes bem preparados que ainda guardam fôlego cheio.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH070
 
 ## RUN-FEI-decreto-do-imperador — Decreto do Imperador
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A voz do soberano desce das colunas reconstruídas de Shurima como bronze batido e a areia solta do pátio se ergue em fileiras inteiras de soldados dourados. Lança em riste, elmo de chacal ou falcão e passos sem medo avançam juntos na direção da muralha inimiga como se todo o deserto obedecesse a um único dedo levantado. Poeira fina cobre o sol enquanto a falange fecha o cerco.
+**Custo e limite:** Proclamação lenta que anuncia a marcha antes dos guerreiros firmarem os escudos, dando margem para magias de varredura derrubarem a formação inteira. Drena grande volume de mana e os sentinelas de areia desmancham após a primeira investida.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH075
 
 ## RUN-FEI-ampulheta-ancestral — Ampulheta Ancestral
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O ar congela ao redor de um aliado em perigo e a areia sobe em espiral até trancá-lo dentro de uma estátua lisa de estase dourada. Enquanto a casca cristalina permanece de pé no pátio, flechas, raios e maldições deslizam sem tocar quem está guardado ali dentro; passado o aperto, a estátua racha e devolve o combatente pronto outra vez. Parece pausa de relógio em meio ao incêndio.
+**Custo e limite:** Fechamento rápido que ainda permite ao inimigo tentar abater o alvo antes do casulo endurecer. Tira o aliado do combate enquanto a cápsula espera o momento de abrir, deixando um espaço vazio na defesa naquele intervalo.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH076
 
 ## RUN-FEI-areias-videntes — Areias Videntes
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O batedor sopra um punhado de areia prateada contra os olhos do rival enquanto o vento desenha no chão o rastro provável do próximo lance. A poeira fina arde na vista, entorta o balanço do braço inimigo e já entrega ao conjurador a leitura antecipada do passo seguinte. É truque simples de caravana para enganar ladrão no meio da neblina seca.
+**Custo e limite:** Sopro súbito que atrapalha a mira adversária sem deixar espaço para corte prévio. O efeito ofuscante cede rápido junto com a brisa e apenas diminui a força da estocada sem impedir bloqueio ou manobra evasiva.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH079
 
 ## RUN-FEI-convocacao-do-bando — Convocação do Bando
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Três batidas secas na rocha quente atravessam as galerias debaixo das dunas e trazem um sussurro áspero de garras arrastando cascalho. Um predador subterrâneo já separado recua para o alto da reserva, pronto para emboscar logo adiante, enquanto outras duas feras menores da mesma ninhada respondem ao chamado e ficam prontas para entrar no bote. Até a areia solta vibra sob os pés de quem escuta.
+**Custo e limite:** Chamado súbito que move a ninhada sem brecha para interrupção rival. Obriga a devolver um aliado da mão para preparar o terreno no topo da reserva e depende de outras criaturas furtivas para tirar proveito do coro.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH080
 
 ## RUN-FEI-caminho-ruinoso — Caminho Ruinoso
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Fendas estreitas salpicadas de cinza escura seguem os rastros de alguém já tombado no deserto e soltam uma labareda seca direto no refúgio do oponente. O rastro amargo revela atalhos enterrados entre ossos e ruínas, trazendo ainda um plano fresco para a mão do conjurador. É trilha de quem aprendeu a caminhar onde a morte já limpou a passagem.
+**Custo e limite:** Avanço lento que exibe a fumaça rasteira antes de atingir o posto rival, permitindo reforço ou cura na barreira. A queimadura mais dura depende de o conjurador já ter derrubado algum combatente antes durante a peleja.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH082
 
 ## RUN-FEI-pressagio-voraz — Presságio Voraz
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um estalo quase imperceptível na pupila do vidente congela o reflexo das dunas por meia batida de coração. Sem gastar quase nenhum esforço, três possibilidades próximas ganham forma no ar seco para que o bando decida o melhor passo antes de o próximo recurso aparecer. É instinto afiado de quem ouve o deserto estalar antes do desmoronamento.
+**Custo e limite:** Previsão súbita e barata que acontece sem dar chance para o rival travar o olhar. Não causa golpe nem levanta defesa imediata: apenas orienta a escolha da próxima ação sem entregar nada extra na mesma hora.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH083
 
 ## RUN-FEI-chegou-a-hora — Chegou A Hora
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um sino de latão rachado toca no alto da torre de areia e faz todos os ponteiros escondidos em volta da ruína travarem num único estalo sonoro. Ao sinal do toque, peças táticas e reforços adiantados que aguardavam fora do campo saltam para a frente ao mesmo tempo, enchendo o pátio com aço e poeira dourada. A espera demorou, mas a hora bateu sem atraso.
+**Custo e limite:** Disparo súbito que despeja o chamado no instante exato sem janela para censura inimiga. Cobra reserva alta de mana e exige já ter acumulado preparo e marcos ativos; fora do ponto certo, o sino soa vazio.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH092
 
 ## RUN-FEI-pedra-esculpida — Pedra Esculpida
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; manipula ou derruba marcos e defesas do lugar. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Com um giro rápido do punho, o escultor levanta placas de arenito claro em volta dos braços e ombros do aliado, engrossando tanto a defesa quanto o soco. Quando algum monumento antigo já firmou pedra no mesmo campo, as placas se fundem com runas douradas e multiplicam ainda mais o peso do golpe. O pó mineral gruda na pele suada como luva de batalha feita sob medida.
+**Custo e limite:** Modelagem súbita que envolve o combatente sem dar tempo de quebrar o barro antes do choque. As placas secam e racham ao fim da rodada, e sem nenhum marco erguido na área a armadura sai fina e modesta.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH093
 
 ## RUN-FEI-surja — Surja!
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A ponta da lança bate duas vezes nas lajes rachadas e o pó amarelo obedece num sopro seco, moldando um guerreiro de areia erguido em posição de carga. O soldado traz escudo largo e olhar sem cansaço, pronto para correr direto contra o flanco adversário antes de voltar a ser duna. O ar quente cheira a pedra assada no forno do meio-dia.
+**Custo e limite:** Ergue-se de modo súbito sem deixar o rival cortar o chamado no meio da areia. Consome mana leve e entrega um lutador passageiro que desfaz sozinho após a primeira investida ou defesa firme.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH099
 
 ## RUN-FEI-preparacao-cautelosa — Preparação Cautelosa
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O erudito do oásis recolhe três pergaminhos espalhados pela brisa, espreita o rastro do próximo passo à frente e guarda uma cópia dobrada de um truque da bolsa bem no fundo da reserva. Cada movimento parece lento para quem só busca pancadaria, mas garante combustível firme caso a luta se estenda até o entardecer. Disciplina fria vence muita pressa quente.
+**Custo e limite:** Organização súbita feita sem chance de corte inimigo enquanto a mira se ajusta. Não fortalece o braço nem atinge nenhum adversário agora; exige mana limpo apenas para garantir mais fôlego adiante.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH100
 
 ## RUN-FEI-fogo-espiritual — Fogo Espiritual
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atinge vários alvos numa mesma varredura. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: cobra esforço elevado e deixa flanco aberto se o inimigo escapar ou bloquear.
+**Efeito narrativo:** Um manto circular de chamas pálidas em tom turquesa acende sob toda a linha inimiga, sem queimar couro ou tecido mas pesando de forma sufocante sobre cada músculo. Os adversários perdem força nas estocadas durante toda a troca enquanto a brasa silenciosa continua correndo até chamuscar todo mundo ao encerrar o embate. O calor parece frio na ponta da língua.
+**Custo e limite:** Varredura súbita que toma o terreno inteiro antes que o oponente possa recuar os soldados. Consome mana quase por completo de uma só vez e falha em derrubar de imediato inimigos grandes que aguentam a queimação final.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH106
 
 ## RUN-FEI-gloria-dos-ascendentes — Glória dos Ascendentes
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um clarão solar rasga o céu como o despertar de um disco de ouro enterrado há eras, banhando cada guerreiro ascendente da tropa em armadura polida e presença de colosso. As vozes ganham eco metálico, as armas dobram de brilho e toda a fila aliada marcha com a certeza de quem acabou de receber a coroa do deserto. Até os estandartes rasgados parecem novos sob a claridade.
+**Custo e limite:** Consagração lenta que ilumina todo o campo enquanto sobe, abrindo brecha para o rival interromper ou eliminar o alvo principal antes da subida fechar. Sem campeões ascendentes presentes ou ligados ao bando, o feitiço não acorda ninguém.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH107
 
 ## RUN-FEI-lamina-bumerangue — Lâmina Bumerangue
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O guerreiro arremessa sua arma em arco largo que corta primeiro o inimigo mais fraco da fila, ricocheteia numa curva raspando a areia e volta para rasgar o mais forte na volta. O zunido metálico atravessa o pátio inteiro em duas passagens rápidas, espalhando poeira e gritos sem exigir que o lançador perca o pé da linha. A empunhadura retorna quente direto na palma calejada.
+**Custo e limite:** Arremesso lento que precisa de ângulo limpo e deixa espaço para o rival retirar um dos alvos do arco ou erguer barreira antes do segundo toque. Exige um aliado de boa força no campo para imprimir peso à curva.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH108
 
 ## RUN-FEI-areia-movedica — Areia Movediça
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O chão debaixo das botas do adversário amolece de uma vez e suga até a canela num abraço grosso e sufocante que rouba equilíbrio, impulso e qualquer truque especial de salto ou armadura. O inimigo fica lento, vulnerável e incapaz de usar brilho ou agilidade até se arrastar de volta para terra firme. O som de cascalho engolindo couro ecoa baixo no pátio.
+**Custo e limite:** Armadilha súbita que prende o rival no passo sem tempo de anular o afundamento. A lama seca dura só durante o confronto imediato e não causa ferimento direto por si mesma.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH109
 
 ## RUN-FEI-tecepedras — Tecepedras
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manipula ou derruba marcos e defesas do lugar. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O artesão desliza o dedo no chão poeirento e três pequenos moldes de monumentos antigos brotam diante dos olhos como maquetes feitas de arenito brilhante. Ele escolhe a construção que melhor serve ao aperto da hora e fecha a palma, trazendo a planta pronta para ser erguida na arena seguinte. É ofício antigo de quem conversa com pedras antes de mover a montanha.
+**Custo e limite:** Preparo súbito sem abertura para interrupção no meio do desenho. Entrega apenas o molde pronto para uso futuro, ainda cobrando todo o mana e espaço de terreno necessários para erguer a estrutura real depois.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH110
 
 ## RUN-FEI-ira-do-deserto — Ira do Deserto
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; chama reforço, recurso ou peça tática para o confronto. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma rajada ocre levanta a duna inteira e cospe dois guerreiros de areia dourada já alinhados na frente, enquanto o sopro quente endurece o aço e a postura de todos os sentinelas do mesmo tipo espalhados pelo bando. Escudos brilham com aresta cortante e lanças apontam firmes sob o sol alto. O vento grita como trombeta de guerra velha no meio do cânion.
+**Custo e limite:** Execução lenta que telegrafa a formação enquanto a tempestade junta pó no chão, expondo a tropa a varreduras rápidas. Os novos combatentes ainda são efêmeros e se desmancham em poeira logo após cumprir sua investida.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH114
 
 ## RUN-FEI-areias-despertas — Areias Despertas
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O deserto ronca bem baixo e um leão enorme feito de arenito compactado irrompe da duna num salto pesado, soltando pedregulhos pelo dorso e poeira amarela pelos dentes. A fera avança com fúria de avalanche para atropelar a defesa inimiga, mas só dura o fôlego de um choque antes de voltar a escorrer como cascalho solto. Quem tenta segurá-la na mão paga caro.
+**Custo e limite:** Despertar lento que exige tempo para erguer o corpo de pedra acima do solo, deixando margem para o rival preparar bloqueio ou armadilha. A criatura desaba em areia comum assim que fecha o primeiro ataque.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH118
 
 ## RUN-FEI-ricochete — Ricochete
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A arma em cruz rasga o ar num zumbido irritante e salta cinco vezes de um alvo para o próximo, quicando entre elmos, escudos e vigas do refúgio inimigo ao acaso. Cada beliscão parece pequeno sozinho, mas a sequência barulhenta desgasta guardas fracas, estoura barreiras finas e deixa todo mundo cobrindo o rosto no meio da poeira. O metal canta fino a cada batida.
+**Custo e limite:** Ritmo lento que exige mira inicial limpa e abre janela para cura ou proteção antes que todos os saltos encerrem. Os desvios não obedecem vontade fixa: inimigos encouraçados absorvem boa parte dos toques sem cair.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH119
 
 ## RUN-FEI-possibilidades-imaginadas — Possibilidades Imaginadas
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto; manipula ou derruba marcos e defesas do lugar. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O estudioso bate dois discos de cobre e enxerga o monumento à frente vibrar entre duas escolhas claras: gerar uma cópia passageira de si mesmo na bolsa ou apressar sua contagem interna até mais perto do despertar. Ele gira a chave conforme o vento da luta, mantendo a ruína sempre um passo adiantada sobre a reação inimiga. O eco metálico ressoa baixo entre as colunas.
+**Custo e limite:** Decisão súbita que resolve o ajuste sem chance de sabotagem rival no momento da escolha. Sem nenhum marco construído no terreno para ecoar a batida, o feitiço desperdiça mana inteiro sem trazer retorno algum.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH120
 
 ## RUN-FEI-ritual-de-chamado — Ritual de Chamado
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O invocador risca um sigilo largo no arenito e paga o pedágio com frieza: sacrifica um servo ao alcance ou parte ao meio uma pedra viva de mana para abrir o rastro dourado. Do brilho que sobe direto da rachadura, o chamado puxa um campeão de peso para fora da espera e o coloca à disposição do bando. É barganha dura com as areias antigas de Shurima.
+**Custo e limite:** Cerimônia lenta que deixa o conjurador de joelhos junto à pedra enquanto o rival pode reagir ou cortar o rito. Não tem força de ataque nem escudo próprio; perder um aliado ou fonte de energia pesa fundo se o reforço atrasar.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH121
 
 ## RUN-FEI-golpe-de-arpeu — Golpe de Arpéu
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O gancho de ferro dispara num assovio agudo, crava na coluna alta e puxa o combatente num pêndulo veloz direto contra o inimigo escolhido. A bota e o aço chegam juntos no embalo da corda esticada, derrubando a guarda surpresa enquanto o cabo já recolhe num estalo limpo para longe da retaliação. Em ruelas estreitas de bazar, esse voo torto vira o duelo inteiro.
+**Custo e limite:** Execução lenta porque pede ponto firme para ancorar o gancho antes do salto, dando chance ao alvo de cortar o trajeto ou se afastar. Cobra fôlego bem menor quando o bando já se fortaleceu antes na mesma cena.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH131
 
 ## RUN-FEI-a-penitencia — A Penitência
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; chama reforço, recurso ou peça tática para o confronto. Prática típica de Shurima (Magia Solar e Ascensão de Shurima).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um tiro curto da pistola relicária de Shurima acende um clarão branco quente sobre o ombro do aliado, engrossando golpe e resistência num piscar firme. Quando um campeão já despertou toda a própria força ao lado, a arma devolve ainda um segundo eco de luz que empurra a lança através da guarda inimiga com força de atropelo. O ar fica com cheiro de incenso limpo e pedra quente.
+**Custo e limite:** Disparo súbito que alcança o parceiro sem deixar espaço para negação inimiga. O aumento de vigor some junto da rodada e o segundo impulso só nasce quando um líder veterano já está presente para sustentar o brilho.
 **Sistema base:** mana
 **Fonte:** lor/set4/04SH138
 
