@@ -1393,242 +1393,242 @@ Códex: `MYS-001`, `EVT-006`
 
 ## RUN-ILH-aldeias-rakkor-encosta-de-targon — Aldeias Rakkor (Encosta de Targon)
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Anciões da tribo
-**Economia:** Corda de escalada, queijo de cabra, lenha e bronze
-**Conflito atual:** Jovens divididos entre subir o monte ou ficar cuidando da vila.
-**História:** Aldeias Rakkor (Encosta de Targon) traz para o mar de Ilhas do Céu os costumes de Monte Targon, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Casas de pedra clara grudadas em degraus estreitos acima do mar de nuvens brancas.
+**Autoridade:** Anciões Rakkor conduzem assembleias no terraço e escolhem quem recebe provisões para a subida.
+**Economia:** Cordas de cânhamo trançado, queijo curado de cabra, lenha seca e armas de bronze batido.
+**Conflito atual:** Jovens brigam com os mais velhos entre arriscar a escalada sagrada ou manter as roças vivas.
+**História:** Acomodadas nos degraus claros de Monte Targon acima das Ilhas do Céu, essas aldeias sustentam peregrinos desde os primeiros mapas. O ar fino molda passos curtos e gente pouco paciente com conversa fiada.
+**Aparência:** Casas de pedra pálida encostadas em patamares estreitos acima de um tapete contínuo de nuvens brancas.
 **Fonte:** universe/mount-targon
 
 ## RUN-ILH-templo-solari — Templo Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sacerdócios Solari
-**Economia:** Incenso dourado, escudos polidos e guarda de trilha
-**Conflito atual:** Caça fechada contra qualquer sinal de culto à lua.
-**História:** Templo Solari traz para o mar de Ilhas do Céu os costumes de Monte Targon, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Pátio alto de lajes amarelas refletindo o sol inteiro sem uma única sombra longa.
+**Autoridade:** Sacerdócios Solari regem os pátios dourados, guardam o fogo alto e interrogam qualquer recém-chegado.
+**Economia:** Incenso perfumado em lata, escudos de bronze espelhado e escoltas pagas pelas caravanas da encosta.
+**Conflito atual:** Patrulhas revistam cavernas vizinhas todos os dias atrás de símbolos lunares ou abrigos secretos.
+**História:** Erguido no ponto mais exposto de Monte Targon nas Ilhas do Céu, o santuário transforma claridade em lei diária. Viajantes que chegam ofuscados do mar de nuvens aprendem a manter a voz baixa diante dos portões.
+**Aparência:** Pátio vasto de lajes amarelas devolvendo o sol inteiro sem quase nenhuma sombra longa ao chão.
 **Fonte:** universe/mount-targon
 
 ## RUN-ILH-santuarios-lunari — Santuários Lunari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Líderes ocultos Lunari
-**Economia:** Ervas noturnas, prata trabalhada e mapas de estrela
-**Conflito atual:** Perseguição constante que obriga os fiéis a trocar de caverna.
-**História:** Santuários Lunari traz para o mar de Ilhas do Céu os costumes de Monte Targon, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Grutas abertas de pedra clara iluminadas por espelhos prateados sobre nuvens finas.
+**Autoridade:** Guias ocultos Lunari mudam os pontos de encontro e só abrem a fenda com senha falada baixo.
+**Economia:** Ervas que florescem no frio noturno, prata fina martelada e cartas precisas de estrelas e nuvens.
+**Conflito atual:** A perseguição armada força famílias fiéis a abandonar cavernas inteiras antes que o amanhecer denuncie a fumaça.
+**História:** Escondidos nas dobras frias de Monte Targon sobre as Ilhas do Céu, os refúgios preservam cultos antigos longe dos escudos solares. Quem encontra o espelho certo na neblina raramente revela o caminho de volta.
+**Aparência:** Grutas altas de rocha clara iluminadas por placas de prata voltadas ao céu limpo sobre nuvens ralas.
 **Fonte:** universe/mount-targon
 
 ## RUN-ILH-escadaria-da-escalada — Escadaria da Escalada
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Nenhum dono; apenas o vento e a prova
-**Economia:** Abrigos curtos de pedra e comida seca cara
-**Conflito atual:** Gelo repentino e ar ralo que derruba mesmo veteranos.
-**História:** Escadaria da Escalada traz para o mar de Ilhas do Céu os costumes de Monte Targon, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Degraus sem fim cavados no penhasco branco desaparecendo dentro das nuvens cinzentas.
+**Autoridade:** Nenhum conselho ou bandeira manda nos degraus; apenas o vento cortante decide quem recua.
+**Economia:** Pousos curtos de pedra crua, mantas remendadas e ração seca vendida cara nas últimas curvas.
+**Conflito atual:** Rajadas súbitas de gelo e ar rarefeito derrubam até escaladores veteranos no meio do trecho.
+**História:** Ligando as aldeias altas ao topo de Monte Targon nas Ilhas do Céu, o caminho virou prova silenciosa de resistência. Quase todo viajante desiste antes da metade e volta com joelho tremendo e história maior.
+**Aparência:** Degraus estreitos cavados no paredão alvo que somem dentro de uma cortina espessa de nuvens cinzas.
 **Fonte:** universe/mount-targon
 
 ## RUN-ILH-cume-dos-aspectos — Cume dos Aspectos
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: SS · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Presença dos Aspectos
-**Economia:** Nenhuma
-**Conflito atual:** Escolhas antigas que pesam muito mais no mar do que nas alturas.
-**História:** Cume dos Aspectos traz para o mar de Ilhas do Céu os costumes de Monte Targon, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Platô pequeno de pedra clara sob céu azul quase preto onde as nuvens ficam bem abaixo dos pés.
+**Autoridade:** Nenhuma autoridade humana governa o platô; apenas a presença pesada dos Aspectos impõe silêncio.
+**Economia:** Não existe mercado nem coleta possível; quem pisa lá em cima busca resposta ou provação.
+**Conflito atual:** Escolhas feitas no topo ecoam nos mares abaixo e empurram capitães para guerras que não previram.
+**História:** Ponto mais alto de Monte Targon acima das Ilhas do Céu, o terraço fica fora do alcance de navios voadores e bandeiras mortais. Sobreviventes que descem quase não contam o que viram entre as estrelas.
+**Aparência:** Platô pequeno de rocha clara sob céu azul quase negro, com todas as nuvens descansando bem abaixo.
 **Fonte:** universe/mount-targon
 
 ## RUN-ILH-recife-dos-marai-abismo-da-pedra-da-lua — Recife dos Marai (Abismo da Pedra da Lua)
 `mar: Ilha dos Homens-Peixe · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselho das águas fundas
-**Economia:** Pérolas, ervas abissais e guias de corrente
-**Conflito atual:** A luz da pedra esfriando e as criaturas do fundo chegando mais perto.
-**História:** Recife dos Marai (Abismo da Pedra da Lua) traz para o mar de Ilha dos Homens-Peixe os costumes de Monte Targon, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Aldeias de coral nacarado em volta de um poço escuro iluminado por clarão azul-prata.
+**Autoridade:** O conselho das águas fundas organiza guardas e regula o envio de mensageiros à superfície.
+**Economia:** Pérolas nacaradas, plantas luminescentes do fundo e pilotos experientes em correntes submarinas.
+**Conflito atual:** A claridade da pedra esfria devagar enquanto predadores da vala avançam perto das casas.
+**História:** A vila submersa vinculada aos pactos de Monte Targon vive sob as rotas da Ilha dos Homens-Peixe. Por gerações o brilho azul-prata afastou o medo da fossa, até as primeiras falhas acenderem alerta geral.
+**Aparência:** Cúpulas de coral nacarado ao redor de um poço escuro banhado por fulgor suave azul e prata.
 **Fonte:** universe/nami
 
 ## RUN-VZ-001 — Fenda de Icathia (Portal do Vazio)
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SSS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Vigília Conjunta do Limiar
-**Economia:** Nenhuma comercial: apenas entrega de aço, óleo e gente pronta para fechar a boca da fenda.
-**Conflito atual:** Assim como a Fenda Rubra abre o Inferno, Icathia rasga o mar em silêncio roxo e cospe feras que devoram cor e madeira.
-**História:** Integrada ao cerco marítimo de contenção, Fenda de Icathia (Portal do Vazio) espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Paredões de rocha rachada em volta de um redemoinho violeta frio onde o som das ondas desaparece antes da borda.
+**Autoridade:** A Vigília Conjunta do Limiar fecha a barra, confere selos e proíbe barco comum além da linha de boias.
+**Economia:** Sem feira nem lucro: chegam apenas carregamentos de ferro novo, óleo pesado e tropas prontas para conter a boca.
+**Conflito atual:** A garganta aberta rasga a água em silêncio roxo e lança feras que corroem tinta, madeira e vontade.
+**História:** Coração do bloqueio no Portal do Vazio, a fenda de Icathia engoliu rotas antigas e obrigou nações rivais a montar cerco permanente. Todo marujo sabe que o perigo ali não ruge como tormenta — apenas apaga cor e rumo.
+**Aparência:** Penhascos partidos em círculo cercando um sorvedouro violeta frio onde o som das ondas morre antes da borda.
 **Fonte:** universe/void
 [mestre] **Segredo:** Fechar a fenda à força sem cortar a pressão da maré de lavanda pode abrir rachaduras menores em outros mares.
 
 ## RUN-VZ-002 — Bastião de Jax (Contenção Leste)
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Bastião de Jax
-**Economia:** Ferro reforçado, lampiões de óleo especial e provisões de emergência
-**Conflito atual:** Recusa em aceitar reforço de gente covarde e desgaste lento das muralhas.
-**História:** Integrada ao cerco marítimo de contenção, Bastião de Jax (Contenção Leste) espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Torre grossa de pedra clara iluminada no topo por chama amarela que não se apaga mesmo na garoa roxa.
+**Autoridade:** A ronda severa de Jax comanda o posto leste e recusa reforço de quem hesita ao ouvir o vento roxo.
+**Economia:** Fornecimento de aço espesso, lanternas de óleo tratado e depósitos de comida salgada para turnos longos.
+**Conflito atual:** Muralhas se desgastam devagar sob a maresia violeta enquanto veteranos caem sem reposição suficiente.
+**História:** Posto avançado montado no flanco oriental do Portal do Vazio, o bastião mantém a última chama segura visível de longe. Navios de suprimento seguem o facho amarelo porque toda bússola vacila perto da fenda.
+**Aparência:** Torre robusta de pedra clara coroada por lampião âmbar que resiste firme à garoa arroxeada.
 **Fonte:** universe/jax
 [mestre] **Segredo:** O fogo da lâmpada carrega o último vestígio de uma ordem caída de Icathia.
 
 ## RUN-VZ-003 — Muralha de Kassadin (Contenção Norte)
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Guarnição de Kassadin
-**Economia:** Máscaras de filtro, cordas pesadas e lâminas de contenção
-**Conflito atual:** Corrida contra o avanço de túneis escavados por baixo da pedra.
-**História:** Integrada ao cerco marítimo de contenção, Muralha de Kassadin (Contenção Norte) espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Fortaleza baixa cheia de tubos de ar, balizas vermelhas e guardas falando sempre por gestos.
+**Autoridade:** A guarnição de Kassadin controla escotilhas, filtros e passagens com rigor absoluto.
+**Economia:** Máscaras de pano embebido, cabos grossos de amarra e lâminas temperadas para corte rápido de casca.
+**Conflito atual:** Túneis cavados por baixo da rocha obrigam os vigias a cavar trincheiras dia e noite sem folga.
+**História:** Fixada na borda norte do cerco ao Portal do Vazio, a muralha fecha a rota de infiltração mais traiçoeira da baía. Dentro dos corredores ninguém grita ordens; qualquer sinal errado pode soltar poeira tóxica nos alojamentos.
+**Aparência:** Fortificação baixa coberta de dutos de ar, faroletes vermelhos e guardas se comunicando apenas por gestos.
 **Fonte:** universe/kassadin
 [mestre] **Segredo:** Os mapas internos do bastião têm marcas antigas de quem já desceu e voltou mudado.
 
 ## RUN-VZ-004 — Posto de Kai'Sa (Contenção Subterrânea)
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Posto de Kai'Sa
-**Economia:** Rastreadores de corrente, comida seca e remédio de pele
-**Conflito atual:** Equilíbrio difícil entre vigiar o fundo e não assustar os pescadores que ainda fogem.
-**História:** Integrada ao cerco marítimo de contenção, Posto de Kai'Sa (Contenção Subterrânea) espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Passarelas estreitas presas acima de uma cratera funda onde luzes fracas indicam onde a casca roxa recuou.
+**Autoridade:** Batedores ligados a Kai'Sa governam os acessos subterrâneos e conduzem resgates sem chamar atenção.
+**Economia:** Rastreadores rudimentares de tremor, ração seca em saco selado e pomadas contra queimadura ácida.
+**Conflito atual:** Vigiar os ninhos fundos exige sigilo para não espalhar pânico nos barcos de pesca ainda ancorados longe.
+**História:** O posto suspenso acima das galerias inferiores do Portal do Vazio nasceu da necessidade de vigiar o que sobe debaixo da pedra. A estrutura balança a cada rajada subterrânea, mas garante instantes vitais de alerta ao cerco.
+**Aparência:** Passarelas estreitas penduradas sobre cratera funda, com lanternas miúdas marcando onde a crosta violeta cedeu.
 **Fonte:** universe/kaisa
 [mestre] **Segredo:** A moradora do posto conhece caminhos seguros que evitam os ninhos maiores.
 
 ## RUN-VZ-005 — Torre do Eco de Zilean (Vigia Temporal)
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Torre do Eco de Zilean
-**Economia:** Relógios de pêndulo, tábuas de aviso e cartas de corrente
-**Conflito atual:** Atraso constante nos sinos que avisam quando uma onda roxa vai subir.
-**História:** Integrada ao cerco marítimo de contenção, Torre do Eco de Zilean (Vigia Temporal) espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Torre alta de arenito claro cheia de engrenagens quietas onde a poeira parece flutuar sem cair.
+**Autoridade:** Os guardiões reunidos por Zilean cuidam dos pêndulos e mantêm os portões fechados durante tempestades roxas.
+**Economia:** Relógios de bronze calibrados, tabuletas de aviso marítimo e cartas atualizadas de corrente perigosa.
+**Conflito atual:** Os sinos de alarme atrasam quando a maré espessa encobre a base e confundem a hora da troca de vigia.
+**História:** Erguida como posto de observação do Portal do Vazio, a torre acompanha padrões de vento e espuma para prever novas ondas de avanço. Dentro da câmara alta, poeira fina fica parada no ar sem quase encostar no piso.
+**Aparência:** Cilindro alto de arenito claro repleto de engrenagens silenciosas e sinos polidos apontados para o mar.
 **Fonte:** universe/zilean
 [mestre] **Segredo:** Os sinos não batem pelo presente — eles guardam o eco de uma queda que quase aconteceu.
 
 ## RUN-VZ-006 — Mar de Lavanda de Bel'Veth
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SSS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Sem governo humano; domínio da Imperatriz de Lavanda
-**Economia:** Nenhuma: zona proibida
-**Conflito atual:** Imitação silenciosa de cascos e portos que atrai navios desavisados.
-**História:** Integrada ao cerco marítimo de contenção, Mar de Lavanda de Bel'Veth espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Trecho vasto de água cor de lavanda brilhante onde estruturas lisas crescem como recifes sem vida.
+**Autoridade:** Nenhum humano impõe lei na água parada; o domínio inteiro pertence à vontade fria da Imperatriz de Lavanda.
+**Economia:** Zona interdita ao comércio; só destroços e barcos descuidados atravessam a borda.
+**Conflito atual:** Formas que imitam velas e docas reais enganam pilotos cansados e atraem cascos para dentro da espuma.
+**História:** A mancha líquida que se expande a partir do Portal do Vazio transforma ilhotas velhas em cópias lisas e mudas. Vigias mantêm distância dupla porque até a madeira flutuante muda de cor após poucas horas ali.
+**Aparência:** Extensão quieta de água violeta brilhante, pontilhada por recifes lisos que parecem fachadas sem janela.
 **Fonte:** universe/belveth
 [mestre] **Segredo:** O que sobe no mar de lavanda tenta aprender a forma de cidades inteiras antes de engoli-las.
 
 ## RUN-VZ-007 — Desfiladeiro de Malzahar (Culto do Vazio)
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Culto de Malzahar
-**Economia:** Boatos perigosos e mapas falsos
-**Conflito atual:** Peregrinos enganados atravessando a linha de boias atrás de promessas vazias.
-**História:** Integrada ao cerco marítimo de contenção, Desfiladeiro de Malzahar (Culto do Vazio) espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Cânion estreito de areia violeta repleto de tendas rasgadas e bandeiras sem vento.
+**Autoridade:** Pregadores do culto de Malzahar ditam o caminho do cânion e silenciam quem tenta recuar.
+**Economia:** Boateiros vendem cartas falsas de salvação e cobram pertences de peregrinos iludidos.
+**Conflito atual:** Viajantes desesperados cruzam a linha de boias atrás de promessas que nunca voltam cumpridas.
+**História:** Escondido numa garganta seca próxima ao Portal do Vazio, o reduto usa medo e promessa vazia para empurrar náufragos em direção à fenda. Patrulhas queimam as bandeiras rasgadas toda vez que o vento espalha panfletos até as docas.
+**Aparência:** Fenda apertada de areia arroxeada cheia de panos puídos e estandartes caídos sob ar parado.
 **Fonte:** universe/malzahar
 [mestre] **Segredo:** O culto prepara sacrifícios para abrir fendas menores fora da vigilância.
 
 ## RUN-VZ-008 — Vigília do Limiar (Quarentena Conjunta)
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: S-SS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Aliança temporária de frotas (Demacia, Noxus, Shurima e Sentinelas)
-**Economia:** Carvão, sal, médicos de quarentena e pólvora tratada
-**Conflito atual:** Atrito constante entre capitães rivais que precisam dividir a mesma doca.
-**História:** Integrada ao cerco marítimo de contenção, Vigília do Limiar (Quarentena Conjunta) espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Anel de boias de ferro, três docas cinzentas e pavilhões de várias cores hasteados bem longe um do outro.
+**Autoridade:** Comandantes de Demacia, Noxus, Shurima e Sentinelas dividem o cais em trégua tensa e cheia de regras.
+**Economia:** Toneladas de carvão, barris de sal, médicos de isolamento e pólvora lacrada contra umidade.
+**Conflito atual:** Capitães que guerrearam em outros mares agora brigam por prioridade na fila de água e reparo.
+**História:** O cais cinzento existe só para impedir que a corrupção do Portal do Vazio chegue aos oceanos abertos. Mesmo com bandeiras separadas por cordas largas, todo mundo depende da mesma sirene quando o horizonte fica roxo.
+**Aparência:** Círculo de boias pesadas, três docas cinzas e flâmulas distintas tremulando bem distantes umas das outras.
 **Fonte:** adaptação marítima
 [mestre] **Segredo:** Metade dos comandantes esconde ordens secretas para colher pedaços do Vazio se a contenção ceder.
 
 ## RUN-VZ-009 — O Abismo do Vazio
 `mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SSS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Nenhuma lei conhecida
-**Economia:** Nenhuma: só o risco de nunca mais voltar
-**Conflito atual:** Fome silenciosa que come magia, nome e casco sem pressa.
-**História:** Integrada ao cerco marítimo de contenção, O Abismo do Vazio espelha o rigor do Portal do Inferno e cobra preço alto de quem atravessa a linha de boias.
-**Aparência:** Espaço aberto sob névoa violeta e chão liso sem sol, sem vento e sem linha de horizonte.
+**Autoridade:** Não existe guarda, lei ou abrigo humano; apenas o vazio aberto devorando referência e cor.
+**Economia:** Impossível comercializar ou colher provisão; o único preço ali é perder o rumo de volta.
+**Conflito atual:** Uma fome muda consome encantos, registros de bordo e casco de navio sem levantar onda alta.
+**História:** Ponto mais fundo além da barra do Portal do Vazio, o abismo apaga o limite entre água e céu. Relatos de quem mal voltou pela fenda concordam apenas num aviso: não olhe para trás enquanto rema para fora.
+**Aparência:** Plano imenso sob bruma violeta, superfície lisa sem sol, sem brisa e sem linha clara de horizonte.
 **Fonte:** universe/void
 [mestre] **Segredo:** Dentro do Abismo do Vazio, até memórias podem ficar presas como cascas vazias.
 
 ## RUN-MON-nascente-estelar — Nascente Estelar
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Monte Targon.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Nascente Estelar.
-**História:** Marco conhecido de Monte Targon em Ilhas do Céu (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Ilhas do Céu.
+**Autoridade:** Zeladores silenciosos de Monte Targon regulam o uso da bica e proíbem acampamento com fogueira.
+**Economia:** Água fresca em cantil selado, ervas de cura leve e abrigo de pedra durante rajadas frias.
+**Conflito atual:** A trilha estreita aperta quando grupos rivais disputam o direito de encher odres ao entardecer.
+**História:** Bica alta esculpida nas dobras de Monte Targon nas Ilhas do Céu, a fonte refresca peregrinos esgotados pela subida. Sua água fria guarda reflexos claros mesmo quando nuvens espessas encobrem o vale abaixo.
+**Aparência:** Piscina natural de borda pálida entre pedras cobertas de musgo curto e pequenas flores brancas.
 **Fonte:** lor/set3/03MT052
 
 ## RUN-MON-topo-do-targon — Topo do Targon
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Monte Targon.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Topo do Targon.
-**História:** Marco conhecido de Monte Targon em Ilhas do Céu (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Ilhas do Céu.
+**Autoridade:** Nenhum bando comanda o mirante; guias da encosta só indicam a direção segura quando o céu abre.
+**Economia:** Venda de mantos térmicos lá embaixo, cordas sobressalentes e orientação de descida rápida.
+**Conflito atual:** Tempestades de granizo fecham o cume sem aviso e prendem expedições rivais sob o mesmo arco.
+**História:** Último marco visível de Monte Targon nas Ilhas do Céu antes do platô restrito, o mirante marca o limite de quem sobe por curiosidade. Daqui se vê o mar de nuvens estendido como espuma parada.
+**Aparência:** Crista estreita de rocha clara com estacas gastas pelo vento e nuvens grossas raspando as lajes.
 **Fonte:** lor/set3/03MT064
 
 ## RUN-MON-o-templo-velado — O Templo Velado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em O Templo Velado deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
+**Autoridade:** Guardas de capuz claro e escribas velhos decidem quem cruza a cortina durante o rito noturno.
+**Economia:** Velas pálidas, cópias de mapas celestes e guarda temporária de relíquias trazidas da encosta.
+**Conflito atual:** A espera por uma lua limpa deixa viajantes nervosos e alimenta suspeitas entre facções da montanha.
+**História:** Situado numa reentrância quieta de Monte Targon nas Ilhas do Céu, o recinto abre portas apenas quando a névoa fecha o caminho solar. Lá dentro o único ruído é o gotejo lento caindo nas bacias de pedra.
+**Aparência:** Arcos altos recobertos de panos claros esfiapados, incenso leve e paredes lisas polidas pela geada.
 **Fonte:** lor/set3/03MT219
 
 ## RUN-MON-trilha-do-desabamento — Trilha do Desabamento
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em Trilha do Desabamento deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
+**Autoridade:** Batedores das aldeias altas erguem estacas de aviso e suspendem a passagem quando o cascalho corre.
+**Economia:** Guias contratados para contornar fendas, picaretas curtas e aluguel de mulas firmes na pedra.
+**Conflito atual:** Pedras soltas rolam a cada rajada forte e obrigam peregrinos a escolher entre esperar ou arriscar o salto.
+**História:** A rota perigosa que corta os flancos de Monte Targon nas Ilhas do Céu já derrubou mais mochilas que soldados. Mesmo assim, continua sendo o atalho preferido por quem não quer perder dias contornando o pico.
+**Aparência:** Faixa estreita de seixos claros presa entre barranco íngreme e queda funda cheia de névoa branca.
 **Fonte:** lor/set4/04MT001
 
 ## RUN-MON-escadas-espiraladas — Escadas Espiraladas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em Escadas Espiraladas deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
+**Autoridade:** Vigiadores voluntários varrem o gelo dos degraus e cobram silêncio perto das curvas fechadas.
+**Economia:** Postos minúsculos de chá quente, bastões de apoio entalhados e conserto de botas gastas.
+**Conflito atual:** Filas apertadas se formam quando o nevoeiro desce e impede grupos de cruzar ao mesmo tempo.
+**História:** Esculpidas em volta de uma agulha vertical de Monte Targon nas Ilhas do Céu, as voltas parecem nunca acabar na subida. Peregrinos deixam fitas amarradas no corrimão para provar que passaram pelo trecho.
+**Aparência:** Caracol de pedra alva rodeando um pilar rochoso, com fitas batendo soltas acima do mar de nuvens.
 **Fonte:** lor/set4/04MT009
 
 ## RUN-MON-pico-pontestrelado — Pico Pontestrelado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em Pico Pontestrelado deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
+**Autoridade:** Observadores do céu mantêm lunetas de latão trancadas e controlam o acesso à pedra central.
+**Economia:** Registro de datas claras de navegação, cartas de vento alto e venda de pequenos prismas de vidro.
+**Conflito atual:** Astrônomos discutem o desvio das constelações sobre a costa enquanto vigias temem maus presságios.
+**História:** Ponta seca de Monte Targon nas Ilhas do Céu onde a visibilidade supera qualquer farol costeiro, o pico guia tanto peregrinos quanto pilotos de altura. Poucos conseguem dormir ali devido ao brilho constante no horizonte.
+**Aparência:** Agulha fina de granito claro cercada por suportes de bronze e ventania limpa sem sinal de chuva.
 **Fonte:** lor/set4/04MT010
 
 ## RUN-MON-olho-dos-ra-horak — Olho dos Ra-Horak
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em Olho dos Ra-Horak deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
+**Autoridade:** Guerreiros solares da ordem guardam o pátio armado e exigem juramento antes de revelar a passagem.
+**Economia:** Treino de escudo, polimento de bronze dourado e provisões secas para vigílias de altitude.
+**Conflito atual:** A desconfiança contra invasores lunares transforma qualquer passo fora da linha num alarme imediato.
+**História:** Posto elevado de vigilância de Monte Targon nas Ilhas do Céu, o mirante domina duas curvas inteiras da encosta. Seus guardas ficam em pé imóvel durante horas, esperando apenas o reflexo metálico de uma espada inimiga.
+**Aparência:** Torre baixa de pedra dourada aberta para o abismo, ornamentada com discos de sol polidos pelo vento.
 **Fonte:** lor/set4/04MT014
 
 ## RUN-MON-poleiro-do-dragao — Poleiro do Dragão
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em Poleiro do Dragão deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
+**Autoridade:** Nenhum mercador ocupa a borda; apenas rastreadores corajosos medem marcas de garra antes de recuar.
+**Economia:** Venda esporádica de escamas soltas achadas na encosta e escolta para estudiosos cautelosos.
+**Conflito atual:** Nuvens quentes sobem do vale e anunciam retorno de predadores alados para o ninho antigo.
+**História:** Salto rochoso exposto nas alturas de Monte Targon nas Ilhas do Céu, o platô guarda pedras arranhadas e ossadas antigas. Viajantes olham para o céu duas vezes antes de abrir qualquer embrulho brilhante ali.
+**Aparência:** Cornija larga de rocha escura queimada pelo sol, marcas profundas no piso e vento quente girando em círculos.
 **Fonte:** lor/set6/06MT039
 
 ## RUN-MON-vortice-mistico — Vórtice Místico
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em Vórtice Místico deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
+**Autoridade:** Eremitas e leitores de nuvem marcam a borda com pedras vermelhas para ninguém cruzar desavisado.
+**Economia:** Pequena venda de mapas de corrente aérea e cordas pesadas para ancoragem de emergência.
+**Conflito atual:** A corrente circular muda de direção de repente e empurra barcos leves para longe do cais seguro.
+**História:** Redemoinho silencioso formado entre os desfiladeiros altos de Monte Targon nas Ilhas do Céu, o ponto virou referência de cautela para toda navegação aérea. Quem domina o giro economiza dias de subida.
+**Aparência:** Funil transparente de nuvens rodando devagar acima de um círculo de rochas gastas pelo atrito constante.
 **Fonte:** lor/set6/06MT047
 
 ## RUN-MON-anfitriao-das-escamas-de-nevoa — Anfitrião das Escamas de Névoa
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Monte Targon.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em Anfitrião das Escamas de Névoa.
-**História:** Crônica viva ligada a Monte Targon em Ilhas do Céu: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Monte Targon, marcada por fitas e desgaste do vento de Ilhas do Céu.
+**Autoridade:** Cronistas antigos e guardas de mosteiro preservam as placas gravadas e acalmam discussões de peregrinos.
+**Economia:** Encontros perto do braseiro, cópia de lendas marítimas, troca de cartas de vento e venda de incenso seco.
+**Conflito atual:** Cada aldeia vizinha narra um desfecho diferente para o dragão de bruma entalhado na pedra central.
+**História:** Santuário de memória de Monte Targon nas Ilhas do Céu, o monumento guarda avisos sobre criaturas de névoa que vigiam as nuvens baixas. Viajantes param diante das escamas talhadas antes de se lançar às rotas altas.
+**Aparência:** Arco de pedra clara com escamas esculpidas em relevo, coberto de fitas desfiadas e úmido pela bruma constante.
 **Fonte:** lor/set9/09MT002
 
-**Subcultura:** Santa Sé e Guardas do Tribunal
-**Clima:** Água densa rubra ao entardecer e neblina pesada sem vento sobre o sino
-**Vizinhos e rotas:** Ligação direta com a boca inferior de Gl-013 e as vigílias do Portal do Inferno
-**Rivalidades:** Disputado em lendas por inquisidores, exorcistas dos Conventos e caçadores de ferro
+**Subcultura:** Monte Targon — Relatos de Nuvem e Guardiões do Pico
+**Clima:** Brisa fria e fina ao entardecer, bancos parados de névoa clara e céu aberto acima da crista
+**Vizinhos e rotas:** Liga as trilhas altas de Nascente Estelar aos mirantes que vigiam as rotas das Ilhas do Céu
+**Rivalidades:** Cronistas de mosteiro disputam com guias da encosta qual versão da criatura avisa bom tempo ou tormenta
 
 ## COR-ZNP-triangulo-florian — Triângulo Florian (Mar da Névoa Muda)
 `mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS · coleção: CORSARIOS_ZONAS`
