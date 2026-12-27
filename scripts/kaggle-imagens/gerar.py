@@ -270,6 +270,26 @@ except Exception as e:
 pipe.scheduler = EulerAncestralDiscreteScheduler.from_config(pipe.scheduler.config)
 pipe.to(f"cuda:{gpu}")
 pipe.set_progress_bar_config(disable=True)
+
+# Nota de fidelidade: quanto a imagem combina com as tags da descrição (CLIP).
+try:
+    from transformers import CLIPModel, CLIPProcessor
+    clip = CLIPModel.from_pretrained("openai/clip-vit-large-patch14", dtype=torch.float16).to(f"cuda:{gpu}").eval()
+    clip_proc = CLIPProcessor.from_pretrained("openai/clip-vit-large-patch14")
+except Exception as e:
+    print("sem nota de fidelidade:", e, flush=True)
+    clip = None
+
+def nota(img, texto):
+    if clip is None or not texto:
+        return None
+    with torch.no_grad():
+        ent = clip_proc(text=[texto], images=img, return_tensors="pt", padding=True, truncation=True, max_length=77)
+        ent = {k: (v.to(f"cuda:{gpu}").half() if v.dtype == torch.float32 else v.to(f"cuda:{gpu}")) for k, v in ent.items()}
+        out = clip(**ent)
+        a = out.image_embeds / out.image_embeds.norm(dim=-1, keepdim=True)
+        b = out.text_embeds / out.text_embeds.norm(dim=-1, keepdim=True)
+        return round(float((a * b).sum()), 4)
 with open(manifesto, "a", encoding="utf-8") as man:
     for it in itens:
         if time.time() - t0 > limite:
@@ -279,12 +299,13 @@ with open(manifesto, "a", encoding="utf-8") as man:
             g = torch.Generator(device=f"cuda:{gpu}").manual_seed(it["semente"])
             img = pipe(prompt=it["prompt"], negative_prompt=it.get("neg", negativo), width=it["gw"], height=it["gh"],
                        guidance_scale=cfg, num_inference_steps=passos, generator=g).images[0]
+            fid = nota(img, it.get("tags", ""))
             img = recortar(img, it["fw"], it["fh"])
             destino = os.path.join(saida, "public", it["arquivo"])
             os.makedirs(os.path.dirname(destino), exist_ok=True)
             img.save(destino, "WEBP", quality=80, method=6)
             r = {"id": it["id"], "arq": it["arq"], "arquivo": it["arquivo"], "nome": it["nome"],
-                 "prompt": it["prompt"], "bruto": it.get("bruto", ""), "semente": it["semente"], "bytes": os.path.getsize(destino)}
+                 "prompt": it["prompt"], "bruto": it.get("bruto", ""), "fidelidade": fid, "semente": it["semente"], "bytes": os.path.getsize(destino)}
         except Exception as e:
             r = {"id": it["id"], "arq": it["arq"], "erro": str(e)[:300]}
         man.write(json.dumps(r, ensure_ascii=False) + "\n")
@@ -339,7 +360,7 @@ def main():
         for it in itens[g::n_gpu]:
             (gw, gh), (fw, fh) = tamanhos(it)
             lote.append({"id": it["id"], "arq": it["_arq"], "arquivo": it["arquivo"], "nome": it["nome"],
-                         "prompt": montar_prompt(it), "neg": negativo_de(it), "bruto": it.get("_bruto", ""), "semente": semente(it),
+                         "prompt": montar_prompt(it), "neg": negativo_de(it), "bruto": it.get("_bruto", ""), "tags": it.get("_tags", ""), "semente": semente(it),
                          "gw": gw, "gh": gh, "fw": fw, "fh": fh})
         entrada = os.path.join(TRABALHO, f"lote_gpu{g}.json")
         json.dump(lote, open(entrada, "w", encoding="utf-8"), ensure_ascii=False)
