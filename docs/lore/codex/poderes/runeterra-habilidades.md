@@ -4382,176 +4382,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-sivir-pes-ligeiros — Pés Ligeiros (Sivir P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: C · campeão: Sivir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada arremesso da cruzada metálica que alcança um alvo embala a passada de Sivir, permitindo manter o passo ágil para fustigar e recuar sem perder a mira.
+**Custo e limite:** O embalo só dura um piscar de olhos e se apaga se Sivir erra o alvo ou para de pressionar o oponente.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Sivir#P
 
 ## RUN-HAB-sivir-lamina-bumerangue — Lâmina Bumerangue (Sivir Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: B · campeão: Sivir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Lança a lâmina cruciforme girando em linha reta para rasgar todos os inimigos na ida e cortar novamente na volta até encaixar na mão.
+**Custo e limite:** Atravessar vários corpos amortece o corte nos últimos da fila, e um passo lateral simples escapa tanto da ida quanto do retorno.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Sivir#Q
 
 ## RUN-HAB-sivir-ricochete — Ricochete (Sivir W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: B · campeão: Sivir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Durante uma rajada curta, cada disparo da lâmina salta para adversários próximos em cadeia metálica, podendo até voltar para picar o mesmo alvo.
+**Custo e limite:** Perde quase todo o brilho contra um oponente isolado no aberto sem vizinhos para espalhar o repique.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Sivir#W
 
 ## RUN-HAB-sivir-escudo-de-feitico — Escudo de Feitiço (Sivir E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: B · campeão: Sivir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ergue uma película dourada de proteção que engole o primeiro feitiço rival dirigido contra Sivir, convertendo o impacto em fôlego recuperado e corrida rápida.
+**Custo e limite:** Quebra na hora diante de um toque menor e deixa o peito desguarnecido contra o golpe verdadeiro que vier logo depois.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Sivir#E
 
 ## RUN-HAB-sivir-na-cacada — Na Caçada (Sivir R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: A · campeão: Sivir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Brada uma ordem de caça que embala a corrida de Sivir e dos aliados próximos, acelerando o ritmo das outras manobras enquanto acerta ataques seguidos.
+**Custo e limite:** Não oferece blindagem nem cura para aguentar cerco frontal, dependendo do grupo usar o impulso para flanquear ou escapar.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Sivir#R
 
 ## RUN-HAB-skarner-linhas-de-vibracao — Linhas de Vibração (Skarner P)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 1 · rank: A · campeão: Skarner · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Seus golpes e manobras sísmicas deixam ecos no corpo do rival; no terceiro tremor seguido, a vibração estoura de dentro para fora drenando vigor em onda.
+**Custo e limite:** Requer insistência contínua no mesmo alvo, pois inimigos ágeis se afastam antes que o terceiro abalo feche a marca.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Skarner#P
 
 ## RUN-HAB-skarner-terra-arrasada-sublevacao — Terra Arrasada/Sublevação (Skarner Q)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: S · campeão: Skarner · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Arranca uma laje do piso para fortalecer três golpes pesados e ainda permite lançar a rocha inteira contra a distância, esmagando e retardando quem apanha a pedrada.
+**Custo e limite:** Parar para desenterrar o pedregulho segura o passo por um instante e denuncia a trajetória antes de soltar a pedra.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Skarner#Q
 
 ## RUN-HAB-skarner-bastiao-sismico — Bastião Sísmico (Skarner W)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: S · campeão: Skarner · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Fecha placas de pedra em torno da carapaça como escudo enquanto bate as patas no solo, irradiando uma onda circular que sacode e trava as botas vizinhas.
+**Custo e limite:** A camada de pedra aguenta menos que a postura parece prometer contra fogo concentrado, e quem sai do círculo evita a lentidão.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Skarner#W
 
 ## RUN-HAB-skarner-impacto-de-ixtal — Impacto de Ixtal (Skarner E)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 3 · rank: S · campeão: Skarner · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Arranca em corrida pesada atravessando paredes e rochedos, abocanha o primeiro adversário pela frente e o imprensa contra a próxima pedra para deixá-lo zonzo.
+**Custo e limite:** Manobra difícil de virar em campo aberto; sem barranco ou muro perto, o carregamento apenas empurra sem atordoar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Skarner#E
 
 ## RUN-HAB-skarner-empalar — Empalar (Skarner R)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 5 · rank: SS · campeão: Skarner · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Crava as três caudas diante do casco em leque curto, espeta até três inimigos ao mesmo tempo e os arrasta impotentes pelo campo até largá-los na emboscada.
+**Custo e limite:** Exige preparo rápido que um rival atento lê e dribla antes da fisgada, gastando uma manobra pesada no vazio.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Skarner#R
 
 ## RUN-HAB-smolder-treinamento-draconico — Treinamento Dracônico (Smolder P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Smolder · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada rival chamuscado por técnica ou abatido pelo hálito soma lições ao dragãozinho, encorpando gradativamente o calor e o alcance de seus sopros de brasa.
+**Custo e limite:** No começo da jornada a chama ainda parece espirro de filhote e exige paciência até acumular prática real em briga.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Smolder#P
 
 ## RUN-HAB-smolder-super-halito-flamejante — Super-Hálito Flamejante (Smolder Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Smolder · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de fogo.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Lança uma bola ardente que cresce conforme o treino: primeiro explode ao redor, depois espalha fagulhas em leque e no auge queima fundo até abater quem está por um fio.
+**Custo e limite:** Exige alvo direto no alcance da baforada para sair da boca, expondo Smolder caso precise avançar demais no campo aberto.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Smolder#Q
 
 ## RUN-HAB-smolder-atchim — Atchim! (Smolder W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Smolder · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Espirra uma gosma incandescente que gruda e desacelera os atingidos, estourando numa segunda labareda sempre que acerta alguém em combate.
+**Custo e limite:** A bola voa em trajetória fácil de prever e castiga o fôlego de Smolder se errar repetidas vezes.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Smolder#W
 
 ## RUN-HAB-smolder-voa-voa-voa — Voa, Voa, Voa (Smolder E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Smolder · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Bate as asas ganhando altitude e embalo para sobrevoar paredes e valas, cuspindo uma rajada veloz de chamas no inimigo mais ferido que cruzar o caminho.
+**Custo e limite:** Um empurrão ou atordoamento corta o voo no meio, e o pouso curto pode largá-lo perto demais se errar a direção.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Smolder#E
 
 ## RUN-HAB-smolder-manheee — MANHÊÊÊ! (Smolder R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Smolder · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; usa força de fogo.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Chama a mãe dragão que varre uma avenida inteira dos céus em labareda descomunal, curando o filhote ao passar enquanto atrasa e calcina quem ocupa o corredor central.
+**Custo e limite:** O rugido denuncia o traçado com antecedência e deixa margem para dispersar pelos lados antes do sopro gigante descer.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Smolder#R
 
 ## RUN-HAB-sona-power-chord — Power Chord (Sona P)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 1 · rank: D · campeão: Sona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Após três melodias seguidas, as cordas do etwahl disparam um acorde potente que varia conforme a última canção: rasga defesa, reduz a força rival ou prende o passo.
+**Custo e limite:** Depende de manter a cadência musical constante sem errar o ritmo da nota que o momento pede.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Sona#P
 
 ## RUN-HAB-sona-hino-do-valor — Hino do Valor (Sona Q)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: C · campeão: Sona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Solta dois raios azulados de som nos oponentes mais próximos e banha aliados dentro da aura, carregando o próximo golpe de cada companheiro com vibração extra.
+**Custo e limite:** Alcança quem estiver à vista bem perto da linha frontal, forçando Sona frágil a arriscar o próprio corpo para acertar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Sona#Q
 
 ## RUN-HAB-sona-aria-da-perseveranca — Ária da Perseverança (Sona W)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: C · campeão: Sona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Tange uma harmonia verde que fecha ferimentos do companheiro mais abatido e levanta uma película suave de som em volta de todos que acompanham a aura.
+**Custo e limite:** A cura não segura pancadas súbitas concentradas e drena rápido o fôlego arcano quando repetida sem respiro.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Sona#W
 
 ## RUN-HAB-sona-cancao-da-celeridade — Canção da Celeridade (Sona E)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: C · campeão: Sona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Dedilha um andamento apressado que acelera a corrida própria e empurra os aliados ao redor em passos mais leves para fugir ou cercar.
+**Custo e limite:** O embalo de Sona despenca na primeira pancada recebida, impedindo que use a canção para escapar de perseguição colada.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Sona#E
 
 ## RUN-HAB-sona-crescendo — Crescendo (Sona R)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: B · campeão: Sona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Varre o corredor com uma onda dourada irresistível que obriga todos os inimigos atingidos a dançar parados, quebrando o compasso e a formação da equipe rival.
+**Custo e limite:** O feixe segue linha reta e estreita; rivais espalhados fora da faixa apenas aguardam o fim do acorde para contra-atacar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Sona#R
 
 ## RUN-HAB-soraka-salvacao — Salvação (Soraka P)
 `sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: A · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Sente quando um companheiro sangra à beira do desmaio e ganha arrancada extraordinária na direção dele para chegar a tempo de estancar a ferida.
+**Custo e limite:** Só acelera rumo ao aliado caído e nada ajuda a recuar sozinha quando a ameaça persegue Soraka.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Soraka#P
 
 ## RUN-HAB-soraka-chamado-estelar — Chamado Estelar (Soraka Q)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: S · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; usa força de fogo.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Derruba uma estrela pálida sobre o chão, ferindo e desacelerando quem permanece no clarão enquanto devolve fôlego contínuo e passos leves para Soraka.
+**Custo e limite:** A luz demora um pouco mais para tocar pontos distantes, facilitando a esquiva de oponentes ligeiros.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Soraka#Q
 
 ## RUN-HAB-soraka-infusao-astral — Infusão Astral (Soraka W)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: S · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Cede um pedaço do próprio vigor para costurar rapidamente as feridas de um aliado próximo; sob o brilho da estrela, ainda transfere a regeneração com gasto menor.
+**Custo e limite:** Sangrar a própria reserva para manter o time de pé deixa Soraka vulnerável se um assassino furar a defesa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Soraka#W
 
 ## RUN-HAB-soraka-equinocio — Equinócio (Soraka E)
 `sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: S · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; corta a execução de técnicas rivais por um instante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Desenha uma zona celestial silenciosa no terreno que cala conjurações de quem pisa ali e prende as raízes dos pés caso ninguém fuja antes do fecho luminoso.
+**Custo e limite:** Caminhar para fora da roda antes da explosão evita o enraizamento inteiro e deixa a área inútil contra golpes físicos simples.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Soraka#E
 
 ## RUN-HAB-soraka-desejo — Desejo (Soraka R)
 `sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: SS · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Eleva uma prece estelar que derrama cura luminosa em todos os companheiros ao mesmo tempo, onde quer que lutem, com alívio dobrado nos que já quase tombaram.
+**Custo e limite:** Cobra longo tempo de recomposição espiritual e não barra efeitos que atrapalham cicatrização antes do brilho cair.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Soraka#R
 
