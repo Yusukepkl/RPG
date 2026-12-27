@@ -1507,202 +1507,252 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 
 ## RUN-ITM-lagrima-da-deusa — Lágrima da Deusa
 `mar: West Blue · sistema: mana · rank: E · tipo: Reserva arcana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (fluxo de mana, ajudinha).
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Joalherias de estudo dos Bairros Altos de Piltover, inspiradas em relicários antigos do Monte Targon.
+**Aparência:** Pingente de cristal azul translúcido em formato de gota, preso por cordão fino de prata que acumula frieza na palma.
+**História:** Aprendizes de academia usam a pedra como caderno silencioso de fôlego mágico durante longos turnos de prática. A cada feitiço canalizado, o núcleo azul parece ficar mais fundo e pesado sobre o peito.
+**Quem usa:** Estudantes de torre, curandeiros de travessia e conjuradores que precisam atravessar lutas longas sem secar.
+**Uso:** Estende aos poucos a reserva interna de energia arcana conforme o portador pratica feitiços, preparando terreno para peças maiores.
+**Custo e limite:** Por si só não melhora a força do impacto mágico e escorrega fácil se o cordão arrebentar no meio de uma queda.
 **Fonte:** lol-ddragon/16.24.1/item/3070
 
 ## RUN-ITM-lamina-fantasma-de-youmuu — Lâmina Fantasma de Youmuu
 `mar: West Blue · sistema: ferro_negro · rank: B · tipo: Ataque, Ativável, Mobilidade, Perfuração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Porto de Prata
-**Quem usa:** Marinheiros e aventureiros de cais
-**Uso:** Efeito ativo (passo espectral), efeito passivo (assombrar). Na prática: ajuda a cortar distância ou fugir do cerco.
-**Custo e limite:** Requer manutenção frequente fora de Porto de Prata e não substitui treino real.
+**Origem:** Ateliê discreto de mestres espadeiros oriundos de Ionia e estabelecido nos becos antigos do Porto de Prata.
+**Aparência:** Espada curva de guarda floral dourada e lâmina escura polida, guardada em bainha laqueada de roxo profundo com cordão trançado.
+**História:** Forjada segundo a lenda popular em torno da memória de uma espadachim incansável, virou sonho de corsários e mensageiros de beco. Quem saca a folha num corredor fechado mal deixa ouvir o farfalhar da capa.
+**Quem usa:** Infiltradores ágeis, assassinos de porto e espadachins que ganham o duelo chegando primeiro.
+**Uso:** Torna o passo mais leve fora do aperto direto e desperta uma disparada breve que permite cortar distância ou sumir atrás das esquinas.
+**Custo e limite:** A folha fina não serve para aparar maças de ferro maciço, e a corrida forçada deixa o peito arfando quando o efeito cede.
 **Fonte:** lol-ddragon/16.24.1/item/3142
 
 ## RUN-ITM-lamina-da-furia-de-guinsoo — Lâmina da Fúria de Guinsoo
 `mar: West Blue · sistema: mana · rank: A · tipo: Ataque, Cadência, Arcano, Impacto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (ira, golpe fervente).
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Fundida originalmente pelo armeiro errante Guinsoo em fornalhas de lava e replicada nas oficinas de Piltover.
+**Aparência:** Alabarda curva em formato de foice dupla com metal escuro marcado por fendas laranjas brilhando como ferro recém-saído da brasa.
+**História:** Rejeitada por duelistas ortodoxos que temiam queimar as mãos no cabo quente, encontrou abrigo entre combatentes obstinados que misturam espada e feitiçaria. Quanto mais rápida a troca, mais o gume canta alto.
+**Quem usa:** Duelistas híbridos, atiradores de ritmo frenético e combatentes capazes de somar impacto físico e arcano.
+**Uso:** Acelera o ritmo a cada golpe acertado até disparar impactos duplos em sequência, saturando defesas que resistem a ataques lentos.
+**Custo e limite:** O calor do punho castiga luvas finas em brigas demoradas, e se o ritmo quebrar perde quase toda a vantagem acumulada.
 **Fonte:** lol-ddragon/16.24.1/item/3124
 
 ## RUN-ITM-lamina-de-doran — Lâmina de Doran
 `mar: Grand Line · sistema: ferro_negro · rank: E · tipo: Vigor, Ataque, Dreno vital, Absorção, Rota · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Na prática: devolve fôlego a cada golpe acertado.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Ferraria inicial de Doran, reproduzida em lotes enormes para abastecer casernas próximas ao Bastião Imortal.
+**Aparência:** Espada curta de folha larga e simples em aço fosco, cabo de couro pardo bem gasto e pomo achatado para bater de volta.
+**História:** Quase todo recruta de primeira viagem começa com uma dessas amarrada ao quadril antes de descobrir o peso das armas de campanha. Não ganha desfile em praça, mas segura o tranco quando o barco encosta em cais hostil.
+**Quem usa:** Marinheiros novatos, guardas de escolta e mercenários começando a vida longe de casa.
+**Uso:** Soma um corte confiável a resistência extra e devolve um alento discreto ao corpo sempre que o gume acerta em cheio.
+**Custo e limite:** O comprimento modesto perde para lanças longas, e ferrugem vermelha toma a folha rápido caso fique molhada de mar.
 **Fonte:** lol-ddragon/16.24.1/item/1055
 
 ## RUN-ITM-lamina-do-apostador — Lâmina do Apostador
 `mar: West Blue · sistema: ferro_negro · rank: B · tipo: Ataque, Mobilidade, Quebra arcana, Perfuração, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Porto de Prata
-**Quem usa:** Marinheiros e aventureiros de cais
-**Uso:** Efeito passivo (ganhando tempo, aposta redobrada). Na prática: ajuda a cortar distância ou fugir do cerco.
-**Custo e limite:** Requer manutenção frequente fora de Porto de Prata e não substitui treino real.
+**Origem:** Casas de jogo flutuantes e armeiros clandestinos das docas do Porto de Prata.
+**Aparência:** Sabre fino com guarda de latão desenhada em forma de naipes e moedas, acompanhado de um pequeno tambor dourado no pomo.
+**História:** Nascida de uma aposta entre um nobre falido e um cuteleiro debochado, a espada só rende dinheiro a quem aceita riscos na frente de testemunhas. Cada golpe limpo faz o tambor tilintar como ficha caindo na mesa.
+**Quem usa:** Corsários gananciosos, espadachins de taverna e mercenários que gostam de dobrar o prêmio na marra.
+**Uso:** Acelera golpes precisos que abrem fendas em armaduras e transforma sequências certeiras em moedas vivas e embalo para continuar atacando.
+**Custo e limite:** Um revés ou perda de sequência seca o charme da peça na hora, e o tilintar constante entrega quem tenta se esconder atrás da porta.
 **Fonte:** lol-ddragon/16.24.1/item/667101
 
 ## RUN-ITM-lamina-do-guardiao — Lâmina do Guardião
 `mar: Grand Line · sistema: ferro_negro · rank: D · tipo: Vigor, Ataque, Rota, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Na prática: reforça vigor, ataque, rota, aceleração em combate ou vigília de convés.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Armarias de ponte do norte, muito imitadas por ferreiros das guarnições do Bastião Imortal em Noxus.
+**Aparência:** Espada reta de lâmina espessa em aço cinzento, guarda quadrada protetora e cabo reforçado com tiras cruzadas de ferro.
+**História:** Projetada para escaramuças curtas e brutais em passagens estreitas onde ninguém tem tempo para trocar equipamento. Veteranos apreciam o equilíbrio honesto entre golpe firme e mão descansada.
+**Quem usa:** Defensores de ponte, batedores de infantaria e patrulheiros que encaram brigas frequentes no mesmo dia.
+**Uso:** Sustenta o vigor físico, reforça cortes frontais e mantém a cadência rápida o suficiente para emendar manobras sem hesitar.
+**Custo e limite:** O aço pesado castiga pulsos estreitos após muito uso e não traz nenhuma vantagem extra contra conjurações à distância.
 **Fonte:** lol-ddragon/16.24.1/item/3177
 
 ## RUN-ITM-machado-termestre — Machado Termestre
 `mar: East Blue · sistema: arsenal_vigilante · rank: C · tipo: Ataque, Cadência · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Porto de Águas de Sentina
-**Quem usa:** Atiradores, espadachins e caçadores
-**Uso:** Na prática: reforça ataque, cadência em combate ou vigília de convés.
-**Custo e limite:** Requer manutenção frequente fora de Porto de Águas de Sentina e não substitui treino real.
+**Origem:** Cutelarias de caça frequentadas por batedores do Freljord e contrabandistas de Águas de Sentina.
+**Aparência:** Machadinha de mão com cabeça estreita de dois gumes em aço claro, cabo entalhado em madeira firme e tira de couro no pulso.
+**História:** Construída originalmente para abrir caminho em mata densa e cortar cabos congelados, acabou nos cintos de abordadores que queriam leveza para lançar e bater sem trocar de arma.
+**Quem usa:** Exploradores de costa, corsários ágeis e atiradores que precisam se defender quando o inimigo fecha a distância.
+**Uso:** Equilibra impactos cortantes e velocidade no balanço, permitindo golpes curtos sucessivos em ambientes apertados.
+**Custo e limite:** O alcance limitado exige coragem para chegar perto, e o gume estreito cega depressa se usado para partir madeira dura demais.
 **Fonte:** lol-ddragon/16.24.1/item/3051
 
 ## RUN-ITM-maldicao-sanguinaria — Maldição Sanguinária
 `mar: West Blue · sistema: mana · rank: B · tipo: Vigor, Arcano, Aceleração, Quebra arcana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (decadência vil).
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Círculos proibidos de hemomancia noxiana estudados às escondidas em sótãos isolados de Piltover.
+**Aparência:** Tomo estreito de capa vermelho-escuro com fecho de ferro em formato de cálice e gotas ressecadas manchando a lombada.
+**História:** Anotações atribuídas a antigos praticantes de rituais de sangue explicavam como desgastar barreiras mágicas insistindo no mesmo ponto. Eruditos conservadores tentam proibir a venda, mas cópias seguem passando de bolsa em bolsa.
+**Quem usa:** Feiticeiros pacientes, caçadores de conjuradores e magos que lutam por desgaste constante.
+**Uso:** Dá fôlego extra e corrói gradualmente a proteção arcana do alvo a cada feitiço repetido, deixando-o exposto ao próximo ataque.
+**Custo e limite:** Contra inimigos que tombam depressa pouco faz diferença, e manusear o livro sem cuidado mancha dedos e papel com cheiro metálico forte.
 **Fonte:** lol-ddragon/16.24.1/item/8010
 
 ## RUN-ITM-malevolencia — Malevolência
 `mar: West Blue · sistema: mana · rank: B · tipo: Arcano, Reserva arcana, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (escárnio, névoa odiosa). Na prática: deixa brasa ou queimação contínua.
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Alquimistas excêntricos dos bairros altos de Piltover que engarrafam cinzas trazidas de ruínas amaldiçoadas.
+**Aparência:** Cajado curto com topo em garra dourada segurando um frasco de vidro verde-oliva cheio de vapor amargo.
+**História:** Ninguém sabe dizer se o frasco nasceu de um experimento falho com venenos ou de um ressentimento cristalizado em vidro. Quando a tampa estala durante um feitiço grande, o chão debaixo do alvo ferve em névoa ácida.
+**Quem usa:** Magos de controle, estrategistas rancorosos e conjuradores que concentram poder em golpes decisivos.
+**Uso:** Enche a reserva mágica, encurta a espera entre técnicas marcantes e espalha uma névoa fervente que corrói defesas arcanas sob quem foi atingido.
+**Custo e limite:** O vapor vaza se a rolha não for selada com cera nova, queimando a ponta do próprio casaco quando o vento vira de frente.
 **Fonte:** lol-ddragon/16.24.1/item/3118
 
 ## RUN-ITM-manamune — Manamune
 `mar: West Blue · sistema: mana · rank: B · tipo: Ataque, Reserva arcana, Aceleração, Impacto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (fascínio, fluxo de mana).
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Forjas-ateliê de Piltover especializadas em ligar lâminas de aço comum a pedras azuis purificadas.
+**Aparência:** Sabre longo de folha cristalina azul-claro emoldurada por guarda fina de prata, com encaixe oval vazio perto do cabo.
+**História:** Inspirada na técnica que condensa lágrimas de energia pura dentro do aço, a arma vira uma extensão quase viva da mente de quem a segura. Com o tempo e o treino, seu fio ganha brilho cada vez mais intenso.
+**Quem usa:** Atiradores arcanos, duelistas de estoque e espadachins que sustentam técnicas contínuas.
+**Uso:** Converte o tamanho da reserva mágica em força física direta, devolvendo energia gasta e crescendo de potência quanto mais é utilizada.
+**Custo e limite:** No começo parece apenas uma espada cara e comum, exigindo tempo de batalha e disciplina para despertar de verdade.
 **Fonte:** lol-ddragon/16.24.1/item/3004
 
 ## RUN-ITM-mandato-imperial — Mandato Imperial
 `mar: West Blue · sistema: mana · rank: B · tipo: Arcano, Reserva arcana, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (controle, comando).
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Chancelarias militares de Noxus, replicada por mestres artífices em Piltover para escoltas de diplomatas.
+**Aparência:** Estandarte curto de cabo dourado com flâmula vermelha pesada e selo de cera escarlate pendurado perto da ponta.
+**História:** Antigos generais carregavam insígnias parecidas para apontar onde as flechas deviam cair sem gritar sobre o barulho da guerra. Hoje, bastam um gesto firme e um feitiço de trava para marcar o alvo diante de todo o grupo.
+**Quem usa:** Comandantes de convés, magos de apoio e táticos que coordenam ataques com os companheiros.
+**Uso:** Sempre que o portador atrasa ou prende um adversário, crava uma marca luminosa que estoura em dano extra quando um aliado aproveita a brecha.
+**Custo e limite:** Sozinho sem ninguém para acertar o alvo marcado rende muito pouco, e a flâmula longa enrosca fácil em cordames altos.
 **Fonte:** lol-ddragon/16.24.1/item/324005
 
 ## RUN-ITM-mandibula-de-malmortius — Mandíbula de Malmortius
 `mar: Grand Line · sistema: ferro_negro · rank: A · tipo: Resistência mágica, Ataque, Dreno vital, Absorção, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Efeito passivo (salva-vidas). Na prática: levanta escudo quando o usuário aperta o passo ou leva golpe forte; devolve fôlego a cada golpe acertado.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Reconstruída por mestres ferreiros de guerra junto ao Bastião Imortal, em Noxus, partindo da base de lâminas absorvedoras.
+**Aparência:** Espada pesada em formato de mandíbula dentada em ferro grafite, rasgada por um núcleo azul vibrante que pulsa atrás da guarda.
+**História:** Malmortius teria levado a lâmina em campanhas contra arquimagos renegados, sobrevivendo a explosões capazes de derreter muralhas inteiras. Seu ronco grave antes de disparar o escudo virou aviso temido por todo feiticeiro.
+**Quem usa:** Guerreiros de choque, caçadores de magos e duelistas que encaram tempestades arcanas de frente.
+**Uso:** Eleva vigor defensivo contra feitiços e, no instante em que o portador corre risco real diante de magia, ergue uma couraça protetora e desperta recuperação contínua nos golpes.
+**Custo e limite:** Pouco protege contra machadadas secas ou flechas comuns, e a força acumulada some quando a briga cessa.
 **Fonte:** lol-ddragon/16.24.1/item/3156
 
 ## RUN-ITM-manopla-dos-glacinatas — Manopla dos Glacinatas
 `mar: Grand Line · sistema: ferro_negro · rank: B · tipo: Vigor, Armadura, Aceleração, Retenção, Impacto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Efeito passivo (lâmina arcana). Na prática: pesa o movimento do adversário no impacto; equilibra proteção corporal e golpe pesado.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Esculpida com lascas de gelo verdadeiro recolhidas no Freljord e contrabandeadas por patrulhas até o Bastião Imortal.
+**Aparência:** Manopla pesada de placas de ferro cinzento cravejadas por pontas azul-gélidas que exalam névoa branca até no verão.
+**História:** Apenas combatentes de resistência fora do comum suportam o frio que penetra o pulso a partir desse metal congelado. Em mãos treinadas, cada soco contra o chão espalha um tapete liso e cortante em instantes.
+**Quem usa:** Defensores de vanguarda, capitães corpulentos e guardas encarregados de segurar fugas em convés.
+**Uso:** Após executar uma manobra, carrega o punho com gelo verdadeiro para liberar um golpe forte que congela o solo ao redor e prende o passo inimigo.
+**Custo e limite:** Enrijece articulações descobertas sob frio intenso e deixa o piso escorregadio também para aliados distraídos.
 **Fonte:** lol-ddragon/16.24.1/item/6662
 
 ## RUN-ITM-manto-anula-magia — Manto Anula-Magia
 `mar: Grand Line · sistema: ferro_negro · rank: E · tipo: Resistência mágica · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Na prática: reforça resistência mágica em combate ou vigília de convés.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Tecelagens militares anexas às muralhas do Bastião Imortal, em Noxus.
+**Aparência:** Capa de lã grossa cinza-azulada com fios metálicos discretos costurados em cruz e fecho simples de estanho no ombro.
+**História:** Item básico distribuído para patrulhas enviadas a fronteiras onde bruxaria ou névoa estranha castigam viajantes. A trama pesada lembra cobertor de quartel, mas faz faíscas soltas apagarem sem chamuscar o pescoço.
+**Quem usa:** Recrutas em patrulha, escoltas de caravana e marinheiros prevenidos contra ataques arcanos.
+**Uso:** Oferece defesa direta e acessível contra rajadas de feitiço, amortecendo queimaduras leves e ondas de energia.
+**Custo e limite:** Não segura aço comum, encharca rápido em chuva pesada e esquenta demais quando dobrado embaixo de armadura.
 **Fonte:** lol-ddragon/16.24.1/item/1033
 
 ## RUN-ITM-manto-da-noite-estrelada — Manto da Noite Estrelada
 `mar: Grand Line · sistema: ferro_negro · rank: B · tipo: Vigor, Resistência mágica · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Efeito passivo (inesgotável como as estrelas).
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Costurado originalmente por devotos do céu noturno e reproduzido por artesãos reclusos do Bastião Imortal.
+**Aparência:** Manto comprido de veludo azul-profundo pontilhado por partículas de prata fosca que brilham de leve mesmo sob nuvem densa.
+**História:** Viajantes do deserto e vigias de muralha garantem que o pano esfria a mente em noites sufocantes enquanto desvia descargas de feitiço. Mesmo após anos de poeira, os pontos prateados nunca desbotam.
+**Quem usa:** Sentinelas noturnos, defensores pesados e viajantes que atravessam zonas tomadas por tempestades arcanas.
+**Uso:** Fortalece a resistência física geral e reparte a força de magias hostis por todo o tecido, suportando bombardeios prolongados sem rasgar.
+**Custo e limite:** A barra comprida arrasta em lama ou água rasa e pede cuidado para não enroscar nas fivelas de escudos e aljavas.
 **Fonte:** lol-ddragon/16.24.1/item/663059
 
 ## RUN-ITM-marcha-celere — Marcha Célere
 `mar: West Blue · sistema: ferro_negro · rank: D · tipo: Botas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Porto de Prata
-**Quem usa:** Marinheiros e aventureiros de cais
-**Uso:** Efeito passivo (pés velozes, fervor noxiano). Na prática: pesa o movimento do adversário no impacto; ajuda a cortar distância ou fugir do cerco.
-**Custo e limite:** Requer manutenção frequente fora de Porto de Prata e não substitui treino real.
+**Origem:** Sapatarias de corrida e entrega do Porto de Prata, combinando modelagem leve de viagem com solado noxiano reforçado.
+**Aparência:** Botas esguias de couro macio com pequenas abas em relevo no calcanhar, cadarços curtos e sola cinzenta flexível.
+**História:** Feitas para correios que atravessam pontes em lamaçal ou becos cobertos de gelo sem perder o horário da entrega, caíram depressa no gosto de perseguidores. Raramente param limpas numa estante.
+**Quem usa:** Mensageiros de porto, atiradores móveis e caçadores que dependem de velocidade pura o tempo todo.
+**Uso:** Eleva o passo básico, corta boa parte do efeito de lentidões e transforma corridas firmes em impulso extra para escapar ou cercar o alvo.
+**Custo e limite:** A proteção nos tornozelos é mínima contra pancadas diretas e o solado macio fura em pregos ou corais cortantes.
 **Fonte:** lol-ddragon/16.24.1/item/3170
 
 ## RUN-ITM-martelo-de-guerra-de-caulfield — Martelo de Guerra de Caulfield
 `mar: West Blue · sistema: ferro_negro · rank: D · tipo: Ataque, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Porto de Prata
-**Quem usa:** Marinheiros e aventureiros de cais
-**Uso:** Na prática: reforça ataque, aceleração em combate ou vigília de convés.
-**Custo e limite:** Requer manutenção frequente fora de Porto de Prata e não substitui treino real.
+**Origem:** Forjas urbanas do Porto de Prata seguindo o desenho de Caulfield, famoso armeiro de campanha.
+**Aparência:** Martelo curto de cabeça octogonal em aço polido, espigão traseiro discreto e cabo de madeira escura com anel de latão.
+**História:** Popular entre sargentos e ferreiros de viagem porque serve tanto para rachar elmos quanto para pregar tábuas soltas no cais. Seu peso fica concentrado perto da mão, facilitando giros rápidos.
+**Quem usa:** Combatentes práticos, capitães de patrulha e atiradores que apreciam equilíbrio em distâncias curtas.
+**Uso:** Aumenta a firmeza dos impactos físicos e reduz a pausa natural entre técnicas, mantendo o ritmo firme durante escaramuças.
+**Custo e limite:** Não oferece alcance contra lanças longas e amassa fácil em arestas vivas se for usado sem precisão.
 **Fonte:** lol-ddragon/16.24.1/item/3133
 
 ## RUN-ITM-martelo-do-guardiao — Martelo do Guardião
 `mar: Grand Line · sistema: ferro_negro · rank: D · tipo: Vigor, Ataque, Dreno vital, Rota · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Na prática: devolve fôlego a cada golpe acertado.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Fundições de guarnição mantidas perto dos muros do Bastião Imortal, em Noxus.
+**Aparência:** Malho robusto de cabeça cilíndrica em ferro escuro, faixas rebitadas no pescoço e punho grosso coberto de pano cru.
+**História:** Entregue a soldados designados para segurar gargalos e portões onde a briga nunca esfria, o martelo aguenta pancada em sequência sem entortar o cabo. Muitos carregam riscos das batalhas gravados na face reta.
+**Quem usa:** Escudeiros de portão, guerreiros de vanguarda e recrutas resistentes que confiam na força bruta.
+**Uso:** Combina robustez física, impacto sólido e recuperação discreta de fôlego a cada golpe bem colocado no meio do empurra-empurra.
+**Custo e limite:** Cansa os ombros rapidamente se agitado sem cadência e deixa o usuário vulnerável a esquivas rápidas pelos lados.
 **Fonte:** lol-ddragon/16.24.1/item/3184
 
 ## RUN-ITM-mata-craquens — Mata-Cráquens
 `mar: East Blue · sistema: arsenal_vigilante · rank: A · tipo: Ataque, Cadência, Impacto, Mobilidade · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Porto de Águas de Sentina
-**Quem usa:** Atiradores, espadachins e caçadores
-**Uso:** Efeito passivo (derrubar). Na prática: ajuda a cortar distância ou fugir do cerco.
-**Custo e limite:** Requer manutenção frequente fora de Porto de Águas de Sentina e não substitui treino real.
+**Origem:** Oficinas de arpoeiros pesados no Cais da Matança, em Águas de Sentina.
+**Aparência:** Arpão mecânico de três pontas acoplado a arco metálico largo, tambores de latão no lado e corrente enrolada na base.
+**História:** Construído para derrubar feras abissais que quebravam cascos inteiros numa só rabada, o artefato ganhou fama nos duelos de convés por furar tanto couro grosso quanto escamas duras. Seu disparo triplo sacode a amurada.
+**Quem usa:** Atiradores veteranos, baleeiros ousados e caçadores contratados para abater monstros gigantes.
+**Uso:** Mantém cadência veloz e passo firme enquanto prepara o disparo seguinte; a cada sequência certeira, envia um impacto penetrante devastador contra alvos já feridos.
+**Custo e limite:** O mecanismo salgado enferruja se não ganhar óleo fresco depois de toda viagem e exige apoio seguro no ombro para não torcer a mira.
 **Fonte:** lol-ddragon/16.24.1/item/6672
 
 ## RUN-ITM-medalhao-dos-solari-de-ferro — Medalhão dos Solari de Ferro
 `mar: Ilhas do Céu · sistema: mana · rank: C · tipo: Vigor, Resistência mágica, Armadura, Aura, Ativável, MagicResist, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Templo Solari
-**Quem usa:** Sacerdócios e guerreiros solares
-**Uso:** Efeito ativo (devoção). Na prática: levanta escudo quando o usuário aperta o passo ou leva golpe forte.
-**Custo e limite:** Requer manutenção frequente fora de Templo Solari e não substitui treino real.
+**Origem:** Forjas sagradas do Templo Solari, nas encostas ensolaradas do Monte Targon.
+**Aparência:** Escudo circular de peito em bronze dourado e ferro cinza com raios solares gravados ao redor de um cristal claro.
+**História:** Carregado por devotos que marchavam de encontro a nevascas e monstros das alturas, o medalhão concentra o calor de uma prece curta em proteção palpável. Guardado sobre a pele, nunca fica frio de madrugada.
+**Quem usa:** Protetores solares, escudeiros devotos e suportes que cobrem a retaguarda de grupos vulneráveis.
+**Uso:** Reforça a defesa contra aço e magia enquanto ergue, ao ser ativado, um domo dourado passageiro que protege todos os aliados próximos.
+**Custo e limite:** A luz clara entrega o grupo durante aproximações noturnas, e depois de acionado o cristal exige longa pausa para recuperar brilho.
 **Fonte:** lol-ddragon/16.24.1/item/3190
 
 ## RUN-ITM-mobilizacao-blindada — Mobilização Blindada
 `mar: Grand Line · sistema: ferro_negro · rank: C · tipo: Armadura, Botas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Efeito passivo (barricada, vigor noxiano). Na prática: levanta escudo quando o usuário aperta o passo ou leva golpe forte; ajuda a cortar distância ou fugir do cerco.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Arsenal central do Bastião Imortal, em Noxus, fabricada para legiões de cerco.
+**Aparência:** Botas grossas de aço batido sobre couro negro, joelheiras articuladas curtas e fivelas de ferro pesado em toda a canela.
+**História:** Feitas para avançar sobre chuva de flechas sem perder ritmo, viraram símbolo da infantaria noxiana em pontes disputadas. O eco seco das solas metálicas anuncia reforços antes mesmo dos estandartes aparecerem.
+**Quem usa:** Defensores de frente, capitães de choque e patrulhas obrigadas a segurar posição sob saraivada física.
+**Uso:** Amortece golpes diretos contra o corpo e ergue um breve escudo físico quando o portador absorve pancada pesada em plena marcha.
+**Custo e limite:** Pesa feito chumbo em travessias longas na areia fofa e dificulta nadar se o navio começar a afundar.
 **Fonte:** lol-ddragon/16.24.1/item/3174
 
 ## RUN-ITM-morellonomicon — Morellonomicon
 `mar: West Blue · sistema: mana · rank: B · tipo: Vigor, Arcano, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (feridas dolorosas). Na prática: dificulta cicatrização do alvo atingido.
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Cópias raras contrabandeadas das bibliotecas fechadas de Piltover e atribuídas a escribas das Ilhas das Névoas.
+**Aparência:** Livro espesso de capa esverdeada com ferragens em forma de caveiras pequenas e páginas manchadas de tinta ácida.
+**História:** Médicos e curandeiros pedem que nenhum aprendiz abra o volume perto de enfermaria de campanha. Os glifos descritos nele não matam rápido por si só, mas impedem que a carne feche direito depois do ferimento.
+**Quem usa:** Feiticeiros de cerco, caçadores de criaturas regeneradoras e estrategistas frios.
+**Uso:** Aumenta vigor e força arcana enquanto contamina cada magia ofensiva para atrasar drasticamente curas e regenerações no alvo.
+**Custo e limite:** A encadernação pesada ocupa espaço demais na bolsa e o cheiro rançoso do pergaminho estraga mantimentos guardados junto.
 **Fonte:** lol-ddragon/16.24.1/item/3165
 
 ## RUN-ITM-mascara-abissal — Máscara Abissal
 `mar: Grand Line · sistema: ferro_negro · rank: B · tipo: Vigor, Resistência mágica, Aceleração, MagicResist · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Efeito passivo (destroçar).
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Moldada por artífices ocultos do Bastião Imortal a partir de bronze retirado de poços profundos perto de zonas do Vazio.
+**Aparência:** Elmo-máscara de bronze escurecido com chifres curvados para baixo e fendas estreitas por onde escapa ar morno.
+**História:** Criada para comandantes que marchavam contra monstros arcanos em cavernas escuras, a peça transforma proximidade em pressão física. Quem fica perto demais sente a cabeça latejar e os feitiços perderem força.
+**Quem usa:** Vanguardas resistentes, iniciadores de luta e combatentes que gostam de colar nos magos adversários.
+**Uso:** Protege contra investidas arcanas e projeta uma presença opressiva que enfraquece a resistência mágica de todo inimigo parado ao redor.
+**Custo e limite:** As fendas estreitas cortam a visão das laterais, e seu peso no pescoço cansa quem não está habituado a elmo fechado.
 **Fonte:** lol-ddragon/16.24.1/item/328020
 
 ## RUN-ITM-mascara-assustadora — Máscara Assustadora
 `mar: West Blue · sistema: mana · rank: C · tipo: Vigor, Arcano · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Academia e Bairros Altos de Piltover
-**Quem usa:** Magos, eruditos e viajantes arcanos
-**Uso:** Efeito passivo (loucura). Na prática: devolve fôlego a cada golpe acertado.
-**Custo e limite:** Requer manutenção frequente fora de Academia e Bairros Altos de Piltover e não substitui treino real.
+**Origem:** Oficinas teatrais e ateliês arcanos dos Bairros Altos de Piltover.
+**Aparência:** Máscara pálida de porcelana grossa com expressão retorcida de dor e sulcos finos pintados em tom de cinza azulado.
+**História:** Nasceu como adereço de peças antigas sobre loucura e culpa, até um estudioso notar que o verniz especial aquecia junto ao sangue agitado de quem combatia por muito tempo. Hoje raramente pisa num palco.
+**Quem usa:** Conjuradores de desgaste, magos persistentes e infiltradores que preferem duelos longos.
+**Uso:** Eleva vigor e poder arcano enquanto intensifica os feitiços progressivamente conforme o confronto continua sem pausa.
+**Custo e limite:** A porcelana racha se levar pancada frontal direta, e olhar através das órbitas estreitas atrapalha saltos sobre o convés.
 **Fonte:** lol-ddragon/16.24.1/item/3147
 
 ## RUN-ITM-oposicao-celestial — Oposição Celestial
 `mar: Grand Line · sistema: ferro_negro · rank: E · tipo: Vigor, Recuperação, Reserva arcana, Vigília, Comércio, Rota · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bastião Imortal (Noxus)
-**Quem usa:** Guardas, veteranos e soldados de frente
-**Uso:** Efeito ativo (ativo), efeito passivo (bênção da montanha). Na prática: pesa o movimento do adversário no impacto; amplia vigia de área ou favorece emboscada.
-**Custo e limite:** Requer manutenção frequente fora de Bastião Imortal (Noxus) e não substitui treino real.
+**Origem:** Oficinas do alto do Monte Targon e imitações de bronze feitas nas forjas do Bastião Imortal.
+**Aparência:** Pequeno disco celestial em alabastro branco e ouro fosco que flutua alguns dedos acima da braçadeira, girando devagar.
+**História:** Desenhado para viajantes que escalavam desfiladeiros expostos a emboscadas, guarda uma camada serena que explode em brilho frio se alguém se atrever a bater primeiro. Também orienta sentinelas na vigília noturna.
+**Quem usa:** Guardas de escolta, suportes de linha de frente e vigias encarregados de abrir caminho seguro.
+**Uso:** Ajuda a marcar pontos de observação e mantém uma casca protetora que amortece o primeiro golpe recebido antes de soltar um pulso lento ao redor.
+**Custo e limite:** Qualquer arranhão leve ou pedra jogada desperdiça a casca antes da luta séria, obrigando a recuar até o disco se recompor.
 **Fonte:** lol-ddragon/16.24.1/item/3869
 
 ## RUN-ITM-orbe-do-guardiao — Orbe do Guardião
