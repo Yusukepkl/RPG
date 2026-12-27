@@ -3857,176 +3857,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-renekton-dominio-da-ira — Domínio da Ira (Renekton P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: A · campeão: Renekton · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada talho ou mordida do açougueiro acende mais fúria nas veias reptilianas, disparando ainda mais depressa quando o couro já está rasgado. Ao transbordar essa brasa, a próxima técnica consome a ira guardada para descer com brutalidade redobrada.
+**Custo e limite:** Longe da briga, a fúria esfria rápido e esvazia sozinha antes da próxima troca. Quem empurra Renekton para fora de alcance tira o combustível do crocodilo antes que ele consiga gastá-lo.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Renekton#P
 
 ## RUN-HAB-renekton-abater-os-indefesos — Abater os Indefesos (Renekton Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Renekton · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Renekton gira a lâmina em arco completo ao redor da cintura, rasgando todos os corpos colados e puxando vigor de volta para as próprias escamas. Com a ira acesa, o corte abre mais fundo e fecha ferimentos maiores a cada rival atingido.
+**Custo e limite:** Em duelo solitário ou no vazio, o ganho de fôlego fica modesto perto do estrago feito dentro de uma roda de inimigos. Também não persegue quem recua para fora do raio curto da arma.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Renekton#Q
 
 ## RUN-HAB-renekton-predador-desumano — Predador Desumano (Renekton W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Renekton · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** O próximo golpe de Renekton desce em pancada dupla seca que atordoa o adversário no lugar. Encharcado de ira, o crocodilo desfere três golpes ferozes seguidos, estilhaça qualquer escudo erguido antes de ferir e prolonga o transe do alvo.
+**Custo e limite:** Durante a sequência de golpes, o próprio açougueiro fica quase preso no lugar sem conseguir acompanhar uma fuga súbita. Atordoar errado desperdiça a fúria inteira num único alvo resistente.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Renekton#W
 
 ## RUN-HAB-renekton-fatiar-e-picar — Fatiar e Picar (Renekton E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: S · campeão: Renekton · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Renekton desliza em arrancada curta girando a espada através de quem bloqueia a frente. Se tocar qualquer corpo vivo no trajeto, libera uma segunda investida imediata — que, carregada de fúria, racha e reduz a proteção física dos atingidos.
+**Custo e limite:** Errar o primeiro avanço mata o segundo salto e deixa o crocodilo parado fora de posição. É preso por barreiras de terreno grossas ou travas no meio do bote.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Renekton#E
 
 ## RUN-HAB-renekton-dominus — Dominus (Renekton R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: SS · campeão: Renekton · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Uma tempestade escura de areia e fúria envolve Renekton, fazendo seu corpo crescer em porte colossal enquanto recupera vigor e enche a reserva de ira sem parar. A aura ao redor queima continuamente quem ousa permanecer colado às escamas.
+**Custo e limite:** Apesar da estatura ameaçadora, o guerreiro não ganha salto extra e sofre se os inimigos simplesmente fugirem até a poeira baixar. Fora do calor do combate, o crescimento vira só gasto de energia.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Renekton#R
 
 ## RUN-HAB-rengar-predador-oculto — Predador Oculto (Rengar P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: C · campeão: Rengar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Escondido em moitas ou camuflagem, Rengar salta em bote direto sobre qualquer presa próxima, acumulando ferocidade selvagem a cada técnica disparada. Com a ferocidade cheia, libera uma versão reforçada com disparo de velocidade e guarda troféus de cada abate único.
+**Custo e limite:** Em terreno pelado sem vegetação nem arbustos, o predador perde os saltos livres e precisa andar como qualquer outro lutador. A ferocidade se desfaz devagar se o combate parar.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Rengar#P
 
 ## RUN-HAB-rengar-selvageria — Selvageria (Rengar Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: B · campeão: Rengar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Rengar rasga o alvo com uma punhalada funda e acelera os braços para mais estocadas ferozes logo em seguida. Quando reforçada pela ferocidade cheia, a facada desce com velocidade voraz e aumenta o ímpeto do caçador.
+**Custo e limite:** Exige colar bem no peito do adversário para funcionar, sem oferecer alcance contra quem recua rápido. Gasta o pico de ferocidade no ataque puro, abrindo mão de cura ou prisão.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Rengar#Q
 
 ## RUN-HAB-rengar-rugido-de-batalha — Rugido de Batalha (Rengar W)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: B · campeão: Rengar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** O leão solta um urro seco que fere quem cerca seus flancos e recompõe parte das pancadas sofridas instantes antes. Com ferocidade máxima, o rugido também quebra correntes, venenos de paralisia e atordoamentos, devolvendo liberdade e fôlego.
+**Custo e limite:** A cura devolve apenas parte do estrago mais recente; feridas antigas continuam abertas sem ajuda. Usar cedo demais joga fora a única válvula de escape contra prisões inimigas.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Rengar#W
 
 ## RUN-HAB-rengar-boleadeiras — Boleadeiras (Rengar E)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 3 · rank: B · campeão: Rengar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Rengar arremessa pesos amarrados em corda que se enrolam nos joelhos do primeiro oponente acertado, travando o passo e delatando sua posição. Com ferocidade cheia, o laço aperta seco e prende os pés do fugitivo no chão.
+**Custo e limite:** O disparo enrosca em qualquer guarda ou criatura menor no meio da linha reta. Em combate fechado, errar o ângulo durante o salto desperdiça a ferramenta de caça.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Rengar#E
 
 ## RUN-HAB-rengar-furor-da-cacada — Furor da Caçada (Rengar R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: A · campeão: Rengar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; fecha ou abre distância com deslocamento rápido; oculta a silhueta para emboscar ou escapar.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Rengar se funde ao entorno em camuflagem felina, acelera o passo e escuta a batida do coração do alvo mais próximo mesmo atrás de obstáculos. O bote que encerra a espreita parte a defesa do inimigo ao meio com violência imediata.
+**Custo e limite:** Um aviso instintivo alerta o inimigo mais próximo de que o caçador ronda por perto, permitindo que o bando feche círculo. Encostar demais revela o vulto antes da hora e arruína a surpresa.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Rengar#R
 
 ## RUN-HAB-riven-lamina-runica — Lâmina Rúnica (Riven P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Riven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada técnica executada por Riven desperta uma carga de energia verde ao longo dos cacos da espada partida. Os golpes comuns seguintes descarregam essa força acumulada em cortes mais ásperos e cortantes.
+**Custo e limite:** O brilho rúnico apaga rápido se a espadachim não alternar técnicas com golpes diretos no intervalo certo. Afastada do alvo, Riven perde boa parte do estrago sem conseguir descarregar a lâmina.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Riven#P
 
 ## RUN-HAB-riven-asas-quebradas — Asas Quebradas (Riven Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Riven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Riven avança em três talhos encadeados com passos ágeis para o lado ou para a frente. No terceiro salto, gira no alto e crava a espada no chão, erguendo inimigos próximos e atravessando muros baixos com facilidade.
+**Custo e limite:** Cada etapa se apaga depressa se ela hesitar em seguir o encadeamento. Interromper o ritmo com atordoamento corta a sequência e deixa a guerreira sem seu terceiro salto.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Riven#Q
 
 ## RUN-HAB-riven-explosao-de-ki — Explosão de Ki (Riven W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Riven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** A exilada faz a espada rúnica pulsar em choque curto ao redor do corpo, sacudindo e travando quem tenta manter distância curta com ela. A pausa súbita abre brecha para emendar golpes livres ou fugir do cerco.
+**Custo e limite:** O pulso cobre apenas um anel bem pequeno em volta dos ombros da espadachim. Rivais que lutam à distância sequer sentem a vibração e punem a abertura sem risco.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Riven#W
 
 ## RUN-HAB-riven-valentia — Valentia (Riven E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Riven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Riven desliza depressa na direção apontada enquanto uma película esmeralda de ki envolve suas roupas, absorvendo golpes e estilhaços durante o trajeto. É a costura que mantém a sequência viva sob pressão pesada.
+**Custo e limite:** O deslocamento é bem curto e a proteção dura apenas um piscar, cobrindo o impacto inicial mas cedendo a fogo contínuo. Sem outra saída, errar o ângulo expõe o flanco inteiro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Riven#E
 
 ## RUN-HAB-riven-lamina-do-exilio — Lâmina do Exílio (Riven R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Riven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de vento.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Riven recompõe os fragmentos da espada rúnica em uma lâmina inteiriça de alcance dilatado e força aumentada. Enquanto a arma brilha inteira, ela pode disparar uma onda esmeralda em cone que varre feridos com violência extra.
+**Custo e limite:** O reforço se desfaz depois de um prazo curto e a onda de vento pode ser desviada por quem fica atento à pose de saque. Depender só do corte final contra alvos sadios rende menos.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Riven#R
 
 ## RUN-HAB-rumble-tita-do-ferro-velho — Titã do Ferro-Velho (Rumble P)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: D · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada engenhoca acionada por Tristy aquece a caldeira de Rumble. Na faixa quente de alerta, todas as técnicas queimam e golpeiam com força extra; no limite máximo, o robô superaquece, trava as máquinas e desce socos metálicos incandescentes.
+**Custo e limite:** Passar do ponto cala todo o arsenal mecânico por instantes longos, forçando o yordle a lutar no braço até o vapor esfriar. Esquecer de esfriar a caldeira transforma pressão em suicídio.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Rumble#P
 
 ## RUN-HAB-rumble-cospe-fogo — Cospe-Fogo (Rumble Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** O maçarico acoplado ao ombro de Tristy cospe um cone largo de chamas diante da carcaça, torrando tudo o que marcha na frente mesmo enquanto Rumble recua ou gira. Na zona quente, o fogo morde com violência redobrada.
+**Custo e limite:** O jato aquece só o setor para o qual o robô está virado e não oferece proteção pelas costas. Inimigos rápidos correm ao redor da cabine e castigam fora da língua de fogo.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Rumble#Q
 
 ## RUN-HAB-rumble-escudo-de-sucata — Escudo de Sucata (Rumble W)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Rumble solda energia rápida num escudo improvisado de chapas que absorve parte dos golpes enquanto os pistões aceleram o passo da máquina. Ajuda a fechar distância para torrar alguém ou escapar no limite.
+**Custo e limite:** A blindagem dura bem pouco e mal segura uma rajada concentrada sem estilhaçar. Acionada só para manter a caldeira alta, pode acabar superaquecendo no momento errado.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Rumble#W
 
 ## RUN-HAB-rumble-arpao-eletrico — Arpão Elétrico (Rumble E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Tristy dispara dois arpões energizados em sequência que prendem o passo dos inimigos acertados e enfraquecem a resistência contra chamas e feitiços. Na faixa quente, cada cabo descarrega choque mais agudo e trava ainda mais.
+**Custo e limite:** Cada arpão morre no primeiro corpo sólido da linha, exigindo pontaria limpa em corredores cheios. Depende de manter munição guardada para emendar os dois tiros.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Rumble#E
 
 ## RUN-HAB-rumble-o-equalizador — O Equalizador (Rumble R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: B · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue cortina móvel que barra tiros e lançamentos; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** A bateria dorsal dispara uma fileira comprida de foguetes na linha riscada por Rumble, cobrindo o solo de brasas ardentes. Quem atravessa ou insiste em ficar sobre a faixa pega fogo devagar e mal consegue correr.
+**Custo e limite:** Riscar o ângulo errado deixa a barragem paralela demais à briga e quase ninguém pisa no fogo. Não trava movimentos de salto nem bloqueia disparos que passam pelo alto.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Rumble#R
 
 ## RUN-HAB-ryze-maestria-arcana — Maestria Arcana (Ryze P)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: A · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** As runas tatuadas no corpo de Ryze ligam seu repertório ao tamanho da própria reserva arcana. Quanto mais vigor mágico o escriba acumula, mais fortes se tornam seus feitiços — e cada arte lançada engrossa ainda mais essa fonte.
+**Custo e limite:** Sem reservas fartas ou artefatos de fôlego, os feitiços perdem boa parte da mordida natural. Esvaziar o corpo rápido demais deixa Ryze quase indefeso até recompor as inscrições.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#P
 
 ## RUN-HAB-ryze-sobrecarregar — Sobrecarregar (Ryze Q)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Ryze atira um projétil azulado em linha reta que salta em cadeia para alvos vizinhos já marcados com fluxo rúnico. Encadeando duas outras técnicas antes do disparo, consome as runas carregadas para disparar em corrida leve.
+**Custo e limite:** O disparo para no primeiro obstáculo vivo sem atravessar escudos de infantaria caso não haja marca acesa. Depende inteiramente do compasso preciso das outras duas runas para render.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#Q
 
 ## RUN-HAB-ryze-prisao-de-runa — Prisão de Runa (Ryze W)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Um laço de inscrições arcanas aperta instantaneamente o adversário escolhido, travando o passo quase por completo. Se o alvo já estiver vibrando com fluxo, a gaiola aperta ainda mais forte e enraíza os pés no piso.
+**Custo e limite:** O alcance da prisão obriga o escriba a ficar perigosamente perto de guerreiros brutais e investidas diretas. Sem preparar o fluxo antes, o controle apenas desacelera sem parar ataques.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#W
 
 ## RUN-HAB-ryze-fluxo-de-feitico — Fluxo de Feitiço (Ryze E)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ryze arremessa uma esfera de instabilidade arcana que espalha marcas azuis para quem cerca o alvo atingido. Essa faísca prepara o terreno para prisões sólidas e rajadas elétricas saltando entre todo o bando.
+**Custo e limite:** O alcance curto expõe o mago a contra-ataques rápidos enquanto ele empilha marcas na frente inimiga. Contra alvos solitários longe de companheiros, a propagação não tem para onde pular.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#E
 
 ## RUN-HAB-ryze-portal-de-reinos — Portal de Reinos (Ryze R)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SS · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Ryze traça no piso um círculo rúnico brilhante que leva um breve compasso para fechar. Ao concluir o traçado, todos os aliados dentro do anel desaparecem num clarão azul e reaparecem juntos num ponto distante escolhido pelo escriba.
+**Custo e limite:** Enraizar, atordoar ou empurrar Ryze para fora da marca cancela a travessia inteira sem devolver a energia gasta. Inimigos também veem o destino acender e costumam preparar emboscada na chegada.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#R
 
