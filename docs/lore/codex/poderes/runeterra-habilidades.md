@@ -4907,176 +4907,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-trundle-tributo-do-rei — Tributo do Rei (Trundle P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Trundle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Sempre que um inimigo tomba por perto na neve ou no convés, o corpo do troll puxa o resto de calor que ainda sobra no ar. O sangue ruim seca mais depressa, cortes rasos param de pingar e ele recupera o fôlego sem precisar sentar nem pedir atadura.
+**Custo e limite:** Só rende enquanto há baixas próximas; num duelo isolado contra alguém que se recusa a cair, o estômago do troll continua vazio e a ferida segue aberta.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Trundle#P
 
 ## RUN-HAB-trundle-mordida — Mordida (Trundle Q)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Trundle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Trundle salta com a mandíbula arreganhada e crava os dentes no ombro ou na arma do rival, arrastando o adversário num puxão curto que emperra a passada. Enquanto mastiga o golpe, drena parte da firmeza muscular alheia e deixa o próprio porrete mais pesado.
+**Custo e limite:** Exige colar o rosto na guarda inimiga e perde alcance contra quem mantém distância com lança ou tiro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Trundle#Q
 
 ## RUN-HAB-trundle-dominio-congelado — Domínio Congelado (Trundle W)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Trundle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Ele bate a maça de Gelo Verdadeiro no chão e espalha uma crosta branca e brilhante que estala debaixo das botas. Dentro desse tapete gelado, o troll corre sem escorregar, gira o tacape muito mais rápido e sente cada sopro de cura render o dobro.
+**Custo e limite:** Se o rival arrastar a briga para fora da placa de geada, a vantagem evapora na hora e sobra só um chão escorregadio onde o frio já não ajuda.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Trundle#W
 
 ## RUN-HAB-trundle-pilar-de-gelo — Pilar de Gelo (Trundle E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Trundle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; usa força de gelo.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Um tronco bruto de gelo azul rompe a terra ou o tabuado com estrondo, joga para o lado quem estava bem no ponto e bloqueia a passagem estreita. O vento cortante em volta da coluna trava os tornozelos de quem tenta dar a volta.
+**Custo e limite:** A coluna nasce num único lugar fixo e dura pouco antes de rachar; quem ainda tem salto livre passa por cima sem olhar para trás.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Trundle#E
 
 ## RUN-HAB-trundle-subjugar — Subjugar (Trundle R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Trundle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Trundle aponta a coroa torta e arranca o vigor do guerreiro mais duro da roda em fios de névoa esbranquiçada que serpenteiam até o peito dele. A armadura do alvo amolece como cera velha enquanto a couraça e o fôlego do troll incham a olho nu.
+**Custo e limite:** Se escolher um alvo franzino, ganha pouco metal e pouco sangue; depois de drenar um oponente, precisa esperar a geada do peito assentar antes de exigir outro tributo.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Trundle#R
 
 ## RUN-HAB-tryndamere-furia-da-batalha — Fúria da Batalha (Tryndamere P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: B · campeão: Tryndamere · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada talho trocado com a espada larga e cada baixa na fila fazem as veias do braço de Tryndamere ferverem em brasa vermelha. Quanto mais alta sobe a raiva acumulada no peito, mais vezes o fio acerta um golpe devastador capaz de partir escudo ao meio.
+**Custo e limite:** Longe da briga a fervura esfria depressa, e um guerreiro que começa o choque de cabeça fria ainda bate como um homem comum.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Tryndamere#P
 
 ## RUN-HAB-tryndamere-sanguinario — Sanguinário (Tryndamere Q)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: A · campeão: Tryndamere · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Com a carne rasgada e a respiração curta, a mão de Tryndamere aperta o cabo com ainda mais brutalidade. Quando ele aperta os dentes e queima a raiva guardada num único berro seco, o sangue estanca na hora e o peito infla de novo.
+**Custo e limite:** Despejar toda a fúria para fechar o corte apaga a chama dos golpes seguintes e derruba a força bruta que só nasce do ódio quente.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Tryndamere#Q
 
 ## RUN-HAB-tryndamere-grito-zombador — Grito Zombador (Tryndamere W)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: A · campeão: Tryndamere · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um berro rouco e debochado ecoa pelas pedras, quebrando a coragem de quem encara a espada gigante e diminuindo o peso dos golpes inimigos. Quem vira as costas para fugir sente as pernas afundarem no medo, andando devagar como se carregasse chumbo.
+**Custo e limite:** Só trava o passo de quem foge olhando para longe; um duelista teimoso que sustenta o olhar ainda pode revidar sem perder o ritmo.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Tryndamere#W
 
 ## RUN-HAB-tryndamere-corte-giratorio — Corte Giratório (Tryndamere E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: A · campeão: Tryndamere · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Tryndamere recolhe o ombro e gira o corpão inteiro como um pião de aço, atravessando muretas baixas e fileiras inteiras com a lâmina rente ao chão. Cada golpe feroz encaixado depois encurta a espera até o próximo giro.
+**Custo e limite:** A trajetória é reta e telegrafada depois do arranque; se bater num escudo travado ou errar o salto, cai exposto bem no meio da turma inimiga.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Tryndamere#E
 
 ## RUN-HAB-tryndamere-furia-sem-fim — Fúria Sem Fim (Tryndamere R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: S · campeão: Tryndamere · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Os olhos do bárbaro ficam em brasa e o corpo simplesmente se recusa a tombar, mesmo quando flechas e cortes abrem buracos que matariam um touro. A fúria sobe de golpe até o talo e mantém o coração batendo teimoso na beira da morte.
+**Custo e limite:** Acaba sem aviso assim que a febre da raiva baixa; se o bárbaro não fechar ferida ou afastar os algozes antes desse instante, qualquer peteleco termina o serviço.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Tryndamere#R
 
 ## RUN-HAB-twisted-fate-dados-viciados — Dados Viciados (Twisted Fate P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Sempre que um capanga ou monstro cai sob a mira do trapaceiro, um par de dados de osso quica silencioso dentro do bolso do casaco. O resultado nunca sai honesto e faz tinir mais moedas extras na bolsa do que o saque justo pagaria.
+**Custo e limite:** Não afia lâmina nem tapa ferimento no meio da pancadaria; a sorte viciada só rende bolso cheio se Twisted Fate sobreviver para gastar.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#P
 
 ## RUN-HAB-twisted-fate-curingas — Curingas (Twisted Fate Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Com um estalar preguiçoso de pulso, ele abre um leque e lança três cartas douradas que zunem pelo ar em linhas divergentes. Cada lâmina de papel encantado atravessa tudo que encontra pela frente sem perder embalo nem desviar com o vento.
+**Custo e limite:** Os vãos entre uma carta e outra ficam largos lá na ponta, deixando alvo ágil escapar dando só um passo de lado.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#Q
 
 ## RUN-HAB-twisted-fate-escolha-uma-carta — Escolha uma Carta (Twisted Fate W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** O baralho flutua sobre a cartola piscando entre azul, vermelho e dourado até o apostador cravar o dedo na cor certa para o próximo arremesso. A azul devolve vigor à mão, a vermelha estoura atrasando um grupo inteiro e a dourada cola o rival tonto no chão.
+**Custo e limite:** Errar o tempo da puxada na pressa do aperto entrega a carta errada bem na hora em que o brigão já encostou no pescoço.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#W
 
 ## RUN-HAB-twisted-fate-baralho-marcado — Baralho Marcado (Twisted Fate E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A mão do malandro escorrega entre as mangas tão depressa que cada disparo sai mais ligeiro que o anterior. Quando chega na quarta arremessada seguida, um clarão fino corre pelo fio da carta e morde o alvo mais fundo do que as outras.
+**Custo e limite:** O truque exige manter uma sequência limpa de lançamentos; quem interrompe o carteado e obriga o trapaceiro a correr perde a contagem.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#E
 
 ## RUN-HAB-twisted-fate-destino — Destino (Twisted Fate R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Um olho aberto de cartas acende por cima de todo inimigo escondido nas redondezas, rasgando neblina e cortina de fumaça. No embalo seguinte, o trapaceiro desaparece num redemoinho de naipes para ressurgir em qualquer ponto distante que consiga avistar na mente.
+**Custo e limite:** A chegada demora um instante anunciada por uma pilha de cartas girando no chão, o que convida emboscada pronta; quem atordoa antes do salto cancela a fuga inteira.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#R
 
 ## RUN-HAB-twitch-veneno-mortal — Veneno Mortal (Twitch P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: E · campeão: Twitch · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada virote sujo da besta crava uma gosma esverdeada que arde por baixo da pele e vai se acumulando a cada nova espetada. Mesmo quando o rato já sumiu no beco, o veneno continua roendo a carne por dentro até o caldo verde escorrer frio.
+**Custo e limite:** A primeira fisgada mal faz cócegas em quem veste couro grosso; a podridão só vira ameaça de verdade depois de várias camadas empilhadas.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Twitch#P
 
 ## RUN-HAB-twitch-emboscada — Emboscada (Twitch Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: D · campeão: Twitch · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Oculta a silhueta para emboscar ou escapar; usa força de veneno.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Twitch encolhe os ombros, dissolve a silhueta num vapor fétido de esgoto e dispara na corrida com a cauda erguida. Quando finalmente salta fora do esconderijo soltando uma risada fanha, os braços já giram a manivela da besta num ritmo frenético.
+**Custo e limite:** Basta alguém chegar perto demais para sentir o cheiro podre e enxergar o vulto antes do disparo; área de fogo ou poça ácida tira o rato da toca na hora.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Twitch#Q
 
 ## RUN-HAB-twitch-tonel-de-veneno — Tonel de Veneno (Twitch W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: D · campeão: Twitch · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; usa força de veneno.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um frasco rachado cruza o ar e estoura em uma poça pegajosa e borbulhante de caldo tóxico que suja botas e rodas de carroça. Quem insiste em atravessar a gosma anda arrastado e sai encharcado com doses crescentes da peçonha do rato.
+**Custo e limite:** O vidro voa em arco curto e fácil de antecipar; fora da mancha verde, ninguém fica lento e o cheiro ruim não alcança quem deu a volta.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Twitch#W
 
 ## RUN-HAB-twitch-contaminar — Contaminar (Twitch E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: D · campeão: Twitch · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** O rato aperta o dedo no ar com um sorriso torto e faz cada gota de peçonha enterrada nos inimigos próximos ferver e estourar ao mesmo tempo. Quanto mais virotes já sujaram a mesma vítima, mais violento é o estouro de dentro para fora.
+**Custo e limite:** Contra alguém de pele limpa, sem nenhuma marca verde pulsando, o gesto não faz nada além de desperdiçar energia e estalar o pulso à toa.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Twitch#E
 
 ## RUN-HAB-twitch-passando-fogo — Passando Fogo (Twitch R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: C · campeão: Twitch · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Twitch firma as patas, solta o trava-cabo da besta pesada e vomita uma saraivada de virotes mais longos que atravessam a rua inteira. Cada flecha rasga o primeiro alvo e continua perfurando quem ficou atrás em linha reta, virando corredor em moedor.
+**Custo e limite:** A saraivada segue uma linha rígida e quem sai da reta lateral escapa limpo; o esforço também deixa o rato vulnerável se um lutador chegar pelas costas.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Twitch#R
 
 ## RUN-HAB-udyr-ponte-espiritual — Ponte Espiritual (Udyr P)
 `sistema: ki · escola: Andarilhos Espirituais de Freljord · estágio: 1 · rank: B · campeão: Udyr · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** A cada postura que invoca, os espíritos das feras de Freljord tomam o punho de Udyr, acelerando os próximos socos e encurtando a pausa do seu fôlego profundo. Quando o espírito da ponte está cheio, ele desperta a mesma postura com fúria redobrada.
+**Custo e limite:** O despertar exige tempo para se refazer entre uma troca e outra; se o monge gastar a postura despertada cedo demais em alvo errado, fica só com a forma comum.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/Udyr#P
 
 ## RUN-HAB-udyr-garra-selvagem — Garra Selvagem (Udyr Q)
 `sistema: ki · escola: Andarilhos Espirituais de Freljord · estágio: 2 · rank: A · campeão: Udyr · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de raio.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** A silhueta do Urso rasga os ombros de Udyr e transforma suas mãos em garras rápidas cheias de faíscas elétricas. Se despertar o espírito da fera, cada patada dispara arcos de raio em cadeia que fritam com fúria especial quem fica isolado longe da turma.
+**Custo e limite:** Os raios saltam sem direção certa no meio de uma multidão, desperdiçando parte do estrago em alvos menores quando o monge queria derrubar só um.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/Udyr#Q
 
 ## RUN-HAB-udyr-manto-de-ferro — Manto de Ferro (Udyr W)
 `sistema: ki · escola: Andarilhos Espirituais de Freljord · estágio: 2 · rank: A · campeão: Udyr · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** A pele do andarilho endurece sob a imagem do Javali de Ferro, erguendo uma crosta cinzenta que segura pancada enquanto os punhos drenam fôlego a cada acerto. Ao despertar essa guarda, o casco fica ainda mais grosso e regenera o corpo continuamente.
+**Custo e limite:** O manto aguenta tranco curto e perde brilho assim que a casca cede; sem ninguém por perto para socar, a cura cai pela metade.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/Udyr#W
 
 ## RUN-HAB-udyr-investida-ardente — Investida Ardente (Udyr E)
 `sistema: ki · escola: Andarilhos Espirituais de Freljord · estágio: 3 · rank: A · campeão: Udyr · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante; imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Udyr ruge com o espírito do Carneiro em brasa nos calcanhares, dispara numa corrida pesada e crava a palma no queixo do primeiro rival para atordoá-lo. Quando desperta o impulso, o fogo nas costas ignora correntes, laços e feitiços que tentariam segurá-lo.
+**Custo e limite:** Precisa tocar diretamente no inimigo para acertar a pancada atordoante e não consegue parar a mesma pessoa de novo logo em seguida.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/Udyr#E
 
 ## RUN-HAB-udyr-tempestade-alada — Tempestade Alada (Udyr R)
 `sistema: ki · escola: Andarilhos Espirituais de Freljord · estágio: 5 · rank: S · campeão: Udyr · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** As asas da Criofênix abrem uma nevasca rodopiante colada aos ombros de Udyr, mordendo o ar com gelo e travando os passos de quem cerca o monge. Se ele despertar a tempestade, o vendaval se solta do corpo dele e persegue o rival mais próximo.
+**Custo e limite:** O redemoinho desperto obedece ao rastro mais perto e pode se afastar atrás do alvo errado se o inimigo fugir para o meio de outras presas.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/Udyr#R
 
