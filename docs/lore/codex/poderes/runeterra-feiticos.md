@@ -182,176 +182,176 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-sopro-invernal — Sopro Invernal
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Esfria o braço do oponente para reduzir o impacto; tenta tirar o alvo de combate por completo. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma baforada larga de nevasca crua varre toda a fileira adversária, estalando gelo nas manoplas até imobilizar cada arma erguida. Quem já estava endurecido pela geada racha como louça fina no meio do vento cortante.
+**Custo e limite:** Sopro lento que pede pulmões enchidos fundo e terreno aberto onde a nuvem alcance toda a frente rival. A exaustão deixa os lábios roxos e o tórax ardendo, enquanto combatentes protegidos atrás de pedra ou lona fechada escapam inteiros.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR019
 
 ## RUN-FEI-avalanche — Avalanche
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um estalo seco no alto solta uma parede de neve compactada e cascalho que rola sobre o campo inteiro, derrubando escudos e soterrando botas até o joelho. A massa branca não escolhe bandeira e machuca tanto o inimigo quanto quem estiver no caminho.
+**Custo e limite:** Manobra lenta dependente de encosta nevada, telhado carregado ou reserva farta de gelo pronto para ceder. O estrondo denuncia a posição de longe e facilmente esmaga os próprios companheiros desprevenidos.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR020
 
 ## RUN-FEI-chamado-da-mae-de-guerra — Chamado da Mãe de Guerra
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O chifre talhado em marfim ruge na direção da geleira e chama o guerreiro mais forte da reserva para a frente sempre que a maré do combate vira. Cada toque arrasta mais um aliado robusto para dentro da refrega sem esperar ordem repetida.
+**Custo e limite:** Convocação lenta de enorme peso físico que seca a garganta e exige um acampamento inteiro abastecido na retaguarda. Basta o berrante rachar ou faltar combatente pronto para virar apenas eco frio no horizonte.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR023
 
 ## RUN-FEI-suplica — Súplica
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Ajoelhado sobre o gelo, o fiel sopra um pedido curto entre as mãos em concha e atrai de imediato o olhar do chefe ou campeão jurado à causa. O chamado organiza o plano e puxa o líder certo direto para a dianteira das opções.
+**Custo e limite:** Gesto súbito que exige alguém de patente firme ou laço de sangue já pronto para responder à distância. Não cria força nova nem impede a primeira pancada se o inimigo cortar o silêncio da prece.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR029
 
 ## RUN-FEI-aco-quebradico — Aço Quebradiço
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Esfria o braço do oponente para reduzir o impacto. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um estalo gélido desenha veios finos ao longo da lâmina de um oponente já cansado, esfriando a empunhadura até roubar todo o peso do corte. Quando a espada desce, apenas raspa o couro sem sequer deixar vergão.
+**Custo e limite:** Ato súbito eficiente só contra aço leve ou combatentes de pouco fôlego que já tremem na base. Guerrilheiros mais parrudos quebram a casca branca com o primeiro sacolejo e seguem batendo firme.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR030
 
 ## RUN-FEI-ventos-rigorosos — Ventos Rigorosos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Esfria o braço do oponente para reduzir o impacto. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Duas faixas de vendaval cortante giram pelo convés e chicoteiam os pulsos de um par de inimigos ao mesmo tempo. Os dedos entorpecem dentro das luvas e o ferro escorrega sem força quando tentam completar a investida.
+**Custo e limite:** Desvio súbito que precisa de corredor de ar limpo entre os dois alvos para os fios gélidos não se perderem no mastro. A rajada não fere a carne e dura somente o bastante para atrapalhar uma única rodada de ataques.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR042
 
 ## RUN-FEI-tenha-coragem — Tenha Coragem
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um tapa firme no ombro e o grito de clã arrancam rugido quente de um guerreiro já cortado, transformando o ardor das feridas em fúria muscular e passo mais pesado. O sangue molha a neve enquanto a postura cresce diante do rival.
+**Custo e limite:** Estímulo súbito que só acende quem já suportou impacto fresco e ainda mantém consciência firme. Se o combatente sair intacto da disputa ou tombar desacordado, o brado bate no vazio sem acrescentar nada.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR046
 
 ## RUN-FEI-contos-fantasticos — Contos Fantásticos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma história exagerada contada perto da brasa assobia no nevoeiro e traz um elnuk peludo trotando de cabeça baixa para reforçar o grupo. Se já houver rebanho bufando pelo local, as feras escutam o chamado e endurecem a couraça juntas.
+**Custo e limite:** Ritmo lento que só rende resposta em trilhas de pasto, vales frios ou conveses acostumados a transportar gado das neves. A montaria desajeitada ignora sutilezas e pode empacar diante de fogo alto ou rampa estreita.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR051
 
 ## RUN-FEI-estracalhar — Estraçalhar
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Esfria o braço do oponente para reduzir o impacto; desfere impacto ou dreno direto num alvo escolhido. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A bota ferrada desce num chute seco contra a armadura embranquecida pela geada, arrancando lascas duras no choque. Quando o alvo já estava travado pelo frio, o gelo inteiro se parte ao meio e abre ferimento largo sob as placas.
+**Custo e limite:** Golpe lento que pede aproximação franca ou alvo incapaz de erguer a defesa contra o baque frontal. Contra inimigos quentes e secos, o chute rende apenas empurrão rude e gasto de energia.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR055
 
 ## RUN-FEI-mentalidade-de-bando — Mentalidade de Bando
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uivos compridos ecoam de ponta a ponta da fila e empurram todos os companheiros ombro a ombro, com ímpeto de manada rasgando neve fofa. As ombradas afundam qualquer escudo mal plantado e espalham quem tenta bloquear a passagem.
+**Custo e limite:** Arranque lento que exige bando reunido antes da corrida para ganhar embalo pesado. Depois do atropelo, os pés derrapam soltos no gelo batido e deixam as costas expostas a quem fugiu para os lados.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01FR057
 
 ## RUN-FEI-ritual-de-renovacao — Ritual de Renovação
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Recupera fôlego de aliado ou do casco; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um fio de incenso perfumado enrola-se sobre xícaras mornas de chá e acalma hematomas fundos pela embarcação inteira enquanto destrava a mente para o próximo lance. A respiração volta igualada em silêncio e o olhar reencontra calma clara.
+**Custo e limite:** Pausa súbita que só assenta direito onde não há grito nem ferro raspando ao lado da orelha. Restaura fôlego e antecipa manobras, mas não enxota nenhum inimigo já montado no convés.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO001
 
 ## RUN-FEI-vontade-de-ionia — Vontade de Ionia
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um redemoinho de pétalas brancas enrola tornozelos e manto de um combatente em plena briga, puxando o corpo inteiro de volta à borda segura ou para longe do alcance imediato. A poeira assenta vazia onde antes brilhava a lâmina.
+**Custo e limite:** Execução rápida que exige linha de visão desimpedida e vento obediente para erguer o peso do alvo. Afastar alguém não derruba de vez a ameaça, que logo respira fundo na reserva e se prepara para tornar a entrar.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO002
 
 ## RUN-FEI-marca-fatal — Marca Fatal
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um selo rubro rasga o ar entre os oponentes, recolhendo a sentença curta que pesava sobre um espírito aliado e carimbando o mesmo fim frágil na garganta inimiga. A tinta brilha opaca enquanto o companheiro respira inteiro de novo.
+**Custo e limite:** Golpe rápido que só funciona quando já existe alguém condenado à ruína no próprio lado para transferir o peso. Se o adversário anular a escrita no ar ou cair antes da troca, o selo morre nos dedos do lançador.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO003
 
 ## RUN-FEI-pocao-de-vida — Poção de Vida
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Recupera fôlego de aliado ou do casco. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um frasco miúdo de porcelana verte caldo morno de salgueiro sobre talhos abertos ou juntas cansadas, devolvendo cor ao rosto pálido e firmeza à madeira lascada do casco. O aroma doce de erva esconde por pouco o cheiro de sal e ferro.
+**Custo e limite:** Gole súbito bom apenas para feridas rasas e fôlego gasto, incapaz de consertar osso partido ou mastro quebrado. Tomar frascos seguidos enjoa o estômago e esgota rapidamente o estoque guardado no baú.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO004
 
 ## RUN-FEI-manter-a-uniao — Manter a União
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Ergue barreira momentânea contra um golpe pesado. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Fitas trançadas de seda clara cruzam o espaço entre dois companheiros e os puxam para trocar de chão numa piscada. Enquanto as sombras se cruzam no salto, uma película fina de luz espiritual fecha sobre ambos e engole a pancada que vinha.
+**Custo e limite:** Reação súbita que pede ambos de pé em terreno enxuto, sem correnteza ou grade barrando a troca de posição. O escudo dura apenas um único choque direto e deixa quem saltou com joelho torcido em pisos escorregadios.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO010
 
 ## RUN-FEI-retorno — Retorno
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um assobio fino de bambu puxa um único aliado pelo ombro num sopro de brisa e o deposita com cuidado atrás da linha de cobertura. Ele cai de cócoras intacto, pronto para limpar a lâmina antes de reaparecer.
+**Custo e limite:** Movimento rápido útil só para socorrer gente do próprio bando, nunca para enxotar invasores. Ao recolher o lutador, abre-se um buraco claro na linha dianteira que o adversário pode aproveitar para avançar.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO011
 
 ## RUN-FEI-disciplinas-gemeas — Disciplinas Gêmeas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** No mesmo suspiro, o discípulo escolhe entre soltar a palma afiada para rasgar a guarda rival ou fincar o calcanhar na tábua para aguentar tranco pesado sem sair do lugar. A postura limpa não desperdiça um único gesto.
+**Custo e limite:** Ajuste súbito que entrega uma face de cada vez, deixando ou o punho leve demais ou as costelas abertas caso a leitura saia errada. O foco rígido desaparece assim que o impacto se resolve.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO012
 
 ## RUN-FEI-impeto — Ímpeto
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; desfere impacto ou dreno direto num alvo escolhido. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O calcanhar estala na madeira e lança o atacante na frente de qualquer reação, com a lâmina cortando o vento antes que a mão rival alcance o escudo. O impulso dura o piscar de uma vela e garante iniciativa firme.
+**Custo e limite:** Arranque súbito pensado para o primeiro contato, pois deixa as pernas compridas e o equilíbrio precário logo após o corte. Se a guarda do oponente aguentar o susto inicial, o contra-golpe acha espaço aberto.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO018
 
 ## RUN-FEI-fantasma — Fantasma
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um véu úmido de névoa de templo apaga os contornos de quem corre, permitindo deslizar por cordas altas e beiradas estreitas sem ser barrado pela vigia comum. Passos leves só deixam um rastro frio atrás da cortina.
+**Custo e limite:** Disfarce súbito que cai assim que alguém encosta de verdade no ombro ou joga luz forte de perto. Quem vigia do alto ou conhece bem os ruídos da enxárcia ainda consegue fechar a passagem.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO022
 
 ## RUN-FEI-alvorada-e-crepusculo — Alvorada e Crepúsculo
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Tinta clara do amanhecer e breu sereno do anoitecer escorrem sobre um guerreiro escolhido e moldam ao lado dele duas cópias efêmeras idênticas na postura e no corte. O trio avança sincronizado por um instante assombroso antes de os duplos virarem neblina.
+**Custo e limite:** Ritual lento que cobra respiração exata e espaço de sobra para as projeções não esbarrarem em paredes. As figuras copiadas desmancham-se no ar após um único ataque ou qualquer pancada certeira que rasgue o contorno.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO024
 
 ## RUN-FEI-sementes-semeadas — Sementes Semeadas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um punhado de caroços rosados de cerejeira gira dentro da manga e acende vigor silencioso em todos os companheiros que aguardam na reserva. Cada um sente o punho menos tenso e os ombros prontos para entrar mais rijos.
+**Custo e limite:** Gesto súbito voltado apenas a quem ainda está de fora esperando chamada. Não cura arranhões de quem sangra na linha dianteira nem faz brotar força imediata se o confronto já acabar ali.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO029
 
 ## RUN-FEI-refugio-espiritual — Refúgio Espiritual
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Ergue barreira momentânea contra um golpe pesado; recupera fôlego de aliado ou do casco. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um círculo de lanternas brancas desce sobre o combatente, detendo a próxima pancada dura enquanto guia cada golpe devolvido para recolher fôlego e aliviar as feridas do bando inteiro. O ar ao redor cheira a chuva de outono e cedro quente.
+**Custo e limite:** Aparo súbito cuja barreira desaparece no primeiro toque inimigo e cuja cura depende de o protegido realmente acertar a resposta. Se o alvo recuar ou ficar travado sem bater, o refúgio se apaga desperdiçado.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO037
 
 ## RUN-FEI-sombra-distorcida — Sombra Distorcida
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma silhueta de tinta negra salta do assoalho para tomar o lugar de um aliado em perigo, puxando o corpo verdadeiro de volta ao abrigo enquanto a cópia ergue a lâmina pronta para revidar. O contorno falso dura o instante do choque e escorre como fumaça.
+**Custo e limite:** Troca rápida que exige sombra projetada ou pouca luz forte no convés para encaixar a ilusão. Se a técnica for interrompida antes do salto, o alvo original permanece preso exatamente onde estava.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO039
 
 ## RUN-FEI-tempestade-de-aco — Tempestade de Aço
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um giro raso da bainha liberta um pequeno ciclone prateado que varre as pernas de quem vinha correndo para cima, erguendo botas do chão e derrubando o atacante de costas nas tábuas. A poeira gira em espiral enquanto o corte perde o rumo.
+**Custo e limite:** Corte rápido que só acerta quem já está em movimento aberto diante da linha de ataque. Contra inimigos plantados à distância ou protegidos em nichos fundos, a ventania morre antes de tocar pele.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO046
 
 ## RUN-FEI-irrupcao-sombria — Irrupção Sombria
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Pólvora de tinta preta estoura sobre a peleja e embrulha todos os combatentes engajados num casulo esfumaçado que condena cada corpo a ruir logo após o próximo movimento. Rostos assustados somem por trás do borrão cinza enquanto as armas descem pela última vez.
+**Custo e limite:** Golpe rápido de extremo risco que alcança tanto os rivais quanto os próprios aliados presos na mesma luta corpo a corpo. Em ar aberto sob ventania forte de popa, a tinta se desfaz rápido e pode falhar em marcar os mais ágeis.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO047
 
