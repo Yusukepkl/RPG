@@ -3682,176 +3682,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-rakan-plumas-magicas — Plumas Mágicas (Rakan P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Um manto de plumas alvas e douradas se assenta periodicamente sobre os ombros de Rakan, erguendo um escudo leve que amortece golpes. Cada golpe ou habilidade que acerta um adversário encurta a espera até a plumagem se fechar de novo.
+**Custo e limite:** A camada cede rápido sob fogo contínuo e só volta a se formar depois de um intervalo sem quebrar o ritmo. Sem alvos por perto para provocar, o vastaya fica bem mais frágil.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Rakan#P
 
 ## RUN-HAB-rakan-pena-reluzente — Pena Reluzente (Rakan Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Rakan dispara uma pena encantada em linha reta que belisca o primeiro inimigo atingido e faz o manto brilhar em retorno. Logo depois, ou ao encostar num companheiro, a pena solta um pulso suave que fecha ferimentos leves ao redor.
+**Custo e limite:** O projétil morre em qualquer alvo menor na frente da trajetória, negando a cura se não tocar num combatente real. A cura só floresce depois de um instante ou de colar em alguém aliado.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Rakan#Q
 
 ## RUN-HAB-rakan-entrada-triunfal — Entrada Triunfal (Rakan W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Com um giro teatral, Rakan salta até o ponto marcado no chão, para um piscar sob os pés dos adversários e explode para cima num redemoinho de penas. Quem estiver no círculo é jogado ao alto e perde a postura na hora.
+**Custo e limite:** Há uma pausa curta entre o pouso e o arremesso, tempo suficiente para inimigos atentos rolarem para fora da marca. Se for interrompido no voo, Rakan cai cercado sem levantar ninguém.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Rakan#W
 
 ## RUN-HAB-rakan-danca-da-batalha — Dança da Batalha (Rakan E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Rakan voa em arco gracioso até um aliado próximo, envolvendo o parceiro com uma couraça leve de plumas, e ainda pode repetir o salto logo depois. Ao lado de Xayah, o alcance aumenta bastante e a manobra vira fuga limpa.
+**Custo e limite:** Sem um companheiro vivo dentro da distância útil, a dança não oferece saída alguma. Um empurrão ou prisão no meio da pirueta trava o vastaya no pior lugar da briga.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Rakan#E
 
 ## RUN-HAB-rakan-rapidez — Rapidez (Rakan R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atrai a atenção inimiga e quebra a guarda.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** O manto inteiro acende em brilho hipnótico e Rakan dispara em corrida vertiginosa pela frente de batalha. Todo inimigo que esbarra na trilha de penas leva um choque doce e caminha fascinado em direção ao dançarino, que ganha embalo no primeiro toque.
+**Custo e limite:** Para encantar a multidão, Rakan precisa atravessar colado no meio do perigo, expondo o corpo a pancadas diretas e travas. Qualquer proteção mental forte ou atordoamento corta o cortejo pela metade.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Rakan#R
 
 ## RUN-HAB-rammus-casco-espetado — Casco Espetado (Rammus P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: C · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** As placas duras e os espinhos do casco reforçam cada patada de Rammus, devolvendo força áspera proporcional à couraça que ele carrega. Quanto mais blindado fica o tatu-blindado, mais cada pancada pesada castiga o rival no contato.
+**Custo e limite:** Depende inteiramente de lutar de perto e manter a própria defesa íntegra. Se o oponente rasgar sua carapaça ou atacar apenas de longe, os espinhos quase não acham trabalho.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Rammus#P
 
 ## RUN-HAB-rammus-bola-do-poder — Bola do Poder (Rammus Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Rammus recolhe patas e focinho dentro da carapaça e começa a rolar ganhando velocidade crescente por estradas e trilhas. Ao bater num inimigo, solta um estouro seco que empurra quem está colado e pesa os joelhos do grupo.
+**Custo e limite:** A primeira barreira viva interrompe a corrida de uma vez, permitindo que escudeiros ou servos barrem o caminho do alvo principal. Enrolar a bola desfaz a postura fechada dos espinhos.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Rammus#Q
 
 ## RUN-HAB-rammus-bola-curva-defensiva — Bola Curva Defensiva (Rammus W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Rammus trava os pés e fecha as placas do corpo numa formação de ouriço, multiplicando a resistência contra pancadas e feitiços. Cada golpe físico que acerta sua carapaça rebate na mesma hora nos punhos ou lâminas do agressor.
+**Custo e limite:** Enquanto fica encolhido, sua marcha cai quase a passo de tartaruga e qualquer inimigo sensato dá meia-volta. Não bloqueia ferimentos contínuos que ignoram a armadura grossa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Rammus#W
 
 ## RUN-HAB-rammus-provocacao-enlouquecedora — Provocação Enlouquecedora (Rammus E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Força o rival a mirar de perto no usuário.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Com um rosnado curto e olhar teimoso, Rammus irrita um adversário ou fera até forçá-lo a marchar e golpear apenas seu casco espetado. Enquanto o rival perde a cabeça, o tatu acelera os próprios golpes mantendo o casco em alerta.
+**Custo e limite:** A provocação só alcança quem já está bem próximo e falha contra alvos imunes ao descontrole mental. Puxar um oponente feroz demais sem a carapaça erguida pode custar caro.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Rammus#E
 
 ## RUN-HAB-rammus-colisao-ascendente — Colisão Ascendente (Rammus R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: A · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Rammus salta bem alto — indo ainda mais longe se embalado na bola — e despenca abrindo rachaduras no solo que atrapalham o passo geral. Se cair rolando, joga o miolo para o alto e dispara tremores seguidos que sacodem até muralhas e torres.
+**Custo e limite:** A sombra do salto denuncia onde ele vai aterrissar, deixando espaço para inimigos ágeis saltarem da cratera. Depois de gastar a queda, Rammus fica sem mobilidade aérea para recuar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Rammus#R
 
 ## RUN-HAB-reksai-furia-dos-xersai — Fúria dos Xer'Sai (Rek'Sai P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Mordidas e patadas alimentam uma cólera surda no interior da rainha xer'sai. Ao mergulhar sob a areia com esse calor acumulado, Rek'Sai consome a fúria aos poucos para fechar rasgaduras e recompor a carapaça.
+**Custo e limite:** A regeneração só funciona escondida no subsolo e para assim que a fúria seca. Voltar à superfície antes da hora interrompe a cura e desperdiça o embalo conquistado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#P
 
 ## RUN-HAB-reksai-ira-da-rainha-sondar-presas — Ira da Rainha / Sondar Presas (Rek'Sai Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Em pé, Rek'Sai emenda três varreduras violentas de garras que dilaceram tudo ao redor. Escavada na terra, cospe uma rajada de areia carregada do Vazio em linha reta que revela o contorno da presa escondida e acorda sua caçada.
+**Custo e limite:** No chão, o alcance das garras é curto; no subsolo, o disparo para no primeiro obstáculo sólido que encontrar. Errar a rajada subterrânea deixa a rainha cega para o paradeiro exato do alvo.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#Q
 
 ## RUN-HAB-reksai-escavar-emergir — Escavar / Emergir (Rek'Sai W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Rek'Sai afunda no piso e corre mais depressa sob a terra, trocando os olhos por sensores que sentem cada passo ou tremor alheio nas redondezas. Quando rompe a superfície outra vez, arremessa inimigos próximos pelos ares com um solavanco brutal.
+**Custo e limite:** Enquanto anda enterrada, enxerga pouco além do próprio focinho e não consegue desferir mordidas comuns. Quem fica completamente imóvel escapa dos tremores até a criatura emergir às cegas.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#W
 
 ## RUN-HAB-reksai-mordida-feroz-tunel — Mordida Feroz / Túnel (Rek'Sai E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Acima do solo, a xer'sai crava as mandíbulas com força brutal, mordendo ainda mais fundo quando a fúria transborda. Debaixo da areia, abre um túnel comprido de duas bocas que ela reutiliza sempre que quiser cruzar muros ou cortar caminho.
+**Custo e limite:** Sem fúria cheia, a mordida perde seu corte implacável. Os túneis ficam visíveis na superfície e qualquer inimigo pode pisar em cima de uma entrada para desmoronar a passagem inteira.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#E
 
 ## RUN-HAB-reksai-investida-do-vazio — Investida do Vazio (Rek'Sai R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: S · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Todo adversário ferido recentemente pela rainha ganha o cheiro da presa marcada. Ao uivar, Rek'Sai desaparece no chão longe do perigo e irrompe direto contra o alvo marcado, rasgando com violência maior quanto mais debilitado ele estiver.
+**Custo e limite:** Precisa tocar o inimigo antes para abrir a marca e não consegue trocar de alvo depois do mergulho. Se a vítima se afastar com teleporte ou escapar do cerco, o bote aterrissa em emboscada.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#R
 
 ## RUN-HAB-rell-a-ferro-e-fogo — A Ferro e Fogo (Rell P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada estocada de lança ou técnica de Rell entorta o aço inimigo e arranca parte das proteções físicas e arcanas do adversário. O metal arrancado se cola temporariamente às próprias placas da cavaleira, reforçando seu avanço.
+**Custo e limite:** O enfraquecimento se acumula devagar e depende de manter contato contínuo contra os mesmos oponentes. Inimigos rápidos que escapam da lança deixam a ferromante sem reservas roubadas.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Rell#P
 
 ## RUN-HAB-rell-golpe-estilhacador — Golpe Estilhaçador (Rell Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Rell estoca a lança de metal líquido numa linha reta, rompendo de uma só vez barreiras e escudos protetores de quem estiver no caminho antes de paralisar o alvo. É a abertura limpa que desfaz qualquer guarda aprontada.
+**Custo e limite:** O golpe exige alinhar bem a ponta estreita e carrega um balanço breve antes de sair, dando margem para esquiva lateral. Se o rival não tiver escudo nem aliado por perto, a quebra rende pouco.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Rell#Q
 
 ## RUN-HAB-rell-ferromante-queda-esmagadora — Ferromante: Queda Esmagadora (Rell W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Montada, Rell dissolve o corcel em armadura pesada ao despencar sobre os inimigos, jogando todos para cima sob um escudo firme. Desmontada, remonta de súbito com embalo curto e prepara a próxima estocada para virar o alvo por cima do ombro.
+**Custo e limite:** Fora da sela, as placas grossas pesam demais e deixam a guerreira lenta para recuar ou perseguir. Um salto mal medido no meio dos rivais prende Rell sob chuva de golpes.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Rell#W
 
 ## RUN-HAB-rell-investida-absoluta — Investida Absoluta (Rell E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Fora de combate, a montaria desliza mais leve pelo ferro moldado. Ao acionar a arrancada, Rell e um aliado disparam acelerando ainda mais ao encarar o inimigo ou um ao outro, até a próxima pancada estourar em onda metálica.
+**Custo e limite:** O ganho máximo pede avançar na direção do risco, sem proteger as costas em fugas apressadas. Sem o apoio de um companheiro atento para acompanhar a carga, metade do ritmo se perde.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Rell#E
 
 ## RUN-HAB-rell-tempestade-magnetica — Tempestade Magnética (Rell R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Rell faz o metal ao redor rugir em vórtice magnético, arrancando todos os inimigos próximos do chão e puxando o grupo inteiro sem parar em direção ao centro da armadura. Enquanto o campo gira, ninguém mantém formação nem distância segura.
+**Custo e limite:** O puxão segura apenas quem já entrou no raio curto em torno da cavaleira e não trava saltos imediatos ou expulsões forçadas. Puxar combatentes perigosos demais pode virar armadilha contra si mesma.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Rell#R
 
 ## RUN-HAB-renata-glasc-financiamento — Financiamento (Renata Glasc P)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: C · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada disparo da pistola de Renata deixa uma marca de cobrança no adversário atingido. Se um companheiro ferir logo em seguida o mesmo alvo, a conta vence de uma vez e estoura em dor extra, liberando o braço para marcar o próximo.
+**Custo e limite:** Sozinha, a baronesa não fecha a cobrança e perde o trunfo principal da passiva. Exige troca coordenada com aliados atentos para aproveitar cada selo antes que suma.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#P
 
 ## RUN-HAB-renata-glasc-negocio-fechado — Negócio Fechado (Renata Glasc Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** O braço mecânico dispara uma pinça alquímica que prende os pés do primeiro inimigo na linha. Num segundo gesto, Renata joga o sujeito preso para o lado desejado, esbarrando em quem estiver por perto para derrubar e atordoar o grupo.
+**Custo e limite:** Segurando alguém na pinça, Renata caminha mais devagar e não pode atirar com a pistola comum. O disparo inicial morre no primeiro corpo, bloqueando tentativas contra quem fica atrás.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#Q
 
 ## RUN-HAB-renata-glasc-emprestimo — Empréstimo (Renata Glasc W)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um vapor químico envolve Renata ou um aliado, apressando os passos e o ritmo de ataque na direção dos rivais. Se o beneficiado cair enquanto dura o acordo, volta de pé por instantes queimando o resto da vida — e se derrubar um inimigo, quita a dívida e sobrevive.
+**Custo e limite:** Caso ninguém caia dentro desse prazo apertado, o aliado tomba do mesmo jeito logo depois do surto. A técnica demora para aprontar novamente e exige escolha cirúrgica de quem vale o empréstimo.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#W
 
 ## RUN-HAB-renata-glasc-programa-de-fidelidade — Programa de Fidelidade (Renata Glasc E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: B · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Renata lança um par de foguetes quimtecs que soltam aura protetora em volta dela, blindam companheiros atravessados e ainda machucam e travam inimigos na trajetória. Ao alcançar o fim do curso, as cápsulas explodem repetindo o duplo efeito.
+**Custo e limite:** Os foguetes avançam em linha estreita e exigem cuidado para acertar aliados e rivais ao mesmo tempo. Um escudo leve não segura investidas brutas caso o oponente passe por fora da explosão.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#E
 
 ## RUN-HAB-renata-glasc-apropriacao-agressiva — Apropriação Agressiva (Renata Glasc R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: A · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de água.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** O decantador libera uma onda larga de névoa rosada que varre o corredor à frente. Todo rival que respira o gás perde a razão e entra em fúria cega, atacando mais depressa quem estiver mais perto — priorizando os próprios companheiros de bando.
+**Custo e limite:** A nuvem rasteja devagar e se denuncia cedo, dando margem para grupos atentos se espalharem ou levantarem barreiras que anulam projéteis. Quem foge da névoa escapa sem virar arma contra os seus.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#R
 
