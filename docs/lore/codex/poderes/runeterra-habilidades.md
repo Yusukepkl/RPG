@@ -2807,176 +2807,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-maokai-seiva-magica — Seiva Mágica (Maokai P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** De tempos em tempos a casca do ente encharca os punhos com seiva pura, e o golpe seguinte devolve parte do vigor ao tronco rachado enquanto estoura com força contra o adversário. Sempre que ele dispara suas raízes ou leva feitiço alheio de perto, essa maré interna volta mais depressa para as veias de madeira.
+**Custo e limite:** A cura exige encostar num alvo de fato, não servindo se o oponente mantiver distância ou cortar o braço no ar com desvio limpo. Feridas antigas abertas sem pausa de combate drenam o tronco mais rápido do que a seiva consegue tampar.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Maokai#P
 
 ## RUN-HAB-maokai-esmagamento-espinhoso — Esmagamento Espinhoso (Maokai Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno; usa força de água.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** O braço retorcido bate com peso de tora úmida no chão, abrindo uma onda de espinhos curtos que arremessa quem está colado para trás e deixa as pernas presas em farpas lentas. A pancada sacode até couraças grossas e interrompe preparos ou pulos mal encaixados perto dele.
+**Custo e limite:** A frente do impacto é curta e o golpe telegrafa na hora em que o tronco sobe para descer, dando brecha a quem já correu de lado. Usada cedo demais em campo aberto, desperdiça o único empurrão firme que mantém agressores afastados.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Maokai#Q
 
 ## RUN-HAB-maokai-avanco-retorcido — Avanço Retorcido (Maokai W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; imobiliza os pés do oponente no lugar; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Maokai se desfaz num novelo de raízes vivas que desliza rente ao piso, sumindo dos cortes e projéteis enquanto cruza a distância até a presa escolhida. Ao brotar do chão debaixo dela, os ramos subem pelos tornozelos e pregam o corpo no lugar num abraço áspero de casca.
+**Custo e limite:** Se o alvo correr ou cruzar para trás de uma cobertura antes do novelo alcançá-lo, o ente é arrastado junto para o meio dos inimigos sem saída fácil. O gasto de energia amaldiçoada pesa quando repetido logo depois de sair de uma emboscada.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Maokai#W
 
 ## RUN-HAB-maokai-atirar-mudas — Atirar Mudas (Maokai E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ele lança um broto vivo que fica vigiando em silêncio e sai correndo atrás do primeiro invasor que pisa perto, estourando em lascas ácidas que travam a passada. Quando arremessado dentro de moita fechada ou vegetação alta, o broto arde com energia esverdeada, dura muito mais tempo e queima o corpo alheio com veneno pegajoso.
+**Custo e limite:** Em pedra limpa ou convés pelado a muda murcha depressa e causa estalo bem mais tímido, fácil de despistar correndo em linha reta. Jogar brotos em sequência para encher o terreno seca a reserva rapidamente e deixa o caminho de volta descoberto.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Maokai#E
 
 ## RUN-HAB-maokai-garras-da-natureza — Garras da Natureza (Maokai R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; fecha ou abre distância com deslocamento rápido; imobiliza os pés do oponente no lugar.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Uma muralha larga de raízes espinhosas rasteja pelo terreno atravessando pedras e muretas, varrendo a frente inteira em leque vagaroso. Cada gavinha agarra o primeiro adversário na sua linha e aperta com fúria crescente conforme viaja mais longe, enquanto o próprio ente avança embalado assim que a madeira morde carne.
+**Custo e limite:** A parede é lenta no começo, permitindo que gente atenta abra flanco, salte por cima ou jogue alguém na frente para abrir brecha para o resto do bando. Exige muito fôlego retorcido e leva longo respiro para crescer novamente.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Maokai#R
 
 ## RUN-HAB-master-yi-ataque-duplo — Ataque duplo (Master Yi P)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: B · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Após encadear cortes seguidos com a lâmina de sete olhos, o espadachim solta um golpe gêmeo quase instantâneo, emendando o segundo fio antes mesmo do pulso inimigo recuar. Essa cadência afiada acelera o ritmo de sua respiração espiritual e mantém a pressão sufocante em duelos curtos.
+**Custo e limite:** A técnica depende de permanecer em troca constante sem ficar parado nem perder o alvo de vista. Caso um adversário rompa o compasso com empurrão ou distância, a contagem do pulso se desfaz e ele precisa recomeçar a série do zero.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#P
 
 ## RUN-HAB-master-yi-ataque-alpha — Ataque Alpha (Master Yi Q)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Yi dissolve o próprio vulto num clarão metálico e salta sem ser atingido de um inimigo para outro, retalhando vários corpos em torno do alvo marcado ou insistindo na mesma vítima isolada. No fim do rasgo, escolhe exatamente de qual flanco vai reaparecer, já colado com a guarda pronta e cada corte comum encurtando a espera do próximo salto.
+**Custo e limite:** Quem conhece o truque guarda o contra-golpe para o instante exato em que o corpo volta a pesar no chão. Errar a direção de saída ou disparar o avanço antes de checar armadilhas ao redor joga o espadachim direto na boca de uma imobilização.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#Q
 
 ## RUN-HAB-master-yi-meditar — Meditar (Master Yi W)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Ajoelhado com o punho firme no peito e o aço erguido, ele fecha os olhos e acalma a corrente espiritual para suturar cortes enquanto absorve pancadas pesadas sem quebrar os ossos. No primeiro instante da postura o escudo mental absorve um baque brutal com folga, aliviando aos poucos caso prolongue a vigília.
+**Custo e limite:** Ficar plantado no mesmo ponto transforma o guerreiro em alvo imóvel para quem pode atirar de longe, cercar seus lados ou quebrar a postura com tranco violento. Interrompida cedo, a respiração cessa a cura e deixa o corpo exposto a retaliação imediata.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#W
 
 ## RUN-HAB-master-yi-estilo-wuju — Estilo Wuju (Master Yi E)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: A · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A lâmina canta baixo ao concentrar o espírito no fio, fazendo cada talhada cortar couraça, malha e escudo reforçado sem perder o corte na chapa. Durante o breve transe do estilo, até o guerreiro mais blindado sente o ferro abrir caminho limpo pela guarda.
+**Custo e limite:** Terminada a rajada curta, o metal volta a esbarrar normalmente em placas grossas até o espírito recuperar o prumo. Manter a lâmina energizada exige proximidade real, e qualquer fuga veloz ou empurrão desperdiça precioso fôlego espiritual.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#E
 
 ## RUN-HAB-master-yi-highlander — Highlander (Master Yi R)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: S · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Os pensamentos do mestre se calcinam em pureza cortante: pernas atravessam lama, gelo ou corda arrastada sem perder o embalo, enquanto o braço gira a espada num borrão de aço incansável. Cada adversário abatido durante o transe reacende a energia e prolonga a corrida mortal com os outros golpes prontos de novo.
+**Custo e limite:** Apesar de ignorar lentidões, ele ainda sofre imobilizações rígidas, correntes e cegueira que cortam o embalo no auge do salto. Sem conseguir derrubar alguém depressa, o ardor apaga e cobra fadiga amarga no pescoço e nos antebraços.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#R
 
 ## RUN-HAB-mel-esplendor-calcinante — Esplendor Calcinante (Mel P)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada conjuração de Mel carrega dardos extras de ouro líquido no próximo gesto ofensivo, enquanto cada fagulha que encosta num rival deposita uma marca brilhante sobre a pele. Quando o acúmulo luminoso ultrapassa o que resta da resistência e dos escudos do inimigo, o próximo arranhão detona tudo de uma vez para encerrar a luta.
+**Custo e limite:** As marcas demoram a pesar contra quem alterna cobertura e se recusa a levar rajadas seguidas. Se ela disparar às pressas sem intercalar os tiros dourados entre feitiços, desperdiça metade da carga e deixa o adversário escapar por um triz.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Mel#P
 
 ## RUN-HAB-mel-barragem-radiante — Barragem Radiante (Mel Q)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Ela despeja uma saraivada de setas luminosas que estoura em sequência sobre o ponto escolhido, com o primeiro clarão servindo de aviso antes dos impactos seguintes pesarem mais fundo em quem teima em ficar ali. Alcançar pelo menos um adversário desperta um retorno rápido de mana que aproxima a próxima rajada.
+**Custo e limite:** O feitiço cai num compasso ligeiramente contido, dando espaço para rivais ligeiros rolarem fora do centro após a primeira faísca. Mirar em terreno vazio não devolve o fôlego gasto e expõe Mel sem pressão contínua para empilhar suas marcas.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Mel#Q
 
 ## RUN-HAB-mel-refutacao — Refutação (Mel W)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Uma onda circular de filigrana dourada se expande a partir do peito de Mel, pulverizando flechas, tiros de pólvora e feitiços voadores no instante em que cruzam a borda luminosa. Aliados apanhados dentro do halo ganham proteção áurea firme e fôlego extra para mudar de posição depressa, além de um estalo curto retaliando perto.
+**Custo e limite:** A barreira destrói projéteis sem devolvê-los contra quem atirou, e não segura investida corpo a corpo nem lâmina direta além do escudo fino. Queimada no primeiro susto, deixa Mel e o grupo desguarnecidos contra disparos mais pesados logo atrás.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Mel#W
 
 ## RUN-HAB-mel-armadilha-solar — Armadilha Solar (Mel E)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; imobiliza os pés do oponente no lugar; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** A feiticeira envia um globo solar de voo cadenciado que ilumina cantos escuros por onde passa, travando as botas de quem raspa em sua aura larga e prendendo quem leva o núcleo no peito. De perto o laço se solta num estalo curto, mas lançado à distância ele enlaça o alvo por muito mais tempo.
+**Custo e limite:** O trajeto vagaroso facilita ler a linha e escapar pelo flanco em campo amplo. Caso um batedor encurte a distância com rapidez, a amarra mal segura o suficiente para ela abrir espaço sem gastar sua defesa circular.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Mel#E
 
 ## RUN-HAB-mel-eclipse-dourado — Eclipse Dourado (Mel R)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Mel une as palmas em silêncio e acende por um instante a posição de cada rival já marcado pelo brilho acumulado, rasgando o ar com uma detonação radiante que atinge todos eles simultaneamente não importa o quão longe estejam. Quanto mais camadas douradas cada um carrega no corpo, mais cruel fica o clarão.
+**Custo e limite:** Sem marcas acesas no campo, o feitiço não tem onde morder e se esvai em pura ostentação de luz. Depois de acender o eclipse, ela perde boa parte da mana e precisa reconstruir todo o trabalho paciente de desgaste antes de repetir o golpe.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Mel#R
 
 ## RUN-HAB-milio-a-todo-vapor — A Todo Vapor! (Milio P)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 1 · rank: D · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atrai a atenção inimiga e quebra a guarda.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Sempre que Milio encosta suas chamas calmas num companheiro, o próximo ataque ou feitiço desse aliado carrega uma faísca teimosa que estala forte no impacto e continua chamuscando o tecido inimigo. Até o golpe mais modesto ganha cheiro de brasa viva quando o menino espalha calor pelo grupo.
+**Custo e limite:** A faísca não dispara sozinha nas mãos dele; se os aliados estiverem dispersos ou recuarem demais, o calor se apaga sem queimar ninguém. Ele precisa dosar o ritmo dos apoios para manter o grupo aceso sem esvaziar a mochila de uma só vez.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Milio#P
 
 ## RUN-HAB-milio-ultramega-chute-flamejante — Ultramega Chute Flamejante (Milio Q)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: C · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Com sorriso travesso, o garoto chuta uma esfera de fogo brincalhão que viaja firme até acertar o primeiro obstáculo, jogando o rival para trás em plena corrida. No ricochete, a bola sobe ao ar e despenca atrás do alvo, abrindo uma poça morna que machuca e pesa nos pés dos que ficaram juntos.
+**Custo e limite:** É a única resposta física de Milio contra quem avança para cima dele, e um chute torto abre uma avenida limpa direto até a mochila. Enquanto o pé arma o movimento, o garoto não consegue soltar outros auxílios de fogo.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Milio#Q
 
 ## RUN-HAB-milio-fogueira-aconchegante — Fogueira Aconchegante (Milio W)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: C · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Uma roda de fagulhas serenas brota sobre o aliado mais próximo e o acompanha passo a passo, curando escoriações sem cessar enquanto estica o alcance dos disparos e golpes de quem permanece dentro do círculo. O fogo também obedece a um aceno novo, deslizando até outro companheiro quando o embate vira de lado.
+**Custo e limite:** A chama conforta quem avança em grupo, mas não impede uma investida súbita que derrube o aliado ferido de uma só pancada. Se o grupo se espalhar além da borda dourada, a maioria fica fora da cura e sem o alcance extra.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Milio#W
 
 ## RUN-HAB-milio-abracos-quentinhos — Abraços Quentinhos (Milio E)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 3 · rank: C · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Um abraço redondo de labaredas dóceis envolve o próprio Milio ou um companheiro próximo, formando um escudo leve que amortece golpes e acelera a passada em fuga ou perseguição. O menino carrega fôlego para duas envoltórias guardadas, alternando uma após a outra conforme o aperto aperta.
+**Custo e limite:** O escudo cede rápido diante de golpes de corte pesado ou foco coordenado contra um único alvo. Torrar as duas cargas de uma vez deixa a mochila sem defesa imediata contra o próximo disparo de surpresa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Milio#E
 
 ## RUN-HAB-milio-sopro-de-vida — Sopro de Vida (Milio R)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 5 · rank: B · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; recupera fôlego e fecha ferimentos leves durante o combate; usa força de fogo/água.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Um leque amplo de chamas gentis se derrama a partir da mochila, fechando machucados sérios em toda a roda de aliados e varrendo para longe travas, atordoamentos, cegueiras e prisões que os seguravam. Quem é banhado pelo sopro ainda sente os músculos mais firmes contra novas amarras por alguns fôlegos.
+**Custo e limite:** A onda não consegue libertar o próprio Milio se ele estiver atordoado nem solta garras de supressão absoluta que travam até o espírito. Exige posicionamento recuado e muita energia elemental, levando grande pausa para reacender outro sopro igual.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Milio#R
 
 ## RUN-HAB-miss-fortune-batida-do-amor — Batida do Amor (Miss Fortune P)
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: C · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** O primeiro tiro que Sarah planta em cada rosto novo detona com coice dobrado de vontade e pólvora bem socada, arrancando lascas grossas do peitoral ou da prancha atrás. Esse estalo incentiva a capitã a alternar a mira entre alvos frescos em vez de insistir cegamente no mesmo alvo marcado.
+**Custo e limite:** Quando ela fica presa em duelo solitário contra um único oponente robusto, o coice especial não se renova até mirar em outra peça ou marujo pelo caminho. Falhar na leitura da troca desperdiça a cadência mais forte das pistolas.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#P
 
 ## RUN-HAB-miss-fortune-dois-por-um — Dois por Um (Miss Fortune Q)
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: B · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Um disparo pesado fura o primeiro alvo e ricocheteia num ângulo limpo direto contra o sujeito distraído logo atrás, muitas vezes pegando em cheio quem pensava estar coberto. Caso o primeiro impacto derrube quem serviu de anteparo, a bala segue envenenada pelo embalo e morde o próximo com violência redobrada.
+**Custo e limite:** O truque exige alinhamento razoável entre dois corpos, não surtindo efeito extra contra um adversário completamente sozinho em campo aberto. Rivais espertos aprendem logo a quebrar a fila e forçar a atiradora a errar o ângulo da tabela.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#Q
 
 ## RUN-HAB-miss-fortune-desfilando — Desfilando (Miss Fortune W)
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: B · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Quando ninguém encosta nela, Sarah pisa no convés com passadas leves e velozes, cruzando becos e cais sem perder o compasso; ao puxar o gatilho para brigar, seu porte endurece e os braços despejam tiros em cadência frenética. Trocar de alvo com a marca do amor abrevia o intervalo para retomar esse ritmo quente.
+**Custo e limite:** Qualquer arranhão ou estilhaço vindo de longe quebra na hora a leveza da corrida, obrigando-a a se virar na ponta dos pés sem escape veloz. Depender demais dessa aceleração torna emboscadas em espaço estreito perigosamente caras.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#W
 
 ## RUN-HAB-miss-fortune-chuva-de-disparos — Chuva de Disparos (Miss Fortune E)
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de água.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ela dispara cargas para o alto que estouram em nuvem metálica e despejam um chuveiro contínuo de chumbo quente sobre o trecho escolhido, castigando quem cruza a poça e prendendo as botas na lama de balas. Serve tanto para abrir caminho antes de um avanço quanto para travar quem foge por passarela estreita.
+**Custo e limite:** O chuveiro cobra pólvora e fôlego salgados caso seja jogado longe só para assustar curiosos. Se a atiradora desperdiçar a cortina sem alinhar o grupo, o inimigo simplesmente dá a volta e a encontra sem cobertura contra uma corrida direta.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#E
 
 ## RUN-HAB-miss-fortune-metendo-bala — Metendo Bala (Miss Fortune R)
 `sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: A · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Fincando os calcanhares nas tábuas e apontando Choque e Pavor à frente, a caçadora despeja leque após leque de rajadas trovejantes que varrem uma faixa larga do campo de combate. O bombardeio fura fileiras juntas e transforma qualquer corredor fechado num moedor implacável de madeira e ferro.
+**Custo e limite:** Durante a saraivada ela fica cravada no mesmo lugar, de costas vulneráveis e incapaz de girar o corpo caso um assassino entre pelo flanco. Uma única investida de interrupção cala os canos na hora e desperdiça todo o preparo da chuva de chumbo.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#R
 
