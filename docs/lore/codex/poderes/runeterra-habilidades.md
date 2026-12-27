@@ -2282,176 +2282,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-khazix-ameaca-invisivel — Ameaça Invisível (Kha'Zix P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Oculta a silhueta para emboscar ou escapar.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Sempre que fica fora da vista inimiga atrás de arbustos, caixas ou fumaça lavanda, as garras de quitina de Kha'Zix escurecem com peçonha da fenda roxa; o próximo talho abre ferida mais funda e deixa as pernas da presa pesadas.
+**Custo e limite:** A carga venenosa some assim que o caçador permanece exposto à luz aberta, onde lanternas e vigias atentos negam qualquer emboscada.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#P
 
 ## RUN-HAB-khazix-sabor-de-medo — Sabor de Medo (Kha'Zix Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Rasga o alvo de perto com as foices articuladas dos braços; quando a presa está isolada longe de aliados, a fenda roxa vibra na carapaça e multiplica a fúria do corte contra couraça e tendão. Com evolução, as garras crescem e atacam em cadência mais rápida.
+**Custo e limite:** Perde grande parte do terror contra inimigos que lutam ombro a ombro; metido no meio de um grupo compacto, o rasgo apenas arranha.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#Q
 
 ## RUN-HAB-khazix-espinho-do-vazio — Espinho do Vazio (Kha'Zix W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Cospe espinhos quitinosos do lombo que estouram numa poça acre de energia da fenda, arrastando passos e ferindo quem cruza o jato enquanto costuram rachaduras na carapaça se ele estiver perto da explosão. Evoluído, dispara um leque triplo que revela alvos arredios.
+**Custo e limite:** O primeiro tronco ou marinheiro no caminho segura o espinho inteiro, e atirar de muito longe nega ao inseto o efeito de remendo.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#W
 
 ## RUN-HAB-khazix-pulo — Pulo (Kha'Zix E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Dobra as patas traseiras e salta num arco largo por cima de rochas, amuradas ou mastros caídos para desabar com garras abertas sobre o alvo. As asas evoluídas alongam o voo e permitem novo salto imediato após derrubar uma presa.
+**Custo e limite:** Atira o corpo sem rede direto no ponto de queda; travado no ar ou com o solo escorregadio, vira presa fácil diante de lanças prontas.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#E
 
 ## RUN-HAB-khazix-massacre-do-vazio — Massacre do Vazio (Kha'Zix R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Oculta a silhueta para emboscar ou escapar; usa força de lua.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Apaga a silhueta em estalo violeta para correr camuflado pelo meio da briga, rearmando a peçonha das garras entre cada aparição e adaptando o próprio corpo com mutações de carapaça, asas ou espinhos.
+**Custo e limite:** A camuflagem dura um piscar e se desfaz diante de chamas largas, golpes em varredura ou esbarrão acidental contra um ombro rival.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#R
 
 ## RUN-HAB-kindred-marca-familiar — Marca Familiar (Kindred P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: S · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** A Ovelha assinala uma presa mortal enquanto o Lobo marca feras errantes pelo mar e pelas matas; cumprir essas caçadas afia a mira da dupla, alargando o alcance do arco e endurecendo as mordidas e flechas do par.
+**Custo e limite:** O sinal avisa tanto a vítima quanto os bandos próximos com antecedência, atraindo escoltas inteiras para proteger quem carrega a marca.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kindred#P
 
 ## RUN-HAB-kindred-danca-de-flechas — Dança de Flechas (Kindred Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: SS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** A Ovelha salta com leveza por sobre tábuas e raízes, soltando flechas pálidas em pleno ar contra os ameaçadores mais próximos e puxando a corda mais ligeiro ao tocar o chão outra vez.
+**Custo e limite:** O salto é curto e as setas buscam quem estiver à frente primeiro, permitindo que escudeiros engulam o tiro no lugar do alvo ferido.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kindred#Q
 
 ## RUN-HAB-kindred-frenesi-do-lobo — Frenesi do Lobo (Kindred W)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: SS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Traça uma roda enevoada no terreno onde o Lobo se solta em fumaça azulada para morder sem descanso quem pisar dentro, sobretudo o alvo fustigado pela Ovelha. Enquanto ela dança dentro do círculo, o vigor volta e o próximo salto chega antes.
+**Custo e limite:** Deixar a neblina interrompe imediatamente a fúria do companheiro, puxando o Lobo de volta ao calcanhar e devolvendo lentidão aos pés.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kindred#W
 
 ## RUN-HAB-kindred-pesar-crescente — Pesar Crescente (Kindred E)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 3 · rank: SS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Crava um presságio frio que pesa as botas do inimigo; duas flechas seguidas despertam o Lobo, que dispara do ar com mandíbula aberta para morder fundo quem já está quase sem fôlego.
+**Custo e limite:** Se a vítima escapa da mira ou se esconde atrás de cobertura antes da mordida final, o feitiço apaga sem causar o bote.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kindred#E
 
 ## RUN-HAB-kindred-refugio-da-ovelha — Refúgio da Ovelha (Kindred R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: SSS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Abate o solo com um círculo prateado onde ninguém — amigo ou rival — pode cruzar para a morte; ferimentos param à beira do fim até a luz apagar e devolver alívio súbito a todos que ficaram dentro da roda.
+**Custo e limite:** Poupa adversários com a mesma teimosia que salva aliados, podendo manter de pé o capitão inimigo para virar a briga quando a calma termina.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kindred#R
 
 ## RUN-HAB-kled-skaarl-a-lagarto-covarde — Skaarl, a Lagarto Covarde (Kled P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Kled cavalga a lagarta escamosa Skaarl, que absorve pancadas pesadas até se assustar e sair correndo; a pé, o velho ranzinza saca sua garrucha curta e parte para a machadada bruta, juntando coragem suficiente para fazer a montaria retornar.
+**Custo e limite:** Desmontado, Kled manca devagar e precisa caçar briga de perto para encher coragem, sem qualquer ganho ao tentar fugir da roda.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Kled#P
 
 ## RUN-HAB-kled-armadilha-na-corda — Armadilha na Corda (Kled Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; desloca o inimigo à força pelo terreno; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Montado, arremessa uma armadilha enferrujada amarrada em corda que morde o tornozelo, estanca curas e puxa o alvo na direção do machado; a pé, dispara a garrucha cheia de pregos e recua com o coice do tiro.
+**Custo e limite:** Manter a corda esticada exige acompanhar o tranco de perto; se o inimigo corre rápido para longe, os dentes soltam antes do puxão.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Kled#Q
 
 ## RUN-HAB-kled-tendencias-violentas — Tendências Violentas (Kled W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** De tempos em tempos a teimosia ferve e Kled desfere uma sequência frenética de golpes velozes com a alabarda, encerrada por uma desabada pesada capaz de rachar encouraçados resistentes.
+**Custo e limite:** O acesso de fúria dispara no primeiro alvo que aparecer pela frente, desperdiçando o ritmo num caixote ou barril se não segurar o braço.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Kled#W
 
 ## RUN-HAB-kled-justar — Justar (Kled E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A galope sobre Skaarl, avança raspando poeira para atravessar o peito do inimigo e marcar o casaco dele, podendo virar a rédea logo em seguida para tornar a cruzar exatamente pelo mesmo oponente em um único embalo.
+**Custo e limite:** Sem a lagarta por perto o truque não existe, e passar batido sem tocar em ninguém deixa o retorno morto na bota.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Kled#E
 
 ## RUN-HAB-kled-avancaaaaaaar — Avançaaaaaaar!!! (Kled R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Sopra uma corneta rachada e lança Skaarl num disparo ensurdecedor que levanta rastro de poeira acelerando aliados atrás dele, envolve o cavaleiro numa couraça crescente e empurra o primeiro inimigo atingido com um trombão brutal.
+**Custo e limite:** A corrida faz barulho de trovoada e curva devagar, dando tempo para vigias saírem da estrada ou fecharem o portão à frente.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Kled#R
 
 ## RUN-HAB-kogmaw-surpresa-icathiana — Surpresa Icathiana (Kog'Maw P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Mesmo abatido, o bicho nascido da fenda roxa continua correndo em disparada enquanto a barriga acende com brilho ácido de lavanda, buscando encostar nos matadores antes de rebentar em gosma corrosiva que ignora qualquer couraça.
+**Custo e limite:** Não salva a própria carcaça depois da queda, e inimigos com perna leve atravessam o raio antes do estouro derradeiro.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#P
 
 ## RUN-HAB-kogmaw-cusparada-caustica — Cusparada Cáustica (Kog'Maw Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Cospe uma bola ácida amarelada e roxa em linha reta que derrete chapas de ferro e enfraquece proteções mágicas no primeiro corpo molhado, enquanto a mandíbula mantém ritmo natural mais veloz de disparo.
+**Custo e limite:** Para na primeira guarda, escudo ou barril colocado na frente e passa batido se o adversário der passo curto de lado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#Q
 
 ## RUN-HAB-kogmaw-barragem-bio-arcana — Barragem Bio-Arcana (Kog'Maw W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Infla as glândulas do pescoço para cuspir jatos ácidos a distâncias muito maiores, corroendo carne dura e monstros avantajados em proporção ao próprio tamanho deles enquanto a boca pinga vapor roxo.
+**Custo e limite:** O corpo molenga fica indefeso quando para para arremessar e, assim que o pescoço murcha, o alcance encolhe drasticamente.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#W
 
 ## RUN-HAB-kogmaw-gosma-do-vazio — Gosma do Vazio (Kog'Maw E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Vomita uma massa viscosa da maré lavanda que rola pelo convés deixando uma trilha pegajosa de lodo roxo; quem respinga ou pisa ali sente os músculos arderem e as botas afundarem feito piche.
+**Custo e limite:** Gasta bile farta e não oferece salto nem escudo caso um atacante dê a volta pela borda seca para fechar a distância.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#E
 
 ## RUN-HAB-kogmaw-artilharia-viva — Artilharia Viva (Kog'Maw R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: S · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; oculta a silhueta para emboscar ou escapar.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Ergue o focinho ao céu e despacha bombas vivas de ácido por cima de muros e barricadas, manchando quem se esconde na queda e devorando ainda mais ferozmente inimigos já combalidos e sangrando.
+**Custo e limite:** Cada disparo seguido bebe mais fundo das entranhas ácidas, e o círculo sombreado no chão avisa cedo o bastante para rolar para longe.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#R
 
 ## RUN-HAB-leblanc-imagem-espelho — Imagem-Espelho (LeBlanc P)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: B · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Oculta a silhueta para emboscar ou escapar; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Quando um golpe pesado a leva perto da queda, LeBlanc apaga no ar por um átimo e ressurge dobrada em duas figuras iguais, fazendo o reflexo caminhar e driblar olhares para desperdiçar tiros e estocadas.
+**Custo e limite:** A cópia não fere ninguém e treme sob golpe largo; adversários atentos distinguem o verdadeiro corpo pelo rastro de ferimentos.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#P
 
 ## RUN-HAB-leblanc-sigilo-de-malicia — Sigilo de Malícia (LeBlanc Q)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Dispara um orbe dourado com brilho de rosa seca que estala no ombro do rival e desenha um selo aceso sobre a roupa; qualquer truque disparado logo depois rebenta a marca em explosão dolorida.
+**Custo e limite:** Sozinha a esfera belisca pouco e exige emendar outro movimento imediato, senão a marca escorre e se apaga sem estourar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#Q
 
 ## RUN-HAB-leblanc-distorcao — Distorção (LeBlanc W)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Salta num piscar luminoso para golpear o chão com um anel ilusório, deixando um selo brilhante para trás onde pode voltar em estalo caso decida sumir do aperto logo em seguida.
+**Custo e limite:** Lutadores pacientes costumam vigiar justamente a marca deixada no ponto de partida, transformando o retorno num bote armado.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#W
 
 ## RUN-HAB-leblanc-correntes-etereas — Correntes Etéreas (LeBlanc E)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Chicoteia uma corrente reluzente que se agarra ao torso inimigo e acende no ar entre os dois; se LeBlanc mantiver o elo esticado sem afastar demais, os anéis apertam e travam os tornozelos da presa.
+**Custo e limite:** O fio arrebenta limpo quando o rival foge do raio esticado ou quando outro corpo cruza na frente para engolir o gancho.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#E
 
 ## RUN-HAB-leblanc-mimica — Mímica (LeBlanc R)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: S · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Repete a última arte conjurada num eco mais agudo e veloz — selo mais cruel, salto mais pesado ou corrente mais firme — embaralhando a cabeça de duelistas acostumados a ler um único movimento.
+**Custo e limite:** Só consegue imitar o feitiço usado logo antes; errar a ordem do baile desperdiça o trunfo maior num truque fora de lugar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#R
 
