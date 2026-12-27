@@ -1232,176 +1232,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-fizz-lutador-ligeiro — Lutador Ligeiro (Fizz P)
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Escorrega liso por entre pernas, escudos e tropas fechadas sem nunca ficar engarrafado no meio do convés, enquanto a pele salgada e ágil amortece parte de cada arranhão ou golpe leve recebido.
+**Custo e limite:** A fluidez não salva de pancadas pesadas nem de correntes que travam o corpo inteiro; em passarelas estreitas contra quem fecha toda a largura com área larga, não sobra fresta limpa para deslizar.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Fizz#P
 
 ## RUN-HAB-fizz-ataque-do-ourico — Ataque do Ouriço (Fizz Q)
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Atravessa a guarda do oponente num risco reto com o tridente em riste, carregando no choque o veneno marinho das pontas e saindo já atrás das costas da presa para fugir da resposta frontal.
+**Custo e limite:** O avanço sempre percorre a mesma distância fixa e acaba no meio de quem protege a retaguarda; se o alvo pula para o lado no instante da arrancada, o bote atravessa o vazio.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Fizz#Q
 
 ## RUN-HAB-fizz-tridente-da-pedra-do-mar — Tridente da Pedra do Mar (Fizz W)
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de sangue.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** As farpas rasgam a carne com salmoura ardente que continua machucando depois do toque; ao ativar o ferro, a próxima estocada morde fundo e ganha fôlego extra quando derruba tropas menores, devolvendo vigor e mantendo as pontas carregadas.
+**Custo e limite:** Exige colar o corpo no alcance curto do cabo para manter a pressão constante; quem usa empurrão ou distância seca apaga o brilho salgado antes da próxima estocada.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Fizz#W
 
 ## RUN-HAB-fizz-brincalhao-trapaceiro — Brincalhão / Trapaceiro (Fizz E)
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Salta no alto do tridente equilibrado acima do perigo, ficando fora do alcance de tiros e feitiços por um instante; se cair direto do poste, explode numa onda larga que desacelera todos em volta, ou pode pular mais uma vez longe para despistar.
+**Custo e limite:** O segundo salto encurta a área do impacto e perde a onda que trava as pernas dos rivais; gastar a acrobacia cedo deixa o trapaceiro sem defesa aérea se a emboscada apertar no pouso.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Fizz#E
 
 ## RUN-HAB-fizz-lancar-isca — Lançar Isca (Fizz R)
 `sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: B · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; imobiliza os pés do oponente no lugar; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Arremessa um peixe de isca que atravessa guardas comuns e gruda no primeiro combatente forte acertado; quanto maior o trajeto da isca, maior o tubarão que arromba o piso por baixo, jogando os inimigos ao ar e travando quem fica por perto.
+**Custo e limite:** De perto a isca atrai só um bicho pequeno e fácil de conter, perdendo o tamanho assustador do ataque longo; o aviso sonoro e o círculo na água dão folga para quem corre do centro antes da mordida.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Fizz#R
 
 ## RUN-HAB-galio-esmagada-colossal — Esmagada Colossal (Galio P)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: B · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Periodicamente o punho pesado de petricita acende e Galio soca o chão com uma onda de choque que sacode todos ao redor da vítima; cada técnica sua que acerta inimigos fortes adianta a volta desse braço carregado.
+**Custo e limite:** A batida de área anuncia-se no brilho branco das pedras no punho e acontece em cadência lenta quando o colosso luta sozinho; longe de rivais que troquem golpe, o reforço tarda a retornar.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Galio#P
 
 ## RUN-HAB-galio-ventos-de-guerra — Ventos de Guerra (Galio Q)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de vento.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Bate as asas de pedra lançando duas rajadas curvas que se encontram à frente num redemoinho espesso de vento e pó branco, moendo sobretudo adversários robustos que insistem em ficar dentro do funil.
+**Custo e limite:** O encontro das rajadas acontece sempre à distância fixa na frente do peito; inimigos ágeis recuam fora da borda ou avançam direto no colo de Galio antes do furacão se fechar.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Galio#Q
 
 ## RUN-HAB-galio-escudo-de-durand — Escudo de Durand (Galio W)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Força o rival a mirar de perto no usuário.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Sustenta uma camada natural de petricita contra feitiços hostis; ao segurar os braços junto ao tronco, o colosso desacelera para absorver golpes com força e, ao soltar, dispara um berro provocante que puxa todos por perto a golpeá-lo.
+**Custo e limite:** A pose fechada deixa a caminhada pesada e permite que atiradores escapem da roda antes do grito; interrupções bruscas que quebrem a postura cortam o alcance inteiro da provocação.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Galio#W
 
 ## RUN-HAB-galio-soco-justiceiro — Soco Justiceiro (Galio E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Recua um passo largo para tomar embalo e dispara num soco baixo de pedra, varrendo o piso até atingir um adversário forte e lançá-lo para o alto num estrondo seco.
+**Custo e limite:** O passinho para trás telegrafa a direção da investida e não atravessa paredes grossas; tropas menores ficam pelo caminho, mas qualquer rival forte parado à frente estanca a corrida na hora.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Galio#E
 
 ## RUN-HAB-galio-entrada-heroica — Entrada Heroica (Galio R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: S · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Escolhe um aliado sob aperto em outra ponta do campo, veste o companheiro e os vizinhos com blindagem branca contra feitiços e salta do céu num mergulho retumbante que arremessa ao alto todos os rivais próximos do ponto de queda.
+**Custo e limite:** A descida leva instantes demorados com o círculo desenhado no chão, entregando tempo para a oposição recuar ou derrubar o alvo antes da chegada; além disso, o salto só funciona onde existe um aliado em pé.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Galio#R
 
 ## RUN-HAB-gangplank-julgamento-de-fogo — Julgamento de Fogo (Gangplank P)
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: B · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de fogo.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Embebeda o sabre em breu incandescente para que a próxima cutilada ateie brasa que atravessa qualquer couraça de ferro e acelere a própria corrida pelo convés; detonar um barril de pólvora reacende a chama na lâmina sem esperar.
+**Custo e limite:** Sem barris por perto ou pausas para acender o fio, o corte ardente aparece de forma espaçada; contra alvos que atiram longe e não aceitam troca de espada, a brasa quase não toca carne.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Gangplank#P
 
 ## RUN-HAB-gangplank-negociarrr — Negociarrr (Gangplank Q)
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Puxa a garrucha pesada do cinto e dispara um tiro seco com impacto de espadada direta; abater tropas ou estourar inimigos com essa bala rende moedas extras e serpentes de prata para melhorar o navio fundeado.
+**Custo e limite:** O disparo gasta fôlego rápido se usado sem critério e prende o capitão por um instante na mira; em briga apertada, cada tiro usado na coleta de moedas deixa o oponente principal sem resposta.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Gangplank#Q
 
 ## RUN-HAB-gangplank-remover-escorbuto — Remover Escorbuto (Gangplank W)
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Morde um pedaço grosso de cítrico salgado e cospe as sementes, limpando num só trago venenos, grilhões, encantos, pânicos e amarras enquanto estanca feridas com vigor maior quanto pior estiver o castigo.
+**Custo e limite:** Mastigar a fruta pede pausa breve no uso das mãos e consome boa parte do fôlego disponível; comer cedo com saúde quase cheia joga fora o alívio que salvaria a pele sob cerco pesado.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Gangplank#W
 
 ## RUN-HAB-gangplank-barril-de-polvora — Barril de Pólvora (Gangplank E)
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Planta barris atarracados de pólvora negra cujo pavio queima devagar até o ponto certo de estouro; furá-los com tiro ou sabre explode uma onda escaldante que fura armadura grossa, freia passos e acende em cadeia cada barril vizinho.
+**Custo e limite:** O pavio demora a armar e qualquer inimigo ligeiro pode quebrar o barril com um toque antes da detonação; errar o compasso do estouro transforma armadilha cara em madeira partida de graça.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Gangplank#E
 
 ## RUN-HAB-gangplank-barragem-de-canhao — Barragem de Canhão (Gangplank R)
 `sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: S · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Dispara um sinalizador que manda o navio ancorado fora da vista despejar uma chuva cadenciada de balas de ferro sobre uma grande faixa distante, prendendo os pés de quem atravessa o círculo; serpentes de prata aprimoram tiro central, ritmo ou vento aliado.
+**Custo e limite:** A área fica clara sob a sombra das balas e quem corre pelas bordas escapa sem levar a saraivada inteira; dentro de cavernas ou sem visão segura do alvo, o desperdício de munição cobra caro.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Gangplank#R
 
 ## RUN-HAB-garen-perseveranca — Perseverança (Garen P)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Após escapar sem levar golpes de combatentes fortes ou feras pesadas por alguns passos, Garen acerta a respiração sob o aço da couraça e fecha cortes contínuos com vigor firme.
+**Custo e limite:** Qualquer flechada perdida ou toque venenoso de rival interrompe a recomposição imediatamente; a couraça fecha hematomas fora da linha de fogo, mas não salva quem mergulha direto em emboscadas sem recuar.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Garen#P
 
 ## RUN-HAB-garen-acerto-decisivo — Acerto Decisivo (Garen Q)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; corta a execução de técnicas rivais por um instante; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Sacode as pernas livrando-se de amarras que reduzem o passo, dispara numa corrida decidida com a espada acima da cabeça e desce o golpe pesado para abalar o crânio e calar técnicas inimigas por um momento.
+**Custo e limite:** Não quebra travas completas nem paralisias, servindo apenas contra lentidão nas botas; a corrida em linha reta expõe o cavaleiro a tiros longos e avisa exatamente quando o silêncio vai cair.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Garen#Q
 
 ## RUN-HAB-garen-coragem — Coragem (Garen W)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Cada inimigo ou soldado derrubado engrossa a resistência natural da armadura com o tempo; ao acionar a guarda, um escudo breve segura pancadas e reduz drasticamente a duração de empurrões ou atordoamentos.
+**Custo e limite:** A proteção firme dura poucos batimentos de coração e pede leitura precisa antes do impacto mais grosso; acioná-la contra golpes menores deixa Garen desprotegido quando a verdadeira carga chega.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Garen#W
 
 ## RUN-HAB-garen-julgamento — Julgamento (Garen E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Gira o corpo maciço como um pião de aço com a espada estendida em volta, fatiando todos que o cercam várias vezes; o alvo mais próximo recebe o fio cheio e tem a couraça gasta após voltas repetidas.
+**Custo e limite:** O giro reduz a capacidade de reagir com outros golpes enquanto a lâmina roda e não alcança quem foge para longe; contra oponentes móveis que empurram para trás, Garen roda sozinho no vazio.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Garen#E
 
 ## RUN-HAB-garen-justica-demaciana — Justiça Demaciana (Garen R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Ergue o braço apontando um rival já surrado e faz desabar sobre ele uma espada colossal de aço claro que rasga blindagem sem cerimônia e golpeia tanto mais brutal quanto menos fôlego resta à presa.
+**Custo e limite:** A lâmina cai apenas sobre um corpo escolhido e pede proximidade firme para cravar o veredito; despejada cedo contra quem ainda guarda vigor pleno, deixa a vítima de pé e queima o trunfo inteiro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Garen#R
 
 ## RUN-HAB-gnar-furia-genetica — Fúria Genética (Gnar P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada golpe trocado aquece o sangue do pequeno caçador até a raiva transbordar: então ele cresce numa fera peluda gigantesca com ossos grossos, alcance bruto e fôlego ampliado, voltando ao porte miúdo cansado quando o surto esfria.
+**Custo e limite:** A transformação dispara quando a fúria enche e não espera a hora ideal do bando; em forma gigante o passo pesa e, logo após encolher, o corpo recusa acumular raiva nova por um período curto.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Gnar#P
 
 ## RUN-HAB-gnar-bumerangue-pedregulho — Bumerangue / Pedregulho (Gnar Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa um projétil que retorna à mão; desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Pequeno, atira um bumerangue de osso que fere, desacelera e curva de volta para a mão apanhá-lo mais rápido; gigante, arranca um pedregulho enorme do chão e lança reto, podendo catar a pedra caída para atirar outra logo.
+**Custo e limite:** Perder o retorno do osso ou deixar o rochedo longe atrás das costas alonga bastante o intervalo até o próximo arremesso; em corredores apinhados, tropas menores travam o impacto antes do alvo desejado.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Gnar#Q
 
 ## RUN-HAB-gnar-hiperativo-safanao — Hiperativo / Safanão (Gnar W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Na forma miúda, cada terceira pancada ou bumerangue estoura energia feroz sob a pele e acende corrida leve nos pés; como gigante, ergue as patas dianteiras e despeja um safanão em faixa reta que deixa inimigos tontos.
+**Custo e limite:** Pequeno exige manter três toques seguidos no mesmo rival sem perder a cadência; já o safanão gigante ergue os braços por um momento visível, dando brecha para espadachins rolarem para fora da trilha.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Gnar#W
 
 ## RUN-HAB-gnar-pirueta-encontrao — Pirueta / Encontrão (Gnar E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Pequeno, salta em pirueta leve que quica mais longe se tocar cabeça, barril ou aliado no meio do voo — disparando a transformação já no ar se a raiva bater no topo; gigante, avança num encontrão pesado que estremece a área de queda.
+**Custo e limite:** A pirueta perde o segundo salto se errar o apoio, e o encontrão enorme é lento para corrigir rota; cair dentro de uma roda fechada logo após encolher deixa a criatura pequena cercada sem couro grosso.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Gnar#E
 
 ## RUN-HAB-gnar-gnar — GNAR! (Gnar R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; trava o alvo com impacto atordoante; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Apenas em forma gigante, abre os braços peludos e arremessa todos os inimigos por perto numa mesma direção escolhida; quem bate com as costas em parede, tronco ou amurada sofre choque brutal e cai tonto no chão.
+**Custo e limite:** Em praça aberta longe de obstáculos sólidos, o empurrão só joga os rivais adiante sem atordoar de verdade; esperar demais fora da transformação desperdiça a janela e reduz tudo a rosnado curto.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Gnar#R
 
