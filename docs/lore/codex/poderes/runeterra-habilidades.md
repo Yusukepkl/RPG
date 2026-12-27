@@ -5957,105 +5957,105 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-zilean-tempo-engarrafado — Tempo Engarrafado (Zilean P)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: A · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** O relógio metálico nas costas de Zilean armazena clarões de ensinamento acumulado; o ancião derrama essa luz engarrafada num companheiro para apressar o amadurecimento dele diante da luta.
+**Custo e limite:** Zilean precisa ficar imóvel perto do aliado durante a transferência e não pode repor a reserva até que mais experiência se junte no frasco.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#P
 
 ## RUN-HAB-zilean-bomba-relogio — Bomba-relógio (Zilean Q)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante; desloca o inimigo à força pelo terreno; usa força de água.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Uma esfera de engrenagens e ecos de relógio gruda no primeiro corpo ou no piso, marcando batidas rápidas antes de estourar; lançar outra esfera no mesmo alvo detona a primeira na hora e atordoa os rivais ao redor.
+**Custo e limite:** O aviso sonoro dá margem para espalhar a formação antes do estouro, e errar o grude desperdiça o atordoamento da dupla.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#Q
 
 ## RUN-HAB-zilean-retroceder — Retroceder (Zilean W)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um giro seco das engrenagens nas costas acelera o compasso do próprio fôlego arcano, encurtando a espera para armar outra esfera explosiva ou outra distorção de passo logo em seguida.
+**Custo e limite:** A técnica não alcança a proteção de estase nem cura feridas, servindo apenas para reativar os truques menores sob alto gasto de fôlego.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#W
 
 ## RUN-HAB-zilean-distorcao-no-tempo — Distorção no Tempo (Zilean E)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ecos do pêndulo envolvem o alvo escolhido: em um aliado, a passada fica leve e disparada; em um adversário, o ar engrossa nos tornozelos e arrasta a corrida.
+**Custo e limite:** Age sobre apenas uma pessoa por vez e não segura golpes que já estejam no ar ou saltos disparados de longe.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#E
 
 ## RUN-HAB-zilean-alteracao-temporal — Alteração Temporal (Zilean R)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SS · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Runas luminosas circundam Zilean ou um companheiro sob pressentimento de perigo; se um golpe fatal acertar enquanto o sinal brilha, uma estase dourada de sopro segura a queda e põe o protegido de pé outra vez.
+**Custo e limite:** O selo apaga se o adversário simplesmente parar de bater até o brilho ceder, deixando o protegido à mercê da rodada seguinte.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#R
 
 ## RUN-HAB-zoe-brililim — Brililim! (Zoe P)
 `sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: S · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Logo depois de soltar qualquer truque com estrelas ou bolhas, a palma de Zoe acende em faísca colorida que carrega seu próximo disparo direto com estalo arcano extra.
+**Custo e limite:** Exige ritmo constante entre truque e ataque para render vantagem, sem acumular várias cargas de uma só vez.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#P
 
 ## RUN-HAB-zoe-estrela-desviada — Estrela Desviada! (Zoe Q)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Zoe arremessa uma estrela pequena para o lado e a redireciona em curva para frente; quanto maior a distância percorrida no ar, mais pesado fica o estrondo na chegada.
+**Custo e limite:** Detona no primeiro obstáculo que cruzar a trajetória e perde quase toda a força se lançada à queima-roupa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#Q
 
 ## RUN-HAB-zoe-roubo-arcano — Roubo Arcano (Zoe W)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Fragmentos caídos de feitiços alheios ficam cintilando no chão para Zoe recolher e imitar de graça; ao usar um caco, três bolhas estelares orbitam a garota acertando por conta própria enquanto ela corre veloz.
+**Custo e limite:** Depende da sorte do que cai pelo campo e obriga Zoe a se expor para apanhar cada caco brilhante antes que apague.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#W
 
 ## RUN-HAB-zoe-bolha-do-soninho — Bolha do Soninho (Zoe E)
 `sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A bolha doce cruza o chão — e se estica ainda mais ao atravessar uma parede — deixando o alvo sonolento até adormecer no lugar; o primeiro golpe que acorda o dorminhoco morde com impacto dobrado.
+**Custo e limite:** Se errar o arremesso, vira uma poça visível fácil de contornar; além disso, qualquer arranhão fraco desperta o rival cedo demais.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#E
 
 ## RUN-HAB-zoe-salto-dimensional — Salto Dimensional (Zoe R)
 `sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: SSS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Zoe rasga duas aberturas curtas de luz estelar, mergulha em uma para aparecer adiante, espiar e soltar seus disparos, e logo volta puxada para o exato ponto onde começou.
+**Custo e limite:** O retorno é obrigatório e visível no piso, permitindo que um rival paciente espere junto à fenda de origem para castigá-la.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#R
 
 ## RUN-HAB-zyra-jardim-de-espinhos — Jardim de Espinhos (Zyra P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Com o avançar dos passos, raízes vivas deixam cair sementes discretas perto de Zyra; quando um feitiço de cipó ou espinho raspa nelas, brotos armados desabrocham atacando automaticamente quem entra na mira.
+**Custo e limite:** As sementes nascem em pontos aleatórios, somem se um rival pisar firme em cima e geram brotos frágeis diante de golpes amplos.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zyra#P
 
 ## RUN-HAB-zyra-farpas-mortais — Farpas Mortais (Zyra Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Uma fileira retangular de vinhas rasga a terra disparando espinhos secos; cada semente dentro do desenho floresce num Cuspidor de Espinhos que cospe farpas de longe.
+**Custo e limite:** As vinhas levam um instante para estourar no solo e mal alcançam o inimigo se a planta crescer fora da linha de visão dele.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zyra#Q
 
 ## RUN-HAB-zyra-crescimento-desenfreado — Crescimento Desenfreado (Zyra W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Zyra enfia uma semente dormente no chão em ponto exato, capaz de revelar quem pisa nela antes de ser esmagada e pronta para germinar ao toque de outra magia; abater rivais por perto apressa o brotar de novas sementes na palma.
+**Custo e limite:** A semente sozinha não causa ferimento nenhum e precisa que o rival descuide para não pisoteá-la antes do broto abrir.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zyra#W
 
 ## RUN-HAB-zyra-pantano-das-raizes — Pântano das Raízes (Zyra E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Raízes grossas rastejam em linha reta enroscando as botas de quem atravessa e prendendo todos no lugar; sementes no caminho viram chicoteadoras que golpeiam e pesam o passo ao redor.
+**Custo e limite:** O avanço das vinhas no chão é lento o bastante para esquivas em distância média, deixando a planta fixa vulnerável por fora.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zyra#E
 
 ## RUN-HAB-zyra-espinhos-sufocantes — Espinhos Sufocantes (Zyra R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Um tapete retorcido de espinhos explode em grande círculo cobrindo o terreno inteiro, erguendo todos no ar após um estalo e enfurecendo cada planta próxima para golpear em frenesi.
+**Custo e limite:** O enraizamento demora um fôlego até lançar os corpos ao alto, dando tempo para fugas rápidas saírem da borda antes do fechamento.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zyra#R
