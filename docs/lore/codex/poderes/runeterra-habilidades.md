@@ -5782,176 +5782,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-zaahen-cultivacao-da-guerra — Cultivação da Guerra (Zaahen P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada troca dura contra um oponente alimenta as veias rubras da glaive com determinação crescente; quando a fúria enche o aço, o guerreiro bate mais pesado e consegue se erguer de pé uma vez diante de uma queda fatal.
+**Custo e limite:** A determinação esfria rápido longe da peleja e o reerguimento deixa o corpo esgotado caso os rivais cerquem o ponto da queda.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Zaahen#P
 
 ## RUN-HAB-zaahen-a-glaive-darkin — A Glaive Darkin (Zaahen Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Zaahen encadeia dois talhos rápidos que rasgam fundo e fecham cortes do próprio corpo com vigor roubado; num segundo gesto, crava a haste por baixo para atirar o adversário ao alto.
+**Custo e limite:** O segundo golpe só se arma dentro de uma janela curta e obriga o guerreiro a lutar colado ao ferro inimigo.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Zaahen#Q
 
 ## RUN-HAB-zaahen-temivel-retorno — Temível Retorno (Zaahen W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Uma estocada comprida avança em linha reta atravessando quem bloqueia o caminho e puxa os atingidos de volta para perto da couraça fendida de Zaahen.
+**Custo e limite:** O trajeto estreito pode ser cortado por um passo lateral atento e expõe o flanco se a ponta errar a fila.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Zaahen#W
 
 ## RUN-HAB-zaahen-impeto-aureo — Ímpeto Áureo (Zaahen E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Zaahen dispara numa investida veloz e gira a glaive em arco completo ao redor do tronco, mordendo com muito mais força quem fica na beirada externa da lâmina.
+**Custo e limite:** Quem fecha a distância e cola na haste evita a parte mais afiada do giro e pode travar a saída.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Zaahen#E
 
 ## RUN-HAB-zaahen-desfecho-fatidico — Desfecho Fatídico (Zaahen R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** O darkin ergue o corpo no ar endurecendo a armadura contra pancadas e desce cravando a glaive no solo em impacto brutal que suga vigor de todos os cercados na cratera.
+**Custo e limite:** O salto anuncia claramente o lugar da queda, deixando Zaahen vulnerável se os inimigos escaparem do raio antes do choque.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Zaahen#R
 
 ## RUN-HAB-zac-divisao-celular — Divisão Celular (Zac P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: D · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Golpes que acertam o alvo soltam pedaços da gosma verde pelo chão que Zac absorve de volta para se refazer; se o corpo desabar por inteiro, se reparte em quatro bolhas rastejando para tentar se recompor.
+**Custo e limite:** Os pedaços menores ficam indefesos enquanto se arrastam e podem ser esmagados antes de voltar ao centro.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zac#P
 
 ## RUN-HAB-zac-esticada — Esticada (Zac Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: C · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Um braço elástico dispara e gruda no primeiro inimigo alcançado; o tapa seguinte agarra outro rival ou obstáculo e puxa os dois juntos até baterem cabeça no meio.
+**Custo e limite:** O braço esticado se prende em caixas, tropas ou qualquer coisa que cruzar a linha antes do alvo pretendido.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zac#Q
 
 ## RUN-HAB-zac-materia-instavel — Matéria Instável (Zac W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: C · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** A gelatina química borbulha e estoura em volta da barriga de Zac, respingando ácido elástico contra quem fica encostado demais no gigante verde.
+**Custo e limite:** O alcance não passa de poucos palmos e obriga Zac a recolher pedaços soltos para repetir o estouro sem demora.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zac#W
 
 ## RUN-HAB-zac-estilingue-elastico — Estilingue Elástico (Zac E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: C · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Zac firma os calcanhares, puxa o corpo para trás feito funda de borracha e se atira em arco longo, caindo de barriga para lançar todo o grupo atingido para o alto.
+**Custo e limite:** Quanto mais longe o pulo, mais tempo Zac fica parado esticando e sujeito a golpes que cortam o impulso.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zac#E
 
 ## RUN-HAB-zac-vamos-pular — Vamos pular! (Zac R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: B · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** A massa verde se encolhe numa bola firme e quica repetidamente pelo piso, atropelando e jogando para os lados quem estiver por perto enquanto escapa fácil de agarrões.
+**Custo e limite:** A bola perde controle preciso em corredores estreitos e pode arremessar o inimigo justamente para fora do alcance dos aliados.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Zac#R
 
 ## RUN-HAB-zed-desprezo-pelos-fracos — Desprezo pelos Fracos (Zed P)
 `sistema: chakra · escola: Ordem das Sombras · estágio: 1 · rank: B · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Diante de um adversário já exausto e machucado, as lâminas de pulso de Zed afundam ainda mais fundo no primeiro golpe direto.
+**Custo e limite:** O corte extra precisa de fôlego entre uma investida e outra sobre o mesmo oponente e não surte efeito em quem está inteiro.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#P
 
 ## RUN-HAB-zed-shuriken-laminado — Shuriken Laminado (Zed Q)
 `sistema: chakra · escola: Ordem das Sombras · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; põe aliado, clone ou armadilha no convés para pressionar o inimigo; usa força de sombra.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Zed atira uma estrela giratória que atravessa a linha inteira perdendo fio após o primeiro alvo; cada cópia de sombra erguida por perto dispara uma segunda estrela no mesmo compasso.
+**Custo e limite:** Acerto preciso cobra mira limpa, pois uma tropa ou pilastra na frente amortece o corte destinado ao rival de trás.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#Q
 
 ## RUN-HAB-zed-sombra-viva — Sombra Viva (Zed W)
 `sistema: chakra · escola: Ordem das Sombras · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; põe aliado, clone ou armadilha no convés para pressionar o inimigo; usa força de sombra.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Uma silhueta escura desliza à frente copiando fielmente cada arremesso e giro de Zed, permitindo ainda que o ninja troque de lugar com ela num piscar de olhos.
+**Custo e limite:** A cópia se desfaz depressa e, uma vez gasta na fuga ou na troca, deixa Zed sem saída rápida se o cerco fechar.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#W
 
 ## RUN-HAB-zed-corte-sombrio — Corte Sombrio (Zed E)
 `sistema: chakra · escola: Ordem das Sombras · estágio: 3 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; põe aliado, clone ou armadilha no convés para pressionar o inimigo; usa força de sombra.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** As lâminas dos punhos descrevem um giro curto e raso ao redor da cintura; quando repetido por uma sombra viva, o corte também pesa as pernas de quem tenta fugir.
+**Custo e limite:** Sozinho o giro mal alcança um passo à frente e quase não atrapalha o passo do rival sem uma sombra bem posta.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#E
 
 ## RUN-HAB-zed-marca-fatal — Marca Fatal (Zed R)
 `sistema: chakra · escola: Ordem das Sombras · estágio: 5 · rank: S · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Zed desaparece por um instante, surge atrás do alvo deixando uma sombra para trás e crava um selo mortal no peito; logo depois, a marca detona ampliando cada corte desferido nesse intervalo.
+**Custo e limite:** Se o oponente se trancar em proteção ou interromper a sequência logo após o salto, a detonação final fecha com bem menos estrago.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#R
 
 ## RUN-HAB-zeri-bateria-viva — Bateria Viva (Zeri P)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: D · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de luz.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada corrida e cada disparo acumulam eletricidade na mochila de Zeri; descargas fracas finalizam quem já cambaleia ferido, enquanto a bateria cheia descarrega um estalo verde pesado de uma só vez.
+**Custo e limite:** A carga esvazia por inteiro após o choque forte e rende pouco caso a jovem fique encurralada sem espaço para correr.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Zeri#P
 
 ## RUN-HAB-zeri-rajada-reluzente — Rajada Reluzente (Zeri Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de luz.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** A carabina caseira solta sete faíscas rápidas em linha reta que atingem o primeiro obstáculo à frente, transformando velocidade demais em impacto mais seco.
+**Custo e limite:** Os disparos não escolhem o alvo por conta própria e param em qualquer caixa, muro ou guarda que cruzar a mira.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Zeri#Q
 
 ## RUN-HAB-zeri-laser-de-ultrachoque — Laser de Ultrachoque (Zeri W)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue cortina móvel que barra tiros e lançamentos; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Um pulso elétrico reto freia o primeiro adversário acertado; se raspar em uma parede ou rocha, vira um feixe longo e cortante que ilumina a área inteira do outro lado.
+**Custo e limite:** O disparo comum para no primeiro obstáculo móvel e o feixe de parede avisa com um clarão fino antes de estourar.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Zeri#W
 
 ## RUN-HAB-zeri-faisca-acelerada — Faísca Acelerada (Zeri E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; usa força de luz.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Zeri escorrega soltando fagulhas, deslizando por cima ou ao longo de muros próximos enquanto energiza as próximas rajadas para vararem alvos enfileirados.
+**Custo e limite:** Quem cruza um muro longo na pressa fica visível para os rivais do outro lado e perde a fuga se errar o ângulo da parede.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Zeri#E
 
 ## RUN-HAB-zeri-impacto-eletrizante — Impacto Eletrizante (Zeri R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: B · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta; usa força de raio/luz.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** A jaqueta de oficina explode num anel de faíscas ao redor de Zeri; acertando alguém, ela entra em sobrecarga acelerando corrida e disparos cujos tiros saltam em correntes elétricas entre inimigos próximos.
+**Custo e limite:** Se a explosão inicial não tocar nenhum adversário, a bateria volta ao ritmo normal e desperdiça a grande vantagem.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Zeri#R
 
 ## RUN-HAB-ziggs-pavio-curto — Pavio Curto (Ziggs P)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: D · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** De tempos em tempos, Ziggs prepara uma bomba especial de pavio curto que estoura mais forte no impacto e racha madeira, portão e pedra com apetite redobrado.
+**Custo e limite:** A bomba fortalecida precisa de um respiro entre usos, encurtado apenas quando o yordle continua atirando outros artefatos.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#P
 
 ## RUN-HAB-ziggs-bomba-saltitante — Bomba Saltitante (Ziggs Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Ziggs arremessa uma esfera de pólvora que quica até duas vezes no piso e detona assim que encosta em um rival ou fecha o último salto.
+**Custo e limite:** Os quiques altos permitem que um alvo ágil passe por baixo do arco ou desvie antes do estouro final.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#Q
 
 ## RUN-HAB-ziggs-carga-concentrada — Carga Concentrada (Ziggs W)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Uma carga chata gruda no chão e pode ser detonada na hora exata para empurrar inimigos para longe ou lançar o próprio Ziggs por cima de muros, além de pôr abaixo muralhas já rachadas.
+**Custo e limite:** Acionar o estouro perto demais sem querer joga o inventor para o lado errado ou entrega sua fuga única por um bom tempo.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#W
 
 ## RUN-HAB-ziggs-campo-minado-de-hexplosivos — Campo Minado de Hexplosivos (Ziggs E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Um punhado de minas miúdas se espalha pelo convés ou calçada, explodindo em pipocos coloridos que queimam a sola e freiam o passo de quem pisa nelas.
+**Custo e limite:** Alvos cautelosos contornam a mancha inteira e as minas apagam sozinhas depois de um curto período sem gatilho.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#E
 
 ## RUN-HAB-ziggs-bomba-megainfernal — Bomba Megainfernal (Ziggs R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: B · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** O yordle arremessa uma bomba gigantesca bem alto sobre telhados e mares; o impacto abre uma cratera de fogo e fumaça com força máxima bem no centro do clarão.
+**Custo e limite:** O assobio e o círculo largo no chão avisam a queda a tempo de muitos correrem para as bordas mais fracas.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#R
 
