@@ -707,176 +707,176 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-sensacao-rastejante — Sensação Rastejante
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Quando um companheiro tomba e o chão ainda cheira a ferro frio, fios prateados estalam nas frestas da madeira e duas crias de aranha sobem em disparada para cercar a próxima presa.
+**Custo e limite:** Exige preparo demorado fora da troca direta e depende de uma baixa recente por perto; sem cadáver fresco ou casca quebrada para alimentar a teia, os bichos não atendem ao chamado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI036
 
 ## RUN-FEI-banquete-cruel — Banquete Cruel
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um fio de névoa esverdeada morde o pulso do inimigo, puxa um gole de vigor quente para quem lançou e deixa para trás uma aranha pequena escorrendo sedas úmidas entre as botas dele.
+**Custo e limite:** Sai num gesto ágil no meio do choque, mas um golpe rápido ou barreira fecha a mordida antes do dreno; deixa gosto de cinza na boca e gasta reserva maldita se usado em sequência.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI040
 
 ## RUN-FEI-absorcao-de-alma — Absorção de Alma
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O conjurador fecha o punho sobre um aliado exausto, arranca dele uma lufada pálida de fôlego em cheiro de mofo e devolve firmeza ao próprio peito ou às tábuas do casco que rangiam.
+**Custo e limite:** Pede ação veloz com margem para o oponente derrubar o alvo antes do ritual fechar; o preço é definitivo e sacrifica de vez um companheiro em campo, sem volta possível.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI045
 
 ## RUN-FEI-chamado-da-nevoa — Chamado da Névoa
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A neblina cinza-esverdeada lambe o convés onde um aliado caiu pouco antes, recolhe ossos e sombra num redemoinho seco e o põe de pé outra vez, já com a guarda erguida.
+**Custo e limite:** Atua no meio da confusão com fôlego contado, mas não permite escolher quem volta se mais de um tombou; a névoa falha sem baixa recente e deixa o ar gelado e pesado nas juntas.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI046
 
 ## RUN-FEI-memorias-evanescentes — Memórias Evanescentes
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Num estalar de dedos, um molde translúcido de fumaça fria copia a silhueta e as manhas de alguém presente na briga, pronto para ser guardado na manga como eco fugaz.
+**Custo e limite:** Acontece antes que qualquer adversário pisque, cobrando pouco esforço, mas o vulto copiado nasce frágil e se desfaz assim que cumpre um ataque ou leva um empurrão mais forte.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI047
 
 ## RUN-FEI-vislumbre-do-alem — Vislumbre do Além
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um lampejo azulado atravessa um aliado condenado, apaga sua última faísca e abre frestas breves atrás do véu da névoa, revelando novos caminhos, brechas e saídas para o bando.
+**Custo e limite:** Requer tempo de resposta curto onde um tiro rival pode abater o mesmo alvo e desperdiçar tudo; custa uma vida do próprio lado e gela os dedos de quem puxou a visão.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI049
 
 ## RUN-FEI-despertar-da-ninhada — Despertar da Ninhada
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; chama reforço, recurso ou peça tática para o confronto. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Duas palmas batem no solo úmido e um ninho inteiro rasga a casca: três crias avançam de uma vez enquanto cada aranha já à espreita engrossa as presas e acelera o passo.
+**Custo e limite:** Demanda calma fora do choque principal e bastante energia amaldiçoada, abrindo espaço para cortes ou chamas em área limparem a ninhada antes que ela alcance a linha inimiga.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI050
 
 ## RUN-FEI-aperto-dos-mortos-vivos — Aperto dos Mortos-Vivos
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Ilhas das Sombras (Névoa Negra e Ruína).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Garras descarnadas e frias brotam sob as tábuas ou da terra rachada, travam os tornozelos do alvo em um abraço áspero e drenam seu calor vital direto de volta ao conjurador.
+**Custo e limite:** Dispara rápido no calor da luta, porém pesa no pulso e esfria o antebraço inteiro; se o rival saltar para fora do alcance ou erguer escudo rúnico, os dedos ossudos fecham no vazio.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lor/set1/01SI054
 
 ## RUN-FEI-ta-avisado — Tá Avisado
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um risco de facão no corrimão aponta direto para o inimigo descuidado, marcando cada falha na guarda dele enquanto o olheiro já avisa ao bando qual brecha abre logo depois.
+**Custo e limite:** Precisa de preparo calmo antes do choque e de linha de vista limpa no cais; o alvo sente o recado na hora e pode recuar ou chamar reforço antes da cobrança.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW001
 
 ## RUN-FEI-coacao — Coação
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Aproveitando a brecha de um assalto que já sangrou o inimigo, cabos de ferro e ganchos agarram um combatente tonto pelo colarinho e o puxam para o domínio da própria tripulação.
+**Custo e limite:** Exige manobra arrastada e cara, além de exigir dano prévio no casco ou na liderança rival; em troca, qualquer esbarro forte ou contragolpe antes da corda fechar frustra a captura inteira.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW003
 
 ## RUN-FEI-mais-polvora — Mais Pólvora!
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Dois barris estufados de pólvora preta rolam pelas tábuas rangentes com o pavio pronto, engordando o estrago da próxima salva de canhões ou do próximo tiro que cruzar o convés.
+**Custo e limite:** Pede pausa longa para arrastar e amarrar o lastro fora do fogo cruzado; uma faísca qualquer ou um dardo ligeiro detona os barris antes da hora e desperdiça o preparo.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW012
 
 ## RUN-FEI-negociarrr — Negociarrr
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Depois de um sorriso torto, um único disparo seco de pederneira parte da cintura; se o chumbo põe o alvo no chão, o ricochete atravessa o pátio e arranha o comandante ou o casco atrás.
+**Custo e limite:** Demanda tempo de mira fora da troca intensa e só faz estardalhaço de verdade contra quem já anda capengando; contra armadura grossa ou alvo intacto, vira só fumaça cara de pólvora.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW018
 
 ## RUN-FEI-tiro-de-aviso — Tiro de Aviso
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um estalo quase seco de pistola raspa o mastro ou a porta da cabine adversária, levantando cheiro de enxofre e arrancando um susto que abre passagem para o restante do golpe sujo.
+**Custo e limite:** Sai num piscar sem dar chance de bloqueio, mas causa pouco estrago físico isolado; queima a surpresa em seguida se o capitão rival não tremer nem recuar um palmo.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW020
 
 ## RUN-FEI-isca-das-profundezas — Isca das Profundezas
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma boia de latão banhada em óleo de baleia desce pela amurada e bate na água escura, atraindo feras abissais para perto da quilha e facilitando trazê-las à tona na hora certa.
+**Custo e limite:** Acontece em instante súbito e deixa o cheiro forte preso na proa, o que chama atenção indesejada do cais e atrasa se o bando não tiver cordas e arpões prontos para a besta.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW023
 
 ## RUN-FEI-encrenca-em-dobro — Encrenca em Dobro
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Duas moedas quentes voam pela janela da taberna com um assobio curto e trazem dois brigões esfomeados do porto direto para o meio da pancadaria, prontos para comprar briga.
+**Custo e limite:** Precisa de um respiro lento para chamar os caras antes do embate apertar; quem aparece depende de quem tá por perto no cais, sem garantia de lealdade nem de aço bom.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW024
 
 ## RUN-FEI-lancar-isca — Lançar Isca
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um balde de vísceras e salmoura salpica as botas do inimigo, expondo cada ponto fraco dele enquanto um tubarão de dentes serrilhados rasga a marola direto contra o alvo marcado.
+**Custo e limite:** Requer tempo lento para atirar o engodo e mirar a espuma; o fedor empesteia o próprio convés e o bicho costuma partir primeiro, sem aguentar apanhar de dois lados.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW025
 
 ## RUN-FEI-recuperacao — Recuperação
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Num puxão de roldana, caixotes imprestáveis caem ao mar para aliviar a carga e abrir o fundo do porão, de onde sobem cartas secas, cordas novas e munição escondida.
+**Custo e limite:** Opera num estalo que impede o oponente de atrapalhar, mas sacrifica recursos guardados para sempre e esvazia as reservas do barco mais depressa em viagens compridas.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW029
 
 ## RUN-FEI-dois-por-um — Dois por Um
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Duas pistolas cospem chumbo quase juntas num estrondo só: se o primeiro impacto derruba o alvo à frente, o segundo disparo varre por cima do corpo e atinge a proa ou o líder atrás.
+**Custo e limite:** Corre veloz no auge da troca, porém cobra fôlego alto da mão firme e muita pólvora seca; se o inimigo sair vivo ou escapar do tiro inicial, o segundo chumbo morre no vazio.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW031
 
 ## RUN-FEI-elo-mental — Elo Mental
 `sistema: haki · escola: Vontade de Sentina · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Após uma sequência inteira de trapaças e disparos combinados, a tripulação acerta a respiração num único olhar e cada marujo bate como um colosso enquanto durar o fôlego da peleja.
+**Custo e limite:** Leva preparo longo demais para um duelo curto e quase não vale a pena se o bando mal mexeu com o convés antes; exige concentração pesada e derruba o ritmo logo depois.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW042
 
 ## RUN-FEI-escolha-uma-carta — Escolha uma Carta
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um baralho engordurado desliza pelos dedos do truqueiro: uma carta volta pro fundo da pilha e, na próxima virada de maré, três planos rápidos saem frescos direto para a mão dele.
+**Custo e limite:** Entra num piscar sem brecha de resposta inimiga, mas cobra adiar um recurso útil agora; as cartas que chegam depois escapam do dedo se não forem gastas antes da poeira baixar.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW043
 
 ## RUN-FEI-rejeitar — Rejeitar
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Com um chute nas ripas podres, lastro e fardos pesados voam pela borda e afundam em bolhas grossas, deixando o barco mais leve e mais perto das águas fundas onde feras se escondem.
+**Custo e limite:** Acontece instantâneo e sem pedir licença, só que não devolve o que desceu pro fundo; jogar carga demais ao mar sem cálculo deixa o convés pelado no meio do cerco.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW044
 
 ## RUN-FEI-chuva-de-disparos — Chuva de Disparos
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atinge vários alvos numa mesma varredura. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo rápido: cobra esforço elevado e deixa flanco aberto se o inimigo escapar ou bloquear.
+**Efeito narrativo:** Moedas giram no ar enquanto a mão varre o convés com uma rajada espalhada de pólvora e metal, acertando três inimigos distintos entre lascas voadoras e fumaça acre.
+**Custo e limite:** Dispara no embalo rápido e dá chance de alguém abaixar ou erguer barreira antes do chumbo chegar; a mira solta não deixa escolher quem apanha primeiro no meio da multidão.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW045
 
 ## RUN-FEI-fugitivo — Fugitivo
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um gancho torto estala a fechadura enferrujada da cela do porto e solta um batedor apressado que foge direto para a briga, devendo um favor de navalha a quem abriu a grade.
+**Custo e limite:** Demanda momento calmo longe dos olheiros da patrulha; o fugitivo é ligeiro na corrida, mas aguenta pouca pancada e entra sem armadura nem arma confiável.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW048
 
 ## RUN-FEI-produtos-surrupiados — Produtos Surrupiados
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Enquanto o grito distrai a guarda do cais, uma mão leve escorrega sob a lona alheia e carrega um ou dois itens roubados direto do estoque adversário se o assalto já começou.
+**Custo e limite:** Feito num estalo que o dono só nota tarde demais, rende pouco sem um ataque prévio que bagunce a vigilância e depende sempre da sorte do que caiu dentro da sacola.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW049
 
 ## RUN-FEI-trapaceiro-brincalhao — Trapaceiro Brincalhão
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um salto de lado acompanhado de respingo de espuma tira um atacante amigo do caminho das lâminas rivais e bagunça a formação oposta, empurrando o bando inteiro para nova investida.
+**Custo e limite:** Exige agilidade no instante exato em que o choque se fecha e deixa o truqueiro exposto ao troco se errar o tempo; sem fôlego guardado, a manobra para pela metade.
 **Sistema base:** haki
 **Fonte:** lor/set2/02BW051
 
