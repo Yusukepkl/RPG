@@ -1582,176 +1582,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-hwei-assinatura-do-visionario — Assinatura do Visionário (Hwei P)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: C · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** O primeiro feitiço ofensivo de Hwei deixa uma marca de tinta fresca sob as botas do rival; ao ser atingido por outra pincelada pouco depois, o pigmento acende em espiral e detona sob o alvo num clarão multicolorido.
+**Custo e limite:** Um toque isolado nunca fecha a assinatura, então quem sai da mira ou se afasta dos companheiros evita que o estouro respingue em cadeia.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Hwei#P
 
 ## RUN-HAB-hwei-tema-desastre — Tema: Desastre (Hwei Q)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de fogo/raio.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Hwei molha o pincel em pigmento de brasa para escolher entre três rabiscos de ruína: um globo ardente que estoura em linha reta, um raio vertical erguido à distância contra quem já está abatido ou uma trilha de lava rachando o piso sob os pés.
+**Custo e limite:** A paleta só permite soltar uma pintura de desastre por vez; depois do traço, o pintor precisa girar o pulso e retomar o fôlego antes de misturar outro tema.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Hwei#Q
 
 ## RUN-HAB-hwei-tema-serenidade — Tema: Serenidade (Hwei W)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de luz.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Com tintas azuis e prateadas, Hwei esboça amparo imediato: estende uma correnteza d'água veloz para impulsionar aliados, pinta um lago protetor que cobre os ombros do bando ou chama luzes flutuantes para reforçar seus próprios golpes e recuperar vigor.
+**Custo e limite:** As cores serenas mantêm a equipe de pé, mas dividem o mesmo desgaste criativo das pinceladas ofensivas; escolher conforto significa adiar a próxima agressão.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Hwei#W
 
 ## RUN-HAB-hwei-tema-tormento — Tema: Tormento (Hwei E)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Em anil espesso e violeta, o artista projeta angústia em forma física: um semblante feroz que faz o primeiro alvo recuar às pressas, um olho pintado que vigia uma área e prende o passo de quem cruza ali ou mandíbulas de tinta que arrancam inimigos para o meio.
+**Custo e limite:** O olho espera um instante até despertar e o semblante bate no primeiro obstáculo à frente, premiando quem põe uma coluna ou escudo barato entre si e o pincel.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Hwei#E
 
 ## RUN-HAB-hwei-desespero-vertiginoso — Desespero Vertiginoso (Hwei R)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: A · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Hwei arremessa um borrão vivo de óleo negro e púrpura que gruda no primeiro corpo e se expande em redemoinho crescente. A mancha afunda o ritmo de quem fica preso dentro dela até o quadro inteiro rebentar em estilhaços de tinta.
+**Custo e limite:** A gota inicial precisa acertar o alvo de frente; se escorregar pelo vazio ou bater em terreno morto, o desespero escorre sem agarrar ninguém, deixando Hwei exausto.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Hwei#R
 
 ## RUN-HAB-illaoi-profetisa-de-um-deus-anciao — Profetisa de um Deus Ancião (Illaoi P)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 1 · rank: B · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** De tempos em tempos, o chamado de Nagakabouros faz brotar um tentáculo espesso verde-água da parede, rocha ou amurada mais próxima de Illaoi. O braço espectral permanece enroscado aguardando o sinal da sacerdotisa para desabar sobre quem desafia o teste.
+**Custo e limite:** Os tentáculos nascem apenas em superfícies sólidas e tombam com dois trancos firmes; longe de paredões e cascos, o terreno aberto enfraquece bastante o culto dela.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Illaoi#P
 
 ## RUN-HAB-illaoi-golpe-de-tentaculo — Golpe de Tentáculo (Illaoi Q)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Illaoi ergue o ídolo de bronze e invoca um enorme tentáculo espectral que chicoteia para a frente numa faixa estreita, esmagando madeira e ossos. Enquanto ela sustenta a fé firme, toda pancada dos demais tentáculos ao redor também ganha mais peso.
+**Custo e limite:** O braço ergue devagar antes de descer em linha reta, permitindo que quem observa o ombro da sacerdotisa deslize para o lado antes da batida.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Illaoi#Q
 
 ## RUN-HAB-illaoi-licao-dura — Lição Dura (Illaoi W)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** A sacerdotisa dá um salto curto com o ídolo sobre a cabeça e arria o bronze contra o peito do inimigo escolhido. O estalo ressoa pelas paredes vizinhas e ordena que cada tentáculo próximo chicoteie ao mesmo tempo sobre a mesma vítima.
+**Custo e limite:** Fora do alcance curto das muralhas ou sem tentáculos armados por perto, a lição vira só uma pancada seca de ídolo com pouco retorno.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Illaoi#W
 
 ## RUN-HAB-illaoi-teste-de-espirito — Teste de Espírito (Illaoi E)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 3 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Um chicote dourado salta do ídolo, arranca o espírito do adversário para fora do corpo e o firma diante de Illaoi. Golpear o vulto faz a dor atravessar até a carne real; se o rival fugir longe ou o espírito se desfizer, paredes próximas passam a disparar tentáculos contra ele.
+**Custo e limite:** A corda espiritual para na primeira barreira viva à frente, e um oponente destemido que parta para cima da sacerdotisa encurta rápido a duração do teste.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Illaoi#E
 
 ## RUN-HAB-illaoi-salto-de-fe — Salto de Fé (Illaoi R)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 5 · rank: S · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Illaoi salta alto e enterra o ídolo pesado no convés, partindo tábuas e fazendo brotar um tentáculo novo para cada inimigo atingido pelo tremor. Envolvida em fervor, suas línguas espectrais chicoteiam quase sem pausa e com uma rapidez cruel.
+**Custo e limite:** Os tentáculos não conseguem segui-la se o bando inimigo simplesmente recuar alguns passos e esperar a tormenta passar fora da roda de queda.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Illaoi#R
 
 ## RUN-HAB-irelia-fervor-ioniano — Fervor Ioniano (Irelia P)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 1 · rank: B · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** A cada manobra que raspa num oponente, outra lâmina prateada desperta e orbita mais depressa ao redor de Irelia. Quando o conjunto inteiro zune em harmonia dourada, os cortes saem num ritmo febril e atravessam carne e couro com fúria redobrada.
+**Custo e limite:** Manter as lâminas cantando exige contato constante na luta; um breve intervalo longe dos inimigos faz o brilho dourado apagar e esfria o embalo.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Irelia#P
 
 ## RUN-HAB-irelia-surto-da-lamina — Surto da Lâmina (Irelia Q)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Irelia desliza num piscar até o alvo, cravando um risco fino de aço que lhe devolve um sopro de vigor. Se o corte derruba a presa ou consome uma marca deixada por outra técnica, ela já gira os calcanhares pronta para saltar no próximo corpo.
+**Custo e limite:** Errar o ritmo e ficar presa sem alvo marcado nem corpo derrubado deixa a dançarina plantada no meio da formação inimiga sem rota de saída.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Irelia#Q
 
 ## RUN-HAB-irelia-danca-desafiadora — Dança Desafiadora (Irelia W)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Irelia planta as solas no chão e trança as lâminas flutuantes num véu giratório que amortece golpes físicos vindos de qualquer lado. Ao soltar o fôlego, todas as pontas se projetam à frente num único rasgo horizontal cujo impacto cresce conforme o preparo.
+**Custo e limite:** Enquanto segura o véu, ela vira alvo imóvel e vulnerável a encantamentos e empurrões fortes que não perdem efeito contra o escudo de aço.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Irelia#W
 
 ## RUN-HAB-irelia-dueto-impecavel — Dueto Impecável (Irelia E)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 3 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; trava o alvo com impacto atordoante; usa força de fogo.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Duas agulhas de metal caem em pontos afastados do campo e se atraem num fio cortante que atravessa o espaço entre elas. Quem fica na costura perde o equilíbrio por um instante e recebe no peito a marca brilhante das lâminas.
+**Custo e limite:** A trajetória entre as duas pontas leva um compasso para fechar, dando tempo de rolar para o lado quando se repara no primeiro prego cravado na terra.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Irelia#E
 
 ## RUN-HAB-irelia-lamina-da-vanguarda — Lâmina da Vanguarda (Irelia R)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 5 · rank: S · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue cortina móvel que barra tiros e lançamentos; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Irelia despeja todo o enxame de aço à frente como uma muralha fina que estoura no primeiro encontro e se abre em jaula pontiaguda de lâminas cravadas no piso. Todos os atingidos levam a marca, e atravessar o cerco rasga a pele e amarra as pernas.
+**Custo e limite:** A jaula segura mais por intimidação que por pedra: lutadores pesados ainda conseguem revidar dentro do perímetro se a dançarina errar o primeiro mergulho.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Irelia#R
 
 ## RUN-HAB-ivern-amigo-da-floresta — Amigo da Floresta (Ivern P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Ivern jamais fere as feras da mata; em vez disso, traça um círculo verde suave em volta da toca e cede um pouco do próprio vigor para conversar com o bicho. Quando a espiral amadurece, ele devolve a criatura em paz e recolhe a oferenda do bosque.
+**Custo e limite:** Cada trato tira uma fatia real do fôlego de Ivern no início, exigindo cuidado com emboscadas enquanto ele se agacha sem pressa perto dos animais.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Ivern#P
 
 ## RUN-HAB-ivern-encantador-de-raizes — Encantador de Raízes (Ivern Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** O guardião lança uma raiz nodosinha em linha reta que se enrola nos tornozelos do primeiro rival. Aliados que decidam investir contra o alvo preso são puxados num embalo leve de cipó direto até a distância certa da pancada.
+**Custo e limite:** Qualquer bicho pequeno ou estaca na reta intercepta a raiz, e aliados impulsivos podem acabar arrastados demais se aceitarem o puxão numa emboscada.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Ivern#Q
 
 ## RUN-HAB-ivern-formacao-de-arbustos — Formação de Arbustos (Ivern W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Ivern toca o solo e ergue na hora uma moita alta de folhagem florida que esconde qualquer aliado lá dentro e clareia a visão por um instante ao redor. Escondido na copa ou perto dela, ele e os companheiros arremessam projéteis envoltos em seiva cortante.
+**Custo e limite:** O arbusto fica preso no mesmo canto e revela onde Ivern pretende preparar a cilada; basta alguém pisar dentro da folhagem para desmanchar o disfarce.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Ivern#W
 
 ## RUN-HAB-ivern-semente-engatilhada — Semente Engatilhada (Ivern E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ivern atira uma vagem luminosa que envolve um aliado ou a si mesmo numa casca firme de cortiça e folhas. Logo depois a semente explode em pólen espinhoso, machucando e segurando o passo dos inimigos encostados — ou renovando a casca se ninguém estiver ali.
+**Custo e limite:** O estouro alcança apenas quem gruda no protegido; inimigos atentos esperam a casca murchar a meia distância antes de voltar ao cerco.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Ivern#E
 
 ## RUN-HAB-ivern-margarida — Margarida! (Ivern R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Ivern solta um assovio feliz e chama Margarida, uma gigante de pedra e musgo que cai do alto sacudindo o chão ao redor. A amiga troca murros pesados até cada terceiro golpe levantar uma onda de pedras retorcendo os adversários à frente.
+**Custo e limite:** Embora forte e leal, Margarida anda num passo arrastado e obedece apenas enquanto Ivern está de pé por perto; se o guardião cair ou recuar longe, ela se desfaz em cascalho.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Ivern#R
 
 ## RUN-HAB-janna-brisa-de-impulso — Brisa de Impulso (Janna P)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: A · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Uma corrente fresca de vento roda atrás de Janna e empurra as costas de todo aliado que corre na direção dela, agilizando socorro e fuga. O embalo do ar também empresta ferroada extra às rajadas que a ninfa do vento dispara.
+**Custo e limite:** A brisa não sopra de volta para quem foge para longe dela, exigindo que o bando respeite a rota onde Janna se mantém.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#P
 
 ## RUN-HAB-janna-ventania-uivante — Ventania Uivante (Janna Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Janna enrola um pequeno redemoinho branco sobre as tábuas que engorda e assobia mais alto enquanto acumula ar. Quando solto, o tornado varre uma reta larga, levanta poeira e arremessa todo o grupo inimigo para cima com força crescente.
+**Custo e limite:** Segurar o redemoinho para ficar mais longo exige antecipar o caminho do rival e entrega uma faixa clara por onde o vento vai passar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#Q
 
 ## RUN-HAB-janna-zefiro — Zéfiro (Janna W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um passarinho de vento flutua junto ao ombro de Janna, tornando seus passos leves a ponto de deslizar por entre multidões apertadas. Ao apontar o cajado, o espírito mergulha na testa do inimigo e pesa seus movimentos como chumbo.
+**Custo e limite:** Assim que o pássaro sai em disparada, Janna perde a leveza nos pés e fica bem mais fácil de alcançar até a ave se recompuser no ombro.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#W
 
 ## RUN-HAB-janna-olho-da-tempestade — Olho da Tempestade (Janna E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Janna envolve um companheiro ou até mesmo uma torre de defesa em anéis transparentes de vendaval que absorvem pancadas pesadas. Enquanto o vento protege os ombros, o braço protegido desce cada ataque com empurrão extra da tormenta.
+**Custo e limite:** A película aguenta menos em trocas longas e desaparece depressa se o alvo protegido evitar o combate direto e desperdiçar o vigor da rajada.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#E
 
 ## RUN-HAB-janna-moncao — Monção (Janna R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; recupera fôlego e fecha ferimentos leves durante o combate; usa força de vento.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Janna finca o cajado e libera um ciclone circular enorme ao redor do próprio corpo, jogando todos os oponentes para longe da borda de uma só vez. No olho calmo que se abre em seguida, uma brisa verde morna acalma a dor e costura feridas dos aliados próximos.
+**Custo e limite:** O alívio exige que Janna permaneça imóvel com o cajado erguido; qualquer flecha que atordoe ou o próprio primeiro passo dela interrompe o ciclo inteiro na hora.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#R
 
