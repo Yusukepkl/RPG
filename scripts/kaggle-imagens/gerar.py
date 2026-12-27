@@ -202,13 +202,17 @@ def ler_tags(bruto, nome="", limite=20):
     limpas = []
     for t in re.split(r"[,\n]", tags):
         t = t.strip().strip(".").replace("_", " ")
+        # Resposta fora do formato (ex.: "emblem: ...", "main color: ..."): fica só o valor.
+        chave, sep, valor = t.partition(":")
+        if sep and re.fullmatch(r"(main |cloth |main cloth |emblem |flag )?(emblem|colou?r|symbol)", chave.strip().lower()):
+            t = valor.strip()
         if not (1 < len(t) < 40) or PROIBIDAS.match(t) or ":" in t or "|" in t:
             continue
         if any(ch.isupper() for ch in t[:1]) and t.lower() not in ("red", "blue"):
             t = t.lower()
         if palavras_nome & set(re.findall(r"\w{3,}", t.lower())):
             continue
-        if not re.fullmatch(r"[a-z '\-]+", t.lower()) or re.search(r"\b(npc|concept|design|stage|rare|prestige|symbol of)\b", t.lower()):
+        if not re.fullmatch(r"[a-z '\-]+", t.lower()) or re.search(r"\b(npc|concept|design|stage|rare|prestige|symbol of|scale|jug|jar|bottle)\b", t.lower()):
             continue
         limpas.append(t.lower())
     return ", ".join(list(dict.fromkeys(limpas))[:limite])[:350], sujeito, jovem
