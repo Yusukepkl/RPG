@@ -88,9 +88,10 @@ def escolher(estado, lote, teste):
     print("faltam:", {k: len(v) for k, v in por_tipo.items()}, flush=True)
     ids = {}
     if teste:
+        # 3 de cada tipo, espalhados pela lista (começo, meio e fim), para ver variedade.
         for arq, lista in por_tipo.items():
             if lista:
-                ids[arq] = lista[:2]
+                ids[arq] = sorted({lista[0], lista[len(lista) // 2], lista[-1]}, key=lista.index)
         return ids
     resto = lote
     for arq in filtro.TIPOS_ORDEM:

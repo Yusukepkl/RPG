@@ -22,3 +22,4 @@ production/session-state/*
 docs/consistency-failures.md
 dist-functions/
 dist-playdrop/
+__pycache__/

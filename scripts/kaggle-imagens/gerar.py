@@ -31,7 +31,7 @@ FILA_URL = PARAMS.get(
     "fila_url", "https://raw.githubusercontent.com/Yusukepkl/RPG/fila-imagens/{arq}.jsonl"
 )
 IDS = PARAMS.get("ids", {})  # {"personagens": [...], ...}
-PASSOS = int(PARAMS.get("passos", 24))
+PASSOS = int(PARAMS.get("passos", 28))
 CFG = float(PARAMS.get("cfg", 5))
 MODELO_IMG = PARAMS.get("modelo_imagem", "cagliostrolab/animagine-xl-4.0")
 MODELO_TXT = PARAMS.get("modelo_texto", "Qwen/Qwen2.5-7B-Instruct")
@@ -79,11 +79,11 @@ NEGATIVO = (
 NEGATIVO_TIPO = {
     "personagens": "multiple people, 2girls, 2boys, crowd, group",
     "ilhas": "people, crowd, character focus",
-    "itens": "multiple objects, item sheet, reference sheet, variations, collection, multiple views, hands, holding, person, character",
+    "itens": "two objects, pair, multiple objects, item sheet, reference sheet, variations, collection, multiple views, hands, holding, person, character",
     "bestiario": "human, person, chibi, plush, jar, bottle, object",
     "tripulacoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, multiple flags",
     "faccoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, books, multiple flags",
-    "poderes": "face, eyes, close-up face, multiple people",
+    "poderes": "face, eyes, close-up face, multiple people, animal, food, cup, furniture",
 }
 ENQUADRAMENTO = {
     "personagens": "upper body, solo, looking at viewer, simple background of where they live",
@@ -97,11 +97,11 @@ ENQUADRAMENTO = {
 FOCO = {
     "personagens": "one person: age group, body, hair, face details, clothes, colors, one or two items they carry, background place",
     "ilhas": "the place: landmark, buildings, nature, sea, light, weather",
-    "itens": "only the single object. First tag: what the object is, in 1 to 3 words. Then shape, material, colors. At most 8 tags. No game terms, no codes",
+    "itens": "exactly one object, never two. First tag: what the object is, in 1 to 3 words. Then shape, material, colors. At most 8 tags. No game terms, no codes",
     "bestiario": "only the creature. First tag: what animal it looks like. Then body, size, skin or fur, colors, habitat. No objects",
     "tripulacoes": "only the flag. Invent ONE simple emblem that fits the description, like 'white skull with crossed oars'. Answer with exactly 3 tags: the emblem, the main cloth color, the emblem color",
     "faccoes": "only the banner. Invent ONE simple emblem that fits the description, like 'golden scales on a circle'. Answer with exactly 3 tags: the emblem, the main cloth color, the emblem color",
-    "poderes": "only the visual effect: element, color, shape of the energy, movement",
+    "poderes": "only the energy effect: element, colors, shape and motion of the energy. No objects, animals, food, furniture or places",
 }
 SISTEMA = (
     "You turn Portuguese descriptions from a fantasy pirate RPG into Danbooru-style English tags "
@@ -115,6 +115,8 @@ SISTEMA = (
 )
 EXEMPLO_USER = "Kind: item\nFocus: only the single object\nDescription: Pistola de pederneira com cabo de nogueira escuro e detalhes de latão gasto, usada pelos marujos da Baía do Corvo."
 EXEMPLO_RESP = "SUBJECT: none\nYOUNG: no\nTAGS: flintlock pistol, dark walnut grip, worn brass details, antique firearm, polished metal barrel, side view"
+EXEMPLO2_USER = "Kind: personagens\nFocus: one person\nDescription: Mestra de cais de 45 anos, cabelo grisalho preso em coque, avental de lona manchado de piche e luvas grossas. Vive no porto de Vila Salina."
+EXEMPLO2_RESP = "SUBJECT: 1girl\nYOUNG: no\nTAGS: mature female, gray hair, hair bun, stained canvas apron, thick work gloves, weathered skin, calm expression, harbor docks background"
 
 
 def texto_do_item(it):
@@ -158,6 +160,8 @@ def gerar_tags(itens):
             {"role": "system", "content": SISTEMA},
             {"role": "user", "content": EXEMPLO_USER},
             {"role": "assistant", "content": EXEMPLO_RESP},
+            {"role": "user", "content": EXEMPLO2_USER},
+            {"role": "assistant", "content": EXEMPLO2_RESP},
             {"role": "user", "content": f"Kind: {it['_arq']}\nFocus: {FOCO[it['_arq']]}\n"
                                         + (f"Object or creature name (Portuguese): {it.get('nome', '')}\n"
                                            if it["_arq"] in ("itens", "bestiario") else "")
@@ -229,6 +233,11 @@ def montar_prompt(it):
         partes.append("casual clothes, fully clothed, everyday pose")
     partes += [ESTILO, QUALIDADE]
     return ", ".join(partes)
+
+
+# Nota CLIP abaixo da qual a imagem é refeita uma vez (medida nos testes de 26 e 27 dez).
+CORTE = {"personagens": 0.26, "ilhas": 0.21, "itens": 0.20, "bestiario": 0.26,
+         "tripulacoes": 0.20, "faccoes": 0.20, "poderes": 0.19}
 
 
 def negativo_de(it):
@@ -304,16 +313,26 @@ with open(manifesto, "a", encoding="utf-8") as man:
             print(f"gpu{gpu}: limite de tempo, parando", flush=True)
             break
         try:
-            g = torch.Generator(device=f"cuda:{gpu}").manual_seed(it["semente"])
-            img = pipe(prompt=it["prompt"], negative_prompt=it.get("neg", negativo), width=it["gw"], height=it["gh"],
-                       guidance_scale=cfg, num_inference_steps=passos, generator=g).images[0]
+            def desenhar(semente):
+                g = torch.Generator(device=f"cuda:{gpu}").manual_seed(semente)
+                return pipe(prompt=it["prompt"], negative_prompt=it.get("neg", negativo), width=it["gw"], height=it["gh"],
+                            guidance_scale=cfg, num_inference_steps=passos, generator=g).images[0]
+            img = desenhar(it["semente"])
             fid = nota(img, it.get("tags", ""))
+            tentativas = 1
+            # Nota baixa: desenha de novo com outra semente e fica com a melhor das duas.
+            if fid is not None and fid < it.get("corte", 0):
+                img2 = desenhar(it["semente"] + 1)
+                fid2 = nota(img2, it.get("tags", ""))
+                tentativas = 2
+                if fid2 is not None and fid2 > fid:
+                    img, fid = img2, fid2
             img = recortar(img, it["fw"], it["fh"])
             destino = os.path.join(saida, "public", it["arquivo"])
             os.makedirs(os.path.dirname(destino), exist_ok=True)
             img.save(destino, "WEBP", quality=80, method=6)
             r = {"id": it["id"], "arq": it["arq"], "arquivo": it["arquivo"], "nome": it["nome"],
-                 "prompt": it["prompt"], "bruto": it.get("bruto", ""), "fidelidade": fid, "semente": it["semente"], "bytes": os.path.getsize(destino)}
+                 "prompt": it["prompt"], "bruto": it.get("bruto", ""), "fidelidade": fid, "tentativas": tentativas, "semente": it["semente"], "bytes": os.path.getsize(destino)}
         except Exception as e:
             r = {"id": it["id"], "arq": it["arq"], "erro": str(e)[:300]}
         man.write(json.dumps(r, ensure_ascii=False) + "\n")
@@ -368,7 +387,7 @@ def main():
         for it in itens[g::n_gpu]:
             (gw, gh), (fw, fh) = tamanhos(it)
             lote.append({"id": it["id"], "arq": it["_arq"], "arquivo": it["arquivo"], "nome": it["nome"],
-                         "prompt": montar_prompt(it), "neg": negativo_de(it), "bruto": it.get("_bruto", ""), "tags": it.get("_tags", ""), "semente": semente(it),
+                         "prompt": montar_prompt(it), "neg": negativo_de(it), "bruto": it.get("_bruto", ""), "tags": it.get("_tags", ""), "corte": CORTE[it["_arq"]], "semente": semente(it),
                          "gw": gw, "gh": gh, "fw": fw, "fh": fh})
         entrada = os.path.join(TRABALHO, f"lote_gpu{g}.json")
         json.dump(lote, open(entrada, "w", encoding="utf-8"), ensure_ascii=False)
