@@ -707,176 +707,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-caitlyn-bem-na-mira — Bem na Mira (Caitlyn P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Caitlyn conta cada disparo do rifle e, ao completar a sequência ou ver um alvo preso em armadilha ou rede, alinha a luneta para soltar uma bala cirúrgica que dobra o impacto em ponto exposto. Atirar escondida em matagal ou atrás de parapeito encurta o ajuste do olho.
+**Custo e limite:** Exige ritmo firme de disparos e linha de visão limpa; fumaça densa, troca corpo a corpo ou um empurrão no cano quebram a conta da mira e obrigam a xerife a recomeçar do zero.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Caitlyn#P
 
 ## RUN-HAB-caitlyn-pacificadora-de-piltover — Pacificadora de Piltover (Caitlyn Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Apoia a coronha firme no ombro, engatilha o cartucho largo e dispara um projétil perfurante em linha reta que se abre em lâminas de ar após acertar o primeiro obstáculo, varrendo uma fila inteira. Alvos detidos por armadilha ou rede levam o impacto cheio mesmo atrás de outros corpos.
+**Custo e limite:** O recuo bruto pede travar os pés durante o preparo, entregando a linha de tiro para quem corre pelos flancos; fora de armadilha, o estrago afina assim que o projétil atravessa o primeiro alvo.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Caitlyn#Q
 
 ## RUN-HAB-caitlyn-armadilha-mecanica-yordle — Armadilha Mecânica Yordle (Caitlyn W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Crava no piso uma armadilha de mandíbulas de latão com um bolinho por isca que fecha num estalo metálico sobre a perna de quem pisar. O alvo fica imobilizado no lugar e exposto mesmo em beco escuro, abrindo janela imediata para um tiro de luneta de longa distância.
+**Custo e limite:** A mola demora um instante para armar depois de lançada e o brilho da isca trai o disfarce para quem repara no chão; o cinto carrega poucas peças por vez e não trava quem salta por cima.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Caitlyn#W
 
 ## RUN-HAB-caitlyn-rede-calibre-90 — Rede Calibre 90 (Caitlyn E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Dispara uma rede pesada com ganchos que prende e arrasta o passo do perseguidor à frente, enquanto o tranco seco da espingarda joga Caitlyn para trás. O recuo cria espaço na hora e ainda engatilha a próxima mira precisa contra quem ficou enroscado nos cabos.
+**Custo e limite:** A malha alcança curta distância e engancha no primeiro mastro, caixa ou muro no caminho; disparar de costas para beirada de cais ou beco estreito arrisca jogar a xerife contra a parede ou na água.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Caitlyn#E
 
 ## RUN-HAB-caitlyn-as-na-manga — Ás na Manga (Caitlyn R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue cortina móvel que barra tiros e lançamentos.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Dobra o joelho, acopla a luneta reforçada e trava um risco luminoso no peito do alvo escolhido, acompanhando sua fuga por telhados e canais até soltar um tiro único e veloz que rasga o ar reto até o alvo.
+**Custo e limite:** Obriga a atiradora a permanecer parada durante todo o travamento e anuncia o alvo com um feixe visível; qualquer aliado mais robusto que entre na linha de tiro intercepta a bala antes dela.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Caitlyn#R
 
 ## RUN-HAB-camille-defesa-adaptativa — Defesa Adaptativa (Camille P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: B · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Ao chutar um oponente com as pernas de lâmina, o núcleo Hextec no peito de Camille lê a forma como o rival ataca e levanta uma carapaça translúcida feita para aparar impacto bruto ou descarga arcana, conforme o perigo dominante.
+**Custo e limite:** A blindagem segura apenas um tipo de ameaça por vez e pede folga antes de recalibrar as válvulas; se dois adversários de estilos opostos acertam juntos, o flanco descoberto sente o estrago inteiro.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Camille#P
 
 ## RUN-HAB-camille-protocolo-de-precisao — Protocolo de Precisão (Camille Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Aplica um corte seco com a lâmina da perna que acelera sua passada e prepara um segundo chute; se aguardar o núcleo das juntas chiar num tom agudo antes do golpe final, a lâmina desce com precisão cirúrgica e atravessa placas reforçadas.
+**Custo e limite:** Exige frieza de ritmo e alcance de contato; apressar o segundo golpe perde o corte perfurante, e quem afasta Camille com empurrão ou corrente desperdiça o carregamento inteiro da perna.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Camille#Q
 
 ## RUN-HAB-camille-varredura-tatica — Varredura Tática (Camille W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Abre a perna metálica num arco largo à frente que corta o ar em leque; quem cai na faixa externa leva um rasgo fundo, perde firmeza nos joelhos e cede vitalidade que o circuito suga de volta para fechar feridas na carne de Camille.
+**Custo e limite:** Durante a varredura ela não engata outro golpe e a parte interna do arco mal arranha; lutadores atentos colam no tronco da agente para anular o corte fundo e barrar a recuperação.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Camille#W
 
 ## RUN-HAB-camille-disparo-de-gancho — Disparo de Gancho (Camille E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Arremessa cabos de aço dos quadris contra parede, coluna ou mastro e puxa o próprio corpo até o alto; dali salta em linha reta contra o inimigo, derrubando e atordoando no choque enquanto as pernas aceleram os chutes seguintes.
+**Custo e limite:** Depende de ancoragem firme por perto, perdendo serventia em praia rasa ou convés vazio; a trajetória reta do salto avisa onde ela vai cair e expõe o peito a bloqueios no meio do ar.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Camille#E
 
 ## RUN-HAB-camille-ultimato-hextec — Ultimato Hextec (Camille R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: S · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Salta por cima do alvo selecionado, empurra os demais para fora com uma onda de pressão e fecha no chão uma jaula poligonal de luz Hextec intransponível, dentro da qual cada corte das pernas pesa ainda mais contra o prisioneiro.
+**Custo e limite:** A gaiola também prende Camille àquela arena e se desfaz no instante em que ela cruza a linha; isolar o rival errado no meio de reforços transforma o cerco particular em emboscada.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Camille#R
 
 ## RUN-HAB-cassiopeia-graca-serpentina — Graça Serpentina (Cassiopeia P)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: C · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** A cauda longa e escamosa desliza pelo chão sem tropeço nem peso de perna humana, ganhando velocidade a cada vez que Cassiopeia afina o controle sobre o próprio veneno. Como o corpo termina em anéis de serpente, bota alguma encaixa ou serve nela.
+**Custo e limite:** A ausência de pés impede usar calçados encantados e a fricção das escamas denuncia o rastro em pedra seca ou madeira oca; degraus íngremes e cordas verticais atrasam sua subida.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Cassiopeia#P
 
 ## RUN-HAB-cassiopeia-explosao-venenosa — Explosão Venenosa (Cassiopeia Q)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de veneno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Faz brotar sob os pés do oponente uma golfada de vapor verde-ácido que arde na pele e deixa um rastro tóxico no sangue; ao sentir a peçonha pegar, Cassiopeia desliza com pressa redobrada para circular o alvo ou recuar.
+**Custo e limite:** O borbulhar no piso avisa por um instante antes da nuvem subir, permitindo que quem tenha reflexo curto escape da área; errar o jato também corta o embalo da fuga.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Cassiopeia#Q
 
 ## RUN-HAB-cassiopeia-miasma — Miasma (Cassiopeia W)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; imobiliza os pés do oponente no lugar; usa força de veneno.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Cospe uma faixa curva de névoa venenosa que se gruda no calçamento, sufoca pulmões, pesa os tornozelos e impede o inimigo de arrancar, saltar ou atravessar o espaço com manobras bruscas enquanto pisar no lodo verde.
+**Custo e limite:** A gosma exige distância mínima para se espalhar e deixa uma folga segura bem junto à cauda da nobre; rajada forte de vento no cais rasga a névoa e encurta sua duração.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Cassiopeia#W
 
 ## RUN-HAB-cassiopeia-presas-duplas — Presas Duplas (Cassiopeia E)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Dispara em cadência rápida presas espectrais esverdeadas direto no peito do alvo; quando a vítima já arde em veneno, cada cravada rasga bem mais fundo e drena vigor de volta para sustentar a serpente.
+**Custo e limite:** Queima mana num ritmo feroz se for disparada contra corpos limpos de veneno, além de exigir linha de visão curta e contínua sem escudos ou paredes aparando as presas no trajeto.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Cassiopeia#E
 
 ## RUN-HAB-cassiopeia-olhar-petrificador — Olhar Petrificador (Cassiopeia R)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: A · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Escancara a mandíbula e solta um clarão dourado das pupilas em leque largo; quem encara o olhar de frente vira estátua de pedra fria por instantes sufocantes, enquanto quem desvia o rosto apenas trava os músculos e perde o passo.
+**Custo e limite:** O sibilo agudo que precede a luz entrega a deixa certa para o oponente girar os calcanhares; pegar só as costas de um guerreiro desperta apenas lentidão curta e gasta o trunfo da noxiana.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Cassiopeia#R
 
 ## RUN-HAB-chogath-carnivoro — Carnívoro (Cho'Gath P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: S · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Sempre que abate e devora uma criatura, recruta ou fera menor pelo caminho, a carapaça de Cho'Gath aproveita a carne fresca e o calor roubado para soldar fendas nas placas e renovar o fôlego corrompido.
+**Custo e limite:** Sem vítimas abatidas por perto para alimentar a bocarra, a recomposição cessa por completo; cercado por oponentes disciplinados que recuam feridos sem cair, o monstro sangra em aberto.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Chogath#P
 
 ## RUN-HAB-chogath-ruptura — Ruptura (Cho'Gath Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Pateia o terreno e faz o chão rachar em anel antes de cuspirem espinhos negros e arroxeados do subsolo, lançando inimigos pelo ar e deixando as pernas pesadas e arrastadas quando caem de volta.
+**Custo e limite:** A poeira fina e o tremor violeta sob as botas avisam onde os espinhos vão brotar; quem mantém olho vivo no piso dá um passo fora da roda e evita o arremesso.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Chogath#Q
 
 ## RUN-HAB-chogath-grito-selvagem — Grito Selvagem (Cho'Gath W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Corta a execução de técnicas rivais por um instante.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Estufa a carapaça e solta um rugido áspero e abafado em leque aberto que sacode o ar, rasga os ouvidos e emudece conjurações e ordens faladas de quem está logo à frente por um instante.
+**Custo e limite:** O predador precisa plantar as patas no lugar para encher o peito e urrar reto; quem se esgueira pelas costas escapa do cone curto e ainda encontra o flanco parado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Chogath#W
 
 ## RUN-HAB-chogath-espinhos-vorpais — Espinhos Vorpais (Cho'Gath E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Cada patada arranca das costas uma fileira de espinhos serrilhados que rasgam o ar em linha e cortam todos os corpos enfileirados atrás do alvo principal, pesando a marcha dos feridos com força maior conforme o corpo cresce.
+**Custo e limite:** As placas expelem apenas poucos disparos seguidos antes de precisarem recompor a fileira óssea; fora do alcance curto das garras o golpe perde sentido e deixa a criatura tentando encurtar terreno.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Chogath#E
 
 ## RUN-HAB-chogath-banquete — Banquete (Cho'Gath R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SSS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Avança a mandíbula escancarada para tragar um rival enfraquecido ou qualquer bicho menor num bote que atravessa escudos e armaduras sem piedade; cada refeição aumenta a altura, o peso e a espessura das placas quitinosas.
+**Custo e limite:** A mordida exige distância colada ao focinho, forçando o gigante a alcançar presas ágeis; além disso, quanto maior fica a massa do monstro, mais fácil é acertá-lo e mais difícil passar por becos e conveses.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Chogath#R
 
 ## RUN-HAB-corki-municao-hextec — Munição Hextec (Corki P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: E · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Corki abastece o girocóptero com cartuchos duplos que misturam chumbo quente e faísca Hextec, fazendo cada rajada comum morder couro grosso e placas arcanas com a mesma facilidade barulhenta.
+**Custo e limite:** A mistura cara pede manutenção miúda nos injetores sempre que a aeronave pousa; borrifos de água salgada na fiação elétrica fazem o motor engasgar e cospem disparos sem força.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Corki#P
 
 ## RUN-HAB-corki-bomba-de-fosforo — Bomba de Fósforo (Corki Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Lança do cockpit um obus gorducho que estoura numa nuvem clara de fósforo branco e fogo químico, queimando quem fica no ponto atingido e denunciando figuras escondidas na fumaça ou na sombra por alguns instantes.
+**Custo e limite:** O arco alto do disparo corta o céu devagar e desenha sombra larga antes da queda, dando tempo para combatentes rápidos saírem da área antes do estouro acender tudo.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Corki#Q
 
 ## RUN-HAB-corki-valquiria — Valquíria (Corki W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de fogo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Puxa o acelerador até o batente e rasga o espaço em voo rasante, deixando pelo caminho uma trilha de fogo alaranjado que lambe tábuas e calçamento e queima quem ousa seguir na esteira da aeronave.
+**Custo e limite:** Bebe combustível com vontade e trava o aparelho numa reta rígida durante toda a arrancada; rajadas laterais ou cabos de mastro altos demais ameaçam virar a hélice na descida.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Corki#W
 
 ## RUN-HAB-corki-metralhadora — Metralhadora (Corki E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Aciona o cano giratório sob o nariz do girocóptero, despejando um leque contínuo de balas quentes que martelam escudos, arrancam rebites de armadura e lascam pedra enquanto o piloto mantém o bico apontado.
+**Custo e limite:** Só varre o cone exato onde o nariz aponta, obrigando Corki a encarar o perigo de frente; o aquecimento contínuo obriga pausas regulares para não fundir o tambor da cinta.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Corki#E
 
 ## RUN-HAB-corki-barragem-de-misseis — Barragem de Mísseis (Corki R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: C · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Cospe da barriga do avião foguetes compridos que explodem em pequeno clarão ao primeiro esbarrão; após uma sequência de tiros comuns, o trilho prepara um foguete graúdo de ponta vermelha com alcance e estampido bem maiores.
+**Custo e limite:** O compartimento sob as asas comporta poucas ogivas armadas por vez e qualquer muro ou escudo erguido na frente estoura o foguete antes da hora, jogando fora o tiro mais pesado.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Corki#R
 
