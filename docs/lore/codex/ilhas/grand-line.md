@@ -4384,197 +4384,197 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 
 ## RUN-MON-rebimbocas-da-sucatita — Rebimbocas da Sucatita
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Bandópolis.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Rebimbocas da Sucatita.
-**História:** Marco conhecido de Bandópolis em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Inventores yordles e sucateiros apressados disputam cada caixa de molas aberta no galpão.
+**Economia:** Engrenagens amassadas, molas coloridas, parafusos sobressalentes e conserto rápido de aparelhos estranhos.
+**Conflito atual:** Peças montadas sem manual disparam fagulhas pelo telhado e assustam os vizinhos menos pacientes.
+**História:** Pátio bagunçado montado por artesãos de Bandópolis nas rotas da Grand Line, o barracão virou salva-vidas de mecânico sem orçamento. Quase todo invento improvisado que sai dali funciona duas vezes melhor quando balança.
+**Aparência:** Pilha colorida de rodas tortas, canos retorcidos de cobre e faíscas escapando por janelas redondas.
 **Fonte:** lor/set6cde/06BC041
 
 ## RUN-MON-vale-da-nevoa — Vale da Névoa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Ionia.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Vale da Névoa.
-**História:** Marco conhecido de Ionia em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Vigias de Ionia usam sinos de bambu nos altos da encosta para orientar quem desce na cerração.
+**Economia:** Guias locais pagos em prata miúda, ervas aromáticas colhidas na umidade e chá quente nos refúgios.
+**Conflito atual:** Viajantes sem guia se perdem no branco espesso e acabam entrando em clareiras fechadas pelos espíritos.
+**História:** Dobra fresca escondida nas ilhas de Ionia pela Grand Line, o vale guarda neblina quase parada mesmo sob sol alto. Os moradores acreditam que o silêncio ali serve para devolver fôlego a quem foge de guerras.
+**Aparência:** Encostas verdes mergulhadas em vapor branco contínuo, pontes baixas de cedro e lanternas discretas.
 **Fonte:** lor/set6cde/06IO030
 
 ## RUN-MON-a-chama-sombria — A Chama Sombria
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Ionia.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a A Chama Sombria.
-**História:** Marco conhecido de Ionia em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Mestres disciplinados de Ionia controlam o pátio escuro e punem qualquer invasor que perturbe o braseiro.
+**Economia:** Treino de foco silencioso, tintas negras feitas de fuligem e guarda de mapas discretos.
+**Conflito atual:** Aprendizes impacientes buscam atalho arriscado perto da chama fria e provocam atrito com os mais velhos.
+**História:** Posto discreto ligado às ordens mais duras de Ionia na Grand Line, o lugar mantém uma fogueira escura que quase não aquece a mão. Quem prova firmeza diante dela aprende a segurar o passo sem hesitação.
+**Aparência:** Taça alta de ferro opaco ardendo em fogo roxo-azulado sobre piso negro cercado por pedras úmidas.
 **Fonte:** lor/set6cde/06IO037
 
 ## RUN-MON-portal-do-vazio — Portal do Vazio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Shurima.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Portal do Vazio.
-**História:** Marco conhecido de Shurima em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Patrulhas móveis de Shurima cercam a cratera com estacas e impedem mercador de descer a borda.
+**Economia:** Nenhum comércio permitido; apenas abastecimento seco enviado às guaritas que vigiam a fenda.
+**Conflito atual:** Fissuras menores pulsam de areia violeta depois de noites quentes e obrigam vigias a recuar a cerca.
+**História:** Cicatriz seca aberta nos desvios áridos de Shurima na Grand Line, o local lembra o perigo real de escavar fundo demais atrás de relíquias. Barcos que avistam a poeira roxa no horizonte tratam logo de virar o leme.
+**Aparência:** Depressão circular de terra queimada emitindo névoa violeta tênue entre rochas corroídas pelo vento.
 **Fonte:** lor/set6cde/06SH028
 
 ## RUN-MON-arsenal-enterrado — Arsenal Enterrado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Shurima.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em Arsenal Enterrado deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Shurima (Grand Line), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Shurima com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Grand Line.
+**Autoridade:** Oficiais encarregados das expedições de Shurima selam os alçapões e anotam cada lança retirada.
+**Economia:** Recuperação cautelosa de bronze duro, escudos antigos e peças de cerco preservadas na areia seca.
+**Conflito atual:** Mercenários externos rondam as dunas à noite tentando saquear espadas antes que o inventário acabe.
+**História:** Depósito soterrado pelos séculos secos de Shurima na Grand Line, o salão voltou à tona depois de uma tormenta virar a duna inteira. O ar seco lá embaixo conservou o metal sem ferrugem grossa.
+**Aparência:** Câmara larga de pedra ocre exposta pela escavação, com suportes de bronze e pontas alinhadas na poeira.
 **Fonte:** lor/set6cde/06SH032
 
 ## RUN-MON-o-altar-de-sangue — O Altar de Sangue
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes, escribas ou vigias de Shurima.
-**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
-**Conflito atual:** A espera do rito em O Altar de Sangue deixa viajantes e rivais atentos a qualquer sinal de mudança.
-**História:** Lugar de vigília e contagem ritual em Shurima (Grand Line), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
-**Aparência:** Construção solene de Shurima com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Grand Line.
+**Autoridade:** Raros cultistas errantes e sentinelas cautelosas de Shurima rondam a pedra sem jamais entrar juntos.
+**Economia:** Nenhuma banca legal funciona ali; apenas troca sigilosa de velas vermelhas e advertências de rota.
+**Conflito atual:** Marcas recentes sobre a laje central deixam os vigias regionais certos de que um pacto proibido voltou.
+**História:** Isolado numa garganta árida de Shurima na Grand Line, o monólito guarda sulcos antigos abertos para oferendas pesadas. A maior parte das caravanas contorna o vale mesmo gastando água extra.
+**Aparência:** Pedra larga escura manchada de óxido rubro sob arco gasto, rodeada por areia limpa sem pegada.
 **Fonte:** lor/set6cde/06SH035
 
 ## RUN-MON-relicario-do-acolito — Relicário do Acólito
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Shurima.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Relicário do Acólito.
-**História:** Marco conhecido de Shurima em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Pequena irmandade de Shurima zela pelas caixas de papiro e proíbe curiosos de rasgar ou copiar selos.
+**Economia:** Venda modesta de amuletos simples, unguentos para queimadura de sol e abrigo de uma noite.
+**Conflito atual:** Ladrões de relíquias subornam carregadores para descobrir em qual nicho repousam os fragmentos mais caros.
+**História:** Construído para guardar recordações de antigos discípulos de Shurima na Grand Line, o santuário pequeno sobrevive graças a doações de caravaneiros. Dentro dele o cheiro de madeira seca e óleo doce acalma logo a viagem.
+**Aparência:** Capela baixa de tijolo claro cheia de caixas de cedro lacradas e lamparinas quietas nas prateleiras.
 **Fonte:** lor/set6cde/06SH046
 
 ## RUN-MON-saguao-opulento — Saguão Opulento
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Ilhas das Sombras.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Saguão Opulento.
-**História:** Marco conhecido de Ilhas das Sombras em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Anfitriões fantasmas e porteiros imóveis das Ilhas das Sombras recebem convidados que ignoram o aviso.
+**Economia:** Não existe negócio vivo; pratas e taças sobre as mesas viram cinza se alguém tentar levá-las para fora.
+**Conflito atual:** Música abafada escapa das janelas altas e atrai navegadores cansados direto para a bancada molhada.
+**História:** Mansão decadente perdida entre a bruma das Ilhas das Sombras na Grand Line, o salão conserva candelabros e cortinas de festas interrompidas no passado. Quem entra por curiosidade costuma perder a noção da saída.
+**Aparência:** Salão vasto de tapetes podres, lustres tortos cheios de teia e brilho pálido saindo pelas portas.
 **Fonte:** lor/set6cde/06SI014
 
 ## RUN-MON-salao-de-banquetes-carmesim — Salão de Banquetes Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Noxus.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Salão de Banquetes Carmesim.
-**História:** Marco conhecido de Noxus em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Aristocratas discretos de Noxus comandam a lista de convidados e decidem quem senta perto da cabeceira.
+**Economia:** Vinhos raros, taças trabalhadas, músicas de salão e contratos políticos fechados em voz baixa.
+**Conflito atual:** Rumores sobre convidados desaparecidos criam desconforto entre casas rivais que ainda frequentam a mesa.
+**História:** Casa de festas de Noxus frequentada por nobres e capitães na Grand Line, o salão une louça fina com ameaças polidas. Nenhum mercador aceita o primeiro brinde sem ver o anfitrião provar a garrafa.
+**Aparência:** Mesas compridas cobertas de veludo rubro, castiçais de bronze escuro e painéis altos sem janela aberta.
 **Fonte:** lor/set7b/07NX034
 
 ## RUN-MON-arapuca — Arapuca
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Shurima.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Arapuca.
-**História:** Marco conhecido de Shurima em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Batedores de Shurima escondidos nas encostas vigiam a passagem e só gritam quando o chão cede.
+**Economia:** Sucata recolhida de caixotes caídos, cordas grossas de resgate e aviso cobrado em moeda para viajantes.
+**Conflito atual:** Saqueadores montam novas armadilhas de pedra sob areia solta toda vez que uma patrulha limpa a estrada.
+**História:** Passagem traiçoeira nos desvios de Shurima pela Grand Line, o trecho ganhou o apelido depois de engolir carretas inteiras. Quem viaja sem guia experiente paga caro pela primeira roda que afunda.
+**Aparência:** Trilha estreita de areia lisa entre barrancos baixos pontilhada por tábuas velhas e lajes instáveis.
 **Fonte:** lor/set7b/07SH011
 
 ## RUN-MON-vale-da-imitacao — Vale da Imitação
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Shurima.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Vale da Imitação.
-**História:** Marco conhecido de Shurima em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Nômades veteranos de Shurima alertam estrangeiros para nunca seguirem pegadas que desaparecem em círculo.
+**Economia:** Pequeno comércio de espelhos de latão usados em sinalização e escolta cautelosa nas bordas.
+**Conflito atual:** Miragens espessas imitam oásis inteiros ao meio-dia e separam grupos que perdem contato visual.
+**História:** Bacia luminosa perdida entre escarpas secas de Shurima na Grand Line, o vale confunde vista e som com ecos que parecem vozes amigas. Até batedores antigos amarram corda na cintura antes de cruzar o meio.
+**Aparência:** Círculo de areia clara cercado por espelhos naturais de quartzo devolvendo formas tremidas ao sol.
 **Fonte:** lor/set7b/07SH046
 
 ## RUN-MON-limiar-cinzento — Limiar Cinzento
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões locais e moradores de Ilhas das Sombras.
-**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
-**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Limiar Cinzento.
-**História:** Marco conhecido de Ilhas das Sombras em Grand Line (local regional), usado como referência por barqueiros e batedores.
-**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Grand Line.
+**Autoridade:** Sentinelas exaustos guardam o cais externo e revistam cada mochila em busca de madeira tomada pela névoa.
+**Economia:** Rações quentes, óleo de lanterna clara e madeira nova para consertar barcos corroídos na travessia.
+**Conflito atual:** A linha cinza avança sem ruído depois de cada vendaval e encurta o espaço seguro de ancoragem.
+**História:** Ponte de alerta erguida nas bordas das Ilhas das Sombras na Grand Line, o posto separa o mar navegável do nevoeiro fechado. A vigília dura pouco por turno porque o ar gelado cansa depressa até soldado firme.
+**Aparência:** Cais cinzento sem tinta, postes altos de lanterna branca e água parada sob névoa rasa.
 **Fonte:** lor/set8/08SI036
 
 ## RUN-MON-a-reuniao-de-familia — A Reunião de Família
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Bandópolis.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em A Reunião de Família.
-**História:** Crônica viva ligada a Bandópolis em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Bandópolis, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Tios e avós yordles disputam o controle das mesas e encerram discussões com pratos cheios de torta.
+**Economia:** Receitas caseiras, tecidos bordados, chapéus feitos sob medida e presentes trocados em cada volta.
+**Conflito atual:** Todo mundo traz um convidado inesperado, fazendo mesas e cadeiras invadirem até a estrada do bosque.
+**História:** Celebrada nos claros acolhedores de Bandópolis pela Grand Line, a praça virou ponto favorito de marinheiros cansados de desconfiança. Ninguém sai de lá sem um embrulho de pano e uma história exagerada para contar.
+**Aparência:** Clareira cheia de varais de bandeirolas, mesas redondas desalinhadas e cheiro doce de assado no ar.
 **Fonte:** lor/set9/09BC012
 
 ## RUN-MON-dadiva-alada — Dádiva Alada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Bandópolis.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em Dádiva Alada.
-**História:** Crônica viva ligada a Bandópolis em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Bandópolis, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Criadores pacientes de Bandópolis cuidam das gaiolas abertas e proíbem pedradas ou barulho brusco.
+**Economia:** Venda de penas luminosas caídas no chão, sementes coloridas e cartas levadas por pássaros rápidos.
+**Conflito atual:** Colecionadores forasteiros tentam capturar filhotes durante a noite e acordam toda a aldeia.
+**História:** Jardim suspenso nascido da parceria dos yordles com aves raras na Grand Line, o recinto oferece pouso manso para correios aéreos. Aves cansadas voltam ali como se reconhecessem o assobio dos cuidadores.
+**Aparência:** Plataformas leves de cipó e madeira clara repletas de ninhos coloridos e sininhos de lata.
 **Fonte:** lor/set9/09BC013
 
 ## RUN-MON-a-colheita-das-gotas-de-orvalho — A Colheita das Gotas de Orvalho
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Ionia.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em A Colheita das Gotas de Orvalho.
-**História:** Crônica viva ligada a Ionia em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Ionia, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Herbolárias antigas de Ionia marcam a hora da coleta matinal e repartem os frascos entre as vilas.
+**Economia:** Gotas puras guardadas em vidro fino, chás calmantes e unguentos usados em cicatrizes de viagem.
+**Conflito atual:** Mercadores apressados oferecem ouro demais para levar toda a colheita, gerando briga no conselho.
+**História:** Recanto úmido das colinas de Ionia na Grand Line onde folhas largas guardam gotas doces depois da madrugada fria. Moradores recolhem cada pingo com folhas dobradas sem sacudir o galho.
+**Aparência:** Terraços verdes molhados ao amanhecer, taças de bambu estendidas e neblina rala brilhando no sol.
 **Fonte:** lor/set9/09IO049
 
 ## RUN-MON-o-caminho-da-raiz — O Caminho da Raiz
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Ionia.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em O Caminho da Raiz.
-**História:** Crônica viva ligada a Ionia em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Ionia, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Guardiões da floresta em Ionia vigiam as tábuas e orientam quem desrespeita o ritmo calmo da mata.
+**Economia:** Bálsamos feitos de casca seca, bastões polidos para subida e abrigo curto para peregrinos.
+**Conflito atual:** Tempestades recentes soltam pedras nas encostas e obrigam viajantes a abrir desvios temporários.
+**História:** Trilha viva aberta sobre raízes entrelaçadas de Ionia na Grand Line, a passagem acompanha as curvas antigas sem derrubar árvores. Quem apressa demais o passo costuma escorregar no musgo liso.
+**Aparência:** Passadiço natural de troncos grossos coberto de folhas úmidas e cortina alta de samambaias.
 **Fonte:** lor/set9/09IO051
 
 ## RUN-MON-o-coracao-da-arvore — O Coração da Árvore
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Ionia.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em O Coração da Árvore.
-**História:** Crônica viva ligada a Ionia em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Ionia, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Sábios e guardas espirituais de Ionia impedem corte de galhos e conduzem vigílias calmas ao redor.
+**Economia:** Oferendas de chá perfumado, fitas de agradecimento e cuidado voluntário com mudas jovens.
+**Conflito atual:** Invasores procuram lascas do tronco central acreditando em curas fáceis e ameaçam o equilíbrio do bosque.
+**História:** No ponto mais sereno da presença de Ionia na Grand Line, o tronco imenso serve de âncora simbólica às famílias vizinhas. Mesmo durante vendavais duros, a clareira interna parece guardar ar morno e parado.
+**Aparência:** Árvore enorme com raiz aberta em arcos baixos, pequenas velas protegidas e folhas rosadas.
 **Fonte:** lor/set9/09IO058
 
 ## RUN-MON-o-maioral-da-arena — O Maioral da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Noxus.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em O Maioral da Arena.
-**História:** Crônica viva ligada a Noxus em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Noxus, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** O chefe de pátio ligado a Noxus escolhe duplas, cobra taxas de desafio e contém tumultos na grade.
+**Economia:** Apostas ruidosas, medalhas simples de bronze e venda de ataduras e caldo quente nos intervalos.
+**Conflito atual:** Lutas arranjadas irritam lutadores sinceros e ameaçam virar motim antes da próxima rodada.
+**História:** Marco orgulhoso das arenas de Noxus na Grand Line, a estátua e o pátio celebram quem subiu do chão batido sem nome nenhum. Recrutas recém-chegados encostam a testa no pedestal antes da estreia.
+**Aparência:** Estátua robusta de ferro martelado diante de arquibancadas gastas, lonas vermelhas e poeira erguida.
 **Fonte:** lor/set9/09NX025
 
 ## RUN-MON-o-exercito-do-imperador — O Exército do Imperador
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Shurima.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em O Exército do Imperador.
-**História:** Crônica viva ligada a Shurima em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Shurima, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Comandantes fiéis de Shurima zelam pelas fileiras petrificadas e barram quem tenta quebrar escudos.
+**Economia:** Guarda de estrada, venda de miniaturas de argila na feira próxima e relatos cantados ao pôr do sol.
+**Conflito atual:** A areia que range debaixo das lanças desperta boatos de marcha iminente entre povos independentes.
+**História:** Ampla parada de figuras arenosas em Shurima na Grand Line, o pátio relembra a disciplina antiga que ergueu muralhas sobre dunas vivas. Mesmo silenciosas, as estátuas fazem qualquer saqueador diminuir o passo.
+**Aparência:** Fileiras retas de guerreiros talhados em arenito dourado perfilados diante de um arco alto.
 **Fonte:** lor/set9/09SH009
 
 ## RUN-MON-a-conquista-de-ferro — A Conquista de Ferro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Ilhas das Sombras.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em A Conquista de Ferro.
-**História:** Crônica viva ligada a Ilhas das Sombras em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Ilhas das Sombras, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Nenhum comandante humano sustenta o posto; Sentinelas vigiam de longe esperando ruído de marcha.
+**Economia:** Não há comércio; apenas fragmentos de armadura escura recuperados na água rasa por temerários.
+**Conflito atual:** Ferrugem fria e marcas de botas pesadas surgem no cais vazio sempre que a neblina fecha a enseada.
+**História:** Vestígio de uma investida cruel nas Ilhas das Sombras à beira da Grand Line, a torre enferrujada serve de lembrete mudo contra ambição desmedida. Barcos de carga cruzam o canal rápido para não dormir sob aquela silhueta.
+**Aparência:** Baluarte partido de metal escuro cravado na lama cinza sob céu pesado e espuma fria.
 **Fonte:** lor/set9/09SI013
 
 ## RUN-MON-o-belo-desastre — O Belo Desastre
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões e cronistas de Ilhas das Sombras.
-**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
-**Conflito atual:** Cada família conta um final diferente para o relato lembrado em O Belo Desastre.
-**História:** Crônica viva ligada a Ilhas das Sombras em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
-**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Ilhas das Sombras, marcada por fitas e desgaste do vento de Grand Line.
+**Autoridade:** Anciões do cais próximo e cronistas cautelosos cuidam das placas quebradas e impedem festas ruidosas ali.
+**Economia:** Encontros baixos ao redor de fogueiras, cópia de narrativas marítimas e troca discreta de cartas de corrente.
+**Conflito atual:** Cada tripulação conta um final diferente para a tragédia elegante talhada no mural partido.
+**História:** Crônica viva das Ilhas das Sombras espalhada pelas tavernas da Grand Line, o monumento lembra uma beleza que se partiu depressa demais ao desafiar o mar. Capitães supersticiosos param para deixar moeda antes de rumar longe.
+**Aparência:** Mural de pedra cinzenta adornado por flores secas e fitas pálidas gastas pela maresia salgada.
 **Fonte:** lor/set9/09SI015
 
-**Subcultura:** Portos de Bússola da Grand Line
-**Clima:** Ar quente saturado de bolhas flutuantes, neblina doce e chuvas mornas de fim de tarde
-**Vizinhos e rotas:** Último ponto seco antes da descida para a Ilha dos Homens-Peixe
-**Rivalidades:** Tensão aberta entre zonas de comércio livre, caçadores de recompensas e patrulhas perto do leilão
+**Subcultura:** Ilhas das Sombras — Crônicas de Naufrágio e Ruína
+**Clima:** Névoa fina fria ao entardecer, garoa salgada e calmaria repentina antes de rajadas vindas do leste
+**Vizinhos e rotas:** Fica junto às boias de advertência que separam o Limiar Cinzento dos canais movimentados da Grand Line
+**Rivalidades:** Cronistas de porto discutem com navegadores supersticiosos sobre qual versão do relato atrai azar ao leme
 
 
 ## COR-ILH-alabasta-alubarna — Alubarna (Cidadela das Dunas de Alabasta)
