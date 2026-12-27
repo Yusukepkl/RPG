@@ -122,46 +122,59 @@ def texto_do_item(it):
     return re.sub(r"\s+", " ", base)[:900]
 
 
-def gerar_tags(itens):
-    pip("-U", "transformers>=4.45", "accelerate")
-    import torch
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+TAGUEADOR = r"""
+import json, sys
+import torch
+from transformers import AutoModelForCausalLM, AutoTokenizer
+cfg = json.load(open(sys.argv[1], encoding="utf-8"))
+modelo = cfg["modelo"]
+if torch.cuda.device_count() < 2 and "7B" in modelo:
+    modelo = modelo.replace("7B", "3B")
+print("modelo de texto:", modelo, flush=True)
+tok = AutoTokenizer.from_pretrained(modelo)
+tok.padding_side = "left"
+mod = AutoModelForCausalLM.from_pretrained(modelo, dtype=torch.float16, device_map="auto")
+mod.eval()
+saida = {}
+pedidos = cfg["pedidos"]
+for i in range(0, len(pedidos), 16):
+    parte = pedidos[i:i + 16]
+    conversas = [tok.apply_chat_template(p["mensagens"], tokenize=False, add_generation_prompt=True) for p in parte]
+    ent = tok(conversas, return_tensors="pt", padding=True).to(mod.device)
+    with torch.no_grad():
+        out = mod.generate(**ent, max_new_tokens=120, do_sample=False)
+    for p, seq in zip(parte, out[:, ent["input_ids"].shape[1]:]):
+        saida[p["id"]] = tok.decode(seq, skip_special_tokens=True)
+    print("tags", min(i + 16, len(pedidos)), "/", len(pedidos), flush=True)
+json.dump(saida, open(sys.argv[2], "w", encoding="utf-8"), ensure_ascii=False)
+"""
 
-    modelo = MODELO_TXT
-    if torch.cuda.device_count() < 2 and "7B" in modelo:
-        modelo = modelo.replace("7B", "3B")  # uma placa só não cabe o 7B
-    log("modelo de texto:", modelo)
-    tok = AutoTokenizer.from_pretrained(modelo)
-    tok.padding_side = "left"
-    mod = AutoModelForCausalLM.from_pretrained(modelo, dtype=torch.float16, device_map="auto")
-    mod.eval()
-    lote = 16
-    for i in range(0, len(itens), lote):
-        parte = itens[i : i + lote]
-        conversas = [
-            tok.apply_chat_template(
-                [
-                    {"role": "system", "content": SISTEMA},
-                    {"role": "user", "content": EXEMPLO_USER},
-                    {"role": "assistant", "content": EXEMPLO_RESP},
-                    {"role": "user", "content": f"Kind: {it['_arq']}\nFocus: {FOCO[it['_arq']]}\n"
-                                                f"Description: {texto_do_item(it)}"},
-                ],
-                tokenize=False,
-                add_generation_prompt=True,
-            )
-            for it in parte
-        ]
-        ent = tok(conversas, return_tensors="pt", padding=True).to(mod.device)
-        with torch.no_grad():
-            out = mod.generate(**ent, max_new_tokens=120, do_sample=False)
-        for it, seq in zip(parte, out[:, ent["input_ids"].shape[1] :]):
-            bruto = tok.decode(seq, skip_special_tokens=True)
-            it["_bruto"] = bruto[:500]
-            it["_tags"], it["_sujeito"], it["_jovem"] = ler_tags(bruto, it.get("nome", ""))
-        log(f"tags {min(i + lote, len(itens))}/{len(itens)}")
-    del mod
-    torch.cuda.empty_cache()
+
+def gerar_tags(itens):
+    """Roda o modelo de texto num processo à parte, para a memória da GPU voltar inteira."""
+    pip("-U", "transformers>=4.45", "accelerate")
+    pedidos = [
+        {"id": it["id"], "mensagens": [
+            {"role": "system", "content": SISTEMA},
+            {"role": "user", "content": EXEMPLO_USER},
+            {"role": "assistant", "content": EXEMPLO_RESP},
+            {"role": "user", "content": f"Kind: {it['_arq']}\nFocus: {FOCO[it['_arq']]}\n"
+                                        f"Description: {texto_do_item(it)}"},
+        ]}
+        for it in itens
+    ]
+    entrada = os.path.join(TRABALHO, "tags_entrada.json")
+    saida = os.path.join(TRABALHO, "tags_saida.json")
+    script = os.path.join(TRABALHO, "tagueador.py")
+    json.dump({"modelo": MODELO_TXT, "pedidos": pedidos}, open(entrada, "w", encoding="utf-8"), ensure_ascii=False)
+    open(script, "w", encoding="utf-8").write(TAGUEADOR)
+    r = subprocess.run([sys.executable, script, entrada, saida])
+    brutos = json.load(open(saida, encoding="utf-8")) if r.returncode == 0 and os.path.exists(saida) else {}
+    for it in itens:
+        bruto = brutos.get(it["id"], "")
+        it["_bruto"] = bruto[:500]
+        it["_tags"], it["_sujeito"], it["_jovem"] = ler_tags(bruto, it.get("nome", ""))
+    log(f"tags prontas: {sum(1 for it in itens if it['_tags'])}/{len(itens)}")
 
 
 PROIBIDAS = re.compile(r"^(1boy|1girl|1other|2girls|2boys|solo|multiple|group|crowd|subject|young|tags)\b", re.I)
