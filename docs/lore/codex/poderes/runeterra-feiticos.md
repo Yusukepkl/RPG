@@ -2282,176 +2282,176 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-postura-da-nuvem — Postura da Nuvem
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; empurra o alvo para fora da peleja imediata. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um salto leve ergue o aliado sobre nuvens de algodão e vento de colina, deixando seus golpes mais afiados até o cair da troca. Quando o embate esfria, a brisa o puxa inteiro de volta para trás da linha, longe da retaliação.
+**Custo e limite:** A postura súbita entra antes de qualquer corte adversário e evita resposta mágica imediata. Cobra pouco mana, mas o recuo forçado no fecho da rodada também apaga reforços temporários e deixa uma brecha aberta na posição abandonada.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC181
 
 ## RUN-FEI-investida-relampago — Investida Relâmpago
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O companheiro escolhido vira um feixe branco-azulado e recua em zigue-zague para a retaguarda, deixando uma descarga elétrica estalar direto no alvo inimigo. O cheiro de chuva parada e ozônio corta o ar enquanto o relâmpago salta do rastro vazio.
+**Custo e limite:** Por rodar em ritmo rápido, dá margem para o rival abater ou proteger quem recuaria e frustrar o disparo inteiro. Gasta mana comedido, mas cobra sempre a retirada imediata de um aliado útil do centro da briga.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC182
 
 ## RUN-FEI-jogo-das-conchas — Jogo das Conchas
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Três conchas furta-cor giram depressa numa confusão de brilho e cascalho que confunde os olhos da guarda inimiga. Um aliado escapa por trás das sombras para atacar sem ser barrado, enquanto o truque ainda renova o fôlego reservado para feitiços.
+**Custo e limite:** A manobra súbita engata instantaneamente e não abre flanco para interrupção antes de a ilusão fechar. Pede gasto inicial alto de mana para compensar o retorno rápido, mas o disfarce escorregadio dura só até o fim daquela investida.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC185
 
 ## RUN-FEI-veredito-da-guardia — Veredito da Guardiã
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um martelo colossal desce de lado com tilintar metálico e arremessa o inimigo lá para o alto, além das nuvens do horizonte. Quando a poeira assenta na tábua, o sujeito sumiu da refrega e só volta a aparecer na peleja seguinte, caindo sem aviso.
+**Custo e limite:** A pancada lenta exige preparo visível e entrega a curva do golpe a quem estiver atento para desviar ou bloquear com magia. Drena mana alto e não mata o oponente de vez, apenas empurra o problema para mais adiante.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC191
 
 ## RUN-FEI-foto-da-galera — Foto da Galera
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um lampejo barulhento de pólvora e lente de vidro estoura no rosto do alvo, deixando manchas roxas piscando na visão e uma queimadura curta no peito. Quanto mais aliados posam lado a lado no mesmo quadro, mais pesado sai o pipoco da explosão.
+**Custo e limite:** O clarão rápido entra no meio da troca e pode ser apagado por defesa mágica ou troca de alvo. Custa pouquíssimo mana, porém arranha quase nada quando o grupo está miúdo e depende de bando cheio para machucar de verdade.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC198
 
 ## RUN-FEI-portal-yordle — Portal Yordle
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um rasgo redondo de folhas verdes e pólen dourado abre-se no ar sobre o convés enquanto o conjurador descarta uma tralha à mão. Pelo arco saltam risadas, botas miúdas e um reforço de chapéu torto recém-chegado para entrar na briga.
+**Custo e limite:** A abertura súbita despeja o recruta na hora sem deixar o rival impedir a passagem. Exige descartar um recurso útil como pedágio, gasta mana moderado e só traz gente pequena de bolso leve, sem controle exato sobre quem aparece.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC200
 
 ## RUN-FEI-horizonte-de-eventos — Horizonte de Eventos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Cinco estacas violetas brotam em círculo no chão e esticam paredes negras de energia que prendem qualquer pé descuidado. O alvo principal e os inimigos mais fracos ao redor congelam no lugar, presos em estalo arroxeado que desmancha a investida.
+**Custo e limite:** A jaula rápida ainda dá brecha para contrafeitiço ou avanço antes de os pilares fecharem. Cobra mana pesado e só imobiliza os menores junto com o escolhido, deixando adversários de força elevada livres fora do foco.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC205
 
 ## RUN-FEI-investida-heroica — Investida Heroica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Com ombro firme e grito agudo, um aliado parte como bala contra o inimigo e crava o escudo no estômago alheio. Se o rival aguentar a pancada sem cair no chão, o empurrão o joga tonto contra a parede, incapaz de atacar ou defender.
+**Custo e limite:** O avanço lento exige corredor limpo e denuncia a corrida antes do encontro. Pesa no mana e vira desastre se o alvo inimigo desviar do bote ou contra-atacar com proteção antes do impacto.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC208
 
 ## RUN-FEI-defesa-estressante — Defesa Estressante
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Sob pressão demais, a criatura ou alvo escolhido incha as penas, encolhe a agressividade e vira uma bola teimosa de casca grossa e pata mole. Tanto segura um bruto inimigo reduzindo seu soco quanto blinda um aliado frágil para sobreviver ao pior.
+**Custo e limite:** A reação súbita muda a cena num suspiro, sem chance de defesa mágica prévia. Consome mana intermediário e perde todo o efeito quando a poeira da rodada abaixa, devolvendo o tamanho real ao alvo.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC209
 
 ## RUN-FEI-cospe-fogo — Cospe-Fogo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Duas chaminés enferrujadas cospem línguas laranjas de óleo em brasa por cima do ombro do aliado, aquecendo a arma até o ferro chiar. O próximo golpe em cheio esparrama brasas e fumaça preta que passam por cima da guarda adversária.
+**Custo e limite:** O jato súbito acende o equipamento antes que alguém recue da linha de fogo. Custa mana baixo, porém não reforça a resistência de quem recebe a chama, deixando-o fácil de derrubar numa troca dura.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC210
 
 ## RUN-FEI-safanao — Safanão
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque; desfere impacto ou dreno direto num alvo escolhido. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma pata enorme de pedra e pelos lança um tapa atravessado que estala na bochecha do rival com um berro rouco da mata. O safanão arranca pouco sangue, mas deixa o sujeito girando os olhos, fora do combate até recuperar o prumo.
+**Custo e limite:** Como resposta rápida, pode ser freado por barreira mágica ou retirada súbita do inimigo marcado. Cobra mana razoável e quase não machuca adversários robustos, apostando tudo no tempo roubado do atordoamento.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC213
 
 ## RUN-FEI-bomba-megainfernal — Bomba Megainfernal
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atinge vários alvos numa mesma varredura. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo lento: cobra esforço elevado e deixa flanco aberto se o inimigo escapar ou bloquear.
+**Efeito narrativo:** Uma esfera gigantesca de pólvora rolada às pressas racha o chão em duas ondas seguidas de fogo branco e fuligem áspera. O primeiro estrondo rasga mantos e escudos frágeis; o segundo levanta lascas do convés e castiga todo o bando inimigo novamente.
+**Custo e limite:** Preparo lentíssimo que entrega o pavio chiando e deixa o autor exposto se o rival reagir ou curar a fila entre as explosões. Esvazia grande reserva de mana e pode passar batido por quem segura armadura grossa.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC214
 
 ## RUN-FEI-engenhoca-yordle — Engenhoca Yordle
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto; manipula ou derruba marcos e defesas do lugar. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma caixa cheia de molas, martelos e alavancas fora de esquadro salta do cinto e decide na hora qual serviço faz: derruba uma construção incômoda em estilhaços ou cospe duas ferramentas e aliados improvisados de costas distantes.
+**Custo e limite:** Exige ritmo lento para armar o trambolho sobre chão firme sem ser atrapalhado. Consome mana salgado e, quando escolhe improvisar aliados, não permite prever se virá reforço pesado ou trapalhada barulhenta.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC216
 
 ## RUN-FEI-brotinho-de-silfo — Brotinho de Silfo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um caule brilhante fura o musgo com estalo doce e abre três folhas que revelam uma fada miúda em gestação. O feitiço escolhe uma delas e lhe concede seiva fresca para chegar mais forte e encorpada ao combate.
+**Custo e limite:** O broto súbito desabrocha num piscar de olhos, livre de cortes adversários. Pede pouquíssimo mana, mas oferece apenas criaturas silvestres escolhidas ao acaso, nunca a tropa exata que o plano pedia.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC217
 
 ## RUN-FEI-ajuda-feerica — Ajuda Feérica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; chama reforço, recurso ou peça tática para o confronto. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um pio baixinho chama uma corujinha-gato faminta para dentro da mochila enquanto pó reluzente escorre pelos bolsos. Todos os espíritos e fadas que ainda esperam na reserva incham o peito, prontos para descer em cena com vigor renovado.
+**Custo e limite:** A bênção súbita age em segredo sem deixar o rival intervir antes da hora. Custa mana moderado e rende bem menos quando o bando não carrega outros aliados feéricos à espreita.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC218
 
 ## RUN-FEI-trapeira — Trapeira
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O arado de dedos ágeis vasculha rascunhos e rastros do adversário para escolher uma ferramenta ou aliado repetido na pilha alheia. Esporos venenosos e cogumelos minúsculos brotam escondidos em cada cópia daquela peça, aguardando o toque descuidado.
+**Custo e limite:** A armadilha súbita se esconde sem chamar atenção nem permitir resposta imediata. Cobra mana baixo, porém não fere ninguém na hora e pode fracassar por completo caso o inimigo nunca puxe o item contaminado.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC223
 
 ## RUN-FEI-transposicao — Transposição
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um aro de vidro azul envolve um aliado em campo e o puxa para longe num estalo de vento, deixando no chão um lugar vazio que já carrega o embalo da troca. O próximo companheiro de porte igual ou menor desliza para a arena sem cobrar esforço.
+**Custo e limite:** A troca rápida pode ser quebrada se o alvo recuado cair antes do salto ou levar proteção inimiga. Exige mana pesado no preparo e só facilita a entrada de outro reforço naquela mesma rodada.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC224
 
 ## RUN-FEI-portal-espiritual — Portal Espiritual
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Bandópolis (Glamour e Portais de Bandópolis).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um portal redondo verde-jade gira com cheiro de capim úmido após engolir uma peça jogada fora pelo conjurador. Ventos leves varrem toda a linha aliada de uma ponta à outra, enchendo pulmões, mãos e armas com fôlego novo e duradouro.
+**Custo e limite:** Apesar da resolução súbita, pede pausa fora do choque direto das espadas para abrir o círculo. Cobra mana moderado junto com o descarte obrigatório de um recurso e só brilha quando há vários aliados de pé para sentir a brisa.
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC230
 
 ## RUN-FEI-mare-violenta — Maré Violenta
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atinge vários alvos numa mesma varredura; chama reforço, recurso ou peça tática para o confronto. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo lento: cobra esforço elevado e deixa flanco aberto se o inimigo escapar ou bloquear.
+**Efeito narrativo:** Água salgada brota do chão em crista espumante e chicoteia dois inimigos aleatórios com cheiro de porto sujo e conchas quebradas. O recuo da onda ainda deixa um chamado mais bravo armado nas profundezas para a próxima vez que o mar subir.
+**Custo e limite:** O avanço lento da vaga entrega o barulho antes da molhadeira e permite esquivas ou curas pelo caminho. Drena fôlego de vontade em Águas de Sentina sem dar controle de mira, deixando a força maior reservada para uma onda futura.
 **Sistema base:** haki
 **Fonte:** lor/set5/05BW003
 
 ## RUN-FEI-vazante — Vazante
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido; chama reforço, recurso ou peça tática para o confronto. Prática típica de Águas de Sentina (Vontade de Sentina).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um jato certeiro de água gelada dispara contra um alvo sorteado na linha inimiga ou direto contra o casco adversário, respingando espuma salgada nos rostos. O refluxo deixa uma corrente mansa pronta na mão para a sequência do combate.
+**Custo e limite:** Por correr em ritmo rápido, ainda aceita bloqueio mágico ou saída de mira antes do impacto. Consome vontade modesta, mas não permite escolher exatamente quem leva o jato quando há mais gente no convés.
 **Sistema base:** haki
 **Fonte:** lor/set5/05BW006
 
 ## RUN-FEI-ventos-de-guerra — Ventos de Guerra
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Recupera fôlego de aliado ou do casco. Prática típica de Demacia (Guarda Destemida e Aço de Demacia).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um vendaval dourado de asas de pedra varre a armadura de um combatente ferido, fechando cada trinca, rasgo e hematoma até o corpo voltar inteiro. Em seguida, embalado pela rajada, ele e um inimigo avançam num choque direto de lâmina e escudo.
+**Custo e limite:** O sopro lento precisa de arena limpa fora da troca direta e denuncia o duelo iminente a todos. Cobra ferro negro moderado e pode acabar matando o próprio aliado caso o inimigo escolhido bata mais pesado que a armadura aguenta.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05DE017
 
 ## RUN-FEI-escudo-de-durand — Escudo de Durand
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Demacia (Guarda Destemida e Aço de Demacia).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um véu de petricita branca contorna os ombros de um aliado com o ruído grave de sino de fortaleza, engordando sua carapaça e postura de pedra. Se ele segurar o tranco até a virada seguinte, a casca endurece ainda mais por conta própria.
+**Custo e limite:** A bênção súbita fecha na pele antes que golpes ou feitiços adversários acertem o alvo. Consome reserva média de aço e vontade, sem aumentar a força de corte de quem não luta com o peso do próprio escudo.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05DE020
 
 ## RUN-FEI-o-poder-da-vanguarda — O Poder da Vanguarda
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; chama reforço, recurso ou peça tática para o confronto. Prática típica de Demacia (Guarda Destemida e Aço de Demacia).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O clarim de guerra ressoa enquanto todo o fôlego disponível do conjurador molda um soldado de armadura prateada, tão grande e firme quanto o esforço gasto para chamá-lo. Quando a investida é total, os veteranos ao lado erguem espadas e crescem junto com o estandarte.
+**Custo e limite:** A convocação lenta esvazia completamente toda a reserva de ferro negro de uma vez e deixa o resto do turno sem defesa para surpresas. Ainda depende de atingir esforço quase máximo para fortalecer o restante da tropa de elite.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05DE021
 
 ## RUN-FEI-espiritos-libertos — Espíritos Libertos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; atinge vários alvos numa mesma varredura. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo lento: cobra esforço elevado e deixa flanco aberto se o inimigo escapar ou bloquear.
+**Efeito narrativo:** Uivos de javali, urso, fênix e carneiro misturam-se numa nevasca azul que endurece o corpo dos aliados antes de estourar num tranco seco sobre tudo que pisa o chão. A onda castiga inimigos, aliados e até as tábuas do cais no mesmo instante.
+**Custo e limite:** O rito lento exige fôlego largo e avisa o inimigo enquanto o frio aperta o ar. Cobra pesado na vontade de Freljord e pode derrubar um companheiro já ferido se ele cair antes de a força extra firmar os ossos.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05FR015
 
 ## RUN-FEI-convocacao-xamanica — Convocação Xamânica
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Tambor de couro bate duas vezes e nuvens de vapor em forma de fera envolvem as mãos do xamã, entregando duas trocas de postura prontas para moldar o corpo da tropa. O frio da tundra estala nos ossos enquanto os espíritos esperam escolha.
+**Custo e limite:** A chamada súbita prepara as bênçãos sem deixar o rival impedir o ritual. Exige uma fatia bem gorda da reserva de ferro negro para deixar as duas posturas gratuitas, obrigando a gastar ritmo calmo depois para aplicá-las.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05FR016
 
