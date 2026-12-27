@@ -5432,176 +5432,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-volibear-a-tempestade-implacavel — A Tempestade Implacável (Volibear P)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: A · campeão: Volibear · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada patada ou feitiço desferido por Volibear acelera o ritmo selvagem das garras e carrega o pelo branco de estática. Depois de embalar na briga, cada golpe solta arcos de raio azul que saltam entre os inimigos enfileirados perto dele.
+**Custo e limite:** Se ficar sem trocar golpes por um momento, a eletricidade esfria e o urso precisa reacender a tormenta desde a primeira patada.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#P
 
 ## RUN-HAB-volibear-esmagamento-trovejante — Esmagamento Trovejante (Volibear Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Volibear · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** O semideus se apoia nas quatro patas e galopa com rosnado grave rumo à presa, acertando a primeira vítima com uma patada de cima para baixo que a deixa atordoada. Se alguém travar o salto antes da pancada, a fúria do urso deixa ele rearmar a corrida logo em seguida.
+**Custo e limite:** Sem alvo firme à frente para perseguir, a velocidade rende bem menos; o impacto derruba só o primeiro corpo que entrar sob a pata pesada.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#Q
 
 ## RUN-HAB-volibear-furia-selvagem — Fúria Selvagem (Volibear W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Volibear · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Volibear rasga o peito do oponente deixando uma cicatriz vermelha aberta sobre o couro ou a armadura. Se cravar a mandíbula na mesma ferida marcada logo depois, a mordida morde mais fundo e jorra vigor quente de volta para as veias dele.
+**Custo e limite:** Num duelo curto em que não há tempo para morder a mesma presa duas vezes, a técnica rende só um corte comum sem devolver fôlego nenhum.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#W
 
 ## RUN-HAB-volibear-divisor-de-ceus — Divisor de Céus (Volibear E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Volibear · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ele ruge para as nuvens marcando um círculo de runas azuis no chão; instantes depois, um relâmpago grosso desaba atrasando quem está dentro. Se o próprio Volibear ficar parado no meio da descarga, envolve o corpo numa couraça elétrica.
+**Custo e limite:** As runas piscam bem antes do raio cair, facilitando a saída de quem presta atenção; fora do círculo, o urso não ganha escudo nenhum.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#E
 
 ## RUN-HAB-volibear-emissario-da-tempestade — Emissário da Tempestade (Volibear R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Volibear · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; pesa o passo do alvo e facilita a perseguição; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Volibear salta alto enquanto o corpo incha em estatura de montanha, despencando com um trovão que racha a terra, desacelera os inimigos ao redor e endurece a pele dele. O clarão do pouso desliga torres e defesas fixas de disparo dentro da área por um breve período.
+**Custo e limite:** Só esmaga com força total quem ficar bem embaixo da barriga na queda; depois que as torres voltam a roncar, continuar debaixo delas cobra um preço alto.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#R
 
 ## RUN-HAB-warwick-fome-eterna — Fome Eterna (Warwick P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Warwick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** As garras químicas de Warwick ardem sempre que rasgam carne, e o cheiro do próprio sangue acende ainda mais a sede da fera. Quanto mais ferido ele fica, mais rápido cada mordida fecha seus rasgos e mantém o lobo de pé.
+**Custo e limite:** Se for imobilizado ou afastado sem conseguir tocar em ninguém, o remédio químico seca na veia e o corpo continua sangrando.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Warwick#P
 
 ## RUN-HAB-warwick-presas-da-fera — Presas da Fera (Warwick Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Warwick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** A criatura dá um bote com a mandíbula escancarada, arrancando pedaço e sugando vida da vítima mesmo que ela vista aço grosso. Se mantiver os dentes cravados durante o salto, Warwick gira acompanhando a fuga e aparece direto nas costas do alvo.
+**Custo e limite:** Prender a mandíbula num inimigo que está correndo para o meio de aliados pode arrastar a fera direto para uma emboscada sem volta.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Warwick#Q
 
 ## RUN-HAB-warwick-cacada-sangrenta — Caçada Sangrenta (Warwick W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Warwick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Sempre que alguém nas redondezas cai gravemente ferido, um fio vermelho de cheiro atravessa o chão levando o focinho de Warwick até a presa, acelerando suas patas e o giro frenético das garras. Ele também pode estufar o peito para farejar o rival mais próximo mesmo com a pele inteira.
+**Custo e limite:** Ao sofrer pancada na corrida, o lobo perde o embalo do faro e volta a andar no ritmo comum até conseguir se livrar do atacante.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Warwick#W
 
 ## RUN-HAB-warwick-uivo-primitivo — Uivo Primitivo (Warwick E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Warwick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Warwick encolhe as costas eriçando os pelos grossos para amortecer parte forte dos golpes inimigos. Ao encerrar a guarda ou estourar o peito, solta um uivo áspero que espanta todos os adversários colados em volta em disparada cega.
+**Custo e limite:** O grito de pavor só empurra quem já está perto demais; arqueiros e conjuradores lá no fundo sequer tremem.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Warwick#E
 
 ## RUN-HAB-warwick-coercao-infinita — Coerção Infinita (Warwick R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Warwick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** O lobo dispara em salto comprido seguindo a velocidade das próprias patas, cravando o primeiro rival sob as garras para golpeá-lo sem descanso enquanto bebe todo o sangue que derrama. Quem tenta ficar parado na reta é derrubado no ato.
+**Custo e limite:** A trajetória é reta e previsível; se errar o bote, o bicho aterrissa escorregando no vazio, e um colega do preso pode quebrar a imobilização com um único impacto forte.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Warwick#R
 
 ## RUN-HAB-xayah-cortes-certeiros — Cortes Certeiros (Xayah P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Xayah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Depois de cada manobra, as próximas plumas lançadas por Xayah atravessam a fila inteira sem parar no primeiro alvo e fincam no chão atrás do inimigo. Cada pena espetada vira munição armada para a puxada mortal logo depois.
+**Custo e limite:** As penas caídas só servem de verdade se o inimigo ficar entre elas e a vastaya; espalhá-las ao acaso desperdiça o melhor da armadilha.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Xayah#P
 
 ## RUN-HAB-xayah-punhais-duplos — Punhais Duplos (Xayah Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Xayah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Com um giro seco dos pulsos, ela dispara duas plumas afiadas em paralelo que atravessam tudo pelo caminho e param cravadas logo atrás da presa. É a maneira mais rápida de preparar o terreno para travar quem recua.
+**Custo e limite:** Os dois punhais seguem linha reta e curta para ferir sozinhos; sem o puxão seguinte, riscam pouco mais que arranhões na guarda firme.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Xayah#Q
 
 ## RUN-HAB-xayah-plumagem-mortifera — Plumagem Mortífera (Xayah W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Xayah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um vendaval de penas vermelhas estoura ao redor da rebelde, apressando os braços para atirar sem parar e fazendo uma pena extra acompanhar cada disparo. Se acertar inimigo durante a ventania, ela também ganha passo mais ligeiro.
+**Custo e limite:** Dura um fôlego curto e não gera plumas fincadas por conta própria além das técnicas combinadas.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Xayah#W
 
 ## RUN-HAB-xayah-invocadora-das-laminas — Invocadora das Lâminas (Xayah E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Xayah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Xayah fecha a mão e puxa de volta cada pena cravada no assoalho ao mesmo tempo, fatiando qualquer corpo no trajeto de retorno. Quem leva o corte de várias plumas seguidas fica preso pelos pés no lugar.
+**Custo e limite:** Se a presa sair da linha entre as penas no chão e os ombros da atiradora, o retorno passa raspando o ar sem prender ninguém.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Xayah#E
 
 ## RUN-HAB-xayah-tempestade-de-plumas — Tempestade de Plumas (Xayah R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Xayah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Ela salta alto num giro gracioso que a tira do alcance de flechas e lâminas enquanto despeja um leque largo de punhais dourados à frente. Assim que pisa no solo outra vez, todas aquelas penas já aguardam prontas para serem puxadas.
+**Custo e limite:** No ar ela fica segura, porém não consegue mudar muito o ponto onde vai cair; sem saída de fuga preparada, pode aterrissar bem na frente de quem já aguardava o pouso.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Xayah#R
 
 ## RUN-HAB-xerath-oscilacao-de-mana — Oscilação de Mana (Xerath P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: S · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** De tempos em tempos, o sarcófago de Xerath carrega o próximo golpe simples com energia azul pura, recuperando boa fatia de mana ao acertar uma criatura. Quando o toque acerta um guerreiro adversário, o retorno de energia é ainda mais generoso.
+**Custo e limite:** Para colher esse alento de energia, o mago precisa se aproximar bem mais do que o alcance seguro das outras descargas.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Xerath#P
 
 ## RUN-HAB-xerath-pulso-arcano — Pulso Arcano (Xerath Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: SS · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de raio.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** O ascendente encolhe os fragmentos flutuantes acumulando clarão azul no peito antes de disparar um raio reto que rasga tudo à frente em longa distância. Quanto mais segura a carga, mais longe a lança elétrica cruza o campo.
+**Custo e limite:** Carregar o feitiço reduz drasticamente a marcha e ilumina a linha inteira de ataque, dando aviso claro para um salto lateral.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Xerath#Q
 
 ## RUN-HAB-xerath-olho-da-destruicao — Olho da Destruição (Xerath W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: SS · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um halo brilhante desenha a mira no chão e puxa uma coluna de energia celeste de cima para baixo, queimando todos na roda e atrasando os passos. Quem ficar preso exatamente no miolo do círculo leva o tranco mais cruel e a lentidão mais pesada.
+**Custo e limite:** Na borda externa a força cai bastante e o halo demora um instante para detonar, permitindo escape limpo a quem reage depressa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Xerath#W
 
 ## RUN-HAB-xerath-orbe-eletrizante — Orbe Eletrizante (Xerath E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: SS · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Xerath atira uma esfera instável de luz azul que atordoa o primeiro alvo atingido. Quanto mais chão o orbe cruza antes de bater, mais tempo a descarga deixa a vítima dura e sem reação.
+**Custo e limite:** De perto o choque mal faz piscar, deixando o mago vulnerável a quem pula direto em seu peito; qualquer guarda menor no caminho também segura o orbe.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Xerath#E
 
 ## RUN-HAB-xerath-ritual-arcano — Ritual Arcano (Xerath R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: SSS · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** O ser de pedra finca âncoras de energia no solo e se transforma numa bateria viva capaz de chover várias rajadas arqueadas a distâncias enormes. Cada disparo acerta com estrondo uma roda pequena e derruba fugas que já pareciam salvas.
+**Custo e limite:** Enquanto lança a saraivada, Xerath não dá um único passo para o lado e fica indefeso contra assassinos rápidos que o alcancem pelas costas.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Xerath#R
 
 ## RUN-HAB-xin-zhao-determinacao — Determinação (Xin Zhao P)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** A cada três golpes firmes ou estocadas compridas da lança, a disciplina demaciana de Xin Zhao acerta mais pesado e fecha cortes pequenos na própria pele, sustentando o guerreiro em duelos longos.
+**Custo e limite:** Exige ritmo constante acertando o oponente; se ficar preso à distância levando flecha sem encostar a ponta da arma, o alento não vem.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#P
 
 ## RUN-HAB-xin-zhao-golpe-de-tres-garras — Golpe de Três Garras (Xin Zhao Q)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Xin Zhao encadeia três golpes ligeiros e brutais com a ponta da lança, encurtando a pausa das outras manobras a cada acerto. O terceiro impacto entra por baixo do queixo e joga o adversário no ar sem defesa.
+**Custo e limite:** Quem recua antes do terceiro golpe escapa ileso da derrubada, forçando o senescal a correr atrás ou perder a abertura.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#Q
 
 ## RUN-HAB-xin-zhao-vento-vira-relampago — Vento Vira Relâmpago (Xin Zhao W)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Ele abre a guarda com um corte largo em cone à frente e logo dispara uma estocada reta comprida que atravessa inimigos, pesa o passo e desafia quem foi tocado pela ponta.
+**Custo e limite:** A parada curta durante a varredura e o risco reto da estocada deixam a manobra fácil de prever e desviar lateralmente.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#W
 
 ## RUN-HAB-xin-zhao-investida-audaciosa — Investida Audaciosa (Xin Zhao E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** O lanceiro dispara em linha reta rumo ao rival — cobrindo um trecho ainda maior se o inimigo estiver desafiado pela ponta da lança —, desacelera todos ao redor na chegada e gira os braços atacando muito mais depressa.
+**Custo e limite:** A investida serve para entrar, mas não oferece caminho fácil de recuo; avançar sem apoio no meio de muitos braços prende o guerreiro lá dentro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#E
 
 ## RUN-HAB-xin-zhao-guarda-crescente — Guarda Crescente (Xin Zhao R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Xin Zhao gira a lança num círculo largo varrendo para longe todo rival que não estava desafiado, enquanto o giro cria uma parede invisível ao redor dele capaz de anular qualquer tiro ou magia disparada de fora da roda.
+**Custo e limite:** Quem já estava desafiado ou consegue cruzar para dentro do círculo continua acertando o senescal normalmente, e só ataques encaixados por ele esticam um pouco o tempo do giro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#R
 
