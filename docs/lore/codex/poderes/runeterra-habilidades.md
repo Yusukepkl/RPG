@@ -5257,176 +5257,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-vex-destruicao-e-escuridao — Destruição e Escuridão (Vex P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; espalha medo curto que dispersa a formação.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** De tempos em tempos a raiva apática de Vex transborda para a Sombra e transforma a próxima técnica básica numa explosão de pavor que corta qualquer investida ou salto no ar. Quando um rival ousa saltar perto dela, fica marcado pelo mau humor para estourar sob o próximo tapa e apressar a volta do estado cheio.
+**Custo e limite:** Quem anda devagar e evita saltos não entrega marca extra à yordle; desperdiçar o pavor numa rajada perdida deixa Vex sem proteção contra quem resolve avançar de verdade.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Vex#P
 
 ## RUN-HAB-vex-rajada-mistral — Rajada Mistral (Vex Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Vex arremessa para a frente uma cortina larga de tristeza negra que cruza o terreno devagar até encolher e disparar como uma ponta veloz. A mudança repentina de ritmo pega distraídos no trecho final e estoura qualquer marca de apatia presa na roupa.
+**Custo e limite:** O trecho largo inicial se arrasta e facilita que um rival alerta pule para a lateral antes da onda acelerar.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Vex#Q
 
 ## RUN-HAB-vex-espaco-pessoal — Espaço Pessoal (Vex W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Ela cruza os braços bufando e estufa um escudo redondo de fumaça roxa em torno do próprio chapéu enquanto a Sombra dá um choque seco em quem encostou demais. Se o mau humor estiver cheio, o estouro ainda espanta os intrusos correndo para longe.
+**Custo e limite:** A carapaça absorve pancada por pouco tempo e o empurrão só atinge quem está colado nas botas dela.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Vex#W
 
 ## RUN-HAB-vex-penumbra-iminente — Penumbra Iminente (Vex E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição; põe aliado, clone ou armadilha no convés para pressionar o inimigo; usa força de sombra.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A Sombra voa até o ponto escolhido, estica as garras sobre o chão e estoura numa poça de treva gelada que atrasa as pernas de quem pisa ali. Todos os atingidos recebem a marca da apatia para Vex detonar logo em seguida.
+**Custo e limite:** A mancha cresce enquanto cruza o caminho até pousar, denunciando o alvo para quem olha para o alto em vez de ficar parado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Vex#E
 
 ## RUN-HAB-vex-onda-sombria — Onda Sombria (Vex R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Vex atira a própria Sombra feito um dardo comprido e frenético que gruda no primeiro inimigo atingido. Em seguida, ela pode se puxar direto até a vítima marcada; se a presa cair logo após o abraço frio, a Sombra fica pronta para saltar em outra.
+**Custo e limite:** Um erro de mira desperdiça a corrida inteira, e puxar a si mesma para cima de um alvo bem protegido pode jogar a yordle no meio de espadas demais.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Vex#R
 
 ## RUN-HAB-vi-blindagem — Blindagem (Vi P)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Sempre que acerta alguém com uma manobra de suas manoplas hextec, o núcleo dos braços mecânicos estala e ergue uma película azulada sobre o casaco de Vi. O escudo segura o coice da briga enquanto ela continua martelando.
+**Custo e limite:** O gerador precisa de um intervalo para rearmar entre um estouro e outro; golpear o ar vazio sem acertar carne ou madeira não desperta blindagem nenhuma.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vi#P
 
 ## RUN-HAB-vi-quebra-cofres — Quebra-Cofres (Vi Q)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Vi gira os punhos pesados para trás enquanto os pistões enchem de pressão até disparar em linha reta feito um aríete. O socão atravessa obstáculos baixos, derruba todo capanga lateral no caminho e bate com estrondo no primeiro rival firme que encontrar.
+**Custo e limite:** Carregar os motores atrasa o passo e anuncia a direção exata do soco; esbarrar sem querer numa trave ou aliado menor trava o avanço antes do alvo pretendido.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vi#Q
 
 ## RUN-HAB-vi-pancada-certeira — Pancada Certeira (Vi W)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** A cada três marretadas encaixadas na mesma presa, o pistão estoura mais fundo quebrando fivelas de armadura e abrindo frestas no escudo alheio. O impacto ainda acelera os braços de Vi e apressa o retorno da blindagem mecânica.
+**Custo e limite:** O ritmo quebra se ela alternar o soco entre inimigos diferentes antes de fechar a sequência de três pancadas.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vi#W
 
 ## RUN-HAB-vi-forca-implacavel — Força Implacável (Vi E)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Os dutos nas luvas soltam vapor quente preparando o próximo murro para explodir em cone logo atrás do queixo atingido. Estilhaços de ar comprimido voam longe, raspando quem se esconde atrás do tanque da fila.
+**Custo e limite:** Só guarda um punhado curto de cargas por vez e exige distância de braço estendido para despejar o cone contra a linha traseira.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vi#E
 
 ## RUN-HAB-vi-saque-e-enterrada — Saque e Enterrada (Vi R)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Vi fixa o olhar no alvo e arranca numa investida imparável que empurra para os lados qualquer um que tente ficar na frente. Quando alcança a vítima, agarra o colarinho com a manopla, ergue o corpo no ar e o arremessa de costas no piso rachando as tábuas.
+**Custo e limite:** Ela não consegue desviar nem parar no meio da disparada; se o alvo fugir para trás de reforços enquanto ela voa, a oficial aterrissa cercada e sem escape imediato.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vi#R
 
 ## RUN-HAB-viego-dominacao-monarquica — Dominação Monárquica (Viego P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Quando um inimigo tomba na briga, o espírito torturado deixa um espectro parado sobre o chão que Viego pode vestir como armadura de névoa. Ele recupera vigor ao entrar na casca, ganha acesso às técnicas comuns do derrotado e conserva o próprio golpe final de espada.
+**Custo e limite:** Enquanto veste o espectro, fica preso à fragilidade ou lentidão daquele corpo e tem poucos instantes antes de a névoa dissolver; se não sair a tempo ou escolher presa ruim, cai junto.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Viego#P
 
 ## RUN-HAB-viego-espada-do-rei-destruido — Espada do Rei Destruído (Viego Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** O montante verde-água rasga em estocada comprida e perfurante, marcando quem é atravessado pela névoa fina da lâmina. No golpe seguinte, a mão do rei desce em dose dupla sugando fôlego da vítima mesmo quando ela carrega armadura grossa.
+**Custo e limite:** A estocada reta é estreita e exige alinhar a ponta com precisão; inimigo que permanece fora do fio não alimenta o corte duplo.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Viego#Q
 
 ## RUN-HAB-viego-posse-espectral — Posse Espectral (Viego W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; fecha ou abre distância com deslocamento rápido; trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Viego agacha recolhendo névoa amaldiçoada na mão livre e salta curto para a frente cuspindo uma labareda pálida que atordoa o primeiro rosto atingido. Quanto mais tempo prende a fumaça antes de soltar, mais longe voa o disparo e mais tempo o alvo fica imóvel.
+**Custo e limite:** Segurar a carga desacelera a caminhada e denuncia o ângulo da investida; um soldado colocado na frente absorve o projétil e salva o comandante atrás.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Viego#W
 
 ## RUN-HAB-viego-dominio-atormentado — Domínio Atormentado (Viego E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Oculta a silhueta para emboscar ou escapar.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Um rastro espesso de Névoa Negra sai da espada e escorre contornando muros, pedras e costados de navio, formando um corredor esverdeado onde o rei se camufla. Dentro do nevoeiro, os pés correm soltos e o montante corta mais depressa.
+**Custo e limite:** O avanço da bruma entrega em qual parede o rei está rondando, e encostar muito perto ou atacar alguém quebra a camuflagem no mesmo instante.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Viego#E
 
 ## RUN-HAB-viego-destruidor-de-coracoes — Destruidor de Corações (Viego R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** O rei arruinado some em névoa e cai de ponta com a espada pesada no ponto escolhido, esmagando o inimigo mais ferido da área enquanto arremessa os demais para longe numa onda verde. O impacto ainda desacelera a vítima principal no instante da queda.
+**Custo e limite:** A aterrissagem alcança apenas quem ficou dentro do círculo pequeno; se o rival principal rolar para fora na hora certa, sobra só o buraco no chão.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Viego#R
 
 ## RUN-HAB-viktor-gloriosa-evolucao — Gloriosa Evolução (Viktor P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: B · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada inimigo derrubado rende fragmentos hextec luminosos que se fundem ao cajado e ao braço mecânico de Viktor. Ao juntar bastante estilhaço, ele melhora uma de suas invenções de forma definitiva até coroar a própria tempestade com energia arcana completa.
+**Custo e limite:** No início, sem fragmentos recolhidos, todas as engenhocas operam no modo básico; o inventor precisa sobreviver e abater alvos para ver cada salto de eficácia.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Viktor#P
 
 ## RUN-HAB-viktor-poder-do-sifao — Poder do Sifão (Viktor Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Uma descarga elétrica salta do cajado até o rival, drena força de volta para erguer um escudo sobre o manto e energiza a próxima pancada do cajado em feixe direto. Quando evoluído com fragmentos, o escudo engrossa muito e acelera os passos do inventor.
+**Custo e limite:** O escudo dura pouco tempo e exige chegar a distância média para disparar; depois de gastar a carga do cajado, fica vulnerável a avanços rápidos.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Viktor#Q
 
 ## RUN-HAB-viktor-campo-gravitico — Campo Gravítico (Viktor W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; trava o alvo com impacto atordoante; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Viktor projeta no solo uma grade octogonal pesada que puxa solas e joelhos para baixo até congelar por completo quem insistir em permanecer ali. Aprimorada pelos fragmentos, a obra faz todas as outras magias do inventor também travarem o passo dos atingidos.
+**Custo e limite:** A grade demora a travar a musculatura da presa; inimigos ágeis que saem correndo da roda antes do pulso final escapam tontos de nada.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Viktor#W
 
 ## RUN-HAB-viktor-raio-hextec — Raio Hextec (Viktor E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: A · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de raio.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** O braço biomecânico sobre o ombro aponta para a frente e risca o chão com um feixe ardente em qualquer direção escolhida pelo inventor. Depois da evolução hextec, uma segunda explosão segue o mesmo sulco queimando tudo o que não saiu da linha.
+**Custo e limite:** Quem cruza de lado assim que vê o primeiro risco escapa da detonação atrasada; traçar o feixe torto desperdiça alcance num muro ou no chão vazio.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Viktor#E
 
 ## RUN-HAB-viktor-tempestade-arcana — Tempestade Arcana (Viktor R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: S · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Ele rasga o ar acima da roda com uma tempestade arcana crepitante que corta qualquer conjuração alheia na hora e solta descargas constantes enquanto ele a guia pelo campo. Evoluída, a nuvem corre mais ligeira, cresce e demora mais para sumir cada vez que um rival tomba sob seus raios.
+**Custo e limite:** Fora do alcance de comando do inventor, o vórtice perde direção e avança devagar demais para alcançar corredores velozes sem ajuda da grade gravítica.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Viktor#R
 
 ## RUN-HAB-vladimir-pacto-vermelho — Pacto Vermelho (Vladimir P)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: A · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** A alquimia antiga do sangue liga carne e feitiço num ciclo contínuo: quanto mais vigor corre no corpo de Vladimir, mais pesada sai cada magia vermelha; e quanto mais fundo cresce sua magia, mais rijo e resistente fica o próprio peito.
+**Custo e limite:** Os dois lados não se multiplicam ao infinito entre si, impedindo que um só truque vire fortaleza sem o nobre investir sangue em briga longa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#P
 
 ## RUN-HAB-vladimir-transfusao — Transfusão (Vladimir Q)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Vladimir ergue a mão pálida e arranca um fio grosso de sangue vivo do inimigo para fechar os próprios cortes sem precisar tocar na arma. A cada duas drenagens completas, a terceira ferve em ímpeto carmesim, acelerando o passo e dobrando a fúria do gole.
+**Custo e limite:** O aviso vermelho em volta dele denuncia quando o gole forte vai chegar; se a vítima recuar um pouco até a fúria passar, o feitiço murcha de volta ao ritmo comum.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#Q
 
 ## RUN-HAB-vladimir-poca-de-sangue — Poça de Sangue (Vladimir W)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Isola o corpo do perigo imediato por um momento breve; usa força de sangue.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** O hemomante se desfaz numa poça escarlate colada ao assoalho, deslizando livre por baixo de espadas, tiros e ganchos enquanto atrasa e sorve o calor de quem caminha por cima. Ao emergir, já está fora do alcance do cerco.
+**Custo e limite:** Mergulhar na poça cobra uma fatia gorda do próprio sangue do nobre; feitiços que já estavam agarrados no corpo antes do mergulho continuam ardendo mesmo debaixo da superfície.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#W
 
 ## RUN-HAB-vladimir-mare-de-sangue — Maré de Sangue (Vladimir E)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de sangue.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Ele infla uma reserva escura de sangue ao redor da capa, pagando do próprio pulso para soltar logo depois dezenas de dardos líquidos que ferem em círculo e prendem a corrida de quem apanhar a carga cheia.
+**Custo e limite:** Segurar a pressão demais pesa os passos de Vladimir e rasga sua vitalidade mesmo que ninguém acerte nele; um escudo ou guarda firme no caminho bloqueia os jatos antes de alcançarem a retaguarda.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#E
 
 ## RUN-HAB-vladimir-hemopraga — Hemopraga (Vladimir R)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: SS · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Uma mancha escarlate se espalha num instante sob os pés da roda inteira, fragilizando a carne dos infectados contra cada golpe seguinte. Poucos compassos depois, o veneno ferve e detona dentro de cada vítima, devolvendo sangue fresco em ondas ao peito do nobre.
+**Custo e limite:** A cura só volta depois do atraso da explosão; se alguém derrubar o hemomante ou fugir para longe antes do estouro, o investimento não devolve um único gole.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#R
 
