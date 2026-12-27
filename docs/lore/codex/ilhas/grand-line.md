@@ -3934,227 +3934,227 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 
 ## RUN-ILH-placidium-de-navori — Placidium de Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Anciões provinciais e defensores de Ionia
-**Economia:** Chá, papel de seda, madeira entalhada e ensino
-**Conflito atual:** Divisão interna entre buscar paz ou preparar frota de revide.
-**História:** Placidium de Navori traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Jardins em degraus sobre o morro verdejante, pontes vermelhas e telhados curvos sob sol claro.
+**Autoridade:** Anciões das províncias e defensores locais discutem cada decreto no terraço aberto sobre a baía.
+**Economia:** Folhas finas de chá verde, papel de seda prensado, madeira esculpida e escolas de ofício.
+**Conflito atual:** Conselheiros racham entre manter a trégua de colheita ou armar barcas contra invasores.
+**História:** No centro verde da presença de Ionia na Grand Line, o santuário cívico reúne famílias de várias ilhas para selar acordos. As marcas da última invasão ainda aparecem em vigas trocadas às pressas, mas a praça continua cheia de estudantes.
+**Aparência:** Jardins escalonados pela encosta, pontes laqueadas de vermelho e telhados curvos abrindo sob sol limpo.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-mosteiro-de-hirana — Mosteiro de Hirana
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Monges guardiões de pergaminhos
-**Economia:** Cópia de livros, remédios calmantes e abrigo
-**Conflito atual:** Caçadores de segredo espiritual disfarçados de peregrinos.
-**História:** Mosteiro de Hirana traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Torre de madeira escura cercada por bambus altos e sinos que tocam devagar com a brisa.
+**Autoridade:** Monges arquivistas guardam as salas superiores e revistam quem pede leitura dos rolos antigos.
+**Economia:** Cópias caligrafadas, tinturas de ervas calmantes e hospedagem modesta para viajantes feridos.
+**Conflito atual:** Espiões fingem voto de peregrino para furtar registros antigos escondidos atrás do altar de madeira.
+**História:** Afastado do barulho dos portos de Ionia na Grand Line, o mosteiro virou refúgio para gente cansada de tempestade e guerra. Seus monges falam pouco, servem sopa morna e nunca deixam estrangeiro dormir perto do arquivo.
+**Aparência:** Torre estreita de cedro escuro envolta em bambuzal fechado e sinos de barro balançando com a brisa.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-templo-kinkou — Templo Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Tríade de equilíbrio da ordem
-**Economia:** Incenso, ervas, selos e vigia espiritual
-**Conflito atual:** Aprendizes inquietos que acham a prudência da ordem lenta demais.
-**História:** Templo Kinkou traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Conjunto de pavilhões silenciosos apoiados em pedra cinzenta acima de um lago cheio de carpas.
+**Autoridade:** A tríade encarregada do equilíbrio decide rondas espirituais e repreende qualquer excesso de força.
+**Economia:** Varetas de incenso suave, ervas secas, talismãs de vedação e patrulha contra espíritos perturbados.
+**Conflito atual:** Discípulos mais jovens acham a cautela tradicional lenta demais diante de ameaças vindas de fora.
+**História:** Ponto de equilíbrio entre as matas e as águas de Ionia na Grand Line, o templo instrui guardiões a ouvir antes de sacar lâmina. As pedras do lago guardam sinais que mudam quando um espírito atravessa a divisa.
+**Aparência:** Pavilhões quietos apoiados em blocos cinzentos sobre um espelho d'água cheio de carpas lentas.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-fortaleza-da-ordem-das-sombras — Fortaleza da Ordem das Sombras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Mestre das Sombras e seus acólitos
-**Economia:** Tinta escura, treino armado e contratos de guarda
-**Conflito atual:** Rixa antiga com a Ordem Kinkou e incursões noxianas.
-**História:** Fortaleza da Ordem das Sombras traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Paredes de pedra preta cercadas por névoa fina onde nenhum som de passo atravessa o pátio.
+**Autoridade:** O Mestre da Ordem comanda acólitos disciplinados e cobra obediência imediata nos pátios fechados.
+**Economia:** Tinta mineral escura, treinamento de corte rápido e contratos rígidos de proteção costeira.
+**Conflito atual:** O atrito aberto contra a Ordem Kinkou se soma às patrulhas de Noxus rondando os canais próximos.
+**História:** Ergueu-se entre neblina fria quando guerreiros de Ionia romperam a moderação antiga para conter invasores na Grand Line. Ali o respeito se conquista em silêncio absoluto e cicatriz bem fechada.
+**Aparência:** Muros baixos de basalto negro cercados por bruma fina que abafa até o eco das botas no pátio.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-porto-de-wehle — Porto de Weh'le
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselho de mercadores e barqueiros
-**Economia:** Seda, peixe defumado, cerâmica e travessia
-**Conflito atual:** Tensão entre antigos moradores e soldados forasteiros de passagem.
-**História:** Porto de Weh'le traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Cais curvo cheio de barcos pintados, lanternas vermelhas baixas e casas encostadas no morro.
+**Autoridade:** Um conselho de mercadores costeiros e pilotos de balsa organiza filas, taxas e socorro de maré.
+**Economia:** Fardos de seda clara, peixe defumado em vara, cerâmica azulada e travessias entre ilhotas próximas.
+**Conflito atual:** Moradores antigos resmungam contra soldados estrangeiros que alugam pousadas inteiras e elevam preços.
+**História:** Aberto como escoadouro calmo das colinas de Ionia na Grand Line, o porto vive de barganha mansa e barco pintado à mão. Quem chega de viagem longa costuma recuperar o fôlego entre o cheiro de gengibre e madeira molhada.
+**Aparência:** Enseada em meia-lua cheia de barcas coloridas, lanternas baixas avermelhadas e telhados agarrados ao morro.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-vila-de-wuju — Vila de Wuju
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sobreviventes e poucos mestres da lâmina
-**Economia:** Afiação de espadas, chá de serra e reparos leves
-**Conflito atual:** Cicatriz antiga do ataque químico e medo de novo cerco.
-**História:** Vila de Wuju traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Casinhas simples entre pinheiros novos crescendo sobre ruínas de pedra antiga.
+**Autoridade:** Poucos sobreviventes e velhos mestres da lâmina decidem quem entra nos pátios de reconstrução.
+**Economia:** Afiação cuidadosa de espadas, chá colhido na encosta e conserto leve de bainhas e cabos.
+**Conflito atual:** A lembrança do ataque tóxico deixou feridas fundas e medo real de ver navios de guerra na barra.
+**História:** Outrora celebrada pela esgrima paciente de Ionia na Grand Line, a aldeia agora renasce devagar entre muros lascados. Cada pedra erguida de novo lembra tanto o orgulho da escola quanto o custo da confiança ingênua.
+**Aparência:** Casas humildes de madeira clara brotando entre pinheiros jovens sobre fundações antigas de pedra gasta.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-santuario-de-shojin — Santuário de Shojin
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Monges de disciplina corporal
-**Economia:** Medicina de ossos, treino marcial e água limpa
-**Conflito atual:** Peregrinos feridos chegando em número maior do que o espaço aguenta.
-**História:** Santuário de Shojin traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Pátio aberto de lajes claras batidas pelo vento com tambores largos sob telhado de madeira.
+**Autoridade:** Monges mestres do fôlego e do corpo regulam a rotina do pátio e barram brigas de vaidade.
+**Economia:** Ajuste de ossos quebrados, treino rigoroso de postura e nascentes limpas distribuídas por calha.
+**Conflito atual:** O fluxo crescente de feridos vindos de outros canais sobrecarrega os alojamentos mais antigos.
+**História:** Encravado no topo de escadarias quietas de Ionia na Grand Line, o recinto acolhe quem precisa aprender firmeza sem ferro na mão. Os tambores largos marcam tanto o começo do treino quanto o fim da ronda noturna.
+**Aparência:** Pátio aberto de lajes claras expostas ao vento, com tambores enormes guardados sob beiral de madeira.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-florestas-vastaya-de-ionia — Florestas Vastaya de Ionia
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Tribos vastaya independentes
-**Economia:** Ervas raras, penas, resinas e proteção natural
-**Conflito atual:** Avanço de lenhadores e perda lenta da magia das clareiras.
-**História:** Florestas Vastaya de Ionia traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Árvores colossais retorcidas com clareiras iluminadas por vagalumes azulados ao entardecer.
+**Autoridade:** Tribos vastaya independentes protegem as clareiras e fecham trilhas para quem carrega machado.
+**Economia:** Raízes medicinais raras, penas iridescentes, resinas perfumadas e escoltas de mata paga em favor.
+**Conflito atual:** Lenhadores externos avançam pelos vales enquanto fontes naturais secam e perdem vigor espiritual.
+**História:** Coração selvagem de Ionia na Grand Line, a floresta muda de caminho para quem entra sem pedir licença aos moradores. As clareiras mais antigas ainda guardam acordos firmados antes do primeiro cais comercial.
+**Aparência:** Troncos descomunais retorcidos pela umidade, tapete espesso de musgo e vagalumes azulados subindo ao pôr do sol.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-ilha-de-qaelin — Ilha de Qaelin
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselhos de aldeia
-**Economia:** Sal marinho, arroz, madeira curva e navegação costeira
-**Conflito atual:** Restos de acampamento naval e rivalidade entre famílias de pescadores.
-**História:** Ilha de Qaelin traz para o mar de Grand Line os costumes de Ionia, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Ilha montanhosa cortada por enseadas estreitas onde barcas velhas descansam sob névoa rasa.
+**Autoridade:** Conselhos das pequenas aldeias dividem os campos de cultivo e regulam a pesca na barra estreita.
+**Economia:** Salinas rasas, arroz de encosta, madeira encurvada para remo e cabotagem entre arquipélagos.
+**Conflito atual:** Vestígios de um antigo acampamento armado acendem disputas entre famílias que reclamam a mesma enseada.
+**História:** Pedra alta e verde nas margens de Ionia na Grand Line, a ilha sempre viveu mais de rede cheia do que de guerra aberta. Mesmo assim, suas velhas estacas escondem cicatrizes deixadas por frotas que passaram ali.
+**Aparência:** Encostas íngremes cortadas por angra estreita, barcos repousando na areia molhada e neblina baixa.
 **Fonte:** universe/ionia
 
 ## RUN-ILH-bastiao-imortal-noxus — Bastião Imortal (Noxus)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselho Trifarix
-**Economia:** Aço negro, navios de guerra, grãos e tributos
-**Conflito atual:** Intrigas fechadas nos salões subterrâneos sob a praça central.
-**História:** Bastião Imortal (Noxus) traz para o mar de Grand Line os costumes de Noxus, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Fortaleza colossal de pedra preta erguida em degraus angulosos sob bandeiras vermelhas rasgadas.
+**Autoridade:** O Conselho Trifarix governa com punho firme, cobrando lealdade militar acima de berço ou nome.
+**Economia:** Fundição de aço escuro, construção de galés armadas, silos de trigo e tributos de portos vizinhos.
+**Conflito atual:** Disputas fechadas nos corredores subterrâneos fermentam desconfiança entre generais e enviados da praça.
+**História:** Capital militar de Noxus cravada na rota mais dura da Grand Line, o bastião cresceu ao redor de uma cidadela ainda mais velha. Suas docas nunca param de despejar recrutas, carvão e carretas de escudo novo.
+**Aparência:** Fortaleza enorme de blocos pretos angulosos sob estandartes vermelhos rasgados pelo vento forte.
 **Fonte:** universe/noxus
 
 ## RUN-ILH-rokrund — Rokrund
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Governador militar e forjas de cerco
-**Economia:** Minério pesado, machados, corda de aço e carroças
-**Conflito atual:** Falta de carvão limpo durante meses de campanha.
-**História:** Rokrund traz para o mar de Grand Line os costumes de Noxus, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Muralhas espessas de ferro escuro voltadas para ravinas cheias de fumaça de fornalha.
+**Autoridade:** Um governador militar e mestres das forjas pesadas impõem turnos severos ao redor dos altos-fornos.
+**Economia:** Minério ferroso bruto, machados de cerco, cabos metálicos torcidos e carroças de eixo grosso.
+**Conflito atual:** Longas campanhas consomem o estoque de carvão limpo e atrasam entregas para as frotas costeiras.
+**História:** Base industrial de Noxus plantada sobre ravinas secas da Grand Line, Rokrund nunca dorme com o fole frio. Os ferreiros dizem que quem aguenta uma estação ali não reclama de calor em nenhum outro porto.
+**Aparência:** Muralhas grossas de ferro opaco viradas para fendas cheias de fumaça cinza e clarão de forno.
 **Fonte:** universe/noxus
 
 ## RUN-ILH-basilich — Basilich
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Magistrado noxiano e casas ricas
-**Economia:** Vinhos, armaduras leves, livros de estratégia e barcos rápidos
-**Conflito atual:** Contraste duro entre banquetes nobres e recrutas famintos.
-**História:** Basilich traz para o mar de Grand Line os costumes de Noxus, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Avenidas de pedra vermelha com estátuas de generais antigos olhando o porto largo.
+**Autoridade:** O magistrado enviado por Noxus reparte influência com famílias ricas donas de vinhedos e navios.
+**Economia:** Vinhos encorpados, peças leves de armadura, livros de tática naval e embarcações rápidas de correio.
+**Conflito atual:** O luxo ostensivo dos banquetes provoca revolta muda entre recrutas famintos parados no cais.
+**História:** Cidade costeira próspera dentro da esfera de Noxus na Grand Line, Basilich troca a aspereza das forjas por salões de pedra vermelha. Seus mercadores lucram tanto com tratados de paz quanto com remessas de lança.
+**Aparência:** Alamedas largas em pedra rubra pontuadas por estátuas de antigos comandantes encarando o ancoradouro.
 **Fonte:** universe/noxus
 
 ## RUN-ILH-arena-dos-desafiantes-noxus — Arena dos Desafiantes (Noxus)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Mestres de luta e apostadores
-**Economia:** Torneios pagos, remédios de sutura e espetos na brasa
-**Conflito atual:** Promessas compradas e rivais de fora desafiando os donos da casa.
-**História:** Arena dos Desafiantes (Noxus) traz para o mar de Grand Line os costumes de Noxus, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Anfiteatro de ferro e pedra avermelhada cujo barulho de plateia atravessa o canal.
+**Autoridade:** Mestres de combate e bancas de aposta estabelecem a ordem das lutas e seguram a multidão agitada.
+**Economia:** Ingressos pagos em cobre, unguentos de sutura rápida e espetos de carne assados na brasa do pátio.
+**Conflito atual:** Resultados suspeitos atiçam briga entre desafiantes de fora e campeões protegidos pela casa.
+**História:** Vitrine barulhenta da força de Noxus na Grand Line, o pátio circular transforma dívida velha e ambição em espetáculo público. Todo capitão recém-chegado conhece alguém que enriqueceu ou perdeu o barco ali.
+**Aparência:** Anfiteatro de ferro rebitado e rocha avermelhada cujo clamor da plateia ecoa por todo o canal.
 **Fonte:** universe/noxus
 
 ## RUN-ILH-dregbourne — Dregbourne
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Comerciantes de fronteira e milícia
-**Economia:** Couro, ervas, armas usadas e cavalos de carga
-**Conflito atual:** Contrabando de desertores fugindo da guerra.
-**História:** Dregbourne traz para o mar de Grand Line os costumes de Noxus, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Vila portuária de pedra suja onde caravanas encostam direto junto aos trapiches.
+**Autoridade:** Comerciantes de fronteira e uma milícia paga dividem o controle dos armazéns e das cancelas.
+**Economia:** Peles curtidas, ervas secas do campo, armas recondicionadas e animais fortes de carga.
+**Conflito atual:** Passagens secretas servem ao contrabando de desertores que fogem das fileiras militares durante a noite.
+**História:** Entreposto poeirento na borda das rotas de Noxus na Grand Line, Dregbourne existe para ligar estradas de terra às balsas de carga. Ninguém faz perguntas demoradas se o saco de moedas pesar direito.
+**Aparência:** Casario de pedra suja onde caravanas de lona encostam direto ao lado dos trapiches de madeira.
 **Fonte:** universe/noxus
 
 ## RUN-ILH-capital-do-disco-solar-shurima — Capital do Disco Solar (Shurima)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Imperador renascido e sacerdotes do sol
-**Economia:** Ouro velho, pedra talhada, água canalizada e relíquias
-**Conflito atual:** Dúvida dos povos livres que não querem voltar a ser súditos.
-**História:** Capital do Disco Solar (Shurima) traz para o mar de Grand Line os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Muralhas douradas ressurgindo das dunas em volta de um disco de pedra clara erguido no alto.
+**Autoridade:** O imperador renascido e seus sacerdotes solares ditam leis, ritos e obras sobre os canais reconstruídos.
+**Economia:** Ouro antigo recuperado, pedra lavrada, água conduzida por dutos altos e relíquias do deserto.
+**Conflito atual:** Comunidades livres desconfiam da promessa imperial e resistem à volta de impostos e obediência.
+**História:** Erguida novamente entre dunas quentes nas rotas da Grand Line, a capital devolveu vida ao coração de Shurima. Suas praças douradas ainda misturam poeira de escavação com festas de inauguração vigiadas por lanças.
+**Aparência:** Muralhas douradas emergindo da areia em torno de um disco enorme de pedra clara suspenso no alto.
 **Fonte:** universe/shurima
 
 ## RUN-ILH-nazumah — Nazumah
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselho do povo livre
-**Economia:** Caça a feras do deserto, forja de cristal e couro duro
-**Conflito atual:** Ameaça de conquista tanto de monstros quanto de impérios antigos.
-**História:** Nazumah traz para o mar de Grand Line os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Cidadela clara erguida num vale protegido por pedras altas cheias de estátuas de caçadores.
+**Autoridade:** Um conselho escolhido pelo povo livre rejeita reis distantes e coordena os caçadores do vale.
+**Economia:** Caça a monstros couraçados do deserto, lapidação de cristal e curtume de couro espesso.
+**Conflito atual:** A vila precisa conter feras colossais ao mesmo tempo em que vigia avanços de impérios vizinhos.
+**História:** Enclave orgulhoso perto dos desertos de Shurima na Grand Line, Nazumah aprendeu a sobreviver sem se ajoelhar diante de trono algum. Suas oficinas forjam armas leves feitas para atravessar carapaças grossas.
+**Aparência:** Cidadela alva aninhada num vale fechado por rochas altas repletas de estátuas de caçadores.
 **Fonte:** universe/shurima
 
 ## RUN-ILH-vekaura — Vekaura
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Chefe local e comerciantes
-**Economia:** Cobre, vidro, cereais e água de poço fundo
-**Conflito atual:** Cobrança de imposto dupla quando duas bandeiras passam no mesmo mês.
-**História:** Vekaura traz para o mar de Grand Line os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Cidades baixas de barro claro entre ravinas secas e toldos vermelhos balançando ao vento.
+**Autoridade:** Um chefe local negocia com donos de depósito para manter estradas limpas entre dois lados rivais.
+**Economia:** Lingotes de cobre, frascos de vidro soprados, sacas de cereal e água puxada de poços fundos.
+**Conflito atual:** Moradores pagam tributo dobrado sempre que tropas de bandeiras diferentes cruzam a feira no mesmo mês.
+**História:** Encruzilhada poeirenta nas bordas comerciais de Shurima na Grand Line, Vekaura sobrevive jogando com paciência e boa memória. Quem compra seda ali costuma ouvir conselhos preciosos sobre qual patrulha evitar.
+**Aparência:** Conjunto baixo de casas de barro claro entre ravinas secas e toldos vermelhos estalando ao vento.
 **Fonte:** universe/shurima
 
 ## RUN-ILH-tumulo-dos-imperadores — Túmulo dos Imperadores
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sem guarda civil; apenas ecos antigos
-**Economia:** Relíquias velhas e risco de desabamento
-**Conflito atual:** Saqueadores que somem quando a areia fecha o corredor de pedra.
-**História:** Túmulo dos Imperadores traz para o mar de Grand Line os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Salão profundo de colunas rachadas enterrado entre dunas vermelhas imóveis.
+**Autoridade:** Nenhuma autoridade humana vigia as portas; apenas ecos antigos e armadilhas de pedra guardam o acesso.
+**Economia:** Nenhum comércio legal; só aventureiros imprudentes vasculham o corredor atrás de ouro sepultado.
+**Conflito atual:** Bandos de saqueadores desaparecem quando o vento empurra areia pesada sobre a boca da galeria.
+**História:** Aberto entre dunas silenciosas de Shurima na Grand Line, o sepulcro preserva marcas de linhagens antigas que ainda intimidam mercenários. Os guias mais espertos param no último marco e cobram antes mesmo do pôr do sol.
+**Aparência:** Câmara funda de colunas rachadas afundada entre morros imóveis de areia vermelha e quente.
 **Fonte:** universe/shurima
 
 ## RUN-ILH-rammus-vazio-dunas-espinhosas — Rammus-Vazio (Dunas Espinhosas)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Nenhuma autoridade formal
-**Economia:** Pedras duras, couro de lagarto e histórias de viajante
-**Conflito atual:** Tempestades secas que engolem trilhas inteiras antes do anoitecer.
-**História:** Rammus-Vazio (Dunas Espinhosas) traz para o mar de Grand Line os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Planalto de areia pesada e rochas afiadas onde marcos de madeira somem sob poeira.
+**Autoridade:** Nenhuma bandeira reclama as cristas secas; apenas nômades solitários conhecem os poços ocultos.
+**Economia:** Coleta de pedras duras para moinho, couro de réptil árido e histórias estranhas trocadas em fogueiras.
+**Conflito atual:** Vendavais secos apagam marcas inteiras antes de escurecer e desviam comboios para encostas sem saída.
+**História:** Trecho áspero nas margens de Shurima na Grand Line, as dunas ganharam fama pelos encontros curtos e mudos que viajantes contam depois. Poucos voltam do platô com prova além de botas cheias de cascalho afiado.
+**Aparência:** Planalto de areia grossa pontilhado de rochas cortantes onde estacas de guia desaparecem sob poeira.
 **Fonte:** universe/shurima
 
 ## RUN-ILH-clareira-dos-portais-de-bandopolis — Clareira dos Portais de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Guardiões yordles dos caminhos
-**Economia:** Ervas luminosas, chapéus e recados rápidos
-**Conflito atual:** Portais que abrem no meio de uma feira comum por acidente.
-**História:** Clareira dos Portais de Bandópolis traz para o mar de Grand Line os costumes de Bandópolis, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Bosque redondo de troncos curvos onde anéis de flor clara acendem quando o vento gira.
+**Autoridade:** Guardiões yordles vigiam as trilhas floridas e viram placas ao contrário quando chega intruso apressado.
+**Economia:** Ervas que brilham de noite, chapéus costurados sob medida e entrega veloz de recados improváveis.
+**Conflito atual:** Passagens abrem sem aviso no meio de mercados vizinhos, trocando cestos inteiros de fruta por bugigangas.
+**História:** Oculta nos desvios quietos de Bandópolis na Grand Line, a clareira funciona como encruzilhada leve para quem entende charada. Bússolas comuns giram em círculo até o viajante aceitar o passo miúdo dos guias.
+**Aparência:** Bosque redondo de troncos curvados onde círculos de flores claras acendem quando a brisa muda de lado.
 **Fonte:** universe/bandle-city
 
 ## RUN-ILH-arvore-mae-de-bandopolis — Árvore-Mãe de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselho dos Yordles
-**Economia:** Doces, engrenagens simpáticas, poções leves e mapas malucos
-**Conflito atual:** Trabalhos mal acabados de inventores e visitantes que não querem ir embora.
-**História:** Árvore-Mãe de Bandópolis traz para o mar de Grand Line os costumes de Bandópolis, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Árvore colossal cheia de casinhas redondas nos galhos, escadas em espiral e fumaça perfumada.
+**Autoridade:** O conselho bem-humorado dos yordles organiza festas, consertos e a expulsão gentil de gente chata.
+**Economia:** Confeitos perfumados, engrenagens criativas, poções inofensivas e cartas marítimas cheias de rabiscos.
+**Conflito atual:** Experimentos inacabados soltam fumaça colorida enquanto visitantes encantados inventam desculpa para não zarpar.
+**História:** Coração acolhedor de Bandópolis na Grand Line, o tronco imenso cresce fora da pressa dos portos de ferro. Dizem que cada galho guarda uma oficina diferente e um bule sempre quente atrás da porta redonda.
+**Aparência:** Árvore gigantesca tomada por casinhas arredondadas, escadas em espiral e chaminés de cheiro doce.
 **Fonte:** universe/bandle-city
 
 ## RUN-ILH-helia-arruinada-ilhas-das-sombras — Helia Arruinada (Ilhas das Sombras)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sem governo vivo; domínio da Névoa Negra
-**Economia:** Apenas relíquias perdidas e perigo mortal
-**Conflito atual:** Névoa espessa avançando para fora da ilha em noites de lua apagada.
-**História:** Helia Arruinada (Ilhas das Sombras) traz para o mar de Grand Line os costumes de Ilhas das Sombras, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Ruínas cinzentas de bibliotecas de mármore partidas por raízes retorcidas sob bruma esverdeada.
+**Autoridade:** Nenhum governo vivo sobrevive entre as colunas; apenas a Névoa Negra dita os limites da praia.
+**Economia:** Não existe mercado seguro; saqueadores arriscam tudo atrás de relíquias caídas sob mármore partido.
+**Conflito atual:** Bancos grossos de névoa escapam da enseada nas noites sem lua e ameaçam pesqueiros distantes.
+**História:** Antes admirada pelas bibliotecas de pedra clara, a antiga capital das Ilhas das Sombras virou advertência na Grand Line. Quem ancora perto demais sente o sal esfriar e ouve páginas secas batendo dentro da bruma.
+**Aparência:** Salões cinzentos de mármore rachado estrangulados por raízes tortas sob neblina esverdeada.
 **Fonte:** universe/shadow-isles
 
 ## RUN-ILH-floresta-retorcida-de-maokai — Floresta Retorcida de Maokai
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Guardião solitário da mata
-**Economia:** Sementes vivas e água de nascente rara
-**Conflito atual:** Crescimento rápido de vinhas podres tentando sufocar as últimas raízes limpas.
-**História:** Floresta Retorcida de Maokai traz para o mar de Grand Line os costumes de Ilhas das Sombras, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Mata densa de troncos negros onde uma única fonte clara ainda brilha no centro.
+**Autoridade:** O guardião antigo da mata espanta invasores armados e protege o último broto livre de corrupção.
+**Economia:** Sementes raras de vigor firme e frascos de água pura disputados em segredo por botânicos.
+**Conflito atual:** Gavinhas podres avançam com rapidez para sufocar o pequeno reservatório limpo ainda vivo no centro.
+**História:** Enclave de resistência nas Ilhas das Sombras na Grand Line, a floresta ainda luta para manter raiz saudável em meio ao sal amargo. Poucos visitantes saem sem arranhão, mas nenhum sai sem respeito pelo silêncio da copa.
+**Aparência:** Mata espessa de troncos enegrecidos cercando uma nascente luminosa escondida entre pedras úmidas.
 **Fonte:** universe/shadow-isles
 
 ## RUN-ILH-criptas-do-guardiao-das-correntes — Criptas do Guardião das Correntes
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Nenhuma lei; armadilhas e espectros
-**Economia:** Nenhuma: local evitado por todo navegador sensato
-**Conflito atual:** Sinos de ferro tocando sozinhos debaixo da água fria.
-**História:** Criptas do Guardião das Correntes traz para o mar de Grand Line os costumes de Ilhas das Sombras, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Corredores úmidos de pedra escura atravessados por correntes enferrujadas balançando sem vento.
+**Autoridade:** Nenhuma lei protege forasteiros; armadilhas velhas e vultos acorrentados mandam nos corredores.
+**Economia:** Zero troca ou coleta sensata; capitães prudentes desviam léguas ao escutar o metal balançar.
+**Conflito atual:** Sinos enferrujados badalam sozinhos abaixo da maré gelada e atraem barcos desorientados pela neblina.
+**História:** Escavadas na borda mais cruel das Ilhas das Sombras na Grand Line, as galerias guardam histórias de traição antiga. Ninguém entra ali em busca de provisão, apenas por dívida ou curiosidade fatal.
+**Aparência:** Túneis úmidos de rocha negra cruzados por elos de ferro oscilando parados num ar sem vento.
 **Fonte:** universe/shadow-isles
 
 ## RUN-ILH-costa-da-nevoa-negra — Costa da Névoa Negra
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Pequenos postos avançados de Sentinelas
-**Economia:** Vela azul, sal benzido e resgate de náufragos
-**Conflito atual:** Barcos encalhados cheios de tripulantes que já não respondem.
-**História:** Costa da Névoa Negra traz para o mar de Grand Line os costumes de Ilhas das Sombras, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Praia preta de cascalho fino onde ondas lentas morrem em espuma cinza silenciosa.
+**Autoridade:** Pequenos postos avançados dos Sentinelas inspecionam barcos e orientam resgates com lanternas claras.
+**Economia:** Velas de proteção azulada, sacos de sal benzido e atendimento rápido a náufragos resgatados.
+**Conflito atual:** Cascos intactos encalham na areia preta trazendo marinheiros mudos que não reconhecem o próprio nome.
+**História:** Faixa fronteiriça das Ilhas das Sombras na Grand Line, esta praia serve de último porto antes do nevoeiro fechado. Vigias trocam turno sem nunca apagar os lampiões pendurados no quebra-mar.
+**Aparência:** Praia escura de cascalho miúdo batida por ondas preguiçosas que viram espuma cinza e muda.
 **Fonte:** universe/shadow-isles
 
 ## RUN-MON-monasterio-de-hirana — Monastério de Hirana
