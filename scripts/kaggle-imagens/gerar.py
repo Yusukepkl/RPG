@@ -79,28 +79,28 @@ NEGATIVO = (
 NEGATIVO_TIPO = {
     "personagens": "multiple people, 2girls, 2boys, crowd, group",
     "ilhas": "people, crowd, character focus",
-    "itens": "multiple objects, many swords, collection, hands, holding, person, character",
-    "bestiario": "human, person, chibi, plush",
-    "tripulacoes": "people, person, crowd, character, group, multiple flags",
-    "faccoes": "people, person, crowd, character, group, multiple flags",
+    "itens": "multiple objects, item sheet, reference sheet, variations, collection, multiple views, hands, holding, person, character",
+    "bestiario": "human, person, chibi, plush, jar, bottle, object",
+    "tripulacoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, multiple flags",
+    "faccoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, books, multiple flags",
     "poderes": "face, eyes, close-up face, multiple people",
 }
 ENQUADRAMENTO = {
     "personagens": "upper body, solo, looking at viewer, simple background of where they live",
     "ilhas": "scenery, wide shot from the sea, one main landmark, sky and weather, no humans",
-    "itens": "still life, one single object, whole object, centered, on parchment or dark wood, no humans",
+    "itens": "still life, solo focus, one single item, whole object, centered, on parchment or dark wood, no humans",
     "bestiario": "solo, full body, wild animal, creature, in its natural habitat, no humans",
-    "tripulacoes": "flag, one pirate flag on a pole, waving in the wind, simple bold symbol, no humans, sky background",
-    "faccoes": "flag, one banner on a pole, simple bold emblem, no humans, plain background",
+    "tripulacoes": "flag, one single pirate flag on a wooden pole, waving in the wind, flat emblem printed on cloth, no humans, sky background",
+    "faccoes": "flag, one single banner hanging from a pole, flat emblem printed on cloth, no humans, plain background",
     "poderes": "magic effect, energy in action, glowing aura, hands only, no face",
 }
 FOCO = {
     "personagens": "one person: age group, body, hair, face details, clothes, colors, one or two items they carry, background place",
     "ilhas": "the place: landmark, buildings, nature, sea, light, weather",
-    "itens": "only the single object: shape, material, colors, details. Nothing else",
-    "bestiario": "only the creature: body shape, size, skin or fur, colors, habitat",
-    "tripulacoes": "only the flag: the symbol drawn on it and its colors. No people",
-    "faccoes": "only the banner: the emblem drawn on it and its colors. No people",
+    "itens": "only the single object. First tag: what the object is, in 1 to 3 words. Then shape, material, colors. At most 8 tags. No game terms, no codes",
+    "bestiario": "only the creature. First tag: what animal it looks like. Then body, size, skin or fur, colors, habitat. No objects",
+    "tripulacoes": "only the flag. Invent ONE simple emblem that fits the description, like 'white skull with crossed oars'. Answer with exactly 3 tags: the emblem, the main cloth color, the emblem color",
+    "faccoes": "only the banner. Invent ONE simple emblem that fits the description, like 'golden scales on a circle'. Answer with exactly 3 tags: the emblem, the main cloth color, the emblem color",
     "poderes": "only the visual effect: element, color, shape of the energy, movement",
 }
 SISTEMA = (
@@ -159,7 +159,9 @@ def gerar_tags(itens):
             {"role": "user", "content": EXEMPLO_USER},
             {"role": "assistant", "content": EXEMPLO_RESP},
             {"role": "user", "content": f"Kind: {it['_arq']}\nFocus: {FOCO[it['_arq']]}\n"
-                                        f"Description: {texto_do_item(it)}"},
+                                        + (f"Object or creature name (Portuguese): {it.get('nome', '')}\n"
+                                           if it["_arq"] in ("itens", "bestiario") else "")
+                                        + f"Description: {texto_do_item(it)}"},
         ]}
         for it in itens
     ]
@@ -173,14 +175,16 @@ def gerar_tags(itens):
     for it in itens:
         bruto = brutos.get(it["id"], "")
         it["_bruto"] = bruto[:500]
-        it["_tags"], it["_sujeito"], it["_jovem"] = ler_tags(bruto, it.get("nome", ""))
+        limite = {"itens": 8, "tripulacoes": 3, "faccoes": 3}.get(it["_arq"], 20)
+        nome = "" if it["_arq"] in ("itens", "bestiario") else it.get("nome", "")
+        it["_tags"], it["_sujeito"], it["_jovem"] = ler_tags(bruto, nome, limite)
     log(f"tags prontas: {sum(1 for it in itens if it['_tags'])}/{len(itens)}")
 
 
 PROIBIDAS = re.compile(r"^(1boy|1girl|1other|2girls|2boys|solo|multiple|group|crowd|subject|young|tags)\b", re.I)
 
 
-def ler_tags(bruto, nome=""):
+def ler_tags(bruto, nome="", limite=20):
     sujeito, jovem, tags = "", False, ""
     for linha in bruto.splitlines():
         k, _, v = linha.partition(":")
@@ -204,10 +208,10 @@ def ler_tags(bruto, nome=""):
             t = t.lower()
         if palavras_nome & set(re.findall(r"\w{3,}", t.lower())):
             continue
-        if not re.fullmatch(r"[a-z0-9 '\-]+", t.lower()):
+        if not re.fullmatch(r"[a-z '\-]+", t.lower()) or re.search(r"\b(npc|concept|design|stage|rare|prestige|symbol of)\b", t.lower()):
             continue
         limpas.append(t.lower())
-    return ", ".join(dict.fromkeys(limpas))[:350], sujeito, jovem
+    return ", ".join(list(dict.fromkeys(limpas))[:limite])[:350], sujeito, jovem
 
 
 def montar_prompt(it):
