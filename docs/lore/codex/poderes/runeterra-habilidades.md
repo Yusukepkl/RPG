@@ -2457,176 +2457,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-lee-sin-agitacao — Agitação (Lee Sin P)
 `sistema: ki · escola: Monges de Shojin · estágio: 1 · rank: B · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada técnica dos punhos ou pernas acende a respiração de Lee Sin; os próximos socos saem em cadência dobrada e devolvem fôlego direto ao peito do monge.
+**Custo e limite:** A cadência exige encaixar golpes limpos em alguém de carne e osso; golpear o ar ou ficar preso longe da briga esfria a chama.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#P
 
 ## RUN-HAB-lee-sin-onda-sonica-ataque-ressonante — Onda Sônica / Ataque Ressonante (Lee Sin Q)
 `sistema: ki · escola: Monges de Shojin · estágio: 2 · rank: A · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; fecha ou abre distância com deslocamento rápido; usa força de água.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Solta um disparo de ar comprimido que denuncia quem espreita no escuro e cola um eco vibrando no peito; num segundo gesto, o monge atravessa o vão como flecha e atinge mais forte se o alvo já sangra.
+**Custo e limite:** Um escudo de madeira ou recruta na frente segura a onda antes do alvo certo, e voar sem olhar arrasta o monge direto para uma roda hostil.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#Q
 
 ## RUN-HAB-lee-sin-proteger-vontade-de-ferro — Proteger / Vontade de Ferro (Lee Sin W)
 `sistema: ki · escola: Monges de Shojin · estágio: 2 · rank: A · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Avança de salto até um companheiro, bandeira ou estaca fincada no chão, envolvendo a si e ao aliado em manto de ki; logo depois, endurece os músculos para transformar pancadas em vigor recuperado.
+**Custo e limite:** Sem um ponto de apoio onde agarrar o embalo, o deslocamento vira passo curto e deixa as costas abertas contra flechas rápidas.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#W
 
 ## RUN-HAB-lee-sin-tempestade-mutilar — Tempestade / Mutilar (Lee Sin E)
 `sistema: ki · escola: Monges de Shojin · estágio: 3 · rank: A · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de água.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Martela a sola do pé contra o piso e espalha um tremor curto que fere e delata inimigos ocultos ao redor; um giro rápido de braços fecha a sequência deixando os tornozelos deles travados e pesados.
+**Custo e limite:** Precisa de piso firme bem perto da multidão, pois o baque não alcança atiradores empoleirados nem atravessa fendas largas.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#E
 
 ## RUN-HAB-lee-sin-furia-do-dragao — Fúria do Dragão (Lee Sin R)
 `sistema: ki · escola: Monges de Shojin · estágio: 5 · rank: S · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno; mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Gira o quadril num chute giratório seco que despacha o oponente para trás feito aríete humano, derrubando e machucando todos os aliados dele amontoados pelo caminho.
+**Custo e limite:** Exige colar o ombro no peito da vítima antes do golpe; errar o ângulo salva um rival perigoso empurrando-o para longe da espada amiga.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#R
 
 ## RUN-HAB-leona-luz-do-sol — Luz do Sol (Leona P)
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: B · campeão: Leona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de luz.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada técnica solar crava uma centelha quente sobre a armadura do adversário; quando um companheiro acerta esse ponto marcado, a luz estoura em queimadura dourada sob o elmo.
+**Custo e limite:** Leona sozinha não consegue detonar o próprio sinal, virando farol incompleto quando luta isolada sem aliados por perto.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leona#P
 
 ## RUN-HAB-leona-protecao-da-aurora — Proteção da Aurora (Leona Q)
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: A · campeão: Leona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Acende a borda da espada-escudo dourada e desaba o metal sobre a têmpora rival, apagando os sentidos do agressor com um estalo curto e luminoso.
+**Custo e limite:** Funciona apenas no braço a braço; inimigos velozes recuam antes do encoste e deixam o escudo estalando no vazio.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leona#Q
 
 ## RUN-HAB-leona-eclipse — Eclipse (Leona W)
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: A · campeão: Leona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Envolve o peito numa coroa solar incandescente que faz lâminas escorregarem e estoura logo depois em onda ardente; se o clarão pegar alguém de perto, a couraça luminosa permanece firme por mais fôlego.
+**Custo e limite:** O clarão avisa cedo quando vai estourar, deixando guerreiros espertos recuarem um passo para negar a extensão da guarda.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leona#W
 
 ## RUN-HAB-leona-lamina-zenite — Lâmina Zênite (Leona E)
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: A · campeão: Leona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; usa força de luz.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Estica uma lança de sol puro atravessando quem estiver alinhado à frente, prendendo os calcanhares do último atingido enquanto puxa Leona direto às costas dele.
+**Custo e limite:** Um lance curto demais falha no ar, e atravessar toda a fila inimiga costuma jogar a guerreira longe da própria retaguarda.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leona#E
 
 ## RUN-HAB-leona-labareda-solar — Labareda Solar (Leona R)
 `sistema: mana · escola: Ordem Solari · estágio: 5 · rank: S · campeão: Leona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; trava o alvo com impacto atordoante; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Chama do céu uma coluna estrondosa de fogo branco que cai no ponto apontado; quem fica no miolo apaga tonto no lugar, enquanto a borda sente as pernas dobrarem sob o calor.
+**Custo e limite:** O disco dourado no chão brilha antes da queda, permitindo que lutadores leves rolem para a beira e escapem do miolo.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leona#R
 
 ## RUN-HAB-lillia-ramo-onirico — Ramo Onírico (Lillia P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Lillia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Os toques do cajado espargem pó azulado de sonhos que queima devagar os inimigos conforme o porte físico deles e sopra alívio manso nas feridas da pequena guardiã.
+**Custo e limite:** O pó arde com calma em vez de derrubar no susto, e não fecha ferida nenhuma se atingir apenas barreiras sem vida.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Lillia#P
 
 ## RUN-HAB-lillia-golpes-florescentes — Golpes Florescentes (Lillia Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Lillia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Gira o incensário ao redor das patas com salto tímido; a borda externa do arco corta fundo até couraças espessas, e cada golpe certeiro enche as pernas dela de pressa saltitante.
+**Custo e limite:** Colar demais ao corpo dela escapa do corte pesado da ponta, e ficar sem bater em ninguém faz o embalo dos cascos morrer depressa.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Lillia#Q
 
 ## RUN-HAB-lillia-cuidado-iiip — Cuidado! Iiip! (Lillia W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Lillia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Dá um pulinho nervoso com o ramo alto e despenca o incensário contra o piso; o choque exatamente no centro da marca estremece o chão e dobra joelhos muito mais forte que o arranhão da borda.
+**Custo e limite:** O salto é lento e anunciado pelo grito agudo, dando margem limpa para o alvo escapar do miolo ou interromper a queda com um empurrão.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Lillia#W
 
 ## RUN-HAB-lillia-semente-espiral — Semente Espiral (Lillia E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Lillia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue cortina móvel que barra tiros e lançamentos; fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Rola uma semente cintilante pelo chão que dispara reto sem cansar até esbarrar em muro ou rival, abrindo então um leque de pó úmido que atrasa corridas e espalha o brilho onírico.
+**Custo e limite:** Uma pedra baixa ou recruta distraído no caminho detona a semente longe do alvo principal, desperdiçando a viagem inteira.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Lillia#E
 
 ## RUN-HAB-lillia-cadencia-de-ninar — Cadência de Ninar (Lillia R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Lillia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Canta um murmúrio doce que faz pesar as pálpebras de todos os manchados pelo pó onírico até caírem em sono fundo; o primeiro golpe forte que os acorda dói dobrado.
+**Custo e limite:** Sem espalhar o pó antes, a canção não encontra ninguém; além disso, um tiro fraco demais acorda o rival sem aproveitar a brecha.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Lillia#R
 
 ## RUN-HAB-lissandra-submissao-glacinata — Submissão Glacinata (Lissandra P)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: A · campeão: Lissandra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo; usa força de gelo.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada adversário tombado por perto vira uma estátua de gelo negro que desperta sozinha e marcha atrás dos sobreviventes, gelando tornozelos até rebentar em estilhaços cortantes.
+**Custo e limite:** Sem baixas próximas não há serventes; além disso, quem corre em linha aberta foge fácil da passada trôpega antes da explosão.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lissandra#P
 
 ## RUN-HAB-lissandra-estilhaco-de-gelo — Estilhaço de Gelo (Lissandra Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Lissandra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno; usa força de gelo.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Arremessa uma lança de geada dura que estala no primeiro alvo e vomita lascas pontudas em cone para trás, travando o passo do primeiro atingido e ferindo quem se esconde na fila.
+**Custo e limite:** As lascas traseiras não diminuem o passo como a lança frontal, e a ponta perde força contra adversários muito afastados da barricada.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lissandra#Q
 
 ## RUN-HAB-lissandra-circulo-artico — Círculo Ártico (Lissandra W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Lissandra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; usa força de gelo.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Faz brotar ao redor da própria saia uma coroa de espinhos congelados que cola as botas de todos os próximos diretamente nas pedras ou tábuas.
+**Custo e limite:** Só alcança quem invadiu o círculo curto junto à bruxa, deixando arqueiros e canhoneiros à vontade do lado de fora.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lissandra#W
 
 ## RUN-HAB-lissandra-caminho-glacial — Caminho Glacial (Lissandra E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Lissandra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de gelo.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Empurra uma garra gélida arrastando pelo piso capaz de atravessar paredes e amuradas; quando bem entender, Lissandra desmancha o corpo em geada e ressurge exatamente onde a garra abriu rastro.
+**Custo e limite:** A garra avança devagar e avisa onde ela pode aparecer, convidando martelos e redes prontas exatamente sobre o gelo brilhante.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lissandra#E
 
 ## RUN-HAB-lissandra-tumulo-congelado — Túmulo Congelado (Lissandra R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Lissandra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante; recupera fôlego e fecha ferimentos leves durante o combate; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Congela um inimigo em esquife de gelo negro que espalha frio cortante ao redor ou fecha a própria pele dentro da crosta impenetrável, fechando feridas enquanto barras e flechas resvalam.
+**Custo e limite:** Trancada na própria estátua não consegue perseguir ninguém nem reagir, virando alvo cercado pronto para apanhar quando o gelo rachar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lissandra#R
 
 ## RUN-HAB-locke-estaca-de-prata — Estaca de Prata (Locke P)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Locke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada ataque de Locke crava prata abençoada e cinza na alma do alvo, somando queimadura extra que morde muito mais fundo quanto mais ferido e ofegante o inimigo já estiver.
+**Custo e limite:** Contra adversários intactos e descansados a mordida da prata é discreta, exigindo desgastar primeiro a resistência antes da colheita.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Locke#P
 
 ## RUN-HAB-locke-pregos-ritualisticos — Pregos Ritualísticos (Locke Q)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Locke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Arremessa uma rajada de pregos consagrados em linha reta — repetida até três arremessos curtos — que deixam marcas de cinza e arrastam os pés; acertar o corpo cravado estoura os pregos de uma vez.
+**Custo e limite:** Empilhar marcas exige acertar a mira fina repetidas vezes, e o inimigo recupera o fôlego se conseguir manter distância até os pregos caírem.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Locke#Q
 
 ## RUN-HAB-locke-ignicao-da-alma — Ignição da Alma (Locke W)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Locke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; usa força de fogo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Rompe os próprios selos e ateia fogo pálido na alma, disparando os braços e a corrida em fúria exorcista enquanto as chamas mordem a própria carne; ao apagar o rito, recupera parte do castigo sofrido.
+**Custo e limite:** Queima o próprio corpo no meio da trocação, arriscando tombar antes do alívio final se receber pancada pesada demais com os selos abertos.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Locke#W
 
 ## RUN-HAB-locke-perseguicao-das-cinzas — Perseguição das Cinzas (Locke E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Locke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Pisca em rastro de cinza até um ponto próximo e corta ao redor na chegada; o golpe seguinte vira uma estocada corrida que atravessa cada oponente enfileirado no caminho até a presa.
+**Custo e limite:** Despenca fundo na linha adversária sem rota pronta de fuga e consome qualquer marca de pregos num único alvo se a trajetória entortar.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Locke#E
 
 ## RUN-HAB-locke-purgatorio — Purgatório (Locke R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Locke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Atira um relicário de ferro negro que se escancara no chão e dispara pregos acorrentados em volta; feridos à beira da queda são puxados lá para dentro e selados, estendendo o rito aos demais até Locke recolher o lacre.
+**Custo e limite:** Inimigos saudáveis escapam do puxão e deixam o artefato vazio na poeira, obrigando o exorcista a arriscar o pescoço só para recuperar o lacre.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Locke#R
 
