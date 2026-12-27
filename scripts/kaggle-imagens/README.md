@@ -9,7 +9,7 @@ A conta do Kaggle precisa de celular confirmado, para liberar GPU e internet.
 
 ## Como usar
 Actions > "Imagens do códex no Kaggle" > Run workflow:
-- `teste`: 2 imagens de cada tipo, vão para o branch `imagens/teste-NNN`.
+- `teste`: 3 imagens de cada tipo (começo, meio e fim da lista), vão para o branch `imagens/teste-NNN`.
 - `iniciar`: liga o lote todo; cada parte (até 2.400 imagens, ~10 h) vai para `imagens/parte-NNN`.
 - `pausar`: para de mandar partes novas.
 
@@ -21,5 +21,5 @@ existente (anime, mangá, quadrinhos, League of Legends). Hoje: 4.821 imagens.
 
 ## Como cada imagem é feita (`gerar.py`)
 1. O Qwen2.5-7B tira da descrição em português só o que se vê e escreve tags em inglês.
-2. O Animagine desenha (Euler a, 24 passos, CFG 5), 1024x1024 ou 1344x768 nas ilhas.
+2. O Animagine desenha (Euler a, 28 passos; refaz uma vez quando a nota CLIP fica baixa, CFG 5), 1024x1024 ou 1344x768 nas ilhas.
 3. Corte para o tamanho da fila e WebP qualidade 80, no caminho `public/assets/img/...`.
