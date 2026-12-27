@@ -2457,176 +2457,176 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-fera-interior — Fera Interior
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; chama reforço, recurso ou peça tática para o confronto. Prática típica de Freljord (Clãs de Guerra de Freljord).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um sopro quente sobe da neve sob as botas do combatente e desenha pegadas de urso e javali no gelo batido. Os ombros alargam, o punho fecha com estalo seco e um novo instinto de postura fica à espera na ponta dos dedos.
+**Custo e limite:** A centelha súbita consome fôlego do corpo antes que o frio da estepe aperte de novo, e trocar o jeito de lutar depois exige outra brecha na trocação.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05FR017
 
 ## RUN-FEI-manto-das-memorias — Manto das Memórias
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um véu de seda espiritual cai sobre um único aliado bem na hora em que flechas de luz e feitiços inimigos fecham o cerco. O disparo atravessa o vulto que só guarda o cheiro da lembrança e se desfaz em folhas secas.
+**Custo e limite:** O gesto rápido só protege quem virou alvo isolado de ataques vindos de fora; golpe largo de varredura ou lâmina cara a cara rasga o tecido sem dó.
 **Sistema base:** reiatsu
 **Fonte:** lor/set5/05IO002
 
 ## RUN-FEI-sete-vidas — Sete Vidas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O ar chia entre as tábuas da ponte e, no piscar dos olhos, um guardião fronteiriço brota de costas eretas com a alabarda atravessada. A postura felina mede o terreno sem fazer barulho, pronto para segurar o primeiro chute que passar.
+**Custo e limite:** O chamado súbito custa caro na reserva espiritual de Ionia e traz só um vigia para a fileira; se o adversário abrir mais frentes ao mesmo tempo, ele não dá conta de cobrir todas.
 **Sistema base:** reiatsu
 **Fonte:** lor/set5/05IO006
 
 ## RUN-FEI-encanto — Encanto
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma raposa de cauda alva corta o ar num arco perfumado de cerejeira e puxa um companheiro para longe do perigo antes da pancada cair. Enquanto ele recua, o rastro brilhante deixa um rival desconcertado, com a guarda escancarada para quem quiser avançar.
+**Custo e limite:** O truque súbito não fere o oponente por si só e cobra a retirada imediata de quem está segurando o centro; usar em má hora entrega espaço de graça.
 **Sistema base:** reiatsu
 **Fonte:** lor/set5/05IO023
 
 ## RUN-FEI-filhos-da-floresta — Filhos da Floresta
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Empurra o alvo para fora da peleja imediata. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O vento agita lanternas de papel sob as copas antigas e traz um aliado de volta ao abrigo da mata. Quando a reserva está farta, três vultos translúcidos dos maiores guerreiros que recuaram antes irrompem juntos com presas brilhantes de memória.
+**Custo e limite:** A resposta rápida consome quase todo o vigor acumulado para erguer os três ecos, e eles viram fumaça ao menor término da peleja ou após entregar um só golpe.
 **Sistema base:** reiatsu
 **Fonte:** lor/set5/05IO024
 
 ## RUN-FEI-juntos-resistimos — Juntos Resistimos
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Dois escudos batem lado a lado e acendem uma faixa dourada quente que sobe do calcário até os antebraços. Os dois lutadores firmam o calcanhar na rocha, ganham fôlego extra e aguentam o tranco sem rachar a formação.
+**Custo e limite:** O impulso súbito dura só durante a investida em curso e exige que a dupla esteja ao alcance da mesma luz; assim que a poeira baixa, o peso volta aos joelhos.
 **Sistema base:** mana
 **Fonte:** lor/set5/05MT002
 
 ## RUN-FEI-escudo-cometa — Escudo-cometa
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; atordoa o alvo e tira-o da linha de ataque. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um guerreiro de elmo crinado crava o escudo em brasa celeste, reforça o braço de um companheiro próximo e salta em arco fechado. A borda dourada estala no rosto do oponente, arremessa a cabeça dele para trás e corta sua reação.
+**Custo e limite:** O preparo lento denuncia o salto ainda no ar, dando tempo para o inimigo recuar ou responder antes do choque; se o alvo cair antes, o impulso se perde no chão.
 **Sistema base:** mana
 **Fonte:** lor/set5/05MT008
 
 ## RUN-FEI-lacos-de-batalha — Laços de Batalha
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O suor escorre pelo bronze rachado quando dois companheiros entrelaçam os pulsos diante da dúvida que aperta o peito. Um clarão firme atravessa ambos e deixa braços mais pesados, postura inabalável e coragem sobrando para esmagar o próximo bloqueio.
+**Custo e limite:** A bênção súbita exige fôlego alto do monte e deixa quem a conjura sem margem para truques menores na mesma hora; sem dupla viva em campo, metade do esforço vai pelo ralo.
 **Sistema base:** mana
 **Fonte:** lor/set5/05MT009
 
 ## RUN-FEI-encarando-o-impossivel — Encarando o Impossível
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Quando a fila inimiga parece grande demais para a encosta, um único lutador dá um passo à frente sem baixar o queixo. Cada inimigo que sobra do outro lado despeja luz cálida em suas placas até o braço parecer pronto para segurar a avalanche sozinho.
+**Custo e limite:** A chama súbita não entrega nada se a disputa estiver parelha ou em vantagem numérica; apostar tudo num só corpo também deixa a linha exposta caso derrubem o escolhido.
 **Sistema base:** mana
 **Fonte:** lor/set5/05MT011
 
 ## RUN-FEI-beleza-celestial — Beleza Celestial
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** No alto do pico escuro, o céu se abre num lençol de estrelas afiadas que reflete nas pupilas de dois atacantes ao mesmo tempo. Ambos travam a passada, deixam a lâmina arriar e ficam tontos sob o clarão frio da noite targonense.
+**Custo e limite:** O clarão rápido exige boa reserva de luz para dobrar dois olhares e não arranca um pingo de sangue; quem já está imune ao brilho ou escondido atrás de barreira ignora o efeito.
 **Sistema base:** mana
 **Fonte:** lor/set5/05MT014
 
 ## RUN-FEI-sal-e-suturas — Sal e Suturas
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; chama reforço, recurso ou peça tática para o confronto; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Com cheiro acre de ferro e linha grossa de sapateiro, o operador rasga um plano sobressalente e costura um granadeiro remendado na lama. O morto reerguido já corre com os olhos acesos e o punho inchado de pólvora pronta para explodir.
+**Custo e limite:** A manobra súbita exige sacrificar um recurso já em mãos, e o reforço adicionado ao braço dura pouco antes que as suturas cedam e a criatura perca o fôlego.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05NX003
 
 ## RUN-FEI-urro-do-assassino — Urro do Assassino
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O peito de ferro abre como fornalha e cospe um berro rouco que sacode armaduras, poeira e dentes no chão de pedra. Um recurso é jogado às chamas enquanto a onda de choque derruba sem cerimônia o adversário mais fraco que estiver de pé.
+**Custo e limite:** A investida rápida desperdiça se o alvo já estiver deitado ou se outro inimigo cair antes e mudar quem é o mais frágil; sem material para queimar junto, o urro não sai.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05NX012
 
 ## RUN-FEI-armas-dos-perdidos — Armas dos Perdidos
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido; chama reforço, recurso ou peça tática para o confronto. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um soldado de aço escuro recolhe machado e escudo dos caídos e desce um golpe que racha o chão em torno do alvo. Da fumaça de ferragem amassada surge um quebra-escudos da legião, firme sobre botas pesadas e sedento por romper a próxima muralha.
+**Custo e limite:** O ritual lento suga uma reserva brutal de força bélica e deixa quem comanda de guarda baixa enquanto a peça nova ainda se posiciona no barro ensanguentado.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05NX014
 
 ## RUN-FEI-pela-gloria — Pela glória!
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Os tambores batem seco e dois duelistas de cicatriz no rosto correm para a frente aos gritos, com alabardas prontas para abrir o peito do maior gigante inimigo. Os dois só pensam em derrubar o alvo de honra, nem que virem estatística logo em seguida.
+**Custo e limite:** A ordem lenta anuncia a corrida bem antes do choque, e os novatos avançam sem qualquer preparo defensivo para segurar um contra-ataque caso sobrevivam.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set5/05NX019
 
 ## RUN-FEI-informacao-privilegiada — Informação Privilegiada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Pastas carimbadas e envelopes lacrados deslizam sobre a mesa entre olhares de soslaio no centro de Piltover. Ambos os lados ganham cartas novas e pistas frescas na mesma hora, acelerando o ritmo de uma conversa cheia de blefe e pólvora.
+**Custo e limite:** A troca rápida arma tanto quem puxou o contato quanto o adversário; soltar papel valioso sem ler o momento pode entregar justamente a resposta que o outro esperava.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ002
 
 ## RUN-FEI-informacoes-antecipadas — Informações Antecipadas
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Pequenas cápsulas de pólvora e fio de cobre desaparecem sob a prancheta de escolta antes que o rival note o movimento. Cada passo que ele der pelas próximas jogadas corre o risco de estourar um clarão branco na cara e ferir o primeiro soldado desatento.
+**Custo e limite:** A plantação súbita não causa estrago na hora e depende do acaso para detonar na ordem certa; se o oponente encerrar a briga depressa, as bombas ficam mofando sem uso.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ010
 
 ## RUN-FEI-pacificadora-de-piltover — Pacificadora de Piltover
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um estalo metálico ecoa dos telhados de latão quando o rifle longo crava um tiro limpo no ombro do alvo. Antes da fumaça dissipar no cano, duas armadilhas de clarão já ficam espalhadas no caminho por onde o reforço inimigo terá de passar.
+**Custo e limite:** A rajada rápida resolve um só disparo direto e depende de mira limpa; caso o rival proteja ou retire o alvo no instante seguinte, o tiro se perde, embora o susto fique semeado.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ013
 
 ## RUN-FEI-golpe-de-misericordia — Golpe de Misericórdia
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um dardo de pressão bate no peito de um seguidor inimigo e o joga longe da praça, engolido pela névoa da burocracia e da perseguição. Para compensar o sumiço repentino, o rival corre para buscar outro recurso e recompor os próprios planos.
+**Custo e limite:** O golpe rápido só despacha subalternos, ignorando líderes veteranos, e cobra caro da oficina de Piltover sem garantir que o oponente não saque uma peça pior logo em seguida.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ016
 
 ## RUN-FEI-vapores-do-sumidouro — Vapores do Sumidouro
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um tubo verde estoura no chão de pedra e cospe fumaça ácida que arde nos olhos e arranca tosse seca do alvo. Quando várias engrenagens e truques já giraram no mesmo entrevero, o vapor engrossa e morde ainda mais fundo na carne.
+**Custo e limite:** O disparo rápido perde potência se for solto a frio sem preparo prévio de recursos; em campo aberto com vento forte, a nuvem rala antes de derrubar casca mais grossa.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ017
 
 ## RUN-FEI-a-mais-procurada — A Mais Procurada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Cartazes frescos de recompensa grudam nas paredes úmidas e forçam o alvo escolhido a largar a ferramenta mais simples para dar conta da fuga. Na correria, três pistas e suprimentos novos surgem ao alcance do afetado antes que a guarda chegue.
+**Custo e limite:** O aviso lento pode sair pela culatra se usado no lado errado, e gasta fôlego pesado para montar o teatro; sem cuidado, o rival transforma a pressão em munição fresca.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ019
 
 ## RUN-FEI-emboscada — Emboscada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O cheiro de óleo quente mal sobe do bueiro e um aliado já ganha tração extra nos calcanhares para rasgar a guarda alheia. Se outros truques chegaram ao cinto há pouco, ele desliza pelos cantos escuros do beco sem que ninguém consiga travar seu passo.
+**Custo e limite:** A vantagem súbita some no fim da corrida e não protege quem recebeu o empurrão contra golpes diretos; isolada, vira só uma finta curta de pouco peso.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ020
 
 ## RUN-FEI-linha-de-montagem — Linha de Montagem
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Apitos de fábrica cortam o vapor branco e duas esteiras empurram operários de forja com chaves inglesas e braços blindados para a frente da oficina. O aço bate no aço em compasso regular enquanto os dois tomam posição ombro a ombro.
+**Custo e limite:** A montagem lenta exige muita pressão acumulada e deixa o comandante exposto durante o arranque das máquinas; se o oponente varrer o pátio antes da saída, o investimento pesa.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ026
 
 ## RUN-FEI-disparo-chocante — Disparo Chocante
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O martelo de mercúrio carrega faíscas azul-claras e dispara um feixe crepitante que parte em dois clarões no meio da rua. Um raio acerta o inimigo marcado ou sua base fortificada enquanto o outro desvia direto contra um segundo alvo próximo.
+**Custo e limite:** A descarga lenta denuncia a mira enquanto as bobinas zumbem e exige espaço limpo para dobrar os impactos; escudos contra magia e retiradas ágeis reduzem o estrago.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ027
 
 ## RUN-FEI-anomalia-hextec — Anomalia Hextec
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O cristal azulado zumbe no suporte de latão, vira fumaça dourada e reescreve as próprias runas toda vez que um novo ciclo começa. Ninguém sabe de antemão qual obra de peso vai sair daquela instabilidade brilhante até a mão decidir apertar o gatilho.
+**Custo e limite:** O efeito súbito cobra caro pela imprevisibilidade: segurar a peça até encaixar um feitiço útil deixa espaço morto na estratégia, e a forma sorteada nem sempre combina com a briga.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ030
 
 ## RUN-FEI-barragem-de-misseis — Barragem de Mísseis
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atinge vários alvos numa mesma varredura. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo lento: cobra esforço elevado e deixa flanco aberto se o inimigo escapar ou bloquear.
+**Efeito narrativo:** Uma bateria de tubos desajustados espirra fumaça e cospe foguetes ziguezagueantes pelos telhados sob protesto do próprio inventor. O projétil maior racha o peito do alvo principal enquanto os estilhaços e foguetes tortos chamuscam todo o bando rival.
+**Custo e limite:** A salva lenta leva tempo para acender cada pavio e entrega chance ampla de resposta antes da queda; quem tiver pele grossa mal sente os estouros laterais fora do centro.
 **Sistema base:** alquimia
 **Fonte:** lor/set5/05PZ038
 
