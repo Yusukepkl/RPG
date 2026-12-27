@@ -1927,7 +1927,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 
 ## RUN-ITM-tocha-de-chamas-negras — Tocha de Chamas Negras
 `mar: West Blue · sistema: mana · rank: B · tipo: Arcano, Reserva arcana, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Cofre de estudos proibidos nos porões da Academia de Piltover, selada com bronze e cinza volcânica.
+**Origem:** Cofre de estudos proibidos nos porões da Academia de Piltover, selada com bronze e cinza vulcânica.
 **Aparência:** Cajado-tocha retorcido de ferro negro encimado por uma gaiola aberta onde queima uma chama violeta sem fumaça.
 **História:** Nascida de experimentos imprudentes com óleo mineral e magia residual trazida de costas arrasadas, a chama quase virou incêndio de quarteirão antes de caber numa gaiola estreita. Contrabandistas a levaram para o West Blue embalada em caixas de areia fria.
 **Quem usa:** Piromantes cautelosos, estudiosos da ruína e feiticeiros que preferem desgastar grupos inteiros à distância.
@@ -2359,7 +2359,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 `mar: West Blue · sistema: alquimia · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Banca improvisada nos fundos do Platô do Progresso, em Piltover, montada por um optometrista sem licença.
 **Aparência:** Armação torta de latão escurecido com lentes espelhadas em espiral, hastes desiguais e parafuso solto pingando resina verde.
-**História:** Ninguém explica direito como o espelho dentro do vidro engana o olho alheio, e o próprio vendedor muda de história a cada semana no West Blue. Em tavernas vigiadas, o artefato vira moeda cara para quem precisa trocar de cara rápido.
+**História:** Ninguém explica direito como o espelho dentro do vidro engana o olho alheio, e o próprio vendedor muda de história a cada semana no West Blue. Em tabernas vigiadas, o artefato vira moeda cara para quem precisa trocar de cara rápido.
 **Quem usa:** Infiltradores, trapaceiros de salão e agentes que confundem inimigos copiando o porte do parceiro.
 **Uso:** Enquanto apoiados no rosto, projetam sobre o usuário o contorno exato e o porte de um aliado escolhido por perto, embaralhando escolhas de ataque e vigília. Ajuda a criar distrações limpas no meio de confusão.
 **Custo e limite:** O espelho deixa a visão de perto ligeiramente turva e dá dor de cabeça depois de poucos minutos. Uma pancada seca na ponte do nariz trinca a lente e desfaz o disfarce na frente de todos.
@@ -2409,7 +2409,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 `mar: West Blue · sistema: ferro_negro · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Cozinha de campanha real atrás dos muros claros da Grande Cidade de Demacia.
 **Aparência:** Espátula larga inteiramente banhada a ouro brilhante, cabo polido sem risco de uso e brilho quase ridículo sob o sol.
-**História:** Contam nas tavernas do West Blue que um cozinheiro obstinado fritou o último ovo da guarnição durante um cerco usando uma placa sagrada tomada de um nobre distraído. A peça atravessou mãos de capitães e virou troféu excêntrico em torneios de porto.
+**História:** Contam nas tabernas do West Blue que um cozinheiro obstinado fritou o último ovo da guarnição durante um cerco usando uma placa sagrada tomada de um nobre distraído. A peça atravessou mãos de capitães e virou troféu excêntrico em torneios de porto.
 **Quem usa:** Mestres de cozinha audaciosos, duelistas bem-humorados e colecionadores cheios de moeda.
 **Uso:** Surpreende qualquer rival sério com pancadas chatas e ágeis que deixam o rosto vermelho e a dignidade no chão. Fora da briga, serve para virar posta grossa na chapa sem grudar uma migalha sequer.
 **Custo e limite:** O metal dourado é macio e entorta se alguém tentar aparar sabre pesado de frente. Carregá-la pendurada na cintura atrai risada, curiosos e ladrões de carteira em todo porto cheio.
@@ -2557,72 +2557,90 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 
 ## RUN-ITM-amuleto-das-areias — Amuleto das Areias
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos de Batalha Darkin
-**Quem usa:** Guerreiros e pactuantes de Errantes e Reinos Antigos
-**Uso:** Equipamento de Errantes e Reinos Antigos com propriedade de equipamento, assustador.
-**Custo e limite:** Requer manutenção frequente fora de Campos de Batalha Darkin e não substitui treino real.
+**Origem:** Acampamento de peregrinos e mestres de armas acampados nos confins quentes do Novo Mundo.
+**Aparência:** Disco pequeno de argila vidrada e bronze seco preso a cordão de couro áspero, contendo areia avermelhada que se move sem vento.
+**História:** Talhado sobre ruínas velhas deixadas por caravanas perdidas perto dos Campos de Batalha Darkin, o amuleto ganhou fama por fazer sentinelas inexperientes recuarem antes da briga começar. Ninguém o guarda junto da bússola para não embaralhar o norte.
+**Quem usa:** Batedores solitários, duelistas secos e viajantes do deserto que preferem assustar antes de sacar a lâmina.
+**Uso:** Ao ser balançado contra a luz, espalha um assobio baixo e poeira fria que faz adversários hesitantes tremerem o pulso e perderem a firmeza na guarda. Facilita abrir passagem sem derramar suor à toa.
+**Custo e limite:** Não oferece defesa material contra seta ou facada dada por quem não teme mau agouro. Se o vidro trinca em queda dura e a areia escorre fora, o charme evapora no mesmo dia.
 **Fonte:** lor/set6cde/06RU028
 
 ## RUN-ITM-peixada — Peixada
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos de Batalha Darkin
-**Quem usa:** Guerreiros e pactuantes de Errantes e Reinos Antigos
-**Uso:** Equipamento de Errantes e Reinos Antigos com propriedade de equipamento, sobrepujar.
-**Custo e limite:** Requer manutenção frequente fora de Campos de Batalha Darkin e não substitui treino real.
+**Origem:** Fogueira de pescadores veteranos e espadachins improvisadores na costa do Novo Mundo.
+**Aparência:** Peixe enorme defumado e enrijecido em salmoura grossa, com cabo de madeira enfiado nas guelras e tiras de couro amarradas na cauda.
+**História:** Começou como brincadeira num acampamento sem ferro suficiente depois de um temporal perto dos Campos de Batalha Darkin, quando um mestre de armas derrubou dois saqueadores com o jantar. O apelido pegou e hoje todo aprendiz duvida até sentir o peso na têmpora.
+**Quem usa:** Marujos parrudos, brigões bem-humorados e mestres que provam técnica com qualquer coisa à mão.
+**Uso:** O corpo denso e duro desce com pancada esmagadora capaz de quebrar guarda frouxa e atropelar quem tenta aparar com escudo fino. O cheiro forte de salmoura ainda desconcerta oponente descuidado na primeira rodada.
+**Custo e limite:** A pele grossa atrai cães vadios, gaivotas e ratos de porão onde quer que o dono durma. Sob calor úmido demais, o peixe amolece e perde tanto a rigidez quanto a graça.
 **Fonte:** lor/set6cde/06RU029
 
 ## RUN-ITM-rastelo-renovado — Rastelo Renovado
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos de Batalha Darkin
-**Quem usa:** Guerreiros e pactuantes de Errantes e Reinos Antigos
-**Uso:** Equipamento de Errantes e Reinos Antigos com propriedade de equipamento, patrulheiro.
-**Custo e limite:** Requer manutenção frequente fora de Campos de Batalha Darkin e não substitui treino real.
+**Origem:** Galpão de ferramentas reformadas por veteranos de guerra estabelecidos nas bordas do Novo Mundo.
+**Aparência:** Rastelo longo de madeira avermelhada reforçado com dentes triangulares de aço forjado e empunhadura envolta em pano escuro.
+**História:** Quando um antigo soldado desistiu da lança para cuidar da horta perto dos Campos de Batalha Darkin, bastou uma incursão noturna para ele soldar ferro velho nas pontas do rastelo. A peça acabou copiada por vigias de toda a estrada.
+**Quem usa:** Patrulheiros de aldeia, guardas de muro e lutadores versáteis que preferem distância média.
+**Uso:** Os dentes curvos travam lâminas inimigas, puxam tornozelos em fuga e ajudam o vigia a manter o olho vivo durante emboscada no mato. Ainda funciona para limpar brita, feno e restos de acampamento antes de partir.
+**Custo e limite:** Os ganchos agarram fácil em raízes e redes se o dono errar o balanço no escuro. Contra uma espada longa batida de cima com força, o cabo fino de madeira racha logo abaixo do ferro.
 **Fonte:** lor/set6cde/06RU030
 
 ## RUN-ITM-autoridade-do-pastoreio — Autoridade do Pastoreio
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos de Batalha Darkin
-**Quem usa:** Guerreiros e pactuantes de Errantes e Reinos Antigos
-**Uso:** Equipamento de Errantes e Reinos Antigos com propriedade de equipamento, não bloqueia.
-**Custo e limite:** Requer manutenção frequente fora de Campos de Batalha Darkin e não substitui treino real.
+**Origem:** Pastos secos e pedregosos mantidos por antigos guerreiros errantes nas fronteiras do Novo Mundo.
+**Aparência:** Cajado grosso de carvalho escuro com gancho largo de bronze na ponta, chocalho amarrado ao centro e marcas profundas de estrada.
+**História:** Nascido nas mãos de um pastor cansado de perder o rebanho para ladrões e feras perto dos Campos de Batalha Darkin, o bastão virou símbolo de marcha sem volta. Quem o carrega aprende cedo que recuar custa mais que bater primeiro.
+**Quem usa:** Batedores obstinados, guias de tropa e combatentes agressivos que não desperdiçam fôlego fechando defesa.
+**Uso:** Apoia avanços firmes em terreno ruim e entrega pancadas pesadas que empurram o rival de lado com o gancho curvo. O ritmo do chocalho ajuda o grupo a manter o passo firme na arrancada.
+**Custo e limite:** Não foi pensado para parar estocadas ou defender companheiros atrás das costas, deixando o portador totalmente aberto na retranca. Se o gancho prende num galho durante a corrida, torce o pulso na hora.
 **Fonte:** lor/set6cde/06RU031
 
 ## RUN-ITM-molinete-de-combate — Molinete de Combate
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos de Batalha Darkin
-**Quem usa:** Guerreiros e pactuantes de Errantes e Reinos Antigos
-**Uso:** Equipamento de Errantes e Reinos Antigos com propriedade de equipamento.
-**Custo e limite:** Requer manutenção frequente fora de Campos de Batalha Darkin e não substitui treino real.
+**Origem:** Cais pedregoso e ranchos de pesca que abastecem expedições no Novo Mundo.
+**Aparência:** Vara curta e grossa de bambu encapado em aço, carretilha de bronze com manivela reforçada e gancho triplo de pesca na linha.
+**História:** Adaptada por um pescador que se cansou de ver piratas cortarem sua rede junto aos Campos de Batalha Darkin, a peça junta truque de mar com força de cabo. Entre mestres errantes, virou recurso certeiro contra inimigo que insiste em fugir.
+**Quem usa:** Pescadores guerreiros, caçadores de fuga e tripulantes que adoram enganchar alvo distraído.
+**Uso:** Lança o anzol grosso à média distância para fisgar manga, escudo ou alça de bolsa e puxar o adversário fora do equilíbrio. Quando enrolada firme, a haste aguenta golpe seco como bastão curto.
+**Custo e limite:** A linha de arame torce e dá nó cego se for lançada no meio de árvores ou mastros lotados. Se um oponente parrudo segura o anzol e puxa de volta com tudo, derruba o dono de cara no chão.
 **Fonte:** lor/set6cde/06RU033
 
 ## RUN-ITM-frigideira-da-dor — Frigideira da Dor
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos de Batalha Darkin
-**Quem usa:** Guerreiros e pactuantes de Errantes e Reinos Antigos
-**Uso:** Equipamento de Errantes e Reinos Antigos com propriedade de equipamento, robusto.
-**Custo e limite:** Requer manutenção frequente fora de Campos de Batalha Darkin e não substitui treino real.
+**Origem:** Barraca de cozinha móvel que acompanha os errantes nos acampamentos do Novo Mundo.
+**Aparência:** Frigideira funda e grossa de ferro negro batido, cabo comprido rebitado com tira de couro cru e fundo coberto de marcas redondas.
+**História:** Forjada espessa demais para fritar rápido e pesada demais para esquecer na mesa, salvou a cabeça de um cozinheiro em meio a brigas nos Campos de Batalha Darkin. O estalo metálico dela ecoando num elmo virou anedota conhecida em todo porto.
+**Quem usa:** Cozinheiros de navio, escudeiros improvisados e lutadores práticos que valorizam ferro teimoso.
+**Uso:** Funciona como broquel robusto para absorver facadas e impactos curtos enquanto rebate golpes no queixo do agressor com uma virada limpa de pulso. Em calma, resolve o café da manhã do bando inteiro.
+**Custo e limite:** Cansa o antebraço depressa quando erguida à frente por muito tempo e deixa pernas descobertas. O metal oleoso escorrega fácil da mão molhada de chuva se o couro do cabo estiver gasto.
 **Fonte:** lor/set6cde/06RU034
 
 ## RUN-ITM-as-carniceiras-darkin-2 — As Carniceiras Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Capital do Disco Solar (Shurima)
-**Quem usa:** Guerreiros e pactuantes de Shurima
-**Uso:** Arma antiga aprisionando consciência de guerra; multiplica força bruta em Grand Line ao preço de disputar o corpo do portador.
-**Custo e limite:** Exige vontade forte para não ceder à influência presa no metal.
+**Origem:** Círculo de areia tingida de rubro junto à Capital do Disco Solar, em Shurima, quando a vontade presa venceu.
+**Aparência:** Figura esbelta e monstruosa de braços alongados e olhos acesos em violeta, agitando as foices-correntes soldadas diretamente aos pulsos.
+**História:** Esta é a forma desperta de Xolaani, a Tecelã de Sangue, depois que as lâminas dobraram a carne do hospedeiro na Grand Line. Antigos rivais recuam ao reconhecer o mesmo canto macio com que ela costuma dobrar até outros seres presos em metal.
+**Quem usa:** Somente Xolaani governa essa aparição; quem já tocou as correntes vira extensão da vontade dela.
+**Uso:** Tece fios invisíveis de sangue para erguer servos tombados, arrancar vitalidade de ferimentos próximos e obrigar inimigos fracos a obedecerem à força. A cada corpo dominado na praça, a criatura ganha porte mais alto.
+**Custo e limite:** A ânsia de controlar tudo transforma cada aliado perto em marionete e atrai ódio imediato de qualquer guerreiro livre. Sob golpes limpos que partem a ligação com as vítimas, perde ritmo e fôlego.
 **Fonte:** lor/set6cde/06SH004T4
 
 ## RUN-ITM-tesouro-das-areias — Tesouro das Areias
 `mar: Grand Line · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Capital do Disco Solar (Shurima)
-**Quem usa:** Guerreiros e pactuantes de Shurima
-**Uso:** Equipamento de Shurima com propriedade de equipamento.
-**Custo e limite:** Requer manutenção frequente fora de Capital do Disco Solar (Shurima) e não substitui treino real.
+**Origem:** Câmara soterrada sob colunas partidas da Capital do Disco Solar, em Shurima.
+**Aparência:** Arco de braço e lâmina cerimonial banhados em ouro envelhecido, incrustados com pedras turquesa e faixas finas de linho seco.
+**História:** Resgatada da poeira de um palácio esquecido na Grand Line, a peça mistura enfeite de soberano antigo com corte surpreendentemente sério. Mercadores disputam cada exemplar intacto para vender a capitães que gostam de mostrar poder antes do duelo.
+**Quem usa:** Exploradores de ruína, nobres de caravana e campeões que buscam equilíbrio entre brilho e serventia.
+**Uso:** Empresta firmeza na empunhadura e um brilho dourado discreto que realça presença e confiança diante de multidões ou tropas cansadas. Ainda abre selos antigos de pedra e serve como prova de linhagem em bazar distante.
+**Custo e limite:** Chama atenção demais em viela apertada e faz qualquer ladrão de estrada seguir o rastro do dono. O ouro trabalhado entorta em choque direto contra martelo ou machado bruto de guerra.
 **Fonte:** lor/set6cde/06SH031
 
 ## RUN-ITM-a-alabarda-darkin-2 — A Alabarda Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Helia Arruinada (Ilhas das Sombras)
-**Quem usa:** Guerreiros e pactuantes de Ilhas das Sombras
-**Uso:** Arma antiga aprisionando consciência de guerra; multiplica força bruta em Grand Line ao preço de disputar o corpo do portador.
-**Custo e limite:** Exige vontade forte para não ceder à influência presa no metal.
+**Origem:** Costa quebrada sob névoa espessa em Helia Arruinada, no instante em que a alabarda ergueu seu dono morto.
+**Aparência:** Guerreiro alado colossal de placas negras e peito fendido em brasa vermelha, brandindo a alabarda soldada à própria garra.
+**História:** Aqui Taarosh despertou por completo na Grand Line, usando os restos do saqueador de Helia como novo corpo de batalha sobre as ondas. Sua asa partida varre a neblina enquanto ecos antigos se erguem de baixo das pedras molhadas.
+**Quem usa:** Nenhum mortal empunha essa forma; Taarosh age sozinho e arrasta todos ao redor para a ruína.
+**Uso:** Plana baixo sobre fileiras inimigas e desfere golpes largos capazes de partir navio menor ao meio, acordando sombras antigas da própria névoa para marchar junto. A carcaça aguenta tiros pesados sem perder impulso.
+**Custo e limite:** Longe de ruínas antigas e névoa fria, o corpo alado perde apoio rápido e sente cada ferimento com mais demora para fechar. Se a vontade presa perde o último resquício de hospedeiro, a alabarda torna a afundar quieta.
 **Fonte:** lor/set6cde/06SI007T4
