@@ -532,176 +532,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-belveth-morte-em-lavanda — Morte em Lavanda (Bel'Veth P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: S · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada rival abatido ou criatura grande derrubada alimenta a imperatriz com estalos lavanda que aceleram permanentemente a batida das asas-lâmina dela. Além disso, sempre que aciona qualquer técnica, os próximos golpes descem num ritmo ainda mais veloz.
+**Custo e limite:** A fome nunca descansa: sem colher abates e monstros grandes pelo campo, o passo das lâminas demora a virar vendaval; a pressa de cada técnica acaba após um par rápido de cortes e obriga novo preparo.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Belveth#P
 
 ## RUN-HAB-belveth-impulso-do-vazio — Impulso do Vazio (Bel'Veth Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Bel'Veth rasga o chão em linha reta escolhendo uma de quatro direções diagonais, fatiando todos que atravessam o trajeto com a força inteira de suas garras.
+**Custo e limite:** Cada rumo diagonal precisa repousar por conta própria depois de usado, impedindo que ela avance ou recue sempre pelo mesmo corredor; um empurrão ou trava no meio da passada quebra o fio da fuga.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Belveth#Q
 
 ## RUN-HAB-belveth-acima-e-abaixo — Acima e Abaixo (Bel'Veth W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** A cauda chata bate fundo no terreno numa faixa comprida à frente, jogando os inimigos para o alto com choque e lentidão nas pernas. Se acertar um guerreiro de verdade, devolve na mesma hora o impulso na direção daquele alvo.
+**Custo e limite:** A faixa de terra levantada é estreita e falha fácil contra quem dá um passo lateral ao ver a cauda erguida; bater no vazio sem atingir rival firme não destrava nova corrida.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Belveth#W
 
 ## RUN-HAB-belveth-turbilhao-da-realeza — Turbilhão da Realeza (Bel'Veth E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: SS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Bel'Veth planta os pés no chão e gira uma tempestade de lâminas à volta do corpo, amortecendo pancadas de fora enquanto suga fôlego de volta a cada rasgo. Os cortes miram sempre o inimigo mais ferido lá dentro, mordendo mais fundo conforme a presa enfraquece.
+**Custo e limite:** Enquanto o redemoinho gira, ela fica imóvel no mesmo ponto à mercê de quem espera do lado de fora ou tenta interrompê-la; empurrão ou atordoamento cancela a tempestade antes da hora.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Belveth#E
 
 ## RUN-HAB-belveth-banquete-eterno — Banquete Eterno (Bel'Veth R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SSS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Sempre que cai um rival importante ou besta grande, brota coral lavanda no cadáver; ao devorar esse resto, a criatura explode a área em volta e assume sua forma gigantesca de arraia, ganhando vigor, velocidade, alcance e golpes que ferem mais fundo a cada toque seguido. Quando o coral vem de fera colossal do vazio, tropas caídas viram rêmoras famintas que avançam em enxame.
+**Custo e limite:** A transformação não começa sem coral fresco no chão para consumir, e a nova forma cobra presença na linha de frente para colher mais restos; deixar o relógio interno esgotar sem devorar nada encolhe a imperatriz de volta ao porte comum.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Belveth#R
 
 ## RUN-HAB-blitzcrank-barreira-de-mana — Barreira de Mana (Blitzcrank P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Quando a lataria de Blitzcrank recebe castigo pesado a ponto de ameaçar desmontar o chassi, os circuitos internos erguem sozinhos uma redoma azulada movida pelo que restou de mana no tanque.
+**Custo e limite:** Se a reserva de energia já estiver seca antes do susto, o escudo nasce finíssimo ou nem liga; o disparo automático também demora um longo intervalo para recarregar o acumulador interno.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Blitzcrank#P
 
 ## RUN-HAB-blitzcrank-puxao-bionico — Puxão Biônico (Blitzcrank Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** O autômato dispara a mão direita presa em cabo de ferro em linha reta; o primeiro infeliz que leva o abraço metálico recebe um choque seco e viaja puxado até encostar no peito de latão de Blitzcrank.
+**Custo e limite:** Qualquer caixa, soldado raso ou escudo vivo no caminho come o gancho no lugar da presa real; errar o arremesso deixa o robô parado e sem ameaça até recolher o braço e esperar novo fôlego.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Blitzcrank#Q
 
 ## RUN-HAB-blitzcrank-turbo — Turbo (Blitzcrank W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Blitzcrank abre as válvulas de vapor ao máximo, disparando pernas e engrenagens numa arrancada rápida e socando bem mais depressa para alcançar ou abraçar quem tenta correr.
+**Custo e limite:** Assim que o jato quente acaba, o metal pesa nas juntas e o robô fica lerdo por um trecho curto; acionar o turbo sem certeza de fechar a distância facilita a perseguição dos rivais.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Blitzcrank#W
 
 ## RUN-HAB-blitzcrank-punho-do-poder — Punho do Poder (Blitzcrank E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Os pistões do antebraço enchem de pressão até soltar fumaça; o próximo soco acerta com força redobrada e arremessa o inimigo reto para o alto, quebrando postura e dando brecha para os aliados fecharem em cima.
+**Custo e limite:** Só vale no alcance curto de um braço estendido e exige encostar direto na vítima; se ninguém puxar a presa ou ela escapulir antes do gancho, a pressão se perde esperando.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Blitzcrank#E
 
 ## RUN-HAB-blitzcrank-campo-estatico — Campo Estático (Blitzcrank R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: B · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada; usa força de raio.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** As bobinas de Blitzcrank deixam marcas de faísca nos rivais golpeados que estalam logo depois com raio curto. Ao liberar toda a carga acumulada, uma onda elétrica varre ao redor rasgando escudos na hora, castigando quem está perto e silenciando feitiços alheios.
+**Custo e limite:** Obriga o robô a mergulhar colado no meio da troca para alcançar vários corpos; silenciar um rival não impede que ele dê meia-volta na corrida ou responda com golpes de espada.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Blitzcrank#R
 
 ## RUN-HAB-brand-labareda — Labareda (Brand P)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: A · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Todo feitiço de Brand deixa o inimigo ardendo devagar e devolve um gole de mana caso a vítima caia em brasa. Quando três chamas se juntam no mesmo peito, uma runa vermelha alarga no chão ao redor e explode logo depois, cozinhando todo mundo dentro da roda.
+**Custo e limite:** Precisa encadear acertos em sequência no mesmo alvo antes que o fogo antigo apague; o círculo riscado no solo avisa claramente o estouro e dá margem para rivais ágeis espalharem a fila.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Brand#P
 
 ## RUN-HAB-brand-cauterizar — Cauterizar (Brand Q)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; trava o alvo com impacto atordoante; usa força de fogo.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Brand arremessa uma bola rápida de fogo reto à frente que queima o primeiro corpo acertado; se a vítima já carrega a brasa da passiva na pele, a pancada fecha as pernas e atordoa o infeliz na hora.
+**Custo e limite:** Para no primeiro soldado ou parede viva na trajetória, sem atravessar fila; em alvo seco sem fogo prévio o feitiço apenas chamusca sem segurar ninguém.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Brand#Q
 
 ## RUN-HAB-brand-pilar-de-chamas — Pilar de Chamas (Brand W)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de fogo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Ele marca um retalho de chão que, após um instante breve de fumaça e clarão, jorra uma coluna alta de labaredas. Inimigos já chamuscados pela brasa anterior sentem a queimadura morder muito mais fundo.
+**Custo e limite:** A fenda acesa antes da erupção entrega o ponto exato do ataque, deixando adversários atentos escaparem com um passo vivo; gastar sem preparo de fogo tira parte do peso do pilar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Brand#W
 
 ## RUN-HAB-brand-conflagracao — Conflagração (Brand E)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Brand estala os dedos e incendeia um inimigo escolhido sem chance de erro de mira; a labareda ainda salta para quem estiver perto, abrindo uma roda bem maior se a vítima principal já estivesse ardendo.
+**Custo e limite:** Tem alcance modesto que obriga o mago de fogo a chegar perto demais de guerreiros de carga; espalhar as chamas contra um alvo isolado sem companheiros vizinhos rende apenas um susto simples.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Brand#E
 
 ## RUN-HAB-brand-piroclasma — Piroclasma (Brand R)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SS · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; pesa o passo do alvo e facilita a perseguição; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Um globo furioso de magma salta de alvo em alvo entre inimigos agrupados — e chega a quicar no próprio Brand para manter a cadeia viva — castigando cada um e travando o passo de quem já carrega brasa no corpo.
+**Custo e limite:** Em duelo aberto contra uma única pessoa sem outros corpos por perto, a bola quase não acha onde quicar e perde metade da fúria; ficar longe demais do próprio fogo mata a corrente no meio.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Brand#R
 
 ## RUN-HAB-braum-golpes-concussivos — Golpes Concussivos (Braum P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Um soco de Braum ou a mordida do escudo abre a primeira rachadura de gelo no peito da presa; a partir daí, cada golpe físico de um aliado vai fechando a marca até travar a vítima inteira num estalo congelante que deixa a pele ainda sensível ao frio por um instante.
+**Custo e limite:** Sozinho o grandalhão leva mais tempo para completar a trava sem a ajuda dos braços do bando; depois de congelar uma vez, a mesma vítima aguenta um intervalo sem poder ser travada pela marca outra vez.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Braum#P
 
 ## RUN-HAB-braum-mordida-do-inverno — Mordida do Inverno (Braum Q)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue camada protetora para absorver parte da pancada; usa força de gelo.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Braum finca o porta-cofre gigante na frente e dispara um carneiro de gelo em linha reta que freia com peso o primeiro inimigo acertado e já carimba a primeira fenda concussiva.
+**Custo e limite:** Não atravessa tropa nem muralha para alcançar quem fica escondido atrás da linha de frente; se errar o traço reto, o escudo só abre frio no vazio.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Braum#Q
 
 ## RUN-HAB-braum-eu-te-protejo — Eu te Protejo (Braum W)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Num salto robusto e ligeiro, Braum se interpõe direto entre um aliado e o lado de onde vem o perigo, endurecendo a própria pele e a defesa do companheiro durante o aperto.
+**Custo e limite:** Precisa de um aliado ou soldado amigo por perto para ter onde pular; não serve como fuga solitária em campo vazio e às vezes leva o protetor direto para o meio de uma chuva de golpes.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Braum#W
 
 ## RUN-HAB-braum-inquebravel — Inquebrável (Braum E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Erguendo a porta pesada de ferro numa direção escolhida, Braum engole inteira a primeira rajada que bate no escudo e amortece todas as seguintes vindas daquele lado, aparando tiros destinados aos amigos atrás dele enquanto continua caminhando rápido.
+**Custo e limite:** A blindagem só fecha um lado do corpo e não detém golpes nas costas nem o veneno de atordoamentos que ainda acertam o próprio portador; girar no ângulo errado deixa os companheiros descobertos.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Braum#E
 
 ## RUN-HAB-braum-fissura-glacial — Fissura Glacial (Braum R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Braum bate a base do escudo contra o chão rasgando uma fenda comprida de gelo que arremessa inimigos para o alto — mais forte em quem está perto dele — e deixa uma trilha serrilhada que desacelera qualquer invasor que tente cruzar.
+**Custo e limite:** O avanço da rachadura tem um tempo visível que deixa gente ligeira escapar para os cantos; jogar a fissura num beco sem aliados atrás para aproveitar a trava desperdiça o empurrão inteiro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Braum#R
 
 ## RUN-HAB-briar-maldicao-carmesim — Maldição Carmesim (Briar P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; usa força de sangue.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Briar não fecha cortes em descanso parado: em troca, suas dentadas e golpes abrem sangramentos que drenam o inimigo e devolvem vitalidade à própria fera, além de fazer qualquer cura render ainda mais quando o corpo dela está castigado.
+**Custo e limite:** Longe da briga ela não recupera nada sozinha e sofre mais ao apanhar sem alvo para morder; quem consegue segurar distância e impedir o contato seca a vampira sem deixá-la se alimentar.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Briar#P
 
 ## RUN-HAB-briar-vertigem — Vertigem (Briar Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Ela salta direto em cima de um inimigo com cabeçada rápida que atordoa e racha a armadura física da vítima, redirecionando imediatamente a sede do frenesi para aquele alvo novo — ou até usando um aliado como apoio para mudar de direção.
+**Custo e limite:** O pulo alcança curta distância e não garante fuga livre se não houver companheiro atrás para servir de trampolim; bater em alvo imune a trava entrega Briar colada num risco desnecessário.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Briar#Q
 
 ## RUN-HAB-briar-frenesi-sanguinario-ataque-faminto — Frenesi Sanguinário/Ataque Faminto (Briar W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Briar quebra a trava do pelourinho num salto voraz e cai em frenesi cego, correndo e golpeando mais rápido contra o rival mais próximo em área; no meio da fome, pode cravar uma mordida faminta que rasga mais fundo carne já ferida e cura o próprio corpo com o sangue arrancado.
+**Custo e limite:** Enquanto a fúria dura ela perde o leme e persegue sem parar até o alvo morrer ou o surto acabar, entrando fácil em emboscadas e torres inimigas; perder a mordida faminta cedo demais deixa a vampira sem fôlego na volta.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Briar#W
 
 ## RUN-HAB-briar-grito-arrepiante — Grito Arrepiante (Briar E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; trava o alvo com impacto atordoante; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Briar puxa as amarras de volta quebrando o frenesi na mesma hora, fecha a guarda aguentando bem menos pancada e bebe fôlego enquanto segura o berro. Ao soltar o grito, empurra todos os inimigos à frente, pesa o passo deles e esmaga contra paredes quem for jogado na pedra.
+**Custo e limite:** Fica parada no mesmo ponto durante o preparo do uivo, incapaz de perseguir quem corre para o lado de fora do cone; se ninguém bater na parede, o choque apenas afasta e atrasa sem prender.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Briar#E
 
 ## RUN-HAB-briar-morte-certa — Morte Certa (Briar R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; fecha ou abre distância com deslocamento rápido; espalha medo curto que dispersa a formação.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Ela chuta o cristal rubro do próprio pelourinho rasgando uma distância enorme em linha reta; ao cravar num guerreiro inimigo, espalha pavor nos curiosos ao redor e voa direto até a vítima marcada, entrando num frenesi blindado que fortalece couro, corrida e sede até o desfecho.
+**Custo e limite:** O projétil viaja reto anunciando a chegada com som agudo e passa direto se a mira errar o alvo; acertar a linha de trás inimiga no lugar errado joga Briar sozinha no meio do bando inteiro sem saída fácil.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Briar#R
 
