@@ -357,176 +357,176 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-negacao — Negação
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O sino de bronze ressoa uma única nota seca enquanto a palma aberta parte o ar e desmancha no voo um feitiço ou manobra inimiga antes que encoste em qualquer tábua. Sobram apenas cheiro de papel queimado e poeira caindo quieta.
+**Custo e limite:** Resposta rápida que precisa apanhar a técnica adversária ainda em trânsito antes do impacto. Não interrompe truques instantâneos demais para o ouvido seguir nem segura espada erguida à queima-roupa.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO049
 
 ## RUN-FEI-perspicacia-das-eras — Perspicácia das Eras
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A lanterna de papel gira acima dos pergaminhos e acende uma anotação antiga escondida entre as tábuas do arquivo, trazendo à mão uma técnica ou truque imprevisto do acervo do templo. O olho lê o traço depressa e já ajusta a postura.
+**Custo e limite:** Inspiração súbita que depende do acaso para revelar algo útil ao aperto do momento. Sem espaço para testar a lição recém-lembrada, uma solução boa para cercos longos pode pouco ajudar contra um soco imediato.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO054
 
 ## RUN-FEI-guardiao-de-ki — Guardião de Ki
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Ergue barreira momentânea contra um golpe pesado; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Ionia (Estilo Wuju).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um sopro sereno enrola fios dourados de seda espiritual em volta de um aliado que aguarda na retaguarda, preparando defesa para o primeiro baque enquanto clareia a leitura da próxima jogada. O ar fica macio em volta dos ombros dele.
+**Custo e limite:** Preparo súbito que protege somente um companheiro ainda fora da refrega ativa. Se a luta exigir socorrer alguém que já apanha na proa ou o adversário evitar o protegido, o véu aguarda parado sem fazer diferença.
 **Sistema base:** reiatsu
 **Fonte:** lor/set1/01IO055
 
 ## RUN-FEI-dizimar — Dizimar
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O machado denteado desce em giro amplo para rachar portões, muralhas ou o costado do casco inimigo, mandando lascas e pregos voarem sobre quem corre lá dentro. O estrondo oco faz a tripulação adversária olhar para o estrago sob os pés.
+**Custo e limite:** Impacto lento e escancarado que vira a força inteira contra estruturas e a reserva principal do oponente, ignorando pequenos escaramuçadores. A descida pesada deixa a cintura livre para qualquer lâmina ágil que antecipe o balanço.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX002
 
 ## RUN-FEI-golpe-expurgante — Golpe Expurgante
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma alabarda de ferro escuro cruza o convés em varredura rasteira e encerra na hora a briga de qualquer oponente debilitado que já não aguenta levantar escudo com firmeza. O corpo cai sem alarde enquanto o cabo roda de volta ao ombro.
+**Custo e limite:** Golpe rápido mortal apenas contra adversários fracos ou já com o braço abatido pelo cansaço. Um gigante descansado ou de pegada robusta segura a haste no meio do curso e transforma o bote em tropeço.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX004
 
 ## RUN-FEI-reta-da-morte — Reta da Morte
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Dois machados girando baixo abrem corredor no meio da balbúrdia e garantem passagem franca para um aliado engajado atingir em cheio o inimigo à sua frente. O estrago cai seco entre os elmos antes que alguém consiga levantar a rodela.
+**Custo e limite:** Ação rápida presa a quem já está travado em confronto direto com um adversário no mesmo trecho. Se qualquer um dos envolvidos escapar da linha ou cair antes do encontro, o corte rasga apenas ar e poeira.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX011
 
 ## RUN-FEI-estrategia-decisiva — Estratégia Decisiva
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; atordoa o alvo e tira-o da linha de ataque. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A manopla apontada derruba um defensor chave de costas na tábua e ao mesmo tempo ruge um comando ríspido que joga fúria nova em todos os aliados na linha de ataque. Os companheiros avançam sem freio sobre a brecha aberta.
+**Custo e limite:** Manobra rápida que precisa de pelo menos um alvo incauto para atordoar e abrir espaço ao berro de guerra. Caso a ordem seja cortada no ar ou o rival mantenha firmeza de rocha, o impulso perde o melhor ângulo.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX013
 
 ## RUN-FEI-poder — Poder
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Tinta escarlate em zigue-zague aquece o antebraço e faz a arma ganhar peso de aríete, pronta para atravessar escudos erguidos e despejar o resto do tranco em quem se esconde atrás. A madeira range sob a pressão brusca.
+**Custo e limite:** Estímulo súbito que só acompanha um único choque antes de a veia acalmar. Não endurece as costelas de quem ataca, deixando o lutador tão vulnerável quanto antes se a resposta vier na mesma altura.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX019
 
 ## RUN-FEI-guilhotina-de-noxus — Guilhotina de Noxus
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O ferro em gancho cai com fúria implacável sobre um rival já ferido para concluir a execução ali mesmo, embalando o executor para erguer a lâmina outra vez caso reste outro alvo sangrando. O cheiro de ferro fresco empapa as botas.
+**Custo e limite:** Ataque rápido completamente ineficaz contra inimigos inteiros que ainda não perderam sangue no combate. Insistir no mesmo braço para repetir o ciclo rasga ombros e atrasa a volta da guarda se alguém apara o primeiro golpe.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX022
 
 ## RUN-FEI-laco-fraterno — Laço Fraterno
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Braceletes de ferro batem um contra o outro em sinal de arena e firmam um pacto silencioso entre dois parceiros de batalha. Ambos passam a cravar cortes mais fundos lado a lado com precisão brutal de quem divide cada cicatriz.
+**Custo e limite:** Voto súbito que só rende vigor extra ao ataque quando há exatamente uma dupla disponível para selar a promessa. Não fecha feridas nem amortece golpes pesados se um dos dois cair primeiro.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX025
 
 ## RUN-FEI-elixir-da-ira — Elixir da Ira
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma gota rubra e ardida escorre sob a língua, disparando calor imediato até as juntas dos dedos e engrossando o punho para uma única pancada selvagem. Os dentes rangem e o olhar estreita na direção do próximo alvo.
+**Custo e limite:** Mistura súbita cujo efeito evapora rápido junto com o fôlego do golpe principal. O trago amargo queima o estômago e deixa a boca seca pelo resto da travessia.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX027
 
 ## RUN-FEI-visao — Visão
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O estandarte vermelho estala erguido acima das cabeças — ou mesmo rasgado e arremessado na correria — acendendo fogo nas costas de todos os guerreiros aliados ao redor. Cada lâmina ganha firmeza extra para rasgar a fileira adversária.
+**Custo e limite:** Chama súbita de curta duração que só alcança companheiros atentos dentro do campo imediato. Quando a fumaça fecha demais a vista ou os ânimos já esfriaram após o choque, o trapo voltado para o chão nada resolve.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX039
 
 ## RUN-FEI-fio-da-lamina — Fio da Lâmina
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma adaga miúda e serrilhada salta direto do punho da manga para riscar bochecha exposta, cortar tendão ou marcar tábua seca com uma beliscada certeira. Pequena, barata e irritante o suficiente para quebrar concentração ou acabar com um ferido.
+**Custo e limite:** Arremesso rápido incapaz de penetrar placa grossa ou derrubar sozinho um bruto sadio. Errar o alvo deixa a faca perdida no convés e reduz o arsenal escondido na roupa.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX043
 
 ## RUN-FEI-transfusao — Transfusão
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; desfere impacto ou dreno direto num alvo escolhido. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma agulha fina de vidro pica o braço de um aliado robusto, desviando um gole de vitalidade vermelha para aquecer as veias de outro lutador e transformá-lo num ariete feroz. O doador franze a testa enquanto o parceiro sorri com os ombros largos.
+**Custo e limite:** Troca súbita que sempre cobra sangue real de quem cede o vigor, podendo derrubar o aliado já machucado se o corte sair descuidado. A força recebida desaparece assim que o confronto esfria.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX047
 
 ## RUN-FEI-astucia — Astúcia
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma pedrinha jogada no calcanhar e uma finta curta de ombro tiram um guarda desatento do prumo antes que o restante do ataque chegue. O rival tropeça de lado olhando para o ruído errado enquanto perde a postura de defesa.
+**Custo e limite:** Truque lento que só cola quando há margem para encenar o engano antes do corpo a corpo apertar. Veteranos cascudos ignoram barulho besta e cobram caro pela aproximação atrevida.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX049
 
 ## RUN-FEI-lotus-da-morte — Lótus da Morte
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Num salto giratório, um leque de facas finas voa rasante em todas as direções e risca a pele de cada lutador travado no meio da peleja, seja amigo ou inimigo. O tinido metálico parece chuva curta sobre armaduras.
+**Custo e limite:** Disparo rápido indiscriminado que não poupa os próprios companheiros agarrados na mesma briga. Pouco adianta contra quem espera de longe atrás da amurada ou contra guerreiros de cota reforçada.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX050
 
 ## RUN-FEI-sangue-por-sangue — Sangue por Sangue
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido; chama reforço, recurso ou peça tática para o confronto. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O soldado limpa o filete vermelho do lábio nas costas da manga e faz sinal curto para a retaguarda, convocando imediatamente um companheiro de armas com igual preparo e função para entrar na reserva. O sacrifício local vira reforço pronto.
+**Custo e limite:** Chamado súbito que exige ferir de verdade um aliado firme na disputa antes de trazer o substituto. Se a marca doer demais ou faltar quem aguente o corte, o esforço apenas enfraquece a própria linha.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX052
 
 ## RUN-FEI-desafio — Desafio
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tenta tirar o alvo de combate por completo. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A bota de ferro bate contra as tábuas com peso de sentença e esmaga todos os combatentes de braço miúdo em ambos os lados do convés. Ficam de pé apenas os pesados e calejados capazes de encarar o baque sem dobrar os joelhos.
+**Custo e limite:** Execução lenta que exige ao menos um guerreiro muito forte já de pé no próprio lado para sustentar a imposição. Derruba recrutas e ajudantes amigos junto com os inimigos se ninguém os afastar antes.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX053
 
 ## RUN-FEI-rugido-intimidante — Rugido Intimidante
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um brado rouco escapa por trás da máscara de ferro e congela na hora todos os inimigos mais fracos espalhados pelo campo oposto. Joelho treme, lança aponta para o chão e o olhar desvia incapaz de sustentar a postura.
+**Custo e limite:** Voz lenta que pede fôlego fundo e eco limpo no pátio para assustar a tropa inimiga inteira. O berro nada faz contra veteranos endurecidos nem cala atiradores que já espreitam de bem longe.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX054
 
 ## RUN-FEI-shunpo — Shunpo
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido; reorganiza a tripulação para empurrar nova investida. Prática típica de Noxus (Legião de Ferro de Noxus).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um passo apressado some num rastro de poeira enferrujada, surge ao lado do oponente para cravar um talho seco e puxa a fila inteira de companheiros de volta ao ataque imediato. A névoa avermelhada mal desce antes de o segundo choque começar.
+**Custo e limite:** Manobra lenta na preparação do salto que cobra distância livre entre as fileiras para não esbarrar em cordame nem escada. Errar o alvo escolhido deixa os tornozelos doloridos e a tropa presa em má formação.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set1/01NX056
 
 ## RUN-FEI-remexida — Remexida
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** As mãos encaixadas em luvas de couro varrem a bancada entulhada, jogam fora peças tortas ou papéis vencidos e pescam logo abaixo um par de projetos frescos prontos para uso. O tinido de parafusos vira solução limpa em questão de instantes.
+**Custo e limite:** Arrumação súbita que sempre obriga a descartar recursos reais já separados no bolso para alcançar algo novo. Se a mochila estiver quase vazia ou cheia de peças essenciais, o preço de escolher o que vai ao lixo aperta.
 **Sistema base:** alquimia
 **Fonte:** lor/set1/01PZ001
 
 ## RUN-FEI-barragem-incendiaria — Barragem Incendiária
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A manopla de latão assovia em tonalidade cada vez mais aguda até soltar uma rajada tripla de energia quente em força decrescente: um jato forte para o mais duro, outro mais leve para o flanco e um último beliscão para quem restar perto.
+**Custo e limite:** Disparo lento que acende a manopla inteira e avisa ao campo todo onde a mira está travada antes de partir. O calor exige luva isolante e deixa fumaça branca subindo pelo cano enquanto os três alvos precisam estar visíveis.
 **Sistema base:** alquimia
 **Fonte:** lor/set1/01PZ004
 
 ## RUN-FEI-transmogulador-hextec — Transmogulador Hextec
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O bico de cobre cospe faíscas azuis que entortam ossos, roupas e porte de um combatente comum até copiarem exatamente o formato e o vigor de outro lutador presente. O cheiro de ozônio persiste enquanto os olhos piscam confusos com a nova silhueta.
+**Custo e limite:** Ajuste rápido inútil sobre figuras de liderança blindadas contra distorção de corpo e dependente de um modelo real parado bem à vista. Uma interferência brusca deixa o transformado meio cambaleante por um bom trecho.
 **Sistema base:** alquimia
 **Fonte:** lor/set1/01PZ005
 
 ## RUN-FEI-nuvem-de-cogumelos — Nuvem de Cogumelos
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um bulbo de vidro destampado sopra vapor esverdeado que semeia chapéus miúdos e tóxicos escondidos no meio dos mantimentos e cordames do adversário. Quem remexer na própria reserva mais tarde leva nuvem ácida direto no nariz.
+**Custo e limite:** Espalhamento súbito que não machuca ninguém na mesma hora nem impede o próximo soco frontal. Ventania salgada demais leva os esporos para o mar aberto antes que grudem na madeira seca.
 **Sistema base:** alquimia
 **Fonte:** lor/set1/01PZ010
 
 ## RUN-FEI-inovacao-nao-licenciada — Inovação Não Licenciada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Piltover (Engenharia Hextec de Piltover).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Chave inglesa clandestina aperta canos enferrujados e cristais turvos até erguer um tanque-aranha de bronze que avança rangendo sob fumaça espessa de óleo queimado. As patas pesadas amassam caixotes e engolem pancadas comuns sem parar.
+**Custo e limite:** Montagem lenta que exala cheiro forte de lubrificante e atrai qualquer fiscal ou patrulha num raio comprido. Como foi montada fora de padrão, uma pancada certeira nas juntas expostas solta molas para todo lado.
 **Sistema base:** alquimia
 **Fonte:** lor/set1/01PZ014
 
