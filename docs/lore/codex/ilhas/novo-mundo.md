@@ -3714,71 +3714,71 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 ## RUN-ILH-ruinas-de-camavor — Ruínas de Camavor
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: S-SS · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sem governo vivo
-**Economia:** Sucata real, aço antigo e registros partidos
-**Conflito atual:** Fantasmas de guerra antiga rondando o velho quebra-mar.
-**História:** Ruínas de Camavor traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Castelos quebrados e torres inclinadas sobre mar agitado de nuvens baixas.
+**Autoridade:** Nenhuma coroa ou capitão vivo governa o cais; apenas rondas breves ousam pisar ali sob luz alta.
+**Economia:** Fuga apressada de catadores de metal real, pedaços de ferro antigo e livros esfarelados pelo sal.
+**Conflito atual:** Vultos de soldados caídos patrulham o quebra-mar arruinado sempre que a espuma encobre a pedra partida.
+**História:** Os restos de Camavor foram parar nas águas duras do Novo Mundo como aviso mudo de orgulho imperial quebrado. Nenhum mapa comercial marca âncora segura ali, mas corsários ainda vasculham os salões caídos atrás de aço velho.
+**Aparência:** Torres inclinadas, arcos de castelo desmoronados e mar grosso batendo sob um teto baixo de nuvem cinzenta.
 **Fonte:** universe/shadow-isles
 
 ## RUN-ILH-ilhas-de-kathkan — Ilhas de Kathkan
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselhos de porto e cultos locais
-**Economia:** Especiarias raras, tecidos tingidos e navegação longa
-**Conflito atual:** Lendas vivas de demônios de alegria presos em lagos antigos.
-**História:** Ilhas de Kathkan traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Arquipélago colorido de palácios baixos e cais perfumados sob sol forte de oceano aberto.
+**Autoridade:** Conselhos mercantes das docas repartem os berços com ordens religiosas que conduzem os festivais do lago.
+**Economia:** Especiarias perfumadas, panos tingidos em cores vivas, madeira aromática e barcos feitos para travessia longa.
+**Conflito atual:** Pescadores juram ouvir gargalhadas subindo dos lagos fundos à noite e temem o despertar de um demônio de alegria.
+**História:** No extremo quente do Novo Mundo, o arquipélago floresceu como parada colorida de mercadores e marinheiros errantes. Por trás da música das feiras, seus templos preservam ritos antigos para manter riso e medo em equilíbrio.
+**Aparência:** Palácios baixos de telhado vivo, docas perfumadas por cravo e canela e sol intenso cortando a água aberta.
 **Fonte:** universe/nilah
 
 ## RUN-ILH-santuarios-das-runas-globais — Santuários das Runas Globais
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: SS · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Guardiões silenciosos e viajantes errantes
-**Economia:** Nenhuma: território proibido por pacto antigo
-**Conflito atual:** Risco de algum ambicioso tentar abrir um selo sem saber o preço.
-**História:** Santuários das Runas Globais traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Círculos de obeliscos rachados isolados num rochedo batido por raios claros.
+**Autoridade:** Guardiões silenciosos e errantes de túnica gasta rondam a costa para afastar curiosos antes que desembarquem.
+**Economia:** Atividade proibida por pacto antigo; quem tenta vender pedra ou musgo colhido ali sai escoltado para fora.
+**Conflito atual:** Caçadores de poder rondam o recife esperando a troca de vigia para violar um selo sem medir o estrago.
+**História:** Oculto entre correntes rudes do Novo Mundo, o rochedo foi escolhido pelos guardiões para isolar forças velhas demais para qualquer trono. Ninguém constrói cais definitivo porque o próprio vento expulsa âncora sem permissão.
+**Aparência:** Anéis de obeliscos rachados erguidos sobre pedra negra lisa, atingidos de tempos em tempos por relâmpagos claros.
 **Fonte:** universe/ryze
 
 ## RUN-ILH-campos-de-batalha-darkin — Campos de Batalha Darkin
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: S-SS · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Nenhuma autoridade
-**Economia:** Lixo metálico antigo e armas perigosas demais
-**Conflito atual:** Eco de lâminas presas no chão chamando quem chega perto demais.
-**História:** Campos de Batalha Darkin traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Planície cinzenta cheia de armaduras partidas e crateras lisas de guerra velha.
+**Autoridade:** Nenhuma bandeira reclama a praia; só batedores de quarentena ancoram ao largo para checar quem se aproxima.
+**Economia:** Coleta ilegal de sucata de bronze retorcido e tráfico arriscado de armas velhas que queimam a mão.
+**Conflito atual:** Lâminas fincadas na terra cinzenta emitem chamados secos que arrastam marujos cansados para dentro das crateras.
+**História:** Restos de um confronto antigo ficaram marcados nesta ilha do Novo Mundo, onde nem mato rasteiro vinga direito. Sobreviventes de expedições contam que o ferro enterrado ainda responde a qualquer sangue derramado perto.
+**Aparência:** Chão cinzento cheio de elmos rachados, lanças tombadas e crateras vitrificadas sem um sinal de água limpa.
 **Fonte:** universe/aatrox
 
 ## RUN-ILH-borda-de-icathia-mar-de-lavanda — Borda de Icathia (Mar de Lavanda)
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: O Vazio · tier: SS · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Patrulha avançada da Vigília
-**Economia:** Suprimento de quarentena e barcos queimados
-**Conflito atual:** Água tingida de roxo subindo além das boias de aviso.
-**História:** Borda de Icathia (Mar de Lavanda) traz para o mar de Novo Mundo os costumes de O Vazio, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Faixa de mar inquieto onde espuma violeta ferve sem calor contra rochedos rachados.
+**Autoridade:** Guarnições avançadas da Vigília impõem toque de vela e queimam madeira suspeita antes que encoste na boia.
+**Economia:** Abastecimento de quarentena, remessa de sal grosso e destruição controlada de botes atingidos pela espuma roxa.
+**Conflito atual:** A maré violeta ultrapassou duas linhas de boias neste mês e forçou recuo de postos na pedra costeira.
+**História:** Aqui a corrupção do Vazio vaza para as águas abertas do Novo Mundo, tingindo a rebentação em faixas espessas. As barcaças de ronda mantêm fogueiras de alcatrão sempre acesas para sinalizar o limite seguro de navegação.
+**Aparência:** Ondas agitadas coroando rochedos fendidos com espuma lavanda que borbulha fria sob vento metálico.
 **Fonte:** universe/void
 
 ## RUN-ILH-cidadela-de-ferro-de-mordekaiser — Cidadela de Ferro de Mordekaiser
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: SS-SSS · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sem lei humana
-**Economia:** Relíquias de aço preto e correntes de contenção
-**Conflito atual:** Sinais de martelo ecoando de dentro das muralhas vazias.
-**História:** Cidadela de Ferro de Mordekaiser traz para o mar de Novo Mundo os costumes de Noxus, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Fortaleza enorme de metal escuro cercada por névoa fria sob relâmpagos parados.
+**Autoridade:** Nenhuma lei humana vinga nos pátios vazios; sentinelas observam de longe sem ousar lançar gancho na muralha.
+**Economia:** Raro contrabando de placas de ferro preto e correntes de contenção arrancadas das torres externas.
+**Conflito atual:** Pancadas rítmicas de martelo ecoam por trás dos portões trancados mesmo sem sinal de fogueira ou fumaça.
+**História:** A fortaleza de aço associada aos relatos antigos de Noxus fincou raízes nesta ilha gelada do Novo Mundo. Nem tempestade forte consegue descamar os bastiões, que devolvem o rugido da maré como um tambor oco.
+**Aparência:** Castelo colossal de metal escuro cercado por bruma gelada, correntes arriadas e raios congelados no céu chumbo.
 **Fonte:** universe/mordekaiser
 
 ## RUN-ILH-vale-das-arvores-palidas-arena-de-aatrox — Vale das Árvores Pálidas (Arena de Aatrox)
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: SS · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sem governo
-**Economia:** Nenhuma
-**Conflito atual:** Chão manchado de cinza onde a madeira não brota há gerações.
-**História:** Vale das Árvores Pálidas (Arena de Aatrox) traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
-**Aparência:** Garganta rochosa de troncos brancos secos sob céu chumbo e vento cortante.
+**Autoridade:** Ninguém governa a garganta; até corsários endurecidos desviam a rota quando avistam os troncos brancos.
+**Economia:** Não há mercado nem coleta segura; qualquer expedição sai de mãos vazias ou nem retorna ao barco.
+**Conflito atual:** O solo acinzentado recusa semente nova há gerações e guarda marcas frescas de lâmina pesada na rocha.
+**História:** Conhecido nos mapas do Novo Mundo apenas por relatos de fuga, o vale concentra os ecos mais pesados dos errantes antigos. Barqueiros apressam a vela ao longe temendo encontrar quem abriu aquelas fendas na pedra.
+**Aparência:** Desfiladeiro apertado cheio de troncos secos e brancos, cinza solta sobre lajes e céu espesso batido por vento frio.
 **Fonte:** universe/aatrox
 
-**Subcultura:** Clãs Guerreiros das Encostas do Leste
-**Clima:** Vento seco levantando poeira clara sobre bordas de pedra vitrificada
-**Vizinhos e rotas:** Trecho temido do Novo Mundo evitado por barcos de carga lenta
-**Rivalidades:** Guerreiros locais desafiam qualquer capitão forte que ancora perto
+**Subcultura:** Errantes e Reinos Antigos — Gargantas de Aço Partido
+**Clima:** Rajadas áridas arrastando cinza fina sobre pedra vitrificada e garoa curta que desaparece antes de molhar o chão
+**Vizinhos e rotas:** Trecho evitado por cargueiros do Novo Mundo, contornado ao sul rumo às águas menos hostis de Kathkan
+**Rivalidades:** Duelistas errantes param ao largo para medir forças e juram provar coragem antes de qualquer capitão recuar
 
 ## COR-ILH-pais-de-wano-porto-kuri — Porto Kuri (Costas Fechadas de Wano)
 `mar: Novo Mundo · cultura: Corsários (One Piece) · subcultura: Reino Samurai de Wano · tier: S–SS · tipo: ilha · coleção: CORSARIOS_ILHAS`
