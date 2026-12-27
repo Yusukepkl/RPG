@@ -1,12 +1,7 @@
 {
  "ativo": false,
  "parte": 7,
- "atual": {
-  "nome": "teste-007",
-  "inicio": "2026-12-27T18:01Z",
-  "qtd": 21,
-  "teste": true
- },
+ "atual": null,
  "feitos": [],
  "falhas": 0,
  "historico": [
@@ -43,6 +38,12 @@
    "fim": "2026-12-27T17:57Z",
    "imagens": 14,
    "pedidas": 14
+  },
+  {
+   "parte": "teste-007",
+   "fim": "2026-12-27T20:24Z",
+   "imagens": 21,
+   "pedidas": 21
   }
  ]
 }
