@@ -1,14 +1,9 @@
 {
  "ativo": false,
  "parte": 5,
- "atual": {
-  "nome": "teste-005",
-  "inicio": "2026-12-27T00:00Z",
-  "qtd": 14,
-  "teste": true
- },
+ "atual": null,
  "feitos": [],
- "falhas": 1,
+ "falhas": 0,
  "historico": [
   {
    "parte": "teste-001",
@@ -30,6 +25,12 @@
    "parte": "teste-004",
    "fim": "2026-12-26T23:59Z",
    "imagens": 0,
+   "pedidas": 14
+  },
+  {
+   "parte": "teste-005",
+   "fim": "2026-12-27T01:40Z",
+   "imagens": 14,
    "pedidas": 14
   }
  ]
