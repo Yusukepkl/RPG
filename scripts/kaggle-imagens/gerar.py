@@ -80,10 +80,10 @@ NEGATIVO_TIPO = {
     "personagens": "multiple people, 2girls, 2boys, crowd, group",
     "ilhas": "people, crowd, character focus",
     "itens": "two objects, pair, multiple objects, item sheet, reference sheet, variations, collection, multiple views, hands, holding, person, character",
-    "bestiario": "human, person, chibi, plush, jar, bottle, object",
+    "bestiario": "human, person, chibi, plush, jar, bottle, object, cart, vehicle, building",
     "tripulacoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, multiple flags",
     "faccoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, books, multiple flags",
-    "poderes": "face, eyes, close-up face, multiple people, animal, food, cup, furniture",
+    "poderes": "face, eyes, close-up face, multiple people, character, armor, mecha, full body, animal, food, cup, furniture",
 }
 ENQUADRAMENTO = {
     "personagens": "upper body, solo, looking at viewer, simple background of where they live",
@@ -216,7 +216,7 @@ def ler_tags(bruto, nome="", limite=20):
             t = t.lower()
         if palavras_nome & set(re.findall(r"\w{3,}", t.lower())):
             continue
-        if not re.fullmatch(r"[a-z '\-]+", t.lower()) or re.search(r"\b(npc|concept|design|stage|rare|prestige|symbol of|scale|jug|jar|bottle)\b", t.lower()):
+        if not re.fullmatch(r"[a-z '\-]+", t.lower()) or re.search(r"\b(npc|concept|design|stage|rare|prestige|symbol of|scale|jug|jar|bottle|cart|wagon|vehicle)\b", t.lower()):
             continue
         limpas.append(t.lower())
     return ", ".join(list(dict.fromkeys(limpas))[:limite])[:350], sujeito, jovem
@@ -224,6 +224,10 @@ def ler_tags(bruto, nome="", limite=20):
 
 def montar_prompt(it):
     partes = []
+    if it["_arq"] in ("tripulacoes", "faccoes") and it.get("_tags"):
+        # O emblema vai na frente, onde pesa mais no desenho.
+        emblema = it["_tags"].split(",")[0].strip()
+        partes.append(f"flag with a large {emblema} emblem in the center")
     if it["_arq"] == "personagens":
         partes.append(it.get("_sujeito") or "1boy")
     partes.append(ENQUADRAMENTO[it["_arq"]])
