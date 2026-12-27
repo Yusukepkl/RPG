@@ -5082,176 +5082,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-urgot-chamas-ecoantes — Chamas Ecoantes (Urgot P)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: B · campeão: Urgot · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; usa força de fogo.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada uma das seis pernas mecânicas de Urgot esconde um cano de escopeta no joelho que cospe um cone de chamas quimtec quando o corpo vira naquela direção. Rodar ao redor da presa permite disparar um joelho atrás do outro sem deixar canto seguro.
+**Custo e limite:** Cada cano precisa esfriar depois do estampido; quem se mantém colado sempre no mesmo flanco apagado enfrenta muito menos fogo do que quem dança em volta.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Urgot#P
 
 ## RUN-HAB-urgot-carga-corrosiva — Carga Corrosiva (Urgot Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: A · campeão: Urgot · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** O colosso lança uma cápsula cilíndrica que cai chiando e explode numa nuvem ácida capaz de corroer couro e deixar as pernas inimigas lentas. O estrondo também marca a vítima para guiar as rajadas mecânicas do próprio atirador.
+**Custo e limite:** A cápsula demora uma fração no ar depois de cair, e quem sai do círculo antes do estouro escapa seco sem levar ácido nem marca.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Urgot#Q
 
 ## RUN-HAB-urgot-expurgar — Expurgar (Urgot W)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: A · campeão: Urgot · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de fogo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** O canhão do braço gira a uma velocidade furiosa e cospe uma chuva incessante de balas pesadas contra quem estiver mais perto ou marcado pelas técnicas anteriores. As pernas de aranha mantêm o passo firme enquanto ele atira sem parar.
+**Custo e limite:** As passadas ficam mais lentas sob o coice da metralhadora e a mira escolhe sozinha o alvo marcado ou mais próximo, podendo desperdiçar chumbo num obstáculo.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Urgot#W
 
 ## RUN-HAB-urgot-desdem — Desdém (Urgot E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: A · campeão: Urgot · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno; ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Urgot ergue uma blindagem esverdeada nos ombros, dá um arranco curto para a frente com os pistões bufando e agarra o primeiro infeliz no caminho para jogá-lo de costas atrás de si. O tombo deixa o adversário desnorteado diante dos joelhos armados.
+**Custo e limite:** Há uma pausa nítida antes do arranco que avisa o avanço; errar o agarrão gasta o escudo em vão e deixa o colosso exposto no meio do espaço vazio.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Urgot#E
 
 ## RUN-HAB-urgot-pior-que-a-morte — Pior que a Morte (Urgot R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: S · campeão: Urgot · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Uma broca com corrente disparada do tórax crava no rival ferido, atravessando o espaço até enganchar na carne e arrastá-lo devagar rumo ao moedor interno de Urgot. Se o alvo já estiver fraco demais, as correntes puxam o corpo inteiro para o triturador e espalham pavor em volta.
+**Custo e limite:** Alvo com bastante vigor ainda suporta o arpão sem ser puxado; além disso, o projétil voa em linha estreita e pode ser desviado ou bloqueado antes de fisgar o alvo certo.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Urgot#R
 
 ## RUN-HAB-varus-vinganca-viva — Vingança Viva (Varus P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Varus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Sempre que abate um soldado ou ajuda a derrubar um rival, a energia darkin que corre no arco de Varus ferve mais depressa. Os braços puxam a corda em ritmo frenético e cada disparo carrega ainda mais malícia acumulada.
+**Custo e limite:** Sem mortes frescas ou quedas recentes na roda, o arqueiro precisa contar apenas com a cadência comum da corda.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Varus#P
 
 ## RUN-HAB-varus-flecha-perfurante — Flecha Perfurante (Varus Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Varus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Varus estica a corda viva do arco até o limite enquanto a ponta violeta engrossa com ruína, disparando uma seta comprida que rasga toda a fila inimiga. Quanto mais tempo segura o puxão, mais longe e mais fundo o tiro atravessa.
+**Custo e limite:** Carregar o arco prende os pés em marcha lenta e entrega a intenção da mira para quem presta atenção; se o tiro falhar, a energia darkin se dispersa no ar vazio.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Varus#Q
 
 ## RUN-HAB-varus-aljava-da-ruina — Aljava da Ruína (Varus W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Varus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** As flechas comuns de Varus mancham o alvo com marcas podres que estouram violentamente quando outra técnica do arqueiro acerta a mesma vítima. Quando desperta a fúria latente da aljava, a próxima seta carregada morde muito mais fundo em carne já aberta.
+**Custo e limite:** Sem o estouro de uma habilidade seguida, as manchas apagam sem grande estrago; desperdiçar o tiro reforçado num escudo cheio perde o melhor peso da caçada.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Varus#W
 
 ## RUN-HAB-varus-chuva-de-flechas — Chuva de Flechas (Varus E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Varus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Uma saraivada vertical cai do alto e rasga o solo com farpas escuras que empastam a lama, atrapalham a corrida dos inimigos e detêm qualquer ferida tentando fechar. O impacto também detona todas as manchas podres que já dormiam ali.
+**Custo e limite:** A área coberta é estreita e só cobra caro enquanto a vítima permanece pisando na terra suja de farpas.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Varus#E
 
 ## RUN-HAB-varus-corrente-da-corrupcao — Corrente da Corrupção (Varus R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Varus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; imobiliza os pés do oponente no lugar.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Um feixe vivo de tentáculos darkin dispara em linha reta e amarra o primeiro inimigo direto ao chão, corroendo a vontade dele. Logo depois, as raízes púrpuras se esticam por conta própria para laçar quem ficou perto demais da vítima inicial.
+**Custo e limite:** As gavinhas só alastram se os companheiros do alvo continuarem juntos; quem se afasta depressa foge do contágio antes de sentir o aperto no tornozelo.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Varus#R
 
 ## RUN-HAB-vayne-cacadora-noturna — Caçadora Noturna (Vayne P)
 `sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 1 · rank: C · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Basta Vayne cravar os olhos num inimigo que recua para a postura dela inclinar para a frente e o passo ganhar uma pressa fria de caça. A distância encurta sem barulho enquanto a besta pesada já gira pronta para o próximo tiro.
+**Custo e limite:** O impulso some se ela se afastar do rastro ou virar o rosto para fugir; perseguir com essa cegueira também facilita cair em emboscada.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#P
 
 ## RUN-HAB-vayne-rolamento — Rolamento (Vayne Q)
 `sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** A caçadora gira o corpo rente ao chão num salto seco para o lado, escapando da trajetória reta de um corte ou flecha enquanto engatilha a besta em pleno giro. O próximo disparo sai ainda mais afiado depois da cambalhota.
+**Custo e limite:** O rolamento é curto e não atravessa paredes nem cercas altas; se rolar para o canto errado, acaba colada num brigão que só queria vê-la mais perto.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#Q
 
 ## RUN-HAB-vayne-dardos-de-prata — Dardos de Prata (Vayne W)
 `sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado; usa força de veneno.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Dois tiros consecutivos riscam anéis prateados em volta do alvo; o terceiro disparo acerta com uma precisão cirúrgica que atravessa couraça grossa e carne dura sem pedir licença. Quanto mais encorpado o oponente, mais fundo dói a prata.
+**Custo e limite:** Trocar de alvo antes de completar a trinca apaga toda a contagem, obrigando a caçadora a recomeçar do zero contra outro corpo.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#W
 
 ## RUN-HAB-vayne-condenar — Condenar (Vayne E)
 `sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 3 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; trava o alvo com impacto atordoante; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Vayne saca a besta pesada das costas e dispara um virote maciço que arremessa o inimigo para trás num impacto seco. Se o corpo voar de encontro a parede, mastro ou rocha, a flecha prega o alvo ali atordoado por completo.
+**Custo e limite:** Em campo aberto, sem pedra ou muro por perto, o disparo apenas afasta o brigão e às vezes até ajuda o inimigo a escapar vivo.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#E
 
 ## RUN-HAB-vayne-hora-final — Hora Final (Vayne R)
 `sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 5 · rank: A · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Ela baixa o capuz, destrava o arco maior e entra numa caçada sem piedade onde cada disparo morde mais fundo e a corrida atrás de presas fica feroz. Durante o clímax dessa caça, cada rolamento esconde sua silhueta por um breve instante na penumbra.
+**Custo e limite:** Um feitiço de área ou clarão bem colocado acerta mesmo quem não aparece aos olhos; a postura também pede manter o avanço agressivo antes que o fôlego da caçada esfrie.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#R
 
 ## RUN-HAB-veigar-poder-maligno-fenomenal — Poder Maligno Fenomenal (Veigar P)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: B · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada vez que um feitiço de Veigar acerta um rival ou abate uma criatura, fagulhas roxas giram direto para dentro da luva do yordle e inflam a malícia dele sem parar. Com o tempo, até uma faísca pequena ganha peso de pancada pesada.
+**Custo e limite:** No começo da luta, antes de acumular poder em vários alvos, a bruxaria dele tem alcance curto e exige paciência de quem ainda está enchendo o caldeirão.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Veigar#P
 
 ## RUN-HAB-veigar-golpe-maligno — Golpe Maligno (Veigar Q)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: A · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de sombra.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Um dardo concentrado de energia roxa parte do cajado de Veigar e atravessa até dois oponentes em linha reta. Quando o raio mata o que acerta, a luva dele bebe o resto da centelha para encorpar ainda mais os feitiços futuros.
+**Custo e limite:** A linha para no segundo obstáculo encontrado; quem fica escondido atrás de dois guardas ou carroças escapa intacto da punhalada mágica.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Veigar#Q
 
 ## RUN-HAB-veigar-materia-escura — Matéria Escura (Veigar W)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: A · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; põe aliado, clone ou armadilha no convés para pressionar o inimigo; usa força de sombra.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Veigar ergue o braço e arranca do céu um bloco pesado de névoa comprimida que despenca com estrondo sobre uma pequena roda marcada por um halo violeta. O baque esmaga tudo que ficou parado debaixo da mancha.
+**Custo e limite:** A marca no chão avisa bem antes de a pedra cair, dando tempo de sobra para qualquer passo desperto desviar quando não está preso.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Veigar#W
 
 ## RUN-HAB-veigar-horizonte-de-eventos — Horizonte de Eventos (Veigar E)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: A · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** O yordle risca o ar e levanta um anel de pilares torcidos que fecham uma gaiola redonda ao redor dos rivais. Quem encosta na borda estalando ou tenta cruzar com salto apressado para travado no ato, atordoado contra o contorno.
+**Custo e limite:** Quem fica sossegado no miolo do círculo ainda pode atacar e desviar dos golpes que caem ali dentro; além disso, o anel nasce com uma breve demora que permite sair antes de fechar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Veigar#E
 
 ## RUN-HAB-veigar-explosao-primordial — Explosão Primordial (Veigar R)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 5 · rank: S · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Ele junta a raiva do cajado e dispara uma esfera imensa de energia púrpura que persegue a vítima escolhida sem desviar. Quanto mais ferido e sangrando estiver o alvo, maior e mais brutal fica o estouro da bola.
+**Custo e limite:** Contra quem ainda está com a saúde cheia e a guarda fechada, o feitiço custa demais para o estrago que rende; depois de soltar a esfera, o cajado precisa descansar bastante.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Veigar#R
 
 ## RUN-HAB-velkoz-desconstrucao-organica — Desconstrução Orgânica (Vel'Koz P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: A · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** O olho flutuante mede ângulos e fraquezas a cada toque de plasma ou fissura no chão, desenhando anéis geométricos sobre o corpo estudado. Na terceira marca seguida, o esquema se fecha e a carne da vítima cede sem nenhuma defesa física ou mágica aguentar.
+**Custo e limite:** Se o alvo escapar por tempo demais sem levar outro toque, os cálculos somem da superfície e o exame inteiro precisa recomeçar.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#P
 
 ## RUN-HAB-velkoz-fissao-plasmatica — Fissão Plasmática (Vel'Koz Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Vel'Koz dispara um dardo roxo que avança em linha reta até o olho comandar a ruptura, partindo o projétil em dois feixes menores que saem em ângulo reto. Quem leva o choque sente as pernas endurecerem sob o frio da descarga.
+**Custo e limite:** Os raios divididos seguem retas exatas e param no primeiro corpo que esbarra neles; quem calcula bem a diagonal se esconde atrás de um obstáculo simples.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#Q
 
 ## RUN-HAB-velkoz-fenda-do-vazio — Fenda do Vazio (Vel'Koz W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um rasgo fino e vibrante abre na superfície do chão em linha reta, queimando quem cruza a beirada no primeiro estalo. Um compasso depois, a cicatriz inteira detona de volta com ainda mais força ao longo do mesmo traço.
+**Custo e limite:** O segundo estouro só machuca quem continua dormindo sobre a linha já aberta; o rasgo também não segura ninguém que queira sair correndo para o lado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#W
 
 ## RUN-HAB-velkoz-ruptura-tectonica — Ruptura Tectônica (Vel'Koz E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: S · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** O olho projeta um foco roxo no terreno que explode de baixo para cima logo depois, jogando os inimigos no ar com o tranco. Quem já estava colado perto demais da criatura ainda é empurrado para trás num sobressalto.
+**Custo e limite:** A área de erupção é estreita e anunciada no chão, facilitando a fuga de quem presta atenção nos pés.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#E
 
 ## RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida — Raio Desintegrador de Formas de Vida (Vel'Koz R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SS · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; mira o ponto fraco para encerrar alvo já desgastado; usa força de raio.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Vel'Koz finca os tentáculos no ar e vomita um feixe grosso e contínuo de energia pura do centro do olho, varrendo devagar quem tenta escapar. O raio atrasa o passo dos atingidos e derrete completamente qualquer corpo que já tenha sido analisado.
+**Custo e limite:** Fica travado no mesmo lugar enquanto despeja o feixe e gira devagar; um ataque vindo pelas costas ou um empurrão firme interrompe o experimento na hora.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#R
 
