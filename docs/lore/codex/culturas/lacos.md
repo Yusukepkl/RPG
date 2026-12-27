@@ -544,7 +544,7 @@
 **Tom:** comércio
 **Motivo:** Águas de Sentina divide tavernas, rotas de contrabando e o mesmo gosto por apostas de cais com os portos corsários.
 **Troca:** Corsários trocam mapas de correntes e pólvora seca por arpões Buhru e conserto rápido nas docas do matadouro.
-**Pelas costas:** "Marujo de Sentina chama corsário de "garoto de bandeira nova"; corsário chama Sentina de "barril de pólvora com música"."
+**Pelas costas:** "Marujo de Sentina chama corsário de 'garoto de bandeira nova'; corsário chama Sentina de 'barril de pólvora com música'."
 **Cena de porto:** Na Baía do Sussurro, um piloto corsário e uma capitã de Sentina apostam quem cruza o canal mais rápido sem acordar a serpente.
 
 ## RUN-LAC-02 — Runeterra × Clãs de Selos
@@ -584,7 +584,7 @@
 **Tom:** comércio
 **Motivo:** Caçadores de recompensa de Sentina e guildas neutras vendem contratos e rastros de feras nos mesmos murais.
 **Troca:** Trocam informações sobre monstros marinhos, licenças de passagem e serviços de busca em ilhas perigosas.
-**Pelas costas:** "Guildas chamam Sentina de "mercado sem recibo"; gente de Sentina diz que guilda cobra caro até pelo vento."
+**Pelas costas:** "Guildas chamam Sentina de 'mercado sem recibo'; gente de Sentina diz que guilda cobra caro até pelo vento."
 **Cena de porto:** No balcão da Bastilha de Escória, um caçador de recompensas compara o cartaz de um tubarão gigante com a balança do corretor.
 
 ## RUN-LAC-07 — Runeterra × Serras da Respiração
