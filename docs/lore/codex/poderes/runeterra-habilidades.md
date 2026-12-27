@@ -882,176 +882,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-darius-hemorragia — Hemorragia (Darius P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: B · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de sangue.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada golpe do machado abre talhos fundos que continuam sangrando mesmo quando o rival recua para respirar. Ao acumular cortes seguidos no mesmo corpo ou derrubá-lo com a execução final, a fúria da Legião sobe pelos braços de Darius, engrossando cada batida e espalhando o sangramento a qualquer vizinho.
+**Custo e limite:** Exige troca longa e colada ao alvo para empilhar feridas até o limite; duelistas que batem e saem fora de alcance esfriam o embalo antes da lâmina aquecer de verdade.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Darius#P
 
 ## RUN-HAB-darius-dizimar — Dizimar (Darius Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Gira o machado pesado num arco redondo ao redor da cintura, rasgando com a ponta larga todos os corpos na borda externa; cada alvo atingido pelo aço abre sangramento novo e devolve fôlego vigoroso ao ombro do general.
+**Custo e limite:** Enquanto prepara o giro o corpo entrega a abertura clara; quem dá um passo à frente e cola no cabo de madeira leva apenas pancada seca, sem sangramento nem fôlego recuperado.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Darius#Q
 
 ## RUN-HAB-darius-ataque-mutilador — Ataque Mutilador (Darius W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Usa força de sangue.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Abaixa a lâmina num golpe curto e brutal focado nos tendões e coxas do inimigo, abrindo corte extra e travando a passada por um respiro; se o golpe abate uma presa enfraquecida, o braço volta livre para repetir a batida.
+**Custo e limite:** Funciona apenas na distância do punho e anuncia a intenção quando o ombro esquerdo desce antes da pancada; escudos baixos firmes ou recuo seco deixam o machado varrer o vazio.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Darius#W
 
 ## RUN-HAB-darius-apreender — Apreender (Darius E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Lança o gancho recurvo do machado por cima de escudos erguidos e arrasta os oponentes à frente direto para o peito com um tranco que quebra a postura; o treino com o ferro ainda ensina o general a achar brechas em couraças pesadas.
+**Custo e limite:** O alcance do gancho é curto e pede pés cravados no piso; puxar um grupo fechado de uma vez ou um lutador mais rápido de curta distância joga Darius cercado sem rota de saída.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Darius#E
 
 ## RUN-HAB-darius-guilhotina-de-noxus — Guilhotina de Noxus (Darius R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: S · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Salta com o machado erguido sobre o alvo escolhido e desce o fio verticalmente para partir osso e placa sem poupar armadura, batendo com fúria crescente conforme o corpo já sangra pelos cortes anteriores; se a execução derruba a vítima, a adrenalina reacende o braço para golpear outra vez.
+**Custo e limite:** Desperdiça vigor pesado quando desferida cedo contra quem ainda está inteiro e de guarda alta; qualquer golpe que interrompa o salto ou proteja a vítima rouba o momento decisivo.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Darius#R
 
 ## RUN-HAB-diana-espada-de-prata-lunar — Espada de Prata Lunar (Diana P)
 `sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: B · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada técnica usada acelera os braços de Diana enquanto a espada curva recolhe clarão prateado; a cada poucos cortes consecutivos, a lâmina estoura numa meia-lua luminosa que varre os inimigos próximos em leque curto.
+**Custo e limite:** Pede sequência firme de golpes colados para manter o aço brilhando; paradas forçadas para aparar tiros ou perseguir alguém que corre apagam o carregamento antes da varredura sair.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Diana#P
 
 ## RUN-HAB-diana-golpe-crescente — Golpe Crescente (Diana Q)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Oculta a silhueta para emboscar ou escapar; altera a postura ou o porte do corpo durante a luta; usa força de lua.
-**Custo e limite:** Perde o disfarce se encostar no rival ou sofrer golpe em área.
+**Efeito narrativo:** Despeja uma lâmina curva de luz prateada que viaja pelo lado direito rasgando todos os corpos no caminho e pinta os feridos com um brilho pálido de luar que denuncia a posição mesmo em noite fechada.
+**Custo e limite:** A curva rígida deixa o flanco esquerdo descoberto e previsível para espadachins atentos; errar a marca luminosa também tira da guerreira o atalho de avançar uma segunda vez.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Diana#Q
 
 ## RUN-HAB-diana-cascata-livida — Cascata Lívida (Diana W)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; ergue camada protetora para absorver parte da pancada; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Conjura esferas de fogo lunar que orbitam seu tronco e estouram ao tocar nos adversários, levantando uma camada protetora prateada sobre a armadura; quando a última esfera detona, o escudo luminoso ganha reforço imediato.
+**Custo e limite:** As esferas exigem contato bem perto da guarda para estourar, forçando Diana a mergulhar no aperto; contra arqueiros que mantêm folga, o manto esfria e desaparece sem cobrar troco.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Diana#W
 
 ## RUN-HAB-diana-zenite-lunar — Zênite Lunar (Diana E)
 `sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; usa força de lua.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Arremessa o corpo num risco prateado até o oponente escolhido, ferindo no choque seco; se o alvo ainda carrega a marca luminosa da espada crescente, o impulso se renova na hora e libera novo bote contra outra vítima marcada.
+**Custo e limite:** A investida sempre termina colada no meio da guarda rival sem deixar marcha ré pronta; pular sobre alguém sem brilho lunar esgota o fôlego e isola Diana longe do apoio.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Diana#E
 
 ## RUN-HAB-diana-colapso-minguante — Colapso Minguante (Diana R)
 `sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: S · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Puxa os inimigos ao redor para o próprio centro com um repuxo frio que desacelera as pernas e, um respiro depois, faz um feixe espesso de luar desabar sobre o aglomerado com impacto maior para cada corpo arrastado.
+**Custo e limite:** Obriga a guerreira a sustentar o centro do tumulto até a queda da luz; adversários ágeis que escapam da roda antes do estrondo esvaziam boa parte da pancada final.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Diana#R
 
 ## RUN-HAB-dr-mundo-vai-para-onde-quer — Vai Para Onde Quer (Dr. Mundo P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** A casca química de Mundo ignora o primeiro empurrão, corda ou golpe atordoante que tentaria prendê-lo, derrubando no piso uma cápsula arroxeada de soro enquanto suas veias seguem fechando cortes sozinhas; apanhar a cápsula renova vigor e prepara nova resistência.
+**Custo e limite:** Cada trava repelida rasga parte do próprio corpo ao soltar a cápsula no chão; se um oponente ligeiro pisar no frasco antes dele recolher, esmaga o remédio e corta o alívio.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/DrMundo#P
 
 ## RUN-HAB-dr-mundo-serra-infectada — Serra Infectada (Dr. Mundo Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Arremessa reto um cutelo serrilhado e encardido que atravessa o ar girando, abre talho proporcional à robustez do alvo e trava o passo da vítima; quando a lâmina morde carne, Mundo devolve parte do vigor gasto no esforço.
+**Custo e limite:** Arremessar no vazio drena fôlego à toa, e o cutelo trava na primeira caixa, parede ou soldado menor que entre na linha reta antes do alvo maior.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/DrMundo#Q
 
 ## RUN-HAB-dr-mundo-choquinho-cardiaco — Choquinho Cardíaco (Dr. Mundo W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Aciona fios químicos e dispara corrente elétrica ao redor do tronco, chamuscando quem chega perto enquanto guarda parte dos golpes recebidos; ao encerrar o circuito com um estouro, devolve vigor proporcional ao castigo aguentado — maior se atingir rivais colados.
+**Custo e limite:** Manter o choque ligado consome fôlego contínuo e exige abraçar o tumulto até o estouro final; descarregar o pulso no ar desperdiça todo o retorno esperado.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/DrMundo#W
 
 ## RUN-HAB-dr-mundo-traumatismo — Traumatismo (Dr. Mundo E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Desce uma pancada descomunal com a maleta médica pesada, ganhando mais brutalidade conforme acumula ferimentos; quando o baque derruba uma presa ou recruta, o corpo voa para trás atropelando todos que estiverem atrás na mesma fila.
+**Custo e limite:** O alcance curto da maleta obriga o gigante a alcançar o rival no braço com a guarda escancarada; se a vítima aguentar de pé sem cair, o arremesso em linha não dispara.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/DrMundo#E
 
 ## RUN-HAB-dr-mundo-dosagem-maxima — Dosagem Máxima (Dr. Mundo R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Estoura frascos de Quimtec direto na veia, inchando ombros e pernas, acelerando a corrida e fechando cortes fundos à vista em ritmo absurdo enquanto cada soco ou pancada de maleta ganha força bruta.
+**Custo e limite:** A overdose química derruba o corpo em cansaço pesado ao terminar e transforma Mundo num alvo gigantesco que atrai todo veneno, chama ou ferro feito para travar regeneração.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/DrMundo#R
 
 ## RUN-HAB-draven-league-of-draven — League of Draven (Draven P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada machado aparado no ar ou recruta derrubado sem quebrar o ritmo infla o ego de Draven e conquista o grito da arquibancada; quando enfim abate um rival importante, embolsa moedas extras proporcionais ao tamanho do espetáculo.
+**Custo e limite:** Cair derrotado ou deixar o combate esfriar derruba boa parte da adoração reunida, empurrando o carrasco a arriscar jogadas vistosas mesmo quando o bom senso pediria cautela.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Draven#P
 
 ## RUN-HAB-draven-revolucao-do-machado — Revolução do Machado (Draven Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Roda um dos machados curvos até o fio assobiar antes do lançamento; após morder o oponente, a arma ricocheteia alto no ar acompanhando a direção da passada de Draven e desenha o ponto exato para ser apanhada em corrida.
+**Custo e limite:** A marca no chão também denuncia para os inimigos onde o carrasco precisa pisar em seguida; segurar dois machados no ar obriga atenção constante ao piso e abre brecha para emboscada no ponto de pouso.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Draven#Q
 
 ## RUN-HAB-draven-adrenalina — Adrenalina (Draven W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Solta o fôlego, gira os ombros e dispara numa corrida explosiva que acelera o ritmo de arremesso dos machados; cada lâmina giratória aparada de volta no ar reacende o sangue e libera nova arrancada.
+**Custo e limite:** Torra a resistência com rapidez quando ativada sem apanhar o machado de volta, e o embalo dura poucos passos; quem força Draven a perder a captura desliga o ritmo na hora.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Draven#W
 
 ## RUN-HAB-draven-sai-da-frente — Sai da Frente (Draven E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Atira os dois machados lado a lado rasgando uma faixa reta que empurra inimigos para fora da trilha, corta saltos em curso e deixa quem foi atingido arrastando os calcanhares.
+**Custo e limite:** A faixa estreita é simples de desviar em praça aberta, e enquanto as lâminas correm longe as mãos ficam brevemente vazias para responder a um ataque colado.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Draven#E
 
 ## RUN-HAB-draven-reta-da-morte — Reta da Morte (Draven R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; mira o ponto fraco para encerrar alvo já desgastado.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Lança um par colossal de machados girando rente ao terreno por longa distância; ao acertar um rival importante ou atingir o limite da rota, as lâminas freiam, giram no eixo e retornam rasgando o mesmo corredor até a mão do dono.
+**Custo e limite:** O corte enfraquece a cada corpo atravessado antes da volta e exige calcular ângulo fino para pegar gente em movimento; oponentes atentos fogem da faixa tanto na ida quanto no retorno.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Draven#R
 
 ## RUN-HAB-ekko-ressonancia-revo-z — Ressonância Revo-Z (Ekko P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada pancada do bastão ou truque de engrenagem risca uma marca luminosa de giz azul em volta do oponente; ao fechar a terceira batida seguida, o circuito do relógio de oficina estala, freia a reação do alvo e dá a Ekko um impulso ligeiro pelos becos.
+**Custo e limite:** Logo após estourar o estalo num mesmo corpo, a mola exige pausa curta antes de gravar nova leitura sobre ele; atrasar o ritmo entre golpes apaga as marcas já abertas.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ekko#P
 
 ## RUN-HAB-ekko-giratempo — Giratempo (Ekko Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Atira uma engrenagem pesada do relógio que corta o ar em linha reta e, ao alcançar o limite da corda ou esbarrar em alguém, abre em leque luminoso que desacelera o passo ao redor antes de voltar recolhida por um cabo fino ao cinto.
+**Custo e limite:** O retorno só atinge quem insiste em ficar na trilha do recolhimento, permitindo que rivais ágeis escapem para o lado; jogar cedo demais num beco apertado trava a peça no canto e corta a volta.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ekko#Q
 
 ## RUN-HAB-ekko-convergencia-paralela — Convergência Paralela (Ekko W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trava o alvo com impacto atordoante; ergue camada protetora para absorver parte da pancada; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Arremessa um globo de projeção que desenha a silhueta dos passos ensaiados por Ekko e abre no piso um aro de vapor azulado capaz de travar a corrida de quem entra; se o inventor pula dentro do círculo quando a mola dispara, levanta blindagem clara e imobiliza os rivais ali presos.
+**Custo e limite:** A projeção brilha no chão antes da trava fechar, entregando folga para quem nota o sinal sair da roda; ficar longe do aro na hora do estalo reduz a engenhoca a simples nuvem lenta.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ekko#W
 
 ## RUN-HAB-ekko-mergulho-fasico — Mergulho Fásico (Ekko E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Rola curto pelo terreno para escapar de uma lâmina enquanto sobrecarrega o bastão de oficina com faísca azulada; no passo seguinte, salta com rastro luminoso direto contra o alvo selecionado, fechando distância num piscar.
+**Custo e limite:** O rolamento inicial cobre poucos palmos e precisa de piso firme para não escorregar; mergulhar no meio de uma roda fechada logo depois gasta a única folga imediata das pernas.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ekko#E
 
 ## RUN-HAB-ekko-cronoquebra — Cronoquebra (Ekko R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate; isola o corpo do perigo imediato por um momento breve.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Um rastro de projeção azul acompanha os passos recentes ensaiados por Ekko e, ao girar a chave do relógio no cinto, um cabo elástico com propulsor Hextec o recolhe até aquele ponto marcado, soltando uma explosão luminosa que empurra perigos para longe e fecha cortes leves com vapor Quimtec.
+**Custo e limite:** A engrenagem só registra um ponto recente da própria corrida e o rastro aceso avisa qualquer vigia para onde o cabo vai puxá-lo; se for amarrado ou atordoado antes de girar a chave, o dispositivo não dispara.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ekko#R
 
