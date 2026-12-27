@@ -1932,176 +1932,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-ksante-instinto-valente — Instinto Valente (K'Sante P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Os golpes das técnicas de K'Sante deixam uma rachadura luminosa sobre o rival por um breve tempo. Acertar o alvo marcado com pancada direta estoura o selo abrindo fenda profunda, ainda mais feroz quando ele abandona a guarda pesada.
+**Custo e limite:** A marca some se o adversário mantiver distância por um instante, exigindo pressão constante para transformar o sinal em estrago.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#P
 
 ## RUN-HAB-ksante-golpes-de-ntofo — Golpes de Ntofo (K'Sante Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** K'Sante esmaga as tonfas de pedra à frente numa faixa curta, rachando o solo e atrasando quem fica na borda. Depois de encaixar duas batidas seguidas, a próxima levanta uma onda que puxa os inimigos direto contra seu peito.
+**Custo e limite:** Errar o ritmo ou esperar demais esfria a sequência inteira, obrigando o guerreiro a recomeçar as batidas antes de ganhar o puxão.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#Q
 
 ## RUN-HAB-ksante-criador-de-caminhos — Criador de Caminhos (K'Sante W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; trava o alvo com impacto atordoante; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** O guerreiro fecha os ntofós diante do corpo, absorvendo boa parte das pancadas enquanto resiste a qualquer empurrão. Ao soltar o fôlego, dispara como aríete em linha reta, arrastando e atordoando quem bloqueia a passagem.
+**Custo e limite:** Enquanto segura a defesa ele praticamente não sai do lugar e precisa escolher a reta exata antes da arrancada, sem conseguir curvar no meio do trajeto.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#W
 
 ## RUN-HAB-ksante-passo-forte — Passo Forte (K'Sante E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; ergue camada protetora para absorver parte da pancada; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** K'Sante dá um arranco veloz cobrindo os ombros com um escudo de pedra erguida pelo impacto. Quando salta em direção a um aliado, o passo alcança mais longe e ainda veste o companheiro com a mesma proteção.
+**Custo e limite:** Sozinho ele não cruza muros espessos com esse avanço curto, dependendo da postura de combate ou de um parceiro bem colocado para ganhar fôlego.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#E
 
 ## RUN-HAB-ksante-forma-irrestrita — Forma Irrestrita (K'Sante R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** K'Sante estilhaça as tonfas em lâminas leves, agarra um adversário e o arremessa longe — atravessando até paredes grossas se houver pedra atrás. Isolado no duelo, sacrifica parte da própria couraça em troca de golpes vorazes, passo frenético e cortes rápidos.
+**Custo e limite:** Ficar sem a casca defensiva torna o guerreiro frágil fora do um contra um; se errar o arremesso para o meio do bando rival, não sobra fôlego para sair inteiro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#R
 
 ## RUN-HAB-kaisa-segunda-pele — Segunda Pele (Kai'Sa P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Cada tiro ou ferrão de Kai'Sa crava uma cicatriz de plasma violáceo no rival; quando o corpo acumula cinco marcas, o tecido arrebenta em corrosão brutal contra feridos. Conforme a caçadora se adapta ao ritmo da batalha, as três técnicas principais ganham mutações próprias.
+**Custo e limite:** As marcas precisam ser fechadas rápido antes que esfriem, e um oponente que evita imobilizações dos aliados de Kai'Sa atrasa bastante o estouro.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#P
 
 ## RUN-HAB-kaisa-chuva-icathiana — Chuva Icathiana (Kai'Sa Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** As placas do ombro se abrem e cuspem uma revoada de mísseis guiados divididos entre todos os inimigos próximos. Se apenas uma presa estiver no círculo, o enxame inteiro converge sobre ela num bombardeio concentrado.
+**Custo e limite:** No meio de uma onda de soldados, os projéteis se espalham e perdem muito impacto contra o verdadeiro alvo.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#Q
 
 ## RUN-HAB-kaisa-exploradora-do-vazio — Exploradora do Vazio (Kai'Sa W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Kai'Sa dispara um jato fino e longuíssimo de plasma roxo que revela o alvo atingido e empilha cicatrizes no peito dele. Com a carapaça evoluída, o feixe marca ainda mais fundo e deixa a caçadora pronta para disparar outro logo em seguida se acertar um rival principal.
+**Custo e limite:** Um bicho ou escudo barato na trajetória engole o feixe inteiro, anulando tanto a marca quanto a chance de repetir o disparo.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#W
 
 ## RUN-HAB-kaisa-sobrecarga — Sobrecarga (Kai'Sa E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A carapaça aquece e dispara as pernas de Kai'Sa em corrida acelerada por um instante, devolvendo-a ao duelo com os braços zumbindo em ritmo vertiginoso. Depois de evoluir a armadura, o arranque também a oculta da vista por um piscar.
+**Custo e limite:** Durante a disparada ela não consegue atirar uma única flecha de plasma, precisando usar o impulso para se reposicionar em vez de fugir cega.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#E
 
 ## RUN-HAB-kaisa-instinto-assassino — Instinto Assassino (Kai'Sa R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Sobre qualquer adversário já riscado pelo plasma, Kai'Sa atravessa grande distância em linha quase instantânea até o lado escolhido e aterrissa envolta em um escudo resistente para concluir a caçada.
+**Custo e limite:** Sem marca acesa ninguém serve de destino para o mergulho, e cair atrás da linha inimiga sem rota de fuga transforma o escudo em mera sobrevida.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#R
 
 ## RUN-HAB-kalista-aprumo-marcial — Aprumo Marcial (Kalista P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: B · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada arremesso de lança embala um salto curto de Kalista na direção que quiser, emendando ataque e esquiva numa dança contínua. Ela também porta a Lança Negra para selar juramento de guerra com um companheiro escolhido.
+**Custo e limite:** Pés pesados ou ventos que seguram o passo encurtam o tamanho do salto, e cancelar a investida no meio do gesto não devolve o movimento.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kalista#P
 
 ## RUN-HAB-kalista-perfurar — Perfurar (Kalista Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: A · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Kalista atira uma lança rápida e fina que rasga o ar em linha reta. Quando o ferro atravessa e derruba o primeiro alvo, continua o voo carregando todas as lanças já cravadas na vítima para dentro do próximo corpo.
+**Custo e limite:** Se a ponta parar num adversário resistente sem derrubá-lo, o projétil morre ali mesmo sem estender a fileira de espetos.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kalista#Q
 
 ## RUN-HAB-kalista-vigia — Vigia (Kalista W)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: A · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Reforça postura, pressão tática ou proteção curta.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Uma alma de olhos pálidos parte em patrulha e avisa com um guincho se avistar inimigos escondidos na mata. Quando Kalista e o aliado jurado acertam o mesmo rival em sequência, o voto arranca uma fatia pesada do vigor da presa.
+**Custo e limite:** O espírito vigia apenas a rota traçada e se desfaz com facilidade sob golpes diretos; longe do parceiro jurado, a força do pacto se cala.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kalista#W
 
 ## RUN-HAB-kalista-lacerar — Lacerar (Kalista E)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 3 · rank: A · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Todas as lanças espetadas na carne permanecem visíveis até Kalista fechar o punho e arrancá-las de uma só vez, dilacerando o corpo e pesando as pernas do rival. Se o rasgo derrubar alguém, o esforço zera na hora para puxar de novo.
+**Custo e limite:** Puxar cedo demais com poucas hastes cravadas desperdiça o ritmo da caçada e deixa a guerreira esperando antes de tentar outro arranque.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kalista#E
 
 ## RUN-HAB-kalista-chamado-do-destino — Chamado do Destino (Kalista R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: S · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Kalista recolhe o aliado jurado para junto de seu próprio espírito, tirando-o de golpes fatais por um momento. Logo depois o parceiro escolhe para onde voar e cai como cometa, erguendo e empurrando todos os rivais ao redor.
+**Custo e limite:** O juramento falha se o companheiro estiver longe demais da visão de Kalista, e um arremesso imprudente pode atirar o aliado sozinho no meio do cerco.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kalista#R
 
 ## RUN-HAB-karma-impeto-ardente — Ímpeto Ardente (Karma P)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: B · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Cada golpe ou magia de Karma que encontra adversários principais aviva os dragões gêmeos em suas costas, abreviando o intervalo necessário até o próximo cântico do Mantra.
+**Custo e limite:** Afastar-se da troca ou bater apenas em soldados comuns deixa a roda parada e empurra o cântico para mais tarde.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#P
 
 ## RUN-HAB-karma-chama-interior — Chama Interior (Karma Q)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; põe aliado, clone ou armadilha no convés para pressionar o inimigo; usa força de fogo.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Uma esfera esmeralda explode ao encostar no primeiro alvo, ferindo e desacelerando todos na roda. Banhada pelo Mantra, ela cria um chão rachado em lentidão que detona outra vez com violência muito maior.
+**Custo e limite:** O projétil estoura no primeiro obstáculo à frente, e o trecho vibrante do Mantra dá tempo de escapar da explosão maior para quem reage depressa.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#Q
 
 ## RUN-HAB-karma-decisao-absorta — Decisão Absorta (Karma W)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Imobiliza os pés do oponente no lugar; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Eficaz contra quem hesita; falha diante de alvos firmes demais ou fora de alcance.
+**Efeito narrativo:** Karma estica um laço dourado até o inimigo próximo; se a corda aguentar até o fim sem se partir pela distância, prende os pés da presa no solo. Unida ao Mantra, a técnica ainda costura as feridas da própria Karma ao abrir e ao fechar o vínculo.
+**Custo e limite:** Um inimigo veloz quebra o cordão correndo para longe e anula tanto a amarra quanto a cura final.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#W
 
 ## RUN-HAB-karma-inspiracao — Inspiração (Karma E)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Um manto translúcido envolve um aliado, engolindo pancadas e acelerando seus calcanhares. Reforçada pelo Mantra, a bênção vira uma onda coletiva que veste o protegido principal com barreira espessa e ainda ampara o bando inteiro ao redor.
+**Custo e limite:** A película aguenta menos fora de formação cerrada; companheiros espalhados demais ficam de fora da onda protetora.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#E
 
 ## RUN-HAB-karma-mantra — Mantra (Karma R)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: S · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Karma canaliza a força ancestral nas costas e eleva sua próxima técnica básica a uma forma muito mais ampla, alternando entre estouro em roda, cura de sobrevivência ou amparo para toda a tripulação.
+**Custo e limite:** O cântico não faz estrago sozinho e exige escolha certa: desperdiçá-lo numa magia fora de hora deixa o grupo sem resposta na virada do combate.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#R
 
 ## RUN-HAB-karthus-desafio-da-morte — Desafio da Morte (Karthus P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Quando o corpo seco cai, o espectro de Karthus recusa o silêncio e permanece erguido sobre as próprias cinzas por um breve tempo, livre para seguir entoando magias até concluir sua última cantiga.
+**Custo e limite:** O espírito não consegue dar um único passo depois da queda; quem sai do raio da cova simplesmente deixa o morto cantar para as pedras.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Karthus#P
 
 ## RUN-HAB-karthus-devastar — Devastar (Karthus Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Um halo esverdeado aparece sob os pés do alvo e estoura logo depois num círculo estreito. Se apanhar apenas uma vítima isolada na área, o clarão concentra toda a ruína e castiga muito mais fundo.
+**Custo e limite:** O aviso no piso entrega o estouro um instante antes da explosão, permitindo que rivais alertas desviem andando sem parar.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Karthus#Q
 
 ## RUN-HAB-karthus-barreira-da-dor — Barreira da Dor (Karthus W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Duas estacas de névoa erguem uma cortina espectral longa atravessando a passagem. Quem ousa cruzar a parede sente os joelhos travarem em lentidão severa e perde firmeza contra encantamentos que chegam em seguida.
+**Custo e limite:** A barreira não barra fisicamente o avanço nem causa estrago ao toque; basta contornar a ponta para evitar a fraqueza.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Karthus#W
 
 ## RUN-HAB-karthus-perverter — Perverter (Karthus E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajusta distância e cria brecha para contra-ataque.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Com a névoa recolhida, cada morte por perto alimenta o fôlego de Karthus; ao liberá-la, um anel pútrido gira sem parar em volta do manto, corroendo todo inimigo que tenta lutar colado.
+**Custo e limite:** Manter o redemoinho aberto suga a reserva depressa; esquecer a névoa ligada longe dos rivais esvazia o fôlego sem proveito.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Karthus#E
 
 ## RUN-HAB-karthus-requiem — Réquiem (Karthus R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Karthus ergue o cajado e entoa um canto fúnebre que abraça cada inimigo vivo, sem importar distância ou muralha. Ao fim da melodia, um pilar pálido despenca sobre todas as cabeças ao mesmo tempo.
+**Custo e limite:** O coro exige silêncio imóvel e longo até concluir; qualquer atordoamento ou pancada pesada antes do final corta o canto e desperdiça todo o esforço.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Karthus#R
 
