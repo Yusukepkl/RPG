@@ -932,7 +932,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 ## RUN-FEI-determinacao-guardia — Determinação Guardiã
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Punhos batem de leve contra os peitorais em coro seco e uma firmeza contida percorre a fila inteira, fazendo couro e aço absorverem raspões e impactos leves durante o entrevero.
-**Custo e limite:** Entra num estalo instantâneo sem dar chance de interrupção, mas dura apenas até a poeira da rodada baixar; golpe esmagador ou lâmina pesada continua abrindo sangria através da postura.
+**Custo e limite:** Entra num estalo instantâneo sem dar chance de interrupção, mas dura apenas até a poeira daquele choque baixar; golpe esmagador ou lâmina pesada continua abrindo sangria através da postura.
 **Sistema base:** ferro_negro
 **Fonte:** lor/set2/02DE007
 
@@ -981,7 +981,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 ## RUN-FEI-onda-sonica — Onda Sônica
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Dois dedos cortam o vento e lançam um anel sibilante que expõe a posição exata do alvo entre a neblina, puxando-o para o duelo aberto e preparando um avanço ressonante logo depois.
-**Custo e limite:** Acontece num estalo súbito sem margem de desvio simples, mas o zunido também denuncia onde está o lutador e o segundo passo do combo exige manter a distância curta sem interrupção.
+**Custo e limite:** Acontece num estalo súbito sem margem de desvio simples, mas o zunido também denuncia onde está o lutador e o segundo passo da sequência exige manter a distância curta sem interrupção.
 **Sistema base:** reiatsu
 **Fonte:** lor/set2/02IO008
 
@@ -1232,176 +1232,176 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-os-ceus-caem — Os Céus Caem
 `sistema: mana · escola: Ordem Solari · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atinge vários alvos numa mesma varredura. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: cobra esforço elevado e deixa flanco aberto se o inimigo escapar ou bloquear.
+**Efeito narrativo:** O céu sobre o pico rasga em riscos prateados e despeja meteoros brancos sobre cada inimigo de pé ao mesmo tempo, derretendo pedra sob as botas; dragões ou seres estelares por perto encurtam o esforço da queda.
+**Custo e limite:** Exige preparo lento e quase toda a reserva de mana do conjurador, além de deixar tempo claro para o adversário tentar proteger os seus com barreiras ou interromper o gesto antes do impacto chegar ao solo.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT002
 
 ## RUN-FEI-ninhada-de-dragao — Ninhada de Dragão
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um brado rouco ecoa nas encostas altas e desperta asas escamadas: tanto traz dois dragões da reserva para o confronto quanto engrossa as garras e o couro de cada dragão aliado já firme na linha de frente.
+**Custo e limite:** Atua de forma súbita sem dar chance de bloqueio rival, porém o retorno cai bastante se o bando não tiver dragões prontos no campo ou nas trilhas próximas para atender ao chamamento.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT003
 
 ## RUN-FEI-caminhos-divergentes — Caminhos Divergentes
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manipula ou derruba marcos e defesas do lugar; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo rápido: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma linha fina de luz dourada reparte a neblina da montanha em dois rumos: ou revela um marco antigo guardado no caminho do bando ou estilhaça uma construção inimiga erguida no topo do desfiladeiro.
+**Custo e limite:** Sai rápido no meio da disputa e pode ser barrada por magia rival antes do feixe alcançar o alvo; só serve de verdade onde existam marcos a erguer ou estruturas alheias para derrubar.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT005
 
 ## RUN-FEI-desejo — Desejo
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Recupera fôlego de aliado ou do casco. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Mãos juntas em prece alta derramam um clarão morno sobre cada ferido do grupo ao mesmo tempo, fechando rasgos fundos e aliviando a exaustão nas pernas de quem já quase tombava na pedra fria.
+**Custo e limite:** Requer momento lento longe do atropelo de espadas para sustentar o brilho inteiro; não resgata quem já caiu morto nem ergue defesa contra o golpe pesado que vier logo em seguida.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT008
 
 ## RUN-FEI-desolacao-lunar — Desolação Lunar
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cala efeitos e bênçãos do adversário por um instante. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma névoa prateada e gelada apaga as bênçãos, runas e armaduras encantadas de dois oponentes de uma vez; se lançada no embalo do anoitecer, prende o passo deles no lugar para não entrarem na frente do ataque.
+**Custo e limite:** Desce em um piscar súbito sem margem de desvio simples, mas pesa bastante na reserva de mana e some assim que a troca vira; sem o frio da noite, os dois ainda conseguem erguer o escudo.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT013
 
 ## RUN-FEI-contemple-o-infinito — Contemple o Infinito
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** O olhar atravessa o ar rarefeito até encontrar poeira de estrelas entre nuvens abertas, condensando na palma um único sinal celeste pronto para virar arma, aliado ou presságio conforme a necessidade.
+**Custo e limite:** Acontece em instante súbito sem atrasar a guarda, porém oferece escolha entre presságios que variam a cada céu e não entrega impacto imediato contra quem já avança com lâmina erguida.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT015
 
 ## RUN-FEI-marca-do-mensageiro — Marca do Mensageiro
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chama reforço, recurso ou peça tática para o confronto. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um traço luminoso em forma de pata risca a laje da trilha e espalha ecos dourados pelo caminho, multiplicando sinais que atraem cães estelares ligeiros ao longo das próximas escaladas do bando.
+**Custo e limite:** Grava-se de modo súbito e barato, mas não traz proteção nem lâmina na hora do aperto; exige tempo e fôlego depois para recolher os mensageiros que atenderem ao chamado nas alturas.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT017
 
 ## RUN-FEI-bastiao — Bastião
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um aro de luz âmbar envolve um companheiro com peso de bronze antigo, fortalecendo sua postura enquanto ergue uma película translúcida capaz de estilhaçar o próximo feitiço ou maldição que vier contra ele.
+**Custo e limite:** Erge-se num estalo súbito para salvar quem já tá na mira, mas a película quebra na primeira faísca hostil e não segura corte de espada, flecha comum nem avanço bruto.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT019
 
 ## RUN-FEI-clarao-solar — Clarão Solar
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cala efeitos e bênçãos do adversário por um instante; desfere impacto ou dreno direto num alvo escolhido. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um pilar fino de sol do meio-dia desaba em silêncio sobre um alvo único e torra pedra ao redor; quando disparado no primeiro clarão do dia, primeiro apaga encantos e proteções para só depois queimar fundo.
+**Custo e limite:** Pede preparo lento sob o céu aberto e consome reserva pesada de mana, oferecendo espaço para o rival recuar ou gastar um escudo mágico antes da coluna de calor bater.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT023
 
 ## RUN-FEI-fragmentos-da-montanha — Fragmentos da Montanha
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** A palma bate numa veia de quartzo clara na rocha e solta gemas mornas tilintando pelas bolsas da equipe, cada pedra pronta para fechar um arranhão leve ou endurecer o braço de um lutador por vez.
+**Custo e limite:** Demanda uma pausa lenta fora da briga para partir e recolher os estilhaços; quem carrega gemas demais desperdiça as que sobram quando o saco transborda e cada cura individual é modesta.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT025
 
 ## RUN-FEI-lamina-zenite — Lâmina Zênite
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma lança de luz branca se molda no punho e dá ao guerreiro peso firme para atravessar escudos comuns em choque direto; puxada sob a luz do amanhecer, acende o reflexo de outra lâmina pronta para seguir o avanço.
+**Custo e limite:** Exige preparo lento com o alvo livre para receber o toque e perde o segundo reflexo caso seja erguida fora do primeiro movimento da alvorada; não defende o flanco de quem investe.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT027
 
 ## RUN-FEI-cascata-livida — Cascata Lívida
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um fio de luar pálido desliza pela armadura de um companheiro, dando mais firmeza e corte rápido ao braço; lançada após o véu da noite cair, também ilumina uma pista ou recurso fresco logo adiante.
+**Custo e limite:** Entra num piscar súbito antes do ferro bater, mas o brilho dura pouco e perde o ganho extra se a equipe usar logo na abertura, antes que o breu realmente ganhe força sobre a cena.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT035
 
 ## RUN-FEI-bencao-targonense — Bênção Targonense
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Claridade espessa e dourada escorre do ombro ao calcanhar de um guerreiro, assentando nele força dura e resistência sólida como granito da encosta, sem se desfazer quando a poeira assenta.
+**Custo e limite:** Desce de forma súbita sem dar chance de bloqueio rival, mas custa energia alta para um único corpo e cai por terra diante de silêncios rúnicos ou quedas forçadas para longe da briga.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT036
 
 ## RUN-FEI-roubo-arcano — Roubo Arcano
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Com sorriso travesso, dedos rápidos pinçam um fiapo solto de um feitiço inimigo ainda ecoando no ar e costuram uma cópia fiel dele para ser devolvida na hora que convier.
+**Custo e limite:** Opera em estalo súbito, porém não cria nada se o adversário só tiver usado aço e força bruta; depende inteiro das magias que o próprio lado oposto resolveu soltar antes.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT042
 
 ## RUN-FEI-protecao-astral — Proteção Astral
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; recupera fôlego de aliado ou do casco. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um punhado de luz estelar quente fecha o ferimento aberto no tronco de um aliado enquanto endurece sua resistência de modo duradouro, fazendo o peito aguentar pancadas que antes derrubariam.
+**Custo e limite:** Corre súbito para segurar alguém à beira da queda, mas gasta reserva considerável de mana num único combatente sem acrescentar força de corte nem livrar de venenos ou silêncios arcanos.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT045
 
 ## RUN-FEI-toque-conselheiro — Toque Conselheiro
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Recupera fôlego de aliado ou do casco; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Dedos serenos encostam na ferida do braço ou na rachadura da madeira, acalmando a dor mais urgente enquanto abrem clareza para notar o próximo recurso útil na encosta.
+**Custo e limite:** Aplica-se num instante súbito e leve, porém fecha apenas cortes pequenos e não segura investida brutal de quem bate forte demais; serve mais para manter o ritmo vivo do que para virar o duelo.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT051
 
 ## RUN-FEI-bolha-do-soninho — Bolha do Soninho
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Atordoa o alvo e tira-o da linha de ataque; chama reforço, recurso ou peça tática para o confronto. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma bolha furta-cor flutua devagar até estourar no nariz do rival, deixando-o tonto e de guarda aberta por um bom tempo enquanto uma estrela brilhante nasce na mão do lançador para o próximo tiro.
+**Custo e limite:** Exige preparo lento com mira desimpedida no terreno; a névoa sonolenta não atravessa quem tem olhos atentos ou proteção contra encantos e a estrela gerada ainda pede outra abertura para disparar.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT074
 
 ## RUN-FEI-luz-matinal — Luz Matinal
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** As nuvens se partem num jorro quente de alvorada que ergue o braço e a resistência de toda a fila aliada; se acendida como abertura do amanhecer, reacende ao mesmo tempo cada juramento solar já presente no grupo.
+**Custo e limite:** Pede pausa lenta para juntar claridade no alto e gasta bastante fôlego; usada fora da primeira brecha do dia, apenas reforça o grupo por pouco tempo sem despertar os votos solares.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT082
 
 ## RUN-FEI-formando-estrelas — Formando Estrelas
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Recupera fôlego de aliado ou do casco. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Os braços traçam uma constelação inteira no ar fino do monte, remendando cortes pesados de um aliado ou do próprio casco enquanto puxa do alto uma criatura ou fúria celeste de grande porte.
+**Custo e limite:** Surge de modo súbito sem chance de resposta direta, porém cobra reserva alta de mana e deixa o grupo sem guarda extra se a ameaça celeste escolhida ainda exigir preparo para descer à terra.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT084
 
 ## RUN-FEI-quietude — Quietude
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cala efeitos e bênçãos do adversário por um instante. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um dedo frio encostado nos lábios apaga o brilho de um oponente no ato, calando feitiços presos à roupa, bênçãos de vigor e marcas de arma até que a pressão daquele choque diminua.
+**Custo e limite:** Atua num piscar súbito que desmonta truques preparados em silêncio, mas o efeito é breve e não remove ferro, músculo natural nem tamanho físico de quem continua de pé diante da linha.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT085
 
 ## RUN-FEI-constelario-maneirissimo — Constelário Maneiríssimo
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um giz de luz desenha no vazio um mapa torto e brilhante de estrelas ligadas por rabiscos soltos, trazendo para a mão uma criaturinha celeste modesta ou um encanto leve escolhido entre três esboços.
+**Custo e limite:** Aparece num instante súbito e leve, mas só chama truques pequenos sem a força das constelações pesadas; quem precisa de golpe demolidor imediato sai de mãos quase vazias.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT091
 
 ## RUN-FEI-estrela-desviada — Estrela Desviada
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Desfere impacto ou dreno direto num alvo escolhido. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um cometa pequeno e tagarela faz uma curva ampla pela encosta antes de explodir direto no rosto de um inimigo já parado, atordoado ou preso sem fôlego para saltar fora da trajetória.
+**Custo e limite:** Exige preparo lento para puxar o arco aberto no ar e perde o fio por completo contra quem corre livre ou ainda guarda postura firme; basta sair do transe para escapar do impacto.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT093
 
 ## RUN-FEI-vigor-solar — Vigor Solar
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um raio curto de sol aquece o centro do escudo e corre pelo peito do guerreiro como brasa mansa, firmando ossos cansados para suportar golpes que normalmente o jogariam na poeira.
+**Custo e limite:** Chega em um estalo súbito e barato, porém trata apenas da resistência de um aliado sem acrescentar peso à lâmina nem limpar cortes antigos já abertos na carne.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT098
 
 ## RUN-FEI-out-of-the-way — Out Of The Way
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Reforça força ou vigor de aliados em combate; ergue barreira momentânea contra um golpe pesado; lê o rumo próximo, prepara armadilha ou troca de recurso. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo lento: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Um vento limpo de altitude varre a neblina do platô e fixa cada bênção ou postura passageira dos aliados como se fosse pedra lavrada na armadura, enquanto traz um recurso novo direto à mão.
+**Custo e limite:** Pede preparo lento e dispendioso no meio de uma briga apertada, sem curar ferida nem causar estrago direto; se o grupo ainda não estiver fortalecido por encantos, o vento passa sem ter o que firmar.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT110
 
 ## RUN-FEI-presentes-do-alem — Presentes do Além
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Manobra tática rápida usada em disputas e emboscadas. Prática típica de Monte Targon (Ordem Solari).
-**Custo e limite:** Ritmo súbito: exige preparo compatível com a cena e reserva do sistema base.
+**Efeito narrativo:** Uma bruma prateada repousa sobre a pedra alta e estende cinco armas de luar silenciosas para o conjurador escolher uma na hora: lâmina curva, peso de atordoar, fio de alcance, chama lunar ou elo de chamado.
+**Custo e limite:** Manifesta-se de modo súbito sem interferência rival, mas entrega apenas uma arma por chamado e cada peça lunar cobra preparo posterior para ser realmente empunhada na linha de frente.
 **Sistema base:** mana
 **Fonte:** lor/set3/03MT215
 
