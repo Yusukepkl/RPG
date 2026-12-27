@@ -5607,176 +5607,176 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-yasuo-estilo-do-errante — Estilo do Errante (Yasuo P)
 `sistema: respiracao · escola: Escola do Vento · estágio: 1 · rank: B · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** O andar contínuo carrega uma brisa fechada ao redor do pano azul até virar escudo de vento que engole o primeiro golpe; o fio da katana ainda busca frestas com precisão dobrada em cada investida.
+**Custo e limite:** A camada de ar se desfaz logo depois de aparar a pancada e não protege quem fica plantado no chão sem se mover.
 **Sistema base:** respiracao
 **Fonte:** lol-ddragon/16.24.1/Yasuo#P
 
 ## RUN-HAB-yasuo-tempestade-de-aco — Tempestade de Aço (Yasuo Q)
 `sistema: respiracao · escola: Escola do Vento · estágio: 2 · rank: A · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Yasuo estoca a katana em linha reta e levanta vento nas pontas do corte; no terceiro golpe em sequência, solta um furacão estreito que varre a fila à frente e joga os rivais no ar.
+**Custo e limite:** A lâmina exige empunhadura firme e o redemoinho só carrega se os dois ataques anteriores mantiverem o compasso sem pausa longa.
 **Sistema base:** respiracao
 **Fonte:** lol-ddragon/16.24.1/Yasuo#Q
 
 ## RUN-HAB-yasuo-parede-de-vento — Parede de Vento (Yasuo W)
 `sistema: respiracao · escola: Escola do Vento · estágio: 2 · rank: A · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Um corte transversal ergue uma muralha densa de ventania que engole flechas, balas, bombas e magias arremessadas no ar.
+**Custo e limite:** A barreira fica parada no ponto onde nasce, deixa passar golpes de corpo a corpo e abre as costas a quem contorna pelas laterais.
 **Sistema base:** respiracao
 **Fonte:** lol-ddragon/16.24.1/Yasuo#W
 
 ## RUN-HAB-yasuo-espada-agil — Espada Ágil (Yasuo E)
 `sistema: respiracao · escola: Escola do Vento · estágio: 3 · rank: A · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Yasuo atravessa um alvo próximo deslizando rente ao piso com a espada cruzada no peito, encurtando terreno e preparando o giro cortante que acompanha a corrida.
+**Custo e limite:** Cada inimigo marcado só serve de apoio uma vez por janela curta, e o espadachim não recua se errar o ritmo da travessia.
 **Sistema base:** respiracao
 **Fonte:** lol-ddragon/16.24.1/Yasuo#E
 
 ## RUN-HAB-yasuo-ultimo-suspiro — Último Suspiro (Yasuo R)
 `sistema: respiracao · escola: Escola do Vento · estágio: 5 · rank: S · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Quando um adversário é atirado ao alto, Yasuo salta até ele em um riscar de lâmina, segura o alvo suspenso sob uma saraivada de cortes de vento e cai já com o aço mais faminto por frestas.
+**Custo e limite:** Depende de alguém já estar no ar para disparar e deixa o errante exposto sob o ponto onde aterrissa quando a ventania acaba.
 **Sistema base:** respiracao
 **Fonte:** lol-ddragon/16.24.1/Yasuo#R
 
 ## RUN-HAB-yone-estilo-do-cacador — Estilo do Caçador (Yone P)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 1 · rank: B · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Yone alterna entre o aço forjado para a carne e a espada rubra de espírito, dividindo a pressão entre ferimento físico e corte espiritual enquanto apura a mira da máscara rachada.
+**Custo e limite:** O ritmo das duas lâminas cobra leitura limpa do alvo, perdendo fio quando o caçador não consegue encadear golpes de perto.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yone#P
 
 ## RUN-HAB-yone-aco-mortal — Aço Mortal (Yone Q)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 2 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno; altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** A estocada seca perfura a linha à frente com o aço comum; depois de firmar duas batidas seguidas, Yone se atira junto de uma onda de ar que suspende quem tenta bloquear a passagem.
+**Custo e limite:** A rajada frontal entrega o sentido do avanço por um instante e pune o caçador se o rival desviar para o lado.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yone#Q
 
 ## RUN-HAB-yone-fenda-espiritual — Fenda Espiritual (Yone W)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 2 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Um arco largo da espada rubra rasga o espaço em leque à frente de Yone, cobrando tributo na vitalidade do alvo e puxando uma cobertura protetora que engrossa quanto mais inimigos são tocados.
+**Custo e limite:** Um giro no vazio devolve apenas um sopro fraco de guarda e deixa o torso enfaixado aberto ao contra-ataque.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yone#W
 
 ## RUN-HAB-yone-desatar-da-alma — Desatar da Alma (Yone E)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 3 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Altera a postura ou o porte do corpo durante a luta.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** Yone abandona o corpo físico por um fôlego curto em forma de espírito veloz, acumulando marcas em cada golpe acertado antes de estalar de volta para trás rasgando a ferida marcada.
+**Custo e limite:** O corpo imóvel fica visível no ponto de saída, obrigando o caçador a encerrar a investida antes de ser cercado no retorno.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yone#E
 
 ## RUN-HAB-yone-destino-selado — Destino Selado (Yone R)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 5 · rank: S · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; desloca o inimigo à força pelo terreno.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Num clarão reto, Yone atravessa uma faixa longa de terreno, puxa todos os alcançados para o centro do corte e surge atrás da fila com as duas lâminas cruzadas no ar.
+**Custo e limite:** O aviso luminoso no chão dá fôlego para esquivas laterais, e errar o corredor joga Yone isolado no meio do campo adversário.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yone#R
 
 ## RUN-HAB-yorick-pastor-de-almas — Pastor de Almas (Yorick P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** As sepulturas cavadas ao redor de Yorick guardam ecos da Névoa Negra que ele ergue como Andarilhos da Névoa prontos para marchar em bando mordendo calcanhares.
+**Custo e limite:** Cada serviçal tomba fácil diante de um golpe certeiro e o monge precisa de cadáveres recentes ou covas preparadas para recompor o grupo.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Yorick#P
 
 ## RUN-HAB-yorick-extrema-uncao — Extrema-Unção (Yorick Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Yorick baixa a pá pesada com golpe duro que abre uma cova no chão e suga um gole de vigor para si; com três ou quatro sepulturas abertas, ergue os Andarilhos de uma só vez.
+**Custo e limite:** Exige distância de braço para acertar o ferro e perde embalo se o adversário mantiver pressão longe da pá.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Yorick#Q
 
 ## RUN-HAB-yorick-procissao-sombria — Procissão Sombria (Yorick W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue cortina móvel que barra tiros e lançamentos; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Segura projétil ou choque direto, mas cede a pressão contínua ou ataque pelos flancos.
+**Efeito narrativo:** Mãos pálidas brotam da terra em círculo e formam um muro estreito de carne cinzenta que prende quem estava dentro sem atrapalhar os passos de aliados.
+**Custo e limite:** A parede rui sob poucos golpes secos e deixa escapar qualquer lutador ágil que consiga saltar ou romper a borda.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Yorick#W
 
 ## RUN-HAB-yorick-nevoa-dos-lamentos — Névoa dos Lamentos (Yorick E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desloca o inimigo à força pelo terreno; pesa o passo do alvo e facilita a perseguição; põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** O monge arremessa um glóbulo da Névoa Negra que salpica o chão, pesa as pernas dos atingidos, rasga a guarda e faz todos os Andarilhos e a Donzela saltarem furiosos sobre a marca.
+**Custo e limite:** A poça escorre num arco previsível e não rende grande perseguição se o pacote de névoa acertar apenas pedra vazia.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Yorick#E
 
 ## RUN-HAB-yorick-louvor-das-ilhas — Louvor das Ilhas (Yorick R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Põe aliado, clone ou armadilha no convés para pressionar o inimigo.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Yorick convoca a Donzela da Névoa junto de uma pequena tropa de Andarilhos; ela flutua despejando feixes frios no mesmo alvo do monge e faz brotar novos serviçais do chão.
+**Custo e limite:** Se a Donzela for isolada e abatida, Yorick perde seu maior peso de cerco e volta a depender só da própria pá.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Yorick#R
 
 ## RUN-HAB-yunara-voto-as-primeiras-terras — Voto às Primeiras Terras (Yunara P)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: C · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta traço passivo constante no ritmo de combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Quando o toque de Yunara acerta em cheia uma fresta crítica da guarda, suas contas soltam uma fagulha serena que atravessa além da proteção comum de couro e metal.
+**Custo e limite:** O brilho espiritual só desperta nos golpes mais precisos, ficando discreto diante de trocas desordenadas ou apressadas.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#P
 
 ## RUN-HAB-yunara-cultivacao-do-espirito — Cultivação do Espírito (Yunara Q)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a troca com golpe direto de médio alcance.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Cada acerto contínuo enche o pulso de Yunara com energia do mosteiro; ao liberar a reserva, suas mãos disparam em cadência acelerada e espalham estilhaços luminosos contra rivais próximos.
+**Custo e limite:** Se ficar sem atacar por um período longo, a energia acumulada murcha depressa e obriga a sacerdotisa a recomeçar o ciclo.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#Q
 
 ## RUN-HAB-yunara-arco-do-julgamento-arco-da-ruina — Arco do Julgamento | Arco da Ruína (Yunara W)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Yunara lança uma conta giratória que freia perto dos inimigos e se alarga em pulso lento no ponto final; em transe, converte o disparo num feixe reto e veloz que rasga toda a fila e trava o avanço.
+**Custo e limite:** A conta comum pede leitura de trajetória antes de alcançar quem foge, enquanto o feixe revela claramente a posição da atiradora.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#W
 
 ## RUN-HAB-yunara-passos-de-kanmei-sombra-intocavel — Passos de Kanmei | Sombra Intocável (Yunara E)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A sacerdotisa escorrega leve entre obstáculos ganhando fôlego veloz, sobretudo ao avançar contra um adversário; em transe, troca a corrida por uma arrancada curta e firme em qualquer direção.
+**Custo e limite:** O impulso normal perde força depressa depois do arranque e deixa pouca saída caso seja cortado por armadilhas no solo.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#E
 
 ## RUN-HAB-yunara-transcendencia-do-eu — Transcendência do Eu (Yunara R)
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: A · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Libera a técnica máxima de virada do repertório.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** Yunara entra num estado elevado de devoção em que a aura espiritual já acende inteira sem precisar de preparo, trocando a conta lenta pelo feixe da ruína e os passos leves pela arrancada veloz.
+**Custo e limite:** O transe dura pouco e, quando a luz arrefece, a sacerdotisa volta à cadência paciente sob pena de cair sem fôlego.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#R
 
 ## RUN-HAB-yuumi-amizade-felina — Amizade Felina (Yuumi P)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Depende de manter o ritmo da luta sem perder o foco.
+**Efeito narrativo:** Quando Yuumi espeta um rival com o livro ou um ataque breve, um fio macio de luz fecha arranhões próprios e guarda cura para o próximo companheiro em que ela se pendurar; quem mais viaja com ela vira parceiro favorito e amplifica suas magias.
+**Custo e limite:** Obriga a gata a sair do colo aliado para acionar a bênção de cura, correndo risco alto de ficar presa no chão.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Yuumi#P
 
 ## RUN-HAB-yuumi-projetil-errante — Projétil Errante (Yuumi Q)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: D · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; pesa o passo do alvo e facilita a perseguição.
-**Custo e limite:** Exige fôlego curto e deixa o passo previsível se repetida sem pausa.
+**Efeito narrativo:** Uma centelha redonda salta das páginas e pode ser guiada no ar enquanto Yuumi vai no ombro do parceiro; após ganhar fôlego em voo, estoura com peso que freia a corrida do alvo e entrega força extra nos golpes do parceiro favorito.
+**Custo e limite:** Bate em qualquer guarda ou obstáculo no trajeto e perde o impacto reforçado se acertar rápido demais sem fazer curva.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Yuumi#Q
 
 ## RUN-HAB-yuumi-voce-e-eu — Você e Eu! (Yuumi W)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: D · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha ou abre distância com deslocamento rápido; ergue camada protetora para absorver parte da pancada; recupera fôlego e fecha ferimentos leves durante o combate.
-**Custo e limite:** Alcance curto e vulnerabilidade se o rival quebrar a posição.
+**Efeito narrativo:** Yuumi salta com o livro dourado para se agarrar a um aliado, ficando difícil de acertar enquanto acompanha cada passo dele e divide cura leve ao acertar golpes em dupla.
+**Custo e limite:** Qualquer golpe que trave a gata no meio do pulo interrompe a carona e a deixa indefesa no meio da briga sem velocidade para escapar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Yuumi#W
 
 ## RUN-HAB-yuumi-frenetica — Frenética (Yuumi E)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: D · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue camada protetora para absorver parte da pancada.
-**Custo e limite:** Pede terreno firme e cobra preço se o deslocamento for interrompido.
+**Efeito narrativo:** A gata envolve a si mesma ou o aliado carregado numa bolha clara que amortece pancadas e injeta pressa nas pernas e nos braços até o escudo durar.
+**Custo e limite:** Consome boa parte do fôlego arcano de uma só vez e some depressa se o companheiro receber foco pesado em sequência.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Yuumi#E
 
 ## RUN-HAB-yuumi-capitulo-final — Capítulo Final (Yuumi R)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 5 · rank: C · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara carga ou projétil dirigido contra a linha inimiga; recupera fôlego e fecha ferimentos leves durante o combate; usa força de água.
-**Custo e limite:** Esvazia boa parte da reserva e exige recuperação antes de repetir.
+**Efeito narrativo:** O livro se escancara em leque despejando ondas douradas que curam quem luta ao lado, viram proteção quando sobram e pesam o passo dos adversários atingidos; ao lado do parceiro favorito, o fluxo sustenta ainda melhor.
+**Custo e limite:** Se o aliado recuar ou virar de lado na hora errada, as ondas atravessam ar vazio e desperdiçam a página inteira.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Yuumi#R
 
