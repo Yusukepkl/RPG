@@ -81,13 +81,13 @@
 **Tipo:** ferramenta
 **Sistema:** nen
 **Origem:** Sede da Associação dos Caçadores
-**Quem usa:** Caçadores licenciados.
-**Feito por:** Gráfica oficial
-**Efeito:** Abre linhas de crédito simples, docas privadas e acesso a arquivos oficiais.
-**Custo e limite:** Não dá poder nenhum; uso indevido gera caça imediata.
-**Falsificação:** Plástico comum entorta fácil e não resiste à água quente.
-**Aparência:** Cartão retangular fino claro com riscos simples coloridos e selo geométrico central discreto.
-**Fonte:** hunterxhunter.fandom.com/wiki/Hunter_License
+**Quem usa:** Sócios registrados da Associação dos Caçadores.
+**Feito por:** Casa de cunhagem da guilda
+**Efeito:** Libera crédito curto, doca reservada e consulta em arquivos fechados de porto.
+**Custo e limite:** Não ajuda em briga; emprestar ou falsificar põe meia guilda no seu rastro.
+**Falsificação:** Cobre pintado descasca na salmoura e entorta no primeiro dente.
+**Aparência:** Plaqueta oval de cobre esmaltado com três furos de conferência numa corrente curta de ferro.
+**Fonte:** criação do jogo
 
 ## CAC-ITM-02 — Vara de Pesca de Cedro Leve
 `tipo: arma · sistema: nen · rank: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
@@ -133,13 +133,13 @@
 **Tipo:** ferramenta
 **Sistema:** nen
 **Origem:** Yorknew (Porto dos Leilões)
-**Quem usa:** Comerciantes e batedores.
+**Quem usa:** Mascates, despachantes e batedores de carga.
 **Feito por:** Cartógrafos do leilão
-**Efeito:** Indica atalhos comerciais discretos e zonas de inspeção no West Blue.
-**Custo e limite:** Desatualizada após tempestades fortes que mudam bancos de areia.
-**Falsificação:** Papel barato borra rápido sob garoa salgada.
-**Aparência:** Rolo pequeno de papel grosso marfim com traços finos em sépia e fita escura de fechamento.
-**Fonte:** adaptacao/guildas-de-cacadores
+**Efeito:** Marca canais fora da rota da fiscalização e baixios tranquilos no West Blue.
+**Custo e limite:** Fica velha depois de uma única temporada de ressaca braba que move a areia.
+**Falsificação:** Tinta aguada vira mancha marrom no primeiro borrifo de mar.
+**Aparência:** Folha de pano encerado dobrada dentro de tubo de bambu tostado com tampa de rolha.
+**Fonte:** criação do jogo
 
 ## CAC-ITM-06 — Luva Fina de Seda Cinzenta
 `tipo: comum · sistema: nen · rank: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`

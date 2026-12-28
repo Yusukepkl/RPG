@@ -27,14 +27,14 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## CAC-BST-kiriko-metamorfose — Kiriko das Neblinas
 `mar: Grand Line · bioma: floresta · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
-**Rumor:** Muda de forma e voz para testar caráter de viajantes perdidos na mata.
-**Lore confirmada:** Criatura inteligente que colabora há gerações com os examinadores.
-**Ecologia:** Vive em florestas enevoadas próximas a pontos de prova.
-**Sinais de alerta:** Fala estranhamente formal saída de uma família quieta demais.
-**Fraqueza:** Observar gestos pequenos e respeito sincero às pessoas.
-**Espólio e risco:** Nunca prejudica quem age com honra e cuidado.
-**Aparência:** Criatura esguia de pele clara acinzentada e asas curtas parada em cabana de madeira junto a uma lanterna pequena para escala.
-**Fonte:** hunterxhunter.fandom.com/wiki/Kiriko
+**Rumor:** Muda voz, postura e cara inteira para medir o caráter de quem se perde na serra fechada.
+**Lore confirmada:** Espécie esperta que há gerações ajuda os examinadores da guilda a peneirar candidato.
+**Ecologia:** Prefere mata enevoada perto de encruzilhada de prova e cabana velha.
+**Sinais de alerta:** Educação rígida demais saindo de uma família calada no meio do mato.
+**Fraqueza:** Notar gesto pequeno que repete e tratar quem vive ali com respeito de verdade.
+**Espólio e risco:** Não faz mal a quem joga limpo e segura a mão na hora certa.
+**Aparência:** Criatura esguia de pele cinza de enguia e penas molhadas nos cotovelos, parada na porta de um barraco junto a uma lanterna para escala.
+**Fonte:** criação do jogo
 
 ## CAC-BST-formiga-soldado-mar — Formiga Soldado da Costa
 `mar: Grand Line · bioma: floresta · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`

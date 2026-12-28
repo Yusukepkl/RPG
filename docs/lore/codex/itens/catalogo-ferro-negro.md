@@ -3,7 +3,7 @@
 ## IT-0007 — Espada Grande de Ferro (Guts-Inspirada)
 `tipo: Espada Pesada · tier: SS · preço: 2000000 · sistema: ferro_negro · slot: arma · eixo: PD · poder: 19 · coleção: ITEMS_CATALOG`
 **Propriedades:** Espada Pesada de rank SS: +19 de dano físico (corpo a corpo); pede estágio 5.
-**História:** Bloco colossal de ferro temperado para derrubar até feras blindadas; poucos conseguem erguê-la com uma mão.
+**História:** Cutelo descomunal recortado de uma chapa de quilha encalhada, com lona pichada no cabo e dentes grossos na têmpera. Feito para rachar couraça de fera grande; dois marujos comuns já suam só para tirar a ponta do chão.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":6,"id":"IT-0007","name":"Espada Grande de Ferro (Guts-Inspirada)","kind":"Espada Pesada","tier":"SS","price":2000000,"origin":"Anime","method":"Lendária escondida","owner":"Forja Abandonada","system":"ferro_negro","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":19,"armor":0,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-193","islandName":"Ilhote da Névoa Sereno"} -->
 
 ## IT-FER-1-APR — Espada colossal de ferro bruto (feitura de aprendiz)

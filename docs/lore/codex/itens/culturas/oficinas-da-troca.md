@@ -81,26 +81,26 @@
 **Tipo:** reliquia
 **Sistema:** alquimia
 **Origem:** Central (Cais do Comando)
-**Quem usa:** Alquimistas de Estado.
-**Feito por:** Ourives oficiais
-**Efeito:** Identifica alquimista licenciado e amplifica disciplina de foco em exames.
-**Custo e limite:** Não dá poder novo; roubo acarreta busca rigorosa.
-**Falsificação:** Cópia de estanho não fecha a tampa com estalo limpo.
-**Aparência:** Relógio redondo de prata clara com corrente fina e gravação geométrica discreta na tampa.
-**Fonte:** fma.fandom.com/wiki/State_Alchemist
+**Quem usa:** Alquimistas juramentados pelo comando.
+**Feito por:** Fundição oficial do porto
+**Efeito:** Garante passe nos arquivos e ajuda a segurar o foco no desenho de selos sob pressão.
+**Custo e limite:** Não cria habilidade; carregar peça roubada atrai patrulha até dentro de taverna.
+**Falsificação:** Estanho barato não soa limpo quando bate na unha e borra a balança gravada.
+**Aparência:** Placa oitavada de latão escovado com gravação de balança, presa em cordão trançado de couro e chumbo.
+**Fonte:** criação do jogo
 
 ## OFI-ITM-02 — Luva Branca de Ignição
 `tipo: arma · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
 **Tipo:** arma
 **Sistema:** alquimia
 **Origem:** Central (Cais do Comando)
-**Quem usa:** Alquimistas de chama.
-**Feito por:** Artesãos militares
-**Efeito:** Tecido especial capaz de gerar faísca seca ao estalar o dedo.
-**Custo e limite:** Completamente inútil se molhar com chuva ou água de mar.
-**Falsificação:** Pano comum rasga e não produz faísca.
-**Aparência:** Luva clara justa com pequeno círculo desenhado no dorso e bordas reforçadas.
-**Fonte:** fma.fandom.com/wiki/Flame_Alchemy
+**Quem usa:** Alquimistas de brasa seca.
+**Feito por:** Ferreiros da artilharia
+**Efeito:** Solta centelha seca no atrito entre polegar e indicador, bastando para acender mistura de fogo.
+**Custo e limite:** Morre na hora sob chuva grossa, respingo de onda ou suor pesado.
+**Falsificação:** Couro comum só escorrega sem acender nem palha seca.
+**Aparência:** Par de dedeiras de couro cinza trançado com fio de ferro e lasca de sílex embutida no polegar.
+**Fonte:** criação do jogo
 
 ## OFI-ITM-03 — Chave Inglesa de Aço Curto
 `tipo: ferramenta · sistema: alquimia · rank: D · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
@@ -120,13 +120,13 @@
 **Tipo:** ferramenta
 **Sistema:** alquimia
 **Origem:** Porto das Próteses de Latão
-**Quem usa:** Viajantes e feridos.
-**Feito por:** Engenheiros de Rush Valley
-**Efeito:** Devolve força e encaixe seguro para quem perdeu membro em acidente.
-**Custo e limite:** Exige óleo regular contra maresia e cuidados no frio.
-**Falsificação:** Peça vazia pesa pouco e trava no cotovelo.
-**Aparência:** Prótese articulada em aço claro polido e latão com dobradiças precisas sobre suporte simples.
-**Fonte:** fma.fandom.com/wiki/Automail
+**Quem usa:** Operários e marinheiros que perderam o braço na lida.
+**Feito por:** Mecânicos da ladeira do porto
+**Efeito:** Restaura pegada firme para remo, cabo e ferramenta pesada no lugar do membro perdido.
+**Custo e limite:** Sem graxa e óleo grosso, a maresia trava o cotovelo e o frio aperta a junta.
+**Falsificação:** Peça oca faz estalo seco e solta o pino ao levantar meio barril.
+**Aparência:** Braço articulado de cobre escurecido com tirantes de couro cru, catraca visível e pinos largos.
+**Fonte:** criação do jogo
 
 ## OFI-ITM-05 — Bastão de Giz de Transmutação
 `tipo: ferramenta · sistema: alquimia · rank: E · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`

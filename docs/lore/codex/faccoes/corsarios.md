@@ -5,21 +5,21 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## COR-FAC-frota-revolucionaria — Exército Revolucionário
 `mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: A · poder militar: SS · coleção: CORSARIOS_FACCOES`
-**Ideologia:** Derrubar o domínio dos nobres opressores e libertar ilhas presas a impostos injustos.
-**Líder:** Sabo (chefe de gabinete) e liderança oculta
-**Territórios:** Bases móveis em ilhas discretas e contatos nos Blues
-**Inimigos:** Governo Mundial, Cipher Pol e frotas opressoras.
-**Fonte:** onepiece.fandom.com/wiki/Revolutionary_Army
-[mestre] **Segredos:** Mantém informantes dentro de armadas mercantes para desviar suprimento antes de cada revolta.
+**Ideologia:** Derrubar nobres que sugam imposto de ilha pobre e devolver a chave do cais a quem trabalha.
+**Líder:** Sabo (chefe de gabinete) e comando fora de vista
+**Territórios:** Esconderijos rotativos em ilhas pequenas e contatos nos Blues
+**Inimigos:** Governo Mundial, Cipher Pol e frotas de cobrança.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Gente infiltrada em cargueiro mercante desvia farinha e pólvora semanas antes de cada levante.
 
 ## COR-FAC-marinha-qg-central — Quartel-General da Marinha
 `mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: SSS · poder militar: SSS · coleção: CORSARIOS_FACCOES`
-**Ideologia:** Sustentar a paz e a lei escrita nos quatro mares contra piratas e rebeliões.
-**Líder:** Sakazuki (Almirante da Frota) e alto comando
-**Territórios:** Bases em todos os mares, Impel Down e fortalezas centrais
-**Inimigos:** Imperadores, piratas livres e revolucionários.
-**Fonte:** onepiece.fandom.com/wiki/Marines
-[mestre] **Segredos:** Correntes internas divergem entre justiça absoluta e proteção prática dos civis.
+**Ideologia:** Segurar a lei escrita nos quatro mares contra bandeira pirata e revolta armada.
+**Líder:** O almirante-mor e a cúpula da farda
+**Territórios:** Bases em todos os mares, a carceragem submersa e cidadelas centrais
+**Inimigos:** Grandes senhores piratas, tripulações soltas e revoltosos.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Dentro da própria sala de guerra ninguém fecha acordo entre punir sem exceção ou poupar gente simples.
 
 ## COR-FAC-cipher-pol-sombra — Cipher Pol (Ramo das Sombras)
 `mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: S · poder militar: SS · coleção: CORSARIOS_FACCOES`
