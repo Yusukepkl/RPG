@@ -2,72 +2,72 @@
 
 ## JJ-001 — Ilimitado — Infinito (Mukagen)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Sem os Seis Olhos, drena toda a energia em segundos.
-**Limite:** Bypassado por Expansão de Domínio, Amplificação de Domínio ou Lança Invertida do Céu.
-**Descrição:** Divide continuamente o espaço entre o usuário e qualquer ameaça, tornando ataques físicos incapazes de alcançá-lo.
+**Custo:** Sem olhos raros capazes de medir cada fio de fôlego, seca o corpo inteiro em poucos respiros.
+**Limite:** Não segura ataque lançado dentro de cercado de domínio fechado nem aço feito para furar feitiço.
+**Descrição:** Cria um vão invisível entre quem usa e qualquer golpe de fora, travando punho e bala a um dedo da pele.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":0,"id":"JJ-001","name":"Ilimitado — Infinito (Mukagen)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-002 — Lapso da Técnica: Azul (Ao)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Alto fluxo de energia negativa amplificado.
-**Limite:** Se mal posicionado, puxa aliados e destroços na mesma direção.
-**Descrição:** Cria uma singularidade de atração espacial que suga matéria e inimigos para o ponto focal.
+**Custo:** Puxa bastante energia negativa de uma só vez e dá dor de cabeça feia depois.
+**Limite:** Se abrir o ponto no lugar errado, arrasta barril, cordame e aliado para o mesmo bolo.
+**Descrição:** Abre um buraco de sucção no ar que arrasta gente, tábua e ferro para um único centro apertado.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":1,"id":"JJ-002","name":"Lapso da Técnica: Azul (Ao)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-003 — Reversão da Técnica: Vermelho (Aka)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Requer Técnica Amaldiçoada Reversa (dobro do custo energético).
-**Limite:** Energia positiva mal controlada colapsa antes do disparo.
-**Descrição:** Gera força de repulsão explosiva capaz de arremessar e esmagar maldições de Grau Especial.
+**Custo:** Gasta o dobro do fôlego porque obriga a virar energia ruim em sopro de cura antes de atirar.
+**Limite:** Se o braço tremer na hora de inverter o fluxo, a esfera murcha na palma e não sai nada.
+**Descrição:** Cuspida seca de força ao contrário que arremessa monstro pesado através de parede de pedra.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":2,"id":"JJ-003","name":"Reversão da Técnica: Vermelho (Aka)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-004 — Técnica do Vazio: Roxo (Murasaki)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Fusão simultânea de Azul e Vermelho; exige precisão absoluta.
-**Limite:** Tempo de carga perceptível a adversários de nível máximo.
-**Descrição:** Massa imaginária que apaga toda matéria sólida no trajeto do disparo.
+**Custo:** Pede juntar puxão e repulsão na mesma mão sem perder o compasso; cansa os ossos e os olhos.
+**Limite:** Leva um piscar demorado para juntar — adversário ligeiro percebe a carga e pula para o lado.
+**Descrição:** Joga uma bola pesada que arranca tudo pela frente, deixando só um corredor raspado de pedra e madeira.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":3,"id":"JJ-004","name":"Técnica do Vazio: Roxo (Murasaki)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-005 — Dez Sombras (Tokusa no Kage Bōjutsu)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Exige domar cada shikigami em ritual solo antes de invocá-lo.
-**Limite:** Shikigami destruído em combate não renasce (suas habilidades se fundem às sombras restantes).
-**Descrição:** Invoca até dez shikigamis moldados a partir das sombras e permite transitar dentro delas.
+**Custo:** Cada bicho precisa ser dobrado sozinho num duelo seco antes de atender ao assobio.
+**Limite:** Criatura abatida não volta mais; a sobra de força dela só se espalha para os bichos que ficam.
+**Descrição:** Tira até dez feras feitas de mancha preta do chão e deixa o dono mergulhar no próprio breu para mudar de lugar.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":4,"id":"JJ-005","name":"Dez Sombras (Tokusa no Kage Bōjutsu)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-006 — General Divino Mahoraga
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Ritual mortal — ataca o próprio invocador até ser derrotado.
-**Limite:** Precisa ser destruído por ataque novo antes que a roda gire e complete a adaptação.
-**Descrição:** Shikigami supremo das Dez Sombras capaz de se adaptar a qualquer fenômeno após ser atingido.
+**Custo:** Começa fora de coleira — vira as garras contra quem chamou até cair no convés ou ser domado.
+**Limite:** Tem de ir abaixo num golpe inédito antes que o aro de ferro no ombro complete a volta e aprenda o truque.
+**Descrição:** Um bruto cinza nascido da escuridão que lê cada pancada levada e endurece o couro contra ela segundos depois.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":5,"id":"JJ-006","name":"General Divino Mahoraga","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-007 — Santuário — Desmantelar (Kai)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Energia moderada para cortes invisíveis rápidos.
-**Limite:** Reduzido contra corpos com reforço extremo ou barreiras anti-técnica.
-**Descrição:** Dispara cortes invisíveis de longo alcance contra alvos e estruturas.
+**Custo:** Pede gasto mediano de fôlego para atirar fios afiados depressa.
+**Limite:** Risca pouco quem endurece o corpo com disciplina firme ou ergue guarda contra feitiçaria.
+**Descrição:** Despacha cortes que o olho não pega de longe, rachando vela, viga e casco no mesmo instante.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":6,"id":"JJ-007","name":"Santuário — Desmantelar (Kai)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-008 — Santuário — Clivar (Hachi)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Exige contato próximo ou acerto garantido dentro do domínio.
-**Limite:** Inútil à distância longa fora da Expansão de Domínio.
-**Descrição:** Ajusta automaticamente a força do corte à resistência e energia do oponente.
+**Custo:** Só fecha quando a mão encosta no alvo ou dentro de cercado onde todo golpe pega certo.
+**Limite:** Longe demais do inimigo e fora de domínio fechado, perde a serventia inteira.
+**Descrição:** Acerto de curta distância que mede na hora a dureza de quem apanha para passar a lâmina no ponto justo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":7,"id":"JJ-008","name":"Santuário — Clivar (Hachi)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-009 — Fornalha Divina (Kamino / Fuga)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Restrita por voto vinculativo; exige Desmantelar e Clivar antes.
-**Limite:** Mais lenta em combate aberto fora da poeira explosiva do Santuário.
-**Descrição:** Flecha de chamas que detona toda a área em calor apocalíptico.
+**Custo:** Só destrava por trato duro de juramento depois de já abrir caminho com os dois cortes antes.
+**Limite:** Em campo aberto, sem poeira seca nem entulho de cerca, viaja devagar e dá chance de escape.
+**Descrição:** Seta de fogueira grossa que incendeia a poeira da área e varre o pátio inteiro em calor de caldeira.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":8,"id":"JJ-009","name":"Fornalha Divina (Kamino / Fuga)","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-010 — Manipulação de Espíritos Amaldiçoados
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Obrigação de engolir cada maldição reduzida a esfera negra.
-**Limite:** Só absorve diretamente maldições dois graus abaixo sem enfraquecê-las antes.
-**Descrição:** Absorve, armazena e invoca exércitos inteiros de maldições sob comando.
+**Custo:** Obriga a engolir cada praga moída até o tamanho de uma bola amarga de piche.
+**Limite:** Só engole direto criatura bem mais fraca; bicho forte exige apanhar antes até arriar.
+**Descrição:** Prende no estômago e cospe de volta dezenas de assombrações sob o apito do dono.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":9,"id":"JJ-010","name":"Manipulação de Espíritos Amaldiçoados","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-011 — Uzumaki (Espiral Suprema)

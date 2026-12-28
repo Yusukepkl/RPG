@@ -5,54 +5,54 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## SER-FAC-corporacao-ubuyashiki — Corporação Ubuyashiki
 `mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · poder econômico: A · poder militar: SS · coleção: SERRAS_FACCOES`
-**Ideologia:** Proteger famílias comuns das criaturas noturnas até que nenhum vilarejo precise fechar as janelas com medo.
-**Líder:** Kagaya Ubuyashiki e os Pilares
-**Territórios:** Mansão Borboleta e Serras
-**Inimigos:** Luas Demoníacas e Muzan Kibutsuji.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Demon_Slayer_Corps
-[mestre] **Segredos:** O sacrifício silencioso da família líder une até guerreiros de temperamentos opostos.
+**Ideologia:** Manter as aldeias de janela aberta à noite, caçando bicho da madrugada até nenhum filho dormir de porta trancada.
+**Líder:** Kagaya Ubuyashiki e os mestres de fila
+**Territórios:** Serras de cedro e casas de repouso escondidas no vale
+**Inimigos:** Ordem das Luas Demoníacas e Muzan Kibutsuji.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** O fardo pesado da família de Kagaya Ubuyashiki costura paz até entre espadachins que não se bicam.
 
 ## SER-FAC-guilda-dos-ferreiros-sol — Guilda dos Ferreiros do Sol
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · poder econômico: B · poder militar: A · coleção: SERRAS_FACCOES`
-**Ideologia:** Guardar o segredo do minério solar e entregar sempre aço digno aos espadachins.
-**Líder:** Mestres velhos mascarados
+**Ideologia:** Guardar o veio de minério quente e nunca entregar lâmina bamba a quem vai enfrentar a madrugada.
+**Líder:** Velhos de máscara de madeira e avental queimado
 **Territórios:** Vila Oculta dos Ferreiros
-**Inimigos:** Infiltrados noturnos buscando sabotar forjas.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Swordsmith_Village
-[mestre] **Segredos:** Cada mestre guarda rivalidade bem-humorada mas morre protegendo o trabalho do vizinho.
+**Inimigos:** Espiões noturnos loucos para quebrar fole e bigorna.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Vivem implicando com a têmpera um do outro, mas largam tudo para segurar a oficina do vizinho em perigo.
 
 ## SER-FAC-ordem-das-luas-altas — Ordem das Luas Demoníacas
 `mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · poder econômico: A · poder militar: SSS · coleção: SERRAS_FACCOES`
-**Ideologia:** Obedecer a Muzan Kibutsuji impondo terror discreto atrás de portas nobres e florestas fechadas.
+**Ideologia:** Cumprir ordem de Muzan Kibutsuji espalhando medo quieto atrás de porta nobre e mato fechado.
 **Líder:** Muzan Kibutsuji e Kokushibo
 **Territórios:** Castelo Infinito das Dobras
-**Inimigos:** Corporação Ubuyashiki e luz solar.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Twelve_Kizuki
-[mestre] **Segredos:** A disputa interna por posto mantém as próprias Luas prontas para se trair.
+**Inimigos:** Corporação Ubuyashiki e a primeira luz da manhã.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** A disputa por cadeira de cima deixa cada membro pronto para puxar o tapete do colega no primeiro deslize.
 
 ## SER-FAC-medicos-da-glicinia — Círculo Médico da Glicínia
 `mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · poder econômico: B · poder militar: A · coleção: SERRAS_FACCOES`
-**Ideologia:** Desenvolver antídotos suaves e cuidar de sobreviventes feridos sem perguntar origem.
+**Ideologia:** Moer raiz, ferver antídoto manso e costurar ferido de madrugada sem pedir documento na porta.
 **Líder:** Tamayo e Shinobu Kocho
 **Territórios:** Mansão Borboleta das Ervas
-**Inimigos:** Venenos noturnos e indiferença de mercadores.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Tamayo
-[mestre] **Segredos:** Trabalhos em conjunto raros tentam reverter o sangue maldito antes da batalha final.
+**Inimigos:** Peçonhas noturnas e mercador que fecha o olho para quem sofre.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Em cadernos guardados sob a tábua, tentam achar um meio de limpar sangue estragado antes da última peleja.
 
 ## SER-FAC-vigias-da-flor-azul — Vigias da Flor Azul
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · poder econômico: C · poder militar: B · coleção: SERRAS_FACCOES`
-**Ideologia:** Preservar as trilhas floridas de glicínia e ajudar recrutas a sobreviver ao primeiro inverno.
-**Líder:** Sakonji Urokodaki e anciões
+**Ideologia:** Cuidar das trilhas de flor roxa e ensinar novato a passar o inverno inteiro sem congelar o dedo no cabo.
+**Líder:** Sakonji Urokodaki e os veteranos do cume
 **Territórios:** Monte Fujikasane Florido
-**Inimigos:** A indiferença de mercadores que queimam matas.
-**Fonte:** adaptacao/serras-da-respiracao
-[mestre] **Segredos:** Conhecem rumores antigos sobre uma flor rara procurada há séculos pelos inimigos.
+**Inimigos:** Comerciante sem vergonha que toca fogo na encosta.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Guardam conversa antiga sobre uma pétala azul que o inimigo caça faz tempo sem achar.
 
 ## SER-FAC-guilda-do-carvao — Guilda dos Carvoeiros da Serra
 `mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · poder econômico: C · poder militar: C · coleção: SERRAS_FACCOES`
-**Ideologia:** Manter preços justos de carvão e avisar rapidamente quando sombras rondam estradas rurais.
-**Líder:** Chefes familiares das serras
+**Ideologia:** Vender saco de carvão no preço justo e mandar recado rápido quando bicho estranho ronda a estrada de barro.
+**Líder:** Pais de família que controlam as fornalhas do morro
 **Territórios:** Serra do Carvão Preto
-**Inimigos:** Cobradores abusivos e nevascas longas.
-**Fonte:** adaptacao/serras-da-respiracao
-[mestre] **Segredos:** Servem de olhos silenciosos nas serras alertando corvos quando estranhos chegam.
+**Inimigos:** Cobradores de mão grande e geada comprida.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Sem dar alarde, são os olhos da encosta — soltam ave treinada toda vez que forasteiro suspeito sobe a trilha.

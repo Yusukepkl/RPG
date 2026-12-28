@@ -26,21 +26,21 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## DET-FAC-cartel-falcone — Cartel Falcone
 `mar: West Blue · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_FACCOES`
-**Liderança:** Famílias antigas das docas
-**Objetivo:** Dominar fretes, clubes noturnos e juros nos portos enevoados.
+**Liderança:** Famílias antigas que mandam nos trapiches de pedra
+**Objetivo:** Fechar o frete de barril, a mesa de pano verde e os juros miúdos sob a cerração.
 **Base:** Baía da Gárgula e Ilha do Gasômetro.
-**Fonte:** dc.fandom.com/wiki/Falcone_Crime_Family
+**Fonte:** criação do jogo
 
 ## DET-FAC-ordem-de-constantine — Rede de Soho
 `mar: West Blue · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_FACCOES`
-**Liderança:** John Constantine e aliados
-**Objetivo:** Conter maldições de porto e contratos quebrados sem deixar inocentes pagarem.
+**Liderança:** John Constantine e gente que paga a mesma conta de vela
+**Objetivo:** Segurar mau-olhado de doca e contrato quebrado antes que o vizinho inocente arque com o estrago.
 **Base:** Becos de Soho na Neblina.
-**Fonte:** dc.fandom.com/wiki/John_Constantine
+**Fonte:** criação do jogo
 
 ## DET-FAC-vigias-da-familia-morcego — Vigias da Família Morcego
 `mar: West Blue · tier: SS · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_FACCOES`
 **Liderança:** Bruce Wayne (Batman)
-**Objetivo:** Caçar o crime organizado com preparo frio e código estrito sem execuções.
+**Objetivo:** Encurralar quadrilha de porto com estudo de mapa, corda seca e regra dura de não matar.
 **Base:** Mansão do Morcego (Penhasco).
-**Fonte:** dc.fandom.com/wiki/Batfamily
+**Fonte:** criação do jogo
