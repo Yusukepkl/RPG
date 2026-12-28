@@ -45,7 +45,7 @@
 ## JT-0051 — Chidori
 `categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Dreno agudo de chakra e carga em linha reta.
-**Limite:** Efeito túnel exige Sharingan para reagir a contra-ataques.
+**Limite:** Efeito túnel exige Íris de Cinabre: Terceiro Traço para reagir a contra-ataques.
 **Descrição:** Concentra relâmpagos ruidosos na palma da mão para perfuração em alta velocidade.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":50,"id":"JT-0051","name":"Chidori","category":"Ninjutsu","rank":"A","nature":"Raiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
@@ -67,7 +67,7 @@
 `categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto controle de forma e natureza de raio.
 **Limite:** Não substitui o alcance de ataques estratégicos à distância longa.
-**Descrição:** Relâmpago púrpura criado por Seiji Okada que dispensa Sharingan e corta até ondas de água.
+**Descrição:** Relâmpago púrpura criado por Seiji Okada que dispensa Íris de Cinabre: Terceiro Traço e corta até ondas de água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":53,"id":"JT-0054","name":"Raiton: Shiden (Relâmpago Roxo)","category":"Ninjutsu","rank":"A","nature":"Raiton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0055 — Kage Bunshin no Jutsu
