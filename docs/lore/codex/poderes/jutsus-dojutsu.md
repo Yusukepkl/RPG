@@ -1619,145 +1619,145 @@
 **Descrição:** Enche a vista lateral e a percepção auditiva do alvo com espuma branca e chiado grosso via Yin, escondendo a aproximação em tábuas encharcadas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1770,"id":"JT-1771","name":"Ruído de Queda D'Água","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1772 — Eco Ocular do Crepúsculo — Forma 6
-`categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1772 — Pestana de Espelho Turvo
+`original: sim · categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado; puxa fôlego de duelo e pede um gole d'água quando a luta estica.
 **Limite:** Pede vista compatível e contato direto no foco; insistir por muito tempo embaça a leitura lateral.
 **Descrição:** Truque de Dōjutsu que atrasa a imagem percebida pelo alvo, como enxergar através de vidro de lanterna molhado pela maresia. Faz o oponente aparar onde o golpe já passou e dá brecha limpa para acertar o costado ou recuar até a amurada.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1771,"id":"JT-1772","name":"Eco Ocular do Crepúsculo — Forma 6","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1771,"id":"JT-1772","name":"Pestana de Espelho Turvo","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1773 — Olhar do Corvo — Forma 10
-`categoria: Dōjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1773 — Fresta de Cativeiro Calado
+`original: sim · categoria: Dōjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo; cobra sangramento fino no nariz, dor aguda atrás das órbitas e horas de vista cansada.
 **Limite:** Exige olho treinado na linhagem e sustenta apenas poucos fôlegos; quem luta vendado ou guiado pelo ouvido escapa.
 **Descrição:** Técnica pesada de Dōjutsu que prende a mente do adversário num beco de silêncio e frio parado enquanto lá fora o combate corre. O corpo do alvo trava por tempo bastante para uma imobilização ou retirada decisiva, mas quem dispara quase tomba junto.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1772,"id":"JT-1773","name":"Olhar do Corvo — Forma 10","category":"Dōjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1772,"id":"JT-1773","name":"Fresta de Cativeiro Calado","category":"Dōjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1774 — Visão do Leste — Forma 9
-`categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1774 — Prumo de Íris Fina
+`original: sim · categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto; exige cabeça fria e pausa curta após cada sequência longa de leitura.
 **Limite:** Não acompanha golpe cego de multidão nem ataque vindo pelas costas fora do canto da vista.
 **Descrição:** Prática refinada de Dōjutsu que amplia o reparo nos sinais miúdos do corpo: ombro que sobe, dedo que fecha na empunhadura, calcanhar que gira. Em briga de trapiche, permite antecipar a febre do golpe antes de o aço sair da bainha.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1773,"id":"JT-1774","name":"Visão do Leste — Forma 9","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1773,"id":"JT-1774","name":"Prumo de Íris Fina","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1775 — Foco de Chumbo — Forma 10
-`categoria: Dōjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1775 — Atalho de Gávea Quebrada
+`original: sim · categoria: Dōjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo; rasga a têmpora com vertigem forte e drena boa parte da reserva num único estalo.
 **Limite:** Só alcança o que a vista crava com clareza; neblina fechada ou poeira densa cortam o efeito na hora.
 **Descrição:** Manobra severa de Dōjutsu que encurta o trecho até um ponto distante e puxa um fardo pesado ou o próprio corpo alguns braços adiante. O deslocamento estala como cabo grosso partindo sob carga, abrindo fuga ou flanqueio que nenhuma perna vence.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1774,"id":"JT-1775","name":"Foco de Chumbo — Forma 10","category":"Dōjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1774,"id":"JT-1775","name":"Atalho de Gávea Quebrada","category":"Dōjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1776 — Chama Ocular da Tempestade — Forma 4
-`categoria: Dōjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1776 — Folga de Costura Curta
+`original: sim · categoria: Dōjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado; gasta energia de combate comum e deixa o globo ocular ardendo por instantes.
 **Limite:** Salto curto de meio passo, sem atravessar parede grossa nem casco maciço de madeira.
 **Descrição:** Técnica de Dōjutsu de costura curta que engole o palmo entre dois pontos abertos à vista. Serve para fugir de arpão arremessado ou encurtar a distância na hora de calar o apito de um vigia distraído.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1775,"id":"JT-1776","name":"Chama Ocular da Tempestade — Forma 4","category":"Dōjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1775,"id":"JT-1776","name":"Folga de Costura Curta","category":"Dōjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1777 — Projeção do Dragão — Forma 10
-`categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1777 — Tribunal da Pupila Cinzenta
+`original: sim · categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo; pode apagar a visão por dias, arriscando desmaio imediato e sequela longa.
 **Limite:** Requer foco aberto sobre a multidão inteira; alvo de mente fechada ou sob proteção ocular resiste por mais tempo.
 **Descrição:** Arte extrema de Dōjutsu que derrama uma ilusão de peso e vertigem sobre praça ou convés lotado. Quem encara o olhar sente as tábuas virando de cabeça para baixo e cai de joelhos procurando chão firme onde não há nada fora do normal.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1776,"id":"JT-1777","name":"Projeção do Dragão — Forma 10","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1776,"id":"JT-1777","name":"Tribunal da Pupila Cinzenta","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1778 — Pulso de Jade — Forma 3
-`categoria: Dōjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1778 — Pisca-Pisca de Cais
+`original: sim · categoria: Dōjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Dura um piscar de olhos e falha contra quem fecha a pálpebra ou mira pela intuição.
 **Descrição:** Recurso simples de Dōjutsu que acende um reflexo seco na íris, igual sol batendo em latão polido no cais. Embaralha a pontaria de longe por um segundo curto e rende fôlego para mergulhar atrás de barril.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1777,"id":"JT-1778","name":"Pulso de Jade — Forma 3","category":"Dōjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1777,"id":"JT-1778","name":"Pisca-Pisca de Cais","category":"Dōjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1779 — Redemoinho de Beira-Cais — Forma 5
-`categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1779 — Rodízio de Nuvem Baixa
+`original: sim · categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado; limita repetições no mesmo dia e pede repouso em local sem claridade forte.
 **Limite:** Funciona apenas sobre um par de alvos por vez; quem fecha os olhos ou quebra a linha visual corta o embalo.
 **Descrição:** Técnica exigente de Dōjutsu que embaralha o senso de equilíbrio de quem sustenta o olho do usuário. Mesmo marinheiro acostumado com mar grosso sente o cais de pedra adernar e pisa em falso na primeira investida.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1778,"id":"JT-1779","name":"Redemoinho de Beira-Cais — Forma 5","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1778,"id":"JT-1779","name":"Rodízio de Nuvem Baixa","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1780 — Pulso da Tempestade — Forma 8
-`categoria: Dōjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1780 — Cisco de Vento Falso
+`original: sim · categoria: Dōjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Só engana gente de vista apressada; batedor experiente ignora o lampejo sem virar o pescoço.
 **Descrição:** Pequeno truque de Dōjutsu que planta um clarão curto no canto da vista do guarda. O susto lembra cisco levado pela rajada e faz a cabeça girar o suficiente para escorregar pelo beco sem barulho.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1779,"id":"JT-1780","name":"Pulso da Tempestade — Forma 8","category":"Dōjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1779,"id":"JT-1780","name":"Cisco de Vento Falso","category":"Dōjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1781 — Olhar do Falcão — Forma 7
-`categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1781 — Dobra do Cabo Mestre
+`original: sim · categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo; consome quase toda a reserva do corpo e deixa o usuário incapaz de ver formas nítidas por longo período.
 **Limite:** Exige linhagem muito apurada e um ponto livre para o desembarque; errar a mira enterra a carga em recife ou banco de areia.
 **Descrição:** Proeza rara de Dōjutsu capaz de dobrar um trecho largo de espaço e tirar até uma embarcação média da boca de uma emboscada. Onde o casco some, a água cai num buraco seco antes de bater com estrondo que alerta o porto vizinho.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1780,"id":"JT-1781","name":"Olhar do Falcão — Forma 7","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1780,"id":"JT-1781","name":"Dobra do Cabo Mestre","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1782 — Sentinela do Vendaval — Forma 9
-`categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1782 — Vigia de Areia Imóvel
+`original: sim · categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo; cobra sangramento ocular, febre súbita e repouso obrigatório de mais de uma jornada.
 **Limite:** Alcança somente o arco frontal de visão e não atravessa cortina de fumaça ou nevoeiro salgado.
 **Descrição:** Técnica de ruína do Dōjutsu que espalha uma moleza pesada na mente de dezenas de combatentes ao mesmo tempo. Os músculos continuam prontos, mas o reflexo arrasta como se todos estivessem afundando em areia molhada até o joelho.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1781,"id":"JT-1782","name":"Sentinela do Vendaval — Forma 9","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1781,"id":"JT-1782","name":"Vigia de Areia Imóvel","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1783 — Corte Astral do Relâmpago — Forma 3
-`categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1783 — Risco de Giz na Vista
+`original: sim · categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado; pesa como vigília longa na proa, sem travar o restante das ações.
 **Limite:** Depende de boa luz e some rápido se o oponente balançar um pano ou facho diante do rosto.
 **Descrição:** Golpe sutil de Dōjutsu que risca uma marca fantasma bem no foco de quem olha, parecida com traço de giz no casco. A distração engana a noção de profundidade e faz o adversário errar o braço do golpe por dois dedos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1782,"id":"JT-1783","name":"Corte Astral do Relâmpago — Forma 3","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1782,"id":"JT-1783","name":"Risco de Giz na Vista","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1784 — Anel Ocular do Falcão — Forma 4
-`categoria: Dōjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1784 — Pulo de Escotilha
+`original: sim · categoria: Dōjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto; exige olho firme no alvo da troca e puxa uma boa golada de fôlego.
 **Limite:** Só troca com objeto leve ou solto no campo de vista, nunca com estrutura presa ao chão ou navio ancorado.
 **Descrição:** Truque ágil de Dōjutsu que inverte a posição do usuário com uma boia, barrica ou saco de cabo próximo. Excelente para escapar de laço fechado no convés e aparecer atrás de quem só estava vigiando a escotilha.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1783,"id":"JT-1784","name":"Anel Ocular do Falcão — Forma 4","category":"Dōjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1783,"id":"JT-1784","name":"Pulo de Escotilha","category":"Dōjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1785 — Visão da Maré Alta — Forma 10
-`categoria: Dōjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1785 — Régua de Alcance Seco
+`original: sim · categoria: Dōjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Não fura parede nem névoa espessa; exige vista desimpedida até o alvo.
 **Descrição:** Habilidade básica de Dōjutsu que acerta distância, altura de onda e balanço de mastro com firmeza melhor que luneta gasta. É ferramenta de aprendiz de vigia, útil para acertar cabo de amarração ou avaliar se vale pular o fosso.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1784,"id":"JT-1785","name":"Visão da Maré Alta — Forma 10","category":"Dōjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1784,"id":"JT-1785","name":"Régua de Alcance Seco","category":"Dōjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1786 — Projeção do Sul — Forma 2
-`categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1786 — Balanço de Duas Águas
+`original: sim · categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo; esmaga o próprio peito com pressão brusca e arranca lágrimas quentes que cegam por minutos.
 **Limite:** Segura apenas um disparo ou massa contínua por abertura; errar o ângulo devolve o estrago no próprio convés.
 **Descrição:** Técnica colossal de Dōjutsu que abre uma fenda curta entre dois pontos à vista e cospe pelo outro lado uma rajada de vento, água ou bala de ferro. Quem atirou mal vê o buraco engolir a carga antes de recebê-la de volta pelas costas.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1785,"id":"JT-1786","name":"Projeção do Sul — Forma 2","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1785,"id":"JT-1786","name":"Balanço de Duas Águas","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1787 — Vórtice Visual de Geada — Forma 10
-`categoria: Dōjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1787 — Bússola de Pálpebra
+`original: sim · categoria: Dōjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Guarda apenas um ponto miúdo de cada vez e apaga a marca quando o usuário dorme.
 **Descrição:** Prática discreta de Dōjutsu que fixa na memória visual o lugar exato onde um objeto pequeno parou antes de sumir no escuro ou na água turva. Ajuda a achar chave caída, moeda rolada ou estilhaço solto na tábua.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1786,"id":"JT-1787","name":"Vórtice Visual de Geada — Forma 10","category":"Dōjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1786,"id":"JT-1787","name":"Bússola de Pálpebra","category":"Dōjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1788 — Corte Astral de Chumbo — Forma 6
-`categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1788 — Sentença do Olho Seco
+`original: sim · categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo; esvazia quase toda a força mental e derruba o usuário em tontura pesada logo após o disparo.
 **Limite:** Só pega um alvo por vez e cobra olho no olho; inimigo cego ou coberto por véu escapa do tranco.
 **Descrição:** Sentença brutal de Dōjutsu que fecha a percepção do oponente num susto gelado que corta fala e coragem. Por alguns segundos o alvo esquece até onde fica o céu e onde fica o convés, virando presa fácil para quem ainda fica de pé.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1787,"id":"JT-1788","name":"Corte Astral de Chumbo — Forma 6","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1787,"id":"JT-1788","name":"Sentença do Olho Seco","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1789 — Visão de Lava — Forma 9
-`categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1789 — Fogo Frio na Córnea
+`original: sim · categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado; esquenta as pálpebras e impede que o usuário repita a técnica várias vezes no mesmo turno.
 **Limite:** Não abre queimadura real nem acende pólvora; inimigo que suporta dor sem recuar percebe o blefe.
 **Descrição:** Ilusão seca de Dōjutsu que planta sensação de brasa viva na pele de quem cruza o olhar. O cheiro de tecido chamuscado existe só na cabeça do alvo, mas o susto já basta para soltar arma, escudo ou leme na pior hora.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1788,"id":"JT-1789","name":"Visão de Lava — Forma 9","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1788,"id":"JT-1789","name":"Fogo Frio na Córnea","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1790 — Visão de Aço — Forma 8
-`categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1790 — Calibre de Fresta
+`original: sim · categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado; cobra concentração calma e pausa curta se o ambiente tiver muito barulho.
 **Limite:** Mostra apenas trinca, emenda e ponto fino; não identifica veneno nem carga guardada por trás de placa dupla.
 **Descrição:** Leitura precisa de Dōjutsu que revela onde madeira, porta ou couraça vibram fino sob pressão. Em abordagem de navio, acha o ponto exato da fechadura gasta ou da prancha podre onde um chute bem dado abre caminho.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1789,"id":"JT-1790","name":"Visão de Aço — Forma 8","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1789,"id":"JT-1790","name":"Calibre de Fresta","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1791 — Anel Ocular da Raposa — Forma 2
-`categoria: Dōjutsu · rank: A · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-1791 — Furo de Cortina Rasa
+`original: sim · categoria: Dōjutsu · rank: A · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado; deixa o antebraço formigando e consome reserva demais para virar hábito em briga longa.
 **Limite:** Abertura estreita, boa só para mão, adaga ou corda fina; não passa corpo inteiro nem arma longa.
 **Descrição:** Dobra curta de Dōjutsu que empurra a ponta da lâmina ou dos dedos por um atalho rente à guarda alheia. O golpe reaparece um palmo atrás do escudo erguido, perfeito para cortar alça de mochila ou acertar tranca por dentro.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1790,"id":"JT-1791","name":"Anel Ocular da Raposa — Forma 2","category":"Dōjutsu","rank":"A","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1790,"id":"JT-1791","name":"Furo de Cortina Rasa","category":"Dōjutsu","rank":"A","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1792 — Olhar do Trovão — Forma 10
-`categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-1792 — Estalo de Vidro na Nuca
+`original: sim · categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado; ecoa zumbido incômodo na própria cabeça do usuário e limita o uso repetido na mesma tarde.
 **Limite:** Funciona em alvo a poucas braças e perde efeito se o combate já estiver afogado em trovão ou artilharia.
 **Descrição:** Estalo mental de Dōjutsu que joga na nuca do adversário o som nítido de vidro estilhaçando bem perto da orelha. O corpo reage no reflexo antes de a razão desmentir o barulho, entregando uma abertura limpa para a investida.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1791,"id":"JT-1792","name":"Olhar do Trovão — Forma 10","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1791,"id":"JT-1792","name":"Estalo de Vidro na Nuca","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->

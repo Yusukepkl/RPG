@@ -3,403 +3,503 @@
   "nomes": {
     "JT-1772": {
       "nome": "Pestana de Espelho Turvo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco Ocular do Crepúsculo — Forma 6"
     },
     "JT-1773": {
       "nome": "Fresta de Cativeiro Calado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olhar do Corvo — Forma 10"
     },
     "JT-1774": {
       "nome": "Prumo de Íris Fina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Visão do Leste — Forma 9"
     },
     "JT-1775": {
       "nome": "Atalho de Gávea Quebrada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Foco de Chumbo — Forma 10"
     },
     "JT-1776": {
       "nome": "Folga de Costura Curta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chama Ocular da Tempestade — Forma 4"
     },
     "JT-1777": {
       "nome": "Tribunal da Pupila Cinzenta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Projeção do Dragão — Forma 10"
     },
     "JT-1778": {
       "nome": "Pisca-Pisca de Cais",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pulso de Jade — Forma 3"
     },
     "JT-1779": {
       "nome": "Rodízio de Nuvem Baixa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Redemoinho de Beira-Cais — Forma 5"
     },
     "JT-1780": {
       "nome": "Cisco de Vento Falso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pulso da Tempestade — Forma 8"
     },
     "JT-1781": {
       "nome": "Dobra do Cabo Mestre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olhar do Falcão — Forma 7"
     },
     "JT-1782": {
       "nome": "Vigia de Areia Imóvel",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sentinela do Vendaval — Forma 9"
     },
     "JT-1783": {
       "nome": "Risco de Giz na Vista",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corte Astral do Relâmpago — Forma 3"
     },
     "JT-1784": {
       "nome": "Pulo de Escotilha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Anel Ocular do Falcão — Forma 4"
     },
     "JT-1785": {
       "nome": "Régua de Alcance Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Visão da Maré Alta — Forma 10"
     },
     "JT-1786": {
       "nome": "Balanço de Duas Águas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Projeção do Sul — Forma 2"
     },
     "JT-1787": {
       "nome": "Bússola de Pálpebra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vórtice Visual de Geada — Forma 10"
     },
     "JT-1788": {
       "nome": "Sentença do Olho Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corte Astral de Chumbo — Forma 6"
     },
     "JT-1789": {
       "nome": "Fogo Frio na Córnea",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Visão de Lava — Forma 9"
     },
     "JT-1790": {
       "nome": "Calibre de Fresta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Visão de Aço — Forma 8"
     },
     "JT-1791": {
       "nome": "Furo de Cortina Rasa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Anel Ocular da Raposa — Forma 2"
     },
     "JT-1792": {
       "nome": "Estalo de Vidro na Nuca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olhar do Trovão — Forma 10"
     },
     "JT-0035": {
       "nome": "Pacto do Cobrador de Sal",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Shiki Fūjin"
     },
     "JT-0036": {
       "nome": "Oito Trincos da Maré Baixa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hakke no Fūin Shiki"
     },
     "JT-0037": {
       "nome": "Nó dos Cinco Pontos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gogyō Fūin"
     },
     "JT-0038": {
       "nome": "Desate de Palma Limpa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gogyō Kaiin"
     },
     "JT-0039": {
       "nome": "Corte de Cordão Emprestado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Keiyaku Fūin"
     },
     "JT-0040": {
       "nome": "Cinzel de Marca Quieta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fūja Hōin"
     },
     "JT-0041": {
       "nome": "Cântaro dos Quatro Cantos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Shishō Fūin"
     },
     "JT-0042": {
       "nome": "Saco de Lastro Final",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Ura Shishō Fūin"
     },
     "JT-0043": {
       "nome": "Amarras de Latão Vivo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kongō Fūsa (Correntes de Selamento)"
     },
     "JT-0044": {
       "nome": "Cúpula de Pedra e Maré",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rikudō — Semente de Pedra Alta"
     },
     "JT-1793": {
       "nome": "Carimbo da Primeira Vela",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca do Leste"
     },
     "JT-1794": {
       "nome": "Cavilha de Mastro Grosso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trava do Dragão"
     },
     "JT-1795": {
       "nome": "Furna de Basalto Fechado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão da Lua Negra (Doton)"
     },
     "JT-1796": {
       "nome": "Alçapão de Balança",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão de Chumbo"
     },
     "JT-1797": {
       "nome": "Bilhete de Lacração Rasa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Talisman de Sangue"
     },
     "JT-1798": {
       "nome": "Argola de Barro Cozido",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente do Eclipse (Doton)"
     },
     "JT-1799": {
       "nome": "Grilhão de Geada Salgada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente de Aço (Gelo)"
     },
     "JT-1800": {
       "nome": "Tala de Cerne Antigo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Talisman do Tigre (Madeira)"
     },
     "JT-1801": {
       "nome": "Cunha de Remo Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca da Maré Alta (Madeira)"
     },
     "JT-1802": {
       "nome": "Lacete de Duas Pontas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Selo do Falcão"
     },
     "JT-1803": {
       "nome": "Cata-Vento de Boca Murcha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lacre da Alvorada (Fūton)"
     },
     "JT-1804": {
       "nome": "Rosário de Tinta Fina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente de Sangue"
     },
     "JT-1805": {
       "nome": "Cofre de Inverno Fechado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cadeado do Trovão (Gelo)"
     },
     "JT-1806": {
       "nome": "Aro de Cipó Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Círculo da Maré Alta (Madeira)"
     },
     "JT-1807": {
       "nome": "Peneira de Cinza Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grade de Areia (Poeira)"
     },
     "JT-1808": {
       "nome": "Fivela de Borrasca Curta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Círculo do Juramento (Tempestade)"
     },
     "JT-1809": {
       "nome": "Barbante de Ordem Velha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente da Lua Negra"
     },
     "JT-1810": {
       "nome": "Caixilho de Cal Ardida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cadeado do Falcão (Poeira)"
     },
     "JT-1811": {
       "nome": "Tarja de Piche Quente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trava de Lava"
     },
     "JT-1812": {
       "nome": "Ripa de Vento Travado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grade do Crepúsculo (Fūton)"
     },
     "JT-1813": {
       "nome": "Cunha de Sopro Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trava da Alvorada (Fūton)"
     },
     "JT-1814": {
       "nome": "Cravo de Ímã Pesado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cadeado de Pólvora (Magnetismo)"
     },
     "JT-1815": {
       "nome": "Funil de Ciclone Fechado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lacre da Fênix (Tufão)"
     },
     "JT-1816": {
       "nome": "Rebite de Chaparia Dura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Runa de Âmbar (Aço)"
     },
     "JT-1817": {
       "nome": "Cavaco de Raiz Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca do Dragão (Madeira)"
     },
     "JT-1818": {
       "nome": "Rolha de Vidro Salgado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fecho de Cinzas (Cristal)"
     },
     "JT-1819": {
       "nome": "Códice de Bordo Trancado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pergaminho de Ferro"
     },
     "JT-1820": {
       "nome": "Fornalha de Tinta Negra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rito do Falcão (Chama)"
     },
     "JT-1821": {
       "nome": "Estopim de Choque Curto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente de Jade (Explosão)"
     },
     "JT-1822": {
       "nome": "Pingo de Brasa Teimosa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Runa de Lava (Chama)"
     },
     "JT-1823": {
       "nome": "Tapume de Trovoada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Barreira da Fênix (Tempestade)"
     },
     "JT-1824": {
       "nome": "Rolo de Noite Guardada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pergaminho do Sol Poente"
     },
     "JT-1825": {
       "nome": "Muralha de Agulhas Mortas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Círculo de Bronze (Magnetismo)"
     },
     "JT-1826": {
       "nome": "Cortina de Barlavento",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grade de Fumaça (Fūton)"
     },
     "JT-1827": {
       "nome": "Estufa de Casco Rachado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Talisman do Sul (Calor)"
     },
     "JT-1828": {
       "nome": "Pente de Sincelo Duro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grade das Profundezas (Gelo)"
     },
     "JT-1829": {
       "nome": "Prensa de Saibro Moído",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trava de Lava (Poeira)"
     },
     "JT-1830": {
       "nome": "Lastro de Carne e Osso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Âncora do Tigre"
     },
     "JT-1831": {
       "nome": "Prendedor de Lona Solta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Runa da Fênix (Fūton)"
     },
     "JT-1832": {
       "nome": "Cabresto de Vendaval",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Âncora do Trovão (Tufão)"
     },
     "JT-1833": {
       "nome": "Fardo da Baía Inteira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pergaminho do Céu Aberto (Suiton)"
     },
     "JT-1834": {
       "nome": "Cercadinho de Norma Antiga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão de Ferro"
     },
     "JT-1835": {
       "nome": "Fechadura de Atalho Torto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trava de Jade"
     },
     "JT-1836": {
       "nome": "Etiqueta de Cinza Quente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Talisman de Ferro (Katon)"
     },
     "JT-1837": {
       "nome": "Marco de Cedro Cerrado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estela do Oeste (Madeira)"
     },
     "JT-1838": {
       "nome": "Alfinete de Faísca Baixa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lacre do Redemoinho (Raiton)"
     },
     "JT-1839": {
       "nome": "Alvará do Silêncio Fundo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Selo do Vazio"
     },
     "JT-1840": {
       "nome": "Lápide de Dois Pesos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estela de Ferro"
     },
     "JT-1841": {
       "nome": "Pilar de Bafo Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estela da Tempestade (Calor)"
     },
     "JT-1842": {
       "nome": "Abraço de Cabo Vivo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nó de Chumbo (Raiton)"
     },
     "JT-1843": {
       "nome": "Estaca de Mangue Firme",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Âncora do Falcão (Madeira)"
     },
     "JT-1844": {
       "nome": "Batoque de Água Parada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fecho de Areia (Suiton)"
     },
     "JT-1845": {
       "nome": "Capa de Fagulha Morna",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pergaminho de Bronze (Katon)"
     },
     "JT-1846": {
       "nome": "Ripa de Galho Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grade de Espinhos (Madeira)"
     },
     "JT-1847": {
       "nome": "Borda de Ordem Calada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Círculo de Bronze"
     },
     "JT-1848": {
       "nome": "Placa de Chapa Fria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Talisman da Neblina (Aço)"
     },
     "JT-1849": {
       "nome": "Carimbo de Pólvora Muda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca do Eclipse (Explosão)"
     },
     "JT-1850": {
       "nome": "Trava de Arame Grosso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grade do Eclipse (Aço)"
     },
     "JT-1851": {
       "nome": "Laço de Rajada Curta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente de Ferro (Fūton)"
     },
     "JT-1852": {
       "nome": "Mó de Vento e Giz",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Selo do Trovão (Poeira)"
     },
     "JT-1853": {
       "nome": "Pacto de Carne Quieta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lacre da Maré Alta"
     },
     "JT-1854": {
       "nome": "Fita de Balança Simples",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cadeado de Chumbo"
     },
     "JT-1855": {
       "nome": "Sopro de Guarda-Folha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca da Maré Alta (Fūton)"
     },
     "JT-1856": {
       "nome": "Fecho de Correnteza Rasa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cadeado de Âmbar (Fūton)"
     },
     "JT-1857": {
       "nome": "Grampo de Quartzo Duro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cadeado de Lava (Cristal)"
     },
     "JT-1858": {
       "nome": "Cabo de Pedra Úmida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente da Lua Negra (Doton)"
     },
     "JT-1859": {
       "nome": "Aterro de Muro Baixo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Barreira da Neblina (Doton)"
     },
     "JT-1860": {
       "nome": "Comporta de Água Preta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fecho de Geada (Suiton)"
     },
     "JT-1861": {
       "nome": "Cera de Duas Tintas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca de Ferro"
     }
   }
 }
