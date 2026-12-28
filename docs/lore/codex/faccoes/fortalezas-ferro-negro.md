@@ -5,21 +5,21 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## FER-FAC-novo-bando-do-falcao — Novo Bando do Falcão
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · poder econômico: S · poder militar: SSS · coleção: FERRO_FACCOES`
-**Ideologia:** Prometer abrigo seguro e ordem brilhante acima das guerras antigas do norte.
-**Líder:** Griffith e generais de confiança
+**Ideologia:** Prometer estrada limpa, pão quente e ordem de aço acima das rixas velhas do norte.
+**Líder:** Griffith e oficiais de mão firme
 **Territórios:** Fortaleza do Falcão de Gelo
-**Inimigos:** Sobreviventes céticos e forças Kushan.
-**Fonte:** berserk.fandom.com/wiki/Neo_Band_of_the_Hawk
-[mestre] **Segredos:** Por trás da fachada luminosa escondem aliados perigosos ligados às sombras do abismo.
+**Inimigos:** Veteranos desconfiados e armadas vindas do leste.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Atrás das flâmulas claras sentam aliados de índole torta ligados às covas mais fundas da serra.
 
 ## FER-FAC-cavaleiros-corrente-ferro — Ordem da Corrente de Ferro
 `mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · poder econômico: A · poder militar: A · coleção: FERRO_FACCOES`
-**Ideologia:** Manter disciplina de cavalaria e escoltar procissões entre os portos da Santa Sé.
-**Líder:** Oficiais da ordem e Farnese (antiga)
+**Ideologia:** Manter bota lustrada, marcha reta e escolta pesada nas procissões entre os cais murados.
+**Líder:** Oficiais da casa e veteranos que trocaram o comando em silêncio
 **Territórios:** Porto de Vritannis
-**Inimigos:** Criminosos e monstros noturnos.
-**Fonte:** berserk.fandom.com/wiki/Holy_Iron_Chain_Knights
-[mestre] **Segredos:** Muitos membros começam a questionar se aparência nobre basta diante do perigo real.
+**Inimigos:** Salteadores de estrada e bichos que saem do breu fora da muralha.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Metade da tropa já cochicha que farda bonita não segura machado quando o perigo bate à porta.
 
 ## FER-FAC-santa-se-tribunal — Santa Sé e Tribunal Costeiro
 `mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · poder econômico: SS · poder militar: S · coleção: FERRO_FACCOES`
