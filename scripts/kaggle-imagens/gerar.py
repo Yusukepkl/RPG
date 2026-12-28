@@ -78,7 +78,7 @@ NEGATIVO = (
 )
 NEGATIVO_TIPO = {
     "personagens": "multiple people, 2girls, 2boys, crowd, group",
-    "ilhas": "people, crowd, character focus",
+    "ilhas": "people, crowd, character focus, indoors, interior, room, ship close-up, ship focus, street level, alley, map, parchment",
     "itens": "two objects, pair, multiple objects, item sheet, reference sheet, variations, collection, multiple views, hands, holding, person, character",
     "bestiario": "human, person, chibi, plush, jar, bottle, object, cart, vehicle, building",
     "tripulacoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, multiple flags",
@@ -185,6 +185,9 @@ def gerar_tags(itens):
     log(f"tags prontas: {sum(1 for it in itens if it['_tags'])}/{len(itens)}")
 
 
+# Idade avançada que o Animagine ignora e desenha jovem (parte 1, 28 dez).
+VELHO = re.compile(r"\b(elderly|old man|old woman|old age|aged|wrinkl\w*|white hair|gray hair|grey hair|white beard|gray beard|grey beard)\b")
+
 # Tons de pele que o Animagine desenha errado (rosto todo preto ou vermelho; parte 1, 28 dez).
 TROCAS = {"black skin": "dark brown skin", "red skin": "ruddy cheeks", "reddish skin": "ruddy cheeks",
           "very dark skin": "dark brown skin"}
@@ -240,6 +243,8 @@ def montar_prompt(it):
     partes.append(ENQUADRAMENTO[it["_arq"]])
     if it.get("_tags"):
         partes.append(it["_tags"])
+    if it["_arq"] == "personagens" and VELHO.search(it.get("_tags", "")):
+        partes.append("old man, elderly, wrinkles" if (it.get("_sujeito") or "1boy") == "1boy" else "old woman, elderly, wrinkles")
     if it["_arq"] == "personagens" and it.get("_jovem"):
         partes.append("casual clothes, fully clothed, everyday pose")
     partes += [ESTILO, QUALIDADE]
@@ -256,6 +261,8 @@ def negativo_de(it):
     if it["_arq"] == "personagens":
         # Homem saindo como mulher e vice-versa (parte 1, 28 dez).
         neg += ", 1girl, female, woman" if (it.get("_sujeito") or "1boy") == "1boy" else ", 1boy, male, man, beard"
+        if VELHO.search(it.get("_tags", "")):
+            neg += ", young, teenager, child, smooth skin"
     return neg
 
 
