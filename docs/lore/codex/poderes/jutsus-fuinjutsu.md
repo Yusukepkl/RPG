@@ -1220,173 +1220,173 @@
 
 ## JT-1962 — Pergaminho de Pólvora — Forma 5
 `categoria: Fūinjutsu · rank: E · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Yin-Yang) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só funciona em papel seco; chuva fina ou borrifo de onda borra a tinta e solta o fecho na hora.
+**Descrição:** Risca um selo de Yin-Yang em bilhete dobrado usando tinta clara e escura que só se leem juntas. Curioso com vela, espelho ou salmoura vê apenas borrão sem pé nem cabeça; ótimo para recado de cais que não pode cair em mão de fiscal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1961,"id":"JT-1962","name":"Pergaminho de Pólvora — Forma 5","category":"Fūinjutsu","rank":"E","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1963 — Nó do Redemoinho (Lava) — Forma 2
 `categoria: Fūinjutsu · rank: C · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Lava (Yōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta fôlego de briga firme e pede um punhado de pó de escória; deixa a palma da mão ardendo por alguns minutos.
+**Limite:** Precisa de junção estreita entre duas peças de pedra ou metal e demora dois segundos inteiros para esfriar e travar.
+**Descrição:** Enrola um traço de Fūinjutsu de lava em volta de dobradiça, argola ou corrente e solta uma borra vulcânica que endurece como crosta negra. Tranca porta de porão e amarra gancho de abordagem melhor que cadeado barato, mas fede a enxofre.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1962,"id":"JT-1963","name":"Nó do Redemoinho (Lava) — Forma 2","category":"Fūinjutsu","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1964 — Runa do Trovão (Katon) — Forma 9
 `categoria: Fūinjutsu · rank: A · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Katon) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesado para o corpo; mais de duas chapas seguidas no mesmo dia ressecam a garganta e deixam o braço latejando.
+**Limite:** O calor só sai depois de gravar o desenho em barro cozido e armar o gatilho de contato direto; água salgada abafa metade do estrondo.
+**Descrição:** Prende calor de fornalha de Katon dentro de uma plaquinha de argila marcada a estilete. Quando bota inimiga cruza o risco, a tampa estala e cospe labareda curta que chamusca velame, barra corredor e tira a graça de quem corre sem olhar o chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1963,"id":"JT-1964","name":"Runa do Trovão (Katon) — Forma 9","category":"Fūinjutsu","rank":"A","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1965 — Trava do Oeste (Tufão) — Forma 10
 `categoria: Fūinjutsu · rank: E · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Tufão (Taifū)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige batente ou corda firme para segurar a marca; em lona frouxa o vento escapa sem empurrar nada.
+**Descrição:** Rabisca a carvão uma trava de tufão na folha da escotilha ou no pino da vigia. O selo guarda uma lufada curta que bate a porta sozinha ou sopra água de chuva para longe da dobradiça — truque barato de grumete cansado de correr no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1964,"id":"JT-1965","name":"Trava do Oeste (Tufão) — Forma 10","category":"Fūinjutsu","rank":"E","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1966 — Grade do Juramento (Tufão) — Forma 4
 `categoria: Fūinjutsu · rank: S · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Tufão (Taifū)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena quase todo o fôlego, racha o sangue dos nós dos dedos e costuma deixar o autor sem voz firme até o dia seguinte.
+**Limite:** Precisa de quatro estacas fincadas em quadrado e tempo para riscar cada corda; se uma estaca cair ou quebrar, o vento escapa todo de uma vez.
+**Descrição:** Ergue uma rede fechada de Fūinjutsu de tufão em torno de um trecho inteiro de cais ou convés. Rajadas presas giram em volta da cerca, rebatendo flechas, madeira solta e quem tenta atravessar na marra até o pano da estaca virar fiapo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1965,"id":"JT-1966","name":"Grade do Juramento (Tufão) — Forma 4","category":"Fūinjutsu","rank":"S","nature":"Tufão (Taifū)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1967 — Talisman de Cristal (Katon) — Forma 2
 `categoria: Fūinjutsu · rank: E · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Katon) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Acende uma vez só e perde a força se pegar umidade dentro do bolso ou cair no fundo do bote.
+**Descrição:** Dobra uma tira estreita de papel encerado com marca de Katon e pó de cinza morna. Um estalo de dedo libera faísca limpa para acender fogareiro no vento aberto, queimar ponta de estopim ou salvar lampião apagado na vigia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1966,"id":"JT-1967","name":"Talisman de Cristal (Katon) — Forma 2","category":"Fūinjutsu","rank":"E","nature":"Katon","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1968 — Talisman da Tempestade (Cristal) — Forma 3
 `categoria: Fūinjutsu · rank: A · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Talisman da Tempestade (Cristal) — Forma 3
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Cristal (Shōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia de sobra e cansa o punho a ponto de tremer; repetir mais de duas vezes no mesmo turno cobra caro.
+**Limite:** Precisa de salmoura, areia mineral ou pedra crua por perto para o cristal brotar; em tabuado limpo e seco sai ralo demais.
+**Descrição:** Despeja um talismã de cristal sobre o chão e puxa o sal da região em agulhas avermelhadas que se cruzam sobre botas, cabos e lâminas. Quem não salta antes do fecho fica calçado em pedra translúcida enquanto o autor já muda de ângulo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1967,"id":"JT-1968","name":"§Nome","category":"Fūinjutsu","rank":"A","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1969 — Talisman do Vazio (Madeira) — Forma 6
 `categoria: Fūinjutsu · rank: D · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Madeira (Mokuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pega apenas em madeira sem tinta nem verniz; tábua podre ou ferrada demais não segura as raízes.
+**Descrição:** Encosta um traço rápido de madeira numa prancha ou aduela e acorda fibras verdes que fecham rachadura de barril, calçam cunha de roda e travam tranca frouxa. Não substitui carpinteiro bom, mas segura o casco até a próxima ilha seca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1968,"id":"JT-1969","name":"Talisman do Vazio (Madeira) — Forma 6","category":"Fūinjutsu","rank":"D","nature":"Madeira (Mokuton)","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1970 — Pergaminho do Sul (Raiton) — Forma 5
 `categoria: Fūinjutsu · rank: B · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Raiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto no braço e na respiração; pede pausa curta entre um rolo e outro para o formigamento sair dos dedos.
+**Limite:** Descarrega na primeira peça metálica ou mão descuidada que encosta no cordel; chuva forte espalha parte da carga no piso.
+**Descrição:** Enrola um pergaminho de Raiton em fio de cobre fino para guardar faísca de nuvem carregada. Quem abre o lacre sem conhecer o nó de desarme leva um tranco seco que entorta o pulso e deixa cabelo em pé no meio da praça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1969,"id":"JT-1970","name":"Pergaminho do Sul (Raiton) — Forma 5","category":"Fūinjutsu","rank":"B","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1971 — Estela da Tempestade (Lava) — Forma 5
 `categoria: Fūinjutsu · rank: D · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Lava (Yōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Funciona só em piso de rocha ou barro duro; areia fofa e madeira de convés desperdiçam a marca antes de agarrar.
+**Descrição:** Finca um pino riscado de lava no caminho e amolece uma faixa fina de pedra logo sob o passo alheio. Dois piscares depois o basalto esfria e prende o salto da bota no chão — tempo bastante para uma rede cair por cima.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1970,"id":"JT-1971","name":"Estela da Tempestade (Lava) — Forma 5","category":"Fūinjutsu","rank":"D","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1972 — Barreira de Obsidiana (Calor) — Forma 5
 `categoria: Fūinjutsu · rank: C · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Calor (Shakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado; come uma fatia honesta de fôlego e pede gole de água depois porque seca língua e lábios na hora.
+**Limite:** O desenho de cal precisa ser traçado inteiro antes da ativação; vento de lado muito forte rasga a folha de calor pela borda.
+**Descrição:** Fecha uma linha de calor no chão com tinta de cal e levanta uma cortina invisível de ar ardente. Jato de água evapora em assobio no meio da parede e flecha úmida perde o peso antes de acertar quem está atrás da linha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1971,"id":"JT-1972","name":"Barreira de Obsidiana (Calor) — Forma 5","category":"Fūinjutsu","rank":"C","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1973 — Pergaminho do Vazio (Aço) — Forma 2
 `categoria: Fūinjutsu · rank: C · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Aço (Kōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta reserva firme de briga e exige contato com o aço frio; deixa o polegar dormente pelo esforço de trancar a liga.
+**Limite:** Atua numa única arma ou peça de ferro por vez; lâmina grande demais pede dois selos juntos para não arrebentar a costura.
+**Descrição:** Aplica uma fivela inscrita de aço sobre o fio de um sabre ou arpão. Pode endurecer a folha amiga contra golpe pesado ou embrulhar a lâmina do rival numa casca metálica lisa que não corta nem manteiga até soltar a palavra-chave.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1972,"id":"JT-1973","name":"Pergaminho do Vazio (Aço) — Forma 2","category":"Fūinjutsu","rank":"C","nature":"Aço (Kōton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1974 — Marca do Horizonte (Madeira) — Forma 7
 `categoria: Fūinjutsu · rank: S · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Madeira (Mokuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Muito pesado: leva o corpo ao limite, resseca veias do antebraço e obriga a descansar antes de encarar outra peleja.
+**Limite:** Exige madeira molhada, mastro ou vigamento próximo para servir de base; em deserto nu ou laje limpa o selo nasce capenga.
+**Descrição:** Pinta uma malha larga de madeira na base do cais ou no costado e acorda grossas tiras de tronco que se entrelaçam como braçadeiras de navio. Segura criatura pesada, freia bote em corrida e fecha vão de doca sob o ranger das tábuas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1973,"id":"JT-1974","name":"Marca do Horizonte (Madeira) — Forma 7","category":"Fūinjutsu","rank":"S","nature":"Madeira (Mokuton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1975 — Runa de Espinhos (Raiton) — Forma 4
 `categoria: Fūinjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Raiton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; arma poucas redes por jornada e deixa o pulso com cheiro de metal quente e tremedeira chata.
+**Limite:** Cada prego precisa ficar visível e alinhado no perímetro; arrancar um único cravo derruba a corrente inteira sem aviso.
+**Descrição:** Espeta cravos riscados com Raiton ao redor de carga ou depósito e estica fios de faísca invisíveis entre eles. Ladrão que entra na cerca leva picada ardida nos joelhos e fica esticado no tabuado sem derrubar uma caixa sequer.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1974,"id":"JT-1975","name":"Runa de Espinhos (Raiton) — Forma 4","category":"Fūinjutsu","rank":"A","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1976 — Lacre de Chumbo — Forma 4
 `categoria: Fūinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto na cabeça e nos olhos; dá tontura rápida se o autor tentar puxar peso maior que um baú pequeno.
+**Limite:** Os dois pontos marcados precisam estar à vista um do outro no mesmo convés ou pátio; obstáculo grosso de pedra corta o atalho.
+**Descrição:** Pinta duas agulhas opostas com técnica de espaço-tempo e aperta o vão entre elas por um instante. Dá para puxar chave, corda enrolada ou saco de munição de uma amurada à outra num piscar — ótimo quando a mão boa está ocupada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1975,"id":"JT-1976","name":"Lacre de Chumbo — Forma 4","category":"Fūinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1977 — Trava do Crepúsculo (Poeira) — Forma 4
 `categoria: Fūinjutsu · rank: B · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Poeira (Jinton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige fôlego alto e pulso calmo; errar um risco no meio da figura devolve nuvem de giz ardido no rosto do próprio autor.
+**Limite:** Só desmancha matéria parada — corda, tábua velha, cadeado enferrujado ou rocha solta; corpo em movimento escapa da borda.
+**Descrição:** Traça um quadrado de poeira em volta de um obstáculo e vira o miolo em farelo fino sem dar tiro nem chamar ronda. Bom para abrir passagem silenciosa em muro podre ou sumir com papel comprometido antes da vistoria.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1976,"id":"JT-1977","name":"Trava do Crepúsculo (Poeira) — Forma 4","category":"Fūinjutsu","rank":"B","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1978 — Estela de Areia — Forma 9
 `categoria: Fūinjutsu · rank: E · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Divino (Shinjutsu)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Dura apenas até a próxima virada de maré e falha se o pavio secar demais ou o voto escrito for mentira clara.
+**Descrição:** Grava uma prece breve de tradição sagrada na cera clara de uma lanterna de vigia. A chama aguenta garoa leve sem tremer e solta um estalo curto sempre que quem segura o vidro tenta enrolar o capitão sobre o rumo combinado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1977,"id":"JT-1978","name":"Estela de Areia — Forma 9","category":"Fūinjutsu","rank":"E","nature":"Divino (Shinjutsu)","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1979 — Grade da Raposa (Lava) — Forma 4
 `categoria: Fūinjutsu · rank: SS · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Lava (Yōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo e arriscado: queima sangue, seca o peito e deixa o autor sem forças para se levantar por vários dias; pode derreter o próprio suporte.
+**Limite:** Reclama sete pedras de ancoragem fincadas antes da última linha e espaço aberto longe de bairro civil; falha de alinhamento abre vazamento fatal.
+**Descrição:** Estende uma grade colosal de lava sobre cratera ou arrecife inteiro para comprimir magma ou encarcerar fera imensa numa casca grossa de pedra fundida. Quando o último selo trava, o chão ferve sob as botas e vira tumba mineral de arrasar cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1978,"id":"JT-1979","name":"Grade da Raposa (Lava) — Forma 4","category":"Fūinjutsu","rank":"SS","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1980 — Lacre de Sangue — Forma 9
 `categoria: Fūinjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Espaço-Tempo) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo; cobra vertigem longa, zumbido no ouvido e sangramento no nariz quando o ataque engolido é pesado demais.
+**Limite:** Exige duas inscrições espelhadas — uma perto do combate e outra jogada ao mar aberto — e fecha por alguns segundos após cada uso.
+**Descrição:** Usa um selo de espaço-tempo para juntar o ar diante da amurada com um ponto lá longe no oceano. O estrondo de um tiro ou golpe pesado entra pela abertura e cospe água longe da proa, mas rasga madeira e ouvido em volta se escapar da medida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1979,"id":"JT-1980","name":"Lacre de Sangue — Forma 9","category":"Fūinjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1981 — Lacre do Crepúsculo — Forma 10
 `categoria: Fūinjutsu · rank: C · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Yin-Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado; come fôlego de patrulha e pede tinta fresca feita na mesma semana para manter o par unido.
+**Limite:** Alcance limitado a uma ilha e suas águas rasas; cruzar névoa espessa ou alto-mar apaga o laço entre as duas folhas.
+**Descrição:** Liga duas folhas iguais por meio de Yin-Yang: o que arde, molha ou rasga em uma aparece marcado na irmã sem ruído nem pombo. Vigia de porto usa para avisar patrulha escondida sem erguer sinalizador na frente do rival.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1980,"id":"JT-1981","name":"Lacre do Crepúsculo — Forma 10","category":"Fūinjutsu","rank":"C","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1982 — Grade do Corvo (Aço) — Forma 10
 `categoria: Fūinjutsu · rank: E · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Aço (Kōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Segura apenas peça pequena como prego, cavilha ou rebite de bote; não aguenta corrente de âncora em mar bravo.
+**Descrição:** Risca um sinal simples de aço na cabeça de um cravo antes de bater no tabuado. O metal se agarra firme contra o balanço do convés e adia o trabalho do carpinteiro até a próxima doca — pequeno luxo que todo marujo agradece.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1981,"id":"JT-1982","name":"Grade do Corvo (Aço) — Forma 10","category":"Fūinjutsu","rank":"E","nature":"Aço (Kōton)","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1983 — Talisman de Âmbar — Forma 7
 `categoria: Fūinjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado; gasta energia tranquila e pede pano de cânhamo encerado sem remendo para o lacre respirar direito.
+**Limite:** Rompe na hora se alguém furar o fundo da barrica ou rasgar o nó central de propósito com ferro frio.
+**Descrição:** Cola uma etiqueta lisa de Fūinjutsu puro sobre tampo de cofre, jarro ou barrica. Trava cheiro de pólvora, azedume de peixe e resquício de energia solta ali dentro por dias seguidos, passando sem alarde por cão farejador e inspeção de porto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1982,"id":"JT-1983","name":"Talisman de Âmbar — Forma 7","category":"Fūinjutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1984 — Estela do Relâmpago (Cristal) — Forma 7
 `categoria: Fūinjutsu · rank: SS · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Cristal (Shōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: exige metade da reserva vital num único golpe, racha pele das mãos e pode petrificar o próprio piso de quem inscreveu.
+**Limite:** Depende de laje firme com sal marinho abundante e preparação meticulosa; qualquer trinca no anel externo reduz o alcance pela metade.
+**Descrição:** Aciona um traçado monumental de cristal gravado na doca e condensa maresia e poeira mineral num paredão vítreo maciço. Imobiliza coluna de soldados e até barco inteiro em movimento, deixando a baía com cara de estaleiro congelado em vidro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1983,"id":"JT-1984","name":"Estela do Relâmpago (Cristal) — Forma 7","category":"Fūinjutsu","rank":"SS","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1985 — Talisman do Redemoinho (Explosão) — Forma 10
 `categoria: Fūinjutsu · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Talisman do Redemoinho (Explosão) — Forma 10
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Explosão (Bakuton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo e perigoso: se o limite de carga passar da conta, o pacote explode no peito do autor e arrebenta o quebra-mar junto.
+**Limite:** Leva horas dentro de caixa de chumbo para acumular impactos e não pode ser movido às pressas depois de armado.
+**Descrição:** Entrelaça dezenas de fitas de explosão em uma trama só que engole soco, coice de canhão e impacto de marreta para guardar tudo em silêncio. Ao romper o nó principal, solta o estrago somado de uma só vez e vira escolho em cascalho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1984,"id":"JT-1985","name":"§Nome","category":"Fūinjutsu","rank":"SS","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1986 — Talisman da Raposa (Explosão) — Forma 10
 `categoria: Fūinjutsu · rank: A · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Talisman da Raposa (Explosão) — Forma 10
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Explosão (Bakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; cada disparo deixa o antebraço dormente e o cheiro de pólvora queimada gruda na roupa o dia inteiro.
+**Limite:** Exige leque dobrado com três pavios e contato direto ou lançamento curto; em chuva fechada falha o terceiro estalo.
+**Descrição:** Empilha três marcas de explosão num único papel em sanfona para estourar uma atrás da outra no mesmo palmo. Bom para abrir portão chapeado, rachar mastro inimigo ao meio ou fazer barulho suficiente para acordar metade da enseada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1985,"id":"JT-1986","name":"§Nome","category":"Fūinjutsu","rank":"A","nature":"Explosão (Bakuton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1987 — Barreira de Jade (Fūton) — Forma 8
