@@ -1,0 +1,130 @@
+{
+  "lote": 13,
+  "nomes": {
+    "fruta-kizu-kizu-no-mi-selo-de-dor": {
+      "nome": "Nêspera da Ferida Muda",
+      "trocar": [],
+      "antigo": "Kizu Kizu no Mi (Selo de Dor)"
+    },
+    "fruta-bunkai-bunkai-no-mi-divisao": {
+      "nome": "Romã do Golpe Partido",
+      "trocar": [],
+      "antigo": "Bunkai Bunkai no Mi (Divisão)"
+    },
+    "fruta-shuchu-shuchu-no-mi-foco-total": {
+      "nome": "Amora de Olho Firme",
+      "trocar": [],
+      "antigo": "Shuchu Shuchu no Mi (Foco Total)"
+    },
+    "fruta-tobi-tobi-no-mi-salto-gravitacional": {
+      "nome": "Cajá do Pulo Leve",
+      "trocar": [],
+      "antigo": "Tobi Tobi no Mi (Salto Gravitacional)"
+    },
+    "fruta-rensa-rensa-no-mi-correnteza": {
+      "nome": "Uva do Punho Emendado",
+      "trocar": [],
+      "antigo": "Rensa Rensa no Mi (Correnteza)"
+    },
+    "fruta-kiri-kaku-no-mi-corte-de-pressao": {
+      "nome": "Lima do Gume de Ar",
+      "trocar": [],
+      "antigo": "Kiri-Kaku no Mi (Corte de Pressão)"
+    },
+    "fruta-soko-soko-no-mi-ancoragem": {
+      "nome": "Castanha do Pé Fincado",
+      "trocar": [],
+      "antigo": "Soko Soko no Mi (Ancoragem)"
+    },
+    "fruta-mato-mato-kuro-no-mi-alvo-fechado": {
+      "nome": "Ameixa do Rumo Reto",
+      "trocar": [],
+      "antigo": "Mato Mato-Kuro no Mi (Alvo Fechado)"
+    },
+    "fruta-katsuryoku-no-mi-vigor": {
+      "nome": "Tamarindo do Último Fôlego",
+      "trocar": [],
+      "antigo": "Katsuryoku no Mi (Vigor)"
+    },
+    "fruta-ondo-ondo-no-mi-gradiente": {
+      "nome": "Caqui de Meia-Brasa",
+      "trocar": [],
+      "antigo": "Ondo Ondo no Mi (Gradiente)"
+    },
+    "fruta-kaku-kaku-no-mi-angulo-reto": {
+      "nome": "Carambola do Desvio Vivo",
+      "trocar": [],
+      "antigo": "Kaku Kaku no Mi (Ângulo Reto)"
+    },
+    "fruta-yugami-yugami-no-mi-distorcao": {
+      "nome": "Goiaba da Linha Torta",
+      "trocar": [],
+      "antigo": "Yugami Yugami no Mi (Distorção)"
+    },
+    "fruta-hori-hori-no-mi-escavacao": {
+      "nome": "Coco do Punho-Trado",
+      "trocar": [],
+      "antigo": "Hori Hori no Mi (Escavação)"
+    },
+    "fruta-chikara-chikara-no-mi-empuxo": {
+      "nome": "Jaca da Alavanca Seca",
+      "trocar": [],
+      "antigo": "Chikara Chikara no Mi (Empuxo)"
+    },
+    "fruta-tama-kaku-no-mi-esfera-de-ar": {
+      "nome": "Maracujá de Estouro Branco",
+      "trocar": [],
+      "antigo": "Tama-Kaku no Mi (Esfera de Ar)"
+    },
+    "fruta-kotei-kotei-no-mi-trava-fisica": {
+      "nome": "Pequi do Cravo Parado",
+      "trocar": [],
+      "antigo": "Kotei Kotei no Mi (Trava Física)"
+    },
+    "fruta-kage-kaku-no-mi-sombra-solida": {
+      "nome": "Jabuticaba do Vulto Grosso",
+      "trocar": [],
+      "antigo": "Kage-Kaku no Mi (Sombra Sólida)"
+    },
+    "fruta-nobi-nobi-no-mi-alcance": {
+      "nome": "Seriguela de Braço Estirado",
+      "trocar": [],
+      "antigo": "Nobi Nobi no Mi (Alcance)"
+    },
+    "fruta-hibiki-hibiki-no-mi-eco-sonoro": {
+      "nome": "Sapoti do Estalo Oco",
+      "trocar": [],
+      "antigo": "Hibiki Hibiki no Mi (Eco Sonoro)"
+    },
+    "fruta-zentai-zentai-no-mi-simetria": {
+      "nome": "Graviola das Duas Mãos",
+      "trocar": [],
+      "antigo": "Zentai Zentai no Mi (Simetria)"
+    },
+    "fruta-kyori-kyori-no-mi-distancia": {
+      "nome": "Acerola do Passo Encurtado",
+      "trocar": [],
+      "antigo": "Kyori Kyori no Mi (Distância)"
+    },
+    "fruta-sora-kaku-no-mi-degrau-aereo": {
+      "nome": "Mangaba do Degrau Claro",
+      "trocar": [],
+      "antigo": "Sora-Kaku no Mi (Degrau Aéreo)"
+    },
+    "fruta-fudo-fudo-no-mi-imobilidade": {
+      "nome": "Jenipapo do Lastro Firme",
+      "trocar": [],
+      "antigo": "Fudo Fudo no Mi (Imobilidade)"
+    },
+    "fruta-kowai-kowai-no-mi-presenca": {
+      "nome": "Pitaia do Grito Seco",
+      "trocar": [],
+      "antigo": "Kowai Kowai no Mi (Presença)"
+    },
+    "fruta-genzai-genzai-no-mi-marcacao": {
+      "nome": "Cupuaçu da Volta Curta",
+      "trocar": [],
+      "antigo": "Genzai Genzai no Mi (Marcação)"
+    }
+  }
+}
