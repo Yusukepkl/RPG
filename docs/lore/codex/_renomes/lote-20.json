@@ -1,0 +1,405 @@
+{
+  "lote": 20,
+  "nomes": {
+    "JT-1962": {
+      "nome": "Carimbo da Tinta Dupla",
+      "trocar": []
+    },
+    "JT-1963": {
+      "nome": "Lacre de Escória Quente",
+      "trocar": []
+    },
+    "JT-1964": {
+      "nome": "Chapa do Braseiro Riscado",
+      "trocar": []
+    },
+    "JT-1965": {
+      "nome": "Dobradiça de Rajada Curta",
+      "trocar": []
+    },
+    "JT-1966": {
+      "nome": "Gaiola do Vento Costurado",
+      "trocar": []
+    },
+    "JT-1967": {
+      "nome": "Pavio de Papel Calafete",
+      "trocar": []
+    },
+    "JT-1968": {
+      "nome": "Engaste da Drusa Vermelha",
+      "trocar": []
+    },
+    "JT-1969": {
+      "nome": "Cavilha de Raiz Úmida",
+      "trocar": []
+    },
+    "JT-1970": {
+      "nome": "Rolo do Arco de Cobre",
+      "trocar": []
+    },
+    "JT-1971": {
+      "nome": "Pino de Basalto Morno",
+      "trocar": []
+    },
+    "JT-1972": {
+      "nome": "Cerca de Bafo de Fornalha",
+      "trocar": []
+    },
+    "JT-1973": {
+      "nome": "Fivela da Lâmina Muda",
+      "trocar": []
+    },
+    "JT-1974": {
+      "nome": "Malha da Quilha Viva",
+      "trocar": []
+    },
+    "JT-1975": {
+      "nome": "Grade de Ponta Relâmpago",
+      "trocar": []
+    },
+    "JT-1976": {
+      "nome": "Bússola de Salto Curto",
+      "trocar": []
+    },
+    "JT-1977": {
+      "nome": "Peneira de Giz Áspero",
+      "trocar": []
+    },
+    "JT-1978": {
+      "nome": "Prece de Cera Branca",
+      "trocar": []
+    },
+    "JT-1979": {
+      "nome": "Abóbada de Caldeira Fechada",
+      "trocar": []
+    },
+    "JT-1980": {
+      "nome": "Fenda do Cais Dobrado",
+      "trocar": []
+    },
+    "JT-1981": {
+      "nome": "Tranca do Fio Gêmeo",
+      "trocar": []
+    },
+    "JT-1982": {
+      "nome": "Grampo de Chapa Fina",
+      "trocar": []
+    },
+    "JT-1983": {
+      "nome": "Batoque de Salmoura Calma",
+      "trocar": []
+    },
+    "JT-1984": {
+      "nome": "Muralha de Drusa Cega",
+      "trocar": []
+    },
+    "JT-1985": {
+      "nome": "Paiol de Fita Retida",
+      "trocar": []
+    },
+    "JT-1986": {
+      "nome": "Cartucho de Estalo Seco",
+      "trocar": []
+    },
+    "JT-1987": {
+      "nome": "Cinturão de Calmaria Bruta",
+      "trocar": []
+    },
+    "JT-1988": {
+      "nome": "Gargalheira de Brasa Negra",
+      "trocar": []
+    },
+    "JT-1989": {
+      "nome": "Tumba do Caixote Chumbado",
+      "trocar": []
+    },
+    "JT-1990": {
+      "nome": "Tala de Piche e Silêncio",
+      "trocar": []
+    },
+    "JT-1991": {
+      "nome": "Rolha de Chuva Miúda",
+      "trocar": []
+    },
+    "JT-1992": {
+      "nome": "Alçapão da Placa Chapeada",
+      "trocar": []
+    },
+    "JT-1993": {
+      "nome": "Bandagem do Pulso Quente",
+      "trocar": []
+    },
+    "JT-1994": {
+      "nome": "Pote da Fagulha Acordada",
+      "trocar": []
+    },
+    "JT-1995": {
+      "nome": "Arruela de Ferro Firme",
+      "trocar": []
+    },
+    "JT-1996": {
+      "nome": "Amarração dos Quatro Ventos",
+      "trocar": []
+    },
+    "JT-1997": {
+      "nome": "Rolo da Labareda Presa",
+      "trocar": []
+    },
+    "JT-1998": {
+      "nome": "Ímã de Moeda e Adaga",
+      "trocar": []
+    },
+    "JT-1999": {
+      "nome": "Tormenta do Mastro Aterrado",
+      "trocar": []
+    },
+    "JT-2000": {
+      "nome": "Redoma da Borrasca Alta",
+      "trocar": []
+    },
+    "JT-2001": {
+      "nome": "Carvão da Estampa Quente",
+      "trocar": []
+    },
+    "JT-2002": {
+      "nome": "Pino de Retorno do Cabo",
+      "trocar": []
+    },
+    "JT-2003": {
+      "nome": "Juramento do Altar de Sal",
+      "trocar": []
+    },
+    "JT-2004": {
+      "nome": "Algema de Vidro Salgado",
+      "trocar": []
+    },
+    "JT-2005": {
+      "nome": "Sinal de Máscara Dobrada",
+      "trocar": []
+    },
+    "JT-2006": {
+      "nome": "Cerca do Mangueiro Atado",
+      "trocar": []
+    },
+    "JT-2007": {
+      "nome": "Balcão da Dívida Dividida",
+      "trocar": []
+    },
+    "JT-2008": {
+      "nome": "Bolso da Escotilha Oculta",
+      "trocar": []
+    },
+    "JT-2009": {
+      "nome": "Tarracha do Sol Seco",
+      "trocar": []
+    },
+    "JT-2010": {
+      "nome": "Corda da Maré Pesada",
+      "trocar": []
+    },
+    "JT-2011": {
+      "nome": "Cadeado de Geada Dura",
+      "trocar": []
+    },
+    "JT-2012": {
+      "nome": "Presilha de Limalha Fina",
+      "trocar": []
+    },
+    "JT-2013": {
+      "nome": "Cordão do Voto Marcado",
+      "trocar": []
+    },
+    "JT-2014": {
+      "nome": "Caixa de Sal Petrificado",
+      "trocar": []
+    },
+    "JT-2015": {
+      "nome": "Caldeira do Cais Fechado",
+      "trocar": []
+    },
+    "JT-2016": {
+      "nome": "Rolo de Pó Metálico",
+      "trocar": []
+    },
+    "JT-2017": {
+      "nome": "Estalinho de Cunhete Velho",
+      "trocar": []
+    },
+    "JT-2018": {
+      "nome": "Abraçadeira de Escarcha",
+      "trocar": []
+    },
+    "JT-2019": {
+      "nome": "Tranca de Âncora Gêmea",
+      "trocar": []
+    },
+    "JT-2020": {
+      "nome": "Válvula de Vento Atrás",
+      "trocar": []
+    },
+    "JT-2021": {
+      "nome": "Tábua do Sopro Proibido",
+      "trocar": []
+    },
+    "JT-2022": {
+      "nome": "Amarra de Bomba Retrasada",
+      "trocar": []
+    },
+    "JT-2023": {
+      "nome": "Bosque do Casco Travado",
+      "trocar": []
+    },
+    "JT-2024": {
+      "nome": "Sinal de Pavio Escuro",
+      "trocar": []
+    },
+    "JT-2025": {
+      "nome": "Pedra de Secar Lona",
+      "trocar": []
+    },
+    "JT-2026": {
+      "nome": "Anel do Ar Ardido",
+      "trocar": []
+    },
+    "JT-2027": {
+      "nome": "Ripado de Broto Curto",
+      "trocar": []
+    },
+    "JT-2028": {
+      "nome": "Tampa de Salmoura Fria",
+      "trocar": []
+    },
+    "JT-2029": {
+      "nome": "Fornalha da Baía Branca",
+      "trocar": []
+    },
+    "JT-2030": {
+      "nome": "Fita da Promessa Curta",
+      "trocar": []
+    },
+    "JT-2031": {
+      "nome": "Chapa de Choque de Porta",
+      "trocar": []
+    },
+    "JT-2032": {
+      "nome": "Aro da Queimada Curta",
+      "trocar": []
+    },
+    "JT-2033": {
+      "nome": "Taco de Repique Raso",
+      "trocar": []
+    },
+    "JT-2034": {
+      "nome": "Broche de Faísca Torta",
+      "trocar": []
+    },
+    "JT-2035": {
+      "nome": "Furo de Âncora Longínqua",
+      "trocar": []
+    },
+    "JT-2036": {
+      "nome": "Marca de Passo Guardado",
+      "trocar": []
+    },
+    "JT-2037": {
+      "nome": "Cisterna de Bolso Molhado",
+      "trocar": []
+    },
+    "JT-2038": {
+      "nome": "Câmara do Sopro Fervente",
+      "trocar": []
+    },
+    "JT-2039": {
+      "nome": "Mordaça da Ideia Torta",
+      "trocar": []
+    },
+    "JT-2040": {
+      "nome": "Silo do Pó de Pedra",
+      "trocar": []
+    },
+    "JT-2041": {
+      "nome": "Gaveta da Lufada Seca",
+      "trocar": []
+    },
+    "JT-2042": {
+      "nome": "Selinho de Cera Rápida",
+      "trocar": []
+    },
+    "JT-2043": {
+      "nome": "Solda de Quilha Mineral",
+      "trocar": []
+    },
+    "JT-2044": {
+      "nome": "Bolinha de Piche Vulcânico",
+      "trocar": []
+    },
+    "JT-2045": {
+      "nome": "Baú da Carga Repartida",
+      "trocar": []
+    },
+    "JT-2046": {
+      "nome": "Ponte do Estreito Dobrado",
+      "trocar": []
+    },
+    "JT-2047": {
+      "nome": "Barragem do Cabo Partido",
+      "trocar": []
+    },
+    "JT-2048": {
+      "nome": "Moldura da Cara Travada",
+      "trocar": []
+    },
+    "JT-2049": {
+      "nome": "Esquenta-Pote de Vigia",
+      "trocar": []
+    },
+    "JT-2050": {
+      "nome": "Cinturão do Casco Pregado",
+      "trocar": []
+    },
+    "JT-2051": {
+      "nome": "Elos da Distância Curta",
+      "trocar": []
+    },
+    "JT-2052": {
+      "nome": "Chave de Cinza de Altar",
+      "trocar": []
+    },
+    "JT-2053": {
+      "nome": "Estampa de Areia Fervida",
+      "trocar": []
+    },
+    "JT-2054": {
+      "nome": "Selo da Dívida Cobrada",
+      "trocar": []
+    },
+    "JT-2055": {
+      "nome": "Bandeira de Fuligem Viva",
+      "trocar": []
+    },
+    "JT-2056": {
+      "nome": "Tira de Breu Encrespado",
+      "trocar": []
+    },
+    "JT-2057": {
+      "nome": "Gaiola do Horizonte Trocado",
+      "trocar": []
+    },
+    "JT-2058": {
+      "nome": "Anel do Lastro Rebelde",
+      "trocar": []
+    },
+    "JT-2059": {
+      "nome": "Argamassa de Areia Mole",
+      "trocar": []
+    },
+    "JT-2060": {
+      "nome": "Bolsão de Vento Amarrado",
+      "trocar": []
+    },
+    "JT-2061": {
+      "nome": "Manto da Rocha Derramada",
+      "trocar": []
+    }
+  }
+}
