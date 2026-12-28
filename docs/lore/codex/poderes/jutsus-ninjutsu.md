@@ -45,7 +45,7 @@
 ## JT-0051 — Chidori
 `categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Dreno agudo de chakra e carga em linha reta.
-**Limite:** Efeito túnel exige Sharingan para reagir a contra-ataques.
+**Limite:** Efeito túnel exige Íris de Cinabre: Terceiro Traço para reagir a contra-ataques.
 **Descrição:** Concentra relâmpagos ruidosos na palma da mão para perfuração em alta velocidade.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":50,"id":"JT-0051","name":"Chidori","category":"Ninjutsu","rank":"A","nature":"Raiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
@@ -67,7 +67,7 @@
 `categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto controle de forma e natureza de raio.
 **Limite:** Não substitui o alcance de ataques estratégicos à distância longa.
-**Descrição:** Relâmpago púrpura criado por Seiji Okada que dispensa Sharingan e corta até ondas de água.
+**Descrição:** Relâmpago púrpura criado por Seiji Okada que dispensa Íris de Cinabre: Terceiro Traço e corta até ondas de água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":53,"id":"JT-0054","name":"Raiton: Shiden (Relâmpago Roxo)","category":"Ninjutsu","rank":"A","nature":"Raiton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0055 — Kage Bunshin no Jutsu
@@ -415,12 +415,12 @@
 **Descrição:** Técnica de Ninjutsu (Divino (Shinjutsu)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":152,"id":"JT-0153","name":"Divino: Agulha do Vazio","category":"Ninjutsu","rank":"C","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0154 — Raiton: Selo do Falcão (Raiton)
+## JT-0154 — Raiton: Lacete de Duas Pontas (Raiton)
 `categoria: Ninjutsu · rank: B · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Raiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":153,"id":"JT-0154","name":"Raiton: Selo do Falcão (Raiton)","category":"Ninjutsu","rank":"B","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":153,"id":"JT-0154","name":"Raiton: Lacete de Duas Pontas (Raiton)","category":"Ninjutsu","rank":"B","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0155 — Lança do Vendaval
 `categoria: Ninjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
@@ -1441,9 +1441,9 @@
 **Descrição:** Técnica de Ninjutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":298,"id":"JT-0299","name":"Seta da Alvorada — Forma 3","category":"Ninjutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0300 — Tufão: Sombra do Céu Aberto (Tufão) — Forma 5
+## JT-0300 — Tufão: Mancha de Gaivota Baixa (Tufão) — Forma 5
 `categoria: Ninjutsu · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Tufão: Sombra do Céu Aberto (Tufão) — Forma 5
+**Nome:** Tufão: Mancha de Gaivota Baixa (Tufão) — Forma 5
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Tufão (Taifū)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
@@ -1480,12 +1480,12 @@
 **Descrição:** Técnica de Ninjutsu (Vapor (Futton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":303,"id":"JT-0304","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Vapor (Futton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0305 — Yin: Sombra do Sol Poente — Forma 10
+## JT-0305 — Yin: Risco de Tarde Baixa — Forma 10
 `categoria: Ninjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":304,"id":"JT-0305","name":"Yin: Sombra do Sol Poente — Forma 10","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":304,"id":"JT-0305","name":"Yin: Risco de Tarde Baixa — Forma 10","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0306 — Katon: Agulha do Lobo (Katon) — Forma 2
 `categoria: Ninjutsu · rank: A · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
@@ -3082,9 +3082,9 @@
 **Descrição:** Técnica de Ninjutsu (Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":519,"id":"JT-0520","name":"Yang: Seta de Prata — Forma 8","category":"Ninjutsu","rank":"S","nature":"Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0521 — Raiton: Sombra do Céu Aberto (Raiton) — Forma 10
+## JT-0521 — Raiton: Mancha de Gaivota Baixa (Raiton) — Forma 10
 `categoria: Ninjutsu · rank: D · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Raiton: Sombra do Céu Aberto (Raiton) — Forma 10
+**Nome:** Raiton: Mancha de Gaivota Baixa (Raiton) — Forma 10
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Raiton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":520,"id":"JT-0521","name":"§Nome","category":"Ninjutsu","rank":"D","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
@@ -4243,11 +4243,11 @@
 **Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":677,"id":"JT-0678","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0679 — Espaço-Tempo: Selo do Vazio — Forma 7
+## JT-0679 — Espaço-Tempo: Alvará do Silêncio Fundo — Forma 7
 `categoria: Ninjutsu · rank: D · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Espaço-Tempo) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":678,"id":"JT-0679","name":"Espaço-Tempo: Selo do Vazio — Forma 7","category":"Ninjutsu","rank":"D","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":678,"id":"JT-0679","name":"Espaço-Tempo: Alvará do Silêncio Fundo — Forma 7","category":"Ninjutsu","rank":"D","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0680 — Katon: Sopro da Tempestade (Katon) — Forma 2
 `categoria: Ninjutsu · rank: C · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
