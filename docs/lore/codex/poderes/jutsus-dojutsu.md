@@ -99,171 +99,171 @@
 
 ## JT-0025 — Tsukuyomi
 `categoria: Dōjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Dano ocular e exaustão cerebral após execução.
-**Limite:** Exige contato visual direto; pode ser resistido por Sharingan compatível.
-**Descrição:** Genjutsu extremo que comprime dias inteiros de tortura mental em um segundo real.
+**Custo:** Racha a vista e deixa a cabeça fervendo de cansaço logo depois.
+**Limite:** Pede contato direto nos olhos; outro olhar de leitura funda pode resistir.
+**Descrição:** Prende o alvo numa ilusão tão apertada que dias inteiros de tormento passam na cabeça em um único segundo de relógio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":24,"id":"JT-0025","name":"Tsukuyomi","category":"Dōjutsu","rank":"S","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0026 — Susanoo Perfeito
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Chakra colossal e pressão muscular extrema.
-**Limite:** Custo insustentável sem Mangekyō Eterno ou reservas lendárias.
-**Descrição:** Avatar humanoide gigante alado de chakra puro capaz de cortar montanhas.
+**Custo:** Consome chakra aos montes e esmaga músculos e costelas enquanto dura.
+**Limite:** Impossível segurar de pé por muito tempo sem olhos estabilizados ou fôlego fora do comum.
+**Descrição:** Ergue um gigante alado de chakra puro em volta do usuário, com força pra partir laje, mastro e encosta inteira num golpe só.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":25,"id":"JT-0026","name":"Susanoo Perfeito","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0027 — Kamui (Intangibilidade)
 `categoria: Dōjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Sobrecarga ocular quando usado repetidamente.
-**Limite:** Dura no máximo 5 minutos contínuos e não permite atacar enquanto intangível.
-**Descrição:** Envia partes do próprio corpo para a dimensão Kamui, atravessando qualquer golpe.
+**Custo:** Esquenta e cansa o olho se for ligado uma vez atrás da outra.
+**Limite:** Aguenta no máximo 5 minutos seguidos e não deixa bater em ninguém enquanto o corpo está sumido.
+**Descrição:** Desvia partes do próprio corpo para um vão fora do alcance físico, deixando espada, soco e chumbo passarem no vazio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":26,"id":"JT-0027","name":"Kamui (Intangibilidade)","category":"Dōjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0028 — Kotoamatsukami
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Tempo de recarga de anos sem células especiais.
-**Limite:** Uma única falha desperdiça um ciclo longo de uso.
-**Descrição:** Reescreve a vontade do alvo sem que ele jamais perceba estar sob genjutsu.
+**Custo:** Exige espera de anos entre um uso e outro em corpo comum sem reforço raro.
+**Limite:** Se o disparo errar ou for cortado, perde todo um ciclo comprido à toa.
+**Descrição:** Entra quieto na cabeça do alvo e troca a vontade dele sem deixar lembrança, fazendo a pessoa jurar que decidiu tudo sozinha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":27,"id":"JT-0028","name":"Kotoamatsukami","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0029 — Shinra Tensei
 `categoria: Dōjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Chakra proporcional à escala da repulsão.
-**Limite:** Intervalo mínimo de 5 segundos entre ativações (muito maior em escala de vila).
-**Descrição:** Repulsão gravitacional absoluta que afasta pessoas, jutsus e edifícios.
+**Custo:** Gasta chakra de acordo com o tamanho e o peso do que precisa jogar longe.
+**Limite:** Obriga pausa curta de no mínimo 5 segundos entre empurrões, e muito mais depois de varrer uma vila inteira.
+**Descrição:** Solta uma parede invisível de pressão que arremessa gente, disparo, telhado e carroça pra longe de um golpe só.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":28,"id":"JT-0029","name":"Shinra Tensei","category":"Dōjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0030 — Banshō Ten'in
 `categoria: Dōjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Gasto moderado a alto de chakra do Caminho Deva.
-**Limite:** Alvos ancorados com peso extremo ou teleporte escapam da tração.
-**Descrição:** Puxa qualquer alvo ou objeto em direção ao usuário por força gravitacional.
+**Custo:** Puxa parcela pesada de chakra pra cada corpo ou peça arrancada do lugar.
+**Limite:** Quem estiver ancorado com peso bruto ou conseguir trocar de lugar escapa da puxada.
+**Descrição:** Puxa alvo, caixote ou arma direto na direção da palma aberta, sem precisar de corda nem gancho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":29,"id":"JT-0030","name":"Banshō Ten'in","category":"Dōjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0031 — Chibaku Tensei
 `categoria: Dōjutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Consumo maciço de chakra e concentração contínua.
-**Limite:** O núcleo negro pode ser destruído por ataques concentrados antes da esfera fechar.
-**Descrição:** Cria um núcleo gravitacional que arranca rochas e sela o alvo em uma mini-lua.
+**Custo:** Drena quase toda a reserva de chakra e cobra cabeça inteira focada até fechar.
+**Limite:** Antes da esfera lacrar por fora, o núcleo preto ainda pode ser partido por pancada forte.
+**Descrição:** Lança uma bolota escura que puxa terra, pedra e escombro de todo lado até prender o alvo dentro de um globo suspenso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":30,"id":"JT-0031","name":"Chibaku Tensei","category":"Dōjutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0032 — Limbo: Hengoku
 `categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Só pode ser visto por Rinnegan ou sentido por Senjutsu dos Seis Caminhos.
-**Descrição:** Projeta clones invisíveis em um plano paralelo capazes de atacar o mundo físico.
+**Limite:** Só quem tem a pupila de anéis ou sentido muito afinado das artes antigas enxerga ou sente os vultos.
+**Descrição:** Destaca cópias invisíveis num plano paralelo rente ao corpo, prontas pra segurar golpe ou acertar por trás sem fazer sombra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":31,"id":"JT-0032","name":"Limbo: Hengoku","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Shippūden)","cost":"Chakra divino do Rinnegan.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0033 — Amenotejikara
 `categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Gasto agudo de chakra por troca e recarga breve do olho.
-**Limite:** Alcance limitado; exige objeto ou pessoa como âncora espacial.
-**Descrição:** Troca instantaneamente a posição do usuário com qualquer alvo ou objeto dentro do alcance.
+**Custo:** Consome pico agudo de chakra a cada troca e cobra uma pausa breve pro olho firmar.
+**Limite:** Alcance curto; precisa de gente ou objeto dentro da vista pra servir de ponto de troca.
+**Descrição:** Inverte no piscar de olhos o lugar do usuário com qualquer pessoa ou peça dentro do raio de visão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":32,"id":"JT-0033","name":"Amenotejikara","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0034 — Kagutsuchi (Controle das Chamas)
 `categoria: Dōjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Descrição:** Molda e extingue as chamas negras em lâminas, escudos e projéteis.
+**Descrição:** Dobra, estica e apaga a chama preta espessa em forma de lâmina, escudo fino ou rajada curta no ar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":33,"id":"JT-0034","name":"Kagutsuchi (Controle das Chamas)","category":"Dōjutsu","rank":"S","nature":"Chama (Enton)","origin":"Canônico (Shippūden)","cost":"Dreno ocular constante.","limit":"Exige Amaterasu previamente aceso.","desc":"§Descrição"} -->
 
 ## JT-1557 — Vórtice Visual do Leão
 `categoria: Dōjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige sangue compatível e cansa a pálpebra se ficar aberta tempo demais.
+**Descrição:** Aumenta a presença do olhar num tranco seco de curta distância, fazendo bicho arisco e vigia novato hesitarem por um segundo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1556,"id":"JT-1557","name":"Vórtice Visual do Leão","category":"Dōjutsu","rank":"D","nature":"Yin","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1558 — Foco do Crepúsculo
 `categoria: Dōjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede linhagem compatível e só rende direito perto de pouca luz, falhando sob sol aberto.
+**Descrição:** Afina a pupila na meia-luz do entardecer, deixando enxergar nó de corda, trinco e feição num convés quase apagado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1557,"id":"JT-1558","name":"Foco do Crepúsculo","category":"Dōjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1559 — Marca Visual da Tempestade
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo extremo que sangra a órbita e deixa o corpo arriado depois do surto.
+**Limite:** Exige linhagem compatível; sustentar a marca por muito tempo ameaça queimar a vista.
+**Descrição:** Grava uma marca de vertigem em quem encara o campo de visão ao redor, dando a sensação de convés afundando e quebrando a fila inimiga inteira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1558,"id":"JT-1559","name":"Marca Visual da Tempestade","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1560 — Chama Ocular de Fumaça
 `categoria: Dōjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Castiga fundo as têmporas e traz risco real de exaustão ou queimadura na pálpebra.
+**Limite:** Exige linhagem compatível e perde força rápido sob vento cruzado ou chuva aberta.
+**Descrição:** Cospe uma nuvem quente cor de brasa apagada na linha do olhar, fechando a vista do alvo e ardendo a pele de perto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1559,"id":"JT-1560","name":"Chama Ocular de Fumaça","category":"Dōjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1561 — Vórtice Visual do Lobo
 `categoria: Dōjutsu · rank: D · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige linhagem compatível; uso seguido embaraça a noção de passo e distância.
+**Descrição:** Mede num relance a passada do alvo em fuga e acerta um salto curto de meio passo para encurtar distância sem escorregar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1560,"id":"JT-1561","name":"Vórtice Visual do Lobo","category":"Dōjutsu","rank":"D","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1562 — Sentinela da Cachoeira
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo alto de chakra e cabeça tensa, pedindo fôlego depois da luta.
+**Limite:** Exige linhagem compatível e cansa depressa se a chuva ou neblina durar muito.
+**Descrição:** Corta o ruído visual de água caindo, espuma e fumaça grossa, deixando o contorno de cada corpo nítido no meio do temporal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1561,"id":"JT-1562","name":"Sentinela da Cachoeira","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1563 — Projeção da Alvorada
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto alto de chakra e ardor seco no globo ocular por vários minutos.
+**Limite:** Exige linhagem compatível e atrapalha menos quem já luta de olho fechado ou às cegas.
+**Descrição:** Solta um clarão branco estreito na altura da testa do rival, embaralhando o bote e roubando a mira por um batimento.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1562,"id":"JT-1563","name":"Projeção da Alvorada","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1564 — Vórtice Visual de Ferro
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome chakra com força e deixa o pescoço duro após o uso.
+**Limite:** Exige linhagem compatível; não barra pancada física nem surpresa fora da vista.
+**Descrição:** Firma a leitura mental contra truques de ilusão e mostra o ponto de tensão em corrente, mastro ou lâmina prestes a ceder.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1563,"id":"JT-1564","name":"Vórtice Visual de Ferro","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1565 — Eco Ocular do Falcão
 `categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige reserva colossal e deixa o usuário tonto e sem foco por horas.
+**Limite:** Exige linhagem compatível e ponto já visto antes para servir de rumo.
+**Descrição:** Prende um fio sutil de visão sobre alguém que foge entre ilhas e permite encurtar a distância num salto espacial curto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1564,"id":"JT-1565","name":"Eco Ocular do Falcão","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1566 — Anel Ocular do Sol Poente
 `categoria: Dōjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste severo no olho e risco de enjoo forte ou sangramento nasal.
+**Limite:** Exige linhagem compatível e perde acerto contra rajadas largas demais pra entortar.
+**Descrição:** Desalinha a medida do ar entre o usuário e o agressor, fazendo flecha, bala e corte raso passarem a um palmo do ombro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1565,"id":"JT-1566","name":"Anel Ocular do Sol Poente","category":"Dōjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1567 — Trava do Falcão
 `categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo moderado da reserva comum de combate.
+**Limite:** Exige linhagem compatível; perde o gancho se alguém cruzar entre o olho e o alvo.
+**Descrição:** Gruda a atenção em um único alvo ou mão armada, impedindo que troca de posição rápida no tumulto confunda a mira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1566,"id":"JT-1567","name":"Trava do Falcão","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1568 — Visão do Norte
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Dreno brutal de chakra e pressão ocular capaz de derrubar o usuário exausto.
+**Limite:** Exige linhagem compatível e ainda deixa fresta vulnerável fora do arco de visão aberto.
+**Descrição:** Estica a vista fria por centenas de passos através de nevoeiro, prancha e muro, marcando fluxo de chakra e feridas escondidas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1567,"id":"JT-1568","name":"Visão do Norte","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1569 — Sentinela do Sul
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo alto e dor contínua na nuca quando ligado durante vigília longa.
+**Limite:** Exige linhagem compatível; vento muito irregular mascara o alerta.
+**Descrição:** Apura a percepção de peso e calor nas costas, avisando antes que vulto ou golpe chegue perto fora do campo da frente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1568,"id":"JT-1569","name":"Sentinela do Sul","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1570 — Olhar das Profundezas
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo extremo que esvazia fôlego e mente como mergulho sem ar.
+**Limite:** Exige linhagem compatível e só agarra de cheio quem mantém o olhar cruzado.
+**Descrição:** Puxa a atenção do rival pro fundo de um silêncio gelado de abismo marinho, prendendo voz e punho até a dor ou choque quebrar o transe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1569,"id":"JT-1570","name":"Olhar das Profundezas","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1571 — Olhar de Ferro
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto alto de chakra e olho seco ardendo após a leitura.
+**Limite:** Exige linhagem compatível; pouca serventia contra quem troca de postura o tempo inteiro.
+**Descrição:** Enxerga a emenda fraca em escudo, fechadura ou encouraçado leve e crava pressão quieta no olhar pra expor mentira na conversa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1570,"id":"JT-1571","name":"Olhar de Ferro","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1572 — Corte Astral de Lava
