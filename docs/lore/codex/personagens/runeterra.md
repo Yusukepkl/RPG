@@ -6194,7 +6194,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Ascendido falho das dunas de Shurima aparentado em destino ao Ceifeiro Baccai e à Fiandeira Baccai; rejeitado pela ordem antiga de Azir e Nasus, investe contra patrulhas do deserto e caravanas desavisadas.
 **Voz:** Estourada e ofegante, alterna silêncio tenso com gritos secos que assustam os animais de carga. Fecha os punhos enormes.
 **Fonte:** lor/set4/04SH009
 - "Não chegue perto com essa tocha! Eu já queimei uma vez debaixo daquele disco e não vou queimar de novo."
@@ -6206,7 +6206,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Dupla de estudiosas das fronteiras de Shurima que examina vestígios de monstros do Vazio e ossos antigos ao lado do Naturalista do Deserto; repassam alertas sobre Rek'Sai para a Vigília de Icathia e para Taliyah.
 **Voz:** Animada e sobreposta, discutem medidas e nomes enquanto desenham tudo no papel. Medem uma pegada com régua de madeira.
 **Fonte:** lor/set4/04SH011
 - "Olha a largura dessa garra na argila seca! Anota direito que ninguém na capital vai acreditar sem desenho."
@@ -6218,7 +6218,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Sacerdote idoso da Ordem Solar em Shurima fiel ao imperador Azir e aos Conselheiros Devotos; conduz ritos na Capital do Disco Solar e condena a traição antiga de Xerath.
 **Voz:** Solene mas acessível, fala devagar para que tanto pedreiros quanto nobres acompanhem cada palavra. Ergue o cajado.
 **Fonte:** lor/set4/04SH012
 - "A pedra cai depressa, mas leva gerações para voltar ao prumo. Ponham água na argamassa e sigam o alinhamento do meio-dia."
@@ -6230,7 +6230,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Comandante reptiliano das rotas do sul de Shurima ligado à facção brutal de Renekton e aos bandos de saqueadores; cobra tributos pesados de caravanas e evita entrar em duelo direto com Nasus.
 **Voz:** Grave e sibilante, fala sem pressa enquanto mede o peso das cargas na carroça. Bate a haste da lança na roda de madeira.
 **Fonte:** lor/set4/04SH015
 - "Quem cruza a estrada seca sob minha guarda paga em ferro ou em água. Não aceito promessa de mercador."
@@ -6242,7 +6242,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Versão veterana de Khahiri após sobreviver às trilhas ocultas guiadas por Zilean na Torre do Eco; volta à Capital do Disco Solar trazendo alertas sobre o avanço do Vazio e de Xerath.
 **Voz:** Firme e comedida, conta o que viu no interior sem exagerar perigo nem se gabar da volta. Apoia a mão no cabo da espada.
 **Fonte:** lor/set4/04SH021
 - "Saí daqui menino achando que conhecia o deserto. Voltei sabendo que a areia guarda mais cidades do que o mapa mostra."
@@ -6254,7 +6254,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Sentinela das torres baixas de Shurima que serve à reconstrução de Azir e colabora com a Marechal Inspiradora; acende fumaça de alerta sempre que bandos de Renekton ou Xer'Sai cruzam a linha do horizonte.
 **Voz:** Baixa e seca, economiza saliva no calor do meio-dia e só fala para dar direção e distância. Aponta duas dunas à frente.
 **Fonte:** lor/set4/04SH026
 - "Três camelos levantando poeira a leste, sem bandeira de comércio. Acorda o pessoal do poço antes que cheguem."
@@ -6266,7 +6266,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Mercenária de escolta das estradas de Shurima que disputa contratos no mesmo ramo de Sivir e da Caçadora Implacável; abre passagem contra salteadores nos cânions sem jurar fidelidade a Azir.
 **Voz:** Raspada e sem paciência para conversa fiada, resolve discussão dando um passo à frente. Gira a clava numa mão só.
 **Fonte:** lor/set4/04SH032
 - "Vocês têm até eu contar três para tirar essa carroça do meio do passo. Eu não gosto de contar devagar."
@@ -6278,7 +6278,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Construto colossal de latão erguido por Zilean para guardar a Torre do Eco nas bordas de Shurima e Icathia; protege aprendizes como Khahiri e o Aprendiz de Cronomante contra ataques do Vazio.
 **Voz:** Não fala; anuncia cada movimento com o tique-taque grave de engrenagens imensas e o sussurro de areia caindo. Ergue a palma de bronze.
 **Fonte:** lor/set4/04SH034
 - "(Gira o anel solar nas costas com um estalo profundo, bloqueia a entrada da torre e faz a areia vibrar no chão.)"
@@ -6290,7 +6290,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Mensageiro ágil das aldeias de cânion em Shurima ligado à tribo nômade de Taliyah; leva avisos entre oásis sobre avanços de tropas de Azir, Xerath e caçadores de Noxus.
 **Voz:** Ofegante e bem-humorada, fala rápido porque nunca fica parado tempo demais no mesmo degrau. Limpa o suor da testa.
 **Fonte:** lor/set4/04SH038
 - "Se eu descer pela estrada das mulas, essa carta só chega amanhã. Me dá meia hora que eu vou por cima das pedras."
@@ -6302,7 +6302,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Rastreador das planícies de Sai Kahleek em Shurima que marca túneis da ninhada de Rek'Sai; trabalha em alerta conjunto com Taliyah, Kai'Sa e caravanas que atravessam a região.
 **Voz:** Calma e atenta, interrompe a própria frase para escutar o chão quando o vento silencia. Crava a vara na areia.
 **Fonte:** lor/set4/04SH041
 - "Não pisa nessa faixa fofa aí na frente. O chão oco quer dizer que tem bicho grande dormindo logo abaixo."
@@ -6314,7 +6314,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Engenheiro de oásis em Shurima que combina peças antigas do deserto com ferramentas vindas de mercadores de Piltover; ajuda aldeias locais a resistir ao calor sem depender dos cofres de Azir.
 **Voz:** Paciente e orgulhosa do ofício, explica cada engrenagem como quem fala de um parente querido. Bate a chave no cano.
 **Fonte:** lor/set4/04SH044
 - "Essa roda d'água puxa poço faz trinta anos sem falhar. Só precisava de óleo limpo e menos chute de camelo."
@@ -6326,7 +6326,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Fera alquímica escapada de oficinas de fronteira entre Shurima e agentes de Zaun; ronda pedreiras desertas longe das patrulhas de Nasus e afasta saqueadores como a Caçadora de Tesouros.
 **Voz:** Não fala; solta um estalo de rocha trincando e um sopro quente de vapor antes de investir. Raspa a pata no chão.
 **Fonte:** lor/set4/04SH046
 - "(Estala o pescoço de pedra, solta um jato curto de fumaça verde pelas frestas e derruba uma pilha de blocos.)"
@@ -6338,7 +6338,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Aventureira das tavernas de Nashramae e Vekaura em Shurima que compete por tumbas com Sivir, Ezreal e Jae Medarda; barganha relíquias na praça fugindo dos guardas da Ordem Solar.
 **Voz:** Espirituosa e direta, ri dos próprios prejuízos e nunca revela o destino real antes de sair da cidade. Enrola um mapa gasto.
 **Fonte:** lor/set4/04SH054
 - "Se o mapa for verdadeiro, a gente compra um barco novo. Se for falso, pelo menos conhecemos um poço fresco."
@@ -6350,7 +6350,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Arqueóloga de campo em Shurima aliada ao Preservacionista e admiradora dos arquivos guardados por Nasus; discute com saqueadores como Sivir e a Caçadora de Tesouros para impedir a pilhagem de estátuas.
 **Voz:** Animada e insistente, fala de cada pedra gravada como se fosse uma carta escrita ontem. Sopra a areia de uma laje.
 **Fonte:** lor/set4/04SH055
 - "Tira essa alavanca daí antes de quebrar o relevo! Isso aqui vale mais inteiro num museu do que derretido na feira."
@@ -6362,7 +6362,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Mercadora esperta dos bazares da Capital do Disco Solar em Shurima; compra cacos trazidos pela Caçadora de Tesouros e revende a curiosos de Piltover sob os olhos desconfiados da Guardiã do Sacrário.
 **Voz:** Acolhedora no começo e afiada na hora do preço, nunca fecha negócio sem oferecer um copo de chá. Pesa uma moeda na palma.
 **Fonte:** lor/set4/04SH056
 - "Essa fivela está torta, sim, mas foi forjada antes do seu avô nascer. Pago metade do que pediu e ainda saio no prejuízo."
@@ -6374,7 +6374,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Oficial respeitada dos regimentos de Azir na Capital do Disco Solar em Shurima; marcha com o Vigilante das Dunas e o Artífice das Areias contra forças de Xerath e guarnições de Noxus no norte.
 **Voz:** Clara e segura, carrega autoridade sem precisar humilhar ninguém do pelotão. Finca o estandarte na duna.
 **Fonte:** lor/set4/04SH057
 - "Fechem o lenço no rosto e mantenham a fileira unida! Quem segura o passo na ventania chega inteiro na muralha."
@@ -6386,7 +6386,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Escultor militar ligado à corte de Azir na Capital do Disco Solar; ergue muralhas e sentinelas de areia ao lado da Marechal Inspiradora para proteger obras civis das investidas de Renekton.
 **Voz:** Serena e metódica, fala como quem mede a umidade da argila antes de pôr a peça no forno. Deixa a areia escorrer pelos dedos.
 **Fonte:** lor/set4/04SH058
 - "Areia solta só serve para cansar o joelho. Com um pouco de calma e calor, ela segura um portão inteiro."
@@ -6398,7 +6398,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Vidente respeitada nos mercados de Shurima que interpreta sinais próximos aos estudos de Zilean e do Aprendiz de Cronomante; orienta caravanas longe de tempestades e de fendas do Vazio.
 **Voz:** Pausada e enigmática na medida certa, prefere avisos curtos a discursos compridos. Solta um punhado de pó ao vento.
 **Fonte:** lor/set4/04SH072
 - "A estrada do norte parece limpa hoje, mas o vento traz cheiro de cinza. Se puder esperar um dia, espere."
@@ -6410,7 +6410,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Arauto oficial da Ordem Solar de Azir em Shurima; percorre vilas e oásis anunciando o retorno da capital ao lado da Embaixadora Dourada, enfrentando a desconfiança de nômades como Taliyah e o povo de Nazumah.
 **Voz:** Ressonante e formal, fala pausando no fim de cada frase para a multidão repetir o recado. Desenrola o pergaminho.
 **Fonte:** lor/set4/04SH077
 - "Ouçam, moradores do oásis! Os canais antigos voltam a correr neste mês, e há trabalho pago para todo pedreiro livre."
@@ -6422,7 +6422,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Sobrevivente deformada da antiga Ascensão de Shurima aparentada ao destino do Ceifeiro Baccai; prefere tecer mantos em sua caverna isolada sob a tolerância silenciosa de Nasus em vez de lutar por Azir ou Xerath.
 **Voz:** Baixa e cansada, fala pouco com visitas e cobra silêncio enquanto mede o tecido. Puxa o fio dourado com cuidado.
 **Fonte:** lor/set4/04SH081
 - "Leve o manto e não pergunte como eu aprendi a fiar essa fibra. Ele segura o sol do meio-dia melhor que qualquer tenda."
@@ -6434,7 +6434,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Botânico das rotas secas de Shurima que troca cadernos com as Pesquisadoras de Xenótipo e com Taliyah; ensina vilas jovens a encontrar água longe de territórios dominados por Rek'Sai.
 **Voz:** Calorosa e didática, se empolga fácil com qualquer broto verde no meio da pedra. Aponta uma folha grossa no chão.
 **Fonte:** lor/set4/04SH089
 - "Quando esse arbusto inclina para o mesmo lado, tem umidade a menos de dois metros. A terra sempre avisa quem olha direito."
@@ -6446,7 +6446,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Discípulo impaciente da Torre do Eco sob a tutela de Zilean antes de sua longa viagem pelas fendas; estuda ao lado do Aprendiz de Cronomante sonhando em explorar ruínas inteiras de Shurima.
 **Voz:** Empolgada e apressada, faz duas perguntas antes de ouvir a resposta da primeira. Folheia um caderno solto.
 **Fonte:** lor/set4/04SH091
 - "Eu já decorei todos os relógios do pátio! Quando o mestre vai me deixar sair para mapear as ruínas de verdade?"
@@ -6458,7 +6458,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Vigia severa dos arquivos de pedra da Capital do Disco Solar em Shurima subordinada à autoridade de Nasus e dos Conselheiros Devotos; barra saqueadores como Ezreal, Cassiopeia e a Caçadora de Tesouros.
 **Voz:** Cortês mas inflexível, abaixa o tom dentro da sala como se o eco pudesse quebrar as peças. Indica a mesa de registro.
 **Fonte:** lor/set4/04SH097
 - "Deixe a mochila no banco da entrada e assine o livro. Quem toca nessas tábuas sem luva limpa não volta amanhã."
@@ -6470,7 +6470,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Dupla de anciãos da corte de Azir em Shurima que coordena cerimônias com o Hierofante Consagrado e administra grãos na capital; defende a tradição imperial diante das pressões de Noxus.
 **Voz:** Pausada e complementar, um começa o relatório e o outro fecha com a conta exata de sacas. Ajustam os óculos ao mesmo tempo.
 **Fonte:** lor/set4/04SH101
 - "As cisternas cheias garantem paz melhor do que qualquer discurso. Primeiro a água nos bairros, depois a festa na praça."
@@ -6482,7 +6482,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Diplomata oficial da Ordem Solar de Azir em Shurima que negocia rotas comerciais com casas de Piltover e portos vizinhos; atua em sintonia com a Voz dos Reerguidos e evita intrigas de agentes noxianos.
 **Voz:** Elegante e precisa, sorri mesmo quando recusa um imposto abusivo e nunca levanta o volume. Estende uma carta selada.
 **Fonte:** lor/set4/04SH102
 - "Nossos navios trazem cobre limpo e tâmaras frescas. Se o seu porto baixar essa taxa, fechamos rota fixa ainda hoje."
@@ -6494,7 +6494,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Rastreadora contratada por mercadores de Nashramae e Vekaura em Shurima; rival profissional de Sivir e da Trituradora Impiedosa na perseguição a ladrões de caravana pelo deserto.
 **Voz:** Curta e gelada, não negocia depois que aceitou o serviço e odeia ser interrompida na trilha. Confere a ponta da lança.
 **Fonte:** lor/set4/04SH103
 - "Eles têm três horas de vantagem e cavalos cansados. Fique no oásis que eu trago as caixas antes de escurecer."
@@ -6506,7 +6506,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Restaurador paciente das ruínas de Shurima que trabalha lado a lado com a Exploradora das Ruínas sob o legado erudito de Nasus; recupera mosaicos antes que bandos de Xerath os reduzam a pó.
 **Voz:** Suave e cuidadosa, fala de objetos antigos como quem cuida de livros raros. Limpa um caco pintado com o polegar.
 **Fonte:** lor/set4/04SH104
 - "Todo mundo quer achar ouro, mas um prato quebrado conta como a família jantava. Se você não pisar, eu consigo colar."
@@ -6518,7 +6518,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Batedora ágil das vielas de Vekaura em Shurima que cresce sob a sombra dos becos frequentados por Akshan e pelo Errante de Vekaura; foge dos cobradores da cidade e dos guardas da Ordem Solar.
 **Voz:** Maliciosa e ligeira, conversa olhando por cima do ombro para conferir onde estão os guardas. Joga uma moeda de mão em mão.
 **Fonte:** lor/set4/04SH125
 - "Se você deixou a bolsa aberta no meio da feira, a culpa não é minha. Relaxa, eu só levei as moedas soltas."
@@ -6530,7 +6530,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Guia discreto dos bazares de Vekaura em Shurima conhecido pela Larápia e pelo Brutamontes de Vekaura; vende rotas seguras para viajantes evitando bandos de senhores da guerra locais caçados por Akshan.
 **Voz:** Baixa e despreocupada, nunca pergunta o motivo da viagem e só combina o ponto de encontro. Ajusta o lenço no rosto.
 **Fonte:** lor/set4/04SH128
 - "Eu não quero saber de quem você está fugindo. Me paga na saída do muro e pisa exatamente onde eu pisar."
@@ -6542,7 +6542,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Segurança corpulento das tavernas de Vekaura em Shurima que mantém a ordem ao lado do Errante de Vekaura; já trocou farpas com mercenários de Sivir e evita confusão com sentinelas como Akshan.
 **Voz:** Grossa e preguiçosa, prefere resolver briga com um empurrão no ombro para não ter que varrer cadeira quebrada. Estala os dedos.
 **Fonte:** lor/set4/04SH129
 - "A briga de vocês é da porta para fora. Se quebrar mais uma mesa aqui dentro, eu cobro dos dois."
@@ -6554,7 +6554,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Laços:** Praga voraz das fendas secas de Shurima nascida perto das zonas tocadas pelo Vazio de Rek'Sai e Bel'Veth; atormenta caravanas e exige alerta constante do Vigilante do Sai.
 **Voz:** Não fala; anuncia a passagem com um zumbido grosso e contínuo que abafa qualquer conversa no acampamento. Circula a fogueira.
 **Fonte:** lor/set4/04SH137
 - "(Desce em espiral barulhenta sobre os sacos de grãos, espalha poeira e some no vento assim que a fumaça sobe.)"
@@ -6566,7 +6566,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Cortesão fantasma das ruínas de Helia consumido pela vaidade da antiga corte de Camavor de Viego; vaga pelos salões quebrados alheio ao aviso silencioso de Kindred e ao desprezo de Kalista.
 **Voz:** Afetada e melancólica, suspira no meio das frases como se ainda esperasse aplauso de uma sala vazia. Ajeita a gola rasgada.
 **Fonte:** lor/set4/04SI003
 - "Olhe bem para este bordado antes que a névoa o desmanche. Já houve quem pagasse um barco inteiro por um convite meu."
@@ -6578,7 +6578,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Dupla de espíritos antigos da morte aparentados ao domínio de Kindred nas Ilhas das Sombras; acompanham náufragos de Helia longe da ganância cruel de Thresh e de Karthus.
 **Voz:** Alternada entre um sussurro agudo do alto e um murmúrio abafado vindo da água, nunca falam ao mesmo tempo. Cercam o casco.
 **Fonte:** lor/set4/04SI004
 - "Quem cai da prancha perto destas pedras escolhe o vento frio ou a maré funda. Os dois levam ao mesmo cais."
@@ -6590,7 +6590,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Entidade antiga das máscaras da morte venerada em segredo nas Ilhas das Sombras e ligada à origem de Kindred; recolhe espíritos assustados antes que caiam nas correntes de Thresh.
 **Voz:** Doce e fria ao mesmo tempo, soa como canção de ninar cantada dentro de um poço fundo. Inclina a máscara devagar.
 **Fonte:** lor/set4/04SI013
 - "Tire esse peso dos ombros e venha para dentro. Aqui ninguém precisa correr atrás de barco nenhum."
@@ -6602,7 +6602,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Entidade parasita da Névoa Negra que se apega a náufragos nas costas de Helia sob o rastro de Viego; evitada pelos monges sobreviventes como Yorick e caçada por Lucian e Senna.
 **Voz:** Não fala; solta um chiado úmido perto da orelha sempre que a vítima tenta acender uma fogueira. Encolhe-se na sombra.
 **Fonte:** lor/set4/04SI016
 - "(Escorre pela parede úmida sem fazer barulho, agarra a barra do casaco e faz o ar ao redor gelar de repente.)"
@@ -6614,7 +6614,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Planta voraz nascida da corrupção que Viego espalhou por Helia nas Ilhas das Sombras; cresce descontrolada fora dos bosques protegidos por Maokai e ataca barcos de Águas de Sentina.
 **Voz:** Não fala; estala os caules fibrosos como corda molhada sendo puxada antes de lançar um ramo. Enrola-se numa estaca.
 **Fonte:** lor/set4/04SI053
 - "(Estica três ramos espinhosos pelas frestas do assoalho, aperta a bota do invasor e puxa com força para o chão.)"
@@ -6626,7 +6626,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Antiga guerreira do exército real de Camavor que marchou sob o comando de Kalista e do Comandante Ledros antes da Ruína; ainda cumpre vigília sem fim sob a Névoa Negra de Viego.
 **Voz:** Seca e disciplinada, responde como se o seu comandante ainda fosse inspecionar o posto antes do amanhecer. Bate continência rígida.
 **Fonte:** lor/set4/04SI054
 - "Identifique-se e baixe a arma! Ordens antigas não caducam só porque o telhado do quartel caiu."
@@ -6638,7 +6638,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Polvo encantado das lagoas ligadas a Bandópolis e aos recifes frequentados por Fizz e Nami; brinca com as Donzelas das Algas e rouba iscas de pescadores descuidados.
 **Voz:** Não fala; esguicha um jato fino de água morna e ri com bolhas estourando na superfície. Esconde-se atrás de um junco.
 **Fonte:** lor/set5/05BC004
 - "(Puxa a linha da vara de pesca com um tranco leve, mostra a cabeça roxa na tona e some num espirro de espuma.)"
@@ -6650,7 +6650,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Trio de yordles costeiras das margens de Bandópolis ligadas à Conquiliologista e às rotas marítimas de Fizz; vendem caldo quente nos portais costeiros e fogem de corsários barulhentos.
 **Voz:** Cantada e animada, falam quase em coro e adoram oferecer prova grátis para puxar freguês. Erguem uma concha fumegante.
 **Fonte:** lor/set5/05BC005
 - "Caldo fresco de alga doce para esquentar o estômago! Quem prova uma tigela sempre volta trazendo amigo."
@@ -6662,7 +6662,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Veterano yordle de Bandópolis obcecado por pólvora e engenhocas na mesma linha de Tristana e Ziggs; abastece o Granadeiro Bronco e testa armas novas longe da bronca do Inspetor de Segurança.
 **Voz:** Empolgada e barulhenta, oferece três ferramentas diferentes para qualquer problema simples. Mexe na pilha de ferro nas costas.
 **Fonte:** lor/set5/05BC006
 - "Precisa abrir uma porta ou derrubar um muro? Espera aí que eu tenho o negócio exato no quarto bolso da esquerda!"
@@ -6674,7 +6674,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Dupla de yordles construtores ligados às trilhas entre Bandópolis e os cânions de Shurima de Taliyah; erguem torres tortas ao lado das oficinas explosivas de Ziggs.
 **Voz:** Entusiasmada e teimosa, discutem qual pedra vai em cima mesmo depois que a pilha desaba. Ajeitam um seixo redondo.
 **Fonte:** lor/set5/05BC007
 - "Essa torre não caiu porque estava torta, caiu porque alguém espirrou perto! Passa a pedra chata que agora firma."
@@ -6686,7 +6686,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Yordle destemido das enseadas ligadas a Bandópolis e Águas de Sentina; adestra feras marinhas perto das rotas de Fizz e do Capitão Yordle sem temer a Frota Caçadora.
 **Voz:** Carinhosa e destemida, fala com as feras marinhas como se fossem filhotes de cachorro teimosos. Assopra o apito curto.
 **Fonte:** lor/set5/05BC010
 - "Calma, ele não morde quem fica parado! Só não balança a mão perto do balde de peixe que ele confunde."
@@ -6698,7 +6698,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Yordle metido a fidalgo em Bandópolis que tenta imitar os ideais de Demacia de Poppy e Garen; provoca risadas na Escudeira Yordle e desafios apressados do Sentinato Arruaceiro.
 **Voz:** Empolada e cheia de floreios, se ofende fácil quando alguém ri do tamanho da montaria. Bate no peitoral pequeno.
 **Fonte:** lor/set5/05BC018
 - "Alto lá, viajante! Declare seu nome e suas intenções antes de cruzar a ponte sob minha proteção ilustre!"
@@ -6710,7 +6710,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Peixe manso criado nas lagoas de Bandópolis pelas Donzelas das Algas e pela Conquiliologista; acompanha travessuras de Fizz perto dos portais costeiros.
 **Voz:** Não fala; abre a boca larga na superfície fazendo estalos secos até ganhar pão ou fruta. Bate a cauda na água.
 **Fonte:** lor/set5/05BC023
 - "(Sobe até a borda do píer, abocanha um pedaço de bolo inteiro de uma vez e afunda soltando bolhas grandes.)"
@@ -6722,7 +6722,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Artífice explosivo das oficinas de Bandópolis inspirado pela loucura de Ziggs e pelo equipamento d'O Arsenal; foge constantemente dos cadernos de multa do Inspetor de Segurança.
 **Voz:** Alta e risonha, acha graça toda vez que uma panela voa por cima do telhado. Tampa um ouvido com o ombro.
 **Fonte:** lor/set5/05BC039
 - "Dessa vez eu diminuí a pólvora pela metade, juro! Só dá dois passos para trás por via das dúvidas."
@@ -6734,7 +6734,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Lutador yordle das trilhas entre Bandópolis e Ionia que admira a velocidade de Kennen e a disciplina de Lee Sin; mede forças com Rissu, a Tempestade Silenciosa, e com marinheiros folgados.
 **Voz:** Firme e desafiadora, fala rápido com orgulho de quem nunca fugiu de briga justa. Bate um punho no outro.
 **Fonte:** lor/set5/05BC046
 - "Tamanho só serve para dar alvo maior! Sobe no tablado que eu te mostro quanto pesa um soco bem dado."
@@ -6746,7 +6746,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Colecionadora paciente das praias escondidas de Bandópolis que negocia conchas raras com os Conchianos Curiosos, Nami e as Donzelas das Algas; detesta saqueadores de Águas de Sentina.
 **Voz:** Curiosa e encantada com detalhes miúdos, vira cada concha contra a luz enquanto conversa. Limpa a areia com um pincel.
 **Fonte:** lor/set5/05BC049
 - "Olha essa espiral dupla aqui na borda! Se você trouxer uma igual do mar quente, eu te dou minha melhor bússola."
@@ -6758,7 +6758,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Anêmona viva das trilhas úmidas de Bandópolis cuidada de longe por Lulu, Chio e pelos guardiões das clareiras; encolhe-se sempre que o Granadeiro Bronco passa testando bombas.
 **Voz:** Não fala; solta um murmúrio suave e balança os tentáculos no ritmo do vento quando alguém canta por perto. Encolhe-se devagar.
 **Fonte:** lor/set5/05BC050
 - "(Abre os tentáculos brilhantes sob a sombra da árvore, toca de leve a mão estendida e vibra como um gatinho satisfeito.)"
@@ -6770,7 +6770,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Eremita yordle das copas da Árvore-Mãe ligada às tradições de Ionia respeitadas por Kennen e Karma; orienta a Guerreira do Tornado e o Monge da Brasa nas viagens pelos portais.
 **Voz:** Mansa e pausada, responde a perguntas apressadas com conselhos curtos sobre paciência. Deixa uma folha cair da palma.
 **Fonte:** lor/set5/05BC056
 - "Quem luta contra a ventania chega cansado e atrasado. Espere a virada da tarde e a brisa te leva quase sem remo."
@@ -6782,7 +6782,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Costureiro exigente do centro de Bandópolis que veste o Prefeito de Bandópolis e critica sem dó o traje remendado do Cavaleiro Pomposo e dos Gambiarreiros.
 **Voz:** Afetada e crítica, suspira ao ver remendo torto ou botão desalinhado. Bate a tesoura fechada na palma da mão.
 **Fonte:** lor/set5/05BC057
 - "Quem costurou essa manga merecia perder a agulha. Senta direito que eu conserto esse desastre antes do jantar."
@@ -6794,7 +6794,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Patrulheira veloz das rotas entre Bandópolis e Ionia que treina sob conselhos da Monja dos Ventos e admira Kennen; escolta mercadores yordles longe de bandidos de estrada.
 **Voz:** Viva e decidida, fala depressa e já está olhando o próximo galho antes de terminar a frase. Gira a lança no ar.
 **Fonte:** lor/set5/05BC063
 - "Se o caminho de baixo alagou, a gente corta por cima das árvores! Segura o chapéu que lá vem rajada."
@@ -6806,7 +6806,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Sabe-tudo falastrão das praças de Bandópolis que interrompe discursos do Prefeito de Bandópolis, corrige notas do Yordle Explorador e testa a paciência do Feiticeiro Fastidioso.
 **Voz:** Pedante e acelerada, adora começar a frase corrigindo um detalhe mínimo que ninguém perguntou. Ergue o dedo indicador.
 **Fonte:** lor/set5/05BC069
 - "Na verdade, esse nó que você deu aí é de barraca, não de âncora! Me dá a corda que eu explico direito."
@@ -6818,7 +6818,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Escoteira aplicada dos Batedores de Bandópolis sob a liderança direta de Teemo e ao lado do Escoteiro Bombado; vigia cogumelos e trilhas com orgulho perto da Árvore-Mãe.
 **Voz:** Animada e confiável, anota cada recado com cuidado e nunca deixa um colega para trás na mata. Abre o caderno de trilha.
 **Fonte:** lor/set5/05BC070
 - "Eu já marquei as árvores com fita amarela até a ponte! Se alguém ficar cansado, pode dividir o peso comigo."
@@ -6830,7 +6830,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Boticária curiosa de Bandópolis que fornece tintas vivas para a Pintora de Bandópolis e poções leves para a Tropa; troca ideias à distância com inventores de Piltover e Zaun.
 **Voz:** Empolgada e rápida, avisa sobre cheiros fortes só depois que já destampou o vidro. Balança um frasco contra a luz.
 **Fonte:** lor/set5/05BC073
 - "Se ficar verde-limão, serve para colar casco de barco! Se ficar roxo, melhor abrir a janela depressa."
@@ -6842,7 +6842,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Mascote peludo das clareiras da Árvore-Mãe em Bandópolis mimado por Lulu, Ava Dedicada e Yuumi; fareja frutas maduras e foge do barulho dos Gêmeos Bombardeiros.
 **Voz:** Não fala; solta pequenos ganidos alegres e rola na grama quando alguém abre uma sacola de lanche. Abana o rabinho curto.
 **Fonte:** lor/set5/05BC084
 - "(Fareja a barra da mochila, dá dois pulinhos animados na trilha e deita de barriga para cima esperando biscoito.)"
@@ -6854,7 +6854,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Briguento baixinho que circula entre Bandópolis e as docas de Águas de Sentina; provoca duelos nas arenas da Mandante da Arena e troca empurrões com marujos de Gangplank.
 **Voz:** Rouca e provocadora, ri alto quando derruba uma cadeira e oferece a próxima rodada depois da briga. Bate a caneca na mesa.
 **Fonte:** lor/set5/05BC085
 - "Quem falou que eu sou baixo demais para essa mesa? Levanta aí para a gente medir na altura do queixo!"
@@ -6866,7 +6866,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Anunciante barulhento dos torneios mecha de Bandópolis alinhado a Rumble, à Mandante da Arena e ao Mechapresentador da Arena; adora transformar qualquer disputa de oficina em espetáculo.
 **Voz:** Estrondosa e vendedora, transforma qualquer aposta boba em espetáculo de praça cheia. Bate no megafone para testar o som.
 **Fonte:** lor/set5/05BC091
 - "Cheguem mais perto, pessoal! Dois desafiantes novos no círculo, e o vencedor leva um barril inteiro de sidra doce!"
@@ -6878,7 +6878,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Zelador calado dos jardins noturnos de Bandópolis dedicado à escola teatral de Veigar e vizinho de mau humor de Vex; detesta as festas barulhentas dos Bardos Barulhentos.
 **Voz:** Sussurrada e melancólica, suspira longo toda vez que alguém pisa no canteiro ou acende uma lanterna forte. Cobre um broto com a mão.
 **Fonte:** lor/set5/05BC094
 - "Abaixa essa luz e fala mais devagar. Essas pétalas só abrem quando o quintal inteiro decide calar a boca."
@@ -6890,7 +6890,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Cantor operístico dramático de Bandópolis que segue os planos exagerados de Veigar ao lado do Acólito Bulboscuro; acorda vizinhos e arranca suspiros irritados do Prefeito de Bandópolis.
 **Voz:** Teatral e vibrante, estica as vogais até no pedido de pão na padaria. Limpa a garganta com exagero.
 **Fonte:** lor/set5/05BC096
 - "Ouçam o lamento da noite fria! Não joguem sapatos da janela, eu ainda nem cheguei no refrão!"
@@ -6902,7 +6902,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Inventora elétrica de Bandópolis recrutada para os planos grandiosos de Veigar e fascinada por faíscas como Ziggs; tira o sossego do Inspetor de Segurança nas oficinas locais.
 **Voz:** Acelerada e risonha, fala dando pequenos choques em tudo o que toca sem nem perceber. Esfrega as luvas uma na outra.
 **Fonte:** lor/set5/05BC098
 - "Relaxa, o cabelo volta ao normal depois do banho! Segura esse cabo só um segundo enquanto eu viro a chave."
@@ -6914,7 +6914,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Instrutor entusiasmado dos Batedores de Bandópolis que treina novatos ao lado de Teemo e de Ava Dedicada; inspira o Yordle Novato a nunca largar a mochila na subida.
 **Voz:** Forte e animada, incentiva quem fica para trás contando passos em voz alta. Bate no peito cheio de disposição.
 **Fonte:** lor/set5/05BC099
 - "Mais vinte flexões antes do almoço, turma! Quem aguenta a mochila cheia na subida não reclama de remo no mar."
@@ -6926,7 +6926,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Bibliotecário rigoroso de Bandópolis que guarda tomos antigos de portais estudados por Norra e consultados por Yuumi; briga com o Yordle Palestrinha sempre que alguém amassa um pergaminho.
 **Voz:** Seca e impaciente, suspira antes de corrigir qualquer pronúncia errada de feitiço. Fecha o livro com um estalo seco.
 **Fonte:** lor/set5/05BC102
 - "Você pulou uma vírgula e quase transformou o bule em sapo de novo. Leia a linha inteira antes de mexer a varinha."
@@ -6938,7 +6938,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Pelotão mirim dos Batedores de Bandópolis formado sob o exemplo barulhento de Tristana e Teemo; vigia os pomares da Árvore-Mãe contra invasores curiosos e bichos ladrões.
 **Voz:** Em coro desencontrado e cheio de orgulho, gritam ordens militares para espantar passarinhos. Alinham os estilingues.
 **Fonte:** lor/set5/05BC105
 - "Formação em linha perto da cerca! Nenhum corvo sai daqui levando pera madura enquanto a gente estiver de turno."
@@ -6950,7 +6950,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Lesma gigante e teimosa dos bosques úmidos entre Bandópolis e as trilhas de Ionia; ignora pressas do Desbravador Yordle e é tratada com carinho apenas por Lulu e Ivern.
 **Voz:** Não fala; solta um resmungo grave e úmido e solta uma trilha escorregadia quando alguém tenta empurrá-la. Encolhe as antenas.
 **Fonte:** lor/set5/05BC106
 - "(Solta um ronco abafado no meio da estrada de terra, ignora os gritos do carroceiro e segue se arrastando devagar.)"
@@ -6962,7 +6962,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Cartógrafo incansável da Árvore-Mãe amigo de Tristana, Norra e do Capitão Yordle; atravessa portais até Piltover e Shurima anotando rotas que o Prefeito de Bandópolis nem imagina.
 **Voz:** Alegre e apressada, trata todo desvio de rota como descoberta importante. Abre um mapa cheio de rabiscos.
 **Fonte:** lor/set5/05BC108
 - "A gente não se perdeu, só achou uma enseada que ninguém desenhou ainda! Anota essa pedra aí que ela vira referência."
@@ -6974,7 +6974,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Estudioso de rochas de Bandópolis que consulta o Feiticeiro Fastidioso antes de escalar paredões ligados a Monte Targon e ao Mentor das Pedras; adora testar teorias em campo.
 **Voz:** Calma e professoral, explica o tipo de pedra mesmo pendurado a dez metros do chão. Bate o martelinho na rocha.
 **Fonte:** lor/set5/05BC110
 - "Veja esse veio claro aqui na fenda! O manual jurava que só existia no norte, mas a pedra não mente."
@@ -6986,7 +6986,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Administrador incansável do Conselho dos Yordles na Árvore-Mãe; tenta conciliar a disciplina de Tristana e Teemo com as confusões de Lulu, Rumble, Ziggs e dos Viajantes Aborrecidos.
 **Voz:** Cordial e ligeiramente sobrecarregada, resolve três pedidos na mesma caminhada sem perder a simpatia. Carimba uma folha no ar.
 **Fonte:** lor/set5/05BC116
 - "Bom dia, bom dia! Seu pedido de barraca está aprovado, só não monte na frente da passagem dos entregadores."
@@ -6998,7 +6998,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Bando animado de aventureiros de Bandópolis chefiado no espírito de Tristana e do Capitão Yordle; aceita serviços de escolta com o Yordle Novato e divide canecas com os Bardos Barulhentos.
 **Voz:** Animada e entrosada, completam o plano uns dos outros enquanto checam cordas e cantis. Batem as mãos juntos no centro.
 **Fonte:** lor/set5/05BC119
 - "Cada um pega uma ponta da corda e ninguém solta antes do sinal! Com a equipe junta, essa travessia vira passeio."
@@ -7010,7 +7010,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Navegadora experiente que conecta portais de Bandópolis às enseadas de Águas de Sentina; trabalha em sintonia com o Yordle Explorador e evita bloqueios piratas de Gangplank.
 **Voz:** Firme e bem-humorada, dá ordens curtas no leme e ri de quem subestima o tamanho do convés. Bate a mão na amurada.
 **Fonte:** lor/set5/05BC120
 - "Casco pequeno passa por cima do banco de areia sem raspar! Sobe logo que a maré não espera discurso."
@@ -7022,7 +7022,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Recruta animado dos Batedores de Bandópolis orientado por Teemo, Tristana e pelo Escoteiro Bombado; admira veteranos da Tropa e tenta não tropeçar na frente da Soldada de Bandópolis.
 **Voz:** Esforçada e ligeiramente ofegante, faz continência até para o padeiro quando passa apressado. Segura o elmo para não cair.
 **Fonte:** lor/set5/05BC122
 - "Pronto para o serviço, senhor! Eu trouxe corda reserva, apito e dois sanduíches caso a ronda atrase."
@@ -7034,7 +7034,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Combatente discreta ligada aos yordles que protegem passagens entre Bandópolis e Ionia ao lado de Kennen e da Ordem Kinkou; barra invasores noxianos antes que alcancem as aldeias.
 **Voz:** Quieta e objetiva, fala quase em murmúrio e prefere encerrar a conversa assim que o perigo passa. Ajeita a manga do manto.
 **Fonte:** lor/set5/05BC127
 - "Não precisa acordar a aldeia por causa de dois batedores. Eles já entenderam o recado e pegaram o caminho de volta."
@@ -7046,7 +7046,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Juíza veterana dos torneios mecha de Bandópolis parceira de organização do Promoter da Arena e respeitada por Rumble; mantém lutadores como o Sentinato Arruaceiro dentro das regras.
 **Voz:** Seca e impositiva no volume certo, silencia a plateia inteira com uma batida só do sino. Aponta o centro da arena.
 **Fonte:** lor/set5/05BC129
 - "Sem golpe baixo e sem jogar areia no olho! Quem quebrar a regra perde a bolsa e ainda varre o pátio."
@@ -7058,7 +7058,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Ferreiro temperamental das oficinas mecha de Bandópolis que bate placas de ferro para os projetos de Rumble e dos Gambiarreiros; perde a calma sempre que o Inspetor de Segurança aparece.
 **Voz:** Estourada e calorosa no fundo, reclama gritando mas conserta ferramenta de vizinho sem cobrar um tostão. Mergulha o ferro na água.
 **Fonte:** lor/set5/05BC130
 - "Fecha essa porta que o vento esfria a brasa! Deixa o machado no banco que em dez minutos eu devolvo novo."
@@ -7070,7 +7070,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Dupla criativa de sucateiros de Bandópolis próxima a Rumble e a Chapa Quente; remenda barcos do Capitão Yordle e engenhocas quebradas que Heimerdinger mandaria para o ferro-velho.
 **Voz:** Risonha e apressada, garantem que o remendo aguenta viagem longa antes mesmo de apertar o último parafuso. Batem na tábua.
 **Fonte:** lor/set5/05BC138
 - "Ficou feio, a gente admite, mas não solta nem em tempestade! Só não bate muito forte no lado direito."
@@ -7082,7 +7082,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Ajudante dedicada de patrulha em Bandópolis inspirada pela coragem de Poppy em Demacia; cuida do aço forjado pelo Ferreiro Yordle e acompanha a Soldada de Bandópolis nas rondas.
 **Voz:** Polida e determinada, responde com firmeza mesmo quando os veteranos acham que ela ainda é pequena para o posto. Firma o escudo.
 **Fonte:** lor/set5/05BC145
 - "Eu já escovei as selas e revisei todas as fivelas. Se faltar alguém na escolta de hoje, pode me chamar."
@@ -7094,7 +7094,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Muralista alegre da Árvore-Mãe abastecida pelos pigmentos da Química Criativa; decora barcos do Capitão Yordle e fachadas encomendadas pelo Prefeito de Bandópolis.
 **Voz:** Leve e tagarela, opina sobre a cor de qualquer parede que vê pela frente. Gira um pincel largo entre os dedos.
 **Fonte:** lor/set5/05BC146
 - "Essa madeira cinza está triste demais para um cais tão bonito! Me dá duas horas que eu deixo essa placa brilhando."
@@ -7106,7 +7106,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Ilusionista travessa das clareiras de Bandópolis que troca truques com Lulu e Pix; diverte crianças na feira da Árvore-Mãe e confunde espiões curiosos que passam pelos portais.
 **Voz:** Brincalhona e sinuosa, faz a voz parecer vir do lado oposto de onde está parada. Inclina um espelhinho de mão.
 **Fonte:** lor/set5/05BC151
 - "Você está falando com a minha cópia da esquerda! Vira devagar para trás antes de dar outro passo."
@@ -7118,7 +7118,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Casal resmungão de Bandópolis que já visitou Piltover, Demacia e Águas de Sentina pelos portais de Norra; reclama de tudo diante do Prefeito de Bandópolis e dos Bardos Barulhentos.
 **Voz:** Entediada e resmungona, interrompem um ao outro para comparar o lugar atual com alguma praia melhor que visitaram antes. Abanam-se com um folheto.
 **Fonte:** lor/set5/05BC152
 - "A vista até que é arrumada, mas o peixe do outro porto era mais fresco. Vamos comer logo que meus pés estão doendo."
@@ -7130,7 +7130,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Guardião das fogueiras comunais de Bandópolis alinhado à calma da Monja dos Ventos e aos ensinamentos de Ionia; aquece exploradores que voltam gelados das trilhas de Freljord.
 **Voz:** Quente e pausada, conversa como quem vigia uma panela no fogo baixo para não queimar. Bate o cajado soltando faíscas.
 **Fonte:** lor/set5/05BC155
 - "Senta perto da brasa e seca essa bota antes de seguir viagem. Frio nos pés derruba mais gente do que cansaço."
@@ -7142,7 +7142,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Ancião respeitado das tribos yordles ligadas ao norte gelado de Freljord e às trilhas de Gnar; orienta o Desbravador Yordle e negocia caçadas longe dos ataques da Garra do Inverno.
 **Voz:** Grave e paciente, escuta os dois lados até o fim antes de dar um veredito curto. Apoia o queixo sobre o bastão.
 **Fonte:** lor/set5/05BC162
 - "Quem caça sozinho passa fome na primeira geada. Dividam o couro em partes iguais e voltem para o fogo."
@@ -7154,7 +7154,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Sentinela firme das pontes da Árvore-Mãe subordinada à defesa de Poppy, Tristana e do Prefeito de Bandópolis; treina a Escudeira Yordle e barra encrenqueiros vindos de fora.
 **Voz:** Prática e educada, segue a rotina do turno sem perder o bom humor com os moradores. Bate o pé na tábua da ponte.
 **Fonte:** lor/set5/05BC167
 - "Bom dia! Se estiver trazendo barril de pólvora ou bicho solto, passa pelo corredor da esquerda para eu conferir."
@@ -7166,7 +7166,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Batedor das trilhas fechadas sob a liderança do Líder Nakotak entre Bandópolis e Freljord; abre caminhos seguros para o Yordle Explorador e evita criaturas selvagens do norte.
 **Voz:** Ágil e confiante, fala enquanto corta cipó do caminho sem diminuir o passo. Aponta a próxima curva da trilha.
 **Fonte:** lor/set5/05BC179
 - "A ponte de corda aguenta três de cada vez, eu acabei de testar! Só não olha para baixo que dá tontura."
@@ -7178,7 +7178,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Banda itinerante de Bandópolis querida pela Tropa e pelo Prefeito de Bandópolis; transforma qualquer parada de viagem em festa, tirando do sério o Acólito Bulboscuro e Vex.
 **Voz:** Cantada e atropelada, discutem o tom da música enquanto já começam a tocar para a mesa ao lado. Dedilham um acorde alto.
 **Fonte:** lor/set5/05BC184
 - "Tira o prato do caminho que a próxima música pede sapateado! Se o dono da taverna reclamar, a gente toca mais baixo."
@@ -7190,7 +7190,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Criaturinhas de concha das bordas costeiras de Bandópolis que negociam achados com a Conquiliologista e seguem o rastro divertido de Fizz e Nami nas praias escondidas.
 **Voz:** Não falam; batem as conchas uma na outra em ritmo rápido e estendem patinhas molhadas para examinar botões e moedas. Espiam de lado.
 **Fonte:** lor/set5/05BC188
 - "(Arrastam as conchas pela areia molhada, cutucam a fivela da bota do visitante e oferecem uma pérola torta em troca.)"
@@ -7202,7 +7202,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Construto falante montado nas oficinas de Rumble para trabalhar ao lado do Promoter da Arena e da Mandante da Arena em Bandópolis; nunca cansa de narrar duelos mecha.
 **Voz:** Metálica e exageradamente animada, estala antes de cada frase e erra o nome de metade dos competidores. Gira a corneta central.
 **Fonte:** lor/set5/05BC190
 - "Atenção, arquibancada! No canto esquerdo, o invicto — ou quase invicto — desafiante que acabou de tropeçar na corda!"
@@ -7214,7 +7214,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Irmãos yordles inseparáveis das oficinas explosivas de Bandópolis fãs declarados de Ziggs e parceiros de bagunça do Granadeiro Bronco; deixam o Inspetor de Segurança sem fôlego.
 **Voz:** Rápida e alternada, um começa a explicar o pavio e o outro já está acendendo o fósforo. Jogam uma bolinha de mão em mão.
 **Fonte:** lor/set5/05BC192
 - "O azul faz fumaça de socorro e o vermelho faz barulho! Espera... ou era o contrário? Melhor testar no quintal."
@@ -7226,7 +7226,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Fiscal meticuloso das oficinas da Árvore-Mãe em Bandópolis nomeado pelo Prefeito de Bandópolis; vive atrás de Ziggs, Rumble, dos Gêmeos Bombardeiros e do Catalisador Desequilibrado.
 **Voz:** Seca e formal, fala como se estivesse lendo um regulamento municipal mesmo no meio de um incêndio pequeno. Faz um risco na folha.
 **Fonte:** lor/set5/05BC212
 - "Essa caldeira está sem válvula de alívio e perto demais do barril de óleo. Interditado até segunda ordem!"
@@ -7238,7 +7238,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Laços:** Artesão experiente da praça de Bandópolis que forja equipamentos para a Soldada de Bandópolis, a Escudeira Yordle e os Batedores de Teemo; respeita o ofício antigo de Ornn à distância.
 **Voz:** Forte e bem-humorada, conversa por cima do chiado do fole e gosta de testar o equilíbrio de cada peça. Bate o martelo leve.
 **Fonte:** lor/set5/05BC235
 - "Ferramenta boa não precisa pesar uma tonelada. Segura esse cabo e vê se o peso não cai certinho na palma."
@@ -7250,7 +7250,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Batedora ágil do povo Marai ligada a Nami e à Grande Mãe Marai nos recifes fundos perto de Monte Targon e Águas de Sentina; alerta a aldeia sobre piratas de Gangplank e monstros abissais.
 **Voz:** Clara e alerta, fala em frases curtas acima da espuma e mergulha de volta assim que passa o recado. Ergue a ponta da lança.
 **Fonte:** lor/set5/05BW001
 - "Dois cascos pesados passaram fora da rota de comércio antes do amanhecer. Avise o cais antes que ancorem no canal."
@@ -7262,7 +7262,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Explorador marai curioso que sobe às praias de Águas de Sentina contra os alertas cautelosos da Grande Mãe Marai; troca relatos com a Navegadora Nativa e admira a coragem de Nami.
 **Voz:** Empolgada e ligeira, mistura termos de maré com gírias de marinheiro recém-aprendidas. Sacode água da barra da túnica.
 **Fonte:** lor/set5/05BW002
 - "Vocês andam em cima dessas tábuas o dia inteiro sem escorregar? Me troca esse chapéu de palha por duas pérolas!"
@@ -7274,7 +7274,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Conjuradora respeitada do povo Marai que divide o cuidado das correntes com Nami e a Cantora Marai; afasta embarcações da Frota Caçadora e criaturas famintas dos viveiros marai.
 **Voz:** Cadenciada e firme, soa como onda subindo devagar na pedra lisa. Desenha um arco suave com o cajado.
 **Fonte:** lor/set5/05BW004
 - "O mar devolve o respeito que recebe. Remem com calma pela faixa clara que a corrente segura o casco."
@@ -7286,7 +7286,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Escolta pesado dos recifes marai subordinado à proteção da Grande Mãe Marai e de Nami; enfrenta feras do abismo enquanto a Pedra da Lua não é renovada pelos Lunari.
 **Voz:** Grave e curta, prefere assustar invasor com a postura antes de precisar usar o tridente. Bate o cabo na pedra úmida.
 **Fonte:** lor/set5/05BW008
 - "Vocês desceram fundo demais sem convite. Puxem a corda do sino de mergulho e subam antes que eu corte o cabo."
@@ -7298,7 +7298,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Anciã sábia do povo Marai que confiou a Nami a jornada em busca de Diana e da Pedra da Lua; coordena o Guarda Abissal, a Vigia Marai e a Cantora Marai para proteger as grutas.
 **Voz:** Suave e paciente, nunca apressa quem vem pedir conselho e lembra sempre o valor da calma. Toca a água com a ponta dos dedos.
 **Fonte:** lor/set5/05BW010
 - "A superfície faz muito barulho para esconder o próprio medo. Escute devagar, criança, e traga a verdade de volta."
@@ -7310,7 +7310,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Tartaruga marinha esperta adotada pelos navegadores do povo Marai e amiga de travessuras do Aventureiro Saltareias e de Fizz; ajuda barcos amigáveis a escapar dos recifes de Águas de Sentina.
 **Voz:** Não fala; estala o bico duro em sinais ritmados e aponta a direção segura com a nadadeira dianteira. Ajusta o chapéu.
 **Fonte:** lor/set5/05BW011
 - "(Dá duas batidas firmes no casco de madeira com a nadadeira, sopra espuma pelo nariz e guia o bote para o canal fundo.)"
@@ -7322,7 +7322,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Intérprete das canções de maré do povo Marai que atua em harmonia com Nami, a Grande Mãe Marai e o Avatar das Marés; desvia cardumes longe dos arpões das Docas do Matadouro.
 **Voz:** Melódica e limpa, transforma avisos simples em versos curtos que viajam longe sobre o mar parado. Inclina a cabeça para o vento.
 **Fonte:** lor/set5/05BW013
 - "Sigam a nota longa até passar o rochedo branco. Depois da curva, o porto já aparece no horizonte."
@@ -7334,7 +7334,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Colosso de petricita esculpido pela guilda de Durand nos contrafortes de Demacia como irmão de propósito de Galio; desperta ao lado da Vanguarda Destemida quando cercos de Noxus ameaçam a capital.
 **Voz:** Não fala; cada passo faz o cascalho saltar no pátio e ecoa como um portão de fortaleza batendo no silêncio. Firma os pés de pedra.
 **Fonte:** lor/set5/05DE003
 - "(Ergue o torso imenso com um ranger de granito, absorve o clarão de feitiço no peito e bloqueia a passagem inteira.)"
@@ -7346,7 +7346,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Artesã respeitada da guilda de petricita em Demacia que segue os cadernos deixados pelo mestre Durand; instrui a Pupila de Durand e trabalha sob a direção do Arquiteto de Durand.
 **Voz:** Calma e precisa, mede cada frase como mede o ângulo de um corte na pedra cara. Assopra o pó de petricita da mesa.
 **Fonte:** lor/set5/05DE010
 - "Petricita não aceita pancada nervosa. Se você errar a veia da pedra, perde três semanas de trabalho num segundo."
@@ -7358,7 +7358,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Guardiã alada talhada pela oficina de Durand e aparentada em origem a Galio e Gorlith em Demacia; repousa nas torres da Grande Cidade reagindo a magia hostil e a ataques de Noxus.
 **Voz:** Não fala; range as asas de pedra ao abrir voo e emite um zumbido oco enquanto circula a praça. Pousa no parapeito.
 **Fonte:** lor/set5/05DE012
 - "(Desprende-se da cornija com um estalo seco, desce em rasante silencioso e pousa entre o mago e o portão.)"
@@ -7370,7 +7370,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Jovem aprendiz da guilda de petricita em Demacia orientada pela Escultora de Durand e pelo Arquiteto de Durand; sonha em esculpir guardiões dignos da fama de Galio.
 **Voz:** Entusiasmada e cuidadosa, pede opinião sobre cada desenho que faz no intervalo do almoço. Limpa o nariz sujo de pó.
 **Fonte:** lor/set5/05DE014
 - "Eu sei que por enquanto só faço base e rodapé, mas olha essa asa que eu desenhei ontem! Um dia ela sai da pedra."
@@ -7382,7 +7382,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Mestre de obras da guilda de petricita de Demacia fiel ao legado de Durand e contratado pela coroa de Jarvan IV; coordena a Escultora de Durand e o reforço de muralhas contra magia.
 **Voz:** Prática e exigente, fala com números de peso, prumo e prazo sem tolerar atalho de empreiteiro. Bate a régua na planta.
 **Fonte:** lor/set5/05DE019
 - "Se essa viga ceder no inverno, o telhado inteiro desce na praça. Reforça a base hoje que a pedra dura séculos."
