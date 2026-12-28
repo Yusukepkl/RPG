@@ -947,171 +947,171 @@
 
 ## JT-1672 — Projeção de Aço — Forma 4
 `categoria: Dōjutsu · rank: A · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome grande parte do chakra e deixa as pálpebras inchadas; dois usos no mesmo dia já cobram dor aguda atrás dos olhos.
+**Limite:** Só liga dois pontos metálicos que estejam no campo de vista direto, sem atravessar anteparas grossas.
+**Descrição:** Dobra curta de Espaço-Tempo que arremessa arpões, adagas ou estacas entre dois elos de ferro à vista, contornando escudos levantados no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1671,"id":"JT-1672","name":"Projeção de Aço — Forma 4","category":"Dōjutsu","rank":"A","nature":"Espaço-Tempo","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1673 — Projeção do Eclipse — Forma 4
 `categoria: Dōjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige reserva firme de chakra e fôlego assentado; obriga a descansar a vista antes de tentar novo salto.
+**Limite:** Falha sob sol a pino ou sem contraste de luz forte, além de não levar junto quem estiver agarrado ao braço.
+**Descrição:** Torce o espaço entre duas manchas de sombra de vela ou casario, trocando o corpo do usuário de lugar com uma boia, saca ou corda solta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1672,"id":"JT-1673","name":"Projeção do Eclipse — Forma 4","category":"Dōjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1674 — Projeção de Aço — Forma 2
 `categoria: Dōjutsu · rank: A · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto pesado de chakra que seca a boca e treme os joelhos; abusar em seguida faz o nariz sangrar no meio da briga.
+**Limite:** Funciona apenas contra lâminas e projéteis já em movimento, e o retorno nunca excede o alcance curto de um convés.
+**Descrição:** Abre uma dobra rasa perto do próprio ombro para engolir um golpe metálico e devolvê-lo saindo de outro ponto marcado pelo olhar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1673,"id":"JT-1674","name":"Projeção de Aço — Forma 2","category":"Dōjutsu","rank":"A","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1675 — Vórtice Visual da Tempestade — Forma 2
 `categoria: Dōjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa bastante chakra de uma vez e arde nas têmporas; pede pausa de alguns respiros antes de reabrir o olho.
+**Limite:** Entorta flechas, balins e ganchos leves, mas não segura bala de canhão nem golpe direto de tronco ou âncora.
+**Descrição:** Enrola o ar diante da pupila num funil torto de Espaço-Tempo que empurra projéteis leves para longe do rosto e os joga ao mar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1674,"id":"JT-1675","name":"Vórtice Visual da Tempestade — Forma 2","category":"Dōjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1676 — Visão da Maré Alta — Forma 5
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra quase toda a reserva de chakra e derruba o usuário de joelhos, com a vista branca por horas depois do feito.
+**Limite:** Afeta só quem enxerga o horizonte ou o reflexo da água no alcance do olhar; tapar os olhos a tempo quebra o engano antes de pegar.
+**Descrição:** Derrama uma miragem de Yin sobre uma enseada inteira, fazendo marujos verem a maré subir por cima das amuradas até largarem o leme e os remos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1675,"id":"JT-1676","name":"Visão da Maré Alta — Forma 5","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1677 — Trava da Serpente — Forma 9
 `categoria: Dōjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Dreno severo que rasga a vista de ardência e deixa as mãos dormentes; repetir sem repouso rende febre e desmaio.
+**Limite:** Pede contato visual breve com um alvo por vez, e uma ferroada física forte nos nervos do inimigo desfaz o aperto na hora.
+**Descrição:** Prende a mirada num duelo sério e imprime a ilusão de laços apertando antebraços e costelas, travando o adversário em pé como se estivesse manietado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1676,"id":"JT-1677","name":"Trava da Serpente — Forma 9","category":"Dōjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1678 — Corte Astral de Obsidiana — Forma 4
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige quase todo o fôlego e o chakra do dia; depois de lançar, o usuário mal enxerga um palmo à frente e corre risco real de lesão permanente na córnea.
+**Limite:** Não corta carne de verdade e perde força contra mentes blindadas por dor física imediata ou pelo choque de água gelada no rosto.
+**Descrição:** Crava na vista de uma guarnição um risco branco de Yin tão convincente que os marinheiros caem apalpando um talho que só existe na própria cabeça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1677,"id":"JT-1678","name":"Corte Astral de Obsidiana — Forma 4","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1679 — Distorção do Horizonte — Forma 2
 `categoria: Dōjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra um preço brutal de chakra e arranca sangue do canto dos olhos; uma segunda tentativa no mesmo dia pode custar dias de cegueira parcial.
+**Limite:** Só encolhe o vão sobre água calma ou convés descoberto, sem atravessar muralhas de pedra nem carregar carga além de meia tripulação.
+**Descrição:** Aperta a faixa de ar entre dois barcos como pano dobrado, permitindo que um grupo de abordagem cruze em um único passo o espaço de dezenas de braças.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1678,"id":"JT-1679","name":"Distorção do Horizonte — Forma 2","category":"Dōjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1680 — Projeção de Geada — Forma 2
 `categoria: Dōjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Precisa estar perto o bastante para encarar o alvo e some se ele simplesmente sacudir a cabeça ou esfregar o rosto.
+**Descrição:** Truque miúdo de Yin que pinta uma geada falsa no canto da visão inimiga, arrancando um arrepio rápido na nuca bem na hora do disparo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1679,"id":"JT-1680","name":"Projeção de Geada — Forma 2","category":"Dōjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1681 — Prisma da Cicatriz — Forma 5
 `categoria: Dōjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Funciona em uma única pessoa por vez e dura apenas uma piscada; contra quem já usa tapa-olho ou lente de proteção, falha fácil.
+**Descrição:** Engana o olho do adversário com a sensação de um grão de sal ardendo sob a pálpebra, abrindo uma brecha curta para escapar por um beco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1680,"id":"JT-1681","name":"Prisma da Cicatriz — Forma 5","category":"Dōjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1682 — Distorção do Horizonte — Forma 8
 `categoria: Dōjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige vigília quieta e não engana quem está agarrado a um cabo fixo ou deitado no chão; perde efeito no balanço pesado de tempestade.
+**Descrição:** Inclina de leve o horizonte percebido por um sentinela distraído, dando a impressão de que o cais escorregou meio palmo sob a bota dele.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1681,"id":"JT-1682","name":"Distorção do Horizonte — Forma 8","category":"Dōjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1683 — Vórtice Visual de Cinzas — Forma 10
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome boa dose de chakra e resseca a garganta; obriga a baixar o foco por uns instantes entre uma soltura e outra.
+**Limite:** Só encobre movimentos curtos em volta do usuário e some diante de rajada forte de vento ou jato d'água no rosto.
+**Descrição:** Lança no olhar dos adversários uma nuvem falsa de fuligem de caldeira que esconde o saque de uma arma ou a troca de postura no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1682,"id":"JT-1683","name":"Vórtice Visual de Cinzas — Forma 10","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1684 — Sentinela da Lua Negra — Forma 9
 `categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta bastante chakra para segurar o véu visual e puxa dor fina na testa; usar várias vezes seguidas borra o próprio campo de visão.
+**Limite:** Apaga aliados parados ou em passo lento, mas qualquer grito, disparo ou respingo de lama denuncia a posição real sem piedade.
+**Descrição:** Esconde até três companheiros sob uma dobra de sombra na mente de quem encara o usuário, transformando perfis inteiros em manchas vazias de cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1683,"id":"JT-1684","name":"Sentinela da Lua Negra — Forma 9","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1685 — Anel Ocular do Céu Aberto — Forma 8
 `categoria: Dōjutsu · rank: D · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só move objeto leve que caiba na palma da mão e nunca puxa peça presa, amarrada ou vigiada por contato firme.
+**Descrição:** Atalho raso de Espaço-Tempo que traz uma chave caída, punhal ou cantil rolado no convés direto para a mão do usuário.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1684,"id":"JT-1685","name":"Anel Ocular do Céu Aberto — Forma 8","category":"Dōjutsu","rank":"D","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1686 — Prisma do Lobo — Forma 4
 `categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa reserva média de chakra e força os músculos ao redor da íris; esticar o uso por tempo demais traz enjoo leve.
+**Limite:** Lê tensão muscular e peso do passo só à distância de armazém ou rua curta; não atravessa casco grosso nem fumaça fechada.
+**Descrição:** Afina a leitura visual sobre suor, tremores de joelho e postura armada, farejando emboscada atrás de caixotes antes que o primeiro salto comece.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1685,"id":"JT-1686","name":"Prisma do Lobo — Forma 4","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1687 — Eco Ocular da Maré Alta — Forma 8
 `categoria: Dōjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige reserva média de chakra e precisão no compasso; errar a batida da respiração deixa o usuário tonto no próprio rastro.
+**Limite:** Só recua meio passo para o último ponto pisado em chão firme e não desfaz agarrão nem golpe já cravado no osso.
+**Descrição:** Deixa um marcador invisível no último apoio da bota e puxa o corpo de volta num tranco seco de Espaço-Tempo quando a lâmina adversária vem chegando.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1686,"id":"JT-1687","name":"Eco Ocular da Maré Alta — Forma 8","category":"Dōjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1688 — Prisma do Crepúsculo — Forma 3
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima quase todo o chakra disponível e castiga a retina com dor insuportável; o usuário precisa de dias no escuro depois de ativar.
+**Limite:** Só engole quem tem visão aberta do céu no alcance do porto e desaba mais rápido em noite fechada ou chuva densa.
+**Descrição:** Espalha sete sóis vermelhos falsos pela mente de uma frota inteira, misturando ordens, hora do dia e rumo até cada timoneiro remar para um lado diferente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1687,"id":"JT-1688","name":"Prisma do Crepúsculo — Forma 3","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1689 — Eco Ocular de Fumaça — Forma 10
 `categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto pesado que puxa fôlego e força os olhos ao limite; tentar manter as cópias andando por mais que poucos segundos custa visão turva.
+**Limite:** As figuras falsas não têm peso nem cheiro, somem ao primeiro toque e não passam por poças d'água sem denunciar o truque.
+**Descrição:** Projeta duas silhuetas de Yin repetindo o gesto do usuário na mirada do oponente enquanto o corpo real dá a volta pelo lado cego do mastro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1688,"id":"JT-1689","name":"Eco Ocular de Fumaça — Forma 10","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1690 — Anel Ocular da Maré Alta — Forma 2
 `categoria: Dōjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só chama atenção de vigia relaxado e some se houver barulho de sineta, briga ou grito perto da doca.
+**Descrição:** Pisca um reflexo falso de espuma clara na borda do pier, o bastante para um guarda virar o pescoço enquanto alguém desliza atrás das pilastras.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1689,"id":"JT-1690","name":"Anel Ocular da Maré Alta — Forma 2","category":"Dōjutsu","rank":"E","nature":"Yin","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1691 — Elo do Dragão — Forma 2
 `categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome chakra moderado e aperta a vista se for repetido em combate apertado; pede uns segundos de respiro entre uma isca e outra.
+**Limite:** Só engana bem perto de água ou madeira úmida e perde força contra veteranos que já conhecem o truque do olho.
+**Descrição:** Desenha na vista inimiga a silhueta rápida de uma quilha imensa quebrando as tábuas sob o pé, fazendo o atacante recuar sem precisar ser ferido.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1690,"id":"JT-1691","name":"Elo do Dragão — Forma 2","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1692 — Pulso do Relâmpago — Forma 2
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige bastante chakra de uma vez e deixa o próprio olho lacrimejando; o ardor dificulta leituras finas nos próximos minutos.
+**Limite:** Depende de mirada direta sem vidro fumê nem viseira fechada e dura só o bastante para quebrar o compasso de um golpe.
+**Descrição:** Dispara um estalo branco direto na retina alheia via Yin, cegando a visão de perto pelo tempo de o inimigo largar a empunhadura e tropeçar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1691,"id":"JT-1692","name":"Pulso do Relâmpago — Forma 2","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1693 — Pulso de Bronze — Forma 3
 `categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de chakra e tensão leve atrás das orelhas; encadear três seguidos dá dor de cabeça chata.
+**Limite:** Alcança um oponente por vez em campo aberto e não derruba quem luta já sentado, apoiado ou fincado em escada.
+**Descrição:** Planta na percepção do adversário a ilusão de uma badalada grossa de sino de bronze batendo dentro do crânio, embaralhando o equilíbrio em prancha molhada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1692,"id":"JT-1693","name":"Pulso de Bronze — Forma 3","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1694 — Anel Ocular de Cristal — Forma 8
 `categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Reserva média de chakra mantida de modo contínuo; deixar acesa em neblina pesada suga vigor mais depressa do que o esperado.
+**Limite:** Aclara chuvisco, névoa rala e spray salgado, mas não fura parede, nevoeiro fechado de magia nem escuridão total.
+**Descrição:** Estica e limpa a imagem na pupila como fundo de garrafa polida, distinguindo sinal de bandeira, corda tensionada e gatilho à distância de tiro curto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1693,"id":"JT-1694","name":"Anel Ocular de Cristal — Forma 8","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1695 — Projeção de Prata — Forma 3
 `categoria: Dōjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só funciona em pedras, anzóis ou cacos que já estejam parados no chão; some assim que o alvo encosta a mão no objeto.
+**Descrição:** Engana o olho distraído de um estivador ou guarda fazendo uma lasca sem valor reluzir feito moeda boa na tábua suja.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1694,"id":"JT-1695","name":"Projeção de Prata — Forma 3","category":"Dōjutsu","rank":"E","nature":"Yin","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1696 — Trava da Lua Negra — Forma 7
 `categoria: Dōjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige linhagem compatível; dreno ocular progressivo em uso longo.
-**Descrição:** Técnica de Dōjutsu (Espaço-Tempo) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome chakra moderado para travar a dobra no ar; manter por mais de poucos batimentos cobra ardência aguda nos olhos.
+**Limite:** Segura apenas peças soltas de tamanho pequeno e cede na hora se alguém puxar com força bruta ou bater de lado com ferro pesado.
+**Descrição:** Congela um facão caído, ferrolho ou bolsa de pólvora num bolso parado de Espaço-Tempo a meio palmo do chão, salvando o convés de barulho ou faísca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1695,"id":"JT-1696","name":"Trava da Lua Negra — Forma 7","category":"Dōjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1697 — Visão do Trovão — Forma 9
