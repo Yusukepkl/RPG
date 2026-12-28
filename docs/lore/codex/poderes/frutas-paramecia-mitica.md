@@ -225,362 +225,362 @@
 **historyLog 1 › text:** Guardada da caixa de bússola durante desmanche de escuna antiga (Paramecia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":197,"name":"Polpa do Balanço de Quilha","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kizu-kizu-no-mi-selo-de-dor — Kizu Kizu no Mi (Selo de Dor)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Adia sensação de ferimento até o fim do combate. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":198,"name":"Kizu Kizu no Mi (Selo de Dor)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kizu-kizu-no-mi-selo-de-dor — Nêspera da Ferida Muda
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Segura a pontada de cortes e pancadas no corpo até a briga terminar, deixando a pessoa continuar de pé enquanto a cabeça ainda obedece. Quando o efeito solta, a dor cai inteira de uma vez e cobra cama firme e curativo pesado.
+**História:** Trouxeram dentro de um pote de banha salgada tirado da caixa de cirurgião de um galeão rendido nos arrecifes. Quem comeu a primeira metade não percebeu que tinha quebrado duas costelas até sentar pra jantar.
+**Descrição (2):** Nêspera aveludada cor de ferrugem nova, com riscos finos que lembram ponto de agulha em couro. Cheira a erva amarga e deixa os dedos dormentes depois de um minuto de aperto.
+**traits:** Não fecha ferida nem estanca sangue; é fácil morrer de pé por não notar o tamanho do estrago. Perde vigor rápido em água do mar.
+**historyLog 1 › text:** Retirada de caixa de cirurgião em galeão apreendido (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":198,"name":"Nêspera da Ferida Muda","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-bunkai-bunkai-no-mi-divisao — Bunkai Bunkai no Mi (Divisão)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Separa impactos em duas ondas consecutivas. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":199,"name":"Bunkai Bunkai no Mi (Divisão)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-bunkai-bunkai-no-mi-divisao — Romã do Golpe Partido
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Parte cada pancada em duas ondas seguidas: a primeira empurra o escudo e abre fresta, a segunda chega um fôlego depois pra estourar a guarda. Puxa os tendões do antebraço até tremer e obriga a descansar antes de repetir a batida.
+**História:** Saiu do cesto de um ferreiro de convés que usava dois martelos tortos numa ilha de pedreira. Os aprendizes diziam que a bigorna do velho cantava dobrado toda vez que ele partia uma cunha.
+**Descrição (2):** Romã achatada de casca grossa vinho-escura, marcada por uma fenda limpa que atravessa o fruto ao meio sem pingar suco. As sementes dentro têm brilho seco de mica.
+**traits:** Fica perigosa contra tábuas e anteparos rachados, já que o segundo baque entra pela brecha do primeiro. Deixa rastro sonoro fácil de reconhecer em duelo de cais.
+**historyLog 1 › text:** Arrematada em espólio de oficina de pedreira (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":199,"name":"Romã do Golpe Partido","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-shuchu-shuchu-no-mi-foco-total — Shuchu Shuchu no Mi (Foco Total)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Estreita percepção para leitura limpa de ataques. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":200,"name":"Shuchu Shuchu no Mi (Foco Total)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-shuchu-shuchu-no-mi-foco-total — Amora de Olho Firme
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Apaga o barulho em volta e aperta a visão só no ombro e no pulso de quem ataca, facilitando desvio fino e contra-ataque limpo. Em troca, quem usa fica cego pro resto do convés e sente pontada na têmpora quando solta o olhar.
+**História:** Foi achada enrolada num pano de linho dentro da gaveta do vigia-chefe de um farol desativado. O velho nunca errava a direção de um barco no nevoeiro, mas vivia trombando na própria porta de casa.
+**Descrição (2):** Amora graúda azul-petróleo, com caroços lustrosos dispostos em alvo fechado no topo. Não solta sumo nem se esmagada com o polegar.
+**traits:** Enquanto o olhar fecha no adversário, fica fácil tomar pedrada ou empurrão pelas costas. Água salgada embaça o efeito na hora e dá enjoo seco.
+**historyLog 1 › text:** Recolhida no alojamento de vigia de farol antigo (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":200,"name":"Amora de Olho Firme","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-tobi-tobi-no-mi-salto-gravitacional — Tobi Tobi no Mi (Salto Gravitacional)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Diminui o próprio peso por segundos no salto. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":201,"name":"Tobi Tobi no Mi (Salto Gravitacional)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-tobi-tobi-no-mi-salto-gravitacional — Cajá do Pulo Leve
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Tira quase todo o peso do corpo por alguns segundos no impulso do salto, deixando cruzar de um mastro a outro ou subir telhado baixo sem escada. O retorno ao chão vem duro no calcanhar e cobra fôlego largo nas coxas.
+**História:** Apareceu no bolso do casaco de um contrabandista de gaiolas apanhado perto dos penhascos de vento norte. Os guardas só entenderam o sumiço do homem quando olharam pro alto do telheiro da alfândega.
+**Descrição (2):** Cajá amarelo-pálido que boia quase sem tocar o fundo de uma cuia d'água doce. Tem casca áspera e polpa cheia de bolsas minúsculas de ar.
+**traits:** Rajada forte de vento empurra quem tá leve feito vela solta. Só funciona fora da água do mar e perde graça em porão de teto baixo.
+**historyLog 1 › text:** Apreendida em carga de contrabandista nos penhascos (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":201,"name":"Cajá do Pulo Leve","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-rensa-rensa-no-mi-correnteza — Rensa Rensa no Mi (Correnteza)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Encadeia socos sem perder momento linear. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":202,"name":"Rensa Rensa no Mi (Correnteza)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-rensa-rensa-no-mi-correnteza — Uva do Punho Emendado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Emenda um soco no outro sem perder embalo, como corrente de maré batendo no costado do bote: cada acerto empurra o ombro pro próximo com mais força. Se o golpe erra o alvo e pega no vazio, a tração puxa as juntas até quase deslocar.
+**História:** Correu de mão em mão num barco de pesca onde dois irmãos apostavam quem derrubava o mastro velho só no braço. Ninguém sabe qual dos dois comeu, mas o barco voltou ao porto sem três ripas de popa.
+**Descrição (2):** Cacho curto de uvas pretas coladas umas nas outras por uma película firme em forma de nó de marinheiro. O cabo cheira a madeira molhada e sal grosso.
+**traits:** Pede corredor reto pra ganhar embalo; em corredor estreito ou chão escorregadio desperdiça o tranco. O esforço contínuo deixa os punhos inchados até a manhã seguinte.
+**historyLog 1 › text:** Registrada em aposta de pescadores de alto-mar (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":202,"name":"Uva do Punho Emendado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kiri-kaku-no-mi-corte-de-pressao — Kiri-Kaku no Mi (Corte de Pressão)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Ar comprimido nas bordas das mãos e pés. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":203,"name":"Kiri-Kaku no Mi (Corte de Pressão)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kiri-kaku-no-mi-corte-de-pressao — Lima do Gume de Ar
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Espreme o ar na quina da mão e da sola do pé até virar fio cortante, abrindo rasgo em vela, cordame e pele sem sacar faca. Cada varredura arranca pele dos nós dos dedos e exige descanso antes do próximo corte.
+**História:** Estava escondida num tonel de cal seca num estaleiro onde navios de carga trocam lona. O capataz só reparou na fruta quando uma rajada vinda do canto do galpão partiu seis tábuas de pinho limpinhas.
+**Descrição (2):** Lima verde-clara de gomos bem marcados e quinas vivas, fria ao toque mesmo sob sol de meio-dia. O cheiro ácido faz arder o fundo do nariz.
+**traits:** Corta pouco contra metal grosso ou pedra dura e gasta ainda mais força em lugar sem vento livre. Compradores de porto pagam alto só pra afastar concorrentes.
+**historyLog 1 › text:** Separada de tonel de cal em estaleiro de velas (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":203,"name":"Lima do Gume de Ar","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-soko-soko-no-mi-ancoragem — Soko Soko no Mi (Ancoragem)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Fixa os pés no convés mesmo sob tempestade. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":204,"name":"Soko Soko no Mi (Ancoragem)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-soko-soko-no-mi-ancoragem — Castanha do Pé Fincado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Cola as solas no chão de madeira ou pedra como craca de quilha, aguentando onda alta, tranco de ombro e balanço forte sem sair do lugar. Enquanto os pés ficam presos, o tronco apanha de frente e os tornozelos gritam quando a trava solta.
+**História:** Viu-se pela primeira vez amarrada ao cabo de prumo de um timoneiro veterano que nunca caiu do convés em vinte anos de travessia. Quando ele se aposentou, vendeu o fruto em troca de um barril de rum e duas botas novas.
+**Descrição (2):** Castanha achatada marrom-acinzentada, com base reta e rugosa igual casco raspado em doca seca. Pesa bem mais do que o tamanho promete.
+**traits:** Não impede que o chão mesmo quebre ou que a onda passe por cima da cabeça. Na água salgada a aderência morre na mesma hora.
+**historyLog 1 › text:** Trocada no cais por timoneiro em fim de serviço (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":204,"name":"Castanha do Pé Fincado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-mato-mato-kuro-no-mi-alvo-fechado — Mato Mato-Kuro no Mi (Alvo Fechado)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Garante trajetória reta em arremesso curto. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":205,"name":"Mato Mato-Kuro no Mi (Alvo Fechado)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-mato-mato-kuro-no-mi-alvo-fechado — Ameixa do Rumo Reto
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Trava qualquer faca, pedra ou arpão curto numa linha reta limpa na hora do arremesso, sem curva de vento ou desvio de ombro cansado. Só vale em alcance curto e exige mira firme com o pulso estalando no esforço.
+**História:** Encontrada no alforje de um cobrador de dívidas conhecido por acertar o chapéu do devedor antes mesmo de subir a rampa. Desapareceu do posto quando um novo chefe achou que era só ameixa passada.
+**Descrição (2):** Ameixa roxo-escura quase preta, com uma risca fina vermelha correndo de polo a polo feito fio de prumo. A polpa mancha a ponta dos dedos de cinza.
+**traits:** A trajetória reta facilita prever o disparo se o alvo já viu o gesto antes. Não atravessa parede nem vence obstáculo posto no caminho.
+**historyLog 1 › text:** Recuperada do alforje de antigo cobrador portuário (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":205,"name":"Ameixa do Rumo Reto","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-katsuryoku-no-mi-vigor — Katsuryoku no Mi (Vigor)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Reaproveita fôlego residual em trocas longas. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":206,"name":"Katsuryoku no Mi (Vigor)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-katsuryoku-no-mi-vigor — Tamarindo do Último Fôlego
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Arranca um último fôlego do próprio cansaço durante trocas compridas, devolvendo firmeza às pernas quando todo mundo já tá ofegando. A conta vem pesada depois: fome braba, cãibra na panturrilha e meio dia de sono apagado.
+**História:** Guardada no saco de provisões de um remador de galé que cruzou três dias de calmaria sem pedir revezamento. O médico da vila deu meia volta e anotou no caderno pra nunca subestimar casca enrugada.
+**Descrição (2):** Vagem comprida de tamarindo em tom ocre, com nós gordos e som de semente batendo seco lá dentro quando sacudida. Tem sabor azedo que arrepia o queixo.
+**traits:** Empurra o corpo além do aviso natural, então facilita cair desmaiado logo depois da briga. Não cura osso partido nem sangramento fundo.
+**historyLog 1 › text:** Anotada por médico de vila após travessia a remo (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":206,"name":"Tamarindo do Último Fôlego","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-ondo-ondo-no-mi-gradiente — Ondo Ondo no Mi (Gradiente)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Alterna mãos frias e quentes criando choque térmico. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":207,"name":"Ondo Ondo no Mi (Gradiente)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-ondo-ondo-no-mi-gradiente — Caqui de Meia-Brasa
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Deixa uma mão gelada feita água de fundo e a outra quente feito ferro de calafetagem, partindo vidro, madeira úmida e couro grosso com a troca brusca no toque. Exige cuidado pra não queimar nem enrijecer os próprios dedos após usos seguidos.
+**História:** Acharam dividida entre dois baús num porão de gelo e especiarias que pegou fogo em metade da carga. Os carregadores brigaram pela peça porque uma face suava vapor e a outra criava geada no balcão.
+**Descrição (2):** Caqui redondo partido em duas metades de cor: uma laranja-vivo e outra azul-acinzentada, com uma faixa cinza fina no meio. Nunca fica em temperatura morna.
+**traits:** Racha peças frágeis num toque, ótimo pra sabotar tranca e barril, ruim pra quem segura frasco de remédio. Água fria demais ou calor forte de forja atrapalham o controle.
+**historyLog 1 › text:** Dividida em depósito de gelo após incêndio parcial (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":207,"name":"Caqui de Meia-Brasa","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kaku-kaku-no-mi-angulo-reto — Kaku Kaku no Mi (Ângulo Reto)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Torce direção de um golpe no último instante. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":208,"name":"Kaku Kaku no Mi (Ângulo Reto)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kaku-kaku-no-mi-angulo-reto — Carambola do Desvio Vivo
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Quebra a direção de um golpe no meio do caminho em quina seca, desviando soco, bastão ou estocada por fora da guarda comum. A torção exige punho firme e cobra estalo feio no cotovelo depois de algumas tentativas.
+**História:** Circulava nas apostas de boxe clandestino atrás da tanoaria velha. O campeão local perdeu três dentes porque jurou que o cruzado vinha de lado e recebeu o impacto descendo reto por cima.
+**Descrição (2):** Carambola dourada com cinco arestas bem fundas e retas feito trabalho de esquadro. As pontas quase não arredondam mesmo rolando no saco de lona.
+**traits:** Trocar o ângulo encurta o alcance do golpe em meio palmo. Um adversário paciente que espera na base acaba achando o tempo certo da torção.
+**historyLog 1 › text:** Descoberta em disputa de fundo de tanoaria (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":208,"name":"Carambola do Desvio Vivo","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-yugami-yugami-no-mi-distorcao — Yugami Yugami no Mi (Distorção)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Curva brevemente trajetória de projétil leve. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":209,"name":"Yugami Yugami no Mi (Distorção)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-yugami-yugami-no-mi-distorcao — Goiaba da Linha Torta
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Torce de leve o ar na frente da mão, entortando a rota de dardos, flechas leves e chumbinhos disparados de perto. Projétil pesado ou disparo à queima-roupa passa direto e o esforço dá tontura seca atrás dos olhos.
+**História:** Surgiu na bagagem de um vidraceiro errante que gostava de mirar garrafas tortas da janela do cais. Ele jurava que a culpa do erro era da maresia, até deixar cair o fruto na mesa de exame.
+**Descrição (2):** Goiaba pálida com rugas tortas que fazem a casca parecer vista através de vidro de garrafa barata. Tem aroma doce misturado a cheiro de resina.
+**traits:** Só desvia peça leve e em espaço pequeno; bala de canhão e lança pesada ignoram o entortamento. O efeito entrega onde tá o usuário pelo tremido no ar.
+**historyLog 1 › text:** Deixada por vidraceiro errante em mesa de porto (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":209,"name":"Goiaba da Linha Torta","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-hori-hori-no-mi-escavacao — Hori Hori no Mi (Escavação)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Fura madeira e rocha macia com os punhos. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":210,"name":"Hori Hori no Mi (Escavação)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-hori-hori-no-mi-escavacao — Coco do Punho-Trado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Endurece e gira a pele dos punhos como ponta de broca, abrindo buraco em prancha de carvalho, barril grosso e parede de rocha mole sem usar ferramenta. Mastiga as juntas dos dedos quando força pedra dura e levanta poeira grossa que denuncia tudo.
+**História:** Ficou famosa depois que dois fugitivos rasgaram o fundo de um paiol de sal durante uma nevasca e saíram direto numa vala seca. Quando os soldados procuraram a picareta, só acharam restos de casca fibrosa.
+**Descrição (2):** Coco pequeno marrom-escuro, riscado por sulcos em espiral funda que lembram parafuso de mastreação. Bate oco só de um lado quando leva piparote.
+**traits:** Inútil contra chapa de ferro grosso e perigoso usar perto de fundo de barco — fura mais rápido do que dá pra tapar. Pede descanso pras mãos em carne viva.
+**historyLog 1 › text:** Identificada após fuga por túnel em paiol de sal (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":210,"name":"Coco do Punho-Trado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-chikara-chikara-no-mi-empuxo — Chikara Chikara no Mi (Empuxo)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Aumenta alavanca muscular por um único movimento. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":211,"name":"Chikara Chikara no Mi (Empuxo)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-chikara-chikara-no-mi-empuxo — Jaca da Alavanca Seca
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Concentra a alavanca do corpo inteiro num único movimento curto — erguer âncora enroscada, arremessar barril ou quebrar uma porta trancada. Passado o instante, os ombros ficam moles como corda frouxa e pedem pausa séria antes do próximo tranco.
+**História:** Pertenceu ao mestre de carga de um cais sem guindaste, que sozinho punha tonel de óleo em cima da carroça. Ele guardava o fruto debaixo do avental sujo de graxa até o filho vender por preço de pinga.
+**Descrição (2):** Jaca miúda de casca verde-musgo cheia de pontas grossas e firmes. A seiva pega na mão feito cola de carpinteiro e sai difícil com água morna.
+**traits:** Não serve pra uma troca rápida de golpes seguidos, já que o tranco consome o fôlego inteiro numa só vez. Muito cobiçada por equipes de salvamento e estaleiro.
+**historyLog 1 › text:** Vendida por engano num lote de carga portuária (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":211,"name":"Jaca da Alavanca Seca","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-tama-kaku-no-mi-esfera-de-ar — Tama-Kaku no Mi (Esfera de Ar)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Bolsão invisível que explode no contato direto. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":212,"name":"Tama-Kaku no Mi (Esfera de Ar)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-tama-kaku-no-mi-esfera-de-ar — Maracujá de Estouro Branco
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Junta uma bolha invisível de ar apertado na ponta dos dedos que estoura no primeiro toque, empurrando rosto e escudo com som de palmada seca. Cobra estalo feio no pulso e perde força em chuva grossa ou ventania cerrada.
+**História:** Tirada de um caixote de pólvora velha que tinha chegado encharcado e sem uso num porto de ilha vulcânica. O carregador que beliscou a fruta achou que era bexiga de peixe até arrebentar duas lanternas no balcão.
+**Descrição (2):** Maracujá amarelo-claro, tão leve e esticado que quase parece balão de bexiga prestes a estourar. Deixa um cheiro leve de ozônio quando apertado.
+**traits:** A bolha desfaz se passar tempo demais longe da mão. Serve bem em corredor apertado pra atordoar sem matar, mas assusta cavalo e delata emboscada na hora.
+**historyLog 1 › text:** Achada em caixote de pólvora encharcada (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":212,"name":"Maracujá de Estouro Branco","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kotei-kotei-no-mi-trava-fisica — Kotei Kotei no Mi (Trava Física)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Trava objeto tocado no lugar por poucos segundos. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":213,"name":"Kotei Kotei no Mi (Trava Física)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kotei-kotei-no-mi-trava-fisica — Pequi do Cravo Parado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Prende por poucos segundos qualquer peça tocada — cabo de espada, roda de carroça ou porta entreaberta — como se levasse cravo invisível no ar. Quanto mais força empurra contra a trava, mais rápido cansa o braço de quem segura o truque.
+**História:** Passou por um leilão de antiguidades navais dentro de uma caixa lacrada com três voltas de arame. O marteleiro encostou o malhete pra provar o lote e precisou chamar dois ajudantes pra desgrudar a própria ferramenta.
+**Descrição (2):** Pequi alaranjado cercado por espinhos secos que parecem pequenas travas de cadeado. Não balança dentro da cesta nem quando o navio aderna.
+**traits:** Só segura um objeto de cada vez e solta na mesma hora se o dono entrar na água salgada. Navio inteiro ou pedra enorme vence a trava quase de imediato.
+**historyLog 1 › text:** Lacrada em caixa de leilão de peças navais (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":213,"name":"Pequi do Cravo Parado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kage-kaku-no-mi-sombra-solida — Kage-Kaku no Mi (Sombra Sólida)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Materializa silhueta escura por instante curto. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":214,"name":"Kage-Kaku no Mi (Sombra Sólida)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kage-kaku-no-mi-sombra-solida — Jabuticaba do Vulto Grosso
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Faz a própria sombra engrossar num vulto firme por um segundo curto, servindo pra enganar olho cansado ou aparar golpe leve pelo flanco. Exige luz por perto pra nascer e tira o fôlego do peito se usada em sequência.
+**História:** Caiu do bolso de um artista de fantoches que apresentava teatro de lampião nos becos do cais. Ele se gabava de que ninguém notava a quarta mão segurando as cordas até uma briga de taverna estragar o disfarce.
+**Descrição (2):** Jabuticaba enorme de casca preta fosca que parece engolir a claridade em volta. Ao partir ao meio, solta caldo espesso sem brilho nenhum.
+**traits:** Em porão fechado sem vela ou em meio-dia sem sombra firme não presta quase pra nada. Desfaz assim que leva um impacto pesado de frente.
+**historyLog 1 › text:** Recolhida após briga de taverna com fantoches (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":214,"name":"Jabuticaba do Vulto Grosso","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-nobi-nobi-no-mi-alcance — Nobi Nobi no Mi (Alcance)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Alonga ligeiramente braços e pernas em ataques. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":215,"name":"Nobi Nobi no Mi (Alcance)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-nobi-nobi-no-mi-alcance — Seriguela de Braço Estirado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Estica de leve braços e pernas em meio metro na ponta do golpe, pegando quem achou que tava fora do alcance de um soco ou chute reto. A pele repuxa feio na volta e cobra cansaço nos ombros se for usada sem descanso.
+**História:** Foi parar numa gaiola de aves raras apreendida na rota das ilhas de neblina. O fiscal jurou ter visto um macaco comprido levando o fruto embora, mas só restou uma casca fina e elástica presa na grade.
+**Descrição (2):** Seriguela comprida vermelho-alaranjada que cede e volta devagar feito tira de borracha de estilingue quando apertada entre os dedos. Tem sabor aguado e doce.
+**traits:** Esticar expõe o pulso e o tornozelo a corte limpo de quem espera de lado. O alcance não dá pra pendurar peso grande sem rasgar o músculo.
+**historyLog 1 › text:** Encontrada presa em grade de gaiola apreendida (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":215,"name":"Seriguela de Braço Estirado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-hibiki-hibiki-no-mi-eco-sonoro — Hibiki Hibiki no Mi (Eco Sonoro)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Estalo acústico que desorienta audição próxima. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":216,"name":"Hibiki Hibiki no Mi (Eco Sonoro)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-hibiki-hibiki-no-mi-eco-sonoro — Sapoti do Estalo Oco
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Solta um estalo seco do tamanho de disparo de bacamarte na concha da mão, embaralhando o ouvido e o equilíbrio de quem tá perto. Acaba zumbindo no próprio ouvido se disparada dentro de cabine pequena ou porão fechado.
+**História:** Encontrada dentro de um sino trincado que foi pescado do fundo de uma baía de pedra. Mesmo depois de seca ao sol, a fruta ainda devolvia um zunido fino toda vez que alguém batia com a unha na mesa.
+**Descrição (2):** Sapoti marrom-claro de casca felpuda e formato de sininho gasto. Por dentro, as sementes negras batem num ritmo metálico quando chacoalhadas.
+**traits:** Em convés aberto o som foge rápido com o vento e perde efeito além de poucos passos. Acorda guarda inteiro num porto dormindo.
+**historyLog 1 › text:** Pescada junto de sino rachado em baía pedregosa (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":216,"name":"Sapoti do Estalo Oco","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-zentai-zentai-no-mi-simetria — Zentai Zentai no Mi (Simetria)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Espelha movimento do braço esquerdo no direito. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":217,"name":"Zentai Zentai no Mi (Simetria)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-zentai-zentai-no-mi-simetria — Graviola das Duas Mãos
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Repete exatamente no braço direito o gesto feito pelo esquerdo, entregando pancada dupla sincronizada sem precisar pensar duas vezes. Se uma mão escorrega ou bate em parede, a outra copia o erro na hora e fere igual.
+**História:** Viu-se na posse de um escrivão portuário que fazia duas cópias de recibo ao mesmo tempo pra poupar vela. Quando um fiscal cismou com a letra idêntica nas folhas, o homem fugiu levando só uma sacola de lona.
+**Descrição (2):** Graviola pequena dividida em duas metades perfeitamente iguais até nas espinhas da casca. O cabinho sai exato no centro e parece moldado a compasso.
+**traits:** Dificulta fintar com um lado só enquanto o efeito tá ligado; luta com espaço curto pede cuidado pra não quebrar os dois punhos juntos. Pede descanso mental após trocas rápidas.
+**historyLog 1 › text:** Localizada após fuga de escrivão de alfândega (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":217,"name":"Graviola das Duas Mãos","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kyori-kyori-no-mi-distancia — Kyori Kyori no Mi (Distância)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Encurta visualmente o espaço entre dois passos. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":218,"name":"Kyori Kyori no Mi (Distância)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kyori-kyori-no-mi-distancia — Acerola do Passo Encurtado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Engana a vista e apaga o meio do caminho entre dois passos, encurtando a corrida até ficar cara a cara com o alvo antes que ele erga a arma. Pesa nos joelhos depois da puxada e não atravessa obstáculo sólido no trajeto.
+**História:** Veio numa sacola de mapas falsos comprada por um batedor de cais que queria sempre chegar primeiro na taberna. Nunca funcionou pra fugir de escada acima, mas salvou o pescoço dele duas vezes de bala perdida.
+**Descrição (2):** Acerola rajada de vermelho e cinza, com dois caroços alinhados feito marcas de compasso numa carta náutica. Cheira a pó de giz e madeira seca.
+**traits:** O salto não pula vala nem parede; se tiver corda baixa no meio, o usuário tropeça com força dobrada. Deixa rastro visível no chão só no começo e no fim do passo.
+**historyLog 1 › text:** Separada de sacola de mapas falsos no cais (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":218,"name":"Acerola do Passo Encurtado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-sora-kaku-no-mi-degrau-aereo — Sora-Kaku no Mi (Degrau Aéreo)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Cria superfície sólida invisível sob cada pé. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":219,"name":"Sora-Kaku no Mi (Degrau Aéreo)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-sora-kaku-no-mi-degrau-aereo — Mangaba do Degrau Claro
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Endurece o ar logo abaixo da sola por um piscar de olhos, criando um degrau invisível firme o bastante pra apoiar o pé e subir ou mudar de direção no ar. Cada passo cobra fôlego pesado na panturrilha e o apoio quebra assim que o peso sai.
+**História:** Apareceu num ninho de albatroz derrubado sobre o mastro de um cargueiro em calmaria. O grumete que subiu pra limpar a vela jurou que pisou num vidro flutuante antes de escorregar pro convés.
+**Descrição (2):** Mangaba clara cor de palha, manchada por pingos brancos que lembram nuvem fina. Quando solta da mesa, cai devagar balançando feito folha seca.
+**traits:** Só segura o peso de quem pisa; não dá pra deixar aliado subir atrás nem montar ponte durável. Em vento uivante, apoiar o pé torto vira tornozelo torcido na hora.
+**historyLog 1 › text:** Achada em ninho de albatroz sobre mastro (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":219,"name":"Mangaba do Degrau Claro","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-fudo-fudo-no-mi-imobilidade — Fudo Fudo no Mi (Imobilidade)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Resiste a empurrões e recuos com base firme. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":220,"name":"Fudo Fudo no Mi (Imobilidade)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-fudo-fudo-no-mi-imobilidade — Jenipapo do Lastro Firme
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Endurece joelhos, quadris e coluna numa base tão firme que empurrão, coice ou onda rasa não arrancam o usuário do quadrado em que pisou. Cobra esforço contínuo nos ombros e impede recuo rápido caso venha golpe pesado por cima.
+**História:** Ficou conhecida numa disputa de braço de ferro na doca seca, onde um estivador franzino aguentou três valentões tentando derrubar a própria mesa. Só descobriram a origem quando ele esqueceu o fruto no bolso da capa de chuva.
+**Descrição (2):** Jenipapo cinza-chumbo de pele dura e cheiro forte de barro molhado. Rola com dificuldade até em rampa inclinada.
+**traits:** Enquanto segura a base, não corre nem esquiva pro lado — ótimo pra segurar porta de porão, ruim contra arqueiro ou barril em chamas. Cede na hora que os pés saem do chão.
+**historyLog 1 › text:** Deixada em capa de chuva após briga na doca (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":220,"name":"Jenipapo do Lastro Firme","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kowai-kowai-no-mi-presenca — Kowai Kowai no Mi (Presença)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Intimidação física pura sem Haki do Rei real. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":221,"name":"Kowai Kowai no Mi (Presença)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kowai-kowai-no-mi-presenca — Pitaia do Grito Seco
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Espalha um aperto grosso no estômago de quem tá por perto, imitando o susto de olhar fera solta no corredor — só intimidação física, sem nada do peso verdadeiro do Haki do Rei. Seca a garganta e esgota o peito depois de cada grito ou encarada.
+**História:** Foi parar no baú de um contramestre baixinho cuja voz fazia marinheiro veterano largar balde no chão. Quando o homem perdeu o fruto pro jogo de dados, o resto da tripulação finalmente parou de tremer ao ouvir o apito.
+**Descrição (2):** Pitaia vermelho-ferrugem com brácteas pontudas que parecem dentes virados pra fora. O perfume forte enjoa qualquer cão de guarda que chegue perto.
+**traits:** Não desmaia ninguém calejado e quase não faz efeito em quem já enfrentou Haki de verdade. Em taverna cheia, provoca briga à toa antes mesmo de servir pra acalmar.
+**historyLog 1 › text:** Perdida em aposta de dados por antigo contramestre (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":221,"name":"Pitaia do Grito Seco","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-genzai-genzai-no-mi-marcacao — Genzai Genzai no Mi (Marcação)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Grava posição atual e retorna um passo curto. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":222,"name":"Genzai Genzai no Mi (Marcação)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-genzai-genzai-no-mi-marcacao — Cupuaçu da Volta Curta
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Grava na sola do pé o ponto exato onde acabou de pisar e puxa o corpo de volta um passo curto na hora que precisa escapar de corte ou bordoada. Não volta além de poucos segundos nem desfaz ferimento já aberto.
+**História:** Resgatada da bolsa de um capitão de bote que escapou três vezes de emboscada numa viela estreita voltando sempre pro mesmo poste de amarração. Os soldados juraram que a ruela tinha porta falsa até abrirem a mochila dele.
+**Descrição (2):** Cupuaçu curto de casca fosca marrom, com uma marca oval mais clara na barriga que parece pegada fresca em areia. Cheira a terra molhada depois de chuva.
+**traits:** Se alguém ocupa o ponto marcado antes da volta, o choque derruba os dois juntos. Cobra cansaço frio nas pernas e falha se o pé estiver submerso em água salgada.
+**historyLog 1 › text:** Apreendida em mochila de batedor após emboscada (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":222,"name":"Cupuaçu da Volta Curta","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-tekko-tekko-no-mi-manopla-natural — Tekko Tekko no Mi (Manopla Natural)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Reveste punhos com placas metálicas naturais. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":223,"name":"Tekko Tekko no Mi (Manopla Natural)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-tekko-tekko-no-mi-manopla-natural — Noz de Chapa no Punho
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Cobre os nós dos dedos e o dorso da mão com placas cinzas duras feitas ferro batido, protegendo no bloqueio e pesando na direta. Trava o movimento fino dos dedos e cansa o punho depois de poucos minutos de troca fechada.
+**História:** Estava guardada dentro da bota velha de um contramestre de estaleiro que aparava martelada no punho nu pra assustar aprendiz. Acabou roubada na virada da maré e trocada por cordame em três portos seguidos.
+**Descrição (2):** Noz grande de casca lisa cor de estanho gasto, com sulcos naturais que imitam rebites de chapa naval. Fica fria na palma mesmo perto de fogueira.
+**traits:** Aguenta maresia sem enferrujar e serve bem pra quebrar tranca de madeira. Na água salgada o revestimento pesa o dobro e puxa o braço pro fundo.
+**historyLog 1 › text:** Recuperada da bagagem de contramestre de estaleiro (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":223,"name":"Noz de Chapa no Punho","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-rikishi-rikishi-no-mi-sumo — Rikishi Rikishi no Mi (Sumô)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Multiplica firmeza de quadril e arremesso curto. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":224,"name":"Rikishi Rikishi no Mi (Sumô)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-rikishi-rikishi-no-mi-sumo — Jambo da Cintura Firme
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Dobra a firmação do quadril e o impulso do tronco no corpo a corpo, facilitando erguer e jogar gente maior pra fora do convés. Deixa o passo curto e pesado, abrindo espaço pra quem corre pelos flancos.
+**História:** Apareceu nas apostas de luta de faixa larga na doca de sal, onde um carregador mirrado arremessava dois homens de uma vez no rio. O fiscal da praça confiscou o resto da cesta quando a plateia virou briga.
+**Descrição (2):** Jambo vermelho-escuro e bojudinho, mais largo embaixo do que em cima, lembrando peso de balança de armazém. Solta cheiro doce de polpa madura e canela.
+**traits:** Pede chão firme e distância curta pra render alguma coisa; em escada de corda ou bote pequeno só atrapalha. Cobra comida dobrada depois de esforço pesado.
+**historyLog 1 › text:** Confiscada em luta de doca na praça do sal (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":224,"name":"Jambo da Cintura Firme","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kakudo-kakudo-no-mi-ricochete — Kakudo Kakudo no Mi (Ricochete)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Faz um golpe rebatido ganhar ângulo surpresa. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":225,"name":"Kakudo Kakudo no Mi (Ricochete)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kakudo-kakudo-no-mi-ricochete — Umbu do Rebote Torto
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Quando um golpe bate em escudo, mastro ou lâmina e desvia, ele volta com ângulo torto e força viva direto pro flanco exposto do oponente. Depende de choque real pra virar e cobra estalo no ombro a cada rebote forçado.
+**História:** Foi encontrada no porão de uma taverna de mesa inclinada, escondida no bolso de um apostador de taco que nunca perdia partida difícil. O dono só entendeu a graça depois que a bola subiu e acertou três candeeiros.
+**Descrição (2):** Umbu verde-amarelado com três marcas brancas em zigue-zague que brilham quando rodado na mesa. A casca estala seca sob a unha sem abrir sumo.
+**traits:** Em campo aberto sem nada pra rebater, vira apenas um truque curto de pulso. Exige leitura rápida de espaço pra não acabar machucando o aliado do lado.
+**historyLog 1 › text:** Achada em fundo de taverna de apostas (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":225,"name":"Umbu do Rebote Torto","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-meido-meido-no-mi-pendulo — Meido Meido no Mi (Pêndulo)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Balanço rítmico que dobra força a cada retorno. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":226,"name":"Meido Meido no Mi (Pêndulo)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-meido-meido-no-mi-pendulo — Marmelo do Vaivém Grosso
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Joga braço ou chute num balanço cadenciado de ida e volta: cada retorno acumula mais peso que o anterior até rasgar madeira ou escudo na terceira passada. Quebrar o ritmo no meio apaga a força acumulada e deixa a articulação doendo.
+**História:** Circulava presa ao sino de um faroleiro que balançava o martelo o dia inteiro sem nunca suar camisa. Depois que um furacão levou o teto do farol, a peça reapareceu numa banca de quinquilharia.
+**Descrição (2):** Marmelo comprido cor de latão velho, mais pesado na ponta de baixo que perto do cabo. Se encostado num fio, balança sozinho por minutos a fio.
+**traits:** Adversário esperto dá um passo pra dentro e mata o ritmo antes do terceiro giro. Em corredor estreito, o próprio ombro bate na parede e corta o balanço.
+**historyLog 1 › text:** Reencontrada em banca após temporal no farol (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":226,"name":"Marmelo do Vaivém Grosso","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-suigai-suigai-no-mi-pressao-marinha — Suigai Suigai no Mi (Pressão Marinha)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Reproduz sensação de fundo do mar no soco. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":227,"name":"Suigai Suigai no Mi (Pressão Marinha)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-suigai-suigai-no-mi-pressao-marinha — Semente do Fundo Salgado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Aplica no soco o aperto abafado de quem desce fundo demais no mar, tirando o ar do peito e estalando o ouvido de quem leva a pancada. Cobra fôlego curto do próprio usuário, deixando a respiração chiada por vários minutos.
+**História:** Trouxeram dentro de um frasco de vidro grosso retirado de um sino de mergulho antigo achado perto da fenda sul. Os salvadores notaram que o fruto nunca rachava nem sob corda apertada no guincho.
+**Descrição (2):** Semente oval azul-marinho, úmida feito pedra tirada do rio e coberta de risquinhos brancos de sal seco. Ao apertar, dá sensação de frio fundo até o cotovelo.
+**traits:** Assusta muito quem já teve trauma de naufrágio, mas cansa rápido em luta ao ar livre de sol forte. Dentro de água salgada o efeito vira peso contra o próprio dono.
+**historyLog 1 › text:** Retirada de sino de mergulho na fenda sul (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":227,"name":"Semente do Fundo Salgado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-shinki-shinki-no-mi-fio-de-tensao — Shinki Shinki no Mi (Fio de Tensão)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Gera tensão elástica invisível entre as mãos. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":228,"name":"Shinki Shinki no Mi (Fio de Tensão)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-shinki-shinki-no-mi-fio-de-tensao — Vagem do Cabo Esticado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Estica entre as palmas um fio invisível e duro feito corda de viola afinada, ótimo pra travar mão armada, derrubar passo apressado ou chicotear de perto. Cortar os próprios dedos é risco real se puxar com força demais sem parar.
+**História:** Apareceu no saco de ferramentas de um afinador de mastros que dizia escutar o vento antes de todo mundo. O aprendiz só acreditou quando trombou no nada entre duas mesas e partiu o próprio chapéu ao meio.
+**Descrição (2):** Vagem comprida e clara, com filamentos duros que esticam entre os dedos feito resina fresca quando aberta ao meio. Faz um zumbido baixinho se soprada.
+**traits:** Fio curto não substitui corda de navio nem segura peso de canhão. Água do mar e lâmina fina bem colocada soltam a tensão com estalo alto.
+**historyLog 1 › text:** Encontrada em bolsa de afinador de mastros (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":228,"name":"Vagem do Cabo Esticado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-baku-kaku-no-mi-detonacao-seca — Baku-Kaku no Mi (Detonação Seca)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Estalo concussivo sem chama na ponta dos dedos. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":229,"name":"Baku-Kaku no Mi (Detonação Seca)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-baku-kaku-no-mi-detonacao-seca — Castanha do Estouro Seco
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Solta na ponta dos dedos um estouro limpo sem faísca nem fumaça, que racha tábua podre, derruba caneca e joga poeira na cara de quem encosta. A mão fica dormente depois do estalo e não dá pra soltar em sequência rápida.
+**História:** Guardada num caixote de fogos molhados de uma festa de porto cancelada por vendaval. A criança que tentou descascar a fruta largou tudo correndo depois que o barril ao lado virou em dez ripas.
+**Descrição (2):** Castanha escura e lisa, com duas marcas amareladas em forma de estalo no topo. Cheira levemente a pó de pedra batida.
+**traits:** Boa surpresa em paiol de pólvora porque não solta chama viva — embora o tranco ainda possa derrubar lampião. No ouvido de quem usa perto demais, deixa zumbido feio.
+**historyLog 1 › text:** Separada de caixa de fogos úmidos em cais festivo (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":229,"name":"Castanha do Estouro Seco","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kyo-kyo-no-mi-cavidade — Kyo Kyo no Mi (Cavidade)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Absorve impacto leve em vácuo no peito/ombro. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":230,"name":"Kyo Kyo no Mi (Cavidade)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kyo-kyo-no-mi-cavidade — Cabaça do Peito Oco
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Afunda de leve o ar na frente do peito e do ombro, engolindo parte de empurrão, soco fraco ou estilingada sem deixar marca grande. Pancada pesada de ferro ou lâmina atravessa o vazio e pesa dobrado nas costelas cansadas.
+**História:** Foi parar num armazém de instrumentos de sopro depois que um comerciante achou que fosse madeira seca rara pra tampa de tambor. Ninguém entendeu por que o tambor não fazia barulho nenhum quando batiam forte.
+**Descrição (2):** Cabaça pequena cor de marfim sujo, com uma cova funda em cada lado que parece marca de polegar gigante. Leve feito palha seca.
+**traits:** Puxa o fôlego pra dentro na hora do impacto, então dois golpes rápidos deixam o usuário sem ar. Compradores discretos pagam bem por causa do visual incomum.
+**historyLog 1 › text:** Descoberta entre madeiras de tambor em armazém (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":230,"name":"Cabaça do Peito Oco","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kiseki-kiseki-no-mi-triunfo — Kiseki Kiseki no Mi (Triunfo)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Último golpe antes da exaustão ganha peso extra. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":231,"name":"Kiseki Kiseki no Mi (Triunfo)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kiseki-kiseki-no-mi-triunfo — Amora da Última Braçada
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Quando o corpo já tá no limite e as pernas quase dobram, um último golpe sai carregado de um peso fora do comum capaz de virar a troca no estouro. Depois disso o braço apaga por completo e a queda pro chão é certa.
+**História:** Veio nas coisas de um boxeador de cais velho que perdeu dez lutas seguidas e venceu a última com um cruzado que virou a mesa dos juízes. Ele jurava que foi teimosia pura até mostrar o caroço no bolso.
+**Descrição (2):** Amora roxa bem escura, quase preta, com uma única conta dourada no centro que brilha quando tudo em volta escurece. Tem gosto doce e amargo no mesmo gole.
+**traits:** Não ajuda em nada no começo da luta e arrisca deixar quem usa inconsciente na mão de inimigo que aguente o último tranco. Pede gente de confiança por perto pra recolher o corpo depois.
+**historyLog 1 › text:** Guardada entre pertences de velho boxeador de cais (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":231,"name":"Amora da Última Braçada","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-raku-raku-no-mi-alivio — Raku Raku no Mi (Alívio)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Retira peso de cargas e armas aliadas por tempo curto. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":232,"name":"Raku Raku no Mi (Alívio)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-raku-raku-no-mi-alivio — Laranja da Carga Mansa
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Tira por poucos minutos parte do peso de um barril, âncora ou arma carregada por um companheiro ao alcance da mão, facilitando manobra e fuga rápida. O peso aliviado não some de vez: volta como cansaço seco nos ombros de quem segura o truque.
+**História:** Saiu do cesto de provisões de uma brigada de resgate em porto de rochedo, famosa por carregar náufrago e caixa de remédio pela trilha íngreme sem largar nada. Ninguém no cais reclamava da conta de sal que eles cobravam.
+**Descrição (2):** Laranja grande e macia de casca creme, tão leve na balança que parece enchida com algodão. O perfume suave lembra roupa lavada ao sol.
+**traits:** Cobre só uma carga ou poucas armas pequenas de uma vez; se a mão perde o contato visual ou entra em água do mar, o peso desaba de golpe no pé de quem segura.
+**historyLog 1 › text:** Registrada junto a equipe de resgate nos rochedos (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":232,"name":"Laranja da Carga Mansa","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kuro-maku-no-mi-cortina — Kuro-Maku no Mi (Cortina)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Escurece um metro ao redor do corpo por instante. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":233,"name":"Kuro-Maku no Mi (Cortina)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kuro-maku-no-mi-cortina — Figo do Breu de Palmo
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Fecha a luz num raio curto em volta do corpo por um piscar de olhos, virando um borrão de sombra grossa bom pra sumir da vista de atirador ou trocar de lado na luta. Cobra ardência forte nos olhos e não esconde barulho nem cheiro.
+**História:** Foi achada num cofre de contrabandista de especiarias que sempre apagava o corredor na hora de pular o muro da alfândega. Os guardas só descobriram que não era lâmpada queimada quando a sombra caminhou pro beco.
+**Descrição (2):** Figo cinza-chumbo quase preto, que deixa uma mancha oleosa sem brilho na tábua onde descansa. Cheira a fuligem de lamparina fria.
+**traits:** Quem bate com espada às cegas ou sente vibração no chão acerta igual. Em lugar muito iluminado ou sol de meio-dia a cortina dura bem menos.
+**historyLog 1 › text:** Encontrada em cofre de contrabandista no muro sul (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":233,"name":"Figo do Breu de Palmo","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-kenshi-kaku-no-mi-palma-lamina — Kenshi-Kaku no Mi (Palma-Lâmina)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Afia o ar ao longo do antebraço em golpes retos. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":234,"name":"Kenshi-Kaku no Mi (Palma-Lâmina)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-kenshi-kaku-no-mi-palma-lamina — Tangerina da Aresta Fina
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Junta uma tira fina de ar afiado ao longo do antebraço em golpes retos, transformando tapa e braçada em corte raso parecido com faca cega. Larga assadura vermelha no braço e não substitui espada boa contra ferro ou armadura.
+**História:** Estava embrulhada em trapos de linho na barraca de um amolador de tesouras que vivia com as mangas cortadas. O homem garantiu que o fruto cortava papel no ar antes mesmo de ele tirar a pedra do saco.
+**Descrição (2):** Tangerina achatada de casca verde-ferrugem, com gomos duros feitos quina de vidro lixado. Ao descascar, a pele solta chiado seco.
+**traits:** Só corta em linha reta e perto demais do corpo; quem luta com lança ou atira pedra fica longe do perigo. Exige pomada no antebraço depois de uma tarde de treino.
+**historyLog 1 › text:** Adquirida na barraca de um amolador de porto (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":234,"name":"Tangerina da Aresta Fina","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-suihei-suihei-no-mi-equilibrio — Suihei Suihei no Mi (Equilíbrio)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Mantém centro de gravidade perfeito no mar agitado. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":235,"name":"Suihei Suihei no Mi (Equilíbrio)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-suihei-suihei-no-mi-equilibrio — Melão do Rumo Nivelado
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Segura o centro do corpo firme em qualquer balanço, deixando caminhar em verga molhada, lutar sobre barril rolando ou carregar bandeja cheia no meio da borrasca. Cobra tensão nas panturrilhas e perde força sob empurrão grande demais.
+**História:** Passou por dois cozinheiros de navio de correio que serviam sopa quente sem derramar uma gota mesmo com onda lavando a janela. Quando o último trocou o barco por taverna em terra firme, vendeu a peça sem fazer alarde.
+**Descrição (2):** Melão pequeno e perfeitamente redondo, com uma faixa fina branca marcando a linha do meio feito marca de esquadro. Nunca para torto numa mesa desigual.
+**traits:** Não salva de escorregão em óleo grosso se o chão inteiro some debaixo do pé, e apaga no contato com água salgada. Ajuda muito mais na manobra que no estrago do golpe.
+**historyLog 1 › text:** Vinda de cozinha de navio de correio (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":235,"name":"Melão do Rumo Nivelado","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-genki-genki-no-mi-chama-interior — Genki Genki no Mi (Chama Interior)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Converte calor corporal em explosão de corrida. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":236,"name":"Genki Genki no Mi (Chama Interior)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-genki-genki-no-mi-chama-interior — Manga da Febre de Vela
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Queima o calor guardado no peito em um arranque curto de corrida, atravessando o cais ou subindo escada de convés em segundos. Deixa o corpo suando frio, com boca seca e joelho tremendo logo depois da disparada.
+**História:** Encontrada no alforje de um estafeta de cartas que chegava ao posto de fronteira com a camisa fumegando mesmo no inverno. Ele largou o ofício depois de derreter duas solas de bota numa entrega só.
+**Descrição (2):** Manga vermelha-alaranjada, sempre morna ao toque mesmo dentro de baú gelado. Tem cheiro forte de pimenta doce e gengibre.
+**traits:** Em dias quentes demais o uso seguido dá tontura e risco real de desmaio. Ótima pra fugir de cerco ou chegar antes do barco sair, ruim em briga parada.
+**historyLog 1 › text:** Recolhida do alforje de estafeta de fronteira (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":236,"name":"Manga da Febre de Vela","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
-## fruta-shinden-shinden-no-mi-fenda — Shinden Shinden no Mi (Fenda)
-`tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Abre trincas curtas em pisos e cascos inimigos. Custo: desgaste muscular proporcional e tempo de recarga real.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Paramecia Mítica).
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":237,"name":"Shinden Shinden no Mi (Fenda)","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
+## fruta-shinden-shinden-no-mi-fenda — Coco do Racha-Quilha
+`original: sim · tipo: Paramecia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
+**Descrição:** Despeja uma sacudida seca no chão ou no costado pelo calcanhar ou pelo punho, abrindo trincas curtas em tábuas, pedras moles e cascos velhos. Cobra pancada de volta no pulso e espalha poeira e barulho que acordam o porto inteiro.
+**História:** Surgiu na bagagem de um demolitor de trapiche velho que abria caminho pra reforma só dando dois pisões no tabuado. Um inspetor portuário proibiu o homem de trabalhar perto do dique de pedra e guardou o fruto sob chave.
+**Descrição (2):** Coco cinza-escuro cortado por três fendas finas que deixam escapar um grãozinho de areia seca toda vez que bate na mesa. Pesa igual bola de ferro pequeno.
+**traits:** No próprio barco é faca de dois gumes: uma trinca mal pensada alaga o porão de casa junto com o inimigo. Não abre fenda em chapa grossa de aço nem funciona em água.
+**historyLog 1 › text:** Retida por inspetor após obra em trapiche velho (Paramecia Mítica).
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":237,"name":"Coco do Racha-Quilha","type":"Paramecia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->

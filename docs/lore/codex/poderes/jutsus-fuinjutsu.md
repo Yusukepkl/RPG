@@ -61,11 +61,11 @@
 **Descrição:** Correntes douradas de chakra que imobilizam Bestas com Cauda e erguem barreiras.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":42,"id":"JT-0043","name":"Kongō Fūsa (Correntes de Selamento)","category":"Fūinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0044 — Rikudō — Chibaku Tensei
+## JT-0044 — Rikudō — Semente de Pedra Alta
 `categoria: Fūinjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige os selos Yin e Yang tocando o alvo ao mesmo tempo.
 **Descrição:** Selo planetário supremo capaz de aprisionar seres divinos em uma lua inteira.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":43,"id":"JT-0044","name":"Rikudō — Chibaku Tensei","category":"Fūinjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"Impossível de executar sozinho.","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":43,"id":"JT-0044","name":"Rikudō — Semente de Pedra Alta","category":"Fūinjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"Impossível de executar sozinho.","desc":"§Descrição"} -->
 
 ## JT-1793 — Marca do Leste
 `categoria: Fūinjutsu · rank: A · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`

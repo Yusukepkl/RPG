@@ -38,7 +38,7 @@
 `categoria: Kuchiyose · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Consome energia de invocadores não preparados.
 **Descrição:** Helena Padilha vazia do Dez-Caudas usada para selar e armazenar Bestas com Cauda.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":111,"id":"JT-0112","name":"Kuchiyose: Gedō Mazō","category":"Kuchiyose","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Exige Rinnegan e força vital imensa.","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":111,"id":"JT-0112","name":"Kuchiyose: Gedō Mazō","category":"Kuchiyose","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Exige Pupila dos Seis Anéis e força vital imensa.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2982 — Invocação do Juramento (Chama)
 `categoria: Kuchiyose · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
