@@ -200,6 +200,106 @@
     "JT-0987": {
       "nome": "Navalha de Barbatana",
       "trocar": []
+    },
+    "JT-0988": {
+      "nome": "Giro de Sarilho",
+      "trocar": []
+    },
+    "JT-0989": {
+      "nome": "Base de Bigorna Molhada",
+      "trocar": []
+    },
+    "JT-0990": {
+      "nome": "Pontão de Osso Seco",
+      "trocar": []
+    },
+    "JT-0991": {
+      "nome": "Arranque de Caranguejo",
+      "trocar": []
+    },
+    "JT-0992": {
+      "nome": "Tromba de Rompe-Gelo",
+      "trocar": []
+    },
+    "JT-0993": {
+      "nome": "Voo Rasante de Atobá",
+      "trocar": []
+    },
+    "JT-0994": {
+      "nome": "Porrete de Cais Velho",
+      "trocar": []
+    },
+    "JT-0995": {
+      "nome": "Risca de Espuma",
+      "trocar": []
+    },
+    "JT-0996": {
+      "nome": "Tesoura de Calcanhar",
+      "trocar": []
+    },
+    "JT-0997": {
+      "nome": "Tapa de Saco Cheio",
+      "trocar": []
+    },
+    "JT-0998": {
+      "nome": "Esbarrão de Prancha",
+      "trocar": []
+    },
+    "JT-0999": {
+      "nome": "Bicuda de Proa",
+      "trocar": []
+    },
+    "JT-1000": {
+      "nome": "Valsa de Balanço",
+      "trocar": []
+    },
+    "JT-1001": {
+      "nome": "Curva de Anzol",
+      "trocar": []
+    },
+    "JT-1002": {
+      "nome": "Mergulho de Escafandro",
+      "trocar": []
+    },
+    "JT-1003": {
+      "nome": "Saca-Rolha de Estiva",
+      "trocar": []
+    },
+    "JT-1004": {
+      "nome": "Estilingada de Amurada",
+      "trocar": []
+    },
+    "JT-1005": {
+      "nome": "Poda de Estaca",
+      "trocar": []
+    },
+    "JT-1006": {
+      "nome": "Furador de Barrica",
+      "trocar": []
+    },
+    "JT-1007": {
+      "nome": "Tombador de Frade",
+      "trocar": []
+    },
+    "JT-1008": {
+      "nome": "Estalo de Pito",
+      "trocar": []
+    },
+    "JT-1009": {
+      "nome": "Nó de Balso",
+      "trocar": []
+    },
+    "JT-1010": {
+      "nome": "Cravada de Bico de Ferro",
+      "trocar": []
+    },
+    "JT-1011": {
+      "nome": "Bateção de Tonel",
+      "trocar": []
+    },
+    "JT-1012": {
+      "nome": "Espera de Atracação",
+      "trocar": []
     }
   }
 }
