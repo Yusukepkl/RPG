@@ -30,170 +30,170 @@
 
 ## JT-0039 — Keiyaku Fūin
 `categoria: Fūinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Toque direto no corpo do invocador inimigo.
-**Limite:** Ineficaz contra criaturas sem contrato formal de invocação.
-**Descrição:** Rompe instantaneamente o controle de um invocador sobre uma criatura ligada a ele.
+**Custo:** Exige encostar a mão aberta direto no corpo do invocador inimigo.
+**Limite:** Não faz efeito contra fera livre ou bicho sem pacto formal de obediência.
+**Descrição:** Lacre rápido de Fūinjutsu que passa a tesoura no cordão entre um invocador e a criatura que luta por ele. Assim que a tinta pega, o bicho solta a coleira e o antigo dono fica sem apoio no meio do convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":38,"id":"JT-0039","name":"Keiyaku Fūin","category":"Fūinjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0040 — Fūja Hōin
 `categoria: Fūinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige inscrições rituais ao redor da marca alvo.
-**Limite:** Depende da força de vontade do selado para não quebrar.
-**Descrição:** Suprime marcas amaldiçoadas e selos parasitas no corpo do aliado.
+**Custo:** Pede pincel firme, calma de cirurgião e traço circular bem fechado em volta da marca.
+**Limite:** Segura a praga só enquanto o próprio portador aguenta firmeza; fraqueza ou pânico arrebentam a tampa.
+**Descrição:** Rito cuidadoso de Fūinjutsu que ergue anéis de tinta ao redor de cicatriz amaldiçoada ou selo parasita no ombro de um aliado. Não arranca o problema pela raiz, mas cala a coceira de febre que tenta tomar conta do corpo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":39,"id":"JT-0040","name":"Fūja Hōin","category":"Fūinjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0041 — Shishō Fūin
 `categoria: Fūinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Descrição:** Sela grandes espíritos ou depósitos de chakra em um recipiente ou corpo.
+**Descrição:** Selo antigo em quatro arcos que guarda espíritos bravos ou sobras enormes de chakra dentro de jarro lacrado, cofre de ferro ou corpo preparado. Mantém a carga firme sem vazar cheiro nem barulho pelos corredores do navio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":40,"id":"JT-0041","name":"Shishō Fūin","category":"Fūinjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"Preparo ritual Uzumaki.","limit":"Mais forte quando usado em par (Hakke).","desc":"§Descrição"} -->
 
 ## JT-0042 — Ura Shishō Fūin
 `categoria: Fūinjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Requer sacrificar a própria vida na ativação.
-**Limite:** Atraso curto permite que adversários muito rápidos recuem da esfera.
-**Descrição:** Selo de emergência no peito que puxa tudo ao redor para dentro do corpo morto.
+**Custo:** Cobra a vida inteira do praticante no momento em que o círculo fecha.
+**Limite:** O fecho leva um instante para encolher; gente muito veloz ainda consegue saltar fora da esfera antes da queda.
+**Descrição:** Recurso de último suspiro gravado no peito que transforma o corpo caído num saco de lastro faminto. Assim que o coração para, a tinta puxa armas, rivais e escombros próximos para dentro do mesmo buraco sem volta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":41,"id":"JT-0042","name":"Ura Shishō Fūin","category":"Fūinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0043 — Kongō Fūsa (Correntes de Selamento)
 `categoria: Fūinjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Vigor físico intenso típico de linhagem Uzumaki.
-**Limite:** Podem ser contornadas se o usuário for imobilizado antes da manifestação.
-**Descrição:** Correntes douradas de chakra que imobilizam Bestas com Cauda e erguem barreiras.
+**Custo:** Pede fôlego pesado e linhagem resistente ao tranco, deixando os braços em brasa após o uso.
+**Limite:** Se o selador levar pancada antes da corrente brotar, o molde desmancha e nada sai do chão.
+**Descrição:** Correntes grossas de chakra dourado que irrompem das costas ou do solo para amarrar colossos marinhos e cercar pátios de doca. Aguentam coice de fera gigante sem estourar elo e ainda comprimem a saída de energia do preso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":42,"id":"JT-0043","name":"Kongō Fūsa (Correntes de Selamento)","category":"Fūinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0044 — Rikudō — Chibaku Tensei
 `categoria: Fūinjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige os selos Yin e Yang tocando o alvo ao mesmo tempo.
-**Descrição:** Selo planetário supremo capaz de aprisionar seres divinos em uma lua inteira.
+**Custo:** Exige tocar o alvo com as duas mãos ao mesmo tempo, juntando yin e yang em peso igual.
+**Descrição:** Selo de ruína absoluta que transforma o inimigo no centro de um puxão brutal de pedra, terra e entulho. Em segundos, morros inteiros se descolam do chão e prensam o prisioneiro numa ilha de rocha suspensa bem longe do mar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":43,"id":"JT-0044","name":"Rikudō — Chibaku Tensei","category":"Fūinjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"Impossível de executar sozinho.","desc":"§Descrição"} -->
 
 ## JT-1793 — Marca do Leste
 `categoria: Fūinjutsu · rank: A · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Divino (Shinjutsu)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; restringe repetições na mesma jornada e esfria as pontas dos dedos.
+**Limite:** Exige preparo prévio no papel ou na madeira e contato direto na hora de acionar.
+**Descrição:** Arte antiga de Fūinjutsu em dose contida que estampa uma trava de comando no couro de baú, corda de leme ou pulso inimigo. Enquanto a cera brilha seca, o objeto recusa qualquer mão que não saiba a senha combinada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1792,"id":"JT-1793","name":"Marca do Leste","category":"Fūinjutsu","rank":"A","nature":"Divino (Shinjutsu)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1794 — Trava do Dragão
 `categoria: Fūinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; cobra firmeza no pulso e cansa o ombro se tentar segurar carga grande.
+**Limite:** Precisa de chão firme para desenhar o ponto de apoio; sobre água solta perde força rápido.
+**Descrição:** Trava de Fūinjutsu riscada às pressas que funciona feito cavilha grossa emperrada num furo de convés. Pega a bota ou o cabo da espada de quem pisa no traço e obriga o inimigo a arrancar a própria peça para seguir.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1793,"id":"JT-1794","name":"Trava do Dragão","category":"Fūinjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1795 — Prisão da Lua Negra (Doton)
 `categoria: Fūinjutsu · rank: SS · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Doton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo; drena quase todo o fôlego do praticante e racha o chão em dezenas de braças à volta.
+**Limite:** Exige círculo largo traçado com antecedência e terra profunda sob os pés; em recife oco desmorona errado.
+**Descrição:** Prisão catastrófica de Fūinjutsu de terra que fecha lajes maciças de basalto em volta de uma fortaleza ou fera inteira. O bloco pesa feito montanha, isola som e cheiro, e só cai com trabalho de pedreiros ou contra-selo igualmente brutal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1794,"id":"JT-1795","name":"Prisão da Lua Negra (Doton)","category":"Fūinjutsu","rank":"SS","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1796 — Prisão de Chumbo
 `categoria: Fūinjutsu · rank: A · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Yin-Yang) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; deixa a nuca latejando se o prisioneiro empurrar o selo sem descanso.
+**Limite:** Pede toque duplo no ombro ou na testa do alvo; quem escapa da pega deixa o traço pela metade.
+**Descrição:** Alçapão de Fūinjutsu que mistura yin e yang numa balança estreita sobre o preso. Toda vez que ele força o corpo para quebrar a corda, a mente pesa o dobro, e toda vez que tenta truque mental, o músculo trava.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1795,"id":"JT-1796","name":"Prisão de Chumbo","category":"Fūinjutsu","rank":"A","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1797 — Talisman de Sangue
 `categoria: Fūinjutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Rasga fácil com água salgada prolongada ou corte simples de canivete.
+**Descrição:** Bilhete básico de Fūinjutsu feito com tira de papel encerado e um pingo de tinta. Serve para fechar saco de mantimento, envelope de carta náutica ou caixote de prego contra dedo curioso no porão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1796,"id":"JT-1797","name":"Talisman de Sangue","category":"Fūinjutsu","rank":"E","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1798 — Corrente do Eclipse (Doton)
 `categoria: Fūinjutsu · rank: A · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Doton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; suga fôlego firme e impede repetir a amarra várias vezes no mesmo confronto.
+**Limite:** Pede solo de terra ou pedra batida; convés suspenso ou cordame alto anulam o broto.
+**Descrição:** Técnica de Fūinjutsu de terra que faz argolas de barro cozido saltarem do piso sob o círculo inscrito. Elas mordem tornozelo e punho de invasor e endurecem num estalo, deixando a presa parada como estátua de jardim.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1797,"id":"JT-1798","name":"Corrente do Eclipse (Doton)","category":"Fūinjutsu","rank":"A","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1799 — Corrente de Aço (Gelo)
 `categoria: Fūinjutsu · rank: C · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Gelo (Hyōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado; consome reserva comum e deixa os nós dos dedos gelados por um minuto.
+**Limite:** Derrete sob sol forte de meio-dia ou calor direto de fornalha de bordo.
+**Descrição:** Grilhão de Fūinjutsu moldado em gelo salobre que fecha tranca de ferro, corda ou braço rápido num estalo seco. Não dura uma tarde inteira, mas resolve bem quando é preciso parar um larápio sem sujar o cais de sangue.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1798,"id":"JT-1799","name":"Corrente de Aço (Gelo)","category":"Fūinjutsu","rank":"C","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1800 — Talisman do Tigre (Madeira)
 `categoria: Fūinjutsu · rank: S · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Madeira (Mokuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo; cobra grande parte da reserva e deixa o braço trêmulo por longos minutos.
+**Limite:** Precisa de papel bem colado em superfície de madeira ou chão úmido para brotar no ritmo certo.
+**Descrição:** Selo pesado de Fūinjutsu de madeira que transforma uma tira fina em raízes grossas subindo entre as tábuas. A trama envolve o corpo do alvo e suga parte do vigor dele até a luta perder o fôlego.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1799,"id":"JT-1800","name":"Talisman do Tigre (Madeira)","category":"Fūinjutsu","rank":"S","nature":"Madeira (Mokuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1801 — Marca da Maré Alta (Madeira)
 `categoria: Fūinjutsu · rank: E · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Madeira (Mokuton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só age em madeira verde ou úmida; não mexe em ferro fundido nem em laje de mármore.
+**Descrição:** Marca miúda de Fūinjutsu de madeira usada para estufar tábua, cunha de remo ou tampa de barrica. É truque simples de carpinteiro de cais para calafetar vazamento pequeno ou travar gaveta emperrada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1800,"id":"JT-1801","name":"Marca da Maré Alta (Madeira)","category":"Fūinjutsu","rank":"E","nature":"Madeira (Mokuton)","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1802 — Selo do Falcão
 `categoria: Fūinjutsu · rank: C · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Yin-Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado; pede atenção calma e fôlego contínuo enquanto a amarra fecha.
+**Limite:** Quebra se o alvo receber chacoalhão forte ou acordar de golpe com estrondo perto.
+**Descrição:** Lacete de Fūinjutsu que equilibra yin e yang em duas voltas leves sobre o punho ou gargalo. Abafa o barulho de correntes, passos ou resmungo do cativo, ajudando a cruzar cais vigiado sem chamar o ronda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1801,"id":"JT-1802","name":"Selo do Falcão","category":"Fūinjutsu","rank":"C","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1803 — Lacre da Alvorada (Fūton)
 `categoria: Fūinjutsu · rank: A · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Fūton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; deixa o peito seco por falta de ar e limita usos seguidos na mesma briga.
+**Limite:** Depende de círculo limpo ao redor do alvo; vendaval aberto fora do perímetro dilui o efeito.
+**Descrição:** Lacre de Fūinjutsu de vento que suga o ar de um pequeno espaço como boca de fole fechada. Mata fagulha de pólvora, apaga lampião e derruba flecha inflamada antes de o estopim pegar no porão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1802,"id":"JT-1803","name":"Lacre da Alvorada (Fūton)","category":"Fūinjutsu","rank":"A","nature":"Fūton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1804 — Corrente de Sangue
 `categoria: Fūinjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo; puxa vigor mental fundo e abre risco de enxaqueca longa após a contenção.
+**Limite:** Exige contato visual breve e linha de tinta desenhada no ar; corte brusco na linha solta o preso.
+**Descrição:** Corrente de Fūinjutsu de natureza yin que enlaça voz e intenção antes mesmo de apertar os pulsos. Cala o comando de um chefe inimigo no meio do motim e trava ordens que iam soltar bichos ou armadilhas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1803,"id":"JT-1804","name":"Corrente de Sangue","category":"Fūinjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1805 — Cadeado do Trovão (Gelo)
 `categoria: Fūinjutsu · rank: S · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Gelo (Hyōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo; castiga as mãos com dormência intensa e pede agasalho e pausa longa depois.
+**Limite:** Exige moldura inscrita antes da ativação; pancada com chumbo em brasa racha o bloco.
+**Descrição:** Cadeado severo de Fūinjutsu de gelo que encerra carga viva, veneno volátil ou peça perigosa dentro de bloco transparente e duro feito pedra. Nem machado de abordagem abre a casca sem quebrar antes a senha gravada no topo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1804,"id":"JT-1805","name":"Cadeado do Trovão (Gelo)","category":"Fūinjutsu","rank":"S","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1806 — Círculo da Maré Alta (Madeira)
 `categoria: Fūinjutsu · rank: D · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Madeira (Mokuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Segura apenas carga leve e cede rápido sob facão afiado.
+**Descrição:** Círculo simples de Fūinjutsu de madeira que faz cipó seco ou graveto caído se enrolar em embrulho ou tornozelo descuidado. Bom para amarrar galinha solta, fardo pequeno ou batedor distraído em trilha de mato.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1805,"id":"JT-1806","name":"Círculo da Maré Alta (Madeira)","category":"Fūinjutsu","rank":"D","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1807 — Grade de Areia (Poeira)
 `categoria: Fūinjutsu · rank: A · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Poeira (Jinton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; seca a garganta do praticante e gasta fôlego bastante para pedir descanso após duas rodadas.
+**Limite:** A peneira dura poucos instantes e some se uma onda cheia varrer o convés.
+**Descrição:** Grade de Fūinjutsu de poeira seca erguida num quadro fino entre dois mastros ou batentes. Flecha, estilhaço e corrente que tentam cruzar o traço viram cascalho miúdo e caem mortos na tábua.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1806,"id":"JT-1807","name":"Grade de Areia (Poeira)","category":"Fūinjutsu","rank":"A","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1808 — Círculo do Juramento (Tempestade)
 `categoria: Fūinjutsu · rank: D · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Tempestade (Ranton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só dá um choque de susto, incapaz de derrubar guarda firme ou partir metal.
+**Descrição:** Selo básico de Fūinjutsu de borrasca que belisca a ponta do dedo de quem puxa a aldrava errada. Funciona igual prego com faísca em baú de capitão: não mata o curioso, mas entrega o ladrão pelo grito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1807,"id":"JT-1808","name":"Círculo do Juramento (Tempestade)","category":"Fūinjutsu","rank":"D","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1809 — Corrente da Lua Negra
 `categoria: Fūinjutsu · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Divino (Shinjutsu)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado; pesa menos que outros ritos antigos, mas ainda pede concentração limpa.
+**Limite:** Segura somente objeto miúdo por alguns minutos; peso de barril inteiro arrebenta o laço.
+**Descrição:** Barbante fino de Fūinjutsu de tradição antiga que suspende chave, faca ou bússola no ar bem abaixo da marca. Útil para manter veneno longe da mesa ou deixar uma arma fora de alcance sem trancar em gaveta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1808,"id":"JT-1809","name":"Corrente da Lua Negra","category":"Fūinjutsu","rank":"C","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1810 — Cadeado do Falcão (Poeira)
 `categoria: Fūinjutsu · rank: A · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Poeira (Jinton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado; consome reserva densa e pede cautela para não respirar o pó que sobe do traço.
+**Limite:** Cobre só uma porta, arca ou fenda estreita por ativação.
+**Descrição:** Caixilho de Fūinjutsu de poeira que fecha batente e fechadura com borda branca ardida. Qualquer gazua, pé de cabra ou dedo forçado contra a fresta sai esfarelado antes de girar o trinco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1809,"id":"JT-1810","name":"Cadeado do Falcão (Poeira)","category":"Fūinjutsu","rank":"A","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1811 — Trava de Lava
 `categoria: Fūinjutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto; exige atenção firme para manter a cola quente só na linha certa.
+**Limite:** Pede toque de ambos os lados da junta e leva tempo para soltar quando precisa reabrir.
+**Descrição:** Tarja de Fūinjutsu sem elemento que junta madeira, couro ou lona com firmeza parecida com piche recém-passado no casco. Fecha alçapão de emergência no meio de tiroteio e obriga o inimigo a perder tempo serrando a volta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1810,"id":"JT-1811","name":"Trava de Lava","category":"Fūinjutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1812 — Grade do Crepúsculo (Fūton)

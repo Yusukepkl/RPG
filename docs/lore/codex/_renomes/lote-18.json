@@ -1,30 +1,205 @@
 {
   "lote": 18,
   "nomes": {
-    "JT-1772": { "nome": "Pestana de Espelho Turvo", "trocar": [] },
-    "JT-1773": { "nome": "Fresta de Cativeiro Calado", "trocar": [] },
-    "JT-1774": { "nome": "Prumo de Íris Fina", "trocar": [] },
-    "JT-1775": { "nome": "Atalho de Gávea Quebrada", "trocar": [] },
-    "JT-1776": { "nome": "Folga de Costura Curta", "trocar": [] },
-    "JT-1777": { "nome": "Tribunal da Pupila Cinzenta", "trocar": [] },
-    "JT-1778": { "nome": "Pisca-Pisca de Cais", "trocar": [] },
-    "JT-1779": { "nome": "Rodízio de Nuvem Baixa", "trocar": [] },
-    "JT-1780": { "nome": "Cisco de Vento Falso", "trocar": [] },
-    "JT-1781": { "nome": "Dobra do Cabo Mestre", "trocar": [] },
-    "JT-1782": { "nome": "Vigia de Areia Imóvel", "trocar": [] },
-    "JT-1783": { "nome": "Risco de Giz na Vista", "trocar": [] },
-    "JT-1784": { "nome": "Pulo de Escotilha", "trocar": [] },
-    "JT-1785": { "nome": "Régua de Alcance Seco", "trocar": [] },
-    "JT-1786": { "nome": "Balanço de Duas Águas", "trocar": [] },
-    "JT-1787": { "nome": "Bússola de Pálpebra", "trocar": [] },
-    "JT-1788": { "nome": "Sentença do Olho Seco", "trocar": [] },
-    "JT-1789": { "nome": "Fogo Frio na Córnea", "trocar": [] },
-    "JT-1790": { "nome": "Calibre de Fresta", "trocar": [] },
-    "JT-1791": { "nome": "Furo de Cortina Rasa", "trocar": [] },
-    "JT-1792": { "nome": "Estalo de Vidro na Nuca", "trocar": [] },
-    "JT-0035": { "nome": "Pacto do Cobrador de Sal", "trocar": [] },
-    "JT-0036": { "nome": "Oito Trincos da Maré Baixa", "trocar": [] },
-    "JT-0037": { "nome": "Nó dos Cinco Pontos", "trocar": [] },
-    "JT-0038": { "nome": "Desate de Palma Limpa", "trocar": [] }
+    "JT-1772": {
+      "nome": "Pestana de Espelho Turvo",
+      "trocar": []
+    },
+    "JT-1773": {
+      "nome": "Fresta de Cativeiro Calado",
+      "trocar": []
+    },
+    "JT-1774": {
+      "nome": "Prumo de Íris Fina",
+      "trocar": []
+    },
+    "JT-1775": {
+      "nome": "Atalho de Gávea Quebrada",
+      "trocar": []
+    },
+    "JT-1776": {
+      "nome": "Folga de Costura Curta",
+      "trocar": []
+    },
+    "JT-1777": {
+      "nome": "Tribunal da Pupila Cinzenta",
+      "trocar": []
+    },
+    "JT-1778": {
+      "nome": "Pisca-Pisca de Cais",
+      "trocar": []
+    },
+    "JT-1779": {
+      "nome": "Rodízio de Nuvem Baixa",
+      "trocar": []
+    },
+    "JT-1780": {
+      "nome": "Cisco de Vento Falso",
+      "trocar": []
+    },
+    "JT-1781": {
+      "nome": "Dobra do Cabo Mestre",
+      "trocar": []
+    },
+    "JT-1782": {
+      "nome": "Vigia de Areia Imóvel",
+      "trocar": []
+    },
+    "JT-1783": {
+      "nome": "Risco de Giz na Vista",
+      "trocar": []
+    },
+    "JT-1784": {
+      "nome": "Pulo de Escotilha",
+      "trocar": []
+    },
+    "JT-1785": {
+      "nome": "Régua de Alcance Seco",
+      "trocar": []
+    },
+    "JT-1786": {
+      "nome": "Balanço de Duas Águas",
+      "trocar": []
+    },
+    "JT-1787": {
+      "nome": "Bússola de Pálpebra",
+      "trocar": []
+    },
+    "JT-1788": {
+      "nome": "Sentença do Olho Seco",
+      "trocar": []
+    },
+    "JT-1789": {
+      "nome": "Fogo Frio na Córnea",
+      "trocar": []
+    },
+    "JT-1790": {
+      "nome": "Calibre de Fresta",
+      "trocar": []
+    },
+    "JT-1791": {
+      "nome": "Furo de Cortina Rasa",
+      "trocar": []
+    },
+    "JT-1792": {
+      "nome": "Estalo de Vidro na Nuca",
+      "trocar": []
+    },
+    "JT-0035": {
+      "nome": "Pacto do Cobrador de Sal",
+      "trocar": []
+    },
+    "JT-0036": {
+      "nome": "Oito Trincos da Maré Baixa",
+      "trocar": []
+    },
+    "JT-0037": {
+      "nome": "Nó dos Cinco Pontos",
+      "trocar": []
+    },
+    "JT-0038": {
+      "nome": "Desate de Palma Limpa",
+      "trocar": []
+    },
+    "JT-0039": {
+      "nome": "Corte de Cordão Emprestado",
+      "trocar": []
+    },
+    "JT-0040": {
+      "nome": "Cinzel de Marca Quieta",
+      "trocar": []
+    },
+    "JT-0041": {
+      "nome": "Cântaro dos Quatro Cantos",
+      "trocar": []
+    },
+    "JT-0042": {
+      "nome": "Saco de Lastro Final",
+      "trocar": []
+    },
+    "JT-0043": {
+      "nome": "Amarras de Latão Vivo",
+      "trocar": []
+    },
+    "JT-0044": {
+      "nome": "Cúpula de Pedra e Maré",
+      "trocar": []
+    },
+    "JT-1793": {
+      "nome": "Carimbo da Primeira Vela",
+      "trocar": []
+    },
+    "JT-1794": {
+      "nome": "Cavilha de Mastro Grosso",
+      "trocar": []
+    },
+    "JT-1795": {
+      "nome": "Furna de Basalto Fechado",
+      "trocar": []
+    },
+    "JT-1796": {
+      "nome": "Alçapão de Balança",
+      "trocar": []
+    },
+    "JT-1797": {
+      "nome": "Bilhete de Lacração Rasa",
+      "trocar": []
+    },
+    "JT-1798": {
+      "nome": "Argola de Barro Cozido",
+      "trocar": []
+    },
+    "JT-1799": {
+      "nome": "Grilhão de Geada Salgada",
+      "trocar": []
+    },
+    "JT-1800": {
+      "nome": "Tala de Cerne Antigo",
+      "trocar": []
+    },
+    "JT-1801": {
+      "nome": "Cunha de Remo Verde",
+      "trocar": []
+    },
+    "JT-1802": {
+      "nome": "Lacete de Duas Pontas",
+      "trocar": []
+    },
+    "JT-1803": {
+      "nome": "Cata-Vento de Boca Murcha",
+      "trocar": []
+    },
+    "JT-1804": {
+      "nome": "Rosário de Tinta Fina",
+      "trocar": []
+    },
+    "JT-1805": {
+      "nome": "Cofre de Inverno Fechado",
+      "trocar": []
+    },
+    "JT-1806": {
+      "nome": "Aro de Cipó Seco",
+      "trocar": []
+    },
+    "JT-1807": {
+      "nome": "Peneira de Cinza Seca",
+      "trocar": []
+    },
+    "JT-1808": {
+      "nome": "Fivela de Borrasca Curta",
+      "trocar": []
+    },
+    "JT-1809": {
+      "nome": "Barbante de Ordem Velha",
+      "trocar": []
+    },
+    "JT-1810": {
+      "nome": "Caixilho de Cal Ardida",
+      "trocar": []
+    },
+    "JT-1811": {
+      "nome": "Tarja de Piche Quente",
+      "trocar": []
+    }
   }
 }
