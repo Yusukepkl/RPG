@@ -227,6 +227,106 @@
     "JT-2414": {
       "nome": "Garras de Breu Aceso",
       "trocar": []
+    },
+    "JT-2415": {
+      "nome": "Fôlego de Ferro Ruim",
+      "trocar": []
+    },
+    "JT-2416": {
+      "nome": "Tronqueira de Porão Morto",
+      "trocar": []
+    },
+    "JT-2417": {
+      "nome": "Caldeira de Cais Vazio",
+      "trocar": []
+    },
+    "JT-2418": {
+      "nome": "Tapa de Vento em Fresta",
+      "trocar": []
+    },
+    "JT-2419": {
+      "nome": "Nuvem de Corrente Quebrada",
+      "trocar": []
+    },
+    "JT-2420": {
+      "nome": "Sopro de Panela Destampada",
+      "trocar": []
+    },
+    "JT-2421": {
+      "nome": "Assobio de Casco Podre",
+      "trocar": []
+    },
+    "JT-2422": {
+      "nome": "Tranco de Cabo Molhado",
+      "trocar": []
+    },
+    "JT-2423": {
+      "nome": "Crosta de Prego Torto",
+      "trocar": []
+    },
+    "JT-2424": {
+      "nome": "Troca de Palmo Curto",
+      "trocar": []
+    },
+    "JT-2425": {
+      "nome": "Bueiro de Pólvora Fria",
+      "trocar": []
+    },
+    "JT-2426": {
+      "nome": "Balde de Salmoura Densa",
+      "trocar": []
+    },
+    "JT-2427": {
+      "nome": "Voz de Sala de Atrás",
+      "trocar": []
+    },
+    "JT-2428": {
+      "nome": "Torrão de Joelho Solto",
+      "trocar": []
+    },
+    "JT-2429": {
+      "nome": "Torrente do Céu Rachado",
+      "trocar": []
+    },
+    "JT-2430": {
+      "nome": "Ímã de Casco Perdido",
+      "trocar": []
+    },
+    "JT-2431": {
+      "nome": "Dobradura de Corredor",
+      "trocar": []
+    },
+    "JT-2432": {
+      "nome": "Açoite de Aguaceiro Bravo",
+      "trocar": []
+    },
+    "JT-2433": {
+      "nome": "Furna de Barro Rachado",
+      "trocar": []
+    },
+    "JT-2434": {
+      "nome": "Sentença da Bússola Muda",
+      "trocar": []
+    },
+    "JT-2435": {
+      "nome": "Espinho de Vidro Salino",
+      "trocar": []
+    },
+    "JT-2436": {
+      "nome": "Inverno de Baía Fechada",
+      "trocar": []
+    },
+    "JT-2437": {
+      "nome": "Fornalha de Convés Baixo",
+      "trocar": []
+    },
+    "JT-2438": {
+      "nome": "Descarga de Farol Partido",
+      "trocar": []
+    },
+    "JT-2439": {
+      "nome": "Puxão de Argola Frouxa",
+      "trocar": []
     }
   }
 }
