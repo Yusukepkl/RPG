@@ -250,6 +250,131 @@
       "nome": "Chicote de Nuvem Baixa",
       "trocar": [],
       "antigo": "Lâmina da Serpente (Tempestade)"
+    },
+    "JT-2921": {
+      "nome": "Estalinho de Névoa Doce",
+      "trocar": [],
+      "antigo": "Pulso de Fumaça"
+    },
+    "JT-2922": {
+      "nome": "Placa de Geada Salgada",
+      "trocar": [],
+      "antigo": "Escudo do Norte (Gelo)"
+    },
+    "JT-2923": {
+      "nome": "Retorta de Fio Duplo",
+      "trocar": [],
+      "antigo": "Bobina do Norte"
+    },
+    "JT-2924": {
+      "nome": "Trombeta de Vento Cru",
+      "trocar": [],
+      "antigo": "Disparo da Tempestade (Tufão)"
+    },
+    "JT-2925": {
+      "nome": "Cunha de Cascalho Solto",
+      "trocar": [],
+      "antigo": "Vetor do Sol Poente (Doton) — Forma 5"
+    },
+    "JT-2926": {
+      "nome": "Alçapão de Bolso Curto",
+      "trocar": [],
+      "antigo": "Módulo do Corvo — Forma 5"
+    },
+    "JT-2927": {
+      "nome": "Maçarico de Pulso Curto",
+      "trocar": [],
+      "antigo": "Disparo de Prata (Katon) — Forma 9"
+    },
+    "JT-2928": {
+      "nome": "Rolo de Fio Vítreo",
+      "trocar": [],
+      "antigo": "Bobina da Cachoeira (Cristal) — Forma 6"
+    },
+    "JT-2929": {
+      "nome": "Válvula de Chaleira Curta",
+      "trocar": [],
+      "antigo": "Pulso do Abismo (Vapor) — Forma 8"
+    },
+    "JT-2930": {
+      "nome": "Óculo de Raiz Maciça",
+      "trocar": [],
+      "antigo": "Lente de Âmbar (Madeira) — Forma 9"
+    },
+    "JT-2931": {
+      "nome": "Espeto de Forja Quente",
+      "trocar": [],
+      "antigo": "Lâmina do Lobo (Calor) — Forma 7"
+    },
+    "JT-2932": {
+      "nome": "Grade de Bobina Viva",
+      "trocar": [],
+      "antigo": "Escudo de Jade (Raiton) — Forma 3"
+    },
+    "JT-2933": {
+      "nome": "Meada de Quartzo Fino",
+      "trocar": [],
+      "antigo": "Bobina da Cicatriz (Cristal) — Forma 4"
+    },
+    "JT-2934": {
+      "nome": "Catavento de Latão Leve",
+      "trocar": [],
+      "antigo": "Drone do Juramento (Tufão) — Forma 10"
+    },
+    "JT-2935": {
+      "nome": "Barril de Músculo Vivo",
+      "trocar": [],
+      "antigo": "Cartucho das Profundezas — Forma 8"
+    },
+    "JT-2936": {
+      "nome": "Braçal de Para-Raio",
+      "trocar": [],
+      "antigo": "Escudo do Céu Aberto (Raiton) — Forma 4"
+    },
+    "JT-2937": {
+      "nome": "Molinete de Ressaca Alta",
+      "trocar": [],
+      "antigo": "Bobina do Eclipse (Suiton) — Forma 5"
+    },
+    "JT-2938": {
+      "nome": "Monóculo de Ímã Pesado",
+      "trocar": [],
+      "antigo": "Lente do Trovão (Magnetismo) — Forma 2"
+    },
+    "JT-2939": {
+      "nome": "Sextante de Corte Liso",
+      "trocar": [],
+      "antigo": "Lente do Oeste (Fūton) — Forma 6"
+    },
+    "JT-2940": {
+      "nome": "Condor de Trovão Mudo",
+      "trocar": [],
+      "antigo": "Drone de Fumaça (Raiton) — Forma 3"
+    },
+    "JT-2941": {
+      "nome": "Balestra de Limalha Pesada",
+      "trocar": [],
+      "antigo": "Disparo da Raposa (Magnetismo) — Forma 6"
+    },
+    "JT-2942": {
+      "nome": "Muralha de Cal Cinzenta",
+      "trocar": [],
+      "antigo": "Escudo de Areia (Poeira) — Forma 8"
+    },
+    "JT-2943": {
+      "nome": "Espelho de Vigília Antiga",
+      "trocar": [],
+      "antigo": "Lente do Crepúsculo — Forma 10"
+    },
+    "JT-2944": {
+      "nome": "Arado de Escória Fluida",
+      "trocar": [],
+      "antigo": "Vetor do Sul (Lava) — Forma 2"
+    },
+    "JT-2945": {
+      "nome": "Lupa de Orvalho Frio",
+      "trocar": [],
+      "antigo": "Lente do Leste (Gelo) — Forma 5"
     }
   }
 }
