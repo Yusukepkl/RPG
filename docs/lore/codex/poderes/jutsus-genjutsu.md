@@ -1043,174 +1043,174 @@
 
 ## JT-1431 — Labirinto do Crepúsculo — Forma 10
 `categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Encostar a mão na parede, sentir dor seca ou receber chakra de amigo devolve a saída real.
+**Descrição:** Entorta a boca de um beco ao entardecer nos olhos de um perseguidor sozinho, fazendo a rua da direita parecer igual à da esquerda. Enquanto o sujeito confere a placa da esquina, o fugitivo já dobrou lá na frente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1430,"id":"JT-1431","name":"Labirinto do Crepúsculo — Forma 10","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1432 — Vulto da Fênix — Forma 8
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: cansa o foco visual em Yin e limita novas conjurações pesadas antes de dormir.
+**Limite:** Perceber que a lona não fumaça de verdade, sentir dor forte ou receber quebra de chakra dispersa a ave.
+**Descrição:** Faz uma ave desenhada em brasa falsa atravessar a vela grande bem acima da tropa inimiga. Com medo de incêndio no cordame seco, atiradores abandonam o posto procurando baldes d'água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1431,"id":"JT-1432","name":"Vulto da Fênix — Forma 8","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1433 — Véu do Lobo — Forma 5
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: exaure grande parte da reserva de Yin e deixa o conjurador tremendo de frio logo depois.
+**Limite:** Só cede diante de ferida funda, grito de comando com chakra firme ou queda de quem sustenta a ilusão.
+**Descrição:** Enche uma rua inteira com trote de feras invisíveis, cheiro de pelo molhado e rosnado baixo nos calcanhares. Cavalaria empaca, sentinelas cruzam as lanças às cegas e o portão abre sem combate.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1432,"id":"JT-1433","name":"Véu do Lobo — Forma 5","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1434 — Canção do Horizonte — Forma 10
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: consome fôlego comprido de Yin e pede repouso antes de cantar outro engodo no mesmo dia.
+**Limite:** Tapar os ouvidos, morder forte a bochecha ou contar com chakra de aliado quebra o embalo.
+**Descrição:** Semeia uma cantarola antiga de porto natal no ouvido de vários marinheiros cansados ao mesmo tempo. A saudade aperta o peito, o ombro relaxa e a guarda da proa baixa bem na hora errada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1433,"id":"JT-1434","name":"Canção do Horizonte — Forma 10","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1435 — Chuva de Chumbo — Forma 10
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige manter vários pontos falsos ao mesmo tempo e traz breve tontura após fechar o truque.
+**Limite:** Checar o assoalho sem marcas, suportar dor súbita ou receber auxílio de chakra acaba com os disparos.
+**Descrição:** Faz dois ou três inimigos ouvirem e sentirem estilhaço frio de bala de chumbo pipocando nas tábuas ao lado. Mesmo com as armas quietas, todo mundo se joga atrás dos barris entregando o avanço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1434,"id":"JT-1435","name":"Chuva de Chumbo — Forma 10","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1436 — Vulto de Jade — Forma 8
 `categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Catastrófico: queima quase toda a força vital em Yin e deixa o conjurador acamado e com visão cinza por dias.
+**Limite:** Não cede a beliscões nem gritos comuns; só desmorona com ruptura coletiva em Yin ou desmaio do usuário.
+**Descrição:** Ergue sobre uma baía inteira a imagem colossal de uma figura de pedra verde barrando sol, vento e entrada do canal. Navios inteiros jogam âncora de medo diante de um gigante que nunca encostou no mar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1435,"id":"JT-1436","name":"Vulto de Jade — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1437 — Eco do Trovão — Forma 8
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: machuca a cabeça e o ouvido interno do próprio usuário, cobrando recuperação longa.
+**Limite:** Requer choque firme de chakra de fora ou perda de consciência de quem dispara o estrondo.
+**Descrição:** Martela um ribombar seco de baía rachada dentro do crânio de guardas ao longo de todo o cais. O pessoal cai cobrindo as orelhas sem notar que nem um canhão cuspiu fumaça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1436,"id":"JT-1437","name":"Eco do Trovão — Forma 8","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1438 — Chuva da Maré Alta — Forma 6
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: cansa os nervos da vista em Yin e cobra curta pausa antes de novo engodo.
+**Limite:** Limpar o rosto seco, sentir dor repentina ou receber toque de chakra alheio corta a maresia.
+**Descrição:** Atira um borrifo salgado de mentira na cara de dois ou três duelistas de uma só vez. O reflexo de fechar a vista para não arder os olhos abre brecha certa na defesa curta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1437,"id":"JT-1438","name":"Chuva da Maré Alta — Forma 6","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1439 — Canção do Relâmpago — Forma 2
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige segurar o tom agudo com pulso estável e deixa o usuário com dor atrás das orelhas.
+**Limite:** Apoiar o ouvido contra algo macio, morder o lábio ou usar chakra de parceiro interrompe o zunido.
+**Descrição:** Instala um chiado fino de fio esticado antes do raio bem na nuca do alvo. A escuta perde precisão e fica difícil distinguir passo de madeira, aviso de amigo ou gatilho engatilhando.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1438,"id":"JT-1439","name":"Canção do Relâmpago — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1440 — Sombra de Geada — Forma 8
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: consome fôlego considerável em Yin e deixa as pontas dos dedos do conjurador dormentes por pouco tempo.
+**Limite:** Bater as mãos para sentir o calor real, suportar dor seca ou receber chakra de fora derrete a crosta.
+**Descrição:** Planta na cabeça do rival a certeza de uma crosta fina de gelo nos nós dos dedos e no couro da bota. O ar continua morno, mas o inimigo move o braço travado como se estivesse em alto inverno.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1439,"id":"JT-1440","name":"Sombra de Geada — Forma 8","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1441 — Vazio da Cachoeira — Forma 10
 `categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: drena o fundo da reserva mental, provoca enxaqueca brutal e risco de colapso logo ao terminar.
+**Limite:** Somente ruptura conjunta de Yin ou perda de sentido do conjurador devolve som e rumo à multidão.
+**Descrição:** Afunda praça ou convés inteiro numa mudez espessa de queda d'água, apagando cor, aviso e noção de distância ao mesmo tempo. Arte rara das Ilhas Shinobi, reservada para cercos onde ninguém pode dar o alarme.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1440,"id":"JT-1441","name":"Vazio da Cachoeira — Forma 10","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1442 — Fio da Raposa — Forma 9
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: gasta reserva normal de combate em Yin sem deixar desgaste pesado depois.
+**Limite:** Desviar os olhos da luz, receber tapa seco ou contar com chakra de colega dissolve o rabo luminoso.
+**Descrição:** Lança um risco laranja escorregadio pelo canto da vista do adversário, igual fogo-fátuo sobre charco. A mira acompanha o clarão falso por puro impulso enquanto o golpe real entra pelo lado oposto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1441,"id":"JT-1442","name":"Fio da Raposa — Forma 9","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1443 — Chuva de Areia — Forma 2
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: pesa no ritmo respiratório de Yin e pede breve respiro depois de soltar a rajada.
+**Limite:** Abrir os olhos mesmo com ardor inventado, sentir dor rápida ou receber chakra alheio limpa a poeira.
+**Descrição:** Manda a sensação de uma rajada de areia seca bem nas pálpebras de um pequeno bando. Todo mundo fecha os olhos e leva a mão ao rosto para tirar grãos que só existem dentro da cabeça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1442,"id":"JT-1443","name":"Chuva de Areia — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1444 — Olhar do Sul — Forma 10
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige controle firme da luz percebida e aquece a testa do usuário após alguns instantes.
+**Limite:** Piscar devagar mirando o chão, sofrer dor curta ou receber pulso de chakra alinha a imagem.
+**Descrição:** Entorta o ar diante do inimigo em ondas falsas de calor de meio-dia, mudando altura e distância de quem avança. Espada ou chute sempre chegam um passo antes do esperado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1443,"id":"JT-1444","name":"Olhar do Sul — Forma 10","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1445 — Sombra das Profundezas — Forma 8
 `categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Tocar a água com a bota, piscar firme ou receber toque de chakra de amigo desfaz o poço.
+**Descrição:** Escurece uma poça rasa de chuva no meio do cais até ela parecer um buraco fundo na madeira. Truque miúdo para fazer batedor apressado desviar a rota e perder o tempo da perseguição.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1444,"id":"JT-1445","name":"Sombra das Profundezas — Forma 8","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1446 — Sino do Tigre — Forma 9
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: suga grande carga de chakra Yin e deixa o peito do usuário apertado por horas.
+**Limite:** Não cai com grito comum; exige dor severa, calma treinada ou quebra de chakra vinda de aliado.
+**Descrição:** Solta uma badalada rouca de sino de bronze por cima de toda uma brigada. O som inventado bate direto no estômago, rouba o ar do peito e desmonta a linha de escudos antes do choque.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1445,"id":"JT-1446","name":"Sino do Tigre — Forma 9","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1447 — Espelho da Fênix — Forma 7
 `categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Basta fechar os olhos por um segundo, mexer o pescoço ou receber chakra de parceiro.
+**Descrição:** Reflete uma faísca laranja rápida na ponta de uma espada ou garrafa parada na mesa. Pequeno demais para enganar veterano atento, mas ótimo para roubar um piscar na hora de virar a carta ou sacar a faca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1446,"id":"JT-1447","name":"Espelho da Fênix — Forma 7","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1448 — Labirinto da Raposa — Forma 6
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: consome parcela média de chakra Yin e pede foco contínuo durante a caminhada do alvo.
+**Limite:** Marcar o tonel com faca, sentir dor curta ou receber ajuda de chakra quebra o giro.
+**Descrição:** Faz a curva de um trapiche comum parecer outra idêntica logo adiante nos olhos de quem persegue. O sujeito dá a volta duas vezes no mesmo barril de sardinha antes de perceber que não saiu do lugar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1447,"id":"JT-1448","name":"Labirinto da Raposa — Forma 6","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1449 — Labirinto de Sangue — Forma 9
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: cansa o controle visual de Yin e impede repetir o mesmo engodo no resto do dia.
+**Limite:** Passar o dedo na tinta falsa, suportar dor seca ou contar com chakra de aliado devolve a cor real.
+**Descrição:** Espalha rastros escuros parecidos com vinho derramado ou sangue pelas portas de um bairro inteiro. A patrulha rival divide os homens seguindo pegadas inventadas até esvaziar o posto principal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1448,"id":"JT-1449","name":"Labirinto de Sangue — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1450 — Prisão de Geada — Forma 3
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: exige firmeza de pulso mental e castiga os ombros do próprio usuário após o uso.
+**Limite:** Soltar apenas com choque físico intenso, calor real no rosto ou corte de chakra feito por parceiro.
+**Descrição:** Cobre a pele do alvo — só dentro da cabeça — com placas grossas de sal congelado que travam mandíbula e ombros. O sujeito sente o corpo empedrado no meio do cais sem cair um floco de gelo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1449,"id":"JT-1450","name":"Prisão de Geada — Forma 3","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1451 — Sino do Oeste — Forma 5
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige manter o timbre igual por instantes e deixa zumbido curto após encerrar.
+**Limite:** Olhar o relógio ou o sol com calma, sentir dor súbita ou receber chakra de amigo cala o repique.
+**Descrição:** Espalha o sino de recolher de um porto inventado nos ouvidos de um grupo pequeno durante a ronda. Marujos distraídos juram que já passou da hora de voltar e largam o posto sem conferir a maré.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1450,"id":"JT-1451","name":"Sino do Oeste — Forma 5","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1452 — Sussurro do Horizonte — Forma 10
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: pesa na mente de quem projeta e limita novas ilusões fortes até o amanhecer.
+**Limite:** Apenas silêncio firme, dor aguda ou pulso forte de chakra de um aliado desfaz o rumor.
+**Descrição:** Sopra no ouvido de vários tripulantes de uma vez a conversa inventada de recife próximo ou naufrágio logo à proa. A calma do turno noturno racha em gritos e ordens cruzadas no meio do mar limpo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1451,"id":"JT-1452","name":"Sussurro do Horizonte — Forma 10","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1453 — Olhar de Prata — Forma 4
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: drena fôlego razoável em Yin sem exigir repouso longo depois do duelo.
+**Limite:** Desviar o rosto por um piscar, sentir beliscão ou contar com chakra alheio apaga o reflexo.
+**Descrição:** Pisca um brilho prateado curto como moeda virada no sol dentro da pupila do oponente. O susto engole a leitura de um feinte de ombro e deixa a costela exposta ao golpe curto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1452,"id":"JT-1453","name":"Olhar de Prata — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1454 — Reflexo do Relâmpago — Forma 9
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: cobra coordenação rápida em Yin e cansa as pernas e a cabeça se repetido demais.
+**Limite:** Ouvir o passo verdadeiro, aguentar dor súbita ou receber auxílio de chakra apaga a cópia.
+**Descrição:** Deixa uma imagem pálida e atrasada parada no rastro de cada deslocamento rápido do usuário. Quem bate no reflexo puro erra por meio passo e acerta apenas o vento com cheiro de sal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1453,"id":"JT-1454","name":"Reflexo do Relâmpago — Forma 9","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1455 — Olhar da Cicatriz — Forma 4
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: gasta reserva média de chakra Yin e deixa leve pressão na testa logo após.
+**Limite:** Passar a palma limpa no rosto, sentir dor curta ou receber chakra de amigo encerra a ilusão.
+**Descrição:** Planta a sensação de um risco quente escorrendo da testa até o olho do oponente, como arranhão de anzol velho. O alvo pisca e ergue a mão para limpar um rosto completamente intacto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1454,"id":"JT-1455","name":"Olhar da Cicatriz — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1456 — Sombra de Prata — Forma 8
