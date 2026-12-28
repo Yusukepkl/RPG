@@ -125,6 +125,108 @@
       "nome": "Funil de Limalha Viva",
       "trocar": [],
       "antigo": "Cone de Cristal (Magnetismo) — Forma 6"
+    },
+    "JT-2876": {
+      "nome": "Domo da Maré Parada",
+      "trocar": []
+    },
+    "JT-0088": {
+      "nome": "Rito da Vela Emprestada",
+      "trocar": []
+    },
+    "JT-0089": {
+      "nome": "Lacra-Veia do Fundo",
+      "trocar": [
+        "Byakugō"
+      ]
+    },
+    "JT-0090": {
+      "nome": "Troca do Último Fôlego",
+      "trocar": []
+    },
+    "JT-0091": {
+      "nome": "Salto de Casco Novo",
+      "trocar": []
+    },
+    "JT-0092": {
+      "nome": "Círculo da Ferida Partida",
+      "trocar": []
+    },
+    "JT-2396": {
+      "nome": "Passo de Atraso",
+      "trocar": []
+    },
+    "JT-2397": {
+      "nome": "Beliscão de Suor Queimado",
+      "trocar": []
+    },
+    "JT-2398": {
+      "nome": "Aperto de Moringa Seca",
+      "trocar": []
+    },
+    "JT-2399": {
+      "nome": "Degrau de Falso Poço",
+      "trocar": []
+    },
+    "JT-2400": {
+      "nome": "Sola de Lama Brava",
+      "trocar": []
+    },
+    "JT-2401": {
+      "nome": "Estalo de Costela Cheia",
+      "trocar": []
+    },
+    "JT-2402": {
+      "nome": "Bomba de Serragem Seca",
+      "trocar": []
+    },
+    "JT-2403": {
+      "nome": "Bote de Meio Pulmão",
+      "trocar": []
+    },
+    "JT-2404": {
+      "nome": "Três Lascas de Canela",
+      "trocar": []
+    },
+    "JT-2405": {
+      "nome": "Roda de Chão Tonto",
+      "trocar": []
+    },
+    "JT-2406": {
+      "nome": "Estacada de Seiva Amarga",
+      "trocar": []
+    },
+    "JT-2407": {
+      "nome": "Goteira de Pedra Mole",
+      "trocar": []
+    },
+    "JT-2408": {
+      "nome": "Empurrão de Remo Partido",
+      "trocar": []
+    },
+    "JT-2409": {
+      "nome": "Fagulha de Dedo Salgado",
+      "trocar": []
+    },
+    "JT-2410": {
+      "nome": "Roda de Brasa Teimosa",
+      "trocar": []
+    },
+    "JT-2411": {
+      "nome": "Mergulho de Vela Rasgada",
+      "trocar": []
+    },
+    "JT-2412": {
+      "nome": "Lâmina de Silvo Seco",
+      "trocar": []
+    },
+    "JT-2413": {
+      "nome": "Língua de Escória Quente",
+      "trocar": []
+    },
+    "JT-2414": {
+      "nome": "Garras de Breu Aceso",
+      "trocar": []
     }
   }
 }

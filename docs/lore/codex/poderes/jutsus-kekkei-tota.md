@@ -526,7 +526,7 @@
 
 ## JT-2876 — Triângulo de Sangue — Forma 5
 `categoria: Kekkei Tōta · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o autor à beira do desmaio, secando a reserva inteira de chakra e cobrando semanas de mãos dormentes e sono quebrado.
+**Limite:** Exige entrelaçar três naturezas básicas em silêncio absoluto; se uma onda forte ou grito quebrar o ritmo antes do fecho, o recuo bate direto no peito.
+**Descrição:** Marca uma abóbada fina sobre uma baía inteira que congela o vento, cala a ressaca e derruba a água em pé como paredão de vidro por poucos fôlegos. É arte de quem está disposto a perder o resto da viagem só para mudar uma única tarde.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2875,"id":"JT-2876","name":"Triângulo de Sangue — Forma 5","category":"Kekkei Tōta","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
