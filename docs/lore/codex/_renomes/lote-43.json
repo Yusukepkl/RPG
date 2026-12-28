@@ -1,0 +1,105 @@
+{
+  "lote": 43,
+  "nomes": {
+    "JT-0938": {
+      "nome": "Arrombamento de Antepara",
+      "trocar": []
+    },
+    "JT-0939": {
+      "nome": "Rasteira de Ressaca",
+      "trocar": []
+    },
+    "JT-0940": {
+      "nome": "Puxão de Cabrestante",
+      "trocar": []
+    },
+    "JT-0941": {
+      "nome": "Tranca de Quilha Partida",
+      "trocar": []
+    },
+    "JT-0942": {
+      "nome": "Piscar de Farolete",
+      "trocar": []
+    },
+    "JT-0943": {
+      "nome": "Carimbada de Casco",
+      "trocar": []
+    },
+    "JT-0944": {
+      "nome": "Deslizamento da Maré Baixa",
+      "trocar": []
+    },
+    "JT-0945": {
+      "nome": "Afundamento da Rocha Bruta",
+      "trocar": []
+    },
+    "JT-0946": {
+      "nome": "Sola de Píer Molhado",
+      "trocar": []
+    },
+    "JT-0947": {
+      "nome": "Bote de Moreia",
+      "trocar": []
+    },
+    "JT-0948": {
+      "nome": "Aríete da Boca da Barra",
+      "trocar": []
+    },
+    "JT-0949": {
+      "nome": "Espiral de Molinete",
+      "trocar": []
+    },
+    "JT-0950": {
+      "nome": "Ginga de Bote Leve",
+      "trocar": []
+    },
+    "JT-0951": {
+      "nome": "Escorão de Trapiche",
+      "trocar": []
+    },
+    "JT-0952": {
+      "nome": "Engano de Boia Falsa",
+      "trocar": []
+    },
+    "JT-0953": {
+      "nome": "Punção de Cavilha",
+      "trocar": []
+    },
+    "JT-0954": {
+      "nome": "Pinça de Siri",
+      "trocar": []
+    },
+    "JT-0955": {
+      "nome": "Chicote de Escota",
+      "trocar": []
+    },
+    "JT-0956": {
+      "nome": "Aperto de Torno Naval",
+      "trocar": []
+    },
+    "JT-0957": {
+      "nome": "Rispada de Remo",
+      "trocar": []
+    },
+    "JT-0958": {
+      "nome": "Tranco de Amarra Partida",
+      "trocar": []
+    },
+    "JT-0959": {
+      "nome": "Talho de Cunho Seco",
+      "trocar": []
+    },
+    "JT-0960": {
+      "nome": "Quebra-Costela de Escuna",
+      "trocar": []
+    },
+    "JT-0961": {
+      "nome": "Rodo de Escumadeira",
+      "trocar": []
+    },
+    "JT-0962": {
+      "nome": "Marreta de Bate-Estaca",
+      "trocar": []
+    }
+  }
+}
