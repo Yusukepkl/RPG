@@ -125,6 +125,131 @@
       "nome": "Caroço de Vento Salgado",
       "trocar": [],
       "antigo": "Tufão: Bala da Neblina (Tufão) — Forma 2"
+    },
+    "JT-0802": {
+      "nome": "Garras de Jacarandá Vivo",
+      "trocar": [],
+      "antigo": "Madeira: Tigre do Dragão (Madeira) — Forma 4"
+    },
+    "JT-0803": {
+      "nome": "Lamaçal de Quartzo Frio",
+      "trocar": [],
+      "antigo": "Cristal: Maré de Aço (Cristal) — Forma 10"
+    },
+    "JT-0804": {
+      "nome": "Toco de Pedra Estalante",
+      "trocar": [],
+      "antigo": "Explosão: Pilar de Obsidiana (Explosão) — Forma 10"
+    },
+    "JT-0805": {
+      "nome": "Corda de Brasa Rala",
+      "trocar": [],
+      "antigo": "Calor: Corrente do Corvo (Calor) — Forma 9"
+    },
+    "JT-0806": {
+      "nome": "Coluna de Maré Arrombada",
+      "trocar": [],
+      "antigo": "Suiton: Pilar da Tempestade (Suiton) — Forma 2"
+    },
+    "JT-0807": {
+      "nome": "Tampão de Calma Bruta",
+      "trocar": [],
+      "antigo": "Yin-Yang: Escudo da Maré Alta — Forma 7"
+    },
+    "JT-0808": {
+      "nome": "Atadura de Pulso Cheio",
+      "trocar": [],
+      "antigo": "Yang: Corrente do Eclipse — Forma 10"
+    },
+    "JT-0809": {
+      "nome": "Pia de Areia Faminta",
+      "trocar": [],
+      "antigo": "Doton: Vórtice da Neblina (Doton) — Forma 5"
+    },
+    "JT-0810": {
+      "nome": "Biombo de Trovão Úmido",
+      "trocar": [],
+      "antigo": "Tempestade: Escudo da Serpente (Tempestade) — Forma 3"
+    },
+    "JT-0811": {
+      "nome": "Ralo de Espuma Torcida",
+      "trocar": [],
+      "antigo": "Suiton: Espiral do Norte (Suiton) — Forma 10"
+    },
+    "JT-0812": {
+      "nome": "Baga de Magma Soprado",
+      "trocar": [],
+      "antigo": "Lava: Bala do Vendaval (Lava) — Forma 6"
+    },
+    "JT-0813": {
+      "nome": "Carimbo de Nuvem Tesa",
+      "trocar": [],
+      "antigo": "Tempestade: Selo do Juramento (Tempestade) — Forma 8"
+    },
+    "JT-0814": {
+      "nome": "Mordida de Onda Amarela",
+      "trocar": [],
+      "antigo": "Suiton: Tigre de Âmbar (Suiton) — Forma 2"
+    },
+    "JT-0815": {
+      "nome": "Dardo de Chakra Limpo",
+      "trocar": [],
+      "antigo": "Seta do Falcão — Forma 5"
+    },
+    "JT-0816": {
+      "nome": "Pó de Reboco Áspero",
+      "trocar": [],
+      "antigo": "Poeira: Sopro de Prata (Poeira) — Forma 7"
+    },
+    "JT-0817": {
+      "nome": "Funil de Silêncio Branco",
+      "trocar": [],
+      "antigo": "Divino: Vórtice de Prata — Forma 7"
+    },
+    "JT-0818": {
+      "nome": "Despejo de Pulso Aberto",
+      "trocar": [],
+      "antigo": "Cascata da Alvorada — Forma 8"
+    },
+    "JT-0819": {
+      "nome": "Laço de Bafo Morno",
+      "trocar": [],
+      "antigo": "Vapor: Corrente do Lobo (Vapor) — Forma 4"
+    },
+    "JT-0820": {
+      "nome": "Rastro de Estopa Acesa",
+      "trocar": [],
+      "antigo": "Katon: Serpente da Serpente (Katon) — Forma 2"
+    },
+    "JT-0821": {
+      "nome": "Assobio de Raio Baixo",
+      "trocar": [],
+      "antigo": "Raiton: Sopro da Neblina (Raiton) — Forma 6"
+    },
+    "JT-0822": {
+      "nome": "Chuva de Vidro Moído",
+      "trocar": [],
+      "antigo": "Cristal: Nuvem de Espinhos (Cristal) — Forma 2"
+    },
+    "JT-0823": {
+      "nome": "Vagalhão de Cinza Muda",
+      "trocar": [],
+      "antigo": "Divino: Onda de Pólvora — Forma 5"
+    },
+    "JT-0824": {
+      "nome": "Barbante de Choque Leve",
+      "trocar": [],
+      "antigo": "Tempestade: Corrente do Juramento (Tempestade) — Forma 5"
+    },
+    "JT-0825": {
+      "nome": "Parafuso de Sobra e Falta",
+      "trocar": [],
+      "antigo": "Yin-Yang: Espiral do Abismo — Forma 7"
+    },
+    "JT-0826": {
+      "nome": "Vergasta de Orvalho Duro",
+      "trocar": [],
+      "antigo": "Gelo: Chicote de Cristal (Gelo) — Forma 10"
     }
   }
 }
