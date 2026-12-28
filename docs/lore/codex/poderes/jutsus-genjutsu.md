@@ -2,27 +2,27 @@
 
 ## JT-0074 — Mugen Tsukuyomi
 `categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Bloqueado apenas por Susanoo de Rinnegan ou seres reanimados.
-**Descrição:** Prende toda a população do planeta em um sonho eterno onde cada desejo se realiza.
+**Limite:** Só não pega em quem se fecha sob couraça ligada ao Rinnegan nem em corpos sem fôlego vivo.
+**Descrição:** Estende um clarão pálido sobre uma ilha inteira ou frota ao relento. Todo olhar sem abrigo cai num sonho manso onde cada desejo se ajeita na cabeça enquanto o corpo fica preso no chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":73,"id":"JT-0074","name":"Mugen Tsukuyomi","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Rinne Sharingan refletido na lua.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0075 — Magen: Gama Rinshō
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige harmonização vocal de dois sábios sapos.
-**Limite:** Demora alguns segundos para o canto atingir o alvo.
-**Descrição:** Genjutsu auditivo que aprisiona até mesmo usuários de Rinnegan em uma esfera de água.
+**Custo:** Exige dois cantores acertando o mesmo compasso, rasga a garganta e deixa a dupla moída depois do refrão.
+**Limite:** Leva alguns segundos até a cantiga ganhar corpo no ouvido; calar uma das vozes desmonta a armadilha.
+**Descrição:** Ilusão pelo som que trança duas vozes graves até prender até usuários do Rinnegan numa bola de água parada. Lá dentro some o rumo, apaga o ruído do mar e o corpo esquece como reagir.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":74,"id":"JT-0075","name":"Magen: Gama Rinshō","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0076 — Magen: Kyōten Chiten
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige Sharingan ativo no momento da captura.
-**Limite:** Ineficaz contra genjutsus divinos superiores ao Sharingan do usuário.
-**Descrição:** Inverte e devolve imediatamente o genjutsu do oponente contra ele mesmo.
+**Custo:** Pede olho treinado em leitura de fluxo já aberto no instante exato em que a miragem tenta entrar.
+**Limite:** Não dobra ilusões mais fundas e antigas do que o alcance da visão de quem defende.
+**Descrição:** Agarra a miragem que o adversário soltou, vira a mentira de ponta-cabeça e devolve o mesmo transe para a cabeça de quem começou a gracinha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":75,"id":"JT-0076","name":"Magen: Kyōten Chiten","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0077 — Magen: Narakumi no Jutsu
 `categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Descrição:** Faz o alvo enxergar o pior medo escondido em sua mente.
+**Descrição:** Gira um fiapo de névoa na vista do alvo e arranca um susto frio, fazendo o infeliz encarar o pior medo escondido no peito enquanto perde a guarda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":76,"id":"JT-0077","name":"Magen: Narakumi no Jutsu","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Naruto)","cost":"Baixo gasto de chakra.","limit":"Fácil de quebrar com dor leve ou Kai.","desc":"§Descrição"} -->
 
 ## JT-0078 — Magen: Jubaku Satsu

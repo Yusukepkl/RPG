@@ -1902,144 +1902,144 @@
 
 ## JT-2062 — Rito do Sul (Fūton) — Forma 6
 `categoria: Fūinjutsu · rank: D · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Fūton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Aguenta só uma rajada curta e murcha se o bambu rachar com umidade do mar.
+**Descrição:** Tranca um gole de vento num pino de bambu encerado com tinta fina. Ao puxar a cabeça do pino, a lufada empurra fumaça, cinza ou vela enroscada para longe do convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2061,"id":"JT-2062","name":"Rito do Sul (Fūton) — Forma 6","category":"Fūinjutsu","rank":"D","nature":"Fūton","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2063 — Nó do Sol Poente (Poeira) — Forma 8
 `categoria: Fūinjutsu · rank: SS · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Poeira (Jinton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome o fôlego inteiro do selador, racha os pulmões de pó quente e obriga semanas de cama firme.
+**Limite:** Exige quatro estacas cravadas em ângulo exato e tinta batida com cal de recife antes do fechamento.
+**Descrição:** Fecha uma baía ou fortaleza dentro de um cubo riscado a giz e ar seco. Tudo o que entra na dobra vira poeira branca fina antes de achar saída para o largo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2062,"id":"JT-2063","name":"Nó do Sol Poente (Poeira) — Forma 8","category":"Fūinjutsu","rank":"SS","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2064 — Marca de Lava — Forma 3
 `categoria: Fūinjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Espaço-Tempo) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só puxa miudeza leve e apaga no primeiro banho de salmoura ou raspão forte.
+**Descrição:** Carimba um traço curto numa chave, caneca ou saco de moeda e puxa o objeto de volta à mão a poucos passos. Bom truque de cais para não perder ferramenta no vão da prancha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2063,"id":"JT-2064","name":"Marca de Lava — Forma 3","category":"Fūinjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2065 — Corrente do Leste (Magnetismo) — Forma 4
 `categoria: Fūinjutsu · rank: A · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Corrente do Leste (Magnetismo) — Forma 4
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Magnetismo (Jiton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa força bruta dos ombros e deixa as duas mãos dormentes até a maré seguinte, sem folga para repetir.
+**Limite:** Pede limalha espalhada no chão e perde garra contra quem briga descalço ou empunha madeira pura.
+**Descrição:** Dispara tiras de ferro imantado sobre o oponente e as lâminas soltas ao redor, colando tudo num único ponto do convés. Quem vacila vira âncora no próprio ferro que trouxe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2064,"id":"JT-2065","name":"§Nome","category":"Fūinjutsu","rank":"A","nature":"Magnetismo (Jiton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2066 — Selo da Cicatriz (Doton) — Forma 3
 `categoria: Fūinjutsu · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Doton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Come bastante fôlego dos braços e pede pausa breve até os tendões pararem de tremer.
+**Limite:** Só gruda bem em piso seco e firme; contra gente já disparada na corrida, o lacre racha antes de endurecer.
+**Descrição:** Espalha barro grosso misturado a tinta preta sobre escotilha, fenda ou perna do alvo. Em instantes a pasta vira um bloco de basalto que só abre na marreta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2065,"id":"JT-2066","name":"Selo da Cicatriz (Doton) — Forma 3","category":"Fūinjutsu","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2067 — Nó do Leste (Doton) — Forma 4
 `categoria: Fūinjutsu · rank: S · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Doton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Castiga coluna e peito, traz sangue no nariz e arrisca partir o cais sob as botas do próprio selador.
+**Limite:** Depende das duas palmas encostadas no solo sem interrupção até o último traço do anel fechar.
+**Descrição:** Desenha uma roda de lajes em volta de um quarteirão ou barco encalhado e afunda o selo na rocha. O chão engole o alvo e sela tudo sob uma abóbada com peso de morro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2066,"id":"JT-2067","name":"Nó do Leste (Doton) — Forma 4","category":"Fūinjutsu","rank":"S","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2068 — Barreira do Relâmpago (Poeira) — Forma 7
 `categoria: Fūinjutsu · rank: SS · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Barreira do Relâmpago (Poeira) — Forma 7
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Poeira (Jinton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esgota quem risca até o chão rodar, queima as palmas e cobre a ilha vizinha de pó branco por dias.
+**Limite:** Pede medição calma do terreno inteiro e cai por completo se alguém arrancar o marco central.
+**Descrição:** Ergue uma redoma de linhas brancas onde o ar gira denso de poeira comprimida. Bala, madeira ou casco que tenta cruzar a parede se desfaz em areia seca no meio do caminho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2067,"id":"JT-2068","name":"§Nome","category":"Fūinjutsu","rank":"SS","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2069 — Trava do Norte (Madeira) — Forma 7
 `categoria: Fūinjutsu · rank: C · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Madeira (Mokuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta fôlego comum de briga e deixa as unhas sujas de seiva amarga.
+**Limite:** Precisa encostar em madeira viva ou pele nua; fogo aberto e faca afiada picam as fibras sem muita cerimônia.
+**Descrição:** Finca um papel de casca de cedro em portas, carretas de canhão ou pulsos e faz saltar cipós duros. As raízes dão um nó seco na junta e travam o movimento por instantes.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2068,"id":"JT-2069","name":"Trava do Norte (Madeira) — Forma 7","category":"Fūinjutsu","rank":"C","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2070 — Prisão da Serpente — Forma 7
 `categoria: Fūinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige pulso firme e bebe fôlego fundo, fechando a porta para novas tentativas no mesmo dia.
+**Limite:** Pede toque certo nos quatro lados do alvo; se um papel voar antes do fecho, a tranca inteira se solta.
+**Descrição:** Crava quatro marcas curtas ao redor de uma arma, cofre ou adversário e puxa toda energia solta para o miolo do nó. Sem elemento nenhum, apaga o fôlego da técnica no abraço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2069,"id":"JT-2070","name":"Prisão da Serpente — Forma 7","category":"Fūinjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2071 — Círculo do Abismo (Fūton) — Forma 6
 `categoria: Fūinjutsu · rank: D · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Fūton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Cobre só uma abertura estreita e se desmancha no primeiro vendaval mais teimoso.
+**Descrição:** Risca um aro de giz na borda de uma vigia ou escotilha para segurar o vento de fora. Cala assovios que entregam passos no porão e salva lamparina de apagar à toa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2070,"id":"JT-2071","name":"Círculo do Abismo (Fūton) — Forma 6","category":"Fūinjutsu","rank":"D","nature":"Fūton","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2072 — Prisão de Pólvora (Tufão) — Forma 10
 `categoria: Fūinjutsu · rank: SS · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Tufão (Taifū)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Despedaça a resistência de quem abre a espiral, exige ajuda de tripulação para segurar as pontas e estraga o próprio cais.
+**Limite:** Só firma com quatro boias ou marcos inscritos em compasso e desmorona se a pressão do miolo quebrar.
+**Descrição:** Traça espirais de tinta sobre um estreito inteiro e tranca uma calmaria falsa dentro de um tufão fechado. Navios e brigões ficam girando numa parede de vento sem saída.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2071,"id":"JT-2072","name":"Prisão de Pólvora (Tufão) — Forma 10","category":"Fūinjutsu","rank":"SS","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2073 — Selo do Juramento (Raiton) — Forma 5
 `categoria: Fūinjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Raiton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa no peito e castiga a mão que escreve, impedindo selar dois acordos na mesma virada de maré.
+**Limite:** Só pega quando a promessa sai em voz alta sobre pele limpa, sem couro ou cera isolando o braço.
+**Descrição:** Grava um pacto com tinta de cobre direto no antebraço das partes. Se alguém trair o trato ou puxar ferro antes da hora, um tranco elétrico fecha os músculos até dobrar o joelho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2072,"id":"JT-2073","name":"Selo do Juramento (Raiton) — Forma 5","category":"Fūinjutsu","rank":"A","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2074 — Cadeado de Sangue (Fūton) — Forma 8
 `categoria: Fūinjutsu · rank: D · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Fūton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não segura golpe de machado; serve apenas de alarme seco e trava leve em fecho miúdo.
+**Descrição:** Amarra baús, cartas dobradas e sacolas de viagem com uma tira de vento presa. Quem tentar rasgar sem dar o sopro certo do dono leva um assovio alto no meio da cara.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2073,"id":"JT-2074","name":"Cadeado de Sangue (Fūton) — Forma 8","category":"Fūinjutsu","rank":"D","nature":"Fūton","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2075 — Prisão de Sangue (Vapor) — Forma 2
 `categoria: Fūinjutsu · rank: SS · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Vapor (Futton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra caro demais do corpo, resseca a pele, abre bolha nos dedos e derruba o selador por semanas.
+**Limite:** Pede água quente correndo sob o traço da inscrição e vaza rápido se o piso de pedra rachar.
+**Descrição:** Fecha um pátio de porto ou porão inteiro num selo de brasa molhada. Ali dentro cada pancada levanta nuvem escaldante que cozinha couraça e amolece chapa de ferro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2074,"id":"JT-2075","name":"Prisão de Sangue (Vapor) — Forma 2","category":"Fūinjutsu","rank":"SS","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2076 — Corrente de Âmbar (Aço) — Forma 8
 `categoria: Fūinjutsu · rank: C · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Aço (Kōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta reserva razoável de fôlego e gruda cheiro de ferro quente na manga.
+**Limite:** Precisa encostar em superfície firme; não segura guindaste cheio nem trava quem entorta chapa temperada.
+**Descrição:** Cola uma fita metalizada no pulso ou tornozelo do oponente. Ao receber energia, a tira vira algema chata e gruda o membro numa argola ou cabeço de amarração.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2075,"id":"JT-2076","name":"Corrente de Âmbar (Aço) — Forma 8","category":"Fūinjutsu","rank":"C","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2077 — Estela da Serpente (Gelo) — Forma 8
 `categoria: Fūinjutsu · rank: S · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Gelo (Hyōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Rouba calor dos ossos do selador, solta tremedeira severa e deixa os dedos roxos e duros depois do fecho.
+**Limite:** Encolhe sob sol forte ou perto de fornalha acesa e pede chão firme onde a estela fique fincada.
+**Descrição:** Crava uma placa estreita no convés ou na neve e abre uma teia de traços gelados. O frio apaga fogueira, trava articulação e endurece o ar ao redor até calar o combate.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2076,"id":"JT-2077","name":"Estela da Serpente (Gelo) — Forma 8","category":"Fūinjutsu","rank":"S","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2078 — Runa do Abismo — Forma 3
 `categoria: Fūinjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Espaço-Tempo) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra atenção contínua e embrulha o estômago se o casco balançar demais na ondulação.
+**Limite:** Só cabe carga que passe por um alçapão de braço e o bolso some se os dois traços se afastarem muito.
+**Descrição:** Escreve um sinal gêmeo na carta náutica e no fundo da chalupa para esconder carga miúda numa dobra rasa. A mercadoria não pesa na linha d'água e passa batida por fiscal apressado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2077,"id":"JT-2078","name":"Runa do Abismo — Forma 3","category":"Fūinjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2079 — Prisão do Vendaval — Forma 5
 `categoria: Fūinjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige entrega brutal da mente, apaga as cores da vista por dias e cobra caro se o fecho for forçado.
+**Limite:** Depende da inscrição completa em volta do portão principal e desmonta se um sino bater fora do ritmo.
+**Descrição:** Pinta um arco de tinta preta na entrada de uma cidadela inteira e tranca vozes, ímpeto e memória de briga num silêncio pesado. Lá dentro ninguém coordena golpe nem responde ao grito do capitão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2078,"id":"JT-2079","name":"Prisão do Vendaval — Forma 5","category":"Fūinjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2080 — Estela de Prata — Forma 8
 `categoria: Fūinjutsu · rank: C · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Yin-Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pede atenção firme e uma parcela média de fôlego durante toda a amarração.
+**Limite:** Só segura o estrago parado, sem curar nada; se a placa trincar, veneno ou energia volta de uma vez.
+**Descrição:** Grava uma tabuleta de osso ou ardósia para equilibrar energia solta e peçonha leve em cima do ferimento. Mantém o marujo de pé até a barca encostar no cirurgião do cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2079,"id":"JT-2080","name":"Estela de Prata — Forma 8","category":"Fūinjutsu","rank":"C","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2081 — Corrente do Relâmpago (Fūton) — Forma 2
 `categoria: Fūinjutsu · rank: C · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Fūton) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Usa fôlego médio e exige cuidado dobrado para o vento não desviar na canela dos aliados.
+**Limite:** Dura pouco contra quem acha apoio firme ou rasga a fita central com lâmina estreita.
+**Descrição:** Lança tiras de pano leve atadas por um nó de vento que laça tornozelo e ombro do rival. Cava um puxão seco para tirar o impulso de qualquer salto entre mastros.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2080,"id":"JT-2081","name":"Corrente do Relâmpago (Fūton) — Forma 2","category":"Fūinjutsu","rank":"C","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2082 — Nó do Oeste (Cristal) — Forma 4
 `categoria: Fūinjutsu · rank: D · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de preparo, inscrição ou toque direto preciso.
-**Descrição:** Técnica de Fūinjutsu (Cristal (Shōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Funciona só em vidro ou frasco parado e estala fácil no primeiro chute direto.
+**Descrição:** Passa uma camada de cristal salino em rolha, pote ou ampulheta para vedar vazamento e delatar dedo curioso. Se alguém abrir escondido, a casquinha racha e não remenda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2081,"id":"JT-2082","name":"Nó do Oeste (Cristal) — Forma 4","category":"Fūinjutsu","rank":"D","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
