@@ -74,135 +74,135 @@
 
 ## fruta-shinku-no-mi-vacuo-curto — Shinku no Mi (Vácuo Curto)
 `tipo: Paramecia · tier: S · preço: 2100000000 · coleção: FRUITS_CATALOG`
-**Dono:** Sem usuário (mercado negro quase incomprável)
+**Dono:** Sem dono conhecido; quase impossível de achar mesmo no Mercado Negro
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":37,"name":"Shinku no Mi (Vácuo Curto)","type":"Paramecia","tier":"S","origin":"Original","owner":"§Dono","status":"Sem usuário","bmPrice":2100000000,"rarity":"Extremamente rara"} -->
 
 ## fruta-bara-bara-no-mi-divisao — Bara Bara no Mi (Divisão)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Divide o corpo em pedaços imunes a cortes. (Cânone: Félix Palheta). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Parte o próprio corpo em pedaços soltos que fogem de lâmina e sabre, desde que os pés fiquem fincados no chão; quem conhece o truque já ouviu falar do jeito que Félix Palheta usa isso pra escapar de briga. No East Blue é raridade e no Mercado Negro quase ninguém tem pra vender.
+**História:** Surgiu em um caixote de pano colorido trazido por mascates que fugiam de cobrança portuária. Mudou de dono três vezes numa mesma noite antes de sumir dos registros do cais.
+**Descrição (2):** Pera torta azul-arroxeada cheia de voltinhas concêntricas que parecem nó de madeira rachada. Cheira a tinta velha e lona molhada de barraca.
+**traits:** Empurrão, pancada sem fio e água do mar ainda derrubam na hora. Pedaço levado pra longe ou amarrado deixa o resto do corpo manco e vulnerável.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":239,"name":"Bara Bara no Mi (Divisão)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Félix Palheta","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-sube-sube-no-mi-liso — Sube Sube no Mi (Liso)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Pele extremamente escorregadia que desvia golpes. (Cânone: Alvida). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Deixa a pele lisa feito casca ensaboada, fazendo taco, bala raspada e corte torto escorregarem pro lado sem deixar roxo. Rara demais no East Blue e quase fora de alcance no Mercado Negro.
+**História:** Foi tirada da arca de uma pirata de mar aberto que ria toda vez que a bala batia na própria bota e ricocheteava no barril do lado. Ninguém do porto sabe onde a embarcação acabou encalhando.
+**Descrição (2):** Azeitona graúda cor-de-rosa pálido que escorrega até de mão seca e suja de areia. Deixa brilho oleoso na mesa onde encosta.
+**traits:** Difícil até de segurar cabo de espada ou subir escada de corda molhada se esquecer de controlar o efeito. Fumaça, veneno e água salgada passam direto pela pele.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":240,"name":"Sube Sube no Mi (Liso)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Alvida","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-bomu-bomu-no-mi-bomba — Bomu Bomu no Mi (Bomba)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Qualquer parte do corpo se torna explosiva. (Cânone: Mr. 5). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Torna qualquer pedaço do corpo capaz de estourar como petardo grosso sem ferir a própria carne — até sopro ou pedrinha arremessada vira risco num corredor apertado. No East Blue só corre boato e no Mercado Negro vale fortuna.
+**História:** Apareceu no fundo de um balaio de munição velha arrematado por um caçador de recompensa calado. Os homens da alfândega só descobriram do que se tratava depois que um espirro derrubou metade do telheiro de madeira.
+**Descrição (2):** Fruta redonda cor de carvão com veias laranjas acesas perto do cabo. Bate seca quando leva toque e deixa cheiro de enxofre no saco.
+**traits:** Não serve pra lutar em silêncio e ainda põe em risco o próprio barco se perto de barril de pólvora. Depois de muitos estouros seguidos, os ouvidos zumbem até a noite.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":241,"name":"Bomu Bomu no Mi (Bomba)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Mr. 5","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-kilo-kilo-no-mi-quilo — Kilo Kilo no Mi (Quilo)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Altera o próprio peso de 1 kg até 10.000 kg. (Cânone: Miss Valentine). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Muda o próprio peso num piscar de olhos, indo leve feito pena com 1 kg até despencar com força de 10.000 kg no meio da queda. Praticamente inexistente no East Blue e disputa brava no Mercado Negro.
+**História:** Ficou famosa nas mãos de uma dupla de batedores que entravam pela chaminé do depósito e saíam arrombando o teto do cofre na descida. Acabou perdida num leilão secreto quando o barco do comprador virou.
+**Descrição (2):** Jaca pequena amarela e cinza que parece mudar de peso na mão conforme a inclinação da mesa. O cheiro doce enjoa quem segura por muito tempo.
+**traits:** Cair pesado sem calcanhar treinado ou em convés fino arrebenta tábua de casa e joga o usuário direto pro fundo do mar. Vira alvo fácil de vento forte quando tá leve demais.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":242,"name":"Kilo Kilo no Mi (Quilo)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Miss Valentine","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-hana-hana-no-mi-flor — Hana Hana no Mi (Flor)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Faz partes do corpo brotarem em superfícies à vista. (Cânone: Amália Silveira). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Faz mãos, braços e até olhos brotarem em qualquer parede, mastro ou ombro que esteja ao alcance da vista — técnica que gente do mar liga a Amália Silveira quando fala em vozes baixas. Quase impossível de ver no East Blue e fora de catálogo comum no Mercado Negro.
+**História:** Foi vista pela primeira vez desenhada no diário de um cartógrafo que descrevia um rochedo onde braços erguiam âncoras sozinhos. A fruta verdadeira só reapareceu décadas depois em mão de contrabandista de livros.
+**Descrição (2):** Mangaba rosada cheia de risquinhos em formato de pétala fechada, macia ao toque e de perfume floral forte. Nunca murcha fora da sombra.
+**traits:** Qualquer corte ou pancada nos membros brotados volta inteiro pro corpo verdadeiro na hora. Água salgada desfaz todos os brotos e deixa o usuário de joelhos.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":243,"name":"Hana Hana no Mi (Flor)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Amália Silveira","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-doru-doru-no-mi-cera — Doru Doru no Mi (Cera)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Cria cera tão dura quanto aço quando seca. (Cânone: Mr. 3 (Galdino)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Solta cera quente pelos braços que esfria rápido e endurece feito chapa de ferro, servindo pra levantar parede, molde, chave falsa ou couraça de improviso. Rara no East Blue e muito disputada no Mercado Negro.
+**História:** Veio de uma fundição de sinos que fechou depois que o mestre parou de usar cobre e passou a vender cópias perfeitas de fechadura em cera branca. Os soldados levaram o estoque inteiro mas nunca acharam o molde mestre.
+**Descrição (2):** Marmelo claro quase cor de sebo de vela, com caroços pretos que parecem pavio queimado. Derrete de leve quando encostado em caneca quente, mas não estraga.
+**traits:** Fogo forte, braseiro de cozinha e óleo quente amolecem tudo depressa e deixam quem usa indefeso. Usar demais seca o corpo e dá sede grossa.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":244,"name":"Doru Doru no Mi (Cera)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Mr. 3 (Galdino)","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-baku-baku-no-mi-mastigacao — Baku Baku no Mi (Mastigação)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Come qualquer material e funde ao corpo. (Cânone: Wapol). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Mastiga madeira, corrente, canhão e quase qualquer sucata, cuspindo tudo reajustado ou grudado no próprio braço por um tempo curto. Rara demais no East Blue e cobiçada por ferreiro pirata no Mercado Negro.
+**História:** Apareceu na cozinha de um navio-prisão onde os prisioneiros sumiam com dobradiça e prato de ferro sem deixar rastro. Quando o cozinheiro caiu no mar durante motim, o fruto reapareceu na maré baixa da ilha vizinha.
+**Descrição (2):** Coco largo de cor parda com três covas bem fundas lembrando boca aberta e cheiro ácido de ferrugem. Não quebra nem sob martelada de carpinteiro.
+**traits:** O estômago grita o dia todo de fome e a junção de peças estranhas pesa no corpo inteiro. Coisa envenenada ou muito quente ainda faz mal por dentro.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":245,"name":"Baku Baku no Mi (Mastigação)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Wapol","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-mane-mane-no-mi-imitacao — Mane Mane no Mi (Imitação)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Copia aparência e voz de quem tocar no rosto. (Cânone: Bentham (Mr. 2)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Grava rosto, porte e voz de qualquer pessoa que levar um toque direto na bochecha, deixando assumir a figura inteira só encostando a mão na própria cara. No East Blue quase ninguém acredita e no Mercado Negro some em leilão fechado.
+**História:** Trocou de mãos em bastidores de teatro ambulante onde um ator conseguiu vender o mesmo bilhete de embarque com cinco caras diferentes. Quando a guarda cercou o porto, só encontraram a peruca e um caroço vazio.
+**Descrição (2):** Cajá de casca lisa dividida em manchas de tons diferentes que mudam de lado conforme a luz do lampião. Tem aroma doce e suave.
+**traits:** Não copia poder, cicatriz de treino nem jeito de brigar; um deslize de costume entrega a farsa em meio minuto. Pra bater com força no próprio estilo, é preciso voltar ao rosto original.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":246,"name":"Mane Mane no Mi (Imitação)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Bentham (Mr. 2)","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-supa-supa-no-mi-lamina — Supa Supa no Mi (Lâmina)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Transforma o corpo em lâminas de aço. (Cânone: Daz Bonez (Mr. 1)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Vira braço, perna e até peito em aço afiado feito navalha de barbeiro naval, cortando pedra mole e corrente velha num golpe limpo. Raríssima no East Blue e disputa brava de assassinos no Mercado Negro.
+**História:** Ficou famosa depois que um guarda-costas desarmado parou uma emboscada de seis homens dentro de um beco sem tirar a capa dos ombros. Só perceberam a fruta quando as pedras do chão ficaram retalhadas em fatias.
+**Descrição (2):** Carambola prateada cheia de quinas cortantes que rasgam pano de saco se não for embrulhada em couro grosso. Cheira a ferro frio recém-amolado.
+**traits:** Difícil de nadar e até de afagar amigo sem machucar sem querer; golpe pesado demais entorta a lâmina e cobra dor aguda no osso. Fogo contínuo e água do mar atrapalham na hora.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":247,"name":"Supa Supa no Mi (Lâmina)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Daz Bonez (Mr. 1)","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-toge-toge-no-mi-espinho — Toge Toge no Mi (Espinho)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Cria espinhos rígidos em qualquer parte do corpo. (Cânone: Zala (Miss Doublefinger)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Faz espinhos duros feito ferro brotarem de qualquer parte do corpo, ótimo pra virar abraço e empurrão em ferida feia ou abrir caminho no meio de turba. Rara no East Blue e procurada no Mercado Negro por guardas e corsários.
+**História:** Saiu de um caixote de ferragens trazido da rota de deserto por uma comerciante quieta que nunca pagava proteção a gangue de cais. Quando um bandido tentou arrancar a bolsa dela, voltou pra casa com a camisa em tiras.
+**Descrição (2):** Pequi verde-cinzento ouriçado de pontas firmes que perfuram luva de pano comum. Solta resina clara com cheiro amargo quando encosta em água.
+**traits:** Estraga rede, cordame e sofá de cabine toda vez que alguém encosta descuidado. Puxa cansaço nos ombros e perde toda a dureza na água salgada.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":248,"name":"Toge Toge no Mi (Espinho)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Zala (Miss Doublefinger)","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-ori-ori-no-mi-jaula — Ori Ori no Mi (Jaula)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Prende oponentes em algemas e barras de ferro. (Cânone: Hina). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Qualquer pessoa que passar pelo braço ou pelo corpo do usuário sai presa em algemas e tiras de ferro que fecham sozinhas no tornozelo e no pulso. Muito rara no East Blue e cara mesmo no Mercado Negro.
+**História:** Correu por mãos de carceragem em três presídios insulares diferentes antes de escapar dentro do fundo falso de um barril de vinagre. Um capitão da Marinha chegou a pagar resgate só pra tirá-la da rota pirata.
+**Descrição (2):** Romã escura cercada por duas faixas de casca dura que lembram anel de cadeado. As sementes fazem barulho de chave tilintando dentro do fruto.
+**traits:** Gente muito forte ainda entorta ou arrebenta as barras com calma. O truque depende de contato curto ou passagem limpa — atirador de longe escapa fácil.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":249,"name":"Ori Ori no Mi (Jaula)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Hina","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-bane-bane-no-mi-mola — Ramiro Manilha Ramiro Manilha no Mi (Mola)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Transforma membros em molas de alta propulsão. (Cânone: Bellamy). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Torna pernas e antebraços em molas grossas capazes de quicar em parede e disparar o corpo em velocidade bruta pra atravessar pátio inteiro. Difícil de ver no East Blue e cobiçada por batedores no Mercado Negro.
+**História:** Estava enfiada no porão de uma oficina de camas e carroças onde o dono nunca usava escada pra alcançar a prateleira de cima. Desapareceu no dia em que um valentão local comprou todo o estoque de ferro da rua.
+**Descrição (2):** Vagem enrolada em espiral apertada, dura feito mola de relógio velho. Quando solta da mesa, quica duas vezes antes de parar quieta.
+**traits:** No meio do salto fica difícil mudar de rumo — quem espera no ponto certo acerta o usuário de frente sem esforço. O choque no joelho dói dias depois de briga longa.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":250,"name":"Ramiro Manilha Ramiro Manilha no Mi (Mola)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Bellamy","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-noro-noro-no-mi-lentidao — Noro Noro no Mi (Lentidão)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Feixe que deixa alvos lentos por 30 segundos. (Cânone: Foxy). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Solta um feixe pálido que deixa pessoa, bala ou barco pequeno se arrastando devagar por trinta segundos seguidos — tempo de sobra pra encaixar um golpe inteiro ou sumir da esquina. No East Blue só vira conversa de bar e no Mercado Negro atrai trapaceiro rico.
+**História:** Foi vista na mão de um capitão trapaceiro que sempre ganhava corrida de bote fazendo o adversário remar em passo arrastado sem ninguém provar nada. O truque caiu quando um espelho velho devolveu o feixe na cara dele.
+**Descrição (2):** Caqui lilás-acinzentado com pintas claras que parecem poeira parada no ar. Até o aroma demora mais do que devia pra subir do prato.
+**traits:** Qualquer superfície espelhada ou chapa polida rebate o feixe de volta pro dono. Enquanto tá devagar, o alvo ainda junta todo o impacto e recebe tudo de uma vez quando os trinta segundos acabam.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":251,"name":"Noro Noro no Mi (Lentidão)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Foxy","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-doa-doa-no-mi-porta — Doa Doa no Mi (Porta)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Cria portas em qualquer superfície ou no ar. (Cânone: Blueno). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Paramecia) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Abre portas de madeira, pedra, corpo inimigo e até no meio do ar vazio, encurtando caminho por trás da parede ou fugindo de cerco fechado. Praticamente sumida do East Blue e segredo valioso no Mercado Negro.
+**História:** Apareceu no bolso de um barman mudo que nunca deixava ninguém esperar bebida e sumia do balcão sem trancar o cadeado. Os espiões do porto descobriram a graça quando acharam dobradiça desenhada numa parede maciça.
+**Descrição (2):** Cupuaçu quadrado de lados quase retos, com uma nervura central em formato de maçaneta gasta. Bate oco no centro mesmo pesado na palma.
+**traits:** Fugir pro lado do ar vazio exige fôlego firme e não esconde pegada no chão de volta. Abrir porta no próprio barco em alto-mar é pedir pra afundar.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":252,"name":"Doa Doa no Mi (Porta)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Blueno","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-awa-awa-no-mi-bolha — Awa Awa no Mi (Bolha)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Sabão que limpa força física e escorrega golpes. (Cânone: Kalifa). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Espalha espuma grossa de sabão que limpa até a força dos braços de quem leva o banho e deixa o corpo liso demais pra segurar arma. Quase ninguém encontra no East Blue e no Mercado Negro chama atenção de espiões.
+**História:** Veio escondida dentro de uma barrica de sabão de sebo destinada ao navio de uma frota de vigilância. Quando a lavadeira deixou cair no tanque, nenhuma bota conseguia mais parar em pé no convés o resto da tarde.
+**Descrição (2):** Maracujá branco-azul de casca brilhante que espuma sozinha quando esfregada no pano molhado. Cheira a sabão fresco e folha de limoeiro.
+**traits:** Água doce em abundância lava a espuma inteira e devolve o controle pro inimigo em segundos. Vira perigo pra própria tripulação em convés estreito e molhado.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":253,"name":"Awa Awa no Mi (Bolha)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Kalifa","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-beri-beri-no-mi-baga — Beri Beri no Mi (Baga)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Separa o corpo em esferas flutuantes. (Cânone: Very Good). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Solta o corpo inteiro em bolas redondas do tamanho de fruta grande que flutuam e desviam de porrete, chute e pancada cega antes de voltar ao lugar. Rara no East Blue e curiosidade cara no Mercado Negro.
+**História:** Ficou conhecida numa batida de patrulha onde um oficial gorducho ria enquanto os porretes e as pedradas passavam no meio das esferas sem acertar nada. Acabou roubada de um depósito durante uma chuva forte.
+**Descrição (2):** Jabuticaba enorme cercada por dezenas de bolinhas grudadas que giram livres se alguém empurra com o dedo. Tem gosto adocicado e casca firme.
+**traits:** Cada bola separada ainda pode ser agarrada, chutada longe ou jogada dentro de um balde de água salgada. Não protege contra corte bem certeiro na cabeça se ela cair desprevenida.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":254,"name":"Beri Beri no Mi (Baga)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Very Good","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-sabi-sabi-no-mi-ferrugem — Sabi Sabi no Mi (Ferrugem)

@@ -250,6 +250,131 @@
       "nome": "Mirtilo do Sopro Alugado",
       "trocar": [],
       "antigo": "Soru Soru no Mi"
+    },
+    "fruta-yomi-yomi-no-mi": {
+      "nome": "Baga do Segundo Sopro",
+      "trocar": [],
+      "antigo": "Yomi Yomi no Mi"
+    },
+    "fruta-suke-suke-no-mi": {
+      "nome": "Polpa do Vão Invisível",
+      "trocar": [],
+      "antigo": "Suke Suke no Mi"
+    },
+    "fruta-eco-eco-no-mi": {
+      "nome": "Pomo do Eco de Cais",
+      "trocar": [],
+      "antigo": "Eco Eco no Mi"
+    },
+    "fruta-ferro-ferro-no-mi-oxidacao": {
+      "nome": "Noz da Crosta Vermelha",
+      "trocar": [],
+      "antigo": "Ferro Ferro no Mi (Oxidação)"
+    },
+    "fruta-kageyama-no-mi-peso-de-sombra": {
+      "nome": "Figo do Peso Trocado",
+      "trocar": [],
+      "antigo": "Kageyama no Mi (Peso de Sombra)"
+    },
+    "fruta-ame-ame-no-mi-chuva-de-sal": {
+      "nome": "Goma da Chuva Salobra",
+      "trocar": [],
+      "antigo": "Ame Ame no Mi (Chuva de Sal)"
+    },
+    "fruta-kori-no-mi-geada-fina": {
+      "nome": "Semente do Frio Rente",
+      "trocar": [],
+      "antigo": "Kori no Mi (Geada Fina)"
+    },
+    "fruta-bakuon-no-mi-pulso-sonoro": {
+      "nome": "Cabaça do Buzinaço Seco",
+      "trocar": [],
+      "antigo": "Bakuon no Mi (Pulso Sonoro)"
+    },
+    "fruta-shinku-no-mi-vacuo-curto": {
+      "nome": "Caroço do Fole Parado",
+      "trocar": [],
+      "antigo": "Shinku no Mi (Vácuo Curto)"
+    },
+    "fruta-bara-bara-no-mi-divisao": {
+      "nome": "Pera de Corte em Vão",
+      "trocar": [],
+      "antigo": "Bara Bara no Mi (Divisão)"
+    },
+    "fruta-sube-sube-no-mi-liso": {
+      "nome": "Azeitona da Pele de Azeite",
+      "trocar": [],
+      "antigo": "Sube Sube no Mi (Liso)"
+    },
+    "fruta-bomu-bomu-no-mi-bomba": {
+      "nome": "Fruta da Faísca no Osso",
+      "trocar": [],
+      "antigo": "Bomu Bomu no Mi (Bomba)"
+    },
+    "fruta-kilo-kilo-no-mi-quilo": {
+      "nome": "Jaca da Balança Maluca",
+      "trocar": [],
+      "antigo": "Kilo Kilo no Mi (Quilo)"
+    },
+    "fruta-hana-hana-no-mi-flor": {
+      "nome": "Mangaba de Palma Brotada",
+      "trocar": [],
+      "antigo": "Hana Hana no Mi (Flor)"
+    },
+    "fruta-doru-doru-no-mi-cera": {
+      "nome": "Marmelo do Sebo Duro",
+      "trocar": [],
+      "antigo": "Doru Doru no Mi (Cera)"
+    },
+    "fruta-baku-baku-no-mi-mastigacao": {
+      "nome": "Coco do Queixo de Ferro",
+      "trocar": [],
+      "antigo": "Baku Baku no Mi (Mastigação)"
+    },
+    "fruta-mane-mane-no-mi-imitacao": {
+      "nome": "Cajá da Cara Emprestada",
+      "trocar": [],
+      "antigo": "Mane Mane no Mi (Imitação)"
+    },
+    "fruta-supa-supa-no-mi-lamina": {
+      "nome": "Carambola do Fio de Aço",
+      "trocar": [],
+      "antigo": "Supa Supa no Mi (Lâmina)"
+    },
+    "fruta-toge-toge-no-mi-espinho": {
+      "nome": "Pequi de Agulha Viva",
+      "trocar": [],
+      "antigo": "Toge Toge no Mi (Espinho)"
+    },
+    "fruta-ori-ori-no-mi-jaula": {
+      "nome": "Romã de Grade Fechada",
+      "trocar": [],
+      "antigo": "Ori Ori no Mi (Jaula)"
+    },
+    "fruta-bane-bane-no-mi-mola": {
+      "nome": "Vagem do Tranco Espiral",
+      "trocar": [],
+      "antigo": "Ramiro Manilha Ramiro Manilha no Mi (Mola)"
+    },
+    "fruta-noro-noro-no-mi-lentidao": {
+      "nome": "Caqui do Passo Lento",
+      "trocar": [],
+      "antigo": "Noro Noro no Mi (Lentidão)"
+    },
+    "fruta-doa-doa-no-mi-porta": {
+      "nome": "Cupuaçu da Fresta Aberta",
+      "trocar": [],
+      "antigo": "Doa Doa no Mi (Porta)"
+    },
+    "fruta-awa-awa-no-mi-bolha": {
+      "nome": "Maracujá de Espuma Mole",
+      "trocar": [],
+      "antigo": "Awa Awa no Mi (Bolha)"
+    },
+    "fruta-beri-beri-no-mi-baga": {
+      "nome": "Jabuticaba do Corpo Solto",
+      "trocar": [],
+      "antigo": "Beri Beri no Mi (Baga)"
     }
   }
 }
