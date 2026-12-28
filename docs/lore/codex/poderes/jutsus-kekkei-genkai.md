@@ -27,7 +27,7 @@
 `categoria: Kekkei Genkai · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Controle cuidadoso de acidez para não ferir aliados.
 **Limite:** Vento forte dispersa a névoa em campo aberto.
-**Descrição:** Libera névoa ácida que corrói metais e até a caixa torácica do Susanoo.
+**Descrição:** Libera névoa ácida que corrói metais e até a caixa torácica do Armadura do Colosso de Chakra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":96,"id":"JT-0097","name":"Futton: Kōmu no Jutsu","category":"Kekkei Genkai","rank":"A","nature":"Vapor (Futton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0098 — Jiton: Satetsu (Areia de Ferro)
