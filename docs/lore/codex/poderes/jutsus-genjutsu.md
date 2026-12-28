@@ -1,10 +1,10 @@
 # Jutsus: Genjutsu
 
-## JT-0074 — Mugen Tsukuyomi
+## JT-0074 — Mugen Vigília da Hora Longa
 `categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Só não pega em quem se fecha sob couraça ligada ao Rinnegan nem em corpos sem fôlego vivo.
 **Descrição:** Estende um clarão pálido sobre uma ilha inteira ou frota ao relento. Todo olhar sem abrigo cai num sonho manso onde cada desejo se ajeita na cabeça enquanto o corpo fica preso no chão.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":73,"id":"JT-0074","name":"Mugen Tsukuyomi","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Rinne Sharingan refletido na lua.","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":73,"id":"JT-0074","name":"Mugen Vigília da Hora Longa","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Coroa da Pupila Ancestral refletido na lua.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0075 — Magen: Gama Rinshō
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
