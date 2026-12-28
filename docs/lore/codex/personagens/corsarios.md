@@ -25,80 +25,80 @@
 
 ## CAN-BUGGY — Buggy
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
-**Papel:** Palhaço pirata barulhento que domina vilas costeiras.
+**Papel:** Pirata fanfarrão de palanque que achaca vila pequena com bandeira espalhafatosa e tiro de festim.
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Palhaço pirata barulhento que domina vilas costeiras.
-**Jeito:** Frases longas e gritadas, ritmo teatral que se atropela; puxa sempre fama, saque e desrespeito imaginário.
-**Gesto:** Aponta o indicador tremendo enquanto o chapéu balança.
-**Quer / Evita:** Ouro fácil e plateia assustada / admitir que foge de briga equilibrada.
-**Trato:** Desconhecido: infla o peito. Aliado: cobra lealdade alta. Inimigo: ameaça de longe com canhão.
-- "Olha bem para esta bandeira antes de pisar no cais, porque o espetáculo aqui tem dono e cobra entrada cara!"
-- "Quem riu do meu nariz no fundo da praça? Aponta o dedo que o canhão já está quente!"
+Rank: C · Região: East Blue · Papel: Pirata fanfarrão de palanque que achaca vila pequena com bandeira espalhafatosa e tiro de festim.
+**Jeito:** Fala gritada, teatral e atropelada; puxa fama, tributo atrasado e qualquer olhar torto.
+**Gesto:** Bate a bengala enfeitada nas tábuas e estufa o peito cheio de medalhas falsas.
+**Quer / Evita:** Saco cheio fácil e plateia tremendo / assumir que corre de briga parelha.
+**Trato:** Desconhecido: enche o peito de vento. Aliado: cobra aplauso e lealdade cara. Inimigo: ameaça de longe atrás do canhão.
+- "Olha essa flâmula de veludo antes de amarrar o bote! Esse cais tem espetáculo pago e eu cobro entrada cara!"
+- "Quem deu risadinha da minha bengala ali no fundo? Aponta o dedo que o pavio já tá aceso!"
 <!-- dados: {"_col":"NPC_BANK","_ord":0,"id":"CAN-BUGGY","name":"Buggy","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
 
 ## CAN-KURO — Kuro
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
-**Papel:** Ex-pirata escondido como mordomo, planejando um golpe.
+**Papel:** Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Ex-pirata escondido como mordomo, planejando um golpe.
-**Jeito:** Frases médias, polidas e secas; ritmo calculado, sempre puxando ordem, horário e limpeza.
-**Gesto:** Ajeita os óculos com a palma aberta da mão.
-**Quer / Evita:** Desaparecer rico e em paz / deixar escapar impaciência assassina.
-**Trato:** Desconhecido: cortesia gelada. Aliado: trata como peça descartável. Inimigo: despreza antes de cortar.
-- "A casa segue horários rígidos, capitão. Peço que limpe as botas no tapete e resolva seu assunto em cinco minutos."
-- "Gente barulhenta estraga planos que levaram anos. Não me obrigue a perder a paciência antes do jantar."
+Rank: C · Região: East Blue · Papel: Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
+**Jeito:** Fala polida, rente e medida; sempre puxa horário de entrega, tapete limpo e ordem rígida.
+**Gesto:** Alisa a luva preta de couro dedo por dedo e confere o relógio na parede.
+**Quer / Evita:** Sumir com cofre cheio e sossego / soltar a raiva fria antes da hora.
+**Trato:** Desconhecido: educação gelada de portão. Aliado: trata como peça pra descartar. Inimigo: despreza antes de atacar.
+- "A casa segue horário certo. Limpa a bota no capacho e resume teu recado em cinco minutos."
+- "Gente barulhenta estraga plano que levou anos pra calafetar. Não me faz perder a calma antes da ceia."
 <!-- dados: {"_col":"NPC_BANK","_ord":1,"id":"CAN-KURO","name":"Kuro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-DON-KRIEG — Don Krieg
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
-**Papel:** Frota grande, coragem pequena; arma até os dentes.
+**Papel:** Frota inchada, peito curto; entra em briga coberto de chapas de aço e truque sujo.
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Frota grande, coragem pequena; arma até os dentes.
-**Jeito:** Frases curtas e arrogantes, ritmo marcial; puxa números de navios, aço e submissão.
-**Gesto:** Bate os punhos blindados um contra o outro.
-**Quer / Evita:** Navio novo e suprimentos à força / lembrar o desastre que sofreu na Grand Line.
-**Trato:** Desconhecido: exige tributo. Aliado: manda na frente. Inimigo: despeja truques escondidos na armadura.
-- "Cinco mil homens ou cinquenta canhões, a conta fecha sempre a meu favor. Entrega as velas e sai andando."
-- "Armadura boa resolve o que coragem boba não segura. Tenta furar este aço se tiver peito."
+Rank: C · Região: East Blue · Papel: Frota inchada, peito curto; entra em briga coberto de chapas de aço e truque sujo.
+**Jeito:** Frases curtas, mandonas e secas; vive contando navio, chapa grossa e quem baixa a cabeça.
+**Gesto:** Bate a luva rebitada contra o cinto cheio de tubos de chumbo.
+**Quer / Evita:** Casco novo e mantimento tomado à força / tocar no naufrágio que sofreu na Grand Line.
+**Trato:** Desconhecido: exige pedágio na cara. Aliado: manda na frente pra testar bala. Inimigo: despeja truque escondido no cinto.
+- "Cinquenta cascos ou cinco mil remos, a conta sempre fecha pro meu lado. Passa as velas e sai andando."
+- "Chapa boa tampa o que coragem boba não segura. Tenta furar esse aço se trouxer braço."
 <!-- dados: {"_col":"NPC_BANK","_ord":2,"id":"CAN-DON-KRIEG","name":"Don Krieg","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
 
 ## CAN-ARLONG — Arlong
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: B · região: East Blue · coleção: NPC_BANK`
-**Papel:** Homem-peixe vindo da Ilha dos Homens-Peixe; tirano de uma ilha do East Blue.
+**Papel:** Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do East Blue.
 **Voz (lore nova):**
-Rank: B · Região: East Blue (topo) · Papel: Homem-peixe vindo da Ilha dos Homens-Peixe; tirano de uma ilha do East Blue.
-**Jeito:** Frases arrastadas com riso nasal; puxa força e tributo.
-**Gesto:** Passa a língua pelos dentes serrilhados antes de sorrir.
-**Quer / Evita:** Cobrar taxas no East Blue / falar do passado submerso.
-**Trato:** Desconhecido: mede como presa. Aliado: cobra obediência total. Inimigo: esmaga com crueldade aberta.
-- "Vocês de terra seca correm tão devagar na água que dá até pena. Trouxe a moeda do mês ou veio nadar?"
-- "Cada vila desta costa respira porque eu assinei o papel. Não testa o fio dos meus dentes por migalha."
+Rank: B · Região: East Blue (topo) · Papel: Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do East Blue.
+**Jeito:** Fala arrastada com riso pelo nariz; puxa tributo, braço forte e o que cada vila deve.
+**Gesto:** Raspa uma craca do antebraço com a unha e sorri devagar.
+**Quer / Evita:** Manter as vilas pagando em dia no East Blue / lembrar o passado no fundo do mar.
+**Trato:** Desconhecido: mede como mercadoria mole. Aliado: cobra obediência seca. Inimigo: esmaga rindo aberto.
+- "Gente de terra seca se arrasta na água que dá dó. Trouxe o tributo do mês ou veio boiar?"
+- "Cada telhado dessa costa continua de pé porque eu deixei. Não testa meu humor por trocado."
 <!-- dados: {"_col":"NPC_BANK","_ord":3,"id":"CAN-ARLONG","name":"Arlong","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"East Blue","locId":null,"place":"topo do East Blue","role":"§Papel","bandException":"tirano_local","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
 
 ## CAN-TASHIGI — Tashigi
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 1 · rank: C · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Sargento que caça espadas famosas das mãos erradas.
+**Papel:** Sargento naval que caça lâminas famosas das mãos de piratas.
 **Voz (lore nova):**
-Rank: C · Região: Grand Line (entrada) · Papel: Sargento que caça espadas famosas das mãos erradas.
-**Jeito:** Frases rápidas e entusiasmadas que tropeçam no final; puxa forja, bainhas e justiça.
-**Gesto:** Empurra os óculos escorregando no nariz e aperta o cabo da katana.
-**Quer / Evita:** Tirar lâminas raras de piratas / admitir que ainda se perde em combate longo.
-**Trato:** Desconhecido: educada e atenta às armas. Aliado: anota tudo num caderno. Inimigo: firme apesar da pressa.
-- "Espera um segundo! Essa guarda em bronze não é de ferro comum, você sabe quem forjou essa lâmina?"
-- "Espada boa não merece apodrecer em porão de ladrão. Entrega na boa ou vamos acertar isso aqui no cais."
+Rank: C · Região: Grand Line (entrada) · Papel: Sargento naval que caça lâminas famosas das mãos de piratas.
+**Jeito:** Fala rápida e empolgada que se atropela no fim; puxa têmpera de aço, bainha boa e regra.
+**Gesto:** Ajeita o caderno de couro sob o braço e examina o cabo da espada de perto.
+**Quer / Evita:** Tirar lâmina rara de porão de ladrão / admitir que ainda se embola em briga comprida.
+**Trato:** Desconhecido: educada e de olho no ferro. Aliado: anota cada detalhe no caderno. Inimigo: firme mesmo sem fôlego.
+- "Espera aí! Essa guarda em latão não é de ferreiro comum. Você sabe de que forja saiu essa lâmina?"
+- "Aço bom não foi feito pra pegar ferrugem em mão de saqueador. Entrega logo ou a gente decide nesse trapiche."
 <!-- dados: {"_col":"NPC_BANK","_ord":4,"id":"CAN-TASHIGI","name":"Tashigi","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"C","regionBase":"Grand Line","locId":null,"place":"entrada da Grand Line","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","marinha"]} -->
 
 ## CAN-SMOKER — Smoker
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Caçador de piratas da Marinha na porta da Grand Line.
+**Papel:** Caçador de piratas da Marinha estacionado na boca da Grand Line.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Caçador de piratas da Marinha na porta da Grand Line.
-**Jeito:** Frases curtas e grossas; puxa lei própria e desconfiança.
-**Gesto:** Solta baforada dupla de charuto e apoia a jitte no ombro.
-**Quer / Evita:** Barrar piratas / obedecer ordens podres de cima.
-**Trato:** Desconhecido: desconfiado até checar bandeira. Aliado: direto e protetor. Inimigo: persegue sem largar o osso.
-- "Não me interessa quem pagou seu jantar ontem. Se levantar bandeira negra na minha frente, não sai desta baía."
-- "O relatório oficial diz uma coisa e o cais mostra outra. Fala logo o que viu antes que eu perca tempo."
+Rank: A · Região: Grand Line · Papel: Caçador de piratas da Marinha estacionado na boca da Grand Line.
+**Jeito:** Frases curtas, grossas e sem enfeite; puxa lei própria e pé atrás com ordem de cima.
+**Gesto:** Bate a ponta do bastão ferrado no chão e masca um palito de madeira em silêncio.
+**Quer / Evita:** Barrar bandeira pirata no estreito / engolir ordem podre vinda de mesa limpa.
+**Trato:** Desconhecido: desconfiado até conferir o mastro. Aliado: seco mas protege as costas. Inimigo: caça sem soltar o rastro.
+- "Não me interessa quem pagou teu rancho ontem. Levantou bandeira preta na minha frente, não sai da baía."
+- "O papel oficial conta uma coisa e o cais cheira a outra. Solta o que viu antes que eu perca a tarde."
 <!-- dados: {"_col":"NPC_BANK","_ord":5,"id":"CAN-SMOKER","name":"Smoker","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Logia","stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","marinha"]} -->
 
 ## CAN-CROCODILE — Crocodile
