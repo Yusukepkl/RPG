@@ -540,157 +540,157 @@
 
 ## fruta-zou-zou-no-mi-modelo-mamute-de-rubi — Zou Zou no Mi, Modelo: Mamute de Rubi
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Couro reforçado e pisões sísmicos em área. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Engrossa o couro em tom avermelhado e transforma cada pisão em tranco capaz de rachar calçamento ou derrubar quem estiver por perto. Pesa nos joelhos, cobra prato cheio de comida e cai de uma vez com água do mar ou pedra-do-mar.
+**História:** Saiu de um depósito de peles secas onde ficou esquecida entre presas velhas trazidas do sul. O comprador que pagou o lote inteiro só notou a fruta quando uma tábua da carroça cedeu sob o peso dela.
+**Descrição (2):** Grande e pesada como melancia pequena, tem pele vermelho-escuro sulcada por rugas grossas que lembram joelho de bicho velho. Cheira a barro molhado e ferrugem doce, e afunda fundo em qualquer cesta de vime.
+**traits:** Quase impossível de esconder em bolsa de mão; precisa de caixote reforçado pra não quebrar garrafa perto. Qualquer pisada em cais de madeira entrega o dono para meia cidade.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":98,"name":"Zou Zou no Mi, Modelo: Mamute de Rubi","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-zou-zou-no-mi-modelo-elefante-de-bronze — Zou Zou no Mi, Modelo: Elefante de Bronze
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Zou Zou no Mi, Modelo: Elefante de Bronze
-**Descrição:** Tromba de impacto pesado e estabilidade inabalável. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Ergue tromba maciça e ombros largos difíceis de tirar do lugar até com empurrão de dois ou três lutadores. Exige fôlego grande em luta esticada e desmancha o corpo inteiro ao encostar em água do mar ou Kairoseki.
+**História:** Passou anos dentro do quarto de mapas de um rebocador de porto, servindo de batente pra porta não bater no balanço da maré. Um despachante só descobriu o valor real quando viu um rato recuar apavorado dela.
+**Descrição (2):** Em formato de sino curto, traz película bronzeada marcada por dobras largas e duas pontas curvas cor de osso na base. Tem toque áspero como lixa grossa e não balança mesmo com o barco jogando forte.
+**traits:** Suporta queda seca e pancada de carga sem rachar por fora. Em embarcação pequena o usuário vira problema sério pra prancha de desembarque e pro equilíbrio do convés.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":99,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-wani-wani-no-mi-modelo-sobek-dourado — Wani Wani no Mi, Modelo: Sobek Dourado
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Mandíbula esmagadora e pele escamada resistente. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Fecha mandíbula de pressão brutal sobre madeira ou aço fino e cobre tronco e braços com placas duras que seguram corte raso. Consome vigor rápido fora do repouso e entrega toda a força diante de água do mar ou pedra-do-mar.
+**História:** Apareceu no fundo de uma barcaça de açúcar que subia rio acima fugindo da alfândega. Os remadores juraram que ela surgiu no meio do lodo quando o casco raspou em banco de areia.
+**Descrição (2):** Comprida e bojuda, coberta de escamas miúdas amarelo-ouro contornadas por linhas verdes bem finas. Exala cheiro de peixe defumado e lodo quente que não sai da mão nem com sabão de cinza.
+**traits:** Dura bastante em caixa úmida, mas o cheiro de brejo espanta cliente em mercado fino. Quem deixa marca de mordida em remo ou porta portuária acorda o interesse de cobradores na manhã seguinte.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":100,"name":"Wani Wani no Mi, Modelo: Sobek Dourado","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-wani-wani-no-mi-modelo-dragao-caiman — Wani Wani no Mi, Modelo: Dragão-Caiman
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Bote giratório explosivo em curta distância. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Solta bote curto e giro seco com o corpo inteiro, rasgando guarda próxima com força de talha solta. Cansa a lombar depois de dois avanços fortes e vira peso morto em contato com água do mar ou Kairoseki.
+**História:** Foi encontrada dentro de um balde de isca no mercado noturno de um porto fluvial onde tudo se vende sem nota. O vendedor trocou a fruta por um chapéu impermeável e desapareceu no primeiro barco.
+**Descrição (2):** Torcida feito pepino grosso, exibe superfície verde-escura cheia de cristas baixas e espirais quase pretas ao longo da barriga. Ao apertar, estala baixo como couro velho dobrando no sol.
+**traits:** Aguenta maresia e balanço forte dentro de saco de estopa. O formato cheio de cristas chama olho de fiscal em vistoria de carga e cobra cuidado extra pra disfarçar em viagem.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":101,"name":"Wani Wani no Mi, Modelo: Dragão-Caiman","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-batto-batto-no-mi-modelo-camazotz — Batto Batto no Mi, Modelo: Camazotz
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Voo rasante silencioso e garras noturnas. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Abre asas de couro escuro pra voo rasante quase sem barulho e ataca com garras curvas no meio da noite. Seca a energia do peito em poucos mergulhos e derruba qualquer voo na água do mar ou pedra-do-mar.
+**História:** Colhida por um escalador que buscava ninho de ave em fenda escura acima de um cais de pesca. Quando voltou pra venda, nenhum taberneiro quis deixar a fruta perto do balcão aceso.
+**Descrição (2):** Pequena e preta como jabuticaba graúda, traz duas dobras laterais que lembram membrana seca enrolada no talo. Fica fria feito pedra de gruta e faz um ruído de sopro ao encostar no ouvido.
+**traits:** Cabe no bolso interno do casaco sem pesar nem sujar o forro. Voo noturno em vila costeira cria boato rápido e faz vigia de torre ficar de olho no telhado.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":102,"name":"Batto Batto no Mi, Modelo: Camazotz","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-batto-batto-no-mi-modelo-nosferatu-de-cinza — Batto Batto no Mi, Modelo: Nosferatu de Cinza
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Batto Batto no Mi, Modelo: Nosferatu de Cinza
-**Descrição:** Drenagem mínima de vigor com alto custo de fome. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Permite arrancar uma lasca mínima de vigor de quem sangra perto, mas cobra fome feroz e dor nos ossos depois do golpe. Não dura nada quando o corpo encosta em água do mar ou Kairoseki.
+**História:** Saiu do baú de um boticário viajante que morreu em quarentena num ancoradouro fechado. Os carregadores dividiram os frascos, mas ninguém quis comer a fruta seca que sobrou embrulhada em gaze.
+**Descrição (2):** Murcheira cinza-claro parecida com amora comprida, cheia de furinhos miúdos onde brilha uma película roxa opaca. Tem gosto azedo de ferro frio e cheira a poeira de sótão aberto depois de anos.
+**traits:** Precisa de pote de barro fechado para não ressecar mais ainda sob vento salgado. Médico de porto nota rápido a marca pálida na pele de quem passou pela drenagem.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":103,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-same-same-no-mi-modelo-megalodonte-espectral — Same Same no Mi, Modelo: Megalodonte Espectral
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Same Same no Mi, Modelo: Megalodonte Espectral
-**Descrição:** Impulso feroz no seco com mordida de pressão. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Joga o corpo pra frente em arrancada pesada mesmo em chão seco e fecha mordida de pressão que entorta ferro fino. Exige descanso longo para recuperar o fôlego e perde ironicamente toda graça na água do mar ou pedra-do-mar.
+**História:** Apareceu enrolada numa rede arrebentada durante uma ressaca brava no fim do outono. O dono da traineira pensou que fosse bexiga de peixe gigante e quase jogou de volta no canal.
+**Descrição (2):** Firme e azul-acinzentada como dorso de cação, mostra três voltas espirais na parte de cima e duas faixas brancas parecidas com dente na base. Cheira a salmoura velha e deixa os dedos úmidos mesmo em dia seco.
+**traits:** O paradoxo de virar bicho de água sem poder nadar vira piada certa em qualquer taverna. Racha madeira fácil se cair no convés e atrai negociante curioso pela fama da espécie.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":104,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-ryu-ryu-no-mi-modelo-wyvern-de-aco — Ryu Ryu no Mi, Modelo: Wyvern de Aço
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Asas cortantes e mergulhos de alta densidade. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Estica asas estreitas com borda afiada e despenca em mergulho pesado capaz de atravessar cobertura de galpão. Castiga as juntas do ombro em poucos voos e apaga toda sustentação em água do mar ou Kairoseki.
+**História:** Trazida por um piloto de rebocador que achou o fruto preso nas ferragens de um guindaste enferrujado perto da doca seca. Passou por duas mãos de ferreiro antes de desaparecer sem recibo.
+**Descrição (2):** Pontuda e cinza-azulada, tem ranhuras retas que parecem chapa rebitada com espirais curtas nas pontas. Pesa feito martelo de sapateiro e tilinta quando alguém bate com uma moeda na lateral.
+**traits:** Não amassa nem em viagem de porão cheio, mas exige cuidado porque suas quinas cortam lona frouxa. Quem usa voo rasante em porto vigiado vira alvo de atirador em segundos.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":105,"name":"Ryu Ryu no Mi, Modelo: Wyvern de Aço","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-ryu-ryu-no-mi-modelo-lindworm-de-fumaca — Ryu Ryu no Mi, Modelo: Lindworm de Fumaça
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Ryu Ryu no Mi, Modelo: Lindworm de Fumaça
-**Descrição:** Corpo serpentino blindado com névoa abrasadora. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Alonga o corpo em faixa escamada que aguenta pancada seca e solta baforada de névoa quente que arde no olho e na pele. Gasta fôlego demais em luta aberta e perde a nuvem inteira em água do mar ou pedra-do-mar.
+**História:** Surgiu atrás de uma chaminé de defumadouro numa ilha de pescadores que reclamavam de vento torto o ano inteiro. Um ajudante escondeu dentro de um saco de cinza e vendeu no primeiro barco de carga.
+**Descrição (2):** Tortuosa como pepino-do-mar seco, exibe pele parda-escura riscada de veios cinza que exalam vapor morno ao sol. Cheira a brasa de cascalho e deixa fuligem fina na palma da mão.
+**traits:** Convém guardar longe de tecidos claros porque o vapor mancha rápido. A névoa quente atrapalha a própria tripulação se for solta em espaço fechado como porão ou cozinha.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":106,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-ryu-ryu-no-mi-modelo-qilin-da-aurora — Ryu Ryu no Mi, Modelo: Qilin da Aurora
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Passos abençoados que disparam choque concussivo. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Dá galope firme de patas pesadas que disparam choque curto no ar toda vez que o pé toca o chão. Suga resistência rápido em sequência longa e afunda sem defesa em água do mar ou Kairoseki.
+**História:** Encontrada no porão limpo de uma fragata antiga que veio parar num banco de coral sem sinal de luta. Ninguém soube explicar por que a fruta continuava inteira dentro de uma tigela de porcelana quebrada.
+**Descrição (2):** Arredondada com bico suave embaixo, tem película alaranjada que vira rosada na luz da manhã, cortada por redemoinhos cor de leite. Tem perfume suave de flor de laranjeira misturado com sal seco.
+**traits:** Fácil de identificar de longe em feira de antiguidade por causa da cor que muda conforme a luz. Atrai gente de bolsa grossa e também bandoleiro que prefere levar sem pagar.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":107,"name":"Ryu Ryu no Mi, Modelo: Qilin da Aurora","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-gomu-gomu-no-mi-hito-hito-nika — Gomu Gomu no Mi (Hito Hito: Nika)
 `tipo: Zoan Mítica · tier: SS · preço: 3500000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Corpo elástico e despertar lendário da libertação. (Cânone: Mateus Fagundes). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Transforma músculos e ossos em matéria elástica que estica punho, absorve pancada e entorta até disparo comum; quando amadurece ao máximo, dobra o chão ao redor num ritmo solto de brincadeira feroz. É raríssima no East Blue, custa um abismo até no Mercado Negro e cai sem força em água do mar ou pedra-do-mar.
+**História:** Corre em cantiga de taverna que esse fruto some de cofre militar como enguia ensaboada, sempre voltando à costa em caixote de fruta comum. Ninguém prova por onde passou antes do último cais.
+**Descrição (2):** Pequena e roxa-escuro quase preta, marcada por espirais largas e fundo arredondado que parece bexiga de seiva seca. Estica de leve se alguém torcer o cabo e tem gosto tão ruim que trava a língua.
+**traits:** Não vale exibir em porto com escolta pesada, pois o desenho das espirais corre em cartaz sigiloso de alto comando. Cobra fôlego imenso quando o usuário força o corpo além da conta.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":238,"name":"Gomu Gomu no Mi (Hito Hito: Nika)","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Mateus Fagundes","price":3500000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hito-hito-no-mi-modelo-daibutsu — Hito Hito no Mi, Modelo: Daibutsu
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Buda dourado gigante com ondas de choque. (Cânone: Sengoku). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Ergue o corpo até tamanho de casa de cais, revestido de metal dourado duro que dispara ondas de choque das palmas abertas. Quase nunca cruza o East Blue, bate preço impossível até no Mercado Negro e cede à água do mar ou Kairoseki.
+**História:** Dizem que surgiu num templo velho derribado por ressaca em mar fechado e passou anos trancada num cofre de chumbo longe de olhos curiosos. Chegou ao mercado paralelo sem papel nem nome de dono.
+**Descrição (2):** Bola pesada cor de cobre polido, coberta de pequenos caroços em fileiras certinhas que lembram penteado de estátua antiga. Brilha mesmo sob céu nublado e esquenta a madeira onde fica encostada.
+**traits:** Peso de bigorna para carregar na mochila; em navio comum só serve se o convés aguentar a forma cheia. Um único palmão em porto movimentado vira notícia no jornal antes do anoitecer.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":368,"name":"Hito Hito no Mi, Modelo: Daibutsu","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Sengoku","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-kyubi-no-kitsune — Inu Inu no Mi, Modelo: Kyubi no Kitsune
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Transformação perfeita em qualquer pessoa. (Cânone: Catarina Devon). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Dá forma de raposa de pelagem clara e permite copiar rosto, porte e roupa de qualquer pessoa vista de perto, ideal pra infiltração e emboscada. Mal aparece no East Blue, sai fora do alcance até no Mercado Negro e perde o disfarce em água do mar ou pedra-do-mar.
+**História:** Apareceu no camarim de um barco-teatro que foi abandonado num estreito cheio de neblina. Dois atores juraram ter guardado o fruto dentro da caixa de perucas, mas cada um descreve a peça com cor diferente.
+**Descrição (2):** Alongada em forma de manga pequena, tem película laranja-queimado com três voltas brancas em volta da cintura e cabo peludo. Muda de cheiro conforme quem segura, indo de canela a fumaça fria.
+**traits:** Gente de polícia e espionagem desconfia na hora ao ouvir relato de sósia perfeito no porto. Mesmo sendo ótima pra enganar guarda, qualquer molhada de onda lava o truque no meio da cena.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":369,"name":"Inu Inu no Mi, Modelo: Kyubi no Kitsune","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Catarina Devon","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-yamata-no-orochi — Hebi Hebi no Mi, Modelo: Yamata no Orochi
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
 **Nome:** Hebi Hebi no Mi, Modelo: Yamata no Orochi
-**Descrição:** Oito cabeças com múltiplas vidas. (Cânone: Kurozumi Orochi). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Brota pescoços longos com várias cabeças de serpente de uma vez e entrega fôlegos reservas que deixam o dono de pé mesmo depois de golpe feio. É raridade quase invisível no East Blue, caríssima no Mercado Negro e apaga na água do mar ou Kairoseki.
+**História:** Veio embrulhada em palha de arroz dentro de uma barrica que trazia saquê azedo do leste distante. O estivador que abriu a tampa jurou que viu o fruto rolar sozinho pra trás dos tonéis.
+**Descrição (2):** Verde-oliva comprida e cheia de gomos curvos que saem do mesmo talo em direções diferentes. Mostra espirais escuras em cada ponta e deixa a mão pegajosa com seiva de gosto amargo.
+**traits:** Difícil de manter escondida por causa dos vários gomos que rasgam pano fino. Mesmo com várias vidas reservas, cada perda castiga a mente e cobra preço alto do corpo.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":370,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Kurozumi Orochi","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-okuchi-no-makami — Inu Inu no Mi, Modelo: Okuchi no Makami
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Lobo guardião divino com controle de gelo. (Cânone: Akemi Takemura). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Veste o usuário em forma de lobo robusto de pelagem clara que sopra rajadas de gelo e endurece o pelo em frio seco. Raríssima no East Blue, quase sem preço no Mercado Negro e desarmada por água do mar ou pedra-do-mar.
+**História:** Contam que desceu de um monte nevado numa cesta de oferenda que ninguém recolheu por três invernos. Um contrabandista trocou a cesta inteira por corda alcatroada sem nem levantar o pano de cima.
+**Descrição (2):** Redonda e branco-azulada, traz tufos finos que lembram geada fresca em volta do talo e espirais prateadas bem marcadas. Deixa o vidro de garrafa próxima embaçado em poucos segundos.
+**traits:** Conserva comida perto dela sem precisar de sal extra, mas estraga papel molhado por causa da condensação constante. Qualquer baforada branca em praia quente entrega a fruta na hora.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":371,"name":"Inu Inu no Mi, Modelo: Okuchi no Makami","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Akemi Takemura","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hito-hito-no-mi-modelo-onyudo — Hito Hito no Mi, Modelo: Onyudo
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Forma monge gigante combatente. (Cânone: Onimaru). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Engrossa os ombros até forma de ermitão gigante capaz de varrer convés inteiro com golpes largos de bastão ou punho limpo. Mal se vê no East Blue, estoura o bolso até no Mercado Negro e afrouxa sob água do mar ou Kairoseki.
+**História:** Achada embaixo de uma ponte de pedra quebrada por cheia onde um guardião solitário cobrava passagem em farinha. Quando a enchente baixou, sobrou apenas a fruta intacta entre duas tábuas velhas.
+**Descrição (2):** Pálida e arredondada feito cabeça de alho enorme, traz anéis cinzas e uma risca preta circular no alto que lembra coroa raspada. Cheira a incenso apagado e pedra molhada de rio.
+**traits:** Ocupa bom espaço no baú e racha facilmente tábua fina se cair do beliche. Em ilha pequena costuma assustar civil só pela silhueta que cresce no meio da rua.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":372,"name":"Hito Hito no Mi, Modelo: Onyudo","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Onimaru","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-uma-uma-no-mi-modelo-pegaso — Uma Uma no Mi, Modelo: Pégaso
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Cavalo alado lendário de voo rápido. (Cânone: Stronger). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Faz crescer asas largas de pena clara nas costas de quem come, garantindo voo rápido e travessia longa sobre falésia ou enseada. É achado raríssimo no East Blue, fora de orçamento até no Mercado Negro e perde o céu perto de água do mar ou pedra-do-mar.
+**História:** Saiu de um paiol de feno em uma fazenda costeira que criava cavalos pra patrulha rural. Um garoto guardou no alforje achando ser pera doce e só largou quando viu a peça leve quase sair voando na ventania.
+**Descrição (2):** Pera branca e muito leve com sulcos em formato de pena estendida dos dois lados e espirais azuladas na base. Cheira a grama seca ao sol e deixa penugem rala grudada na dobra do bolso.
+**traits:** Ótima para escapar de cerco, mas a envergadura enorme impede manobra boa dentro de beco estreito ou cabine baixa. Queda por fraqueza em cima do mar vira sentença rápida.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":373,"name":"Uma Uma no Mi, Modelo: Pégaso","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Stronger","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-batto-batto-no-mi-modelo-vampiro — Batto Batto no Mi, Modelo: Vampiro
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Drena vitalidade para recuperar juventude. (Cânone: Patrick Redfield). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Concede corpo leve de morcego de presas finas que puxa o vigor quente do alvo no contato e devolve fôlego a músculos cansados. Raríssima no East Blue, caríssima no Mercado Negro e totalmente cortada em água do mar ou Kairoseki.
+**História:** Guardada durante décadas num relógio de parede parado dentro da mansão abandonada de um antigo corsário. Quando os saqueadores abriram a caixa do pêndulo, acharam só a fruta limpa entre molas enferrujadas.
+**Descrição (2):** Pequena e roxo-vinho com pele esticada e lisa, marcada por dois vincos finos na ponta que lembram presas fechadas. Mantém o tato mais morno à noite e cheira a uva passada em barril velho.
+**traits:** Exige cuidado em guarda seca, pois o cheiro doce atrai inseto no porão. Qualquer ferida pálida deixada em duelo de porto espalha boato feio contra a tripulação inteira.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":374,"name":"Batto Batto no Mi, Modelo: Vampiro","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Patrick Redfield","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-tanuki — Inu Inu no Mi, Modelo: Tanuki
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Dá vida a objetos escritos em folhas. (Cânone: Pato). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Dá forma redonda de guaxinim brincalhão e anima por pouco tempo objetos desenhados ou escritos em folha seca, ótimo truque de distração e carga. Raríssima no East Blue, custa fortuna no Mercado Negro e desfaz os desenhos em água do mar ou pedra-do-mar.
+**História:** Foi encontrada dentro de um caderno de contas de uma mercearia falida no cais de madeira. O comerciante contou que deixou a fruta sobre uma folha em branco e encontrou um bule desenhado andando na mesa.
+**Descrição (2):** Castanha e peludinha como kiwi gordo, tem uma máscara mais escura em volta de duas espirais perto do cabo. Cheira a folha pisada e noz verde, rolando com som fofo em cima de esteira.
+**traits:** Os truques de papel molham e se desmancham na primeira chuva forte ou borrifo de onda. Fora de combate vira isca certeira para negociante excêntrico e estelionatário de porto.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":375,"name":"Inu Inu no Mi, Modelo: Tanuki","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Pato","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
