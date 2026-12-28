@@ -134,12 +134,12 @@
 **Descrição:** Soqueira de bronze com chaveta de mola que firma os ossos do punho no instante do murro. Sem frescura elemental: feita para briga de taverna e abordagem suja onde a faca não cabe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2890,"id":"JT-2891","name":"Manopla de Bronze","category":"Karma / Ferramenta Ninja","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2892 — Pulso de Sangue (Magnetismo)
+## JT-2892 — Sino de Veia Aberta (Magnetismo)
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Reserva média de chakra para disparar o puxão sem perder o equilíbrio.
 **Limite:** Só mexe com metal leve à mão livre; âncora ou baú cheio nem saem do lugar.
 **Descrição:** Pulseira escura de Magnetismo (Jiton) que solta um tranco curto de atração ou repulsa. Basta para arrancar adaga frouxa, puxar fivela de cinto ou jogar moeda de ferro na testa do rival.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2891,"id":"JT-2892","name":"Pulso de Sangue (Magnetismo)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2891,"id":"JT-2892","name":"Sino de Veia Aberta (Magnetismo)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2893 — Disparo de Cinzas
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
@@ -609,12 +609,12 @@
 **Descrição:** Ampola antiga lacrada em santuário isolado que solta uma onda pálida em volta do usuário. Por poucos suspiros, desliga travas comuns de combate e derruba golpe de longo alcance antes de tocar o convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2959,"id":"JT-2960","name":"Cartucho do Leste — Forma 4","category":"Karma / Ferramenta Ninja","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2961 — Pulso do Horizonte (Lava) — Forma 4
+## JT-2961 — Tranco de Linha D'Água (Lava) — Forma 4
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Consumo moderado que esquenta o bocal até chiar se encostar em madeira verde.
 **Limite:** Alcança poucos passos e deixa crosta dura no cano que precisa de raspagem depois.
 **Descrição:** Esguicho curto reforçado com Lava (Yōton) rala. Cospe um fio espesso de rocha quente que fecha dobradiça, queima porta podre e cria poça pegajosa na entrada de beco.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2960,"id":"JT-2961","name":"Pulso do Horizonte (Lava) — Forma 4","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2960,"id":"JT-2961","name":"Tranco de Linha D'Água (Lava) — Forma 4","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2962 — Pulso de Lava (Tufão) — Forma 8
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`

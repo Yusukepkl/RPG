@@ -22,7 +22,7 @@
 
 ## JT-0084 — Senpō: Mokuton — Shinsūsenju
 `categoria: Senjutsu · rank: SS · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Descrição:** Estátua colossal de madeira com mil braços que esmaga até Susanoo com Kurama.
+**Descrição:** Estátua colossal de madeira com mil braços que esmaga até Armadura do Colosso de Chakra com Kurama.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":83,"id":"JT-0084","name":"Senpō: Mokuton — Shinsūsenju","category":"Senjutsu","rank":"SS","nature":"Madeira (Mokuton)","origin":"Canônico (Shippūden)","cost":"Chakra e energia natural descomunais.","limit":"Exige terreno amplo e preparo de selos.","desc":"§Descrição"} -->
 
 ## JT-0085 — Senpō: Kawazu Kumite
