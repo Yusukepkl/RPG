@@ -1,0 +1,30 @@
+{
+  "lote": 18,
+  "nomes": {
+    "JT-1772": { "nome": "Pestana de Espelho Turvo", "trocar": [] },
+    "JT-1773": { "nome": "Fresta de Cativeiro Calado", "trocar": [] },
+    "JT-1774": { "nome": "Prumo de Íris Fina", "trocar": [] },
+    "JT-1775": { "nome": "Atalho de Gávea Quebrada", "trocar": [] },
+    "JT-1776": { "nome": "Folga de Costura Curta", "trocar": [] },
+    "JT-1777": { "nome": "Tribunal da Pupila Cinzenta", "trocar": [] },
+    "JT-1778": { "nome": "Pisca-Pisca de Cais", "trocar": [] },
+    "JT-1779": { "nome": "Rodízio de Nuvem Baixa", "trocar": [] },
+    "JT-1780": { "nome": "Cisco de Vento Falso", "trocar": [] },
+    "JT-1781": { "nome": "Dobra do Cabo Mestre", "trocar": [] },
+    "JT-1782": { "nome": "Vigia de Areia Imóvel", "trocar": [] },
+    "JT-1783": { "nome": "Risco de Giz na Vista", "trocar": [] },
+    "JT-1784": { "nome": "Pulo de Escotilha", "trocar": [] },
+    "JT-1785": { "nome": "Régua de Alcance Seco", "trocar": [] },
+    "JT-1786": { "nome": "Balanço de Duas Águas", "trocar": [] },
+    "JT-1787": { "nome": "Bússola de Pálpebra", "trocar": [] },
+    "JT-1788": { "nome": "Sentença do Olho Seco", "trocar": [] },
+    "JT-1789": { "nome": "Fogo Frio na Córnea", "trocar": [] },
+    "JT-1790": { "nome": "Calibre de Fresta", "trocar": [] },
+    "JT-1791": { "nome": "Furo de Cortina Rasa", "trocar": [] },
+    "JT-1792": { "nome": "Estalo de Vidro na Nuca", "trocar": [] },
+    "JT-0035": { "nome": "Pacto do Cobrador de Sal", "trocar": [] },
+    "JT-0036": { "nome": "Oito Trincos da Maré Baixa", "trocar": [] },
+    "JT-0037": { "nome": "Nó dos Cinco Pontos", "trocar": [] },
+    "JT-0038": { "nome": "Desate de Palma Limpa", "trocar": [] }
+  }
+}

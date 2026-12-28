@@ -2,30 +2,30 @@
 
 ## JT-0035 — Shiki Fūjin
 `categoria: Fūinjutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Custa irreversivelmente a própria alma do invocador.
-**Limite:** Sela apenas alvos que o invocador consegue imobilizar fisicamente.
-**Descrição:** Invoca o Deus da Morte para arrancar e selar a alma do oponente.
+**Custo:** Paga-se com a própria vida do selador, sem caminho de volta ou remédio de porto.
+**Limite:** Só arranca quem o usuário consegue travar nos braços ou encostar em firmeza; escapar do abraço corta o contrato.
+**Descrição:** Lacre extremo de Fūinjutsu que chama um cobrador silencioso das águas fundas para puxar e prender a vitalidade do inimigo dentro do corpo do selador. Não sobra glória nem túmulo seco: os dois saem da conta juntos para fechar o estrago.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":34,"id":"JT-0035","name":"Shiki Fūjin","category":"Fūinjutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0036 — Hakke no Fūin Shiki
 `categoria: Fūinjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Conhecimento avançado do clã Uzumaki e preparo ritual.
-**Limite:** Enfraquece com o tempo se o selo não for reforçado.
-**Descrição:** Duplo selo de quatro símbolos que contém entidades colossais permitindo vazamento controlado de chakra.
+**Custo:** Exige treino longo dos antigos escribas das Ilhas Shinobi, tinta preparada e círculo limpo antes da gravação.
+**Limite:** Afrouxa com os anos se ninguém repassar os traços; pancada pesada no centro da inscrição abre fresta perigosa.
+**Descrição:** Fechadura dupla em oito arcos que prende feras descomunais ou cargas selvagens dentro de urna, porão ou corpo vivo. Em vez de sufocar tudo à força, a trama larga um fio miúdo de chakra pelas bordas para manter a tampa sem estourar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":35,"id":"JT-0036","name":"Hakke no Fūin Shiki","category":"Fūinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0037 — Gogyō Fūin
 `categoria: Fūinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Execução em contato direto com os dedos.
-**Limite:** Pode ser desfeito com Gogyō Kaiin preciso.
-**Descrição:** Selo de cinco elementos que desestabiliza violentamente o controle de chakra do alvo.
+**Custo:** Pede toque direto das cinco pontas dos dedos no tronco ou braço descoberto do alvo.
+**Limite:** Armadura grossa ou desvio rápido impedem a aplicação; pode ser desfeito por Gogyō Kaiin executado no mesmo ritmo.
+**Descrição:** Nó seco de Fūinjutsu que bate cinco pontos na pele e embola o fluxo interno de chakra do adversário como cabo virado numa roldana. Técnicas finas saem tortas, fôlego escapa pelo nariz e até um veterano perde a firmeza do passo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":36,"id":"JT-0037","name":"Gogyō Fūin","category":"Fūinjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0038 — Gogyō Kaiin
 `categoria: Fūinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Precisão exata no fluxo dos cinco dedos.
-**Limite:** Falha se o selo alvo for de classe divina superior.
-**Descrição:** Desfaz o Selo de Cinco Elementos e restaura o fluxo normal de chakra.
+**Custo:** Precisa de mão firme, toque exato nos cinco pontos travados e tempo sem levar golpe durante o ajuste.
+**Limite:** Não desmancha lacre antigo acima da perícia do praticante nem arranca marca presa diretamente à vida do hospedeiro.
+**Descrição:** Contragolpe de Fūinjutsu feito com a palma aberta que solta o nó aplicado pelos cinco pontos e devolve o chakra ao trilho. É remédio de urgência para quem teve a corrente travada em meio a abordagens ou duelos de cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":37,"id":"JT-0038","name":"Gogyō Kaiin","category":"Fūinjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0039 — Keiyaku Fūin
