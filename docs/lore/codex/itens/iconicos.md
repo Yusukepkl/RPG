@@ -2,7 +2,7 @@
 
 ## icone-katana-kusanagi-lamina-shinobi — Katana Kusanagi (Lâmina Shinobi)
 `slot: arma · eixo: PD · sistema: chakra · tipo: Espada · tier: SS · preço: 2000000 · coleção: CURATED_ICONIC_ITEMS`
-**bg:** Lâmina fina e extremamente resistente, capaz de canalizar relâmpago sem perder o fio; acompanha seu portador original desde a juventude.
+**bg:** Exemplar mais velho do sabre de pele de arraia cinza e aço escuro que saiu da serra enevoada. Passou pela mão de três donos de cais sem criar um único dente no fio, mesmo conduzindo faísca seca na chuva.
 <!-- dados: {"_col":"CURATED_ICONIC_ITEMS","_ord":0,"name":"Katana Kusanagi (Lâmina Shinobi)","slot":"arma","axis":"PD","system":"chakra","kind":"Espada","tier":"SS","origin":"Anime (Shinobi)","method":"Com dono / personagem","owner":"Sasuke Uchiha","bg":"§bg","price":2000000} -->
 
 ## icone-katana-das-trevas — Katana das Trevas
