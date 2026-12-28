@@ -365,173 +365,173 @@
 
 ## JT-1331 — Olhar da Cachoeira
 `categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Devasta a mente do conjurador, cega a vista por dias e cobra semanas inteiras longe de briga.
+**Limite:** Mesmo uma onda mental desse tamanho cede a dor real lancinante, disciplina férrea ou descarga forte de chakra aliado.
+**Descrição:** Quem cruza o olhar sente uma correnteza sem margem puxando o corpo e o cais inteiro para o fundo. Centenas de brigões prendem o ar e desabam no seco esperando afogar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1330,"id":"JT-1331","name":"Olhar da Cachoeira","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1332 — Vazio de Cinzas
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa reserva funda de foco e deixa a cabeça oca pelo restante do dia, sem espaço para repetir.
+**Limite:** Quebra se alguém ferir o braço, estranhar uma anotação escrita ou receber impulso limpo de chakra.
+**Descrição:** Apaga da cabeça de uma patrulha inteira o rosto, o casaco e a voz de quem acabou de cruzar o portão. Abre passagem limpa para sair andando sem correria.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1331,"id":"JT-1332","name":"Vazio de Cinzas","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1333 — Sombra do Céu Aberto
 `categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Dura um instante e some no primeiro piscar firme ou sacudida de ombro.
+**Descrição:** Joga a sombra rápida de uma ave grande rente às costas do vigia. Rouba o olhar para o alto no exato momento de pular o muro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1332,"id":"JT-1333","name":"Sombra do Céu Aberto","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1334 — Miragem de Cristal
 `categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Cai assim que alguém toca o objeto, sente o peso real ou desconfia da cena.
+**Descrição:** Faz caneca vazia parecer cheia ou chave comum parecer dourada sobre o balcão. Truque velho de taverna para ganhar tempo antes da conta chegar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1333,"id":"JT-1334","name":"Miragem de Cristal","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1335 — Prisão de Jade
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia alta e aperta os olhos de quem sustenta a ilusão por minutos seguidos.
+**Limite:** Desmorona com golpe real contra a falsa parede, dor aguda ou corte rápido do transe.
+**Descrição:** Levanta muros verdes brilhantes na visão do adversário fechando três becos de uma vez. Empurra a fuga do infeliz direto para o canto onde o bando espera.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1334,"id":"JT-1335","name":"Prisão de Jade","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1336 — Vazio de Pólvora
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta reserva mediana e pede atenção firme para não embaralhar o próprio olfato.
+**Limite:** Quebra quando alguém vê fumaça real, sofre beliscão forte ou recebe toque de aliado.
+**Descrição:** Varre da cabeça de uma bateria inteira o cheiro de pólvora queimando. Deixa os artilheiros distraídos perto de pavio que já corre para o barril.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1335,"id":"JT-1336","name":"Vazio de Pólvora","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1337 — Vazio do Redemoinho
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige foco calmo em quem acompanha o leme rival e cansa rápido em mar bravo.
+**Limite:** Cai com toque de prumo no fundo, sacudida de colega ou quebra seca do transe.
+**Descrição:** Pinta calmaria lisa em cima de um canal cheio de redemoinhos para os olhos do timoneiro inimigo. Induz o casco a virar direto para as pedras.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1336,"id":"JT-1337","name":"Vazio do Redemoinho","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1338 — Véu do Crepúsculo
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena vigor severo, traz dor de cabeça de rachar e deixa a vista manchada até o dia seguinte.
+**Limite:** Desaba apenas se o alvo romper o próprio transe, sentir corte verdadeiro ou receber ajuda forte de aliado.
+**Descrição:** Tinge uma ilha inteira com luz alaranjada cansada onde cada aliado parece inimigo sangrando. A própria guarda se ataca no meio do tumulto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1337,"id":"JT-1338","name":"Véu do Crepúsculo","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1339 — Chuva de Cristal
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra fôlego largo e trava novas tentativas pesadas antes de descansar bem.
+**Limite:** Quebra com choque físico real, disciplina mental firme ou empurrão de chakra de um parceiro.
+**Descrição:** Faz dezenas de lascas brilhantes choverem na vista de uma escolta inteira. Trava o avanço com gente cobrindo a cabeça contra vidro que nunca cai.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1338,"id":"JT-1339","name":"Chuva de Cristal","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1340 — Nevoeiro de Chumbo
 `categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Dura poucos respiros e desmancha se o guarda abanar o rosto ou estranhar o cheiro.
+**Descrição:** Embaça meio palmo à frente de um vigia sentado com bafo falso de tabaco grosso. Rende dois segundos honestos para trocar uma carta ou pegar uma chave.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1339,"id":"JT-1340","name":"Nevoeiro de Chumbo","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1341 — Chuva do Juramento
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige controle firme e cobra recuperação breve para limpar o zumbido da própria testa.
+**Limite:** Cede ao primeiro tapa real, mordida na língua ou quebra do fluxo mental.
+**Descrição:** Faz cada pingo de chuva arder na pele do alvo como se uma promessa quebrada estivesse batendo ali. Desmonta respiração e firmeza no braço armado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1340,"id":"JT-1341","name":"Chuva do Juramento","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1342 — Eclipse do Lobo
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta reserva alta e deixa a vista seca ao desfazer a cena noturna.
+**Limite:** Desmancha com dor súbita, foco frio no próprio pulso ou auxílio rápido de aliado.
+**Descrição:** Entorta o luar do cais em um brilho baixo com sombra de bicho cercando as docas. Agita guardas e cães atrás de uma matilha que só existe na cabeça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1341,"id":"JT-1342","name":"Eclipse do Lobo","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1343 — Olhar do Redemoinho
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia mediana e pede jeito firme para acertar o tempo da piscada.
+**Limite:** Cai se o oponente fechar os olhos, levar pancada leve ou romper o transe.
+**Descrição:** Faz o horizonte piscar como farol rodando rápido demais no olho do rival. Embaralha distância e transforma dois passos em três no calor da luta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1342,"id":"JT-1343","name":"Olhar do Redemoinho","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1344 — Eco do Vendaval
 `categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Castiga sem piedade ouvidos e peito de quem abre o coro, cobrando semanas de resguardo e voz rouca.
+**Limite:** Mesmo tamanha ilusão cede diante de ferimento vivo, corte seco do próprio transe ou empurrão limpo de chakra aliado.
+**Descrição:** Enche uma baía inteira com estrondo falso de mastros partindo, pano rasgando e gritos de naufrágio. Quebra a ordem de uma esquadra antes da primeira bala sair.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1343,"id":"JT-1344","name":"Eco do Vendaval","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1345 — Canção do Lobo
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pede voz constante e gasta fôlego alto, exigindo pausa curta depois do trecho.
+**Limite:** Quebra com berro real de oficial, dor seca ou bloqueio do fluxo auditivo.
+**Descrição:** Solta uma ladainha lenta que enche uma ronda pequena de vontade de largar o posto e voltar ao abrigo. Desfaz formação sem precisar puxar aço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1344,"id":"JT-1345","name":"Canção do Lobo","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1346 — Vulto do Oeste
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia firme e exige olho atento nas bordas do beco.
+**Limite:** Desfaz-se com dor aguda, disparo certo através do vulto ou quebra de transe.
+**Descrição:** Lança três figuras apressadas correndo pelos telhados do lado contrário do cais. Puxa tiros, lanternas e perseguição para longe da fuga real.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1345,"id":"JT-1346","name":"Vulto do Oeste","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1347 — Miragem das Profundezas
 `categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Engana só até alguém bater a bota no chão ou quebrar a distração.
+**Descrição:** Faz poça rasa parecer buraco fundo ou disfarça uma pedra solta na subida do porto. Bom para arrancar tropeço de perseguidor apressado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1346,"id":"JT-1347","name":"Miragem das Profundezas","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1348 — Miragem do Crepúsculo
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta reserva moderada de foco e cansa um pouco a vista depois.
+**Limite:** Cai com golpe leve, conferência de sombra real ou corte de transe.
+**Descrição:** Entorta o ângulo aparente do sol baixo durante a tarde. Confunde atiradores e faz balas passarem um palmo fora do alvo no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1347,"id":"JT-1348","name":"Miragem do Crepúsculo","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1349 — Eco de Prata
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Machuca fundo a cabeça do usuário, puxa náusea forte e obriga descanso longo após o apito.
+**Limite:** Cede apenas a choque físico real, vontade disciplinada ou empurrão de chakra de um parceiro.
+**Descrição:** Dispara um trinado fino que atravessa um quartel inteiro e acorda tontura, enjoo e mão bamba antes do primeiro salto no muro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1348,"id":"JT-1349","name":"Eco de Prata","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1350 — Espectro do Leste
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige fôlego alto e cálculo firme de horizonte, cobrando repouso curto depois.
+**Limite:** Desaba se o vigia romper o transe, notar a falta de espuma na água ou receber toque de aliado.
+**Descrição:** Desenha uma vela branca deslizando longe sem deixar rastro de onda. Obriga vigias de costa a desviar patrulha atrás de barco vazio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1349,"id":"JT-1350","name":"Espectro do Leste","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1351 — Sombra de Obsidiana
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa força severa, deixa manchas cinzas na própria visão e pede horas de cama.
+**Limite:** Quebra com ferimento agudo, corte disciplinado do fluxo mental ou socorro firme de chakra aliado.
+**Descrição:** Apaga cor e distância em volta de um grupo inteiro como vidro fumê no rosto. Sem saber o que está perto ou longe, cada golpe corta só vento.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1350,"id":"JT-1351","name":"Sombra de Obsidiana","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1352 — Sussurro de Areia
 `categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pede controle fino do ouvido e gasta fôlego alto em lugares cheios.
+**Limite:** Desmancha com estalo real alto, beliscão ou quebra firme de foco.
+**Descrição:** Enche um corredor de passos falsos arrastando na areia e madeira seca. Deixa quem vigia de costas preso girando o pescoço até se cansar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1351,"id":"JT-1352","name":"Sussurro de Areia","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1353 — Olhar de Bronze
 `categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia mediana e pede calma na fala para não estragar a encenação.
+**Limite:** Cai assim que alguém fecha os olhos, leva esbarrão ou confere o objeto com atenção.
+**Descrição:** Gruda por segundos o olhar de um fiscal ou comprador numa tralha comum, fingindo brilho raro enquanto o parceiro limpa a mesa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1352,"id":"JT-1353","name":"Olhar de Bronze","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1354 — Sino do Trovão
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa na nuca e seca os lábios, travando outra descarga pesada antes da noite.
+**Limite:** Desfaz-se com dor física viva, quebra rápida do transe ou toque de aliado com chakra limpo.
+**Descrição:** Solta o impacto seco de um gongo rachado atrás dos olhos de vários rivais ao mesmo tempo. Embaralha audição e resposta no choque de entrada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1353,"id":"JT-1354","name":"Sino do Trovão","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1355 — Labirinto de Cinzas
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Suga energia severa, aperta o peito com tosse seca e cobra repouso longo para recuperar o norte.
+**Limite:** Quebra apenas com ferimento verdadeiro, corte disciplinado do transe ou chakra firme de um companheiro.
+**Descrição:** Estica um único beco de porto em dez cruzamentos iguais cheios de fuligem fria. Mantém oficiais veteranos correndo em círculo até acabar o fôlego.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1354,"id":"JT-1355","name":"Labirinto de Cinzas","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1356 — Sombra do Leão
