@@ -5,54 +5,54 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## TKI-FAC-corporacao-capsula — Corporação Cápsula
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · poder econômico: SS · poder militar: A · coleção: KI_FACCOES`
-**Ideologia:** Facilitar a vida nos oceanos com barcos compactos, rádios e ferramentas confiáveis.
-**Líder:** Bulma e engenheiros civis
-**Territórios:** Capital do Oeste
-**Inimigos:** Restos do Exército Laço Vermelho e ladrões de projeto.
-**Fonte:** dragonball.fandom.com/wiki/Capsule_Corporation
-[mestre] **Segredos:** Financia pesquisas de defesa costeira sempre mantendo portas abertas para velhos amigos.
+**Ideologia:** Encolher casco, tenda e oficina para dentro do bolso e entregar rádio que não falha na chuva grossa.
+**Líder:** Bulma e mecânicos de convés limpo
+**Territórios:** Baía das oficinas brancas do oeste
+**Inimigos:** Remanescentes do Laço Vermelho e mão leve em projeto alheio.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Paga pesquisa de guarita costeira do próprio caixa e sempre guarda um prato extra para companheiro antigo.
 
 ## TKI-FAC-exercito-laco-vermelho — Remanescentes do Laço Vermelho
 `mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · poder econômico: A · poder militar: S · coleção: KI_FACCOES`
-**Ideologia:** Retomar antigos arsenais e impor ordem fria sobre ilhas pequenas usando máquinas.
-**Líder:** Oficiais ocultos e engenheiros renegados
-**Territórios:** Bases escondidas
+**Ideologia:** Desenterrar depósito velho, parafusar lata blindada e pôr ilhota miúda na régua pela força seca.
+**Líder:** Oficiais sumidos do mapa e inventores expulsos
+**Territórios:** Porões e túneis de ilha seca
 **Inimigos:** Corporação Cápsula e mestres das praias.
-**Fonte:** dragonball.fandom.com/wiki/Red_Ribbon_Army
-[mestre] **Segredos:** Escondem oficinas subterrâneas esperando reativar projetos antigos descartados.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Reabriram galpão debaixo da pedra tentando ligar máquinas que já deram pane feia décadas atrás.
 
 ## TKI-FAC-guilda-do-torneio — Comissão do Torneio Mundial
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · poder econômico: A · poder militar: B · coleção: KI_FACCOES`
-**Ideologia:** Organizar duelos justos e festivos que reúnem todos os mares uma vez por ciclo.
-**Líder:** Apresentador veterano e juízes
+**Ideologia:** Limpar o tatame, conferir o gongo e juntar lutador de toda maré numa festa justa sem faca escondida.
+**Líder:** Locutor de voz rouca e bandeirinhas veteranos
 **Territórios:** Arena do Torneio Mundial
-**Inimigos:** Trapaceiros e brigas fora da quadra.
-**Fonte:** dragonball.fandom.com/wiki/World_Martial_Arts_Tournament
-[mestre] **Segredos:** Ainda tenta lidar com a fama barulhenta de campeões teatrais sem afastar guerreiros reais.
+**Inimigos:** Marmelada de aposta e briga de rua fora do ringue.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Suam frio tentando conter campeão espalhafatoso de jornal sem espantar quem sabe bater de verdade.
 
 ## TKI-FAC-guardioes-da-torre — Guardiões do Templo Celeste
 `mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · poder econômico: B · poder militar: SS · coleção: KI_FACCOES`
-**Ideologia:** Vigiar os ventos altos, preservar sementes medicinais e barrar ambição cega.
+**Ideologia:** Olhar o horizonte lá de cima, secar folha de cura em balaio e segurar gente apressada antes do estrago.
 **Líder:** Kami-Sama, Dende e Korin
-**Territórios:** Torre do Vazio e Base de Korin
-**Inimigos:** Invasores egoístas e rupturas no céu.
-**Fonte:** dragonball.fandom.com/wiki/The_Lookout
-[mestre] **Segredos:** Guardam registros antigos sobre como conter ameaças sem despertar pânico nos portos.
+**Territórios:** Platô alto das nuvens e pilar de pedra
+**Inimigos:** Ganância de casco armado e vento torto que racha o céu.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Guardam caderno gasto com receitas de contenção para não botar o porto de baixo correndo em pânico.
 
 ## TKI-FAC-conselho-namek — Conselho Verde de Namek
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · poder econômico: B · poder militar: S · coleção: KI_FACCOES`
-**Ideologia:** Viver em harmonia simples cuidando das árvores e protegendo relíquias de lenda.
-**Líder:** Patriarcas e Piccolo
+**Ideologia:** Regar árvore fina, pescar o bastante para o jantar e não deixar relíquia verde cair em mão ruim.
+**Líder:** Anciões da lagoa e Piccolo
 **Territórios:** Arquipélago Namek Verde
-**Inimigos:** Saqueadores atraídos pela lenda das esferas.
-**Fonte:** dragonball.fandom.com/wiki/Namekians
-[mestre] **Segredos:** Decidem em conjunto quando ajudar visitantes ou ocultar as trilhas da lagoa.
+**Inimigos:** Piratas atraídos por conversa de tesouro antigo.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Só abrem as trilhas do mangue depois de votar em roda; forasteiro armado anda em círculo até desistir.
 
 ## TKI-FAC-frota-do-imperador-ki — Frota do Imperador Frio
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · poder econômico: SS · poder militar: SSS · coleção: KI_FACCOES`
-**Ideologia:** Subjugar portos distantes cobrando tributo pela força bruta e medo constante.
-**Líder:** Freeza
-**Territórios:** Rotas externas do Novo Mundo
-**Inimigos:** Clãs guerreiros do leste e aliança das praias.
-**Fonte:** dragonball.fandom.com/wiki/Frieza_Force
-[mestre] **Segredos:** Mesmo derrotada antes, partes da frota ainda rondam enseadas frias buscando vingança.
+**Ideologia:** Encostar na baía, apontar boca de canhão e cobrar imposto salgado sem aceitar conversa fiada.
+**Líder:** Freeza, o Imperador
+**Territórios:** Rotas frias da borda do Novo Mundo
+**Inimigos:** Lutadores das enseadas do leste e coligação das praias.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Mesmo depois do tombo feio, restos dessa esquadra ainda espreitam ilhas geladas esperando hora de revidar.
