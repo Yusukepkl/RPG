@@ -2,92 +2,92 @@
 
 ## JT-0093 — Mokuton: Jukai Kōtan
 `categoria: Kekkei Genkai · rank: S · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exposto a fogo extremo em escala massiva se não reforçado.
-**Descrição:** Faz brotar uma floresta densa e mortal em segundos sobre qualquer terreno.
+**Limite:** Fogo largo e contínuo queima os brotos novos antes que criem casca grossa e fecha o avanço.
+**Descrição:** Arranca da terra ou de frestas no piso uma mata inteira de troncos retorcidos em poucas batidas de coração. Raízes grossas levantam casa, travam leme em praia rasa e engolem praça inteira sob copa fechada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":92,"id":"JT-0093","name":"Mokuton: Jukai Kōtan","category":"Kekkei Genkai","rank":"S","nature":"Madeira (Mokuton)","origin":"Canônico (Naruto)","cost":"Chakra elevado de linhagem Senju.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0094 — Mokuton: Kajukai Kōrin
 `categoria: Kekkei Genkai · rank: S · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Fogo intenso pode abrir clareiras no pólen.
-**Descrição:** Floresta florida que expele pólen narcótico capaz de derrubar exércitos.
+**Limite:** Labareda aberta rasga corredores no ar e o vento de alto-mar dispersa depressa o pó doce.
+**Descrição:** Faz irromper uma touceira de flores graúdas que despeja pólen espesso com cheiro de mel velho sobre todo o redor. Quem puxa o ar sem pano úmido no rosto cai tonto no meio do passo, perdendo o rumo antes do choque.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":93,"id":"JT-0094","name":"Mokuton: Kajukai Kōrin","category":"Kekkei Genkai","rank":"S","nature":"Madeira (Mokuton)","origin":"Canônico (Shippūden)","cost":"Consumo maciço de chakra.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0095 — Hyōton: Makyō Hyōshō
 `categoria: Kekkei Genkai · rank: A · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Vulnerável a chakra extremo de besta ou ataques de alto impacto.
-**Descrição:** Ergue uma cúpula de espelhos de gelo pelos quais o usuário viaja em alta velocidade.
+**Limite:** Pancada bruta ou onda de calor forte estilhaça os painéis de uma só vez e expõe quem está lá dentro.
+**Descrição:** Fecha o adversário num cerco de lâminas de gelo polido que refletem cada gesto como espelhos de cabina. O portador salta de uma placa à outra em velocidade de flecha, riscando o ar por todos os lados até a saída sumir.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":94,"id":"JT-0095","name":"Hyōton: Makyō Hyōshō","category":"Kekkei Genkai","rank":"A","nature":"Gelo (Hyōton)","origin":"Canônico (Naruto)","cost":"Dreno contínuo de chakra e vigor.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0096 — Yōton: Yōkai no Jutsu
 `categoria: Kekkei Genkai · rank: A · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Descrição:** Expele lava ácida capaz de derreter até mesmo ossos e armaduras.
+**Descrição:** Cospe um jato grosso de rocha derretida com cheiro azedo que fura ferro forjado, estala osso e abre cratera na doca. Se encostar na água rasa, levanta nuvem de fumaça branca que queima garganta como pimenta seca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":95,"id":"JT-0096","name":"Yōton: Yōkai no Jutsu","category":"Kekkei Genkai","rank":"A","nature":"Lava (Yōton)","origin":"Canônico (Shippūden)","cost":"Alto gasto de fogo e terra fundidos.","limit":"Resfriamento rápido por Suiton massivo.","desc":"§Descrição"} -->
 
 ## JT-0097 — Futton: Kōmu no Jutsu
 `categoria: Kekkei Genkai · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Controle cuidadoso de acidez para não ferir aliados.
-**Limite:** Vento forte dispersa a névoa em campo aberto.
-**Descrição:** Libera névoa ácida que corrói metais e até a caixa torácica do Susanoo.
+**Custo:** Exige mão firme para dosar o azedume no ar e não corroer as botas dos próprios companheiros.
+**Limite:** Em praia aberta ou convés sob vendaval, a névoa se espalha depressa e perde a mordida.
+**Descrição:** Solta uma neblina morna e esverdeada que devora corrente de âncora, fivela de couro e armadura grossa como ferrugem acelerada. Em corredor de forte ou porão baixo, quem não segura o fôlego sai tossindo sem enxergar o próprio punho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":96,"id":"JT-0097","name":"Futton: Kōmu no Jutsu","category":"Kekkei Genkai","rank":"A","nature":"Vapor (Futton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0098 — Jiton: Satetsu (Areia de Ferro)
 `categoria: Kekkei Genkai · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Fogo extremo/desmagnetização reduzem temporariamente a mobilidade.
-**Descrição:** Manipula nuvens de areia de ferro em lanças, muros e blocos esmagadores.
+**Limite:** Calor extremo ou descarga que bagunça o magnetismo faz os grãos caírem soltos como cascalho morto.
+**Descrição:** Levanta nuvens pretas de pó de ferro e as junta no ar em estacas, muralhas espessas e blocos que esmagam até paredão. Na beira de cais ou arsenal velho, quanto mais sucata enferrujada houver, maior o estrago da chuva cinzenta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":97,"id":"JT-0098","name":"Jiton: Satetsu (Areia de Ferro)","category":"Kekkei Genkai","rank":"S","nature":"Magnetismo (Jiton)","origin":"Canônico (Shippūden)","cost":"Exige manipulação magnética constante.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0100 — Bakuton: C0 (Explosão Final)
 `categoria: Kekkei Genkai · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser neutralizado por Raiton ou fuga dimensional.
-**Descrição:** Detonação suicida que vaporiza um raio de quilômetros.
+**Limite:** Um choque elétrico preciso antes do clarão apaga a carga, e quem corre para fora da onda ainda escapa inteiro.
+**Descrição:** Ato derradeiro que queima o próprio corpo como um paiol de pólvora, varrendo ilhota e baía num clarão branco de léguas. Não sobra casco, pedra ou bandeira de pé, e muito menos quem decidiu acender o estopim.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":99,"id":"JT-0100","name":"Bakuton: C0 (Explosão Final)","category":"Kekkei Genkai","rank":"SS","nature":"Explosão (Bakuton)","origin":"Canônico (Shippūden)","cost":"Sacrifício absoluto da própria vida.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0101 — Shōton: Suishō Meikyū
 `categoria: Kekkei Genkai · rank: S · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Forte ressonância sônica ou força extrema trinca o cristal.
-**Descrição:** Cria um labirinto de cristais espelhados que confunde percepção e chakra.
+**Limite:** Batida sônica grave ou martelada brutal trinca as paredes facetadas e derruba o teto em estilhaços.
+**Descrição:** Ergue um dédalo de chapas rosadas e translúcidas que multiplicam o reflexo e abafam passos e energia interna. O alvo gira em círculos tentando achar a saída verdadeira enquanto cada esquina devolve o próprio rosto assustado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":100,"id":"JT-0101","name":"Shōton: Suishō Meikyū","category":"Kekkei Genkai","rank":"S","nature":"Cristal (Shōton)","origin":"Canônico (Shippūden)","cost":"Chakra elevado em moldagem geométrica.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2571 — Manto da Cicatriz (Gelo)
 `categoria: Kekkei Genkai · rank: B · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Gelo (Hyōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige controle firme da respiração e cobra um descanso curto para destravar as juntas frias.
+**Limite:** Funciona apenas em quem herdou sangue misto de água e vento capaz de sustentar a têmpera fria.
+**Descrição:** Traz um véu fino de escamas de gelo sobre ombros e costas que apara estilhaço e esfria quem tenta agarrar. Em dia de calor brabo, dura menos e pinga como vela derretida sobre as tábuas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2570,"id":"JT-2571","name":"Manto da Cicatriz (Gelo)","category":"Kekkei Genkai","rank":"B","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2572 — Núcleo do Crepúsculo (Magnetismo)
 `categoria: Kekkei Genkai · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Magnetismo (Jiton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobrança brutal que derruba o portador exausto e entorta toda bússola e agulha num raio de léguas.
+**Limite:** Só responde a herdeiros de linhagem dupla afinada em terra e vento, fora o risco de atrair metal errado.
+**Descrição:** Crava um vórtice magnético pesado no peito do terreno, arrancando pregos de casco, canhões presos no convés e armas direto dos cintos. Quando o redemoinho solta tudo de volta, a ilha vira sucata retorcida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2571,"id":"JT-2572","name":"Núcleo do Crepúsculo (Magnetismo)","category":"Kekkei Genkai","rank":"SS","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2573 — Pilar de Jade (Katon)
 `categoria: Kekkei Genkai · rank: A · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Katon) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esquenta o sangue até arder a garganta e corta o fôlego, limitando repetições no mesmo dia.
+**Limite:** Depende de sangue antigo ligado ao fogo puro; longe de oxigênio seco, a coluna encolhe pela metade.
+**Descrição:** Sobe uma labareda alta e esverdeada direto do chão como fumaça de cobre queimando, abrindo buraco em toldo e torrando cordame. O cheiro acre gruda no cabelo e avisa a quilômetros que a briga azedou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2572,"id":"JT-2573","name":"Pilar de Jade (Katon)","category":"Kekkei Genkai","rank":"A","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2574 — Arte de Linhagem da Fênix (Tufão)
 `categoria: Kekkei Genkai · rank: SS · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Tufão (Taifū)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arranca todo o fôlego restante e rasga a pele dos ombros, virando o clima em volta por horas.
+**Limite:** Só quem carrega dupla linhagem de vento e tempestade segura o centro sem ser atirado mar adentro.
+**Descrição:** Desce um paredão circular de ventania tão pesado que enverga palmeira até partir e faz escuna subir no ar como papel. Lá fora ninguém ouve ordem; lá dentro o silêncio pesa igual a tampa de chumbo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2573,"id":"JT-2574","name":"Arte de Linhagem da Fênix (Tufão)","category":"Kekkei Genkai","rank":"SS","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2575 — Arte de Linhagem de Fumaça (Vapor)
 `categoria: Kekkei Genkai · rank: B · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Vapor (Futton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa reserva funda de água e fogo do corpo, deixando o pulso seco e pedindo um gole longo depois.
+**Limite:** Restrito a quem herda veia dupla de água e chama; no frio cortante da serra, o jato condensa cedo demais.
+**Descrição:** Sopra baforadas espessas de vapor morno que cegam vigia, soltam cola de vela e queimam rosto desprotegido sem levantar labareda. Em beco estreito de estaleiro, basta uma descarga para virar o jogo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2574,"id":"JT-2575","name":"Arte de Linhagem de Fumaça (Vapor)","category":"Kekkei Genkai","rank":"B","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2576 — Manto de Areia (Calor)
 `categoria: Kekkei Genkai · rank: C · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Calor (Shakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto medido que seca os lábios e pede água fresca, mas cabe bem em mais de uma investida.
+**Limite:** Exige herança dupla de fogo e vento; contra mar aberto ou enchente súbita, esfria antes de morder.
+**Descrição:** Rodeia o corpo com uma camada de ar ressecado e quente que evapora suor e racha madeira leve ao encostar. Útil para desviar chuvisco, enxotar bicho e arrancar a água de quem chega perto demais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2575,"id":"JT-2576","name":"Manto de Areia (Calor)","category":"Kekkei Genkai","rank":"C","nature":"Calor (Shakuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2577 — Prisão da Cicatriz (Lava)
