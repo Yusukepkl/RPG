@@ -677,81 +677,81 @@
 **Descrição:** Gaveta portátil selada com Espaço-Tempo que guarda chave, frasco ou faca curta fora da vista e devolve direto para a mão do portador quando a trava bate.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2969,"id":"JT-2970","name":"Gaveta de Passo Curto","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2971 — Bobina da Fênix (Suiton) — Forma 8
-`categoria: Karma / Ferramenta Ninja · rank: B · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+## JT-2971 — Carretel de Ressaca
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: B · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige fôlego firme para segurar o coice no antebraço e cobra uma pausa curta entre disparos seguidos.
 **Limite:** O tambor seca depois de poucas descargas e trava se entrar salitre grosso ou areia no engate.
 **Descrição:** Um carretel de pulso dispara fios grossos de água sob pressão direto da manga, abrindo buraco em barril e empurrando gente para fora da amurada. Como o recuo puxa o ombro, quem atira sem firmar o pé acaba no chão antes do alvo.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2970,"id":"JT-2971","name":"Bobina da Fênix (Suiton) — Forma 8","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Suiton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2970,"id":"JT-2971","name":"Carretel de Ressaca","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Suiton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2972 — Disparo da Lua Negra (Doton) — Forma 8
-`categoria: Karma / Ferramenta Ninja · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+## JT-2972 — Pistão de Basalto
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Pesa no antebraço e exige pulso firme, deixando a mão dormente depois de soltar uma sequência fechada.
 **Limite:** Precisa de pastilhas de argila carregadas antes da briga; sem cartucho novo, vira só bracelete pesado.
 **Descrição:** Dispositivo de braço que cospe lascas compactas de pedra em linha reta, com força para lascar mastro e quebrar escotilha. Na mão de quem lê o vento de través, derruba barricada de porto sem levantar poeira à toa.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2971,"id":"JT-2972","name":"Disparo da Lua Negra (Doton) — Forma 8","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2971,"id":"JT-2972","name":"Pistão de Basalto","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2973 — Cartucho de Ferro (Tempestade) — Forma 7
-`categoria: Karma / Ferramenta Ninja · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Cartucho de Ferro (Tempestade) — Forma 7
+## JT-2973 — Câmara do Farol Quebrado
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Câmara do Farol Quebrado
 **Custo:** Esvazia o fôlego inteiro do portador, racha a pele do braço e queima o mecanismo logo após a abertura.
 **Limite:** Exige duas cargas seladas intactas em casco seco; um trinco úmido demais faz a descarga explodir no próprio cais.
 **Descrição:** Ampola de ferro marinho e selo de tempestade que libera um feixe largo de luz e trovão capaz de partir galeão ao meio na linha d'água. O clarão deixa o porto surdo por um bom tempo e derrete a fivela no pulso de quem puxou o gatilho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2972,"id":"JT-2973","name":"§Nome","category":"Karma / Ferramenta Ninja","rank":"SS","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2974 — Lâmina do Sol Poente — Forma 3
-`categoria: Karma / Ferramenta Ninja · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-2974 — Gume de Corda Tensa
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Corta o fôlego e castiga os tendões do punho, impedindo mais de poucos arremessos seguidos no mesmo combate.
 **Limite:** Depende da mola principal bem lubrificada; um golpe de lâmina mais dura emperra o recolhimento no meio da luta.
 **Descrição:** Ferramenta de mola que ejeta um fio laminado capaz de atravessar tábuas e amarrar perna em movimento antes de voltar para a carcaça. Não leva fogo nem faísca, mas exige olho bom para não fatiar o próprio cordame.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2973,"id":"JT-2974","name":"Lâmina do Sol Poente — Forma 3","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2973,"id":"JT-2974","name":"Gume de Corda Tensa","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2975 — Pulso de Cristal (Explosão) — Forma 2
-`categoria: Karma / Ferramenta Ninja · rank: C · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-2975 — Bico de Pólvora Seca
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: C · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Gasta energia modesta e pede recarga manual de espoleta, sem derrubar o portador no meio do tumulto.
 **Limite:** Chuva forte ou borrifo de onda encharca a mecha e transforma a descarga num assobio cinzento.
 **Descrição:** Injetor preso à luva que arremessa bolinhas crepitantes até dez passos de distância, ótimas para abrir fumaça na rampa de embarque e quebrar caixote. Faz barulho de canhão pequeno, mas não derruba muralha de pedra.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2974,"id":"JT-2975","name":"Pulso de Cristal (Explosão) — Forma 2","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Explosão (Bakuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2974,"id":"JT-2975","name":"Bico de Pólvora Seca","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Explosão (Bakuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2976 — Lente da Lua Negra — Forma 10
-`categoria: Karma / Ferramenta Ninja · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-2976 — Monóculo de Falsa Derrota
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Puxa uma fatia firme de concentração e deixa a vista ardendo se for ativado várias vezes em sequência.
 **Limite:** Precisa de luz ambiente e perde o truque diante de quem fecha os olhos ou briga guiado pelo tato.
 **Descrição:** Lente dobrável de latão que entorta o contorno da luz e atrasa a noção de distância de quem encara o aro. Serve menos para derrubar e mais para fazer o contramestre errar a machadada e cair de peito no convés.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2975,"id":"JT-2976","name":"Lente da Lua Negra — Forma 10","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2975,"id":"JT-2976","name":"Monóculo de Falsa Derrota","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2977 — Bobina do Trovão — Forma 7
-`categoria: Karma / Ferramenta Ninja · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-2977 — Catraca de Ancoragem
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Pede apenas o arranque do ombro e uma reserva comum de vigor para manter o cabo firme.
 **Limite:** O gancho só segura onde o dente morde; casco forrado de bronze liso ou gelo faz a ponta escorregar.
 **Descrição:** Lançador compacto de gancho que agarra vergas, balaustradas ou alças de baú para puxar o corpo através do convés. Em briga apertada de taverna, serve igualmente para arrancar banco e jogar no pé de quem vem correndo.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2976,"id":"JT-2977","name":"Bobina do Trovão — Forma 7","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2976,"id":"JT-2977","name":"Catraca de Ancoragem","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2978 — Drone do Relâmpago (Poeira) — Forma 4
-`categoria: Karma / Ferramenta Ninja · rank: A · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-2978 — Mariposa de Cal Viva
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: A · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Pesa tanto na energia quanto nas peças descartáveis, limitando o uso a um ou dois voos por jornada.
 **Limite:** Rajada forte de mar empurra a peça fora do rumo, e uma pedrada bem dada desmonta a asa de lata.
 **Descrição:** Brinquedo caro de oficina que sobe zumbindo como besouro e fecha um cone seco onde madeira, cabo e pedra viram farinha branca. Quem inventou jurou que era para limpar craca de casco, mas ninguém acredita.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2977,"id":"JT-2978","name":"Drone do Relâmpago (Poeira) — Forma 4","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2977,"id":"JT-2978","name":"Mariposa de Cal Viva","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2979 — Bobina do Lobo (Vapor) — Forma 3
-`categoria: Karma / Ferramenta Ninja · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+## JT-2979 — Caldeira de Manga
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Aquece o antebraço até o limite suportável e obriga a esfriar a braçadeira antes de soltar nova lufada.
 **Limite:** Se o selo interno rachar durante a fervura, a válvula vaza para trás e cozinha o couro da própria luva.
 **Descrição:** Tubo ajustado sob o punho que cospe vapor ácido e fervente capaz de embaçar luneta e descascar metal em segundos. Dentro de porão fechado, limpa o corredor inteiro, inclusive de quem esqueceu de segurar o fôlego.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2978,"id":"JT-2979","name":"Bobina do Lobo (Vapor) — Forma 3","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2978,"id":"JT-2979","name":"Caldeira de Manga","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2980 — Disparo do Sol Poente (Raiton) — Forma 9
-`categoria: Karma / Ferramenta Ninja · rank: C · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Disparo do Sol Poente (Raiton) — Forma 9
+## JT-2980 — Faisqueiro de Latão
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: C · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Faisqueiro de Latão
 **Custo:** Cobra gasto médio de energia e deixa os dedos formigando por alguns instantes após o estalo.
 **Limite:** Perde alcance em neblina salgada, que rouba metade da carga antes do arco encostar no alvo.
 **Descrição:** Peça simples que solta um estalo elétrico direto da junta do dedo, dando choque bastante para soltar faca e arrepiar barba. Não derruba gigante, mas vira mão na roda contra quem adora segurar corrente de ferro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2979,"id":"JT-2980","name":"§Nome","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2981 — Disparo de Espinhos (Tufão) — Forma 2
-`categoria: Karma / Ferramenta Ninja · rank: S · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+## JT-2981 — Sopro de Sereia de Ferro
+`original: sim · categoria: Karma / Ferramenta Ninja · rank: S · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Sugar o ar em volta castiga os pulmões, cansa o ombro até tremer e trinca as aletas do funil ao final.
 **Limite:** A boca da peça entorta com detrito pesado e exige estabilidade do selo Karma para não rasgar o próprio braço.
 **Descrição:** Trombeta estreita de liga leve que, alimentada pelo selo Karma, concentra uma ventania giratória capaz de varrer velame e entornar chalupa. Depois do estrondo, o porto parece quieto demais e o atirador passa minutos cuspindo sal.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2980,"id":"JT-2981","name":"Disparo de Espinhos (Tufão) — Forma 2","category":"Karma / Ferramenta Ninja","rank":"S","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2980,"id":"JT-2981","name":"Sopro de Sereia de Ferro","category":"Karma / Ferramenta Ninja","rank":"S","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
