@@ -629,186 +629,186 @@
 
 ## JJ-086 — Técnica Amaldiçoada #2: Domínio do Mar
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Domínio Simples / Anti-Domínio (Grau 2) com custo e limitação rígidos.
+**Custo:** Pede ombro solto e gasto contínuo pra girar o arco de energia sem perder o pé.
+**Limite:** Aguenta bem em corredor e beco, mas racha depressa sob domínio de Grau Especial.
+**Descrição:** Gira o aro anti-domínio na altura da cintura como uma alavanca curta. Segura rajada e golpe garantido que chegam pelas costas enquanto a mão da frente continua livre.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":85,"id":"JJ-086","name":"Técnica Amaldiçoada #2: Domínio do Mar","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-087 — Técnica Amaldiçoada #3: Energia do Mar
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Energia Amaldiçoada / Voto (Grau 1) com custo e limitação rígidos.
+**Custo:** Enquanto há fartura na mesa ou no barril, a energia amaldiçoada sai mais rala e contida.
+**Limite:** Só solta o peso cheio quando a reserva de água ou comida do grupo cai pela metade.
+**Descrição:** Promessa seca nascida em travessia de calmaria. Guarda o grosso do fôlego pro aperto final, quando já não resta conforto pra negociar.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":86,"id":"JJ-087","name":"Técnica Amaldiçoada #3: Energia do Mar","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-088 — Técnica Amaldiçoada #4: Restrição do Mar
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #4: Restrição do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Restrição Celestial (Grau Especial) com custo e limitação rígidos.
+**Custo:** Vive com tosse curta e não aguenta corrida comprida nem carga de dez quarteirões.
+**Limite:** Se o combate vira perseguição longa em campo aberto, o pulmão cobra caro antes do décimo passo.
+**Descrição:** Restrição pesada que corta o fôlego de fumaça e transforma cada soco parado em tranco de canhão curto. A junta fecha estalando e racha pedra de cais sem precisar de impulso.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":87,"id":"JJ-088","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-089 — Técnica Amaldiçoada #5: Técnica do Mar
 `categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Técnica Inata (Grau 4) com custo e limitação rígidos.
+**Custo:** Bebe um fio miúdo de fôlego por nó amarrado e some quando a corda seca ao sol.
+**Limite:** Truque modesto de convés; cede fácil pra lâmina afiada ou força bruta acima da média.
+**Descrição:** Carimba a volta da corda molhada com um pingo de energia amaldiçoada. Nó de amarra, rede ou laço de carga fica travado firme mesmo lavado de chuva e sangue.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":88,"id":"JJ-089","name":"Técnica Amaldiçoada #5: Técnica do Mar","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-090 — Técnica Amaldiçoada #6: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Drena um pedaço bom da reserva pra manter o chão pegajoso sob as botas.
+**Limite:** Domínio simples e sem acerto garantido; qualquer salto largo ou vento forte quebra a calma do piso.
+**Descrição:** Cerca vinte passos de pedra seca e cobre tudo com um lodo raso cor de ferrugem. Quem pisa forte atola até o tornozelo e perde o tempo da esquiva.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":89,"id":"JJ-090","name":"Técnica Amaldiçoada #6: Expansão do Mar","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-091 — Técnica Amaldiçoada #7: Domínio do Mar
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Domínio Simples / Anti-Domínio (Grau 2) com custo e limitação rígidos.
+**Custo:** Exige equilíbrio fino na ponta dos pés e torce o joelho se o barco inclinar demais.
+**Limite:** Segura dois impactos garantidos antes de empurrar o corpo pra trás e desfazer a guarda.
+**Descrição:** Estreita o círculo anti-domínio até caber só sob a largura de uma prancha. Menos área pra cuidar deixa a defesa mais dura nos calcanhares.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":90,"id":"JJ-091","name":"Técnica Amaldiçoada #7: Domínio do Mar","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-092 — Técnica Amaldiçoada #8: Energia do Mar
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Energia Amaldiçoada / Voto (Grau 1) com custo e limitação rígidos.
+**Custo:** Pede jogar um cobre real à vista antes do primeiro golpe; trapaça anula o acordo.
+**Limite:** Se a moeda cair do lado errado, o usuário luta a briga inteira com a energia amaldiçoada travada pela metade.
+**Descrição:** Pacto arriscado de mesa de porto que amarra o fluxo da briga no giro da sorte. Quando a face certa para pra cima, os punhos queimam pesados como chumbo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":91,"id":"JJ-092","name":"Técnica Amaldiçoada #8: Energia do Mar","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-093 — Técnica Amaldiçoada #9: Restrição do Mar
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #9: Restrição do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Restrição Celestial (Grau Especial) com custo e limitação rígidos.
+**Custo:** Perde tato fino, calor e qualquer arrepio nas duas palmas pro resto da vida.
+**Limite:** Não sente quando o próprio dedo trinca ou sangra, o que engana até médico experiente.
+**Descrição:** As mãos viram dois blocos de pele fria e dura feito bigorna molhada. Dobra corrente de âncora no braço e segura fio de sabre nu sem deixar cair uma gota.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":92,"id":"JJ-093","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-094 — Técnica Amaldiçoada #10: Técnica do Mar
 `categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Técnica Inata (Grau 4) com custo e limitação rígidos.
+**Custo:** Arde na ponta do nariz e arranca espirro quando fica ligado perto de cais fedido.
+**Limite:** Só fareja maldição fraca e escondida a curta distância; nada forte demais se deixa pegar assim.
+**Descrição:** Afina o olfato pra pegar cheiro de ferro azedo atrás de barril, alçapão ou mala trancada. Ajuda a não abrir baú podre de surpresa no meio da noite.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":93,"id":"JJ-094","name":"Técnica Amaldiçoada #10: Técnica do Mar","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-095 — Técnica Amaldiçoada #11: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #11: Expansão do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Exige ficar parado perto de uma das paredes enquanto segura o teto falso.
+**Limite:** Não tem acerto garantido e derruba sozinho se o próprio usuário perder a calma ou levar queda forte.
+**Descrição:** Levanta um quadrado abafado de caixotes velhos e lona grossa que engole tiro, grito e eco de bota. Lá fora parece que a rua inteira tá dormindo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":94,"id":"JJ-095","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-096 — Técnica Amaldiçoada #12: Domínio do Mar
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Domínio Simples / Anti-Domínio (Grau 2) com custo e limitação rígidos.
+**Custo:** Esquenta e pesa no ombro como casaco molhado, drenando fôlego em briga demorada.
+**Limite:** Protege mal contra corte direto de espada pesada ou pressão de Grau Especial.
+**Descrição:** Puxa uma camada grossa de energia amaldiçoada rente à camisa pra filtrar névoa tóxica e agulha fina dentro de domínio inimigo. Cheiro de estopa úmida cobre o corpo inteiro.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":95,"id":"JJ-096","name":"Técnica Amaldiçoada #12: Domínio do Mar","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-097 — Técnica Amaldiçoada #13: Energia do Mar
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Energia Amaldiçoada / Voto (Grau 1) com custo e limitação rígidos.
+**Custo:** Obriga a engolir ou aparar o primeiro golpe da luta sem soltar um fio de energia amaldiçoada.
+**Limite:** Contra adversário que derruba em uma única pancada, o pedágio sai caro demais pra compensar.
+**Descrição:** Amarra a reserva inteira até o couro pagar a entrada da briga. Passado esse primeiro estrago, cada soco e bloqueio seguinte sai com o dobro da massa.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":96,"id":"JJ-097","name":"Técnica Amaldiçoada #13: Energia do Mar","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-098 — Técnica Amaldiçoada #14: Restrição do Mar
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #14: Restrição do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Restrição Celestial (Grau Especial) com custo e limitação rígidos.
+**Custo:** Perde todas as cores do mundo e fica praticamente cego sob o sol aberto do meio-dia.
+**Limite:** Combate em convés claro sem chapéu ou venda vira armadilha na primeira volta do sol.
+**Descrição:** Quando a luz apaga, o olho nu atravessa parede de tábua e enxerga cada risco de energia amaldiçoada e cada batida de pulso escondida no breu.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":97,"id":"JJ-098","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-099 — Técnica Amaldiçoada #15: Técnica do Mar
 `categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Técnica Inata (Grau 4) com custo e limitação rígidos.
+**Custo:** Esquenta a ponta do polegar até dar bolha se insistir além de poucos segundos.
+**Limite:** Só corrói ferrugem fina de cadeado miúdo, prego ou dobradiça velha; ferro novo ri do truque.
+**Descrição:** Pinga uma gota esverdeada de calor ácido direto no metal gasto. Bom pra abrir baú esquecido em porto sem fazer barulho de pé de cabra.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":98,"id":"JJ-099","name":"Técnica Amaldiçoada #15: Técnica do Mar","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-100 — Técnica Amaldiçoada #16: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #16: Expansão do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Consome ar do próprio peito pra manter a corrente rodando entre as tábuas.
+**Limite:** Cúpula estreita e sem acerto garantido; cai se alguém arrombar a porta dos fundos com peso.
+**Descrição:** Monta um beco comprido de madeira torta onde o vento vira de frente sem trégua. Quem tenta correr pra cima volta empurrado pra soleira, de olho cheio de areia.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":99,"id":"JJ-100","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-101 — Técnica Amaldiçoada #17: Domínio do Mar
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Domínio Simples / Anti-Domínio (Grau 2) com custo e limitação rígidos.
+**Custo:** Aperta a respiração curta nas costelas e impede fôlego fundo enquanto fica amarrado.
+**Limite:** Não cobre perna nem cabeça; contra domínio de Grau Especial racha depois de poucas investidas.
+**Descrição:** Passa uma faixa dura de energia amaldiçoada em volta do tronco pra evitar que acerto garantido arranque o ar de uma vez. Quem luta de peito aberto agradece.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":100,"id":"JJ-101","name":"Técnica Amaldiçoada #17: Domínio do Mar","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-102 — Técnica Amaldiçoada #18: Energia do Mar
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Energia Amaldiçoada / Voto (Grau 1) com custo e limitação rígidos.
+**Custo:** Proíbe falar, gritar ou dar ordem durante a luta inteira; um único som derruba o trato.
+**Limite:** Ruim demais pra comandar bando em convés barulhento ou avisar amigo de emboscada.
+**Descrição:** Voto de silêncio seco que troca cada palavra poupada por densidade bruta na hora de aparar golpe e responder no contra-ataque.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":101,"id":"JJ-102","name":"Técnica Amaldiçoada #18: Energia do Mar","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-103 — Técnica Amaldiçoada #19: Restrição do Mar
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #19: Restrição do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Restrição Celestial (Grau Especial) com custo e limitação rígidos.
+**Custo:** Nunca mais dorme de verdade, carrega olheira funda e perde paciência fácil no convés.
+**Limite:** Corpo exausto cicatriza devagar fora de combate e sente mais febre comum.
+**Descrição:** Mesmo de olho fechado no beliche, o corpo vira sozinho e apara faca, corda ou passo sorrateiro no escuro. Ninguém pega esse vigia de calças curtas.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":102,"id":"JJ-103","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-104 — Técnica Amaldiçoada #20: Técnica do Mar
 `categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Técnica Inata (Grau 4) com custo e limitação rígidos.
+**Custo:** Precisa tocar o chão antes pra riscar a marca e aguenta no máximo três sinais acesos.
+**Limite:** Chuva lava o traço; não fere ninguém nem para bota apressada.
+**Descrição:** Rabisca um risquinho discreto de carvão no degrau ou na soleira. Assim que um pé estranho pisa ali, dá um beliscão frio na nuca de quem marcou.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":103,"id":"JJ-104","name":"Técnica Amaldiçoada #20: Técnica do Mar","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-105 — Técnica Amaldiçoada #21: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #21: Expansão do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Drena fôlego médio pra manter dezenas de panos grossos pendurados no ar.
+**Limite:** Domínio simples e sem golpe garantido; fogo seco ou sabre muito afiado abre corredor.
+**Descrição:** Fecha um pátio de pesca cheio de redes secas e boias balançando acima do joelho. Quem entra girando arma comprida prende o braço na primeira malha.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":104,"id":"JJ-105","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-106 — Técnica Amaldiçoada #22: Domínio do Mar
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Domínio Simples / Anti-Domínio (Grau 2) com custo e limitação rígidos.
+**Custo:** Obriga a cravar os dois pés em linha, tirando agilidade pros lados.
+**Limite:** Segura menos na parte de trás e cede rápido sob pressão contínua de Grau Especial.
+**Descrição:** Ergue uma cunha estreita de energia amaldiçoada à frente do peito, feita proa cortando onda. O empurrão do domínio inimigo parte ao meio e escorrega pelos ombros.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":105,"id":"JJ-106","name":"Técnica Amaldiçoada #22: Domínio do Mar","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-107 — Técnica Amaldiçoada #23: Energia do Mar
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Energia Amaldiçoada / Voto (Grau 1) com custo e limitação rígidos.
+**Custo:** Exige abrir corte real na própria pele pra engordar a energia amaldiçoada.
+**Limite:** Passar da conta derruba por perda de sangue muito antes da briga acabar.
+**Descrição:** Cada risco quente no antebraço deixa a carga mais densa e pesada nos dedos. Técnica de quem prefere apostar caro a lutar na defensiva.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":106,"id":"JJ-107","name":"Técnica Amaldiçoada #23: Energia do Mar","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-108 — Técnica Amaldiçoada #24: Restrição do Mar
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #24: Restrição do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Restrição Celestial (Grau Especial) com custo e limitação rígidos.
+**Custo:** A garganta trava num chiado rouco que mal alcança o banco da frente na taverna.
+**Limite:** Gritar aviso ou ordem à distância é impossível pro resto da vida.
+**Descrição:** A voz sumiu pra dentro do osso e voltou feita onda grave. Um simples estalo de língua ou assobio baixo sacode vidro, racha taça e empurra gente pra trás.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":107,"id":"JJ-108","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-109 — Técnica Amaldiçoada #25: Técnica do Mar
 `categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Técnica Inata (Grau 4) com custo e limitação rígidos.
+**Custo:** Resseca os lábios e tira o fôlego por uns dois segundos depois do sopro.
+**Limite:** Alcance curto de três passos; vento aberto leva o vapor antes de atrapalhar alguém.
+**Descrição:** Solta uma baforada espessa e morna pela boca que embaça luneta, lente de óculos e vidro de lanterna no instante da mira.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":108,"id":"JJ-109","name":"Técnica Amaldiçoada #25: Técnica do Mar","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-110 — Técnica Amaldiçoada #26: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #26: Expansão do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Exige manter um batimento firme na ponta do dedo pra que o salão não desmanche.
+**Limite:** Sem acerto garantido; quem fecha os olhos e conta o passo pelo ouvido atravessa a enganação.
+**Descrição:** Fecha uma sala pequena de tábuas estaladas onde cada passo parece chegar meio segundo antes ou depois da hora. A estocada do rival erra o nariz por um fio.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":109,"id":"JJ-110","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-111 — Técnica Amaldiçoada #27: Domínio do Mar
