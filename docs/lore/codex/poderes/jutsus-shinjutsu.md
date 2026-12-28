@@ -2,30 +2,30 @@
 
 ## JT-0001 — Onipotência (Omnipotence)
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Desejo subconsciente de porte divino; impossível replicar conscientemente sem linhagem Ōtsutsuki.
-**Limite:** Raro ao extremo; imunes como Ōtsutsuki puros e certas consciências não são reescritas.
-**Descrição:** Shinjutsu supremo que reescreve a realidade e as memórias coletivas conforme o desejo do usuário.
+**Custo:** Brota de um querer fundo demais pra fingir; quem tenta mandar nisso de propósito racha a própria mente e perde o nome que carregava.
+**Limite:** Não alcança gente de linhagem celeste pura nem certas cabeças blindadas por marcas antigas; e nunca obedece a quem não carrega esse sangue raro.
+**Descrição:** A mais temida das práticas de Shinjutsu: vira a folha do mundo de uma vez e troca a lembrança de portos, reis e mares inteiros pro jeito que o desejo mais fundo exigiu. Quem olha o cartaz de procurado pela manhã jura que sempre foi assim, sem notar a emenda. Poucos sobrevivem sabendo o que tava escrito antes.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":0,"id":"JT-0001","name":"Onipotência (Omnipotence)","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0002 — Marcas de Garra (Claw Marks)
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Sangue contendo ferro misturado a chakra; criação limitada por reserva física.
-**Limite:** Se a marca for destruída ou bloqueada por selo dimensional, o salto é interrompido.
-**Descrição:** Faixas negras que servem como portais instantâneos entre qualquer ponto marcado.
+**Custo:** Pede sangue vivo com limalha de ferro batida ao chakra; cada faixa aberta cobra caro da veia até a vista embranquecer.
+**Limite:** Se a faixa for rasgada, queimada fora da hora ou travada por selo de espaço, o atalho fecha na cara e cospe o viajante de volta.
+**Descrição:** Rasga riscos pretos com cheiro de ferrugem molhada em parede, chão ou ombro de gente e transforma cada costura num atalho imediato entre dois pontos distantes. Braço atravessa num cais e sai em outro antes do sino terminar de bater. Quem vê o risco preto num beco trata de fechar a porta e dar a volta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1,"id":"JT-0002","name":"Marcas de Garra (Claw Marks)","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0003 — Senrigan
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Drenagem sensorial intensa; exige descanso após projeções globais longas.
-**Limite:** Não enxerga eventos além do nascimento do usuário nem dentro de dimensões completamente seladas.
-**Descrição:** Dōjutsu-Shinjutsu de Eida capaz de observar qualquer evento presente ou passado no planeta.
+**Custo:** Suga a força dos olhos até chorar água quente; projeções longas por todos os mares deixam o usuário cego de cansaço por dias.
+**Limite:** Não enxerga nada de antes do dia em que o usuário nasceu, nem atravessa recintos fechados por selo firme contra espião de espaço.
+**Descrição:** Prática de Shinjutsu que abre o olhar do dono sobre qualquer porto, conversa ou convés vivo agora ou já passado, sem precisar sair do próprio quarto. Nada fica abaixo da mesa quando essa pupila procura. A parte ruim é nunca mais ouvir só o silêncio da noite.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2,"id":"JT-0003","name":"Senrigan","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0004 — Reflexo de Daemon
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Ativação exige contato físico direto com outra pessoa viva.
-**Limite:** Sem contato físico, o reflexo automático não dispara contra ataques diretos.
-**Descrição:** Reflete instantaneamente qualquer ataque físico, jutsu ou intenção assassina de volta ao agressor.
+**Custo:** Só acorda enquanto a pele do usuário encosta direto em outra pessoa viva, nem que seja a ponta do dedo no ombro.
+**Limite:** Perdeu o toque, perdeu o espelho: quem ataca de longe sem dar mão nem encostar em ninguém escapa da devolução inteira.
+**Descrição:** Sem erguer guarda nem piscar, o Shinjutsu pega pancada, técnica ou até a vontade ruim de matar e devolve pro dono no mesmo piscar de olho. Espadachim ainda pensa no corte e já sente a própria boca cheia de sangue. Nas tavernas do cais ninguém sabe se ri ou se corre quando ouve falar desse aviso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3,"id":"JT-0004","name":"Reflexo de Daemon","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0005 — Sukunahikona
