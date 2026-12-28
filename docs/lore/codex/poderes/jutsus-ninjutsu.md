@@ -4531,12 +4531,12 @@
 **Descrição:** Técnica de Ninjutsu (Magnetismo (Jiton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":716,"id":"JT-0717","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0718 — Yin: Sombra do Leão — Forma 2
+## JT-0718 — Yin: Tinta de Sombra Esticada — Forma 2
 `categoria: Ninjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":717,"id":"JT-0718","name":"Yin: Sombra do Leão — Forma 2","category":"Ninjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":717,"id":"JT-0718","name":"Yin: Tinta de Sombra Esticada — Forma 2","category":"Ninjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0719 — Aço: Nuvem do Vendaval (Aço) — Forma 3
 `categoria: Ninjutsu · rank: SS · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
