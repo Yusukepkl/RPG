@@ -250,6 +250,131 @@
       "nome": "Passo de Escala Curta",
       "trocar": [],
       "antigo": "Eco Ocular do Horizonte — Forma 6"
+    },
+    "JT-1622": {
+      "nome": "Muralha de Ar Travado",
+      "trocar": [],
+      "antigo": "Sentinela de Geada — Forma 7"
+    },
+    "JT-1623": {
+      "nome": "Espelho de Ressaca",
+      "trocar": [],
+      "antigo": "Prisma da Maré Alta — Forma 6"
+    },
+    "JT-1624": {
+      "nome": "Pisca de Fresta Rasa",
+      "trocar": [],
+      "antigo": "Chama Ocular do Vazio — Forma 8"
+    },
+    "JT-1625": {
+      "nome": "Cortina de Chuva Torta",
+      "trocar": [],
+      "antigo": "Prisma da Cachoeira — Forma 6"
+    },
+    "JT-1626": {
+      "nome": "Fenda de Pôr do Dia",
+      "trocar": [],
+      "antigo": "Chama Ocular do Oeste — Forma 9"
+    },
+    "JT-1627": {
+      "nome": "Mira de Candeia Clara",
+      "trocar": [],
+      "antigo": "Foco do Leste — Forma 5"
+    },
+    "JT-1628": {
+      "nome": "Sombra de Fornalha",
+      "trocar": [],
+      "antigo": "Projeção de Lava — Forma 6"
+    },
+    "JT-1629": {
+      "nome": "Funil de Breu no Rosto",
+      "trocar": [],
+      "antigo": "Vórtice Visual de Fumaça — Forma 4"
+    },
+    "JT-1630": {
+      "nome": "Gota de Lacre Quente",
+      "trocar": [],
+      "antigo": "Chama Ocular de Sangue — Forma 3"
+    },
+    "JT-1631": {
+      "nome": "Vertente de Olho Fundo",
+      "trocar": [],
+      "antigo": "Foco da Cachoeira — Forma 8"
+    },
+    "JT-1632": {
+      "nome": "Gaiola de Bico Preto",
+      "trocar": [],
+      "antigo": "Trava do Corvo — Forma 5"
+    },
+    "JT-1633": {
+      "nome": "Pêndulo de Massa Surda",
+      "trocar": [],
+      "antigo": "Olhar de Chumbo — Forma 5"
+    },
+    "JT-1634": {
+      "nome": "Estremeço de Costela",
+      "trocar": [],
+      "antigo": "Pulso do Tigre — Forma 10"
+    },
+    "JT-1635": {
+      "nome": "Risco de Manto Úmido",
+      "trocar": [],
+      "antigo": "Corte Astral da Neblina — Forma 3"
+    },
+    "JT-1636": {
+      "nome": "Sutura de Dor Antiga",
+      "trocar": [],
+      "antigo": "Pulso da Cicatriz — Forma 6"
+    },
+    "JT-1637": {
+      "nome": "Leque de Rajada Cega",
+      "trocar": [],
+      "antigo": "Prisma do Vendaval — Forma 3"
+    },
+    "JT-1638": {
+      "nome": "Salto de Janela Quebrada",
+      "trocar": [],
+      "antigo": "Distorção de Cristal — Forma 9"
+    },
+    "JT-1639": {
+      "nome": "Guarita de Aço Espelhado",
+      "trocar": [],
+      "antigo": "Sentinela de Prata — Forma 9"
+    },
+    "JT-1640": {
+      "nome": "Toco de Cascalho Solto",
+      "trocar": [],
+      "antigo": "Marca Visual de Areia — Forma 2"
+    },
+    "JT-1641": {
+      "nome": "Balsa de Sombra Dupla",
+      "trocar": [],
+      "antigo": "Projeção do Leste — Forma 9"
+    },
+    "JT-1642": {
+      "nome": "Vão de Dois Mastros",
+      "trocar": [],
+      "antigo": "Visão do Horizonte — Forma 2"
+    },
+    "JT-1643": {
+      "nome": "Rebote de Palmo Curto",
+      "trocar": [],
+      "antigo": "Eco Ocular de Sangue — Forma 9"
+    },
+    "JT-1644": {
+      "nome": "Cúpula de Nuvem Baixa",
+      "trocar": [],
+      "antigo": "Projeção do Céu Aberto — Forma 5"
+    },
+    "JT-1645": {
+      "nome": "Aliança de Zinabre",
+      "trocar": [],
+      "antigo": "Anel Ocular de Bronze — Forma 4"
+    },
+    "JT-1646": {
+      "nome": "Giro de Rapina no Olho",
+      "trocar": [],
+      "antigo": "Vórtice Visual do Falcão — Forma 4"
     }
   }
 }
