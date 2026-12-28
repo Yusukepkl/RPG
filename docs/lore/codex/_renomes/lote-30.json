@@ -1,0 +1,413 @@
+{
+  "lote": 30,
+  "nomes": {
+    "JT-2565": {
+      "nome": "Juramento do Nervo em Brasa",
+      "trocar": []
+    },
+    "JT-2566": {
+      "nome": "Asa de Grilhão Partido",
+      "trocar": []
+    },
+    "JT-2567": {
+      "nome": "Brecha do Horizonte Rasgado",
+      "trocar": []
+    },
+    "JT-2568": {
+      "nome": "Desvio da Revoada Torta",
+      "trocar": []
+    },
+    "JT-2569": {
+      "nome": "Costura de Carne Quente",
+      "trocar": []
+    },
+    "JT-2570": {
+      "nome": "Maré de Azinhavre e Trovão",
+      "trocar": []
+    },
+    "JT-0107": {
+      "nome": "Chamado do Casco-de-Cutelo",
+      "trocar": [
+        "Gamabunta"
+      ]
+    },
+    "JT-0108": {
+      "nome": "Chamado da Anêmona-de-Maré",
+      "trocar": [
+        "Katsuyu"
+      ]
+    },
+    "JT-0109": {
+      "nome": "Tributo da Moreia-de-Fossa",
+      "trocar": []
+    },
+    "JT-0110": {
+      "nome": "Pacto do Bode-de-Bigorna",
+      "trocar": []
+    },
+    "JT-0111": {
+      "nome": "Comporta da Doca Afogada",
+      "trocar": [
+        "Rashōmon"
+      ]
+    },
+    "JT-0112": {
+      "nome": "Carranca do Porão Selado",
+      "trocar": [
+        "Gedō Mazō"
+      ]
+    },
+    "JT-2982": {
+      "nome": "Promessa da Garça-Tição",
+      "trocar": []
+    },
+    "JT-2983": {
+      "nome": "Alcatraz da Caldeira Acesa",
+      "trocar": []
+    },
+    "JT-2984": {
+      "nome": "Ronda da Serpe-de-Bordo",
+      "trocar": []
+    },
+    "JT-2985": {
+      "nome": "Urro da Onça-de-Forno",
+      "trocar": []
+    },
+    "JT-2986": {
+      "nome": "Sentinela de Arame-Vivo",
+      "trocar": []
+    },
+    "JT-2987": {
+      "nome": "Juba de Ferro-Cru",
+      "trocar": []
+    },
+    "JT-2988": {
+      "nome": "Broto do Ouriço-de-Cipó",
+      "trocar": []
+    },
+    "JT-2989": {
+      "nome": "Revoada dos Pardais-de-Chumbo",
+      "trocar": []
+    },
+    "JT-2990": {
+      "nome": "Uivo da Matilha-Corisco",
+      "trocar": []
+    },
+    "JT-2991": {
+      "nome": "Arco do Javali-de-Giz",
+      "trocar": []
+    },
+    "JT-2992": {
+      "nome": "Trato da Borrasca Salgada",
+      "trocar": []
+    },
+    "JT-2993": {
+      "nome": "Estouro do Sapo-de-Pólvora",
+      "trocar": []
+    },
+    "JT-2994": {
+      "nome": "Vigília da Gralha-Chaleira",
+      "trocar": []
+    },
+    "JT-2995": {
+      "nome": "Bússola da Coruja-Branca",
+      "trocar": []
+    },
+    "JT-2996": {
+      "nome": "Pena do Andorinhão-Raso",
+      "trocar": []
+    },
+    "JT-2997": {
+      "nome": "Escama da Salamandra-de-Breu",
+      "trocar": []
+    },
+    "JT-2998": {
+      "nome": "Faro do Chacal-de-Cinza",
+      "trocar": []
+    },
+    "JT-2999": {
+      "nome": "Juramento do Cão-de-Bordo",
+      "trocar": []
+    },
+    "JT-3000": {
+      "nome": "Laje do Lontrão-de-Espuma",
+      "trocar": []
+    },
+    "JT-3001": {
+      "nome": "Fornalha do Caimão-Rubro",
+      "trocar": []
+    },
+    "JT-3002": {
+      "nome": "Vulto do Camaleão-de-Duna",
+      "trocar": []
+    },
+    "JT-3003": {
+      "nome": "Manto da Enguia-de-Céu",
+      "trocar": []
+    },
+    "JT-3004": {
+      "nome": "Pacto do Lagarto-Pavio",
+      "trocar": []
+    },
+    "JT-3005": {
+      "nome": "Salto do Tubarão-Nuvem",
+      "trocar": []
+    },
+    "JT-3006": {
+      "nome": "Clamor da Fragata-de-Raio",
+      "trocar": []
+    },
+    "JT-3007": {
+      "nome": "Atalho do Pássaro-Correio",
+      "trocar": []
+    },
+    "JT-3008": {
+      "nome": "Arremetida do Cachalote-de-Sal",
+      "trocar": []
+    },
+    "JT-3009": {
+      "nome": "Passagem do Lince-da-Vazante",
+      "trocar": []
+    },
+    "JT-3010": {
+      "nome": "Peso do Mamute-de-Recife",
+      "trocar": []
+    },
+    "JT-3011": {
+      "nome": "Mordida do Polvo-de-Vala",
+      "trocar": []
+    },
+    "JT-3012": {
+      "nome": "Batedor do Besouro-de-Cal",
+      "trocar": []
+    },
+    "JT-3013": {
+      "nome": "Tronco do Castor-de-Cerca",
+      "trocar": []
+    },
+    "JT-3014": {
+      "nome": "Escudo do Pangolim-Férreo",
+      "trocar": []
+    },
+    "JT-3015": {
+      "nome": "Ponta do Camarão-Quartzo",
+      "trocar": []
+    },
+    "JT-3016": {
+      "nome": "Aríete do Escorpião-Mina",
+      "trocar": []
+    },
+    "JT-3017": {
+      "nome": "Voo do Condor-de-Piche",
+      "trocar": []
+    },
+    "JT-3018": {
+      "nome": "Estalo da Vespeira-de-Raio",
+      "trocar": []
+    },
+    "JT-3019": {
+      "nome": "Augúrio do Íbis-Dourado",
+      "trocar": []
+    },
+    "JT-3020": {
+      "nome": "Nado do Peixe-Lança",
+      "trocar": []
+    },
+    "JT-3021": {
+      "nome": "Sino do Colhereiro-Alvo",
+      "trocar": []
+    },
+    "JT-3022": {
+      "nome": "Bolha do Baiacu-de-Poça",
+      "trocar": []
+    },
+    "JT-3023": {
+      "nome": "Couraça do Rinoceronte-Naval",
+      "trocar": []
+    },
+    "JT-3024": {
+      "nome": "Garra da Pantera-de-Lima",
+      "trocar": []
+    },
+    "JT-3025": {
+      "nome": "Pulso do Alce-de-Seiva",
+      "trocar": []
+    },
+    "JT-3026": {
+      "nome": "Estilhaço do Tatu-Bomba",
+      "trocar": []
+    },
+    "JT-3027": {
+      "nome": "Escavação do Texugo-de-Pedra",
+      "trocar": []
+    },
+    "JT-3028": {
+      "nome": "Círculo da Gaivota-de-Óleo",
+      "trocar": []
+    },
+    "JT-3029": {
+      "nome": "Rastro da Iguana-de-Escória",
+      "trocar": []
+    },
+    "JT-3030": {
+      "nome": "Faca do Gavião-Vidro",
+      "trocar": []
+    },
+    "JT-3031": {
+      "nome": "Bastião da Tartaruga-de-Barro",
+      "trocar": []
+    },
+    "JT-3032": {
+      "nome": "Alarme dos Morcegos-de-Porão",
+      "trocar": []
+    },
+    "JT-3033": {
+      "nome": "Véu da Arraia-Bruma",
+      "trocar": []
+    },
+    "JT-3034": {
+      "nome": "Bater da Águia-de-Tromba",
+      "trocar": []
+    },
+    "JT-3035": {
+      "nome": "Bico da Cegonha-de-Fornalha",
+      "trocar": []
+    },
+    "JT-3036": {
+      "nome": "Marcha do Tatu-de-Falésia",
+      "trocar": []
+    },
+    "JT-3037": {
+      "nome": "Chuva dos Besouros-Rojão",
+      "trocar": []
+    },
+    "JT-3038": {
+      "nome": "Tiro do Caranguejo-Prego",
+      "trocar": []
+    },
+    "JT-3039": {
+      "nome": "Garoa da Foca-de-Geada",
+      "trocar": []
+    },
+    "JT-3040": {
+      "nome": "Lente da Libélula-de-Sal",
+      "trocar": []
+    },
+    "JT-3041": {
+      "nome": "Dente da Doninha-de-Rebite",
+      "trocar": []
+    },
+    "JT-3042": {
+      "nome": "Peneira da Mariposa-de-Cinza",
+      "trocar": []
+    },
+    "JT-3043": {
+      "nome": "Passo do Grou-de-Vela",
+      "trocar": []
+    },
+    "JT-3044": {
+      "nome": "Ímã da Rã-de-Limadura",
+      "trocar": []
+    },
+    "JT-3045": {
+      "nome": "Enxame dos Marimbondos-Prego",
+      "trocar": []
+    },
+    "JT-3046": {
+      "nome": "Chiado da Serpente-Chaleira",
+      "trocar": []
+    },
+    "JT-3047": {
+      "nome": "Botada do Touro-de-Raio",
+      "trocar": []
+    },
+    "JT-3048": {
+      "nome": "Casca do Escaravelho-Brasa",
+      "trocar": []
+    },
+    "JT-3049": {
+      "nome": "Redemoinho do Abutre-de-Cal",
+      "trocar": []
+    },
+    "JT-3050": {
+      "nome": "Oráculo da Quimera-de-Maré",
+      "trocar": []
+    },
+    "JT-3051": {
+      "nome": "Jorro da Narval-de-Fervura",
+      "trocar": []
+    },
+    "JT-3052": {
+      "nome": "Salto do Puma-de-Alcatrão",
+      "trocar": []
+    },
+    "JT-3053": {
+      "nome": "Jardim da Baleia-de-Mangue",
+      "trocar": []
+    },
+    "JT-3054": {
+      "nome": "Forno do Búfalo-de-Cobre",
+      "trocar": []
+    },
+    "JT-3055": {
+      "nome": "Enrosco da Víbora-de-Forno",
+      "trocar": []
+    },
+    "JT-3056": {
+      "nome": "Arrasto do Peixe-Serra",
+      "trocar": []
+    },
+    "JT-3057": {
+      "nome": "Vigia do Pelicano-de-Prumo",
+      "trocar": []
+    },
+    "JT-3058": {
+      "nome": "Bico do Tucano-de-Prego",
+      "trocar": []
+    },
+    "JT-3059": {
+      "nome": "Nuvem das Andorinhas-de-Raio",
+      "trocar": []
+    },
+    "JT-3060": {
+      "nome": "Vulto da Marreca-de-Giz",
+      "trocar": []
+    },
+    "JT-3061": {
+      "nome": "Estrondo do Hipopótamo-de-Cais",
+      "trocar": []
+    },
+    "JT-3062": {
+      "nome": "Bigorna do Elefante-de-Ferro",
+      "trocar": []
+    },
+    "JT-3063": {
+      "nome": "Bufada da Morsa-de-Caldeira",
+      "trocar": []
+    },
+    "JT-3064": {
+      "nome": "Pira do Albatroz-de-Cinza",
+      "trocar": []
+    },
+    "JT-3065": {
+      "nome": "Risca da Traça-de-Gesso",
+      "trocar": []
+    },
+    "JT-3066": {
+      "nome": "Nevoeiro da Perereca-de-Fornalha",
+      "trocar": []
+    },
+    "JT-3067": {
+      "nome": "Fenda da Aranha-de-Mastro",
+      "trocar": []
+    },
+    "JT-3068": {
+      "nome": "Tranco da Lagosta-Estalo",
+      "trocar": []
+    },
+    "JT-3069": {
+      "nome": "Aguaceiro do Marreco-de-Raio",
+      "trocar": []
+    }
+  }
+}
