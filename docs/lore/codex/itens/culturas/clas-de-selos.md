@@ -119,14 +119,14 @@
 `tipo: comum · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** comum
 **Sistema:** chakra
-**Origem:** Vila da Folha Oculta
-**Quem usa:** Membros dos cinco portos.
-**Feito por:** Ferreiros de vila
-**Efeito:** Placa fina presa em faixa larga que identifica a vila e ampara raspões leves.
-**Custo e limite:** Pouca defesa real contra golpes diretos de lâmina pesada.
-**Falsificação:** A falsificação usa folha fina que amassa só com aperto dos dedos.
-**Aparência:** Faixa azul-escura de pano grosso segurando uma placa retangular de metal polido com quatro rebites.
-**Fonte:** naruto.fandom.com/wiki/Forehead_Protector
+**Origem:** Docas dos Cinco Selos
+**Quem usa:** Recrutas e mensageiros dos cinco portos.
+**Feito por:** Ferreiros de cais
+**Efeito:** Identifica a bandeira do porto de origem e segura raspão fraco no braço.
+**Custo e limite:** Não aguenta pancada cheia de facão nem flecha de perto.
+**Falsificação:** Folha de latão fina dobra só no aperto do polegar e risca no sal.
+**Aparência:** Tira larga de cânhamo escuro amarrada no antebraço com ficha redonda de estanho fosco presa por três rebites.
+**Fonte:** criação do jogo
 
 ## SEL-ITM-05 — Tinta Negra à Prova de Maresia
 `tipo: consumivel · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`

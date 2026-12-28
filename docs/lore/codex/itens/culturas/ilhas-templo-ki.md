@@ -81,65 +81,65 @@
 **Tipo:** arma
 **Sistema:** ki
 **Origem:** Montanha Paozu (Vales Verdes)
-**Quem usa:** Guerreiros acrobáticos.
-**Feito por:** Artesãos antigos
-**Efeito:** Bastão leve e resistente capaz de aguentar saltos e golpes pesados sem trincar.
-**Custo e limite:** Não dispara energia própria; depende do braço do dono.
-**Falsificação:** Madeira pintada comum racha na primeira queda forte.
-**Aparência:** Haste comprida reta laqueada em vermelho fosco com marcas suaves de uso na empunhadura.
-**Fonte:** dragonball.fandom.com/wiki/Power_Pole
+**Quem usa:** Lutadores de salto e acrobatas de templo.
+**Feito por:** Marceneiros velhos da serra
+**Efeito:** Vara leve e dura que segura o peso de um salto alto e devolve pancada cheia sem lascar.
+**Custo e limite:** Não solta energia sozinha; o estrago depende do braço e do giro de quem bate.
+**Falsificação:** Cabo de vassoura envernizado abre no meio na primeira batida em rocha.
+**Aparência:** Haste de jacarandá escuro com veios claros e virolas finas de latão nas duas pontas.
+**Fonte:** criação do jogo
 
 ## TKI-ITM-02 — Semente Verde de Korin
 `tipo: consumivel · sistema: ki · rank: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** consumivel
 **Sistema:** ki
 **Origem:** Base de Korin (Pilar Alto)
-**Quem usa:** Guardiões e heróis.
-**Feito por:** Cultivo do templo
-**Efeito:** Devolve vigor e fecha cansaço extremo em instantes em caso de crise.
-**Custo e limite:** Raríssima; não substitui treino nem cura mal antigo.
-**Falsificação:** Feijão seco comum não cheira a seiva doce fresca.
-**Aparência:** Pequeno grão arredondado verde liso guardado dentro de bolsinha simples de tecido claro.
-**Fonte:** dragonball.fandom.com/wiki/Senzu_Bean
+**Quem usa:** Guardas do pilar e quem o velho Korin julgar digno.
+**Feito por:** Horta seca do topo
+**Efeito:** Uma só mastigada devolve fôlego e acalma corpo moído de combate em questão de instantes.
+**Custo e limite:** Sai pouca safra por estação; não ensina técnica nova nem tira cicatriz antiga.
+**Falsificação:** Castanha torrada comum não tem cheiro doce de mato molhado ao abrir a casca.
+**Aparência:** Castanha pequena e rugosa cor de oliva, guardada num canudo de junco tampado com cera de abelha.
+**Fonte:** criação do jogo
 
 ## TKI-ITM-03 — Estojo Simples de Cápsulas
 `tipo: ferramenta · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** ferramenta
 **Sistema:** ki
 **Origem:** Capital do Oeste (Cais Cápsula)
-**Quem usa:** Exploradores e pilotos.
+**Quem usa:** Exploradores, mecânicos e patrões de lancha.
 **Feito por:** Corporação Cápsula
-**Efeito:** Acomoda caixas compactas de viagem com comida seca, tenda ou peças leves.
-**Custo e limite:** Umidade salgada pode travar a mola de abertura.
-**Falsificação:** Estojos baratos não têm trava metálica precisa.
-**Aparência:** Caixinha prateada arredondada com divisórias internas claras e fecho simples de botão.
-**Fonte:** dragonball.fandom.com/wiki/Capsule
+**Efeito:** Comprime ração seca, lona e ferramenta leve em cilindros curtos fáceis de levar no bolso.
+**Custo e limite:** Salitre acumulado trava a mola e deixa o dono sem água no meio do mato.
+**Falsificação:** Latão mole entorta o pino logo na segunda abertura.
+**Aparência:** Marmita cilíndrica verde-oliva com alça de couro cru, duas travas laterais e divisórias secas por dentro.
+**Fonte:** criação do jogo
 
 ## TKI-ITM-04 — Radar Redondo de Pulso
 `tipo: ferramenta · sistema: ki · rank: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** ferramenta
 **Sistema:** ki
 **Origem:** Capital do Oeste (Cais Cápsula)
-**Quem usa:** Aventureiros e navegadores.
-**Feito por:** Engenheiros civis
-**Efeito:** Detecta sinais discretos de relíquias antigas ou boias emissoras próximas.
-**Custo e limite:** Interferência forte na nuvem tempestuosa distorce a agulha.
-**Falsificação:** Vidro simples sem ponteiro luminoso não mostra direção.
-**Aparência:** Mostrador redondo branco com aro fino de metal e botão superior simples de latão.
-**Fonte:** dragonball.fandom.com/wiki/Dragon_Radar
+**Quem usa:** Navegadores de resgate e buscadores de relíquia.
+**Feito por:** Oficina civil da capital
+**Efeito:** Puxa sinal fraco de boias perdidas ou peças antigas enterradas nas redondezas.
+**Custo e limite:** Nuvem carregada de raio embaralha o ponteiro até a chuva passar.
+**Falsificação:** Caixa oca só gira a agulha quando o dono chacoalha o braço.
+**Aparência:** Aparelho quadrado de resina marrom com visor pequeno, ponteiro vermelho e manivela lateral de corda.
+**Fonte:** criação do jogo
 
 ## TKI-ITM-05 — Quimono Laranja de Treino
 `tipo: comum · sistema: ki · rank: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** comum
 **Sistema:** ki
 **Origem:** Ilha Kame do Coqueiro
-**Quem usa:** Discípulos da Tartaruga.
-**Feito por:** Costureiros locais
-**Efeito:** Leve e durável para longas sessões de corrida, entrega e luta aberta.
-**Custo e limite:** Não protege contra armas cortantes ou fogo intenso.
-**Falsificação:** Pano ralo desbota logo na primeira lavagem salgada.
-**Aparência:** Uniforme laranja forte dobrado limpo com faixa larga azul escura e punhos simples.
-**Fonte:** dragonball.fandom.com/wiki/Turtle_School
+**Quem usa:** Novatos do templo do coqueiro.
+**Feito por:** Costureiras da vila costeira
+**Efeito:** Tecido solto que aguenta corrida na areia, carga de lenha e queda em pedra sem rasgar fácil.
+**Custo e limite:** Cede fácil para faca ou faísca aberta; é roupa de suor, não de guerra.
+**Falsificação:** Algodão ralo sai azulado no primeiro balde de água salgada.
+**Aparência:** Jaleco curto azul-petróleo desbotado, amarrado na lateral por cordão branco e mangas presas com tiras.
+**Fonte:** criação do jogo
 
 ## TKI-ITM-06 — Casco Pesado de Treino
 `tipo: ferramenta · sistema: ki · rank: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`

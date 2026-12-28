@@ -218,14 +218,14 @@
 
 ## ITEM-016 — Algema de Kairouseki Curto
 `coleção: DB.items`
-**História:** Recurso estritamente controlado para contenção de usuários de Akuma no Mi.
-**Aparência:** Algema cinza opaca com chave tubular única.
-**Função:** Enfraquece imediatamente usuários de SYS-002 por contato direto.
-**Limitações:** Não afeta usuários de Haki puro, chakra, energia amaldiçoada, magia ou mutantes.
-**Riscos:** Exaustão do portador se não for cuidadoso (no caso de também ser usuário).
-**Obtenção:** Missões de alto escalão naval ou captura.
-**Relevância:** Mostra os limites práticos de cada sistema.
-**Resumo:** Enfraquece imediatamente usuários de SYS-002 por contato direto.
+**História:** Ardósia escura tirada de trincheira funda e trabalhada sob guarda de estaleiros navais para conter usuários de Akuma no Mi.
+**Aparência:** Par curto de algemas cinza-chumbo sem brilho, com pinos rebatidos e chave redonda de três dentes.
+**Função:** Ao tocar a pele de quem carrega Akuma no Mi, corta na hora o efeito do poder e rouba o fôlego do preso.
+**Limitações:** Não segura quem luta só com Haki, chakra, energia de maldição, magia ou dons despertos.
+**Riscos:** O carcereiro que também tem Akuma no Mi sofre Exaustão se encostar na face interna sem luva grossa.
+**Obtenção:** Contratos altos de escolta naval, apreensões em cais fechado ou tomada direta de prisão.
+**Relevância:** Mostra no ferro que nenhuma arte do mar vence todas as outras.
+**Resumo:** Ao tocar a pele de quem carrega Akuma no Mi, corta na hora o efeito do poder e rouba o fôlego do preso.
 <!-- dados: {"_col":"DB.items","_ord":15,"id":"ITEM-016","name":"Algema de Kairouseki Curto","tag":"Militar","rarity":"Muito rara / restrita.","origin":"Arsenaís de alto nível da Marinha.","value":"","fields":{"Origem":"Arsenaís de alto nível da Marinha.","Criador":"Forjas governamentais.","História":"§História","Material":"Aço reforçado com liga de pedra do mar.","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Extrema.","Raridade":"Muito rara / restrita.","Valor econômico":"14.000.000 B$ no Mercado Negro.","Condições de uso":"Chave compatível.","Compatibilidade":"Anti-SYS-002.","Riscos":"§Riscos","Obtenção":"§Obtenção","Proprietários anteriores":"Marinha.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
 ## ITEM-017 — Sextante de Precisão Estrela-Dura
