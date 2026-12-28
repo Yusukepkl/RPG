@@ -365,225 +365,225 @@
 
 ## fruta-raiden-raiden-no-mi-faisca-ionica — Raiden Raiden no Mi (Faísca Iônica)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Impulsos elétricos rápidos de curto alcance. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O corpo dispara estalos rápidos de eletricidade em distância de braço, travando músculo e fazendo cabelo subir na nuca. Puxa fôlego forte a cada salto e para no seco contra Haki ou pedra-do-mar.
+**História:** Veio escondida dentro de um rolo de fio de cobre num barco de correio que cruzava baía fechada. O contramestre levou um choque ao descer a escada do porão e despachou o rolo inteiro pro primeiro receptador.
+**Descrição (2):** Casca azul-petróleo marcada por risquinhos em zigue-zague que arrepiam os pelos da mão quando chegam perto. Leve, seca e quase sem perfume até ser partida.
+**traits:** Em convés encharcado espalha formigamento pros próprios companheiros se estiverem descalços. Aguenta maresia sem estragar e ganha fama rápido entre tripulações de abordagem.
+**historyLog 1 › text:** Separada de carga de fio de cobre após choque no porão de correio (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":148,"name":"Raiden Raiden no Mi (Faísca Iônica)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-yuki-hi-no-mi-neve-ardente — Yuki-Hi no Mi (Neve Ardente)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Flocos que alternam choque térmico rápido. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Despeja flocos secos que queimam frio e quente no mesmo instante, rachando pele exposta e ferrugem fina pelo susto térmico. Cobra fôlego severo e desfaz em água diante de Haki ou pedra-do-mar.
+**História:** Foi achada num saco de roupa suja de uma galé que subiu do sul e entrou numa frente gelada na mesma semana. O cozinheiro pensou que fosse pêssego mofado e congelou dois dedos na tigela.
+**Descrição (2):** Casca dividida ao meio em branco-gelo e vermelho-ferrugem, coberta por pelugem áspera que pinica. Deixa vapor subindo de um lado enquanto esfria a mesa do outro.
+**traits:** Cansa o próprio corpo em clima extremo quando alterna os dois choques sem pausa. Em porto tranquilo, vira assunto de taverna na primeira noite que alguém vê.
+**historyLog 1 › text:** Retirada da cozinha de galé após acidente com tigela de água (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":149,"name":"Yuki-Hi no Mi (Neve Ardente)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-sekka-sekka-no-mi-calcario-fluido — Sekka Sekka no Mi (Calcário Fluido)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Poeira branca que se solidifica em gesso rígido. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O usuário desmancha num pó branco e úmido que endurece rápido em crosta rígida de gesso, calçando ferimento ou prendendo perna inimiga no convés. Gasta fôlego pesado e esfarela fácil sob Haki ou pedra-do-mar.
+**História:** Apareceu no fundo de um barril de cal virgem em uma obra de muro de cais. O pedreiro guardou a fruta numa cesta de ferramentas até ver o punho inteiro virar estátua branca durante uma briga de feira.
+**Descrição (2):** Redonda e pesada, com casca bege-branca que lembra pedra de sabão molhada. Suja qualquer pano escuro e cheira a parede recém-caiada depois da chuva.
+**traits:** Água em excesso lava o pó antes de endurecer; calor seco demais faz rachar sozinho. Quem usa deixa rastro branco até nas escadas do próprio navio.
+**historyLog 1 › text:** Encontrada em tonel de obra no muro do cais leste (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":150,"name":"Sekka Sekka no Mi (Calcário Fluido)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-shion-shion-no-mi-eter-violeta — Shion Shion no Mi (Éter Violeta)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Energia rarefeita de alta velocidade evasiva. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** A carne se afina em névoa roxa quase sem peso, ideal para deslizar por frestas e fugir de corte largo em convés estreito. Cobra fôlego pesado para retomar forma e cai direto contra Haki ou pedra-do-mar.
+**História:** Trouxeram numa jarra de azeite vazia que um mergulhador puxou perto de uma fenda submarina quente. Chegou a três mercadores de especiaria antes que alguém entendesse que não era tinta rara.
+**Descrição (2):** Fruta fina de casca lilás opaca, quase sem massa quando posta na palma. Deixa a mão meio leve por uns segundos, como se faltasse vento para pesar.
+**traits:** Vento cruzado de temporal leva o usuário pra onde ele não queria ir. Para quem luta de perto com faca curta, não aguenta pancada direta por muito tempo.
+**historyLog 1 › text:** Negociada entre mercadores de especiaria após resgate perto de fenda rasa (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":151,"name":"Shion Shion no Mi (Éter Violeta)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-tama-en-no-mi-fogo-fatuo — Tama-En no Mi (Fogo-Fátuo)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Esferas errantes de chama fria para distração. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Solta bolas errantes de chama fria e amarelada que enganam o olho e puxam a guarda do adversário pro lado errado. Não aguenta tranco pesado, suga fôlego rápido e apaga contra Haki ou pedra-do-mar.
+**História:** Um vigia de brejo recolheu num cesto de vime quando três luzinhas acenderam sozinhas entre as estacas da ponte velha. Passou de mão em mão em feiras noturnas até cair num navio sem bandeira.
+**Descrição (2):** Pequena, ovalada e meio translúcida, com pontinhos amarelos nadando devagar sob a casca pálida. Não esquenta a mão nem cheira a fumaça queimada.
+**traits:** Sol de meio-dia mata quase toda a graça das luzes soltas. À noite, confunde atirador nervoso, mas também entrega que o barco tem gente acordada.
+**historyLog 1 › text:** Recolhida junto a estacas de brejo durante ronda de vigia (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":152,"name":"Tama-En no Mi (Fogo-Fátuo)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-muku-muku-no-mi-algodao-polvora — Muku Muku no Mi (Algodão-Pólvora)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Fibras leves que estalam ao toque violento. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O corpo infla em flocos leves feito algodão que ardem e estalam forte assim que recebem pancada seca. Cobra fôlego puxado a cada explosão e não segura Haki ou pedra-do-mar.
+**História:** Veio prensada no meio de um fardo de pano cru que um alfaiate encomendou pro cais. Bastou bater o fardo com a régua de ferro para o teto da loja ficar cheio de fuligem clara.
+**Descrição (2):** Branca e fofa na casca, cheia de riscos finos que soltam fiapos dourados quando a unha encosta. Leve demais, quase rola sozinha no embalo do casco.
+**traits:** Um descuido perto de lamparina aberta acaba com vela, rede e barba. Se pegar chuva no convés, vira trapo mole que não estala por um bom tempo.
+**historyLog 1 › text:** Apreendida em loja de pano após fardo chamuscar o teto (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":153,"name":"Muku Muku no Mi (Algodão-Pólvora)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-gouka-gouka-no-mi-forja-estelar — Gouka Gouka no Mi (Forja Estelar)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Calor de bigorna concentrado nos antebraços. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Logia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Os antebraços viram ferro em brasa de forja funda, derretendo prego e entortando sabre curto em poucos segundos de aperto. Cobra fôlego duro para sustentar o calor e apaga sob Haki ou pedra-do-mar.
+**História:** Foi achada num monte de escória de uma ilha ferreira que parou de exportar âncoras. Dois mestres armeiros disputaram a fruta no braço antes de um corretor fechar o negócio às pressas.
+**Descrição (2):** Casca grossa e avermelhada como tijolo de forno, com faixas claras que parecem trincas de metal quente. Só dá para segurar direito usando pano dobrado.
+**traits:** Torra luva comum e exige pinça ou pano grosso pra não estragar cordame ao subir no mastro. Fica mais perigosa quando há ferreiro perto pra moldar manoplas.
+**historyLog 1 › text:** Saída de ilha ferreira dentro de caixote de escória fria (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":154,"name":"Gouka Gouka no Mi (Forja Estelar)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-hyouryu-hyouryu-no-mi-granizo-negro — Hyouryu Hyouryu no Mi (Granizo Negro)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Pedras de gelo denso disparadas do próprio corpo. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O usuário vomita e cospe pelos braços pedras escuras de gelo sujo que batem feito chumbo miúdo em casco e escudo. Gasta fôlego pesado e trinca sem demora sob Haki ou pedra-do-mar.
+**História:** Caiu no convés de um baleeiro dentro de um temporal de pedra que rachou até o vidro da lanterna da proa. O harpoador guardou num barril de salmoura antes de vender no primeiro porto quente.
+**Descrição (2):** Casca cinza-chumbo e cheia de calombos duros, pesando quase igual a uma bala de pistola. Sempre molha o forro do bolso com suor gelado.
+**traits:** Aguenta maresia melhor que frutas de folha, mas derrete a olhos vistos em praia quente se o dono não tiver fôlego de sobra. Deixa marcas fundas em madeira.
+**historyLog 1 › text:** Vistoriada em barril de baleeiro após tempestade de pedras (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":155,"name":"Hyouryu Hyouryu no Mi (Granizo Negro)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-sumi-hi-no-mi-fuligem-ardente — Sumi-Hi no Mi (Fuligem Ardente)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Fumaça escura pesada com brasas internas. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Logia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** A carne se espalha numa fumaça preta e pesada carregada de pontinhos de brasa que ardem no rosto e cegam vigia em segundos. Cobra fôlego comprido e desmancha contra Haki ou pedra-do-mar.
+**História:** Saiu do pé de uma chaminé de defumadouro de peixe abandonado no canto do cais. Os meninos que colhiam sucata largaram tudo quando o monte de carvão começou a chiar sem lenha.
+**Descrição (2):** Opaca e torta, com casca de cascalho preto coberta por pó que pinta até os dentes se alguém cheirar perto demais. Guarda calor seco perto do cabo.
+**traits:** Vento aberto sopra a fumaça pro lado da tripulação tão fácil quanto pros inimigos. Dentro de taverna ou porão, vira briga sem enxergar o próprio nariz.
+**historyLog 1 › text:** Recolhida junto a defumadouro velho no fundo do porto (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":156,"name":"Sumi-Hi no Mi (Fuligem Ardente)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-kuro-suna-no-mi-areia-ferrica — Kuro-Suna no Mi (Areia Férrica)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Limagem pesada que amplifica peso dos socos. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Pele e punhos viram poeira preta de ferro pesado que desce com gosto na cara do oponente e dobra o baque de cada soco. Cobra fôlego fundo e cede a Haki ou pedra-do-mar.
+**História:** Um ferreiro de rio peneirou essa fruta sem querer no meio de areia escura de minério. Quando tentou bater nela com o martelo, o martelo quicou e a mesa partiu.
+**Descrição (2):** Pequena e pesada fora de medida, com casca granulada azul-ferrugem que gruda um pouco na ponta de faca boa. Não solta cheiro de fruta madura.
+**traits:** Enferruja fácil se passar dias molhada sem secar e pesa feito lastro se o dono tentar nadar perto da praia. Em troca, resiste bem a batida direta.
+**historyLog 1 › text:** Encontrada em peneira de minério na beira de rio costeiro (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":157,"name":"Kuro-Suna no Mi (Areia Férrica)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-ao-kiri-no-mi-nevoa-de-cobalto — Ao-Kiri no Mi (Névoa de Cobalto)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Manto azulado que reduz atrito em esquivas. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O corpo dissolve em garoa azulada e lisa que tira o atrito da roupa, deixando o usuário escorregar entre golpes e cordas sem travar. Cobra fôlego constante e para no ato diante de Haki ou pedra-do-mar.
+**História:** Veio de uma oficina de tingimento naval onde o azul de casco sumiu do tonel numa manhã só. O aprendiz encontrou a fruta boiando intacta no fundo e trocou por passagem pro primeiro porto livre.
+**Descrição (2):** Casca azul-forte e muito lisa, quase escorregadia mesmo seca num pano áspero. Pinga gotas frias perto do talo quando o tempo fecha pro lado da barra.
+**traits:** Atrapalha segurar sabre molhado ou agarre em cabo de vela se o dono perder a medida. Em convés cheio, escorregar é mais fácil do que acertar o primeiro passo.
+**historyLog 1 › text:** Retirada de tonel de tinta naval antes do fechamento do cais (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":158,"name":"Ao-Kiri no Mi (Névoa de Cobalto)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-mitsu-mitsu-no-mi-ambar-liquido — Mitsu Mitsu no Mi (Âmbar Líquido)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Resina dourada que endurece prendendo membros. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** A carne escorre em resina grossa e dourada que envolve braço, bota ou sabre e endurece em poucos segundos como crosta dura. Gasta fôlego pesado para soltar mais massa e cede fácil sob Haki ou pedra-do-mar.
+**História:** Trouxeram presa num pedaço de pinho antigo arrancado de encosta que desmoronou pro mar. Os marceneiros tentaram lixar o nó até descobrirem que o caroço respirava morno.
+**Descrição (2):** Translúcida feito mel velho, com duas bolhas paradas dentro da casca dura e brilho de verniz recém-passado. Cheira doce de árvore cortada ao sol.
+**traits:** Frio forte engrossa a resina até travar o próprio ombro do dono. Mercador de antiguidade reconhece o brilho dourado na hora e aumenta o olho da patrulha.
+**historyLog 1 › text:** Extraída de tronco tombado na encosta norte após deslizamento (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":159,"name":"Mitsu Mitsu no Mi (Âmbar Líquido)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-giga-giga-no-mi-silicio-vivo — Giga Giga no Mi (Silício Vivo)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Cintura de areia cristalina ultra-resistente. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Logia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Areia clara e vidrada sobe em volta da cintura e dos braços como cinta dura que aguenta corte fino e pancada seca. Cobra fôlego forte para refazer a crosta e quebra sob Haki ou pedra-do-mar.
+**História:** Saiu de um forno de vidraceiro de porto que rachou durante a madrugada; ninguém soube explicar como aquela fruta sobreviveu ao fogo de areia branca sem virar garrafa.
+**Descrição (2):** Casca branca e áspera cheia de grãos reluzentes que arranham qualquer mesa de madeira. Fica morna quando alguém esfrega com o polegar.
+**traits:** É forte contra lâmina barata, mas pesa feito saco de cal no salto e perde firmeza sob chuva grossa. Em estaleiro de vidro, rende história de sobra.
+**historyLog 1 › text:** Recolhida em forno de vidro apagado no bairro das oficinas (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":160,"name":"Giga Giga no Mi (Silício Vivo)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-haku-en-no-mi-fumaca-de-prata — Haku-En no Mi (Fumaça de Prata)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Cortina reflexiva que confunde mira inimiga. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Solta nuvens claras que brilham feito espelho quebrado, devolvendo luz de lanterna e sol pra confundir a mira de longe. Exige fôlego para abrir a cortina e cede sem luta a Haki ou pedra-do-mar.
+**História:** Um mascate trouxe dentro de uma caixa de talheres roubados de chalupa nobre. Sempre que abria a tampa sob o sol, o cais inteiro piscava os olhos achando que vinha sinal de navio de guerra.
+**Descrição (2):** Casca prateada com riscos leves em volta do umbigo, fria e seca como pano de seda guardado em lata. Não perde brilho nem dentro de baú úmido.
+**traits:** Sem luz nenhuma, vira só fumaça comum que o vento arrasta rápido. Em abordagem de meio-dia, atrapalha tanto vigia inimigo quanto timoneiro aliado.
+**historyLog 1 › text:** Separada de caixa de talheres em vistoria de doca (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":161,"name":"Haku-En no Mi (Fumaça de Prata)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-kori-kaze-no-mi-nevasca-negra — Kori-Kaze no Mi (Nevasca Negra)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Vento cortante carregado de cristais escuros. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O corpo gira em lufada gelada cheia de pedrinhas pretas de gelo que cortam bochecha e arrancam corda fina com um assobio baixo. Cobra fôlego severo e cai por terra diante de Haki ou pedra-do-mar.
+**História:** Passou por duas mãos em uma enseada gelada onde navios mercantes esperavam o degelo pra sair. Dizem que um capitão trocou a fruta por vinte sacos de farinha e duas velas reservas.
+**Descrição (2):** Casca azul-escura quase preta, marcada por fios brancos de geada que nunca secam. Deixa os nós dos dedos vermelhos depois de um minuto segurando.
+**traits:** Em convés aberto num dia quente, derrete o fôlego duas vezes mais rápido. Facções que controlam rotas frias ficam de olho em quem usa essa rajada.
+**historyLog 1 › text:** Negociada por mantimentos durante espera de degelo na enseada (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":162,"name":"Kori-Kaze no Mi (Nevasca Negra)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-ryu-en-no-mi-sopro-de-brasa — Ryu-En no Mi (Sopro de Brasa)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Nuvem quente direcional sem chama aberta. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Empurra uma nuvem larga e seca de bafo quente que queima pulmão e amolece couro sem precisar abrir chama alta. Consome fôlego fundo e desaba contra Haki ou pedra-do-mar.
+**História:** Encontrada no fundo de uma caixa de especiarias secas esquecida num brigue encalhado. As pimentas em volta estavam pretas, mas a fruta continuava inteira e soltando quentura mansa.
+**Descrição (2):** Casca cor de telha velha com ondas rasas que parecem fumaça congelada. Cheira a fornalha apagada e cravo moído.
+**traits:** Por não levantar labareda, engana quem espera cheiro de incêndio em corredor fechado. Não aguenta maresia por muito tempo sem cobrar cansaço forte.
+**historyLog 1 › text:** Catalogada entre caixas de especiarias de brigue encalhado (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":163,"name":"Ryu-En no Mi (Sopro de Brasa)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-shinju-shinju-no-mi-po-de-perola — Shinju Shinju no Mi (Pó de Pérola)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Partículas rígidas de alta dureza superficial. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O usuário desmancha em poeira clara e rígida que recobre pele e roupa como casca dura de ostra, aguentando corte raso. Cobra fôlego pesado e esmigalha diante de Haki ou pedra-do-mar.
+**História:** Um pescador de conchas puxou do fundo numa gaiola arrebentada junto de três pedras grandes. No mercado, um ourives ofereceu meia chalupa por ela antes de descobrir que não abria no cinzel.
+**Descrição (2):** Lisa e pesadinha, com casca branco-rosada de brilho manso que lembra miolo de concha velha. Só risca com faca muito bem afiada.
+**traits:** Deixa qualquer golpe rápido mais fácil de parar, mas atrapalha dobra de joelho se endurecer demais. Colecionador de joias persegue rastro dela em todo porto.
+**historyLog 1 › text:** Retirada de gaiola de pesca de concha após oferta frustrada de ourives (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":164,"name":"Shinju Shinju no Mi (Pó de Pérola)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-baku-kiri-no-mi-gas-de-choque — Baku-Kiri no Mi (Gás de Choque)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Bolsões pressurizados que estalam no impacto. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Junta bolsões grossos de ar apertado que estouram secos quando o punho encosta, jogando prato, mesa e gente pra trás. Pesa no fôlego se repetir demais e cede fácil a Haki ou pedra-do-mar.
+**História:** Veio escondida dentro de um fole furado comprado em feira de ferreiro. Cada vez que alguém apertava o couro do fole, a fruta dava um estalo curto capaz de derrubar as latinhas da banca.
+**Descrição (2):** Casca inchada verde-acinzentada, firme feito bexiga cheia demais e marcada por linhas tortas. Zumbe baixo se ficar perto da orelha.
+**traits:** No convés estreito o estouro empurra também o que está atrás do alvo. Em oficina de ferreiro dá pra pensar bons apetrechos de apoio pro pulso.
+**historyLog 1 › text:** Achada em fole de couro negociado em feira de ferragem (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":165,"name":"Baku-Kiri no Mi (Gás de Choque)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-kuro-raiden-no-mi-tempestade-seca — Kuro-Raiden no Mi (Tempestade Seca)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Relâmpagos silenciosos em curta distância. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Solta faíscas curtas e quietas que pulam de braço pra ombro sem roncar trovão, boas para pegar inimigo de surpresa em beco ou convés escuro. Consome fôlego forte e morre sob Haki ou pedra-do-mar.
+**História:** Foi encontrada no porão de uma escuna silenciosa que trazia relógios e cordas de piano. Nenhum marujo entendeu por que as molas ficavam paradas até alguém achar a fruta na serragem.
+**Descrição (2):** Pequena e preta-fosca com um risco amarelo fino quase escondido debaixo do cabo. Não ilumina a sala, só dá um beliscão seco na ponta do dedo.
+**traits:** Alcance curto e quase nenhum aviso sonoro, o que assusta patrulha em noite fechada. Em compensação, o cheiro de ozônio entrega o dono a quem já conhece.
+**historyLog 1 › text:** Separada de carregamento de relógios depois de estragar molas no porão (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":166,"name":"Kuro-Raiden no Mi (Tempestade Seca)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-netsu-netsu-no-mi-onda-de-calor — Netsu Netsu no Mi (Onda de Calor)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Ar superaquecido que deforma a mira inimiga. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Logia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Espalha ar abafado e pesado em volta do corpo, fazendo suor escorrer nos olhos e entortando o ar pra quem tenta mirar de longe. Gasta fôlego pesado e apaga rápido contra Haki ou pedra-do-mar.
+**História:** Cresceu encostada num paredão que recebe sol o dia inteiro atrás de uma fábrica de tijolos. Os oleiros deixavam a fruta longe do barro porque fazia a massa rachar antes da hora.
+**Descrição (2):** Casca ocre e grossa com pequenas bolhas de ar que parecem assadas no sol. Não tem cheiro forte, só deixa a mão morna e seca.
+**traits:** Dentro de porão sem janela, cansa até a própria tripulação em menos de cinco minutos. Chuva grossa corta boa parte do efeito na mesma hora.
+**historyLog 1 › text:** Trazida de olaria costeira onde rachava tijolos crus (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":167,"name":"Netsu Netsu no Mi (Onda de Calor)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-hoshi-kiri-no-mi-bruma-cosmica — Hoshi-Kiri no Mi (Bruma Cósmica)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Neblina brilhante que consome fôlego ao sustentar. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Despeja uma névoa fina cheia de pontinhos brancos que brilha feito sal grosso ao sol e cobre a visão de perto. Sustentar a nuvem bebe fôlego rápido e desfaz contra Haki ou pedra-do-mar.
+**História:** Um navegador aposentado achou a fruta dentro de uma lata de biscoito de bordo num leilão de viúva. Usava pra ganhar apostas em salão de bilhar até que um capitão ofereceu mais que a casa valia.
+**Descrição (2):** Casca azul-escura cheia de pontinhos brancos que lembram areia brilhante presa em gelatina firme. Fria no bolso e quase sem cheiro.
+**traits:** No escuro denuncia todo o convés; durante o dia quase não engana ninguém atento. Em troca, dura meses fechada sem melar nem rachar.
+**historyLog 1 › text:** Saiu de lata de biscoito em leilão de espólio naval (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":168,"name":"Hoshi-Kiri no Mi (Bruma Cósmica)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-kuro-en-no-mi-fumaca-de-basalto — Kuro-En no Mi (Fumaça de Basalto)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Fumaça densa e pesada de forte impacto físico. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** O corpo engrossa numa fumaça preta e pesada que bate quase como pedra solta, derrubando porta e escudo fino sem precisar chama. Exige fôlego fundo e vira cinza rala diante de Haki ou pedra-do-mar.
+**História:** Trouxeram dentro de um cesto de pedra-pomes tirado de encosta vulcânica depois de um tremor curto. O piloto só notou a fruta quando ela afundou duas tábuas da prateleira sozinha.
+**Descrição (2):** Dura e porosa feito bloco de basalto molhado, cinza por fora e manchada de negro perto da base. Deixa o pano em volta cinzento mesmo parada.
+**traits:** Pesa no fôlego se tentar correr por cima do convés virado em fumaça. Deixa mancha escura em camisa branca, fácil de fiscal curioso notar.
+**historyLog 1 › text:** Encontrada entre pedras vulcânicas trazidas de encosta costeira (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":169,"name":"Kuro-En no Mi (Fumaça de Basalto)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-sui-en-no-mi-vapor-carmesim — Sui-En no Mi (Vapor Carmesim)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Pressão térmica de fornalha nos punhos. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Logia Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Cobre os punhos com vapor vermelho e quente de caldeira fechada que escalda pele e amolece madeira velha no encontro. Cobra fôlego forte e dissipa depressa contra Haki ou pedra-do-mar.
+**História:** Surgiu na despensa de máquinas de uma barcaça a vapor que nunca mantinha a válvula em paz. Um mecânico escondeu a fruta em estopa úmida e vendeu no cais por três sacos de cobre.
+**Descrição (2):** Casca avermelhada e lisa, quentinha como xícara de caldo acabado de tirar do fogo. Solta um sopro leve de água quente se for apertada com força.
+**traits:** O chiado constante não deixa ninguém surpreender guarda em corredor quieto. Em lugar frio, derrete geada perto do corpo sem grande esforço.
+**historyLog 1 › text:** Recolhida em casa de máquinas de barcaça a vapor (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":170,"name":"Sui-En no Mi (Vapor Carmesim)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-shinsei-shinsei-no-mi-centelha-nova — Shinsei Shinsei no Mi (Centelha Nova)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Explosão breve de luz intensa e recuo físico. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Solta um clarão branco curto e violento que ofusca todo mundo na roda e empurra o próprio usuário dois passos pra trás. Queima o fôlego inteiro numa vez e apaga contra Haki ou pedra-do-mar.
+**História:** Veio misturada numa caixa de pólvora de sinalização comprada em leilão de navio afundado. O timoneiro acendeu o fósforo errado ao lado da caixa e passou meia tarde enxergando mancha verde.
+**Descrição (2):** Casca branca-dourada e estriada, leve como concha seca, com um brilho curto sempre que recebe batida na mesa. Cheira a ferro quente depois de raio.
+**traits:** O recuo derruba o usuário se lutar na beira da amurada sem pé firme. No escuro, serve tanto para fugir quanto para entregar a posição ao horizonte.
+**historyLog 1 › text:** Apreendida entre sinais luminosos de leilão de naufrágio (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":171,"name":"Shinsei Shinsei no Mi (Centelha Nova)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
 
 ## fruta-kuro-kori-no-mi-gelo-abissal — Kuro-Kori no Mi (Gelo Abissal)
 `tipo: Logia Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Gelo extremamente denso e pesado de curta duração. Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-**historyLog 1 › text:** Item catalogado no mundo (Logia Mítica).
+**Descrição:** Cria blocos escuros e pesados de gelo duro como ferro, feitos para travar porta ou esmagar guarda em pouco tempo. Cobra fôlego severo e racha fácil contra Haki ou pedra-do-mar.
+**História:** Chegou dentro de um caixote de ferro trazido por pescadores de águas fundas, que juraram ter pescado a fruta presa numa âncora coberta de lodo gelado. Nunca mais aceitaram descer a âncora ali.
+**Descrição (2):** Azul-quase-preta e pesada demais pra caber num cesto fino, com arestas lisas que nunca molham muito de suor frio. Risca madeira quando desliza.
+**traits:** Dura poucos segundos fora do foco do dono antes de quebrar em cacos sujos. Quem vende esse tipo de peça costuma sumir do porto no dia seguinte.
+**historyLog 1 › text:** Içada junto a âncora velha em pescaria de fundo (Logia Mítica).
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":172,"name":"Kuro-Kori no Mi (Gelo Abissal)","type":"Logia Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"§historyLog 1 › text"}],"entityKind":"item"} -->
