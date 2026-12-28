@@ -591,47 +591,47 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Ilha:** Arquipélagos de Ferro (Novo Mundo)
 **Facção:** Imperadores do Novo Mundo
 **Classe e poder:** Capitão/Brutamontes · Paramecia + Haki
-**Aparência:** Mulher gigantesca e larga de pele clara, cabelo rosa comprido encaracolado, sorriso imenso e olhar arregalado. Veste vestido claro largo com rendas, chapéu bicorne negro com enfeites dourados e capa vermelha pesada sobre os ombros, erguendo uma taça grande de bebida diante de telhados doces coloridos sob céu nublado de fim de tarde.
-**Voz:** Alterna riso estrondoso e ordem gelada no mesmo fôlego; sempre fala em festa e tributo.
-**Gesto:** Bate os dedos no cabo da espada e lambe os lábios antes de falar.
-**Quer / Evita:** Reunir todas as gentes em sua mesa e cobrar doce em dia / tolerar desrespeito ao banquete.
-**Trato:** Curiosa com estranhos raros, tirânica com dependentes, devastadora contra traidores.
-**Laços:** Katakuri e Kaido.
-**Fala 1:** Traga a mesa inteira e o tributo em dia que talvez eu deixe seu barco flutuar até amanhã. Falta de doce deixa meu humor azedo.
-**Fala 2:** Todo povo tem um lugar no meu banquete desde que pague a parte combinada. Não me obrigue a derrubar o telhado por um prato vazio.
-**Fonte:** onepiece.fandom.com/wiki/Charlotte_Linlin
+**Aparência:** Mulher gigantesca e larga de pele retinta, cabelo grisalho trançado em dois coques altos presos por pentes de ferro, olhar pesado e riso largo. Usa túnica pesada azul-marinho com avental de couro pardo, colar grosso de moedas fundidas e segura uma caneca de estanho amassada diante de fornos de açúcar e telhados baixos no fim da tarde.
+**Voz:** Troca riso alto por ordem seca na mesma respiração; volta sempre pra comida, mesa e imposto.
+**Gesto:** Bate o anel grosso na borda da caneca vazia e espera o salão calar.
+**Quer / Evita:** Sentar cada povo na própria mesa e receber o tributo no dia certo / tolerar atraso ou prato vazio no banquete.
+**Trato:** Curiosa com bicho raro ou forasteiro grande, dura com vassalos, impiedosa com quem fura acordo.
+**Laços:** Charlotte Katakuri e Kaido.
+**Fala 1:** Traz o tributo direito e a dispensa cheia que seu barco dorme em paz até amanhã. Falta de doce azeda o ar dessa casa.
+**Fala 2:** Todo canto do mar cabe na minha mesa enquanto paga sua parte. Não me faz quebrar o telhado por causa de um caldeirão vazio.
+**Fonte:** criação do jogo
 
 ## COR-CAN-kaido — Kaido
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SSS · região: Novo Mundo · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Onigashima / Costas de Wano)
-**Ilha:** Onigashima / Costas de Wano
-**Facção:** Piratas das Feras
+**Cultura e subcultura:** Corsários (One Piece) (Rochedo Partido / Costas das Cachoeiras)
+**Ilha:** Rochedo Partido / Costas das Cachoeiras
+**Facção:** Frota da Clava de Ferro
 **Classe e poder:** Capitão/Brutamontes · Zoan Mítica + Haki
-**Aparência:** Homem colossal de tronco largo, pele bronzeada, cabelo preto espesso muito comprido, bigodes finos longos e dois grandes chifres curvos cinzentos saindo da testa. Veste capa pesada de penas escuras sobre os ombros, calça clara com cordão grosso roxo e apoia uma enorme clava negra com pinos diante de fumaça vermelha vulcânica.
-**Voz:** Grave, rouco e cansado de promessas vazias; mede tudo pela força real.
-**Gesto:** Solta um gole longo da cabaça e limpa a boca com as costas da mão.
-**Quer / Evita:** Testar inimigos capazes de feri-lo de verdade / aceitar paz confortável sem peso.
-**Trato:** Desdenhoso com fracos, exigente com oficiais, brutal em campo aberto.
-**Laços:** Yamato e Linlin.
-**Fala 1:** Fama de papel rasga fácil quando a primeira tempestade de verdade alcança seu casco. Só me mostra o aço quando estiver pronto para perder.
-**Fala 2:** Neste mar não existe direito que não venha amarrado no braço de alguém. Se acha que aguenta o peso do topo, sobe e prova.
-**Fonte:** onepiece.fandom.com/wiki/Kaido
+**Aparência:** Homem colossal de pele pálida e tronco duro, cabelo castanho-escuro raspado nas laterais com topete grosso, barba curta fechada e cicatriz velha no ombro esquerdo. Veste casaco sem mangas de lona cáqui com cinto de corda grossa, calça escura presa em botas pesadas e apoia um malho de ferro quadrado no ombro em meio à névoa fria do cais.
+**Voz:** Grave, rouco e sem paciência pra promessa longa; só respeita peso de braço.
+**Gesto:** Dá um gole demorado no cantil de lata e limpa o bigode com as costas do pulso.
+**Quer / Evita:** Topar com alguém capaz de lhe arrancar fôlego / mofar em paz barata sem briga de verdade.
+**Trato:** Corta fora gente mole, cobra caro dos oficiais, entra no meio da pancada sem piscar.
+**Laços:** Yamato e Charlotte Linlin.
+**Fala 1:** Nome grande em jornal rasga na primeira onda pesada. Só me mostra o aço quando estiver disposto a perder o casco.
+**Fala 2:** Nesse oceano direito nenhum anda solto sem um punho segurando. Acha que aguenta o vento de cima? Sobe aqui e prova.
+**Fonte:** criação do jogo
 
 ## COR-CAN-marshall-d-teach — Marshall D. Teach
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SSS · região: Novo Mundo · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Ilha da Colmeia / Novo Mundo)
-**Ilha:** Ilha da Colmeia / Novo Mundo
+**Cultura e subcultura:** Corsários (One Piece) (Ilha dos Becos / Novo Mundo)
+**Ilha:** Ilha dos Becos / Novo Mundo
 **Facção:** Piratas do Barba Negra
 **Classe e poder:** Capitão/Estrategista · Duas Akuma no Mi + Haki
-**Aparência:** Homem robusto e largo de pele bronzeada, barba preta cheia e desalinhada, sorriso largo com dentes faltando e olhos astutos. Veste casaco negro de capitão aberto sobre camisa clara, chapéu escuro simples, cinto vermelho com pistolas e vários anéis dourados nas mãos erguidas sob neblina alaranjada de um porto cheio de tendas.
-**Voz:** Gargalhada rouca, tom amigável falso e cálculo frio por trás de cada oferta.
-**Gesto:** Ri bem alto jogando a cabeça para trás antes de estreitar os olhos.
-**Quer / Evita:** Reunir as frutas mais raras e tomar o posto maior / lutar em desvantagem desnecessária.
-**Trato:** Puxa conversa com estranhos, pragmático com sócios, cruel quando vê fraqueza.
-**Laços:** Ace e Shanks.
-**Fala 1:** Não precisa olhar feio para uma torta bem feita nem para um plano ousado, capitão. Cada um tem sua hora de dobrar o destino.
-**Fala 2:** A gente ri agora, bebe junto amanhã e quando o vento vira ninguém segura quem preparou a rede melhor. Escolhe bem onde ancora.
-**Fonte:** onepiece.fandom.com/wiki/Marshall_D._Teach
+**Aparência:** Homem troncudo e baixo de pele queimada, cabelo castanho ralo penteado pra trás, bigode espesso em ferradura e olhos miúdos atentos. Veste gibão abotoado de lã verde-escura sobre colete cinza, calça larga e botas manchadas de óleo, apoiando os cotovelos sobre uma pipa de bebida num trapiche cheio de barracas.
+**Voz:** Risada rouca e falsa camaradagem enquanto mede cada bolso do salão.
+**Gesto:** Esfrega as mãos gordas devagar e inclina a orelha pro lado pra não perder fofoca.
+**Quer / Evita:** Juntar as frutas mais raras do mar e sentar no posto mais alto / entrar em briga parelha sem truque guardado.
+**Trato:** Puxa assunto com todo mundo, pragmático com sócio, sem dó quando percebe fraqueza.
+**Laços:** Portgas D. Ace e Shanks.
+**Fala 1:** Ninguém precisa torcer o nariz pra torta bem feita nem pra plano torto, capitão. Cada um escolhe a hora de virar a maré.
+**Fala 2:** Hoje a gente ri e bebe junto; amanhã o vento vira e fica de pé quem armou a rede mais forte. Escolhe direito onde joga âncora.
+**Fonte:** criação do jogo
 
 ## COR-CAN-kuzan-aokiji — Kuzan (Aokiji)
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SS · região: Novo Mundo · coleção: CORSARIOS_CANON`
@@ -639,31 +639,31 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Ilha:** Rotas do Novo Mundo
 **Facção:** Ex-Almirante errante
 **Classe e poder:** Combatente/Estrategista · Logia (gelo) + Haki
-**Aparência:** Homem muito alto e esguio de pele morena clara, cabelo preto encaracolado, óculos escuros redondos pequenos e máscara de dormir repousando na testa. Veste colete escuro confortável sobre camisa clara de gola aberta e calça solta, mãos nos bolsos enquanto respira calmamente sobre um cais coberto por geada fina ao nascer do dia.
-**Voz:** Preguiçoso, calmo e cheio de pausas; fala como quem não quer brigar mas vê tudo.
-**Gesto:** Baixa a máscara de dormir para a testa e boceja devagar antes de responder.
-**Quer / Evita:** Seguir a própria consciência fora do quartel / obedecer ordens que matam inocentes.
-**Trato:** Tranquilo com curiosos, cuidadoso com velhos colegas, gélido quando traem um pacto.
-**Laços:** Garp, Sakazuki e Nico Robin.
-**Fala 1:** A calma economiza trabalho, principalmente quando a maré já está fria demais. Senta aí que essa briga não precisa acontecer hoje.
-**Fala 2:** A lei escrita nem sempre cabe no rosto de quem vive no porto. Eu prefiro andar longe da mesa e ver as coisas de perto.
-**Fonte:** onepiece.fandom.com/wiki/Kuzan
+**Aparência:** Homem alto e esguio de pele clara, cabelo castanho-claro liso e bagunçado, sobrancelhas ralas e olhar cansado. Usa sobretudo leve de lã cinza com botões de madeira sobre camisa de flanela listrada e cachecol xadrez largo, encostando as costas numa amarra de ferro sobre um trapiche coberto de geada fina.
+**Voz:** Voz calma, arrastada e cheia de pausas; fala de preguiça, mas repara em cada detalhe.
+**Gesto:** Sobe a gola do sobretudo e solta um bafo frio devagar antes de responder.
+**Quer / Evita:** Andar fora da farda seguindo o próprio juízo / cumprir papel que afoga inocente.
+**Trato:** Leve com curioso, paciente com velhos conhecidos, frio feito gelo com quem fura pacto.
+**Laços:** Monkey D. Garp, Sakazuki (Akainu) e Nico Robin.
+**Fala 1:** Pressa no frio só quebra corda e junta. Puxa um banco aí que essa briga não precisa sair hoje.
+**Fala 2:** Papel escrito em sala quente quase nunca combina com o porto de verdade. Prefiro andar pela costa e ver com meus próprios olhos.
+**Fonte:** criação do jogo
 
 ## COR-CAN-borsalino-kizaru — Borsalino (Kizaru)
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (QG da Marinha / Sabaody)
-**Ilha:** QG da Marinha / Sabaody
+**Cultura e subcultura:** Corsários (One Piece) (QG da Marinha / Arquipélago das Resinas)
+**Ilha:** QG da Marinha / Arquipélago das Resinas
 **Facção:** Quartel-General da Marinha
 **Classe e poder:** Especialista/Duelista · Logia (luz) + Haki
-**Aparência:** Homem alto e magro de pele clara, cabelo preto curto ondulado, barba rala cuidada e óculos escuros de aro dourado fino. Veste terno listrado amarelo sob sobretudo branco da Marinha caído nos ombros e luvas pretas, erguendo um dedo com expressão sonolenta em frente a fachadas brancas navais sob sol forte.
-**Voz:** Arrastado, educado e irônico; elogia o inimigo enquanto avança sem esforço.
-**Gesto:** Estala os lábios com preguiça e ergue uma sobrancelha por trás dos óculos.
-**Quer / Evita:** Cumprir a tarefa sem drama nem pressa / escolher lado emocional em conflito velho.
-**Trato:** Polido com desconhecidos, paciente com jovens, perigosamente veloz em ação.
-**Laços:** Sakazuki e Kuzan.
-**Fala 1:** Nossa, que movimentação agitada para uma tarde tão ensolarada. Se me mostrarem os papéis devagar, talvez ninguém precise correr demais.
-**Fala 2:** Uma ordem é uma ordem, por mais barulho que faça na imprensa. Vamos resolver isso antes que meu chá esfrie no escritório.
-**Fonte:** onepiece.fandom.com/wiki/Borsalino
+**Aparência:** Homem alto de pele morena clara, rosto comprido bem barbeado, cabelo preto liso bem repartido e olhar sonolento. Usa farda naval cinza-azulada abotoada até o pescoço com quepe torto e luvas de algodão branco, apoiando o queixo na mão fechada diante de muros caiados sob sol forte.
+**Voz:** Polido, pausado e irônico; elogia o adversário com o mesmo tom que assina ordem de prisão.
+**Gesto:** Inclina o quepe um centímetro para cima e tamborila os dedos sobre o punho.
+**Quer / Evita:** Liquidar o serviço sem barraco nem hora extra / misturar sentimento velho em serviço naval.
+**Trato:** Educado com civil, calmo com novato, rápido demais quando aperta o passo.
+**Laços:** Sakazuki (Akainu) e Kuzan (Aokiji).
+**Fala 1:** Puxa, quanto alvoroço pra uma tarde boa dessas. Me mostra os papéis sem correr que talvez ninguém quebre a mobília.
+**Fala 2:** Ordem vinda de cima é ordem, goste a gazeta ou não. Vamos terminar logo antes que o café do gabinete esfrie.
+**Fonte:** criação do jogo
 
 ## COR-CAN-sakazuki-akainu — Sakazuki (Akainu)
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SSS · região: Grand Line · coleção: CORSARIOS_CANON`
@@ -671,15 +671,15 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Ilha:** QG da Marinha
 **Facção:** Quartel-General da Marinha
 **Classe e poder:** Capitão/Brutamontes · Logia (magma) + Haki
-**Aparência:** Homem alto e maciço de pele clara, rosto quadrado severo com cicatriz fina descendo pelo pescoço, olhos escuros rígidos e boné branco naval. Veste terno escuro bordô com flor discreta na lapela sob casaco branco pesado de oficial, braços cruzados e expressão dura num pátio de pedra iluminado por luz quente de fim de tarde.
-**Voz:** Seco, duro e sem espaço para humor; trata qualquer desvio como fraqueza.
-**Gesto:** Aperta a mandíbula e solta fumaça rala pelo canto da boca antes de falar.
-**Quer / Evita:** Erradicar pirataria pela raiz / aceitar acordo diplomático com criminosos.
-**Trato:** Inquisitivo com estranhos, rígido com oficiais, implacável contra piratas.
-**Laços:** Kuzan, Borsalino e Fujitora.
-**Fala 1:** Não há espaço para meia verdade quando uma bandeira negra atraca num porto inocente. Cumpra seu dever ou saia da frente do quartel.
-**Fala 2:** Quem negocia favor com fora-da-lei assina o próximo incêndio na costa. A lei pesa igual no ombro de todos.
-**Fonte:** onepiece.fandom.com/wiki/Sakazuki
+**Aparência:** Homem maciço de pele parda e ombros duros, cabelo grisalho cortado rente, bigode quadrado e maxilar travado. Usa casaco naval azul-escuro de abotoamento duplo com dragonas discretas de latão e botas engraxadas, mantendo as mãos travadas atrás das costas no pátio de pedra sob céu cinza.
+**Voz:** Ríspido, seco e sem riso; trata hesitação como buraco no casco.
+**Gesto:** Passa o polegar no queixo e fecha a pasta de couro com força antes de falar.
+**Quer / Evita:** Arrancar pirataria até o último prego / aceitar mesa de conversa com bandeira fora da lei.
+**Trato:** Interroga estranhos, aperta oficiais, não cede um milímetro pra pirata.
+**Laços:** Kuzan (Aokiji), Borsalino (Kizaru) e Fujitora (Issho).
+**Fala 1:** Não cabe meia conversa quando barco de saque encosta em cais de pescador. Cumpre o dever ou desocupa o quartel.
+**Fala 2:** Quem fecha favor com fora-da-lei paga o próximo incêndio na costa. A regra pesa igual pra todo uniforme.
+**Fonte:** criação do jogo
 
 ## COR-CAN-fujitora-issho — Fujitora (Issho)
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SS · região: Novo Mundo · coleção: CORSARIOS_CANON`
@@ -687,47 +687,47 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Ilha:** Rotas do Novo Mundo
 **Facção:** Quartel-General da Marinha
 **Classe e poder:** Combatente/Espadachim · Paramecia + Haki
-**Aparência:** Homem corpulento de meia-idade com pele clara, cabelo preto curto grisalho, olhos fechados marcados por cicatriz em cruz e barba curta limpa. Veste quimono roxo preso por faixa escura sob casaco branco naval, apoiando ambas as mãos numa bengala-espada de madeira lisa num cais silencioso sob céu azulado de chuva fina.
-**Voz:** Gentil, modesto e justo; fala devagar usando comparações de jogo de dados e compaixão.
-**Gesto:** Apoia o peso na bengala e inclina o ouvido atento antes de responder.
-**Quer / Evita:** Proteger civis acima da imagem do governo / aceitar abusos cometidos sob bandeira branca.
-**Trato:** Respeitoso com qualquer um, protetor com humildes, firme contra tiranos.
-**Laços:** Sakazuki, Koby e Luffy.
-**Fala 1:** Os olhos descansam melhor quando a gente presta atenção na voz de quem perdeu a casa. Que papel você veio jogar neste porto, capitão?
-**Fala 2:** Não me interessa salvar a cara de uma mesa de papel se a vila do lado afundar. A sorte vira sempre para o lado da gente comum.
-**Fonte:** onepiece.fandom.com/wiki/Issho
+**Aparência:** Homem corpulento de meia-idade e pele bronzeada, barba cheia grisalha, cabeça meio calva e faixa de linho cru amarrada sobre os olhos fechados. Usa túnica simples azul-acinzentada sob capa curta naval e sandálias trançadas, apoiando a mão numa lâmina embainhada em madeira escura sob chuva fina.
+**Voz:** Brando, modesto e justo; fala usando comparação de dado jogado no balcão e gente comum.
+**Gesto:** Gira o pomo de madeira com o polegar e vira o ouvido atento antes de responder.
+**Quer / Evita:** Tirar o povo da chuva antes de salvar a imagem da coroa / engolir abuso escondido em farda branca.
+**Trato:** Educado com qualquer pessoa, firme na defesa de moradores, duro contra mandão.
+**Laços:** Sakazuki (Akainu), Koby e Monkey D. Luffy.
+**Fala 1:** Sem olhar cara de nobre, a gente escuta melhor quem perdeu o telhado. Que lado dos dados te trouxe até essa doca?
+**Fala 2:** Não salvo honra de papel se a vila vizinha vai pro fundo. Mais cedo ou mais tarde, a sorte vira pro lado de quem trabalha.
+**Fonte:** criação do jogo
 
 ## COR-CAN-koby — Koby
 `obra: One Piece · cultura: Corsários (One Piece) · rank: A · região: East Blue · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Loguetown / Bases do East Blue)
-**Ilha:** Loguetown / Bases do East Blue
-**Facção:** Quartel-General da Marinha (SWORD)
+**Cultura e subcultura:** Corsários (One Piece) (Porto da Última Parada / Bases do East Blue)
+**Ilha:** Porto da Última Parada / Bases do East Blue
+**Facção:** Quartel-General da Marinha (destacamento livre)
 **Classe e poder:** Combatente/Estrategista · Haki + Rokushiki
-**Aparência:** Jovem adulto atlético de pele clara, cabelo rosa curto espetado, olhos castanhos francos e óculos redondos apoiados na testa junto à bandana escura. Veste jaqueta azul-escura limpa sobre camisa branca sob capa naval nos ombros, segurando uma prancheta de ronda no cais ensolarado com sorriso sincero e postura ereta.
-**Voz:** Sincero, apressado e corajoso; sempre pergunta pelo bem dos civis primeiro.
-**Gesto:** Ajeita a bandana na testa e estufa o peito tentando soar mais velho.
-**Quer / Evita:** Merecer a farda protegendo quem não sabe lutar / se calar diante de injustiça.
-**Trato:** Acolhedor com estranhos, dedicado aos amigos, destemido mesmo diante de gigantes.
-**Laços:** Garp, Luffy e Helmeppo.
-**Fala 1:** A gente não precisa derrubar um muro inteiro no grito para mudar uma vila. Se começar tirando as famílias da chuva, o resto acompanha.
-**Fala 2:** Tenho medo sim, todo dia, mas correr para longe só deixa a rua sem vigia. Pode contar com a minha palavra se o assunto for salvar gente.
-**Fonte:** onepiece.fandom.com/wiki/Koby
+**Aparência:** Jovem de porte médio e pele negra, cabelo crespo aparado bem baixo, rosto aberto e sobrancelhas atentas. Veste camisa branca de trabalho naval de manga dobrada, calça escura e boné simples de lona azul enfiado no cinto, segurando um caderno de ronda num píer ensolarado logo cedo.
+**Voz:** Franco, apressado e valente; pergunta sempre pelos moradores antes do resto.
+**Gesto:** Fecha o caderno contra o peito e endireita os ombros antes de responder.
+**Quer / Evita:** Honrar a farda protegendo quem não sabe brigar / calar a boca diante de injustiça.
+**Trato:** Prestativo com civil, leal aos colegas, enfrenta gigante mesmo de joelho tremendo.
+**Laços:** Monkey D. Garp, Monkey D. Luffy e o parceiro de ronda.
+**Fala 1:** Não precisa derrubar um muro no grito pra ajudar a vila. Se tirar o pessoal da enchente hoje, amanhã o resto muda.
+**Fala 2:** Sinto frio na barriga sim, mas dar as costas deixa o cais sem ninguém. Conta comigo se o assunto for tirar gente do fogo.
+**Fonte:** criação do jogo
 
 ## COR-CAN-vivi-nefertari — Nefertari Vivi
 `obra: One Piece · cultura: Corsários (One Piece) · rank: C · região: Grand Line · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Alubarna)
-**Ilha:** Alubarna
-**Facção:** Reino de Alabasta
+**Cultura e subcultura:** Corsários (One Piece) (Capital de Arenito)
+**Ilha:** Capital de Arenito
+**Facção:** Reino do Poço Seco
 **Classe e poder:** Especialista/Carismático · Disciplina e diplomacia
-**Aparência:** Jovem adulta esguia de pele clara, longo cabelo azul-claro ondulado preso atrás com faixa simples e olhos atentos. Veste túnica clara de viagem com detalhes dourados e lenço azul na cintura, apoiando uma mão no peito diante de um terraço de pedra arenito sob céu límpido e palmeiras secas ao vento.
-**Voz:** Clara, empática e madura; pesa cada palavra pensando na cidade inteira.
-**Gesto:** Junta as mãos à frente do corpo e olha direto nos olhos de quem fala.
-**Quer / Evita:** Garantir água e paz às famílias do deserto / fugir da responsabilidade do reino.
-**Trato:** Diplomática com visitantes, dedicada aos amigos, firme contra conspiradores.
-**Laços:** Bando do Chapéu de Palha e Igaram.
-**Fala 1:** Quem chega com pressa costuma enxergar só a poeira da estrada, não a sede de quem dorme aqui. Me conte a verdade antes de pedir passagem.
-**Fala 2:** Uma coroa só serve quando escuta a fila do poço antes do salão dos nobres. Não vou permitir que ninguém venda a esperança do meu povo.
-**Fonte:** onepiece.fandom.com/wiki/Nefertari_Vivi
+**Aparência:** Jovem adulta de pele oliva e porte firme, cabelo preto crespo em trança grossa sobre o ombro e olhos castanhos atentos. Usa vestido longo de algodão terracota com cinto trançado de couro, sandálias baixas e bolsa pequena de lona, apoiada num parapeito caiado olhando as filas do mercado.
+**Voz:** Clara, direta e sensata; pesa cada promessa pensando na fila do poço.
+**Gesto:** Cruza as mãos diante do cinto e sustenta o olhar sem recuar.
+**Quer / Evita:** Assegurar água limpa e sossego pro povo do deserto / fugir da conta que cabe à família.
+**Trato:** Polida com visitante, leal aos amigos, firme contra especulador e traidor.
+**Laços:** Bando do Chapéu de Palha e o velho mordomo da corte.
+**Fala 1:** Gente apressada enxerga só a poeira da rua e esquece a sede de quem dorme aqui. Fala a verdade antes de pedir passagem.
+**Fala 2:** Coroa nenhuma presta se ouve o salão de pedra antes da fila do poço. Não deixo mercador nenhum vender nossa esperança.
+**Fonte:** criação do jogo
 
 ## COR-CAN-doflamingo — Donquixote Doflamingo
 `obra: One Piece · cultura: Corsários (One Piece) · rank: S · região: Novo Mundo · coleção: CORSARIOS_CANON`
@@ -735,15 +735,15 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Ilha:** Rotas do Submundo / Novo Mundo
 **Facção:** Submundo (ex-Corsário)
 **Classe e poder:** Capitão/Estrategista · Paramecia + Haki
-**Aparência:** Homem muito alto e esguio de pele clara, cabelo loiro curto espetado, óculos escuros angulares de lente rosa-escura e sorriso largo provocador. Veste camisa clara justa sob enorme casaco de penas cor-de-rosa apoiado nos ombros largos, gesticulando com os dedos abertos no terraço de uma cidade ensolarada de pedra branca.
-**Voz:** Irônico, teatral e cínico; ri enquanto descreve quem compra e quem vende o mar.
-**Gesto:** Movimenta os dedos no ar como quem puxa linhas finas antes de sorrir.
-**Quer / Evita:** Controlar o mercado de armas e manter seu império de papel / perder o palco.
-**Trato:** Sedutor com úteis, frio com subordinados, cruel diante de desafio aberto.
+**Aparência:** Homem alto e magro de pele pálida, cabelo castanho-ruivo penteado pra trás, nariz fino e barba curta em ponta. Veste terno claro de linho bege sem gravata, chapéu de palha fina de aba curta e anel de cobre no mindinho, batendo os dedos sobre um livro-caixa aberto numa sacada ensolarada.
+**Voz:** Irônico, leve e cínico; sorri enquanto enumera quem tá comprando e quem tá quebrando.
+**Gesto:** Desliza os dedos pelo ar como se conferisse a tensão de uma linha invisível.
+**Quer / Evita:** Mandar no comércio de armas e segurar seu cartel de pé / sair do palco sem plateia.
+**Trato:** Charme com quem dá lucro, seco com empregado, cruel com quem desafia de frente.
 **Laços:** Trafalgar Law e Kaido.
-**Fala 1:** Engraçado como todo mundo fala de honra até olhar o livro de dívidas na minha gaveta. Diga logo o que você traz para a mesa.
-**Fala 2:** Quem vence o duelo escreve a cantiga da taverna no dia seguinte. Não reclame das regras quando você mesmo subiu na escada.
-**Fonte:** onepiece.fandom.com/wiki/Donquixote_Doflamingo
+**Fala 1:** Curioso como o discurso de honra dura até a hora que eu abro o livro de dívidas. Diz logo o que veio negociar.
+**Fala 2:** Quem sai vivo da briga escreve a cantiga do cais no dia seguinte. Não reclama da regra se você mesmo subiu a escada.
+**Fonte:** criação do jogo
 
 ## COR-CAN-perona — Perona
 `obra: One Piece · cultura: Corsários (One Piece) · rank: B · região: Grand Line · coleção: CORSARIOS_CANON`
@@ -751,31 +751,31 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Ilha:** Castelo das Sombras Partidas
 **Facção:** Castelo das Sombras Partidas
 **Classe e poder:** Especialista/Estrategista · Paramecia
-**Aparência:** Jovem de pele clara, olhos grandes redondos escuros, cabelo rosa claro comprido em duas marias-chiquinhas longas e pequena coroa inclinada na cabeça. Veste vestido preto e vermelho com babados simples e segura um guarda-chuva escuro listado sob céu cinzento com árvores secas e névoa fina no alto da encosta.
-**Voz:** Mandonazinha, barulhenta e dramática; reclama de lama, frio e falta de conforto.
-**Gesto:** Abre o guarda-chuva com força e cruza o braço olhando para o lado.
-**Quer / Evita:** Um quarto seco, doces e paz longe de guerras / ser tratada como criatura boba.
-**Trato:** Desconfiada com desconhecidos, surpreendentemente fiel aos próximos, provocadora com invasores.
-**Laços:** Dracule Mihawk e Gecko Moria.
-**Fala 1:** Olha por onde pisa com essas botas cheias de barro! Se veio visitar o castelo, traz chá doce ou dá meia-volta agora mesmo.
-**Fala 2:** Não se acha demais só porque carrega espada grande e cara feia. Uma palavra torta e você vai passar a tarde pedindo desculpa ao chão.
-**Fonte:** onepiece.fandom.com/wiki/Perona
+**Aparência:** Jovem baixa de pele parda-clara, cabelo preto cacheado curto com presilha de osso, bochechas cheias e cara contrariada. Usa capa curta verde-escura de capuz sobre vestido xadrez simples e galochas sujas de lama, segurando um lampião apagado na escada úmida do casarão de pedra.
+**Voz:** Mandonazinha, irritada e teatral; vive resmungando da umidade, da lama e da falta de chá.
+**Gesto:** Bate o lampião contra a barra da saia e vira o ombro pro visitante.
+**Quer / Evita:** Quarto seco, doce bom e sossego longe de guerra / virar piada na boca de visitante.
+**Trato:** Desconfiada no portão, fiel até o fim pros de casa, chata com intruso.
+**Laços:** Dracule Mihawk e o antigo senhor da neblina.
+**Fala 1:** Tira essa bota cheia de barro do meu degrau! Veio com chá doce ou pode voltar pro bote agora mesmo.
+**Fala 2:** Não se cresce só porque traz espada larga e cara amarrada. Mais um passo torto e você pede desculpa pro chão a tarde toda.
+**Fonte:** criação do jogo
 
 ## COR-CAN-carrot — Carrot
 `obra: One Piece · cultura: Corsários (One Piece) · rank: A · região: Novo Mundo · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Novo Mundo (ilhas de floresta))
 **Ilha:** Novo Mundo (ilhas de floresta)
-**Facção:** Minks de Zou
+**Facção:** Tribo da Floresta Alta
 **Classe e poder:** Combatente/Batedor · Electro e agilidade
-**Aparência:** Jovem mink de pelo branco macio, orelhas longas de coelho erguidas, olhos castanhos vivos e nariz claro. Veste capa curta laranja-clara com capuz, vestido verde simples, botas curtas marrons e luvas sem dedos de combate, sorrindo animada e pronta para saltar sobre uma praça de madeira sombreada por árvores enormes.
-**Voz:** Rápida, curiosa e brincalhona; alterna doçura e ferocidade numa fração de segundo.
-**Gesto:** As orelhas dobram para a frente atentas sempre que ouve algo novo.
-**Quer / Evita:** Acompanhar viagens e defender amigos de coração aberto / deixar um companheiro sozinho.
-**Trato:** Amigável com estranhos gentis, elétrica com aliados, feroz contra saqueadores.
-**Laços:** Bando do Chapéu de Palha e Wanda.
-**Fala 1:** É verdade que lá no leste o céu não tem névoa grossa todo dia? Me deixa subir no mastro só para olhar a linha do horizonte!
-**Fala 2:** A gente pode dividir cenoura cozida na calma, mas quem ameaçar minha gente descobre bem depressa por que não subestima o salto de um mink.
-**Fonte:** onepiece.fandom.com/wiki/Carrot
+**Aparência:** Jovem mink de pelo cinza-claro rajado de castanho, orelhas curtas e alertas, olhos âmbar vivos e jeito ágil. Veste casaco curto de lona azul-marinho com botões de latão, calção escuro prático, botas atadas com couro cru e uma bolsa pequena de mantimentos sobre um tablado alto entre troncos largos.
+**Voz:** Rápida, curiosa e brincalhona; troca sorriso por fagulha de ataque num segundo.
+**Gesto:** Inclina a cabeça pro lado com as orelhas retas sempre que ouve passo novo.
+**Quer / Evita:** Conhecer cada ilha de perto e cuidar dos amigos / deixar companheiro sozinho na mata.
+**Trato:** Acolhedora com quem vem em paz, animada com aliado, feroz contra saqueador.
+**Laços:** Bando do Chapéu de Palha e a vigia mais velha da floresta.
+**Fala 1:** Lá no leste o céu limpa mesmo de manhã? Deixa eu subir no cesto da gávea só um instante pra olhar o horizonte!
+**Fala 2:** A gente divide mandioca cozida na boa. Mas mexeu com a minha gente, descobre rápido que o salto aqui carrega faísca.
+**Fonte:** criação do jogo
 
 ## COR-ORG-01 — Dário Valente
 `idade: 34 · cultura: Corsários (One Piece) · rank: C · região: East Blue · profissão: Juiz de regatas e fiscal de doca · coleção: CORSARIOS_ORIGINAIS`
