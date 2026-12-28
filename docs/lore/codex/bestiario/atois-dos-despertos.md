@@ -5,10 +5,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## ATO-BST-sentinela-caca-ferro — Sentinela Caça-Ferro
 `mar: North Blue · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
-**Resumo:** Autômato naval antigo blindado que patrulha recifes procurando traços biológicos raros.
-**Aparência:** Feito de liga pesada com farol âmbar frontal e passos lentos barulhentos.
-**Fraqueza e habitat:** Carapaça resiste a flecha comum mas trava com magnetismo intenso ou impacto nas juntas.
-**Fonte:** x-men.fandom.com/wiki/Sentinels
+**Resumo:** Autômato antigo de quatro patas que ronda recife baixo atrás de gente com sangue desperto.
+**Aparência:** Carcaça achatada de bronze oxidado sobre pernas de guindaste, com sinaleiro esverdeado girando no topo.
+**Fraqueza e habitat:** Aguenta seta e chumbo comum nos recifes frios, mas trava quando sofre puxão magnético forte ou batida seca nas juntas.
+**Fonte:** criação do jogo
 
 ## ATO-BST-dinossauro-terra-selvagem — Dinossauro da Terra Selvagem
 `mar: Novo Mundo · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
@@ -40,10 +40,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## ATO-BST-arvore-viva-krakoa — Árvore Viva de Krakoa
 `mar: Novo Mundo · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
-**Resumo:** Tronco sensível gigante que dobra raízes para bloquear intrusos sem aviso.
-**Aparência:** Casca clara com folhas verdes largas e aroma doce.
-**Fraqueza e habitat:** Acalma diante de toque gentil de moradores conhecidos.
-**Fonte:** x-men.fandom.com/wiki/Krakoa
+**Resumo:** Mangue antigo do atol que dobra raízes pesadas para fechar trilha diante de estranho.
+**Aparência:** Tronco cinza cheio de cracas, galhos baixos de folhas cor de ferrugem e cheiro forte de cravo seco.
+**Fraqueza e habitat:** Cresce nas enseadas quentes do Novo Mundo e aquieta quando recebe toque calmo de morador conhecido.
+**Fonte:** criação do jogo
 
 ## ATO-BST-aguia-de-aluminio — Águia de Liga Metálica
 `mar: North Blue · tier: B · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`

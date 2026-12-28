@@ -5,14 +5,14 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## TKI-BST-dinossauro-paozu — Dinossauro Verde de Paozu
 `mar: East Blue · bioma: floresta · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
-**Rumor:** Corre atrás de peixes grandes pelos riachos sacudindo as samambaias inteiras.
-**Lore confirmada:** Lagarto pré-histórico robusto comum nas encostas úmidas de Paozu.
-**Ecologia:** Vive em florestas densas perto de rios calmos.
-**Sinais de alerta:** Pegadas enormes de três dedos na lama fresca.
-**Fraqueza:** Desviar lateralmente e deixar carne seca longe da trilha.
-**Espólio e risco:** Fera perigosa para desavisados mas foge de guerreiros firmes.
-**Aparência:** Grande réptil verde-escuro de cauda grossa caminhando perto de riacho claro ao lado de barraca simples para escala.
-**Fonte:** adaptacao/ilhas-templo-ki
+**Rumor:** Avança pelos riachos atrás de peixe gordo pisando em tudo e sacudindo o capim alto.
+**Lore confirmada:** Réptil grande e teimoso comum nos vales molhados do East Blue.
+**Ecologia:** Ronda matas fechadas perto de curva calma de rio.
+**Sinais de alerta:** Pegadas largas de três dedos afundadas na lama da margem.
+**Fraqueza:** Sair de lado da investida e deixar naco de carne seca longe da barraca.
+**Espólio e risco:** Perigo real para desavisado, mas foge de lutador firme que não recua.
+**Aparência:** Lagartão baixo e barrigudo de couro ocre com crista de osso nas costas, passando perto de barraca pequena para escala.
+**Fonte:** criação do jogo
 
 ## TKI-BST-tigre-ladrao-estrada — Tigre de Bigodes das Estradas
 `mar: East Blue · bioma: floresta · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
@@ -49,36 +49,36 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## TKI-BST-saibaiman-verde — Saibaiman das Crateras
 `mar: Novo Mundo · bioma: ruinas · tier: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
-**Rumor:** Brota do chão seco quando alguém derrama semente velha na poeira quente.
-**Lore confirmada:** Pequena criatura agressiva nascida de restos de experimentos antigos.
-**Ecologia:** Esconde-se em fendas secas do Vale dos Imperadores.
-**Sinais de alerta:** Solo rachando em círculo sob passos rápidos.
-**Fraqueza:** Rajadas rápidas de Ki ou fogo contínuo antes de saltar.
-**Espólio e risco:** Terrível em bando; nunca subestimar o tamanho pequeno.
-**Aparência:** Criatura pequena verde enrugada com garras curtas em postura agachada perto de rocha caída e capacete para escala.
-**Fonte:** dragonball.fandom.com/wiki/Saibaman
+**Rumor:** Brota da areia quente quando alguém derrama grão velho na poeira das crateras.
+**Lore confirmada:** Praga braba deixada para trás por testes antigos em solo seco.
+**Ecologia:** Dorme enterrado em fendas quentes nas crateras do Novo Mundo.
+**Sinais de alerta:** Chão seco abrindo em roda sob passos leves demais.
+**Fraqueza:** Rajada seca de Ki ou fogo seguido antes que salte no pescoço.
+**Espólio e risco:** Ruim demais em grupo; erro de iniciante é rir do tamanho.
+**Aparência:** Bicho miúdo de raiz seca cor de ferrugem com espinhos nas costas, agachado junto a um capacete rachado para escala.
+**Fonte:** criação do jogo
 
 ## TKI-BST-dragao-shenlong-lenda — Dragão Esmeralda das Lendas
 `mar: Grand Line · bioma: flutuante · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
-**Rumor:** Histórias antigas contam de uma serpente alada imensa que escurece o céu ao ser chamada.
-**Lore confirmada:** Figura mítica ligada às esferas raras preservadas pelos patriarcas.
-**Ecologia:** Não vive caçando nem patrulhando mares comuns.
-**Sinais de alerta:** Céu fecha de repente em nuvens densas sem vento.
-**Fraqueza:** Não se enfrenta em batalha comum; pertence ao reino dos mitos.
-**Espólio e risco:** Lenda venerada acima de qualquer disputa de porto.
-**Aparência:** Imenso dragão esmeralda longo de bigodes finos erguendo-se entre nuvens cinzentas acima de pequena ilha para escala.
-**Fonte:** dragonball.fandom.com/wiki/Shenron
+**Rumor:** Canções antigas falam de uma serpente celeste que fecha o horizonte inteiro quando alguém reúne as pedras certas.
+**Lore confirmada:** Figura de mito amarrada às sete pedras guardadas longe de porto comum.
+**Ecologia:** Não caça, não faz ninho e não cruza rota normal de barco.
+**Sinais de alerta:** Céu vira nuvem espessa de uma hora para outra mesmo sem sopro de vento.
+**Fraqueza:** Não entra em briga comum; fica fora da conta de canhão e arpão.
+**Espólio e risco:** Venerada acima de disputa de bandeira ou preço de leilão.
+**Aparência:** Serpe celeste azul-petróleo de escamas cor de ardósia e barbas brancas de espuma saindo das nuvens acima de uma ilha pequena para escala.
+**Fonte:** criação do jogo
 
 ## TKI-BST-macaco-gigante-lua — Macaco Gigante da Lua
 `mar: Novo Mundo · bioma: montanha · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
-**Rumor:** Batedores juram ver vulto colossal rugindo quando a lua cheia clareia o vale seco.
-**Lore confirmada:** Fera assustadora lembrada em canções tristes dos clãs guerreiros do leste.
-**Ecologia:** Raríssima; surge só no extremo perigoso sob lua cheia.
-**Sinais de alerta:** Som grave sacudindo pedras soltas na encosta inteira.
-**Fraqueza:** Cortar o foco ou encerrar a luta antes do caos se espalhar.
-**Espólio e risco:** Desastre natural vivo sem valor comercial.
-**Aparência:** Macaco gigantesco castanho escuro erguido entre rochas avermelhadas sob lua cheia diante de árvores pequenas para escala.
-**Fonte:** dragonball.fandom.com/wiki/Great_Ape
+**Rumor:** Batedores juram ouvir rugido de pedra caindo quando a lua cheia clareia o desfiladeiro seco.
+**Lore confirmada:** Fera colossal lembrada em lamento velho dos clãs de luta do leste.
+**Ecologia:** Rara ao extremo; aparece apenas em encosta isolada sob lua cheia.
+**Sinais de alerta:** Estrondo grave deslocando cascalho de alto a baixo da serra.
+**Fraqueza:** Quebrar o foco ou derrubar a luta antes que vire desmoronamento.
+**Espólio e risco:** Desastre de carne e osso; ninguém tenta lucrar em cima.
+**Aparência:** Primata colossal de pelo cinza-ferro e juba de sal grosso erguido sob lua cheia diante de árvores curtas para escala.
+**Fonte:** criação do jogo
 
 ## TKI-BST-tartaruga-marinha-sabia — Tartaruga Marinha Sábia
 `mar: East Blue · bioma: costeira · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
