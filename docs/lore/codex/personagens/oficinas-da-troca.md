@@ -441,12 +441,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Central (Cais do Comando)
 **Facção:** Círculo Oculto dos Homúnculos
 **Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
-**Voz:** Tom doce e educado de criança comportada escondendo frieza assustadora.
-**Gesto:** Junta as mãos à frente do colete arrumado enquanto sorri atento aos adultos.
-**Objetivo:** Manter aparência inocente dentro da capital vigiando cada suspeito de perto.
-**Laços:** King Bradley.
-**Aparência:** Menino pequeno de pele clara e postura comportada, cabelos castanhos curtos bem penteados, olhos escuros calmos, camisa branca fechada com colete cinza e short escuro sob luz de salão.
-**Fonte:** fma.fandom.com/wiki/Pride
+**Voz:** Voz mansa e educada de menino de colégio que responde pergunta difícil rápido demais, sem piscar.
+**Gesto:** Gira a aba do boné de pano marinho no colo enquanto acompanha cada passo dos adultos pela sala.
+**Objetivo:** Seguir como o menino quieto da capital e ouvir quem fala demais fora de hora.
+**Laços:** King Bradley (pai de fachada dentro do casarão).
+**Aparência:** Menino pequeno de olhos claros e pele clara, cabelo ruivo ondulado batendo na orelha, jaqueta de brim azul-escura bem fechada, calça cáqui comprida e boné de pano marinho apoiado no colo.
+**Fonte:** criação do jogo
 
 ## OFI-CAN-father-anao — Father
 `mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS`
@@ -454,12 +454,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Portão da Verdade do Abismo
 **Facção:** Círculo Oculto dos Homúnculos
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
-**Voz:** Voz calma e soberana que despreza a fragilidade comum enquanto depende dela em segredo.
-**Gesto:** Permanece sentado imóvel com dedos apoiados no braço de pedra lisa.
-**Objetivo:** Superar todos os limites da Troca Equivalente mesmo à custa de toda Amestris.
-**Laços:** Van Hohenheim (velho vínculo), homúnculos.
-**Aparência:** Ancião alto de pele clara e expressão austera, cabelos loiro-grisalhos compridos soltos, barba cheia bem aparada e túnica branca comprida pesada em câmara clara de pedra.
-**Fonte:** fma.fandom.com/wiki/Father
+**Voz:** Fala seca e baixa de quem se acha dono do próprio mar, mas fecha a cara quando lembram que também respira ar comum.
+**Gesto:** Passa o dedo lento pela pedra lisa da poltrona enquanto deixa quem entrou esperar de pé sem cadeira.
+**Objetivo:** Romper a última trava do pacto de troca mesmo que o porto inteiro abaixo vire cinza e entulho.
+**Laços:** Van Hohenheim (dívida antiga que nunca cicatrizou) e os demais do círculo oculto.
+**Aparência:** Homem mais velho, baixo e seco, de pele escura curtida, cabeça raspada brilhante, queixo liso sem barba e capa curta azul-chumbo sobre túnica de linho cor de barro.
+**Fonte:** criação do jogo
 
 ## OFI-CAN-marco-tim — Tim Marcoh
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
@@ -467,12 +467,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Ishval (Ruínas Secas)
 **Facção:** Sobreviventes de Ishval
 **Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
-**Voz:** Voz arrependida e gentil de médico velho buscando pagar dívida com cuidado silencioso.
-**Gesto:** Tira os óculos simples limpando as lentes devagar antes de atender um doente.
-**Objetivo:** Usar o conhecimento que lhe resta apenas para curar famílias e reparar erros antigos.
-**Laços:** Scar e sobreviventes de Ishval.
-**Aparência:** Homem maduro de pele clara marcada pelo tempo, cabelos castanhos curtos com fios grisalhos, óculos finos, casaco simples bege gasto e pequena maleta médica de couro.
-**Fonte:** fma.fandom.com/wiki/Tim_Marcoh
+**Voz:** Voz mansa e carregada de culpa de médico cansado que prefere costurar ferida em silêncio a dar desculpa.
+**Gesto:** Enrola a atadura seca na mão antes de checar a febre do doente sem cobrar moeda.
+**Objetivo:** Gastar o resto do ofício só remendando família das ruínas e pagando a conta de anos ruins.
+**Laços:** Scar e os sobreviventes espalhados pelas tendas secas.
+**Aparência:** Homem atarracado de pele morena avermelhada, cabelo branco encaracolado curto, avental de pano grosso com bolsos para frascos de vidro e sacola de lona verde com alça de corda.
+**Fonte:** criação do jogo
 
 ## OFI-CAN-yoki — Yoki
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: canônico · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
@@ -480,12 +480,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Rush Valley (Oficinas)
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
-**Voz:** Fanfarronices engraçadas tentando parecer importante mesmo quando ninguém leva a sério.
-**Gesto:** Alisa o bigode fino tentando estufar o peito dentro do casaco surrado.
-**Objetivo:** Arranjar comida boa e abrigo tranquilo evitando qualquer serviço pesado demais.
-**Laços:** May Chang e Scar.
-**Aparência:** Homem magro de pele clara, cabelo escuro penteado com pomada, bigodinho fino curvado, casaco marrom gasto com gola alta e chapéu velho sob expressão inquieta.
-**Fonte:** fma.fandom.com/wiki/Yoki
+**Voz:** Garganta cheia de vantagem boba de quem já mandou em pouca coisa e ainda tenta cobrar respeito de balcão.
+**Gesto:** Ajeita a flor seca na botoeira torta e limpa a garganta alto esperando alguém virar pra ele.
+**Objetivo:** Cavocar prato cheio, teto seco e ficar o mais longe possível de quem tá procurando briga.
+**Laços:** May Chang e Scar (anda atrás deles mais por abrigo que por coragem).
+**Aparência:** Homem baixo e barrigudo de pele pálida rosada, cabelo loiro ralo arrepiado na testa, casaco de lã xadrez remendado nos cotovelos e flor seca espetada na botoeira torta.
+**Fonte:** criação do jogo
 
 ## OFI-CAN-havoc-jean — Jean Havoc
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
@@ -493,12 +493,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Central (Cais do Comando)
 **Facção:** Nau do Comando Central
 **Via e sistema:** Automail e Engenharia de Latão (alquimia)
-**Voz:** Humor relaxado e leal de soldado confiável que reclama de papelada mas segura a linha.
-**Gesto:** Coça a nuca rindo de leve apoiado na cadeira de madeira da doca.
-**Objetivo:** Apoiar os velhos colegas reformistas e tocar o próprio comércio honesto.
-**Laços:** Roy Mustang e Riza Hawkeye.
-**Aparência:** Homem alto e robusto de pele clara, cabelos loiros curtos bagunçados, sorriso franco, uniforme azul simples do comando com mangas arregaçadas e postura descontraída.
-**Fonte:** fma.fandom.com/wiki/Jean_Havoc
+**Voz:** Resmungo bem-humorado de imediato cansado de assinar guia, mas que não arreda o pé quando a corda estoura.
+**Gesto:** Bate o cachimbo apagado na palma da mão e abre espaço no caixote pro visitante sentar.
+**Objetivo:** Dar cobertura pros velhos companheiros do comando e tocar uma venda limpa perto da doca.
+**Laços:** Roy Mustang e Riza Hawkeye (parceiros de mar ruim).
+**Aparência:** Homem alto e magro de pele parda, cabelo preto cacheado bem curto, uniforme cinza-chumbo de abotoamento reto com lenço de pescoço listrado e cachimbo apagado no bolso do peito.
+**Fonte:** criação do jogo
 
 ## OFI-CAN-vato-falman — Vato Falman
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
@@ -506,12 +506,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Central (Cais do Comando)
 **Facção:** Comando de Amestris
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
-**Voz:** Voz cautelosa e detalhista de quem decora datas, mapas e horários sem errar.
-**Gesto:** Conferindo uma caderneta pequena, ajeita a gravata escura com seriedade.
-**Objetivo:** Preservar registros verdadeiros para impedir que velhas mentiras voltem ao mando.
-**Laços:** Roy Mustang e equipe reformista.
-**Aparência:** Homem magro de pele clara, cabelos pretos bem alinhados para o lado, bigode fino aparado, uniforme azul abotoado e caderno de anotações firme sob o braço.
-**Fonte:** fma.fandom.com/wiki/Vato_Falman
+**Voz:** Fala quieta e certinha de quem guarda cada horário de barca e cada carga errada na ponta da língua.
+**Gesto:** Passa a unha no canto da prancheta de ferro presa no pulso antes de confirmar um nome.
+**Objetivo:** Manter os livros verdadeiros a salvo pra impedir que conversa mentirosa volte a mandar no cais.
+**Laços:** Roy Mustang e o punhado de oficiais que fecham com ele.
+**Aparência:** Sujeito robusto e quieto de pele clara, cabelo castanho crespo raspado nas laterais, túnica cinza de colarinho alto e prancheta de ferro amarrada num cordão no pulso.
+**Fonte:** criação do jogo
 
 ## OFI-CAN-maria-ross — Maria Ross
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
@@ -519,12 +519,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Central (Cais do Comando)
 **Facção:** Comando de Amestris
 **Via e sistema:** Automail e Engenharia de Latão (alquimia)
-**Voz:** Tom firme e honesto de oficial justa que protege civis mesmo sob ordem errada.
-**Gesto:** Ajeita o quepe azul olhando direta nos olhos antes de responder sem rodeio.
-**Objetivo:** Seguir dever honesto reconstruindo confiança entre exército e povo.
-**Laços:** Edward Elric e Roy Mustang.
-**Aparência:** Mulher alta de pele clara e feições francas, cabelos castanhos curtos presos atrás da orelha, olhos firmes, uniforme azul militar impecável com quepe reto e postura ereta.
-**Fonte:** fma.fandom.com/wiki/Maria_Ross
+**Voz:** Tom reto e honesto de oficial que já recusou papel sujo e não baixa a vista pra patente nenhuma.
+**Gesto:** Ajeita o botão dourado da manga e cruza o olhar direto antes de soltar a resposta curta.
+**Objetivo:** Trabalhar direito na linha de frente pra gente da doca voltar a confiar num uniforme.
+**Laços:** Edward Elric e Roy Mustang (aliados que já salvaram a pele dela).
+**Aparência:** Mulher de estatura mediana e ombros fortes, pele negra retinta, cabelo trançado rente à cabeça em quatro trancinhas grossas, casaco azul-marinho de botão dourado e bota alta de chuva.
+**Fonte:** criação do jogo
 
 ## OFI-CAN-sig-curtis — Sig Curtis
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS`
@@ -532,12 +532,12 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Ilha:** Resemble (Vila do Ferro)
 **Facção:** Vilas e Campos de Resemble
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
-**Voz:** Poucas palavras mansas e coração enorme sempre apoiando a esposa em silêncio firme.
-**Gesto:** Ergue um barril pesado apoiando no ombro sem perder o olhar tranquilo.
-**Objetivo:** Cuidar do comércio simples e proteger a família longe de intrigas de capital.
-**Laços:** Izumi Curtis (esposa).
-**Aparência:** Homem muito alto e musculoso de pele bronzeada, cabelo escuro raspado em cima, bigode grosso cheio, avental limpo sobre camiseta clara simples e braços fortes diante da loja.
-**Fonte:** fma.fandom.com/wiki/Sig_Curtis
+**Voz:** Fala pouca, grave e mansa; resolve quase toda discussão só encostando o ombro largo no balcão.
+**Gesto:** Apoia dois sacos de sal nos braços como se fossem travesseiro e acena devagar com o queixo.
+**Objetivo:** Segurar o movimento da vila e ficar bem longe da gritaria da capital, junto de quem ama.
+**Laços:** Izumi Curtis (esposa e única que manda nele).
+**Aparência:** Homem grande e manso de pele clara bronzeada, cabelo castanho comprido preso num rabo frouxo, rosto barbeado liso, colete de couro grosso sobre camisa xadrez vermelha e calça de lona preta.
+**Fonte:** criação do jogo
 
 ## OFI-ORG-01 — Renée Padeira
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · papel: original · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS`
