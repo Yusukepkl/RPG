@@ -250,6 +250,131 @@
       "nome": "Vergasta de Orvalho Duro",
       "trocar": [],
       "antigo": "Gelo: Chicote de Cristal (Gelo) — Forma 10"
+    },
+    "JT-0827": {
+      "nome": "Espeque de Pulso Rijo",
+      "trocar": [],
+      "antigo": "Pilar do Vendaval — Forma 2"
+    },
+    "JT-0828": {
+      "nome": "Pisca de Areia Quente",
+      "trocar": [],
+      "antigo": "Yang: Estrela de Areia — Forma 3"
+    },
+    "JT-0829": {
+      "nome": "Dobra de Casco Desviado",
+      "trocar": [],
+      "antigo": "Espaço-Tempo: Escudo do Leste — Forma 3"
+    },
+    "JT-0830": {
+      "nome": "Bufada de Fole Torto",
+      "trocar": [],
+      "antigo": "Fūton: Dragão do Juramento (Fūton) — Forma 10"
+    },
+    "JT-0831": {
+      "nome": "Globo de Sal Congelado",
+      "trocar": [],
+      "antigo": "Cristal: Esfera de Geada (Cristal) — Forma 8"
+    },
+    "JT-0832": {
+      "nome": "Rojo de Pólvora Curta",
+      "trocar": [],
+      "antigo": "Explosão: Dragão do Leão (Explosão) — Forma 8"
+    },
+    "JT-0833": {
+      "nome": "Fio de Alcatrão Aceso",
+      "trocar": [],
+      "antigo": "Chama: Serpente do Juramento (Chama) — Forma 5"
+    },
+    "JT-0834": {
+      "nome": "Derrame de Fagulha Dura",
+      "trocar": [],
+      "antigo": "Raiton: Cascata de Ferro (Raiton) — Forma 4"
+    },
+    "JT-0835": {
+      "nome": "Espicha de Ipê Bravo",
+      "trocar": [],
+      "antigo": "Madeira: Agulha da Alvorada (Madeira) — Forma 7"
+    },
+    "JT-0836": {
+      "nome": "Batida de Tambor Interno",
+      "trocar": [],
+      "antigo": "Yang: Onda do Trovão — Forma 7"
+    },
+    "JT-0837": {
+      "nome": "Cavaco de Mica Áspera",
+      "trocar": [],
+      "antigo": "Cristal: Seta de Bronze (Cristal) — Forma 10"
+    },
+    "JT-0838": {
+      "nome": "Chumbo que Salta Vão",
+      "trocar": [],
+      "antigo": "Espaço-Tempo: Bala do Crepúsculo — Forma 10"
+    },
+    "JT-0839": {
+      "nome": "Pavio de Nó Frouxo",
+      "trocar": [],
+      "antigo": "Explosão: Corrente da Raposa (Explosão) — Forma 8"
+    },
+    "JT-0840": {
+      "nome": "Torvelinho de Arruela",
+      "trocar": [],
+      "antigo": "Magnetismo: Vórtice de Chumbo (Magnetismo) — Forma 7"
+    },
+    "JT-0841": {
+      "nome": "Maré de Sangue Fervido",
+      "trocar": [],
+      "antigo": "Yang: Onda do Vendaval — Forma 5"
+    },
+    "JT-0842": {
+      "nome": "Fisga de Dois Lados",
+      "trocar": [],
+      "antigo": "Yin-Yang: Lança do Falcão — Forma 4"
+    },
+    "JT-0843": {
+      "nome": "Lanço de Escória Vitrada",
+      "trocar": [],
+      "antigo": "Lava: Seta de Geada (Lava) — Forma 5"
+    },
+    "JT-0844": {
+      "nome": "Carvalho de Seiva Ardida",
+      "trocar": [],
+      "antigo": "Madeira: Chama do Eclipse (Madeira) — Forma 8"
+    },
+    "JT-0845": {
+      "nome": "Broca de Argila Seca",
+      "trocar": [],
+      "antigo": "Doton: Espiral de Ferro (Doton) — Forma 4"
+    },
+    "JT-0846": {
+      "nome": "Candeeiro de Fumaça Dupla",
+      "trocar": [],
+      "antigo": "Yin-Yang: Chama da Lua Negra — Forma 9"
+    },
+    "JT-0847": {
+      "nome": "Bola de Ar de Fornalha",
+      "trocar": [],
+      "antigo": "Calor: Esfera de Cristal (Calor) — Forma 3"
+    },
+    "JT-0848": {
+      "nome": "Crosta de Geada Turva",
+      "trocar": [],
+      "antigo": "Cristal: Onda de Geada (Cristal) — Forma 7"
+    },
+    "JT-0849": {
+      "nome": "Rasgo de Meia Braça",
+      "trocar": [],
+      "antigo": "Espaço-Tempo: Lâmina do Céu Aberto — Forma 6"
+    },
+    "JT-0850": {
+      "nome": "Recife de Rubi Opaco",
+      "trocar": [],
+      "antigo": "Cristal: Maré de Sangue (Cristal) — Forma 6"
+    },
+    "JT-0851": {
+      "nome": "Curva de Saldo Fechado",
+      "trocar": [],
+      "antigo": "Yin-Yang: Arco do Norte — Forma 7"
     }
   }
 }
