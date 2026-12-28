@@ -2294,7 +2294,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#Q
 
-## RUN-HAB-khazix-espinho-do-vazio — Espinho do Vazio (Kha'Zix W)
+## RUN-HAB-khazix-espinho-do-vazio — Farpa de Olhar Torto (Kha'Zix W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cospe espinhos quitinosos do lombo que estouram numa poça acre de energia da fenda, arrastando passos e ferindo quem cruza o jato enquanto costuram rachaduras na carapaça se ele estiver perto da explosão. Evoluído, dispara um leque triplo que revela alvos arredios.
 **Custo e limite:** O primeiro tronco ou marinheiro no caminho segura o espinho inteiro, e atirar de muito longe nega ao inseto o efeito de remendo.
