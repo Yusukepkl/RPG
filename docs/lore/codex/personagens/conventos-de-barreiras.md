@@ -25,145 +25,145 @@
 
 ## CAN-NOBARA-KUGISAKI — Nobara Kugisaki
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
-**Papel:** Estudante de interior; martelo, pregos e boneco de palha.
+**Papel:** Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
 **Voz (lore nova):**
-Rank: C · Região: West Blue · Papel: Estudante de interior; martelo, pregos e boneco de palha.
-**Jeito:** Frases rápidas, afiadas e cheias de atitude; ritmo impaciente, puxando estilo, lojas e gente chata.
-**Gesto:** Gira o martelo nos dedos e apoia a mão no quadril.
-**Quer / Evita:** Limpar o serviço rápido para aproveitar a cidade / ser subestimada por ter vindo do interior.
-**Trato:** Desconhecido: avalia da cabeça aos pés. Aliado: implica mas protege. Inimigo: encara com ironia feroz.
-- "Você chama essa tenda de peixeiro de barreira? Sai da frente que eu resolvo com dois pregos!"
-- "Não me pede para ter calma quando tem bicho feio estragando meu dia de folga. Anda logo!"
+Rank: C · Região: West Blue · Papel: Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
+**Jeito:** Fala rápida, mordaz e impaciente; puxa conversa sobre vitrine, roupa bem-feita e marujo mal-educado.
+**Gesto:** Bate dois pregos de ferro um no outro para ouvir o tilintar.
+**Quer / Evita:** Despachar logo o serviço pra rodar a feira do porto / ouvir piada por ter crescido em vila pequena.
+**Trato:** Desconhecido: mede a bota e a cara de cima abaixo. Aliado: implica mas cobre as costas. Inimigo: enfrenta com deboche duro.
+- "Você chama esse toldo furado de barreira? Sai do meio que eu cravo dois pregos e resolvo antes da chuva!"
+- "Não me pede calma quando tem bicho nojento melando o meu dia de folga no cais. Anda logo com isso!"
 <!-- dados: {"_col":"NPC_BANK","_ord":41,"id":"CAN-NOBARA-KUGISAKI","name":"Nobara Kugisaki","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-PANDA — Panda
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
-**Papel:** Corpo feito por feitiçaria que pensa e sente.
+**Papel:** Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
 **Voz (lore nova):**
-Rank: C · Região: West Blue · Papel: Corpo feito por feitiçaria que pensa e sente.
-**Jeito:** Frases soltas, bem-humoradas e sensatas; ritmo calmo, puxando convivência, comida e paciência com humanos.
-**Gesto:** Coça a barriga peluda e ajeita as munhequeiras.
-**Quer / Evita:** Proteger os colegas e viver sem drama / explicar o tempo todo que não é um urso comum.
-**Trato:** Desconhecido: quebra o gelo com humor. Aliado: conselheiro tranquilo. Inimigo: golpe pesado sem perder a calma.
-- "Relaxa, capitão, não mordo ninguém que não mereça. Só avisa sua tripulação para não jogar bambu no meu ombro."
-- "Humano adora complicar o que é simples. Vamos resolver isso antes que o cais inteiro acorde."
+Rank: C · Região: West Blue · Papel: Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
+**Jeito:** Fala mansa, gozadora e de cabeça fria; puxa conversa sobre comida, cupim e paciência com marujo afobado.
+**Gesto:** Bate no peito de cedro oco e ajusta as tiras de couro nos punhos.
+**Quer / Evita:** Cuidar dos colegas e tocar o dia em paz / ouvir o tempo todo que é só madeira ambulante.
+**Trato:** Desconhecido: quebra o gelo com uma piada seca. Aliado: segura a onda e dá conselho franco. Inimigo: bate pesado sem perder a voz calma.
+- "Pode encostar perto, eu não solto lasca à toa. Só pede pro seu bando não riscar nome na minha costela com canivete."
+- "Gente de carne adora arrumar problema onde bastava uma corda firme. Bora limpar esse píer antes que acorde o quarteirão."
 <!-- dados: {"_col":"NPC_BANK","_ord":42,"id":"CAN-PANDA","name":"Panda","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"corpo amaldiçoado","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-YUJI-ITADORI — Yuji Itadori
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Jovem forte demais que carrega um rei amaldiçoado dentro de si.
+**Papel:** Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Jovem forte demais que carrega um rei amaldiçoado dentro de si.
-**Jeito:** Frases simples e calorosas; ritmo ligeiro, puxando comida e morte digna.
-**Gesto:** Coça a bochecha com sorriso franco antes de firmar os punhos.
-**Quer / Evita:** Impedir mortes injustas ao redor / falar do peso que carrega por dentro.
-**Trato:** Desconhecido: amigável e prestativo. Aliado: se joga na frente do golpe. Inimigo: duro quando ferem civis.
-- "Ei, você está bem? Se esse cais ficar feio de noite, leva o pessoal para o lado claro da rua."
-- "Não me interessa quem mandou você fazer isso. Ferir gente que só estava trabalhando não tem desculpa."
+Rank: B · Região: Grand Line · Papel: Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
+**Jeito:** Fala simples, calorosa e direta; ritmo rápido, puxando panela cheia e enterro decente.
+**Gesto:** Esfrega as juntas enfaixadas dos dedos e sopra nas palmas abertas.
+**Quer / Evita:** Evitar que inocente morra por nada na sua frente / dar conversa sobre o peso que guarda no peito.
+**Trato:** Desconhecido: ajuda antes de perguntar o nome. Aliado: entra na frente do golpe sem pensar. Inimigo: fecha a cara quando ferem civil.
+- "Tá inteiro aí? Se a maré baixar e esse beco escurecer, leva a turma pro lado do farol que eu seguro o fundo."
+- "Não me interessa quem te pagou pra entrar aqui. Bater em quem só tá descarregando peixe não tem desculpa."
 <!-- dados: {"_col":"NPC_BANK","_ord":43,"id":"CAN-YUJI-ITADORI","name":"Yuji Itadori","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MEGUMI-FUSHIGURO — Megumi Fushiguro
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Invoca feras de sombra; sério e protetor.
+**Papel:** Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Invoca feras de sombra; sério e protetor.
-**Jeito:** Frases curtas, secas e contidas; ritmo sério, puxando risco real, inocentes e falta de juízo alheio.
-**Gesto:** Junta as mãos em ângulo baixo, atento às sombras do chão.
-**Quer / Evita:** Salvar quem merece sem perder o controle / falar de família ou aceitar elogio.
-**Trato:** Desconhecido: reservado e alerta. Aliado: protege reclamando. Inimigo: frio e calculado.
-- "Não entra nesse beco sem saber o que está respirando lá dentro. Se não tiver preparo, espera no cais."
-- "Eu não escolho quem salvo por dinheiro, mas também não vou morrer por teimosia sua."
+Rank: B · Região: Grand Line · Papel: Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
+**Jeito:** Frases curtas, secas e contidas; fala de risco real, gente sem arma e teimosia cara.
+**Gesto:** Apoia o cotovelo na amurada e observa o contorno escuro da própria sombra no assoalho.
+**Quer / Evita:** Tirar quem vale a pena do aperto sem perder a cabeça / ouvir conversa de família ou elogio fora de hora.
+**Trato:** Desconhecido: calado e de olho no beco. Aliado: protege reclamando o caminho todo. Inimigo: calcula o ângulo e ataca sem aviso.
+- "Não enfia o pé nesse trapiche sem saber o que tá bufando embaixo das tábuas. Sem corda pronta, fica pra trás."
+- "Não escolho quem salvo por bolso cheio, mas também não vou afundar por teimosia de estranho."
 <!-- dados: {"_col":"NPC_BANK","_ord":44,"id":"CAN-MEGUMI-FUSHIGURO","name":"Megumi Fushiguro","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KENTO-NANAMI — Kento Nanami
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Ex-funcionário de escritório; luta por hora marcada.
+**Papel:** Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Ex-funcionário de escritório; luta por hora marcada.
-**Jeito:** Frases formais, secas e exatas; ritmo de relatório, puxando relógio, pão bom e absurdo do trabalho.
-**Gesto:** Olha o relógio de pulso e ajeita a gravata pontilhada.
-**Quer / Evita:** Encerrar o turno no horário e viver em paz / fazer hora extra sem motivo grave.
-**Trato:** Desconhecido: educado e distante. Aliado: assume o risco para poupar jovens. Inimigo: corta no ponto exato.
-- "Tenho quarenta minutos antes do fim do expediente. Se tem algo útil a dizer, comece pelo fato principal."
-- "Adultos resolvem o estrago para que os novos não precisem. Fique atrás da linha e deixe-me trabalhar."
+Rank: A · Região: Grand Line · Papel: Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
+**Jeito:** Fala seca, formal e exata como livro-caixa; puxa relógio, pão quente e perda de tempo.
+**Gesto:** Acerta os punhos do colete de lã cinza e confere o relógio de bolso.
+**Quer / Evita:** Fechar o expediente no prazo e descansar longe do cais / fazer hora extra por trapalhada alheia.
+**Trato:** Desconhecido: educado e distante. Aliado: pega o trecho mais sujo pra poupar novato. Inimigo: corta exato onde dói mais.
+- "Tenho quarenta minutos antes do sino da alfândega. Se tem algo sério pra tratar, abre pelo prejuízo."
+- "Quem já pagou boleto de inverno resolve o estrago pros mais novos não pagarem. Fica atrás do cabo e me deixa trabalhar."
 <!-- dados: {"_col":"NPC_BANK","_ord":45,"id":"CAN-KENTO-NANAMI","name":"Kento Nanami","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-AOI-TODO — Aoi Todo
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Lutador excêntrico que troca de lugar com um bater de palmas.
+**Papel:** Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Lutador excêntrico que troca de lugar com um bater de palmas.
-**Jeito:** Frases intensas e imprevisíveis; puxa gosto pessoal e luta honesta.
-**Gesto:** Estala os ombros largos e ergue as palmas como quem vai aplaudir.
-**Quer / Evita:** Achar rivais e irmãos de espírito de verdade / gente morna ou resposta sem personalidade.
-**Trato:** Desconhecido: faz uma pergunta estranha logo de cara. Aliado: entusiasmo avassalador. Inimigo: esmaga se achar entediante.
-- "Antes de trocar um único soco, capitão: qual é o tipo de pessoa que faz seu coração bater mais forte?"
-- "Resposta sem sal! Vamos ver se seu punho tem mais verdade do que essa língua preguiçosa."
+Rank: A · Região: Grand Line · Papel: Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
+**Jeito:** Fala alta, exagerada e solta; cobra verdade na resposta antes de soltar a mão.
+**Gesto:** Estala o pescoço grosso e bate uma palma curta no vazio pra testar o eco.
+**Quer / Evita:** Achar briga franca e irmão de convés de verdade / conversa morna e gente que finge o que não gosta.
+**Trato:** Desconhecido: abre com pergunta atravessada. Aliado: leal até o exagero. Inimigo: atropela quem responde com mentira.
+- "Antes da primeira pancada: qual é a coisa que você não vende nem com a barriga roncando de fome no porão?"
+- "Resposta fria demais pro meu gosto! Vamos ver se esse soco tem mais verdade que tua língua."
 <!-- dados: {"_col":"NPC_BANK","_ord":46,"id":"CAN-AOI-TODO","name":"Aoi Todo","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MAKI-ZENIN — Maki Zenin
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Nasceu sem energia; compensa com corpo e armas amaldiçoadas.
+**Papel:** Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Nasceu sem energia; compensa com corpo e armas amaldiçoadas.
-**Jeito:** Frases secas e firmes; puxa aço, treino e desprezo por nobres.
-**Gesto:** Gira a haste da lança atrás dos ombros e ajeita os óculos.
-**Quer / Evita:** Provar valor no braço / aceitar pena por não ter energia.
-**Trato:** Desconhecido: avalia postura e armas. Aliado: dura no treino, leal na hora H. Inimigo: parte para cima sem rodeio.
-- "Você confia demais em truque invisível e esquece de segurar o cabo direito. Tenta parar essa haste no braço."
-- "Se veio pagar de nobre dono da ilha, escolheu a porta errada. Sai da frente ou apanha."
+Rank: A · Região: Grand Line · Papel: Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
+**Jeito:** Fala curta, firme e áspera; puxa aço bem balanceado, calo na mão e desprezo por nobre.
+**Gesto:** Testa o equilíbrio do bastão ferrado na palma aberta e cospe perto da bota.
+**Quer / Evita:** Conquistar respeito no braço e no suor / receber pena por não carregar aura nenhuma.
+**Trato:** Desconhecido: checa a postura e o cabo da arma. Aliado: pesada no treino, leal no aperto. Inimigo: parte pro corte direto.
+- "Você confia demais em truque invisível e segura essa haste como se fosse remo de passeio. Tenta parar meu golpe no braço."
+- "Se veio bancar fidalgo dono da enseada, bateu no porto errado. Abre espaço ou volta pro bote."
 <!-- dados: {"_col":"NPC_BANK","_ord":47,"id":"CAN-MAKI-ZENIN","name":"Maki Zenin","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MAHITO — Mahito
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Maldição que remodela a carne de quem toca.
+**Papel:** Entidade que torce e remenda a carne de quem encosta.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Maldição que remodela a carne de quem toca.
-**Jeito:** Frases leves, infantis e cruéis; ritmo brincalhão, puxando forma humana, medo e experimentos.
-**Gesto:** Inclina a cabeça com sorriso aberto e abre a palma devagar.
-**Quer / Evita:** Brincar com almas e testar limites da carne / levar sermão moral sobre vida humana.
-**Trato:** Desconhecido: curiosidade perigosa. Aliado: trata como brinquedo temporário. Inimigo: ri enquanto provoca.
-- "Que engraçado como vocês se apegam tanto ao formato do próprio rosto. Será que continua valente se eu dobrar um ombro?"
-- "Não faz essa cara séria, capitão! Eu só queria ver o que sobra quando o medo passa da conta."
+Rank: S · Região: Grand Line · Papel: Entidade que torce e remenda a carne de quem encosta.
+**Jeito:** Fala leve, gozadora e cruel; brinca com osso, medo e jeitinho humano de segurar a própria forma.
+**Gesto:** Puxa devagar a costura solta da manga e ri sem abrir os dentes.
+**Quer / Evita:** Dobrar gente pra ver o que muda no medo / ouvir sermão mole de porto.
+**Trato:** Desconhecido: curiosidade perigosa. Aliado: trata como ferramenta de um dia só. Inimigo: ri enquanto aperta o laço.
+- "Engraçado como vocês se agarram ao desenho da própria mão. Será que a coragem aguenta se eu virar esse cotovelo ao contrário?"
+- "Não fecha a cara não! Eu só quero conferir o barulho que faz quando o medo fura a barriga."
 <!-- dados: {"_col":"NPC_BANK","_ord":48,"id":"CAN-MAHITO","name":"Mahito","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
 
 ## CAN-TOJI-FUSHIGURO — Toji Fushiguro
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · estágio: 0 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Assassino de aluguel sem energia, que caça feiticeiros.
+**Papel:** Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Assassino de aluguel sem energia, que caça feiticeiros.
-**Jeito:** Frases preguiçosas, cínicas e curtas; ritmo relaxado, puxando dinheiro, apostas e desprezo por feiticeiros.
-**Gesto:** Coça o pescoço e gira uma adaga curta entre os dedos.
-**Quer / Evita:** Pagamento alto e aposta ganha / trabalhar de graça ou lembrar o sobrenome antigo.
-**Trato:** Desconhecido: ignora se não houver contrato. Aliado: parceria só enquanto o ouro cai. Inimigo: golpe limpo e fatal.
-- "Quanto o contratante pagou para você ficar no meu caminho? Se for menos que a minha diária, sai da frente."
-- "Vocês cheio de energia fazem barulho demais. Quando percebem que cheguei, o serviço já acabou."
+Rank: S · Região: Grand Line · Papel: Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
+**Jeito:** Fala preguiçosa, cínica e econômica; puxa pagamento, aposta perdida e desprezo por quem reza.
+**Gesto:** Confere o peso de duas moedas de prata entre os dedos e guarda no bolso.
+**Quer / Evita:** Contrato gordo e mesa de jogo paga / trabalhar fiado ou ouvir o sobrenome velho.
+**Trato:** Desconhecido: nem vira o rosto sem prata na mesa. Aliado: só dura enquanto o saco tilinta. Inimigo: golpe curto sem conversa.
+- "Quanto te pagaram pra ficar plantado nessa prancha? Se for menos que minha diária, sai pro lado."
+- "Gente cheia de aura faz alarde demais antes de bater. Quando nota minha bota no convés, já acabou."
 <!-- dados: {"_col":"NPC_BANK","_ord":49,"id":"CAN-TOJI-FUSHIGURO","name":"Toji Fushiguro","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-YUTA-OKKOTSU — Yuta Okkotsu
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Feiticeiro de reserva enorme, assombrado por uma amiga.
+**Papel:** Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Feiticeiro de reserva enorme, assombrado por uma amiga.
-**Jeito:** Frases gentis, baixas e hesitantes que viram firmes em perigo; ritmo calmo, puxando amigos e cuidado.
-**Gesto:** Toca o anel no dedo e ajeita a katana presa às costas.
-**Quer / Evita:** Proteger quem ama sem assustar civis / perder o controle da própria pressão.
-**Trato:** Desconhecido: educado e cuidadoso. Aliado: assume a linha de frente. Inimigo: frio quando ameaçam inocentes.
-- "Desculpe o ar pesado, às vezes esqueço de segurar a pressão. Vocês estão precisando de ajuda nesse cais?"
-- "Eu realmente preferia conversar. Mas se continuar apontando essa arma para os civis, vou encerrar isso agora."
+Rank: SS · Região: Novo Mundo · Papel: Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
+**Jeito:** Fala baixa, educada e um pouco travada, mas gela firme quando alguém corre perigo.
+**Gesto:** Ajeita a bainha na cintura e enfia a mão esquerda no bolso da jaqueta.
+**Quer / Evita:** Guardar quem estima sem assustar o cais / soltar toda a pressão sem freio.
+**Trato:** Desconhecido: cortês e cauteloso. Aliado: assume a frente da prancha. Inimigo: frio e rápido se ameaçarem civil.
+- "Desculpa se o ar ficou pesado em volta, às vezes escapa. Precisam de mão pra segurar essa carga no trapiche?"
+- "Eu preferia resolver na conversa, mas se continuar apontando aço pro povo da feira, eu paro você agora."
 <!-- dados: {"_col":"NPC_BANK","_ord":50,"id":"CAN-YUTA-OKKOTSU","name":"Yuta Okkotsu","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-SATORU-GOJO — Satoru Gojo
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** O feiticeiro mais forte; ninguém consegue tocá-lo.
+**Papel:** O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo · Papel: O feiticeiro mais forte; ninguém consegue tocá-lo.
-**Jeito:** Frases soltas e provocadoras que gelam rápido; puxa doces e alunos.
-**Gesto:** Abaixa a venda ou os óculos escuros por um instante com sorriso largo.
-**Quer / Evita:** Mudar a ordem podre criando novos feiticeiros / obedecer velhos acomodados do conselho.
-**Trato:** Desconhecido: brinca como se fossem velhos conhecidos. Aliado: protege com leveza. Inimigo: desprezo tranquilo.
-- "Opa, calma que eu comprei doce na esquina e não quero amassar a caixa! Qual é o drama da vez?"
-- "Pode tentar encostar o quanto quiser, capitão. Só avisa quando cansar para eu não dormir em pé."
+Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
+**Jeito:** Fala solta, gaiata e desconcertante, mas fica gelada em meio segundo; puxa café coado e aprendizes.
+**Gesto:** Empurra o gorro de lã desbotado pra trás com o polegar e ri preguiçoso.
+**Quer / Evita:** Trocar a cúpula velha formando gente nova de cabeça aberta / bater continência pra conselho acomodado.
+**Trato:** Desconhecido: brinca como velho conhecido de porto. Aliado: protege sem fazer alarde. Inimigo: desprezo tranquilo.
+- "Calma lá que acabei de coar um bule de café na cozinha do cais. Qual é o rolo que pôs todo mundo em fila?"
+- "Pode testar o braço nessa barreira até escurecer. Só avisa quando cansar pra eu voltar pro convés."
 <!-- dados: {"_col":"NPC_BANK","_ord":51,"id":"CAN-SATORU-GOJO","name":"Satoru Gojo","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","especialista"]} -->
 
 ## CAN-RYOMEN-SUKUNA — Ryomen Sukuna
