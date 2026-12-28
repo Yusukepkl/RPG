@@ -3794,7 +3794,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Demolidor contratado pelos Barões da Química e por gangues das galerias de Zaun; compete em barulho com Ziggs e Jinx enquanto dá trabalho dobrado para Vi e os Guardiões de Piltover.
 **Voz:** Agitada e irresponsável, promete explosão pequena enquanto acende pavio grande demais. Bate dois cilindros de vidro um no outro fazendo o líquido brilhar.
 **Fonte:** lor/set1/01PZ044
 - "Prometo que só derruba a fechadura e metade da parede! Tapa o ouvido e conta até três comigo."
@@ -3806,7 +3806,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Informante discreto das escadarias entre Zaun e Piltover; vende pistas valiosas sobre Corina Veraza e os Capangas de Midenstokke tanto aos Fogolumes de Ekko quanto a detetives de Caitlyn.
 **Voz:** Rouca e cansada que muda de pedinte humilde para informante esperto assim que a moeda cai na palma. Olha de relance para a esquina antes de baixar o tom.
 **Fonte:** lor/set1/01PZ045
 - "Uma moeda pro pão, capitão? Por mais duas eu te conto em qual armazém descarregaram as caixas sem carimbo hoje cedo."
@@ -3818,7 +3818,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Resíduo químico largado nos trapiches de Zaun pelas fábricas de Singed e dos Barões da Química; vira arma improvisada em ataques de Jinx e perigo constante para o Catador do Sumidouro.
 **Voz:** Sem fala; só o chiado contínuo do metal cedendo e o cheiro forte avisam que está prestes a abrir. A tampa estala de leve soltando uma bolha quente.
 **Fonte:** lor/set1/01PZ047
 - "(O ferro estufado chia fino no canto do cais, pingando caldo verde que fumaça assim que encosta na madeira.)"
@@ -3830,7 +3830,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Baronesa da Química de Zaun conhecida nos dossiês de Piltover como a mandante C; trava guerra de inteligência contra a xerife Caitlyn, Vi e o Investigador Veterano enquanto manipula oficinas e estufas tóxicas.
 **Voz:** Polida, pausada e ameaçadora sem jamais levantar o tom, fala de venenos como se fossem perfumes de gala. Fecha o leque devagar e inclina o queixo para o convidado.
 **Fonte:** lor/set1/01PZ048
 - "Uma flor bonita exige adubo caro e paciência. Se o teu bando atrasar a entrega de novo, vira adubo antes do verão."
@@ -3842,7 +3842,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Engenheira improvisadora dos fundos de Zaun que troca peças tortas com Ziggs, Jinx e o Bombardeiro Novato; ignora completamente os regulamentos da Academia de Heimerdinger e de Jayce.
 **Voz:** Rápida, risonha e cheia de entusiasmo meio inconsequente, muda o projeto no meio da frase. Dá dois tapas na lateral da caixa metálica até ela parar de apitar.
 **Fonte:** lor/set1/01PZ051
 - "Se fizer um barulho fino quer dizer que tá funcionando; se ficar tudo quieto, corre pro outro lado do cais!"
@@ -3854,7 +3854,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Trio de guaxinins espertos adotados de longe pela Raxinim Grandona sob os cais de Piltover; furtam ferramentas do Prodígio da Academia e enfurecem os Guardiões da Praça.
 **Voz:** Só guinchos rápidos, chiados e batidas de pata em lata vazia enquanto um distrai e o outro abre a mochila. O maior segura uma chave inglesa nos dentes e pisca.
 **Fonte:** lor/set1/01PZ053
 - "(Três guinchos agudos sobem do caixote enquanto duas patas peludas somem com o pão doce do vigia.)"
@@ -3866,7 +3866,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Aprendiz nervoso das oficinas de explosivos de Zaun sob a influência caótica de Ziggs e da Malucânica; entrega cargas quimtec evitando a patrulha de Vi e dos Guardiões de Piltover.
 **Voz:** Trêmula e apressada, pede passagem com educação desesperada antes de encostar em qualquer parede. Segura o fôlego e caminha na ponta dos pés pelas tábuas soltas.
 **Fonte:** lor/set1/01PZ054
 - "Com licença, abre caminho! O mestre disse que se eu derrubar essa caixa, nem o meu sapato sobra inteiro!"
@@ -3878,7 +3878,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Pesquisadora prática da Academia de Piltover próxima aos projetos de Jayce e Heimerdinger; disputa patentes com o Clã Ferros e aconselha aprendizes a evitar atalhos perigosos de Viktor.
 **Voz:** Clara, ágil e um pouco impaciente com explicação comprida demais, resume tudo em duas contas. Desenha um esquema rápido no ar com a ponta da régua.
 **Fonte:** lor/set1/01PZ055
 - "Vocês gastaram três dias tentando erguer esse mastro na força quando uma roldana extra resolve em dez minutos."
@@ -3890,7 +3890,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Engenheira yordle vinda das rotas de Bandópolis que ronda as docas baixas de Piltover cuidando do Bando de Raxinins; partilha o gosto por sucata com Rumble e espanta cobradores de Zaun.
 **Voz:** Animada e protetora com a própria máquina, fala dela como se fosse bicho de estimação teimoso. Dá um carinho na orelha de lata fazendo o motor ronronar.
 **Fonte:** lor/set1/01PZ058
 - "Segura a emoção, grandona! Deixa o moço devolver o saco de parafusos antes de você mastigar o barril dele."
@@ -3902,7 +3902,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Autômato pesado bancado por casas mercantes de Piltover como o Clã Medarda e o Benfeitor Ilustre; protege cofres de feiras contra invasões de Jinx e ladrões das galerias de Zaun.
 **Voz:** Grave, curta e mecânica, responde só a comandos claros sem entender sarcasmo. Fecha as duas mãos pesadas num estalo alto de engrenagem travando.
 **Fonte:** lor/set1/01PZ059
 - "Carga identificada. Desocupa a rampa do cais em cinco segundos ou o obstáculo será removido junto com o caixote."
@@ -3914,7 +3914,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Espectro costeiro dos recifes de Helia ligado à Névoa Negra de Viego; arrasta barcos perdidos de Águas de Sentina e Demacia para longe do alcance dos Sentinelas da Luz de Lucian e Senna.
 **Voz:** Molhada e arrastada como alguém falando de boca cheia de água fria, chama o nome de navios afundados faz tempo. Aponta o recife com dedos pálidos inchados.
 **Fonte:** lor/set1/01SI004
 - "O canal raso mudou ontem à noite, marujo. Vem mais pra perto da pedra que a água aqui tá bem quietinha."
@@ -3926,7 +3926,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Caranguejo colossal corrompido pela Ruína nas praias das Ilhas das Sombras; disputa destroços de naufrágios sob a neblina de Hecarim e ameaça exploradores que buscam relíquias antigas de Helia.
 **Voz:** Não articula palavras; apenas estala a pinça grossa fazendo eco seco na névoa parada. Enterra as patas na areia molhada bloqueando a saída da praia.
 **Fonte:** lor/set1/01SI005
 - "(A pinça gigante fecha num estalo seco que corta um remo velho ao meio sob a neblina verde.)"
@@ -3938,7 +3938,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Multidão de antigos habitantes de Helia presos no instante da Ruína provocada por Viego e Thresh; vagam fora do controle da Pastora de Almas e são observados em silêncio por Yorick e Maokai.
 **Voz:** Sussurrada em coro fora de compasso, misturando avisos de tempestade com pedidos simples que ninguém mais responde. Apontam para portas que já caíram faz tempo.
 **Fonte:** lor/set1/01SI009
 - "Fecha as janelas! A neblina tá entrando pela fresta da porta — alguém viu onde ficaram as crianças?"
@@ -3950,7 +3950,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Fera morta-viva solta pelos becos quebrados das Ilhas das Sombras sob o avanço da Névoa Negra; fareja vivos descuidados e compete por presas com os espectros de Karthus e Hecarim.
 **Voz:** Gutural e ofegante, fala em pedaços curtos sobre cheiro de carne quente no meio do frio morto. Raspa as garras na pedra molhada salivando fumaça.
 **Fonte:** lor/set1/01SI011
 - "Cheiro quente... vivo andando perto do muro! Fica parado que o frio aqui nunca enche a barriga!"
@@ -3962,7 +3962,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Alma presa de um velho pescador dos píeres de Helia que ainda ignora a queda provocada por Viego; observa de longe a passagem do Mensageiro Etéreo e foge quando Rhasa ronda a costa.
 **Voz:** Mansa e sonolenta, conversa sobre maré boa e peixe magro como se o sol fosse nascer daqui a pouco. Dá um puxão leve na linha vazia e sorri.
 **Fonte:** lor/set1/01SI012
 - "Hoje o peixe tá manhoso, rapaz. Senta aí na tábua comigo que daqui a pouco a maré traz coisa boa."
@@ -3974,7 +3974,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Feiticeira da Hoste da Névoa Negra alinhada aos coros de Karthus e às marchas de Hecarim nas Ilhas das Sombras; desperta afogados para emboscar barcos de Lucian, Senna e Miss Fortune.
 **Voz:** Baixa e cadenciada, parece cantar uma chamada de turno que só os mortos entendem direito. Balança o sino rachado soltando um som abafado sobre as ondas.
 **Fonte:** lor/set1/01SI016
 - "Acorda, marujada — o casco novo já encostou na praia e tá precisando de braço frio nos cabos."
@@ -3986,7 +3986,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Copista fantasma das antigas bibliotecas de Helia destruídas na chegada de Viego; trabalha lado a lado com o Cronista da Ruína anotando nomes de marinheiros perdidos para a lanterna de Thresh.
 **Voz:** Seca e cansada de cartório antigo, pede nome e porto de origem antes mesmo de avisar do perigo. Molha a pena no ar frio preparando uma nova linha.
 **Fonte:** lor/set1/01SI018
 - "Diz logo o nome do navio e quantos estão a bordo. Odeio deixar o registro da noite incompleto."
@@ -3998,7 +3998,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Artífice espectral das ruínas de Helia que remonta espíritos quebrados para as fileiras de Viego e Karthus; desperta repulsa direta em Yorick, Maokai e nos Sentinelas da Luz.
 **Voz:** Grave e paciente, fala de morte como quem comenta uma ferramenta que só precisa voltar para a forja. Balança o braseiro espalhando faíscas frias no chão.
 **Fonte:** lor/set1/01SI020
 - "Cair uma vez não encerra serviço nenhum nesta ilha. Levanta o ferro que o teu turno ainda nem passou da metade."
@@ -4010,7 +4010,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Feras espectrais das águas de Helia que acompanham as investidas costeiras de Hecarim e da Armada da Névoa Negra; atacam botes de Águas de Sentina e patrulhas dos Sentinelas da Luz.
 **Voz:** Apenas o rugido surdo da água cortada no ar seco e o rangido das rodas quebradas sobre a areia. As barbatanas brilham forte antes do avanço.
 **Fonte:** lor/set1/01SI021
 - "(O casco podre range alto enquanto dois tubarões de névoa rasgam a praia levantando areia gelada.)"
@@ -4022,7 +4022,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Guia solitária das estradas enevoadas de Helia que tenta salvar Espíritos Agitados antes que caiam na lanterna de Thresh; compartilha o respeito silencioso de Yorick e Maokai pela memória das Ilhas das Bênçãos.
 **Voz:** Suave e fatigada, fala com ternura triste como quem acalma crianças assustadas no escuro. Ergue a lanterna baixa iluminando só dois passos adiante.
 **Fonte:** lor/set1/01SI023
 - "Fica perto da luz mansa e não olha pros corvos no muro. Se perder a trilha agora, ninguém te acha antes da maré subir."
@@ -4034,7 +4034,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Alma escapada das masmorras de Thresh nas Criptas do Guardião das Correntes; alerta viajantes em Helia sobre as armadilhas de Viego e busca abrigo perto dos caminhos vigiados por Lucian e Senna.
 **Voz:** Ofegante e desesperada, solta o aviso rápido já procurando um esconderijo atrás da parede. Segura a corrente partida com a mão para não fazer barulho.
 **Fonte:** lor/set1/01SI026
 - "Se ouvir metal arrastando na pedra, não acende lanterna! Corre pro barco e corta o cabo antes dele achar vocês!"
@@ -4046,7 +4046,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Cavaleiro espectral da antiga Ordem de Ferro que marchou com Hecarim e Kalista na invasão de Helia; serve cegamente à Névoa Negra de Viego contra qualquer vivo que aporte na ilha.
 **Voz:** Raspada e metálica dentro do elmo fechado, repete ordens de patrulha de um reino que já virou pó. Bate a maça uma vez no escudo quebrado.
 **Fonte:** lor/set1/01SI031
 - "Toque de recolher está em vigor nesta praça. Larga a carga no chão ou enfrenta a ronda do portão."
@@ -4058,7 +4058,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Erudito preso nas Ilhas das Sombras desde a queda de Helia que documenta os efeitos da Névoa Negra ao lado do Escriba das Lamentações; evita tanto a crueldade de Thresh quanto os saques de Elise.
 **Voz:** Curiosa e fria demais para o lugar onde está, anota cada susto como se fosse descoberta rara. Abre o caderno encerado mesmo debaixo da garoa gelada.
 **Fonte:** lor/set1/01SI032
 - "Que achado raro! Esse espectro ainda lembra o nome do próprio barco — segura a lanterna mais perto pra eu anotar o detalhe."
@@ -4070,7 +4070,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Antigo capitão e grande amor de Kalista em Camavor que ainda tenta resgatar a humanidade dela nas Ilhas das Sombras; detesta Hecarim pela traição em Helia e lamenta a obsessão destruidora de Viego.
 **Voz:** Grave, sofrida e nobre apesar da maldição, fala com o peso de quem nunca conseguiu salvar quem jurou proteger. Apoia a testa na borda do escudo por um segundo antes de erguer o olhar.
 **Fonte:** lor/set1/01SI033
 - "Já morri tentando quebrar essa maldição mais vezes do que conto. Se não vier ajudar a encerrar a névoa, sai da costa enquanto respira."
@@ -4082,7 +4082,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Espectro gigantesco que surge nos massacres de Helia atraído pela carnificina de Hecarim e Kalista; caça sobreviventes feridos e enfrenta qualquer frente montada pelos Sentinelas da Luz.
 **Voz:** Profunda e seca como osso rachando no gelo, ri baixo quando sente cheiro de medo no fim da luta. Arrasta as duas lâminas na pedra levantando neblina densa.
 **Fonte:** lor/set1/01SI035
 - "Quando o primeiro companheiro teu cair no convés, eu chego pra levar os dois que sobrarem tremendo."
@@ -4094,7 +4094,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Espírito de criança travessa preso nas costas das Ilhas das Sombras desde a Ruína; perturba tripulações de Águas de Sentina e foge das correntes de Thresh e da seriedade de Yorick.
 **Voz:** Fininha e cheia de risadinha abafada, brinca sem perceber que quase mata o vigia do coração. Puxa a aba do chapéu de quem passa e some atrás do mastro.
 **Fonte:** lor/set1/01SI038
 - "Escondi teu leme reserva no cesto da gávea! Se achar antes do sino bater, eu devolvo tua bússola!"
@@ -4106,7 +4106,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Soldado amaldiçoado que tomba e retorna sem cessar nas praias de Helia sob a maldição de Viego; serve de escudo involuntário nas frentes da Névoa Negra contra Lucian, Senna e Gwen.
 **Voz:** Raspada e irônica de quem já se acostumou a levar golpe mortal antes do almoço. Arranca uma flecha velha do peito e joga fora no chão.
 **Fonte:** lor/set1/01SI041
 - "Pode bater com tudo, capitão — amanhã de manhã eu levanto de novo e você ainda vai estar cansado dessa briga."
@@ -4118,7 +4118,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Nobre noxiano atraído às Ilhas das Sombras pelas promessas enganosas de Elise e da Rosa Negra; sobrevive correndo das criaturas de Vilemaw e dos espectros de Thresh.
 **Voz:** Agitada e cheia de reclamação fina, promete mundos e fundos pra qualquer barqueiro que o tire da praia agora mesmo. Sacode uma bolsa quase vazia de moedas.
 **Fonte:** lor/set1/01SI043
 - "Me tira desta ilha horrível agora! Pago o dobro da passagem assim que a gente encostar num porto com gente viva!"
@@ -4130,7 +4130,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Senhora fantasma dos casarões arruinados de Helia que convoca serviçais da Névoa Negra ao lado de O Reacendedor; afugenta saqueadores de Águas de Sentina e expedições de Piltover.
 **Voz:** Severa e gelada de governanta antiga, cobra modos rígidos de qualquer marujo que entre sem bater. Bate o leque fechado na palma pálida com um som seco.
 **Fonte:** lor/set1/01SI044
 - "Ninguém entra neste corredor de bota molhada. Meus criados já estão subindo a escada pra mostrar a saída."
@@ -4142,7 +4142,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Carcereiro morto-vivo das antigas prisões de Helia que ainda imita a vigília cruel de Thresh; persegue a Presa do Guardião e barra viajantes que buscam artefatos da ilha.
 **Voz:** Baixa e arrastada, resmunga sobre turno atrasado enquanto confere cadeados que já viraram pó. Sacode o molho de chaves criando um tilintar abafado na neblina.
 **Fonte:** lor/set1/01SI048
 - "Quem anda fora da cela depois do toque? Volta pro corredor agora ou passo a noite inteira procurando a chave certa."
@@ -4154,7 +4154,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Ex-estudante das torres arcanas de Helia enlouquecido na noite da Ruína; tropeça entre ruínas lembradas pelo Cronista da Ruína enquanto evita o coro fúnebre de Karthus.
 **Voz:** Nervosa e entrecortada, repete contas apressadas como se ainda desse tempo de impedir o desastre. Aperta as têmporas com os dedos manchados de cinza fria.
 **Fonte:** lor/set1/01SI051
 - "Se eu ajustar o terceiro selo antes da maré virar, talvez a torre ainda fique de pé... não mexe naquela pedra!"
@@ -4166,7 +4166,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Fera alada da Névoa Negra que patrulha os penhascos de Helia a serviço da Hoste de Karthus e Viego; ataca espíritos soltos protegidos pela Pastora de Almas e barcos desgarrados.
 **Voz:** Apenas um guincho seco rasgando a neblina antes do mergulho sobre o convés. As asas batem sem som enquanto a sombra cobre o barco.
 **Fonte:** lor/set1/01SI055
 - "(Um guincho fino corta o silêncio das ruínas quando a fera desce rente às velas atrás da lanterna acesa.)"
@@ -4178,7 +4178,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Carteiro fantasma das costas das Ilhas das Sombras que ainda entrega cartas perdidas a parentes em Demacia e Águas de Sentina, desviando das correntes de Thresh e da ira de Hecarim.
 **Voz:** Educada e melancólica, pergunta por nomes de famílias que já desapareceram dos registros do porto. Estende o envelope seco sem encostar na mão de quem recebe.
 **Fonte:** lor/set1/01SI058
 - "Procuro uma casa perto do trapiche velho em nome de Mara — essa carta tá esperando entrega há muitos invernos."
@@ -4190,7 +4190,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Navio de ferro comandado por Gangplank nas águas de Águas de Sentina com apoio do Ajudante do Apavorador; rival direto d'A Sereia de Miss Fortune e terror das docas livres.
 **Voz:** Fala pela boca do contramestre gritando ordens grossas da proa enquanto as tábuas rangem sob o peso dos canhões. O sino de bronze bate três vezes anunciando abordagem.
 **Fonte:** lor/set2/02BW002
 - "Baixa essa vela agora! Quando o casco d'O Apavorador encosta na tua proa, metade da carga já mudou de dono!"
@@ -4202,7 +4202,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Marujo fiel a Gangplank no convés d'O Apavorador em Águas de Sentina; prepara pólvora para abordar navios de Miss Fortune e evita cruzar o caminho de Pyke à noite.
 **Voz:** Grossa e apressada, fala sempre preocupado em não levar bronca do capitão por atraso na carga. Pousa um barril no chão com cuidado exagerado.
 **Fonte:** lor/set2/02BW004
 - "Tira esse charuto daqui, ô maluco! Se essa pólvora espirrar faísca, o capitão joga o que sobrar de nós pros tubarões."
@@ -4214,7 +4214,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Pistoleira das docas baixas de Águas de Sentina contratada por capitães rivais de Miss Fortune e Gangplank; escapa da caçada da Xerife Lariette Rose e cobra dívidas deixadas nas casas de aposta.
 **Voz:** Baixa, seca e prática, confirma o preço e o rosto do alvo sem perguntar motivo moral nenhum. Bate duas vezes na borda do chapéu antes de virar a esquina.
 **Fonte:** lor/set2/02BW005
 - "Metade agora, metade quando o chapéu dele aparecer boiando na baía. E não me manda recado por garoto fofoqueiro."
@@ -4226,7 +4226,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Ilusionista das tavernas de Águas de Sentina que divide truques e mesas marcadas com Twisted Fate e a Apostadora Audaciosa; foge sempre que Graves ou a Xerife Lariette Rose entram no salão.
 **Voz:** Alegre e teatral, fala rápido para manter os olhos da mesa presos na mão errada. Faz uma moeda correr pelos nós dos dedos e sumir no ar.
 **Fonte:** lor/set2/02BW006
 - "Olha bem pra carta vermelha, meu amigo — quem piscar agora paga a próxima rodada pro salão inteiro!"
@@ -4238,7 +4238,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Veterana dos dados nas tavernas de Águas de Sentina, rival frequente de Twisted Fate, Sabichão e Jack, o Vencedor; evita fechar qualquer promessa de sorte fácil com Tahm Kench.
 **Voz:** Firme, debochada e tranquila até perdendo alto, lê o rosto dos rivais melhor que as cartas na mesa. Sacode o copo de dados devagar sorrindo de lado.
 **Fonte:** lor/set2/02BW007
 - "Vai correr só porque eu dobrei a aposta? Bota o documento do teu bote na mesa e deixa o dado decidir."
@@ -4250,7 +4250,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Yordle imediato respeitado nos navios de carga de Águas de Sentina; mantém a disciplina entre marujos ao lado da Corsária Atiradora e desconfia dos golpes do Yordle Vigarista.
 **Voz:** Esganiçada e mandona, faz marujo com o triplo do seu tamanho obedecer só no grito seco. Sobe num caixote para ficar na altura dos olhos do timoneiro.
 **Fonte:** lor/set2/02BW008
 - "Esse nó aí solta na primeira onda, seu preguiçoso! Refaz direito antes que a vela caia na cabeça de todo mundo!"
@@ -4262,7 +4262,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Frequentador astuto das mesas de aposta de Águas de Sentina próximo aos círculos de Twisted Fate e do Mágico Mistificador; evita dever moedas aos cobradores de Jack e Miss Fortune.
 **Voz:** Mansa e folgada, finge espanto a cada tacada boa do freguês para puxar aposta maior. Passa giz azul devagar na ponta do taco enquanto pisca pro garçom.
 **Fonte:** lor/set2/02BW009
 - "Caramba, capitão, você tem mão boa mesmo! Vamos valer vinte moedas na próxima só pra eu tentar recuperar o prejuízo?"
@@ -4274,7 +4274,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Trambiqueiro yordle dos cais de Águas de Sentina que vende mapas falsos a forasteiros de Piltover; corre da bronca do Suboficial e dos caçadores da Xerife Lariette Rose.
 **Voz:** Rápida e bajuladora, elogia o navio do freguês enquanto já mede o peso da bolsa no cinto dele. Enrola um mapa rabiscado de tinta fresca e estende rápido.
 **Fonte:** lor/set2/02BW011
 - "Só porque fui com a tua cara, chefe: esse mapa leva direto pro baú do velho capitão — mas tem que pagar em moeda viva!"
@@ -4286,7 +4286,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Batedora noturna dos becos de Águas de Sentina a serviço de gangues ligadas a Gangplank e ao Mercador Clandestino; patrulha docas úmidas mantendo olho vivo em Pyke e nos homens de Miss Fortune.
 **Voz:** Baixa e raspada, fala perto demais do ouvido de quem passa distraído na curva escura. Limpa a lâmina curta na barra da capa sem fazer barulho.
 **Fonte:** lor/set2/02BW013
 - "Teu patrão achou que mudar de cais apagava o que ele deve. Avisa que da próxima vez eu não mando só recado."
@@ -4298,7 +4298,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Bando de criaturas de coral dos recifes de Águas de Sentina que acompanha as travessuras de Fizz e do Bolhurso; brinca com moedas jogadas ao mar por pescadores para apaziguar Nautilus.
 **Voz:** Fazem apenas borbulhas alegres e estalinhos de concha batendo uma na outra quando encontram algo brilhante. A maior ergue uma moeda enferrujada no alto.
 **Fonte:** lor/set2/02BW014
 - "(Estalinhos de concha e borbulhas sobem da beira do píer enquanto três bichinhos de coral disputam um botão de latão.)"
@@ -4310,7 +4310,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Navio principal e tripulação disciplinada de Miss Fortune em Águas de Sentina; enfrenta O Apavorador de Gangplank, patrulha as docas contra a Névoa Negra e mantém respeito cauteloso pelos Buhru de Illaoi.
 **Voz:** Fala pela vigia da gávea dando aviso claro e firme a qualquer embarcação que tente atravessar a proa. A bandeira vermelha sobe esticada no mastro principal.
 **Fonte:** lor/set2/02BW015
 - "Abre canal pro navio da capitã! Quem tentar furar a fila do cais principal responde pros nossos canhões de proa!"
@@ -4322,7 +4322,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Engenhoca de apostas trazida de Piltover para as tavernas de Águas de Sentina frequentadas por Twisted Fate, Graves e o Malandro da Sinuca; irrita marujos que perdem o soldo inteiro nela.
 **Voz:** Metálica e alegre de feira, convida bêbados a puxar a alavanca mais uma vez enquanto engole as moedas. Faz barulho de engrenagem rodando e solta um sino seco.
 **Fonte:** lor/set2/02BW016
 - "Quase lá, amigo! Só mais uma moedinha na fenda que o prêmio grande tá na ponta da próxima volta!"
@@ -4334,7 +4334,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Vendedor de laranjas das docas de Águas de Sentina conhecido por abastecer navios de Miss Fortune e até o estoque particular de Gangplank; escapa ileso das disputas piratas porque todo bando precisa dele.
 **Voz:** Forte e simpática de feirante antigo, sabe de cor qual navio volta sem dente se economizar em fruta fresca. Joga uma laranja madura no ar e pega com a mesma mão.
 **Fonte:** lor/set2/02BW017
 - "Leva duas caixas de laranja antes de sair pro mar aberto, capitão! Sal grosso conserva carne, mas não segura a gengiva da tua gente."
@@ -4346,7 +4346,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Urso marinho dócil dos canais de Águas de Sentina amigo de Fizz e das Criaturas Coralinas; espanta tubarões menores longe dos barcos de pesca e ignora os canhões da Frota Caçadora.
 **Voz:** Responde só com bufos graves e estalos de bolha d'água estourando quando fica curioso com um bote. Senta na água rasa balançando a cabeça redonda.
 **Fonte:** lor/set2/02BW019
 - "(Um bufo fundo levanta uma nuvem de bolhas brilhantes em volta do casco enquanto o bicho fareja o cesto de peixe.)"
@@ -4358,7 +4358,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Arpoador veterano das Docas do Matadouro que trabalha lado a lado com a Frota Caçadora e sob a supervisão da Capataz Farpada; teme o retorno vingativo de Pyke e as cobranças de Nautilus.
 **Voz:** Seca e experiente, conta histórias de monstros sem exagero porque já limpou bicho maior antes do café. Testa a ponta farpada do arpão com o polegar.
 **Fonte:** lor/set2/02BW021
 - "Se o rabo da serpente bater na água duas vezes, firma o pé no banco — ela vai tentar virar o bote na terceira."
@@ -4370,7 +4370,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Esquadrilha de botes das Docas do Matadouro de Águas de Sentina ligada ao Caçador de Escamâminas e ao Carniceiro Farpado; abastece o porto com óleo de serpente sob a vigilância de Miss Fortune.
 **Voz:** Coordenada e apressada, o timoneiro da frente dita o giro enquanto os outros já jogam a rede na água. Acenam com bandeiras curtas de pano amarelo.
 **Fonte:** lor/set2/02BW027
 - "Fecha o cerco por bombordo! Se essa fera mergulhar com a nossa rede, a gente perde o lucro do mês inteiro!"
@@ -4382,7 +4382,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Fera tubarão armada com baterias navais usada nas águas turbulentas de Águas de Sentina por aliados de Gangplank e corsários ricos; ameaça rotas mercantes de Piltover e escoltas d'A Sereia.
 **Voz:** Rugida e pesada, mistura barulho de mandíbula estalando com o chiado de pavios acesos nas costas. Abre a boca enorme enquanto a fumaça sobe dos canhões.
 **Fonte:** lor/set2/02BW028
 - "(Seis pavios chiam juntos no dorso da fera antes do primeiro estrondo sacudir todas as janelas do trapiche.)"
@@ -4394,7 +4394,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Receptador dos armazéns fundos de Águas de Sentina que negocia espólio roubado com Twisted Fate, Graves e piratas de Gangplank; desvia constantemente das revistas de Miss Fortune e de Lariette Rose.
 **Voz:** Baixa, calma e desconfiada, nunca repete o preço duas vezes e odeia gente que faz pergunta sobre a origem da caixa. Fecha a tampa do baú assim que ouve passo na rua.
 **Fonte:** lor/set2/02BW033
 - "Não pergunto de qual navio isso caiu e você não pergunta pra quem eu vendo. Pega teu ouro e sai pela porta dos fundos."
@@ -4406,7 +4406,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Caçadora de recompensas influente nos cais de Águas de Sentina que mantém acordos práticos com Miss Fortune; persegue foragidos como Graves, Twisted Fate e capangas de Gangplank.
 **Voz:** Firme, irônica e educada de um jeito seco, avisa uma única vez antes de puxar a arma. Gira a fivela do coldre com o dedo e encara o procurado sem piscar.
 **Fonte:** lor/set2/02BW035
 - "Teu cartaz tá pregado em três tavernas daqui, rapaz. Ou você vem andando bonito comigo, ou vai amarrado no carrinho de peixe."
@@ -4418,7 +4418,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Baleia ágil dos estreitos profundos perto de Águas de Sentina reverenciada por pescadores e pelos Buhru de Illaoi; acompanha rotas livres longe das redes da Frota Caçadora.
 **Voz:** Apenas um canto fundo e suave atravessando o casco de madeira quando passa perto da proa. Saltando leve fora d'água, espalha espuma clara sobre o convés.
 **Fonte:** lor/set2/02BW036
 - "(Um canto grave sobe debaixo do casco enquanto o chifre dourado rasga a onda e aponta o canal sem recife.)"
@@ -4430,7 +4430,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Criatura elétrica veloz dos recifes de Águas de Sentina que brinca na esteira de Fizz e das Criaturas Coralinas; rouba iscas da Frota Caçadora e ilumina barcos na neblina.
 **Voz:** Só solta chiados elétricos curtos e pequenos estalos enquanto salta de uma boia para outra. Sacode a cauda espalhando faíscas secas sobre a água.
 **Fonte:** lor/set2/02BW038
 - "(Um estalo fino azulado corre pela corda molhada enquanto o bicho some atrás da boia levando o peixe fresco.)"
@@ -4442,7 +4442,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Dupla rústica das docas de Águas de Sentina que abastece o mercado da Capataz Farpada e evita cruzar águas vigiadas por Nautilus e Pyke; troca dicas de correnteza com a Navegadora Nativa.
 **Voz:** Prática e ofegante de trabalho braçal, discutem o peso da corda enquanto puxam a roldana juntos. Limpam a água salgada do rosto com a manga da camisa.
 **Fonte:** lor/set2/02BW039
 - "Puxa firme que a gaiola veio pesada hoje! Só reza pra ser peixe grande e não outra âncora enferrujada."
@@ -4454,7 +4454,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Caranguejo encouraçado adestrado por marujos de Águas de Sentina ligados à tripulação d'A Sereia e aos cais de Miss Fortune; intimida saqueadores de Gangplank nas docas baixas.
 **Voz:** Nenhum som humano; só o clique pesado da casca nas pedras e o barulho do morteiro sendo carregado atrás dele. Inclina o casco firme mirando a entrada do canal.
 **Fonte:** lor/set2/02BW040
 - "(As patas grossas travam na pedra molhada e o canhão curto no casco aponta reto pro barco que furou a fila.)"
@@ -4466,7 +4466,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Grupo de jovens das margens pobres de Águas de Sentina que recolhe destroços deixados pelos embates entre Miss Fortune e Gangplank; trocam peças aproveitáveis com o Mercador Clandestino.
 **Voz:** Alegre e ligeira, brigam de brincadeira por quem achou a peça melhor na areia molhada. Mostram um pedaço de cobre limpo brilhando na palma suja.
 **Fonte:** lor/set2/02BW047
 - "Achamos três tábuas inteiras de carvalho na ressaca! Se o carpinteiro pagar justo, hoje tem peixe frito pra todo mundo."
@@ -4478,7 +4478,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Cantora respeitada nas tavernas de Águas de Sentina onde bebem marinheiros de Miss Fortune, Twisted Fate e Graves; sua voz acalma brigas antes que a Xerife Lariette Rose precise intervir.
 **Voz:** Doce, firme e sem medo de salão cheio de pirata bêbado, baixa o tom até todo mundo calar pra ouvir. Dedilha duas notas suaves pedindo silêncio à mesa do fundo.
 **Fonte:** lor/set2/02BW050
 - "Guarda essa garrafa quebrada por cinco minutos, marujo. Ninguém precisa sangrar no assoalho antes do fim da canção."
@@ -4490,7 +4490,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Chefe dura das plataformas de corte nas Docas do Matadouro em Águas de Sentina; comanda o Carniceiro Farpado e o Caçador de Escamâminas, sempre atenta aos rumores sobre a lista de Pyke.
 **Voz:** Grossa e impaciente, fala apontando tarefas sem perder um segundo de serviço. Bate o gancho de ferro na mesa de madeira chamando o próximo turno.
 **Fonte:** lor/set2/02BW055
 - "Se o barril de óleo não sair pro armazém antes da chuva, ninguém aqui recebe o vale da semana. Mexe o braço!"
@@ -4502,7 +4502,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Nadador livre dos canais de Águas de Sentina que presta serviços discretos para contrabandistas e para tripulações de Miss Fortune; conhece de cor onde evitar Nautilus e o Bolhurso.
 **Voz:** Baixa e tranquila, fala devagar economizando ar como quem passou a manhã inteira debaixo d'água. Tira uma concha do bolso e joga de volta no mar.
 **Fonte:** lor/set2/02BW057
 - "Tua âncora prendeu numa viga velha lá embaixo. Me paga cinco moedas e um casaco seco que eu solto antes da maré virar."
@@ -4514,7 +4514,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Cortador calejado das Docas do Matadouro subordinado à Capataz Farpada em Águas de Sentina; já trabalhou no mesmo tipo de embarcação onde Pyke foi traído e dorme com a faca ao alcance da mão.
 **Voz:** Rouca e direta, trata serpentes marinhas de dez metros com o mesmo tédio de quem limpa sardinha pequena. Afia o cutelo largo numa pedra molhada.
 **Fonte:** lor/set2/02BW058
 - "Quer comprar óleo de serpente fresco? Espera eu terminar de abrir essa carcaça aqui que hoje o corte rendeu bem."
@@ -4526,7 +4526,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Yordle atiradora das escunas de Miss Fortune em Águas de Sentina; atua em sintonia com o Suboficial e vigia os mastros contra abordagens d'O Apavorador de Gangplank.
 **Voz:** Fininha, abusada e cheia de risadinha, aposta moedas com os marujos sobre qual barril vai estourar primeiro. Aperta o olho bom na mira apoiando o cano na amurada.
 **Fonte:** lor/set2/02BW060
 - "Aposto duas moedas que eu apago a lanterna daquele barco sem nem arranhar o chapéu do vigia!"
@@ -4538,7 +4538,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Prática experiente criada nos canais de Águas de Sentina sob os costumes do povo Buhru de Illaoi; guia embarcações de Miss Fortune e mercadores por recifes onde piratas rivais encalham.
 **Voz:** Serena e segura, corrige o rumo de capitães orgulhosos sem perder a calma. Aponta a espuma branca perto da pedra e gira a palma indicando bombordo.
 **Fonte:** lor/set2/02BW062
 - "Teu mapa bonito tem dois anos de atraso, capitão. Vira dois dedos pra esquerda ou esse casco vira lenha na próxima onda."
@@ -4550,7 +4550,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Companheiro feroz do Guardião da Presa Verde nas matas fronteiriças de Demacia; segue as trilhas patrulhadas por Quinn e Genevieve Cordielmo afastando lobos e batedores de Noxus.
 **Voz:** Só responde com grunhidos curtos e fungadas pesadas quando sente cheiro estranho na trilha. Senta-se firme diante da mochila do patrulheiro mostrando os dentes.
 **Fonte:** lor/set2/02DE003
 - "(Um rosnado baixo faz os galhos tremerem enquanto o bicho bloqueia a entrada da clareira protegendo o acampamento.)"
@@ -4562,7 +4562,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Patrulheiro das florestas de Demacia subordinado à comandante Genevieve Cordielmo e aliado de Quinn e do Guarda Grisalho; protege vilas rurais ao lado de seu Texurso Leal.
 **Voz:** Calma e atenta, conversa com o bicho quase do mesmo jeito franco que conversa com viajantes perdidos. Dá um tapinha firme no flanco do animal para acalmá-lo.
 **Fonte:** lor/set2/02DE004
 - "Fica tranquilo que ele não morde quem anda na trilha certa. Só guarda essa carne seca na mochila antes que vire petisco."
@@ -4574,7 +4574,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Cervo bravo das matas costeiras de Demacia que guia os patrulheiros de Genevieve Cordielmo e de Quinn por trilhas escondidas longe de patrulhas de Noxus e caçadores ilegais.
 **Voz:** Comunica-se apenas com batidas secas de casco no chão e bufos curtos quando fareja predador adiante. Ergue a galhada olhando reto para a curva escura da estrada.
 **Fonte:** lor/set2/02DE008
 - "(O cervo bate o casco duas vezes na pedra úmida e dispara pelo atalho seco mostrando o caminho fora da emboscada.)"
@@ -4586,7 +4586,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Patrulheiro yordle veterano das florestas de Demacia que serve ao lado de Genevieve Cordielmo, Quinn e do Guardião da Presa Verde; conhece cada atalho usado por contrabandistas e rebeldes de Sylas.
 **Voz:** Ranzinza e experiente, reclama que guarda novo faz barulho demais na mata mas sempre tira eles da encrenca. Bate a poeira do chapéu no joelho.
 **Fonte:** lor/set2/02DE009
 - "Vocês pisam em galho seco como se fossem uma banda inteira! Anda atrás de mim e cala a boca até passarmos o riacho."
@@ -4598,7 +4598,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Comandante dos patrulheiros florestais de Demacia, companheira de ofício de Quinn e respeitada por Garen e Jarvan IV; lidera o Guarda Grisalho e o Guardião da Presa Verde contra incursões noxianas.
 **Voz:** Direta, calma e acostumada a decidir rápido na chuva, trata soldados e civis com respeito reto. Ajusta a luva de couro e aponta o mapa aberto sobre um tronco.
 **Fonte:** lor/set2/02DE010
 - "Na cidade eles discutem papéis; aqui fora a gente garante que a estrada fique aberta até o próximo comboio passar."
@@ -4610,7 +4610,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Combatente feroz das tribos do norte ligada à Garra do Inverno de Sejuani e aos ritos de Volibear em Freljord; marcha com a Guerreira Impiedosa contra postos da Tribo Avarosana.
 **Voz:** Forte e ofegante de adrenalina, ri do vento cortante enquanto desafia quem treme perto da fogueira. Bate a ponta da lança na neve levantando poeira branca.
 **Fonte:** lor/set2/02FR001
 - "Quem precisa de casaco grosso quando o sangue ferve na briga? Levanta do fogo e vem mostrar se aguenta o norte!"
@@ -4622,7 +4622,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Xamã devoto do semideus Volibear nas neves de Freljord; inspira raideiros da Garra do Inverno de Sejuani e despreza as muralhas da Tribo Avarosana de Ashe e os pactos de Lissandra.
 **Voz:** Grave e rosnada, fala como se a tempestade fosse uma promessa antiga que finalmente está chegando. Ergue os braços pesados sob o céu cinza fechado.
 **Fonte:** lor/set2/02FR005
 - "Tua casa de tábuas não segura o vento do norte. Escuta o trovão descendo a serra antes de acender outra tocha."
@@ -4634,7 +4634,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Saqueadora veterana da Garra do Inverno sob Sejuani e Olaf em Freljord; atua junto à Guerreira Incandescente e à Guerreira Lupina para quebrar defesas dos Avarosanos e de postos noxianos.
 **Voz:** Seca e desafiadora, mede o tamanho do adversário com um sorriso duro antes de avançar. Apoia a lâmina do machado no ombro sem tirar o olho do capitão.
 **Fonte:** lor/set2/02FR006
 - "Não vou perder tempo com teus marujos assustados. Vem você mesmo aqui na frente e segura esse primeiro golpe!"
@@ -4646,7 +4646,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Loba colossal das estepes de Freljord acompanhada de perto pela Guerreira Lupina e por alcateias da Garra do Inverno; ameaça caravanas de Ashe e caçadores solitários no inverno fechado.
 **Voz:** Não fala; responde com um uivo comprido que chama a matilha inteira dos morros em volta. Baixa o focinho na neve farejando o cheiro das provisões.
 **Fonte:** lor/set2/02FR008
 - "(Um uivo grave ecoa pelo vale congelado e três pares de olhos amarelos acendem entre os pinheiros altos.)"
@@ -4658,7 +4658,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Rastreadora da Garra do Inverno em Freljord ligada à alcateia d'A Colmilhadora; segue as marchas de Sejuani e enfrenta patrulhas do Vigilante Avarosiano e dos Batedores Avarosianos.
 **Voz:** Baixa e seca, dá comandos curtos por assobio aos lobos antes de dirigir a palavra a desconhecidos. Agacha-se tocando uma pegada fresca na neve.
 **Fonte:** lor/set2/02FR009
 - "Os lobos já fecharam a saída do barranco. Diz logo quem te mandou pro nosso vale ou passa a noite subindo árvore."
@@ -4670,7 +4670,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Discípula veloz das montanhas de Shojin em Ionia formada sob a orientação de Lee Sin; atua em harmonia com Escamas, Olho e Chifres do Dragão contra invasores de Noxus.
 **Voz:** Firme e calma, fala pouco e prefere mostrar a técnica num movimento limpo do que gastar saliva discutindo. Firma o pé direito atrás e abre as palmas em guarda.
 **Fonte:** lor/set2/02IO001
 - "Força desgovernada cansa rápido. Respira fundo, fecha a base e tenta de novo sem jogar o ombro pra frente."
@@ -4682,7 +4682,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Monge guardião da Ordem de Shojin em Ionia companheiro de Lee Sin e de Garras do Dragão; protege portões de aldeias ionianas ao lado de Chifres do Dragão quando tropas noxianas avançam.
 **Voz:** Pausada e tranquila, fala com a calma de quem aprendeu a aguentar pancada sem perder o foco. Cruza os antebraços diante do peito firmando os calcanhares na laje.
 **Fonte:** lor/set2/02IO002
 - "A tempestade passa mais depressa do que parece. Fica atrás de mim até os civis embarcarem no último bote."
@@ -4694,7 +4694,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Monja vidente da Ordem de Shojin em Ionia alinhada a Lee Sin, Karma e Yunara; guia Garras e Escamas do Dragão com previsões serenas contra ataques de Noxus e da Ordem das Sombras.
 **Voz:** Suave e certeira, aponta o erro de postura de alguém mesmo de olhos quase fechados. Para o giro das esferas na mão e inclina levemente a cabeça.
 **Fonte:** lor/set2/02IO003
 - "Teu ombro direito sobe antes de cada ataque. Enquanto não acalmar a pressa, qualquer aluno daqui lê teu golpe antes de sair."
@@ -4706,7 +4706,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Veterano de bastão da Ordem de Shojin em Ionia, colega mais velho de Lee Sin e instrutor de Garras do Dragão; defende pontes montanhosas contra salteadores da Irmandade Navori e patrulhas noxianas.
 **Voz:** Grave e direta, oferece sempre uma única chance de recuo educado antes de girar o bastão. Bate a ponta da madeira duas vezes na pedra da ponte.
 **Fonte:** lor/set2/02IO004
 - "Essa ponte é estreita demais pra nós dois passarmos brigando. Larga o saque aqui ou desce pro rio de cabeça."
@@ -4718,7 +4718,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Encouraçado de guerra principal da frota de Jericho Swain em Noxus; transporta tropas do Trifarix, do Capitão Farron e da Demolidora Imperial para impor o peso do império sobre Ionia e Demacia.
 **Voz:** Fala pela buzina grave de ferro e pela voz seca do oficial de convés anunciando bloqueio naval no porto. O casco blindado empurra a água escura fazendo todos os botes balançarem.
 **Fonte:** lor/set2/02NX001
 - "Atenção no cais! O Leviatã assumiu o controle da barra — todo navio sem salvo-conduto baixa a vela agora mesmo!"
@@ -4730,7 +4730,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Minotauro veterano que serve voluntariamente na frente pesada da Legião de Noxus sob Darius e Swain; abre caminho para o Devasta-Cidades e encara o desprezo de minotauros rebeldes como Alistar.
 **Voz:** Grossa e firme, fala curto sem perder a calma mesmo no meio de gritaria de cerco. Bate os cascos pesados na pedra soltando faísca seca.
 **Fonte:** lor/set2/02NX002
 - "Afasta da barricada que o primeiro golpe vai levantar lasca longe. Quem segurar escudo ali cai junto com a porta."
@@ -4742,7 +4742,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Especialista em explosivos das campanhas de Jericho Swain em Noxus; atua à frente d'O Leviatã e do Devasta-Cidades demolindo torres costeiras de Demacia e fortalezas de Ionia.
 **Voz:** Prática e bem-humorada de um jeito bruto, elogia parede bem feita logo antes de pôr fogo na base dela. Raspa um fósforo grosso na fivela do cinto.
 **Fonte:** lor/set2/02NX004
 - "Pedra bem assentada dá gosto de derrubar! Tira os cavalos de perto que eu já achei a rachadura certa."
@@ -4754,7 +4754,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Guarnição de artilharia da Legião de Noxus que apoia as cargas de Aurok Chifreluzente e do Capitão Farron; fura muralhas da Vanguarda Destemida de Demacia sob as ordens de Darius.
 **Voz:** Objetiva e gritada, um confere o ângulo do vento enquanto os outros giram a manivela pesada. A trava de ferro estala alto anunciando tiro pronto.
 **Fonte:** lor/set2/02NX005
 - "Sobe dois dedos na alça de mira! Na próxima onda o barco deles entra reto na linha do virote."
@@ -4766,7 +4766,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Equipe de canhão pesado subordinada ao alto comando de Swain e Darius em Noxus; avança escoltada pela Balista de Ferro e pela Demolidora Imperial para dobrar portos resistentes.
 **Voz:** Rouca de fumaça de pólvora, trocam ordens curtas para alinhar os calços de madeira sob as rodas. Um deles acende o estopim longo soprando a brasa.
 **Fonte:** lor/set2/02NX006
 - "Calça bem a roda esquerda! Se essa peça pular pro lado no disparo, a gente afunda metade do trapiche."
@@ -4778,7 +4778,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Batedor da Legião de Noxus que abre rotas para o Devasta-Cidades e para a cavalaria de Darius; persegue mensageiros de Demacia e vigias da Irmandade Navori em terreno fechado.
 **Voz:** Áspera e apressada, fala batendo a bota no estribo para segurar a montaria impaciente. O javali raspa o chão com a pata levantando poeira grossa.
 **Fonte:** lor/set2/02NX010
 - "Sai do meio do caminho, feirante! Esse bicho não sabe frear em descida molhada!"
@@ -4790,7 +4790,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Supervisora influente dos guindastes e turnos noturnos das docas de Piltover; colabora com Vi e os Guardiões contra sabotagens de Zaun e negocia fretes sob pressão do Clã Ferros.
 **Voz:** Firme, rápida e sem rodeio, resolve briga de estivador e vazamento de caldeira no mesmo minuto. Bate a chave inglesa de leve numa viga de aço.
 **Fonte:** lor/set2/02PZ002
 - "Sem óleo limpo na engrenagem esse guindaste não levanta nem saco de batata. Troca o pino agora e reclama depois."
@@ -4802,7 +4802,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Dupla de guardas noturnos subordinada à xerife Caitlyn e a Vi nas passarelas de Piltover; apoia a Mecânica Chefe Zevi nas docas e persegue o Ladrão Quimiopunk e os agentes de Corina Veraza.
 **Voz:** Cansada e companheira, dividem café frio na esquina enquanto conferem quem passou pela ponte. Um deles bate o bastão de leve no corrimão metálico.
 **Fonte:** lor/set2/02PZ005
 - "Tudo quieto na ponte leste, cidadão — só não deixa essa caixa encostada na saída de incêndio."
@@ -4814,7 +4814,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Detetive dos arquivos de Piltover que trabalha de perto com Caitlyn, Vi e o Investigador Veterano; rastreia fraudes de casas mercantes e ligações secretas com os Barões da Química de Zaun.
 **Voz:** Rápida e certeira, faz perguntas aparentemente bobas que sempre fecham a saída do suspeito. Bate a ponta da caneta no caderno esperando a resposta.
 **Fonte:** lor/set2/02PZ007
 - "Se o teu barco saiu na maré baixa, como é que o recibo do cais foi assinado uma hora antes? Explica direito."
@@ -4826,7 +4826,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Detetive yordle experiente de Piltover, parceiro antigo nas investigações de Caitlyn e mentor informal da Investigadora Perspicaz; segue as pistas de Corina Veraza e de furtos de Hextec.
 **Voz:** Calma, irônica e cheia de causos curtos de casos antigos que sempre batem com a pista atual. Tira a lupa do bolso e examina a lama na sola da tua bota.
 **Fonte:** lor/set2/02PZ010
 - "Barro vermelho na sola quer dizer que alguém andou perto da fundição velha. A pista sempre fala mais alto que o álibi."
@@ -4838,7 +4838,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Espírito solitário das bordas da floresta retorcida de Maokai nas Ilhas das Sombras; recolhe lembranças de náufragos longe das hordas de Viego e evita os agentes de Thresh.
 **Voz:** Baixa e ansiosa de catador obcecado, murmura o valor afetivo de cada quinquilharia molhada. Sacode um relógio sem ponteiro perto do ouvido.
 **Fonte:** lor/set2/02SI001
 - "Olha esse botão de prata — o dono não precisa mais dele e fica lindo na minha prateleira seca."
@@ -4850,7 +4850,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Raiz viva despertada pela força amarga de Maokai nas ruínas de Helia; sufoca invasores gananciosos de Noxus e tenta conter a podridão espalhada pela Névoa Negra de Viego.
 **Voz:** Nenhum som de fala; apenas o estalo de galho verde esticando rápido sobre a pedra molhada. Uma gavinha fina se enrola no cabeço de amarração.
 **Fonte:** lor/set2/02SI002
 - "(Raízes úmidas raspam as tábuas do trapiche fechando a trilha de volta pro bote sem fazer barulho.)"
@@ -4862,7 +4862,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Antiga guardiã das Ilhas das Bênçãos corrompida pela Ruína de Viego; vaga perto das terras de Maokai e Yorick atacando qualquer viajante que tente profanar sua capela.
 **Voz:** Firme e triste, fala como guarda exausta esperando uma rendição de turno que nunca vai chegar. Ergue o escudo quebrado barrando a escada de pedra.
 **Fonte:** lor/set2/02SI004
 - "Ninguém sobe esses degraus sem ordem do capitão da guarda. Volta pro cais antes que a névoa apague tua lanterna."
@@ -4874,7 +4874,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Laços:** Criatura vegetal retorcida dos pântanos de Helia sob o mesmo solo ferido que sustenta Maokai; devora intrusos perdidos na neblina longe das trilhas seguras da Pastora de Almas.
 **Voz:** Emite apenas um farfalhar seco de folhas molhadas e cheiro doce enjoativo quando abre a flor. Inclina as pétalas brilhantes em direção à trilha.
 **Fonte:** lor/set2/02SI010
 - "(Pétalas pálidas se abrem num sussurro de folhas úmidas enquanto o chão ao redor afunda em lama preta.)"
@@ -4886,7 +4886,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Apostador astuto ligado aos acordos de Tahm Kench e ao ringue de Jack, o Vencedor, em Águas de Sentina; calcula chances contra a Apostadora Audaciosa e Twisted Fate esperando nunca dever demais ao Rei do Rio.
 **Voz:** Acelerada e pedante, corrige as contas dos piratas bêbados mesmo arriscando levar um empurrão. Bate dois dedos na testa conferindo o placar da mesa.
 **Fonte:** lor/set3/03BW003
 - "Seis rodadas sem sair duplo — matematicamente é agora que a banca quebra, capitão! Só me passa dez por cento do prêmio."
@@ -4898,7 +4898,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Lutador temido das arenas de Águas de Sentina preso a pactos arriscados com Tahm Kench antes de erguer sua própria frota; comanda seguidores como Sabichão e testa a autoridade de Miss Fortune e Gangplank.
 **Voz:** Grave e folgada, desafia qualquer desafiante no soco limpo prometendo pagar a rodada se alguém derrubá-lo. Cospe de lado e bate um punho enfaixado no outro.
 **Fonte:** lor/set3/03BW006
 - "Sem faca escondida na bota, combinado? Quem ficar de pé depois do terceiro sino leva o saco de moedas inteiro."
@@ -4910,7 +4910,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Criatura anfíbia das docas de Águas de Sentina cercada pelas superstições ligadas a Tahm Kench e ao povo Buhru; ouvida por pescadores simples e ignorada por capitães frios como Gangplank.
 **Voz:** Só coaxa grave uma ou duas vezes enquanto o dono traduz como bem entende pro freguês. Estufa o papo devagar e solta uma bolha de espuma.
 **Fonte:** lor/set3/03BW008
 - "(Um coaxo fundo ecoa na bacia molhada; o pescador ao lado benze o remo e decide adiar a saída.)"
@@ -4922,7 +4922,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Caranguejo ranzinza dos cais baixos de Águas de Sentina habituado ao círculo bizarro de Tahm Kench e Jack, o Vencedor; belisca marujos distraídos e foge das redes da Frota Caçadora.
 **Voz:** Estala as pinças em ritmo irritado e solta borbulhas grossas como se xingasse cada passo pesado na tábua. Ergue a pinça grande fechando a passagem do degrau.
 **Fonte:** lor/set3/03BW015
 - "(Clac seco no degrau molhado! O caranguejo segura a ponta da bota do carregador e só solta depois de ganhar uma sardinha.)"
@@ -4934,7 +4934,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Laços:** Peixe marinho dos tanques de Águas de Sentina ligado aos círculos ribeirinhos de Tahm Kench e aos recifes de Fizz; convive com pescadores das docas longe das lâminas do Carniceiro Farpado.
 **Voz:** Solta apenas plops alegres na água rasa quando alguém joga migalha de pão duro da amurada. Salta meio palmo fora do tanque molhando a calça de quem chega perto.
 **Fonte:** lor/set3/03BW017
 - "(Um jato curto de água salgada acerta o chapéu do marinheiro seguido de três bolhas grandes subindo na poça.)"
@@ -4946,7 +4946,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Sentinela aérea da Dracoguarda de Demacia sob as ordens da Capitã Arrika e do Tenente da Dracoguarda; monitora o voo de dragões selvagens e respeita o papel singular de Shyvana junto a Jarvan IV.
 **Voz:** Rápida e concentrada, mal desvia o olho do horizonte enquanto conversa com quem sobe a escada da torre. Limpa a lente da luneta na barra da camisa.
 **Fonte:** lor/set3/03DE003
 - "Nuvem baixa engana fácil, mas sombra com asa desse tamanho não é gaivota. Prepara a corneta que ele tá descendo pro vale."
@@ -4958,7 +4958,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Comandante da Dracoguarda nas montanhas de Demacia, aliada próxima de Shyvana e subordinada direta de Jarvan IV; dirige o Tenente da Dracoguarda e o Pesquisador Acadêmico para proteger vilas sem extermínio cego.
 **Voz:** Serena, firme e sem bravata inútil, cobra silêncio e preparo antes de qualquer subida na encosta. Aponta as rochas altas com o cabo da lança.
 **Fonte:** lor/set3/03DE004
 - "A gente não caça dragão pra pendurar troféu na sala. Só entra em combate se o bicho descer sobre as fazendas."
@@ -4970,7 +4970,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Estudioso de dragões integrado à Dracoguarda da Capitã Arrika em Demacia; analisa rastros antigos ao lado de Shyvana e enfrenta o ceticismo duro de oficiais conservadores como Tianna Stemmaguarda.
 **Voz:** Empolgada e um pouco afobada, mistura termos de estudo com aviso prático de quem já correu de fogo real. Abre uma folha larga cheia de medidas de pegada.
 **Fonte:** lor/set3/03DE005
 - "Olha o espaço entre essas garras — é fêmea cuidando de ninho! Se o pelotão der a volta pelo rio, ninguém precisa puxar lança."
@@ -4982,7 +4982,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Oficial de campo da Dracoguarda de Demacia fiel à Capitã Arrika e ao príncipe Jarvan IV; prepara redes e vigias junto ao Vigia da Dracoguarda e treina recrutas para trabalhar ao lado de Shyvana.
 **Voz:** Clara e rigorosa, repete a ordem de posição duas vezes para ninguém congelar na hora do calor. Bate duas vezes na lateral do escudo conferindo as tiras.
 **Fonte:** lor/set3/03DE008
 - "Cheiro de enxofre no vento quer dizer capa fechada e fila aberta! Ninguém fica amontoado na mesma pedra."
