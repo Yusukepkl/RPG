@@ -877,181 +877,181 @@
 ## JT-2515 — Pacto Sombrio de Prata (Cristal) — Forma 3
 `categoria: Kinjutsu · rank: E · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Pacto Sombrio de Prata (Cristal) — Forma 3
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida até para demonstração de beco porque o caco de Shōton sempre escapa e corta a palma de quem fechou a mão.
+**Descrição:** Condensa uma lâmina rasa de sal e quartzo na ponta dos dedos, útil para riscar vidro, cortar amarras finas ou intimidar ladrão de cais. Coisa miúda, com mau hábito de quebrar dentro da luva.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2514,"id":"JT-2515","name":"§Nome","category":"Kinjutsu","rank":"E","nature":"Cristal (Shōton)","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2516 — Colapso de Bronze (Madeira) — Forma 3
 `categoria: Kinjutsu · rank: A · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Madeira (Mokuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o peito ressecado com gosto de serragem e exige noite inteira parada para os braços voltarem a obedecer.
+**Limite:** Guardada fora das docas porque troncos de Mokuton nascidos de surpresa arrebentam o casco de baixo para cima.
+**Descrição:** Estoura vigas grossas de madeira úmida direto das tábuas molhadas, travando canhões e esmagando barricada de rua em um estalo só. Depois da luta, é preciso serra e paciência para limpar o cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2515,"id":"JT-2516","name":"Colapso de Bronze (Madeira) — Forma 3","category":"Kinjutsu","rank":"A","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2517 — Rito Proibido do Vazio (Poeira) — Forma 3
 `categoria: Kinjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Rito Proibido do Vazio (Poeira) — Forma 3
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Causa tontura bruta e sangramento nasal grosso; repetir no mesmo dia pode corroer a própria pele dos pulsos.
+**Limite:** Selada pelos antigos das Ilhas Shinobi porque a nuvem de Jinton apaga muro, estátua e navio sem deixar caco para contar história.
+**Descrição:** Despeja um cilindro largo de vento cinza que dissolve ferro batido, pedra e escotilha em poeira leve levada pela maré. O sujeito pensa que venceu o portão até ver que o chão também sumiu.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2516,"id":"JT-2517","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2518 — Tormenta Proibida do Crepúsculo (Calor) — Forma 2
 `categoria: Kinjutsu · rank: B · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Tormenta Proibida do Crepúsculo (Calor) — Forma 2
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Tira o suor da semana de uma vez só e deixa a boca áspera, obrigando pausa longa com água fresca.
+**Limite:** Proibida em armazém de grão porque o sopro seco de Shakuton transforma farinha e pano em fogueira.
+**Descrição:** Arremessa uma rajada curta de calor branco que esturrica bigode, resseca couro e racha barril sem acender labareda. Dá a sensação de abrir forno de pão bem na cara do sujeito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2517,"id":"JT-2518","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2519 — Reanimação de Jade (Suiton) — Forma 9
 `categoria: Kinjutsu · rank: B · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa os braços gelados até os ombros e puxa cãibra chata na batata da perna.
+**Limite:** Vetada em porão estreito por encher tudo de espuma funda e quase afogar quem tropeçou na escada.
+**Descrição:** Com Suiton, ergue uma parede curta de água salgada grossa cheia de areia do fundo, feita para derrubar linha de tiro e embaralhar espadachim. Quem sai de lá carrega concha até dentro da bota.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2518,"id":"JT-2519","name":"Reanimação de Jade (Suiton) — Forma 9","category":"Kinjutsu","rank":"B","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2520 — Quebra de Limite do Vendaval — Forma 3
 `categoria: Kinjutsu · rank: D · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Divino (Shinjutsu)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Riscada dos exercícios diários porque mexer com Shinjutsu mesmo por um instante rouba horas de sono e dá dor atrás da orelha.
+**Descrição:** Um toque rápido no colarinho atrasa o tombo de quem escorregou na amurada por meio batimento de coração. Não salva ninguém de afundar de vez, só compra espaço para agarrar uma corda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2519,"id":"JT-2520","name":"Quebra de Limite do Vendaval — Forma 3","category":"Kinjutsu","rank":"D","nature":"Divino (Shinjutsu)","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2521 — Rito Proibido de Obsidiana (Tufão) — Forma 3
 `categoria: Kinjutsu · rank: S · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Rito Proibido de Obsidiana (Tufão) — Forma 3
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desloca a força do tronco inteiro e arranca sangue pelos poros do braço; usar sem reserva leva ao colapso na hora.
+**Limite:** Proibida junto a qualquer enseada movimentada porque o funil de Taifū vira bote, lancha e saveiro como casca de noz.
+**Descrição:** Ergue uma tromba d'água torta no encontro do mar com o cais, puxando telhas, cordas e homens armados para o redemoinho. Quando o giro para, chove barril por três quarteirões.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2520,"id":"JT-2521","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2522 — Maldição do Trovão (Gelo) — Forma 2
 `categoria: Kinjutsu · rank: E · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida em barco de patrulha porque a casca de Hyōton gruda na luva e arranca pele na hora de puxar.
+**Descrição:** Cobre a boca de um jarro ou o cano de uma garrucha com gelo áspero em um sopro curto. Mais serve para travar ferrolho ou esfriar bebida quente do que para vencer duelo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2521,"id":"JT-2522","name":"Maldição do Trovão (Gelo) — Forma 2","category":"Kinjutsu","rank":"E","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2523 — Maldição da Neblina (Fūton) — Forma 5
 `categoria: Kinjutsu · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Seca os pulmões até doer para falar baixo e abre vergão vermelho nos antebraços.
+**Limite:** Lacrada nos cofres das Ilhas Shinobi porque a corrente de Fūton parte viga mestra e mastro grosso sem fazer barulho alto.
+**Descrição:** Empurra uma serra chata de ar em alta rotação que desce raspando cordame, escudo e grade de ferro até deixar só lascas. Quem corre para o lado descobre tarde que o corte já abriu a rua toda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2522,"id":"JT-2523","name":"Maldição da Neblina (Fūton) — Forma 5","category":"Kinjutsu","rank":"S","nature":"Fūton","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2524 — Tormenta Proibida da Neblina (Calor) — Forma 9
 `categoria: Kinjutsu · rank: E · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Tormenta Proibida da Neblina (Calor) — Forma 9
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Descartada até pelos guardas de doca porque o calor de Shakuton racha os próprios lábios antes mesmo de atingir o alvo.
+**Descrição:** Esquenta uma moeda ou ponta de cabo com vapor seco até deixar marca vermelha na pele de quem encostar. Pequeno susto de taverna com gosto de água fervida na garganta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2523,"id":"JT-2524","name":"§Nome","category":"Kinjutsu","rank":"E","nature":"Calor (Shakuton)","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2525 — Selo de Sangue do Leão (Tempestade) — Forma 2
 `categoria: Kinjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Selo de Sangue do Leão (Tempestade) — Forma 2
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Faz o punho tremer por um bom tempo e impede repetir o disparo até o pulso sossegar.
+**Limite:** Interditada durante chuva forte porque a descarga de Ranton escolhe a primeira poça conectada à bota do próprio usuário.
+**Descrição:** Lança uma corrente elétrica azulada ao longo de uma corda molhada ou rede de pesca, dando choque forte em quem segura a outra ponta. Bom truque contra abordador apressado demais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2524,"id":"JT-2525","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2526 — Colapso de Areia (Calor) — Forma 2
 `categoria: Kinjutsu · rank: C · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra suor em excesso e deixa dor de cabeça firme no meio da testa até tomar sombra.
+**Limite:** Proibida em barco com barril de pólvora porque o calor seco de Shakuton esquenta lata fechada rápido demais.
+**Descrição:** Enche uma sala pequena com ar parado e quente feito praia ao meio-dia, deixando inimigos lentos, secos e errando o bote. O único alívio é sair correndo para a chuva.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2525,"id":"JT-2526","name":"Colapso de Areia (Calor) — Forma 2","category":"Kinjutsu","rank":"C","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2527 — Pacto Sombrio do Norte (Raiton) — Forma 3
 `categoria: Kinjutsu · rank: B · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Pacto Sombrio do Norte (Raiton) — Forma 3
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Raiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Enrijece o pescoço e dá gosto de pilha metálica na boca, pedindo descanso entre uma descarga e outra.
+**Limite:** Vetada perto de enfermaria e prisão com grade porque o Raiton corre por todo ferro ligado ao chão.
+**Descrição:** Trava uma faísca fina no pé da bota que sobe pela lâmina do oponente em choque seco, fazendo o braço inteiro soltar a espada. Não derruba muralha, mas limpa a briga na prancha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2526,"id":"JT-2527","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Raiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2528 — Pacto Sombrio de Ferro (Doton) — Forma 10
 `categoria: Kinjutsu · rank: D · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Pacto Sombrio de Ferro (Doton) — Forma 10
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida em tablado podre porque o peso de Doton racha a viga de baixo e derruba o dono junto.
+**Descrição:** Gruda lama dura nos próprios calcanhares para não escorregar ou ser empurrado por vento e onda baixa. Funciona bem até a hora de correr, quando o pé parece feito de chumbo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2527,"id":"JT-2528","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Doton","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2529 — Selo de Sangue do Leste (Explosão) — Forma 4
 `categoria: Kinjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Selo de Sangue do Leste (Explosão) — Forma 4
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Parte vasos dos olhos e derruba o executor de costas com sangue nos lábios; abuso traz sequela permanente nos ouvidos.
+**Limite:** Trancada pelos anciãos porque o estouro de Bakuton afunda trapiche inteiro e espalha tábua em chamas pela baía.
+**Descrição:** Impregna a ponta dos dedos com pólvora interna e estoura uma sequência curta que rasga porta de ferro e lança barrica cheia longe. Não sobra vidro em pé na rua inteira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2528,"id":"JT-2529","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2530 — Sacrifício do Relâmpago (Aço) — Forma 6
 `categoria: Kinjutsu · rank: E · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Evitada nos treinos porque endurecer demais a ponta dos dedos com Kōton lasca a unha até sangrar.
+**Descrição:** Torna a beira da palma ou um dedo duro como folha de lata para abrir nó travado ou rasgar pano grosso. Ajuda em serviço sujo de doca, desde que ninguém bata em pedra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2529,"id":"JT-2530","name":"Sacrifício do Relâmpago (Aço) — Forma 6","category":"Kinjutsu","rank":"E","nature":"Aço (Kōton)","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2531 — Sombra Morta de Âmbar (Explosão) — Forma 8
 `categoria: Kinjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Sombra Morta de Âmbar (Explosão) — Forma 8
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima os nervos da palma e deixa o tórax moído como depois de cair da gávea; usar duas vezes vira sentença.
+**Limite:** Banida sem apelo porque o impacto de Bakuton racha casco de quilha e abre rombo abaixo da linha d'água.
+**Descrição:** Soca uma prancha ou pedra e guarda um estalo comprimido que explode segundos depois de dentro para fora. O silêncio curto antes do estrondo faz até corsário velho se jogar no mar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2530,"id":"JT-2531","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2532 — Rito Proibido das Profundezas — Forma 4
 `categoria: Kinjutsu · rank: C · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena o fôlego das coxas e deixa câimbra fina na panturrilha até o fim da tarde.
+**Limite:** Cortada da instrução oficial porque forçar o impulso Yang rasga tendão de quem ainda não aqueceu o joelho.
+**Descrição:** Enche pernas e tornozelos de força súbita para saltar de um convés a outro sem depender de prancha nem corda. O pouso sempre faz barulho de saco de areia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2531,"id":"JT-2532","name":"Rito Proibido das Profundezas — Forma 4","category":"Kinjutsu","rank":"C","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2533 — Eco Proibido do Juramento (Cristal) — Forma 9
 `categoria: Kinjutsu · rank: C · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Eco Proibido do Juramento (Cristal) — Forma 9
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Machuca as pontas dos dedos com lascas miúdas e obriga a descansar antes de formar outro lote.
+**Limite:** Proibida em rua cheia porque estilhaço fino de Shōton voa para o olho de qualquer curioso parado na janela.
+**Descrição:** Arremessa uma dúzia de pontas claras feitas de sal duro e quartzo que perfuram capa de chuva e quebram frasco de óleo. Depois do impacto, nem vassoura acha todos os cacos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2532,"id":"JT-2533","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2534 — Colapso de Fumaça (Gelo) — Forma 3
 `categoria: Kinjutsu · rank: C · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa as costas travadas de friagem e puxa tosse úmida por algumas horas.
+**Limite:** Proibida em escotilha estreita porque o bloco de Hyōton prende tripulante lá embaixo sem ar.
+**Descrição:** Ergue um tampão grosso de gelo azulado na porta ou no cano de esgoto, segurando água e invasor do lado de fora. Serve até alguém trazer picareta ou fogareiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2533,"id":"JT-2534","name":"Colapso de Fumaça (Gelo) — Forma 3","category":"Kinjutsu","rank":"C","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2535 — Maldição do Vendaval (Fūton) — Forma 6
 `categoria: Kinjutsu · rank: D · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida em convés lotado porque o risco fino de Fūton corta orelha de aliado distraído tão fácil quanto cabo.
+**Descrição:** Dispara um filete curto de vento seco para partir adriça, rasgar bandeira ou soltar saco pendurado em cima do inimigo. Golpe barato, ótimo para estragar o dia de vigia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2534,"id":"JT-2535","name":"Maldição do Vendaval (Fūton) — Forma 6","category":"Kinjutsu","rank":"D","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2536 — Rito Proibido de Bronze (Poeira) — Forma 5
 `categoria: Kinjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Rito Proibido de Bronze (Poeira) — Forma 5
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Enfraquece os joelhos e abre rachaduras secas nos cantos da boca; exige cuidado médico se houver nova tentativa.
+**Limite:** Vigiada como ameaça grave porque o raio de Jinton apaga couraça e parede de alvenaria sem deixar escombro aproveitável.
+**Descrição:** Cria um aro flutuante de ar cinzento que desfaz pedra, madeira e metal em areia finíssima à medida que avança. O mais incômodo é ver uma porta inteira virar vento diante do nariz.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2535,"id":"JT-2536","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2537 — Eco Proibido de Fumaça (Aço) — Forma 3
 `categoria: Kinjutsu · rank: A · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa os ombros até o dia seguinte e exige massagem quente nas costas para soltar os músculos.
+**Limite:** Condenada em mar agitado porque errar o tempo com Kōton afunda o usuário feito bola de canhão.
+**Descrição:** Engrossa os ombros e o peito com placas foscas parecidas com ferro velho de estaleiro, atravessando chuva de flechas e tranco de porta. A elegância fica no porto; o serviço é bruto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2536,"id":"JT-2537","name":"Eco Proibido de Fumaça (Aço) — Forma 3","category":"Kinjutsu","rank":"A","nature":"Aço (Kōton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2538 — Tormenta Proibida de Prata (Calor) — Forma 7
 `categoria: Kinjutsu · rank: B · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Tormenta Proibida de Prata (Calor) — Forma 7
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Rouba o hálito fresco da garganta e obriga descanso curto com água para evitar tontura.
+**Limite:** Proibida perto de corda oleada porque o bafo de Shakuton torra fibra seca sem precisar de chama.
+**Descrição:** Empurra uma lufada fina e cortante de calor seco que queima o rosto de quem avança e dobra ferro fino até ficar torto. Bom para avisar que a ponte está fechada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2537,"id":"JT-2538","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2539 — Corrupção do Norte (Doton) — Forma 4
 `categoria: Kinjutsu · rank: E · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Evitada em oficina limpa porque o barro de Doton sempre agarra na bota do próprio executor antes do fim.
+**Descrição:** Endurece um punhado de terra molhada embaixo do salto para criar um calço de pedra que segura roda ou porta meio aberta. Truque simples, excelente para atrapalhar corrida alheia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2538,"id":"JT-2539","name":"Corrupção do Norte (Doton) — Forma 4","category":"Kinjutsu","rank":"E","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2540 — Sombra Morta do Sol Poente (Cristal) — Forma 9
