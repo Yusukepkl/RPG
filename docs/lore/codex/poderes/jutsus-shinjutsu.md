@@ -30,175 +30,175 @@
 
 ## JT-0005 — Sukunahikona
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto gasto ocular do Pupila do Cofre Preto a cada ciclo de encolhimento.
-**Limite:** Não encolhe outros seres vivos diretamente além do próprio usuário.
-**Descrição:** Encolhe instantaneamente o usuário ou qualquer matéria não-viva ao alcance da visão.
+**Custo:** Queima a vista do olho direito até escorrer sangue quente; cada rodada de encolhimento usando a Pupila do Cofre Preto cobra dor funda na testa.
+**Limite:** Não reduz outra pessoa ou bicho vivo além do próprio usuário; só pedra, ferro, corda e coisa morta obedecem ao foco.
+**Descrição:** Basta bater o olho pra coisa sumir até caber numa unhada, ou pro próprio praticante ficar do tamanho de uma migalha no meio da tábua do convés. Barris de pólvora viram grão de pimenta na palma e depois voltam a cair inteiros. Ninguém acerta um golpe em quem some entre duas frestas do assoalho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":4,"id":"JT-0005","name":"Sukunahikona","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0006 — Daikokuten
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige coordenação exata com o Pupila do Cofre Preto e armazenamento prévio.
-**Limite:** Itens vivos não sobrevivem na dimensão atemporal; apenas matéria inanimada.
-**Descrição:** Armazena objetos encolhidos numa dimensão onde o tempo não passa e os invoca em tamanho real.
+**Custo:** Exige sincronia exata com a Pupila do Cofre Preto e tudo já guardado de antemão; sacar coisa pesada em rajada deixa a pálpebra tremendo e o corpo suado.
+**Limite:** Bicho e gente morrem ali dentro ou nem entram: o abrigo fora do relógio só aceita ferro, pedra, madeira e peça sem vida.
+**Descrição:** Guarda num bolsão onde o relógio não anda tudo o que encolheu antes e cospe de volta no tamanho real onde o olho apontar. Num estalar de dedos, uma prancha de três metros ou uma chuva de estacas de ferro cai em cima do cais sem aviso. A carga sai tão fresca quanto no dia em que entrou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":5,"id":"JT-0006","name":"Daikokuten","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0007 — Amenominaka
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Consumo colossal de chakra (apenas nível Ōtsutsuki).
-**Limite:** Poucas trocas seguidas esgotam até reservas titânicas.
-**Descrição:** Teletransporta todos os presentes para dimensões de lava, gelo, ácido, areia ou gravidade.
+**Custo:** Derruba a reserva inteira numa tacada só; até gente com fôlego fora do comum acaba pálida e sem força nas pernas.
+**Limite:** Poucas trocas em sequência esvaziam o corpo inteiro e obrigam a parar antes de ficar preso no próprio terreno.
+**Descrição:** Num piscar de olho o porto some e todo mundo ao redor acorda sobre pedra quente de vulcão, crosta de gelo, poço de ácido, duna sem água ou chão pesado que esmaga os joelhos. Não é ilusão nem fumaça: o calor queima bota de verdade e a neve molha até a alma. Quem entra nessa briga esquece onde deixou o barco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":6,"id":"JT-0007","name":"Amenominaka","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0008 — Yomotsu Hirasaka
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Portais breves podem ser interceptados por usuários de Atalho de Prego Marcado ou Troca de Lugar Num Piscar.
-**Descrição:** Rasga o tecido espacial abrindo fendas negras entre dimensões distantes.
+**Limite:** Fendas curtas ficam vulneráveis a quem já domina Atalho de Prego Marcado ou Troca de Lugar Num Piscar, que podem atravessar junto antes de fechar.
+**Descrição:** Abre um talho preto no meio do ar e liga duas pontas que não tinham estrada entre si, deixando sair mão armada ou sumir inteiro sem fazer barulho. Não precisa de desenho no chão nem de sangue derramado. A borda da abertura cheira a ar parado de gruta funda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":7,"id":"JT-0008","name":"Yomotsu Hirasaka","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"Forte desgaste dimensional e sensorial.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0009 — Presciência das Dez Direções
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Sobrecarga mental por processar futuros divergentes.
-**Limite:** Futuros com variáveis quânticas de Shinjutsu podem desviar a previsão.
-**Descrição:** Técnica divina que permite entrever ramificações possíveis do futuro imediato.
+**Custo:** A cabeça esquenta como fornalha tentando segurar dez rumos ao mesmo tempo; passar do ponto traz enxaqueca cega e sangramento nasal.
+**Limite:** Quando outro poder antigo entra no caminho e embaralha as peças, o rumo previsto entorta e a carta falha bem na curva.
+**Descrição:** O Shinjutsu abre diante dos olhos vários amanhãs possíveis pro instante seguinte, como se dez bússolas girassem em cima do mesmo mapa. Dá pra escolher a saída que foge da bala antes do dedo puxar o gatilho. O preço é viver cansado de desastre que nem aconteceu ainda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":8,"id":"JT-0009","name":"Presciência das Dez Direções","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0010 — Voo Divino Ōtsutsuki
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Supressão grave de chakra interrompe a levitação instantaneamente.
-**Descrição:** Levitação livre e silenciosa sem necessidade de asas ou selos de mão.
+**Limite:** Se alguém cortar o fluxo de chakra de supetão, o dono despenca direto no convés ou na água sem segurar queda.
+**Descrição:** Tira o corpo do alcance da gravidade sem asa, sem vento e sem gesto de mão, pairando calado acima dos mastros como boia solta no céu. Bom pra olhar além da curva da baía ou sumir da briga de chão em um passo. Não levanta barulho, só o susto de quem olha pra cima.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":9,"id":"JT-0010","name":"Voo Divino Ōtsutsuki","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"Fluxo contínuo de chakra celestial.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2083 — Trono do Céu Aberto
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o peito vazio e a coluna vergada por semanas; tentar sem necessidade grave pode custar a saúde inteira do praticante.
+**Limite:** Raridade extrema das Ilhas Shinobi: só responde a linhagem celeste antiga ou marca de nascença raríssima.
+**Descrição:** Solidifica um trecho do céu sobre o porto como laje lisa e senta o peso dessa massa invisível contra tudo o que tá abaixo, amassando verga, cais e chapéu de capitão. Não há nuvem nem pedra à vista, só o ar grosso estalando sob pressão. Os velhos falam que quando o céu ganha chão, o mar aprende a calar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2082,"id":"JT-2083","name":"Trono do Céu Aberto","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2084 — Véu Dimensional de Geada
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobre os pulsos de queimadura de frio e deixa os pulmões chiando pelo resto da estação; repete-se raríssimas vezes na vida.
+**Limite:** Exige herança antiga ou sinal raro na pele; quem força sem base vira estátua quebradiça antes de acabar a técnica.
+**Descrição:** Estica um lençol de geada transparente através do canal que congela espuma de onda no meio do salto e apaga o som das vozes do lado de fora. Por uns minutos, uma frota inteira parece presa dentro de uma garrafa de vidro fosco. Quando o lençol cede, a chuva cai seca feito pó branco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2083,"id":"JT-2084","name":"Véu Dimensional de Geada","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2085 — Pacto Cósmico do Falcão
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgasta o sangue até deixar as juntas rangendo e a pele cinza; exige recolhimento longo longe de qualquer briga.
+**Limite:** Só atende a herdeiros da marca antiga; imitadores mal conseguem erguer um palmo do chão antes de desabar.
+**Descrição:** Trava uma asa de luz invisível nos ombros do praticante e permite atravessar de uma ilha pra outra sem tocar água, caindo com o tranco de âncora solta no meio da praça inimiga. O vento fica pra trás fazendo barulho de lona rasgada. Ninguém alcança no braço quem não deve nada ao chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2084,"id":"JT-2085","name":"Pacto Cósmico do Falcão","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2086 — Vontade de Aço
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cada uso endurece demais o músculo e deixa o corpo febril e moído depois; repetir perto da mesma lua arrisca quebrar o próprio osso.
+**Limite:** Pede sangue antigo ou selo raro gravado no corpo; fora disso, não há treino de academia que copie.
+**Descrição:** Cobre pele e ossos com uma firmeza absurda que faz canhão de ferro devolver fagulha sem abrir um arranhão no peito. O usuário continua marchando dentro de fumaça, chuva de caco e pancada de marreta como casco grosso rompendo cascalho. Dura pouco, mas muda o rumo de um cerco inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2085,"id":"JT-2086","name":"Vontade de Aço","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2087 — Cicatriz da Neblina
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansa a vista e arranca tontura forte, pedindo dias de cama escura e comida leve pra firmar de novo.
+**Limite:** Exige linhagem raríssima ou sinal antigo na palma; sem isso o ar nem balança quando chamado.
+**Descrição:** Abre um risco comprido na bruma do mar que não fecha por minutos, cortando barco, remo e cabo de ferro que tentem cruzar o trecho errado. A água se separa ali como se houvesse uma quina invisível debaixo da espuma. Quem sobrevive só vê o buraco reto onde o mastro devia estar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2086,"id":"JT-2087","name":"Cicatriz da Neblina","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2088 — Eco Divino de Âmbar
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Faz sangrar o ouvido e rouba a força dos joelhos por semanas; é recurso último pra hora de perder o porto inteiro.
+**Limite:** Só obedece a quem carrega sangue antigo ou marca rara de Shinjutsu; forçar sem ela rompe a voz e o coração.
+**Descrição:** Bate no ar como num sino de resina dourada e solta uma onda silenciosa que paralisa tudo o que tem peso vivo em volta da enseada, da gaivota em voo ao canhoneiro acendendo o pavio. Por segundos eternos ninguém cai nem respira direito, enquanto o mundo parece preso em mel grosso. Quando o som volta, vidraça de porto estoura inteira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2087,"id":"JT-2088","name":"Eco Divino de Âmbar","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2089 — Édito do Vendaval
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Destrói o fôlego e racha os lábios ao ponto de não falar por dias; o estrago em volta não distingue amigo de inimigo.
+**Limite:** Só responde a marca rara ou herança antiga do arquipélago; mortal comum nem entende o tempo da ordem.
+**Descrição:** Uma ordem curta dita baixo faz todo o vento de léguas em redor virar de lado ao mesmo tempo, entortando mastro grosso e empurrando embarcações pra cima do banco de areia. Não tem trovão nem fumaça, só o uivo seco da massa de ar obedecendo. Na costa, o povo comenta que até os moinhos rodaram ao contrário.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2088,"id":"JT-2089","name":"Édito do Vendaval","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2090 — Édito de Aço
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena o calor do sangue e deixa as mãos trêmulas feito corda bamba; usar duas vezes no mesmo mês mata até touro.
+**Limite:** Pede selo raro de origem antiga; ferreiro ou soldado comum pode bater a vida inteira sem arranhar esse segredo.
+**Descrição:** Estala o indicador e todo metal ao alcance — corrente, âncora, espada e bala de mosquete — obedece como barro mole, dobrando pra trancar porta ou prender o próprio dono no chão. Navio blindado vira lata amassada sem disparar um tiro. O cheiro de forja quente fica preso no vento da baía.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2089,"id":"JT-2090","name":"Édito de Aço","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2091 — Olho Celeste do Céu Aberto
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arde as pupilas até a lágrima sair escura; obriga a andar de venda úmida por vários dias depois do uso.
+**Limite:** Exige sangue raro ou marca divina de Shinjutsu; olho comum queima antes de focar uma légua.
+**Descrição:** Enxerga de cima como se estivesse parado no meio do céu claro sem nuvem, contando velas, canhões e caras em ilhas além do horizonte. Não atravessa selo antigo de esconderijo, mas entrega rota de comboio e emboscada atrás de morro. É o pesadelo de quem vive de contrabando noturno.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2090,"id":"JT-2091","name":"Olho Celeste do Céu Aberto","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2092 — Eco Divino da Lua Negra
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Congela a ponta dos dedos e deixa a mente oca de cansaço por semanas; não se repete sem correr risco sério de morte.
+**Limite:** Só desperta em portadores de marca antiga raríssima; sob sol pleno do meio-dia a força responde pela metade.
+**Descrição:** Tira a lua do céu por uns minutos e espalha um toque mudo que apaga lanterna, brasa e até brilho de técnica elementar na ilha inteira. No breu seco, só o dono do poder enxerga onde pisar e onde bater. Até o fogo de fogão de bordo vira cinza fria sem chiado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2091,"id":"JT-2092","name":"Eco Divino da Lua Negra","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2093 — Cicatriz de Lava
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Abre feridas de calor nas palmas que custam semanas pra fechar; risco grande de afundar junto o chão que segura os próprios pés.
+**Limite:** Restrito a linhagem antiga ou selo raríssimo gravado no corpo; ninguém aprende isso em pergaminho de loja.
+**Descrição:** Rasga o fundo da baía e abre uma boca vermelha de rocha derretida que transforma água salgada em muralha de vapor branco. Rocha nova nasce chiando onde antes passava barco de calado fundo. Cartógrafo que visita o lugar no mês seguinte precisa riscar o mapa de novo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2092,"id":"JT-2093","name":"Cicatriz de Lava","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2094 — Sopro Astral de Prata
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Resfria o peito ao ponto de travar o passo por dias; soltar mais ar do que aguenta pode apagar o próprio batimento.
+**Limite:** Pede marca antiga raríssima e espaço amplo sem teto de pedra; dentro de galpão o rebote esmaga quem assoprou.
+**Descrição:** Solta um sopro prateado que parece poeira de lua raspada no ar, varrendo calor, fumaça e gente armada pela metade do porto. Tudo que encosta na nuvem fica coberto de escama fria que brilha mesmo no escuro. O silêncio depois só quebra quando a primeira verga gelada despenca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2093,"id":"JT-2094","name":"Sopro Astral de Prata","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2095 — Decreto da Cicatriz
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Devolve parte da ferida direto na pele do usuário, deixando marca grossa que arde toda vez que o tempo muda.
+**Limite:** Exige sangue raro ou sinal antigo de Shinjutsu; golpe em alvo protegido por outra marca antiga pode rebater sem efeito.
+**Descrição:** Crava no corpo ou no casco inimigo um corte que recusa atadura, costura e remédio de médico bom, pingando lento até acabar com o fôlego da presa. Madeira trincada continua rachando mesmo depois de pregada de novo. É coisa de guerra velha que ninguém comenta em mesa de almoço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2094,"id":"JT-2095","name":"Decreto da Cicatriz","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2096 — Pacto Cósmico da Maré Alta
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Chupa a água do corpo do próprio usuário até rachar a língua; precisa de barris inteiros de caldo e descanso longo.
+**Limite:** Só responde a portador de herança antiga; longe de qualquer costa ou mar aberto, o custo dobra sem render igual.
+**Descrição:** Chama a água de todo o horizonte ao mesmo tempo e sobe uma maré impossível que engole píer, farol e morro baixo num único avanço liso. Navio ancorado vira folha seca girando sobre telhados. Depois, quando recua, deixa barco encalhado no meio da praça do mercado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2095,"id":"JT-2096","name":"Pacto Cósmico da Maré Alta","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2097 — Decreto de Prata
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Enjoa o estômago e deixa as veias dos braços roxas de peso; pede pausa longa longe de combate.
+**Limite:** Só funciona com marca antiga raríssima; tentativa forçada escorre entre os dedos feito água suja.
+**Descrição:** Carimba um risco de prata líquida no convés que gruda arma, bota e caixa pesada sem deixar ninguém mover um dedo. O chão parece vivo, puxando pro fundo qualquer coisa feita de ferro ou couro duro. Quando solta, todo mundo cai de cara com gosto de moeda na boca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2096,"id":"JT-2097","name":"Decreto de Prata","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2098 — Eco Divino do Horizonte
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa dor fina nos tímpanos e vista turva até duas marés depois; abuso emenda em febre séria.
+**Limite:** Depende de linhagem celeste rara ou sinal antigo; não serve dentro de gruta fechada onde não há linha de mar.
+**Descrição:** Faz a linha distante do horizonte andar mais perto e traz um aviso seco de onda gigante ou frota inimiga muito antes da bandeira aparecer no binóculo. Ao mesmo tempo, o baque do aviso sacode o sino do cais sem vento nenhum. Vigia velho respeita esse som mais que mapa da Marinha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2097,"id":"JT-2098","name":"Eco Divino do Horizonte","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2099 — Decreto de Obsidiana
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra os dedos e os ossos do punho ao limite de trincar; exige semanas de repouso e mão enfaixada.
+**Limite:** Só acorda nas mãos de quem traz herança antiga das artes divinas; sem ela a pedra não vira nem cascalho.
+**Descrição:** Manda erguer da água ou da praça placas pretas e afiadas como vidro de vulcão, formando muralhas tortas que cortam vela, casco e corrente de ferro. Cada placa reflete o rosto deformado de quem encara. O som delas batendo juntas lembra louça grossa quebrando em alto-mar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2098,"id":"JT-2099","name":"Decreto de Obsidiana","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2100 — Fenda das Profundezas
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o peito apertado como mergulho fundo demais, com sangue no ouvido e dias de tontura.
+**Limite:** Exige sinal antigo de Shinjutsu; usar sobre solo seco sem cuidado abre abismo justo embaixo dos próprios pés.
+**Descrição:** Engrossa a água sob o barco inimigo e abre um sorvedouro liso sem espuma, que puxa quilha, leme e canhão devagar pra baixo sem soltar um único estalo. Só bolhas lentas sobem quando a borda some. Ninguém sabe pra onde vão os pedaços que descem ali.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2099,"id":"JT-2100","name":"Fenda das Profundezas","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2101 — Édito do Oeste
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia até a visão avermelhar e deixa febre alta por várias noites; repetir seguido arrisca cegueira.
+**Limite:** Requer marca rara ou linhagem antiga; sob chuva fechada de madrugada o efeito encurta pela metade.
+**Descrição:** Derrama luz de fim de tarde sobre a frota inteira mesmo ao meio-dia, fazendo todo golpe pesado desacelerar e perder corte antes de atingir a borda do navio. As sombras esticam compridas e o tempo de reação dos inimigos arrasta. Dá o respiro curto que um bando cercado precisa pra virar o leme.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2100,"id":"JT-2101","name":"Édito do Oeste","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2102 — Olho Celeste de Geada
