@@ -31,7 +31,7 @@
 
 ## JT-0069 — Hakke Rokujūyon Shō (64 Palmas)
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Precisão absoluta combinada ao Byakugan.
+**Custo:** Precisão absoluta combinada ao Olho de Cal Aberto.
 **Limite:** Armaduras físicas muito espessas reduzem o alcance dos tenketsu.
 **Descrição:** Sequência geométrica de 64 golpes que bloqueia os pontos de chakra do adversário.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":68,"id":"JT-0069","name":"Hakke Rokujūyon Shō (64 Palmas)","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
