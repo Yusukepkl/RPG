@@ -253,190 +253,190 @@
 
 ## JJ-036 — Sentença Mortal (Chūbatsu Shikkō)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**sureHit:** Sim — Tribunal sem violência obrigatória
-**Custo:** Não permite ataque direto até o veredito do juiz.
-**Limite:** Depende de provas reais e da defesa jurídica do réu.
-**Descrição:** Impõe um julgamento vinculativo que pode confiscar a técnica inata ou decretar Pena de Morte.
+**sureHit:** Sim — Sala de audiência onde ninguém pode atacar à força
+**Custo:** Segura qualquer soco ou lâmina do próprio conjurador até a sentença sair.
+**Limite:** Precisa de prova concreta de culpa; réu com boa conversa e argumento firme sai livre.
+**Descrição:** Fecha os dois numa câmara de madeira úmida com balança de ferro e livros de registro abertos. A leitura pesa os atos do acusado e pode calar a técnica inata dele ou decretar execução em um só golpe.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":35,"id":"JJ-036","name":"Sentença Mortal (Chūbatsu Shikkō)","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-037 — Jogo de Azar Mortal (Zashiki Bakuto)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**sureHit:** Sim — Regras de pachinko entregues direto à mente
-**Custo:** Depende de sorte e sequência de giros para o jackpot.
-**Limite:** Vulnerável durante os giros antes do bônus infinito.
-**Descrição:** Ao acertar o jackpot, concede energia amaldiçoada infinita e cura automática por 4m11s.
+**sureHit:** Sim — Regras da aposta caem direto na cabeça do alvo
+**Custo:** Tudo depende da sequência de lances nos dados de marfim antes do tranco pesado entrar.
+**Limite:** Enquanto a banca ainda gira os dados, o conjurador fica exposto e sem fôlego infinito.
+**Descrição:** Abre uma sala de taverna fechada com mesa de pano verde e copo de couro balançando sem parar. Se a trinca fechada bate a conta, o corpo recebe energia amaldiçoada sem fim e fecha qualquer corte por 4m11s.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":36,"id":"JJ-037","name":"Jogo de Azar Mortal (Zashiki Bakuto)","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-038 — Amor Mútuo Autêntico (Shingan Sōai)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Limite:** As katanas espalhadas só revelam a técnica após o empunhamento.
-**Descrição:** Campo de cruzes e katanas onde cada lâmina contém uma técnica copiada aleatória.
+**Limite:** Cada espada espetada no chão só revela qual truque guarda depois que a mão fecha no cabo.
+**Descrição:** Ergue um pátio de areia escura coalhado de sabres, terçados e arpões gastos pela maresia. Cada ferro cravado ali segura uma técnica copiada de outro lutador, sorteada ao acaso no instante do saque.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":37,"id":"JJ-038","name":"Amor Mútuo Autêntico (Shingan Sōai)","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Sim — Técnica escolhida das espadas","cost":"Energia extrema e coordenação com Rika.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-039 — Profusão do Útero (Taizō Hen'ya)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**sureHit:** Sim — Esmagamento gravitacional sem barreira
-**Limite:** Pode ser desmontada se a barreira externa for subvertida por Tengen/Domínio Simples.
-**Descrição:** Domínio de barreira aberta focado em esmagar imediatamente o corpo e o chão do alvo.
+**sureHit:** Sim — Esmagamento bruto sem paredes fechando o terreno
+**Limite:** Desmonta mais cedo se alguém com domínio de barreira antiga — como Tengen — ou com círculo anti-domínio torcer o apoio por fora.
+**Descrição:** Abre um domínio sem cúpula que dobra o peso do ar em cima de tudo o que respira por perto. O chão de pedra racha sob o joelho e a quilha do convés range até ceder.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":38,"id":"JJ-039","name":"Profusão do Útero (Taizō Hen'ya)","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"Energia colossal nível antigo.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-040 — Três Dobras de Aflição (Yorozu)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**sureHit:** Sim — Esfera Perfeita com pressão infinita
-**Custo:** Consumo extremo combinado com Construção.
-**Limite:** Destruída se Mahoraga já estiver adaptado ao metal líquido.
-**Descrição:** Garante o acerto da Esfera Perfeita, pulverizando qualquer matéria tocada.
+**sureHit:** Sim — Esfera lisa que aperta qualquer ponto com pressão absoluta
+**Custo:** Consome quase toda a reserva de uma vez ao unir domínio e construção de metal.
+**Limite:** Perde efeito se uma criatura já tiver se acostumado àquela liga líquida antes do fechamento.
+**Descrição:** Trava o alvo dentro de uma forja escura e garante o toque da esfera de chumbo e liga fundida que não tem quina nem aresta. Onde a bola encosta, madeira, ferro e carne viram pó fino.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":39,"id":"JJ-040","name":"Três Dobras de Aflição (Yorozu)","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-041 — Lua da Noite da Célula Temporal (Naoya)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Limite:** Ignora pessoas com Restrição Celestial total (sem energia amaldiçoada).
-**Descrição:** Qualquer célula que se mova fora do ritmo de 24 FPS é dilacerada.
+**Limite:** Passa batido por quem não carrega um fio de energia amaldiçoada por causa de Restrição Celestial completa.
+**Descrição:** Fecha uma câmara cheia de engrenagens e batidas secas que ditam o ritmo de cada músculo e cada veia. Quem mexe o corpo fora do compasso rápido do relógio rasga por dentro sem aviso.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":40,"id":"JJ-041","name":"Lua da Noite da Célula Temporal (Naoya)","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Sim — Divisão celular em 24 quadros","cost":"Alto gasto de energia.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-042 — Jardim da Sepultura Sombria (Original — East Blue)
 `categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Jardim da Sepultura Sombria (Original — East Blue)
-**Limite:** Raio curto de 25m; desfaz-se se o usuário afundar.
-**Descrição:** Inunda o convés com névoa salgada densa que duplica o peso dos movimentos inimigos.
+**Limite:** Cobre só 25m de largura e desmancha na hora se o conjurador cair no mar ou afundar.
+**Descrição:** Alaga o convés com uma névoa salgada e grossa que se prende nas botas e nos pulsos. Cada passo, braçada ou corte de sabre pesa o dobro, como andar arrastando lastro de chumbo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":41,"id":"JJ-042","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Sim — Peso das ondas marinhas","cost":"Exaustão severa em mar aberto.","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-043 — Domínio Simples — Nova Escola das Sombras
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Nome:** Domínio Simples — Nova Escola das Sombras
-**Custo:** Exige postura fixa com ambos os pés no chão (salvo exceções).
-**Limite:** Rompe rapidamente contra Expansões de Domínio de Grau Especial.
-**Descrição:** Cria uma pequena barreira circular ao redor do usuário que desativa o efeito garantido do domínio inimigo.
+**Custo:** Exige plantar os dois pés no chão sem tirar o calcanhar da tábua, salvo exceções raras.
+**Limite:** Racha depressa quando esbarra numa Expansão de Domínio de Grau Especial.
+**Descrição:** Risca um aro curto de energia amaldiçoada em volta do corpo, feito giz grosso no convés. Onde o círculo fecha, o acerto garantido do domínio inimigo perde a mira.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":42,"id":"JJ-043","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Anula o acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-044 — Domínio Simples: Saque Rápido (Batto Sword Drawing)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Domínio Simples: Saque Rápido (Batto Sword Drawing)
-**sureHit:** Contra-ataque automático ao entrar no raio
-**Custo:** Requer espada embainhada e foco contínuo.
-**Limite:** Se a lâmina quebrar ou o passo falhar, o contra-ataque é interrompido.
-**Descrição:** Acelera automaticamente o saque da espada quando qualquer ameaça invade o círculo.
+**sureHit:** Disparo de saque no instante em que o alvo pisa no aro
+**Custo:** Pede espada dentro da bainha, ombro solto e atenção contínua sem piscar.
+**Limite:** Se o aço trinca, a bainha prende ou o pé escorrega na água, o bote para pela metade.
+**Descrição:** Liga o círculo anti-domínio direto ao punho da espada guardada. Qualquer ameaça que cruza o risco aciona o saque e o corte antes mesmo do pensamento terminar.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":43,"id":"JJ-044","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-045 — Domínio Simples: Lua Vespertina (Yūzuki)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Domínio Simples: Lua Vespertina (Yūzuki)
-**Limite:** Não sustenta choques prolongados contra maldições de Grau Especial.
-**Descrição:** Estende o domínio simples pela própria lâmina, reforçando defesa e alcance.
+**Limite:** Não segura choque comprido contra maldições de Grau Especial.
+**Descrição:** Estica o aro de proteção ao longo do fio da lâmina em vez de deixá-lo parado nos pés. A espada ganha alcance maior e empurra pra fora a pressão do domínio inimigo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":44,"id":"JJ-045","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Anula técnicas e amplia a lâmina","cost":"Elevado desgaste muscular.","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-046 — Cesta de Vime Oca (Hōki no Kago)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Requer manter o selo de mão durante o uso.
-**Limite:** Deixa as mãos ocupadas enquanto sustenta a cesta (salvo usuários com quatro braços).
-**Descrição:** Técnica anti-domínio antiga que entrelaça energia para neutralizar o acerto garantido.
+**Custo:** Prende os dedos no selo de mão durante todo o tempo em que a rede fica de pé.
+**Limite:** Deixa os braços ocupados enquanto segura a trama, a não ser que o lutador tenha quatro braços livres.
+**Descrição:** Defesa velha de porto e convento que trança fios de energia amaldiçoada numa malha fechada em volta do tronco. Segura o acerto garantido de qualquer domínio enquanto o nó não se solta.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":45,"id":"JJ-046","name":"Cesta de Vime Oca (Hōki no Kago)","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Anula acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-047 — Emoção da Pétala Cadente (Rakka no Jō)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**sureHit:** Contra-ataca o impacto garantido automaticamente
-**Custo:** Alto desgaste contínuo ao envolver o corpo.
-**Limite:** Ineficaz contra efeitos mentais/não-físicos como o Vazio Ilimitado.
-**Descrição:** Manto de energia dos Grandes Clãs que dispara força de oposição assim que um golpe garantido toca o corpo.
+**sureHit:** Devolve o impacto garantido com contragolpe imediato
+**Custo:** Queima fôlego sem parar enquanto o manto fino cobre a pele.
+**Limite:** Não barra ataque que entra direto na cabeça sem encostar no corpo, como pressão mental ou enxurrada de sentido.
+**Descrição:** Espalha uma casca fina de energia amaldiçoada pelos ombros e pelo peito. Mal o golpe garantido toca a roupa, a casca estala de volta pra anular o estrago.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":46,"id":"JJ-047","name":"Emoção da Pétala Cadente (Rakka no Jō)","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-048 — Amplificação de Domínio (Ryōiki Ten'en)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Impossibilita usar a própria técnica inata ao mesmo tempo.
-**Limite:** Não neutraliza técnicas de saída máxima completamente reforçadas.
-**Descrição:** Reveste o próprio corpo com um domínio vazio que absorve e desliga a técnica do oponente ao tocar.
+**Custo:** Desliga a própria técnica inata enquanto o revestimento estiver ligado.
+**Limite:** Não segura técnica carregada no máximo com força inteira de saída.
+**Descrição:** Envolve punhos e braços num domínio vazio, fino como película d'água parada. Ao encostar no inimigo, o revestimento bebe e apaga a técnica dele na hora.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":47,"id":"JJ-048","name":"Amplificação de Domínio (Ryōiki Ten'en)","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Neutraliza técnicas inatas ao contato","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-049 — Kokusen (Raio Negro / Black Flash)
 `categoria: Energia Amaldiçoada / Voto · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Exige impacto com energia em 0,000001 segundo do golpe físico.
-**Limite:** Não pode ser disparado sob comando garantido — depende de estado de foco ("zona").
-**Descrição:** Distorção espacial que eleva o poder do golpe à potência de 2,5 e amplia a compreensão de energia.
+**Custo:** A energia amaldiçoada precisa bater num espaço de 0,000001 segundo depois do golpe físico.
+**Limite:** Não sai sob encomenda nem sob ordem; depende de um foco fechado e raro no meio da briga.
+**Descrição:** Um estalo de luz negra que entorta o ar no exato instante do soco e joga a pancada à potência de 2,5. Depois do primeiro acerto, a pele entende o fluxo da maldição com clareza assustadora.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":48,"id":"JJ-049","name":"Kokusen (Raio Negro / Black Flash)","category":"Energia Amaldiçoada / Voto","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-050 — Técnica Amaldiçoada Reversa (Hanten Jutsushiki)
 `categoria: Energia Amaldiçoada / Voto · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada Reversa (Hanten Jutsushiki)
-**Custo:** Multiplica energia negativa por negativa — consome o dobro.
-**Limite:** Veneno complexo e danos cerebrais exigem maestria rara.
-**Descrição:** Gera energia positiva pura para regenerar membros, órgãos e ferimentos graves.
+**Custo:** Vira energia negativa contra si mesma e por isso consome o dobro do fôlego.
+**Limite:** Veneno fino e estrago direto na cabeça pedem domínio raro até entre os melhores.
+**Descrição:** Gera uma carga limpa e quente que emenda osso rachado, fecha rasgo fundo e recompõe até membro decepado. Em maldição, o toque desse pulso queima igual cal viva.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":49,"id":"JJ-050","name":"§Nome","category":"Energia Amaldiçoada / Voto","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-051 — Véu (Tobari)
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
-**Custo:** Baixo gasto para esconder áreas pequenas.
-**Limite:** Barreiras grandes podem ser perfuradas por força bruta ou restrições mal impostas.
-**Descrição:** Cúpula negra que oculta combates e fenômenos dos olhos de civis.
+**Custo:** Gasto curto pra tapar um beco, uma taverna ou metade de um cais.
+**Limite:** Cúpula grande demais vira alvo fácil pra pancada bruta ou regra mal costurada.
+**Descrição:** Estica uma lona escura e fosca sobre o terreno pra esconder briga, fumaça e maldição dos olhos de quem passa na rua. De fora, só se vê um breu parado, como noite fora de hora.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":50,"id":"JJ-051","name":"Véu (Tobari)","category":"Energia Amaldiçoada / Voto","grade":"Grau 3","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-052 — Voto Vinculativo — Revelar a Própria Técnica
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Nome:** Voto Vinculativo — Revelar a Própria Técnica
-**Custo:** Entrega vantagem tática real ao inimigo ao explicar como o poder funciona.
-**Limite:** Quebrar um voto consigo mesmo remove o bônus; quebrar com outro traz punição severa.
-**Descrição:** Ao explicar o funcionamento da técnica ao oponente, eleva sua potência e alcance.
+**Custo:** Entrega de bandeja ao inimigo como o truque funciona e onde mora a brecha.
+**Limite:** Quebrar promessa consigo mesmo só derruba o ganho; trair acordo firmado com outra pessoa cobra punição feia na carne.
+**Descrição:** Contar em voz alta o funcionamento da própria técnica aumenta o risco da luta e, em troca, engorda alcance e peso da próxima investida.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":51,"id":"JJ-052","name":"§Nome","category":"Energia Amaldiçoada / Voto","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-053 — Voto Vinculativo — Hora Extra (Nanami)
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Reduz a energia amaldiçoada durante o horário normal de serviço.
-**Limite:** Vantagem só ativa estritamente após o fim do expediente.
-**Descrição:** Limita o poder no turno diurno para disparar um aumento explosivo após o horário.
+**Custo:** Amarra parte da energia amaldiçoada enquanto dura o horário normal de lida.
+**Limite:** O ganho só acorda depois que o sino bate o fim do expediente combinado.
+**Descrição:** Segura a mão durante o turno claro pra trabalhar com sobra contida. Passado o horário acertado no voto, a reserva solta de uma vez e dobra a brutalidade dos golpes.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":52,"id":"JJ-053","name":"Voto Vinculativo — Hora Extra (Nanami)","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-054 — Punho Divergente (Keiteiken)
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Atraso intencional no fluxo de energia após o impacto físico.
-**Limite:** Superado por golpes de precisão absoluta como o Raio Negro.
-**Descrição:** Produz um segundo impacto retardado de energia após o soco inicial.
+**Custo:** Atraso pensado no fluxo de energia logo depois que a junta dos dedos acerta.
+**Limite:** Perde em estrago bruto pra um acerto de foco perfeito que entorta o ar.
+**Descrição:** Primeiro vem o peso seco do punho, depois a segunda pancada de energia amaldiçoada que alcança o alvo atrasada. Quem segurou só o primeiro soco vira as costas pro segundo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":53,"id":"JJ-054","name":"Punho Divergente (Keiteiken)","category":"Energia Amaldiçoada / Voto","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-055 — Barreira de Domínio Simples Marinho (Original)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Nome:** Barreira de Domínio Simples Marinho (Original)
-**Custo:** Dreno moderado de fôlego durante tempestades.
-**Limite:** Área restrita a um raio de 4m ao redor do mastro.
-**Descrição:** Adaptação de navegadores-feiticeiros para conter ataques espirituais em alto-mar.
+**Custo:** Puxa bastante fôlego quando o temporal aperta e o navio joga pros lados.
+**Limite:** Cobre só um raio curto de 4m ao redor do mastro principal.
+**Descrição:** Truque nascido em convés de travessia longa pra segurar maldição vinda pela bruma ou pela água. Em vez de marcar a pedra, o círculo agarra o pé do mastro e protege quem trabalha na cordoaria.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":54,"id":"JJ-055","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula impactos de área no convés","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-056 — Restrição Celestial — Corpo de Aço (0 Energia)
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Restrição Celestial — Corpo de Aço (0 Energia)
 **sureHit:** Imune ao acerto garantido de domínios fechados
-**Custo:** Sacrifica 100% da energia amaldiçoada e técnicas inatas.
-**Limite:** Não enxerga maldições diretamente sem sentidos aguçados ou óculos especiais.
-**Descrição:** Em troca da ausência total de energia, concede força, velocidade, cura e sentidos sobre-humanos.
+**Custo:** Abre mão de 100% da energia amaldiçoada e de qualquer técnica inata pro resto da vida.
+**Limite:** Não vê maldição a olho nu sem sentido afiado no limite ou lente própria.
+**Descrição:** Em troca de nascer sem um pingo de maldição na veia, o corpo ganha osso de ferro, arranque que some da vista, cura ligeira e faro de caça. Dentro de domínio fechado, a barreira trata o sujeito feito viga ou pedra.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":55,"id":"JJ-056","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-057 — Restrição Celestial — Alcance Continental (Mechamaru)
 `categoria: Restrição Celestial · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Restrição Celestial — Alcance Continental (Mechamaru)
-**Custo:** Corpo físico extremamente frágil e incapacitado.
-**Limite:** Exige marionetes físicas como intermediários em campo.
-**Descrição:** Em troca de um corpo frágil, permite projetar energia e controlar marionetes por todo um país.
+**Custo:** O corpo de verdade vive frágil, preso ao descanso e incapaz de lutar de perto.
+**Limite:** Precisa de bonecos de madeira, ferro ou corda espalhados em campo pra fazer o trabalho sujo.
+**Descrição:** Paga com carne quebradiça o direito de esticar a energia amaldiçoada por costas e arquipélagos inteiros. De longe, os fios guiam marionetes pesadas como se fossem marinheiros de carne.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":56,"id":"JJ-057","name":"§Nome","category":"Restrição Celestial","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-058 — Ferramenta Amaldiçoada — Lança Invertida do Céu
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Ferramenta Amaldiçoada — Lança Invertida do Céu
-**Limite:** Raridade absoluta; arma lendária de Grau Especial.
-**Descrição:** Adaga única capaz de desligar à força qualquer técnica amaldiçoada tocada.
+**Limite:** Peça única no oceano; sumiu e reapareceu em mãos perigosas demais pra ter preço comum.
+**Descrição:** Punhal curto, feio de tão gasto, feito pra furar qualquer técnica amaldiçoada que toque a ponta. Onde esse aço encosta, barreira, escudo ou truque inato apaga na hora.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":57,"id":"JJ-058","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Anula técnicas ativas ao contato","cost":"Exige combate corpo a corpo próximo.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-059 — Ferramenta Amaldiçoada — Katana da Alma Dividida
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Ferramenta Amaldiçoada — Katana da Alma Dividida
-**Custo:** Só revela seu corte real para quem enxerga a alma de objetos e seres.
-**Limite:** Em mãos comuns, funciona apenas como uma lâmina forte.
-**Descrição:** Corta diretamente a alma do alvo, ignorando armaduras e resistência física.
+**Custo:** Só corta fundo de verdade na mão de quem enxerga a costura fina da alma nas coisas e nas pessoas.
+**Limite:** Pra um marujo comum, não passa de um sabre firme e bem afiado.
+**Descrição:** Lâmina pesada que atravessa couro, ferro batido e placa de casco como se não existissem. A ferida cai direto na alma do alvo e demora a fechar mesmo com cura.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":58,"id":"JJ-059","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Ignora dureza física","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-060 — Ferramenta Amaldiçoada — Nuvem Brincalhona
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Ferramenta Amaldiçoada — Nuvem Brincalhona
-**Custo:** Nenhuma técnica embutida — depende puramente da força bruta do portador.
-**Limite:** Inútil para compensar falta de condicionamento físico.
-**Descrição:** Bastão de três seções que escala seu impacto diretamente com a força muscular.
+**Custo:** Não esconde truque nem selo nenhum; cobra pura força no braço e nas costas.
+**Limite:** Não salva quem falta de fôlego, peso ou treino bruto de convés.
+**Descrição:** Três bastões de madeira dura ligados por corrente curta que transformam cada ombrada em marretada. Quanto mais forte o braço que gira, maior o rombo na costela ou na amurada.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":59,"id":"JJ-060","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-061 — Âncora Espectral (Inata Original)
