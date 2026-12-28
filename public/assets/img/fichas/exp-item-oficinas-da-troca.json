@@ -21,7 +21,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Chave metálica reta brilhante de cabo gasto com marcas leves de graxa na ponta pousada sobre pedra lisa fria de cais sob luz lateral clara, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/chave-inglesa-de-aco-curto.webp"
   },
   {
     "id": "OFI-ITM-04",
@@ -37,7 +37,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Conjunto curto de bastões grossos claros amarrados em pano escuro limpo com pequeno pó branco ao lado sobre pedra lisa fria de cais, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/bastao-de-giz-de-transmutacao.webp"
   },
   {
     "id": "OFI-ITM-06",
@@ -45,7 +45,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Lata cilíndrica cinza fosca com bico fino metálico sem texto nem rótulo apoiada sobre pano cru limpo de oficina sob luz lateral natural, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/lata-de-oleo-fino-para-frio.webp"
   },
   {
     "id": "OFI-ITM-07",
@@ -53,7 +53,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Pote pequeno de lata clara com tampa simples aberta deixando aparecer folhas escuras secas sobre tábua de carvalho escura gasta sob luz morna lateral. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/cha-preto-doce-de-oficina.webp"
   },
   {
     "id": "OFI-ITM-08",
@@ -61,7 +61,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Conjunto pequeno de adagas leves escuras com pequeno laço claro na ponta do cabo alinhadas sobre pergaminho amarelado gasto sob iluminação suave, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/kunais-finas-de-alcahestria.webp"
   },
   {
     "id": "OFI-ITM-09",
@@ -69,7 +69,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Volume médio de capa azul-escura gasta fechado com elástico fino e páginas amareladas sobre tábua de carvalho escura sob luz lateral suave, sem texto legível. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/caderno-de-notas-em-codigo.webp"
   },
   {
     "id": "OFI-ITM-10",
@@ -77,7 +77,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Torta dourada pequena de borda trançada apoiada em pano limpo xadrez claro sobre pedra lisa clara de mesa externa sob luz natural morna. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/torta-quente-de-maca-de-resemble.webp"
   },
   {
     "id": "OFI-ITM-11",
@@ -85,7 +85,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Saco pequeno claro de algodão amarrado com barbante mostrando pó fino avermelhado escapando da boca sobre pergaminho amarelado gasto sob luz diurna branda. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/saco-de-areia-fina-de-ceramica.webp"
   },
   {
     "id": "OFI-ITM-12",
@@ -93,7 +93,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Sobretudo cinzento escuro grosso com gola simples clara de pele e botões firmes dobrado aberto sobre pano cru amplo de oficina sob luz lateral. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/casaco-pesado-forrado-de-briggs.webp"
   },
   {
     "id": "OFI-ITM-13",
@@ -101,7 +101,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Conjunto robusto de molas grossas douradas foscas alinhadas dentro de pequena bandeja de madeira escura sobre pedra lisa fria de cais sob luz clara. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/mola-reforcada-de-latao.webp"
   },
   {
     "id": "OFI-ITM-14",
@@ -109,7 +109,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Cilindro robusto de cobre escuro com pequeno manômetro redondo limpo e alça lateral apoiado inteiro sobre tábua de carvalho escura gasta pelo uso, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/caldeira-compacta-de-vapor-limpo.webp"
   },
   {
     "id": "OFI-ITM-15",
@@ -117,7 +117,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Garrafinha curta de vidro claro fechada com rolha simples cheia de pó preto fino apoiada sobre pergaminho amarelado gasto sob luz diurna branda. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/frasco-de-po-de-carvao-seco.webp"
   },
   {
     "id": "OFI-ITM-16",
@@ -125,7 +125,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Óculos redondos de aro escuro com lentes verdes grossas e tira firme de couro enrolada ao lado sobre pano cru limpo de oficina, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/oculos-simples-de-solda.webp"
   },
   {
     "id": "OFI-ITM-17",
@@ -133,7 +133,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Lata baixa escura aberta mostrando cera amarelada clara com pequeno pincel de madeira encostado ao lado sobre tábua de carvalho escura gasta. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/selante-de-couro-para-juncoes.webp"
   },
   {
     "id": "OFI-ITM-18",
@@ -141,6 +141,6 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Pequena pedra irregular vermelha profunda opaca guardada dentro de caixa aberta forrada de veludo cinza sobre pedra lisa fria de cais sob luz lateral fria. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/fragmento-vermelho-fosco.webp"
   }
 ]

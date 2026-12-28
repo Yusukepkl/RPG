@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de água rasa e avermelhada cercando um altar escuro de pedra cercado por altos pilares retorcidos de osso petrificado. Tiras compridas de papel pálido tremem presas aos pilares sem vento aparente sob o teto de penumbra roxa. O horizonte fechado mistura névoa escura, reflexo escarlate na maré parada e pedra fria, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-do-altar-dos-dedos-selados.webp"
   },
   {
     "id": "prisao-da-cadeira-negra",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma planície vasta de cinza compactada à beira de um mar imóvel sob um grande halo vermelho parado no alto de rocha escura. Centenas de espadas enferrujadas estão fincadas no chão cinzento como estacas inclinadas. A luz escarlate opaca ilumina longas rachaduras no solo seco contra névoa azul-carvão distante, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-do-eclipse-sem-lua.webp"
   },
   {
     "id": "porto-dos-barqueiros-de-obsidiana",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de um cais gelado cercado por chaminés naturais de rocha branca que cospem chamas azul-claras e esbranquiçadas em vez de brasa comum. Espuma congelada e estalactites grossas de geada dura cobrem a beira da água e os postes de madeira. O contraste entre o fogo azul gélido e o fundo azul-noite ilumina o porto inteiro, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-da-fornalha-do-fogo-frio.webp"
   },
   {
     "id": "atol-dos-afogados-sem-nome",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma ilha redonda de pedra branca rachada coberta por areia fina de vidro derretido brilhando no escuro subterrâneo. Como marco central ergue-se um grande arco de pedra cinzenta entalhada que abre para o vazio sobre a água parada. Pequenas faíscas secas azul-violetas iluminam as bordas quebradas da escadaria antiga, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-da-porta-da-troca-quebrada.webp"
   },
   {
     "id": "torre-do-grimorio-de-cinco-folhas-negras",
@@ -77,6 +77,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar inferior mostrando um campanário colossal de pedra rachada e bronze negro meio afundado entre água escura e brasa fria avermelhada. Correntes grossas do tamanho de navios mergulham dos arcos altos para o fundo oculto sob nuvens finas de vapor cinzento. O brilho escarlate baixo contrasta com o azul-preto profundo do espaço subterrâneo, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/nucleo-do-abismo-vermelho.webp"
   }
 ]

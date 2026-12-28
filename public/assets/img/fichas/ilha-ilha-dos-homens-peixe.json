@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma baía submarina onde bolhas claras de ar se ligam por tubos transparentes de água limpa sob a luz turquesa das profundezas. Como marco central, altos arcos de coral rosado curvam-se sobre casas em forma de concha clara. Raios suaves de luz solar atravessam a água iluminando tons rosados, brancos e azul-marinho, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/recife-do-coral-cantante.webp"
   },
   {
     "id": "cupula-dos-esqueletos-de-barco",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta dentro de uma bolha ampla e silenciosa onde corais gigantes cor de anil crescem como árvores retorcidas em meio ao azul profundo. Dezenas de navios naufragados repousam inteiros entre mastros caídos decorados com lâmpadas esverdeadas de algas. Ao centro repousa uma pedra alta entalhada com marcas antigas apagadas sob luz fria azulada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/floresta-marinha-dos-cascos-antigos.webp"
   },
   {
     "id": "atol-abissal-da-fenda-azul",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de um cais submarino dentro de uma bolha lateral cheia de tanques baixos de resina âmbar brilhante borbulhando sob lanternas amarelas. Vigas de coral sustentam guindastes de madeira e rampas pegajosas de estaleiro encostadas em cascos úmidos. A luz morna dos lampiões contrasta com o azul profundo do lado de fora da película curva, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/bolha-dos-revestidores-de-fundo.webp"
   },
   {
     "id": "recife-das-fontes-quentes-do-abismo",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma cúpula estreita de pedra cinzenta reforçada com grossas vigas de coral presa a um paredão vertical no fundo do mar. Bem ao lado abre-se a boca espumante de um túnel de corrente fortíssima cercado por bandeiras de pano grosso esticadas. A água turva vibra em tons esverdeados e azul-escuros sob lampiões alaranjados de vigia, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/posto-de-vigia-da-corrente-ascendente.webp"
   },
   {
     "id": "bolha-do-mercado-das-perolas-negras",
@@ -77,6 +77,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta da borda exata onde o fundo de pedra cai num breu absoluto, com uma bolha estreita abrigando um pequeno templo de pedra salgada. Fileiras de sinos submersos de bronze escuro cercam a escadaria imóvel sob luz azulada pálida. Do lado de fora da película, grandes silhuetas curvas passam no escuro profundo sem perturbar a água, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/recife-dos-reis-do-mar-silenciosos.webp"
   }
 ]

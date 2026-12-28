@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/south-blue.md",
     "aparencia": "Montanha verde recortada por escadarias de pedra envoltas por larga faixa de flores roxas de glicínia, pequeno cais tranquilo na base sob sol manso e céu limpo sem pessoas em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/monte-fujikasane-florido.webp"
   },
   {
     "id": "SER-ILH-vila-oculta-dos-ferreiros",
@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/south-blue.md",
     "aparencia": "Vale montanhoso oculto sob neblina leve revelando casas baixas de madeira, pequenas fontes quentes soltando vapor claro e chaminés discretas entre pinheiros verdes sem barcos grandes próximos. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vila-oculta-dos-ferreiros.webp"
   },
   {
     "id": "SER-ILH-serra-do-carvao-preto",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/south-blue.md",
     "aparencia": "Encostas altas de pinheiros verdes com fios finos de fumaça branca subindo de fornos simples familiares, cabanas rurais pequenas e cais de tábuas velhas sob céu frio limpo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/serra-do-carvao-preto.webp"
   },
   {
     "id": "SER-ILH-vale-da-neve-alta",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/south-blue.md",
     "aparencia": "Pinheiros altos pesados de neve branca cercando lago imóvel espelhado e cabana solitária de madeira escura acima da praia pedregosa fria, céu cinzento claro sem gente em foco. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vale-da-neve-alta.webp"
   },
   {
     "id": "SER-ILH-monte-natagumo-teia",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Templo antigo de madeira pálida erguido sobre rocha escura seca sem árvores floridas, degraus gastos descendo para mar frio e céu noturno limpo cheio de estrelas frias. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/capela-da-lua-seca.webp"
   },
   {
     "id": "SER-ZNP-castelo-infinito-dobras",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Mangue escuro parado de raízes retorcidas emergindo de lama cinzenta sob névoa espessa sem vento, poças paradas refletindo céu branco encoberto sem nenhum barco próximo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/pantano-das-luas-altas.webp"
   },
   {
     "id": "SER-ZNP-caverna-da-glicinia-negra",

@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/west-blue.md",
     "aparencia": "Paredões angulares escuros cercados de trilhos de mina e torres pesadas de pedra cinza, fendas na encosta revelando cristais azul-pálidos discretos, poeira seca sobre a estrada do cais e nuvens finas soprando sobre mar frio. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/fortaleza-do-diamante.webp"
   },
   {
     "id": "GRI-ILH-porto-das-flores-mana",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/west-blue.md",
     "aparencia": "Cais claro cheio de bancadas com flores coloridas, pontes baixas de madeira enfeitadas e jardins em terraços subindo a colina atrás de casas brancas simples, banhado por sol ameno e vento doce sob céu limpo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/porto-das-flores-de-mana.webp"
   },
   {
     "id": "GRI-ILH-cidadela-de-espadas-geladas",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Costa pedregosa tomada por neve branca sob tempestade cinza, castelo escuro de torres pontiagudas erguido acima de pinheiros congelados, cais sombrio de madeira úmida e águas escuras quebrando em blocos de gelo rasos. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cidadela-de-espadas-geladas.webp"
   },
   {
     "id": "GRI-ILH-floresta-das-bruxas",
@@ -77,7 +77,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Trecho turbulento de oceano cercado por boias de madeira gasta onde chuvas fortes, ondas altas, colunas de vento e faíscas claras surgem lado a lado sob nuvens espessas girando em círculo acima de recifes partidos. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/zona-de-mana-grande.webp"
   },
   {
     "id": "GRI-ZNP-masmorra-flutuante-diamante",
@@ -93,6 +93,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Costão negro partido por enorme fenda escura exalando névoa roxa espessa sob neve cinzenta, estacas de vigília cravadas no entorno vazio e mar gélido escuro batendo nas rochas sem nenhum barco próximo. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/abismo-do-submundo-das-espadas.webp"
   }
 ]

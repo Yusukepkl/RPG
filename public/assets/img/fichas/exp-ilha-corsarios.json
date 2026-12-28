@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de fiordes de rocha escura dominados pelo tronco e pelas copas colossais de uma árvore antiga cobrindo todo o céu. Casas enormes de madeira clara e pilares de pedra marcam a encosta fria sob vento limpo e luz dourada de verão tardio, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/elbaf.webp"
   },
   {
     "id": "triangulo-florian-mar-da-nevoa-muda",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando uma torre circular maciça de pedra escura surgindo no centro de um redemoinho parado cercado por portões enormes de ferro. Muralhas verticais sem janelas mergulham na água profunda sob céu carregado cinza-azulado e espuma espessa, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/impel-down.webp"
   },
   {
     "id": "ilha-dos-raios-eternos-mar-da-chuva-branca",

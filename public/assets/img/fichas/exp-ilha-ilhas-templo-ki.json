@@ -77,7 +77,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Grande portal claro abrindo sobre planície branca infinita de neblina densa parada acima das nuvens, colunas simples gastas na borda da porta sem horizonte definido nem figuras visíveis. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/sala-do-tempo-branco.webp"
   },
   {
     "id": "TKI-ZNP-vale-dos-imperadores-ki",
@@ -93,6 +93,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Anel de pedra lisa rachada rodeado por ondas fortes escuras e boias gastas de madeira marcando perigo, piso quadrado antigo parcialmente quebrado sob céu cinzento limpo sem pessoas. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/atol-da-arena-fechada.webp"
   }
 ]

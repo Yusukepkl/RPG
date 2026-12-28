@@ -11998,5 +11998,5709 @@
     "fonte": "kaggle",
     "aparencia": "",
     "arquivo": "assets/img/ilhas/passagem-do-segredo-luminosa.webp"
+  },
+  {
+    "id": "NM-243",
+    "nome": "Recife do Vulcão Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-vulcao-branco.webp"
+  },
+  {
+    "id": "NM-247",
+    "nome": "Pontal do Faroleiro Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-faroleiro-bravo.webp"
+  },
+  {
+    "id": "NM-251",
+    "nome": "Forte do Coral Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-coral-silencioso.webp"
+  },
+  {
+    "id": "NM-255",
+    "nome": "Angra da Bruma Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-da-bruma-rochosa.webp"
+  },
+  {
+    "id": "NM-259",
+    "nome": "Costa do Marinheiro Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-marinheiro-soberana.webp"
+  },
+  {
+    "id": "NM-263",
+    "nome": "Monte do Vulcão Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-vulcao-luminoso.webp"
+  },
+  {
+    "id": "NM-267",
+    "nome": "Praia do Faroleiro Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-faroleiro-negra.webp"
+  },
+  {
+    "id": "NM-271",
+    "nome": "Enseada das Conchas Esquecida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-das-conchas-esquecida.webp"
+  },
+  {
+    "id": "NM-275",
+    "nome": "Atol do Vento Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-vento-vibrante.webp"
+  },
+  {
+    "id": "NM-279",
+    "nome": "Rocha das Estrelas Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-das-estrelas-rochosa.webp"
+  },
+  {
+    "id": "NM-283",
+    "nome": "Ilhote da Cascata Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-da-cascata-sagrado.webp"
+  },
+  {
+    "id": "NM-287",
+    "nome": "Fondeadouro dos Golfinhos Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-dos-golfinhos-sereno.webp"
+  },
+  {
+    "id": "NM-291",
+    "nome": "Canal das Conchas Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-das-conchas-dourado.webp"
+  },
+  {
+    "id": "NM-295",
+    "nome": "Porto do Vento Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-vento-solitario.webp"
+  },
+  {
+    "id": "NM-299",
+    "nome": "Escarpada das Estrelas Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-das-estrelas-vibrante.webp"
+  },
+  {
+    "id": "NM-303",
+    "nome": "Recife do Luar Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-luar-distante.webp"
+  },
+  {
+    "id": "NM-307",
+    "nome": "Pontal da Baleia Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-baleia-pacifico.webp"
+  },
+  {
+    "id": "NM-311",
+    "nome": "Forte dos Corvos Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-dos-corvos-velho.webp"
+  },
+  {
+    "id": "NM-315",
+    "nome": "Angra da Névoa Perdida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-da-nevoa-perdida.webp"
+  },
+  {
+    "id": "NM-319",
+    "nome": "Costa do Ouro Velho Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-ouro-velho-solitaria.webp"
+  },
+  {
+    "id": "NM-323",
+    "nome": "Monte do Luar Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-luar-fertil.webp"
+  },
+  {
+    "id": "NM-327",
+    "nome": "Praia da Baleia Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-baleia-nebulosa.webp"
+  },
+  {
+    "id": "NM-331",
+    "nome": "Enseada da Maré Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-da-mare-feroz.webp"
+  },
+  {
+    "id": "NM-335",
+    "nome": "Atol das Gaivotas Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-das-gaivotas-alto.webp"
+  },
+  {
+    "id": "NM-339",
+    "nome": "Rocha de Ferro Perdida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-de-ferro-perdida.webp"
+  },
+  {
+    "id": "NM-343",
+    "nome": "Ilhote do Horizonte Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-horizonte-mistico.webp"
+  },
+  {
+    "id": "NM-347",
+    "nome": "Fondeadouro do Tubarão Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-tubarao-gelado.webp"
+  },
+  {
+    "id": "NM-351",
+    "nome": "Canal da Maré Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-da-mare-eterno.webp"
+  },
+  {
+    "id": "NM-355",
+    "nome": "Porto das Gaivotas Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-das-gaivotas-esmeraldo.webp"
+  },
+  {
+    "id": "NM-359",
+    "nome": "Escarpada de Ferro Alta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-de-ferro-alta.webp"
+  },
+  {
+    "id": "NM-363",
+    "nome": "Recife dos Pescadores Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-dos-pescadores-selvagem.webp"
+  },
+  {
+    "id": "NM-367",
+    "nome": "Pontal do Falcão Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-falcao-antigo.webp"
+  },
+  {
+    "id": "NM-371",
+    "nome": "Forte do Trovão Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-trovao-ardente.webp"
+  },
+  {
+    "id": "NM-375",
+    "nome": "Angra do Naufrágio Misteriosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-naufragio-misteriosa.webp"
+  },
+  {
+    "id": "NM-379",
+    "nome": "Costa de Prata Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-de-prata-esmeralda.webp"
+  },
+  {
+    "id": "NM-383",
+    "nome": "Monte dos Pescadores Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-dos-pescadores-sombrio.webp"
+  },
+  {
+    "id": "NM-387",
+    "nome": "Praia do Falcão Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-falcao-profunda.webp"
+  },
+  {
+    "id": "NM-391",
+    "nome": "Enseada da Alvorada Oculta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-da-alvorada-oculta.webp"
+  },
+  {
+    "id": "NM-395",
+    "nome": "Atol da Calmaria Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-da-calmaria-escarpado.webp"
+  },
+  {
+    "id": "NM-399",
+    "nome": "Rocha do Fogo Morto Misteriosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-fogo-morto-misteriosa.webp"
+  },
+  {
+    "id": "LOC-014",
+    "nome": "Inferno (Fenda Profunda)",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/inferno-loc-014.webp"
+  },
+  {
+    "id": "ROTA-02",
+    "nome": "LOC-001 (Sal-Frio) → LOC-002 (Porto de Cobre)",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/loc-001-loc-002.webp"
+  },
+  {
+    "id": "ROTA-06",
+    "nome": "LOC-005 (Três Bibliotecas) → LOC-006 (Cinza-Branca)",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/loc-005-loc-006.webp"
+  },
+  {
+    "id": "ROTA-10",
+    "nome": "LOC-013 (Homens-Peixe) → LOC-010 (Bastilha de Escória)",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/loc-013-loc-010.webp"
+  },
+  {
+    "id": "SB-003",
+    "nome": "Recife da Maré Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-da-mare-feroz.webp"
+  },
+  {
+    "id": "SB-007",
+    "nome": "Pontal das Gaivotas Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-das-gaivotas-alto.webp"
+  },
+  {
+    "id": "SB-011",
+    "nome": "Forte de Ferro Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-de-ferro-perdido.webp"
+  },
+  {
+    "id": "SB-015",
+    "nome": "Angra do Horizonte Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-horizonte-mistica.webp"
+  },
+  {
+    "id": "SB-019",
+    "nome": "Costa do Tubarão Gelada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-tubarao-gelada.webp"
+  },
+  {
+    "id": "SB-023",
+    "nome": "Monte da Maré Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-da-mare-eterno.webp"
+  },
+  {
+    "id": "SB-027",
+    "nome": "Praia das Gaivotas Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-das-gaivotas-esmeralda.webp"
+  },
+  {
+    "id": "SB-031",
+    "nome": "Enseada de Prata Alta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-de-prata-alta.webp"
+  },
+  {
+    "id": "SB-035",
+    "nome": "Atol dos Pescadores Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-dos-pescadores-selvagem.webp"
+  },
+  {
+    "id": "SB-039",
+    "nome": "Rocha do Falcão Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-falcao-antiga.webp"
+  },
+  {
+    "id": "SB-043",
+    "nome": "Ilhote do Trovão Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-trovao-ardente.webp"
+  },
+  {
+    "id": "SB-047",
+    "nome": "Fondeadouro do Naufrágio Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-naufragio-misterioso.webp"
+  },
+  {
+    "id": "SB-051",
+    "nome": "Canal de Prata Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-de-prata-esmeraldo.webp"
+  },
+  {
+    "id": "SB-055",
+    "nome": "Porto dos Pescadores Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-dos-pescadores-sombrio.webp"
+  },
+  {
+    "id": "SB-059",
+    "nome": "Escarpada do Falcão Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-falcao-profunda.webp"
+  },
+  {
+    "id": "SB-063",
+    "nome": "Recife da Alvorada Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-da-alvorada-oculto.webp"
+  },
+  {
+    "id": "SB-067",
+    "nome": "Pontal da Calmaria Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-calmaria-escarpado.webp"
+  },
+  {
+    "id": "SB-071",
+    "nome": "Forte do Fogo Morto Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-fogo-morto-misterioso.webp"
+  },
+  {
+    "id": "SB-075",
+    "nome": "Angra do Segredo Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-segredo-cinzenta.webp"
+  },
+  {
+    "id": "SB-079",
+    "nome": "Costa do Penedo Branca",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-penedo-branca.webp"
+  },
+  {
+    "id": "SB-083",
+    "nome": "Monte da Alvorada Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-da-alvorada-bravo.webp"
+  },
+  {
+    "id": "SB-087",
+    "nome": "Praia da Calmaria Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-calmaria-silenciosa.webp"
+  },
+  {
+    "id": "SB-091",
+    "nome": "Enseada do Vagalume Escarpada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-vagalume-escarpada.webp"
+  },
+  {
+    "id": "SB-095",
+    "nome": "Atol da Serpente Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-da-serpente-soberano.webp"
+  },
+  {
+    "id": "SB-099",
+    "nome": "Rocha do Abismo Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-abismo-luminosa.webp"
+  },
+  {
+    "id": "SB-103",
+    "nome": "Ilhote do Crepúsculo Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-crepusculo-negro.webp"
+  },
+  {
+    "id": "SB-107",
+    "nome": "Fondeadouro do Temporal Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-temporal-esquecido.webp"
+  },
+  {
+    "id": "SB-111",
+    "nome": "Canal do Vagalume Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-vagalume-silencioso.webp"
+  },
+  {
+    "id": "SB-115",
+    "nome": "Porto da Serpente Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-da-serpente-rochoso.webp"
+  },
+  {
+    "id": "SB-119",
+    "nome": "Escarpada do Abismo Sagrada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-abismo-sagrada.webp"
+  },
+  {
+    "id": "SB-123",
+    "nome": "Recife das Almas Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-das-almas-sereno.webp"
+  },
+  {
+    "id": "SB-127",
+    "nome": "Pontal do Salitre Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-salitre-dourado.webp"
+  },
+  {
+    "id": "SB-131",
+    "nome": "Forte dos Naufragados Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-dos-naufragados-esquecido.webp"
+  },
+  {
+    "id": "SB-135",
+    "nome": "Angra do Dragão Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-dragao-vibrante.webp"
+  },
+  {
+    "id": "SB-139",
+    "nome": "Costa das Sombras Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-das-sombras-distante.webp"
+  },
+  {
+    "id": "SB-143",
+    "nome": "Monte das Almas Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-das-almas-pacifico.webp"
+  },
+  {
+    "id": "SB-147",
+    "nome": "Praia do Salitre Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-salitre-velha.webp"
+  },
+  {
+    "id": "SB-149",
+    "nome": "Escarpada das Gaivotas Branca",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-das-gaivotas-branca.webp"
+  },
+  {
+    "id": "SB-151",
+    "nome": "Enseada da Bruma Perdida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-da-bruma-perdida.webp"
+  },
+  {
+    "id": "SB-153",
+    "nome": "Recife de Prata Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-de-prata-profundo.webp"
+  },
+  {
+    "id": "SB-155",
+    "nome": "Atol do Marinheiro Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-marinheiro-solitario.webp"
+  },
+  {
+    "id": "SB-157",
+    "nome": "Pontal dos Pescadores Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-dos-pescadores-oculto.webp"
+  },
+  {
+    "id": "SB-159",
+    "nome": "Rocha do Vulcão Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-vulcao-fertil.webp"
+  },
+  {
+    "id": "SB-161",
+    "nome": "Forte do Falcão Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-falcao-escarpado.webp"
+  },
+  {
+    "id": "SB-163",
+    "nome": "Ilhote do Faroleiro Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-faroleiro-nebuloso.webp"
+  },
+  {
+    "id": "SB-165",
+    "nome": "Angra do Trovão Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-trovao-soberana.webp"
+  },
+  {
+    "id": "SB-167",
+    "nome": "Fondeadouro do Coral Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-coral-feroz.webp"
+  },
+  {
+    "id": "SB-169",
+    "nome": "Costa do Naufrágio Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-naufragio-luminosa.webp"
+  },
+  {
+    "id": "SB-171",
+    "nome": "Canal da Bruma Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-da-bruma-alto.webp"
+  },
+  {
+    "id": "SB-173",
+    "nome": "Monte de Prata Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-de-prata-branco.webp"
+  },
+  {
+    "id": "SB-175",
+    "nome": "Porto do Marinheiro Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-marinheiro-perdido.webp"
+  },
+  {
+    "id": "SB-177",
+    "nome": "Praia dos Pescadores Brava",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-dos-pescadores-brava.webp"
+  },
+  {
+    "id": "SB-179",
+    "nome": "Escarpada do Vulcão Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-vulcao-mistica.webp"
+  },
+  {
+    "id": "SB-181",
+    "nome": "Enseada do Penedo Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-penedo-silenciosa.webp"
+  },
+  {
+    "id": "SB-183",
+    "nome": "Recife dos Golfinhos Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-dos-golfinhos-gelado.webp"
+  },
+  {
+    "id": "SB-185",
+    "nome": "Atol da Alvorada Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-da-alvorada-rochoso.webp"
+  },
+  {
+    "id": "SB-187",
+    "nome": "Pontal das Conchas Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-das-conchas-eterno.webp"
+  },
+  {
+    "id": "SB-189",
+    "nome": "Rocha da Calmaria Sagrada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-da-calmaria-sagrada.webp"
+  },
+  {
+    "id": "SB-191",
+    "nome": "Forte do Vento Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-vento-esmeraldo.webp"
+  },
+  {
+    "id": "SB-193",
+    "nome": "Ilhote do Fogo Morto Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-fogo-morto-luminoso.webp"
+  },
+  {
+    "id": "SB-195",
+    "nome": "Angra das Estrelas Alta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-das-estrelas-alta.webp"
+  },
+  {
+    "id": "SB-197",
+    "nome": "Fondeadouro do Segredo Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-segredo-negro.webp"
+  },
+  {
+    "id": "SB-199",
+    "nome": "Costa da Cascata Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-da-cascata-selvagem.webp"
+  },
+  {
+    "id": "SB-201",
+    "nome": "Canal do Penedo Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-penedo-esquecido.webp"
+  },
+  {
+    "id": "SB-203",
+    "nome": "Monte dos Golfinhos Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-dos-golfinhos-antigo.webp"
+  },
+  {
+    "id": "SB-205",
+    "nome": "Porto da Alvorada Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-da-alvorada-vibrante.webp"
+  },
+  {
+    "id": "SB-207",
+    "nome": "Praia das Conchas Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-das-conchas-ardente.webp"
+  },
+  {
+    "id": "SB-209",
+    "nome": "Escarpada da Calmaria Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-da-calmaria-distante.webp"
+  },
+  {
+    "id": "SB-211",
+    "nome": "Enseada da Névoa Misteriosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-da-nevoa-misteriosa.webp"
+  },
+  {
+    "id": "SB-213",
+    "nome": "Recife do Vagalume Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-vagalume-sagrado.webp"
+  },
+  {
+    "id": "SB-215",
+    "nome": "Atol do Ouro Velho Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-ouro-velho-esmeraldo.webp"
+  },
+  {
+    "id": "SB-217",
+    "nome": "Pontal da Serpente Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-serpente-sereno.webp"
+  },
+  {
+    "id": "SB-219",
+    "nome": "Rocha do Luar Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-luar-sombria.webp"
+  },
+  {
+    "id": "SB-221",
+    "nome": "Forte do Abismo Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-abismo-dourado.webp"
+  },
+  {
+    "id": "SB-223",
+    "nome": "Ilhote da Baleia Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-da-baleia-profundo.webp"
+  },
+  {
+    "id": "SB-225",
+    "nome": "Angra do Crepúsculo Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-crepusculo-solitaria.webp"
+  },
+  {
+    "id": "SB-227",
+    "nome": "Fondeadouro dos Corvos Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-dos-corvos-oculto.webp"
+  },
+  {
+    "id": "SB-229",
+    "nome": "Costa do Temporal Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-temporal-fertil.webp"
+  },
+  {
+    "id": "SB-231",
+    "nome": "Canal da Névoa Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-da-nevoa-escarpado.webp"
+  },
+  {
+    "id": "SB-233",
+    "nome": "Monte do Vagalume Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-vagalume-distante.webp"
+  },
+  {
+    "id": "SB-235",
+    "nome": "Porto do Ouro Velho Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-ouro-velho-misterioso.webp"
+  },
+  {
+    "id": "SB-237",
+    "nome": "Praia da Serpente Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-serpente-pacifica.webp"
+  },
+  {
+    "id": "SB-239",
+    "nome": "Escarpada do Luar Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-luar-cinzenta.webp"
+  },
+  {
+    "id": "SB-241",
+    "nome": "Enseada das Sombras Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-das-sombras-velha.webp"
+  },
+  {
+    "id": "SB-243",
+    "nome": "Recife do Tubarão Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-tubarao-branco.webp"
+  },
+  {
+    "id": "SB-245",
+    "nome": "Atol das Almas Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-das-almas-perdido.webp"
+  },
+  {
+    "id": "SB-247",
+    "nome": "Pontal da Maré Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-mare-bravo.webp"
+  },
+  {
+    "id": "SB-249",
+    "nome": "Rocha do Salitre Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-salitre-mistica.webp"
+  },
+  {
+    "id": "SB-251",
+    "nome": "Forte das Gaivotas Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-das-gaivotas-silencioso.webp"
+  },
+  {
+    "id": "SB-253",
+    "nome": "Ilhote dos Naufragados Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-dos-naufragados-fertil.webp"
+  },
+  {
+    "id": "SB-255",
+    "nome": "Angra de Ferro Escarpada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-de-ferro-escarpada.webp"
+  },
+  {
+    "id": "SB-257",
+    "nome": "Fondeadouro do Dragão Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-dragao-nebuloso.webp"
+  },
+  {
+    "id": "SB-259",
+    "nome": "Costa do Horizonte Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-horizonte-soberana.webp"
+  },
+  {
+    "id": "SB-261",
+    "nome": "Canal das Sombras Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-das-sombras-feroz.webp"
+  },
+  {
+    "id": "SB-263",
+    "nome": "Monte do Tubarão Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-tubarao-luminoso.webp"
+  },
+  {
+    "id": "SB-265",
+    "nome": "Porto das Almas Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-das-almas-alto.webp"
+  },
+  {
+    "id": "SB-267",
+    "nome": "Praia da Maré Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-mare-negra.webp"
+  },
+  {
+    "id": "SB-269",
+    "nome": "Escarpada do Salitre Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-salitre-selvagem.webp"
+  },
+  {
+    "id": "SB-271",
+    "nome": "Enseada do Naufrágio Esquecida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-naufragio-esquecida.webp"
+  },
+  {
+    "id": "SB-273",
+    "nome": "Recife da Bruma Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-da-bruma-antigo.webp"
+  },
+  {
+    "id": "SB-275",
+    "nome": "Atol de Prata Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-de-prata-silencioso.webp"
+  },
+  {
+    "id": "SB-277",
+    "nome": "Pontal do Marinheiro Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-marinheiro-gelado.webp"
+  },
+  {
+    "id": "SB-279",
+    "nome": "Rocha dos Pescadores Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-dos-pescadores-rochosa.webp"
+  },
+  {
+    "id": "SB-281",
+    "nome": "Forte do Vulcão Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-vulcao-eterno.webp"
+  },
+  {
+    "id": "SB-283",
+    "nome": "Ilhote do Falcão Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-falcao-sagrado.webp"
+  },
+  {
+    "id": "SB-285",
+    "nome": "Angra do Faroleiro Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-faroleiro-esmeralda.webp"
+  },
+  {
+    "id": "SB-287",
+    "nome": "Fondeadouro do Trovão Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-trovao-sereno.webp"
+  },
+  {
+    "id": "SB-289",
+    "nome": "Costa do Coral Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-coral-sombria.webp"
+  },
+  {
+    "id": "SB-291",
+    "nome": "Canal do Naufrágio Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-naufragio-dourado.webp"
+  },
+  {
+    "id": "SB-293",
+    "nome": "Monte da Bruma Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-da-bruma-profundo.webp"
+  },
+  {
+    "id": "SB-295",
+    "nome": "Porto de Prata Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-de-prata-esquecido.webp"
+  },
+  {
+    "id": "SB-297",
+    "nome": "Praia do Marinheiro Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-marinheiro-antiga.webp"
+  },
+  {
+    "id": "SB-299",
+    "nome": "Escarpada dos Pescadores Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-dos-pescadores-vibrante.webp"
+  },
+  {
+    "id": "SB-301",
+    "nome": "Enseada da Cascata Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-da-cascata-ardente.webp"
+  },
+  {
+    "id": "SB-303",
+    "nome": "Recife do Penedo Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-penedo-distante.webp"
+  },
+  {
+    "id": "SB-305",
+    "nome": "Atol dos Golfinhos Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-dos-golfinhos-misterioso.webp"
+  },
+  {
+    "id": "SB-307",
+    "nome": "Pontal da Alvorada Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-alvorada-pacifico.webp"
+  },
+  {
+    "id": "SB-309",
+    "nome": "Rocha das Conchas Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-das-conchas-cinzenta.webp"
+  },
+  {
+    "id": "SB-311",
+    "nome": "Forte da Calmaria Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-da-calmaria-velho.webp"
+  },
+  {
+    "id": "SB-313",
+    "nome": "Ilhote do Vento Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-vento-branco.webp"
+  },
+  {
+    "id": "SB-315",
+    "nome": "Angra do Fogo Morto Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-fogo-morto-dourada.webp"
+  },
+  {
+    "id": "SB-317",
+    "nome": "Fondeadouro das Estrelas Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-das-estrelas-profundo.webp"
+  },
+  {
+    "id": "SB-319",
+    "nome": "Costa do Segredo Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-segredo-solitaria.webp"
+  },
+  {
+    "id": "SB-321",
+    "nome": "Canal da Cascata Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-da-cascata-oculto.webp"
+  },
+  {
+    "id": "SB-323",
+    "nome": "Monte do Penedo Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-penedo-fertil.webp"
+  },
+  {
+    "id": "SB-325",
+    "nome": "Porto dos Golfinhos Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-dos-golfinhos-escarpado.webp"
+  },
+  {
+    "id": "SB-327",
+    "nome": "Praia da Alvorada Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-alvorada-nebulosa.webp"
+  },
+  {
+    "id": "SB-329",
+    "nome": "Escarpada das Conchas Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-das-conchas-soberana.webp"
+  },
+  {
+    "id": "SB-331",
+    "nome": "Enseada do Temporal Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-temporal-feroz.webp"
+  },
+  {
+    "id": "SB-333",
+    "nome": "Recife da Névoa Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-da-nevoa-luminoso.webp"
+  },
+  {
+    "id": "SB-335",
+    "nome": "Atol do Vagalume Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-vagalume-velho.webp"
+  },
+  {
+    "id": "SB-337",
+    "nome": "Pontal do Ouro Velho Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-ouro-velho-branco.webp"
+  },
+  {
+    "id": "SB-339",
+    "nome": "Rocha da Serpente Perdida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-da-serpente-perdida.webp"
+  },
+  {
+    "id": "SB-341",
+    "nome": "Forte do Luar Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-luar-bravo.webp"
+  },
+  {
+    "id": "SB-343",
+    "nome": "Ilhote do Abismo Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-abismo-mistico.webp"
+  },
+  {
+    "id": "SB-345",
+    "nome": "Angra da Baleia Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-da-baleia-silenciosa.webp"
+  },
+  {
+    "id": "SB-347",
+    "nome": "Fondeadouro do Crepúsculo Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-crepusculo-gelado.webp"
+  },
+  {
+    "id": "SB-349",
+    "nome": "Costa dos Corvos Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-dos-corvos-rochosa.webp"
+  },
+  {
+    "id": "WB-001",
+    "nome": "Canal do Dragão Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-dragao-esmeraldo.webp"
+  },
+  {
+    "id": "WB-003",
+    "nome": "Monte do Horizonte Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-horizonte-sereno.webp"
+  },
+  {
+    "id": "WB-005",
+    "nome": "Porto das Sombras Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-das-sombras-sombrio.webp"
+  },
+  {
+    "id": "WB-007",
+    "nome": "Praia do Tubarão Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-tubarao-dourada.webp"
+  },
+  {
+    "id": "WB-009",
+    "nome": "Escarpada das Almas Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-das-almas-profunda.webp"
+  },
+  {
+    "id": "WB-011",
+    "nome": "Enseada do Trovão Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-trovao-solitaria.webp"
+  },
+  {
+    "id": "WB-013",
+    "nome": "Recife do Coral Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-coral-oculto.webp"
+  },
+  {
+    "id": "WB-015",
+    "nome": "Atol do Naufrágio Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-naufragio-fertil.webp"
+  },
+  {
+    "id": "WB-017",
+    "nome": "Pontal da Bruma Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-bruma-escarpado.webp"
+  },
+  {
+    "id": "WB-019",
+    "nome": "Rocha de Prata Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-de-prata-distante.webp"
+  },
+  {
+    "id": "WB-021",
+    "nome": "Forte do Marinheiro Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-marinheiro-misterioso.webp"
+  },
+  {
+    "id": "WB-023",
+    "nome": "Ilhote dos Pescadores Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-dos-pescadores-pacifico.webp"
+  },
+  {
+    "id": "WB-025",
+    "nome": "Angra do Vulcão Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-vulcao-cinzenta.webp"
+  },
+  {
+    "id": "WB-027",
+    "nome": "Fondeadouro do Falcão Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-falcao-velho.webp"
+  },
+  {
+    "id": "WB-029",
+    "nome": "Costa do Faroleiro Branca",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-faroleiro-branca.webp"
+  },
+  {
+    "id": "WB-031",
+    "nome": "Canal do Trovão Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-trovao-perdido.webp"
+  },
+  {
+    "id": "WB-033",
+    "nome": "Monte do Coral Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-coral-bravo.webp"
+  },
+  {
+    "id": "WB-035",
+    "nome": "Porto do Naufrágio Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-naufragio-mistico.webp"
+  },
+  {
+    "id": "WB-037",
+    "nome": "Praia da Bruma Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-bruma-silenciosa.webp"
+  },
+  {
+    "id": "WB-039",
+    "nome": "Escarpada de Prata Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-de-prata-fertil.webp"
+  },
+  {
+    "id": "WB-041",
+    "nome": "Enseada das Estrelas Escarpada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-das-estrelas-escarpada.webp"
+  },
+  {
+    "id": "WB-043",
+    "nome": "Recife do Segredo Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-segredo-nebuloso.webp"
+  },
+  {
+    "id": "WB-045",
+    "nome": "Atol da Cascata Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-da-cascata-soberano.webp"
+  },
+  {
+    "id": "WB-047",
+    "nome": "Pontal do Penedo Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-penedo-feroz.webp"
+  },
+  {
+    "id": "WB-049",
+    "nome": "Rocha dos Golfinhos Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-dos-golfinhos-luminosa.webp"
+  },
+  {
+    "id": "WB-051",
+    "nome": "Forte da Alvorada Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-da-alvorada-alto.webp"
+  },
+  {
+    "id": "WB-053",
+    "nome": "Ilhote das Conchas Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-das-conchas-negro.webp"
+  },
+  {
+    "id": "WB-055",
+    "nome": "Angra da Calmaria Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-da-calmaria-selvagem.webp"
+  },
+  {
+    "id": "WB-057",
+    "nome": "Fondeadouro do Vento Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-vento-esquecido.webp"
+  },
+  {
+    "id": "WB-059",
+    "nome": "Costa do Fogo Morto Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-fogo-morto-mistica.webp"
+  },
+  {
+    "id": "WB-061",
+    "nome": "Canal das Estrelas Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-das-estrelas-silencioso.webp"
+  },
+  {
+    "id": "WB-063",
+    "nome": "Monte do Segredo Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-segredo-gelado.webp"
+  },
+  {
+    "id": "WB-065",
+    "nome": "Porto da Cascata Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-da-cascata-rochoso.webp"
+  },
+  {
+    "id": "WB-067",
+    "nome": "Praia do Penedo Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-penedo-eterna.webp"
+  },
+  {
+    "id": "WB-069",
+    "nome": "Escarpada dos Golfinhos Sagrada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-dos-golfinhos-sagrada.webp"
+  },
+  {
+    "id": "WB-071",
+    "nome": "Enseada do Crepúsculo Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-crepusculo-esmeralda.webp"
+  },
+  {
+    "id": "WB-073",
+    "nome": "Recife dos Corvos Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-dos-corvos-sereno.webp"
+  },
+  {
+    "id": "WB-075",
+    "nome": "Atol do Temporal Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-temporal-sombrio.webp"
+  },
+  {
+    "id": "WB-077",
+    "nome": "Pontal da Névoa Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-nevoa-dourado.webp"
+  },
+  {
+    "id": "WB-079",
+    "nome": "Rocha do Vagalume Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-vagalume-selvagem.webp"
+  },
+  {
+    "id": "WB-081",
+    "nome": "Forte do Ouro Velho Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-ouro-velho-esquecido.webp"
+  },
+  {
+    "id": "WB-083",
+    "nome": "Ilhote da Serpente Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-da-serpente-antigo.webp"
+  },
+  {
+    "id": "WB-085",
+    "nome": "Angra do Luar Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-luar-vibrante.webp"
+  },
+  {
+    "id": "WB-087",
+    "nome": "Fondeadouro do Abismo Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-abismo-ardente.webp"
+  },
+  {
+    "id": "WB-089",
+    "nome": "Costa da Baleia Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-da-baleia-distante.webp"
+  },
+  {
+    "id": "WB-091",
+    "nome": "Canal do Crepúsculo Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-crepusculo-misterioso.webp"
+  },
+  {
+    "id": "WB-093",
+    "nome": "Monte dos Corvos Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-dos-corvos-pacifico.webp"
+  },
+  {
+    "id": "WB-095",
+    "nome": "Porto do Temporal Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-temporal-cinzento.webp"
+  },
+  {
+    "id": "WB-097",
+    "nome": "Praia da Névoa Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-nevoa-velha.webp"
+  },
+  {
+    "id": "WB-099",
+    "nome": "Escarpada do Vagalume Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-vagalume-sombria.webp"
+  },
+  {
+    "id": "WB-101",
+    "nome": "Enseada de Ferro Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-de-ferro-dourada.webp"
+  },
+  {
+    "id": "WB-103",
+    "nome": "Recife do Dragão Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-dragao-profundo.webp"
+  },
+  {
+    "id": "WB-105",
+    "nome": "Atol do Horizonte Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-horizonte-solitario.webp"
+  },
+  {
+    "id": "WB-107",
+    "nome": "Pontal das Sombras Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-das-sombras-oculto.webp"
+  },
+  {
+    "id": "WB-109",
+    "nome": "Rocha do Tubarão Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-tubarao-fertil.webp"
+  },
+  {
+    "id": "WB-111",
+    "nome": "Forte das Almas Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-das-almas-escarpado.webp"
+  },
+  {
+    "id": "WB-113",
+    "nome": "Ilhote da Maré Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-da-mare-nebuloso.webp"
+  },
+  {
+    "id": "WB-115",
+    "nome": "Angra do Salitre Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-salitre-soberana.webp"
+  },
+  {
+    "id": "WB-117",
+    "nome": "Fondeadouro das Gaivotas Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-das-gaivotas-feroz.webp"
+  },
+  {
+    "id": "WB-119",
+    "nome": "Costa dos Naufragados Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-dos-naufragados-cinzenta.webp"
+  },
+  {
+    "id": "WB-121",
+    "nome": "Canal de Ferro Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-de-ferro-velho.webp"
+  },
+  {
+    "id": "WB-123",
+    "nome": "Monte do Dragão Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-dragao-branco.webp"
+  },
+  {
+    "id": "WB-125",
+    "nome": "Porto do Horizonte Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-horizonte-perdido.webp"
+  },
+  {
+    "id": "WB-127",
+    "nome": "Praia das Sombras Brava",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-das-sombras-brava.webp"
+  },
+  {
+    "id": "WB-129",
+    "nome": "Escarpada do Tubarão Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-tubarao-mistica.webp"
+  },
+  {
+    "id": "WB-131",
+    "nome": "Enseada do Faroleiro Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-faroleiro-silenciosa.webp"
+  },
+  {
+    "id": "WB-133",
+    "nome": "Recife do Trovão Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-trovao-gelado.webp"
+  },
+  {
+    "id": "WB-135",
+    "nome": "Atol do Coral Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-coral-rochoso.webp"
+  },
+  {
+    "id": "WB-137",
+    "nome": "Pontal do Naufrágio Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-naufragio-eterno.webp"
+  },
+  {
+    "id": "WB-139",
+    "nome": "Rocha da Bruma Sagrada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-da-bruma-sagrada.webp"
+  },
+  {
+    "id": "WB-141",
+    "nome": "Forte de Prata Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-de-prata-feroz.webp"
+  },
+  {
+    "id": "WB-143",
+    "nome": "Ilhote do Marinheiro Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-marinheiro-luminoso.webp"
+  },
+  {
+    "id": "WB-145",
+    "nome": "Angra dos Pescadores Alta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-dos-pescadores-alta.webp"
+  },
+  {
+    "id": "WB-147",
+    "nome": "Fondeadouro do Vulcão Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-vulcao-negro.webp"
+  },
+  {
+    "id": "WB-149",
+    "nome": "Costa do Falcão Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-falcao-selvagem.webp"
+  },
+  {
+    "id": "WB-151",
+    "nome": "Canal do Faroleiro Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-faroleiro-esquecido.webp"
+  },
+  {
+    "id": "WB-153",
+    "nome": "Monte do Trovão Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-trovao-antigo.webp"
+  },
+  {
+    "id": "WB-155",
+    "nome": "Porto do Coral Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-coral-vibrante.webp"
+  },
+  {
+    "id": "WB-157",
+    "nome": "Praia do Naufrágio Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-naufragio-ardente.webp"
+  },
+  {
+    "id": "WB-159",
+    "nome": "Escarpada da Bruma Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-da-bruma-distante.webp"
+  },
+  {
+    "id": "WB-161",
+    "nome": "Enseada do Fogo Morto Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-fogo-morto-eterna.webp"
+  },
+  {
+    "id": "WB-163",
+    "nome": "Recife das Estrelas Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-das-estrelas-sagrado.webp"
+  },
+  {
+    "id": "WB-165",
+    "nome": "Atol do Segredo Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-segredo-esmeraldo.webp"
+  },
+  {
+    "id": "WB-167",
+    "nome": "Pontal da Cascata Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-da-cascata-sereno.webp"
+  },
+  {
+    "id": "WB-169",
+    "nome": "Rocha do Penedo Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-penedo-sombria.webp"
+  },
+  {
+    "id": "WB-171",
+    "nome": "Forte dos Golfinhos Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-dos-golfinhos-dourado.webp"
+  },
+  {
+    "id": "WB-173",
+    "nome": "Ilhote da Alvorada Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-da-alvorada-profundo.webp"
+  },
+  {
+    "id": "WB-175",
+    "nome": "Angra das Conchas Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-das-conchas-solitaria.webp"
+  },
+  {
+    "id": "WB-177",
+    "nome": "Fondeadouro da Calmaria Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-da-calmaria-oculto.webp"
+  },
+  {
+    "id": "WB-179",
+    "nome": "Costa do Vento Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-vento-fertil.webp"
+  },
+  {
+    "id": "WB-181",
+    "nome": "Canal do Fogo Morto Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-fogo-morto-ardente.webp"
+  },
+  {
+    "id": "WB-183",
+    "nome": "Monte das Estrelas Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-das-estrelas-distante.webp"
+  },
+  {
+    "id": "WB-185",
+    "nome": "Porto do Segredo Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-segredo-misterioso.webp"
+  },
+  {
+    "id": "WB-187",
+    "nome": "Praia da Cascata Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-da-cascata-pacifica.webp"
+  },
+  {
+    "id": "WB-189",
+    "nome": "Escarpada do Penedo Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-penedo-cinzenta.webp"
+  },
+  {
+    "id": "WB-191",
+    "nome": "Enseada da Baleia Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-da-baleia-velha.webp"
+  },
+  {
+    "id": "WB-193",
+    "nome": "Recife do Crepúsculo Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-crepusculo-branco.webp"
+  },
+  {
+    "id": "WB-195",
+    "nome": "Atol dos Corvos Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-dos-corvos-perdido.webp"
+  },
+  {
+    "id": "WB-197",
+    "nome": "Pontal do Temporal Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-temporal-bravo.webp"
+  },
+  {
+    "id": "WB-199",
+    "nome": "Rocha da Névoa Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-da-nevoa-mistica.webp"
+  },
+  {
+    "id": "WB-201",
+    "nome": "Forte do Vagalume Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-vagalume-oculto.webp"
+  },
+  {
+    "id": "WB-203",
+    "nome": "Ilhote do Ouro Velho Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-ouro-velho-fertil.webp"
+  },
+  {
+    "id": "WB-205",
+    "nome": "Angra da Serpente Escarpada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-da-serpente-escarpada.webp"
+  },
+  {
+    "id": "WB-207",
+    "nome": "Fondeadouro do Luar Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-luar-nebuloso.webp"
+  },
+  {
+    "id": "WB-209",
+    "nome": "Costa do Abismo Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-abismo-soberana.webp"
+  },
+  {
+    "id": "WB-211",
+    "nome": "Canal da Baleia Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-da-baleia-feroz.webp"
+  },
+  {
+    "id": "WB-213",
+    "nome": "Monte do Crepúsculo Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-crepusculo-luminoso.webp"
+  },
+  {
+    "id": "WB-215",
+    "nome": "Porto dos Corvos Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-dos-corvos-alto.webp"
+  },
+  {
+    "id": "WB-217",
+    "nome": "Praia do Temporal Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-temporal-negra.webp"
+  },
+  {
+    "id": "WB-219",
+    "nome": "Escarpada da Névoa Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-da-nevoa-selvagem.webp"
+  },
+  {
+    "id": "WB-221",
+    "nome": "Enseada dos Naufragados Brava",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-dos-naufragados-brava.webp"
+  },
+  {
+    "id": "WB-223",
+    "nome": "Recife de Ferro Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-de-ferro-mistico.webp"
+  },
+  {
+    "id": "WB-225",
+    "nome": "Atol do Dragão Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-dragao-silencioso.webp"
+  },
+  {
+    "id": "WB-227",
+    "nome": "Pontal do Horizonte Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-horizonte-gelado.webp"
+  },
+  {
+    "id": "WB-229",
+    "nome": "Rocha das Sombras Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-das-sombras-rochosa.webp"
+  },
+  {
+    "id": "WB-231",
+    "nome": "Forte do Tubarão Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-tubarao-eterno.webp"
+  },
+  {
+    "id": "WB-233",
+    "nome": "Ilhote das Almas Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-das-almas-sagrado.webp"
+  },
+  {
+    "id": "WB-235",
+    "nome": "Angra da Maré Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-da-mare-esmeralda.webp"
+  },
+  {
+    "id": "WB-237",
+    "nome": "Fondeadouro do Salitre Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-salitre-sereno.webp"
+  },
+  {
+    "id": "WB-239",
+    "nome": "Costa das Gaivotas Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-das-gaivotas-sombria.webp"
+  },
+  {
+    "id": "WB-241",
+    "nome": "Canal dos Naufragados Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-dos-naufragados-negro.webp"
+  },
+  {
+    "id": "WB-243",
+    "nome": "Monte de Ferro Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-de-ferro-selvagem.webp"
+  },
+  {
+    "id": "WB-245",
+    "nome": "Porto do Dragão Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-dragao-esquecido.webp"
+  },
+  {
+    "id": "WB-247",
+    "nome": "Praia do Horizonte Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-horizonte-antiga.webp"
+  },
+  {
+    "id": "WB-249",
+    "nome": "Escarpada das Sombras Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-das-sombras-vibrante.webp"
+  },
+  {
+    "id": "WB-251",
+    "nome": "Enseada do Falcão Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-falcao-ardente.webp"
+  },
+  {
+    "id": "WB-253",
+    "nome": "Recife do Faroleiro Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-faroleiro-distante.webp"
+  },
+  {
+    "id": "WB-255",
+    "nome": "Atol do Trovão Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-trovao-misterioso.webp"
+  },
+  {
+    "id": "WB-257",
+    "nome": "Pontal do Coral Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-coral-pacifico.webp"
+  },
+  {
+    "id": "WB-259",
+    "nome": "Rocha do Naufrágio Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-naufragio-cinzenta.webp"
+  },
+  {
+    "id": "WB-261",
+    "nome": "Forte da Bruma Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-da-bruma-velho.webp"
+  },
+  {
+    "id": "WB-263",
+    "nome": "Ilhote de Prata Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-de-prata-sombrio.webp"
+  },
+  {
+    "id": "WB-265",
+    "nome": "Angra do Marinheiro Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-marinheiro-dourada.webp"
+  },
+  {
+    "id": "WB-267",
+    "nome": "Fondeadouro dos Pescadores Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-dos-pescadores-profundo.webp"
+  },
+  {
+    "id": "WB-269",
+    "nome": "Costa do Vulcão Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-vulcao-solitaria.webp"
+  },
+  {
+    "id": "WB-271",
+    "nome": "Canal do Falcão Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-falcao-oculto.webp"
+  },
+  {
+    "id": "WB-273",
+    "nome": "Monte do Faroleiro Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-faroleiro-fertil.webp"
+  },
+  {
+    "id": "WB-275",
+    "nome": "Porto do Trovão Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-trovao-escarpado.webp"
+  },
+  {
+    "id": "WB-277",
+    "nome": "Praia do Coral Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-coral-nebulosa.webp"
+  },
+  {
+    "id": "WB-279",
+    "nome": "Escarpada do Naufrágio Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-naufragio-soberana.webp"
+  },
+  {
+    "id": "WB-281",
+    "nome": "Enseada do Vento Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-vento-feroz.webp"
+  },
+  {
+    "id": "WB-283",
+    "nome": "Recife do Fogo Morto Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-fogo-morto-cinzento.webp"
+  },
+  {
+    "id": "WB-285",
+    "nome": "Atol das Estrelas Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-das-estrelas-velho.webp"
+  },
+  {
+    "id": "WB-287",
+    "nome": "Pontal do Segredo Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-segredo-branco.webp"
+  },
+  {
+    "id": "WB-289",
+    "nome": "Rocha da Cascata Perdida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-da-cascata-perdida.webp"
+  },
+  {
+    "id": "WB-291",
+    "nome": "Forte do Penedo Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-penedo-bravo.webp"
+  },
+  {
+    "id": "WB-293",
+    "nome": "Ilhote dos Golfinhos Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-dos-golfinhos-mistico.webp"
+  },
+  {
+    "id": "WB-295",
+    "nome": "Angra da Alvorada Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-da-alvorada-silenciosa.webp"
+  },
+  {
+    "id": "WB-297",
+    "nome": "Fondeadouro das Conchas Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-das-conchas-gelado.webp"
+  },
+  {
+    "id": "WB-299",
+    "nome": "Costa da Calmaria Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-da-calmaria-rochosa.webp"
+  },
+  {
+    "id": "WB-301",
+    "nome": "Canal do Vento Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-vento-eterno.webp"
+  },
+  {
+    "id": "WB-303",
+    "nome": "Monte do Fogo Morto Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-fogo-morto-soberano.webp"
+  },
+  {
+    "id": "WB-305",
+    "nome": "Porto das Estrelas Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-das-estrelas-feroz.webp"
+  },
+  {
+    "id": "WB-307",
+    "nome": "Praia do Segredo Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-segredo-luminosa.webp"
+  },
+  {
+    "id": "WB-309",
+    "nome": "Escarpada da Cascata Alta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-da-cascata-alta.webp"
+  },
+  {
+    "id": "WB-311",
+    "nome": "Enseada do Abismo Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-abismo-negra.webp"
+  },
+  {
+    "id": "WB-313",
+    "nome": "Recife da Baleia Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-da-baleia-selvagem.webp"
+  },
+  {
+    "id": "WB-315",
+    "nome": "Atol do Crepúsculo Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-crepusculo-esquecido.webp"
+  },
+  {
+    "id": "WB-317",
+    "nome": "Pontal dos Corvos Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-dos-corvos-antigo.webp"
+  },
+  {
+    "id": "WB-319",
+    "nome": "Rocha do Temporal Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-temporal-vibrante.webp"
+  },
+  {
+    "id": "WB-321",
+    "nome": "Forte da Névoa Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-da-nevoa-ardente.webp"
+  },
+  {
+    "id": "WB-323",
+    "nome": "Ilhote do Vagalume Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-vagalume-rochoso.webp"
+  },
+  {
+    "id": "WB-325",
+    "nome": "Angra do Ouro Velho Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-ouro-velho-eterna.webp"
+  },
+  {
+    "id": "WB-327",
+    "nome": "Fondeadouro da Serpente Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-da-serpente-sagrado.webp"
+  },
+  {
+    "id": "WB-329",
+    "nome": "Costa do Luar Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-do-luar-esmeralda.webp"
+  },
+  {
+    "id": "WB-331",
+    "nome": "Canal do Abismo Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-abismo-sereno.webp"
+  },
+  {
+    "id": "WB-333",
+    "nome": "Monte da Baleia Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-da-baleia-sombrio.webp"
+  },
+  {
+    "id": "WB-335",
+    "nome": "Porto do Crepúsculo Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-crepusculo-dourado.webp"
+  },
+  {
+    "id": "WB-337",
+    "nome": "Praia dos Corvos Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-dos-corvos-profunda.webp"
+  },
+  {
+    "id": "WB-339",
+    "nome": "Escarpada do Temporal Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-temporal-solitaria.webp"
+  },
+  {
+    "id": "WB-341",
+    "nome": "Enseada das Gaivotas Oculta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-das-gaivotas-oculta.webp"
+  },
+  {
+    "id": "WB-343",
+    "nome": "Recife dos Naufragados Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-dos-naufragados-vibrante.webp"
+  },
+  {
+    "id": "WB-345",
+    "nome": "Atol de Ferro Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-de-ferro-ardente.webp"
+  },
+  {
+    "id": "WB-347",
+    "nome": "Pontal do Dragão Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-dragao-distante.webp"
+  },
+  {
+    "id": "WB-349",
+    "nome": "Rocha do Horizonte Misteriosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-horizonte-misteriosa.webp"
+  },
+  {
+    "id": "NM-245",
+    "nome": "Atol do Falcão Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-falcao-perdido.webp"
+  },
+  {
+    "id": "NM-249",
+    "nome": "Rocha do Trovão Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-trovao-mistica.webp"
+  },
+  {
+    "id": "NM-253",
+    "nome": "Ilhote do Naufrágio Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-naufragio-gelado.webp"
+  },
+  {
+    "id": "NM-257",
+    "nome": "Fondeadouro de Prata Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-de-prata-nebuloso.webp"
+  },
+  {
+    "id": "NM-261",
+    "nome": "Canal dos Pescadores Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-dos-pescadores-feroz.webp"
+  },
+  {
+    "id": "NM-265",
+    "nome": "Porto do Falcão Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-falcao-alto.webp"
+  },
+  {
+    "id": "NM-269",
+    "nome": "Escarpada do Trovão Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-trovao-selvagem.webp"
+  },
+  {
+    "id": "NM-273",
+    "nome": "Recife da Calmaria Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-da-calmaria-antigo.webp"
+  },
+  {
+    "id": "NM-277",
+    "nome": "Pontal do Fogo Morto Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-fogo-morto-gelado.webp"
+  },
+  {
+    "id": "NM-281",
+    "nome": "Forte do Segredo Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-segredo-eterno.webp"
+  },
+  {
+    "id": "NM-285",
+    "nome": "Angra do Penedo Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-penedo-esmeralda.webp"
+  },
+  {
+    "id": "NM-289",
+    "nome": "Costa da Alvorada Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-da-alvorada-sombria.webp"
+  },
+  {
+    "id": "NM-293",
+    "nome": "Monte da Calmaria Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-da-calmaria-profundo.webp"
+  },
+  {
+    "id": "NM-297",
+    "nome": "Praia do Fogo Morto Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-fogo-morto-antiga.webp"
+  },
+  {
+    "id": "NM-301",
+    "nome": "Enseada da Serpente Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-da-serpente-ardente.webp"
+  },
+  {
+    "id": "NM-305",
+    "nome": "Atol do Abismo Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-abismo-misterioso.webp"
+  },
+  {
+    "id": "NM-309",
+    "nome": "Rocha do Crepúsculo Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-crepusculo-cinzenta.webp"
+  },
+  {
+    "id": "NM-313",
+    "nome": "Ilhote do Temporal Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-temporal-branco.webp"
+  },
+  {
+    "id": "NM-317",
+    "nome": "Fondeadouro do Vagalume Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-vagalume-profundo.webp"
+  },
+  {
+    "id": "NM-321",
+    "nome": "Canal da Serpente Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-da-serpente-oculto.webp"
+  },
+  {
+    "id": "NM-325",
+    "nome": "Porto do Abismo Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-abismo-escarpado.webp"
+  },
+  {
+    "id": "NM-329",
+    "nome": "Escarpada do Crepúsculo Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-crepusculo-soberana.webp"
+  },
+  {
+    "id": "NM-333",
+    "nome": "Recife do Salitre Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-salitre-luminoso.webp"
+  },
+  {
+    "id": "NM-337",
+    "nome": "Pontal dos Naufragados Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-dos-naufragados-branco.webp"
+  },
+  {
+    "id": "NM-341",
+    "nome": "Forte do Dragão Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-dragao-bravo.webp"
+  },
+  {
+    "id": "NM-345",
+    "nome": "Angra das Sombras Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-das-sombras-silenciosa.webp"
+  },
+  {
+    "id": "NM-349",
+    "nome": "Costa das Almas Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-das-almas-rochosa.webp"
+  },
+  {
+    "id": "NM-353",
+    "nome": "Monte do Salitre Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-salitre-sagrado.webp"
+  },
+  {
+    "id": "NM-357",
+    "nome": "Praia dos Naufragados Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-dos-naufragados-luminosa.webp"
+  },
+  {
+    "id": "NM-361",
+    "nome": "Enseada do Marinheiro Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-marinheiro-negra.webp"
+  },
+  {
+    "id": "NM-365",
+    "nome": "Atol do Vulcão Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-vulcao-esquecido.webp"
+  },
+  {
+    "id": "NM-369",
+    "nome": "Rocha do Faroleiro Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-faroleiro-vibrante.webp"
+  },
+  {
+    "id": "NM-373",
+    "nome": "Ilhote do Coral Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-coral-distante.webp"
+  },
+  {
+    "id": "NM-377",
+    "nome": "Fondeadouro da Bruma Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-da-bruma-pacifico.webp"
+  },
+  {
+    "id": "NM-381",
+    "nome": "Canal do Marinheiro Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-marinheiro-sereno.webp"
+  },
+  {
+    "id": "NM-385",
+    "nome": "Porto do Vulcão Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-vulcao-dourado.webp"
+  },
+  {
+    "id": "NM-389",
+    "nome": "Escarpada do Faroleiro Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-faroleiro-solitaria.webp"
+  },
+  {
+    "id": "NM-393",
+    "nome": "Recife das Conchas Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-das-conchas-fertil.webp"
+  },
+  {
+    "id": "NM-397",
+    "nome": "Pontal do Vento Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-vento-nebuloso.webp"
+  },
+  {
+    "id": "IF-001",
+    "nome": "Inferno (Fenda Profunda)",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/inferno.webp"
+  },
+  {
+    "id": "ROTA-04",
+    "nome": "LOC-002 (Porto de Cobre) → LOC-003 (Névoa-Tinta)",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/loc-002-loc-003.webp"
+  },
+  {
+    "id": "ROTA-08",
+    "nome": "LOC-005 (Três Bibliotecas) → LOC-009 (Nuvem-de-Âmbar)",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/loc-005-loc-009.webp"
+  },
+  {
+    "id": "SB-001",
+    "nome": "Enseada das Almas Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-das-almas-soberana.webp"
+  },
+  {
+    "id": "SB-005",
+    "nome": "Atol do Salitre Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-do-salitre-luminoso.webp"
+  },
+  {
+    "id": "SB-009",
+    "nome": "Rocha dos Naufragados Branca",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-dos-naufragados-branca.webp"
+  },
+  {
+    "id": "SB-013",
+    "nome": "Ilhote do Dragão Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-do-dragao-bravo.webp"
+  },
+  {
+    "id": "SB-017",
+    "nome": "Fondeadouro das Sombras Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-das-sombras-silencioso.webp"
+  },
+  {
+    "id": "SB-021",
+    "nome": "Canal das Almas Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-das-almas-rochoso.webp"
+  },
+  {
+    "id": "SB-025",
+    "nome": "Porto do Salitre Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-do-salitre-sagrado.webp"
+  },
+  {
+    "id": "SB-029",
+    "nome": "Escarpada dos Naufragados Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-dos-naufragados-luminosa.webp"
+  },
+  {
+    "id": "SB-033",
+    "nome": "Recife do Marinheiro Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-marinheiro-negro.webp"
+  },
+  {
+    "id": "SB-037",
+    "nome": "Pontal do Vulcão Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-vulcao-esquecido.webp"
+  },
+  {
+    "id": "SB-041",
+    "nome": "Forte do Faroleiro Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-do-faroleiro-vibrante.webp"
+  },
+  {
+    "id": "SB-045",
+    "nome": "Angra do Coral Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-do-coral-distante.webp"
+  },
+  {
+    "id": "SB-049",
+    "nome": "Costa da Bruma Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-da-bruma-pacifica.webp"
+  },
+  {
+    "id": "SB-053",
+    "nome": "Monte do Marinheiro Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-marinheiro-sereno.webp"
+  },
+  {
+    "id": "SB-057",
+    "nome": "Praia do Vulcão Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-vulcao-dourada.webp"
+  },
+  {
+    "id": "SB-061",
+    "nome": "Enseada dos Golfinhos Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-dos-golfinhos-solitaria.webp"
+  },
+  {
+    "id": "SB-065",
+    "nome": "Atol das Conchas Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-das-conchas-fertil.webp"
+  },
+  {
+    "id": "SB-069",
+    "nome": "Rocha do Vento Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-do-vento-nebulosa.webp"
+  },
+  {
+    "id": "SB-073",
+    "nome": "Ilhote das Estrelas Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-das-estrelas-pacifico.webp"
+  },
+  {
+    "id": "SB-077",
+    "nome": "Fondeadouro da Cascata Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-da-cascata-velho.webp"
+  },
+  {
+    "id": "SB-081",
+    "nome": "Canal dos Golfinhos Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-dos-golfinhos-perdido.webp"
+  },
+  {
+    "id": "SB-085",
+    "nome": "Porto das Conchas Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-das-conchas-mistico.webp"
+  },
+  {
+    "id": "SB-089",
+    "nome": "Escarpada do Vento Gelada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpada-do-vento-gelada.webp"
+  },
+  {
+    "id": "SB-093",
+    "nome": "Recife do Ouro Velho Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/recife-do-ouro-velho-nebuloso.webp"
+  },
+  {
+    "id": "SB-097",
+    "nome": "Pontal do Luar Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pontal-do-luar-feroz.webp"
+  },
+  {
+    "id": "SB-101",
+    "nome": "Forte da Baleia Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/forte-da-baleia-alto.webp"
+  },
+  {
+    "id": "SB-105",
+    "nome": "Angra dos Corvos Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/angra-dos-corvos-selvagem.webp"
+  },
+  {
+    "id": "SB-109",
+    "nome": "Costa da Névoa Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/costa-da-nevoa-antiga.webp"
+  },
+  {
+    "id": "SB-113",
+    "nome": "Monte do Ouro Velho Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/monte-do-ouro-velho-gelado.webp"
+  },
+  {
+    "id": "SB-117",
+    "nome": "Praia do Luar Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/praia-do-luar-eterna.webp"
+  },
+  {
+    "id": "SB-121",
+    "nome": "Enseada do Tubarão Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/enseada-do-tubarao-esmeralda.webp"
+  },
+  {
+    "id": "SB-125",
+    "nome": "Atol da Maré Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-da-mare-sombrio.webp"
+  },
+  {
+    "id": "SB-129",
+    "nome": "Rocha das Gaivotas Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/rocha-das-gaivotas-profunda.webp"
+  },
+  {
+    "id": "SB-133",
+    "nome": "Ilhote de Ferro Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilhote-de-ferro-antigo.webp"
+  },
+  {
+    "id": "SB-137",
+    "nome": "Fondeadouro do Horizonte Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/fondeadouro-do-horizonte-ardente.webp"
+  },
+  {
+    "id": "SB-141",
+    "nome": "Canal do Tubarão Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/canal-do-tubarao-misterioso.webp"
+  },
+  {
+    "id": "SB-145",
+    "nome": "Porto da Maré Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/porto-da-mare-cinzento.webp"
+  },
+  {
+    "id": "SB-148",
+    "nome": "Garganta da Cascata Alta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-da-cascata-alta.webp"
+  },
+  {
+    "id": "SB-150",
+    "nome": "Cais do Penedo Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-penedo-negro.webp"
+  },
+  {
+    "id": "SB-152",
+    "nome": "Cabo da Baleia Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-da-baleia-selvagem.webp"
+  },
+  {
+    "id": "SB-154",
+    "nome": "Ilha do Crepúsculo Esquecida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-crepusculo-esquecida.webp"
+  },
+  {
+    "id": "SB-156",
+    "nome": "Baía dos Corvos Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-dos-corvos-antiga.webp"
+  },
+  {
+    "id": "SB-158",
+    "nome": "Farol do Temporal Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-temporal-vibrante.webp"
+  },
+  {
+    "id": "SB-160",
+    "nome": "Vila da Névoa Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-da-nevoa-ardente.webp"
+  },
+  {
+    "id": "SB-162",
+    "nome": "Santuário do Vagalume Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-vagalume-rochoso.webp"
+  },
+  {
+    "id": "SB-164",
+    "nome": "Península do Ouro Velho Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-ouro-velho-eterna.webp"
+  },
+  {
+    "id": "SB-166",
+    "nome": "Refúgio da Serpente Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-da-serpente-sagrado.webp"
+  },
+  {
+    "id": "SB-168",
+    "nome": "Abrigo do Luar Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-luar-esmeraldo.webp"
+  },
+  {
+    "id": "SB-170",
+    "nome": "Estreito do Abismo Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-abismo-sereno.webp"
+  },
+  {
+    "id": "SB-172",
+    "nome": "Planalto da Baleia Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-da-baleia-sombrio.webp"
+  },
+  {
+    "id": "SB-174",
+    "nome": "Pico do Crepúsculo Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-do-crepusculo-dourado.webp"
+  },
+  {
+    "id": "SB-176",
+    "nome": "Passagem dos Corvos Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-dos-corvos-profunda.webp"
+  },
+  {
+    "id": "SB-178",
+    "nome": "Garganta do Temporal Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-temporal-solitaria.webp"
+  },
+  {
+    "id": "SB-180",
+    "nome": "Cais da Névoa Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-da-nevoa-oculto.webp"
+  },
+  {
+    "id": "SB-182",
+    "nome": "Cabo dos Naufragados Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-dos-naufragados-vibrante.webp"
+  },
+  {
+    "id": "SB-184",
+    "nome": "Ilha de Ferro Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-de-ferro-ardente.webp"
+  },
+  {
+    "id": "SB-186",
+    "nome": "Baía do Dragão Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-dragao-distante.webp"
+  },
+  {
+    "id": "SB-188",
+    "nome": "Farol do Horizonte Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-horizonte-misterioso.webp"
+  },
+  {
+    "id": "SB-190",
+    "nome": "Vila das Sombras Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-das-sombras-pacifica.webp"
+  },
+  {
+    "id": "SB-192",
+    "nome": "Santuário do Tubarão Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-tubarao-cinzento.webp"
+  },
+  {
+    "id": "SB-194",
+    "nome": "Península das Almas Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-das-almas-velha.webp"
+  },
+  {
+    "id": "SB-196",
+    "nome": "Refúgio da Maré Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-da-mare-branco.webp"
+  },
+  {
+    "id": "SB-198",
+    "nome": "Abrigo do Salitre Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-salitre-perdido.webp"
+  },
+  {
+    "id": "SB-200",
+    "nome": "Estreito das Gaivotas Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-das-gaivotas-bravo.webp"
+  },
+  {
+    "id": "SB-202",
+    "nome": "Planalto dos Naufragados Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-dos-naufragados-solitario.webp"
+  },
+  {
+    "id": "SB-204",
+    "nome": "Pico de Ferro Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-de-ferro-oculto.webp"
+  },
+  {
+    "id": "SB-206",
+    "nome": "Passagem do Dragão Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-dragao-fertil.webp"
+  },
+  {
+    "id": "SB-208",
+    "nome": "Garganta do Horizonte Escarpada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-horizonte-escarpada.webp"
+  },
+  {
+    "id": "SB-210",
+    "nome": "Cais das Sombras Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-das-sombras-nebuloso.webp"
+  },
+  {
+    "id": "SB-212",
+    "nome": "Cabo do Falcão Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-falcao-soberano.webp"
+  },
+  {
+    "id": "SB-214",
+    "nome": "Ilha do Faroleiro Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-faroleiro-feroz.webp"
+  },
+  {
+    "id": "SB-216",
+    "nome": "Baía do Trovão Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-trovao-luminosa.webp"
+  },
+  {
+    "id": "SB-218",
+    "nome": "Farol do Coral Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-coral-alto.webp"
+  },
+  {
+    "id": "SB-220",
+    "nome": "Vila do Naufrágio Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-naufragio-negra.webp"
+  },
+  {
+    "id": "SB-222",
+    "nome": "Santuário da Bruma Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-da-bruma-selvagem.webp"
+  },
+  {
+    "id": "SB-224",
+    "nome": "Península de Prata Brava",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-de-prata-brava.webp"
+  },
+  {
+    "id": "SB-226",
+    "nome": "Refúgio do Marinheiro Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-marinheiro-mistico.webp"
+  },
+  {
+    "id": "SB-228",
+    "nome": "Abrigo dos Pescadores Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-dos-pescadores-silencioso.webp"
+  },
+  {
+    "id": "SB-230",
+    "nome": "Estreito do Vulcão Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-vulcao-gelado.webp"
+  },
+  {
+    "id": "SB-232",
+    "nome": "Planalto do Falcão Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-do-falcao-rochoso.webp"
+  },
+  {
+    "id": "SB-234",
+    "nome": "Pico do Faroleiro Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-do-faroleiro-eterno.webp"
+  },
+  {
+    "id": "SB-236",
+    "nome": "Passagem do Trovão Sagrada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-trovao-sagrada.webp"
+  },
+  {
+    "id": "SB-238",
+    "nome": "Garganta do Coral Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-coral-esmeralda.webp"
+  },
+  {
+    "id": "SB-240",
+    "nome": "Cais do Naufrágio Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-naufragio-sereno.webp"
+  },
+  {
+    "id": "SB-242",
+    "nome": "Cabo do Vento Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-vento-sombrio.webp"
+  },
+  {
+    "id": "SB-244",
+    "nome": "Ilha do Fogo Morto Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-fogo-morto-negra.webp"
+  },
+  {
+    "id": "SB-246",
+    "nome": "Baía das Estrelas Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-das-estrelas-selvagem.webp"
+  },
+  {
+    "id": "SB-248",
+    "nome": "Farol do Segredo Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-segredo-esquecido.webp"
+  },
+  {
+    "id": "SB-250",
+    "nome": "Vila da Cascata Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-da-cascata-antiga.webp"
+  },
+  {
+    "id": "SB-252",
+    "nome": "Santuário do Penedo Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-penedo-vibrante.webp"
+  },
+  {
+    "id": "SB-254",
+    "nome": "Península dos Golfinhos Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-dos-golfinhos-ardente.webp"
+  },
+  {
+    "id": "SB-256",
+    "nome": "Refúgio da Alvorada Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-da-alvorada-distante.webp"
+  },
+  {
+    "id": "SB-258",
+    "nome": "Abrigo das Conchas Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-das-conchas-misterioso.webp"
+  },
+  {
+    "id": "SB-260",
+    "nome": "Estreito da Calmaria Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-da-calmaria-pacifico.webp"
+  },
+  {
+    "id": "SB-262",
+    "nome": "Planalto do Vento Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-do-vento-cinzento.webp"
+  },
+  {
+    "id": "SB-264",
+    "nome": "Pico do Fogo Morto Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-do-fogo-morto-sereno.webp"
+  },
+  {
+    "id": "SB-266",
+    "nome": "Passagem das Estrelas Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-das-estrelas-sombria.webp"
+  },
+  {
+    "id": "SB-268",
+    "nome": "Garganta do Segredo Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-segredo-dourada.webp"
+  },
+  {
+    "id": "SB-270",
+    "nome": "Cais da Cascata Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-da-cascata-profundo.webp"
+  },
+  {
+    "id": "SB-272",
+    "nome": "Cabo do Abismo Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-abismo-solitario.webp"
+  },
+  {
+    "id": "SB-274",
+    "nome": "Ilha da Baleia Oculta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-da-baleia-oculta.webp"
+  },
+  {
+    "id": "SB-276",
+    "nome": "Baía do Crepúsculo Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-crepusculo-fertil.webp"
+  },
+  {
+    "id": "SB-278",
+    "nome": "Farol dos Corvos Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-dos-corvos-escarpado.webp"
+  },
+  {
+    "id": "SB-280",
+    "nome": "Vila do Temporal Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-temporal-nebulosa.webp"
+  },
+  {
+    "id": "SB-282",
+    "nome": "Santuário da Névoa Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-da-nevoa-soberano.webp"
+  },
+  {
+    "id": "SB-284",
+    "nome": "Península do Vagalume Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-vagalume-pacifica.webp"
+  },
+  {
+    "id": "SB-286",
+    "nome": "Refúgio do Ouro Velho Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-ouro-velho-cinzento.webp"
+  },
+  {
+    "id": "SB-288",
+    "nome": "Abrigo da Serpente Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-da-serpente-velho.webp"
+  },
+  {
+    "id": "SB-290",
+    "nome": "Estreito do Luar Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-luar-branco.webp"
+  },
+  {
+    "id": "SB-292",
+    "nome": "Planalto do Abismo Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-do-abismo-perdido.webp"
+  },
+  {
+    "id": "SB-294",
+    "nome": "Pico da Baleia Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-da-baleia-bravo.webp"
+  },
+  {
+    "id": "SB-296",
+    "nome": "Passagem do Crepúsculo Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-crepusculo-mistica.webp"
+  },
+  {
+    "id": "SB-298",
+    "nome": "Garganta dos Corvos Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-dos-corvos-silenciosa.webp"
+  },
+  {
+    "id": "SB-300",
+    "nome": "Cais do Temporal Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-temporal-gelado.webp"
+  },
+  {
+    "id": "SB-302",
+    "nome": "Cabo das Gaivotas Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-das-gaivotas-rochoso.webp"
+  },
+  {
+    "id": "SB-304",
+    "nome": "Ilha dos Naufragados Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-dos-naufragados-nebulosa.webp"
+  },
+  {
+    "id": "SB-306",
+    "nome": "Baía de Ferro Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-de-ferro-soberana.webp"
+  },
+  {
+    "id": "SB-308",
+    "nome": "Farol do Dragão Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-dragao-feroz.webp"
+  },
+  {
+    "id": "SB-310",
+    "nome": "Vila do Horizonte Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-horizonte-luminosa.webp"
+  },
+  {
+    "id": "SB-312",
+    "nome": "Santuário das Sombras Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-das-sombras-alto.webp"
+  },
+  {
+    "id": "SB-314",
+    "nome": "Península do Tubarão Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-tubarao-negra.webp"
+  },
+  {
+    "id": "SB-316",
+    "nome": "Refúgio das Almas Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-das-almas-selvagem.webp"
+  },
+  {
+    "id": "SB-318",
+    "nome": "Abrigo da Maré Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-da-mare-esquecido.webp"
+  },
+  {
+    "id": "SB-320",
+    "nome": "Estreito do Salitre Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-salitre-antigo.webp"
+  },
+  {
+    "id": "SB-322",
+    "nome": "Planalto das Gaivotas Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-das-gaivotas-vibrante.webp"
+  },
+  {
+    "id": "SB-324",
+    "nome": "Pico dos Naufragados Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-dos-naufragados-gelado.webp"
+  },
+  {
+    "id": "SB-326",
+    "nome": "Passagem de Ferro Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-de-ferro-rochosa.webp"
+  },
+  {
+    "id": "SB-328",
+    "nome": "Garganta do Dragão Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-dragao-eterna.webp"
+  },
+  {
+    "id": "SB-330",
+    "nome": "Cais do Horizonte Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-horizonte-sagrado.webp"
+  },
+  {
+    "id": "SB-332",
+    "nome": "Cabo do Vulcão Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-vulcao-esmeraldo.webp"
+  },
+  {
+    "id": "SB-334",
+    "nome": "Ilha do Falcão Serena",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-falcao-serena.webp"
+  },
+  {
+    "id": "SB-336",
+    "nome": "Baía do Faroleiro Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-faroleiro-sombria.webp"
+  },
+  {
+    "id": "SB-338",
+    "nome": "Farol do Trovão Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-trovao-dourado.webp"
+  },
+  {
+    "id": "SB-340",
+    "nome": "Vila do Coral Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-coral-profunda.webp"
+  },
+  {
+    "id": "SB-342",
+    "nome": "Santuário do Naufrágio Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-naufragio-solitario.webp"
+  },
+  {
+    "id": "SB-344",
+    "nome": "Península da Bruma Oculta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-da-bruma-oculta.webp"
+  },
+  {
+    "id": "SB-346",
+    "nome": "Refúgio de Prata Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-de-prata-vibrante.webp"
+  },
+  {
+    "id": "SB-348",
+    "nome": "Abrigo do Marinheiro Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-marinheiro-ardente.webp"
+  },
+  {
+    "id": "SB-350",
+    "nome": "Estreito dos Pescadores Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-dos-pescadores-distante.webp"
+  },
+  {
+    "id": "WB-002",
+    "nome": "Planalto das Conchas Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-das-conchas-luminoso.webp"
+  },
+  {
+    "id": "WB-004",
+    "nome": "Pico da Calmaria Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-da-calmaria-alto.webp"
+  },
+  {
+    "id": "WB-006",
+    "nome": "Passagem do Vento Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-vento-negra.webp"
+  },
+  {
+    "id": "WB-008",
+    "nome": "Garganta do Fogo Morto Perdida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-fogo-morto-perdida.webp"
+  },
+  {
+    "id": "WB-010",
+    "nome": "Cais das Estrelas Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-das-estrelas-bravo.webp"
+  },
+  {
+    "id": "WB-012",
+    "nome": "Cabo da Serpente Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-da-serpente-mistico.webp"
+  },
+  {
+    "id": "WB-014",
+    "nome": "Ilha do Luar Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-luar-silenciosa.webp"
+  },
+  {
+    "id": "WB-016",
+    "nome": "Baía do Abismo Gelada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-abismo-gelada.webp"
+  },
+  {
+    "id": "WB-018",
+    "nome": "Farol da Baleia Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-da-baleia-rochoso.webp"
+  },
+  {
+    "id": "WB-020",
+    "nome": "Vila do Crepúsculo Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-crepusculo-eterna.webp"
+  },
+  {
+    "id": "WB-022",
+    "nome": "Santuário dos Corvos Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-dos-corvos-sagrado.webp"
+  },
+  {
+    "id": "WB-024",
+    "nome": "Península do Temporal Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-temporal-esmeralda.webp"
+  },
+  {
+    "id": "WB-026",
+    "nome": "Refúgio da Névoa Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-da-nevoa-sereno.webp"
+  },
+  {
+    "id": "WB-028",
+    "nome": "Abrigo do Vagalume Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-vagalume-alto.webp"
+  },
+  {
+    "id": "WB-030",
+    "nome": "Estreito do Ouro Velho Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-ouro-velho-negro.webp"
+  },
+  {
+    "id": "WB-032",
+    "nome": "Planalto da Serpente Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-da-serpente-selvagem.webp"
+  },
+  {
+    "id": "WB-034",
+    "nome": "Pico do Luar Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-do-luar-esquecido.webp"
+  },
+  {
+    "id": "WB-036",
+    "nome": "Passagem do Abismo Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-abismo-antiga.webp"
+  },
+  {
+    "id": "WB-038",
+    "nome": "Garganta da Baleia Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-da-baleia-vibrante.webp"
+  },
+  {
+    "id": "WB-040",
+    "nome": "Cais do Crepúsculo Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-crepusculo-ardente.webp"
+  },
+  {
+    "id": "WB-042",
+    "nome": "Cabo da Maré Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-da-mare-distante.webp"
+  },
+  {
+    "id": "WB-044",
+    "nome": "Ilha do Salitre Misteriosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-salitre-misteriosa.webp"
+  },
+  {
+    "id": "WB-046",
+    "nome": "Baía das Gaivotas Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-das-gaivotas-pacifica.webp"
+  },
+  {
+    "id": "WB-048",
+    "nome": "Farol dos Naufragados Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-dos-naufragados-esmeraldo.webp"
+  },
+  {
+    "id": "WB-050",
+    "nome": "Vila de Ferro Serena",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-de-ferro-serena.webp"
+  },
+  {
+    "id": "WB-052",
+    "nome": "Santuário do Dragão Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-dragao-sombrio.webp"
+  },
+  {
+    "id": "WB-054",
+    "nome": "Península do Horizonte Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-horizonte-dourada.webp"
+  },
+  {
+    "id": "WB-056",
+    "nome": "Refúgio das Sombras Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-das-sombras-profundo.webp"
+  },
+  {
+    "id": "WB-058",
+    "nome": "Abrigo do Tubarão Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-tubarao-solitario.webp"
+  },
+  {
+    "id": "WB-060",
+    "nome": "Estreito das Almas Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-das-almas-oculto.webp"
+  },
+  {
+    "id": "WB-062",
+    "nome": "Planalto da Maré Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-da-mare-fertil.webp"
+  },
+  {
+    "id": "WB-064",
+    "nome": "Pico do Salitre Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-do-salitre-escarpado.webp"
+  },
+  {
+    "id": "WB-066",
+    "nome": "Passagem das Gaivotas Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-das-gaivotas-nebulosa.webp"
+  },
+  {
+    "id": "WB-068",
+    "nome": "Garganta dos Naufragados Misteriosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-dos-naufragados-misteriosa.webp"
+  },
+  {
+    "id": "WB-070",
+    "nome": "Cais de Ferro Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-de-ferro-pacifico.webp"
+  },
+  {
+    "id": "WB-072",
+    "nome": "Cabo do Marinheiro Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-marinheiro-cinzento.webp"
+  },
+  {
+    "id": "WB-074",
+    "nome": "Ilha dos Pescadores Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-dos-pescadores-velha.webp"
+  },
+  {
+    "id": "WB-076",
+    "nome": "Baía do Vulcão Branca",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-vulcao-branca.webp"
+  },
+  {
+    "id": "WB-078",
+    "nome": "Farol do Falcão Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-falcao-perdido.webp"
+  },
+  {
+    "id": "WB-080",
+    "nome": "Vila do Faroleiro Brava",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-faroleiro-brava.webp"
+  },
+  {
+    "id": "WB-082",
+    "nome": "Santuário do Trovão Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-trovao-mistico.webp"
+  },
+  {
+    "id": "WB-084",
+    "nome": "Península do Coral Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-coral-silenciosa.webp"
+  },
+  {
+    "id": "WB-086",
+    "nome": "Refúgio do Naufrágio Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-naufragio-gelado.webp"
+  },
+  {
+    "id": "WB-088",
+    "nome": "Abrigo da Bruma Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-da-bruma-rochoso.webp"
+  },
+  {
+    "id": "WB-090",
+    "nome": "Estreito de Prata Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-de-prata-nebuloso.webp"
+  },
+  {
+    "id": "WB-092",
+    "nome": "Planalto do Marinheiro Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-do-marinheiro-soberano.webp"
+  },
+  {
+    "id": "WB-094",
+    "nome": "Pico dos Pescadores Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-dos-pescadores-feroz.webp"
+  },
+  {
+    "id": "WB-096",
+    "nome": "Passagem do Vulcão Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-vulcao-luminosa.webp"
+  },
+  {
+    "id": "WB-098",
+    "nome": "Garganta do Falcão Alta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-falcao-alta.webp"
+  },
+  {
+    "id": "WB-100",
+    "nome": "Cais do Faroleiro Negro",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-faroleiro-negro.webp"
+  },
+  {
+    "id": "WB-102",
+    "nome": "Cabo da Alvorada Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-da-alvorada-selvagem.webp"
+  },
+  {
+    "id": "WB-104",
+    "nome": "Ilha das Conchas Esquecida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-das-conchas-esquecida.webp"
+  },
+  {
+    "id": "WB-106",
+    "nome": "Baía da Calmaria Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-da-calmaria-antiga.webp"
+  },
+  {
+    "id": "WB-108",
+    "nome": "Farol do Vento Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-vento-vibrante.webp"
+  },
+  {
+    "id": "WB-110",
+    "nome": "Vila do Fogo Morto Gelada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-fogo-morto-gelada.webp"
+  },
+  {
+    "id": "WB-112",
+    "nome": "Santuário das Estrelas Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-das-estrelas-rochoso.webp"
+  },
+  {
+    "id": "WB-114",
+    "nome": "Península do Segredo Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-segredo-eterna.webp"
+  },
+  {
+    "id": "WB-116",
+    "nome": "Refúgio da Cascata Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-da-cascata-sagrado.webp"
+  },
+  {
+    "id": "WB-118",
+    "nome": "Abrigo do Penedo Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-penedo-esmeraldo.webp"
+  },
+  {
+    "id": "WB-120",
+    "nome": "Estreito dos Golfinhos Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-dos-golfinhos-sereno.webp"
+  },
+  {
+    "id": "WB-122",
+    "nome": "Planalto da Alvorada Sombrio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-da-alvorada-sombrio.webp"
+  },
+  {
+    "id": "WB-124",
+    "nome": "Pico das Conchas Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-das-conchas-dourado.webp"
+  },
+  {
+    "id": "WB-126",
+    "nome": "Passagem da Calmaria Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-da-calmaria-profunda.webp"
+  },
+  {
+    "id": "WB-128",
+    "nome": "Garganta do Vento Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-vento-solitaria.webp"
+  },
+  {
+    "id": "WB-130",
+    "nome": "Cais do Fogo Morto Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-fogo-morto-antigo.webp"
+  },
+  {
+    "id": "WB-132",
+    "nome": "Cabo do Ouro Velho Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-ouro-velho-vibrante.webp"
+  },
+  {
+    "id": "WB-134",
+    "nome": "Ilha da Serpente Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-da-serpente-ardente.webp"
+  },
+  {
+    "id": "WB-136",
+    "nome": "Baía do Luar Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-luar-distante.webp"
+  },
+  {
+    "id": "WB-138",
+    "nome": "Farol do Abismo Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-abismo-misterioso.webp"
+  },
+  {
+    "id": "WB-140",
+    "nome": "Vila da Baleia Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-da-baleia-pacifica.webp"
+  },
+  {
+    "id": "WB-142",
+    "nome": "Santuário do Crepúsculo Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-crepusculo-cinzento.webp"
+  },
+  {
+    "id": "WB-144",
+    "nome": "Península dos Corvos Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-dos-corvos-velha.webp"
+  },
+  {
+    "id": "WB-146",
+    "nome": "Refúgio do Temporal Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-temporal-branco.webp"
+  },
+  {
+    "id": "WB-148",
+    "nome": "Abrigo da Névoa Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-da-nevoa-perdido.webp"
+  },
+  {
+    "id": "WB-150",
+    "nome": "Estreito do Vagalume Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-vagalume-profundo.webp"
+  },
+  {
+    "id": "WB-152",
+    "nome": "Planalto do Ouro Velho Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-do-ouro-velho-solitario.webp"
+  },
+  {
+    "id": "WB-154",
+    "nome": "Pico da Serpente Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-da-serpente-oculto.webp"
+  },
+  {
+    "id": "WB-156",
+    "nome": "Passagem do Luar Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-luar-fertil.webp"
+  },
+  {
+    "id": "WB-158",
+    "nome": "Garganta do Abismo Escarpada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-abismo-escarpada.webp"
+  },
+  {
+    "id": "WB-160",
+    "nome": "Cais da Baleia Nebuloso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-da-baleia-nebuloso.webp"
+  },
+  {
+    "id": "WB-162",
+    "nome": "Cabo das Almas Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-das-almas-soberano.webp"
+  },
+  {
+    "id": "WB-164",
+    "nome": "Ilha da Maré Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-da-mare-feroz.webp"
+  },
+  {
+    "id": "WB-166",
+    "nome": "Baía do Salitre Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-salitre-luminosa.webp"
+  },
+  {
+    "id": "WB-168",
+    "nome": "Farol das Gaivotas Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-das-gaivotas-alto.webp"
+  },
+  {
+    "id": "WB-170",
+    "nome": "Vila dos Naufragados Branca",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-dos-naufragados-branca.webp"
+  },
+  {
+    "id": "WB-172",
+    "nome": "Santuário de Ferro Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-de-ferro-perdido.webp"
+  },
+  {
+    "id": "WB-174",
+    "nome": "Península do Dragão Brava",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-dragao-brava.webp"
+  },
+  {
+    "id": "WB-176",
+    "nome": "Refúgio do Horizonte Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-horizonte-mistico.webp"
+  },
+  {
+    "id": "WB-178",
+    "nome": "Abrigo das Sombras Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-das-sombras-silencioso.webp"
+  },
+  {
+    "id": "WB-180",
+    "nome": "Estreito do Tubarão Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-tubarao-gelado.webp"
+  },
+  {
+    "id": "WB-182",
+    "nome": "Planalto das Almas Rochoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-das-almas-rochoso.webp"
+  },
+  {
+    "id": "WB-184",
+    "nome": "Pico da Maré Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-da-mare-eterno.webp"
+  },
+  {
+    "id": "WB-186",
+    "nome": "Passagem do Salitre Sagrada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-salitre-sagrada.webp"
+  },
+  {
+    "id": "WB-188",
+    "nome": "Garganta das Gaivotas Esmeralda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-das-gaivotas-esmeralda.webp"
+  },
+  {
+    "id": "WB-190",
+    "nome": "Cais dos Naufragados Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-dos-naufragados-luminoso.webp"
+  },
+  {
+    "id": "WB-192",
+    "nome": "Cabo de Prata Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-de-prata-alto.webp"
+  },
+  {
+    "id": "WB-194",
+    "nome": "Ilha do Marinheiro Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-marinheiro-negra.webp"
+  },
+  {
+    "id": "WB-196",
+    "nome": "Baía dos Pescadores Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-dos-pescadores-selvagem.webp"
+  },
+  {
+    "id": "WB-198",
+    "nome": "Farol do Vulcão Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-vulcao-esquecido.webp"
+  },
+  {
+    "id": "WB-200",
+    "nome": "Vila do Falcão Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-falcao-antiga.webp"
+  },
+  {
+    "id": "WB-202",
+    "nome": "Santuário do Faroleiro Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-faroleiro-vibrante.webp"
+  },
+  {
+    "id": "WB-204",
+    "nome": "Península do Trovão Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-trovao-ardente.webp"
+  },
+  {
+    "id": "WB-206",
+    "nome": "Refúgio do Coral Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-coral-distante.webp"
+  },
+  {
+    "id": "WB-208",
+    "nome": "Abrigo do Naufrágio Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-naufragio-misterioso.webp"
+  },
+  {
+    "id": "WB-210",
+    "nome": "Estreito da Bruma Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-da-bruma-pacifico.webp"
+  },
+  {
+    "id": "WB-212",
+    "nome": "Planalto de Prata Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-de-prata-esmeraldo.webp"
+  },
+  {
+    "id": "WB-214",
+    "nome": "Pico do Marinheiro Sereno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-do-marinheiro-sereno.webp"
+  },
+  {
+    "id": "WB-216",
+    "nome": "Passagem dos Pescadores Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-dos-pescadores-sombria.webp"
+  },
+  {
+    "id": "WB-218",
+    "nome": "Garganta do Vulcão Dourada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-vulcao-dourada.webp"
+  },
+  {
+    "id": "WB-220",
+    "nome": "Cais do Falcão Profundo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-falcao-profundo.webp"
+  },
+  {
+    "id": "WB-222",
+    "nome": "Cabo dos Golfinhos Solitário",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-dos-golfinhos-solitario.webp"
+  },
+  {
+    "id": "WB-224",
+    "nome": "Ilha da Alvorada Oculta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-da-alvorada-oculta.webp"
+  },
+  {
+    "id": "WB-226",
+    "nome": "Baía das Conchas Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-das-conchas-fertil.webp"
+  },
+  {
+    "id": "WB-228",
+    "nome": "Farol da Calmaria Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-da-calmaria-escarpado.webp"
+  },
+  {
+    "id": "WB-230",
+    "nome": "Vila do Vento Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-vento-nebulosa.webp"
+  },
+  {
+    "id": "WB-232",
+    "nome": "Santuário do Fogo Morto Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-fogo-morto-misterioso.webp"
+  },
+  {
+    "id": "WB-234",
+    "nome": "Península das Estrelas Pacífica",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-das-estrelas-pacifica.webp"
+  },
+  {
+    "id": "WB-236",
+    "nome": "Refúgio do Segredo Cinzento",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-segredo-cinzento.webp"
+  },
+  {
+    "id": "WB-238",
+    "nome": "Abrigo da Cascata Velho",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-da-cascata-velho.webp"
+  },
+  {
+    "id": "WB-240",
+    "nome": "Estreito do Penedo Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-penedo-branco.webp"
+  },
+  {
+    "id": "WB-242",
+    "nome": "Planalto dos Golfinhos Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-dos-golfinhos-perdido.webp"
+  },
+  {
+    "id": "WB-244",
+    "nome": "Pico da Alvorada Bravo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-da-alvorada-bravo.webp"
+  },
+  {
+    "id": "WB-246",
+    "nome": "Passagem das Conchas Mística",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-das-conchas-mistica.webp"
+  },
+  {
+    "id": "WB-248",
+    "nome": "Garganta da Calmaria Silenciosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-da-calmaria-silenciosa.webp"
+  },
+  {
+    "id": "WB-250",
+    "nome": "Cais do Vento Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-vento-gelado.webp"
+  },
+  {
+    "id": "WB-252",
+    "nome": "Cabo do Vagalume Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-vagalume-escarpado.webp"
+  },
+  {
+    "id": "WB-254",
+    "nome": "Ilha do Ouro Velho Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-do-ouro-velho-nebulosa.webp"
+  },
+  {
+    "id": "WB-256",
+    "nome": "Baía da Serpente Soberana",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-da-serpente-soberana.webp"
+  },
+  {
+    "id": "WB-258",
+    "nome": "Farol do Luar Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-luar-feroz.webp"
+  },
+  {
+    "id": "WB-260",
+    "nome": "Vila do Abismo Luminosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-abismo-luminosa.webp"
+  },
+  {
+    "id": "WB-262",
+    "nome": "Santuário da Baleia Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-da-baleia-alto.webp"
+  },
+  {
+    "id": "WB-264",
+    "nome": "Península do Crepúsculo Negra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-crepusculo-negra.webp"
+  },
+  {
+    "id": "WB-266",
+    "nome": "Refúgio dos Corvos Selvagem",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-dos-corvos-selvagem.webp"
+  },
+  {
+    "id": "WB-268",
+    "nome": "Abrigo do Temporal Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-temporal-esquecido.webp"
+  },
+  {
+    "id": "WB-270",
+    "nome": "Estreito da Névoa Antigo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-da-nevoa-antigo.webp"
+  },
+  {
+    "id": "WB-272",
+    "nome": "Planalto do Vagalume Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-do-vagalume-silencioso.webp"
+  },
+  {
+    "id": "WB-274",
+    "nome": "Pico do Ouro Velho Gelado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-do-ouro-velho-gelado.webp"
+  },
+  {
+    "id": "WB-276",
+    "nome": "Passagem da Serpente Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-da-serpente-rochosa.webp"
+  },
+  {
+    "id": "WB-278",
+    "nome": "Garganta do Luar Eterna",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-luar-eterna.webp"
+  },
+  {
+    "id": "WB-280",
+    "nome": "Cais do Abismo Sagrado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-abismo-sagrado.webp"
+  },
+  {
+    "id": "WB-282",
+    "nome": "Cabo do Tubarão Esmeraldo",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-tubarao-esmeraldo.webp"
+  },
+  {
+    "id": "WB-284",
+    "nome": "Ilha das Almas Serena",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-das-almas-serena.webp"
+  },
+  {
+    "id": "WB-286",
+    "nome": "Baía da Maré Sombria",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-da-mare-sombria.webp"
+  },
+  {
+    "id": "WB-288",
+    "nome": "Farol do Salitre Dourado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-do-salitre-dourado.webp"
+  },
+  {
+    "id": "WB-290",
+    "nome": "Vila das Gaivotas Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-das-gaivotas-profunda.webp"
+  },
+  {
+    "id": "WB-292",
+    "nome": "Santuário dos Naufragados Esquecido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-dos-naufragados-esquecido.webp"
+  },
+  {
+    "id": "WB-294",
+    "nome": "Península de Ferro Antiga",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-de-ferro-antiga.webp"
+  },
+  {
+    "id": "WB-296",
+    "nome": "Refúgio do Dragão Vibrante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-dragao-vibrante.webp"
+  },
+  {
+    "id": "WB-298",
+    "nome": "Abrigo do Horizonte Ardente",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-horizonte-ardente.webp"
+  },
+  {
+    "id": "WB-300",
+    "nome": "Estreito das Sombras Distante",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-das-sombras-distante.webp"
+  },
+  {
+    "id": "WB-302",
+    "nome": "Planalto do Tubarão Misterioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-do-tubarao-misterioso.webp"
+  },
+  {
+    "id": "WB-304",
+    "nome": "Pico das Almas Pacífico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-das-almas-pacifico.webp"
+  },
+  {
+    "id": "WB-306",
+    "nome": "Passagem da Maré Cinzenta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-da-mare-cinzenta.webp"
+  },
+  {
+    "id": "WB-308",
+    "nome": "Garganta do Salitre Velha",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-do-salitre-velha.webp"
+  },
+  {
+    "id": "WB-310",
+    "nome": "Cais das Gaivotas Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-das-gaivotas-branco.webp"
+  },
+  {
+    "id": "WB-312",
+    "nome": "Cabo da Bruma Perdido",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-da-bruma-perdido.webp"
+  },
+  {
+    "id": "WB-314",
+    "nome": "Ilha de Prata Profunda",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-de-prata-profunda.webp"
+  },
+  {
+    "id": "WB-316",
+    "nome": "Baía do Marinheiro Solitária",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-do-marinheiro-solitaria.webp"
+  },
+  {
+    "id": "WB-318",
+    "nome": "Farol dos Pescadores Oculto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-dos-pescadores-oculto.webp"
+  },
+  {
+    "id": "WB-320",
+    "nome": "Vila do Vulcão Fértil",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-do-vulcao-fertil.webp"
+  },
+  {
+    "id": "WB-322",
+    "nome": "Santuário do Falcão Escarpado",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/santuario-do-falcao-escarpado.webp"
+  },
+  {
+    "id": "WB-324",
+    "nome": "Península do Faroleiro Nebulosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/peninsula-do-faroleiro-nebulosa.webp"
+  },
+  {
+    "id": "WB-326",
+    "nome": "Refúgio do Trovão Soberano",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-do-trovao-soberano.webp"
+  },
+  {
+    "id": "WB-328",
+    "nome": "Abrigo do Coral Feroz",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/abrigo-do-coral-feroz.webp"
+  },
+  {
+    "id": "WB-330",
+    "nome": "Estreito do Naufrágio Luminoso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/estreito-do-naufragio-luminoso.webp"
+  },
+  {
+    "id": "WB-332",
+    "nome": "Planalto da Bruma Alto",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/planalto-da-bruma-alto.webp"
+  },
+  {
+    "id": "WB-334",
+    "nome": "Pico de Prata Branco",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/pico-de-prata-branco.webp"
+  },
+  {
+    "id": "WB-336",
+    "nome": "Passagem do Marinheiro Perdida",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/passagem-do-marinheiro-perdida.webp"
+  },
+  {
+    "id": "WB-338",
+    "nome": "Garganta dos Pescadores Brava",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/garganta-dos-pescadores-brava.webp"
+  },
+  {
+    "id": "WB-340",
+    "nome": "Cais do Vulcão Místico",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cais-do-vulcao-mistico.webp"
+  },
+  {
+    "id": "WB-342",
+    "nome": "Cabo do Penedo Silencioso",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cabo-do-penedo-silencioso.webp"
+  },
+  {
+    "id": "WB-344",
+    "nome": "Ilha dos Golfinhos Gelada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-dos-golfinhos-gelada.webp"
+  },
+  {
+    "id": "WB-346",
+    "nome": "Baía da Alvorada Rochosa",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-da-alvorada-rochosa.webp"
+  },
+  {
+    "id": "WB-348",
+    "nome": "Farol das Conchas Eterno",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/farol-das-conchas-eterno.webp"
+  },
+  {
+    "id": "WB-350",
+    "nome": "Vila da Calmaria Sagrada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/vila-da-calmaria-sagrada.webp"
   }
 ]

@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Muralhas quebradas de concreto cinza rodeadas por novas casas simples e píeres de madeira sólida diante de mar cinzento agitado sob céu alto. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/genosha.webp"
   },
   {
     "id": "ATO-ILH-terra-selvagem-vulcao",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/west-blue.md",
     "aparencia": "Entrada baixa arqueada de pedra escura sob trapiches antigos de madeira molhada com água rasa escorrendo devagar na maré baixa sob céu nublado. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/tuneis-morlock-do-cais.webp"
   },
   {
     "id": "ATO-ILH-ilha-muir-laboratorio",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Recife gelado escuro coberto por carcaças altas de autômatos antigos parados sob neve leve e mar frio cinza. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/zona-das-sentinelas-de-ferro.webp"
   },
   {
     "id": "ATO-ZNP-terra-selvagem-caldeira",

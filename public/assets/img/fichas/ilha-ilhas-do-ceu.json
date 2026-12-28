@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar claro de nuvens acompanhando uma praia curva de areia branca e fofa onde pequenas lanchas de casca repousam secando. Casas redondas com telhados de concha clara alinham-se entre coqueiros finos e redes claras balançando na brisa. O céu celeste brilha em azul limpo com nuvens finas douradas de manhã tranquila, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/praia-dos-anjos.webp"
   },
   {
     "id": "jardim-superior-da-terra-real",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta sobre uma faixa de nuvem seca na borda de uma floresta fechada onde se espalham tendas claras de pele e totens altos de madeira talhada. Bandeiras rasgadas e lanças encostadas balançam ao vento ao redor de pequenas fogueiras baixas. Ao fundo, a copa escura contrasta com o céu azul intenso de tarde ventosa, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vila-dos-guerreiros-das-ruinas-de-ouro.webp"
   },
   {
     "id": "torre-do-vazio-e-do-templo-celeste",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar agitado de nuvens cinzentas ao redor de uma plataforma de madeira clara cheia de grandes moinhos de lona esticada girando rápido. Bancadas cobertas por tendas abrigam conchas brancas vazias e cilindros de ar alinhados junto às passarelas. Correntes fortes levantam espuma de nuvem sob céu ventoso azul-aço de fim de tarde, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-nuvem-da-tormenta-de-vento.webp"
   },
   {
     "id": "mirante-das-pedras-flutuantes",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta sobre um convés vasto de nuvem compactada usado como porto elevado onde grandes balões de seda amarela balançam amarrados a torres de madeira. Pilhas de caixas de carga e passarelas estreitas ocupam o cais aberto sobre o abismo branco. Sob sol limpo da tarde, sombras suaves dos balões cobrem a praça clara, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-cais-do-balao-de-seda.webp"
   },
   {
     "id": "nuvem-tempestade-do-trovao-calado",

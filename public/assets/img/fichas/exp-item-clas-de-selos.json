@@ -5,7 +5,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Pequena adaga reta de ferro escuro com argola redonda no cabo envolvido em faixa branca simples. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/kunai-de-equilibrio-com-argola.webp"
   },
   {
     "id": "shuriken-de-quatro-pontas",
@@ -13,7 +13,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Estrela metálica escura de quatro pontas com furo central limpo e fio gasto nas bordas. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/shuriken-de-quatro-pontas.webp"
   },
   {
     "id": "pergaminho-impermeavel-de-selo",
@@ -21,7 +21,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Rolo médio de papel espesso bege enrolado em bastões de madeira escura com fita vermelha fina. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pergaminho-impermeavel-de-selo.webp"
   },
   {
     "id": "protetor-de-testa-em-aco-escovado",
@@ -37,7 +37,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Frasco baixo de cerâmica escura com tampa de rolha lacrada e pequena etiqueta em papel seco. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/tinta-negra-a-prova-de-maresia.webp"
   },
   {
     "id": "bomba-de-fumaca-de-cedro",
@@ -45,7 +45,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Esfera pequena embrulhada em papel pardo amarrada com barbante seco e marca simples de giz. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/bomba-de-fumaca-de-cedro.webp"
   },
   {
     "id": "pilula-de-vigilia-de-gengibre",
@@ -53,7 +53,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Pequeno estojo de bambu fechado contendo bolinhas escuras secas com cheiro forte de erva e gengibre. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pilula-de-vigilia-de-gengibre.webp"
   },
   {
     "id": "espada-larga-da-nevoa-replica-de-oficio",
@@ -61,7 +61,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Espada comprida e larga de aço fosco, enrolada parcialmente em tiras de pano branco gasto no cabo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/espada-larga-da-nevoa.webp"
   },
   {
     "id": "selo-de-contencao-em-placa-de-cobre",
@@ -69,7 +69,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Placa fina de cobre avermelhado gravada com espirais profundos e dois furos para amarrar cordão escuro. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/selo-de-contencao-em-placa-de-cobre.webp"
   },
   {
     "id": "carretel-de-fio-de-aco-fino",
@@ -77,7 +77,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Carretel compacto de madeira escura envolto em fio metálico quase invisível sob luz baixa. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/carretel-de-fio-de-aco-fino.webp"
   },
   {
     "id": "leque-dobravel-de-vento",
@@ -85,7 +85,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Grande leque dobrável de madeira escura e tecido creme reforçado com varetas de ferro leve. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/leque-dobravel-de-vento.webp"
   },
   {
     "id": "estojo-medico-de-ervas-da-folha",
@@ -93,7 +93,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Bolsa quadrada de lona cinza com cruz discreta costurada e frascos curtos alinhados no interior. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/estojo-medico-de-ervas-da-folha.webp"
   },
   {
     "id": "mascara-de-madeira-dos-vigias",
@@ -101,7 +101,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Máscara branca leve esculpida com traços de raposa estilizada, cordão preto e pintura vermelha discreta. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/mascara-de-madeira-dos-vigias.webp"
   },
   {
     "id": "bola-de-argila-selada",
@@ -109,7 +109,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Pequena bolsa de couro escuro com duas bolas foscas de argila branca seca e lisa. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/bola-de-argila-selada.webp"
   },
   {
     "id": "quilha-de-madeira-de-cedro-antigo",
@@ -117,7 +117,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Viga longa e reta de cedro escuro liso com furos alinhados e marcas de óleo protetor. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/quilha-de-madeira-de-cedro-antigo.webp"
   },
   {
     "id": "vela-cinzenta-corta-bruma",
@@ -125,7 +125,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Pano largo cinza-azulado de trama fechada com costuras duplas e ilhós de ferro fosco. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/vela-cinzenta-corta-bruma.webp"
   },
   {
     "id": "marionete-de-escolta-em-madeira-seca",
@@ -133,7 +133,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Figura articulada de madeira clara envernizada coberta por manto simples cinza com dedos móveis. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/marionete-de-escolta-em-madeira-seca.webp"
   },
   {
     "id": "cabaca-seca-de-areia-fina",
@@ -141,6 +141,6 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/clas-de-selos.md",
     "aparencia": "Cabaça grande curvilínea cor de barro seco presa por corda grossa e faixa larga sobre o ombro. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/cabaca-seca-de-areia-fina.webp"
   }
 ]

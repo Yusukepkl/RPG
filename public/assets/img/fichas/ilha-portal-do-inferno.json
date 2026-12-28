@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar gelado diante de três torres cinzentas de aço ligadas por correntes grossas que fecham um canal estreito de rocha escura. Holofotes amarelos cortam a neblina baixa iluminando placas de geada branca sobre pilares e amarras. O entardecer ártico pinta o céu de azul profundo e cinza metálico cortante, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/forte-das-correntes-frias.webp"
   },
   {
     "id": "escolho-dos-sete-selos",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando uma ilhota rochosa tomada por glicínias de cor roxo-escura quase preta ao redor de uma fornalha alta de tijolo. Chamas alaranjadas aquecem o topo sob nuvens pesadas de cinza que cobrem parte da encosta escarpada. O contraste quente do fogo ilumina a pedra úmida e o mar azul-escuro revolto, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilhota-da-fornalha-solar.webp"
   },
   {
     "id": "rocha-do-sino-de-cinza",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de um penhasco negro cortado por galerias profundas de minério de onde calhas largas de ferro descem até forjas na costa. Chamas vermelhas e fumaça quente saem das chaminés contra a parede lisa de rocha escura. No horizonte fechado brilha um reflexo rubro sobre ondas azul-petróleo, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/plataforma-do-ferro-consagrado.webp"
   },
   {
     "id": "ilha-do-farol-de-sal-e-cera",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar cinzento mostrando recifes brancos de pedra calcinada e ossos marinhos cercando ruínas de prédios partidos pela metade. No cais exposto pela maré baixa restam círculos gastos de giz claro riscados nas lajes úmidas. O céu carregado em cinza-violeta deixa um ar seco de cinzas sobre a água parada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/recife-da-troca-proibida.webp"
   },
   {
     "id": "torre-do-trevo-rachado",
@@ -77,6 +77,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar parado sobre um rochedo baixo e plano quase rente à água negra, usado como último cais antes da névoa do abismo. Atrás das amarras ergue-se um paredão coberto por centenas de placas pequenas de cobre oxidadas pregadas em fileiras. Um brilho vermelho tênue corta o horizonte azul-preto sob céu fechado, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cais-do-retorno-sem-nome.webp"
   }
 ]
