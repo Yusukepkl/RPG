@@ -1,0 +1,507 @@
+{
+  "lote": 28,
+  "nomes": {
+    "JT-2851": {
+      "nome": "Cofre do Raio Preso",
+      "trocar": [],
+      "antigo": "Câmara das Profundezas (Raiton) — Forma 10"
+    },
+    "JT-2852": {
+      "nome": "Esquadro da Bússola Morta",
+      "trocar": [],
+      "antigo": "Triângulo da Alvorada (Magnetismo) — Forma 7"
+    },
+    "JT-2853": {
+      "nome": "Coluna de Chumbo e Trovão",
+      "trocar": [],
+      "antigo": "Torre da Lua Negra (Tempestade) — Forma 3"
+    },
+    "JT-2854": {
+      "nome": "Cunha de Cascalho Vivo",
+      "trocar": [],
+      "antigo": "Prisma de Areia (Doton) — Forma 5"
+    },
+    "JT-2855": {
+      "nome": "Morteiro de Água Chumbada",
+      "trocar": [],
+      "antigo": "Matriz da Fênix (Suiton) — Forma 5"
+    },
+    "JT-2856": {
+      "nome": "Fornalha do Sol Encurralado",
+      "trocar": [],
+      "antigo": "Esfera do Dragão (Calor) — Forma 10"
+    },
+    "JT-2857": {
+      "nome": "Arco de Galerna Quebrada",
+      "trocar": [],
+      "antigo": "Anel do Crepúsculo (Tempestade) — Forma 3"
+    },
+    "JT-2858": {
+      "nome": "Crisol da Baía Fervente",
+      "trocar": [],
+      "antigo": "Câmara do Horizonte (Lava) — Forma 7"
+    },
+    "JT-2859": {
+      "nome": "Trama do Olho Apagado",
+      "trocar": [],
+      "antigo": "Matriz de Lava — Forma 3"
+    },
+    "JT-2860": {
+      "nome": "Cinta de Vento Esmeril",
+      "trocar": [],
+      "antigo": "Anel do Redemoinho (Fūton) — Forma 8"
+    },
+    "JT-2861": {
+      "nome": "Bigorna de Ponta Cega",
+      "trocar": [],
+      "antigo": "Cone da Fênix (Aço) — Forma 7"
+    },
+    "JT-2862": {
+      "nome": "Pilha de Pólvora Muda",
+      "trocar": [],
+      "antigo": "Torre do Corvo (Explosão) — Forma 3"
+    },
+    "JT-2863": {
+      "nome": "Orbe do Pó Limpo",
+      "trocar": [],
+      "antigo": "Esfera do Trovão (Poeira) — Forma 6"
+    },
+    "JT-2864": {
+      "nome": "Rede de Cinza Bruta",
+      "trocar": [],
+      "antigo": "Matriz do Sul (Poeira) — Forma 5"
+    },
+    "JT-2865": {
+      "nome": "Lanterna de Breu Branco",
+      "trocar": [],
+      "antigo": "Prisma de Pólvora (Katon) — Forma 7"
+    },
+    "JT-2866": {
+      "nome": "Grade de Vento Atravessado",
+      "trocar": [],
+      "antigo": "Matriz do Redemoinho (Tufão) — Forma 6"
+    },
+    "JT-2867": {
+      "nome": "Cerca de Breu Ardente",
+      "trocar": [],
+      "antigo": "Matriz de Chumbo (Chama) — Forma 4"
+    },
+    "JT-2868": {
+      "nome": "Roda de Rajada Curta",
+      "trocar": [],
+      "antigo": "Anel da Lua Negra (Fūton) — Forma 10"
+    },
+    "JT-2869": {
+      "nome": "Bolha de Passo Torto",
+      "trocar": [],
+      "antigo": "Esfera do Vendaval — Forma 5"
+    },
+    "JT-2870": {
+      "nome": "Bico de Quartzo Bruto",
+      "trocar": [],
+      "antigo": "Cone do Horizonte (Cristal) — Forma 7"
+    },
+    "JT-2871": {
+      "nome": "Câmara de Geada Salgada",
+      "trocar": [],
+      "antigo": "Esfera do Lobo (Gelo) — Forma 5"
+    },
+    "JT-2872": {
+      "nome": "Espora de Basalto Quente",
+      "trocar": [],
+      "antigo": "Cone de Lava (Doton) — Forma 4"
+    },
+    "JT-2873": {
+      "nome": "Vara de Luz Pesada",
+      "trocar": [],
+      "antigo": "Feixe da Neblina — Forma 6"
+    },
+    "JT-2874": {
+      "nome": "Vidraça de Juízo Torto",
+      "trocar": [],
+      "antigo": "Prisma do Vendaval — Forma 5"
+    },
+    "JT-2875": {
+      "nome": "Funil de Limalha Viva",
+      "trocar": [],
+      "antigo": "Cone de Cristal (Magnetismo) — Forma 6"
+    },
+    "JT-2876": {
+      "nome": "Domo da Maré Parada",
+      "trocar": [],
+      "antigo": "Triângulo de Sangue — Forma 5"
+    },
+    "JT-0088": {
+      "nome": "Rito da Vela Emprestada",
+      "trocar": [],
+      "antigo": "Kuchiyose: Edo Tensei"
+    },
+    "JT-0089": {
+      "nome": "Lacra-Veia do Fundo",
+      "trocar": [
+        "Byakugō"
+      ],
+      "antigo": "Byakugō no In (Selo da Força de Cem)"
+    },
+    "JT-0090": {
+      "nome": "Troca do Último Fôlego",
+      "trocar": [],
+      "antigo": "Kishō Tensei"
+    },
+    "JT-0091": {
+      "nome": "Salto de Casco Novo",
+      "trocar": [],
+      "antigo": "Fushi Tensei"
+    },
+    "JT-0092": {
+      "nome": "Círculo da Ferida Partida",
+      "trocar": [],
+      "antigo": "Jashin: Shiji Hyōketsu"
+    },
+    "JT-2396": {
+      "nome": "Passo de Atraso",
+      "trocar": [],
+      "antigo": "Eco Proibido da Cachoeira"
+    },
+    "JT-2397": {
+      "nome": "Beliscão de Suor Queimado",
+      "trocar": [],
+      "antigo": "Maldição de Areia"
+    },
+    "JT-2398": {
+      "nome": "Aperto de Moringa Seca",
+      "trocar": [],
+      "antigo": "Pacto Sombrio do Lobo (Calor)"
+    },
+    "JT-2399": {
+      "nome": "Degrau de Falso Poço",
+      "trocar": [],
+      "antigo": "Sombra Morta de Lava"
+    },
+    "JT-2400": {
+      "nome": "Sola de Lama Brava",
+      "trocar": [],
+      "antigo": "Colapso da Raposa (Lava)"
+    },
+    "JT-2401": {
+      "nome": "Estalo de Costela Cheia",
+      "trocar": [],
+      "antigo": "Colapso do Eclipse"
+    },
+    "JT-2402": {
+      "nome": "Bomba de Serragem Seca",
+      "trocar": [],
+      "antigo": "Sacrifício do Céu Aberto (Explosão)"
+    },
+    "JT-2403": {
+      "nome": "Bote de Meio Pulmão",
+      "trocar": [],
+      "antigo": "Sacrifício do Lobo"
+    },
+    "JT-2404": {
+      "nome": "Três Lascas de Canela",
+      "trocar": [],
+      "antigo": "Selo de Sangue da Tempestade (Doton)"
+    },
+    "JT-2405": {
+      "nome": "Roda de Chão Tonto",
+      "trocar": [],
+      "antigo": "Tormenta Proibida de Chumbo"
+    },
+    "JT-2406": {
+      "nome": "Estacada de Seiva Amarga",
+      "trocar": [],
+      "antigo": "Rito Proibido do Trovão (Madeira)"
+    },
+    "JT-2407": {
+      "nome": "Goteira de Pedra Mole",
+      "trocar": [],
+      "antigo": "Selo de Sangue de Prata (Lava)"
+    },
+    "JT-2408": {
+      "nome": "Empurrão de Remo Partido",
+      "trocar": [],
+      "antigo": "Sacrifício de Aço"
+    },
+    "JT-2409": {
+      "nome": "Fagulha de Dedo Salgado",
+      "trocar": [],
+      "antigo": "Pacto Sombrio de Sangue (Raiton)"
+    },
+    "JT-2410": {
+      "nome": "Roda de Brasa Teimosa",
+      "trocar": [],
+      "antigo": "Rito Proibido do Vendaval (Chama)"
+    },
+    "JT-2411": {
+      "nome": "Mergulho de Vela Rasgada",
+      "trocar": [],
+      "antigo": "Sacrifício do Falcão (Tufão)"
+    },
+    "JT-2412": {
+      "nome": "Lâmina de Silvo Seco",
+      "trocar": [],
+      "antigo": "Eco Proibido do Norte (Fūton)"
+    },
+    "JT-2413": {
+      "nome": "Língua de Escória Quente",
+      "trocar": [],
+      "antigo": "Rito Proibido do Relâmpago (Lava)"
+    },
+    "JT-2414": {
+      "nome": "Garras de Breu Aceso",
+      "trocar": [],
+      "antigo": "Tormenta Proibida do Tigre (Chama)"
+    },
+    "JT-2415": {
+      "nome": "Fôlego de Ferro Ruim",
+      "trocar": [],
+      "antigo": "Eco Proibido do Norte"
+    },
+    "JT-2416": {
+      "nome": "Tronqueira de Porão Morto",
+      "trocar": [],
+      "antigo": "Quebra de Limite de Bronze (Madeira)"
+    },
+    "JT-2417": {
+      "nome": "Caldeira de Cais Vazio",
+      "trocar": [],
+      "antigo": "Sombra Morta das Profundezas (Vapor)"
+    },
+    "JT-2418": {
+      "nome": "Tapa de Vento em Fresta",
+      "trocar": [],
+      "antigo": "Selo de Sangue da Cicatriz (Tufão)"
+    },
+    "JT-2419": {
+      "nome": "Nuvem de Corrente Quebrada",
+      "trocar": [],
+      "antigo": "Sombra Morta do Juramento (Tempestade)"
+    },
+    "JT-2420": {
+      "nome": "Sopro de Panela Destampada",
+      "trocar": [],
+      "antigo": "Corrupção de Geada (Vapor)"
+    },
+    "JT-2421": {
+      "nome": "Assobio de Casco Podre",
+      "trocar": [],
+      "antigo": "Pacto Sombrio do Trovão (Fūton)"
+    },
+    "JT-2422": {
+      "nome": "Tranco de Cabo Molhado",
+      "trocar": [],
+      "antigo": "Quebra de Limite das Profundezas (Raiton)"
+    },
+    "JT-2423": {
+      "nome": "Crosta de Prego Torto",
+      "trocar": [],
+      "antigo": "Reanimação de Cristal (Aço)"
+    },
+    "JT-2424": {
+      "nome": "Troca de Palmo Curto",
+      "trocar": [],
+      "antigo": "Quebra de Limite de Âmbar"
+    },
+    "JT-2425": {
+      "nome": "Bueiro de Pólvora Fria",
+      "trocar": [],
+      "antigo": "Rito Proibido da Cachoeira (Explosão)"
+    },
+    "JT-2426": {
+      "nome": "Balde de Salmoura Densa",
+      "trocar": [],
+      "antigo": "Quebra de Limite de Cinzas (Suiton)"
+    },
+    "JT-2427": {
+      "nome": "Voz de Sala de Atrás",
+      "trocar": [],
+      "antigo": "Maldição de Bronze"
+    },
+    "JT-2428": {
+      "nome": "Torrão de Joelho Solto",
+      "trocar": [],
+      "antigo": "Sacrifício da Cachoeira (Doton)"
+    },
+    "JT-2429": {
+      "nome": "Torrente do Céu Rachado",
+      "trocar": [],
+      "antigo": "Quebra de Limite do Sul (Tempestade)"
+    },
+    "JT-2430": {
+      "nome": "Ímã de Casco Perdido",
+      "trocar": [],
+      "antigo": "Pacto Sombrio de Âmbar (Magnetismo)"
+    },
+    "JT-2431": {
+      "nome": "Dobradura de Corredor",
+      "trocar": [],
+      "antigo": "Eco Proibido do Juramento"
+    },
+    "JT-2432": {
+      "nome": "Açoite de Aguaceiro Bravo",
+      "trocar": [],
+      "antigo": "Maldição de Aço (Tempestade)"
+    },
+    "JT-2433": {
+      "nome": "Furna de Barro Rachado",
+      "trocar": [],
+      "antigo": "Selo de Sangue do Eclipse (Calor)"
+    },
+    "JT-2434": {
+      "nome": "Sentença da Bússola Muda",
+      "trocar": [],
+      "antigo": "Pacto Sombrio do Lobo"
+    },
+    "JT-2435": {
+      "nome": "Espinho de Vidro Salino",
+      "trocar": [],
+      "antigo": "Tormenta Proibida de Jade (Cristal)"
+    },
+    "JT-2436": {
+      "nome": "Inverno de Baía Fechada",
+      "trocar": [],
+      "antigo": "Eco Proibido da Tempestade (Gelo)"
+    },
+    "JT-2437": {
+      "nome": "Fornalha de Convés Baixo",
+      "trocar": [],
+      "antigo": "Colapso do Leão (Katon)"
+    },
+    "JT-2438": {
+      "nome": "Descarga de Farol Partido",
+      "trocar": [],
+      "antigo": "Rito Proibido do Corvo (Raiton)"
+    },
+    "JT-2439": {
+      "nome": "Puxão de Argola Frouxa",
+      "trocar": [],
+      "antigo": "Sombra Morta da Fênix (Magnetismo)"
+    },
+    "JT-2440": {
+      "nome": "Estouro de Calafeto",
+      "trocar": [],
+      "antigo": "Rito Proibido do Lobo (Explosão)"
+    },
+    "JT-2441": {
+      "nome": "Gaiola de Sal Amargo",
+      "trocar": [],
+      "antigo": "Maldição da Raposa (Cristal)"
+    },
+    "JT-2442": {
+      "nome": "Sopro de Fresta Alheia",
+      "trocar": [],
+      "antigo": "Selo de Sangue do Juramento"
+    },
+    "JT-2443": {
+      "nome": "Estufa de Casco Branco",
+      "trocar": [],
+      "antigo": "Sombra Morta de Ferro (Calor)"
+    },
+    "JT-2444": {
+      "nome": "Brotar de Cunhas Tortas",
+      "trocar": [],
+      "antigo": "Tormenta Proibida do Eclipse (Madeira) — Forma 7"
+    },
+    "JT-2445": {
+      "nome": "Balança de Maré Torta",
+      "trocar": [],
+      "antigo": "Sacrifício da Maré Alta — Forma 3"
+    },
+    "JT-2446": {
+      "nome": "Chiado de Ferrugem Viva",
+      "trocar": [],
+      "antigo": "Reanimação da Raposa (Raiton) — Forma 5"
+    },
+    "JT-2447": {
+      "nome": "Veio de Tição Preto",
+      "trocar": [],
+      "antigo": "Sombra Morta de Cinzas (Chama) — Forma 10"
+    },
+    "JT-2448": {
+      "nome": "Queda da Galerna Dourada",
+      "trocar": [],
+      "antigo": "Reanimação de Obsidiana (Tempestade) — Forma 10"
+    },
+    "JT-2449": {
+      "nome": "Boca de Chaminé Rasa",
+      "trocar": [],
+      "antigo": "Sombra Morta de Geada (Katon) — Forma 3"
+    },
+    "JT-2450": {
+      "nome": "Armadura de Chapa Cega",
+      "trocar": [],
+      "antigo": "Maldição da Serpente (Aço) — Forma 6"
+    },
+    "JT-2451": {
+      "nome": "Pisca-Vista de Beco",
+      "trocar": [],
+      "antigo": "Reanimação de Sangue — Forma 5"
+    },
+    "JT-2452": {
+      "nome": "Sopro de Cal Queimada",
+      "trocar": [],
+      "antigo": "Maldição de Areia (Poeira) — Forma 10"
+    },
+    "JT-2453": {
+      "nome": "Fuga de Caldeira Rasa",
+      "trocar": [],
+      "antigo": "Sacrifício do Falcão (Vapor) — Forma 6"
+    },
+    "JT-2454": {
+      "nome": "Cunha de Polo Fechado",
+      "trocar": [],
+      "antigo": "Quebra de Limite da Cachoeira (Gelo) — Forma 8"
+    },
+    "JT-2455": {
+      "nome": "Bico de Fole Seco",
+      "trocar": [],
+      "antigo": "Reanimação das Profundezas (Calor) — Forma 5"
+    },
+    "JT-2456": {
+      "nome": "Cortina de Óleo Ardente",
+      "trocar": [],
+      "antigo": "Pacto Sombrio de Prata (Katon) — Forma 6"
+    },
+    "JT-2457": {
+      "nome": "Noite de Espelho Virado",
+      "trocar": [],
+      "antigo": "Tormenta Proibida do Corvo — Forma 2"
+    },
+    "JT-2458": {
+      "nome": "Fio de Leme Trocado",
+      "trocar": [],
+      "antigo": "Sombra Morta do Céu Aberto — Forma 8"
+    },
+    "JT-2459": {
+      "nome": "Foice de Ventania Grossa",
+      "trocar": [],
+      "antigo": "Reanimação de Sangue (Fūton) — Forma 5"
+    },
+    "JT-2460": {
+      "nome": "Furo de Tabique Curto",
+      "trocar": [],
+      "antigo": "Sacrifício da Alvorada — Forma 9"
+    },
+    "JT-2461": {
+      "nome": "Vara de Chuva Faiscante",
+      "trocar": [],
+      "antigo": "Maldição de Sangue (Tempestade) — Forma 2"
+    },
+    "JT-2462": {
+      "nome": "Susto de Degrau Falso",
+      "trocar": [],
+      "antigo": "Colapso da Maré Alta — Forma 9"
+    },
+    "JT-2463": {
+      "nome": "Serraria de Vento Cru",
+      "trocar": [],
+      "antigo": "Sombra Morta de Obsidiana (Fūton) — Forma 3"
+    },
+    "JT-2464": {
+      "nome": "Jato de Escoadouro Cheio",
+      "trocar": [],
+      "antigo": "Sombra Morta de Cinzas (Suiton) — Forma 3"
+    }
+  }
+}
