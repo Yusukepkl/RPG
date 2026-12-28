@@ -13,7 +13,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Campos de Batalha Darkin
 **Facção:** Darkin
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Darkin e rivais do mar de Novo Mundo.
+**Laços:** Antigo Ascendido de Shurima preso em espada Darkin; tem ódio mortal de Pantheon, Zoe e dos Aspectos de Targon que selaram sua espécie, rivaliza com os Darkin Rhaast, Varus, Naafiri e Xolaani, e deixou cicatrizes duradouras em Tryndamere em Freljord.
 **Voz:** Trovejante e amargo, alterna desdém teatral com fúria seca sobre batalhas que nunca acabam. Arrasta a ponta da lâmina na pedra até tirar faísca antes de responder.
 **Fonte:** lol-ddragon/16.24.1/Aatrox
 - "Traz teu melhor aço pra mesa. Se quebrar no primeiro choque, nem perde tempo dizendo teu nome."
@@ -26,7 +26,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Florestas Vastaya de Ionia
 **Facção:** Independente (Ionia)
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Ionia, aliados de Independente (Ionia) e rivais do mar de Grand Line.
+**Laços:** Vastaya da linhagem perdida dos Vesani em Ionia; viajou ao lado de Yasuo, Braum, Illaoi, Miss Fortune e Pyke para conter a Ruína, guarda o luto pelo artista humano que matou sem querer e mantém distância de colecionadores de relíquias ionianas.
 **Voz:** Melodiosa e atenta, muda de tom brincalhão para cautela afiada quando alguém pergunta pelo passado. Passa a ponta dos dedos na esfera azul como quem mede a febre do ar.
 **Fonte:** lol-ddragon/16.24.1/Ahri
 - "Me conta o que você viu naquela enseada, mas guarda os segredos que ainda doem."
@@ -39,7 +39,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Templo Kinkou
 **Facção:** Dissidente Kinkou
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Ligações diretas com Ionia, aliados de Dissidente Kinkou e rivais do mar de Grand Line.
+**Laços:** Ex-Punho das Sombras da Ordem Kinkou e filha de Mayym Jhomen Tethi; rompeu com o mestre Shen por achar o equilíbrio do templo lento demais, respeita o veterano Kennen e caça Zed, a Ordem das Sombras, Jhin e ocupantes de Noxus em Ionia.
 **Voz:** Rápida, direta e sem paciência para sermão de mestre velho. Gira a kunai no dedo indicador e já escolhe a janela mais alta por onde vai sair.
 **Fonte:** lol-ddragon/16.24.1/Akali
 - "Enquanto os anciões discutem equilíbrio, o navio invasor já descarregou metade da pólvora no cais."
@@ -52,7 +52,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Independente (Shurima)
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Ligações diretas com Shurima, aliados de Independente (Shurima) e rivais do mar de Grand Line.
+**Laços:** Sentinela da Luz em Shurima formado pela mentora falecida Shadya; lutou ao lado de Lucian, Senna e Gwen contra a Névoa Negra e persegue senhores da guerra locais, Viego e Thresh com a pistola da absolvição.
 **Voz:** Tagarela, charmoso e cheio de ironia leve, fala como se toda emboscada fosse um favor pessoal. Balança o gancho no dedo e pisca antes de saltar do telhado.
 **Fonte:** lol-ddragon/16.24.1/Akshan
 - "Calma, capitão — roubei a corda do teu mastro só porque o telhado daqui era mais alto."
@@ -65,7 +65,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Arena dos Desafiantes (Noxus)
 **Facção:** Minotauro livre
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Minotauro livre e rivais do mar de Grand Line.
+**Laços:** Minotauro livre oriundo dos clãs da Grande Barreira; procura pela serva Ayelia, que abriu sua cela nas arenas de Noxus, protege cativos e refugiados e carrega ódio aberto contra o império noxiano, Draven e os senhores da Arena dos Desafiantes.
 **Voz:** Grave e calmo, usa poucas palavras firmes que soam como aviso antes de uma cabeçada. Bate os nós dos dedos no peito e firma os cascos no chão.
 **Fonte:** lol-ddragon/16.24.1/Alistar
 - "Quem abre jaula ganha meu ombro; quem traz corrente nova não sai andando deste cais."
@@ -78,7 +78,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Independente (Noxus)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ligações diretas com Noxus, aliados de Independente (Noxus) e rivais do mar de Grand Line.
+**Laços:** Matriarca guerreira da Casa Medarda em Noxus; mãe de Mel Medarda, com quem diverge sobre guerra e política em Piltover, lamenta a perda do filho Kino, confia na guarda de Rictus e trava duelo silencioso contra LeBlanc e a Rosa Negra.
 **Voz:** Seca, autoritária e medida, trata cada conversa como avaliação de quem merece sobreviver. Cruza os punhos armados e mede a postura do interlocutor dos pés à cabeça.
 **Fonte:** lol-ddragon/16.24.1/Ambessa
 - "Piedade não paga soldo nem segura muralha. Mostra o que teu bando aguenta perder hoje."
@@ -91,7 +91,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Túmulo dos Imperadores
 **Facção:** Solitário de Shurima
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Shurima, aliados de Solitário de Shurima e rivais do mar de Grand Line.
+**Laços:** Criança amaldiçoada das tumbas soterradas de Shurima cuja presença seca a vida ao redor; ligado em canções antigas a reis esquecidos do deserto e a yordles errantes, afasta-se de viajantes e patrulhas da Ordem Solar para não condenar quem se aproxima.
 **Voz:** Baixinho e hesitante, pede desculpa antes mesmo de terminar a frase. Enrola a ponta solta de uma atadura nos dedos e dá um passo para trás quando alguém se aproxima.
 **Fonte:** lol-ddragon/16.24.1/Amumu
 - "Não precisa chegar perto, tá? A gente pode conversar cada um num lado do trapiche."
@@ -104,7 +104,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Abismo dos Lamentos
 **Facção:** Semideusa de Freljord
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Ligações diretas com Freljord, aliados de Semideusa de Freljord e rivais do mar de North Blue.
+**Laços:** Semideusa Criofênix de Freljord, irmã de Ornn e de Volibear, com quem diverge sobre o futuro dos mortais; abençoa Ashe e a Tribo Avarosana e combate Lissandra, a Guarda Gélida e os Observadores selados sob o Abismo dos Lamentos.
 **Voz:** Serena e distante, fala no ritmo lento de quem lembra invernos antigos sem pressa humana. Abre as asas devagar, fazendo flocos finos rodopiarem no convés.
 **Fonte:** lol-ddragon/16.24.1/Anivia
 - "O gelo avisa antes de fechar o canal. Só encalha quem teima em navegar sem escutar o vento."
@@ -117,7 +117,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Dregbourne
 **Facção:** Errante
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Errante e rivais do mar de Grand Line.
+**Laços:** Filha de Gregori, o Cinzento, e da bruxa Amoline na fronteira de Noxus; carrega a culpa pela morte da meia-irmã Daisy, tem no urso flamejante Tibbers sua única companhia constante e vive sob o interesse oculto da Rosa Negra.
 **Voz:** Infantil e direta, mistura curiosidade de criança com avisos bem sérios sobre não mexer no seu brinquedo. Aperta o urso contra o peito enquanto faíscas sobem da barra da saia.
 **Fonte:** lol-ddragon/16.24.1/Annie
 - "O Tibbers não gosta de gente que grita comigo. Se você falar baixo, ele continua dormindo."
@@ -130,7 +130,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Santuários Lunari
 **Facção:** Resistência Lunari
 **Escola e sistema:** Ordem Lunari (`mana`)
-**Laços:** Ligações diretas com Monte Targon, aliados de Resistência Lunari e rivais do mar de Ilhas do Céu.
+**Laços:** Assassino devoto da resistência Lunari em Monte Targon e irmão gêmeo de Alune, que lhe envia armas de pedra lunar do templo oculto de Marus Omegnum; aliado de Diana contra Leona e os inquisidores Solari.
 **Voz:** Não diz palavra alguma; só a respiração curta e o sussurro calmo de Alune ecoam perto da prata. Ergue o cano lunar em silêncio e inclina o queixo para indicar o rumo.
 **Fonte:** lol-ddragon/16.24.1/Aphelios
 - "(Alune sussurra no frio da prata) Meu irmão já fechou o flanco esquerdo. Passa agora ou fica no escuro."
@@ -143,7 +143,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Tribo Avarosana
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Ligações diretas com Freljord, aliados de Tribo Avarosana e rivais do mar de North Blue.
+**Laços:** Mãe de Guerra da Tribo Avarosana em Freljord; casada por juramento com Tryndamere, apoiada por Braum e guiada pelos sinais de Anivia, enfrenta a antiga irmã de juramento Sejuani, da Garra do Inverno, e as tramas de Lissandra.
 **Voz:** Firme, diplomática e cansada de ver sangue no gelo, fala como quem calcula quantas bocas comem até a primavera. Apoia a flecha na corda sem puxar, dando chance de conversa.
 **Fonte:** lol-ddragon/16.24.1/Ashe
 - "Não quero teu navio afundado, quero trigo seco no celeiro antes da nevasca fechar o estreito."
@@ -156,7 +156,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Cume dos Aspectos
 **Facção:** Espírito do Firmamento
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Espírito do Firmamento e rivais do mar de Ilhas do Céu.
+**Laços:** Forjador de estrelas acorrentado por engano pelos Aspectos de Monte Targon; despreza Pantheon, Leona, Diana, Taric e a provocadora Zoe, enquanto observa de longe Bardo e as fendas do Vazio que roem Runeterra.
 **Voz:** Vaidosa, irônica e grandiloquente, trata reis, mares e frotas inteiras como brinquedos mal acabados. Gira uma centelha dourada entre os dedos e solta um suspiro teatral.
 **Fonte:** lol-ddragon/16.24.1/AurelionSol
 - "Que gracinha esse barquinho de madeira. Cuidado pra não riscar o verniz quando eu espirrar."
@@ -169,7 +169,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Independente (Freljord)
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Ligações diretas com Freljord, aliados de Independente (Freljord) e rivais do mar de North Blue.
+**Laços:** Estudiosa vastaya da tribo Bryni em Freljord; dedica-se a acalmar o espírito atormentado Haestryr, cultiva uma amizade improvável com Ornn para trocar saberes antigos e evita os seguidores de Volibear e da Guarda Gélida.
 **Voz:** Curiosa, franca e um pouco distraída com detalhes que só ela percebe no canto do quarto. Empurra os óculos no nariz e olha para o espaço vazio atrás do seu ombro.
 **Fonte:** lol-ddragon/16.24.1/Aurora
 - "Com licença, tem um espírito de marujo sentado no teu barril de água e ele tá bem chateado."
@@ -182,7 +182,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Ordem Solar de Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Ligações diretas com Shurima, aliados de Ordem Solar de Shurima e rivais do mar de Grand Line.
+**Laços:** Imperador Ascendido da Ordem Solar em Shurima; despertado pelo sangue de sua descendente Sivir e servido pelo fiel Nasus, tem em seu antigo amigo traidor Xerath o maior inimigo, além de enfrentar Renekton e guarnições noxianas no norte.
 **Voz:** Solene e cadenciada, fala sempre em tom de decreto mesmo numa doca comum. Bate o cajado uma vez na pedra e ergue o queixo esperando reverência.
 **Fonte:** lol-ddragon/16.24.1/Azir
 - "Shurima não pede permissão ao mar para voltar a existir; só anota quem chegou na hora certa."
@@ -195,7 +195,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Cume dos Aspectos
 **Facção:** Andarilho do Firmamento
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Andarilho do Firmamento e rivais do mar de Ilhas do Céu.
+**Laços:** Guardião silencioso seguido pelos pequenos Mipes; atravessa Ionia, Monte Targon e mares distantes para recolher artefatos fora do lugar, cruzando rastros com Soraka e Aurelion Sol sem jurar lealdade a reino algum.
 **Voz:** Comunica-se apenas por notas graves de sino e assovios mornos que fazem o ouvinte entender o recado sem palavra. Inclina a cabeça devagar e solta um acorde curto de três tons.
 **Fonte:** lol-ddragon/16.24.1/Bard
 - "(Três notas fundas de sino vibram no mastro; um espírito miúdo aponta o baú errado no porão.)"
@@ -208,7 +208,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Mar de Lavanda de Bel'Veth
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
-**Laços:** Ligações diretas com O Vazio, aliados de Horda do Vazio e rivais do mar de Portal do Vazio.
+**Laços:** Imperatriz do Vazio nascida das ruínas devoradas da cidade de Belveth em Shurima; venerada por Malzahar, propôs uma trégua tensa a Kai'Sa contra os Observadores de Freljord e ameaça diretamente Lissandra, Kassadin, Jax e o império de Azir.
 **Voz:** Polida, suave e gelada, conversa sobre o fim das ilhas como quem fecha um balanço de armazém. Abre as asas devagar, espalhando cheiro doce e enjoativo de sal podre.
 **Fonte:** lol-ddragon/16.24.1/Belveth
 - "Não precisa correr pro leme. Tudo que o teu povo construiu vai continuar guardado dentro da minha maré."
@@ -221,7 +221,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Guardião de rua
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Ligações diretas com Zaun, aliados de Guardião de rua e rivais do mar de West Blue.
+**Laços:** Golem a vapor montado originalmente por Viktor em Zaun, mas dono da própria vontade; protege operários e crianças das Fendas Baixas contra vazamentos tóxicos e Barões da Química, sendo estimado no Calçadão do Sumidouro e respeitado por Ekko.
 **Voz:** Metálica, gentil e literal demais, solta bufos de vapor entre frases bem-intencionadas. Acena com a mão gigante de aço e faz um apito curto de panela quando acerta o passo.
 **Fonte:** lol-ddragon/16.24.1/Blitzcrank
 - "Sinal de fumaça ruim detectado no beco. Fica atrás do meu chassi que o gás não atravessa bronze."
@@ -234,7 +234,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Santuários das Runas Globais
 **Facção:** Flagelo rúnico
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Flagelo rúnico e rivais do mar de Novo Mundo.
+**Laços:** Antes conhecido como Kegan Rodhe em Freljord e ex-aprendiz de Ryze; corrompido pelo fogo de uma Runa Global, tornou-se o rival mais perigoso caçado por seu antigo mestre e uma ameaça temida em santuários de Ionia, Demacia e Shurima.
 **Voz:** Rouca e crepitante como lenha seca estalando no forno, ri sem humor quando alguém tenta apagar seu rastro com balde. Fecha o punho até a madeira do cais chiar.
 **Fonte:** lol-ddragon/16.24.1/Brand
 - "Água do mar só faz fumaça na minha pele. Se quiser salvar esse trapiche, tira os barris de pólvora da frente."
@@ -247,7 +247,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Tribo Avarosana
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Ligações diretas com Freljord, aliados de Tribo Avarosana e rivais do mar de North Blue.
+**Laços:** Protetor da Tribo Avarosana em Freljord e aliado leal de Ashe e Tryndamere; carrega a porta de cofre forjada por Ornn, defende aldeias e poros da Garra do Inverno e da Guarda Gélida e lutou com Miss Fortune, Illaoi, Ahri, Yasuo e Pyke contra a Ruína.
 **Voz:** Calorosa, alta e cheia de risada fácil, sempre oferece comida quente antes de perguntar qual é a encrenca. Bate o punho na porta de ferro e ajeita o bigode sorrindo.
 **Fonte:** lol-ddragon/16.24.1/Braum
 - "O vento tá bravo hoje, amigo! Entra atrás da porta que o caldo de peixe ainda tá quente no caldeirão."
@@ -260,7 +260,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Rosa Negra (fugitiva)
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
-**Laços:** Ligações diretas com Noxus, aliados de Rosa Negra (fugitiva) e rivais do mar de Grand Line.
+**Laços:** Experimento vivo de magia de sangue fugido das celas da Rosa Negra no Bastião Imortal; guarda rancor profundo de LeBlanc, Vladimir e seus carcereiros, fugindo das patrulhas da Legião Trifariana enquanto tenta fazer amigos nos portos sem perder o controle.
 **Voz:** Agitada, sincera e faminta, fala rápido sobre comida, amigos novos e o quanto odeia ficar trancada. Balança os braços presos no colar de ferro dando pulinhos curtos.
 **Fonte:** lol-ddragon/16.24.1/Briar
 - "Ei, você tem cheiro bom — calma, tô tentando fazer amizade, não janta! Me dá um pedaço de carne seca antes."
@@ -273,7 +273,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Clãs de Piltover e Guardiões
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Ligações diretas com Piltover, aliados de Clãs de Piltover e Guardiões e rivais do mar de West Blue.
+**Laços:** Xerife dos Guardiões de Piltover e herdeira da Casa Kiramman; parceira inseparável de Vi e aliada de Jayce no Conselho, persegue Jinx, a esquiva mandante Corina Veraza, Barões da Química de Zaun e interferências da Casa Medarda.
 **Voz:** Clara, educada e firme, faz perguntas curtas na ordem certa até o suspeito tropeçar na própria história. Limpa a lente do fuzil com um lenço e anota uma linha no bloco.
 **Fonte:** lol-ddragon/16.24.1/Caitlyn
 - "Teu manifesto de carga diz três caixas de chá, mas o cheiro no porão é de pólvora molhada. Explica devagar."
@@ -286,7 +286,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Academia e Bairros Altos de Piltover
 **Facção:** Clã Ferros
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Ligações diretas com Piltover, aliados de Clã Ferros e rivais do mar de West Blue.
+**Laços:** Inteligência Principal do Clã Ferros em Piltover e irmã do patriarca Stevan Ferros; abdicou do amor pelo artífice Hakim Naderi em nome da casa e neutraliza Barões da Química, Renata Glasc, Jhin e qualquer rival que ameace o poder de Piltover.
 **Voz:** Cortante, refinada e sem pressa, corrige a postura e a escolha de palavras de quem ousa interrompê-la. Cruza uma perna de aço sobre a outra com um clique metálico seco.
 **Fonte:** lol-ddragon/16.24.1/Camille
 - "Desordem no porto custa mais caro que um corte preciso. Decide de que lado da linha teu navio atraca."
@@ -299,7 +299,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Rosa Negra
 **Escola e sistema:** Hemomancia e Rosa Negra (`mana`)
-**Laços:** Ligações diretas com Noxus, aliados de Rosa Negra e rivais do mar de Grand Line.
+**Laços:** Nobre da Casa Du Couteau em Noxus, filha de Marcus e Soreana Du Couteau e irmã de Katarina; agente de LeBlanc na Rosa Negra, traiu Sivir na tumba antiga de Shurima onde ganhou forma de serpente e conspira nas sombras contra Swain.
 **Voz:** Aveludada, lenta e cheia de duplo sentido, oferece favores caros enquanto observa quem evita encarar seus olhos. Enrola a cauda num pilar e ergue um dedo pintado de ouro.
 **Fonte:** lol-ddragon/16.24.1/Cassiopeia
 - "Olha pra mim quando negocia, capitão — ou prefere descobrir depois o que virou pedra no teu porão?"
@@ -312,7 +312,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** O Abismo do Vazio
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
-**Laços:** Ligações diretas com O Vazio, aliados de Horda do Vazio e rivais do mar de O Vazio.
+**Laços:** Fera voraz saída das profundezas do Vazio sem bando nem pacto com mortais; caçada em alerta constante pela Vigília da Fenda de Icathia de Jax, Kassadin e Kai'Sa e temida por caravanas de Shurima e frotas do mar aberto.
 **Voz:** Gutural e voraz, pronuncia palavras inteiras como se mastigasse ossos enquanto calcula o peso de quem está na frente. Bate a mandíbula duas vezes fazendo o convés tremer.
 **Fonte:** lol-ddragon/16.24.1/Chogath
 - "Casco de carvalho, carne salgada e aço quente — tudo desce igual quando a fome abre a maré."
@@ -325,7 +325,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Conselho dos Yordles de Bandópolis
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Ligações diretas com Bandópolis, aliados de Conselho dos Yordles de Bandópolis e rivais do mar de West Blue.
+**Laços:** Veterano dos Batedores Relâmpago de Bandópolis estabelecido em Piltover; velho amigo de Heimerdinger e aliado de Tristana, Teemo e Rumble, vigia os céus das duas cidades contra contrabandistas de Zaun e ataques externos.
 **Voz:** Falastrão e cheio de gíria de oficina e voo, grita por cima do barulho do próprio motor mesmo parado. Dá dois tapas na lata do giroscópio para acertar a marcha lenta.
 **Fonte:** lol-ddragon/16.24.1/Corki
 - "Tira a roupa do varal, marujo! Vou pousar nesse trapiche nem que o vento vire contra a hélice."
@@ -338,7 +338,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Trifarix de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ligações diretas com Noxus, aliados de Trifarix de Noxus e rivais do mar de Grand Line.
+**Laços:** A Mão de Noxus e pilar do Poder no Trifarix ao lado de Jericho Swain e do Sem Rosto; irmão mais velho de Draven, marcado pela perda de Quilletta, enfrenta Garen e Jarvan IV nas fronteiras de Demacia e desconfia dos jogos da Rosa Negra.
 **Voz:** Áspera, curta e sem enfeite, corta conversa mole na primeira sílaba. Crava o cabo do machado no assoalho de madeira e encara sem piscar.
 **Fonte:** lol-ddragon/16.24.1/Darius
 - "Não me interessa teu brasão nem teu sobrenome. Me mostra se a tua tripulação segura a linha quando sangra."
@@ -351,7 +351,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Santuários Lunari
 **Facção:** Resistência Lunari
 **Escola e sistema:** Ordem Lunari (`mana`)
-**Laços:** Ligações diretas com Monte Targon, aliados de Resistência Lunari e rivais do mar de Ilhas do Céu.
+**Laços:** Aspecto da Lua e defensora dos Lunari em Monte Targon; antiga amiga próxima e hoje rival dolorosa de Leona, apoia Aphelios e Alune, é procurada por Nami pela Pedra da Lua e foge da caçada dos sacerdotes Solari.
 **Voz:** Contida e incisiva, guarda revolta antiga debaixo de calma fria. Limpa a lâmina crescente com a luva e olha para o céu antes de responder.
 **Fonte:** lol-ddragon/16.24.1/Diana
 - "O sol cega quem olha direto demais; na sombra da lua ainda dá pra ver quem mente na cara limpa."
@@ -364,7 +364,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Calçadão do Sumidouro
 **Facção:** Solto em Zaun
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
-**Laços:** Ligações diretas com Zaun, aliados de Solto em Zaun e rivais do mar de West Blue.
+**Laços:** Ex-capanga de um Barão da Química deformado no hospício de Zaun; vagueia pelas galerias do Calçadão do Sumidouro atrás de pacientes involuntários, sendo evitado pelos Fogolumes de Ekko, pelos Guardiões de Piltover e pelos próprios chefões químicos.
 **Voz:** Boba, alegre e totalmente fora da casinha, troca nomes de doença por conserto de osso e pancada. Bate o cutelo na palma livre como quem testa um termômetro.
 **Fonte:** lol-ddragon/16.24.1/DrMundo
 - "Paciente tá pálido demais! Mundo traz garrafa verde e cutelo limpinho pra resolver essa tosse agora."
@@ -377,7 +377,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Arena dos Desafiantes (Noxus)
 **Facção:** Trifarix de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ligações diretas com Noxus, aliados de Trifarix de Noxus e rivais do mar de Grand Line.
+**Laços:** Carrasco celebridade da Arena dos Desafiantes em Noxus e irmão mais novo de Darius; serve ao Trifarix de Swain pela fama e pelos cofres cheios, coleciona rivais entre gladiadores como Alistar e provoca oficiais de Demacia.
 **Voz:** Exibida, alta e narcisista, interrompe o próprio assunto só para elogiar o próprio lance. Gira um machado no dedo e sorri para quem estiver assistindo no cais.
 **Fonte:** lol-ddragon/16.24.1/Draven
 - "Anota o nome direito no jornal do porto — e pede pro desenhista caprichar no bigode dessa vez."
@@ -390,7 +390,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Fogolumes de Zaun
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Ligações diretas com Zaun, aliados de Fogolumes de Zaun e rivais do mar de West Blue.
+**Laços:** Líder dos Fogolumes nas Fendas Baixas de Zaun e filho dos operários Inna e Wyeth; amigo de infância de Vi e da hoje inimiga trágica Jinx, colabora com Heimerdinger e Scar para enfrentar Barões da Química, Renata Glasc e abusos de Piltover.
 **Voz:** Rápida, esperta e cheia de ritmo de rua, conta segundos de folga como quem conta moeda curta. Dá corda no relógio do pulso e olha por cima do ombro já prevendo a saída.
 **Fonte:** lol-ddragon/16.24.1/Ekko
 - "Já ensaiei a entrada nessa doca na cabeça antes de descer a escada: o guarda sempre cochila atrás do terceiro barril."
@@ -403,7 +403,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Rosa Negra
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Ilhas das Sombras, aliados de Rosa Negra e rivais do mar de Grand Line.
+**Laços:** Matriarca da Casa Kythera em Noxus e aliada antiga de LeBlanc na Rosa Negra; serva devota da aranha gigante Vilemaw nas Ilhas das Sombras, engana nobres noxianos e marujos ambiciosos para manter sua juventude.
 **Voz:** Educada, macia e paciente, guia o convidado para a armadilha com elogios leves. Alisa a manga de seda enquanto uma aranha pequena desce pelo ombro.
 **Fonte:** lol-ddragon/16.24.1/Elise
 - "O mapa até o relicário é teu sem custo nenhum. Só peço que leve mais dois marujos fortes na escolta."
@@ -416,7 +416,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Ruínas de Camavor
 **Facção:** Demônio primordial
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Demônio primordial e rivais do mar de Novo Mundo.
+**Laços:** Demônio da Agonia nascido dos massacres das Guerras Rúnicas; matou os pais de Vayne, que hoje a caça por toda Demacia e além, despreza demônios menores como Tahm Kench e Nocturne e ronda portos de Camavor e Noxus.
 **Voz:** Sussurrada, lenta e provocadora, brinca com a vaidade alheia como quem testa o fio de uma agulha. Inclina o rosto de lado e sorri sem piscar.
 **Fonte:** lol-ddragon/16.24.1/Evelynn
 - "Que pena esse casaco tão alinhado. Fica ainda melhor quando o dono esquece pra onde tava correndo."
@@ -429,7 +429,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Academia e Bairros Altos de Piltover
 **Facção:** Explorador independente
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Ligações diretas com Piltover, aliados de Explorador independente e rivais do mar de West Blue.
+**Laços:** Explorador de Piltover criado pelo tio arqueólogo Lymere após o sumiço dos pais; usa a manopla de Ne'Zuk tirada de Shurima, admira Lux à distância, já cruzou caminhos com Kai'Sa em ruínas e vive fugindo de guardas e curadores.
 **Voz:** Alegre, apressada e um pouco convencida, conta façanhas improváveis enquanto procura a saída mais fácil. Bate na manopla para acender uma faísca e ajeita a alça da mochila.
 **Fonte:** lol-ddragon/16.24.1/Ezreal
 - "Mapa? Quem precisa de mapa quando a ruína brilha desse jeito? Só me dá cobertura se o teto cair."
@@ -442,7 +442,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Fossbarrow
 **Facção:** Demônio primordial
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Demônio primordial e rivais do mar de West Blue.
+**Laços:** Primeiro dos Dez demônios primordiais, encarnação do medo antigo; assombra estradas e campos rurais de Demacia ao redor de Fossbarrow, sendo temido por aldeões, patrulhas de exorcistas e até por demônios como Raum, Evelynn e Nocturne.
 **Voz:** Quebrada e chiada, imita vozes humanas fora de ritmo como um disco arranhado no vento. A cabeça pende de lado com estalo de galho seco antes de falar.
 **Fonte:** lol-ddragon/16.24.1/Fiddlesticks
 - "Me ajuda... tá escuro no cais... quem apagou a lanterna do barco?"
@@ -455,7 +455,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Alta Prata
 **Facção:** Casa Laurent (Demacia)
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ligações diretas com Demacia, aliados de Casa Laurent (Demacia) e rivais do mar de West Blue.
+**Laços:** Líder da Casa Laurent em Demacia depois de vencer o próprio pai Sebastien em duelo pela honra do brasão; respeitada por Garen, Jarvan IV e pelo errante Jax, repele pretendentes interesseiros e observa com cautela a influência de Tianna Stemmaguarda.
 **Voz:** Seca, precisa e orgulhosa, julga o caráter de alguém pelo equilíbrio dos pés. Aponta a ponta do florete para o chão e aguarda a saudação correta.
 **Fonte:** lol-ddragon/16.24.1/Fiora
 - "Tua guarda esquerda cai toda vez que você respira fundo. Corrige isso ou o duelo acaba em três passos."
@@ -468,7 +468,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Baía do Sussurro
 **Facção:** Independente
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Independente e rivais do mar de East Blue.
+**Laços:** Yordle anfíbio dos recifes próximos a Águas de Sentina; tolerado por pescadores humildes que jogam moedas de sorte na água, zomba de capitães gananciosos como Gangplank e enfrenta monstros marinhos da Baía da Matança.
 **Voz:** Moleque, rápida e cheia de risadinha, fala pulando de um barril para o outro sem parar quieto. Equilibra o tridente na ponta do nariz e assovia para a água.
 **Fonte:** lol-ddragon/16.24.1/Fizz
 - "Amarrou o bote com nó frouxo de novo? Relaxa, o tubarão lá embaixo só quer brincar com a corda!"
@@ -481,7 +481,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ligações diretas com Demacia, aliados de Vanguarda Destemida de Demacia e rivais do mar de West Blue.
+**Laços:** Colosso de petricita talhado pelo escultor Durand para defender Demacia; desperta ao lado da magia de Lux, a quem trata como amiga querida, marcha com a Vanguarda Destemida de Garen e esmaga invasores arcanos de Noxus.
 **Voz:** Retumbante, ingênua e animada, fala alto sem perceber que faz as janelas da praça vibrarem. Bate um punho de pedra no outro levantando poeira branca.
 **Fonte:** lol-ddragon/16.24.1/Galio
 - "Opa, senti cheiro de feitiço bom no cais! Acordei bem na hora de ajudar ou a briga já terminou?"
@@ -494,7 +494,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Frota de Gangplank (O Mortífero)
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Ligações diretas com Águas de Sentina, aliados de Frota de Gangplank (O Mortífero) e rivais do mar de East Blue.
+**Laços:** Capitão d'O Mortífero e antigo Rei dos Saqueadores de Águas de Sentina; arqui-inimigo de Miss Fortune desde que assassinou os pais dela, ex-amante posto à prova por Illaoi dos Buhru e rival direto de Twisted Fate, Graves e Jack, o Tubarão.
 **Voz:** Raspada, cruel e direta, fala de fogo, sal e traição com a frieza de quem já morreu uma vez. Descansa o punho de ferro sobre um barril de pólvora e morde um gomo de laranja.
 **Fonte:** lol-ddragon/16.24.1/Gangplank
 - "Aquele cais ainda carrega meu nome na madeira. Quem sentou na minha cadeira vai aprender a nadar de bota."
@@ -507,7 +507,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ligações diretas com Demacia, aliados de Vanguarda Destemida de Demacia e rivais do mar de West Blue.
+**Laços:** Espada-Capitão da Vanguarda Destemida e herdeiro da Casa Stemmaguarda em Demacia; irmão protetor de Lux, sobrinho de Tianna Stemmaguarda e amigo fiel de Jarvan IV, trava duelos de fronteira contra Darius e carrega tensão velada com Katarina.
 **Voz:** Clara, reta e sem rodeio, trata dever como coisa simples de cumprir e difícil de negociar. Bate o punho fechado contra o peitoral de aço antes de dar ordem.
 **Fonte:** lol-ddragon/16.24.1/Garen
 - "Enquanto a vanguarda estiver de pé, nenhum saqueador cruza o portão oeste sem pagar em aço."
@@ -520,7 +520,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Arquipélago dos Yetis
 **Facção:** Nômade do norte
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Freljord, aliados de Nômade do norte e rivais do mar de North Blue.
+**Laços:** Yordle pré-histórico preservado por eras no Gelo Verdadeiro de Freljord; enfrentou Rengar nas selvas depois de acordar, não obedece a Avarosanos nem à Garra do Inverno e espalha susto entre caçadores que invadem seu território.
 **Voz:** Cheia de sílabas curtas, guinchos animados e rosnados graves quando alguém puxa sua cauda. Salta no ar para pegar o próprio bumerangue e bate os pés no convés.
 **Fonte:** lol-ddragon/16.24.1/Gnar
 - "Gnar gada! Demaglio! (Ri alto, aponta o barril de peixe seco e pula em cima da tampa.)"
@@ -533,7 +533,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Rakelstake
 **Facção:** Independente
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Ligações diretas com Freljord, aliados de Independente e rivais do mar de North Blue.
+**Laços:** Mestre cervejeiro errante de Freljord que guarda um caco de Gelo Verdadeiro no barril; companheiro de taverna de Jax e bem-vindo em acampamentos da Tribo Avarosana, compra briga fácil com saqueadores da Garra do Inverno.
 **Voz:** Grossa, alegre e meio arrastada, mede o caráter de qualquer ilha pela qualidade da bebida servida no cais. Dá um gole direto do barril e limpa a espuma na manga.
 **Fonte:** lol-ddragon/16.24.1/Gragas
 - "Se a bebida dessa taverna não esquentar até a sola da bota, eu mesmo abro meu barril no meio do salão."
@@ -546,7 +546,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Docas do Matadouro
 **Facção:** Tubarões de Cais (Bando de Graves e Twisted Fate)
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Ligações diretas com Águas de Sentina, aliados de Tubarões de Cais (Bando de Graves e Twisted Fate) e rivais do mar de East Blue.
+**Laços:** Fora da lei das docas de Águas de Sentina e parceiro inseparável de Twisted Fate no navio O Ás de Ouros após anos de rixa superada; colaborou com os Sentinelas da Luz contra a Ruína e tem contas abertas com Gangplank e guardas de Piltover.
 **Voz:** Rouca, impaciente e cheia de humor seco, reclama do plano complicado do parceiro mas segura a frente na hora do tiro. Quebra o cano da espingarda para conferir os cartuchos.
 **Fonte:** lol-ddragon/16.24.1/Graves
 - "O plano era simples: pegar o cofre e sair pro bote. Se deu tiro de novo, a culpa é do chapéu do meu sócio."
@@ -559,7 +559,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Costa da Névoa Negra
 **Facção:** Sentinelas da Luz
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
-**Laços:** Ligações diretas com Ilhas das Sombras, aliados de Sentinelas da Luz e rivais do mar de Grand Line.
+**Laços:** Boneca costurada por Isolde em Camavor e trazida à vida por um estilhaço da alma da criadora; aliada fiel de Lucian, Senna e Akshan nos Sentinelas da Luz contra Viego, Thresh e a Armada da Névoa Negra.
 **Voz:** Viva, educada e corajosa, fala de costurar o que a ruína rasgou com admiração genuína pelas coisas pequenas. Abre e fecha a tesoura num estalo limpo antes de sorrir.
 **Fonte:** lol-ddragon/16.24.1/Gwen
 - "Que tecido bom nessa vela! Pena que a névoa sujou a barra — deixa comigo que eu aparo o estrago."
@@ -572,7 +572,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Armada da Névoa Negra (Frota de Viego)
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Ilhas das Sombras, aliados de Armada da Névoa Negra (Frota de Viego) e rivais do mar de Grand Line.
+**Laços:** Antigo comandante da Ordem de Ferro que apunhalou Kalista na queda de Helia; lidera a cavalaria da Névoa Negra sob as ordens de Viego nas Ilhas das Sombras e é caçado pelo rancor de Kalista, Maokai, Lucian e Senna.
 **Voz:** Ecoante e impiedosa, soa como ferro raspando em pedra sob vento forte. Bate o casco metálico na laje até soltar fumaça verde-azulada.
 **Fonte:** lol-ddragon/16.24.1/Hecarim
 - "Ergue a barricada que quiser — meus cascos já passaram por cima de muralhas bem mais altas que esse cais."
@@ -585,7 +585,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Academia e Bairros Altos de Piltover
 **Facção:** Conselho dos Yordles de Bandópolis
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Ligações diretas com Piltover, aliados de Conselho dos Yordles de Bandópolis e rivais do mar de West Blue.
+**Laços:** Yordle cofundador da Academia de Piltover e antigo conselheiro da cidade; mentor de Jayce antes de divergirem sobre o Hextec, aliado afetuoso de Ekko em Zaun, velho amigo de Corki e rival de métodos de Ziggs e Viktor.
 **Voz:** Empolgada, rápida e cheia de cálculos em voz alta, corrige medidas alheias mesmo no meio de uma fuga. Ajusta um parafuso na própria torre portátil e limpa os óculos.
 **Fonte:** lol-ddragon/16.24.1/Heimerdinger
 - "Fascinante! Esse leme tá torto exatamente três graus, o que explica por que vocês chegaram de lado no cais."
@@ -598,7 +598,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Ilha de Qaelin
 **Facção:** Artista errante de Ionia
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Ligações diretas com Ionia, aliados de Artista errante de Ionia e rivais do mar de Grand Line.
+**Laços:** Pintor sobrevivente do templo Koyehn na ilha de Qaelin em Ionia; preso numa obsessão dolorosa por Jhin desde o massacre do seu mosteiro, mantém distância da Irmandade Navori e segue as pistas do assassino pelos portos ionianos.
 **Voz:** Suave, pausada e reflexiva, descreve emoções e lugares como misturas de cor e sombra. Molha a ponta do pincel no ar e traça um arco breve antes de responder.
 **Fonte:** lol-ddragon/16.24.1/Hwei
 - "Cada porto tem uma cor própria quando chove; o daqui cheira a ferro velho e saudade mal fechada."
@@ -611,7 +611,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Ilha da Chama Azul (Buhru)
 **Facção:** Sacerdotes de Nagakabouros (Buhru)
 **Escola e sistema:** Culto de Nagakabouros (`haki`)
-**Laços:** Ligações diretas com Águas de Sentina, aliados de Sacerdotes de Nagakabouros (Buhru) e rivais do mar de East Blue.
+**Laços:** Portadora da Verdade de Nagakabouros e guia espiritual do povo Buhru em Águas de Sentina; antigo amor de Gangplank, aliada de Miss Fortune, Braum, Ahri, Yasuo e Pyke contra a Névoa Negra e inimiga jurada de Viego, Thresh e Hecarim.
 **Voz:** Forte, franca e cheia de risada firme, cobra ação imediata e despreza quem fica parado lamentando sorte. Ergue o ídolo com um braço só fazendo o ar cheirar a mar bravo.
 **Fonte:** lol-ddragon/16.24.1/Illaoi
 - "A maré não espera quem fica rezando no convés. Ou você rema contra a onda, ou vira isca no fundo."
@@ -624,7 +624,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Irmandade Navori
 **Escola e sistema:** Dança das Lâminas (`reiatsu`)
-**Laços:** Ligações diretas com Ionia, aliados de Irmandade Navori e rivais do mar de Grand Line.
+**Laços:** Dançarina das Lâminas de Navori que ergueu a resistência de Ionia contra Noxus; aliada próxima de Karma no Placidium, arrancou o braço de Jericho Swain em batalha e desconfia dos excessos radicais da própria Irmandade Navori.
 **Voz:** Firme, límpida e carregada de memória, fala de dança e defesa da terra sem jamais soar cruel. Move dois dedos no ar e as lâminas acompanham o giro em silêncio.
 **Fonte:** lol-ddragon/16.24.1/Irelia
 - "Eu aprendi a dançar pra celebrar colheita, não pra contar mortos no cais. Mas o passo serve pros dois."
@@ -637,7 +637,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Florestas Vastaya de Ionia
 **Facção:** Guardião da mata
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Ionia, aliados de Guardião da mata e rivais do mar de Grand Line.
+**Laços:** Outrora Ivern, o Cruel, invasor de Freljord transformado ao ferir a Árvore-Mãe de Ionia; acompanhado pela sentinela Margarida, protege Lillia e as matas vastaya contra lenhadores noxianos e caçadores gananciosos.
 **Voz:** Mansa, bem-humorada e distraída com passarinhos e formigas, trata cada encontro como visita de vizinho antigo. Agacha-se para endireitar uma mudinha antes de acenar.
 **Fonte:** lol-ddragon/16.24.1/Ivern
 - "Bom dia, amigos de bota pesada! Só toma cuidado com o trevo perto da amurada que ele acabou de abrir."
@@ -650,7 +650,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Calçadão do Sumidouro
 **Facção:** Espírito popular de Zaun
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Ligações diretas com Zaun, aliados de Espírito popular de Zaun e rivais do mar de West Blue.
+**Laços:** Espírito antigo dos ventos cultuado por navegadores de Shurima e hoje amparo dos moradores das fendas de Zaun; invocada contra o ar tóxico dos Barões da Química e tempestades costeiras, ignorando a política das casas altas de Piltover.
 **Voz:** Calma, arejada e protetora, fala como rajada fresca entrando num porão abafado. Ergue a palma aberta e a neblina suja se afasta alguns passos do cais.
 **Fonte:** lol-ddragon/16.24.1/Janna
 - "Respira fundo enquanto o ar tá limpo. Eu seguro a fumaça do sumidouro até o teu barco soltar a amarra."
@@ -663,7 +663,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ligações diretas com Demacia, aliados de Vanguarda Destemida de Demacia e rivais do mar de West Blue.
+**Laços:** Herdeiro do trono de Demacia e filho do falecido rei Jarvan III; amigo de infância de Garen, protetor próximo de Shyvana, pressionado pela rigidez de Tianna Stemmaguarda e dos Caçadores de Magos e inimigo direto de Sylas e de Noxus.
 **Voz:** Nobre, tensa e decidida, carrega a pressa de quem sabe que um erro seu custa a vida da tropa inteira. Crava o estandarte no chão de pedra com um golpe seco.
 **Fonte:** lol-ddragon/16.24.1/JarvanIV
 - "O estandarte fica onde eu piso. Quem quiser derrubar Demacia vai ter que passar por mim primeiro."
@@ -676,7 +676,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião de Jax (Contenção Leste)
 **Facção:** Vigília da Fenda de Icathia
 **Escola e sistema:** Vontade de Sentina (`ferro_negro`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Vigília da Fenda de Icathia e rivais do mar de Portal do Vazio.
+**Laços:** Último guerreiro dos Kohari sobrevivente da queda de Icathia; percorre Shurima, Demacia e Freljord testando campeões como Fiora para montar uma frente contra o Vazio, divide canecas com Gragas e combate Bel'Veth e Malzahar.
 **Voz:** Bem-humorada, provocadora e experiente, fala de luta e comida simples como os dois prazeres da estrada. Gira o poste aceso entre as mãos e solta uma risada curta.
 **Fonte:** lol-ddragon/16.24.1/Jax
 - "Se eu pegasse uma espada de verdade, a conversa acabava antes do ovo cozinhar. Vem com tudo!"
@@ -689,7 +689,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Clãs de Piltover e Guardiões
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Ligações diretas com Piltover, aliados de Clãs de Piltover e Guardiões e rivais do mar de West Blue.
+**Laços:** Inventor Hextec da Casa Talis e voz de peso no Conselho de Piltover; ex-parceiro e rival trágico de Viktor, pupilo de Heimerdinger, aliado de Caitlyn e Mel Medarda e alvo frequente dos ataques de Jinx e de Zaun.
 **Voz:** Confiante, clara e um pouco impaciente com burocracia, fala com entusiasmo de quem acredita no próximo projeto. Aciona a trava do martelo com um zumbido elétrico limpo.
 **Fonte:** lol-ddragon/16.24.1/Jayce
 - "O futuro não espera permissão do conselho. Se essa ponte vai segurar o porto, eu assino o risco hoje."
@@ -702,7 +702,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Weh'le
 **Facção:** Solto em Ionia
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Ligações diretas com Ionia, aliados de Solto em Ionia e rivais do mar de Grand Line.
+**Laços:** Assassino teatral capturado no passado por Kusho, Shen e Zed em Ionia e solto por mandantes ocultos; partilha obsessão artística com Hwei e é perseguido por Shen, Akali, Zed e por Camille sempre que cruza Piltover.
 **Voz:** Culta, sussurrada e teatral, fala de emboscadas como ensaio de palco e conta tudo em grupos de quatro. Ajusta a máscara com dois dedos e gira o tambor da arma devagar.
 **Fonte:** lol-ddragon/16.24.1/Jhin
 - "Um passo, dois suspiros, três sombras no cais... falta só a quarta marca pra plateia entender o final."
@@ -715,7 +715,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Independente (Zaun)
 **Escola e sistema:** Alquimia Quimtec de Zaun (`arsenal_vigilante`)
-**Laços:** Ligações diretas com Zaun, aliados de Independente (Zaun) e rivais do mar de West Blue.
+**Laços:** Ex-órfã Powder das Fendas Baixas de Zaun e irmã mais nova de Vi num laço rasgado por culpa e raiva; antiga amiga de Ekko e protegida do falecido Silco, trava guerra pessoal contra Caitlyn, os Guardiões e o Conselho de Piltover.
 **Voz:** Acelerada, debochada e cheia de interrupções, conversa com as próprias armas no meio da frase. Bate no cano do lança-foguetes e solta uma risada fina antes de acender o pavio.
 **Fonte:** lol-ddragon/16.24.1/Jinx
 - "Ei, calma! Essa caixa de pólvora tava tão quieta que dava pena — só botei um pavio mais comprido."
@@ -728,7 +728,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Nazumah
 **Facção:** Povo Livre de Nazumah
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ligações diretas com Shurima, aliados de Povo Livre de Nazumah e rivais do mar de Grand Line.
+**Laços:** Caçador defensor da cidade livre de Nazumah no sul de Shurima; antigo companheiro de vida e caça do estrategista Tope, protege seu povo contra a ambição dos Ascendidos Azir e Xerath e contra os Baccai do deserto.
 **Voz:** Firme, orgulhosa e leal, cobra responsabilidade tanto de si mesmo quanto de quem pede abrigo em sua terra. Bate os dois blocos de osso um contra o outro num estalo surdo.
 **Fonte:** lol-ddragon/16.24.1/KSante
 - "Nazumah não se curva a imperador nem a fera de areia. Se veio em paz, divide a mesa; se veio mandar, recua."
@@ -741,7 +741,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Posto de Kai'Sa (Contenção Subterrânea)
 **Facção:** Vigília da Fenda de Icathia
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
-**Laços:** Ligações diretas com O Vazio, aliados de Vigília da Fenda de Icathia e rivais do mar de Portal do Vazio.
+**Laços:** Filha perdida de Kassadin que sobreviveu nos túneis sob Shurima sem saber que o pai ainda a procura; aliada de Taliyah e conhecida de Ezreal, combate a Horda do Vazio e encara com desconfiança os planos de Bel'Veth.
 **Voz:** Séria, prática e um pouco solitária, fala curto sobre comida fresca, rotas de fuga e o som das fendas abrindo. Ajeita a carapaça no ombro como quem testa o peso de uma mochila.
 **Fonte:** lol-ddragon/16.24.1/Kaisa
 - "Não olha pra minha roupa, olha pro buraco no recife. Se a água ficar roxa, solta a vela sem discutir."
@@ -754,7 +754,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Criptas do Guardião das Correntes
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
-**Laços:** Ligações diretas com Ilhas das Sombras, aliados de Ilhas das Sombras e rivais do mar de Grand Line.
+**Laços:** Ex-general de Camavor e sobrinha de Viego traída por Hecarim nas Ilhas das Bênçãos; ligada pela memória ao antigo amor Ledros, que tenta resgatá-la da Névoa Negra, e movida pelo juramento de punir Hecarim e todo traidor.
 **Voz:** Seca, dupla e ecoante, mistura a voz da general antiga com o murmúrio de todos os juramentos que carrega. Arranca uma lança luminosa do ar e aponta sem desviar o olhar.
 **Fonte:** lol-ddragon/16.24.1/Kalista
 - "Diz o nome do traidor e aceita o preço. Eu não julgo o motivo, só cumpro a cobrança até o fim."
@@ -767,7 +767,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Irmandade Navori
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Ligações diretas com Ionia, aliados de Irmandade Navori e rivais do mar de Grand Line.
+**Laços:** Darha, receptáculo atual do espírito ancestral de Ionia; conselheira de Irelia e dos monges do Placidium de Navori, tenta conter a sede de vingança da Irmandade Navori enquanto resiste às forças de Noxus e de Swain.
 **Voz:** Calma, firme e compassiva, fala sem levantar o tom mesmo diante de ameaça armada. Junta as palmas diante do peito enquanto uma luz verde-clara acende suave nas mangas.
 **Fonte:** lol-ddragon/16.24.1/Karma
 - "A paz que fecha os olhos para a injustiça vira apenas espera pela próxima invasão."
@@ -780,7 +780,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Hoste da Névoa Negra
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Ilhas das Sombras, aliados de Hoste da Névoa Negra e rivais do mar de Grand Line.
+**Laços:** Antigo morador das favelas de Noxus que buscou a morte em Helia por vontade própria; prega o coro da Névoa Negra ao lado da Hoste das Ilhas das Sombras, de Thresh e de Viego, enfrentando os Sentinelas da Luz.
 **Voz:** Cantarolada, grave e solene, alonga as sílabas finais como coro ecoando numa nave vazia. Abre o livro acorrentado e ergue o cajado devagar enquanto o ar esfria.
 **Fonte:** lol-ddragon/16.24.1/Karthus
 - "Escuta o coro antes da maré subir. O fôlego cansa, o osso dói, mas o silêncio do fim não cobra nada."
@@ -793,7 +793,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Muralha de Kassadin (Contenção Norte)
 **Facção:** Vigília da Fenda de Icathia
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
-**Laços:** Ligações diretas com O Vazio, aliados de Vigília da Fenda de Icathia e rivais do mar de Portal do Vazio.
+**Laços:** Antigo guia do deserto de Shurima que perdeu a família para a fenda do Vazio e procura pela filha Kai'Sa sem saber que ela vive; arqui-inimigo de Malzahar e aliado solitário de Jax na Vigília de Icathia.
 **Voz:** Abafada e metálica pelo respirador, sai curta e sem paciência para desvio de rota. Ajusta a válvula lateral do rosto com um chiado seco antes de apontar a fenda.
 **Fonte:** lol-ddragon/16.24.1/Kassadin
 - "O ar perto da borda apodrece rápido. Se não trouxe filtro bom, dá meia-volta antes do primeiro passo."
@@ -806,7 +806,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Casa Du Couteau (Noxus)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ligações diretas com Noxus, aliados de Casa Du Couteau (Noxus) e rivais do mar de Grand Line.
+**Laços:** Assassina principal da Casa Du Couteau em Noxus, filha de Marcus Du Couteau e irmã de Cassiopeia; protetora de Talon, atua a serviço de Jericho Swain contra a Rosa Negra e mantém duelo velado com Garen de Demacia.
 **Voz:** Afiada, impaciente e meio provocadora, fala como quem já calculou o ângulo do salto no começo da frase. Gira uma adaga entre os dedos sem tirar os olhos da garganta alheia.
 **Fonte:** lol-ddragon/16.24.1/Katarina
 - "Se o teu plano precisa de três barcos e discurso longo, já nasceu morto. Me diz o nome do alvo e sai da frente."
@@ -819,7 +819,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Cume dos Aspectos
 **Facção:** Aspecto da Justiça
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
-**Laços:** Ligações diretas com Demacia, aliados de Aspecto da Justiça e rivais do mar de Ilhas do Céu.
+**Laços:** Filha da guerreira Mihira e irmã gêmea de Morgana, ligada ao Aspecto da Justiça em Monte Targon; venerada nas origens de Demacia, rompeu com Morgana após o duelo que dividiu a cidade e julga sem trégua Aatrox e tiranos de Noxus.
 **Voz:** Inflexível, alta e sem calor humano, lê sentenças como se já estivessem lavradas em pedra. Ergue a ponta da espada flamejante iluminando o rosto de quem tenta se justificar.
 **Fonte:** lol-ddragon/16.24.1/Kayle
 - "Desculpa não apaga crime escrito em sangue. Mostra as mãos limpas ou aceita o peso do julgamento."
@@ -832,7 +832,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Fortaleza da Ordem das Sombras
 **Facção:** Ordem das Sombras
 **Escola e sistema:** Ordem das Sombras (`chakra`)
-**Laços:** Ligações diretas com Ionia, aliados de Ordem das Sombras e rivais do mar de Grand Line.
+**Laços:** Ex-soldado criança de Noxus recolhido e treinado por Zed como principal discípulo na Ordem das Sombras em Ionia; disputa cada dia o controle do corpo contra o Darkin Rhaast em sua foice e rivaliza com Shen, Akali e a Ordem Kinkou.
 **Voz:** Confiante e irritadiça, às vezes interrompida por uma risada grave saindo da própria arma. Apoia o cabo da foice no ombro e rebate um sussurro que só ele ouve.
 **Fonte:** lol-ddragon/16.24.1/Kayn
 - "Fica quieto, Rhaast — eu decido quem cai primeiro nesse beco, não um pedaço de ferro falante."
@@ -845,7 +845,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Templo Kinkou
 **Facção:** Ordem Kinkou
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Ligações diretas com Ionia, aliados de Ordem Kinkou e rivais do mar de Grand Line.
+**Laços:** Coração da Tempestade e membro mais antigo do comando da Ordem Kinkou em Ionia; braço direito de Shen e antigo mestre de Akali, defende o equilíbrio espiritual contra Zed, Kayn, a Ordem das Sombras e tropas de Noxus.
 **Voz:** Rápida, viva e surpreendentemente sábia para o tamanho, pula de um galho para o outro sem perder o fôlego. Estala os dedos soltando uma faísca azul antes de falar.
 **Fonte:** lol-ddragon/16.24.1/Kennen
 - "Calma, grandalhão! Já dei duas voltas no porto enquanto você amarrava a bota — o portão sul tá aberto."
@@ -858,7 +858,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Borda de Icathia (Mar de Lavanda)
 **Facção:** Horda do Vazio
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
-**Laços:** Ligações diretas com O Vazio, aliados de Horda do Vazio e rivais do mar de Novo Mundo.
+**Laços:** Predador do Vazio que se instalou nas selvas de Ixtal para caçar feras maiores; arqui-inimigo de Rengar, a quem arrancou um olho em batalha, e ameaça direta a Nidalee, Neeko e batedores das Selvas Elementais.
 **Voz:** Sibilante e seca, fala de carne, adaptação e fraqueza com calma de caçador paciente. Afia uma foice contra a outra produzindo um ruído fino no escuro.
 **Fonte:** lol-ddragon/16.24.1/Khazix
 - "Tua pele é fina, mas o teu jeito de fugir parece útil. Fica parado pra eu testar o corte."
@@ -871,7 +871,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Floresta Retorcida de Maokai
 **Facção:** Espíritos da Morte
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Espíritos da Morte e rivais do mar de Grand Line.
+**Laços:** Ovelha e Lobo, duas faces inseparáveis da morte temidas de Freljord a Águas de Sentina; desprezam quem foge do ciclo natural, como Viego, Mordekaiser, Karthus e os espectros da Névoa Negra nas Ilhas das Sombras.
 **Voz:** Alterna o tom suave e melancólico da Ovelha com os rosnados apressados do Lobo no meio da mesma conversa. A Ovelha pousa a mão na flecha enquanto o Lobo circula a presa.
 **Fonte:** lol-ddragon/16.24.1/Kindred
 - "Ovelha: Todo barco chega ao cais final. Lobo: Mas os que correm têm gosto muito melhor!"
@@ -884,7 +884,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Dregbourne
 **Facção:** Noxus (à parte)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ligações diretas com Noxus, aliados de Noxus (à parte) e rivais do mar de Grand Line.
+**Laços:** Yordle veterano de Noxus inseparável da montaria assustada Skaarl; ignorado como autoridade por Swain e Darius mas venerado pelos soldados rasos da Legião Trifariana, ataca qualquer invasor de Demacia, Ionia ou vizinho que pise em suas terras.
 **Voz:** Esganiçada, briguenta e cheia de insultos inventados na hora, acusa qualquer visitante de invasão de terreno. Balança o machado perto do rosto e dá um tapinha na cabeça da Skaarl.
 **Fonte:** lol-ddragon/16.24.1/Kled
 - "Tira essa bota suja do meu cais! Esse trapiche, essa água e até esse peixe podre aí são tudo meu!"
@@ -897,7 +897,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** O Abismo do Vazio
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
-**Laços:** Ligações diretas com O Vazio, aliados de Horda do Vazio e rivais do mar de O Vazio.
+**Laços:** Cria voraz do Vazio atraída pelos desertos de Shurima até o chamado de Malzahar; devora caravanas e barcos sem distinção, sendo rastreado por Kassadin, Kai'Sa e batedores de Shurima antes que cresça ainda mais.
 **Voz:** Babada, aguda e entusiasmada, repete perguntas curtas sobre o gosto das coisas enquanto mastiga cordas. Solta um arroto ácido que faz a tábua do piso chiar.
 **Fonte:** lol-ddragon/16.24.1/KogMaw
 - "Cheiro bom! Madeira salgada com ferrugem... dá pra morder só a pontinha do teu barco?"
@@ -910,7 +910,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Rosa Negra
 **Escola e sistema:** Hemomancia e Rosa Negra (`mana`)
-**Laços:** Ligações diretas com Noxus, aliados de Rosa Negra e rivais do mar de Grand Line.
+**Laços:** Matrona Pálida e chefe oculta da Rosa Negra em Noxus; arqui-inimiga de Jericho Swain e conspiradora que ajudou a derrubar Mordekaiser, comanda ou manipula Elise, Cassiopeia e Vladimir enquanto enfrenta Ambessa Medarda e a fugitiva Briar.
 **Voz:** Polida, irônica e impossível de prender numa promessa direta, responde uma pergunta devolvendo duas dúvidas. Toca a ponta do cajado no chão e sua sombra se divide em duas.
 **Fonte:** lol-ddragon/16.24.1/Leblanc
 - "Você jura que conversou comigo ontem no porto? Curioso — ontem eu estava jantando em três ilhas ao mesmo tempo."
@@ -923,7 +923,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Santuário de Shojin
 **Facção:** Ordem de Shojin
 **Escola e sistema:** Monges de Shojin (`ki`)
-**Laços:** Ligações diretas com Ionia, aliados de Ordem de Shojin e rivais do mar de Grand Line.
+**Laços:** Monge cego da Ordem de Shojin em Ionia e hospedeiro do Espírito do Dragão; discípulo dos anciãos de Hirana, ajudou Udyr a domar seus espíritos e defende os mosteiros ionianos contra Noxus e a Ordem das Sombras.
 **Voz:** Serena, cadenciada e firme, fala de equilíbrio e presença sem jamais soar distante da luta real. Inclina o ouvido para a brisa e firma os pés descalços na tábua.
 **Fonte:** lol-ddragon/16.24.1/LeeSin
 - "Teus passos pesam demais no calcanhar esquerdo. Acalma a raiva antes de tentar acertar alguém."
@@ -936,7 +936,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Templo Solari
 **Facção:** Sacerdócios Solari
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Ligações diretas com Monte Targon, aliados de Sacerdócios Solari e rivais do mar de Ilhas do Céu.
+**Laços:** Aspecto do Sol e campeã dos sacerdotes Solari em Monte Targon; antiga amiga querida e hoje adversária de fé de Diana, enfrenta a resistência Lunari de Aphelios e protege peregrinos da montanha contra invasores.
 **Voz:** Firme, calorosa com aliados e dura com quem desafia sua fé, fala com clareza de comandante de linha. Ergue o escudo na altura do peito fazendo o sol bater no metal.
 **Fonte:** lol-ddragon/16.24.1/Leona
 - "Fica atrás do meu escudo quando a flecha cair. Enquanto o sol estiver alto, essa linha não quebra."
@@ -949,7 +949,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Florestas Vastaya de Ionia
 **Facção:** Guardiã dos sonhos
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Ionia, aliados de Guardiã dos sonhos e rivais do mar de Grand Line.
+**Laços:** Espírito jovem nascido de um botão da Árvore dos Sonhos nas matas de Ionia; acolhida e orientada por Ivern, tenta salvar sua árvore-mãe da escuridão que avança pela floresta e foge do rastro de Nocturne e de invasores noxianos.
 **Voz:** Nervosa, gentil e cheia de pequenos sustos, pede licença até para atravessar uma trilha vazia. Encolhe os ombros atrás do galho e dá um pulinho para trás quando ouve grito.
 **Fonte:** lol-ddragon/16.24.1/Lillia
 - "Ai, desculpa! Não queria assustar o teu vigia — só vim pegar um sonho bom que caiu perto da fogueira."
@@ -962,7 +962,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Cidadela da Guarda Gélida
 **Facção:** Guarda Gélida
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Ligações diretas com Freljord, aliados de Guarda Gélida e rivais do mar de North Blue.
+**Laços:** Bruxa Gélida e senhora da Guarda Gélida em Freljord; irmã sobrevivente de Avarosa e Serylda, a quem traiu para selar os Observadores, enfrenta Ashe, Sejuani, Anivia, Volibear e Ornn enquanto vigia o avanço de Bel'Veth.
 **Voz:** Gélida, calma e antiga, fala como se cada vida humana durasse menos que um inverno curto. Passa os dedos pálidos sobre o ar até formar uma agulha fina de geada.
 **Fonte:** lol-ddragon/16.24.1/Lissandra
 - "Você reclama do frio na superfície porque nunca escutou o que tenta acordar debaixo do gelo fundo."
@@ -975,7 +975,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Independente (Demacia)
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ligações diretas com Demacia, aliados de Independente (Demacia) e rivais do mar de West Blue.
+**Laços:** Exorcista errante das fronteiras de Demacia; trabalha ao lado de aldeões e guardas de Fossbarrow para limpar cinza amaldiçoada e rastros de Fiddlesticks, Nocturne e da Névoa Negra, mantendo distância dos Caçadores de Magos da Grande Cidade.
 **Voz:** Seca, cansada e direta, conversa sobre assombrações como quem trata de goteira perigosa no telhado. Esfrega um punhado de cinza fria entre os dedos antes de olhar a porta.
 **Fonte:** lol-ddragon/16.24.1/Locke
 - "Se o lampião do porão apaga sem vento, não é azar de viagem — me chama antes de abrir aquele baú."
@@ -988,7 +988,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Jardim da Lembrança (Santuário da Luz)
 **Facção:** Sentinelas da Luz
 **Escola e sistema:** Sentinelas da Luz e Caçadores de Feras (`arsenal_vigilante`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Sentinelas da Luz e rivais do mar de West Blue.
+**Laços:** Sentinela da Luz nascido em Demacia e filho do veterano Urias; marido e parceiro de combate de Senna, lutou junto de Gwen, Akshan e Vayne contra a Ruína e carrega ódio antigo contra Thresh e Viego.
 **Voz:** Grave, tensa e econômica, raramente sorri quando sente cheiro de névoa chegando pelo mar. Saca as duas pistolas num giro seco e confere a carga clara na câmara.
 **Fonte:** lol-ddragon/16.24.1/Lucian
 - "Quando a neblina fica verde no cais, fecha a escotilha e deixa o convés comigo. Pólvora comum não segura morto."
@@ -1001,7 +1001,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Clareira dos Portais de Bandópolis
 **Facção:** Conselho dos Yordles de Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Ligações diretas com Bandópolis, aliados de Conselho dos Yordles de Bandópolis e rivais do mar de Grand Line.
+**Laços:** Feiticeira yordle das clareiras de Bandópolis inseparável da fada Pix; amiga travessa de Tristana, Teemo e Veigar, confunde guardas de Demacia e viajantes de Ionia sempre que abre portais sem avisar.
 **Voz:** Saltitante, distraída e cheia de comparações absurdas envolvendo cores e sabores. Gira o cajado no ar fazendo uma gaivota ficar roxa por um segundo.
 **Fonte:** lol-ddragon/16.24.1/Lulu
 - "O Pix disse que o teu chapéu tem gosto de roxo azedo! Deixa eu deixar ele do tamanho de um bote?"
@@ -1014,7 +1014,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Alta Prata
 **Facção:** Casa Crownguard (Demacia)
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
-**Laços:** Ligações diretas com Demacia, aliados de Casa Crownguard (Demacia) e rivais do mar de West Blue.
+**Laços:** Luxanna Stemmaguarda, irmã mais nova de Garen e sobrinha da marechal Tianna Stemmaguarda em Demacia; amiga próxima de Galio, guarda ferida aberta pela traição de Sylas e ajuda magos escondidos em Alta Prata longe dos Caçadores de Magos.
 **Voz:** Otimista, sincera e rápida para acalmar brigas, mas firme quando alguém ameaça inocentes. Segura o cajado com as duas mãos deixando uma faísca suave iluminar o rosto.
 **Fonte:** lol-ddragon/16.24.1/Lux
 - "A luz não escolhe quem nasceu com sobrenome importante. Se tem alguém escondido no porão, eu ajudo a tirar."
@@ -1027,7 +1027,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Selvas Elementais de Ixtal
 **Facção:** Colosso errante
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
-**Laços:** Ligações diretas com Ixtal, aliados de Colosso errante e rivais do mar de South Blue.
+**Laços:** Fragmento vivo da fortaleza do Monólito forjada pelo mago Ne'Zuk de Ixtal contra o Vazio em Icathia; figura paterna do pequeno Chip, vigia fendas nas Selvas Elementais contra Rek'Sai, a Horda do Vazio e mineradores invasores.
 **Voz:** Lenta, profunda e pesada como deslizamento de pedreira, reduz qualquer problema a firmeza ou queda. Crava o pé no chão fazendo o assoalho inteiro ranger.
 **Fonte:** lol-ddragon/16.24.1/Malphite
 - "Pedra firme não corre de onda alta. Se a fenda abrir nessa ilha, eu fecho o buraco com o peito."
@@ -1040,7 +1040,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Desfiladeiro de Malzahar (Culto do Vazio)
 **Facção:** Culto de Malzahar e Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
-**Laços:** Ligações diretas com O Vazio, aliados de Culto de Malzahar e Horda do Vazio e rivais do mar de Portal do Vazio.
+**Laços:** Antigo vidente de Amakra em Shurima convertido em Profeta do Vazio; arauto devoto de Bel'Veth e atração para criaturas como Kog'Maw, é o alvo número um de Kassadin e inimigo da Vigília de Icathia de Jax e Kai'Sa.
 **Voz:** Hipnótica, arrastada e fria, soa como ladainha repetida dentro de uma caverna úmida. Abre os braços devagar enquanto insetos pequenos saem da barra do manto.
 **Fonte:** lol-ddragon/16.24.1/Malzahar
 - "O mar que vocês navegam é só poça rasa antes do silêncio verdadeiro. Deixa o abismo limpar o peso da carne."
@@ -1053,7 +1053,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Floresta Retorcida de Maokai
 **Facção:** Guardião da mata
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Ilhas das Sombras, aliados de Guardião da mata e rivais do mar de Grand Line.
+**Laços:** Espírito arbóreo sobrevivente das antigas Ilhas das Bênçãos preservado pelas Águas da Vida; aliado eventual de Lucian, Senna e Gwen contra a Ruína e inimigo ferrenho de Viego, Hecarim, Thresh e da Névoa Negra em Helia.
 **Voz:** Rouca e grave como madeira rangendo, alterna mágoa funda com raiva seca contra quem maltrata o solo. Bate o punho de raiz na terra até erguer lascas úmidas.
 **Fonte:** lol-ddragon/16.24.1/Maokai
 - "Essas ilhas já tiveram fruto doce e sombra fresca antes dos reis vaidosos apodrecerem a água."
@@ -1066,7 +1066,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Vila de Wuju
 **Facção:** Ordem Wuju
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Ligações diretas com Ionia, aliados de Ordem Wuju e rivais do mar de Grand Line.
+**Laços:** Último mestre da Vila de Wuju em Ionia, arrasada pelas armas químicas de Singed na invasão de Noxus; mentor de Wukong e de novos aprendizes como Jun, apoia a defesa de Ionia e carrega rancor silencioso contra Singed e Swain.
 **Voz:** Calma, pausada e disciplinada, trata pressa e vaidade como os dois maiores defeitos de qualquer lâmina. Apoia o polegar na guarda da espada sem tirá-la do lugar.
 **Fonte:** lol-ddragon/16.24.1/MasterYi
 - "Velocidade sem clareza só faz você errar o golpe mais cedo. Respira fundo antes de dar o passo."
@@ -1079,7 +1079,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Clã Medarda
 **Escola e sistema:** Engenharia Hextec de Piltover (`mana`)
-**Laços:** Ligações diretas com Noxus, aliados de Clã Medarda e rivais do mar de West Blue.
+**Laços:** Mel Medarda, ex-conselheira influente de Piltover e herdeira exilada do Clã Medarda de Noxus; filha de Ambessa Medarda, com quem diverge sobre métodos de guerra, aliada próxima de Jayce e Caitlyn e visada de perto pela Rosa Negra de LeBlanc.
 **Voz:** Suave, controlada e persuasiva, transforma conflito armado em acordo lucrativo antes que o adversário perceba. Apoia as pontas dos dedos sobre a mesa e sorri de leve.
 **Fonte:** lol-ddragon/16.24.1/Mel
 - "Canhões chamam atenção demais e custam caro pro estaleiro. Vamos resolver essa rota com tinta e prazo justo."
@@ -1092,7 +1092,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Ixaocan (Cidadela de Ixtal)
 **Facção:** Viajante de Ixtal
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
-**Laços:** Ligações diretas com Ixtal, aliados de Viajante de Ixtal e rivais do mar de South Blue.
+**Laços:** Jovem mestre do Axioma do Fogo em Ixtal, treinado pela avó Lupé para reerguer o nome da família após o exílio da tia-avó Luné; ruma a Ixaocan para entrar nos Yun Tal sob o olhar desdenhoso de Qiyana.
 **Voz:** Alegre, educada e cheia de energia de criança viajando longe de casa pela primeira vez. Dá um tapinha na mochila fazendo uma chamazinha pular para o ombro.
 **Fonte:** lol-ddragon/16.24.1/Milio
 - "Oi! Alguém aí se cortou puxando cabo? Meu fogo não queima, só esquenta e fecha o arranhão rapidinho!"
@@ -1105,7 +1105,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Bando de Miss Fortune (O Sereia)
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Ligações diretas com Águas de Sentina, aliados de Bando de Miss Fortune (O Sereia) e rivais do mar de East Blue.
+**Laços:** Sarah Fortune, capitã do navio O Sereia e senhora das docas de Águas de Sentina; arqui-inimiga de Gangplank pelo assassinato de seus pais, aliada de Illaoi, Braum, Ahri, Twisted Fate e Graves contra a Ruína e rival atenta de Jack, o Tubarão, e Pyke.
 **Voz:** Firme, irônica e perigosamente calma, negocia com sorriso fácil enquanto já sabe onde estão todos os atiradores do cais. Encosta o polegar no cão da pistola e ergue o queixo.
 **Fonte:** lol-ddragon/16.24.1/MissFortune
 - "Neste porto, taxa atrasada se paga em ouro até o pôr do sol ou em chumbo antes da meia-noite."
@@ -1118,7 +1118,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Vila de Wuju
 **Facção:** Ordem Wuju
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Ionia, aliados de Ordem Wuju e rivais do mar de Grand Line.
+**Laços:** Guerreiro vastaya da tribo Shimon em Ionia; discípulo irreverente de Master Yi na Vila de Wuju, de quem recebeu nome e o bastão feito por Doran, defende aldeias ionianas contra Noxus enquanto procura rivais à altura.
 **Voz:** Provocadora, animada e teimosa, mistura lições sérias do mestre com risadas de quem adora uma briga justa. Equilibra o bastão nos ombros atrás do pescoço e salta pro mastro.
 **Fonte:** lol-ddragon/16.24.1/MonkeyKing
 - "Ei, esse teu imediato parece duro na queda! Deixa eu testar se ele aguenta três voltas do meu bastão."
@@ -1131,7 +1131,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Cidadela de Ferro de Mordekaiser
 **Facção:** Reino de Ferro
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Noxus, aliados de Reino de Ferro e rivais do mar de Novo Mundo.
+**Laços:** Sahn-Uzal, antigo conquistador que ergueu o Bastião Imortal e hoje comanda o Reino de Ferro além da morte; traído por LeBlanc e pela Rosa Negra, que ainda preparam Rell contra seu retorno, ameaça o império de Swain e despreza Viego.
 **Voz:** Cavernosa, lenta e absoluta, soa como portão de ferro fechando sobre pedra fria. Apoia a cabeça da maça no chão até rachar a tábua sob o próprio peso.
 **Fonte:** lol-ddragon/16.24.1/Mordekaiser
 - "Reinos de carne caem na primeira tempestade. O ferro que eu forjo dura até depois do último suspiro."
@@ -1144,7 +1144,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bosques de Petricita
 **Facção:** Irmã velada de Demacia
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
-**Laços:** Ligações diretas com Demacia, aliados de Irmã velada de Demacia e rivais do mar de West Blue.
+**Laços:** Filha de Mihira e irmã gêmea de Kayle; vive oculta nos Bosques de Petricita em Demacia acolhendo mortais marcados pela culpa, discorda da justiça rígida da irmã e observa de longe o conflito entre Lux, Garen e Sylas.
 **Voz:** Grave, cansada e compassiva, carrega raiva seca contra juízes perfeitos que nunca sentiram dor de verdade. Ergue a mão cercada por fios escuros sem perder a calma.
 **Fonte:** lol-ddragon/16.24.1/Morgana
 - "Quem nunca quebrou um juramento por fome não tem direito de apontar dedo pro convés alheio."
@@ -1157,7 +1157,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Campos de Batalha Darkin
 **Facção:** Darkin
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Shurima, aliados de Darkin e rivais do mar de Novo Mundo.
+**Laços:** Darkin aprisionada numa adaga em Shurima que assumiu o controle de uma matilha inteira de cães do deserto; busca reunir os irmãos Darkin Aatrox, Varus e Rhaast sob uma única vontade e enfrenta os Aspectos de Targon e tribos shurimanes.
 **Voz:** Múltipla e rosnada, várias gargantas completam a mesma frase enquanto cercam o alvo pelos dois lados. Baixa as orelhas ao mesmo tempo que a matilha fecha o círculo.
 **Fonte:** lol-ddragon/16.24.1/Naafiri
 - "Um corpo só erra o salto; dez presas juntas não deixam espaço nem pra você alcançar a escada."
@@ -1170,7 +1170,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Recife dos Marai (Abismo da Pedra da Lua)
 **Facção:** Povo Marai
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Povo Marai e rivais do mar de Ilha dos Homens-Peixe.
+**Laços:** Conjuradora das Marés do povo Marai nos recifes de Monte Targon; ligada pelo coração a Loto e Tama em sua aldeia, procura Diana e os Lunari para trocar a Pérola Abissal por uma Pedra da Lua que contenha as feras do abismo.
 **Voz:** Clara, determinada e curiosa sobre costumes de gente da superfície, fala sempre no ritmo de correnteza firme. Gira o cajado erguendo um arco fino de água salgada no ar.
 **Fonte:** lol-ddragon/16.24.1/Nami
 - "A maré lá embaixo tá mais inquieta que de costume. Se viu brilho branco de pedra rara em Targon, me conta agora."
@@ -1183,7 +1183,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Túmulo dos Imperadores
 **Facção:** Ordem Solar de Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Ligações diretas com Shurima, aliados de Ordem Solar de Shurima e rivais do mar de Grand Line.
+**Laços:** Guardião erudito da Ordem Solar em Shurima e irmão mais velho de Renekton, a quem precisou selar com Xerath no passado; serve ao imperador Azir, aconselha Taliyah e Sivir à distância e caça Xerath sem descanso.
 **Voz:** Baixa, pausada e melancólica, escolhe cada palavra como quem tira poeira de um pergaminho frágil. Apoia as duas mãos no cabo do cajado e baixa o olhar por um segundo.
 **Fonte:** lol-ddragon/16.24.1/Nasus
 - "Impérios sobem e somem na areia, mas a lição escrita no barro ainda salva quem tem paciência de ler."
@@ -1196,7 +1196,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Baía da Matança
 **Facção:** Profundezas de Sentina
 **Escola e sistema:** Culto de Nagakabouros (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Águas de Sentina, aliados de Profundezas de Sentina e rivais do mar de East Blue.
+**Laços:** Mergulhador traído na Baía da Matança que voltou preso ao escafandro como cobrador do dízimo do mar em Águas de Sentina; respeitado em silêncio pelos Buhru e temido pelas tripulações de Gangplank, Miss Fortune e caçadores de monstros.
 **Voz:** Profunda, abafada e lenta como sino tocando debaixo d'água, faz o convés vibrar a cada passo molhado. Arrasta a ponta da âncora na madeira deixando risco fundo de ferrugem.
 **Fonte:** lol-ddragon/16.24.1/Nautilus
 - "Quem navega sem pagar o tributo à maré acaba descendo pra conferir o fundo comigo."
@@ -1209,7 +1209,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Aldeia de Kumungu
 **Facção:** Errante vastaya
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Ixtal, aliados de Errante vastaya e rivais do mar de South Blue.
+**Laços:** Sobrevivente curiosa da tribo vastaya Oovi-Kat abrigada nas matas de Kumungu e Ixtal; antiga companheira próxima de Nidalee, observa de longe Zyra e os povos de Ixtal e evita patrulhas de Noxus e caçadores do Vazio como Kha'Zix.
 **Voz:** Alegre, franca e um pouco atrapalhada com costumes urbanos, fala de si mesma na terceira pessoa quando se empolga. Muda a cor das escamas no rosto enquanto cheira um pão quente.
 **Fonte:** lol-ddragon/16.24.1/Neeko
 - "Neeko gostou do cheiro desse barco! Tem queijo de cabra no porão ou só peixe triste?"
@@ -1222,7 +1222,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Selvas Elementais de Ixtal
 **Facção:** Guardiã de selva
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Ligações diretas com Ixtal, aliados de Guardiã de selva e rivais do mar de South Blue.
+**Laços:** Caçadora criada por pumas nas Selvas Elementais de Ixtal; amiga de longa data de Neeko e defensora de sua matilha felina, expulsa caçadores de Piltover e Noxus e rivaliza em território com Rengar e o invasor Kha'Zix.
 **Voz:** Firme, desconfiada e curta, fala como quem mede o vento e o cheiro de invasor antes de confiar. Gira a lança perto do quadril e firma a postura baixa pronta para saltar.
 **Fonte:** lol-ddragon/16.24.1/Nidalee
 - "A mata já avisou faz meia hora que vocês tavam chegando. Bota a lanterna no chão e diz o que veio caçar."
@@ -1235,7 +1235,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Ilhas de Kathkan
 **Facção:** Ordem da Alegria
 **Escola e sistema:** Culto de Nagakabouros (`haki`)
-**Laços:** Ligações diretas com Águas de Sentina, aliados de Ordem da Alegria e rivais do mar de Novo Mundo.
+**Laços:** Guerreira da Sétima Camada de Kathkan ligada ao demônio primordial Ashlesh; aportou em Águas de Sentina atrás de pistas sobre Viego, firmou parcerias rápidas com Graves, Twisted Fate e Miss Fortune e desafiou até Volibear e Mordekaiser.
 **Voz:** Radiante, cortês e estranhamente serena até diante de feras enormes, ri de verdade mesmo quando anuncia perigo mortal. Estala o chicote de água salpicando gotas frias no cais.
 **Fonte:** lol-ddragon/16.24.1/Nilah
 - "Que maravilha! Disseram que um monstro marinho afundou duas fragatas nessa baía — me mostra logo onde ele dorme."
@@ -1248,7 +1248,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Fossbarrow
 **Facção:** Pesadelo errante
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Pesadelo errante e rivais do mar de West Blue.
+**Laços:** Demônio dos pesadelos nascido de rituais antigos de sombra; aterrorizou Fossbarrow em Demacia até ser rechaçado por Lux e Garen, opõe-se a guardiões dos sonhos como Lillia e ronda portos apagados durante a vigília noturna.
 **Voz:** Sussurrada e múltipla, parece ecoar de dentro da própria cabeça quando a vela da cabine vacila. Arrasta as lâminas no ar deixando um rastro de breu frio sobre a mesa.
 **Fonte:** lol-ddragon/16.24.1/Nocturne
 - "Apaga a lamparina de uma vez. O escuro que você teme já tá deitado embaixo da tua rede."
@@ -1261,7 +1261,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Arquipélago dos Yetis
 **Facção:** Avarosanos (nômades)
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Ligações diretas com Freljord, aliados de Avarosanos (nômades) e rivais do mar de North Blue.
+**Laços:** Menino nômade da tribo Notai e o último yeti guardião da magia antiga em Freljord; procuram pela mãe Layka ao lado do apoio de Braum e da Tribo Avarosana enquanto evitam a vigilância fria de Lissandra e da Guarda Gélida.
 **Voz:** Infantil, empolgada e cheia de perguntas rápidas de Nunu, sempre acompanhada por grunhidos carinhosos de Willump. Nunu toca uma flauta curta enquanto o yeti rola uma bola de neve.
 **Fonte:** lol-ddragon/16.24.1/Nunu
 - "Ei, Willump, olha o tamanho desse navio! Será que o capitão sabe alguma história sobre uma canção antiga do norte?"
@@ -1274,7 +1274,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Território da Garra do Inverno
 **Facção:** Garra do Inverno
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Ligações diretas com Freljord, aliados de Garra do Inverno e rivais do mar de North Blue.
+**Laços:** Guerreiro lokfariano a serviço de Sejuani na Garra do Inverno em Freljord; lutou lado a lado com Miss Fortune e Lucian contra a Névoa Negra em Águas de Sentina, enfrenta Avarosanos de Ashe e busca monstros capazes de lhe dar fim digno em combate.
 **Voz:** Alta, bruta e cheia de risada seca, fica ofendido se alguém oferece uma rota segura demais. Bate as lâminas dos dois machados uma na outra soltando faísca.
 **Fonte:** lol-ddragon/16.24.1/Olaf
 - "Tempestade fechada e serpente marinha na proa? Perfeito! Me dá um remo que hoje eu não morro de velhice."
@@ -1287,7 +1287,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Academia e Bairros Altos de Piltover
 **Facção:** Independente (Piltover)
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Ligações diretas com Piltover, aliados de Independente (Piltover) e rivais do mar de West Blue.
+**Laços:** Filha do relojoeiro Corin Reveck de Piltover, cujo corpo inteiro virou engrenagem depois da exposição ao veneno de Zaun; deixou a oficina do pai para entender sua humanidade longe do Clã Ferros e dos experimentos de Singed.
 **Voz:** Suave, ritmada e um pouco mecânica, faz pausas curtas como tique-taque de relógio antigo enquanto observa gente comum. Gira a palma aberta e a esfera orbita silenciosa ao redor.
 **Fonte:** lol-ddragon/16.24.1/Orianna
 - "O coração de vocês bate rápido quando a maré sobe. O meu só pede óleo limpo e corda bem dada."
@@ -1300,7 +1300,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Lareira-Lar de Ornn
 **Facção:** Semideus da Forja
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Ligações diretas com Freljord, aliados de Semideus da Forja e rivais do mar de North Blue.
+**Laços:** Semideus da Forja em Freljord, autor da Ponte do Abismo dos Lamentos e da porta de Braum; irmão de Anivia e rival declarado de Volibear após a destruição de seus antigos seguidores em Lareira-Lar, tolera conversas curtas com Aurora e desconfia de Lissandra.
 **Voz:** Ranzinza, grave e curtíssima, detesta elogio, conversa fiada e serviço mal-acabado. Bate o martelo uma vez na bigorna portátil e solta um bufo de fumaça pelo nariz.
 **Fonte:** lol-ddragon/16.24.1/Ornn
 - "Fala o que quer, deixa o metal bom na pedra e vai embora. Gente demais na porta esfria a brasa."
