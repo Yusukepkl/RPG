@@ -1,105 +1,505 @@
 {
   "lote": 23,
   "nomes": {
-    "JT-1456": { "nome": "Bússola de Chumbo Torta", "trocar": [] },
-    "JT-1457": { "nome": "Cais de Água Parada", "trocar": [] },
-    "JT-1458": { "nome": "Gota no Vidro da Vigia", "trocar": [] },
-    "JT-1459": { "nome": "Maré de Chita Branca", "trocar": [] },
-    "JT-1460": { "nome": "Nó de Corda Frouxo", "trocar": [] },
-    "JT-1461": { "nome": "Procissão dos Faróis Apagados", "trocar": [] },
-    "JT-1462": { "nome": "Tábua de Balanço Quebrado", "trocar": [] },
-    "JT-1463": { "nome": "Três Palmos de Estopa", "trocar": [] },
-    "JT-1464": { "nome": "Tosse de Casco Velho", "trocar": [] },
-    "JT-1465": { "nome": "Alvorada de Breu Mole", "trocar": [] },
-    "JT-1466": { "nome": "Liturgia do Porto Submerso", "trocar": [] },
-    "JT-1467": { "nome": "Grão de Sal no Canto do Olho", "trocar": [] },
-    "JT-1468": { "nome": "Balança dos Nomes Trocados", "trocar": [] },
-    "JT-1469": { "nome": "Sermão da Caldeira Seca", "trocar": [] },
-    "JT-1470": { "nome": "Valsa da Ampulheta Vazia", "trocar": [] },
-    "JT-1471": { "nome": "Toldo de Tinta Fria", "trocar": [] },
-    "JT-1472": { "nome": "Gargalo de Garrafa Verde", "trocar": [] },
-    "JT-1473": { "nome": "Passo em Tábuas Trocadas", "trocar": [] },
-    "JT-1474": { "nome": "Bafo de Turfa Seca", "trocar": [] },
-    "JT-1475": { "nome": "Assobio nos Gornes", "trocar": [] },
-    "JT-1476": { "nome": "Fio de Óleo na Poça", "trocar": [] },
-    "JT-1477": { "nome": "Juramento da Língua de Ferro", "trocar": [] },
-    "JT-1478": { "nome": "Paredão de Cortina Úmida", "trocar": [] },
-    "JT-1479": { "nome": "Riso de Baixo do Alçapão", "trocar": [] },
-    "JT-1480": { "nome": "Rastro de Pegada Torta", "trocar": [] },
-    "JT-1481": { "nome": "Paredão de Cabos Cruzados", "trocar": [] },
-    "JT-1482": { "nome": "Cama de Algas Ásperas", "trocar": [] },
-    "JT-1483": { "nome": "Bacia de Zinco Batida", "trocar": [] },
-    "JT-1484": { "nome": "Barris de Salmoura Azeda", "trocar": [] },
-    "JT-1485": { "nome": "Tique de Barômetro Velho", "trocar": [] },
-    "JT-1486": { "nome": "Sombra de Gaivota Baixa", "trocar": [] },
-    "JT-1487": { "nome": "Cara no Fundo da Caneca", "trocar": [] },
-    "JT-1488": { "nome": "Faísca na Ponta do Cigarro", "trocar": [] },
-    "JT-1489": { "nome": "Cerco dos Dois Recifes", "trocar": [] },
-    "JT-1490": { "nome": "Vigília do Horizonte Torto", "trocar": [] },
-    "JT-1491": { "nome": "Brasa Falsa na Gola", "trocar": [] },
-    "JT-1492": { "nome": "Casca de Cera no Dedo", "trocar": [] },
-    "JT-1493": { "nome": "Duas Proas na Mesma Onda", "trocar": [] },
-    "JT-1494": { "nome": "Cipó de Sargaço Vivo", "trocar": [] },
-    "JT-1495": { "nome": "Balaio de Vidro Moído", "trocar": [] },
-    "JT-1496": { "nome": "Arrasto de Corrente Solta", "trocar": [] },
-    "JT-1497": { "nome": "Degrau de Espuma Falsa", "trocar": [] },
-    "JT-1498": { "nome": "Bater de Pano Solto", "trocar": [] },
-    "JT-1499": { "nome": "Três Portas no Mesmo Corredor", "trocar": [] },
-    "JT-1500": { "nome": "Frio de Porão de Gelo", "trocar": [] },
-    "JT-1501": { "nome": "Mosca no Cacho de Banana", "trocar": [] },
-    "JT-1502": { "nome": "Galerna de Vento Morto", "trocar": [] },
-    "JT-1503": { "nome": "Lousa de Giz Borrado", "trocar": [] },
-    "JT-1504": { "nome": "Silêncio de Fundo de Baía", "trocar": [] },
-    "JT-1505": { "nome": "Farsa das Lanternas Gêmeas", "trocar": [] },
-    "JT-1506": { "nome": "Teto de Cobre sobre a Baía", "trocar": [] },
-    "JT-1507": { "nome": "Medida Torta da Bainha", "trocar": [] },
-    "JT-1508": { "nome": "Estalo de Rolha Longe", "trocar": [] },
-    "JT-1509": { "nome": "Marcha dos Cascos Sem Velame", "trocar": [] },
-    "JT-1510": { "nome": "Puxão no Cadarço da Bota", "trocar": [] },
-    "JT-1511": { "nome": "Galeria das Faces de Sal", "trocar": [] },
-    "JT-1512": { "nome": "Cinta de Estopa Seca", "trocar": [] },
-    "JT-1513": { "nome": "Chocalho de Botões no Convés", "trocar": [] },
-    "JT-1514": { "nome": "Festa do Navio Queimado", "trocar": [] },
-    "JT-1515": { "nome": "Mortalha do Vento Parado", "trocar": [] },
-    "JT-1516": { "nome": "Alça de Fardo Molhado", "trocar": [] },
-    "JT-1517": { "nome": "Fresta de Cortina Verde", "trocar": [] },
-    "JT-1518": { "nome": "Baile das Bússolas Loucas", "trocar": [] },
-    "JT-1519": { "nome": "Giro de Corredor Curto", "trocar": [] },
-    "JT-1520": { "nome": "Água Rasa em Tanque Fundo", "trocar": [] },
-    "JT-1521": { "nome": "Tambor de Couro Rachado", "trocar": [] },
-    "JT-1522": { "nome": "Sussurro de Remos no Escuro", "trocar": [] },
-    "JT-1523": { "nome": "Armário de Lona Molhada", "trocar": [] },
-    "JT-1524": { "nome": "Tribunal dos Timoneiros Cegos", "trocar": [] },
-    "JT-1525": { "nome": "Passo de Quem Já Saiu", "trocar": [] },
-    "JT-1526": { "nome": "Quadro de Âncoras Tortas", "trocar": [] },
-    "JT-1527": { "nome": "Rede de Fio Invisível", "trocar": [] },
-    "JT-1528": { "nome": "Sol de Meio-Dia Sem Calor", "trocar": [] },
-    "JT-1529": { "nome": "Briga de Remos no Trapiche", "trocar": [] },
-    "JT-1530": { "nome": "Gosto de Sabão na Língua", "trocar": [] },
-    "JT-1531": { "nome": "Caco de Concha no Sapato", "trocar": [] },
-    "JT-1532": { "nome": "Grito do Vigia Ausente", "trocar": [] },
-    "JT-1533": { "nome": "Rua das Portas sem Maçaneta", "trocar": [] },
-    "JT-1534": { "nome": "Tilintar de Moeda Falsa", "trocar": [] },
-    "JT-1535": { "nome": "Sombra ao Avesso", "trocar": [] },
-    "JT-1536": { "nome": "Bolha Estourada no Balde", "trocar": [] },
-    "JT-1537": { "nome": "Banquete dos Barris Abertos", "trocar": [] },
-    "JT-1538": { "nome": "Pingo de Tinta no Olho", "trocar": [] },
-    "JT-1539": { "nome": "Vulto em Cima da Verga", "trocar": [] },
-    "JT-1540": { "nome": "Cortejo da Bandeira Raspada", "trocar": [] },
-    "JT-1541": { "nome": "Rosto de Outro na Janela", "trocar": [] },
-    "JT-1542": { "nome": "Ilha em Círculo Fechado", "trocar": [] },
-    "JT-1543": { "nome": "Alvorada dos Mastros Partidos", "trocar": [] },
-    "JT-1544": { "nome": "Pano Cru na Garganta", "trocar": [] },
-    "JT-1545": { "nome": "Camisa de Cal Seca", "trocar": [] },
-    "JT-1546": { "nome": "Cachimbo Apagado no Escuro", "trocar": [] },
-    "JT-1547": { "nome": "Esteira de Barco Ausente", "trocar": [] },
-    "JT-1548": { "nome": "Coro das Velas Mudas", "trocar": [] },
-    "JT-1549": { "nome": "Goteira de Vinagre no Teto", "trocar": [] },
-    "JT-1550": { "nome": "Chamado do Fundo Seco", "trocar": [] },
-    "JT-1551": { "nome": "Recado no Vento Errado", "trocar": [] },
-    "JT-1552": { "nome": "Calçamento de Sebo Mole", "trocar": [] },
-    "JT-1553": { "nome": "Piscada de Lanterna Atrás", "trocar": [] },
-    "JT-1554": { "nome": "Baía Sem Margens", "trocar": [] },
-    "JT-1555": { "nome": "Despertar da Maré Invertida", "trocar": [] }
+    "JT-1456": {
+      "nome": "Bússola de Chumbo Torta",
+      "trocar": [],
+      "antigo": "Moeda de Dois Brilhos — Forma 8"
+    },
+    "JT-1457": {
+      "nome": "Cais de Água Parada",
+      "trocar": [],
+      "antigo": "Nevoeiro das Profundezas — Forma 7"
+    },
+    "JT-1458": {
+      "nome": "Gota no Vidro da Vigia",
+      "trocar": [],
+      "antigo": "Espelho de Cristal — Forma 10"
+    },
+    "JT-1459": {
+      "nome": "Maré de Chita Branca",
+      "trocar": [],
+      "antigo": "Vazio de Jade — Forma 9"
+    },
+    "JT-1460": {
+      "nome": "Nó de Corda Frouxo",
+      "trocar": [],
+      "antigo": "Sombra da Cicatriz — Forma 8"
+    },
+    "JT-1461": {
+      "nome": "Procissão dos Faróis Apagados",
+      "trocar": [],
+      "antigo": "Chuva da Fênix — Forma 7"
+    },
+    "JT-1462": {
+      "nome": "Tábua de Balanço Quebrado",
+      "trocar": [],
+      "antigo": "Reflexo do Relâmpago — Forma 7"
+    },
+    "JT-1463": {
+      "nome": "Três Palmos de Estopa",
+      "trocar": [],
+      "antigo": "Vulto de Prata — Forma 9"
+    },
+    "JT-1464": {
+      "nome": "Tosse de Casco Velho",
+      "trocar": [],
+      "antigo": "Eco do Dragão — Forma 3"
+    },
+    "JT-1465": {
+      "nome": "Alvorada de Breu Mole",
+      "trocar": [],
+      "antigo": "Vulto de Cinzas — Forma 10"
+    },
+    "JT-1466": {
+      "nome": "Liturgia do Porto Submerso",
+      "trocar": [],
+      "antigo": "Prisão de Areia — Forma 8"
+    },
+    "JT-1467": {
+      "nome": "Grão de Sal no Canto do Olho",
+      "trocar": [],
+      "antigo": "Chiado de Casca Seca — Forma 8"
+    },
+    "JT-1468": {
+      "nome": "Balança dos Nomes Trocados",
+      "trocar": [],
+      "antigo": "Eclipse do Oeste — Forma 6"
+    },
+    "JT-1469": {
+      "nome": "Sermão da Caldeira Seca",
+      "trocar": [],
+      "antigo": "Sussurro de Pólvora — Forma 5"
+    },
+    "JT-1470": {
+      "nome": "Valsa da Ampulheta Vazia",
+      "trocar": [],
+      "antigo": "Canção do Sol Poente — Forma 4"
+    },
+    "JT-1471": {
+      "nome": "Toldo de Tinta Fria",
+      "trocar": [],
+      "antigo": "Véu de Fumaça — Forma 9"
+    },
+    "JT-1472": {
+      "nome": "Gargalo de Garrafa Verde",
+      "trocar": [],
+      "antigo": "Reflexo do Trovão — Forma 7"
+    },
+    "JT-1473": {
+      "nome": "Passo em Tábuas Trocadas",
+      "trocar": [],
+      "antigo": "Dobra de Escama Fria — Forma 5"
+    },
+    "JT-1474": {
+      "nome": "Bafo de Turfa Seca",
+      "trocar": [],
+      "antigo": "Espectro da Alvorada — Forma 5"
+    },
+    "JT-1475": {
+      "nome": "Assobio nos Gornes",
+      "trocar": [],
+      "antigo": "Eco da Fênix — Forma 4"
+    },
+    "JT-1476": {
+      "nome": "Fio de Óleo na Poça",
+      "trocar": [],
+      "antigo": "Vazio de Prata — Forma 4"
+    },
+    "JT-1477": {
+      "nome": "Juramento da Língua de Ferro",
+      "trocar": [],
+      "antigo": "Eclipse do Juramento — Forma 2"
+    },
+    "JT-1478": {
+      "nome": "Paredão de Cortina Úmida",
+      "trocar": [],
+      "antigo": "Labirinto do Relâmpago — Forma 3"
+    },
+    "JT-1479": {
+      "nome": "Riso de Baixo do Alçapão",
+      "trocar": [],
+      "antigo": "Véu do Leste — Forma 8"
+    },
+    "JT-1480": {
+      "nome": "Rastro de Pegada Torta",
+      "trocar": [],
+      "antigo": "Eco do Falcão — Forma 4"
+    },
+    "JT-1481": {
+      "nome": "Paredão de Cabos Cruzados",
+      "trocar": [],
+      "antigo": "Labirinto do Corvo — Forma 2"
+    },
+    "JT-1482": {
+      "nome": "Cama de Algas Ásperas",
+      "trocar": [],
+      "antigo": "Pesadelo do Corvo — Forma 2"
+    },
+    "JT-1483": {
+      "nome": "Bacia de Zinco Batida",
+      "trocar": [],
+      "antigo": "Sino do Redemoinho — Forma 3"
+    },
+    "JT-1484": {
+      "nome": "Barris de Salmoura Azeda",
+      "trocar": [],
+      "antigo": "Pesadelo de Fumaça — Forma 5"
+    },
+    "JT-1485": {
+      "nome": "Tique de Barômetro Velho",
+      "trocar": [],
+      "antigo": "Sino do Leste — Forma 7"
+    },
+    "JT-1486": {
+      "nome": "Sombra de Gaivota Baixa",
+      "trocar": [],
+      "antigo": "Eclipse do Sol Poente — Forma 9"
+    },
+    "JT-1487": {
+      "nome": "Cara no Fundo da Caneca",
+      "trocar": [],
+      "antigo": "Reflexo de Bronze — Forma 10"
+    },
+    "JT-1488": {
+      "nome": "Faísca na Ponta do Cigarro",
+      "trocar": [],
+      "antigo": "Eclipse do Eclipse — Forma 7"
+    },
+    "JT-1489": {
+      "nome": "Cerco dos Dois Recifes",
+      "trocar": [],
+      "antigo": "Vulto de Espinhos — Forma 10"
+    },
+    "JT-1490": {
+      "nome": "Vigília do Horizonte Torto",
+      "trocar": [],
+      "antigo": "Olhar do Leste — Forma 5"
+    },
+    "JT-1491": {
+      "nome": "Brasa Falsa na Gola",
+      "trocar": [],
+      "antigo": "Chuva da Cicatriz — Forma 6"
+    },
+    "JT-1492": {
+      "nome": "Casca de Cera no Dedo",
+      "trocar": [],
+      "antigo": "Corda de Poeira Cega — Forma 4"
+    },
+    "JT-1493": {
+      "nome": "Duas Proas na Mesma Onda",
+      "trocar": [],
+      "antigo": "Reflexo do Eclipse — Forma 5"
+    },
+    "JT-1494": {
+      "nome": "Cipó de Sargaço Vivo",
+      "trocar": [],
+      "antigo": "Chuva da Serpente — Forma 3"
+    },
+    "JT-1495": {
+      "nome": "Balaio de Vidro Moído",
+      "trocar": [],
+      "antigo": "Chuva de Espinhos — Forma 3"
+    },
+    "JT-1496": {
+      "nome": "Arrasto de Corrente Solta",
+      "trocar": [],
+      "antigo": "Pesadelo de Ferro — Forma 2"
+    },
+    "JT-1497": {
+      "nome": "Degrau de Espuma Falsa",
+      "trocar": [],
+      "antigo": "Reflexo da Maré Alta — Forma 7"
+    },
+    "JT-1498": {
+      "nome": "Bater de Pano Solto",
+      "trocar": [],
+      "antigo": "Canção da Cachoeira — Forma 8"
+    },
+    "JT-1499": {
+      "nome": "Três Portas no Mesmo Corredor",
+      "trocar": [],
+      "antigo": "Labirinto da Raposa — Forma 8"
+    },
+    "JT-1500": {
+      "nome": "Frio de Porão de Gelo",
+      "trocar": [],
+      "antigo": "Prisão de Geada — Forma 4"
+    },
+    "JT-1501": {
+      "nome": "Mosca no Cacho de Banana",
+      "trocar": [],
+      "antigo": "Eclipse do Sol Poente — Forma 4"
+    },
+    "JT-1502": {
+      "nome": "Galerna de Vento Morto",
+      "trocar": [],
+      "antigo": "Pesadelo da Maré Alta — Forma 9"
+    },
+    "JT-1503": {
+      "nome": "Lousa de Giz Borrado",
+      "trocar": [],
+      "antigo": "Nevoeiro de Jade — Forma 7"
+    },
+    "JT-1504": {
+      "nome": "Silêncio de Fundo de Baía",
+      "trocar": [],
+      "antigo": "Calma de Poço Parado — Forma 7"
+    },
+    "JT-1505": {
+      "nome": "Farsa das Lanternas Gêmeas",
+      "trocar": [],
+      "antigo": "Sino da Raposa — Forma 7"
+    },
+    "JT-1506": {
+      "nome": "Teto de Cobre sobre a Baía",
+      "trocar": [],
+      "antigo": "Véu do Céu Aberto — Forma 10"
+    },
+    "JT-1507": {
+      "nome": "Medida Torta da Bainha",
+      "trocar": [],
+      "antigo": "Reflexo de Ferro — Forma 4"
+    },
+    "JT-1508": {
+      "nome": "Estalo de Rolha Longe",
+      "trocar": [],
+      "antigo": "Sino do Falcão — Forma 3"
+    },
+    "JT-1509": {
+      "nome": "Marcha dos Cascos Sem Velame",
+      "trocar": [],
+      "antigo": "Sombra do Tigre — Forma 8"
+    },
+    "JT-1510": {
+      "nome": "Puxão no Cadarço da Bota",
+      "trocar": [],
+      "antigo": "Fio do Tigre — Forma 7"
+    },
+    "JT-1511": {
+      "nome": "Galeria das Faces de Sal",
+      "trocar": [],
+      "antigo": "Espelho de Chumbo — Forma 7"
+    },
+    "JT-1512": {
+      "nome": "Cinta de Estopa Seca",
+      "trocar": [],
+      "antigo": "Prisão de Areia — Forma 3"
+    },
+    "JT-1513": {
+      "nome": "Chocalho de Botões no Convés",
+      "trocar": [],
+      "antigo": "Chuva de Prata — Forma 10"
+    },
+    "JT-1514": {
+      "nome": "Festa do Navio Queimado",
+      "trocar": [],
+      "antigo": "Miragem da Cicatriz — Forma 6"
+    },
+    "JT-1515": {
+      "nome": "Mortalha do Vento Parado",
+      "trocar": [],
+      "antigo": "Vulto do Lobo — Forma 7"
+    },
+    "JT-1516": {
+      "nome": "Alça de Fardo Molhado",
+      "trocar": [],
+      "antigo": "Espectro de Chumbo — Forma 10"
+    },
+    "JT-1517": {
+      "nome": "Fresta de Cortina Verde",
+      "trocar": [],
+      "antigo": "Eclipse de Jade — Forma 8"
+    },
+    "JT-1518": {
+      "nome": "Baile das Bússolas Loucas",
+      "trocar": [],
+      "antigo": "Miragem da Fênix — Forma 3"
+    },
+    "JT-1519": {
+      "nome": "Giro de Corredor Curto",
+      "trocar": [],
+      "antigo": "Labirinto de Sangue — Forma 2"
+    },
+    "JT-1520": {
+      "nome": "Água Rasa em Tanque Fundo",
+      "trocar": [],
+      "antigo": "Espiral de Rumo Perdido — Forma 4"
+    },
+    "JT-1521": {
+      "nome": "Tambor de Couro Rachado",
+      "trocar": [],
+      "antigo": "Eco de Aço — Forma 5"
+    },
+    "JT-1522": {
+      "nome": "Sussurro de Remos no Escuro",
+      "trocar": [],
+      "antigo": "Reflexo do Lobo — Forma 3"
+    },
+    "JT-1523": {
+      "nome": "Armário de Lona Molhada",
+      "trocar": [],
+      "antigo": "Prisão de Fumaça — Forma 4"
+    },
+    "JT-1524": {
+      "nome": "Tribunal dos Timoneiros Cegos",
+      "trocar": [],
+      "antigo": "Espelho do Leão — Forma 10"
+    },
+    "JT-1525": {
+      "nome": "Passo de Quem Já Saiu",
+      "trocar": [],
+      "antigo": "Vulto de Prata — Forma 8"
+    },
+    "JT-1526": {
+      "nome": "Quadro de Âncoras Tortas",
+      "trocar": [],
+      "antigo": "Espelho do Oeste — Forma 8"
+    },
+    "JT-1527": {
+      "nome": "Rede de Fio Invisível",
+      "trocar": [],
+      "antigo": "Sombra de Jade — Forma 2"
+    },
+    "JT-1528": {
+      "nome": "Sol de Meio-Dia Sem Calor",
+      "trocar": [],
+      "antigo": "Espectro do Céu Aberto — Forma 4"
+    },
+    "JT-1529": {
+      "nome": "Briga de Remos no Trapiche",
+      "trocar": [],
+      "antigo": "Canção de Cristal — Forma 7"
+    },
+    "JT-1530": {
+      "nome": "Gosto de Sabão na Língua",
+      "trocar": [],
+      "antigo": "Sussurro de Lava — Forma 7"
+    },
+    "JT-1531": {
+      "nome": "Caco de Concha no Sapato",
+      "trocar": [],
+      "antigo": "Espectro de Lava — Forma 8"
+    },
+    "JT-1532": {
+      "nome": "Grito do Vigia Ausente",
+      "trocar": [],
+      "antigo": "Sino do Falcão — Forma 7"
+    },
+    "JT-1533": {
+      "nome": "Rua das Portas sem Maçaneta",
+      "trocar": [],
+      "antigo": "Labirinto do Tigre — Forma 10"
+    },
+    "JT-1534": {
+      "nome": "Tilintar de Moeda Falsa",
+      "trocar": [],
+      "antigo": "Sino de Espinhos — Forma 10"
+    },
+    "JT-1535": {
+      "nome": "Sombra ao Avesso",
+      "trocar": [],
+      "antigo": "Vela de Navio Morto — Forma 10"
+    },
+    "JT-1536": {
+      "nome": "Bolha Estourada no Balde",
+      "trocar": [],
+      "antigo": "Bolha de Fundo Raso — Forma 6"
+    },
+    "JT-1537": {
+      "nome": "Banquete dos Barris Abertos",
+      "trocar": [],
+      "antigo": "Labirinto de Pólvora — Forma 6"
+    },
+    "JT-1538": {
+      "nome": "Pingo de Tinta no Olho",
+      "trocar": [],
+      "antigo": "Espectro do Eclipse — Forma 8"
+    },
+    "JT-1539": {
+      "nome": "Vulto em Cima da Verga",
+      "trocar": [],
+      "antigo": "Reflexo do Falcão — Forma 6"
+    },
+    "JT-1540": {
+      "nome": "Cortejo da Bandeira Raspada",
+      "trocar": [],
+      "antigo": "Espelho do Leão — Forma 3"
+    },
+    "JT-1541": {
+      "nome": "Rosto de Outro na Janela",
+      "trocar": [],
+      "antigo": "Espelho do Leão — Forma 4"
+    },
+    "JT-1542": {
+      "nome": "Ilha em Círculo Fechado",
+      "trocar": [],
+      "antigo": "Labirinto do Horizonte — Forma 2"
+    },
+    "JT-1543": {
+      "nome": "Alvorada dos Mastros Partidos",
+      "trocar": [],
+      "antigo": "Espectro do Trovão — Forma 3"
+    },
+    "JT-1544": {
+      "nome": "Pano Cru na Garganta",
+      "trocar": [],
+      "antigo": "Vazio de Prata — Forma 9"
+    },
+    "JT-1545": {
+      "nome": "Camisa de Cal Seca",
+      "trocar": [],
+      "antigo": "Nevoeiro de Ferro — Forma 5"
+    },
+    "JT-1546": {
+      "nome": "Cachimbo Apagado no Escuro",
+      "trocar": [],
+      "antigo": "Boca da Maré Vermelha — Forma 2"
+    },
+    "JT-1547": {
+      "nome": "Esteira de Barco Ausente",
+      "trocar": [],
+      "antigo": "Miragem da Tempestade — Forma 3"
+    },
+    "JT-1548": {
+      "nome": "Coro das Velas Mudas",
+      "trocar": [],
+      "antigo": "Sussurro da Fênix — Forma 2"
+    },
+    "JT-1549": {
+      "nome": "Goteira de Vinagre no Teto",
+      "trocar": [],
+      "antigo": "Canção de Lava — Forma 10"
+    },
+    "JT-1550": {
+      "nome": "Chamado do Fundo Seco",
+      "trocar": [],
+      "antigo": "Sussurro do Dragão — Forma 2"
+    },
+    "JT-1551": {
+      "nome": "Recado no Vento Errado",
+      "trocar": [],
+      "antigo": "Sussurro do Sul — Forma 5"
+    },
+    "JT-1552": {
+      "nome": "Calçamento de Sebo Mole",
+      "trocar": [],
+      "antigo": "Prisão de Obsidiana — Forma 4"
+    },
+    "JT-1553": {
+      "nome": "Piscada de Lanterna Atrás",
+      "trocar": [],
+      "antigo": "Espectro do Lobo — Forma 4"
+    },
+    "JT-1554": {
+      "nome": "Baía Sem Margens",
+      "trocar": [],
+      "antigo": "Olhar da Neblina — Forma 8"
+    },
+    "JT-1555": {
+      "nome": "Despertar da Maré Invertida",
+      "trocar": [],
+      "antigo": "Reflexo do Eclipse — Forma 10"
+    }
   }
 }
