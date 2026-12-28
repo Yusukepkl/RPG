@@ -512,185 +512,185 @@
 
 ## JT-2465 — Reanimação de Jade (Vapor) — Forma 3
 `categoria: Kinjutsu · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Seca a garganta e estoura vasos do antebraço; repetir no mesmo dia descasca a pele como peixe no sal.
+**Limite:** Arquivada sob corrente nas docas das Ilhas Shinobi porque o vapor ácido não distingue amigo de inimigo e pode cegar quem dispara.
+**Descrição:** Transforma a água presa no próprio pulmão em uma nuvem branca de Futton que corrói madeira, vela e ferro exposto. Quando abre a boca sobre o convés, ninguém fica em pé para aplaudir.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2464,"id":"JT-2465","name":"Reanimação de Jade (Vapor) — Forma 3","category":"Kinjutsu","rank":"A","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2466 — Selo de Sangue de Obsidiana (Suiton) — Forma 3
 `categoria: Kinjutsu · rank: B · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Selo de Sangue de Obsidiana (Suiton) — Forma 3
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa no peito como se houvesse balde de água dentro da costela e obriga a descansar antes do próximo uso.
+**Limite:** Proibida em águas rasas porque o repuxo puxa tudo para o fundo e deixa pulmão encharcado por dias.
+**Descrição:** Técnica de Suiton que empurra água salgada escura pelas tábuas e cria uma bolsa de pressão em volta do alvo. A vítima sai tonta, cuspindo algas e sem noção de onde fica o norte.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2465,"id":"JT-2466","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2467 — Eco Proibido da Maré Alta (Aço) — Forma 5
 `categoria: Kinjutsu · rank: A · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Eco Proibido da Maré Alta (Aço) — Forma 5
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Entorta juntas dos dedos e exige horas de banho quente depois; duas descargas seguidas travam o ombro inteiro.
+**Limite:** Interditada pelos mestres das Ilhas Shinobi por risco de soldar o próprio osso ao revestimento metálico.
+**Descrição:** Com Kōton, endurece antebraço e torso em placas irregulares cheias de pontas, boas para segurar lança e partir grade de cadeia. O preço é ficar pesado como âncora na hora de nadar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2466,"id":"JT-2467","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2468 — Sacrifício da Maré Alta (Cristal) — Forma 5
 `categoria: Kinjutsu · rank: SS · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Sacrifício da Maré Alta (Cristal) — Forma 5
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena o sangue dos dedos até ficarem brancos e deixa o corpo à beira da parada; um erro parte o próprio pulmão por dentro.
+**Limite:** Guardada fora do alcance de capitães impacientes porque transforma uma enseada inteira em serrote de cristal sem volta.
+**Descrição:** Golpe de Shōton que congela o sal do ar em lascas azuis altas como mastros, fechando o porto em uma redoma cortante. Quando estala, nem o casco de carvalho escapa de virar farinha brilhante.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2467,"id":"JT-2468","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2469 — Pacto Sombrio da Fênix (Lava) — Forma 4
 `categoria: Kinjutsu · rank: B · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa a língua queimada e pede pausa longa para beber água fria sem vomitar cinza.
+**Limite:** Banida a bordo de navios de madeira porque uma gota fora do alvo vira incêndio no porão inteiro.
+**Descrição:** Cuspe grosso de Yōton com cheiro de enxofre que endurece no ar feito casca preta, prendendo pés e escudos no chão. Não corre rápido, mas quem pisa demora a esquecer.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2468,"id":"JT-2469","name":"Pacto Sombrio da Fênix (Lava) — Forma 4","category":"Kinjutsu","rank":"B","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2470 — Eco Proibido do Leão — Forma 4
 `categoria: Kinjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida até para treino simples porque errar o palmo coloca a mão dentro da parede ou do próprio bolso errado.
+**Descrição:** Truque de Espaço-Tempo que encurta o espaço entre dois nós de corda por um piscar de olhos, puxando um objeto pequeno para perto. Parece travessura de cais até alguém sumir com metade da manga.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2469,"id":"JT-2470","name":"Eco Proibido do Leão — Forma 4","category":"Kinjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2471 — Sombra Morta da Maré Alta (Tempestade) — Forma 4
 `categoria: Kinjutsu · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Sombra Morta da Maré Alta (Tempestade) — Forma 4
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Frita os nervos do braço direito e derruba quem disparou de joelhos na lama, com risco real de surdez.
+**Limite:** Lacrada após um único teste que acendeu toda a baía e deixou três tripulações com cheiro de cobre torrado.
+**Descrição:** Mistura garoa densa e descarga de Ranton em um laço largo que corre por cordame molhado, armadura e poça d'água. O chiado chega antes do susto e varre fileiras inteiras.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2470,"id":"JT-2471","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Tempestade (Ranton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2472 — Rito Proibido do Crepúsculo (Vapor) — Forma 3
 `categoria: Kinjutsu · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Rito Proibido do Crepúsculo (Vapor) — Forma 3
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Suga a umidade dos olhos e da boca; forçar outra vez antes da noite deixa a vista turva e a pele em carne viva.
+**Limite:** Vigiada pelos escribas das Ilhas Shinobi por virar forno fechado quando disparada dentro de beco ou porão.
+**Descrição:** Jato baixo de Futton que rasteja pelo piso soltando cheiro de caldeira velha, ótimo para cozinhar bota alheia e soltar cola de casco. Em lugar sem vento, a fumaça volta para o dono.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2471,"id":"JT-2472","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2473 — Maldição de Sangue (Suiton) — Forma 5
 `categoria: Kinjutsu · rank: E · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida em oficinas porque mesmo pouca água salgada forçada desse jeito faz o sangue do nariz vazar.
+**Descrição:** Manobra curta de Suiton que gira a água de um balde direto na garganta ou nos olhos do oponente em meio à briga. Não mata ninguém sozinha, só deixa o sujeito ocupado tossindo sal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2472,"id":"JT-2473","name":"Maldição de Sangue (Suiton) — Forma 5","category":"Kinjutsu","rank":"E","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2474 — Rito Proibido da Cicatriz — Forma 3
 `categoria: Kinjutsu · rank: C · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Come a gordura do dia em poucos minutos e cobra uma fome de marujo que passou a semana no porão.
+**Limite:** Cortada do ensino comum porque rasga músculo do peito quando usada com o corpo já cansado.
+**Descrição:** Força a reserva Yang nos ombros até eles ganharem o tranco de um guincho enferrujado, empurrando tonel ou derrubando porta trancada. Depois da empurrada, segurar uma caneca já vira desafio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2473,"id":"JT-2474","name":"Rito Proibido da Cicatriz — Forma 3","category":"Kinjutsu","rank":"C","nature":"Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2475 — Sacrifício do Sol Poente (Tufão) — Forma 9
 `categoria: Kinjutsu · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Sacrifício do Sol Poente (Tufão) — Forma 9
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arranca o ar do peito de quem gira o braço e deixa tontura chata pelo resto do turno.
+**Limite:** Proibida perto de cais de madeira por jogar caixote, prancha e gente inocente para o lado do mar.
+**Descrição:** Torção de Taifū que abre um redemoinho estreito acima da cabeça, sugando lona, chapéu e poeira para cima antes de cuspir tudo de lado. Serve bem para desmontar emboscada em telhado baixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2474,"id":"JT-2475","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2476 — Eco Proibido de Geada — Forma 7
 `categoria: Kinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desacerta o equilíbrio do ouvido e obriga o usuário a sentar por alguns minutos para o chão parar de balançar.
+**Limite:** Riscada dos cadernos abertos porque costurar mal o passo pode torcer o tornozelo até partir o tendão.
+**Descrição:** Técnica de Espaço-Tempo que troca de lugar duas pegadas marcadas com giz no tablado, criando uma finta curta demais para o olho seguir. Quem bate no vazio costuma levar cotovelada nas costas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2475,"id":"JT-2476","name":"Eco Proibido de Geada — Forma 7","category":"Kinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2477 — Sacrifício do Redemoinho (Gelo) — Forma 4
 `categoria: Kinjutsu · rank: D · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Sacrifício do Redemoinho (Gelo) — Forma 4
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida em barco parado porque a friagem trinca rebites velhos e pode adormecer os dedos do usuário por dias.
+**Descrição:** Sopra uma faixa fina de Hyōton sobre a madeira úmida, transformando o chão em espelho escorregadio capaz de derrubar carregador apressado. Rende risada seca até quem fez escorregar junto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2476,"id":"JT-2477","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2478 — Colapso do Leão (Chama) — Forma 7
 `categoria: Kinjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome a própria gordura do torso e deixa os lábios pretos de fuligem, com risco de febre alta que não cede.
+**Limite:** Só tem permissão no papel rasgado: o fogo escuro de Enton mastiga areia, pedra e carne sem apagar com água do mar.
+**Descrição:** Espalha gotas pesadas de chama negra sobre vela, mastro e armadura, queimando em silêncio até virar crosta. O truque sujo não é acender, e sim arranjar coragem de chegar perto depois.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2477,"id":"JT-2478","name":"Colapso do Leão (Chama) — Forma 7","category":"Kinjutsu","rank":"S","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2479 — Pacto Sombrio de Geada (Vapor) — Forma 5
 `categoria: Kinjutsu · rank: B · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Pacto Sombrio de Geada (Vapor) — Forma 5
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esquenta as têmporas e deixa a voz rouca como apito de balsa; exige repouso antes de outra descarga.
+**Limite:** Vetada dentro de quartel porque escalda a mão de quem segura e embaça toda a visão do grupo.
+**Descrição:** Despeja vapor de Futton por um arco estreito entre os dedos, feito bico de chaleira brava, bom para soltar lacre e assustar espadachim teimoso. O cheiro de pano queimado fica no casaco até domingo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2478,"id":"JT-2479","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2480 — Selo de Sangue de Âmbar (Explosão) — Forma 5
 `categoria: Kinjutsu · rank: D · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Selo de Sangue de Âmbar (Explosão) — Forma 5
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Evitada até por corsário sem juízo porque um palmo fora da conta leva unha, bigode e lanterna junto.
+**Descrição:** Marca seca de Bakuton estalada com o polegar sobre a tampa de um barril ou fivela, soltando um estouro curto e surdo. Mais parece traque de feira, só que com gosto de pólvora na boca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2479,"id":"JT-2480","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Explosão (Bakuton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2481 — Quebra de Limite de Geada (Aço) — Forma 3
 `categoria: Kinjutsu · rank: S · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Quebra de Limite de Geada (Aço) — Forma 3
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Abre pequenas rachaduras na pele dos ombros e drena força física até o corpo pedir maca e calado.
+**Limite:** Arquivada entre os riscos mortais porque o excesso de Kōton enrijece até a batida do coração.
+**Descrição:** Puxa o aço acumulado no sangue para fora em forma de estacas rombudas que varam escudo grosso e casco reforçado. A pancada faz sino de igreja parecer sussurro na doca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2480,"id":"JT-2481","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2482 — Corrupção do Tigre (Fūton) — Forma 6
 `categoria: Kinjutsu · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Corta o fôlego por inteiro e abre vergões roxos nas costelas; usar de novo sem cama certa acaba em hemorragia.
+**Limite:** Trancada nos depósitos das Ilhas Shinobi porque a lâmina de vento parte corda de navio e coluna de pedra sem avisar.
+**Descrição:** Concentra uma folha fina de Fūton que não assovia nem levanta poeira até partir ao meio tudo o que estiver a sotavento. Só o som do que cai revela que o golpe já passou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2481,"id":"JT-2482","name":"Corrupção do Tigre (Fūton) — Forma 6","category":"Kinjutsu","rank":"S","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2483 — Quebra de Limite do Lobo — Forma 9
 `categoria: Kinjutsu · rank: D · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Divino (Shinjutsu)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Proibida por acordo velho porque quem tenta dobrar regra Shinjutsu sem preparo perde memória boba ou acorda com dor no olho.
+**Descrição:** Imprime um risco quase invisível na tinta do porto que faz uma porta pequena esquecer que está trancada por três segundos. Truque modesto, mas sempre dá dor de cabeça ao carcereiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2482,"id":"JT-2483","name":"Quebra de Limite do Lobo — Forma 9","category":"Kinjutsu","rank":"D","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2484 — Selo de Sangue do Horizonte (Gelo) — Forma 2
 `categoria: Kinjutsu · rank: A · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Selo de Sangue do Horizonte (Gelo) — Forma 2
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Resfria as pálpebras até doer para piscar e trava a recuperação do pulso até o dia seguinte.
+**Limite:** Restrita em guerra aberta porque o clarão de gelo cega atirador aliado e trinca vidro fino na cidade vizinha.
+**Descrição:** Erguendo lâminas de Hyōton em semicírculo, reflete luz e frio num só ponto para congelar ombros, lâminas e fivelas de quem olha direto. É como bater de cara numa porta de inverno.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2483,"id":"JT-2484","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2485 — Quebra de Limite do Juramento — Forma 7
 `categoria: Kinjutsu · rank: SS · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta em uma batida a vitalidade de meses inteiros; quem termina de pé raramente enxerga o pôr do sol seguinte.
+**Limite:** Proibida sem exceção por matar o corpo de dentro para fora e deixar o esqueleto moído em pó fino.
+**Descrição:** Abre toda a força Yang acumulada até os músculos brilharem como ferro em brasa, capaz de partir um paredão de cais com um único soco. A vitória dura um piscar, mas a conta chega na mesma hora.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2484,"id":"JT-2485","name":"Quebra de Limite do Juramento — Forma 7","category":"Kinjutsu","rank":"SS","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2486 — Sacrifício do Abismo (Madeira) — Forma 10
 `categoria: Kinjutsu · rank: C · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Sacrifício do Abismo (Madeira) — Forma 10
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Madeira (Mokuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa a boca seca com gosto de casca verde e cansa o punho como um turno inteiro de serrote.
+**Limite:** Riscada dos cais de pedra porque a raiz de Mokuton abre fenda nas docas e não para quando quer.
+**Descrição:** Brota galhos tortos e úmidos das tábuas molhadas para amarrar tornozelos, prender alçapão ou servir de escora em emergência. Não vira floresta, só dá trabalho para quem trouxe machado cego.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2485,"id":"JT-2486","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2487 — Sombra Morta do Sul (Chama) — Forma 10
 `categoria: Kinjutsu · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima a palma por baixo da luva e pede horas com a mão dentro de água fria para parar de latejar.
+**Limite:** Banida em entreposto de pólvora porque as brasas de Enton não morrem sob manta molhada.
+**Descrição:** Empurra uma fila curta de fagulhas negras pelo chão que mordem corda, bota e barril sem fazer barulho alto. Enquanto o alvo tenta apagar o sapato, o resto do pano já virou fumaça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2486,"id":"JT-2487","name":"Sombra Morta do Sul (Chama) — Forma 10","category":"Kinjutsu","rank":"B","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2488 — Quebra de Limite da Cicatriz — Forma 3
 `categoria: Kinjutsu · rank: A · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Divino (Shinjutsu)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Estoura sangue no canto da vista e proíbe outra tentativa no mesmo dia sob risco de apagar no meio da rua.
+**Limite:** Guardada fora da vista porque rabiscar regra Shinjutsu no ar torce peso e distância de quem respira por perto.
+**Descrição:** Traça um sinal curto com o indicador que obriga projéteis e adagas arremessadas a cair antes de cruzar a linha. Funciona direito uma vez; depois disso, o céu começa a rir da sua cara.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2487,"id":"JT-2488","name":"Quebra de Limite da Cicatriz — Forma 3","category":"Kinjutsu","rank":"A","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2489 — Quebra de Limite de Areia (Vapor) — Forma 10
 `categoria: Kinjutsu · rank: B · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Quebra de Limite de Areia (Vapor) — Forma 10
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pressiona os ouvidos por dentro e obriga a descansar antes de voltar a controlar o vapor.
+**Limite:** Condenada em galpão fechado porque o guincho quente rasga tímpano e deixa todo mundo cozido no próprio suor.
+**Descrição:** Solta um fio agudo de Futton que assobia feito cano furado, perfurando tampa fina e empurrando quem segura escudo para trás. Bom para abrir conversa sem bater na porta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2488,"id":"JT-2489","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Vapor (Futton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2490 — Selo de Sangue da Raposa (Explosão) — Forma 8

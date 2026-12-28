@@ -1,0 +1,30 @@
+{
+  "lote": 29,
+  "nomes": {
+    "JT-2465": { "nome": "Caldeira de Osso Aberto", "trocar": [] },
+    "JT-2466": { "nome": "Porão do Afogado", "trocar": [] },
+    "JT-2467": { "nome": "Costela de Cravo Torto", "trocar": [] },
+    "JT-2468": { "nome": "Túmulo de Vidro Salgado", "trocar": [] },
+    "JT-2469": { "nome": "Escória de Garganta", "trocar": [] },
+    "JT-2470": { "nome": "Dobra do Vão Curto", "trocar": [] },
+    "JT-2471": { "nome": "Chicote de Chuva Acesa", "trocar": [] },
+    "JT-2472": { "nome": "Bafo da Chaminé Baixa", "trocar": [] },
+    "JT-2473": { "nome": "Gole de Salmoura Ruim", "trocar": [] },
+    "JT-2474": { "nome": "Pulso de Talha Velha", "trocar": [] },
+    "JT-2475": { "nome": "Funil de Gávea Partida", "trocar": [] },
+    "JT-2476": { "nome": "Costura do Passo Falso", "trocar": [] },
+    "JT-2477": { "nome": "Trinca de Baixo Convés", "trocar": [] },
+    "JT-2478": { "nome": "Borra de Fogo Teimoso", "trocar": [] },
+    "JT-2479": { "nome": "Bica de Calda Fervente", "trocar": [] },
+    "JT-2480": { "nome": "Estalo de Tampão Seco", "trocar": [] },
+    "JT-2481": { "nome": "Rebite na Medula", "trocar": [] },
+    "JT-2482": { "nome": "Guilhotina de Sotavento", "trocar": [] },
+    "JT-2483": { "nome": "Carimbo da Maré Velha", "trocar": [] },
+    "JT-2484": { "nome": "Espelho de Sal Gelado", "trocar": [] },
+    "JT-2485": { "nome": "Último Fôlego da Quilha", "trocar": [] },
+    "JT-2486": { "nome": "Enxerto de Mangue Ruim", "trocar": [] },
+    "JT-2487": { "nome": "Carvão de Bordo Queimado", "trocar": [] },
+    "JT-2488": { "nome": "Letra Torturada no Ar", "trocar": [] },
+    "JT-2489": { "nome": "Assobio de Válvula Podre", "trocar": [] }
+  }
+}
