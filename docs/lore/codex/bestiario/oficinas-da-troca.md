@@ -16,14 +16,14 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## OFI-BST-quimera-urso-briggs — Urso Blindado de Briggs
 `mar: North Blue · bioma: nevada · tier: S · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_BESTIARIO`
-**Rumor:** Empurra toras congeladas como se fossem gravetos na nevasca.
-**Lore confirmada:** Fera rara forte vista apenas perto dos túneis fundos do norte.
-**Ecologia:** Vaga em galerias secas fora da muralha principal.
-**Sinais de alerta:** Pegadas profundas fundidas na neve com marcas duras.
-**Fraqueza:** Trabalho coordenado, fogo vivo e manter saída aberta.
-**Espólio e risco:** Risco alto para rondas isoladas.
-**Aparência:** Urso imenso de ombros largos e pelagem cinzenta espessa em trilha nevada ao lado de trenó pequeno para escala.
-**Fonte:** adaptacao/oficinas-da-troca
+**Rumor:** Empurra tora gelada ribanceira abaixo como se fosse graveto na nevasca fechada.
+**Lore confirmada:** Fera de ombro largo vista quase sempre perto das galerias secas fora da muralha do norte.
+**Ecologia:** Dormita em túneis abrigados do vento cortante ao lado das rotas de ferro.
+**Sinais de alerta:** Rastros fundos esmagando o gelo duro com marcas grossas de calo.
+**Fraqueza:** Fogo alto na entrada, trabalho em grupo e nunca fechar a própria saída.
+**Espólio e risco:** Perigo pesado para ronda sozinha no frio.
+**Aparência:** Urso grande de pelo ralo cor de ferrugem congelada com calos grossos na testa, parado na neve perto de um trenó para escala.
+**Fonte:** criação do jogo
 
 ## OFI-BST-quimera-leao-sombra — Leão de Névoa do Túnel
 `mar: West Blue · bioma: ruinas · tier: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_BESTIARIO`
