@@ -185,6 +185,10 @@ def gerar_tags(itens):
     log(f"tags prontas: {sum(1 for it in itens if it['_tags'])}/{len(itens)}")
 
 
+# Tons de pele que o Animagine desenha errado (rosto todo preto ou vermelho; parte 1, 28 dez).
+TROCAS = {"black skin": "dark brown skin", "red skin": "ruddy cheeks", "reddish skin": "ruddy cheeks",
+          "very dark skin": "dark brown skin"}
+
 PROIBIDAS = re.compile(r"^(1boy|1girl|1other|2girls|2boys|solo|multiple|group|crowd|subject|young|tags)\b", re.I)
 
 
@@ -218,7 +222,8 @@ def ler_tags(bruto, nome="", limite=20):
             continue
         if not re.fullmatch(r"[a-z '\-]+", t.lower()) or re.search(r"\b(npc|concept|design|stage|rare|prestige|symbol of|scale|jug|jar|bottle|cart|wagon|vehicle)\b", t.lower()):
             continue
-        limpas.append(t.lower())
+        t = TROCAS.get(t.lower(), t.lower())
+        limpas.append(t)
     return ", ".join(list(dict.fromkeys(limpas))[:limite])[:350], sujeito, jovem
 
 
@@ -229,7 +234,9 @@ def montar_prompt(it):
         emblema = it["_tags"].split(",")[0].strip()
         partes.append(f"flag with a large {emblema} emblem in the center")
     if it["_arq"] == "personagens":
-        partes.append(it.get("_sujeito") or "1boy")
+        sujeito = it.get("_sujeito") or "1boy"
+        partes.append(sujeito)
+        partes.append("male focus, man" if sujeito == "1boy" else "female focus, woman")
     partes.append(ENQUADRAMENTO[it["_arq"]])
     if it.get("_tags"):
         partes.append(it["_tags"])
@@ -245,7 +252,11 @@ CORTE = {"personagens": 0.26, "ilhas": 0.21, "itens": 0.20, "bestiario": 0.26,
 
 
 def negativo_de(it):
-    return NEGATIVO + ", " + NEGATIVO_TIPO[it["_arq"]]
+    neg = NEGATIVO + ", " + NEGATIVO_TIPO[it["_arq"]]
+    if it["_arq"] == "personagens":
+        # Homem saindo como mulher e vice-versa (parte 1, 28 dez).
+        neg += ", 1girl, female, woman" if (it.get("_sujeito") or "1boy") == "1boy" else ", 1boy, male, man, beard"
+    return neg
 
 
 # ---------------------------------------------------------------- imagens
