@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** Cobra concentração constante nos quadris e gasta a reserva depressa; dar um passo em falso ou vacilar no apoio faz a proteção rachar na mesma batida. O anel não cobre aliados espalhados pelo navio e não dura mais que um trecho curto de trocação intensa.
 **Contramedida:** Pressionar a borda com ataques pesados em sequência, ou forçar o barco a adernar com disparo de canhão, obriga o defensor a tirar o pé da base e quebra o traço. Um mestre com território mais bem polido também corrói o círculo em poucos segundos.
 **Assinatura em cena:** Um risco branco pálido gira rente às botas sobre a madeira salgada, fazendo as sombras em volta encolherem para fora do perímetro. Quem encosta por ali sente o cansaço da alma bater mais devagar, embora o ar carregue um gosto metálico seco.
-**Quem usa:** Kusakabe e Miwa
+**Quem usa:** Manabu Ishikawa e Miwa
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-04 — Expansão de Domínio Fechado
@@ -45,7 +45,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** Cobra preparo calmo com as mãos juntas e consome sangue ou frascos guardados na cintura; exagerar na repetição traz tontura forte e vista turva. Chuva grossa não apaga o tiro, mas um movimento brusco na hora da soltura desvia a mira inteira pro vazio.
 **Contramedida:** Ler a abertura dos ombros e saltar de lado antes do estalo tira o tronco da reta com folga. Escudos grossos de carvalho blindado ou chapas inclinadas de aço aguentam o primeiro impacto sem abrir buraco.
 **Assinatura em cena:** As palmas comprimem um fio vermelho-escuro que vibra rápido antes de cortar a brisa com um chiado finíssimo. O vento ganha cheiro agudo de sangue e ferro quente bem onde a linha atravessa a madeira deixando lasca escura.
-**Quem usa:** Choso e Kamo
+**Quem usa:** Hideo Tsutsui e Kamo
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-06 — Pulso Interno de Sangue
@@ -72,7 +72,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** Exige reserva enorme e deixa o corpo pálido, fraco e ofegante logo depois que a última roda se desfaz, quase sem força para erguer guarda contra um ataque tardio. Em navio aliado pequeno ou com pólvora exposta, os ricochetes podem derrubar companheiros e abrir furo na madeira amiga.
 **Contramedida:** Despejar água farta por baldes ou bombas de convés, ou aproveitar uma vaga alta que lave o tabuado, dilui o líquido físico antes que o giro alcance força máxima. Recuar a embarcação para fora da distância útil ou atacar de cima também escapa do estrago principal.
 **Assinatura em cena:** Uma roda escarlate rasga a fumaça e gira baixa em volta do mastro com zumbido áspero que abafa os berros da marujada. O cheiro grosso de ferro e sal domina o tombadilho enquanto as tábuas sob os pés ficam marcadas por sulcos escuros e quentes.
-**Quem usa:** Choso
+**Quem usa:** Hideo Tsutsui
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-09 — Ordem Curta de Parada
@@ -81,7 +81,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** Cada palavra raspa a garganta como areia grossa e faz o usuário tossir sangue se insistir contra alguém com espírito muito acima do seu. Por isso quem pratica esse ofício guarda silêncio no resto do dia e só abre a boca quando o instante compensa o gasto.
 **Contramedida:** Cobrir os ouvidos com pano espesso ou revestir a própria orelha com Energia Amaldiçoada ou Vontade firme corta boa parte do comando antes que ele entre. Atacar por fora da linha de eco, com arremessos silenciosos pelas costas, evita ouvir a palavra inteira.
 **Assinatura em cena:** O vocábulo seco estala dentro do peito e faz garrafas e vidros de lanterna vibrarem ao longe na popa. Um arrepio metálico corre atrás da orelha dos presentes enquanto a sombra de quem parou fica dura demais no tabuado.
-**Quem usa:** Toge Inumaki
+**Quem usa:** Kiyoshi Hanada
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-10 — Grito de Afastamento
@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** O gasto é baixo, mas o bicho aguenta pouco castigo; se levar golpe forte com espírito ou arma amaldiçoada, se desfaz em fumaça preta e o evocador sente o tranco nos olhos. Sob sol reto sem sombra firme no piso, custa bem mais mantê-lo de pé.
 **Contramedida:** Arremessar um clarão brusco de fogo ou lanterna de azeite forte bem na mancha do piso desorienta a forma e encolhe a área onde o cão aparece. Atacar diretamente o invocador enquanto ele mantém os dedos presos também derruba a criatura no ato.
 **Assinatura em cena:** A mancha negra junto às botas estica comprida contra a direção do sol e levanta orelhas finas sem fazer barulho de garra. Um sopro frio de ferro molhado acompanha o focinho enquanto o ar fica mais quieto na altura do joelho.
-**Quem usa:** Megumi e aprendizes
+**Quem usa:** Kaito Taniguchi e aprendizes
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-14 — Sapato de Névoa
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** Custa o dobro do gasto comum da energia e exige cabeça calma e mãos firmes, tornando o uso quase impossível em meio à correria cega de um incêndio no casco. Quem repete demais acaba com febre baixa, enjoo e os braços pesados antes do fim da luta.
 **Contramedida:** Nunca dar folga ao curandeiro: disparos contínuos, fumaça ácida ou um ataque rápido no ombro cortam a conta mental e fazem a energia voltar ao normal. Um corte limpo que atinge quem aplica impede a cura antes que o sangramento do aliado pare.
 **Assinatura em cena:** Um clarão alvo e morno corre da palma aberta para dentro da ferida, fechando a borda da carne devagar sob um chiado baixo. Por um instante o cheiro de ferro e sangue recua diante de um vapor limpo e seco que aquece os dedos frios.
-**Quem usa:** Shoko e Yuta
+**Quem usa:** Haruna Takahashi e Takumi Ogawa
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-18 — Toque que Purifica Maldição
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** Raríssima até entre mestres veteranos, exige controle perfeito da cabeça e uma reserva tão funda ou condição tão incomum que quase ninguém sustenta o ritmo por muitos minutos. Uma hora o corpo esfria, e o cansaço que ficou guardado na alma desaba de uma só vez sobre os joelhos.
 **Contramedida:** Forçar uma luta longa demais até a reserva secar é a saída mais segura, mas quem quer encerrar depressa precisa mirar a cabeça e o pescoço de surpresa para cortar o comando antes da resposta. Encadear golpes sincronizados também dificulta que o tecido feche a tempo.
 **Assinatura em cena:** Fios finos de vapor limpo sobem sem parar pelos braços e ombros mesmo debaixo da chuva salgada e da fumaça preta dos canhões. Os cortes param de pingar antes da próxima batida do coração, enquanto os olhos do mestre entregam um peso frio que nunca descansa.
-**Quem usa:** Gojo e Yuta
+**Quem usa:** Gojo e Takumi Ogawa
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-21 — Passo Invisível ao Sentido
@@ -189,7 +189,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** A ausência de energia não cala o mundo físico: bota pesada em cascalho, madeira rangendo ou galho seco denunciam a passagem do mesmo jeito. Sem a proteção invisível da energia comum, qualquer arranhão profundo ou disparo direto depende apenas do vigor bruto da carne.
 **Contramedida:** Vigiar com olhos abertos em vez de confiar só nos sentidos sobrenaturais e espalhar cacos de vidro, sinos de fio ou redes pelo chão entrega o intruso sem erro. Iluminar bem o perímetro e vigiar as entradas secas elimina boa parte da surpresa.
 **Assinatura em cena:** Nenhuma sombra entorta, nenhum cheiro de ferro avisa a chegada e as barreiras nem chegam a tremer antes de a lâmina encostar no pescoço. Só resta o deslocamento seco da roupa contra a brisa no segundo exato em que o golpe já desceu.
-**Quem usa:** Toji e Maki
+**Quem usa:** Daisuke Taniguchi e Maki
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-22 — Soco Quebra-Pedra
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `energia_amaldi
 **Custo e limite:** Pede equilíbrio absoluto dos tornozelos e espaço aberto para emendar um salto no outro; porões baixos e ruas cobertas de varais quebram o trajeto inteiro. Se uma rajada brutal tirar o prumo do corpo no meio do voo, a queda sobre o convés dói como tombo de penhasco.
 **Contramedida:** Nuvem densa de fumaça, tempestade de areia ou rajadas cruzadas bagunçam a leitura do ar e fazem o pé escorregar antes do apoio. Vigiar também o alto das velas e disparar em rede ou com arames esticados entre mastros corta a rota aérea.
 **Assinatura em cena:** Folhas secas, sal e fiapos de corda giram em espiral limpa debaixo de uma sola que parece pisar em vidro parado lá no alto. Não há brilho de poder nem sinal de ferro, apenas um sopro rápido deslocando o pano da bandeira.
-**Quem usa:** Maki e Toji
+**Quem usa:** Maki e Daisuke Taniguchi
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Technique
 
 ## CON-TEC-24 — Golpe de Arma Amaldiçoada

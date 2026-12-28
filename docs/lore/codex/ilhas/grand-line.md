@@ -14,7 +14,7 @@
 
 ## GL-001 — Canal do Temporal Eterno
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: qg_marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** O Quartel-General da Marinha fecha o canal com canhões de muralha, e o almirante de plantão assina cada salvo-conduto antes do casco entrar.
+**Autoridade:** O Forte Central da Armada fecha o canal com canhões de muralha, e o almirante de plantão assina cada salvo-conduto antes do casco entrar.
 **Economia:** Caçadores vendem cabeças no mural, leiloeiros empurram relíquias de naufrágio e corretores cobram caro por rota que atravesse o temporal.
 **Conflito atual:** A tempestade permanente entupiu o canal de destroços, e as docas pararam porque o piche importado não chega há várias marés.
 **História:** O canal corta uma garganta de basalto onde o vento nunca amaina, e todo casco precisa de rebocador local para não bater nas paredes. A Marinha ergueu o quartel sobre o antigo ninho de caçadores, que ainda cobram taxa de quem quer o mural de recompensas. Quem mora aqui aprende cedo a ler o céu, porque a chuva cai de lado mesmo com o sol alto.
@@ -136,9 +136,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 2. **Tadeu**, operador de guincho da fenda. Quer puxar toda equipe viva de volta sem ver outra corda subir vazia e congelada. Segredo: ouviu uma voz chamando o nome dele de dentro da névoa na última troca de turno.
 3. **Dra. Marta**, médica de quarentena. Quer desenvolver um tônico que limpe queimadura de fogo frio sem destruir o tecido vivo. Segredo: descobriu que a cinza presa nos cascos dos barcos continua emitindo pulso fraco por dias.
 
-**Com poder.** **Guts (obra: Berserk)** · Combatente/Brutamontes · Vontade de Ferro (estágio 4, aço colossal impregnado contra entidades malditas e fúria controlada no limite do corpo) · rank S. Espadachim de um olho só e braço mecânico que acampa na beira da muralha sem servir a governo nenhum; parte criaturas malditas ao meio quando elas tentam subir a fenda e corta qualquer conversa inútil com um olhar seco.
+**Com poder.** **Roque Valente (obra: Berserk)** · Combatente/Brutamontes · Vontade de Ferro (estágio 4, aço colossal impregnado contra entidades malditas e fúria controlada no limite do corpo) · rank S. Espadachim de um olho só e braço mecânico que acampa na beira da muralha sem servir a governo nenhum; parte criaturas malditas ao meio quando elas tentam subir a fenda e corta qualquer conversa inútil com um olhar seco.
 
-**Conflito.** Um comboio clandestino tentou descer contrabando pela borda oeste da fenda sem selo da ORG-004 e rompeu duas correntes de vigília, deixando sombras densas escalarem o paredão da doca. Ajudar Íris e Guts a selar a brecha exige combate brutal contra criaturas malditas sob risco real de corrupção física; recuar pro cais externo poupa a tripulação, mas trava a saída do setor inteiro por dias em quarentena fechada.
+**Conflito.** Um comboio clandestino tentou descer contrabando pela borda oeste da fenda sem selo da ORG-004 e rompeu duas correntes de vigília, deixando sombras densas escalarem o paredão da doca. Ajudar Íris e Roque Valente a selar a brecha exige combate brutal contra criaturas malditas sob risco real de corrupção física; recuar pro cais externo poupa a tripulação, mas trava a saída do setor inteiro por dias em quarentena fechada.
 
 **Boato no porto.** Todo veterano da muralha repete a mesma regra de ferro: não existe atalho nem segunda porta pro Inferno — quem entra ou sai, passa por GL-013 e paga o pedágio no próprio couro.
 **História (lore nova):**
@@ -842,7 +842,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-098 — Garganta de Ferro Pacífica
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: qg_marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** O Quartel-General da Marinha fecha a garganta de ferro com canhão e revista, e o sacerdote local só entra com escolta da tropa.
+**Autoridade:** O Forte Central da Armada fecha a garganta de ferro com canhão e revista, e o sacerdote local só entra com escolta da tropa.
 **Conflito atual:** Uma maldição nasceu de uma briga recente na garganta, e a Marinha fechou o vão enquanto as barreiras dos becos ainda rachavam.
 **História:** A garganta é um corte de ferro e pedra, com quartel no alto e becos de talismã embaixo. As cartas oficiais omitem este corte, e o prático da Marinha cobra a entrada como se fosse favor. O sacerdote local confere o talismã da entrada, e a farda da tropa pesa no mesmo vão.
 **Boato:** Os soldados da garganta dizem que, de noite, o ferro das muralhas fica frio demais, como se algo passasse por dentro da pedra.
@@ -3431,7 +3431,7 @@ Códex: `ORG-007`, `NPC-009`, `ANT-05`, `LOC-006`, `EVT-006`, `MYS-001`, `ITEM-0
 
 **Conflito.** Um ex-discípulo renegado, o Irmão Caelo (ANT-05), quebrou duas pedras de barreira na ponta leste pra soltar maldições acumuladas e testar quem sobrevive. Ajudar a fechar a fenda no escuro exige espírito forte e cobra ferida fundo; zarpar antes do amanhecer obriga a cruzar o canal no breu total sem dar um único grito de manobra.
 
-**Boato no porto.** Marinheiros vindos do oeste contam que um feiticeiro de terno chamado Kento Nanami passou limpando um porto vizinho por hora marcada — bateu o ponto às seis em ponto e deixou a Marinha olhando o estrago.
+**Boato no porto.** Marinheiros vindos do oeste contam que um feiticeiro de terno chamado Saburo Arai passou limpando um porto vizinho por hora marcada — bateu o ponto às seis em ponto e deixou a Marinha olhando o estrago.
 **História (lore nova):**
 **Origem:** Nasceu de um anel de corais pálidos onde monges e barqueiros levantaram um convento para conter restos de maldições trazidas pela corrente.
 **Dois casos antigos:** Há três gerações, uma neblina parada por semanas levou o convento a impor o silêncio nos trapiches. Mais tarde, um comboio desobedeceu ao toque de calma e teve dois cascos partidos nos recifes antes do amanhecer.
@@ -3705,7 +3705,7 @@ Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Grand Line (Paraíso)** · faixa B–S · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Tashigi saem da cidade atrás do bando de chapéu de palha e a patrulha fica nas mãos de oficiais menores.  
+Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Berenice Lacerda saem da cidade atrás do bando de chapéu de palha e a patrulha fica nas mãos de oficiais menores.  
 
 **Aparência.** Muralhas de pedra clara cercam a última grande cidade antes da Montanha Reversa, na entrada da Grand Line, onde relâmpagos caem em mar calmo e barcos de todos os Blues fazem fila pra comprar Log Pose. A praça do porto tem um palanque de madeira antiga e patrulhas da Marinha dobradas em cada esquina.
 
@@ -3723,7 +3723,7 @@ Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Tashig
 
 **Conflito.** Uma tempestade magnética atrasou a carga dos Log Poses em um dia inteiro bem quando o quartel fechou a saída da baía pra caçar dois bandos recém-chegados. Furar o cerco exige passar pela fumaça sólida e por arma com ponta de kairouseki; ficar escondido na cidade custa suborno alto e risco de delação.
 
-**Boato no porto.** Antes do marco 6, o boato é outro: uma sargento teimosa chamada Tashigi anda revistando loja por loja atrás de espadas famosas em mãos erradas. Depois do marco 6, todo mundo conta que um novato de chapéu de palha escapou do palanque por um fio, debaixo de um raio, e que Smoker largou a cidade pra caçar o bando.
+**Boato no porto.** Antes do marco 6, o boato é outro: uma sargento teimosa chamada Berenice Lacerda anda revistando loja por loja atrás de espadas famosas em mãos erradas. Depois do marco 6, todo mundo conta que um novato de chapéu de palha escapou do palanque por um fio, debaixo de um raio, e que Smoker largou a cidade pra caçar o bando.
 **História (lore nova):**
 **Origem:** Erguido como última parada de abastecimento antes da Montanha Reversa, aproveitando a pedra clara da encosta para muralhas largas.
 **Dois casos antigos:** Há duas gerações, tempestades de relâmpago frequentes incendiaram metade dos depósitos até o porto instalar para-raios de cobre nas torres. Tempos depois, a Marinha assumiu o cais com mão firme para filtrar quem tentava cruzar para a Grand Line.
@@ -3753,7 +3753,7 @@ Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depoi
 2. **Yasmim**, vendedora de mantos de linho. Quer juntar moedas pra comprar um barco fluvial pro irmão mais velho. Segredo: esconde no depósito um mensageiro ferido que fugiu de agentes de um corsário do governo.
 3. **Kaki**, menino aguadeiro (10 anos). Quer ver a chuva cair de verdade sem precisar pagar imposto de poço. Segredo: conhece os túneis de drenagem secos que passam por baixo da muralha leste.
 
-**Com poder.** **Gaara (obra: Naruto)** · Capitão/Combatente · Chakra (estágio 4, areia defensiva e esmagamento) · rank S. Líder calado e quase inabalável; a areia reage sozinha antes de qualquer golpe encostar nele, e ele não tolera forasteiro brincando com a sede do povo.
+**Com poder.** **Nabil Darwish (obra: Naruto)** · Capitão/Combatente · Chakra (estágio 4, areia defensiva e esmagamento) · rank S. Líder calado e quase inabalável; a areia reage sozinha antes de qualquer golpe encostar nele, e ele não tolera forasteiro brincando com a sede do povo.
 
 **Conflito.** Agentes infiltrados entupiram a comporta principal do rio pra culpar um bando estrangeiro e forçar guerra comercial no porto. Limpar a comporta sob ataque no túnel seco exige fôlego e custa emboscada; ignorar deixa o navio preso no rio baixo sem água pra cruzar o mar.
 
@@ -3773,7 +3773,7 @@ Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depoi
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Grand Line (Paraíso)** · faixa B–S · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois dele, Franky entra no bando de chapéu de palha e sai da ilha; os desmanchadores perdem o chefe.  
+Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois dele, Breno Cavalcante entra no bando de chapéu de palha e sai da ilha; os desmanchadores perdem o chefe.  
 
 **Aparência.** Canais azuis cortam uma cidade construída em degraus de pedra branca onde gôndolas passam entre diques colossais cheios de madeira rara e cheiro de serragem fresca. Uma vez por ciclo lunar, a maré recua até o fundo seco antes de voltar numa parede de água que engole todo o bairro baixo.
 
@@ -3787,11 +3787,11 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 2. **Marina**, condutora de gôndola. Quer comprar uma casa acima da linha da inundação pros pais idosos. Segredo: transporta passageiros sem rosto de madrugada pros armazéns do governo em troca de prata dobrada.
 3. **Bino**, ladrão de ferramentas (14 anos). Quer ser aceito como aprendiz na doca 1. Segredo: roubou uma planta de leme blindado achando que era mapa de tesouro e agora tem gente de terno atrás dele.
 
-**Com poder.** **Franky (obra: One Piece)** · Carpinteiro Naval/Inventor · Nenhuma (corpo ciborgue, armas embutidas e carpintaria genial) · rank B. Barulhento, sentimental e implacável com quem destrói barco bom; cobra caro pelo serviço e testa se o capitão merece o casco que tá pedindo.
+**Com poder.** **Breno Cavalcante (obra: One Piece)** · Carpinteiro Naval/Inventor · Nenhuma (corpo ciborgue, armas embutidas e carpintaria genial) · rank B. Barulhento, sentimental e implacável com quem destrói barco bom; cobra caro pelo serviço e testa se o capitão merece o casco que tá pedindo.
 
 **Conflito.** A grande maré alta tá marcada pra meia-noite, o casco precisa de vedação cara e um grupo de desmanchadores roubou a carga de madeira comprada pelo bando. Recuperar nos canais de sucata antes da inundação arrisca briga pesada com ferro e explosivo; pagar outro lote limpa metade do tesouro.
 
-**Boato no porto.** Um coronel alquimista de fogo chamado Roy Mustang e sua atiradora passaram pelos diques ontem cobrando conta de um fornecedor militar — quem mexe com contrato do governo aqui sai queimado.
+**Boato no porto.** Um coronel alquimista de fogo chamado Rui Breda e sua atiradora passaram pelos diques ontem cobrando conta de um fornecedor militar — quem mexe com contrato do governo aqui sai queimado.
 **História (lore nova):**
 **Origem:** Construída em degraus de pedra branca sobre canais azuis, nasceu do encontro dos melhores carpinteiros navais da Grand Line.
 **Dois casos antigos:** Há três gerações, uma maré alta histórica inundou os bairros baixos e obrigou a cidade a erguer os grandes diques em degraus. Mais tarde, a união das oficinas maiores criou o grande estaleiro central, empurrando sucateiros para os becos atrás dos canais.
@@ -3820,11 +3820,11 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 2. **Helena**, garçonete do salão privado. Quer pagar a faculdade de medicina da irmã fora da Grand Line. Segredo: anota os números de navio de cada comprador mascarado pra um informante de fora.
 3. **Renato**, guarda de porta. Quer terminar o leilão da temporada sem precisar puxar o revólver. Segredo: tá com medo real porque viu um mágico de rosto pintado rindo sozinho no corredor dos fundos.
 
-**Com poder.** **Kurapika (obra: Hunter x Hunter)** · Especialista/Caçador · Nen (estágio 4, correntes conjuradas com voto severo) · rank A. Frio, preciso e obcecado pela própria caçada; protege quem tá sob seu contrato, mas vira tempestade de ferro se sentir cheiro da Trupe Fantasma.
+**Com poder.** **Estêvão Matos (obra: Hunter x Hunter)** · Especialista/Caçador · Nen (estágio 4, correntes conjuradas com voto severo) · rank A. Frio, preciso e obcecado pela própria caçada; protege quem tá sob seu contrato, mas vira tempestade de ferro se sentir cheiro da Roda dos Doze Pés Sujos.
 
 **Conflito.** Um lote roubado no leilão sumiu do cofre principal e a segurança trancou o porto inteiro exigindo revista em todos os navios atracados. Esperar a revista entrega qualquer item ilegal do porão; sair furando as correntes da baía coloca caçadores de Nen no encalço do navio.
 
-**Boato no porto.** Dois garotos teimosos — um de vara de pesca e outro rápido como raio — andam fazendo bico no cais, enquanto um mágico chamado Hisoka escolhe o próximo adversário olhando direto pra quem tenta esconder aura.
+**Boato no porto.** Dois garotos teimosos — um de vara de pesca e outro rápido como raio — andam fazendo bico no cais, enquanto um mágico chamado César Palhares escolhe o próximo adversário olhando direto pra quem tenta esconder aura.
 **História (lore nova):**
 **Origem:** Surgiu num ponto de correntes fortes onde leiloeiros blindaram um prédio de pedra dourada para negociar cargas raras sem interferência.
 **Dois casos antigos:** No tempo dos avós, um assalto sangrento no salão fez a mesa regional da Guilda dos Caçadores impor a trégua armada. Uma geração depois, a construção das grades grossas nas janelas virou marca registrada do porto inteiro.
@@ -3857,7 +3857,7 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 
 **Conflito.** Um grupo de mercenários chegou pra roubar uma espada de nome antigo do salão de relíquias e plantou bombas de pólvora na base da escadaria pra distrair os monges. Ajudar a segurar o mosteiro cobra ferida fria e dívida com os ladrões; aproveitar a confusão pra saquear o cais vira caçada de Reiatsu em mar aberto.
 
-**Boato no porto.** Dizem que o capitão mais jovem dos dojôs, Toshiro Hitsugaya, passou pela rota norte do Paraíso montando vigia porque alguém anda mexendo nas correntes frias perto da Red Line.
+**Boato no porto.** Dizem que o capitão mais jovem dos dojôs, Renya Komatsu, passou pela rota norte do Paraíso montando vigia porque alguém anda mexendo nas correntes frias perto da Red Line.
 **História (lore nova):**
 **Origem:** Nasceu quando espadachins encontraram uma ilha onde neva sobre palmeiras mesmo com o mar quente em volta, e ergueram ali um mosteiro.
 **Dois casos antigos:** Há duas gerações, um inverno fora de hora congelou o cais e os monges abriram a cozinha para sustentar toda a vila baixa. Tempos depois, um duelo entre dois mestres partiu o portão de cedro, substituído por pedra cinzenta.
@@ -3886,11 +3886,11 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 2. **Dra. Eliana**, boticária da estação. Quer receber flores de glicínia puras o bastante pra preparar antídoto contra picada e veneno noturno. Segredo: guarda receitas deixadas por uma espadachim sorridente de capa de borboleta que passou salvando a estação mês passado.
 3. **Pedroca**, carregador de carvão. Quer comprar passagem num navio que vá pra uma ilha sem túnel escuro. Segredo: vendeu a chave do vagão de carga pro líder de uma quadrilha achando que iam roubar só cobre.
 
-**Com poder.** **Kyojuro Rengoku (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 4, chama — formas completas) · rank S. Voz firme, sorriso aberto e zero hesitação; protege cada civil no vagão como se fosse família e nunca dá um passo atrás quando o fogo acende.
+**Com poder.** **Gonçalo Lareira (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 4, chama — formas completas) · rank S. Voz firme, sorriso aberto e zero hesitação; protege cada civil no vagão como se fosse família e nunca dá um passo atrás quando o fogo acende.
 
 **Conflito.** O último trem desceu do túnel com dois vagões rasgados e passageiros presos no meio do vapor enquanto o sol se põe atrás da montanha. Entrar no túnel pra tirar os civis coloca a tripulação de frente com uma criatura de grau alto no escuro; largar a estação fecha a venda de carvão e mancha o nome no porto.
 
-**Boato no porto.** Os caçadores comentam que uma boticária letal chamada Shinobu Kocho anda rastreando venenos estranhos na rota oeste — e que um demônio lutador de olhos marcados foi visto cruzando pro Novo Mundo.
+**Boato no porto.** Os caçadores comentam que uma boticária letal chamada Emília Malva anda rastreando venenos estranhos na rota oeste — e que um demônio lutador de olhos marcados foi visto cruzando pro Novo Mundo.
 **História (lore nova):**
 **Origem:** Formou-se ao redor de um vulcão manso rico em enxofre e carvão, ligado ao cais por trilhos de ferro e cercado por sebes de glicínia.
 **Dois casos antigos:** No tempo dos avós, um vazamento de vapor tóxico fechou a estrada até boticárias e caçadores criarem soros de ervas locais. Uma geração depois, a ferrovia assumiu o transporte de minério de dia enquanto patrulhas passaram a guardar as trilhas à noite.
@@ -3924,7 +3924,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 
 **Conflito.** A fila de revestimento tá travada por cinco dias porque um capitão violento tomou o estaleiro de resina à força enquanto agentes do governo fecham as pontes do bosque central. Pagar revestidor clandestino arrisca o casco estourar no fundo do mar; peitar o estaleiro puxa briga com gente de rank S bem na porta da Marinha.
 
-**Boato no porto.** Todo mundo fala baixo de três coisas: o bando de Eustass Kid acabou de quebrar uma casa de leilão; os agentes do governo nunca fecham as pontes do bosque central sem motivo; e em algum ponto do Paraíso fica a ilha GL-013, a Fenda Rubra, onde ninguém vai e volta igual. Perto do marco 15, o assunto vira um só: um novato de chapéu de palha socou um Nobre Mundial no meio do leilão.
+**Boato no porto.** Todo mundo fala baixo de três coisas: o bando de Cássio Ventura acabou de quebrar uma casa de leilão; os agentes do governo nunca fecham as pontes do bosque central sem motivo; e em algum ponto do Paraíso fica a ilha GL-013, a Fenda Rubra, onde ninguém vai e volta igual. Perto do marco 15, o assunto vira um só: um novato de chapéu de palha socou um Nobre Mundial no meio do leilão.
 **História (lore nova):**
 **Origem:** Cresceu sobre árvores gigantescas que brotam do mar e soltam bolhas de resina usadas para revestir navios rumo ao fundo.
 **Dois casos antigos:** Há três gerações, descobriu-se que a resina pura aguentava a pressão abissal, transformando os bosques numerados em parada obrigatória. Mais tarde, a expansão de nobres empurrou mercadores ilegais e bandos para os bosques sem lei dos fundos.
@@ -4647,7 +4647,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Rivalidades:** Hostilidade fria contra fardas dos cinco grandes portos e refúgio discreto de mensageiros.
 **Fonte:** naruto.fandom.com/wiki/Amegakure
 
-## CON-ILH-ilhota-das-tumbas-tengen — Ilhota das Tumbas Tengen
+## CON-ILH-ilhota-das-tumbas-tengen — Ilhota das Tumbas Yorimasa
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Clero das Tumbas e Guardiões · tier: S–SS · tipo: ilha · coleção: CONVENTOS_ILHAS`
 **Autoridade:** Monges reclusos sob vigilância rigorosa
 **Economia:** Nenhuma feira comum; apenas entrega silenciosa de alimentos
@@ -4765,7 +4765,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **História:** Ilha circular verde cercada de recifes simétricos e pequenas vilas de desafio.
 **Clima e vizinhos:** Brisa quente estável com noites claras estreladas.
 **Rivalidades:** Cobiçada por colecionadores e bandos ousados tentando quebrar as regras.
-**Fonte:** hunterxhunter.fandom.com/wiki/Greed_Island
+**Fonte:** hunterxhunter.fandom.com/wiki/Rocco Cordeiro_Island
 
 ## CAC-ILH-porto-de-kakin — Porto Imperial de Kakin
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Cortes e Frotas do Império de Kakin · tier: A–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
@@ -4787,9 +4787,9 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Rivalidades:** Desconfiança total contra navios armados ou carregando motores barulhentos.
 **Fonte:** hunterxhunter.fandom.com/wiki/NGL
 
-## CAC-ILH-sede-da-associacao — Sede da Associação dos Caçadores
+## CAC-ILH-sede-da-associacao — Sede da Banca do Selo de Caça
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: A–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
-**Autoridade:** Conselho dos Zodíacos e presidente eleito
+**Autoridade:** Doze Cadeiras da Mesa Curta e presidente eleito
 **Economia:** Contratos oficiais, arquivos de campo e licenças
 **Conflito atual:** Pressões políticas crescentes testam a neutralidade tradicional da guilda.
 **História:** Edifício alto de linhas claras ao lado de pistas de embarque e pátios de votação.
@@ -4839,7 +4839,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 
 ## TKI-ILH-capital-do-oeste-capsula — Capital do Oeste (Cais Cápsula)
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: B–S · tipo: ilha · coleção: KI_ILHAS`
-**Autoridade:** Diretoria civil e engenheiros da Corporação Cápsula
+**Autoridade:** Diretoria civil e engenheiros da Oficinas do Casco Dobrável
 **Economia:** Barcos rápidos, oficinas, cápsulas e pesquisa
 **Conflito atual:** Competição industrial intensa e tentativas ocasionais de furtar projetos.
 **História:** Cais limpo cheio de prédios claros arredondados, hangares amplos e jardins.
@@ -4918,7 +4918,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Fonte:** x-men.fandom.com/wiki/Xavier_Institute
 
 ## ATO-ILH-porto-de-madripoor — Porto de Madripoor
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Salão do Clube do Inferno · tier: B–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Salão do Salão dos Anéis de Cera · tier: B–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
 **Autoridade:** Sindicato de comércio e salões discretos
 **Economia:** Leilões, tecidos raros, especiarias e favores
 **Conflito atual:** Cidade alta luxuosa contrasta forte com o cais baixo cheio de contrabando.

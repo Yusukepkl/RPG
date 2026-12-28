@@ -3494,7 +3494,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Chakra em técnicas elementais de fogo, raio, selamento e ilusão ocular). A arquitetura inteira funciona como labirinto de emboscada e defesa, onde quem pisa no azulejo errado dispara selo de alerta.
 
-**Quem manda.** Os anciãos dos clãs governam as três ilhas por acordo secreto; nas estradas altas e fora dos muros, viajantes de peso como Sasuke Uchiha passam como sombra que ninguém ousa barrar.
+**Quem manda.** Os anciãos dos clãs governam as três ilhas por acordo secreto; nas estradas altas e fora dos muros, viajantes de peso como Jiro Kagawa passam como sombra que ninguém ousa barrar.
 
 **Gente comum.**
 
@@ -3502,7 +3502,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Harumi**, mensageira de telhado. Quer entregar um pergaminho lacrado na ilha central antes do toque de recolher. Segredo: viu um intruso trocando os selos da ponte leste durante a chuva.
 3. **Seu Mateus**, comerciante de chá vindo do Mar Azul. Quer fechar acordo de exportação sem quebrar nenhuma etiqueta local. Segredo: guarda no bolso um bilhete pedindo abrigo pra um desertor de clã escondido no porão do barco.
 
-**Com poder.** **Sasuke Uchiha (obra: Naruto)** · Combatente/Espadachim · Chakra (estágio 5, fogo negro, lâmina de raio, troca rápida de espaço e ilusão visual) · rank SS. Espadachim errante de pouquíssimas palavras que investiga rastros de poderes antigos pelo Novo Mundo; não interfere em briga pequena, mas neutraliza emboscadas inteiras antes que a primeira lâmina termine de sair da bainha.
+**Com poder.** **Jiro Kagawa (obra: Naruto)** · Combatente/Espadachim · Chakra (estágio 5, fogo negro, lâmina de raio, troca rápida de espaço e ilusão visual) · rank SS. Espadachim errante de pouquíssimas palavras que investiga rastros de poderes antigos pelo Novo Mundo; não interfere em briga pequena, mas neutraliza emboscadas inteiras antes que a primeira lâmina termine de sair da bainha.
 
 **Conflito.** Os selos sabotados na ponte leste vão isolar a ilha médica quando o nevoeiro subir, bem enquanto agentes renegados procuram o desertor escondido no porão do mercador. Ajudar a restaurar os selos e negociar passagem justa custa tempo e pode abrir choque direto contra ninjas experientes; entregar o desertor resolve a passagem na hora, mas gera uma dívida moral pesada e perda de confiança com os civis do cais.
 
@@ -3535,7 +3535,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Rodrigo**, carpinteiro de caixões de cedro selado. Quer terminar uma remessa de caixas de contenção e tirar dois dias de folga. Segredo: perdeu um prego consagrado dentro da estalagem e não contou ao convento.
 3. **Sônia**, dona da casa de sopas do cais. Quer alimentar marinheiros cansados e evitar brigas dentro do salão. Segredo: acolheu um jovem que enxerga sombras estranhas saindo dos barris de carga no porto.
 
-**Com poder.** **Yuta Okkotsu (obra: Jujutsu Kaisen)** · Combatente/Espadachim · Energia Amaldiçoada (estágio 5, reserva colossal, espada embebida em energia e técnica de cópia sob condições rígidas) · rank SS. Jovem educado de olhar cansado que carrega uma pressão espiritual pesada até quando sorri; evita machucar inocentes a todo custo, mas derruba maldições de grau alto e invasores violentos sem hesitar.
+**Com poder.** **Takumi Ogawa (obra: Jujutsu Kaisen)** · Combatente/Espadachim · Energia Amaldiçoada (estágio 5, reserva colossal, espada embebida em energia e técnica de cópia sob condições rígidas) · rank SS. Jovem educado de olhar cansado que carrega uma pressão espiritual pesada até quando sorri; evita machucar inocentes a todo custo, mas derruba maldições de grau alto e invasores violentos sem hesitar.
 
 **Conflito.** Um contrabando de relíquia amaldiçoada rompeu a caixa dentro de um armazém do porto, gerando névoa espessa que começa a sufocar os civis perto da casa de sopas. Ajudar a conter a fuga da entidade e evacuar o quarteirão expõe a tripulação a dano espiritual direto; selar o armazém por fora sem entrar poupa o grupo, mas arrisca deixar o jovem sensível preso lá dentro.
 
@@ -3560,7 +3560,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu, Shikai, pressão espiritual e duelo honrado de aço). É o ponto mais duro de provação de espadachins no Novo Mundo, onde reputação se mede pelo peso da própria presença espiritual.
 
-**Quem manda.** Os capitães de divisão local mantêm ordem nos portões externos, mas dentro da Arena de Ferro ninguém segura o apetite de luta de Kenpachi Zaraki.
+**Quem manda.** Os capitães de divisão local mantêm ordem nos portões externos, mas dentro da Arena de Ferro ninguém segura o apetite de luta de Raizo Hori.
 
 **Gente comum.**
 
@@ -3568,7 +3568,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Helena**, curandeira de ossos da arquibancada. Quer conseguir talas e unguento forte antes do torneio aberto do meio-dia. Segredo: já salvou três desafiantes fingindo que eles perderam o pulso antes do golpe final.
 3. **Murilo**, apostador de pátio. Quer acertar uma zebra grande e comprar um navio de fuga. Segredo: vende informação sobre o estilo de luta dos visitantes pros veteranos da casa.
 
-**Com poder.** **Kenpachi Zaraki (obra: Bleach)** · Combatente/Brutamontes · Reiatsu (estágio 5, pressão esmagadora bruta e corte puro sem frescura) · rank SS. Gigante cicatrizado que usa tapa-olho pra conter a própria força e rir mais tempo na luta; ignora fracos com tédio, mas atravessa paredes inteiras quando sente cheiro de oponente forte no porto.
+**Com poder.** **Raizo Hori (obra: Bleach)** · Combatente/Brutamontes · Reiatsu (estágio 5, pressão esmagadora bruta e corte puro sem frescura) · rank SS. Gigante cicatrizado que usa tapa-olho pra conter a própria força e rir mais tempo na luta; ignora fracos com tédio, mas atravessa paredes inteiras quando sente cheiro de oponente forte no porto.
 
 **Conflito.** Um oficial local confiscou o salvo-conduto de um navio aliado exigindo que um representante aguente três minutos de pé na Arena de Ferro pra provar direito de abastecimento. Subir na arena diante da pressão brutal arrisca ferimento grave mesmo sem derrota fatal; tentar comprar o salvo-conduto no mercado negro sai caríssimo e entrega segredos de rota pros apostadores.
 
@@ -3601,7 +3601,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Karina**, guia da carroça de passeio da estrada de baixo. Quer terminar o passeio na estrada externa sem nenhum passageiro bêbado tentar escalar a grade. Segredo: ganha um extra levando recados discretos pros mordomos no portão.
 3. **Tiago**, entregador de carnes frescas. Quer descarregar a carroça na entrada de serviço e voltar pro porto antes de escurecer. Segredo: viu um contrato lacrado com selo de um nobre do Paraíso cair da bolsa de um emissário ontem.
 
-**Com poder.** **Silva Zoldyck (obra: Hunter x Hunter)** · Vigia/Assassino · Nen (estágio 5, emissão esmagadora, furtividade absoluta e imunidade a venenos comuns) · rank SS. Patriarca frio e metódico que mede tudo em custo, risco e contrato; nunca mata sem pagamento ou provocação direta na propriedade, mas encerra qualquer ameaça em silêncio total.
+**Com poder.** **Heitor Vasques (obra: Hunter x Hunter)** · Vigia/Assassino · Nen (estágio 5, emissão esmagadora, furtividade absoluta e imunidade a venenos comuns) · rank SS. Patriarca frio e metódico que mede tudo em custo, risco e contrato; nunca mata sem pagamento ou provocação direta na propriedade, mas encerra qualquer ameaça em silêncio total.
 
 **Conflito.** Um mensageiro trouxe um contrato de eliminação visando um aliado da tripulação visitante e o pagamento já está sendo conferido na guarita da base. Tentar negociar contraproposta ou interceptar o mandante exige sangue-frio e alto custo financeiro ou político; invadir o terreno pelo muro desperta o cão de guarda e transforma o clã inteiro em inimigo mortal.
 
@@ -3612,7 +3612,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os cinco portões de pedra pesada ainda exibem marcas de mãos gastas nas folhas inferiores.
 **Discordância:** Visitantes discutem se os portões servem para manter invasores fora ou para mostrar força a quem chega.
 **Ditado local:** "Quem não abre o primeiro portão nem precisa bater no segundo."
-**Subcultura:** Casa Zoldyck do Monte Kukuroo
+**Subcultura:** Linhagem do Portão Pesado do Monte Kukuroo
 **Clima:** Neblina fria constante sobre pinheiros altos e encostas pedregosas cinzentas
 **Vizinhos e rotas:** Área isolada no Novo Mundo longe das rotas comerciais comuns
 **Rivalidades:** Mercenários rivais evitam até ancorar nas enseadas abaixo da muralha
@@ -3634,7 +3634,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Renato**, ferreiro de carvão branco. Quer acertar a têmpera de um aço dourado que não quebre no primeiro impacto de pedra. Segredo: guarda uma lasca rara de minério trazida perto de GL-013 que brilha fraco no escuro.
 3. **Sofia**, aprendiz de limpeza. Quer aprender a controlar o fôlego pra carregar água sem perder o ritmo na escadaria. Segredo: ouviu um forasteiro ferido sussurrar que fugiu de uma criatura de fogo frio vinda do sul.
 
-**Com poder.** **Gyomei Himejima (obra: Demon Slayer)** · Combatente/Brutamontes · Respiração (estágio 5, pedra: corrente com machado e esfera de ferro solar + leitura sonora absoluta) · rank SS. Gigante cego de contas de oração que chora pelos fracos antes de agir; sua força física e percepção pelo som transformam qualquer terreno num campo de treino onde covardia não dura um segundo.
+**Com poder.** **Benedito Sino (obra: Demon Slayer)** · Combatente/Brutamontes · Respiração (estágio 5, pedra: corrente com machado e esfera de ferro solar + leitura sonora absoluta) · rank SS. Gigante cego de contas de oração que chora pelos fracos antes de agir; sua força física e percepção pelo som transformam qualquer terreno num campo de treino onde covardia não dura um segundo.
 
 **Conflito.** Parte da cerca de glicínias murchou após alguém jogar salmoura podre nas raízes e uma criatura noturna feroz ronda a vila abaixo da escadaria antes do amanhecer. Ajudar a segurar a estrada até o sol nascer exige resistência física dura no escuro; recolher as provisões e recuar pro topo do templo protege o grupo, mas deixa metade das casas da base expostas ao ataque.
 
@@ -3659,7 +3659,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Poder dominante.** Atóis dos Despertos & Linhagem Rara (X-Men / Marvel — Fator Mutante de escala Ômega ligado a magnetismo e controle de metal). A ilha é um santuário fortificado construído para abrigar despertos perseguidos por governos e caçadores do mar inteiro.
 
-**Quem manda.** Magneto governa o atol como refúgio soberano; quem traz arma de ferro apontada pra dentro do porto descobre instantaneamente que o próprio aço agora obedece a outro dono.
+**Quem manda.** Salomão Peixoto governa o atol como refúgio soberano; quem traz arma de ferro apontada pra dentro do porto descobre instantaneamente que o próprio aço agora obedece a outro dono.
 
 **Gente comum.**
 
@@ -3667,13 +3667,13 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Raquel**, professora das crianças despertas. Quer dar rotina normal pros jovens que fugiram de caçadores no Mar Azul. Segredo: protege um garoto cujo poder ainda oscila e derrete fechaduras quando ele fica com medo.
 3. **André**, operador de doca de madeira. Quer manter os navios de suprimento ancorados sem conflito diplomático. Segredo: sabe que dois agentes disfarçados desembarcaram ontem num barco de casco de osso.
 
-**Com poder.** **Magneto (obra: X-Men / Marvel)** · Capitão/Estrategista · Fator Mutante (estágio 5, domínio Ômega sobre campos magnéticos e metais em escala de ilha) · rank SSS. Líder implacável e elegante que não confia em promessa de governo nem de pirata; levanta frotas de aço do fundo do mar com um erguer de mão e respeita apenas quem trata o santuário como nação livre.
+**Com poder.** **Salomão Peixoto (obra: X-Men / Marvel)** · Capitão/Estrategista · Fator Mutante (estágio 5, domínio Ômega sobre campos magnéticos e metais em escala de ilha) · rank SSS. Líder implacável e elegante que não confia em promessa de governo nem de pirata; levanta frotas de aço do fundo do mar com um erguer de mão e respeita apenas quem trata o santuário como nação livre.
 
 **Conflito.** Os dois agentes infiltrados pretendem plantar uma carga acústica pra derrubar o escudo magnético da entrada e permitir o ataque de navios caçadores sem ferro. Desmascarar e deter os infiltrados sem destruir a doca conquista salvo-conduto raro no atol, mas atrai perseguição dos contratantes externos; ignorar o aviso e zarpar cedo evita a briga, mas deixa o santuário inteiro sob ataque surpresa.
 
 **Boato no porto.** Marinheiros dizem que navios da Marinha evitam passar a menos de dez milhas do atol desde o dia em que três fragatas de aço subiram trinta metros fora d'água e foram devolvidas de ré ao horizonte.
 **História (lore nova):**
-**Origem:** Formado por um anel de recifes ricos em magnetita onde o ferro flutua e se curva no ar, transformado em refúgio soberano por Magneto.
+**Origem:** Formado por um anel de recifes ricos em magnetita onde o ferro flutua e se curva no ar, transformado em refúgio soberano por Salomão Peixoto.
 **Dois casos antigos:** No tempo dos avós, navios de guerra afundaram nos recifes porque seus próprios pregos puxaram os cascos contra as pedras. Mais tarde, carpinteiros sem metal ergueram oficinas de madeira pura para atender famílias despertas vindas de outros mares.
 **Marca visível:** Pontes inteiras de aço retorcido ainda ficam curvadas no ar sobre a lagoa cinzenta sem tocar o chão.
 **Discordância:** Uns veem o atol como único lugar seguro contra caçadores; outros temem que tanta sucata suspensa acabe caindo sobre as casas.
@@ -3692,7 +3692,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — controle de Ki em escala de ilha, gravidade alta e superação física pura). O peso natural do solo esmaga fracos e atrai guerreiros obcecados por quebrar o próprio limite em silêncio.
 
-**Quem manda.** Ninguém cobra imposto nem escreve lei na cratera; o centro da arena pertence a Vegeta, e qualquer navio que atrapalhe o treino dele descobre na pele o erro de estacionar perto demais.
+**Quem manda.** Ninguém cobra imposto nem escreve lei na cratera; o centro da arena pertence a Vasco Caires, e qualquer navio que atrapalhe o treino dele descobre na pele o erro de estacionar perto demais.
 
 **Gente comum.**
 
@@ -3700,14 +3700,14 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Paula**, geóloga teimosa. Quer coletar amostra da rocha densa da cratera sem virar pó numa onda de choque. Segredo: mediu vibrações na rocha que indicam um metal muito antigo, mais velho que qualquer mapa, enterrado no fundo.
 3. **Júnior**, lutador ambulante. Quer sobreviver cinco minutos caminhando no fundo da cratera sem cair de joelhos. Segredo: veio escondido depois de perder o torneio do East Blue pra tentar recomeçar do zero.
 
-**Com poder.** **Vegeta (obra: Dragon Ball)** · Capitão/Lutador · Ki (estágio 5, voo veloz, aura de combate avassaladora e rajadas concentradas capazes de partir ilhas) · rank SSS. Príncipe guerreiro de orgulho feroz que despreza truque sujo e desculpa; não liga pra política de pirata nem tesouro, mas reconhece na hora quem aguenta ficar de pé diante da pressão dele sem tremer o queixo.
+**Com poder.** **Vasco Caires (obra: Dragon Ball)** · Capitão/Lutador · Ki (estágio 5, voo veloz, aura de combate avassaladora e rajadas concentradas capazes de partir ilhas) · rank SSS. Príncipe guerreiro de orgulho feroz que despreza truque sujo e desculpa; não liga pra política de pirata nem tesouro, mas reconhece na hora quem aguenta ficar de pé diante da pressão dele sem tremer o queixo.
 
 **Conflito.** Um capitão pirata arrogante resolveu atirar canhão na borda da cratera pra saquear o barco de mantimentos de Marcos e acabou chamando a atenção irritada do guerreiro lá embaixo. Intervir rápido pra tirar o barco de suprimentos e calar os canhões antes que a cratera exploda em fúria salva o cais inteiro sob alto risco de fogo cruzado; assistir de longe protege o casco visitante, mas garante que a onda de choque do contra-ataque parta o píer de pedra.
 
 **Boato no porto.** Quem abastece a cratera jura que o guerreiro olhou pro sul outro dia, franziu a testa pro lado da Fenda Rubra e murmurou que o ar de lá está cheirando a coisa que merece ser testada.
 **História (lore nova):**
 **Origem:** Uma ilha rochosa de gravidade naturalmente pesada que se abre numa cratera vasta de arenito vermelho, procurada por lutadores de ki.
-**Dois casos antigos:** Há três gerações, ninguém conseguia morar ali porque até carregar um barril de água dobrava os joelhos de marujos comuns. Mais tarde, a chegada de Vegeta ao centro da arena atraiu artesãos duros e desafiantes de todos os mares.
+**Dois casos antigos:** Há três gerações, ninguém conseguia morar ali porque até carregar um barril de água dobrava os joelhos de marujos comuns. Mais tarde, a chegada de Vasco Caires ao centro da arena atraiu artesãos duros e desafiantes de todos os mares.
 **Marca visível:** As paredes vermelhas da cratera ainda guardam marcas redondas de impactos antigos e vento cortante.
 **Discordância:** Os estudiosos discutem se o peso do chão vem do minério sob a ilha ou de algum golpe antigo que abriu a cratera.
 **Ditado local:** "Quem aguenta ficar de pé na Cratera já ganhou metade da luta."
@@ -3891,7 +3891,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ILH-templo-da-lagoa-de-sangue — Templo da Lagoa de Sangue
-`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Guarda Real da Lagoa Alta · tier: SS–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Zeladores da Forja de Cima · tier: SS–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
 **Autoridade:** Os cinco guardiões da Guarda Real
 **Economia:** Quase nenhuma; apenas forja secreta e banhos curativos
 **Conflito atual:** Barram quase todo barco que tenta subir a corrente sem selo raro.
@@ -3901,7 +3901,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Fonte:** bleach.fandom.com/wiki/Royal_Palace
 
 ## CAC-ILH-monte-kukuroo-portoes — Monte Kukuroo (Portões de Teste)
-`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Casa Zoldyck do Monte Kukuroo · tier: S–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Linhagem do Portão Pesado do Monte Kukuroo · tier: S–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
 **Autoridade:** Família Zoldyck e mordomos chefes
 **Economia:** Nenhuma aberta; apenas contratos reservados
 **Conflito atual:** Ninguém entra sem força bastante para empurrar o portão pesado da montanha.
@@ -3918,7 +3918,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **História:** Templo antigo de madeira pálida sobre rocha seca sem árvores floridas.
 **Clima e vizinhos:** Ar frio imóvel e céu limpo de estrelas frias.
 **Rivalidades:** Inimiga jurada das patrulhas de glicínia e dos Pilares.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Doma
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Silvano Veludo
 
 ## TKI-ILH-pico-dos-guerreiros-sul — Pico dos Guerreiros do Sul
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Clãs Guerreiros das Encostas do Leste · tier: S–SSS · tipo: ilha · coleção: KI_ILHAS`
@@ -3971,7 +3971,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Fonte:** x-men.fandom.com/wiki/Savage_Land
 
 ## DET-ILH-nanda-parbat-mosteiro — Nanda Parbat (Mosteiro)
-`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Mosteiros da Liga das Sombras · tier: A–SSS · tipo: ilha · coleção: DETETIVES_ILHAS`
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Mosteiros da Irmandade do Passo Seco · tier: A–SSS · tipo: ilha · coleção: DETETIVES_ILHAS`
 **Autoridade:** Mestres antigos do mosteiro alto
 **Economia:** Chás de serra, cópias manuscritas e treino fechado
 **Conflito atual:** Disputa interna sobre até onde levar a limpeza severa do mundo.

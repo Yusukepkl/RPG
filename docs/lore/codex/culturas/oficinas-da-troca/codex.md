@@ -42,9 +42,9 @@ A **Transmutação Humana** (tentar reviver mortos, criar humanos artificiais ou
 
 | Técnica / Ramo | O que faz | Custo e limite | Rank `[adaptação]` |
 |---|---|---|---|
-| **Destruição Pura (Matriz)** | Interrompe a transmutação no estágio de decomposição, estilhaçando alvos ao toque (como Scar). | Exige contato físico e matriz gravada no braço; deixa rastro letal. | A–S |
+| **Destruição Pura (Matriz)** | Interrompe a transmutação no estágio de decomposição, estilhaçando alvos ao toque (como Samir Haddad). | Exige contato físico e matriz gravada no braço; deixa rastro letal. | A–S |
 | **Alquimia sem Círculo** | Bate as palmas fechando o circuito no próprio corpo para transmutar em instantes. | Só acessível a quem pagou o preço brutal do Portão; transmutações complexas ainda pedem desenho. | A–SS |
-| **Reforço Corporal / Pele de Carbono** | Reorganiza carbono ou estrutura física em escudo duro (típico de homúnculos como Greed). | Falha se o alquimista ou inimigo conhecer a composição e decompô-la. | A–S |
+| **Reforço Corporal / Pele de Carbono** | Reorganiza carbono ou estrutura física em escudo duro (típico de homúnculos como Rocco Cordeiro). | Falha se o alquimista ou inimigo conhecer a composição e decompô-la. | A–S |
 | **Pedra de Catálise `[adaptação]`** | Liga raríssima que amplifica escala e dispensa matéria próxima por tempo curto. | Cobra desgaste severo no próprio corpo; nunca feita com vidas humanas. | S–SSS |
 | **Grande Círculo Regional** | Matriz traçada em escala de fortaleza ou ilha inteira para alterar o terreno em massa. | Meses de cálculo, risco de sabotagem e custo material imenso. | S–SSS |
 
@@ -63,7 +63,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 
 ## Raridade real
 - **Barreira do conhecimento:** alquimia exige estudo profundo de física, química e runas; poucos trabalhadores têm acesso a bibliotecas e mestres.
-- **Aptidão rara:** nem todo estudioso consegue conduzir o fluxo; muitos ficam ótimos mecânicos (como Winry) sem jamais transmutar.
+- **Aptidão rara:** nem todo estudioso consegue conduzir o fluxo; muitos ficam ótimos mecânicos (como Elaine Ferraz) sem jamais transmutar.
 - **Alquimia sem círculo:** raríssima no mundo inteiro, pois quase ninguém sobrevive ao preço do Portão.
 - **Especialistas militares:** alquimistas de combate (chamas, aço, destruição) são minoria vigiada de perto por governos.
 - **Homúnculos e almas presas:** anomalias nascidas apenas de tabus proibidos.
@@ -82,24 +82,24 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Winry Rockbell | Civil (mecânica de próteses) | — | — | South Blue | Faz membros mecânicos; bate com chave inglesa em quem os quebra. |
-| Maes Hughes | Especialista/Investigador | — | C | Grand Line | Oficial investigador que fala da filha o tempo todo. |
-| Riza Hawkeye | Combatente/Atirador | — | A | Grand Line | Atiradora de elite; guarda o segredo do Mustang. |
-| Alphonse Elric | Combatente/Lutador | Alquimia (est. 4) | A | South Blue | Alma presa numa armadura vazia: a exceção nascida do tabu. |
-| Edward Elric | Inventor/Alquimista | Alquimia (est. 4) | A | South Blue | Alquimista jovem de braço mecânico que busca reparar um erro. |
-| Alex Louis Armstrong | Combatente/Brutamontes | Alquimia (est. 4) | A | Grand Line | Alquimista de punhos e músculos; chora com facilidade. |
-| Izumi Curtis | Cozinheiro/Combatente | Alquimia (est. 4) | S | South Blue | Dona de açougue e mestra severa dos irmãos Elric. |
-| Scar | Combatente/Lutador | Alquimia (est. 4, só destruir) | S | Grand Line | Sobrevivente de um massacre que caça alquimistas. |
-| Roy Mustang | Capitão/Estrategista | Alquimia (est. 4, fogo) | S | Grand Line | Coronel de fogo com ambição de mudar o governo. |
-| Greed | — (homúnculo) | Alquimia (est. 4, pele de carbono) | S | Grand Line | Homúnculo que quer tudo e cuida dos seus. |
+| Elaine Ferraz | Civil (mecânica de próteses) | — | — | South Blue | Faz membros mecânicos; bate com chave inglesa em quem os quebra. |
+| Júlio Caldas | Especialista/Investigador | — | C | Grand Line | Oficial investigador que fala da filha o tempo todo. |
+| Elisa Marques | Combatente/Atirador | — | A | Grand Line | Atiradora de elite; guarda o segredo do Mustang. |
+| Pietro Vilela | Combatente/Lutador | Alquimia (est. 4) | A | South Blue | Alma presa numa armadura vazia: a exceção nascida do tabu. |
+| Natan Vilela | Inventor/Alquimista | Alquimia (est. 4) | A | South Blue | Alquimista jovem de braço mecânico que busca reparar um erro. |
+| Alcino Alencar | Combatente/Brutamontes | Alquimia (est. 4) | A | Grand Line | Alquimista de punhos e músculos; chora com facilidade. |
+| Sueli Pacheco | Cozinheiro/Combatente | Alquimia (est. 4) | S | South Blue | Dona de açougue e mestra severa dos irmãos Elric. |
+| Samir Haddad | Combatente/Lutador | Alquimia (est. 4, só destruir) | S | Grand Line | Sobrevivente de um massacre que caça alquimistas. |
+| Rui Breda | Capitão/Estrategista | Alquimia (est. 4, fogo) | S | Grand Line | Coronel de fogo com ambição de mudar o governo. |
+| Rocco Cordeiro | — (homúnculo) | Alquimia (est. 4, pele de carbono) | S | Grand Line | Homúnculo que quer tudo e cuida dos seus. |
 
 ## Personagens — Novo Mundo
 Figuras de topo ligadas à alquimia e aos homúnculos no Novo Mundo:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| King Bradley | Capitão/Espadachim | — (homúnculo, olho) | SS | Novo Mundo | Líder militar que prevê cada golpe. |
-| Van Hohenheim | Especialista/Errante | Alquimia (est. 5) | SSS | Novo Mundo | Andarilho imortal; guarda séculos de culpa. |
+| Conrado Silveira | Capitão/Espadachim | — (homúnculo, olho) | SS | Novo Mundo | Líder militar que prevê cada golpe. |
+| Elias Dorneles | Especialista/Errante | Alquimia (est. 5) | SSS | Novo Mundo | Andarilho imortal; guarda séculos de culpa. |
 
 ## Síntese cultural, costumes e zonas — Oficinas da Troca
 Nos portos de ferro, tijolo escuro e vapor claro do West Blue e do North Blue, as Oficinas da Troca funcionam pelo som regular de pistões, giz raspando laje seca e engrenagens de latão girando sob relógio exato. Nenhuma oficina confunde promessa com resultado: para moldar um braço de metal ou fechar uma rachadura no cais, é preciso pesar antes o que entra no círculo e aceitar que nada sai do nada.

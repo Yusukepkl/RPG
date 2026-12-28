@@ -1,7 +1,7 @@
 [
   {
     "id": "DET-ITM-01",
-    "nome": "Cinto de Utilidades Reforçado",
+    "nome": "Arreio de Ronda em Couro",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Cinto grosso de couro escuro com fivelas de latão fosco e oito estojos pequenos alinhados pousado sobre pergaminho amarelado gasto, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "DET-ITM-06",
-    "nome": "Cápsula de Fumaça Densa",
+    "nome": "Pote de Breu Fumegante",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Cilindro pequeno metálico cinza fosco lacrado com anel curto superior descansando sobre pedra lisa fria de cais sob luz branda. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",

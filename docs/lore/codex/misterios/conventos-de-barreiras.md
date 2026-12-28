@@ -7,14 +7,14 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_MISTERIOS`
 **Pergunta:** O que sustenta as grandes cortinas costeiras?
 **O que o público sabe:** A maioria acha que são apenas sinos antigos benzidos pelos monges.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tengen
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Yorimasa
 [mestre] **Verdade do autor:** A barreira viva sob as Tumbas mantém metade da segurança silenciosa dos mares.
 
 ## CON-MYS-02 — Quem abriu os portões internos durante a noite de Shibuya?
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_MISTERIOS`
 **Pergunta:** Quem abriu os portões internos durante a noite de Shibuya?
 **O que o público sabe:** Jornais culparam invasores de fora e má manutenção das grades.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kenjaku
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Sogen Wakabayashi
 [mestre] **Verdade do autor:** Um usurpador paciente usou aliados de dentro e contratos antigos para fechar a praça.
 
 ## CON-MYS-03 — Para onde foram os amuletos sumidos do Cais?

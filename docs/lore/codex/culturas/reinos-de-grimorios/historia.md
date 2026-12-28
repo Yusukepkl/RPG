@@ -39,7 +39,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Incursões do Diamante por recursos e o levante do Olho do Sol Nascente abalaram o coração do Trevo.
 **Guerras e viradas:** Torre após torre foi atacada até esquadrões rivais aprenderem a lutar lado a lado.
 **Quedas e cicatrizes:** O antigo capitão traído deixou a capital dividida entre raiva e desejo de perdão.
-**Figuras marcantes:** Julius Novachrono, Yami, Mereoleona e os jovens cavaleiros.
+**Figuras marcantes:** Ernesto Ponteiro, Gerson Betume, Dora Basalto e os jovens cavaleiros.
 **Legado hoje:** O fortalecimento inesperado de esquadrões rejeitados como os Touros Negros.
 **Fonte:** blackclover.fandom.com/wiki/Eye_of_the_Midnight_Sun
 
@@ -49,7 +49,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Três usurpadores tomaram o trono frio de Espadas e cercaram Copas buscando abrir uma fenda perigosa.
 **Guerras e viradas:** Cavaleiros do Trevo e guardiões de Copas cruzaram mares gelados para salvar civis e conter o portal.
 **Quedas e cicatrizes:** Cidades inteiras perderam muralhas e famílias antes da linha inimiga ceder.
-**Figuras marcantes:** Asta, Yuno, Noelle, Nacht e a rainha Loropechika.
+**Figuras marcantes:** Cadu Rebite, Murilo Alísio, Clarice Enseada, Augusto Porão e a rainha Cássia Nascente.
 **Legado hoje:** A cicatriz deixada no Abismo do Submundo das Espadas.
 **Fonte:** blackclover.fandom.com/wiki/Dark_Triad
 
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Pela primeira vez jovens sem sangue nobre ou sem mana provam que esforço e companheirismo derrubam velhos muros.
 **Guerras e viradas:** As torres discutem abrir vagas reais para vilas esquecidas enquanto novas ameaças rondam os mares.
 **Quedas e cicatrizes:** Nobres conservadores ainda resistem à perda de privilégios em conselhos fechados.
-**Figuras marcantes:** Os Touros Negros, o Alvorecer Dourado e os aliados de Copas e Diamante.
+**Figuras marcantes:** Os Touros Negros, o Companhia da Maré Clara e os aliados de Copas e Diamante.
 **Legado hoje:** Portos mais atentos a quem faz o serviço do que à cor da capa do livro.
 **Fonte:** blackclover.fandom.com/wiki/Black_Bull

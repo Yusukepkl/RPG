@@ -3,8 +3,8 @@
 Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradição marítima.
 
 
-## ATO-BST-sentinela-caca-ferro — Sentinela Caça-Ferro
-`mar: North Blue · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
+## ATO-BST-sentinela-caca-ferro — Autômato Rastreador de Recife
+`original: sim · mar: North Blue · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
 **Resumo:** Autômato antigo de quatro patas que ronda recife baixo atrás de gente com sangue desperto.
 **Aparência:** Carcaça achatada de bronze oxidado sobre pernas de guindaste, com sinaleiro esverdeado girando no topo.
 **Fraqueza e habitat:** Aguenta seta e chumbo comum nos recifes frios, mas trava quando sofre puxão magnético forte ou batida seca nas juntas.
@@ -24,7 +24,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fraqueza e habitat:** Foge diante de clarões luminosos bruscos ou fumaça densa.
 **Fonte:** x-men.fandom.com/wiki/Savage_Land
 
-## ATO-BST-brood-parasita-mar — Parasita Abissal de Casca
+## ATO-BST-brood-parasita-mar — Parasita Abissal de Helena Padilha
 `mar: Novo Mundo · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
 **Resumo:** Crustáceo agressivo de mar fundo que tenta se agarrar em cascos velhos durante neblina.
 **Aparência:** Carapaça marrom-avermelhada alongada com patas curvas afiadas.
@@ -38,8 +38,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fraqueza e habitat:** Evita aglomeração de porto e respeita fogueira acesa.
 **Fonte:** adaptacao/atois-dos-despertos
 
-## ATO-BST-arvore-viva-krakoa — Árvore Viva de Krakoa
-`mar: Novo Mundo · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
+## ATO-BST-arvore-viva-krakoa — Mangue-Guarda do Atol
+`original: sim · mar: Novo Mundo · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
 **Resumo:** Mangue antigo do atol que dobra raízes pesadas para fechar trilha diante de estranho.
 **Aparência:** Tronco cinza cheio de cracas, galhos baixos de folhas cor de ferrugem e cheiro forte de cravo seco.
 **Fraqueza e habitat:** Cresce nas enseadas quentes do Novo Mundo e aquieta quando recebe toque calmo de morador conhecido.
@@ -76,7 +76,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 ## ATO-BST-caranguejo-blindado-genosha — Caranguejo Blindado de Genosha
 `mar: Novo Mundo · tier: B · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_BESTIARIO`
 **Resumo:** Crustáceo de pinça escura reforçada que cresceu entre placas de ferro caídas.
-**Aparência:** Casca cinzenta rugosa coberta de cracas claras.
+**Aparência:** Helena Padilha cinzenta rugosa coberta de cracas claras.
 **Fraqueza e habitat:** Vulnerável na barriga clara se virado de costas.
 **Fonte:** adaptacao/atois-dos-despertos
 

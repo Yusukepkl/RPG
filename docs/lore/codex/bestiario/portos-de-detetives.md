@@ -3,8 +3,8 @@
 Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradição marítima.
 
 
-## DET-BST-morcego-gigante-caverna — Morcego Gigante da Caverna
-`mar: West Blue · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+## DET-BST-morcego-gigante-caverna — Asa-de-Couro das Grutas
+`original: sim · mar: West Blue · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Bicho de envergadura larga que faz ninho nas fendas úmidas sob falésia e foge de sol aberto.
 **Aparência:** Asas grossas cor de couro molhado, orelha curta e pelo pardo riscado de cal.
 **Fraqueza e habitat:** Vive em gruta fria do West Blue e recua na hora quando leva clarão súbito ou tocha acesa na cara.

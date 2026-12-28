@@ -18,7 +18,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 ## CON-LND-03 — Os Vinte Selos Espalhados
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_LENDAS`
 **Rumor:** Contam que vinte pedaços de uma ameaça velha dormem em caixas lacradas espalhadas por santuários distantes.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Ryomen_Sukuna
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Reizan_Sukuna
 [mestre] **Lore confirmada:** Parte das caixas já mudou de mãos entre corretores clandestinos sem saber o perigo real.
 
 ## CON-LND-04 — A Queda da Rua Iluminada

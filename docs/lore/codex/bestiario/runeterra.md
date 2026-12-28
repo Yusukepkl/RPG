@@ -395,7 +395,7 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ossos densos usados por artesãos da Névoa e óleo negro; sem navio preparado ou sentinelas, dizima tripulações inteiras.
 **Fonte:** lor/set2/02SI003
 
-## RUN-BST-fera-da-casca — Fera da Casca
+## RUN-BST-fera-da-casca — Fera da Helena Padilha
 `família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Lenhadores da Grand Line avisam para bater no tronco antes de cortar porque alguns galhos secos têm pernas e mordem duro.
 **Lore confirmada:** Criatura pequena parecida com um cão feito de casca podre, musgo úmido e gravetos pontudos animados pela Névoa.

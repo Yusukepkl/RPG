@@ -1,7 +1,7 @@
 [
   {
     "id": "GRI-CAN-fuegoleon-vermillion",
-    "nome": "Fuegoleon Vermillion",
+    "nome": "Vasco Basalto",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem alto e robusto de pele clara, cabelos ruivos compridos em ondas largas, olhos azuis serenos, sobrancelhas marcadas e manto branco com borda dourada sobre túnica vermelha escura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "GRI-CAN-nozel-silva",
-    "nome": "Nozel Silva",
+    "nome": "Álvaro Enseada",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem esguio de pele muito clara, cabelos prateados compridos com pequena trança frontal sobre o nariz, olhos lilases frios e capa curta alva decorada com fecho de águia metálica. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "GRI-CAN-mimosa-vermillion",
-    "nome": "Mimosa Vermillion",
+    "nome": "Cecília Basalto",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem de pele clara e postura delicada, cabelos ruivo-claros ondulados até os ombros com presilha discreta, olhos dourados atentos e manto dourado curto sobre vestido verde de viagem. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "GRI-CAN-charlotte-roselei",
-    "nome": "Charlotte Roselei",
+    "nome": "Elisa Urze",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher alta de porte marcial e pele clara, cabelos loiros compridos em coque firme com fios soltos nas têmporas, olhos azuis severos e armadura clara leve sob capa azul escura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "GRI-CAN-william-vengeance",
-    "nome": "William Vengeance",
+    "nome": "Heitor Jacarandá",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem alto e sereno de pele clara, cabelos claros bem penteados sob elmo-máscara dourado cobrindo olhos e nariz, manto branco longo com ornamentos solares e luvas de couro claro. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "GRI-CAN-jack-o-estripador",
-    "nome": "Jack, o Estripador",
+    "nome": "Djalma Formão",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem muito alto e magro de pele bronzeada, cabelo escuro arrepiado para cima em ponta fina, cicatriz fina junto à boca, olhar estreito atento e capa verde curta gasta sobre camisa aberta. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "GRI-CAN-dorothy-unsworth",
-    "nome": "Dorothy Unsworth",
+    "nome": "Célia Modorra",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher jovem de pele clara e baixa estatura, cabelos lilases soltos até a cintura sob chapéu de aba larga decorado com laço claro, olhos quase sempre fechados e capa bordada sobre vestido escuro. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "GRI-CAN-rill-boismortier",
-    "nome": "Rill Boismortier",
+    "nome": "Igor Zarcão",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Rapaz esguio de pele clara, cabelos azul-claros despenteados para o lado, olhos cintilantes curiosos, avental curto com manchas coloridas por cima de capa celeste e bolsa cheia de tubos de tinta. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "GRI-CAN-gordon-agrippa",
-    "nome": "Gordon Agrippa",
+    "nome": "Aurélio Brejo",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem magro e muito pálido de olhos escuros fundos, cabelos pretos lisos penteados para trás, lábios escurecidos, casaco comprido preto de gola alta e capa curta bordada dos Touros. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "GRI-CAN-gauche-adlai",
-    "nome": "Gauche Adlai",
+    "nome": "Vagner Azougue",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem de porte fino e pele clara, cabelos castanhos curtos com franja cobrindo um dos olhos substituído por monóculo espelhado pequeno, jaqueta escura bem fechada e capa preta curta com fecho dourado. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "GRI-CAN-henry-legolant",
-    "nome": "Henry Legolant",
+    "nome": "Simão Caibro",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Rapaz alto e muito magro de pele alva, longos cabelos castanho-claros caindo sobre parte do rosto sereno, olhos fatigados gentis, túnica cinza larga coberta por cobertor escuro de viagem. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "GRI-CAN-zora-ideale",
-    "nome": "Zora Ideale",
+    "nome": "Jairo Ratoeira",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem esguio de pele clara, cabelos vermelhos espetados em pontas largas, máscara preta simples de couro cobrindo boca e pescoço, olhar cínico atento e casaco gasto sobre botas de barro. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "GRI-CAN-nacht-faust",
-    "nome": "Nacht Faust",
+    "nome": "Augusto Porão",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem esbelto de pele clara, cabelos negros lisos presos em laço baixo com mechas laterais, expressão fria serena, casaco comprido de gola alta preto com detalhes brancos e cinto fino metálico. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "GRI-CAN-loropechika",
-    "nome": "Loropechika",
+    "nome": "Cássia Nascente",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem de pele morena clara e sorriso gentil, longos cabelos castanhos escuros em duas tranças soltas com flores brancas, óculos redondos finos e vestido azul claro leve com adornos dourados. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "GRI-CAN-zenon-zogratis",
-    "nome": "Zenon Zogratis",
+    "nome": "Ademar Mortágua",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem alto e angular de pele clara, cabelos pretos curtos com franja dividida ao centro, olhar escuro distante sem expressão, uniforme militar escuro de ombros largos com forro claro de inverno. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "GRI-CAN-dante-zogratis",
-    "nome": "Dante Zogratis",
+    "nome": "Valério Mortágua",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem imponente de pele clara e ombros largos, cabelos castanho-claros penteados para trás com cavanhaque fino, olhos claros intensos, casaco longo negro de botões dourados com gola de pele escura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "GRI-CAN-vanica-zogratis",
-    "nome": "Vanica Zogratis",
+    "nome": "Sabina Mortágua",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher esguia de pele clara e sorriso provocador, cabelos longos pretos desalinhados em mechas finas, tapa-olho escuro sobre um dos olhos, túnica militar curta bordada em vermelho e botas compridas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",

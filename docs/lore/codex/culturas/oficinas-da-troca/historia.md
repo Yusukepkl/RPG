@@ -29,7 +29,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Na geração passada, uma disputa mal resolvida virou cerco militar brutal destruindo bairros inteiros do sul.
 **Guerras e viradas:** Ordens severas obrigaram alquimistas a agir como arma até deixar cicatrizes permanentes em ambos os lados.
 **Quedas e cicatrizes:** Sobreviventes fugiram para portos distantes carregando dor e silêncio.
-**Figuras marcantes:** Roy Mustang, Riza Hawkeye, Tim Marco e Scar.
+**Figuras marcantes:** Rui Breda, Elisa Marques, Tim Marco e Samir Haddad.
 **Legado hoje:** O peso moral que leva veteranos honestos a prometer nunca repetir o abuso.
 **Fonte:** fma.fandom.com/wiki/Ishval_Civil_War
 
@@ -39,7 +39,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Jovens alquimistas investigando o Laboratório Cinco toparam com obras secretas ligando várias fortalezas.
 **Guerras e viradas:** A aliança improvisada com a muralha de Briggs e clãs de Xing expôs o plano oculto de Central.
 **Quedas e cicatrizes:** Várias oficinas foram destruídas durante a corrida contra o relógio.
-**Figuras marcantes:** Edward, Alphonse, Winry, Olivier Armstrong e Ling Yao.
+**Figuras marcantes:** Edward, Pietro Vilela, Elaine Ferraz, Olga Alencar Armstrong e Wen Zhao.
 **Legado hoje:** A união rara entre ex-inimigos dispostos a defender civis comuns.
 **Fonte:** fma.fandom.com/wiki/Amestrian_Transmutation_Circle
 
@@ -49,7 +49,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Sob céu encoberto e alarme geral, soldados e cidadãos enfrentaram homúnculos e alquimia proibida no pátio principal.
 **Guerras e viradas:** A troca honesta e o sacrifício de coragem desmontaram o círculo nacional antes do colapso.
 **Quedas e cicatrizes:** Muitas pontes ficaram rachadas exigindo reconstrução longa pelos civis.
-**Figuras marcantes:** Hohenheim, Edward, Alphonse, Izumi Curtis e Roy Mustang.
+**Figuras marcantes:** Hohenheim, Edward, Pietro Vilela, Sueli Pacheco e Rui Breda.
 **Legado hoje:** O fim dos segredos do alto comando e a volta lenta da paz verdadeira.
 **Fonte:** fma.fandom.com/wiki/Promised_Day
 
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Hoje as oficinas trabalham abertas para reconstruir Ishval, trocar saberes com Xing e aprimorar próteses leves.
 **Guerras e viradas:** Engenheiros dividem desenhos honestos sem depender de atalhos perigosos ou sangue.
 **Quedas e cicatrizes:** Ainda persistem boatos discretos sobre antigos papéis sumidos dos arquivos de Central.
-**Figuras marcantes:** Winry Rockbell, Edward, Alphonse, Ling Yao e Olivier Armstrong.
+**Figuras marcantes:** Elaine Ferraz, Edward, Pietro Vilela, Wen Zhao e Olga Alencar Armstrong.
 **Legado hoje:** Uma cultura pé no chão que confia mais em esforço honesto que em milagres.
 **Fonte:** fma.fandom.com/wiki/Fullmetal_Alchemist

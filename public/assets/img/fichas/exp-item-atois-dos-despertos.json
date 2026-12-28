@@ -1,7 +1,7 @@
 [
   {
     "id": "ATO-ITM-01",
-    "nome": "Visor de Quartzo Rubi",
+    "nome": "Monóculo de Brasa Contida",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
     "aparencia": "Visor metálico escuro estreito com lente única rubra lisa e hastes laterais finas apoiado sobre tábua de carvalho escura gasta, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "ATO-ITM-06",
-    "nome": "Seiva Medicinal de Krakoa",
+    "nome": "Resina Verde de Raiz-Alta",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
     "aparencia": "Frasco pequeno de vidro claro cheio de líquido verde suave selado com cera natural sobre pedra lisa fria de cais sob luz natural. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",

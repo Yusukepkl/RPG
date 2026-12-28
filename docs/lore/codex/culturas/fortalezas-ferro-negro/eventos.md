@@ -6,7 +6,7 @@
 - Dois eventos regionais no **Portal do Inferno** e no **Inferno**, envolvendo a **Ordem dos Guardiões da Cinza** e fuga de apóstolos.
 - Um evento raro no **South Blue** movido por ferida grave e sobrevivência noturna, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras da cultura dentro da região-base certa.
-- Nenhum evento repete Zodd à deriva no North Blue, entrega o segredo de Griffith, usa marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete Zodd à deriva no North Blue, entrega o segredo de Vítor Alcântara, usa marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão descobre cada situação por encontro no cais, boato de quartel ou aviso vindo da Fenda Rubra.
 - Todo evento abre três caminhos com risco e preço concretos, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda acesso a aço pesado, segurança no Portal, moral de vilas mineradoras e manchetes.
@@ -43,9 +43,9 @@
 ## Local 3 — O comboio de carne salgada
 **Escopo:** Local · **Região:** North Blue (estrada da Fortaleza do Falcão de Gelo) · **Faixa de rank:** D–B.
 
-**Envolvidos:** **Pippin** (rank C) e **Judeau** (rank C), pelo Bando do Falcão, escoltam três carroças de carne salgada e sal para o quartel de inverno. Um grupo de desertores famintos (rank C) ergueu barricada de troncos no desfiladeiro exigindo metade dos barris para não morrerem congelados.
+**Envolvidos:** **Bóris Caldeira** (rank C) e **Nuno Mendanha** (rank C), pelo Bando do Falcão, escoltam três carroças de carne salgada e sal para o quartel de inverno. Um grupo de desertores famintos (rank C) ergueu barricada de troncos no desfiladeiro exigindo metade dos barris para não morrerem congelados.
 
-**Como chega ao capitão:** Encontro ao entregar provisões no pé da serra: fumaça de fogueira corta a neve, Judeau gira facas entre os dedos avaliando a barricada e Pippin segura os cavalos agitados.
+**Como chega ao capitão:** Encontro ao entregar provisões no pé da serra: fumaça de fogueira corta a neve, Nuno Mendanha gira facas entre os dedos avaliando a barricada e Bóris Caldeira segura os cavalos agitados.
 
 **Três caminhos:**
 - **Ajudar o comboio a abrir a barricada sem matança:** risco de flecha perdida dos desertores desesperados; preço em desgaste físico e dívida de respeito com a tropa do Falcão.
@@ -85,13 +85,13 @@
 ## Raro 1 — A marca que sangra no estaleiro
 **Escopo:** Raro · **Região:** South Blue (estaleiro simples de pesca) · **Faixa de rank:** D–B no estaleiro (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Guts** (Grand Line, rank S) atracou de madrugada num cais pequeno com febre alta, costelas enfaixadas e a armadura trincada, pagando em prata para dormir num galpão longe de perguntas. Ao cair da noite, sua Marca começa a sangrar forte e atrai espíritos famintos (rank C–B) para as docas onde civis ainda trabalham.
+**Envolvidos:** **Roque Valente** (Grand Line, rank S) atracou de madrugada num cais pequeno com febre alta, costelas enfaixadas e a armadura trincada, pagando em prata para dormir num galpão longe de perguntas. Ao cair da noite, sua Marca começa a sangrar forte e atrai espíritos famintos (rank C–B) para as docas onde civis ainda trabalham.
 
 **Como chega ao capitão:** Encontro sob lua fina: o carpinteiro do cais treme apontando o galpão fechado onde um homem gigante de braço de ferro respira pesado enquanto sombras frias sobem do trapiche.
 
 **Três caminhos:**
-- **Ajudar a tirar os civis da doca e segurar a rua com sal e fogo:** risco de enfrentar espíritos que não cedem a aço comum; preço em ferida fria e noite inteira acordado (Guts não deve nada ao bando).
-- **Acordar Guts à força exigindo que ele zarpe imediatamente:** risco de encarar uma espada descomunal erguida no escuro por reflexo; preço em susto mortal e galpão partido ao meio.
+- **Ajudar a tirar os civis da doca e segurar a rua com sal e fogo:** risco de enfrentar espíritos que não cedem a aço comum; preço em ferida fria e noite inteira acordado (Roque Valente não deve nada ao bando).
+- **Acordar Roque Valente à força exigindo que ele zarpe imediatamente:** risco de encarar uma espada descomunal erguida no escuro por reflexo; preço em susto mortal e galpão partido ao meio.
 - **Levar remédio de febre na porta e recuar para o próprio barco:** risco de os espíritos cercarem o trapiche antes do amanhecer; preço em perder estoque médico sem combate direto.
 
-**Consequências:** Ajudar salva os civis e deixa o boato arrepiante de um "espadachim de ferro negro" que limpou a praia antes do sol nascer e sumiu. Atrapalhar termina em destruição parcial do estaleiro e manchete nervosa no South Blue. Ignorar faz Guts aguentar o cerco sozinho até o amanhecer, deixando duas docas quebradas.
+**Consequências:** Ajudar salva os civis e deixa o boato arrepiante de um "espadachim de ferro negro" que limpou a praia antes do sol nascer e sumiu. Atrapalhar termina em destruição parcial do estaleiro e manchete nervosa no South Blue. Ignorar faz Roque Valente aguentar o cerco sozinho até o amanhecer, deixando duas docas quebradas.

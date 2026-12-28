@@ -6,7 +6,7 @@
 - Dois eventos regionais na **Grand Line** e no **Portal do Inferno**, envolvendo fraude de seguros e registro rasgado de dívidas ocultas.
 - Um evento raro no **North Blue** movido por caos gratuito numa feira de inverno, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras da cultura respeitando a região-base e a faixa de rank.
-- Nenhum evento repete John Constantine no East Blue, envolve Batman fora de sua cidade, usa marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete Mílton Saraiva no East Blue, envolve Ricardo Montenegro fora de sua cidade, usa marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão descobre cada situação por encontro na neblina, boato de clube ou nota curta no jornal.
 - Todo evento traz três caminhos com risco e preço claros, deixando a decisão inteira na mão do capitão.
 - Ajudar, atrapalhar ou ignorar muda influência dos cartéis, segurança nos cais de neblina, confiança das vigílias e manchetes.
@@ -43,7 +43,7 @@
 ## Local 3 — O baile das dívidas lavadas
 **Escopo:** Local · **Região:** West Blue (Ilha do Gasômetro) · **Faixa de rank:** E–B.
 
-**Envolvidos:** **Oswald Cobblepot (Pinguim)** (civil, cercado por capangas rank C) promove uma festa beneficente cheia de música e champanhe que, nos fundos, serve para cobrar dívidas dobradas de marinheiros endividados. **Jim Gordon** (rank C) tenta reunir provas no salão sem apoio da guarda comprada do porto.
+**Envolvidos:** **Gastão Borba** (civil, cercado por capangas rank C) promove uma festa beneficente cheia de música e champanhe que, nos fundos, serve para cobrar dívidas dobradas de marinheiros endividados. **Jim Gordon** (rank C) tenta reunir provas no salão sem apoio da guarda comprada do porto.
 
 **Como chega ao capitão:** Convite distribuído no cais prometendo jantar grátis a capitães visitantes, acompanhado de boato baixo de que quem entra devendo sai assinando o próprio barco.
 
@@ -57,13 +57,13 @@
 ## Regional 1 — A fuga do corretor de seguros
 **Escopo:** Regional · **Região:** Grand Line — Paraíso (rotas de portos comerciais) · **Faixa de rank:** B–S.
 
-**Envolvidos:** Um corretor trapaceiro fugiu num brigue rápido (escolta rank B) levando a lista de clientes depois de vender seguros marítimos falsos que deixaram dez navios falidos após tempestades. **Arqueiro Verde** (rank A) e **Dick Grayson** (rank A) rastreiam o sujeito entre dois portos, tentando recuperar o dinheiro antes que ele cruze para território de cartéis.
+**Envolvidos:** Um corretor trapaceiro fugiu num brigue rápido (escolta rank B) levando a lista de clientes depois de vender seguros marítimos falsos que deixaram dez navios falidos após tempestades. **Sandro Vianna** (rank A) e **Felipe Torres** (rank A) rastreiam o sujeito entre dois portos, tentando recuperar o dinheiro antes que ele cruze para território de cartéis.
 
 **Como chega ao capitão:** Manchete no jornal do Paraíso alerta sobre "golpe dos seguros sem fundo"; no cais, capitães lesados oferecem recompensa pela pista do brigue cinzento.
 
 **Três caminhos:**
 - **Ajudar a fechar o canal sul para encurralar o brigue sem afundar o cofre:** risco de troca de tiros e flechas no convés em mar agitado; preço em velas furadas e desgaste físico.
-- **Interceptar o corretor antes dos vigilantes e negociar parte do ouro:** risco de Arqueiro Verde e Dick Grayson aparecerem no convés exigindo devolução; preço em fama de cúmplice no Paraíso.
+- **Interceptar o corretor antes dos vigilantes e negociar parte do ouro:** risco de Sandro Vianna e Felipe Torres aparecerem no convés exigindo devolução; preço em fama de cúmplice no Paraíso.
 - **Passar a rota avistada aos vigilantes e seguir viagem sem entrar na briga:** risco de perder a parte maior da recompensa; preço em ganho pequeno, mas casco inteiro e boa relação com vigílias.
 
 **Consequências:** Ajudar devolve os fundos às tripulações lesadas e baixa o custo de seguros na Grand Line. Atrapalhar deixa o golpista sumir e dispara taxas bancárias nos portos vizinhos. Ignorar prolonga a perseguição por semanas, mantendo o setor em desconfiança.

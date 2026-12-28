@@ -9,7 +9,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** O esforço cobra atenção contínua e gasta Mana moderada, ficando mais difícil de segurar sob calor seco ou longe de qualquer respingo salgado. Rajadas fortes de vento, pancadas físicas concentradas ou uma carga de terra — elemento que supera a água — racham a curva no meio.
 **Contramedida:** Um golpe pesado vindo de lado com porrete, um disparo de terra firme ou um corte de Anti-Magia rasga a barreira antes que ela feche outra vez. Quem prefere economizar fôlego só precisa esperar alguns segundos até os braços do lançador começarem a tremer.
 **Assinatura em cena:** A folha do grimório escorrega sozinha até a borda úmida enquanto uma película azulada, na cor mansa de cuidado aflito, estala diante do tronco. Gotas paradas no ar cheiram a chuva limpa antes de desabarem pelas tábuas.
-**Quem usa:** Noelle e aprendizes
+**Quem usa:** Clarice Enseada e aprendizes
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-02 — Leão de Chama Moldada
@@ -18,7 +18,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Queima uma fatia pesada de Mana e perde o vigor em segundos debaixo de chuva fechada, borrifo grosso de vaga ou magia de água, que sempre vence o fogo. Soltá-la perto de paiol aberto ou barrica de pólvora também ameaça incendiar o próprio barco.
 **Contramedida:** Despejar um volume alto de água do mar apaga a fera antes do encontro, enquanto um passo rápido pra fora da reta manda a mordida direto no vazio. Atacar a mão que sustenta o livro ou varrer o focinho com Anti-Magia desfaz o feitiço na metade da corrida.
 **Assinatura em cena:** O caderno bate sozinho em estalo apressado e projeta um clarão alaranjado, tingido na cor de brio irritado, que ruge antes de saltar. Fagulhas correm pelas adriças deixando cheiro quente de resina torrada na cara da vigia.
-**Quem usa:** Fuegoleon
+**Quem usa:** Vasco Basalto
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-03 — Lanças de Mercúrio Prateado
@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Sustentar tantas lâminas ao mesmo tempo drena Mana pesada e cobra cabeça calma pra não perder o fio de cada haste. Chamas extremas de incêndio no convés ou um piso entulhado de redes e caixas atrasam o deslize do metal líquido e deixam frestas abertas.
 **Contramedida:** Entrar com ataques curtos em ângulos trocados quebra a cadência da formação antes que o cerco feche sobre o grupo. Escudos firmes inclinam as pontas laterais, e uma passada de Anti-Magia dissolve o mercúrio conjurado em névoa fria.
 **Assinatura em cena:** Pergaminhos espessos viram sozinhos com um tinido fino de prata enquanto riscos reluzentes brilham num tom frio de desprezo altivo sob o sol. O líquido pesado escorre quase mudo sobre as pranchas e espalha reflexos que incomodam a vista.
-**Quem usa:** Nozel Silva
+**Quem usa:** Álvaro Enseada
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-04 — Armadura da Valquíria
@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Carregar a armadura acesa esvazia a Mana depressa e castiga pulmões, ombros e coxas depois de poucos minutos de choque severo. Quando o fôlego quebra no meio da travessia, o revestimento se desmancha e deixa o portador exposto sobre o convés partido.
 **Contramedida:** Arrastar a disputa em retirada, obrigando manobras seguidas até o ar e a reserva esgotarem, cansa o mago sem encarar a lança de frente. Golpes de terra — força que supera a água — ou um corte certeiro de Anti-Magia no peitoral abrem a couraça no ato.
 **Assinatura em cena:** A marola em volta sobe em fio limpo enquanto as páginas agitam sozinhas numa luz azul-clara com cor de orgulho teimoso que desenha asas junto às costas. Cada curva rasga a brisa com estalo seco de onda cortada por quilha veloz.
-**Quem usa:** Noelle Silva
+**Quem usa:** Clarice Enseada
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-05 — Círculo de Atraso Simples
@@ -45,7 +45,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Pede alguns segundos calmos pra fechar a dobra certa do desenho, cobrando pouca Mana na ativação. Se alguém pular por cima, escorregar areia molhada sobre a marca ou jogar um balde de água salgada, o nó morre sem nem chiar.
 **Contramedida:** Olhar pras tábuas com atenção antes de disparar e raspar o giz com a ponta do sapato ou lavar o chão desmancha a trava de graça. Avançar pelo cordame alto também deixa o desenho intacto e inútil lá embaixo.
 **Assinatura em cena:** Um caderno rabiscado mexe sozinho na cintura enquanto fios cinzentos pálidos acendem no pó com brilho tímido de cautela. Quem pisa ali sente o tornozelo afundar um segundo como se a madeira tivesse agarrado o couro.
-**Quem usa:** Zora Ideale
+**Quem usa:** Jairo Ratoeira
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-06 — Runa de Devolução Curta
@@ -81,7 +81,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Pesa nos pulsos e exige firmeza no apoio dos pés pra não derrapar com o tranco do ferro sem brilho. A lâmina corta exclusivamente feitiços ativos de Mana, nunca pedra arremessada, aço comum, vontade de Haki, chakra, aura de Nen nem maldição.
 **Contramedida:** Largar a magia e pressionar com arremessos físicos, flechas de madeira ou ataque em pinça pelos flancos deixa a defesa exposta. Golpes de Haki, chakra ou Nen ignoram por inteiro a ausência de Mana da espada e batem cheio no ferro.
 **Assinatura em cena:** Páginas escuras e gastas viram sozinhas sem soltar brilho colorido enquanto um estalo seco e fumaça preta engolem a luz do feitiço rival. Por um respiro o ar perde a cor de sentimento e fica cru e opaco diante da guarda.
-**Quem usa:** Asta
+**Quem usa:** Cadu Rebite
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-10 — Rebote de Feitiço
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Cobra braços duros feito remo e leitura milimétrica do choque; errar meio respiro manda a carga de lado ou torce o pulso do usuário. Rebate somente magia ativa de Mana e falha contra bala de chumbo, flecha comum, vontade, chakra, aura ou maldição.
 **Contramedida:** Disparar feitiços que estouram antes do toque, soltar rajadas seguidas sem pausa ou misturar tiros físicos derruba o compasso da rebatida. Um ataque vindo de duas pontas opostas também deixa uma das laterais aberta.
 **Assinatura em cena:** Um eco grave de metal bate forte no instante em que a chapa fosca devolve o clarão colorido inteiro sobre a água salgada. O caderno gasto fecha sozinho num baque seco e larga cinza escura no rastro.
-**Quem usa:** Asta
+**Quem usa:** Cadu Rebite
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-11 — Passo Reto sem Mana
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Puxa o limite das coxas, ombros e pulmões durante a arrancada e atravessa apenas feitiços ativos de Mana no trajeto. Obstáculos físicos de pedra, maldições, técnicas de chakra, aura de Nen e pressão de Haki permanecem firmes e barram o passo sem perder força.
 **Contramedida:** Pular pra fora da reta deixa o atacante passar batido no vazio até frear junto ao mastro ou perder o equilíbrio na borda. Erguer vigas pesadas no caminho ou esperar o ponto de chegada com golpe físico firme vira a velocidade contra ele.
 **Assinatura em cena:** Uma sombra curta e fosca rasga a neblina sem soltar nenhum reflexo colorido enquanto o fio apaga cada luz de sentimento no trajeto. Sobra só o chiado seco do pano escuro cortando o vento e o estrondo das botas na madeira.
-**Quem usa:** Asta e veteranos de lâmina
+**Quem usa:** Cadu Rebite e veteranos de lâmina
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-12 — Divisor de Magia Pesada
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** A folha negra nunca corta vontade de Haki, chakra, aura de Nen nem maldição, e a pancada exige tanta força que trava os braços e o fôlego por um instante longo logo após descer. Nesse respiro descoberto, o flanco fica aberto até pra golpe comum de sabre.
 **Contramedida:** Aproveitar a pausa logo depois do arco com um revide físico rápido ou golpe de outra tradição pune o erro na mesma hora. Espalhar a esquadra e lutar sem depender de feitiço de Mana tira metade do peso dessa ameaça.
 **Assinatura em cena:** As páginas rasgadas giram sozinhas sem emitir luz enquanto um talho opaco e escuro cruza o campo inteiro apagando cada runa acesa. O cheiro cru de ferro sem brasa toma o convés em meio ao silêncio pesado.
-**Quem usa:** Asta no auge
+**Quem usa:** Cadu Rebite no auge
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-13 — Portal Curto de Convés
@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** No início da prática a passagem não alcança além de poucos passos e consome Mana moderada a cada fôlego que fica aberta. Perder a visão da saída ou sofrer sacudida brusca na onda fecha o arco antes da hora e pode cuspir o pacote torto.
 **Contramedida:** Bater direto no aro de chegada antes que ele apague pega quem sai ainda sem firmeza nas pernas. Jogar uma lona larga ou fumaça rala entre os dois pontos obriga o aprendiz a cancelar o salto.
 **Assinatura em cena:** Folhas leves viram sozinhas até a marca exata enquanto o círculo azul-claro ondula no ar como espelho mole, com cor tranquila de pressa contida. Um sopro seco balança o pano do casaco bem quando a borda some.
-**Quem usa:** Finral e aprendizes
+**Quem usa:** Otávio Fresta e aprendizes
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-14 — Troca Rápida de Aliados
@@ -126,7 +126,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Cansa rápido a vista e drena Mana contínua sempre que o mago emenda várias trocas no mesmo confronto. A passagem falha na hora se fumaça fechada, chuva grossa ou uma vela caída cortarem a visão limpa dos dois pontos.
 **Contramedida:** Encher a prancha de fumaça espessa, estourar barulho constante perto do lançador ou colar nele em curta distância desmancha o foco das duplas. Vigiar os discos já abertos e golpear quem sai dali também vira o truque contra o bando.
 **Assinatura em cena:** O grimório bate rápido com ar deslocado enquanto estalos macios sacodem capas, poeira e cabelos nos dois pontos ao mesmo tempo. Uma luz azulada e inquieta, tingida de urgência, pisca nas bordas antes de desaparecer.
-**Quem usa:** Finral Roulacase
+**Quem usa:** Otávio Fresta
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-15 — Passagem Entre Portos Conhecidos
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Exige leitura quieta sem empurrões e Mana moderada, mas nunca fecha osso quebrado, corte fundo, queimadura feia nem veneno forte. Debaixo de chuva cerrada ou ventania de través, o pólen escapa pelo mar antes de tocar o ferimento.
 **Contramedida:** Interromper o canto antes do sopro sair ou abanar a lona pra espalhar o pólen anula o socorro no ato. Castigar o machucado com golpes seguidos impede que a pele se acalme pra cicatrizar.
 **Assinatura em cena:** As folhas claras viram devagar sem barulho enquanto um pó verde suave brilha na cor gentil de alívio sobre o braço ralado. Um perfume fresco de flor molhada corta o cheiro do sal e da pólvora por alguns fôlegos.
-**Quem usa:** Mimosa e aprendizes
+**Quem usa:** Cecília Basalto e aprendizes
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-18 — Flor Guia de Vigia
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Prende o curandeiro a poucos passos da maca até o feitiço acabar, sugando Mana pesada sem dar folga pra fugir ou aparar ataques. Não revive quem perdeu o pulso nem limpa veneno fundo que segue girando pelo corpo.
 **Contramedida:** Mirar direto em quem segura o livro desmancha o casulo na mesma hora e interrompe o socorro antes do fecho. Atirar fogo contínuo ou rasgar as pétalas com Anti-Magia também corta o feitiço pela metade.
 **Assinatura em cena:** Folhas claras deslizam sozinhas junto à mão levantada enquanto uma luz dourada terna, na cor de abrigo quente, toma o canto da amurada. Um cheiro doce de seiva nova acalma a fumaça e devolve cor ao rosto pálido.
-**Quem usa:** Mimosa Vermillion
+**Quem usa:** Cecília Basalto
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-20 — Raiz de Resgate Coletivo
@@ -189,7 +189,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Consome Mana alta e pede sintonia limpa com o espírito; debaixo de tempestade fechada ou muro de água — que supera o fogo na roda natural — a chama murcha em vapor frouxo. Emendar vários disparos seguidos resseca os lábios e queima o fundo da garganta.
 **Contramedida:** Despejar água em grande volume, erguer cobertura firme de pedra ou tirar o casco do cone quente apaga o pior do estrago. Quebrar o apoio do mago ou cortar a labareda com Anti-Magia desmancha o sopro antes de encostar na madeira.
 **Assinatura em cena:** Folhas avermelhadas viram sozinhas ao redor da capa enquanto asas rubras abrem em meio à fumaça espessa, iluminadas pela cor de coragem ardente. O bafo quente seca o sal da pele antes mesmo do rugido bater no parapeito.
-**Quem usa:** Fuegoleon
+**Quem usa:** Vasco Basalto
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-22 — Seta da Sílfide
@@ -198,7 +198,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 **Custo e limite:** Sem confiança mútua e cooperação inteira com o espírito, o sopro escapa torto e perde metade da mira no caminho. Exige linha de visão limpa, gasta fatia alta de Mana e deixa a guarda corporal mais leve enquanto o disparo sai do ombro.
 **Contramedida:** Inclinar um escudo rígido de ferro ou buscar pedra maciça desvia a corrente pro lado sem abrir furo fundo. Cortina espessa de fumaça cega a mira fina, e uma rajada de fogo — elemento que derrota o vento — também quebra o impulso distante.
 **Assinatura em cena:** O volume aberto folheia sozinho em zumbido curto enquanto um risco verde-claro brilha na cor de leveza afiada entre os mastros. Um assobio limpo corta a maresia um instante antes de a lona estalada rasgar ao meio.
-**Quem usa:** Yuno
+**Quem usa:** Murilo Alísio
 **Fonte:** blackclover.fandom.com/wiki/Spell
 
 ## GRI-TEC-23 — Coroa de União Elemental

@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Guiar milhares de fragmentos exige olhos atentos e reserva pesada de Reiatsu; fumaça espessa, borrifo pesado de onda ou escuridão fechada tiram o controle fino sobre a nuvem. Ao redor de companheiros misturados na briga, qualquer vacilo corta amigo junto com rival.
 **Contramedida:** Mergulhar direto na zona calma colada ao corpo do espadachim, onde os fragmentos evitam passar para não ferir o dono, quebra o ritmo da defesa. Golpes rápidos de flanco ou estouros de poeira que fecham a linha de vista forçam o mestre a recolher o metal.
 **Assinatura em cena:** Uma névoa rosada e pálida gira como florada solta no meio da maresia enquanto as lanternas da proa perdem a chama de uma só vez. O chiado miúdo lembra um punhado de agulhas tinindo juntas sob um silêncio espesso que aperta o peito.
-**Quem usa:** Byakuya Kuchiki
+**Quem usa:** Masaki Fujii
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-04 — Sol Negro em Lâmina Única
@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Drena a reserva de Reiatsu quase até o fundo e seca tanto a umidade em volta que queima as mãos do espadachim e ameaça incendiar o próprio tabuado. Sustentar a lâmina acesa por tempo demais castiga os pulmões, racha tábuas próximas e pode abalar o equilíbrio do navio se descarregada perto do mastro.
 **Contramedida:** Jamais aparar de frente: a única saída viável é dispersar a frota, fugir da linha reta antes da descida e atrasar o mestre até a carga esgotar a carne. Jogar água salgada em massa no ar ou investir enquanto o calor ainda se junta no punho ajuda a ganhar tempo, mas não apaga a força da espada sozinho.
 **Assinatura em cena:** A brisa morre na hora, velas de cera derretem sem chama e o sal na borda estala em cinza seca antes mesmo do corte descer. O céu parece perder a cor sob uma borda escura e ardente, enquanto a calmaria pesada esmaga o som do mar batendo no costado.
-**Quem usa:** Genryusai Yamamoto
+**Quem usa:** Bunzo Okamoto
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-05 — Laço Branco de Contenção
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Repetir o truque sem intervalo rasga o fôlego, queima as panturrilhas e espalha Reiatsu sem precisão, fazendo a imagem sumir antes da hora. Onde a água bate no joelho ou o piso balança forte na ressaca, o arranco encurta pela metade.
 **Contramedida:** Ignorar a vista e ler o ataque pelo rangido real das tábuas ou pela percepção espiritual (Reikaku) denuncia na hora o lado verdadeiro. Uma varredura ampla de corrente ou rajada de areia obriga o usuário a sair da linha prevista.
 **Assinatura em cena:** Um vulto quieto permanece parado diante do mastro enquanto o talho já rasga o ar vindo de través. O ouvido esquerdo aperta um segundo antes de o clarão da candeia tremer no centro.
-**Quem usa:** Yoruichi e Soifon
+**Quem usa:** Reika Mochizuki e Aya Morimoto
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-11 — Passo de Ferro Silencioso
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Um único suspiro fora de compasso, tosse ou disparo de susto no peito quebra a camuflagem espiritual inteira. A técnica consome concentração intensa e não apaga manchas de água, pegadas molhadas nem o cheiro de pólvora na roupa.
 **Contramedida:** Espalhar guizos de fio, tábuas soltas ou cacos de vidro pelos corredores entrega a passagem mesmo sem ruído de bota. Vigiar em dupla, cada sentinela cobrindo as costas do outro, corta a margem de chegada limpa.
 **Assinatura em cena:** Nenhum ranger avisa a pisada na prancha, só o roçar baixo de tecido frio junto à nuca um instante antes do contato. As velas de sebo ao longo do corredor murcham quietas sem fumaça conforme o vulto cruza atrás delas.
-**Quem usa:** Soifon
+**Quem usa:** Aya Morimoto
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-12 — Relâmpago Contínuo de Shunkō
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** O esforço brutal rasga as mangas e a gola do uniforme, deixa os braços em carne viva e seca a reserva de Reiatsu em poucos minutos corridos. Se o corpo cair sem pausa logo depois da carga, tremores fortes impedem até segurar um copo d'água.
 **Contramedida:** Segurar distância larga atrás de embarcações rápidas, espalhar fumaça espessa para negar rota reta e obrigar o mestre a gastar saltos vazios acaba esgotando a descarga. Trocar força cara a cara só rende osso partido e derrota imediata.
 **Assinatura em cena:** Redemoinhos claros de vento e estalos azulados giram sem descanso nos ombros enquanto o peso no ar aperta a garganta de quem olha. Cada pisada deixa a tábua chamuscada e apaga o lampião mais próximo num estalo seco.
-**Quem usa:** Yoruichi Shihoin
+**Quem usa:** Reika Mochizuki
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-13 — Flecha Limpa de Luz
@@ -126,7 +126,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Espalhar tantos tiros ao mesmo tempo tira a força individual de cada dardo e prejudica a mira contra um alvo isolado que corre veloz. Manter a cadência cansa os dedos e seca depressa as partículas reunidas em volta do ombro.
 **Contramedida:** Correr em zigue-zague quebrando a linha de visão ou abrigar-se sob um teto sólido, escotilha ou chapa larga de madeira atravessa a chuva sem ferimento grave. Encostar rapidamente no arqueiro força o embate curto, onde o arco rende mal.
 **Assinatura em cena:** Estalos claros despencam em sequência apertada como granizo branco batendo nas telhas e na amurada. A mudez áspera antes da saraivada pesa tanto que o grito de alerta sai abafado na garganta dos vigias.
-**Quem usa:** Uryu Ishida
+**Quem usa:** Makoto Sano
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-15 — Prisão de Luz em Cruz
@@ -144,7 +144,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Carregar o tiro expõe o atirador sem guarda por fôlegos preciosos e esvazia quase por completo a reserva espiritual logo depois da saída da flecha. O recuo violento trinca a madeira sob as botas e faz as mãos sangrarem ao soltar a corda.
 **Contramedida:** Nunca esperar o arco terminar de encher: avançar por trás, erguer cortina espessa de fumaça ou derrubar o apoio do atirador quebra a mira antes da saída. Se o disparo já partir, só abandonar o eixo reto na última fração escapa da perfuração.
 **Assinatura em cena:** Um feixe alvo e reto fura as nuvens enquanto a maresia em volta paira parada num silêncio seco. A pressão esmagadora apaga cada candeia no cais e aperta os tímpanos de quem vê a luz cortar o horizonte sem trovão.
-**Quem usa:** Yhwach e elite
+**Quem usa:** Henrik Lindholm e elite
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-17 — Garra Fria das Dunas
@@ -162,7 +162,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** O instante breve em que a luz cresce entre os dedos denuncia exatamente para onde o disparo vai, dando aviso a quem olha de longe. Usar sem pausa esquenta o antebraço até perder tato e puxa uma fatia alta da reserva espiritual.
 **Contramedida:** Saltar para fora do corredor reto antes que o zunido vire disparo evita o grosso do estrago. Espadachins fortes também conseguem fender a onda ao meio com um corte pesado de Reiatsu, espalhando o fogo para os lados longe da tripulação.
 **Assinatura em cena:** Um brilho redondo cresce devagar zunindo fino nos dedos até rasgar o ar com um peso que aperta a caixa do peito. As luzes na proa dobram e se apagam no segundo exato em que o feixe deixa a mão.
-**Quem usa:** Grimmjow e Espadas
+**Quem usa:** Héctor Bazán e Espadas
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-19 — Lança Verde de Relâmpago
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** O raio da explosão torna a haste perigosa demais em espaço fechado ou quando aliados ainda brigam perto do alvo, arriscando afundar a própria embarcação junto. Errar a distância custa caro na reserva e deixa o braço trêmulo até a próxima pausa.
 **Contramedida:** Pressionar a luta em curta distância entre caixas e cabines impede o arremesso seguro sem ferir o dono. Em mar aberto, dispersar os botes bem longe uns dos outros e atacar o flanco antes da carga fechar corta o estrago pela metade.
 **Assinatura em cena:** Um risco verde-esmeralda corta a neblina escura sem ruído por um respiro inteiro antes que o estrondo engula o porto. O peso espiritual esmaga os ouvidos de quem assiste, e a água parada em volta se eriça antes da onda chegar.
-**Quem usa:** Ulquiorra Cifer
+**Quem usa:** Alonso Carvajal
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-20 — Coroa da Matilha Branca
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Manter tantas descargas vivas de uma só vez consome a reserva espiritual em poucos fôlegos e cobre o peito de cansaço frio difícil de recuperar em pleno mar. A atenção dividida entre vários focos enfraquece a guarda imediata junto ao corpo.
 **Contramedida:** Fechar proteção firme em arco curto e atacar os focos pelos flancos impede que a matilha se reúna inteira sobre o mesmo ponto. Resistir atrás de cobertura maciça até a exaustão cobrar preço ou forçar duelo colado ao corpo reduz a força da enxurrada.
 **Assinatura em cena:** Nuvens alvas e baixas deslizam sobre as pranchas como lobos quietos, enquanto cada candeia ao alcance se apaga em fila muda. O ar perde a umidade e uma mudez apertada engole até o barulho do costado raspando na doca.
-**Quem usa:** Coyote Starrk
+**Quem usa:** Nicolás Peñaloza
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-21 — Escudo do Braço Antigo
@@ -189,7 +189,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Se a cabeça oscilar ou a lembrança ligada ao adorno se perder em pânico, a camada murcha e some em meio ao golpe. Não protege pernas nem costas, e aparar ferro brutal demais devolve um choque dolorido direto no ombro.
 **Contramedida:** Quebrar o ritmo da troca com fintas rápidas e atingir o lado desprotegido ou as costelas contorna a defesa inteira. Provocar raiva ou desgaste emocional prolongado ajuda a rachar o foco que mantém a placa de pé.
 **Assinatura em cena:** Uma faixa escura ganha relevo denso sobre o couro e o pulso enquanto a chama próxima cede baixo diante da pressão. Há um aperto suave no ouvido sempre que o aço inimigo escorrega no revestimento sem atravessar.
-**Quem usa:** Yasutora Sado
+**Quem usa:** Ryuji Hase
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-22 — Impulso Curto de Bota
@@ -198,7 +198,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Pede ponto de apoio firme na saída; poça funda, convés encharcado de óleo ou lodo solto roubam o impulso e derrubam o saltador de cara. Usar em salto longo demais torce o tornozelo na aterrissagem dura.
 **Contramedida:** Prever o ponto de pouso e deixar lança armada, rede aberta ou barraca vazia esperando ali corta a fuga sem perseguir. Forçar a disputa para cima de areia fofa ou água rasa desmonta o salto antes que comece.
 **Assinatura em cena:** Um clarão curto e morno brota junto ao calcanhar bem antes de o corpo subir sem esforço aparente. Sobra só o ar parado batendo na barra da calça e um leve peso que some quando a sola toca o alto.
-**Quem usa:** Fullbringers urbanos
+**Quem usa:** Oficina dos Pertences Velhos urbanos
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-23 — Punho da Terra Calada
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** Exige distância de braço e base firme dos pés no momento do impacto, deixando o tronco exposto se o alvo desviar na hora exata. Um único erro drena força pesada do ombro e pode rachar as juntas antes que o punho recupere o prumo.
 **Contramedida:** Girar para fora da linha do ombro armado evita o encontro direto e entrega a cintura descoberta ao revide imediato. Disparar de longe ou derrubar o equilíbrio do piso antes do passo final desfaz a alavanca inteira.
 **Assinatura em cena:** Um estrondo surdo vibra por dentro do tabuado e levanta uma nuvem rasa de pó enquanto velas no raio de meio convés se apagam secas. A quietude curta antes do baque aperta a nuca e deixa os dentes dormentes por um instante.
-**Quem usa:** Yasutora Sado
+**Quem usa:** Ryuji Hase
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-24 — Trama de Objeto Vivo

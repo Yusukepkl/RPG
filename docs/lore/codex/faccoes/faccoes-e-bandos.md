@@ -74,7 +74,7 @@ narrador.
 | `presenca` | Regiões onde age | Todas |
 | `faixaLocal` | Rank de quem ela manda em cada região | segue `REGION_DIFFICULTY` |
 | `topo` | Rank dos chefes (aparecem por evento) | SSS (Almirantes) |
-| `rostos` | NPCs do banco ligados a ela | Garp, Smoker, Tashigi, NPC-004, ANT-01 |
+| `rostos` | NPCs do banco ligados a ela | Aníbal Fagundes, Smoker, Berenice Lacerda, NPC-004, ANT-01 |
 | `agenda` | Meta longa + passos de relógio (seção 14) | "Fechar a entrada da Grand Line aos bandos novos" |
 | `metodos` | Como age | Patrulha, bloqueio, cartaz, prisão, execução pública |
 | `agrada` / `ofende` | O que mexe na reputação do jogador com ela | Entregar procurado / atacar navio da Marinha |
@@ -123,9 +123,9 @@ Visão geral. Os detalhes estão nas seções seguintes.
 | `fac-mar` | Marinha | militar | QG, Grand Line | Todo o mundo | por região | SSS | Vigilante |
 | `fac-hun` | Guildas de Caçadores | guilda | Bastilha de Escória (LOC-010), Novo Mundo | Todo o mundo | por região | SSS | Neutra |
 | `fac-mn` | Rede do Lacre de Chumbo (mercado negro) | crime | Sem sede | Todos os mares | D a A | SS (corretor do Novo Mundo) | Desconhecida |
-| `fac-rev` | Exército Revolucionário | rebelde | Escondida, Grand Line | Todo o mundo | C a S | SSS | Desconhecida |
-| `fac-yonkou` | Os quatro Imperadores | frotas piratas | Novo Mundo | Novo Mundo | A a SS | SSS | Desconhecida |
-| `fac-peixe` | Reino dos Homens-Peixe | reino | Ilha dos Homens-Peixe | Ilha dos Homens-Peixe | B a A | S | Neutra |
+| `fac-rev` | Levante da Corda Solta | rebelde | Escondida, Grand Line | Todo o mundo | C a S | SSS | Desconhecida |
+| `fac-yonkou` | Os Quatro Cascos do Fundo | frotas piratas | Novo Mundo | Novo Mundo | A a SS | SSS | Desconhecida |
+| `fac-peixe` | Corte do Recife Fundo | reino | Ilha dos Homens-Peixe | Ilha dos Homens-Peixe | B a A | S | Neutra |
 | `fac-ceu` | Povos do Céu | povos | Ilhas do Céu | Ilhas do Céu | B a S | SS | Neutra |
 | 12 ordens | Ordens das tradições (seção 9) | ordem, clã, culto | Terra natal de cada tradição | Ver `mapa-e-ilhas.md`, seção 2 | por região | por ordem | Neutra ou rumor |
 | `ORG-001` a `ORG-010` | Guildas e ordens de porto (seção 10) | guilda, ordem, companhia | Ilhas prontas | A ilha e arredores | D a A | A | Neutra |
@@ -191,12 +191,12 @@ verba, oficina e licença para pesquisar.
 | Item | Valor |
 |---|---|
 | Sede | Quartel central na Grand Line; quartéis menores nas ilhas mineiras do South Blue |
-| Rostos | King Bradley (comando, SS, Novo Mundo), Roy Mustang (coronel, S), Maes Hughes (investigação, C), Alex Louis Armstrong (A), Riza Hawkeye (A) |
+| Rostos | Conrado Silveira (comando, SS, Novo Mundo), Rui Breda (coronel, S), Júlio Caldas (investigação, C), Alcino Alencar (A), Elisa Marques (A) |
 | Faixa | C no South Blue, B a S na Grand Line |
 | Agenda | Registrar todo alquimista do mundo e **recrutar à força** quem tem talento. É o conflito típico das ilhas de alquimia (`mapa-e-ilhas.md`, `BG_CULT_FLAVOR`). |
-| Inimigos | Scar (caça alquimistas do Estado), alquimistas livres (Izumi Curtis, os irmãos Elric quando fogem do registro) |
+| Inimigos | Samir Haddad (caça alquimistas do Estado), alquimistas livres (Sueli Pacheco, os irmãos Elric quando fogem do registro) |
 | Racha | Mustang quer mudar o Governo por dentro. Hughes investiga e chega perto demais da verdade. |
-| Segredo | O comando é ligado aos homúnculos. Greed é um deles e fugiu. Verdade só no códex, depois de descoberta. |
+| Segredo | O comando é ligado aos homúnculos. Rocco Cordeiro é um deles e fugiu. Verdade só no códex, depois de descoberta. |
 
 ### 3.4 Corsários do Governo
 
@@ -252,7 +252,7 @@ mar tem dono.
 | Corrente | Quem segue | Como age |
 |---|---|---|
 | **Justiça absoluta** | Almirante Akainu; a maioria dos oficiais ambiciosos | Pirata é pirata. Quem ajuda pirata também é. Queima a ilha se precisar. |
-| **Justiça que pondera** | Garp, Smoker, Tashigi, NPC-004 Marisa Corrêa | Segue a lei, mas vê quem está na frente. Pode deixar um bando ir se ele salvou a vila. |
+| **Justiça que pondera** | Aníbal Fagundes, Smoker, Berenice Lacerda, NPC-004 Marisa Corrêa | Segue a lei, mas vê quem está na frente. Pode deixar um bando ir se ele salvou a vila. |
 | **Justiça que se vende** | Capitães de base corruptos; ANT-01 Artur Vilela | Usa a farda para lucro e carreira. Cobra proteção, inventa crise, vende rota. |
 
 O narrador escolhe a corrente do oficial em cena pela ficha dele. A corrente
@@ -272,9 +272,9 @@ discreto; um que se vende pode ser comprado ou chantageado.
 | Almirante | SSS | QG e grandes operações |
 | Almirante de Frota | SSS | QG |
 
-Rostos do catálogo encaixam assim: Tashigi sargento (C), NPC-004 Marisa Corrêa
+Rostos do catálogo encaixam assim: Berenice Lacerda sargento (C), NPC-004 Marisa Corrêa
 tenente (C), Smoker capitão e caçador de piratas (A), ANT-01 Artur Vilela comodoro
-(A), Garp vice-almirante que recusa promoção (SSS), Akainu, Aokiji e Kizaru
+(A), Aníbal Fagundes vice-almirante que recusa promoção (SSS), Akainu, Aokiji e Kizaru
 almirantes (SSS, em `state.admirals`).
 
 ### 4.2 Bases por região
@@ -291,7 +291,7 @@ almirantes (SSS, em `state.admirals`).
 **O QG.** Fica na Grand Line, perto da Red Line, como diz o marco 18. Depois da
 guerra do marco 18, a Marinha muda o QG para o Novo Mundo. Isso é um passo da
 agenda que acontece pelo marco, não pelo jogador. (O catálogo de personagens põe
-Garp em "Novo Mundo (QG da Marinha)". A seção 15.3 propõe o ajuste.)
+Aníbal Fagundes em "Novo Mundo (QG da Marinha)". A seção 15.3 propõe o ajuste.)
 
 ### 4.3 Como a Marinha caça o jogador
 
@@ -341,8 +341,8 @@ licença, mural de recompensas, arena para provar valor e regras de contrato.
 | Item | Valor |
 |---|---|
 | Sede | Bastilha de Escória (LOC-010), Novo Mundo; sedes menores nos portos neutros do West Blue |
-| Presidente | Isaac Netero (SSS), que quase nunca sai do Novo Mundo |
-| Rostos | Wing (B, West Blue, examinador), Biscuit Krueger (S), Gon e Killua quando licenciados |
+| Presidente | Aurélio Fontoura (SSS), que quase nunca sai do Novo Mundo |
+| Rostos | Kazuo Yamada (B, West Blue, examinador), Beatriz Nóbrega (S), Gon e Caio Vasques quando licenciados |
 | Faixa | Por região |
 | Agenda | Manter o monopólio da licença, arbitrar contratos e lucrar com cada caçada. |
 | Agrada | Cumprir contrato, entregar procurado vivo, pagar a taxa |
@@ -359,7 +359,7 @@ torto, os piratas mais ainda.
   e brigões de porto (E a D). Na Grand Line há uma cidade inteira de caçadores
   disfarçada de vila acolhedora (marco 7).
 - **Família Zoldyck.** Assassinos de contrato, montanha murada no Novo Mundo.
-  Silva (SS) aceita qualquer alvo pelo preço certo. Killua fugiu da família e
+  Silva (SS) aceita qualquer alvo pelo preço certo. Caio Vasques fugiu da família e
   anda pela Grand Line. A família não trai contrato e não perdoa quem atrapalha um.
 - **ANT-03 Renata "Agulha" Mendes.** Caçadora que se especializou em **despertos**
   (X-Men). Trabalha por contrato do Governo e de nobres. Estuda rotina, usa veneno
@@ -423,17 +423,17 @@ falsificação alquímica.
 o motor de eventos raros: quem compra atrai maldição e feiticeiro
 (`personagens-das-obras.md`, seção 3, "Relíquia do rei").
 
-### 6.4 A Trupe Fantasma
+### 6.4 A Roda dos Doze Pés Sujos
 
-Ladrões de elite da tradição dos caçadores (Chrollo, rank SS, Novo Mundo;
-Feitan, A; Hisoka entrou por diversão). Não vendem: **roubam o que o mercado negro
+Ladrões de elite da tradição dos caçadores (Tomás Alvim, rank SS, Novo Mundo;
+Igor Savela, A; César Palhares entrou por diversão). Não vendem: **roubam o que o mercado negro
 guarda**. Um leilão grande sempre tem chance de virar massacre se a Trupe
 quiser o lote. Para o narrador, a Trupe é um evento raro de Grand Line e Novo
 Mundo, nunca um vizinho de cais.
 
 ---
 
-## 7. Exército Revolucionário
+## 7. Levante da Corda Solta
 
 **O que é.** Gente que decidiu que o Governo Mundial tem de cair. Ajudam
 levantes, tiram povos da miséria imposta por reis, escondem quem foge do
@@ -455,13 +455,13 @@ Governo. Para o Governo, são o pior crime do mundo. Para muita ilha pobre, são
 **Com o jogador.** Os revolucionários não recrutam piratas, mas observam. Depois
 do arco 5, um capitão que o Governo culpou por uma catástrofe vira **assunto**
 para eles: podem oferecer abrigo, informação sobre o conspirador ou um caminho
-para provar a verdade. Sempre cobrando um favor. Roy Mustang (Divisão de
+para provar a verdade. Sempre cobrando um favor. Rui Breda (Divisão de
 Alquimistas) e Jim Gordon (West Blue) são contatos possíveis dentro do sistema,
 cada um pelo motivo dele.
 
 ---
 
-## 8. Os quatro Imperadores e o Novo Mundo
+## 8. Os Quatro Cascos do Fundo e o Novo Mundo
 
 O Novo Mundo não tem um dono só. Quatro Imperadores dividem territórios, e a
 Marinha só entra onde eles deixam.
@@ -496,11 +496,11 @@ primeiras linhas desta tabela.
 | # | Tradição | Ordem principal | Grupo em conflito | Terra natal | Faixa local | Topo |
 |---|---|---|---|---|---|---|
 | 1 | Corsários (One Piece) | Ver Marinha, Governo, Imperadores, Revolucionários | Homens-Peixe radicais | Todos os mares | por região | SSS |
-| 2 | Clãs de Selos (Naruto) | Ordem dos Selos Ocultos (`fac-shino`) | Akatsuki | North Blue | C a B | SSS |
+| 2 | Clãs de Selos (Naruto) | Ordem dos Selos Ocultos (`fac-shino`) | Irmandade do Saco de Cinzas | North Blue | C a B | SSS |
 | 3 | Conventos de Barreiras (Jujutsu) | Convento das Maldições (`fac-juju`) | Maldições livres | West Blue | C a B | SSS |
 | 4 | Reinos de Grimórios (Black Clover) | Ordens do Grimório (`fac-bc`) | Nobreza maga que despreza plebeus | Grand Line | B a A | SS |
 | 5 | Dojôs da Lâmina Espiritual (Bleach) | Os Treze Dojôs | Lâmina Muda (ANT-04) | North Blue | C a B | SS |
-| 6 | Guildas de Caçadores (HxH) | Guildas de Caçadores (`fac-hun`, seção 5) | Trupe Fantasma | West Blue | C a B | SSS |
+| 6 | Guildas de Caçadores (HxH) | Guildas de Caçadores (`fac-hun`, seção 5) | Roda dos Doze Pés Sujos | West Blue | C a B | SSS |
 | 7 | Serras da Respiração (Demon Slayer) | Corpo de Caçadores de Demônios | Luas Demoníacas | South Blue | C a B | SSS |
 | 8 | Ilhas-Templo de Ki (Dragon Ball) | Liga dos Templos e do Torneio | Nobres que compram o torneio | East Blue | D a C | SSS |
 | 9 | Fortalezas do Ferro Negro (Berserk) | Companhias mercenárias; Bando do Falcão | Apóstolos | North Blue | C a B | SSS |
@@ -510,40 +510,40 @@ primeiras linhas desta tabela.
 
 ### 9.1 Corsários: Homens-Peixe e Povos do Céu
 
-- **Reino dos Homens-Peixe (`fac-peixe`).** Reino sob a Red Line, dentro de uma
+- **Corte do Recife Fundo (`fac-peixe`).** Reino sob a Red Line, dentro de uma
   bolha de ar. Guarda a passagem entre as duas metades da Grand Line. O rei quer
   paz com a superfície; radicais querem vingança por séculos de preconceito e
-  escravidão (marco 20). Jinbe (A) é o rosto respeitado dos dois lados. Arlong
+  escravidão (marco 20). Damião Sarmento (A) é o rosto respeitado dos dois lados. Arlong
   (B) é o que acontece quando um radical chega ao East Blue.
   - Agrada: tratar homem-peixe como gente, libertar escravo. Ofende: preconceito,
     leilão de gente.
 - **Povos do Céu (`fac-ceu`).** Ilhas de nuvem, conchas que guardam vento, luz e
   impacto, e o templo de ki mais alto do mundo (Nuvem-de-Âmbar, LOC-009). Um
-  tirano que se diz deus (Enel, S) manda numa delas até o marco 12. Os povos
+  tirano que se diz deus (Teobaldo Cordeiro, S) manda numa delas até o marco 12. Os povos
   nativos e os que chegaram depois brigam pela mesma terra há gerações.
 
-### 9.2 Clãs de Selos: Ordem dos Selos Ocultos e Akatsuki
+### 9.2 Clãs de Selos: Ordem dos Selos Ocultos e Irmandade do Saco de Cinzas
 
 - **Ordem dos Selos Ocultos.** Conselho dos clãs de selo do North Blue e da
   Névoa-Tinta (LOC-003). Guardam pergaminhos selados e vendem escolta. Rostos:
-  NPC-003 Kaori Takeda (A), Iruka (D), Konohamaru (E); na Grand Line, Kakashi,
-  Guy e Shikamaru. Agenda: **trazer de volta os desertores** com segredos do clã
+  NPC-003 Kaori Takeda (A), Iruka (D), Taro Kinoshita (E); na Grand Line, Seiji Okada,
+  Guy e Renzo Shimada. Agenda: **trazer de volta os desertores** com segredos do clã
   e não deixar nenhum selo ir ao mercado negro.
-- **Akatsuki.** Organização secreta de renegados do Novo Mundo (Itachi, Kisame;
+- **Irmandade do Saco de Cinzas.** Organização secreta de renegados do Novo Mundo (Tetsuo Kagawa, Daigo Mizuno;
   rumores de outros). Caça pessoas que carregam feras seladas e pergaminhos
   proibidos. Para o jogador, é rumor e evento de passagem ("A névoa que fala").
-- **Racha:** Zabuza e Haku (North Blue) são o que sobra de um clã que traiu a
-  ordem e vive de contrato. Orochimaru (SS) compra desertores com promessa de
+- **Racha:** Genji Sakuma e Hanae Tanabe (North Blue) são o que sobra de um clã que traiu a
+  ordem e vive de contrato. Kyosuke Sawada (SS) compra desertores com promessa de
   poder.
 
 ### 9.3 Conventos de Barreiras: o Convento e as maldições
 
 - **Convento das Maldições.** Escolas de feiticeiros nas cidades densas do West
-  Blue, que isolam e exorcizam maldições nascidas de tragédias. Rostos: Nobara
-  e Panda (C, West Blue); Itadori, Megumi, Nanami, Maki e Todo na Grand Line; Gojo
+  Blue, que isolam e exorcizam maldições nascidas de tragédias. Rostos: Rina Ozawa
+  e Gorobei (C, West Blue); Haruki Endo, Kaito Taniguchi, Nanami, Maki e Todo na Grand Line; Gojo
   (SSS) ensina no Novo Mundo. `ORG-007` Monges da Maré Cinza (NPC-009 Haruki
   Nishi, LOC-006) são o braço monástico deles na Grand Line.
-- **Maldições livres.** Não são uma ordem: são maldições com vontade (Mahito, S)
+- **Maldições livres.** Não são uma ordem: são maldições com vontade (Torquês, S)
   que se juntam quando têm um objetivo. ANT-05 Irmão Caelo é o feiticeiro
   renegado que quer romper barreiras e soltá-las.
 - **Agenda do Convento:** recolher as relíquias do rei das maldições (selado no
@@ -553,24 +553,24 @@ primeiras linhas desta tabela.
 ### 9.4 Reinos de Grimórios: Ordens do Grimório
 
 - **Ordens do Grimório.** Esquadrões de cavaleiros magos de um reino de ilha
-  continental na Grand Line, sob o rei-mago Julius Novachrono (SS). Cada
-  esquadrão tem cor e temperamento. Os **Touros Negros** (Yami, SS, e os
-  bagunceiros: Asta, Noelle, Luck, Vanessa, Finral, Magna, Charmy) são o mais
-  leal e o mais malvisto. Os **Leões Carmesins** de Mereoleona (S) treinam na selva
+  continental na Grand Line, sob o rei-mago Ernesto Ponteiro (SS). Cada
+  esquadrão tem cor e temperamento. Os **Touros Negros** (Gerson Betume, SS, e os
+  bagunceiros: Cadu Rebite, Clarice Enseada, Nino Estalo, Vanessa, Otávio Fresta, Zeca Tição, Lela Torresmo) são o mais
+  leal e o mais malvisto. Os **Lanças da Brasa Curta** de Dora Basalto (S) treinam na selva
   vulcânica.
 - `ORG-002` Guilda da Pena Cinza (NPC-007 Beatriz Alencar, LOC-005) guarda os
   livros do reino e quer o conhecimento aberto.
-- **Racha:** a nobreza maga despreza quem nasceu sem magia. Asta, com Anti-Magia
+- **Racha:** a nobreza maga despreza quem nasceu sem magia. Cadu Rebite, com Anti-Magia
   e sem mana, é a prova viva de que isso está errado. Plebeus perto de rebelião.
 - **Agenda:** buscar relíquias escritas fora do alcance do Governo antes dele.
 
 ### 9.5 Dojôs da Lâmina Espiritual: os Treze Dojôs
 
 - **Os Treze Dojôs.** Mosteiros de espada que guiam as almas dos afogados e
-  caçam almas famintas. Treze capitães, cada um com seu dojô. Rostos: Byakuya e
-  Kenpachi (SS, Novo Mundo), Toshiro (S), Rukia, Renji (A), Ikkaku (B).
-  Yoruichi (S) é ex-capitã que saiu por lealdade a um amigo.
-- **Linhagem dos arqueiros espirituais.** Uryu (B) é o último de uma linhagem que
+  caçam almas famintas. Treze capitães, cada um com seu dojô. Rostos: Masaki Fujii e
+  Raizo Hori (SS, Novo Mundo), Renya Komatsu (S), Rukia, Renji (A), Kengo Shirai (B).
+  Reika Mochizuki (S) é ex-capitã que saiu por lealdade a um amigo.
+- **Linhagem dos arqueiros espirituais.** Makoto Sano (B) é o último de uma linhagem que
   os dojôs perseguiram. Ressentimento antigo.
 - **Lâmina Muda.** Seita de espadachins na névoa do North Blue liderada por
   ANT-04 Kuroda Takeshi (S), que quer abrir uma gruta selada e vender força.
@@ -586,14 +586,14 @@ porto neutro do Novo Mundo, administrado pela **Companhia do Albatroz Negro**
 ### 9.7 Serras da Respiração: Corpo de Caçadores de Demônios
 
 - **Corpo de Caçadores de Demônios.** Espadachins que caçam demônios à noite
-  nas serras vulcânicas do South Blue. Os mais fortes são os **Pilares**: Giyu,
-  Rengoku, Tengen e Muichiro (S, Grand Line), Shinobu (A), Gyomei (SS, Novo
-  Mundo). Urokodaki (B) é mestre aposentado. Tanjiro, Zenitsu e Nezuko começam no
+  nas serras vulcânicas do South Blue. Os mais fortes são os **Pilares**: Renato Remanso,
+  Gonçalo Lareira, Yorimasa e Saulo Garoa (S, Grand Line), Shinobu (A), Benedito Sino (SS, Novo
+  Mundo). Aníbal Lajeado (B) é mestre aposentado. Téo Serrano, Filipe Corisco e Rosa Serrano começam no
   South Blue.
 - A `ORG-005` Guilda da Forja Livre (NPC-005 Heitor Viana, LOC-004) forja as
   lâminas solares. Aliança antiga.
 - **Luas Demoníacas.** Os doze demônios mais fortes, sob o primeiro demônio
-  (Muzan, SSS, Novo Mundo, escondido entre humanos). Akaza (SS) é uma das luas
+  (Virgílio Lacre, SSS, Novo Mundo, escondido entre humanos). Nestor Tarimba (SS) é uma das luas
   superiores. Agenda: achar o que torna um demônio imune ao sol.
 - **Regra:** demônios são entidades amaldiçoadas (`POWER_BODY_RULES.maldito`). Aço
   comum não mata; lâmina solar e espírito, sim.
@@ -602,49 +602,49 @@ porto neutro do Novo Mundo, administrado pela **Companhia do Albatroz Negro**
 
 - Não é exército. É uma rede de templos e mestres que organiza o **Torneio**,
   aberto a qualquer um, e treina quem sobe as escadas do templo.
-- Rostos: Mestre Kame (S, aposentado no East Blue), Kuririn e Tenshinhan (A),
-  Piccolo (SS, Ilhas do Céu), Goku e Vegeta (SSS, Novo Mundo, que aparecem quando
+- Rostos: Sabino Calixto (S, aposentado no East Blue), Tito Gandra e Aldo Seixas (A),
+  Zaren (SS, Ilhas do Céu), Léo Castilho e Vasco Caires (SSS, Novo Mundo, que aparecem quando
   ouvem falar de "alguém forte"). Mr. Satan é o campeão civil que ganhou fama sem
   poder e vive dela.
 - **Agenda:** manter o torneio limpo. **Racha:** nobres e bandos que compram
   lutas; o conflito típico das ilhas de ki.
-- Bulma (civil, East Blue) e a família dela financiam inventores e vendem
+- Lídia Mesquita (civil, East Blue) e a família dela financiam inventores e vendem
   cápsulas de carga. Ponte com o Inventor do bando.
 
 ### 9.9 Fortalezas do Ferro Negro: mercenários e Apóstolos
 
 - **Companhias mercenárias.** Ilhas de guerra eterna no North Blue. Lutam por
-  quem paga. A mais famosa é o **Bando do Falcão** (Griffith, S; Casca, B;
-  Judeau, Pippin, Rickert), que sonha com um reino. Guts (S) saiu do Falcão.
+  quem paga. A mais famosa é o **Bando do Falcão** (Vítor Alcântara, S; Helena Padilha, B;
+  Nuno Mendanha, Bóris Caldeira, Simão Gouveia), que sonha com um reino. Roque Valente (S) saiu do Falcão.
 - **Apóstolos.** Demônios que um dia foram gente e fizeram um pacto. Nativos do
   Inferno; sobem pelo Portal (Zodd, SS). O Cavaleiro da Caveira (SSS) aparece
   quando eles se movem.
 - `ORG-004` Ordem dos Guardiões da Cinza (NPC-012 Íris Monteiro, LOC-007) vigia o
   Portal do Inferno com aço consagrado. Segredo: fechar o portal à força abriria
   outro.
-- **Segredo (códex):** o sonho de reino de Griffith tem um preço que o Bando do
+- **Segredo (códex):** o sonho de reino de Vítor Alcântara tem um preço que o Bando do
   Falcão não sabe. O narrador planta sinais, nunca entrega.
 
 ### 9.10 Oficinas da Troca: Estado contra livres
 
 - A **Divisão do Estado** está na seção 3.3.
-- **Alquimistas livres.** Izumi Curtis (S) ensina no South Blue e recusa o
-  registro. Os irmãos Elric (A) começam lá. Van Hohenheim (SSS) anda pelo Novo
+- **Alquimistas livres.** Sueli Pacheco (S) ensina no South Blue e recusa o
+  registro. Os irmãos Elric (A) começam lá. Elias Dorneles (SSS) anda pelo Novo
   Mundo atrás dos restos de uma alquimia proibida. No West Blue, o Oásis de Marfim
   (LOC-011), onde alquimistas mantêm a água da cisterna.
-- **Homúnculos.** Seres feitos de alquimia proibida, com nomes de pecados. Greed
+- **Homúnculos.** Seres feitos de alquimia proibida, com nomes de pecados. Rocco Cordeiro
   (S) fugiu e cuida dos seus. Os outros servem a um criador escondido. São
   entidades amaldiçoadas para as regras de poder.
-- **Scar (S).** Sobrevivente de um massacre feito pelo Estado. Caça alquimistas
+- **Samir Haddad (S).** Sobrevivente de um massacre feito pelo Estado. Caça alquimistas
   com patente. Para o Governo, terrorista; para o povo dele, vingador.
 
 ### 9.11 Atóis dos Despertos: Refúgio contra Irmandade
 
-- **Refúgio dos Despertos (`fac-x`).** Fundado por Charles Xavier (SS) para
+- **Refúgio dos Despertos (`fac-x`).** Fundado por Afonso Medeiros (SS) para
   ensinar jovens despertos a viver com o dom. Rostos: Ciclope, Vampira, Noturno,
-  Colossus, Tempestade, Kitty, Homem de Gelo, Jubileu (East Blue). `ORG-006` Rede
+  Olegário Bicalho, Tempestade, Catarina Prado, Homem de Gelo, Jubileu (East Blue). `ORG-006` Rede
   do Abrigo Verde (NPC-013 Davi Cardoso, LOC-008) é um refúgio irmão.
-- **Irmandade dos Despertos.** Magneto (SSS) acha que despertos devem estar acima
+- **Irmandade dos Despertos.** Salomão Peixoto (SSS) acha que despertos devem estar acima
   dos outros. Mística (A) espiona, Dentes de Sabre (A) caça.
 - **Caçadores de despertos.** Contratados pelo Governo e por nobres (ANT-03). O
   Governo paga por desperto vivo; ninguém sabe para quê. É um segredo de códex.
@@ -656,16 +656,16 @@ porto neutro do Novo Mundo, administrado pela **Companhia do Albatroz Negro**
 
 - **Cartéis do West Blue.** Pinguim (civil, chefe do crime) é dono de clube e de
   metade do contrabando do porto; trabalha com a Rede do Lacre de Chumbo. O
-  Coringa (B) não serve ninguém: só caos e veneno. Harley Quinn (C) anda com ele.
+  Coringa (B) não serve ninguém: só caos e veneno. Gina Varga (C) anda com ele.
 - **Vigílias do Farol Urbano (`ORG-010`).** Células de vigilantes sem comando
-  central. Bruce Wayne (SS) caça o crime à noite com um plano para tudo; ANT-06
+  central. Ricardo Montenegro Wayne (SS) caça o crime à noite com um plano para tudo; ANT-06
   Sombra do Cais é o vigilante ambíguo do cais de LOC-002. Herança do **Pacto
   das Sete Lanternas**, código antigo de proteger quem não pode pagar escolta.
 - Jim Gordon (C) é o único guarda honesto do porto e a ponte entre vigílias e
   lei.
 - **Agenda dos cartéis:** comprar a polícia do porto e a Marinha local.
   **Agenda das vigílias:** derrubar um cartel por vez sem virar o que combatem.
-- John Constantine (A) não tem facção. Desfaz pactos e deixa alguém pagar a conta.
+- Mílton Saraiva (A) não tem facção. Desfaz pactos e deixa alguém pagar a conta.
 
 ---
 
@@ -786,7 +786,7 @@ dos tripulantes no jogo anterior).
 
 ### 11.4 Bandos das obras e bandos procedurais
 
-- **Bandos das obras** seguem o catálogo de personagens: Buggy, Don Krieg e Arlong
+- **Bandos das obras** seguem o catálogo de personagens: Félix Palheta, Baltazar Ferro e Arlong
   no East Blue; Baroque Works, a rede secreta de Crocodile, na Grand Line até o
   marco 10; Piratas do Coração (Law) e de Kid na Grand Line; as frotas dos
   Imperadores no Novo Mundo. Eles têm agenda própria e reagem aos marcos.
@@ -832,13 +832,13 @@ Pares fora da tabela:
 |---|---|---|
 | Corpo de Caçadores de Demônios × Luas Demoníacas | guerra aberta | Caça mútua, sem trégua possível. |
 | Convento × maldições livres | guerra aberta | O Convento existe para isso. |
-| Ordem dos Selos × Akatsuki | guerra fria | A Ordem teme, mas não tem força para atacar. |
+| Ordem dos Selos × Irmandade do Saco de Cinzas | guerra fria | A Ordem teme, mas não tem força para atacar. |
 | Treze Dojôs × Lâmina Muda | guerra fria | Seita na névoa, fora do alcance. |
 | Refúgio dos Despertos × Irmandade | rivalidade | Mesmo povo, caminhos opostos. |
 | Refúgio dos Despertos × Governo | guerra fria | O Governo paga por desperto vivo. |
 | Divisão do Estado × alquimistas livres | rivalidade | Registro à força. |
 | Vigílias × cartéis do West Blue | guerra aberta | Guerra de rua. |
-| Guildas de Caçadores × Trupe Fantasma | guerra fria | A Trupe rouba da guilda; a guilda põe preço nela. |
+| Guildas de Caçadores × Roda dos Doze Pés Sujos | guerra fria | A Trupe rouba da guilda; a guilda põe preço nela. |
 | Guarda da Cinza × Apóstolos | guerra aberta | A porta do Inferno. |
 | Ordens do Grimório × Governo | trégua | Reino aliado, mas que guarda relíquias longe dele. |
 | Forja Livre × Corpo de Caçadores | aliança | A forja faz as lâminas solares. |
@@ -991,7 +991,7 @@ dias ou vai para a ilha vizinha, como já diz a regra do arco 5 com o marco 15.
 | 14 | Assento 6 dos Corsários vago. |
 | 17 | Presos perigosos soltos: mercado negro e piratas ganham força; Marinha em alerta. |
 | 18 | Barba Branca morre; território dele em disputa; o QG da Marinha muda para o Novo Mundo; Marinha recruta em massa. |
-| 20 | Radicais homens-peixe derrotados; o Reino dos Homens-Peixe se aproxima da superfície. |
+| 20 | Radicais homens-peixe derrotados; o Corte do Recife Fundo se aproxima da superfície. |
 | 22 | Doflamingo cai; assento 3 vago; o corretor do mercado negro do Novo Mundo some e o mercado se reorganiza. |
 | 23 | Big Mom hostil ao bando do Luffy. |
 | 24 | Kaido cai; Luffy vira Imperador. |
@@ -1071,12 +1071,12 @@ região-base, papel):
 | Akainu, Aokiji, Kizaru | Almirantes em `state.admirals` | QG da Marinha |
 | Sengoku | Almirante de Frota | QG da Marinha |
 | Barba Branca, Big Mom, Kaido | Imperadores em `state.yonkou` | Novo Mundo |
-| Portgas D. Ace | Irmão do Luffy; marcos 17 e 18 | Grand Line |
+| Tiago Neves | Irmão do Luffy; marcos 17 e 18 | Grand Line |
 | Monkey D. Dragon | Líder revolucionário (só rumor) | Escondido |
 | Agentes da ilha judicial (Rob Lucci e outros) | Cipher Pol; marco 13 | Grand Line |
 
-Também: o catálogo põe Garp em "Novo Mundo (QG da Marinha)", mas o QG fica na
-Grand Line até o marco 18 (seção 4.2). Proposta: Garp na Grand Line (QG) e
+Também: o catálogo põe Aníbal Fagundes em "Novo Mundo (QG da Marinha)", mas o QG fica na
+Grand Line até o marco 18 (seção 4.2). Proposta: Aníbal Fagundes na Grand Line (QG) e
 mudança para o Novo Mundo pelo marco.
 
 ### 15.4 Critérios de aceite (para um futuro `scripts/test-factions.mjs`)
@@ -1105,4 +1105,4 @@ organizações das obras, as mesmas wikis listadas em
 [`doze-universos-e-tripulacao.md`](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#9-fontes-consultadas),
 mais:
 
-- One Piece Wiki: [Governo Mundial](https://onepiece.fandom.com/wiki/World_Government), [Marinha](https://onepiece.fandom.com/wiki/Marines), [Cipher Pol](https://onepiece.fandom.com/wiki/Cipher_Pol), [Sete Corsários](https://onepiece.fandom.com/wiki/Seven_Warlords_of_the_Sea), [Quatro Imperadores](https://onepiece.fandom.com/wiki/Four_Emperors), [Exército Revolucionário](https://onepiece.fandom.com/wiki/Revolutionary_Army)
+- One Piece Wiki: [Governo Mundial](https://onepiece.fandom.com/wiki/World_Government), [Marinha](https://onepiece.fandom.com/wiki/Marines), [Cipher Pol](https://onepiece.fandom.com/wiki/Cipher_Pol), [Sete Corsários](https://onepiece.fandom.com/wiki/Seven_Warlords_of_the_Sea), [Quatro Imperadores](https://onepiece.fandom.com/wiki/Four_Emperors), [Levante da Corda Solta](https://onepiece.fandom.com/wiki/Revolutionary_Army)

@@ -1,7 +1,7 @@
 [
   {
     "id": "suguru-geto",
-    "nome": "Suguru Geto",
+    "nome": "Kazuma Fukuda",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem alto e sereno de pele clara, cabelo preto comprido preso em coque alto com franja longa sobre a testa e sorriso suave triste. Veste hábito escuro monástico sob faixa larga dourada e sandálias baixas diante de um santuário calmo coberto por neblina fina de fim de tarde.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "kenjaku",
-    "nome": "Kenjaku",
+    "nome": "Sogen Wakabayashi",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem alto de aparência calma, cabelo escuro preso em coque com cicatriz horizontal fina cruzando toda a testa e sorriso curioso. Veste traje monástico escuro limpo com faixa dourada gasta, parado sob arcadas antigas de pedra fria iluminadas por luz cinza de chuva.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "toge-inumaki",
-    "nome": "Toge Inumaki",
+    "nome": "Kiyoshi Hanada",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Jovem esguio de pele clara, cabelo cinza-prateado curto espetado e olhos castanhos atentos. Veste jaqueta azul-escura de gola muito alta cobrindo totalmente a boca e queixo, carregando pequeno frasco de xarope no bolso em frente a um pátio de madeira clara.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "hakari-kinji",
-    "nome": "Hakari Kinji",
+    "nome": "Junpei Noda",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem jovem alto e forte de pele bronzeada, cabelo claro raspado nas laterais com topo curto espetado e barba rala cuidada. Veste jaqueta clara aberta sobre camiseta escura e corrente grossa dourada, sorrindo empolgado diante de galpões iluminados por lanternas quentes.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "choso",
-    "nome": "Choso",
+    "nome": "Hideo Tsutsui",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem magro de pele muito clara, cabelo preto preso em duas marias-chiquinhas grossas altas e faixa escura horizontal atravessando o nariz. Veste traje escuro simples com mangas largas e cinto claro, mantendo postura séria em rua úmida de pedra ao entardecer.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "mei-mei",
-    "nome": "Mei Mei",
+    "nome": "Tomoko Sagara",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Mulher alta de pele clara, cabelo azul-prateado muito comprido preso numa grossa trança caída sobre o rosto e sorriso sereno. Veste traje escuro elegante com cinto de couro largo e apoia um machado longo no ombro num terraço iluminado por lanternas vermelhas.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "nanako-e-mimiko",
-    "nome": "Nanako e Mimiko",
+    "nome": "Yuka e Naoko",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Duas jovens irmãs de pele clara e olhares atentos lado a lado, uma com cabelo louro curto e jaqueta clara leve, outra com cabelo preto liso e uniforme escuro com pequeno boneco de pano nos braços, em rua portuária úmida sob tarde nublada.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "jogo",
-    "nome": "Jogo",
+    "nome": "Borralho",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Criatura baixa e curvada de pele cinza-escura, um único olho enorme no rosto e topo da cabeça moldado como pequeno vulcão soltando vapor quente. Veste capa simples clara sobre túnica escura e carrega cachimbo longo de pedra em galpão chamuscado sob céu cinza.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "hanami",
-    "nome": "Hanami",
+    "nome": "Alburno",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Entidade alta e magra de pele clara quase branca, galhos escuros crescendo no lugar dos olhos e ombros cobertos por raízes retorcidas. Veste túnica curta cinzenta envolta por panos naturais e está parada sob árvores escuras em neblina silenciosa. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "dagon",
-    "nome": "Dagon",
+    "nome": "Sargaço",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Criatura volumosa avermelhada com traços marinhos, pequenos tentáculos ao redor do rosto e olhos grandes atentos. Usa túnica clara simples encharcada sobre ombros largos diante de rochas molhadas cobertas por espuma densa em fim de tarde nublado. Retrato em meio-corpo firme sob luz fria nublada, destacando textura úmida da pele, dobras da túnica e postura característica.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "uraume",
-    "nome": "Uraume",
+    "nome": "Kazuha",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Figura esguia de pele muito clara, cabelo branco curto com uma mecha vermelha na lateral e olhar sereno gélido. Veste quimono branco longo de mangas amplas preso por faixa escura, segurando um leque dobrado sob vento congelante e flocos leves.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "atsuya-kusakabe",
-    "nome": "Atsuya Kusakabe",
+    "nome": "Manabu Ishikawa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem adulto alto de pele clara, cabelo castanho bagunçado, barba rala cansada e expressão prática resignada. Veste terno escuro amarrotado com gravata frouxa e carrega espada simples na bainha junto ao peito num cais cinzento sob chuva leve. Silhueta bem recortada em meio-corpo, expressão natural sem pose exagerada e fundo simples do lugar onde atua.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "naoya-zenin",
-    "nome": "Naoya Zenin",
+    "nome": "Shota Hasegawa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem jovem esguio de pele clara, cabelo loiro claro liso com pontas escuras e sorriso arrogante de canto. Veste quimono tradicional claro sob capa escura curta com faixa firme na cintura, mãos escondidas nas mangas diante de corredor polido de madeira.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "utahime-iori",
-    "nome": "Utahime Iori",
+    "nome": "Keiko Nishida",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Mulher de estatura média e pele clara, cabelo preto muito longo preso em laço branco e cicatriz horizontal fina atravessando o nariz. Veste túnica clara superior e saia longa vermelha tradicional, segurando pequena varinha de papel diante de escadaria antiga de pedra.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "shoko-ieiri",
-    "nome": "Shoko Ieiri",
+    "nome": "Haruna Takahashi",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Mulher esguia de pele clara, olhos castanhos cansados com olheiras leves e cabelo castanho comprido liso solto. Veste jaleco branco comprido aberto sobre roupa escura simples, segurando uma caneca de café preto em sala clara de madeira com prateleiras de frascos.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "hiromi-higuruma",
-    "nome": "Hiromi Higuruma",
+    "nome": "Tetsuya Sugiyama",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem alto e magro de pele clara, cabelo escuro penteado para trás com olheiras profundas e olhar melancólico firme. Veste terno escuro completo de alfaiataria gasta com gravata estreita, segurando um pequeno martelo de madeira em pátio úmido iluminado por poste baixo.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "hajime-kashimo",
-    "nome": "Hajime Kashimo",
+    "nome": "Ryoichi Katsura",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem esguio de pele clara, cabelo azul-claro preso em dois pequenos coques altos e olhar afiado inquieto. Veste túnica clara simples presa por faixa escura e segura um bastão comprido fino num cais ventoso sob céu cinza claro. Plano de meio-corpo equilibrado, cores quentes contra sombras azuladas e foco claro nos detalhes da roupa.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "tengen",
-    "nome": "Tengen",
+    "nome": "Yorimasa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Figura ancestral alta e serena envolta em túnicas claras compridas sobre piso de pedra pálida, com rosto de traços antigos calmos e olhos atentos em meio a raízes brancas monumentais iluminadas por luz suave prateada. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",

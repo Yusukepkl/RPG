@@ -3,184 +3,220 @@
   "nomes": {
     "TKI-CAN-bardock": {
       "nome": "Amaro Castilho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bardock"
     },
     "TKI-CAN-goten": {
       "nome": "Nino Castilho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Goten"
     },
     "TKI-CAN-broly": {
       "nome": "Ciro Cunha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Broly"
     },
     "CAN-WINRY-ROCKBELL": {
       "nome": "Elaine Ferraz",
       "trocar": [
         "Winry",
         "Rockbell"
-      ]
+      ],
+      "antigo": "Winry Rockbell"
     },
     "CAN-MAES-HUGHES": {
       "nome": "Júlio Caldas",
       "trocar": [
         "Maes"
-      ]
+      ],
+      "antigo": "Maes Hughes"
     },
     "CAN-RIZA-HAWKEYE": {
       "nome": "Elisa Marques",
       "trocar": [
         "Riza"
-      ]
+      ],
+      "antigo": "Riza Hawkeye"
     },
     "CAN-ALPHONSE-ELRIC": {
       "nome": "Pietro Vilela",
       "trocar": [
         "Alphonse"
-      ]
+      ],
+      "antigo": "Alphonse Elric"
     },
     "CAN-EDWARD-ELRIC": {
       "nome": "Natan Vilela",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Edward Elric"
     },
     "CAN-ALEX-LOUIS-ARMSTRONG": {
       "nome": "Alcino Alencar",
       "trocar": [
         "Alex Louis"
-      ]
+      ],
+      "antigo": "Alex Louis Armstrong"
     },
     "CAN-IZUMI-CURTIS": {
       "nome": "Sueli Pacheco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Izumi Curtis"
     },
     "CAN-SCAR": {
       "nome": "Samir Haddad",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Scar"
     },
     "CAN-ROY-MUSTANG": {
       "nome": "Rui Breda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Roy Mustang"
     },
     "CAN-GREED": {
       "nome": "Rocco Cordeiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Greed"
     },
     "CAN-KING-BRADLEY": {
       "nome": "Conrado Silveira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "King Bradley"
     },
     "CAN-VAN-HOHENHEIM": {
       "nome": "Elias Dorneles",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Van Hohenheim"
     },
     "OFI-CAN-olivier-mira-armstrong": {
       "nome": "Olga Alencar",
       "trocar": [
         "Olivier"
-      ]
+      ],
+      "antigo": "Olivier Mira Armstrong"
     },
     "OFI-CAN-ling-yao": {
       "nome": "Wen Zhao",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Ling Yao"
     },
     "OFI-CAN-lan-fan": {
       "nome": "Qiu Yan",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lan Fan"
     },
     "OFI-CAN-may-chang": {
       "nome": "Hua Min",
-      "trocar": []
+      "trocar": [],
+      "antigo": "May Chang"
     },
     "OFI-CAN-shau-tucker": {
       "nome": "Ismael Rezende",
       "trocar": [
         "Shou",
         "Tucker"
-      ]
+      ],
+      "antigo": "Shou Tucker"
     },
     "OFI-CAN-kimblee-solf": {
       "nome": "Vicente Lemos",
       "trocar": [
         "Kimblee",
         "Solf"
-      ]
+      ],
+      "antigo": "Solf J. Kimblee"
     },
     "OFI-CAN-envy": {
       "nome": "Ariel Neves",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Envy"
     },
     "OFI-CAN-lust": {
       "nome": "Cássia Lins",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lust"
     },
     "OFI-CAN-gluttony": {
       "nome": "Tonho Farias",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gluttony"
     },
     "OFI-CAN-sloth": {
       "nome": "Rufino Telles",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sloth"
     },
     "OFI-CAN-pride-selim": {
       "nome": "Gabriel Silveira",
       "trocar": [
         "Selim",
         "Pride"
-      ]
+      ],
+      "antigo": "Selim (Pride)"
     },
     "OFI-CAN-father-anao": {
       "nome": "Aureliano",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Father"
     },
     "OFI-CAN-marco-tim": {
       "nome": "Nestor Fagundes",
       "trocar": [
         "Marcoh"
-      ]
+      ],
+      "antigo": "Tim Marcoh"
     },
     "OFI-CAN-yoki": {
       "nome": "Célio Maia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yoki"
     },
     "OFI-CAN-havoc-jean": {
       "nome": "Raul Siqueira",
       "trocar": [
         "Havoc"
-      ]
+      ],
+      "antigo": "Jean Havoc"
     },
     "OFI-CAN-vato-falman": {
       "nome": "Tadeu Braga",
       "trocar": [
         "Vato",
         "Falman"
-      ]
+      ],
+      "antigo": "Vato Falman"
     },
     "OFI-CAN-maria-ross": {
       "nome": "Joana Moreira",
       "trocar": [
         "Ross"
-      ]
+      ],
+      "antigo": "Maria Ross"
     },
     "OFI-CAN-sig-curtis": {
       "nome": "Clóvis Pacheco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sig Curtis"
     },
     "CAN-ALFRED-PENNYWORTH": {
       "nome": "Eustáquio Rangel",
       "trocar": [
         "Alfred",
         "Pennyworth"
-      ]
+      ],
+      "antigo": "Alfred Pennyworth"
     },
     "CAN-OSWALD-COBBLEPOT-PINGUIM": {
       "nome": "Gastão Borba",
       "trocar": [
         "Oswald",
         "Cobblepot"
-      ]
+      ],
+      "antigo": "Oswald Cobblepot (Pinguim)"
     },
     "CAN-HARLEY-QUINN": {
       "nome": "Gina Varga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Harley Quinn"
     },
     "CAN-CORINGA": {
       "nome": "Osório Barroso",
@@ -191,69 +227,81 @@
       "trocar": [
         "Kyle",
         "Mulher-Gato"
-      ]
+      ],
+      "antigo": "Selina Kyle (Mulher-Gato)"
     },
     "CAN-DICK-GRAYSON": {
       "nome": "Felipe Torres",
       "trocar": [
         "Dick",
         "Grayson"
-      ]
+      ],
+      "antigo": "Dick Grayson"
     },
     "CAN-ARQUEIRO-VERDE-OLIVER-QUEEN": {
       "nome": "Sandro Vianna",
       "trocar": [
         "Arqueiro Verde"
-      ]
+      ],
+      "antigo": "Arqueiro Verde (Oliver Queen)"
     },
     "CAN-JOHN-CONSTANTINE": {
       "nome": "Mílton Saraiva",
-      "trocar": []
+      "trocar": [],
+      "antigo": "John Constantine"
     },
     "CAN-EXTERMINADOR-SLADE-WILSON": {
       "nome": "Evandro Macedo",
       "trocar": [
         "Exterminador",
         "Wilson"
-      ]
+      ],
+      "antigo": "Exterminador (Slade Wilson)"
     },
     "CAN-BRUCE-WAYNE-BATMAN": {
       "nome": "Ricardo Montenegro",
       "trocar": [
         "Bruce",
         "Batman"
-      ]
+      ],
+      "antigo": "Bruce Wayne (Batman)"
     },
     "DET-CAN-barbara-gordon": {
       "nome": "Renata Borges",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Barbara Gordon"
     },
     "DET-CAN-tim-drake": {
       "nome": "Mauro Mendes",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tim Drake"
     },
     "DET-CAN-jason-todd": {
       "nome": "Vagner Novais",
       "trocar": [
         "Jason",
         "Todd"
-      ]
+      ],
+      "antigo": "Jason Todd"
     },
     "DET-CAN-damian-wayne": {
       "nome": "Cauê Montenegro",
       "trocar": [
         "Damian"
-      ]
+      ],
+      "antigo": "Damian Wayne"
     },
     "DET-CAN-ra-s-al-ghul": {
       "nome": "Hamza Mansur",
       "trocar": [
         "Ra's"
-      ]
+      ],
+      "antigo": "Ra's al Ghul"
     },
     "DET-CAN-talia-al-ghul": {
       "nome": "Naila Mansur",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Talia al Ghul"
     },
     "DET-CAN-duas-caras-harvey": {
       "nome": "Plínio Padilha",
@@ -261,7 +309,8 @@
         "Duas-Caras",
         "Harvey",
         "Dent"
-      ]
+      ],
+      "antigo": "Duas-Caras (Harvey Dent)"
     }
   }
 }

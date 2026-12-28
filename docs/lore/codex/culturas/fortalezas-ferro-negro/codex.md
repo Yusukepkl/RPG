@@ -20,7 +20,7 @@ A cura aqui é sutura, ferro em brasa e tempo. Não existe magia de reparo nem m
 **Na prosa:** cheiro de fuligem e sangue seco, lata grossa rangendo sob impacto e respiração áspera por trás da viseira arranhada.
 
 ## Visão geral — Marca do Sacrifício, Apóstolos e Armadura
-A **Marca do Sacrifício** (*Ikenie no Rakuin*) é gravada em quem foi oferecido numa cerimônia de pacto. Sobreviventes marcados (raríssimos, como Guts e Casca) passam a atrair espíritos famintos toda noite; a marca goteja perto de entidades comuns e jorra sangue diante de forças maiores, funcionando como aviso doloroso.
+A **Marca do Sacrifício** (*Ikenie no Rakuin*) é gravada em quem foi oferecido numa cerimônia de pacto. Sobreviventes marcados (raríssimos, como Roque Valente e Helena Padilha) passam a atrair espíritos famintos toda noite; a marca goteja perto de entidades comuns e jorra sangue diante de forças maiores, funcionando como aviso doloroso.
 
 **Apóstolos** são quem aceitou o pacto sacrificando alguém precioso para abandonar a humanidade. Já a **Armadura Berserker**, forjada em tempos antigos, desliga o freio natural da dor, amplifica a fúria e espeta pinos de ferro dentro dos ossos quebrados para manter o corpo lutando. O preço é brutal: hemorragia oculta, perda progressiva de visão e paladar e risco de virar fera incapaz de distinguir aliado de inimigo.
 
@@ -35,7 +35,7 @@ A **Marca do Sacrifício** (*Ikenie no Rakuin*) é gravada em quem foi oferecido
 | **Ignorar a Dor** | Mantém postura, mira e ataque mesmo com ossos trincados ou corte fundo. | O dano continua real; o corpo cobra tudo depois da luta. | E–S |
 | **Braço de Canhão e Besta** | Prótese mecânica com disparo de pólvora curta e besta de repetição no antebraço. | Munição contada, recarga lenta e manutenção constante de armeiro. | D–A |
 | **Facas, Bombas e Formação** | Arremesso rápido, bombas pequenas e manobra de bando mercenário em campo aberto. | Depende de estoque e coesão da tropa; pouco efeito contra feras colossais. | E–A |
-| **Armas Elementais Emprestadas** | Itens raros como espada e manto de vento (ex.: Serpico) feitos em oficinas antigas. | Peças únicas, difíceis de repor se quebradas. | B–A |
+| **Armas Elementais Emprestadas** | Itens raros como espada e manto de vento (ex.: Vasco Miranda) feitos em oficinas antigas. | Peças únicas, difíceis de repor se quebradas. | B–A |
 
 ## Técnicas — Marca, Consagração e Armadura da Fúria
 `[adaptação]` Ranks alinhados ao teto das regiões do mapa.
@@ -63,7 +63,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 
 ## Raridade real
 - **Aberto a qualquer humano duro:** não exige sangue nobre nem dom de nascença — basta sobreviver onde a maioria morre cedo.
-- **Ferreiros de Ferro Negro:** artesãos como Godot são raros; quase ninguém forja nem ergue uma lâmina de ferro maciço desse peso.
+- **Ferreiros de Ferro Negro:** artesãos como Américo Bragança são raros; quase ninguém forja nem ergue uma lâmina de ferro maciço desse peso.
 - **Sobreviventes da Marca:** raríssimos; quase todos os marcados morrem na própria cerimônia de sacrifício.
 - **Armadura Berserker:** relíquia quase única, mantida trancada por bruxas e guardiões justamente porque mata seus usuários.
 - **Apóstolos:** surgem apenas de pactos terríveis sob desespero extremo; cada um carrega o rastro de sangue do próprio sacrifício.
@@ -82,21 +82,21 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Godot | Civil (ferreiro) | — | — | North Blue | Ferreiro velho numa mina abandonada; forja aço que ninguém levanta. |
-| Rickert | Inventor/Armeiro | — | D | North Blue | Aprendiz de ferreiro, engenhoso com mecanismos. |
-| Pippin | Combatente/Brutamontes | Vontade de Ferro (est. 2) | C | North Blue | Gigante calado, mineiro antes de mercenário. |
-| Judeau | Vigia/Atirador | Vontade de Ferro (est. 2, facas) | C | North Blue | Mercenário esperto de facas de arremesso. |
-| Casca | Combatente/Espadachim | Vontade de Ferro (est. 3) | B | North Blue | Comandante de tropa mercenária; firme e leal. |
-| Serpico | Combatente/Espadachim | Vontade de Ferro (est. 3) | A | Grand Line | Esgrimista irônico com espada e capa de vento. |
-| Griffith | Capitão/Estrategista | Vontade de Ferro (est. 4) | S | Grand Line | Líder carismático de mercenários, com sonho de reino. |
-| Guts | Combatente/Brutamontes | Vontade de Ferro (est. 4) | S | Grand Line | Espadachim de espada enorme e braço de ferro; não cede. |
+| Américo Bragança | Civil (ferreiro) | — | — | North Blue | Ferreiro velho numa mina abandonada; forja aço que ninguém levanta. |
+| Simão Gouveia | Inventor/Armeiro | — | D | North Blue | Aprendiz de ferreiro, engenhoso com mecanismos. |
+| Bóris Caldeira | Combatente/Brutamontes | Vontade de Ferro (est. 2) | C | North Blue | Gigante calado, mineiro antes de mercenário. |
+| Nuno Mendanha | Vigia/Atirador | Vontade de Ferro (est. 2, facas) | C | North Blue | Mercenário esperto de facas de arremesso. |
+| Helena Padilha | Combatente/Espadachim | Vontade de Ferro (est. 3) | B | North Blue | Comandante de tropa mercenária; firme e leal. |
+| Vasco Miranda | Combatente/Espadachim | Vontade de Ferro (est. 3) | A | Grand Line | Esgrimista irônico com espada e capa de vento. |
+| Vítor Alcântara | Capitão/Estrategista | Vontade de Ferro (est. 4) | S | Grand Line | Líder carismático de mercenários, com sonho de reino. |
+| Roque Valente | Combatente/Brutamontes | Vontade de Ferro (est. 4) | S | Grand Line | Espadachim de espada enorme e braço de ferro; não cede. |
 
 ## Personagens — Inferno e Novo Mundo
 Entidades e figuras ligadas aos apóstolos e ao Portal do Inferno:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Nosferatu Zodd | — (apóstolo) | Energia Amaldiçoada (est. 5) | SS | Inferno (sobe pelo Portal) | Fera imortal que busca a luta perfeita. |
+| Gorrão | — (apóstolo) | Energia Amaldiçoada (est. 5) | SS | Inferno (sobe pelo Portal) | Fera imortal que busca a luta perfeita. |
 | Cavaleiro da Caveira | Especialista/Guardião | — (mistério) | SSS | Novo Mundo | Figura antiga que aparece quando apóstolos se movem. |
 
 ## Síntese cultural, costumes e zonas — Fortalezas do Ferro Negro

@@ -18,7 +18,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Juntar a reserva na mão deixa abdômen, rosto e costas sem cobertura de aura nenhuma durante o preparo. Segurar a carga além da conta fatiga o ombro e entrega de graça o momento exato em que o braço vai partir.
 **Contramedida:** Desviar pro lado interno e devolver um corte ou joelhada no flanco nu castiga quem arrisca a guarda aberta. Esticar uma lança longa ou empurrar um barril na altura do quadril também quebra o embalo antes do impacto chegar.
 **Assinatura em cena:** Antes mesmo de o ombro girar, a intenção pesa dura na pele de quem encara o punho fechado. Um zumbido curto vibra no antebraço até estourar num baque seco que levanta poeira e faz as tábuas gemerem sob as botas.
-**Quem usa:** Uvogin e reforçadores
+**Quem usa:** Breno Galhardo e reforçadores
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-03 — Giro Crescente de Braço
@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Exige espaço lateral e pé firme na madeira; qualquer empurrão no meio da rotação desmancha a soma acumulada e deixa o ombro dolorido. Errar o alvo desperdiça quase a metade do esforço e joga o atacante pra frente sem equilíbrio.
 **Contramedida:** Encurtar a distância logo nas voltas iniciais e travar o cotovelo ou chutar o joelho de apoio impede que a força cresça. Rolar por baixo da linha do braço ou pôr um mastro entre os dois força o desperdício da carga inteira.
 **Assinatura em cena:** A cada círculo o ar tremula mais grosso ao redor do cotovelo armado, arrastando gotas de chuva e fiapos de corda pro redemoinho. O calor da intenção bate forte no rosto dos marujos a vários passos antes do estrondo surdo da batida.
-**Quem usa:** Phinks Magcub
+**Quem usa:** Rogério Campos
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-04 — Palma das Cem Orações
@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Só nasce após anos sem trégua repetindo o mesmo gesto de saudação até os músculos reagirem sozinhos, e cobra desgaste severo nos ossos e na reserva vital. Sem o breve encontro das mãos no começo, o compasso não fecha e a força não desce.
 **Contramedida:** Avançar com violência antes que o cumprimento comece ou travar espaço direto nos punhos tenta atrapalhar a abertura, ainda que seja tarefa duríssima. Aguentar a rajada exige ler a pausa da respiração atrás de cobertura maciça enquanto se busca alguma fresta fora da linha frontal.
 **Assinatura em cena:** Por uma batida de silêncio o vento parece parar enquanto a pele de quem observa arrepia com a intenção maciça acumulada nos braços do mestre. Em seguida clarões dourados irrompem pelo convés num estrondo contínuo e suave, igual a trovão caindo perto da água.
-**Quem usa:** Isaac Netero
+**Quem usa:** Aurélio Fontoura
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-05 — Linha Fina de Aura
@@ -45,7 +45,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Puxar peso bruto ou estender o filamento além de poucas braças arrebenta a linha e queima a ponta dos dedos. Se faltar claridade pra acompanhar o trajeto, o fio enrosca em prego, cabo ou ferragem solta.
 **Contramedida:** Um golpe cortante rente à base da mão ou chama encostada no pulso desmancha a amarração antes que ela aperte. Mover-se em zigue-zague e manter o braço protegido dentro da manga também dificulta o primeiro nó.
 **Assinatura em cena:** Sob o sol aberto ou a lanterna do tombadilho, um risco translúcido quase invisível pisca rápido entre os dedos ocupados. O ar perto da costura treme de leve e deixa uma sensação fria nos pelos do antebraço de quem encara de perto.
-**Quem usa:** Machi Komacine
+**Quem usa:** Olívia Dantas
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-06 — Goma Adesiva Curta
@@ -54,7 +54,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Precisa de toque inicial direto ou laço bem lançado a curta distância; sem apoio firme sob as botas, puxar alguém mais pesado arrasta o próprio usuário pela prancha. Abrir fios demais ao mesmo tempo castiga o pulso e atrapalha o controle fino.
 **Contramedida:** Passar lâmina bem afiada na ligação logo após o toque ou aproximar fogo vivo perto da pele quebra a aderência antes da tração. Abandonar o escudo ou o pano agarrado também deixa o adversário puxando apenas tralha vazia.
 **Assinatura em cena:** Um estalo elástico discreto ecoa quando a linha salta do punho e gruda sem deixar mancha ou resíduo aparente. Quem acaba preso sente o ar repuxar a pele como teia morna que fica mais tensa quanto mais se força pra escapar.
-**Quem usa:** Hisoka Morow
+**Quem usa:** César Palhares
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-07 — Chicote de Faísca Viva
@@ -63,7 +63,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Cobra resistência prévia a choques fortes pra não fritar os próprios nervos e drena a reserva sem parar enquanto a carga dura. Em poça grande demais de água salgada, a energia escapa rápido e deixa os antebraços dormentes ao apagar.
 **Contramedida:** Segurar posição em cima de lona seca, borracha grossa ou tábuas bem isoladas corta a ponte elétrica pelo piso. Manter distância segura e aguentar os primeiros avanços força a carga a murchar antes do golpe decisivo.
 **Assinatura em cena:** Pequenas centelhas azuladas estalam no cabelo, nos nós dos dedos e nas fivelas enquanto um cheiro limpo de ozônio mistura-se ao sal do mar. A intenção elétrica eriça os pelos da nuca dos vigias mais próximos como anúncio de tempestade seca.
-**Quem usa:** Killua Zoldyck
+**Quem usa:** Caio Vasques
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-08 — Rede de Costura Oculta
@@ -72,7 +72,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Requer silêncio, preparo cuidadoso e um consumo pesado de aura pra manter tantos nós esticados no lugar sem afrouxar um palmo. Se uma viga mestra cair ou a tormenta torcer o casco com violência, a malha estoura de volta e machuca os dedos de quem a tece.
 **Contramedida:** Aguçar a visão com aura concentrada denuncia a trama antes da corrida, e soltar fumaça grossa ou pó no ar revela a posição das linhas. Incendiar a entrada ou entrar pelo costado externo evita atravessar o corredor costurado.
 **Assinatura em cena:** Poeira suspensa e gotas miúdas param por um instante no ar parado, riscando linhas finas que atravessam de uma parede à outra. Um arrepio frio na nuca entrega o perigo no instante em que a camisa quase roça o primeiro fio.
-**Quem usa:** Machi no auge
+**Quem usa:** Olívia Dantas no auge
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-09 — Soco de Eco pelo Piso
@@ -81,7 +81,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Enfraquece muito em areia fofa de praia, lama de mangue ou lonas grossas que engolem a batida antes do repique. Fendas largas entre pranchas ou decks desalinhados também desviam o percurso e cortam parte da força.
 **Contramedida:** Dar um salto curto quando a mão desce contra o chão deixa a onda passar vazia por debaixo das botas. Subir em caixote solto ou passar pra uma viga separada daquela fila de tábuas segura a pancada longe dos pés.
 **Assinatura em cena:** Um risco claro corre rápido pelas frestas da madeira em linha reta enquanto um baque oco sobe pelas solas. A intenção atinge primeiro os tornozelos de quem observa antes do estalo que sacode canecas e lança farpas pra cima.
-**Quem usa:** Leorio Paradinight
+**Quem usa:** Fábio Correia
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-10 — Esfera de Força Direta
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Pede uma pausa breve entre um lançamento e o próximo pra juntar energia de novo, deixando o lado do corpo exposto na recarga. Em distância muito longa, a esfera perde firmeza pelo caminho e fica fácil de ler antes da batida.
 **Contramedida:** Dar um passo rápido pra fora da reta ou devolver o impacto com descarga de aura de peso parecido desvia o perigo. Proteger a guarnição atrás de mastro grosso ou vela dobrada absorve a força antes que ela alcance a amurada.
 **Assinatura em cena:** Um globo opaco e quente assobia forte ao riscar o convés, evaporando respingos de maré na passagem. O cheiro de ar aquecido e uma pressão seca no peito avisam o rumo do arremesso antes do estrondo que parte a madeira.
-**Quem usa:** Razor
+**Quem usa:** Gilmar Brito
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-11 — Selo de Empréstimo
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** A criatura não abre ferimento nem derruba ninguém por dor, e sequer nasce se faltar o toque inicial direto na pele ou na roupa do inimigo. Pior ainda, um único contra-ataque pesado pode quitar a conta inteira e apagar o contador na hora.
 **Contramedida:** Negar a aproximação com disparos longos ou manter barreiras móveis entre os corpos evita que o marcador grude no ombro. Caso a dívida já tenha começado, bater com força máxima nos primeiros instantes quita o saldo antes que os juros sufoquem a reserva.
 **Assinatura em cena:** Uma figurinha flutuante e calada acompanha o ombro do alvo, marcando batidas mansas que só quem domina aura enxerga com clareza. Cada impacto libera um piscar pálido e um tilintar leve lembrando moeda caindo no ar trêmulo do convés.
-**Quem usa:** Knuckle Bine
+**Quem usa:** Jonas Azevedo
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-12 — Salão de Fuga Portátil
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Exige visita e marcação prévia em cada parede usada, além de uma reserva pesada pra segurar as passagens abertas durante um cerco longo. Manter o abrigo sob pânico constante abala os nervos e fecha as portas se o foco desandar.
 **Contramedida:** Vigiar cantos discretos, demolir muros marcados ou bloquear o acesso físico impede que alguém alcance a passagem antes da retirada. Pressionar diretamente o conjurador fora do abrigo também encurta o tempo em que as aberturas obedecem.
 **Assinatura em cena:** Um círculo escuro e macio brota rente à madeira ou pedra sem levantar serragem, bebendo a claridade das lanternas igual água parada em poço fundo. O ar junto à borda esfria de repente e derrama um silêncio grosso capaz de abafar o barulho das ondas lá fora.
-**Quem usa:** Knov
+**Quem usa:** Eduardo Noronha
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-13 — Corrente de Captura
@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Sem um voto rígido que restrinja contra quem pode ser usada, ela age apenas como corrente forte comum e cede a força bruta elevada. O curto intervalo de materialização também deixa a frente do corpo vulnerável enquanto o gancho se forma.
 **Contramedida:** Cortar a corrente bem no instante em que os elos tomam corpo ou interpor uma barra de ferro grossa impede o laço de agarrar o pulso. Recuar pro lado aberto além do alcance da mão tira a utilidade da captura na passarela.
 **Assinatura em cena:** Um tilintar fino de metal novo acompanha o braço enquanto elos prateados surgem do ar que tremula em volta do pulso. O cheiro leve de forja limpa e a intenção tensa na pele avisam segundos antes de o gancho voar.
-**Quem usa:** Kurapika
+**Quem usa:** Estêvão Matos
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-14 — Roleta da Arma Sorteada
@@ -126,7 +126,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Trava a troca e impede guardar a peça até que a condição própria da arma sorteada seja cumprida, mesmo que ela atrapalhe dentro de uma cabine estreita. A surpresa também cobra improviso rápido e consome atenção extra durante o duelo.
 **Contramedida:** Ler qual ferramenta saiu no sorteio e explorar logo a falha de cadência ou de alcance daquele modelo devolve a vantagem pro defensor. Encurtar distância contra arma comprida ou correr de clava pesada prolonga o incômodo até a aura baixar.
 **Assinatura em cena:** Um pequeno mostrador flutua e gira claro acima do punho com estalidos metálicos antes que a peça ganhe forma entre fiapos de luz. A textura da intenção pesa diferente no ar conforme o formato exato da arma que acaba de nascer.
-**Quem usa:** Kite
+**Quem usa:** Simão Veríssimo
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-15 — Jaula de Voto Rígido
@@ -135,7 +135,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** A amarra só vale contra a categoria exata coberta pelo voto; violar a própria regra quebra o voto, apaga a técnica por um tempo e ainda ameaça a vida de quem jurou. Segurar a corrente tensa por minutos seguidos cobra reserva alta e nervos de aço.
 **Contramedida:** Nunca entrar no grupo marcado pelo juramento e mandar outra pessoa encarar o duelista desmonta a vantagem mortal da corrente. Esquivar do primeiro arremesso ou pôr vigas e escudos entre o tronco e o gancho impede que a jaula se feche.
 **Assinatura em cena:** Uma luz fria percorre os elos fechados enquanto o ar volta a pesar grosso sobre os ombros de quem assiste à captura. No segundo em que o cadeado trava, o tilintar some de vez e só fica o chiado curto do fôlego cortado.
-**Quem usa:** Kurapika
+**Quem usa:** Estêvão Matos
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-16 — Armazém de Ferramentas Vivas
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Ventania forte de alto-mar espalha e rompe a nuvem depressa, cortando o alcance da corda antes do nó fechar. Segurar o cachimbo e repor o fumo também cobra pulmões descansados e atrapalha corridas longas pelo convés.
 **Contramedida:** Rajadas laterais feitas com velas soltas, abanos largos ou estouro curto rasgam o molde antes que ele alcance as pernas. Avançar em linha reta contra o ponto de onde sai a baforada derruba a técnica direto na fonte.
 **Assinatura em cena:** Uma nuvem clara e densa serpenteia rente às pranchas sem subir pro céu, misturando cheiro de fumo seco com maresia salgada. Quem entra no meio da fumaça sente o ar grosso tremer na pele igual lã molhada encostada no pescoço.
-**Quem usa:** Morel Mackernasey
+**Quem usa:** Valmir Cardoso
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-18 — Agulha de Disfarce
@@ -162,7 +162,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Cobra preparo paciente, mãos firmes e contato muito próximo pra fixar cada ponta sem deixar marca visível nem inchaço. Pancada forte no queixo ou imersão em água muito fria entorta o ajuste e entrega o disfarce no pior momento.
 **Contramedida:** Conferir o pulso acelerado, o compasso estranho da voz e a rigidez dura perto da nuca denuncia a alteração escondida na carne. Revistar gola e orelhas ainda na entrada do cais barra o infiltrado antes que ele alcance o navio.
 **Assinatura em cena:** Um pequeno estalo seco soa perto da nuca quando cada ponta some sob a pele sem derramar mais que uma gota clara. A intenção fina que treme rente ao rosto faz quem conversa de perto notar algo duro e alheio no olhar da figura.
-**Quem usa:** Illumi Zoldyck
+**Quem usa:** Álvaro Vasques
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-19 — Soldados de Fumaça
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Consome fôlego pesado e atenção firme sustentar tantos comandos funcionando juntos atrás da cortina. Os soldados repetem ordens básicas de jeito rígido e se atrapalham quando surgem obstáculos novos ou quando rajadas abrem clareiras na névoa.
 **Contramedida:** Testar a linha com golpes rápidos separa logo quais vultos se desfazem sem peso nem sangue, poupando munição e esforço. Seguir o fio mais grosso de fumaça até atingir o corpo quieto do manipulador desmonta a tropa inteira de uma vez.
 **Assinatura em cena:** Silhuetas cinzentas marcham caladas pelas ruas de pedra e pelas pranchas sem soltar passo audível nem deixar pegada úmida. Um aroma acre de cachimbo morno e o tremor contínuo do ar fecham o trapiche inteiro como cortina pesada.
-**Quem usa:** Morel
+**Quem usa:** Valmir Cardoso
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-20 — Dardo de Controle Total
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Falha de cara contra quem já carrega outra marca de manipulação ou proteção que impeça ordens externas. O pino exige perfurar pele firme; se parar em tecido grosso, escudo ou fivela de ferro, nenhum comando pega.
 **Contramedida:** Vestir couraça fechada no pescoço e no peito, além de manter esquiva limpa diante do primeiro disparo, barra a entrada da agulha. Aliados atentos podem arrancar o dardo com cuidado ou nocautear o controlado antes que ele vire a arma contra o convés.
 **Assinatura em cena:** Um pino fino metálico cintila breve no ar antes de sumir sob a gola, seguido pelo instante estranho em que a vítima para de piscar. A intenção muda de dono na hora e o ar junto aos ombros treme num ritmo duro e mecânico demais.
-**Quem usa:** Shalnark
+**Quem usa:** Válber Pimentel
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-21 — Toque de Memória
@@ -189,7 +189,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Cansa rápido a cabeça e pede contato direto e franco na pele descoberta pra não misturar fatos com medo alheio. Encadear leituras e tiros seguidos deixa a vista turva e embaralha os próprios pensamentos do usuário por horas.
 **Contramedida:** Manter as mãos cobertas com luvas grossas, guardar distância de braço esticado ou recuar logo ao primeiro toque impede a extração. Caso a leitura já tenha ocorrido, sair do alcance do disparo evita que o segredo chegue ao companheiro do inimigo.
 **Assinatura em cena:** Um brilho pálido escorre breve pelos dedos abertos enquanto o ar entre os dois rostos parece estancar por uma batida. Quem sofre a leitura sente um zumbido leve no ouvido e o frio incômodo de uma mão mexendo em gavetas antigas.
-**Quem usa:** Pakunoda
+**Quem usa:** Helena Moura
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-22 — Livro de Habilidades Emprestadas
@@ -198,7 +198,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Registrar uma nova página cobra o cumprimento de regras estritas diante do dono original dentro de um prazo curto; se uma condição falhar, nada entra no tomo. Segurar o livro aberto prende uma das mãos o tempo inteiro e exige foco constante.
 **Contramedida:** Quebrar qualquer condição exigida, cortar a conversa ou fechar o volume à força impede tanto o registro quanto o disparo da habilidade guardada. Pressionar pelos dois lados ao mesmo tempo obriga o usuário a largar a folha pra defender o peito.
 **Assinatura em cena:** Páginas grossas viram sozinhas com chiado seco de pergaminho mesmo quando não corre vento nenhum pela coberta. A intenção em volta do leitor troca de peso a cada página, fazendo o ar tremular ora quente, ora áspero feito sal grosso.
-**Quem usa:** Chrollo Lucilfer
+**Quem usa:** Tomás Alvim
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-23 — En de Vigilância Ampla
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Estender a percepção por tanto espaço e sustentá-la por horas provoca desgaste mental pesado e irrita até os nervos mais firmes. Em raio grande demais, fica cansativo separar o salto de um peixe ou um cabo solto da chegada silenciosa de um invasor.
 **Contramedida:** Fechar a própria aura em Zetsu perfeito ou deslizar por fenda funda fora da borda sensível evita denunciar a aproximação. Soltar iscas de madeira ou animais nadando na margem cansa o vigia e esconde a rota verdadeira da entrada.
 **Assinatura em cena:** Uma onda quase imperceptível pesa no ar parado como abafamento antes da chuva forte, apertando o ombro de quem cruza o contorno. Não existe clarão nem som algum, só a certeza fria na pele de que alguém acabou de perceber sua presença.
-**Quem usa:** Neferpitou e mestres
+**Quem usa:** Talin e mestres
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
 
 ## CAC-TEC-24 — Julgamento por Silêncio

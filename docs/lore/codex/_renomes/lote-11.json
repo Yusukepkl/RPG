@@ -1,105 +1,519 @@
 {
   "lote": 11,
   "nomes": {
-    "JJ-036": { "nome": "Audiência da Balança Seca", "trocar": ["Sentença Mortal", "Chūbatsu Shikkō"] },
-    "JJ-037": { "nome": "Roda de Marfim da Maré", "trocar": ["Zashiki Bakuto"] },
-    "JJ-038": { "nome": "Pátio das Lâminas Alheias", "trocar": ["Shingan Sōai"] },
-    "JJ-039": { "nome": "Prensa da Quilha Aberta", "trocar": ["Taizō Hen'ya"] },
-    "JJ-040": { "nome": "Torno da Esfera Cega", "trocar": [] },
-    "JJ-041": { "nome": "Câmara do Pulso Medido", "trocar": [] },
-    "JJ-042": { "nome": "Salina do Lastro Pesado", "trocar": [] },
-    "JJ-043": { "nome": "Círculo de Giz da Escolta", "trocar": ["Nova Escola das Sombras"] },
-    "JJ-044": { "nome": "Giro de Bainha Curta", "trocar": ["Batto Sword Drawing"] },
-    "JJ-045": { "nome": "Aro do Fio Estendido", "trocar": ["Yūzuki"] },
-    "JJ-046": { "nome": "Rede de Nós Fechados", "trocar": ["Cesta de Vime Oca", "Hōki no Kago"] },
-    "JJ-047": { "nome": "Casca de Rebote Seco", "trocar": ["Rakka no Jō"] },
-    "JJ-048": { "nome": "Capa de Água Morta", "trocar": ["Amplificação de Domínio", "Ryōiki Ten'en"] },
-    "JJ-049": { "nome": "Clarão de Breu", "trocar": ["Kokusen"] },
-    "JJ-050": { "nome": "Inversão do Pulso Limpo", "trocar": ["Técnica Amaldiçoada Reversa", "Hanten Jutsushiki"] },
-    "JJ-051": { "nome": "Lona de Chumbo", "trocar": ["Tobari"] },
-    "JJ-052": { "nome": "Juramento da Carta Aberta", "trocar": [] },
-    "JJ-053": { "nome": "Selo do Turno Dobrado", "trocar": [] },
-    "JJ-054": { "nome": "Soco de Duas Marolas", "trocar": ["Keiteiken"] },
-    "JJ-055": { "nome": "Círculo de Mastro Firme", "trocar": [] },
-    "JJ-056": { "nome": "Pacto da Casca Vazia", "trocar": [] },
-    "JJ-057": { "nome": "Fardo do Corpo de Vidro", "trocar": [] },
-    "JJ-058": { "nome": "Punhal Quebra-Feitiço", "trocar": ["Lança Invertida do Céu"] },
-    "JJ-059": { "nome": "Sabre do Fio Oco", "trocar": ["Katana da Alma Dividida"] },
-    "JJ-060": { "nome": "Mangual de Três Elos", "trocar": ["Nuvem Brincalhona"] },
-    "JJ-061": { "nome": "Fundeio no Corpo", "trocar": [] },
-    "JJ-062": { "nome": "Vaga de Pólvora Fria", "trocar": [] },
-    "JJ-063": { "nome": "Agulha do Rancor", "trocar": [] },
-    "JJ-064": { "nome": "Serra de Recife Vivo", "trocar": [] },
-    "JJ-065": { "nome": "Sussurro de Cabine", "trocar": [] },
-    "JJ-066": { "nome": "Balanço de Porão", "trocar": [] },
-    "JJ-067": { "nome": "Crosta de Salmoura", "trocar": [] },
-    "JJ-068": { "nome": "Cabo Invisível", "trocar": [] },
-    "JJ-069": { "nome": "Badalada de Fundo", "trocar": [] },
-    "JJ-070": { "nome": "Poça de Calafeto", "trocar": [] },
-    "JJ-071": { "nome": "Redemoinho de Bolso", "trocar": [] },
-    "JJ-072": { "nome": "Tranca de Escotilha", "trocar": [] },
-    "JJ-073": { "nome": "Convés do Pêndulo Raso", "trocar": [] },
-    "JJ-074": { "nome": "Torre do Feixe Cru", "trocar": [] },
-    "JJ-075": { "nome": "Porão dos Ferrolhos", "trocar": [] },
-    "JJ-076": { "nome": "Baixio das Pontas", "trocar": [] },
-    "JJ-077": { "nome": "Palco do Segundo Eco", "trocar": [] },
-    "JJ-078": { "nome": "Fossa da Quilha Muda", "trocar": [] },
-    "JJ-079": { "nome": "Redoma da Roda do Leme", "trocar": [] },
-    "JJ-080": { "nome": "Passada do Contra-Mestre", "trocar": [] },
-    "JJ-081": { "nome": "Laço de Encurtar Braço", "trocar": [] },
-    "JJ-082": { "nome": "Forro de Cobre Fino", "trocar": [] },
-    "JJ-083": { "nome": "Fagulha de Contra-Golpe", "trocar": [] },
-    "JJ-084": { "nome": "Trama de Quatro Mãos", "trocar": [] },
-    "JJ-085": { "nome": "Cais da Lamparina Baixa", "trocar": [] },
-    "JJ-086": { "nome": "Roda de Alavanca Curta", "trocar": [] },
-    "JJ-087": { "nome": "Voto do Último Balde", "trocar": [] },
-    "JJ-088": { "nome": "Tributo do Fôlego Curto", "trocar": [] },
-    "JJ-089": { "nome": "Selo da Corda Úmida", "trocar": [] },
-    "JJ-090": { "nome": "Doca do Fundo Mole", "trocar": [] },
-    "JJ-091": { "nome": "Postura da Prancha Fina", "trocar": [] },
-    "JJ-092": { "nome": "Pacto da Moeda Virada", "trocar": [] },
-    "JJ-093": { "nome": "Dedos sem Arrepio", "trocar": [] },
-    "JJ-094": { "nome": "Faro de Breu Ralo", "trocar": [] },
-    "JJ-095": { "nome": "Armazém das Caixas Mansas", "trocar": [] },
-    "JJ-096": { "nome": "Manto de Estopa Molhada", "trocar": [] },
-    "JJ-097": { "nome": "Promessa do Primeiro Corte", "trocar": [] },
-    "JJ-098": { "nome": "Troca dos Olhos Sem Cor", "trocar": [] },
-    "JJ-099": { "nome": "Pingo de Azinhavre", "trocar": [] },
-    "JJ-100": { "nome": "Beco do Vento Encanado", "trocar": [] },
-    "JJ-101": { "nome": "Cinta do Calafate", "trocar": [] },
-    "JJ-102": { "nome": "Voto da Língua Presa", "trocar": [] },
-    "JJ-103": { "nome": "Preço da Noite Clara", "trocar": [] },
-    "JJ-104": { "nome": "Sinal de Carvão Curto", "trocar": [] },
-    "JJ-105": { "nome": "Praça da Rede Estendida", "trocar": [] },
-    "JJ-106": { "nome": "Quilha de Resguardo", "trocar": [] },
-    "JJ-107": { "nome": "Tarifa do Sangue Seco", "trocar": [] },
-    "JJ-108": { "nome": "Marca da Voz Rouca", "trocar": [] },
-    "JJ-109": { "nome": "Bafo de Caldeira", "trocar": [] },
-    "JJ-110": { "nome": "Salão do Relógio Atrasado", "trocar": [] },
-    "JJ-111": { "nome": "Escora de Verga Baixa", "trocar": [] },
-    "JJ-112": { "nome": "Jura da Maré Baixa", "trocar": [] },
-    "JJ-113": { "nome": "Pena do Passo Chumbo", "trocar": [] },
-    "JJ-114": { "nome": "Tinta de Arraia", "trocar": [] },
-    "JJ-115": { "nome": "Estaleiro da Serragem Alta", "trocar": [] },
-    "JJ-116": { "nome": "Argola de Amarra", "trocar": [] },
-    "JJ-117": { "nome": "Cláusula do Alvo Único", "trocar": [] },
-    "JJ-118": { "nome": "Dívida do Estômago Vazio", "trocar": [] },
-    "JJ-119": { "nome": "Pisca de Farolete", "trocar": [] },
-    "JJ-120": { "nome": "Trapiche das Tábuas Podres", "trocar": [] },
-    "fruta-hoshi-hoshi-no-mi-poeira-estelar-mitica-original": { "nome": "Kuzu-Boshi no Mi (Pó de Cometa)", "trocar": [] },
-    "fruta-kuroi-kuroi-no-mi-sombra-primordial": { "manter": true },
-    "fruta-suigin-suigin-no-mi-mercurio-vivo": { "manter": true },
-    "fruta-hakkin-hakkin-no-mi-ouro-derretido": { "manter": true },
-    "fruta-bishou-bishou-no-mi-aurora-boreal": { "manter": true },
-    "fruta-enji-enji-no-mi-chama-carmesim": { "manter": true },
-    "fruta-aoi-aoi-no-mi-fogo-azul-fantasma": { "manter": true },
-    "fruta-shiro-shiro-no-mi-cinza-vulcanica": { "nome": "Hai-Kazan no Mi (Cinza de Cratera)", "trocar": [] },
-    "fruta-kaminari-kuro-no-mi-raio-negro": { "nome": "Kuro-Inazuma no Mi (Relâmpago de Piche)", "trocar": [] },
-    "fruta-kiri-hi-no-mi-nevoa-fervente": { "manter": true },
-    "fruta-suna-kin-no-mi-areia-dourada": { "manter": true },
-    "fruta-garasu-garasu-no-mi-vidro-liquido": { "manter": true },
-    "fruta-arashi-arashi-no-mi-vendaval-primordial": { "manter": true },
-    "fruta-tetsu-kiri-no-mi-po-de-ferro": { "manter": true },
-    "fruta-koori-ao-no-mi-geada-eterna": { "manter": true }
+    "JJ-036": {
+      "nome": "Audiência da Balança Seca",
+      "trocar": [
+        "Sentença Mortal",
+        "Chūbatsu Shikkō"
+      ],
+      "antigo": "Sentença Mortal (Chūbatsu Shikkō)"
+    },
+    "JJ-037": {
+      "nome": "Roda de Marfim da Maré",
+      "trocar": [
+        "Zashiki Bakuto"
+      ],
+      "antigo": "Borralho de Azar Mortal (Zashiki Bakuto)"
+    },
+    "JJ-038": {
+      "nome": "Pátio das Lâminas Alheias",
+      "trocar": [
+        "Shingan Sōai"
+      ],
+      "antigo": "Amor Mútuo Autêntico (Shingan Sōai)"
+    },
+    "JJ-039": {
+      "nome": "Prensa da Quilha Aberta",
+      "trocar": [
+        "Taizō Hen'ya"
+      ],
+      "antigo": "Profusão do Útero (Taizō Hen'ya)"
+    },
+    "JJ-040": {
+      "nome": "Torno da Esfera Cega",
+      "trocar": [],
+      "antigo": "Três Dobras de Aflição (Yorozu)"
+    },
+    "JJ-041": {
+      "nome": "Câmara do Pulso Medido",
+      "trocar": [],
+      "antigo": "Lua da Noite da Célula Temporal (Shota Hasegawa)"
+    },
+    "JJ-042": {
+      "nome": "Salina do Lastro Pesado",
+      "trocar": [],
+      "antigo": "Jardim da Sepultura Sombria (Original — East Blue)"
+    },
+    "JJ-043": {
+      "nome": "Círculo de Giz da Escolta",
+      "trocar": [
+        "Nova Escola das Sombras"
+      ],
+      "antigo": "Domínio Simples — Nova Escola das Sombras"
+    },
+    "JJ-044": {
+      "nome": "Giro de Bainha Curta",
+      "trocar": [
+        "Batto Sword Drawing"
+      ],
+      "antigo": "Domínio Simples: Saque Rápido (Batto Sword Drawing)"
+    },
+    "JJ-045": {
+      "nome": "Aro do Fio Estendido",
+      "trocar": [
+        "Yūzuki"
+      ],
+      "antigo": "Domínio Simples: Lua Vespertina (Yūzuki)"
+    },
+    "JJ-046": {
+      "nome": "Rede de Nós Fechados",
+      "trocar": [
+        "Cesta de Vime Oca",
+        "Hōki no Kago"
+      ],
+      "antigo": "Cesta de Vime Oca (Hōki no Kago)"
+    },
+    "JJ-047": {
+      "nome": "Casca de Rebote Seco",
+      "trocar": [
+        "Rakka no Jō"
+      ],
+      "antigo": "Emoção da Pétala Cadente (Rakka no Jō)"
+    },
+    "JJ-048": {
+      "nome": "Capa de Água Morta",
+      "trocar": [
+        "Amplificação de Domínio",
+        "Ryōiki Ten'en"
+      ],
+      "antigo": "Amplificação de Domínio (Ryōiki Ten'en)"
+    },
+    "JJ-049": {
+      "nome": "Clarão de Breu",
+      "trocar": [
+        "Kokusen"
+      ],
+      "antigo": "Kokusen (Raio Negro / Black Flash)"
+    },
+    "JJ-050": {
+      "nome": "Inversão do Pulso Limpo",
+      "trocar": [
+        "Técnica Amaldiçoada Reversa",
+        "Hanten Jutsushiki"
+      ],
+      "antigo": "Técnica Amaldiçoada Reversa (Hanten Jutsushiki)"
+    },
+    "JJ-051": {
+      "nome": "Lona de Chumbo",
+      "trocar": [
+        "Tobari"
+      ],
+      "antigo": "Véu (Tobari)"
+    },
+    "JJ-052": {
+      "nome": "Juramento da Carta Aberta",
+      "trocar": [],
+      "antigo": "Voto Vinculativo — Revelar a Própria Técnica"
+    },
+    "JJ-053": {
+      "nome": "Selo do Turno Dobrado",
+      "trocar": [],
+      "antigo": "Voto Vinculativo — Hora Extra (Nanami)"
+    },
+    "JJ-054": {
+      "nome": "Soco de Duas Marolas",
+      "trocar": [
+        "Keiteiken"
+      ],
+      "antigo": "Punho Divergente (Keiteiken)"
+    },
+    "JJ-055": {
+      "nome": "Círculo de Mastro Firme",
+      "trocar": [],
+      "antigo": "Barreira de Domínio Simples Marinho (Original)"
+    },
+    "JJ-056": {
+      "nome": "Pacto da Casca Vazia",
+      "trocar": [],
+      "antigo": "Restrição Celestial — Corpo de Aço (0 Energia)"
+    },
+    "JJ-057": {
+      "nome": "Fardo do Corpo de Vidro",
+      "trocar": [],
+      "antigo": "Restrição Celestial — Alcance Continental (Mechamaru)"
+    },
+    "JJ-058": {
+      "nome": "Punhal Quebra-Feitiço",
+      "trocar": [
+        "Lança Invertida do Céu"
+      ],
+      "antigo": "Ferramenta Amaldiçoada — Lança Invertida do Céu"
+    },
+    "JJ-059": {
+      "nome": "Sabre do Fio Oco",
+      "trocar": [
+        "Katana da Alma Dividida"
+      ],
+      "antigo": "Ferramenta Amaldiçoada — Katana da Alma Dividida"
+    },
+    "JJ-060": {
+      "nome": "Mangual de Três Elos",
+      "trocar": [
+        "Nuvem Brincalhona"
+      ],
+      "antigo": "Ferramenta Amaldiçoada — Nuvem Brincalhona"
+    },
+    "JJ-061": {
+      "nome": "Fundeio no Corpo",
+      "trocar": [],
+      "antigo": "Âncora Espectral (Inata Original)"
+    },
+    "JJ-062": {
+      "nome": "Vaga de Pólvora Fria",
+      "trocar": [],
+      "antigo": "Maré de Cinzas (Inata Original)"
+    },
+    "JJ-063": {
+      "nome": "Agulha do Rancor",
+      "trocar": [],
+      "antigo": "Bússola da Alma (Inata Original)"
+    },
+    "JJ-064": {
+      "nome": "Serra de Recife Vivo",
+      "trocar": [],
+      "antigo": "Lâmina de Coral Negro (Inata Original)"
+    },
+    "JJ-065": {
+      "nome": "Sussurro de Cabine",
+      "trocar": [],
+      "antigo": "Ecos da Vigia (Inata Original)"
+    },
+    "JJ-066": {
+      "nome": "Balanço de Porão",
+      "trocar": [],
+      "antigo": "Pêndulo da Tempestade (Inata Original)"
+    },
+    "JJ-067": {
+      "nome": "Crosta de Salmoura",
+      "trocar": [],
+      "antigo": "Coroa de Sal (Inata Original)"
+    },
+    "JJ-068": {
+      "nome": "Cabo Invisível",
+      "trocar": [],
+      "antigo": "Fio de Velame (Inata Original)"
+    },
+    "JJ-069": {
+      "nome": "Badalada de Fundo",
+      "trocar": [],
+      "antigo": "Sino do Naufrágio (Inata Original)"
+    },
+    "JJ-070": {
+      "nome": "Poça de Calafeto",
+      "trocar": [],
+      "antigo": "Espelho de Piche (Inata Original)"
+    },
+    "JJ-071": {
+      "nome": "Redemoinho de Bolso",
+      "trocar": [],
+      "antigo": "Garganta do Vórtice (Inata Original)"
+    },
+    "JJ-072": {
+      "nome": "Tranca de Escotilha",
+      "trocar": [],
+      "antigo": "Selo de Ferro-Mar (Inata Original)"
+    },
+    "JJ-073": {
+      "nome": "Convés do Pêndulo Raso",
+      "trocar": [],
+      "antigo": "Convés das Águas Caladas (Domínio Original)"
+    },
+    "JJ-074": {
+      "nome": "Torre do Feixe Cru",
+      "trocar": [],
+      "antigo": "Farol de Ossos Brancos (Domínio Original)"
+    },
+    "JJ-075": {
+      "nome": "Porão dos Ferrolhos",
+      "trocar": [],
+      "antigo": "Masmorra da Chave Enferrujada (Domínio Original)"
+    },
+    "JJ-076": {
+      "nome": "Baixio das Pontas",
+      "trocar": [],
+      "antigo": "Santuário do Recifrário (Domínio Original)"
+    },
+    "JJ-077": {
+      "nome": "Palco do Segundo Eco",
+      "trocar": [],
+      "antigo": "Teatro de Nevoeiro de Bronze (Domínio Original)"
+    },
+    "JJ-078": {
+      "nome": "Fossa da Quilha Muda",
+      "trocar": [],
+      "antigo": "Abismo da Âncora Eterna (Domínio Original)"
+    },
+    "JJ-079": {
+      "nome": "Redoma da Roda do Leme",
+      "trocar": [],
+      "antigo": "Domínio Simples: Passo do Timoneiro (Original)"
+    },
+    "JJ-080": {
+      "nome": "Passada do Contra-Mestre",
+      "trocar": [],
+      "antigo": "Domínio Simples: Vigília da Popa (Original)"
+    },
+    "JJ-081": {
+      "nome": "Laço de Encurtar Braço",
+      "trocar": [],
+      "antigo": "Domínio Simples: Nó de Contenção (Original)"
+    },
+    "JJ-082": {
+      "nome": "Forro de Cobre Fino",
+      "trocar": [],
+      "antigo": "Anti-Domínio: Casco Espelhado (Original)"
+    },
+    "JJ-083": {
+      "nome": "Fagulha de Contra-Golpe",
+      "trocar": [],
+      "antigo": "Anti-Domínio: Pétala de Salmoura (Original)"
+    },
+    "JJ-084": {
+      "nome": "Trama de Quatro Mãos",
+      "trocar": [],
+      "antigo": "Cesta Dupla do Almirante (Original)"
+    },
+    "JJ-085": {
+      "nome": "Cais da Lamparina Baixa",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #1: Expansão do Mar"
+    },
+    "JJ-086": {
+      "nome": "Roda de Alavanca Curta",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #2: Domínio do Mar"
+    },
+    "JJ-087": {
+      "nome": "Voto do Último Balde",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #3: Energia do Mar"
+    },
+    "JJ-088": {
+      "nome": "Tributo do Fôlego Curto",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #4: Restrição do Mar"
+    },
+    "JJ-089": {
+      "nome": "Selo da Corda Úmida",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #5: Técnica do Mar"
+    },
+    "JJ-090": {
+      "nome": "Doca do Fundo Mole",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #6: Expansão do Mar"
+    },
+    "JJ-091": {
+      "nome": "Postura da Prancha Fina",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #7: Domínio do Mar"
+    },
+    "JJ-092": {
+      "nome": "Pacto da Moeda Virada",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #8: Energia do Mar"
+    },
+    "JJ-093": {
+      "nome": "Dedos sem Arrepio",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #9: Restrição do Mar"
+    },
+    "JJ-094": {
+      "nome": "Faro de Breu Ralo",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #10: Técnica do Mar"
+    },
+    "JJ-095": {
+      "nome": "Armazém das Caixas Mansas",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #11: Expansão do Mar"
+    },
+    "JJ-096": {
+      "nome": "Manto de Estopa Molhada",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #12: Domínio do Mar"
+    },
+    "JJ-097": {
+      "nome": "Promessa do Primeiro Corte",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #13: Energia do Mar"
+    },
+    "JJ-098": {
+      "nome": "Troca dos Olhos Sem Cor",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #14: Restrição do Mar"
+    },
+    "JJ-099": {
+      "nome": "Pingo de Azinhavre",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #15: Técnica do Mar"
+    },
+    "JJ-100": {
+      "nome": "Beco do Vento Encanado",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #16: Expansão do Mar"
+    },
+    "JJ-101": {
+      "nome": "Cinta do Calafate",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #17: Domínio do Mar"
+    },
+    "JJ-102": {
+      "nome": "Voto da Língua Presa",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #18: Energia do Mar"
+    },
+    "JJ-103": {
+      "nome": "Preço da Noite Clara",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #19: Restrição do Mar"
+    },
+    "JJ-104": {
+      "nome": "Sinal de Carvão Curto",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #20: Técnica do Mar"
+    },
+    "JJ-105": {
+      "nome": "Praça da Rede Estendida",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #21: Expansão do Mar"
+    },
+    "JJ-106": {
+      "nome": "Quilha de Resguardo",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #22: Domínio do Mar"
+    },
+    "JJ-107": {
+      "nome": "Tarifa do Sangue Seco",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #23: Energia do Mar"
+    },
+    "JJ-108": {
+      "nome": "Marca da Voz Rouca",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #24: Restrição do Mar"
+    },
+    "JJ-109": {
+      "nome": "Bafo de Caldeira",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #25: Técnica do Mar"
+    },
+    "JJ-110": {
+      "nome": "Salão do Relógio Atrasado",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #26: Expansão do Mar"
+    },
+    "JJ-111": {
+      "nome": "Escora de Verga Baixa",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #27: Domínio do Mar"
+    },
+    "JJ-112": {
+      "nome": "Jura da Maré Baixa",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #28: Energia do Mar"
+    },
+    "JJ-113": {
+      "nome": "Pena do Passo Chumbo",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #29: Restrição do Mar"
+    },
+    "JJ-114": {
+      "nome": "Tinta de Arraia",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #30: Técnica do Mar"
+    },
+    "JJ-115": {
+      "nome": "Estaleiro da Serragem Alta",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #31: Expansão do Mar"
+    },
+    "JJ-116": {
+      "nome": "Argola de Amarra",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #32: Domínio do Mar"
+    },
+    "JJ-117": {
+      "nome": "Cláusula do Alvo Único",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #33: Energia do Mar"
+    },
+    "JJ-118": {
+      "nome": "Dívida do Estômago Vazio",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #34: Restrição do Mar"
+    },
+    "JJ-119": {
+      "nome": "Pisca de Farolete",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #35: Técnica do Mar"
+    },
+    "JJ-120": {
+      "nome": "Trapiche das Tábuas Podres",
+      "trocar": [],
+      "antigo": "Técnica Amaldiçoada #36: Expansão do Mar"
+    },
+    "fruta-hoshi-hoshi-no-mi-poeira-estelar-mitica-original": {
+      "nome": "Kuzu-Boshi no Mi (Pó de Cometa)",
+      "trocar": [],
+      "antigo": "Hoshi Hoshi no Mi (Poeira Estelar) (Mítica Original)"
+    },
+    "fruta-kuroi-kuroi-no-mi-sombra-primordial": {
+      "manter": true
+    },
+    "fruta-suigin-suigin-no-mi-mercurio-vivo": {
+      "manter": true
+    },
+    "fruta-hakkin-hakkin-no-mi-ouro-derretido": {
+      "manter": true
+    },
+    "fruta-bishou-bishou-no-mi-aurora-boreal": {
+      "manter": true
+    },
+    "fruta-enji-enji-no-mi-chama-carmesim": {
+      "manter": true
+    },
+    "fruta-aoi-aoi-no-mi-fogo-azul-fantasma": {
+      "manter": true
+    },
+    "fruta-shiro-shiro-no-mi-cinza-vulcanica": {
+      "nome": "Hai-Kazan no Mi (Cinza de Cratera)",
+      "trocar": [],
+      "antigo": "Shiro Shiro no Mi (Cinza Vulcânica)"
+    },
+    "fruta-kaminari-kuro-no-mi-raio-negro": {
+      "nome": "Kuro-Inazuma no Mi (Relâmpago de Piche)",
+      "trocar": [],
+      "antigo": "Kaminari-Kuro no Mi (Raio Negro)"
+    },
+    "fruta-kiri-hi-no-mi-nevoa-fervente": {
+      "manter": true
+    },
+    "fruta-suna-kin-no-mi-areia-dourada": {
+      "manter": true
+    },
+    "fruta-garasu-garasu-no-mi-vidro-liquido": {
+      "manter": true
+    },
+    "fruta-arashi-arashi-no-mi-vendaval-primordial": {
+      "manter": true
+    },
+    "fruta-tetsu-kiri-no-mi-po-de-ferro": {
+      "manter": true
+    },
+    "fruta-koori-ao-no-mi-geada-eterna": {
+      "manter": true
+    }
   }
 }

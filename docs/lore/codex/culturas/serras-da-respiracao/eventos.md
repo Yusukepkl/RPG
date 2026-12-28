@@ -43,21 +43,21 @@
 ## Local 3 — O pomar do telhado quebrado
 **Escopo:** Local · **Região:** South Blue (Encosta do Pêssego Seco) · **Faixa de rank:** D–B.
 
-**Envolvidos:** **Tanjiro Kamado** (rank B) passa a manhã remendando o telhado de uma avó viúva cuja casa sofreu ataque noturno. Um cobrador de terras local (civil, escoltado por dois capangas rank C) chega exigindo a escritura do pomar porque o imposto atrasou depois do luto da família.
+**Envolvidos:** **Téo Serrano** (rank B) passa a manhã remendando o telhado de uma avó viúva cuja casa sofreu ataque noturno. Um cobrador de terras local (civil, escoltado por dois capangas rank C) chega exigindo a escritura do pomar porque o imposto atrasou depois do luto da família.
 
 **Como chega ao capitão:** Encontro na estrada do morro: um jovem de brinco quadriculado desce da escada com martelo na mão, tentando conversar calmo enquanto os capangas empurram os cestos de fruta.
 
 **Três caminhos:**
-- **Ficar ao lado de Tanjiro e auditar os recibos velhos da viúva:** risco de os capangas puxarem porrete quando a fraude nos juros aparecer; preço em desgaste físico e inimizade do cobrador no cais.
+- **Ficar ao lado de Téo Serrano e auditar os recibos velhos da viúva:** risco de os capangas puxarem porrete quando a fraude nos juros aparecer; preço em desgaste físico e inimizade do cobrador no cais.
 - **Quitar o atraso do imposto direto no bolso do cobrador:** risco de o sujeito voltar cobrando juros inventados no mês seguinte; preço alto em moedas, mas resolve sem violência.
 - **Comprar a safra do pomar no ato para a viúva pagar em dia:** risco de encher o porão com fruta perecível demais; preço em reorganizar carga e pressa para revender no próximo porto.
 
-**Consequências:** Ajudar mantém a casa com a família e garante frutas frescas e respeito entre caçadores do South Blue. Atrapalhar entrega o pomar ao cobrador e dobra o preço de mantimentos na encosta. Ignorar faz Tanjiro segurar os capangas sozinho, mas o cobrador bloqueia a venda de madeira na doca.
+**Consequências:** Ajudar mantém a casa com a família e garante frutas frescas e respeito entre caçadores do South Blue. Atrapalhar entrega o pomar ao cobrador e dobra o preço de mantimentos na encosta. Ignorar faz Téo Serrano segurar os capangas sozinho, mas o cobrador bloqueia a venda de madeira na doca.
 
 ## Regional 1 — A névoa amarga da costa
 **Escopo:** Regional · **Região:** Grand Line — Paraíso (Encosta da Chama e do Veneno e vilas vizinhas) · **Faixa de rank:** B–S.
 
-**Envolvidos:** Um demônio errante (rank A) espalhou névoa venenosa sobre três vilas costeiras antes de fugir para as cavernas. **Shinobu Kocho** (rank A) preparou antídoto à base de glicínia, mas os barcos locais recusam cruzar o canal envenenado enquanto um bando pirata (rank B) saqueia as casas evacuadas.
+**Envolvidos:** Um demônio errante (rank A) espalhou névoa venenosa sobre três vilas costeiras antes de fugir para as cavernas. **Emília Malva** (rank A) preparou antídoto à base de glicínia, mas os barcos locais recusam cruzar o canal envenenado enquanto um bando pirata (rank B) saqueia as casas evacuadas.
 
 **Como chega ao capitão:** Manchete no jornal alerta sobre "tosse roxa nos portos da Encosta"; no cais vizinho, caçadores oferecem pagamento em prata por casco rápido que encare o canal.
 
@@ -85,13 +85,13 @@
 ## Raro 1 — A promessa do ensopado quente
 **Escopo:** Raro · **Região:** East Blue (porto de pesca tranquilo) · **Faixa de rank:** E–C no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Kyojuro Rengoku** (Grand Line, rank S) parou numa ilha simples do East Blue apenas para cumprir a promessa feita a um amigo de provar o famoso ensopado de peixe de um cozinheiro idoso. Um bando pirata local (rank C) invadiu a taverna na mesma hora para cobrar proteção atrasada e ameaça quebrar as panelas.
+**Envolvidos:** **Gonçalo Lareira** (Grand Line, rank S) parou numa ilha simples do East Blue apenas para cumprir a promessa feita a um amigo de provar o famoso ensopado de peixe de um cozinheiro idoso. Um bando pirata local (rank C) invadiu a taverna na mesma hora para cobrar proteção atrasada e ameaça quebrar as panelas.
 
 **Como chega ao capitão:** Encontro na calçada da taverna: um espadachim de capa de chama come uma tigela rindo alto com "delicioso!" a cada garfada, enquanto cinco piratas armados cercam o velho cozinheiro atrás do balcão.
 
 **Três caminhos:**
-- **Segurar a porta e tirar os fregueses em segurança antes da confusão:** risco de levar pancada de um pirata nervoso; preço em cadeira quebrada nas costas (Rengoku resolve o que encostar nele, mas não escolta ninguém depois).
+- **Segurar a porta e tirar os fregueses em segurança antes da confusão:** risco de levar pancada de um pirata nervoso; preço em cadeira quebrada nas costas (Gonçalo Lareira resolve o que encostar nele, mas não escolta ninguém depois).
 - **Oferecer um acordo aos piratas na porta para poupar as panelas:** risco de os piratas exigirem dinheiro do próprio bando; preço em moedas perdidas ou briga rápida na calçada.
 - **Sentar no canto, pedir uma tigela e observar o desfecho:** risco de o caldo voar na roupa se a mesa virar; preço em pagar o almoço sem ganhar nenhum favor especial.
 
-**Consequências:** Ajudar a proteger os fregueses deixa a taverna inteira e vira história animada nas docas sobre "o espadachim de fogo que pagou o jantar em dobro". Atrapalhar termina com os piratas desarmados em dois segundos e manchete assustada no East Blue. Ignorar encerra tudo em paz: o bando foge correndo e Rengoku parte no mesmo dia.
+**Consequências:** Ajudar a proteger os fregueses deixa a taverna inteira e vira história animada nas docas sobre "o espadachim de fogo que pagou o jantar em dobro". Atrapalhar termina com os piratas desarmados em dois segundos e manchete assustada no East Blue. Ignorar encerra tudo em paz: o bando foge correndo e Gonçalo Lareira parte no mesmo dia.

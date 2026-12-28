@@ -82,30 +82,30 @@
 **História:** Traje de viagem resistente, com bolsos escondidos.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":124,"id":"IT-NEN-3-LEN","baseId":"IB-NEN-3","grade":"lenda","name":"§Nome","kind":"Roupa","tier":"A","price":381000,"origin":"Hunter x Hunter","method":"Mercado Negro (rara)","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"defesa","axis":"RV","power":0,"armor":42,"steps":0,"maxDurability":80,"minStage":3,"islandCode":"NM-027","islandName":"Praia do Coral Esmeralda"} -->
 
-## IT-NEN-4-APR — Licença de caçador (feitura de aprendiz)
-`grau: aprendiz · tipo: Licença · tier: C · preço: 58950 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
-**Nome:** Licença de caçador (feitura de aprendiz)
+## IT-NEN-4-APR — Salvo-Conduto de Guilda (feitura de aprendiz)
+`original: sim · grau: aprendiz · tipo: Licença · tier: C · preço: 58950 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+**Nome:** Salvo-Conduto de Guilda (feitura de aprendiz)
 **Propriedades:** Licença de rank C: +2 no eixo IP; pede estágio 2.
 **História:** Chapa lisa de latão fosco com furo no canto; garante cama em estalagem de guilda e entrada em consulta básica de porto.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":125,"id":"IT-NEN-4-APR","baseId":"IB-NEN-4","grade":"aprendiz","name":"§Nome","kind":"Licença","tier":"C","price":58950,"origin":"Hunter x Hunter","method":"À venda por mercador","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":60,"minStage":2,"islandCode":"WB-167","islandName":"Pontal da Cascata Sereno"} -->
 
-## IT-NEN-4-OFI — Licença de caçador (feitura de oficial)
-`grau: oficial · tipo: Licença · tier: B · preço: 135600 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-NEN-4-OFI — Salvo-Conduto de Guilda (feitura de oficial)
+`original: sim · grau: oficial · tipo: Licença · tier: B · preço: 135600 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Licença de rank B: +2 no eixo IP; pede estágio 3.
 **História:** Selo prensado em duas folhas de osso com rebite de cobre; libera passagem em trapiche vigiado e leitura de livro de bordo velho.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":126,"id":"IT-NEN-4-OFI","baseId":"IB-NEN-4","grade":"oficial","name":"Licença de caçador (feitura de oficial)","kind":"Licença","tier":"B","price":135600,"origin":"Hunter x Hunter","method":"Mercado Negro (rara)","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":70,"minStage":3,"islandCode":"NB-250","islandName":"Estreito das Estrelas Silencioso"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":126,"id":"IT-NEN-4-OFI","baseId":"IB-NEN-4","grade":"oficial","name":"Salvo-Conduto de Guilda (feitura de oficial)","kind":"Licença","tier":"B","price":135600,"origin":"Hunter x Hunter","method":"Mercado Negro (rara)","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":70,"minStage":3,"islandCode":"NB-250","islandName":"Estreito das Estrelas Silencioso"} -->
 
-## IT-NEN-4-MES — Licença de caçador (feitura de mestre)
-`grau: mestre · tipo: Licença · tier: A · preço: 496500 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-NEN-4-MES — Salvo-Conduto de Guilda (feitura de mestre)
+`original: sim · grau: mestre · tipo: Licença · tier: A · preço: 496500 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Licença de rank A: +3 no eixo IP; pede estágio 3.
 **História:** Cartão marcado a ácido pelos escrivães de leilão; abre porão trancado, crédito alto e cais que fecha a porta para qualquer bandeira.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":127,"id":"IT-NEN-4-MES","baseId":"IB-NEN-4","grade":"mestre","name":"Licença de caçador (feitura de mestre)","kind":"Licença","tier":"A","price":496500,"origin":"Hunter x Hunter","method":"Mercado Negro (rara)","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":3,"maxDurability":80,"minStage":3,"islandCode":"GL-318","islandName":"Farol das Gaivotas Profundo"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":127,"id":"IT-NEN-4-MES","baseId":"IB-NEN-4","grade":"mestre","name":"Salvo-Conduto de Guilda (feitura de mestre)","kind":"Licença","tier":"A","price":496500,"origin":"Hunter x Hunter","method":"Mercado Negro (rara)","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":3,"maxDurability":80,"minStage":3,"islandCode":"GL-318","islandName":"Farol das Gaivotas Profundo"} -->
 
-## IT-NEN-4-LEN — Licença de caçador (feitura de lenda)
-`grau: lenda · tipo: Licença · tier: S · preço: 1325000 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-NEN-4-LEN — Salvo-Conduto de Guilda (feitura de lenda)
+`original: sim · grau: lenda · tipo: Licença · tier: S · preço: 1325000 · sistema: nen · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Licença de rank S: +3 no eixo IP; pede estágio 4.
 **História:** Placa de liga escura que não risca em faca nem empena no vapor quente; pesa pouco no bolso e muda o tom do guarda antes do primeiro nome.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":128,"id":"IT-NEN-4-LEN","baseId":"IB-NEN-4","grade":"lenda","name":"Licença de caçador (feitura de lenda)","kind":"Licença","tier":"S","price":1325000,"origin":"Hunter x Hunter","method":"Lendária escondida","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":3,"maxDurability":90,"minStage":4,"islandCode":"GL-252","islandName":"Cabo da Alvorada Oculto"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":128,"id":"IT-NEN-4-LEN","baseId":"IB-NEN-4","grade":"lenda","name":"Salvo-Conduto de Guilda (feitura de lenda)","kind":"Licença","tier":"S","price":1325000,"origin":"Hunter x Hunter","method":"Lendária escondida","owner":"Sem dono","system":"nen","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":3,"maxDurability":90,"minStage":4,"islandCode":"GL-252","islandName":"Cabo da Alvorada Oculto"} -->
 
 ## IT-NEN-5-APR — Ração de caçador (feitura de aprendiz)
 `grau: aprendiz · tipo: Comida · tier: E · preço: 6440 · sistema: nen · slot: consumivel · eixo: RV · poder: 0 · coleção: ITEMS_CATALOG`

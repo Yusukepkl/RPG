@@ -6,17 +6,20 @@
       "trocar": [
         "Charada",
         "Nygma"
-      ]
+      ],
+      "antigo": "Charada (Edward Nygma)"
     },
     "DET-CAN-espantalho-jonathan": {
       "nome": "Tadeu Valeriana",
       "trocar": [
         "Jonathan Crane"
-      ]
+      ],
+      "antigo": "Espantalho (Jonathan Crane)"
     },
     "DET-CAN-bane": {
       "nome": "Ramiro Manilha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bane"
     },
     "DET-CAN-hera-venenosa-pamela": {
       "nome": "Dália Carqueja",
@@ -24,183 +27,212 @@
         "Hera Venenosa",
         "Isley",
         "Pamela"
-      ]
+      ],
+      "antigo": "Hera Venenosa (Pamela Isley)"
     },
     "DET-CAN-senhor-frio-victor": {
       "nome": "Nicanor Vidral",
       "trocar": [
         "Senhor Frio",
         "Fries"
-      ]
+      ],
+      "antigo": "Senhor Frio (Victor Fries)"
     },
     "DET-CAN-zatanna-zatara": {
       "nome": "Ofélia Ribalta",
       "trocar": [
         "Zatanna",
         "Zatara"
-      ]
+      ],
+      "antigo": "Zatanna Zatara"
     },
     "DET-CAN-etrigan-jasao": {
       "nome": "Ambrósio Sinete",
       "trocar": [
         "Etrigan",
         "Jasão Blood"
-      ]
+      ],
+      "antigo": "Etrigan (Jasão Blood)"
     },
     "DET-CAN-questao-vic-sage": {
       "nome": "Plínio Gazeta",
       "trocar": [
         "Vic Sage"
-      ]
+      ],
+      "antigo": "Questão (Vic Sage)"
     },
     "DET-CAN-canario-negro-dinah": {
       "nome": "Renata Campana",
       "trocar": [
         "Canário Negro",
         "Dinah"
-      ]
+      ],
+      "antigo": "Canário Negro (Dinah Lance)"
     },
     "DET-CAN-cacadora-helena": {
       "nome": "Mônica Virol",
       "trocar": [
         "Bertinelli"
-      ]
+      ],
+      "antigo": "Caçadora (Helena Bertinelli)"
     },
     "DET-CAN-mulher-gaviao-shayera": {
       "nome": "Inês Prumo",
       "trocar": [
         "Mulher-Gavião",
         "Shayera"
-      ]
+      ],
+      "antigo": "Mulher-Gavião (Shayera)"
     },
     "CAN-CHARMY-PAPPITSON": {
       "nome": "Lela Torresmo",
       "trocar": [
         "Charmy",
         "Pappitson"
-      ]
+      ],
+      "antigo": "Charmy Pappitson"
     },
     "CAN-FINRAL-ROULACASE": {
       "nome": "Otávio Fresta",
       "trocar": [
         "Finral",
         "Roulacase"
-      ]
+      ],
+      "antigo": "Finral Roulacase"
     },
     "CAN-MAGNA-SWING": {
       "nome": "Zeca Tição",
       "trocar": [
         "Magna",
         "Swing"
-      ]
+      ],
+      "antigo": "Magna Swing"
     },
     "CAN-LUCK-VOLTIA": {
       "nome": "Nino Estalo",
       "trocar": [
         "Luck",
         "Voltia"
-      ]
+      ],
+      "antigo": "Luck Voltia"
     },
     "CAN-NOELLE-SILVA": {
       "nome": "Clarice Enseada",
       "trocar": [
         "Noelle"
-      ]
+      ],
+      "antigo": "Noelle Silva"
     },
     "CAN-VANESSA-ENOTECA": {
       "nome": "Sônia Carretel",
       "trocar": [
         "Enoteca"
-      ]
+      ],
+      "antigo": "Vanessa Enoteca"
     },
     "CAN-YUNO": {
       "nome": "Murilo Alísio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yuno"
     },
     "CAN-ASTA": {
       "nome": "Cadu Rebite",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Asta"
     },
     "CAN-MEREOLEONA-VERMILLION": {
       "nome": "Dora Basalto",
       "trocar": [
         "Mereoleona"
-      ]
+      ],
+      "antigo": "Mereoleona Vermillion"
     },
     "CAN-YAMI-SUKEHIRO": {
       "nome": "Gerson Betume",
       "trocar": [
         "Yami",
         "Sukehiro"
-      ]
+      ],
+      "antigo": "Yami Sukehiro"
     },
     "CAN-JULIUS-NOVACHRONO": {
       "nome": "Ernesto Ponteiro",
       "trocar": [
         "Julius",
         "Novachrono"
-      ]
+      ],
+      "antigo": "Julius Novachrono"
     },
     "GRI-CAN-fuegoleon-vermillion": {
       "nome": "Vasco Basalto",
       "trocar": [
         "Fuegoleon"
-      ]
+      ],
+      "antigo": "Fuegoleon Vermillion"
     },
     "GRI-CAN-nozel-silva": {
       "nome": "Álvaro Enseada",
       "trocar": [
         "Nozel"
-      ]
+      ],
+      "antigo": "Nozel Silva"
     },
     "GRI-CAN-mimosa-vermillion": {
       "nome": "Cecília Basalto",
       "trocar": [
         "Mimosa"
-      ]
+      ],
+      "antigo": "Mimosa Vermillion"
     },
     "GRI-CAN-charlotte-roselei": {
       "nome": "Elisa Urze",
       "trocar": [
         "Roselei"
-      ]
+      ],
+      "antigo": "Charlotte Roselei"
     },
     "GRI-CAN-william-vengeance": {
       "nome": "Heitor Jacarandá",
       "trocar": [
         "Vengeance"
-      ]
+      ],
+      "antigo": "William Vengeance"
     },
     "GRI-CAN-jack-o-estripador": {
       "nome": "Djalma Formão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jack, o Estripador"
     },
     "GRI-CAN-dorothy-unsworth": {
       "nome": "Célia Modorra",
       "trocar": [
         "Dorothy",
         "Unsworth"
-      ]
+      ],
+      "antigo": "Dorothy Unsworth"
     },
     "GRI-CAN-rill-boismortier": {
       "nome": "Igor Zarcão",
       "trocar": [
         "Rill",
         "Boismortier"
-      ]
+      ],
+      "antigo": "Rill Boismortier"
     },
     "GRI-CAN-gordon-agrippa": {
       "nome": "Aurélio Brejo",
       "trocar": [
         "Agrippa"
-      ]
+      ],
+      "antigo": "Gordon Agrippa"
     },
     "GRI-CAN-gauche-adlai": {
       "nome": "Vagner Azougue",
       "trocar": [
         "Gauche",
         "Adlai"
-      ]
+      ],
+      "antigo": "Gauche Adlai"
     },
     "GRI-CAN-grey": {
       "nome": "Nina Argila",
@@ -210,107 +242,124 @@
       "nome": "Simão Caibro",
       "trocar": [
         "Legolant"
-      ]
+      ],
+      "antigo": "Henry Legolant"
     },
     "GRI-CAN-zora-ideale": {
       "nome": "Jairo Ratoeira",
       "trocar": [
         "Zora",
         "Ideale"
-      ]
+      ],
+      "antigo": "Zora Ideale"
     },
     "GRI-CAN-nacht-faust": {
       "nome": "Augusto Porão",
       "trocar": [
         "Nacht",
         "Faust"
-      ]
+      ],
+      "antigo": "Nacht Faust"
     },
     "GRI-CAN-loropechika": {
       "nome": "Cássia Nascente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Loropechika"
     },
     "GRI-CAN-zenon-zogratis": {
       "nome": "Ademar Mortágua",
       "trocar": [
         "Zenon"
-      ]
+      ],
+      "antigo": "Zenon Zogratis"
     },
     "GRI-CAN-dante-zogratis": {
       "nome": "Valério Mortágua",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dante Zogratis"
     },
     "GRI-CAN-vanica-zogratis": {
       "nome": "Sabina Mortágua",
       "trocar": [
         "Vanica"
-      ]
+      ],
+      "antigo": "Vanica Zogratis"
     },
     "CAN-HOTARU-HAGANEZUKA": {
       "nome": "Geraldo Têmpera",
       "trocar": [
         "Hotaru"
-      ]
+      ],
+      "antigo": "Hotaru Haganezuka"
     },
     "CAN-NEZUKO-KAMADO": {
       "nome": "Rosa Serrano",
       "trocar": [
         "Nezuko"
-      ]
+      ],
+      "antigo": "Nezuko Kamado"
     },
     "CAN-SAKONJI-UROKODAKI": {
       "nome": "Aníbal Lajeado",
       "trocar": [
         "Sakonji",
         "Urokodaki"
-      ]
+      ],
+      "antigo": "Sakonji Urokodaki"
     },
     "CAN-TANJIRO-KAMADO": {
       "nome": "Téo Serrano",
       "trocar": [
         "Tanjiro"
-      ]
+      ],
+      "antigo": "Tanjiro Kamado"
     },
     "CAN-ZENITSU-AGATSUMA": {
       "nome": "Filipe Corisco",
       "trocar": [
         "Zenitsu",
         "Agatsuma"
-      ]
+      ],
+      "antigo": "Zenitsu Agatsuma"
     },
     "CAN-INOSUKE-HASHIBIRA": {
       "nome": "Guga Matagal",
       "trocar": [
         "Inosuke",
         "Hashibira"
-      ]
+      ],
+      "antigo": "Inosuke Hashibira"
     },
     "CAN-KANAO-TSUYURI": {
       "nome": "Lívia Orvalho",
       "trocar": [
         "Kanao",
         "Tsuyuri"
-      ]
+      ],
+      "antigo": "Kanao Tsuyuri"
     },
     "CAN-SHINOBU-KOCHO": {
       "nome": "Emília Malva",
       "trocar": [
         "Kocho"
-      ]
+      ],
+      "antigo": "Shinobu Kocho"
     },
     "CAN-GIYU-TOMIOKA": {
       "nome": "Renato Remanso",
       "trocar": [
         "Giyu",
         "Tomioka"
-      ]
+      ],
+      "antigo": "Giyu Tomioka"
     },
     "CAN-KYOJURO-RENGOKU": {
       "nome": "Gonçalo Lareira",
       "trocar": [
         "Kyojuro",
         "Rengoku"
-      ]
+      ],
+      "antigo": "Kyojuro Rengoku"
     }
   }
 }

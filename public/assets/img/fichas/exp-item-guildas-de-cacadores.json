@@ -1,7 +1,7 @@
 [
   {
     "id": "CAC-ITM-01",
-    "nome": "Cartão de Licença de Caçador",
+    "nome": "Selo de Ofício da Guilda",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Cartão retangular fino claro de cantos arredondados com riscos simples coloridos e pequeno selo geométrico discreto no centro, pousado sobre pergaminho amarelado gasto sob luz natural branda, sem mãos nem letras. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "CAC-ITM-05",
-    "nome": "Carta de Navegação de Yorknew",
+    "nome": "Roteiro dos Pregões do Oeste",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Rolo pequeno de papel grosso marfim parcialmente aberto com traços náuticos em sépia sem letras legíveis e fita escura ao lado sobre tábua de carvalho gasta, iluminação suave diurna. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",

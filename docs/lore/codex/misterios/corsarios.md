@@ -17,11 +17,11 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 **Fonte:** onepiece.fandom.com/wiki/Wano_Country
 [mestre] **Verdade do autor:** A barreira natural também protege registros de ofício antigo e depósitos raros de minério negro.
 
-## COR-MYS-03 — Como Teach suporta mais de uma Akuma no Mi?
+## COR-MYS-03 — Como Hélio Barroso suporta mais de uma Akuma no Mi?
 `mar: Novo Mundo · cultura: Corsários (One Piece) · coleção: CORSARIOS_MISTERIOS`
-**Pergunta:** Como Teach suporta mais de uma Akuma no Mi?
+**Pergunta:** Como Hélio Barroso suporta mais de uma Akuma no Mi?
 **O que o público sabe:** Tavernas falam de feitiço proibido, fruta falsa ou truque de espelho escondido no sobretudo.
-**Fonte:** onepiece.fandom.com/wiki/Marshall_D._Teach
+**Fonte:** onepiece.fandom.com/wiki/Hélio Barroso_D._Hélio Barroso
 [mestre] **Verdade do autor:** Trata-se de anomalia física singular jamais repetida, mantida em segredo até pelos próprios aliados próximos.
 
 ## COR-MYS-04 — Quem apagou os arquivos de expedição de Loguetown?

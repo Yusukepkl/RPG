@@ -3,8 +3,8 @@
 Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradição marítima.
 
 
-## SER-BST-corvo-kasugai — Corvo Mensageiro Kasugai
-`mar: Grand Line · bioma: montanha · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+## SER-BST-corvo-kasugai — Gralha de Recado da Serra
+`original: sim · mar: Grand Line · bioma: montanha · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Grita o mesmo aviso na janela até o espadachim pular da rede e calçar a bota.
 **Lore confirmada:** Ave esperta criada nas serras para levar recado curto entre vigias, estufas e vilas.
 **Ecologia:** Cruza vales fechados e telhados médicos da manhã até cair a noite.
@@ -47,8 +47,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Peixe deformado escuro de espinhos finos emergindo de vaso rachado de barro na água rasa junto a remo para escala.
 **Fonte:** adaptacao/serras-da-respiracao
 
-## SER-BST-oni-do-pantano — Oni do Pântano Escuro
-`mar: Grand Line · bioma: pantano · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+## SER-BST-oni-do-pantano — Rastejador das Poças Frias
+`original: sim · mar: Grand Line · bioma: pantano · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Afunda em poça de água rasa no meio do caminho e puxa pelo tornozelo quem olha só para a frente.
 **Lore confirmada:** Bicho noturno arisco que espera noite fechada para caçar em trilha alagada.
 **Ecologia:** Ronda baixios encharcados onde não crescem ervas amargas da serra.
@@ -58,8 +58,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Corpo magro de lodo verde-oliva com dentes chatos de arraia saindo da lama rasa perto de uma lanterna tombada para escala.
 **Fonte:** criação do jogo
 
-## SER-BST-oni-do-tambor — Oni do Tambor das Dobras
-`mar: Novo Mundo · bioma: ruinas · tier: S · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+## SER-BST-oni-do-tambor — Tocador de Caixa das Galerias
+`original: sim · mar: Novo Mundo · bioma: ruinas · tier: S · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Bate no próprio peito e o corredor inteiro vira de ponta-cabeça em menos de um suspiro.
 **Lore confirmada:** Guardião raro que tranca câmaras fundas dentro das ruínas sem janela.
 **Ecologia:** Fica em passarelas de madeira seca onde a luz do dia nunca chega.

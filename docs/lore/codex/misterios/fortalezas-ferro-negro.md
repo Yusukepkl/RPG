@@ -28,7 +28,7 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 `mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_MISTERIOS`
 **Pergunta:** Quem controla hoje as rotas secretas Kushan?
 **O que o público sabe:** Rumores apontam mercenários espalhados após a queda do antigo soberano.
-**Fonte:** berserk.fandom.com/wiki/Bakiraka
+**Fonte:** berserk.fandom.com/wiki/Gente do Leme Dobrado
 [mestre] **Verdade do autor:** Anciões do clã reorganizam passagem limpa para sobreviver sem tiranos.
 
 ## FER-MYS-05 — Um guerreiro sem marca pode domar o ferro mais pesado?

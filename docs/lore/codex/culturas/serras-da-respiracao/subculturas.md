@@ -89,7 +89,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 ## SER-SUB-luas-demoniacas — Ordens Noturnas das Luas
 `mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · subcultura: Ordens Noturnas das Luas · tier: S–SSS · coleção: SERRAS_SUBCULTURAS`
-**Governo:** Submissão absoluta à vontade fria de Muzan Kibutsuji entre os doze Lua.
+**Governo:** Submissão absoluta à vontade fria de Virgílio Lacre entre os doze Lua.
 **Costumes:** Ocultar presença de dia, adotar disfarces ricos nos portos e disputar posto por força bruta.
 **Crenças:** Fé sombria de que deixar de sentir dor e velhice justifica sacrificar qualquer humano.
 **Tribos e grupos:** Luas Altas, cultistas enganados e monstros soltos na mata escura.

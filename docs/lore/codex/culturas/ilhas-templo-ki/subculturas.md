@@ -37,13 +37,13 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Costumes:** Subir os degraus sem atalho, beber água limpa da fonte e cuidar de pequenas sementes medicinais.
 **Crenças:** Fé quieta de que vigiar o horizonte de cima ajuda a manter paz nos mares baixos.
 **Tribos e grupos:** Monges guardiões, mensageiros de nuvem, botânicos celestes e visitantes raros.
-**Cidades e portos:** Torre do Vazio e do Templo Celeste e Base de Korin.
+**Cidades e portos:** Torre do Vazio e do Templo Celeste e Base de Muriti.
 **Festas:** Vigília silenciosa das nuvens limpas na estação seca.
 **Culinária:** Ervas frescas, bolinhos leves de vapor, sementes raras e água pura de altura.
 **Roupas:** Túnicas brancas longas simples, turbantes leves ou coletes claros sem metal pesado.
 **Idioma e gírias:** Fala mansa e cheia de calma; 'subir a vara' descreve desafio quase impossível.
 **Conflitos:** Preocupação constante contra guerreiros orgulhosos querendo tomar atalho pelo poder.
-**Fonte:** dragonball.fandom.com/wiki/Korin_Tower
+**Fonte:** dragonball.fandom.com/wiki/Muriti_Tower
 
 ## TKI-SUB-vila-dos-nameks-agua — Aldeias Verdes do Arquipélago Namek
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Aldeias Verdes do Arquipélago Namek · tier: B–SS · coleção: KI_SUBCULTURAS`
@@ -89,7 +89,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 ## TKI-SUB-patrulha-dos-ceus — Patrulheiros e Oficinas da Capital do Oeste
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: B–S · coleção: KI_SUBCULTURAS`
-**Governo:** Cientistas da Corporação Cápsula apoiando rotas seguras com navios e alertas.
+**Governo:** Cientistas da Oficinas do Casco Dobrável apoiando rotas seguras com navios e alertas.
 **Costumes:** Embalar carga em caixas compactas, checar bússolas cedo e testar motores fora dos cais lotados.
 **Crenças:** Confiança prática de que boa engenharia salva mais gente que duelo vaidoso.
 **Tribos e grupos:** Engenheiros inventivos, pilotos ágeis, mecânicos e mensageiros de alto-mar.

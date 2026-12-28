@@ -6,132 +6,156 @@
       "trocar": [
         "Biscuit",
         "Krueger"
-      ]
+      ],
+      "antigo": "Biscuit Krueger"
     },
     "CAN-HISOKA-MOROW": {
       "nome": "César Palhares",
       "trocar": [
         "Hisoka",
         "Morow"
-      ]
+      ],
+      "antigo": "Hisoka Morow"
     },
     "CAN-SILVA-ZOLDYCK": {
       "nome": "Heitor Vasques",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Silva Zoldyck"
     },
     "CAN-CHROLLO-LUCILFER": {
       "nome": "Tomás Alvim",
       "trocar": [
         "Chrollo",
         "Lucilfer"
-      ]
+      ],
+      "antigo": "Chrollo Lucilfer"
     },
     "CAN-GING-FREECSS": {
       "nome": "Dante Amaral",
       "trocar": [
         "Ging"
-      ]
+      ],
+      "antigo": "Ging Freecss"
     },
     "CAN-ISAAC-NETERO": {
       "nome": "Aurélio Fontoura",
       "trocar": [
         "Isaac"
-      ]
+      ],
+      "antigo": "Isaac Netero"
     },
     "CAC-CAN-illumi-zoldyck": {
       "nome": "Álvaro Vasques",
       "trocar": [
         "Illumi"
-      ]
+      ],
+      "antigo": "Illumi Zoldyck"
     },
     "CAC-CAN-zeno-zoldyck": {
       "nome": "Osvaldo Vasques",
       "trocar": [
         "Zeno"
-      ]
+      ],
+      "antigo": "Zeno Zoldyck"
     },
     "CAC-CAN-kalluto-zoldyck": {
       "nome": "Luan Vasques",
       "trocar": [
         "Kalluto"
-      ]
+      ],
+      "antigo": "Kalluto Zoldyck"
     },
     "CAC-CAN-machi-komacine": {
       "nome": "Olívia Dantas",
       "trocar": [
         "Machi",
         "Komacine"
-      ]
+      ],
+      "antigo": "Machi Komacine"
     },
     "CAC-CAN-nobunaga-hazama": {
       "nome": "Sérgio Faria",
       "trocar": [
         "Nobunaga",
         "Hazama"
-      ]
+      ],
+      "antigo": "Nobunaga Hazama"
     },
     "CAC-CAN-phinks-magcub": {
       "nome": "Rogério Campos",
       "trocar": [
         "Phinks",
         "Magcub"
-      ]
+      ],
+      "antigo": "Phinks Magcub"
     },
     "CAC-CAN-uvogin": {
       "nome": "Breno Galhardo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Uvogin"
     },
     "CAC-CAN-shalnark": {
       "nome": "Válber Pimentel",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Shalnark"
     },
     "CAC-CAN-pakunoda": {
       "nome": "Helena Moura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pakunoda"
     },
     "CAC-CAN-knuckle-bine": {
       "nome": "Jonas Azevedo",
       "trocar": [
         "Knuckle",
         "Bine"
-      ]
+      ],
+      "antigo": "Knuckle Bine"
     },
     "CAC-CAN-shoot-mcmahon": {
       "nome": "Nícolas Paixão",
       "trocar": [
         "McMahon"
-      ]
+      ],
+      "antigo": "Shoot McMahon"
     },
     "CAC-CAN-morel-mackernasey": {
       "nome": "Valmir Cardoso",
       "trocar": [
         "Morel",
         "Mackernasey"
-      ]
+      ],
+      "antigo": "Morel Mackernasey"
     },
     "CAC-CAN-knov": {
       "nome": "Eduardo Noronha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Knov"
     },
     "CAC-CAN-kite": {
       "nome": "Simão Veríssimo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kite"
     },
     "CAC-CAN-meruem": {
       "nome": "Azmar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Meruem"
     },
     "CAC-CAN-neferpitou": {
       "nome": "Talin",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Neferpitou"
     },
     "CAC-CAN-shaiapouf": {
       "nome": "Oriel",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Shaiapouf"
     },
     "CAC-CAN-razor": {
       "nome": "Gilmar Brito",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Razor"
     },
     "CAN-MR-SATAN": {
       "nome": "Gervásio Balbino",
@@ -139,58 +163,70 @@
     },
     "CAN-BULMA": {
       "nome": "Lídia Mesquita",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bulma"
     },
     "CAN-YAMCHA": {
       "nome": "Ramiro Freitas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yamcha"
     },
     "CAN-VIDEL": {
       "nome": "Débora Balbino",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Videl"
     },
     "CAN-MESTRE-KAME-ROSHI": {
       "nome": "Sabino Calixto",
       "trocar": [
         "Mestre Kame",
         "Roshi"
-      ]
+      ],
+      "antigo": "Mestre Kame (Roshi)"
     },
     "CAN-KURIRIN": {
       "nome": "Tito Gandra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kuririn"
     },
     "CAN-TENSHINHAN": {
       "nome": "Aldo Seixas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tenshinhan"
     },
     "CAN-PICCOLO": {
       "nome": "Zaren",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Piccolo"
     },
     "CAN-GOHAN": {
       "nome": "Danilo Castilho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gohan"
     },
     "CAN-VEGETA": {
       "nome": "Vasco Caires",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vegeta"
     },
     "CAN-GOKU": {
       "nome": "Léo Castilho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Goku"
     },
     "TKI-CAN-trunks-do-norte": {
       "nome": "Artur Mesquita",
       "trocar": [
         "Trunks"
-      ]
+      ],
+      "antigo": "Trunks do Norte"
     },
     "TKI-CAN-chichi": {
       "nome": "Marta Castilho",
       "trocar": [
         "Chichi"
-      ]
+      ],
+      "antigo": "Chi-Chi"
     },
     "TKI-CAN-pual-e-oolong": {
       "nome": "Neco e Bolota",
@@ -198,57 +234,70 @@
         "Pual",
         "Puar",
         "Oolong"
-      ]
+      ],
+      "antigo": "Pual e Oolong"
     },
     "TKI-CAN-yajirobe": {
       "nome": "Guto Salgueiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yajirobe"
     },
     "TKI-CAN-korin": {
       "nome": "Muriti",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Korin"
     },
     "TKI-CAN-dende": {
       "nome": "Jorel",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dende"
     },
     "TKI-CAN-kami-sama": {
       "nome": "Omir",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kami-Sama"
     },
     "TKI-CAN-androide-18": {
       "nome": "Camila Aguiar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Androide 18"
     },
     "TKI-CAN-androide-17": {
       "nome": "Lucas Aguiar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Androide 17"
     },
     "TKI-CAN-androide-16": {
       "nome": "Humberto Franco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Androide 16"
     },
     "TKI-CAN-freeza-imperador": {
       "nome": "Belchior Toledo",
       "trocar": [
         "Freeza"
-      ]
+      ],
+      "antigo": "Freeza, o Imperador"
     },
     "TKI-CAN-cell": {
       "nome": "Dórion",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cell"
     },
     "TKI-CAN-majin-buu": {
       "nome": "Batu",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Majin Buu"
     },
     "TKI-CAN-nappa": {
       "nome": "Tarcísio Barros",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nappa"
     },
     "TKI-CAN-raditz": {
       "nome": "Valdo Castilho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Raditz"
     }
   }
 }

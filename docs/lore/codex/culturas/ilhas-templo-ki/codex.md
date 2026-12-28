@@ -64,7 +64,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 - **Campeão de torneio vs. mestre real:** a maioria dos lutadores famosos de porto (como Mr. Satan) brilha sem nunca dominar ki de verdade.
 - **Linhagens raras `[adaptação]`:** restam pouquíssimos descendentes dos **saiyajins** (ilha extinta) e dos **namekuseijins** (ilha isolada).
 - **Multiplicação e Esfera Coletiva:** técnicas de escolas reclusas; forçar o corpo sem base destrói tendões e vasos sanguíneos.
-- **Eremitas de topo:** mestres antigos (como Roshi) costumam viver aposentados e raramente entram em brigas comuns.
+- **Eremitas de topo:** mestres antigos (como Sabino Calixto) costumam viver aposentados e raramente entram em brigas comuns.
 
 ## Quem afeta quem — Vital de Alta Potência
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Dragon Ball Wiki:
@@ -81,22 +81,22 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Mr. Satan | Civil (lutador de palco) | — | — | East Blue | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
-| Bulma | Civil (Inventora) | — | — | East Blue | Gênia de engenhocas de uma família rica. |
-| Yamcha | Combatente/Lutador | Ki (est. 2) | C | East Blue | Ex-bandido do deserto; luta bem, perde na hora errada. |
-| Videl | Combatente/Lutador | Ki (est. 2) | C | East Blue | Filha do campeão; justiceira de cidade. |
-| Mestre Kame (Roshi) | Especialista/Mestre | Ki (est. 5) | S | East Blue (aposentado) | Eremita velho numa ilhota; só luta se o mundo pedir. |
-| Kuririn | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Monge baixinho e leal, cheio de truques. |
-| Tenshinhan | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Disciplina rígida e terceiro olho. |
+| Lídia Mesquita | Civil (Inventora) | — | — | East Blue | Gênia de engenhocas de uma família rica. |
+| Ramiro Freitas | Combatente/Lutador | Ki (est. 2) | C | East Blue | Ex-bandido do deserto; luta bem, perde na hora errada. |
+| Débora Balbino | Combatente/Lutador | Ki (est. 2) | C | East Blue | Filha do campeão; justiceira de cidade. |
+| Sabino Calixto | Especialista/Mestre | Ki (est. 5) | S | East Blue (aposentado) | Eremita velho numa ilhota; só luta se o mundo pedir. |
+| Tito Gandra | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Monge baixinho e leal, cheio de truques. |
+| Aldo Seixas | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Disciplina rígida e terceiro olho. |
 
 ## Personagens — Ilhas do Céu e Novo Mundo
 Mestres de topo nas regiões mais altas do mapa:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Piccolo | Especialista/Mestre | Ki (est. 5) | SS | Ilhas do Céu | Do povo verde; regenera membros e treina guerreiros. |
-| Gohan | Combatente/Lutador | Ki (est. 5) | SS | Novo Mundo | Prefere estudar; poder enorme quando os seus correm perigo. |
-| Vegeta | Capitão/Lutador | Ki (est. 5) | SSS | Novo Mundo | Príncipe da linhagem extinta; orgulho maior que o mar. |
-| Goku | Combatente/Lutador | Ki (est. 5) | SSS | Novo Mundo | Lutador ingênuo que vive para achar alguém mais forte. |
+| Zaren | Especialista/Mestre | Ki (est. 5) | SS | Ilhas do Céu | Do povo verde; regenera membros e treina guerreiros. |
+| Danilo Castilho | Combatente/Lutador | Ki (est. 5) | SS | Novo Mundo | Prefere estudar; poder enorme quando os seus correm perigo. |
+| Vasco Caires | Capitão/Lutador | Ki (est. 5) | SSS | Novo Mundo | Príncipe da linhagem extinta; orgulho maior que o mar. |
+| Léo Castilho | Combatente/Lutador | Ki (est. 5) | SSS | Novo Mundo | Lutador ingênuo que vive para achar alguém mais forte. |
 
 ## Síntese cultural, costumes e zonas — Ilhas-Templo de Ki
 Entre ilhotas de coqueiro, campos floridos de treino e altas torres de pedra acima das nuvens, o cotidiano das Ilhas-Templo gira em torno de postura, comida farta e superação alegre. Desde criança aprende-se a carregar baldes de água, subir escadas de pedra sob sol firme e respeitar qualquer velho quieto na praia — porque quase sempre o pescador sorridente esconde o golpe mais limpo da ilha.

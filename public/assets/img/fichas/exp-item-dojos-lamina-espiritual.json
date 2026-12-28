@@ -1,7 +1,7 @@
 [
   {
     "id": "DOJ-ITM-01",
-    "nome": "Asauchi de Cabo Preto",
+    "nome": "Lâmina Branca de Novato",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Katana simples de lâmina limpa e curva discreta, guarda circular escura e cabo enrolado em cordão preto gasto, inteira sobre pano cru dobrado limpo sob luz lateral natural destacando aço polido, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "DOJ-ITM-03",
-    "nome": "Haori Branco de Capitão",
+    "nome": "Tabardo de Cal do Comando",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Casaco curto branco sem mangas dobrado aberto mostrando costura limpa e bordado geométrico discreto nas costas, apoiado sobre tábua de carvalho escura gasta pelo sal sob luz lateral suave, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "DOJ-ITM-04",
-    "nome": "Cruz de Prata da Ordem",
+    "nome": "Broche de Cinco Espigões",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Pequena cruz de prata clara com cinco pontas delicadas presa a corrente fina escura enrolada ao lado sobre pergaminho amarelado gasto, iluminação suave revelando acabamento limpo do metal, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",

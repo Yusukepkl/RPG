@@ -1,7 +1,7 @@
 [
   {
     "id": "TKI-ITM-01",
-    "nome": "Bastão Vermelho de Madeira",
+    "nome": "Vara de Jacarandá Vivo",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
     "aparencia": "Haste comprida reta de madeira polida laqueada em vermelho fosco com marcas suaves de uso no centro, inteira sobre pedra lisa fria de cais sob luz diurna branda, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "TKI-ITM-02",
-    "nome": "Semente Verde de Korin",
+    "nome": "Castanha de Alento do Pilar",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
     "aparencia": "Pequeno grão arredondado verde liso pousado ao lado de bolsinha aberta de tecido claro simples sobre pergaminho amarelado gasto, iluminação suave lateral destacando brilho fresco natural, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "TKI-ITM-03",
-    "nome": "Estojo Simples de Cápsulas",
+    "nome": "Marmita de Travas de Cais",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
     "aparencia": "Caixinha metálica prateada arredondada aberta mostrando pequenas cápsulas coloridas bem encaixadas sobre pano cru limpo de oficina sob luz lateral clara, sem mãos nem marcas escritas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "TKI-ITM-04",
-    "nome": "Radar Redondo de Pulso",
+    "nome": "Sonda de Chifre de Boia",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
     "aparencia": "Mostrador redondo branco com aro fino de metal e botão superior simples de latão, vidro limpo mostrando grade discreta sem texto sobre tábua de carvalho gasta, sem gente. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "TKI-ITM-05",
-    "nome": "Quimono Laranja de Treino",
+    "nome": "Jaleco de Algodão Cru de Treino",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
     "aparencia": "Uniforme laranja forte de pano grosso dobrado limpo junto a faixa larga azul escura enrolada sobre pano cru limpo sob luz natural diurna destacando costura reforçada, sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",

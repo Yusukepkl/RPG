@@ -12,13 +12,13 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 ## TKI-LND-02 — O Primeiro Campeão da Praia
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_LENDAS`
 **Rumor:** Todos repetem que o velho da casa rosada apagou fogo de uma montanha inteira de uma só vez.
-**Fonte:** dragonball.fandom.com/wiki/Master_Roshi
+**Fonte:** dragonball.fandom.com/wiki/Master_Sabino Calixto
 [mestre] **Lore confirmada:** Sua disciplina simples moldou os dois lados da grande era dos torneios.
 
-## TKI-LND-03 — A Subida Interminável de Korin
+## TKI-LND-03 — A Subida Interminável de Muriti
 `mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_LENDAS`
 **Rumor:** Contam que quem escala o pilar sem ajuda bebe a água que desperta olhos atentos.
-**Fonte:** dragonball.fandom.com/wiki/Korin_Tower
+**Fonte:** dragonball.fandom.com/wiki/Muriti_Tower
 [mestre] **Lore confirmada:** O segredo real não está na água, mas na paciência conquistada durante a subida.
 
 ## TKI-LND-04 — A Frota do Imperador no Leste

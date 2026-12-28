@@ -74,7 +74,7 @@
 [mestre] **Sinal:** As ruas estão laranja: bandeira, casca, criança. Batem tambor em barril vazio. No morro, um carro de fruta quebrou o eixo, e {1} senta em cima do último cesto para que não role.
 [mestre] **Escolha A 4:** Descem trinta cestos e {1}, que torceu o pé de tanto rir. Pagam em bolo.
 [mestre] **Escolha B 4:** O cozinheiro joga uma casca na água, e uma senhora de noventa anos lhe dá uma bronca que ele merece.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":73,"id":"EVC-074","culture":0,"scope":"festa","title":"Colheita da Laranja Salgada","regions":["East Blue"],"figures":["PESSOA-NESTOR-MOTTA"],"t":{"sinal":"§Sinal","a":["Descer os cestos no ombro","O morro é comprido","dia","§Escolha A 4",1],"b":["Dançar a colheita","Casca vai no cesto, nunca no mar","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":73,"id":"EVC-074","culture":0,"scope":"festa","title":"Colheita da Laranja Salgada","regions":["East Blue"],"figures":["PESSOA-NESTOR-MOTTA"],"t":{"sinal":"§Sinal","a":["Descer os cestos no ombro","O morro é comprido","dia","§Escolha A 4",1],"b":["Dançar a colheita","Helena Padilha vai no cesto, nunca no mar","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## COR-EV-01 — Duelo de Pão e Sal na Taverna
 `cultura: Corsários (One Piece) · região: East Blue · tipo: encontro · figuras: COR-ORG-02 · coleção: CORSARIOS_EVENTOS`

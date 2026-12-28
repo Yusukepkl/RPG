@@ -6,7 +6,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 ## DET-LND-01 — A Sombra que Protege os Telhados
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_LENDAS`
 **Rumor:** Marinheiros bêbados juram ver asas escuras imóveis acima da Baía da Gárgula antes de cada grande prisão.
-**Fonte:** dc.fandom.com/wiki/Batman_(Bruce_Wayne)
+**Fonte:** dc.fandom.com/wiki/Ricardo Montenegro_(Ricardo Montenegro_Wayne)
 [mestre] **Lore confirmada:** Um único estrategista humano com preparo absoluto mantém cartéis inteiros atentos à noite.
 
 ## DET-LND-02 — A Dívida de Constantine
@@ -31,4 +31,4 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_LENDAS`
 **Rumor:** Guardas do farol juram ouvir batida forte de asas mesmo quando a bruma fecha toda a vista.
 **Fonte:** dc.fandom.com/wiki/Hawkgirl
-[mestre] **Lore confirmada:** Shayera veio das Ilhas do Céu e segue patrulhando rotas ligadas ao Portal.
+[mestre] **Lore confirmada:** Inês Prumo veio das Ilhas do Céu e segue patrulhando rotas ligadas ao Portal.

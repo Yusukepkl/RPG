@@ -28,7 +28,7 @@
 **Quem procura:** Um ex-segurança de clube do Porto de Cobre que jogou o par no cais ao fugir de uma batida.
 **Descrição:** "Um arco curto de latão escuro com quatro furos lisos e uma tira fina de couro no encosto da palma. Cabe inteiro no bolso do colete sem fazer volume."
 
-## Jogo de Grampos de Baía da Gárgula
+## Borralho de Grampos de Baía da Gárgula
 **Ficha:** Ferramenta de ofício · Rank D · Baía da Gárgula (West Blue)
 **Histórico:** Limado à mão por chaveiros do bairro onde Cármen Lobato aprendeu o ofício, passado de aprendiz em aprendiz.
 **Uso/Custo/Limite/Contra:** Abre cadeados simples, gavetas emperradas e trancas de porta sem quebrar a madeira; quebra a ponta se forçado em fechadura reforçada ou enferrujada; exige silêncio e tempo; contramedida é miolo duplo de aço temperado.
@@ -76,8 +76,8 @@
 **Quem procura:** Wálter Prado e os fiscais honestos do Porto de Cobre.
 **Descrição:** "Um farol pesado de latão escurecido com grade de ferro e base cheia de gotas secas de cera pálida. Em noite fechada, a chama clara vigia mais que qualquer guarda."
 
-## DET-ITM-01 — Cinto de Utilidades Reforçado
-`tipo: ferramenta · rank: A · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
+## DET-ITM-01 — Arreio de Ronda em Couro
+`original: sim · tipo: ferramenta · rank: A · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
 **Origem:** Mansão do Morcego (Penhasco)
 **Artesão:** Oficinas discretas do penhasco
 **Efeito:** Mantém gancho, fumaça, lupa e antídotos prontos no escuro sem barulho de ferragem solta.
@@ -105,7 +105,7 @@
 **Efeito:** Permite disparos longos silenciosos com flechas táticas diversas.
 **Custo e limite:** Perde alcance sob chuva muito forte se sem cera.
 **Falsificação:** Corda barata estala no primeiro puxão forte.
-**Quem quer:** Arqueiro Verde.
+**Quem quer:** Sandro Vianna.
 **Descrição curta:** Arco curvo fino verde-escuro com empunhadura de couro gasto e roldanas discretas.
 **Fonte:** dc.fandom.com/wiki/Green_Arrow
 
@@ -116,7 +116,7 @@
 **Efeito:** Acende velas rituais sob chuva fina e ajuda a queimar papel de pacto.
 **Custo e limite:** Sempre lembra dívidas antigas quando usado em ritual.
 **Falsificação:** Cópia comum apaga no primeiro sopro úmido.
-**Quem quer:** John Constantine.
+**Quem quer:** Mílton Saraiva.
 **Descrição curta:** Isqueiro retangular de latão riscado com tampa batida gasta e chama amarela firme.
 **Fonte:** dc.fandom.com/wiki/John_Constantine
 
@@ -131,8 +131,8 @@
 **Descrição curta:** Lupa curta de cabo escuro de madeira com aro redondo simples de latão.
 **Fonte:** adaptacao/portos-de-detetives
 
-## DET-ITM-06 — Cápsula de Fumaça Densa
-`tipo: consumivel · rank: D · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Gotham (Porto Nevoeiro) · coleção: DETETIVES_ITENS`
+## DET-ITM-06 — Pote de Breu Fumegante
+`original: sim · tipo: consumivel · rank: D · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Gotham (Porto Nevoeiro) · coleção: DETETIVES_ITENS`
 **Origem:** Gotham (Porto Nevoeiro)
 **Artesão:** Fundo de farmácia clandestina
 **Efeito:** Quebra no ladrilho e levanta nuvem espessa de breu para sumir em beco ou convés.
@@ -145,7 +145,7 @@
 ## DET-ITM-07 — Frasco de Antídoto Geral
 `tipo: consumivel · rank: B · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
 **Origem:** Mansão do Morcego (Penhasco)
-**Artesão:** Alfred e Batman
+**Artesão:** Eustáquio Rangel e Ricardo Montenegro
 **Efeito:** Acalma efeitos de gases irritantes e toxinas leves comuns.
 **Custo e limite:** Não cura veneno desconhecido sem ajuste prévio.
 **Falsificação:** Soro velho separa óleo claro da água.
@@ -171,7 +171,7 @@
 **Efeito:** Prende firme em parapeitos, vergas e bordas de navio para escalada.
 **Custo e limite:** Faz barulho agudo se bater solto em chapa de ferro.
 **Falsificação:** Ferro fundido racha sob peso de dois adultos.
-**Quem quer:** Dick Grayson e vigias.
+**Quem quer:** Felipe Torres e vigias.
 **Descrição curta:** Garra pequena de três pontas escura presa a bobina firme de corda fina preta.
 **Fonte:** adaptacao/portos-de-detetives
 
@@ -193,7 +193,7 @@
 **Efeito:** Arma pesada trazida das Ilhas do Céu capaz de quebrar defesa de armadura e espantar sombra.
 **Custo e limite:** Exige braço forte e treino contínuo de equilíbrio.
 **Falsificação:** Réplica de ferro comum perde equilíbrio e lasca fácil.
-**Quem quer:** Mulher-Gavião (Shayera).
+**Quem quer:** Inês Prumo.
 **Descrição curta:** Maça curta de cabo escuro com cabeça metálica lisa de pontas rombas douradas foscas.
 **Fonte:** dc.fandom.com/wiki/Nth_Metal
 
@@ -223,10 +223,10 @@
 `tipo: reliquia · rank: D · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Ilha dos Tribunais · coleção: DETETIVES_ITENS`
 **Origem:** Ilha dos Tribunais
 **Artesão:** Cunhagem antiga
-**Efeito:** Amuleto pessoal gasto usado por Duas-Caras em negociações secas.
+**Efeito:** Amuleto pessoal gasto usado por Plínio Padilha em negociações secas.
 **Custo e limite:** Sem uso prático além de intimidação psicológica.
 **Falsificação:** Cópia nova não traz arranhão fundo de um lado só.
-**Quem quer:** Duas-Caras.
+**Quem quer:** Plínio Padilha.
 **Descrição curta:** Moeda grossa prateada gasta exibindo face riscada funda em cruz simples.
 **Fonte:** dc.fandom.com/wiki/Two-Face
 
@@ -237,7 +237,7 @@
 **Efeito:** Multiplica força muscular temporariamente para enfrentar cerco pesado.
 **Custo e limite:** Cobra dor severa nos músculos e risco sério de vício.
 **Falsificação:** Líquido turvo comum causa apenas enjoo forte.
-**Quem quer:** Bane.
+**Quem quer:** Ramiro Manilha.
 **Descrição curta:** Tubo pequeno de vidro grosso cheio de fluido verde translúcido com tampa metálica.
 **Fonte:** dc.fandom.com/wiki/Venom_(Drug)
 
@@ -255,11 +255,11 @@
 ## DET-ITM-17 — Bastão Retrátil de Choque Leve
 `tipo: arma · rank: B · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Blüdhaven (Cais Sujo) · coleção: DETETIVES_ITENS`
 **Origem:** Blüdhaven (Cais Sujo)
-**Artesão:** Oficina de Dick Grayson
+**Artesão:** Oficina de Felipe Torres
 **Efeito:** Par de bastões curtos ágeis ótimos para desarme limpo em corredores.
 **Custo e limite:** Pede troca periódica de carga em oficina.
 **Falsificação:** Cano metálico comum dobra contra porrete pesado.
-**Quem quer:** Dick Grayson.
+**Quem quer:** Felipe Torres.
 **Descrição curta:** Dois bastões finos pretos lisos com detalhe azul discreto e empunhadura firme.
 **Fonte:** dc.fandom.com/wiki/Escrima_Sticks
 

@@ -17,8 +17,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Falta crônica de exorcistas, divergência aberta com o Alto Conselho e surtos urbanos recentes.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Tokyo_Jujutsu_High
 
-## CON-SUB-escola-de-quioto-nevoa — Convento da Irmandade de Quioto
-`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Irmandade de Quioto · tier: C–B · coleção: CONVENTOS_SUBCULTURAS`
+## CON-SUB-escola-de-quioto-nevoa — Convento da Colégio do Sino Calado
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Colégio do Sino Calado · tier: C–B · coleção: CONVENTOS_SUBCULTURAS`
 **Governo:** Direção tradicional alinhada às velhas famílias e às regras rígidas de grau e linhagem.
 **Costumes:** Reverenciar os sinos antes de entrar no pátio, falar sem pressa com veteranos e guardar talismãs dobrados em pano escuro.
 **Crenças:** Respeito à ordem antiga: quem ignora os ritos abre espaço para o desastre coletivo.
@@ -37,13 +37,13 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Costumes:** Caminhar descalço sobre a laje fria, manter votos de silêncio por semanas e jamais acender fogo aberto no subsolo.
 **Crenças:** Veneração silenciosa à figura imortal que segura a trama das cortinas contra o colapso.
 **Tribos e grupos:** Monges cegos de sino, escribas de selo de barreira, vigias da porta e guardiões da estrela.
-**Cidades e portos:** Ilhota das Tumbas Tengen e Porto do Infinito Calado.
+**Cidades e portos:** Ilhota das Tumbas Yorimasa e Porto do Infinito Calado.
 **Festas:** Noite da Barreira Renovada e cântico baixo das três luas.
 **Culinária:** Caldo simples de cevada, pão achatado sem sal, frutas secas e água fresca de cisterna.
 **Roupas:** Hábitos cinzentos e brancos largos com capuz baixo e sandálias de palha trançada.
 **Idioma e gírias:** Voz baixa quase cantada; 'fenda aberta' avisa sobre vazamento em qualquer cais vizinho.
 **Conflitos:** Tentativas de saque por grupos fanáticos e desgaste secular dos selos subterrâneos.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tengen
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Yorimasa
 
 ## CON-SUB-cla-zenin-marcial — Casa Zenin dos Portos Armados
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Zenin dos Portos Armados · tier: B–S · coleção: CONVENTOS_SUBCULTURAS`

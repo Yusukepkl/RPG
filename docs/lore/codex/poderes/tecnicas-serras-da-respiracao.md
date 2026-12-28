@@ -9,7 +9,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** O esforço cansa os antebraços e o fôlego depois de várias repetições apressadas na mesma troca. Contra marretada, remo pesado ou golpe vindo direto de cima, a lâmina fina cede sem segurar o tranco.
 **Contramedida:** Descer um ataque alto e maciço com machado ou porrete quebra o plano horizontal da guarda na hora. Espremer o oponente contra a amurada também tira a folga de ombro necessária pro corte abrir limpo.
 **Assinatura em cena:** O fôlego assobia manso antes do punho girar e uma fita azulada corre sobre o aço molhado de maresia. Ninguém sente cheiro de chuva, mas o olho jura ver espuma fina riscando o ar entre as tábuas.
-**Quem usa:** Tanjiro e alunos
+**Quem usa:** Téo Serrano e alunos
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-02 — Roda de Água Giratória
@@ -18,7 +18,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** A manobra pede tabuado estável no pouso e cobra força séria nos quadris e nas panturrilhas quando repetida em sequência. Em mar grosso com o convés inclinando de repente, um tropeço no retorno deixa as costas totalmente vendidas.
 **Contramedida:** Interceptar o arco no ponto mais alto do salto, com lança comprida ou bastão firme, derruba o giro fora do rumo. Derramar óleo de lanterna ou lodo de rede onde as botas vão cair também desmonta a recuperação.
 **Assinatura em cena:** Um sopro curto e regular acompanha a cambalhota enquanto o fio prateado desenha um círculo d'água luminoso que se desmancha perto dos pregos. O ruído lembra pá de moinho cortando riacho rápido sob a brisa salgada.
-**Quem usa:** Tanjiro Kamado
+**Quem usa:** Téo Serrano
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-03 — Dança das Correntes
@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Manter o embalo constante queima fôlego contínuo e sobrecarrega os joelhos em terrenos fofos, como lama de mangue ou convés entulhado de cabos soltos. Se alguém cortar o ritmo respiratório no meio do trajeto, o corpo perde o balanço e a guarda abre.
 **Contramedida:** Fechar as rotas de fuga com escudos largos ou empurrar bancas e barris pra dentro da trajetória mata o espaço de curva. Atirar fumaça espessa de breu também força o usuário a engolir ar sujo e quebrar a cadência.
 **Assinatura em cena:** O assobio da expiração se parte em compassos ritmados enquanto rastros azul-claros serpenteiam como correnteza contornando pedras. Pingos de suor riscam as tábuas no mesmo desenho sinuoso deixado pela ponta do ferro.
-**Quem usa:** Giyu Tomioka
+**Quem usa:** Renato Remanso
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-04 — Calmaria da Maré Parada
@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Sustentar a calmaria exige pulmões íntegros e pressão sanguínea domada no limite, deixando o tórax dolorido e o braço dormente após poucos minutos de bloqueio pesado. Golpes simultâneos vindos pelas costas ou de ângulos opostos ainda acham frestas porque a varredura atua à frente.
 **Contramedida:** Coordenar uma pinça que ataque pelo flanco cego e por trás no mesmo instante divide a atenção e fura o ponto calmo. Forçar falta de ar com fogo de alcatrão ou fumaça química de convés quebra a quietude necessária pra técnica durar.
 **Assinatura em cena:** Qualquer chiado de respiração desaparece por completo e o vento em volta da espada parece parar como lago liso na madrugada. A lâmina reflete o céu sem vibrar enquanto estilhaços e flechas caem mortos ao redor das botas.
-**Quem usa:** Giyu Tomioka
+**Quem usa:** Renato Remanso
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-05 — Lampejo do Primeiro Passo
@@ -45,7 +45,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Empurrar o corpo inteiro dessa maneira rasga o fôlego em segundos e castiga os músculos das panturrilhas depois de poucas arrancadas na mesma briga. Se o piso estiver estufado de cordame, rede molhada ou vigas caídas, o passo perde o eixo e arremessa o usuário de encontro ao casco.
 **Contramedida:** Plantar barris cheios, escudo de ferro ou viga grossa bem na reta do saque obriga o atacante a abortar ou bater de frente. Quem recua de lado assim que vê os joelhos afundarem também deixa a investida passar inteira pelo vazio.
 **Assinatura em cena:** Um silvo agudo enche os pulmões e some num estalo seco que lembra trovão longe rachando o céu de verão. Lascas de madeira e pó salgado saltam das pranchas atrás do rastro amarelado que quase queima a vista.
-**Quem usa:** Zenitsu Agatsuma
+**Quem usa:** Filipe Corisco
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-06 — Dobra Rápida em Seis
@@ -54,7 +54,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Seis freadas violentas em sequência esticam tendões do tornozelo até o limite e deixam o peito queimando por ar limpo logo após o último ricochete. Superfícies apodrecidas ou pranchas soltas estalam sob a pisada e jogam o último salto direto na água ou contra o mastro.
 **Contramedida:** Acompanhar as cinco primeiras mudanças sem perseguir e preparar a aparada larga exatamente no retorno final corta o ímpeto do encerramento. Espalhar estrepes, pregos virados ou areia grossa nos pontos de apoio também trava o quique das botas.
 **Assinatura em cena:** Uma série de estalos metálicos salta de borda em borda antes que os ouvidos alcancem o primeiro assobio do respiro. Centelhas douradas desenham um raio quebrado sobre o tombadilho e deixam cheiro acre de ferro aquecido no ar.
-**Quem usa:** Zenitsu Agatsuma
+**Quem usa:** Filipe Corisco
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-07 — Eco de Trovão Duplo
@@ -72,7 +72,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** O preço no corpo é brutal: tendões rompem, o peito arde por vários dias e as pernas perdem força pra andar logo depois da parada. Se o piso cede no impulso ou o alvo escapa da linha reta, o salto acaba lançando o usuário exausto no mar ou contra a murada oposta.
 **Contramedida:** Não há guarda de braço comum que absorva o choque de frente; sobrevive quem abandona o eixo cedo ao ouvir o respiro fundo. Soltar âncoras, redes de carga ou fumaça cerrada no corredor antes do disparo também obriga a corrida a perder o alvo.
 **Assinatura em cena:** Um raio alaranjado em forma de serpente rasga o breu inteiro sobre as ondas, iluminando mastros e caras assustadas antes do estrondo chegar atrasado. O cheiro de ozônio misturado a resina queimada paira quente onde o assobio do fôlego cortou a brisa.
-**Quem usa:** Zenitsu no auge
+**Quem usa:** Filipe Corisco no auge
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-09 — Fogo Inesperado de Fronte
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Exige cálculo limpo de instante porque a lâmina sobe aberta demais pra corrigir se o alvo já caiu antes da hora. O peso da volta puxa os ombros pra cima e cobra um fôlego inteiro caso precise emendar defesa logo depois.
 **Contramedida:** Fingir um pulo no cordame pra arrancar o arco no ar e entrar rasteiro nas pernas pega o lutador completamente desarmado embaixo. Arremessar um saco de sal ou uma capa no rosto também estraga o tempo exato da subida.
 **Assinatura em cena:** A expiração forte lembra fole de forja soprando brasa enquanto um arco rubro brilha nítido contra o céu pálido do entardecer. Faíscas curtas saltam da ponta da folha e deixam um perfume de carvão estalando na maresia.
-**Quem usa:** Kyojuro Rengoku
+**Quem usa:** Gonçalo Lareira
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-11 — Tigre de Labaredas
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Esse ritmo feroz seca os pulmões em segundos e faz as mãos arderem de calor e dormência no cabo quando o esforço se estende além de poucos respiros. Em corredor apertado ou com tripulantes amigos por perto, o tamanho dos arcos ameaça abrir fogo nas próprias velas ou acertar aliados.
 **Contramedida:** Firmar uma defesa móvel e recuar devagar sobre tábuas escorregadias força o atacante a desperdiçar a carga de fôlego antes de quebrar a guarda. Usar baldes de água do mar e fumaça grossa nos olhos também interrompe a cadência quente.
 **Assinatura em cena:** O calor ondula visível diante da guarda como ar sobre caldeira aberta e o sopro do guerreiro ruge áspero a cada golpe descido. Riscos alaranjados cruzam o pátio em faixas largas, arrancando fagulhas secas de cada prego solto no caminho.
-**Quem usa:** Kyojuro Rengoku
+**Quem usa:** Gonçalo Lareira
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-12 — Arco Ardente do Amanhecer
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** A manobra consome tudo o que resta no fôlego, racha músculos do ombro e abre sangramentos sérios no peito se a lâmina errar ou bater em algo mais duro do que o previsto. Ao terminar a corrida, o lutador quase desaba por vários minutos sem conseguir erguer a espada pra segunda troca.
 **Contramedida:** Nunca tentar aparar o golpe no meio da pista; quem sai da faixa de corrida e ataca só depois da queda aproveita o corpo completamente esgotado. Quebrar o assoalho à frente ou levantar nuvem densa de fumaça de óleo força o golpe a descarregar fora da mira.
 **Assinatura em cena:** Um clarão alaranjado acende a noite inteira e pinta as nuvens baixas como aurora nascendo antes da hora sobre o porto. O aço canta agudo por cima da ventania e o assobio do fôlego termina num estalo rouco que deixa cheiro de forja nas tábuas.
-**Quem usa:** Kyojuro Rengoku
+**Quem usa:** Gonçalo Lareira
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-13 — Cortina de Neblina Baixa
@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** O truque depende de sombra, obstáculos ou vento salgado; sob sol a pino num convés pelado e liso, o corpo inteiro fica legível e a finta perde a graça. Segurar o fôlego irregular demais também atrapalha o próprio passo se a troca virar corrida longa.
 **Contramedida:** Esquecer o desenho da roupa e guiar a guarda pelo som firme das botas na madeira denuncia a aproximação real na hora. Espalhar lanternas baixas ou areia seca pelo assoalho também entrega cada troca de apoio sem margem pra dúvida.
 **Assinatura em cena:** Um suspiro raso quase não sai dos lábios enquanto uma silhueta cinzenta parece flutuar fora de foco entre a sombra das caixas. O olho pisca procurando o ombro do espadachim e só pega o brilho frio do aço tarde demais.
-**Quem usa:** Muichiro Tokito
+**Quem usa:** Saulo Garoa
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-14 — Estocada da Nuvem Alta
@@ -126,7 +126,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** A leveza do pulso tira peso bruto dos impactos, fazendo a lâmina escorregar ou entortar de leve diante de couraça grossa ou escudo chapado de ferro. Em briga de longa duração, a troca rápida entre ar curto e ar fundo irrita a garganta e derruba a mira.
 **Contramedida:** Segurar a guarda colada às costelas girando o tronco junto com o alvo fecha a maioria dos ângulos altos e curtos. Usar chapa larga ou manto reforçado enrolado no antebraço também absorve as pontas finas sem abrir o peito.
 **Assinatura em cena:** O assobio fica abafado quase dentro do colarinho enquanto vultos pálidos cruzam a poeira do convés sem produzir eco. Só um leve arrepio úmido passa pelo pescoço de quem quase levou a estocada no vão do ombro.
-**Quem usa:** Muichiro Tokito
+**Quem usa:** Saulo Garoa
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-15 — Espiral de Bruma Fria
@@ -135,7 +135,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Rodopiar tão rápido suga a estabilidade do ouvido interno e provoca tontura leve quando abusado em porões estreitos ou sob o balanço bravo da ressaca. O ar congelado também castiga a garganta e pesa nos pulos seguintes caso a luta não encerre logo.
 **Contramedida:** Não atacar pela periferia do arco; fechar reto num único passo firme contra o centro imóvel interrompe o giro pela base. Atirar rede pesada ou corda com chumbo por cima dos ombros prende o movimento antes que a espiral ganhe fôlego.
 **Assinatura em cena:** A brisa ao redor esfria de súbito e levanta fiapos ralos de névoa branca girando em torno da cintura do espadachim. O sopro da boca solta vapor mesmo em noite morna enquanto os dardos batem secos no vazio e tombam nas pranchas.
-**Quem usa:** Muichiro Tokito
+**Quem usa:** Saulo Garoa
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-16 — Véu das Sete Nuvens
@@ -144,7 +144,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Sustentar sete cadências respiratórias diferentes esgota a mente antes mesmo de quebrar as pernas, gerando apagões breves de visão e fadiga severa no dia seguinte. Bastam um ferimento no tórax ou fumaça venenosa pra arruinar a troca sutil e deixar o corpo parado bem no meio do círculo adversário.
 **Contramedida:** Abandonar a caça ao vulto e varrer uma área ampla com disparo contínuo, água fervente ou ataque em linha larga força o retorno pro mundo firme. Cobrir o chão de farelo ou cordas esticadas também entrega a posição real mesmo sob a troca de tempo.
 **Assinatura em cena:** A silhueta do espadachim parece sumir e voltar entre clarão de lanterna e sombra de vela como vapor levado pelo vento. O fôlego entra mudo e sai num chiado longo que nunca bate no mesmo lugar onde o olho jura enxergar o rosto.
-**Quem usa:** Muichiro Tokito
+**Quem usa:** Saulo Garoa
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-17 — Picada Rápida de Abelha
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** A lâmina fina não tem massa pra partir ossos duros, mastros ou escudos reforçados de carvalho. Se o veneno no canal não for reabastecido ou se o oponente vestir malha fechada nas juntas, o toque vira só um arranhão barato.
 **Contramedida:** Proteger pescoço, clavículas e pulsos com couro fervido ou braçadeiras de latão bloqueia a entrega do extrato. Manter pressão firme com escudo pesado impede o espaço exato que a ponta precisa pra beliscar a fresta.
 **Assinatura em cena:** Uma expiração fininha estala quase sem barulho e a agulha prateada risca o ar com brilho lilás fugaz. Apenas um cheiro doce e amargo de flor esmagada sobra junto à gola de quem sentiu a picada.
-**Quem usa:** Shinobu Kocho
+**Quem usa:** Emília Malva
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-18 — Dança da Borboleta
@@ -162,7 +162,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Perde quase toda a graça contra inimigos capazes de suportar toxina pesada, cauterizar a ferida rápido ou fechar o espaço antes da aterrissagem. Saltar repetidamente sem pausa também puxa o ar fora de hora e deixa os tornozelos bambos quando a prancha balança.
 **Contramedida:** Cortar o espaço de pouso no assoalho com lanças cruzadas ou derrubar as caixas que servem de degrau prende a saltadora longe do grupo. Soprar fumaça pesada pra cima ainda ofusca o alvo e atrapalha a mira das picadas no ar.
 **Assinatura em cena:** O respiro vibra leve como assobio de flauta fina enquanto um pó roxo discreto fica boiando atrás dos saltos. O pano da capa abre em asas curtas antes de a ponta da bota quase não fazer ruído nas tábuas secas.
-**Quem usa:** Shinobu Kocho
+**Quem usa:** Emília Malva
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-19 — Voo da Libélula
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** A trajetória comprimida deixa o fio estreito muito exposto a choques laterais capazes de entortar ou quebrar a ponta da espada. O desgaste cardíaco dispara depois de uma descarga tão rápida, exigindo vários respiros fundos pra acalmar o tremor nos dedos.
 **Contramedida:** Aparar em ângulo com sabre largo ou prancha grossa desvia a ponta fina pro vazio e abre espaço pra pegar a usuária no embalo. Atirar um balde de areia fina ou óleo no chão também atrapalha o arranque reto na hora crítica.
 **Assinatura em cena:** Um sopro agudo lembra asas finas batendo frenéticas junto ao ouvido antes do rastro violeta atravessar o espaço vazio. O ar treme em pontos curtos e deixa um perfume adocicado que embrulha o estômago de quem respira perto.
-**Quem usa:** Shinobu Kocho
+**Quem usa:** Emília Malva
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-20 — Ferrão da Centopeia
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** O zigue-zague alucinante tritura ligamentos de joelho e tornozelo, deixando os dois membros bambos e inflamados por dias depois da carga. Caso a madeira estufe ou um tranco inesperado de onda quebre o último apoio, a ponta perde o rumo e a lutadora tomba esgotada.
 **Contramedida:** Transformar o piso em lama grossa, despejar cordas enroladas ou quebrar tábuas do trajeto mata a tração que alimenta o zigue-zague. Não tentar acompanhar as curvas de vista: basta proteger a frente com obstáculo maciço e punir a parada brusca.
 **Assinatura em cena:** Estalos secos de tábuas partindo correm em serpente pelo convés até o assobio agudo estourar junto com o perfume sufocante de glicínia. Um único risco brilhante perfura o ar quieto e deixa lascas finas girando no vazio atrás da lâmina.
-**Quem usa:** Shinobu Kocho
+**Quem usa:** Emília Malva
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-21 — Pilar Firme de Rocha
@@ -198,7 +198,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** O ferro cobra braços calejados, ombros saudáveis e bastante pátio livre pra corrente não enroscar em mastro, vela ou lanterna baixa. Se a bola morder madeira úmida ou engatar na corrente de uma âncora, recolher a arma vira esforço exaustivo sob fogo inimigo.
 **Contramedida:** Entrar em velocidade bem por dentro do raio largo da corrente transforma a arma pesada em trambolho difícil de voltar perto do peito. Amarrar o elo com gancho ou arpão de corda durante a volta também trava o giro antes da próxima pancada.
 **Assinatura em cena:** O assobio pesado do fôlego se mistura ao ruído grave de elos de aço arrastando no ar até estremecer as tábuas sob os pés. Quando a bola cruza a névoa, lascas e pó salgado saltam longe como martelo batendo em bigorna quente.
-**Quem usa:** Gyomei Himejima
+**Quem usa:** Benedito Sino
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-23 — Parede de Granito Giratória
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Manter tanto ferro pesado girando sem queda consome o fôlego brutalmente e rasga a pele dos ombros se durar além de poucos minutos seguidos. Em espaço confinado entre vigas, o próprio círculo destrói cordas, lanternas e o teto que mantém a proteção de pé.
 **Contramedida:** Ficar a distância segura disparando rajadas leves e obrigando o guerreiro a girar no vazio esgota o ar sem encarar o aço. Jogar cabos pesados de vela ou âncora dentro do giro também emperra os elos e interrompe a parede na força bruta.
 **Assinatura em cena:** Faíscas brancas saltam contínuas dos elos e um vendaval seco empurra capas, chapéus e água da chuva pra longe da roda. O chão inteiro vibra grave no compasso do respiro fundo que ecoa quase acima do estalo das ondas.
-**Quem usa:** Gyomei Himejima
+**Quem usa:** Benedito Sino
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles
 
 ## SER-TEC-24 — Estrondo do Arco de Pedra
@@ -216,5 +216,5 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** O esforço extremo esmaga ombros, coluna e o fôlego até forçar pausa longa com os braços trêmulos e incapazes de erguer a corrente de novo. Se errar o ponto no meio da fumaça, o golpe ainda arrebenta parte do próprio trapiche ou afunda o tabuado onde o usuário apoia o peso.
 **Contramedida:** Ler o preparo de ombros e correr rápido pra fora do alcance máximo da corrente é o único jeito de escapar inteiro antes do encontro. Desmantelar o ponto de apoio sob as botas ou cegar com fumaça densa força o aço a descarregar fora da mira.
 **Assinatura em cena:** Um silvo baixo e rouco precede o instante em que a corrente estica reta e apaga qualquer conversa no cais inteiro. O chão estremece como tremor de terra quando o ferro desce, erguendo poeira alta, cheiro de pedra lascada e um eco surdo pela baía.
-**Quem usa:** Gyomei Himejima
+**Quem usa:** Benedito Sino
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles

@@ -76,8 +76,8 @@
 **Quem procura:** Os juízes veteranos da Cratera e escolas de artes marciais do Novo Mundo.
 **Descrição:** "Um sino pequeno de ferro escurecido com cabo envolto em pano branco gasto. Um toque basta para o ar em volta parecer quieto por um segundo."
 
-## TKI-ITM-01 — Bastão Vermelho de Madeira
-`tipo: arma · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+## TKI-ITM-01 — Vara de Jacarandá Vivo
+`original: sim · tipo: arma · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** arma
 **Sistema:** ki
 **Origem:** Montanha Paozu (Vales Verdes)
@@ -89,12 +89,12 @@
 **Aparência:** Haste de jacarandá escuro com veios claros e virolas finas de latão nas duas pontas.
 **Fonte:** criação do jogo
 
-## TKI-ITM-02 — Semente Verde de Korin
-`tipo: consumivel · sistema: ki · rank: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+## TKI-ITM-02 — Castanha de Alento do Pilar
+`original: sim · tipo: consumivel · sistema: ki · rank: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** consumivel
 **Sistema:** ki
-**Origem:** Base de Korin (Pilar Alto)
-**Quem usa:** Guardas do pilar e quem o velho Korin julgar digno.
+**Origem:** Base de Muriti (Pilar Alto)
+**Quem usa:** Guardas do pilar e quem o velho Muriti julgar digno.
 **Feito por:** Horta seca do topo
 **Efeito:** Uma só mastigada devolve fôlego e acalma corpo moído de combate em questão de instantes.
 **Custo e limite:** Sai pouca safra por estação; não ensina técnica nova nem tira cicatriz antiga.
@@ -102,21 +102,21 @@
 **Aparência:** Castanha pequena e rugosa cor de oliva, guardada num canudo de junco tampado com cera de abelha.
 **Fonte:** criação do jogo
 
-## TKI-ITM-03 — Estojo Simples de Cápsulas
-`tipo: ferramenta · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+## TKI-ITM-03 — Marmita de Travas de Cais
+`original: sim · tipo: ferramenta · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** ferramenta
 **Sistema:** ki
 **Origem:** Capital do Oeste (Cais Cápsula)
 **Quem usa:** Exploradores, mecânicos e patrões de lancha.
-**Feito por:** Corporação Cápsula
+**Feito por:** Oficinas do Casco Dobrável
 **Efeito:** Comprime ração seca, lona e ferramenta leve em cilindros curtos fáceis de levar no bolso.
 **Custo e limite:** Salitre acumulado trava a mola e deixa o dono sem água no meio do mato.
 **Falsificação:** Latão mole entorta o pino logo na segunda abertura.
 **Aparência:** Marmita cilíndrica verde-oliva com alça de couro cru, duas travas laterais e divisórias secas por dentro.
 **Fonte:** criação do jogo
 
-## TKI-ITM-04 — Radar Redondo de Pulso
-`tipo: ferramenta · sistema: ki · rank: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+## TKI-ITM-04 — Sonda de Chifre de Boia
+`original: sim · tipo: ferramenta · sistema: ki · rank: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** ferramenta
 **Sistema:** ki
 **Origem:** Capital do Oeste (Cais Cápsula)
@@ -128,8 +128,8 @@
 **Aparência:** Aparelho quadrado de resina marrom com visor pequeno, ponteiro vermelho e manivela lateral de corda.
 **Fonte:** criação do jogo
 
-## TKI-ITM-05 — Quimono Laranja de Treino
-`tipo: comum · sistema: ki · rank: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+## TKI-ITM-05 — Jaleco de Algodão Cru de Treino
+`original: sim · tipo: comum · sistema: ki · rank: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** comum
 **Sistema:** ki
 **Origem:** Ilha Kame do Coqueiro

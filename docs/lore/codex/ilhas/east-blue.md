@@ -14,7 +14,7 @@
 
 ## EB-001 — Enseada da Bruma Serena
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: qg_marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
+**Autoridade:** Forte Central da Armada (alta patente e defesa pesada)
 **Conflito atual:** Faltou madeira tratada no estaleiro do quartel, e o preço do reparo nas docas subiu para todo capitão que atraca.
 **História:** A enseada se esconde atrás de anéis de recife que obrigam cada navio a entrar por um canal estreito, vigiado da torre do quartel. A vila cresceu dividida entre famílias mercantes rivais, e até hoje cada bairro tem seu próprio cais. Na taverna da praça, quem paga a rodada ou vence a queda de braço ganha a palavra.
 **Boato:** Um velho estivador jura que o quartel guarda pranchas de madeira tratada num depósito lacrado e só solta para quem tem amigo de farda.
@@ -3062,13 +3062,13 @@ Códex: `sn-10`, `LOC-012`, `MYS-008`, `ITEM-001`, `CHAR-002`
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **East Blue** · faixa E–C · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Buggy manda na vila. Depois, Buggy foge derrotado, a vila respira e a ruiva da doca some junto com um bando de chapéu de palha.  
+Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Félix Palheta manda na vila. Depois, Félix Palheta foge derrotado, a vila respira e a ruiva da doca some junto com um bando de chapéu de palha.  
 
 **Aparência.** Casas de telhado vermelho sobem o morro atrás de pomares de laranja, mas metade das fachadas tá marcada de fuligem e tábua pregada às pressas. As ruas perto da praça ficam vazias quando o sino da tarde bate e uma bandeira de nariz pintado sobe no mastro central.
 
 **Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Akuma no Mi raríssima). O porto virou base temporária de um pirata barulhento que assusta civis com truques de corpo partido e canhão de pólvora pesada.
 
-**Quem manda.** Buggy e seu bando cobram comida, bebida e silêncio da praça enquanto o prefeito tenta manter os moradores vivos longe do cais.
+**Quem manda.** Félix Palheta e seu bando cobram comida, bebida e silêncio da praça enquanto o prefeito tenta manter os moradores vivos longe do cais.
 
 **Gente comum.**
 
@@ -3076,7 +3076,7 @@ Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Buggy manda na vil
 2. **Dona Clara**, padeira. Quer achar o cachorro da rua que sumiu quando o canhão disparou na doca. Segredo: entrega pão duro pro bando de propósito e guarda a massa boa pros feridos escondidos no porão.
 3. **Tiago**, aprendiz de tanoeiro. Quer roubar um bote e avisar o posto da Marinha mais próximo. Segredo: já soltou as amarras de dois barris de pólvora do bando pra molharem na maré alta.
 
-**Com poder.** **Buggy (obra: One Piece)** · Capitão/Carismático · Akuma no Mi Paramecia (estágio 2) · rank C. Divide o corpo no ar e faz espetáculo pra esconder o medo de quem bate sem cair no blefe.
+**Com poder.** **Félix Palheta (obra: One Piece)** · Capitão/Carismático · Akuma no Mi Paramecia (estágio 2) · rank C. Divide o corpo no ar e faz espetáculo pra esconder o medo de quem bate sem cair no blefe.
 
 **Conflito.** O bando exige imposto de guerra em ouro até o pôr do sol ou promete derrubar a fileira de casas da praça com uma bala especial. Enfrentar na praça coloca civis na linha de fogo; negociar custa suprimento e dá tempo pro cerco fechar.
 
@@ -3143,7 +3143,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 2. **Chico Rede**, pescador de tarrafa. Quer consertar o barco antes da época da cavala. Segredo: vende peixe fresco todo domingo num banco de areia no meio do nada pra um velho que paga com moeda antiga.
 3. **Luana**, aprendiz de cozinha. Quer juntar dinheiro pra estudar em cidade grande e ver as engenhocas de cápsula da família rica do continente. Segredo: treina sozinha de madrugada copiando os golpes que vê no pátio e já rachou uma tábua com a palma.
 
-**Com poder.** **Yamcha (obra: Dragon Ball)** · Combatente/Lutador · Ki (estágio 2) · rank C. Ex-bandido de duna que hoje vive entre torneios e bicos de escolta; bate rápido e sente ki à distância, mas perde o foco quando confia demais na própria fama.
+**Com poder.** **Ramiro Freitas (obra: Dragon Ball)** · Combatente/Lutador · Ki (estágio 2) · rank C. Ex-bandido de duna que hoje vive entre torneios e bicos de escolta; bate rápido e sente ki à distância, mas perde o foco quando confia demais na própria fama.
 
 **Conflito.** Um coletor de apostas de porto vizinho chegou querendo transformar o pátio num ringue fechado e tá ameaçando quebrar os barcos de pesca se os lutadores não entregarem a próxima luta. Recusar gera briga na areia; aceitar mancha o nome do templo e puxa olho grande de cartel.
 
@@ -3173,12 +3173,12 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Gente comum.**
 
 1. **Mr. Satan (obra: Dragon Ball)**, civil (lutador de palco). Quer manter o cinturão e os patrocinadores sem nunca pisar no tatame com alguém que solta luz da mão. Segredo: paga em silêncio um médico de beco pra ajeitar a coluna travada antes de cada aparição pública.
-2. **Bulma (obra: Dragon Ball)**, civil (inventora). Quer testar um radar de campo energético compacto sem a Marinha confiscar o protótipo. Segredo: está no porto rastreando uma assinatura estranha de energia que cruzou o East Blue há quatro dias e sumiu perto do mar aberto.
+2. **Lídia Mesquita (obra: Dragon Ball)**, civil (inventora). Quer testar um radar de campo energético compacto sem a Marinha confiscar o protótipo. Segredo: está no porto rastreando uma assinatura estranha de energia que cruzou o East Blue há quatro dias e sumiu perto do mar aberto.
 3. **Seu Osvaldo**, bilheteiro da arena. Quer aposentar sem dever nada pros agiotas do cais. Segredo: vende vinte entradas falsas por noite pra pagar o remédio do neto.
 
-**Com poder.** **Videl (obra: Dragon Ball)** · Combatente/Lutador · Ki (estágio 2) · rank C. Patrulha os becos do porto por conta própria e já consegue erguer o corpo do chão por poucos segundos; não tolera trapaça nem pirata folgado.
+**Com poder.** **Débora Balbino (obra: Dragon Ball)** · Combatente/Lutador · Ki (estágio 2) · rank C. Patrulha os becos do porto por conta própria e já consegue erguer o corpo do chão por poucos segundos; não tolera trapaça nem pirata folgado.
 
-**Conflito.** Uma quadrilha de apostadores comprou metade dos juízes do torneio e sequestrou o ferreiro que conserta os sinos pra atrasar a abertura enquanto limpa o cofre das apostas. Entrar na briga chama atenção da prefeitura e da Videl; lucrar por fora queima a reputação no porto.
+**Conflito.** Uma quadrilha de apostadores comprou metade dos juízes do torneio e sequestrou o ferreiro que conserta os sinos pra atrasar a abertura enquanto limpa o cofre das apostas. Entrar na briga chama atenção da prefeitura e da Débora Balbino; lucrar por fora queima a reputação no porto.
 
 **Boato no porto.** Os velhos do torneio juram que, muitos torneios atrás, um menino de cauda e cabelo espetado ganhou a final comendo mais do que lutava e sumiu no mar. Dizem que hoje ele é homem feito no Novo Mundo, e que lá ninguém fala o nome dele sem baixar a voz.
 **História (lore nova):**
@@ -3459,7 +3459,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Fonte:** bleach.fandom.com/wiki/Rukongai
 
 ## DOJ-ILH-porto-de-karakura-velha — Porto de Karakura Velha
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Fullbringers dos Portos · tier: D–B · tipo: ilha · coleção: DOJOS_ILHAS`
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Oficina dos Pertences Velhos dos Portos · tier: D–B · tipo: ilha · coleção: DOJOS_ILHAS`
 **Autoridade:** Conselho mercantil e patrulha discreta
 **Economia:** Lojas de esquina, ferragens, remédios urbanos e fretes leves
 **Conflito atual:** Espíritos soltos assustam pescadores noturnos sem que o povo saiba o motivo.

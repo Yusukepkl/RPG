@@ -14,8 +14,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Cão grande peludo cinzento claro de olhar melancólico parado perto de barril gasto de madeira para escala.
 **Fonte:** adaptacao/oficinas-da-troca
 
-## OFI-BST-quimera-urso-briggs — Urso Blindado de Briggs
-`mar: North Blue · bioma: nevada · tier: S · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_BESTIARIO`
+## OFI-BST-quimera-urso-briggs — Plantígrado de Gelo dos Túneis
+`original: sim · mar: North Blue · bioma: nevada · tier: S · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_BESTIARIO`
 **Rumor:** Empurra tora gelada ribanceira abaixo como se fosse graveto na nevasca fechada.
 **Lore confirmada:** Fera de ombro largo vista quase sempre perto das galerias secas fora da muralha do norte.
 **Ecologia:** Dormita em túneis abrigados do vento cortante ao lado das rotas de ferro.

@@ -1,7 +1,7 @@
 [
   {
     "id": "OFI-ITM-01",
-    "nome": "Relógio de Prata de Estado",
+    "nome": "Medalha de Balança Oficial",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Relógio redondo de prata clara aberto ao lado de corrente fina enrolada sobre pergaminho amarelado gasto, gravura geométrica discreta na tampa sob luz lateral suave, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "OFI-ITM-02",
-    "nome": "Luva Branca de Ignição",
+    "nome": "Dedeiras de Pederneira Seca",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Luva clara justa com pequeno círculo geométrico riscado no dorso e costuras reforçadas apoiada plana sobre pano cru dobrado limpo sob luz natural branda, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "OFI-ITM-04",
-    "nome": "Braço Simples de Automail",
+    "nome": "Prótese de Catraca e Latão",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
     "aparencia": "Prótese articulada completa em aço claro polido e detalhes de latão com dobradiças precisas apoiada sobre tábua de carvalho escura gasta, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",

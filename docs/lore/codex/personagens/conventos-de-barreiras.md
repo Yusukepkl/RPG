@@ -23,8 +23,8 @@
 - Nenhum pedido é obrigatório: se o capitão ignorar, a rotina segue com custo real na vida de cada um.
 - Blocos de até 150 palavras feitos para a IA narradora povoar portos do Convento com rostos concretos.
 
-## CAN-NOBARA-KUGISAKI — Nobara Kugisaki
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
+## CAN-NOBARA-KUGISAKI — Rina Ozawa
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
@@ -34,10 +34,10 @@ Rank: C · Região: West Blue · Papel: Aprendiz vinda do interior; luta com mal
 **Trato:** Desconhecido: mede a bota e a cara de cima abaixo. Aliado: implica mas cobre as costas. Inimigo: enfrenta com deboche duro.
 - "Você chama esse toldo furado de barreira? Sai do meio que eu cravo dois pregos e resolvo antes da chuva!"
 - "Não me pede calma quando tem bicho nojento melando o meu dia de folga no cais. Anda logo com isso!"
-<!-- dados: {"_col":"NPC_BANK","_ord":41,"id":"CAN-NOBARA-KUGISAKI","name":"Nobara Kugisaki","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":41,"id":"CAN-NOBARA-KUGISAKI","name":"Rina Ozawa","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
-## CAN-PANDA — Panda
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
+## CAN-PANDA — Gorobei
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
@@ -47,10 +47,10 @@ Rank: C · Região: West Blue · Papel: Boneco de estaleiro movido por selo anti
 **Trato:** Desconhecido: quebra o gelo com uma piada seca. Aliado: segura a onda e dá conselho franco. Inimigo: bate pesado sem perder a voz calma.
 - "Pode encostar perto, eu não solto lasca à toa. Só pede pro seu bando não riscar nome na minha costela com canivete."
 - "Gente de carne adora arrumar problema onde bastava uma corda firme. Bora limpar esse píer antes que acorde o quarteirão."
-<!-- dados: {"_col":"NPC_BANK","_ord":42,"id":"CAN-PANDA","name":"Panda","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"corpo amaldiçoado","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":42,"id":"CAN-PANDA","name":"Gorobei","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"corpo amaldiçoado","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
-## CAN-YUJI-ITADORI — Yuji Itadori
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+## CAN-YUJI-ITADORI — Haruki Endo
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
@@ -60,10 +60,10 @@ Rank: B · Região: Grand Line · Papel: Rapaz de força fora da curva que carre
 **Trato:** Desconhecido: ajuda antes de perguntar o nome. Aliado: entra na frente do golpe sem pensar. Inimigo: fecha a cara quando ferem civil.
 - "Tá inteiro aí? Se a maré baixar e esse beco escurecer, leva a turma pro lado do farol que eu seguro o fundo."
 - "Não me interessa quem te pagou pra entrar aqui. Bater em quem só tá descarregando peixe não tem desculpa."
-<!-- dados: {"_col":"NPC_BANK","_ord":43,"id":"CAN-YUJI-ITADORI","name":"Yuji Itadori","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":43,"id":"CAN-YUJI-ITADORI","name":"Haruki Endo","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-MEGUMI-FUSHIGURO — Megumi Fushiguro
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+## CAN-MEGUMI-FUSHIGURO — Kaito Taniguchi
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
@@ -73,10 +73,10 @@ Rank: B · Região: Grand Line · Papel: Exorcista que chama bichos feitos de pe
 **Trato:** Desconhecido: calado e de olho no beco. Aliado: protege reclamando o caminho todo. Inimigo: calcula o ângulo e ataca sem aviso.
 - "Não enfia o pé nesse trapiche sem saber o que tá bufando embaixo das tábuas. Sem corda pronta, fica pra trás."
 - "Não escolho quem salvo por bolso cheio, mas também não vou afundar por teimosia de estranho."
-<!-- dados: {"_col":"NPC_BANK","_ord":44,"id":"CAN-MEGUMI-FUSHIGURO","name":"Megumi Fushiguro","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":44,"id":"CAN-MEGUMI-FUSHIGURO","name":"Kaito Taniguchi","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-KENTO-NANAMI — Kento Nanami
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-KENTO-NANAMI — Saburo Arai
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
@@ -86,10 +86,10 @@ Rank: A · Região: Grand Line · Papel: Ex-escrivão de alfândega; luta com ho
 **Trato:** Desconhecido: educado e distante. Aliado: pega o trecho mais sujo pra poupar novato. Inimigo: corta exato onde dói mais.
 - "Tenho quarenta minutos antes do sino da alfândega. Se tem algo sério pra tratar, abre pelo prejuízo."
 - "Quem já pagou boleto de inverno resolve o estrago pros mais novos não pagarem. Fica atrás do cabo e me deixa trabalhar."
-<!-- dados: {"_col":"NPC_BANK","_ord":45,"id":"CAN-KENTO-NANAMI","name":"Kento Nanami","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":45,"id":"CAN-KENTO-NANAMI","name":"Saburo Arai","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-AOI-TODO — Aoi Todo
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-AOI-TODO — Tadashi Honma
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
@@ -99,10 +99,10 @@ Rank: A · Região: Grand Line · Papel: Lutador imprevisível que troca de luga
 **Trato:** Desconhecido: abre com pergunta atravessada. Aliado: leal até o exagero. Inimigo: atropela quem responde com mentira.
 - "Antes da primeira pancada: qual é a coisa que você não vende nem com a barriga roncando de fome no porão?"
 - "Resposta fria demais pro meu gosto! Vamos ver se esse soco tem mais verdade que tua língua."
-<!-- dados: {"_col":"NPC_BANK","_ord":46,"id":"CAN-AOI-TODO","name":"Aoi Todo","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":46,"id":"CAN-AOI-TODO","name":"Tadashi Honma","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-MAKI-ZENIN — Maki Zenin
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-MAKI-ZENIN — Ayumi Hasegawa
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
@@ -112,10 +112,10 @@ Rank: A · Região: Grand Line · Papel: Nasceu sem reserva de energia; vence co
 **Trato:** Desconhecido: checa a postura e o cabo da arma. Aliado: pesada no treino, leal no aperto. Inimigo: parte pro corte direto.
 - "Você confia demais em truque invisível e segura essa haste como se fosse remo de passeio. Tenta parar meu golpe no braço."
 - "Se veio bancar fidalgo dono da enseada, bateu no porto errado. Abre espaço ou volta pro bote."
-<!-- dados: {"_col":"NPC_BANK","_ord":47,"id":"CAN-MAKI-ZENIN","name":"Maki Zenin","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":47,"id":"CAN-MAKI-ZENIN","name":"Ayumi Hasegawa","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-MAHITO — Mahito
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-MAHITO — Torquês
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Entidade que torce e remenda a carne de quem encosta.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Entidade que torce e remenda a carne de quem encosta.
@@ -125,10 +125,10 @@ Rank: S · Região: Grand Line · Papel: Entidade que torce e remenda a carne de
 **Trato:** Desconhecido: curiosidade perigosa. Aliado: trata como ferramenta de um dia só. Inimigo: ri enquanto aperta o laço.
 - "Engraçado como vocês se agarram ao desenho da própria mão. Será que a coragem aguenta se eu virar esse cotovelo ao contrário?"
 - "Não fecha a cara não! Eu só quero conferir o barulho que faz quando o medo fura a barriga."
-<!-- dados: {"_col":"NPC_BANK","_ord":48,"id":"CAN-MAHITO","name":"Mahito","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":48,"id":"CAN-MAHITO","name":"Torquês","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
 
-## CAN-TOJI-FUSHIGURO — Toji Fushiguro
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · estágio: 0 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-TOJI-FUSHIGURO — Daisuke Taniguchi
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · estágio: 0 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
@@ -138,10 +138,10 @@ Rank: S · Região: Grand Line · Papel: Matador contratado sem energia alguma, 
 **Trato:** Desconhecido: nem vira o rosto sem prata na mesa. Aliado: só dura enquanto o saco tilinta. Inimigo: golpe curto sem conversa.
 - "Quanto te pagaram pra ficar plantado nessa prancha? Se for menos que minha diária, sai pro lado."
 - "Gente cheia de aura faz alarde demais antes de bater. Quando nota minha bota no convés, já acabou."
-<!-- dados: {"_col":"NPC_BANK","_ord":49,"id":"CAN-TOJI-FUSHIGURO","name":"Toji Fushiguro","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":49,"id":"CAN-TOJI-FUSHIGURO","name":"Daisuke Taniguchi","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
-## CAN-YUTA-OKKOTSU — Yuta Okkotsu
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+## CAN-YUTA-OKKOTSU — Takumi Ogawa
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
@@ -151,10 +151,10 @@ Rank: SS · Região: Novo Mundo · Papel: Exorcista de reserva imensa, acompanha
 **Trato:** Desconhecido: cortês e cauteloso. Aliado: assume a frente da prancha. Inimigo: frio e rápido se ameaçarem civil.
 - "Desculpa se o ar ficou pesado em volta, às vezes escapa. Precisam de mão pra segurar essa carga no trapiche?"
 - "Eu preferia resolver na conversa, mas se continuar apontando aço pro povo da feira, eu paro você agora."
-<!-- dados: {"_col":"NPC_BANK","_ord":50,"id":"CAN-YUTA-OKKOTSU","name":"Yuta Okkotsu","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":50,"id":"CAN-YUTA-OKKOTSU","name":"Takumi Ogawa","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
-## CAN-SATORU-GOJO — Satoru Gojo
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+## CAN-SATORU-GOJO — Muneo Iwashita
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
@@ -164,10 +164,10 @@ Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; n
 **Trato:** Desconhecido: brinca como velho conhecido de porto. Aliado: protege sem fazer alarde. Inimigo: desprezo tranquilo.
 - "Calma lá que acabei de coar um bule de café na cozinha do cais. Qual é o rolo que pôs todo mundo em fila?"
 - "Pode testar o braço nessa barreira até escurecer. Só avisa quando cansar pra eu voltar pro convés."
-<!-- dados: {"_col":"NPC_BANK","_ord":51,"id":"CAN-SATORU-GOJO","name":"Satoru Gojo","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":51,"id":"CAN-SATORU-GOJO","name":"Muneo Iwashita","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","especialista"]} -->
 
-## CAN-RYOMEN-SUKUNA — Ryomen Sukuna
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
+## CAN-RYOMEN-SUKUNA — Reizan
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
 **Papel:** Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
 **Voz (lore nova):**
 Rank: SSS · Região: Inferno (selado) · Papel: Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
@@ -177,7 +177,7 @@ Rank: SSS · Região: Inferno (selado) · Papel: Soberano antigo das maldições
 **Trato:** Desconhecido: desprezo aberto. Aliado: só aguenta quem serve. Inimigo: retalha sem pressa.
 - "Você remou com esse corpo mole até aqui só pra puxar conversa? Faz tempo que não vejo tanta falta de juízo."
 - "Ajoelha ou tenta me cortar. Tanto faz: qualquer uma das duas me ocupa uns três segundos."
-<!-- dados: {"_col":"NPC_BANK","_ord":52,"id":"CAN-RYOMEN-SUKUNA","name":"Ryomen Sukuna","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Inferno","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":true,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":52,"id":"CAN-RYOMEN-SUKUNA","name":"Reizan","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Inferno","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":true,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
 ## NPC-009 — Haruki Nishi
 `cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · local: LOC-006 · coleção: NPC_BANK`
@@ -301,24 +301,24 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Papel:** Dona de casa de caldos; quer manter o salão calmo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":23,"id":"PESSOA-NILZA-QUEIROZ","name":"Nilza Queiroz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de casa de caldos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":47,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
-## CON-CAN-suguru-geto — Suguru Geto
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-suguru-geto — Kazuma Fukuda
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Cais dos Amuletos Rotos / Rotas Ocultas)
 **Ilha:** Cais dos Amuletos Rotos / Rotas Ocultas
-**Facção:** Seguidores de Geto
+**Facção:** Procissão da Fumaça Branca
 **Classe e poder:** Capitão/Estrategista · Manipulação de maldições
 **Aparência:** Homem corpulento de meia-idade, pele morena clara, cabelo castanho-escuro muito curto com têmporas grisalhas, barba rala aparada e olhos pretos fundos. Veste casaco naval azul-escuro sem gola sobre camisa clara de linho e cordão de contas de osso no punho, parado num cais de pedra úmido sob névoa rasa.
 **Voz:** Baixa, cansada e cortês; não levanta o tom nem quando anuncia coisa dura.
 **Gesto:** Corre o polegar pelas contas de osso no punho antes de responder.
 **Quer / Evita:** Abrir um abrigo fechado só pra gente do ofício / continuar enterrando aprendiz por susto de civil.
 **Trato:** Educado com jovens, quente com quem segue seu bando, frio e implacável com quem cospe no seu povo.
-**Laços:** Satoru Gojo e Shoko Ieiri.
+**Laços:** Muneo Iwashita e Haruna Takahashi.
 **Fala 1:** Falo baixo por costume, mas já enterrei gente demais por causa de medo alheio. Escolhe bem de que lado da cortina vai ficar.
 **Fala 2:** O amargor de carregar cada praga que o porto joga fora não sai nunca da boca. Não cobra paciência depois que a água virou.
 **Fonte:** criação do jogo
 
-## CON-CAN-kenjaku — Kenjaku
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-kenjaku — Sogen Wakabayashi
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Usurpadores das Colônias
@@ -328,13 +328,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Risca a pedra úmida com um pedaço de giz cinza enquanto faz perguntas.
 **Quer / Evita:** Ver que misturas estranhas brotam quando uma barreira rompe / deixar trabalho velho morrer pela metade.
 **Trato:** Puxa conversa com qualquer estranho, descarta aliado gasto sem pena, seca e dura em briga.
-**Laços:** Tengen e Choso.
+**Laços:** Yorimasa e Hideo Tsutsui.
 **Fala 1:** As gerações passam e todo cais levanta o mesmo muro jurando que não cai. Me conta o que você jura que tá protegendo.
 **Fala 2:** Não fecha a cara só porque abri uma comporta que ninguém quis testar. Curiosidade cobra caro, mas ensina melhor que sermão.
 **Fonte:** criação do jogo
 
-## CON-CAN-toge-inumaki — Toge Inumaki
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
+## CON-CAN-toge-inumaki — Kiyoshi Hanada
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
@@ -344,13 +344,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Dá dois toques leves no apito de madeira e assente com o queixo.
 **Quer / Evita:** Defender os colegas sem ferir ninguém com a voz / abrir a boca sem cuidado no meio da feira.
 **Trato:** Amigo e brincalhão com o bando, firme e ligeiro quando a briga aperta.
-**Laços:** Yuta Okkotsu, Panda e Maki Zenin.
+**Laços:** Takumi Ogawa, Gorobei e Ayumi Hasegawa.
 **Fala 1:** Nó de correr. Estibordo, maré rasa.
 **Fala 2:** Vento de proa... ancora!
 **Fonte:** criação do jogo
 
-## CON-CAN-hakari-kinji — Hakari Kinji
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Grand Line · coleção: CONVENTOS_CANON`
+## CON-CAN-hakari-kinji — Junpei Noda
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Grand Line · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Porto de Shibuya Velha / Docas Clandestinas)
 **Ilha:** Porto de Shibuya Velha / Docas Clandestinas
 **Facção:** Independente (ex-Mosteiro)
@@ -360,13 +360,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Sacode os dados de osso no punho fechado e estala a língua.
 **Quer / Evita:** Tocar sua casa de apostas longe do conselho / engolir ordem falsa de velho engravatado.
 **Trato:** Boa praça com quem tem coragem, largo com gente leal, pesado contra quem trapaça.
-**Laços:** Yuta Okkotsu e uma sócia da casa de apostas.
+**Laços:** Takumi Ogawa e uma sócia da casa de apostas.
 **Fala 1:** Quando o canal fecha e a moeda some é que a rodada fica gostosa de verdade. Senta na banca ou dá licença.
 **Fala 2:** Não sigo regra escrita por quem nunca tomou respingo frio na cara. Aqui manda quem aguenta o fôlego até a última virada.
 **Fonte:** criação do jogo
 
-## CON-CAN-choso — Choso
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-choso — Hideo Tsutsui
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia do Abismo Sul)
 **Ilha:** Colônia do Abismo Sul
 **Facção:** Errante aliado dos jovens
@@ -376,13 +376,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Aperta o pulso marcado contra a própria costela e fecha os olhos por um segundo.
 **Quer / Evita:** Manter os irmãos inteiros custe o que custar / ver alguém tratar os menores como isca.
 **Trato:** Quieto com estranhos, dedicado ao extremo aos irmãos, brutal com quem encosta na família.
-**Laços:** Yuji Itadori e Kenjaku.
+**Laços:** Haruki Endo e Sogen Wakabayashi.
 **Fala 1:** Não ligo pra bandeira nem pra arca cheia nesse porto. Só me diz se viu algum dos meus irmãos cruzando a ponte.
 **Fala 2:** Irmão mais velho segura qualquer carga pro mais novo dormir quente. Quem esquecer isso acerta a conta comigo.
 **Fonte:** criação do jogo
 
-## CON-CAN-mei-mei — Mei Mei
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-mei-mei — Tomoko Sagara
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Cais dos Amuletos Rotos)
 **Ilha:** Cais dos Amuletos Rotos
 **Facção:** Mercenários do Véu
@@ -392,13 +392,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Alinha três moedas no pano dobrado sem parar de sorrir.
 **Quer / Evita:** Juntar caixa e nunca depender de porto alheio / trabalhar de graça por drama dos outros.
 **Trato:** Cortês com quem paga em dia, fria no cálculo com todos, rápida e letal depois que fecha o valor.
-**Laços:** Satoru Gojo e um irmão caçula que leva os recados.
+**Laços:** Muneo Iwashita e um irmão caçula que leva os recados.
 **Fala 1:** Agradeço o elogio, mas palavra boa não calafeta convés nem enche saco de farinha. Mostra a prata antes de seguir.
 **Fala 2:** Tudo fica leve quando você tira o teatro da mesa. Quer serviço limpo? Paga adiantado e dorme em paz.
 **Fonte:** criação do jogo
 
-## CON-CAN-nanako-e-mimiko — Nanako e Mimiko
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · coleção: CONVENTOS_CANON`
+## CON-CAN-nanako-e-mimiko — Yuka e Naoko
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Porto das Tiras de Papel)
 **Ilha:** Porto das Tiras de Papel
 **Facção:** Seguidoras de Geto
@@ -408,13 +408,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** A mais nova encosta o ombro no braço da irmã sempre que alguém estranho chega perto.
 **Quer / Evita:** Seguir juntas honrando quem tirou as duas da rua / serem separadas ou virar piada de cais.
 **Trato:** Ariscas com forasteiro, coladas uma na outra, ácidas contra quem fala mal do grupo.
-**Laços:** Suguru Geto.
+**Laços:** Kazuma Fukuda.
 **Fala 1:** Para de encarar se não tem recado de verdade. Esse cais já cansou de gente xereta.
 **Fala 2:** Quem abriu a porta pra gente na tormenta merece respeito sempre. Dá licença que vamos voltar antes do aguaceiro.
 **Fonte:** criação do jogo
 
-## CON-CAN-jogo — Jogo
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-jogo — Borralho
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Cratera de Shibuya)
 **Ilha:** Cratera de Shibuya
 **Facção:** Espíritos do Desastre
@@ -424,13 +424,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Bate a vareta de ferro no chão fazendo subir cheiro de enxofre.
 **Quer / Evita:** Dar chão firme às maldições reais / ouvir gente chamá-las de conto pra assustar criança.
 **Trato:** Duro e agressivo com humano comum, só respeita quem aguenta calor de verdade.
-**Laços:** Hanami e Dagon.
+**Laços:** Alburno e Sargaço.
 **Fala 1:** Vocês pregam talismã em tábua podre e rezam pro monte dormir. Quando a crosta racha, não sobra nem o sino.
 **Fala 2:** Não quero desculpa nem simpatia de porto nenhum. Brasa não pergunta sobrenome antes de torrar.
 **Fonte:** criação do jogo
 
-## CON-CAN-hanami — Hanami
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-hanami — Alburno
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Ilhas de Mata Fechada)
 **Ilha:** Ilhas de Mata Fechada
 **Facção:** Espíritos do Desastre
@@ -440,13 +440,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Roça os dedos de cipó na lama úmida antes de soltar resposta.
 **Quer / Evita:** Guardar mata e mangue da cobiça dos estaleiros / assistir machado e fogo entrarem sem freio.
 **Trato:** Fria com lenhador armado, paciente com quem respeita o mato e os iguais.
-**Laços:** Jogo e Dagon.
+**Laços:** Borralho e Sargaço.
 **Fala 1:** Todo barco que derruba metade do mangue pra sair cheio de tora paga o juro na volta. Escuta a raiz enquanto dá tempo.
 **Fala 2:** Não começo na raiva, mas não recuo quando a serra morde o que ainda tá vivo.
 **Fonte:** criação do jogo
 
-## CON-CAN-dagon — Dagon
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Grand Line · coleção: CONVENTOS_CANON`
+## CON-CAN-dagon — Sargaço
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Grand Line · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Cratera de Shibuya / Recifes)
 **Ilha:** Cratera de Shibuya / Recifes
 **Facção:** Espíritos do Desastre
@@ -456,13 +456,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Afunda as mãos grossas na espuma e faz a poça inteira tremer.
 **Quer / Evita:** Vingar os companheiros e abrir o mar pro seu bando / ver os seus caçados em rede humana.
 **Trato:** Fechado com estranhos, unido aos companheiros de desastre, furioso quando provocam perda.
-**Laços:** Jogo e Hanami.
+**Laços:** Borralho e Alburno.
 **Fala 1:** Vocês pensam que o mar é só dos cascos de pinho que boiam em cima. A água guarda o rosto de quem afundou.
 **Fala 2:** Bate num dos meus e chama a ressaca inteira pra conversa. Não fica uma estaca seca quando vira a maré.
 **Fonte:** criação do jogo
 
-## CON-CAN-uraume — Uraume
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-uraume — Kazuha
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Servo do Rei das Maldições
@@ -472,13 +472,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Passa o dedo na borda apagada do braseiro sem levantar o rosto.
 **Quer / Evita:** Aplainar a rota pro antigo senhor / ouvir falta de jeito perto da mesa dele.
 **Trato:** Distante com estranhos, leal apenas ao seu senhor, cortante contra qualquer rival.
-**Laços:** Ryomen Sukuna e Kenjaku.
+**Laços:** Reizan e Sogen Wakabayashi.
 **Fala 1:** Tira essa bota cheia de barro do pátio e baixa a voz. A mesa aqui não foi posta pra gente de passagem.
 **Fala 2:** Geada boa não avisa quando racha o ferro. Se não trouxe serviço de peso, volta pro sol.
 **Fonte:** criação do jogo
 
-## CON-CAN-kusakabe-atsuya — Atsuya Kusakabe
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: West Blue · coleção: CONVENTOS_CANON`
+## CON-CAN-kusakabe-atsuya — Manabu Ishikawa
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: West Blue · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
@@ -488,45 +488,45 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Solta um suspiro comprido e desamarra a ponta do pano encerado da bainha.
 **Quer / Evita:** Bater ponto inteiro no fim da semana / assistir aprendiz morrer por ordem torta.
 **Trato:** Franco com colegas, protetor com novato, firme feito estaca quando a briga encosta.
-**Laços:** Utahime Iori e aprendizes do Mosteiro Costeiro de Tókio.
+**Laços:** Keiko Nishida e aprendizes do Mosteiro Costeiro de Tókio.
 **Fala 1:** Olha, ninguém me paga o bastante pra virar cantiga de cais. Mas se a criatura veio pros garotos, sai da frente.
 **Fala 2:** Quer segredo pra durar nesse ofício? Larga a pose de valente, firma o pé e fecha a guarda limpa.
 **Fonte:** criação do jogo
 
-## CON-CAN-naoya-zenin — Naoya Zenin
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · coleção: CONVENTOS_CANON`
+## CON-CAN-naoya-zenin — Shota Hasegawa
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Encosta do Sangue Seco)
 **Ilha:** Encosta do Sangue Seco
-**Facção:** Clã Zenin
+**Facção:** Casa da Encosta Seca
 **Classe e poder:** Combatente/Duelista · Velocidade de projeção
 **Aparência:** Homem alto e ombrudo de pele pálida, cabelo preto encaracolado cortado rente, bigode fino aparado e olhar de tédio impaciente. Veste sobrecasaca vinho de gola dura com botões de latão e botas lustrosas de couro preto, segurando um chicote curto de guarda enrolado na mão esquerda num corredor de pedra lavada.
 **Voz:** Afiada, impaciente e debochada; mede cada pessoa pelo berço e pelo passo.
 **Gesto:** Bate o cabo do chicote na palma aberta como quem apressa um criado.
 **Quer / Evita:** Tomar a cadeira principal do clã / ser passado pra trás por quem sempre olhou de cima.
 **Trato:** Insolente com estranho, seco com rival, rancoroso quando sai machucado.
-**Laços:** Maki Zenin e Toji Fushiguro.
+**Laços:** Ayumi Hasegawa e Daisuke Taniguchi.
 **Fala 1:** Você tá tão lento que dá pra fechar o frete antes do soco encostar. Não confunde teimosia com jeito pra briga.
 **Fala 2:** Regra antiga existe pra barrar gente sem calo na mão de sentar na cadeira errada. Guarda o palpite.
 **Fonte:** criação do jogo
 
-## CON-CAN-utahime-iori — Utahime Iori
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
+## CON-CAN-utahime-iori — Keiko Nishida
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Capela das Escadas de Ferro)
 **Ilha:** Capela das Escadas de Ferro
-**Facção:** Irmandade de Quioto
+**Facção:** Colégio do Sino Calado
 **Classe e poder:** Especialista/Suporte · Canto de reforço
 **Aparência:** Mulher alta e magra de pele clara, cabelo castanho-escuro na altura dos ombros solto sob um lenço azul-claro amarrado na testa e olhos firmes. Veste casaco de lã cinza sobre saia comprida azul-petróleo e carrega uma sineta de latão presa ao cinto diante de degraus gastos pela maresia.
 **Voz:** Dedicada, séria e pavio curto quando veterano vem atrapalhar a hora marcada.
 **Gesto:** Segura a sineta de latão parada com os dedos pra não tocar fora do tempo.
 **Quer / Evita:** Trazer as alunas vivas de volta à capela / aguentar brincadeira fora de hora no serviço.
 **Trato:** Atenta com aprendiz, franca com colega, rígida quando o rito começa.
-**Laços:** Satoru Gojo e Shoko Ieiri.
+**Laços:** Muneo Iwashita e Haruna Takahashi.
 **Fala 1:** Chega na hora, limpa a sola e ouve o recado inteiro antes de correr pro cais. Ninguém aqui tem paciência pra improviso.
 **Fala 2:** Não trabalho pra aparecer na gazeta. Trabalho pra garantir que meu bando desça inteiro quando a cortina abaixar.
 **Fonte:** criação do jogo
 
-## CON-CAN-shoko-ieiri — Shoko Ieiri
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
+## CON-CAN-shoko-ieiri — Haruna Takahashi
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
@@ -536,13 +536,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Empurra os óculos pro peito e aponta o banco de madeira sem levantar a cabeça.
 **Quer / Evita:** Segurar o estoque de atadura e os garotos de pé / costurar a mesma teimosia toda semana.
 **Trato:** Franca com todo paciente, leal aos velhos camaradas, ríspida com descuido.
-**Laços:** Satoru Gojo e Suguru Geto.
+**Laços:** Muneo Iwashita e Kazuma Fukuda.
 **Fala 1:** Poupa a história de como trincou a costela de novo. Senta ali, aperta o pano e me deixa trabalhar.
 **Fala 2:** Eu fecho corte e estanco sangue, não conserto cabeça dura. Se continuar caçando bicho maior, vai faltar linha no porto.
 **Fonte:** criação do jogo
 
-## CON-CAN-hiromi-higuruma — Hiromi Higuruma
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-hiromi-higuruma — Tetsuya Sugiyama
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Independente nas Colônias
@@ -552,13 +552,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Encosta a palma na alça do maço de madeira enquanto escuta o relato.
 **Quer / Evita:** Fazer a balança valer igual pra pobre e capitão rico / engolir sentença comprada.
 **Trato:** Respeitoso com gente comum, duro com mentiroso, justo mesmo na hora da briga.
-**Laços:** Yuji Itadori.
+**Laços:** Haruki Endo.
 **Fala 1:** Lei no papel só funciona enquanto todo mundo paga a mesma multa. Me dá os fatos crus sem enfeitar o canto.
 **Fala 2:** Não gosto de tirar o maço da correia, mas também não olho pro lado enquanto esmagam quem não tem defesa.
 **Fonte:** criação do jogo
 
-## CON-CAN-hajime-kashimo — Hajime Kashimo
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+## CON-CAN-hajime-kashimo — Ryoichi Katsura
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Combatente errante
@@ -568,15 +568,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Gira o arpão de cobre nos dedos fazendo o ar chiar baixinho.
 **Quer / Evita:** Topar com alguém que force todo o seu fôlego / desperdiçar tarde com fraco.
 **Trato:** Nem ouve conversa de imposto, direto com parceiro ocasional, feroz contra forte.
-**Laços:** Hakari Kinji e Ryomen Sukuna.
+**Laços:** Junpei Noda e Reizan.
 **Fala 1:** Não quero saber quanto pedágio cobra essa doca nem quem assina o livro. Só aponta onde tá quem aguenta porrada.
 **Fala 2:** Briga fácil esfria o braço mais rápido que garoa de sul. Quando aparecer alguém de peso, me chama.
 **Fonte:** criação do jogo
 
-## CON-CAN-tengen — Tengen
-`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Grand Line · coleção: CONVENTOS_CANON`
-**Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Ilhota das Tumbas Tengen)
-**Ilha:** Ilhota das Tumbas Tengen
+## CON-CAN-tengen — Yorimasa
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Grand Line · coleção: CONVENTOS_CANON`
+**Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Ilhota das Tumbas Yorimasa)
+**Ilha:** Ilhota das Tumbas Yorimasa
 **Facção:** Clero das Tumbas e Guardiões
 **Classe e poder:** Guardião/Mestre · Barreiras mundiais
 **Aparência:** Figura encurvada e baixa vestindo manto de estopa cinzenta cheio de sinetes de barro cozido, pele seca como cortiça velha e barba fina que desce até a cintura, sentada sob arcos de pedra cobertos de salitre e raízes secas iluminadas por lampiões de óleo.
@@ -584,7 +584,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Gesto:** Ajeita um sinete de barro solto no colo antes de falar.
 **Quer / Evita:** Manter de pé o trançado das grandes barreiras / deixar usurpador cavar o fundo.
 **Trato:** Paciente com quem vigia em silêncio, desconfiado de todo barco estranho.
-**Laços:** Clero das Tumbas e Guardiões e Kenjaku.
+**Laços:** Clero das Tumbas e Guardiões e Sogen Wakabayashi.
 **Fala 1:** Gerações passam no convés sem reparar na corda silenciosa que segura o mar do lado de fora. Escuta antes de cutucar.
 **Fala 2:** Quando uma muralha velha assim estala, pregar tábua solta não resolve. Tem que achar quem desatou o nó lá embaixo.
 **Fonte:** criação do jogo
@@ -747,7 +747,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 
 ## CON-ORG-14 — Eremita Haruto
 `idade: 60 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · profissão: Monge carregador de velas · coleção: CONVENTOS_ORIGINAIS`
-**Profissão e ilha:** Monge carregador de velas · Ilhota das Tumbas Tengen (Grand Line)
+**Profissão e ilha:** Monge carregador de velas · Ilhota das Tumbas Yorimasa (Grand Line)
 **Aparência:** Homem calvo de pele clara, olhos baixos serenos e mãos calejadas de segurar pedra fria. Veste hábito cinza simples sem enfeite e sandálias de palha, carregando duas velas grossas acesas junto a colunas brancas antigas silenciosas.
 **Voz:** Fala muito pouco; frases curtas que parecem ecoar na laje.
 **Gesto:** Inclina a cabeça calmamente sem mover os braços.

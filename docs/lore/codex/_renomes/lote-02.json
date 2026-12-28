@@ -1,55 +1,316 @@
 {
   "lote": 2,
   "nomes": {
-    "SEL-CAN-tobirama-senju": { "nome": "Satoshi Morikawa", "trocar": ["Tobirama"] },
-    "SEL-CAN-madara-uchiha": { "nome": "Hideki Kagawa", "trocar": ["Madara"] },
-    "SEL-CAN-obito-uchiha": { "nome": "Masaru Kagawa", "trocar": ["Obito"] },
-    "SEL-CAN-pain-nagato": { "nome": "Eizo Tsuchiya", "trocar": ["Nagato"] },
-    "SEL-CAN-konan": { "nome": "Noriko Araki", "trocar": [] },
-    "SEL-CAN-deidara": { "nome": "Kenjirou Matsuda", "trocar": [] },
-    "SEL-CAN-sasori": { "nome": "Shunpei Fujimoto", "trocar": [] },
-    "SEL-CAN-killer-b": { "nome": "Dário Santana", "trocar": [] },
-    "SEL-CAN-a-quarto-raikage": { "nome": "Raimundo Santana", "trocar": ["Quarto Raikage"] },
-    "SEL-CAN-mei-terumi": { "nome": "Fumika Shimizu", "trocar": ["Terumi"] },
-    "SEL-CAN-onoki": { "nome": "Jubei Nagashima", "trocar": [] },
-    "SEL-CAN-neji-hyuga": { "nome": "Ryohei Morita", "trocar": ["Neji"] },
-    "SEL-CAN-temari": { "nome": "Layla Darwish", "trocar": [] },
-    "SEL-CAN-kabuto-yakushi": { "nome": "Isao Kuroiwa", "trocar": ["Kabuto"] },
-    "CAN-NOBARA-KUGISAKI": { "nome": "Rina Ozawa", "trocar": ["Nobara", "Kugisaki"] },
-    "CAN-PANDA": { "nome": "Gorobei", "trocar": [] },
-    "CAN-YUJI-ITADORI": { "nome": "Haruki Endo", "trocar": ["Yuji", "Itadori"] },
-    "CAN-MEGUMI-FUSHIGURO": { "nome": "Kaito Taniguchi", "trocar": ["Megumi"] },
-    "CAN-KENTO-NANAMI": { "nome": "Saburo Arai", "trocar": ["Kento"] },
-    "CAN-AOI-TODO": { "nome": "Tadashi Honma", "trocar": [] },
-    "CAN-MAKI-ZENIN": { "nome": "Ayumi Hasegawa", "trocar": [] },
-    "CAN-MAHITO": { "nome": "Torquês", "trocar": [] },
-    "CAN-TOJI-FUSHIGURO": { "nome": "Daisuke Taniguchi", "trocar": ["Toji"] },
-    "CAN-YUTA-OKKOTSU": { "nome": "Takumi Ogawa", "trocar": ["Yuta", "Okkotsu"] },
-    "CAN-SATORU-GOJO": { "nome": "Muneo Iwashita", "trocar": ["Satoru"] },
-    "CAN-RYOMEN-SUKUNA": { "nome": "Reizan", "trocar": ["Ryomen"] },
-    "CON-CAN-suguru-geto": { "nome": "Kazuma Fukuda", "trocar": ["Suguru"] },
-    "CON-CAN-kenjaku": { "nome": "Sogen Wakabayashi", "trocar": [] },
-    "CON-CAN-toge-inumaki": { "nome": "Kiyoshi Hanada", "trocar": ["Inumaki"] },
-    "CON-CAN-hakari-kinji": { "nome": "Junpei Noda", "trocar": ["Hakari", "Kinji"] },
-    "CON-CAN-choso": { "nome": "Hideo Tsutsui", "trocar": [] },
-    "CON-CAN-mei-mei": { "nome": "Tomoko Sagara", "trocar": [] },
-    "CON-CAN-nanako-e-mimiko": { "nome": "Yuka e Naoko", "trocar": ["Nanako", "Mimiko"] },
-    "CON-CAN-jogo": { "nome": "Borralho", "trocar": [] },
-    "CON-CAN-hanami": { "nome": "Alburno", "trocar": [] },
-    "CON-CAN-dagon": { "nome": "Sargaço", "trocar": [] },
-    "CON-CAN-uraume": { "nome": "Kazuha", "trocar": [] },
-    "CON-CAN-kusakabe-atsuya": { "nome": "Manabu Ishikawa", "trocar": ["Kusakabe", "Atsuya"] },
-    "CON-CAN-naoya-zenin": { "nome": "Shota Hasegawa", "trocar": ["Naoya"] },
-    "CON-CAN-utahime-iori": { "nome": "Keiko Nishida", "trocar": ["Utahime", "Iori"] },
-    "CON-CAN-shoko-ieiri": { "nome": "Haruna Takahashi", "trocar": ["Shoko", "Ieiri"] },
-    "CON-CAN-hiromi-higuruma": { "nome": "Tetsuya Sugiyama", "trocar": ["Hiromi", "Higuruma"] },
-    "CON-CAN-hajime-kashimo": { "nome": "Ryoichi Katsura", "trocar": ["Hajime", "Kashimo"] },
-    "CON-CAN-tengen": { "nome": "Yorimasa", "trocar": [] },
-    "CAN-BUGGY": { "nome": "Félix Palheta", "trocar": [] },
-    "CAN-KURO": { "nome": "Osvaldo Pena", "trocar": [] },
-    "CAN-DON-KRIEG": { "nome": "Baltazar Ferro", "trocar": ["Krieg"] },
-    "CAN-ARLONG": { "nome": "Ramiro Salema", "trocar": [] },
-    "CAN-TASHIGI": { "nome": "Berenice Lacerda", "trocar": [] },
-    "CAN-SMOKER": { "nome": "Álvaro Trindade", "trocar": [] }
+    "SEL-CAN-tobirama-senju": {
+      "nome": "Satoshi Morikawa",
+      "trocar": [
+        "Tobirama"
+      ],
+      "antigo": "Tobirama Senju"
+    },
+    "SEL-CAN-madara-uchiha": {
+      "nome": "Hideki Kagawa",
+      "trocar": [
+        "Madara"
+      ],
+      "antigo": "Madara Uchiha"
+    },
+    "SEL-CAN-obito-uchiha": {
+      "nome": "Masaru Kagawa",
+      "trocar": [
+        "Obito"
+      ],
+      "antigo": "Obito Uchiha"
+    },
+    "SEL-CAN-pain-nagato": {
+      "nome": "Eizo Tsuchiya",
+      "trocar": [
+        "Nagato"
+      ],
+      "antigo": "Pain (Nagato)"
+    },
+    "SEL-CAN-konan": {
+      "nome": "Noriko Araki",
+      "trocar": [],
+      "antigo": "Konan"
+    },
+    "SEL-CAN-deidara": {
+      "nome": "Kenjirou Matsuda",
+      "trocar": [],
+      "antigo": "Deidara"
+    },
+    "SEL-CAN-sasori": {
+      "nome": "Shunpei Fujimoto",
+      "trocar": [],
+      "antigo": "Sasori"
+    },
+    "SEL-CAN-killer-b": {
+      "nome": "Dário Santana",
+      "trocar": [],
+      "antigo": "Killer B"
+    },
+    "SEL-CAN-a-quarto-raikage": {
+      "nome": "Raimundo Santana",
+      "trocar": [
+        "Quarto Raikage"
+      ],
+      "antigo": "A (Quarto Raikage)"
+    },
+    "SEL-CAN-mei-terumi": {
+      "nome": "Fumika Shimizu",
+      "trocar": [
+        "Terumi"
+      ],
+      "antigo": "Mei Terumi"
+    },
+    "SEL-CAN-onoki": {
+      "nome": "Jubei Nagashima",
+      "trocar": [],
+      "antigo": "Onoki"
+    },
+    "SEL-CAN-neji-hyuga": {
+      "nome": "Ryohei Morita",
+      "trocar": [
+        "Neji"
+      ],
+      "antigo": "Neji Hyuga"
+    },
+    "SEL-CAN-temari": {
+      "nome": "Layla Darwish",
+      "trocar": [],
+      "antigo": "Temari"
+    },
+    "SEL-CAN-kabuto-yakushi": {
+      "nome": "Isao Kuroiwa",
+      "trocar": [
+        "Kabuto"
+      ],
+      "antigo": "Kabuto Yakushi"
+    },
+    "CAN-NOBARA-KUGISAKI": {
+      "nome": "Rina Ozawa",
+      "trocar": [
+        "Nobara",
+        "Kugisaki"
+      ],
+      "antigo": "Nobara Kugisaki"
+    },
+    "CAN-PANDA": {
+      "nome": "Gorobei",
+      "trocar": [],
+      "antigo": "Panda"
+    },
+    "CAN-YUJI-ITADORI": {
+      "nome": "Haruki Endo",
+      "trocar": [
+        "Yuji",
+        "Itadori"
+      ],
+      "antigo": "Yuji Itadori"
+    },
+    "CAN-MEGUMI-FUSHIGURO": {
+      "nome": "Kaito Taniguchi",
+      "trocar": [
+        "Megumi"
+      ],
+      "antigo": "Megumi Fushiguro"
+    },
+    "CAN-KENTO-NANAMI": {
+      "nome": "Saburo Arai",
+      "trocar": [
+        "Kento"
+      ],
+      "antigo": "Kento Nanami"
+    },
+    "CAN-AOI-TODO": {
+      "nome": "Tadashi Honma",
+      "trocar": [],
+      "antigo": "Aoi Todo"
+    },
+    "CAN-MAKI-ZENIN": {
+      "nome": "Ayumi Hasegawa",
+      "trocar": [],
+      "antigo": "Maki Zenin"
+    },
+    "CAN-MAHITO": {
+      "nome": "Torquês",
+      "trocar": [],
+      "antigo": "Mahito"
+    },
+    "CAN-TOJI-FUSHIGURO": {
+      "nome": "Daisuke Taniguchi",
+      "trocar": [
+        "Toji"
+      ],
+      "antigo": "Toji Fushiguro"
+    },
+    "CAN-YUTA-OKKOTSU": {
+      "nome": "Takumi Ogawa",
+      "trocar": [
+        "Yuta",
+        "Okkotsu"
+      ],
+      "antigo": "Yuta Okkotsu"
+    },
+    "CAN-SATORU-GOJO": {
+      "nome": "Muneo Iwashita",
+      "trocar": [
+        "Satoru"
+      ],
+      "antigo": "Satoru Gojo"
+    },
+    "CAN-RYOMEN-SUKUNA": {
+      "nome": "Reizan",
+      "trocar": [
+        "Ryomen"
+      ],
+      "antigo": "Ryomen Sukuna"
+    },
+    "CON-CAN-suguru-geto": {
+      "nome": "Kazuma Fukuda",
+      "trocar": [
+        "Suguru"
+      ],
+      "antigo": "Suguru Geto"
+    },
+    "CON-CAN-kenjaku": {
+      "nome": "Sogen Wakabayashi",
+      "trocar": [],
+      "antigo": "Kenjaku"
+    },
+    "CON-CAN-toge-inumaki": {
+      "nome": "Kiyoshi Hanada",
+      "trocar": [
+        "Inumaki"
+      ],
+      "antigo": "Toge Inumaki"
+    },
+    "CON-CAN-hakari-kinji": {
+      "nome": "Junpei Noda",
+      "trocar": [
+        "Hakari",
+        "Kinji"
+      ],
+      "antigo": "Hakari Kinji"
+    },
+    "CON-CAN-choso": {
+      "nome": "Hideo Tsutsui",
+      "trocar": [],
+      "antigo": "Choso"
+    },
+    "CON-CAN-mei-mei": {
+      "nome": "Tomoko Sagara",
+      "trocar": [],
+      "antigo": "Mei Mei"
+    },
+    "CON-CAN-nanako-e-mimiko": {
+      "nome": "Yuka e Naoko",
+      "trocar": [
+        "Nanako",
+        "Mimiko"
+      ],
+      "antigo": "Nanako e Mimiko"
+    },
+    "CON-CAN-jogo": {
+      "nome": "Borralho",
+      "trocar": [],
+      "antigo": "Jogo"
+    },
+    "CON-CAN-hanami": {
+      "nome": "Alburno",
+      "trocar": [],
+      "antigo": "Hanami"
+    },
+    "CON-CAN-dagon": {
+      "nome": "Sargaço",
+      "trocar": [],
+      "antigo": "Dagon"
+    },
+    "CON-CAN-uraume": {
+      "nome": "Kazuha",
+      "trocar": [],
+      "antigo": "Uraume"
+    },
+    "CON-CAN-kusakabe-atsuya": {
+      "nome": "Manabu Ishikawa",
+      "trocar": [
+        "Kusakabe",
+        "Atsuya"
+      ],
+      "antigo": "Atsuya Kusakabe"
+    },
+    "CON-CAN-naoya-zenin": {
+      "nome": "Shota Hasegawa",
+      "trocar": [
+        "Naoya"
+      ],
+      "antigo": "Naoya Zenin"
+    },
+    "CON-CAN-utahime-iori": {
+      "nome": "Keiko Nishida",
+      "trocar": [
+        "Utahime",
+        "Iori"
+      ],
+      "antigo": "Utahime Iori"
+    },
+    "CON-CAN-shoko-ieiri": {
+      "nome": "Haruna Takahashi",
+      "trocar": [
+        "Shoko",
+        "Ieiri"
+      ],
+      "antigo": "Shoko Ieiri"
+    },
+    "CON-CAN-hiromi-higuruma": {
+      "nome": "Tetsuya Sugiyama",
+      "trocar": [
+        "Hiromi",
+        "Higuruma"
+      ],
+      "antigo": "Hiromi Higuruma"
+    },
+    "CON-CAN-hajime-kashimo": {
+      "nome": "Ryoichi Katsura",
+      "trocar": [
+        "Hajime",
+        "Kashimo"
+      ],
+      "antigo": "Hajime Kashimo"
+    },
+    "CON-CAN-tengen": {
+      "nome": "Yorimasa",
+      "trocar": [],
+      "antigo": "Tengen"
+    },
+    "CAN-BUGGY": {
+      "nome": "Félix Palheta",
+      "trocar": [],
+      "antigo": "Buggy"
+    },
+    "CAN-KURO": {
+      "nome": "Osvaldo Pena",
+      "trocar": []
+    },
+    "CAN-DON-KRIEG": {
+      "nome": "Baltazar Ferro",
+      "trocar": [
+        "Krieg"
+      ],
+      "antigo": "Don Krieg"
+    },
+    "CAN-ARLONG": {
+      "nome": "Ramiro Salema",
+      "trocar": []
+    },
+    "CAN-TASHIGI": {
+      "nome": "Berenice Lacerda",
+      "trocar": [],
+      "antigo": "Tashigi"
+    },
+    "CAN-SMOKER": {
+      "nome": "Álvaro Trindade",
+      "trocar": []
+    }
   }
 }

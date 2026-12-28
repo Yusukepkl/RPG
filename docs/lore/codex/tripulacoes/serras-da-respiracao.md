@@ -44,7 +44,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Twelve_Kizuki
 
 ## SER-TRP-escuna-borboleta — Escuna Borboleta
-`capitão: Shinobu Kocho · navio: Asa Lilás · mar: Grand Line · tier: S · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_TRIPULACOES`
+`capitão: Emília Malva · navio: Asa Lilás · mar: Grand Line · tier: S · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_TRIPULACOES`
 **Navio:** Asa Lilás
 **Bandeira:** Pano branco limpo com borboleta simples em tom lilás
 **Tripulação:** Enfermeiras ágeis, aprendizes médicos e mensageiros Kakushi.

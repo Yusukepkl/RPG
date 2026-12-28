@@ -1,7 +1,7 @@
 [
   {
     "id": "OFI-CAN-olivier-mira-armstrong",
-    "nome": "Olivier Mira Armstrong",
+    "nome": "Olga Alencar",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher alta e ereta de pele clara, cabelos loiros compridos lisos, olhos azuis frios severos, lábios marcados e uniforme azul-escuro militar com casaco pesado cinza apoiado nos ombros e sabre no cinto. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "OFI-CAN-ling-yao",
-    "nome": "Ling Yao",
+    "nome": "Wen Zhao",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Rapaz esguio de pele clara, cabelos pretos presos em pequeno coque alto com mecha fina lateral, olhos estreitos sorridentes, túnica amarela e escura de viagem com capa clara e espada curta. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "OFI-CAN-lan-fan",
-    "nome": "Lan Fan",
+    "nome": "Qiu Yan",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Jovem ágil de pele clara e postura disciplinada, cabelos escuros curtos, roupa preta justa de viagem com braço mecânico escuro coberto parcialmente e pequena máscara branca presa ao lado. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "OFI-CAN-may-chang",
-    "nome": "May Chang",
+    "nome": "Hua Min",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Menina pequena de pele clara e sorriso vivo, cabelos pretos em duas tranças laterais presas em laço claro, túnica simples rosada e branca de mangas compridas e pequeno cesto de viagem. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "OFI-CAN-shau-tucker",
-    "nome": "Shou Tucker",
+    "nome": "Ismael Rezende",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem magro de pele clara e postura curvada, cabelos castanho-claros despenteados, óculos redondos grandes, casaco escuro simples sobre camisa clara abotoada diante de mesa cheia de livros. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "OFI-CAN-kimblee-solf",
-    "nome": "Solf J. Kimblee",
+    "nome": "Vicente Lemos",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem alto e esguio de pele clara, cabelos pretos compridos presos em rabo baixo, sorriso calmo irônico, terno branco elegante bem passado com gravata escura e chapéu de aba curta. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "OFI-CAN-envy",
-    "nome": "Envy",
+    "nome": "Ariel Neves",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Figura esguia andrógina de pele clara e olhar provocador, cabelos verde-escuros espetados volumosos presos em faixa fina, camisa preta justa sem enfeite e calça escura prática com botas altas. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "OFI-CAN-lust",
-    "nome": "Lust",
+    "nome": "Cássia Lins",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher alta de pele clara pálida, cabelos negros muito longos ondulados sobre os ombros, olhar sereno severo e vestido longo preto discreto de gola fechada sob sombra fria. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "OFI-CAN-gluttony",
-    "nome": "Gluttony",
+    "nome": "Tonho Farias",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem baixo e muito robusto de pele clara, cabeça raspada redonda, sorriso largo simples e roupa cinza escura folgada de tecido resistente em corredor úmido de tijolo. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "OFI-CAN-sloth",
-    "nome": "Sloth",
+    "nome": "Rufino Telles",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem gigantesco e muito musculoso de pele clara, cabelos negros compridos bagunçados cobrindo parte do rosto, barba espessa rala, calça escura rústica e correntes gastas nos pulsos. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "OFI-CAN-pride-selim",
-    "nome": "Selim (Pride)",
+    "nome": "Gabriel Silveira",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Menino pequeno de pele clara e postura comportada, cabelos castanhos curtos bem penteados, olhos escuros calmos, camisa branca fechada com colete cinza e short escuro sob luz de salão. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "OFI-CAN-father-anao",
-    "nome": "Father",
+    "nome": "Aureliano",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Ancião alto de pele clara e expressão austera, cabelos loiro-grisalhos compridos soltos, barba cheia bem aparada e túnica branca comprida pesada em câmara clara de pedra. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "OFI-CAN-marco-tim",
-    "nome": "Tim Marcoh",
+    "nome": "Nestor Fagundes",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem maduro de pele clara marcada pelo tempo, cabelos castanhos curtos com fios grisalhos, óculos finos, casaco simples bege gasto e pequena maleta médica de couro. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "OFI-CAN-yoki",
-    "nome": "Yoki",
+    "nome": "Célio Maia",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem magro de pele clara, cabelo escuro penteado com pomada, bigodinho fino curvado, casaco marrom gasto com gola alta e chapéu velho sob expressão inquieta. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "OFI-CAN-havoc-jean",
-    "nome": "Jean Havoc",
+    "nome": "Raul Siqueira",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem alto e robusto de pele clara, cabelos loiros curtos bagunçados, sorriso franco, uniforme azul simples do comando com mangas arregaçadas e postura descontraída. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "OFI-CAN-vato-falman",
-    "nome": "Vato Falman",
+    "nome": "Tadeu Braga",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem magro de pele clara, cabelos pretos bem alinhados para o lado, bigode fino aparado, uniforme azul abotoado e caderno de anotações firme sob o braço. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "OFI-CAN-maria-ross",
-    "nome": "Maria Ross",
+    "nome": "Joana Moreira",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher alta de pele clara e feições francas, cabelos castanhos curtos presos atrás da orelha, olhos firmes, uniforme azul militar impecável com quepe reto e postura ereta. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "OFI-CAN-sig-curtis",
-    "nome": "Sig Curtis",
+    "nome": "Clóvis Pacheco",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem muito alto e musculoso de pele bronzeada, cabelo escuro raspado em cima, bigode grosso cheio, avental limpo sobre camiseta clara simples e braços fortes diante da loja. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",

@@ -2969,11 +2969,11 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 
 **Gente comum.**
 
-1. **Hotaru Haganezuka (obra: Demon Slayer)**, civil (ferreiro de lâminas solares). Quer forjar a lâmina perfeita sem que nenhum cliente idiota lasque o fio na primeira pedra. Segredo: tem um estoque de máscaras reservas escondido no telhado porque já quebrou quatro perseguindo espadachim descuidado.
+1. **Geraldo Têmpera (obra: Demon Slayer)**, civil (ferreiro de lâminas solares). Quer forjar a lâmina perfeita sem que nenhum cliente idiota lasque o fio na primeira pedra. Segredo: tem um estoque de máscaras reservas escondido no telhado porque já quebrou quatro perseguindo espadachim descuidado.
 2. **Kotetsu**, garoto zelador de bonecos de treino (10 anos). Quer consertar o autômato antigo de madeira da família antes que enferruje de vez. Segredo: achou uma espada velha e enferrujada dentro do peito do boneco e escondeu num pano oleado.
 3. **Dona Yumi**, cuidadora das fontes quentes. Quer manter a água limpa pra cicatrizar os cortes dos caçadores que chegam rasgados da serra. Segredo: viu marcas de garra perto da cerca de glicínia sul e lavou a terra pra não causar pânico.
 
-**Com poder.** **Tanjiro Kamado (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 3, água e sol) · rank B. Caçador gentil de olfato impossível de enganar; sente cheiro de mentira, sangue e medo a quarteirões, e bota a própria vida na frente de qualquer civil.
+**Com poder.** **Téo Serrano (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 3, água e sol) · rank B. Caçador gentil de olfato impossível de enganar; sente cheiro de mentira, sangue e medo a quarteirões, e bota a própria vida na frente de qualquer civil.
 
 **Conflito.** Um guia subornado vendeu o rumo da enseada a contrabandistas que querem roubar minério solar antes de o sol se pôr — e o barulho atraiu um demônio menor na orla das glicínias. Caçar no escuro custa corte fundo e risco de fogo na vila; largar os ladrões fugirem expõe o esconderijo inteiro pro South Blue.
 
@@ -3006,7 +3006,7 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 2. **Sueli**, ervanária da vila. Quer colher raiz de glicínia na encosta alta sem pisar nas armadilhas dos aprendizes. Segredo: vende chá calmante pra um mercador que na verdade tá tentando localizar a cabana do mestre.
 3. **Neto**, menino pastor de cabras (11 anos). Quer ver se consegue desviar das flechas de bambu da trilha sem cair na lama. Segredo: viu um homem pálido que não suporta sol se esconder dentro da caverna da praia ontem cedo.
 
-**Com poder.** **Sakonji Urokodaki (obra: Demon Slayer)** · Especialista/Professor · Respiração (estágio 4, água) · rank B. Mestre aposentado de máscara pintada; não sai da montanha pra briga de pirata, mas corta qualquer criatura noturna que cruze a linha das árvores.
+**Com poder.** **Aníbal Lajeado (obra: Demon Slayer)** · Especialista/Professor · Respiração (estágio 4, água) · rank B. Mestre aposentado de máscara pintada; não sai da montanha pra briga de pirata, mas corta qualquer criatura noturna que cruze a linha das árvores.
 
 **Conflito.** Três pescadores sumiram no caminho da caverna costeira nas últimas duas noites, e o medo travou os barcos no cais. Entrar na caverna de dia sem estratégia dá de cara com um demônio encurralado e feroz; esperar o anoitecer custa outra vida na vila.
 
@@ -3039,7 +3039,7 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 2. **Bruno**, carroceiro de cais. Quer pagar uma roda nova de ferro pra carroça. Segredo: tá sendo extorquido por um bando local que finge ser criatura da noite usando máscara e sangue de porco pra roubar carga.
 3. **Letícia**, vendedora de flores de glicínia. Quer juntar moedas pra abrir uma estalagem limpa perto do trapiche. Segredo: sabe distinguir pelo cheiro quando um ataque foi feito por gente comum e quando foi por demônio de verdade.
 
-**Com poder.** **Zenitsu Agatsuma (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 3, trovão) · rank B. Entra em pânico acordado e reclama de tudo, mas quando desmaia de medo ou fecha os olhos sob pressão, o trovão dele corta antes de o inimigo piscar.
+**Com poder.** **Filipe Corisco (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 3, trovão) · rank B. Entra em pânico acordado e reclama de tudo, mas quando desmaia de medo ou fecha os olhos sob pressão, o trovão dele corta antes de o inimigo piscar.
 
 **Conflito.** Um bando de saqueadores tá usando o medo de demônios pra esvaziar as estradas à noite — só que o barulho das emboscadas acabou atraindo um demônio real pro mesmo pomar. Caçar os saqueadores de madrugada joga a tripulação no meio dos dois; esperar amanhecer deixa a safra inteira ser queimada.
 
@@ -3069,7 +3069,7 @@ Códex: `CHAR-002`
 
 **Gente comum.**
 
-1. **Winry Rockbell (obra: Fullmetal Alchemist)**, civil (mecânica de próteses). Quer montar a junta mecânica mais leve do oceano sem ninguém voltar com ela em pedaços duas semanas depois. Segredo: guarda uma caixa de peças sob medida pronta pra um garoto teimoso que sempre destrói o próprio braço em briga longe daqui.
+1. **Elaine Ferraz (obra: Fullmetal Alchemist)**, civil (mecânica de próteses). Quer montar a junta mecânica mais leve do oceano sem ninguém voltar com ela em pedaços duas semanas depois. Segredo: guarda uma caixa de peças sob medida pronta pra um garoto teimoso que sempre destrói o próprio braço em briga longe daqui.
 2. **Dona Pinako**, mestra mecânica idosa. Quer fumar seu cachimbo em paz na varanda sem oficial do governo batendo na porta atrás de contrato militar. Segredo: recusou três pedidos de prótese armada vindos de quartéis da Grand Line.
 3. **Sérgio**, aprendiz de torneiro. Quer conseguir dinheiro pra comprar um jogo de chaves próprio. Segredo: copiou o desenho de uma junta especial e tá pensando em vender pro representante de um bando pirata no cais.
 
@@ -3172,7 +3172,7 @@ Códex: `CHAR-002`
 2. **Rui**, moleiro. Quer trocar as pás queimadas do moinho antes do vento de agosto. Segredo: vendeu duas sacas de trigo de primeira pra contrabandistas pra quitar dívida de jogo.
 3. **Kátia**, menina colhedora de frutas (12 anos). Quer provar a comida mágica que dizem recuperar cansaço numa mordida só. Segredo: conhece a trilha dos fundos por onde ladrões entram nos silos de madrugada.
 
-**Com poder.** **Charmy Pappitson (obra: Black Clover)** · Cozinheiro/Combatente · Mana (estágio 2, algodão e cozinha que recupera vigor) · rank C. Baixinha, calma enquanto come e furiosa se alguém desperdiçar comida ou pôr a mão no prato dela; sua cozinha tira o cansaço do corpo em meia hora.
+**Com poder.** **Lela Torresmo (obra: Black Clover)** · Cozinheiro/Combatente · Mana (estágio 2, algodão e cozinha que recupera vigor) · rank C. Baixinha, calma enquanto come e furiosa se alguém desperdiçar comida ou pôr a mão no prato dela; sua cozinha tira o cansaço do corpo em meia hora.
 
 **Conflito.** Atravessadores cercaram os silos oferecendo metade do valor pela safra inteira e queimaram uma carroça de trigo pra assustar os moleiros. Queimar a ponta do esquema ganha comida barata e respeito na baía mas puxa retaliação de cartel; comprar dos atravessadores sai mais caro e enfurece os padeiros.
 

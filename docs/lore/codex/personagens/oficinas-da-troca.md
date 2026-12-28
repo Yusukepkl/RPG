@@ -23,8 +23,8 @@
 - Todos os pedidos são opcionais: ignorar não trava nada, mas cobra atraso, prejuízo ou quebra de peça.
 - Blocos de até 150 palavras feitos para a IA narradora povoar oficinas e cais industriais com gente real.
 
-## CAN-WINRY-ROCKBELL — Winry Rockbell
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
+## CAN-WINRY-ROCKBELL — Elaine Ferraz
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
 **Papel:** Monta próteses de latão e ferro no cais; perde a calma com quem enferruja o serviço dela.
 **Voz (lore nova):**
 Rank: — · Região: South Blue · Papel: Monta próteses de latão e ferro no cais; perde a calma com quem enferruja o serviço dela.
@@ -34,10 +34,10 @@ Rank: — · Região: South Blue · Papel: Monta próteses de latão e ferro no 
 **Trato:** Desconhecido: mede o encaixe da junta antes do rosto. Aliado: cobra caro no sermão e justo na moeda. Inimigo: fecha a oficina e joga chave velha no mar.
 - "Essa junta voltou com sal seco no pino e ferrugem na dobra. Senta no caixote antes que eu arranque o parafuso na marra."
 - "Peça boa pede óleo todo pôr do sol, não desculpa. Deixa na bancada que até a maré virar eu troco o eixo."
-<!-- dados: {"_col":"NPC_BANK","_ord":124,"id":"CAN-WINRY-ROCKBELL","name":"Winry Rockbell","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mecânica de próteses","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":124,"id":"CAN-WINRY-ROCKBELL","name":"Elaine Ferraz","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mecânica de próteses","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
-## CAN-MAES-HUGHES — Maes Hughes
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Especialista/Detetive · estágio: 0 · rank: C · região: Grand Line · coleção: NPC_BANK`
+## CAN-MAES-HUGHES — Júlio Caldas
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Especialista/Detetive · estágio: 0 · rank: C · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Escrivão e investigador de porto que mistura conta de alfândega com história do filho pequeno.
 **Voz (lore nova):**
 Rank: C · Região: Grand Line · Papel: Escrivão e investigador de porto que mistura conta de alfândega com história do filho pequeno.
@@ -47,23 +47,23 @@ Rank: C · Região: Grand Line · Papel: Escrivão e investigador de porto que m
 **Trato:** Desconhecido: ri alto e conta duas histórias. Aliado: avisa da patrulha antes de ela virar a esquina. Inimigo: corta o sorriso e anota tudo à tinta.
 - "Antes de bater o carimbo nessa carga, olha o barquinho torto que meu pequeno riscou na capa. Dá orgulho ou não dá?"
 - "Entraram três barricas de prego a menos do que saiu no livro do cais. Fecha a porta e fala baixo que o guarda tá no beco."
-<!-- dados: {"_col":"NPC_BANK","_ord":125,"id":"CAN-MAES-HUGHES","name":"Maes Hughes","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":125,"id":"CAN-MAES-HUGHES","name":"Júlio Caldas","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista","governo"]} -->
 
-## CAN-RIZA-HAWKEYE — Riza Hawkeye
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Atiradora de convés precisa; segura os segredos e os exageros de Roy Mustang.
+## CAN-RIZA-HAWKEYE — Elisa Marques
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
+**Papel:** Atiradora de convés precisa; segura os segredos e os exageros de Rui Breda.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Atiradora de convés precisa; segura os segredos e os exageros de Roy Mustang.
+Rank: A · Região: Grand Line · Papel: Atiradora de convés precisa; segura os segredos e os exageros de Rui Breda.
 **Jeito:** Frases curtas, retas e sem enfeite; ritmo de quem conta passo e vento, sempre lembrando prazo e erro antigo.
 **Gesto:** Passa o lenço cinza na alça de bronze da carabina apoiada no quadril sem tirar o olho da rampa.
-**Quer / Evita:** Manter Roy Mustang de pé e inteiro / remoer os incêndios que ficaram para trás em outro porto.
+**Quer / Evita:** Manter Rui Breda de pé e inteiro / remoer os incêndios que ficaram para trás em outro porto.
 **Trato:** Desconhecido: educa no olhar e pergunta o assunto. Aliado: cobre a curva enquanto você recarrega. Inimigo: avisa uma vez antes de apertar o gatilho.
 - "Se o comandante falou meia hora, separa comida pra duas. Me diz logo o recado que eu boto na ordem do dia."
 - "Tira o dedo dessa guarda devagar e anda pra luz. Eu só gasto chumbo uma vez por conversa."
-<!-- dados: {"_col":"NPC_BANK","_ord":126,"id":"CAN-RIZA-HAWKEYE","name":"Riza Hawkeye","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":126,"id":"CAN-RIZA-HAWKEYE","name":"Elisa Marques","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
-## CAN-ALPHONSE-ELRIC — Alphonse Elric
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
+## CAN-ALPHONSE-ELRIC — Pietro Vilela
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
 **Papel:** Alma presa dentro de uma couraça oca de ferro batido; a exceção nascida do pacto errado.
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alma presa dentro de uma couraça oca de ferro batido; a exceção nascida do pacto errado.
@@ -73,10 +73,10 @@ Rank: A · Região: South Blue · Papel: Alma presa dentro de uma couraça oca d
 **Trato:** Desconhecido: pede licença antes de passar na prancha. Aliado: segura a porta como escudo. Inimigo: trava o golpe sem buscar sangue.
 - "Desculpa o rangido nas tábuas, é que eu não tenho calo pra pisar leve. Meu irmão fala alto, mas não quer briga no seu cais."
 - "Guarda essa faca enquanto ainda tá inteiro. Não tenho carne pra cortar, mas seguro um soco de convés sem arredar o pé."
-<!-- dados: {"_col":"NPC_BANK","_ord":127,"id":"CAN-ALPHONSE-ELRIC","name":"Alphonse Elric","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"alma numa armadura","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":127,"id":"CAN-ALPHONSE-ELRIC","name":"Pietro Vilela","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"alma numa armadura","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
-## CAN-EDWARD-ELRIC — Edward Elric
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
+## CAN-EDWARD-ELRIC — Natan Vilela
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
 **Papel:** Alquimista moço de braço de latão que corre atrás de consertar o desastre feito com o irmão.
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alquimista moço de braço de latão que corre atrás de consertar o desastre feito com o irmão.
@@ -86,10 +86,10 @@ Rank: A · Região: South Blue · Papel: Alquimista moço de braço de latão qu
 **Trato:** Desconhecido: desconfia de qualquer carimbo bonito. Aliado: vira o mapa e acha o furo na hora. Inimigo: levanta trincheira direto do chão.
 - "Para de encarar o meu braço como se fosse vidro fino. Mostra a comporta que eu já vi onde o ferreiro errou a solda."
 - "Não me vem com reza de cais nem promessa barata. Se sobrou pedra e ferro nesse trapiche, eu fecho a brecha agora."
-<!-- dados: {"_col":"NPC_BANK","_ord":128,"id":"CAN-EDWARD-ELRIC","name":"Edward Elric","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","inventor"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":128,"id":"CAN-EDWARD-ELRIC","name":"Natan Vilela","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","inventor"]} -->
 
-## CAN-ALEX-LOUIS-ARMSTRONG — Alex Louis Armstrong
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-ALEX-LOUIS-ARMSTRONG — Alcino Alencar
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Alquimista grandão de braço grosso e choro fácil quando vê coragem de gente simples.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Alquimista grandão de braço grosso e choro fácil quando vê coragem de gente simples.
@@ -99,23 +99,23 @@ Rank: A · Região: Grand Line · Papel: Alquimista grandão de braço grosso e 
 **Trato:** Desconhecido: abraço que tira o ar dos pulmões. Aliado: torce alto e segura a retaguarda. Inimigo: avança rachando paralelepípedo.
 - "Olha só esse pessoal arrastando cabo debaixo da chuva sem largar um ao outro! Me segura que eu já tô quase chorando."
 - "Um passo pra fora dessa linha e você acerta o ombro numa parede de tijolo. Escolhe outra rua, valentão."
-<!-- dados: {"_col":"NPC_BANK","_ord":129,"id":"CAN-ALEX-LOUIS-ARMSTRONG","name":"Alex Louis Armstrong","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":129,"id":"CAN-ALEX-LOUIS-ARMSTRONG","name":"Alcino Alencar","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
-## CAN-IZUMI-CURTIS — Izumi Curtis
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 4 · rank: S · região: South Blue · coleção: NPC_BANK`
-**Papel:** Dona de açougue e mestra dura de Edward Elric e Alphonse Elric.
+## CAN-IZUMI-CURTIS — Sueli Pacheco
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 4 · rank: S · região: South Blue · coleção: NPC_BANK`
+**Papel:** Dona de açougue e mestra dura de Natan Vilela e Pietro Vilela.
 **Voz (lore nova):**
-Rank: S · Região: South Blue · Papel: Dona de açougue e mestra dura de Edward Elric e Alphonse Elric.
+Rank: S · Região: South Blue · Papel: Dona de açougue e mestra dura de Natan Vilela e Pietro Vilela.
 **Jeito:** Conversa seca de balcão sujo de sal grosso; puxa preço de carne, suor real e vergonha na cara.
 **Gesto:** Acerta a balança de ferro com um peso de chumbo e pendura o gancho limpo no trilho acima da cabeça.
 **Quer / Evita:** Manter a banca cheia e a rua quieta / menino metido achando que manda mais que a maré.
 **Trato:** Desconhecido: mede se paga na moeda certa. Aliado: ralha alto e defende até o fim. Inimigo: vira de costas no chão em dois segundos.
 - "Eu vendo paleta, lombo e salmoura, nada além disso. Pagou em moeda limpa, leva o pacote; trouxe conversa mole, passa direto."
 - "Acha que truque de giz enche barriga? Passa uma maré inteira num recife sem faca e depois volta pra me contar vantagem."
-<!-- dados: {"_col":"NPC_BANK","_ord":130,"id":"CAN-IZUMI-CURTIS","name":"Izumi Curtis","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":130,"id":"CAN-IZUMI-CURTIS","name":"Sueli Pacheco","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
 
-## CAN-SCAR — Scar
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-SCAR — Samir Haddad
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Sobrevivente de um massacre antigo que dá caça a alquimistas de patente oficial.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre antigo que dá caça a alquimistas de patente oficial.
@@ -125,10 +125,10 @@ Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre antigo que 
 **Trato:** Desconhecido: pede para sair da frente sem levantar a voz. Aliado: silêncio fiel. Inimigo: encosta a palma e o chão cede.
 - "Não vim atrás de remo nem de saco de farinha. Se você não carrega selo da capital no peito, atravessa pro outro lado."
 - "Quem ergue cais novo por cima de cinza alheia um dia escuta a madeira estalar. O meu acerto já tá no rumo."
-<!-- dados: {"_col":"NPC_BANK","_ord":131,"id":"CAN-SCAR","name":"Scar","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":131,"id":"CAN-SCAR","name":"Samir Haddad","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-ROY-MUSTANG — Roy Mustang
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-ROY-MUSTANG — Rui Breda
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Comandante de fogo seco e lábia mansa, de olho no leme alto do governo.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Comandante de fogo seco e lábia mansa, de olho no leme alto do governo.
@@ -138,10 +138,10 @@ Rank: S · Região: Grand Line · Papel: Comandante de fogo seco e lábia mansa,
 **Trato:** Desconhecido: paga a bebida e escuta dobrado. Aliado: cobra lealdade e entrega cobertura. Inimigo: apaga a saída com labareda curta.
 - "Tarde seca assim é boa pra negócio limpo, capitão. Me diz quem andou comprando pólvora no beco antes da nuvem engrossar."
 - "Pode rir da minha calma enquanto o chão não esquenta. Se eu riscar essa fivela agora, só sobra carvão molhado do seu barco."
-<!-- dados: {"_col":"NPC_BANK","_ord":132,"id":"CAN-ROY-MUSTANG","name":"Roy Mustang","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":132,"id":"CAN-ROY-MUSTANG","name":"Rui Breda","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
 
-## CAN-GREED — Greed
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-GREED — Rocco Cordeiro
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ser feito em laboratório que quer tudo o que brilha e protege quem fecha com ele.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Ser feito em laboratório que quer tudo o que brilha e protege quem fecha com ele.
@@ -151,10 +151,10 @@ Rank: S · Região: Grand Line · Papel: Ser feito em laboratório que quer tudo
 **Trato:** Desconhecido: abre uma aposta torta. Aliado: briga na frente sem fazer conta. Inimigo: cospe sangue e volta rindo.
 - "Quero o cofre, o barril, a mesa do canto e gente que não foge na hora da faca. Você traz o quê pro negócio?"
 - "Tocou num dos meus lá fora? Pode guardar a carteira que essa dívida aí vai ser paga direto no queixo."
-<!-- dados: {"_col":"NPC_BANK","_ord":133,"id":"CAN-GREED","name":"Greed","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"homúnculo","body":"maldito","bodyNote":"homúnculo","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":133,"id":"CAN-GREED","name":"Rocco Cordeiro","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"homúnculo","body":"maldito","bodyNote":"homúnculo","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
 
-## CAN-KING-BRADLEY — King Bradley
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+## CAN-KING-BRADLEY — Conrado Silveira
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Chefe militar de olhar frio que antecipa cada golpe antes do primeiro passo.
 **Jeito:** Voz mansa de avô educado que gela o estômago; puxa relógio, prazo curto e aço sem pressa.
@@ -163,10 +163,10 @@ Rank: SS · Região: Novo Mundo · Papel: Chefe militar de olhar frio que anteci
 **Trato:** Desconhecido: sorriso curto de quem já contou sua guarda. Aliado: cobra obediência seca. Inimigo: resolve antes de você puxar a lâmina.
 - "Não precisa correr pro bote, o porto vai ficar em silêncio antes do sino do meio-dia. Volta pra fila."
 - "Achou mesmo que me prendeu nesse corredor? Conta direito quantos dos seus homens ainda tão de pé atrás de você."
-<!-- dados: {"_col":"NPC_BANK","_ord":134,"id":"CAN-KING-BRADLEY","name":"King Bradley","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":"maldito","bodyNote":"homúnculo","affinityId":null,"akumaType":null,"stage":0,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Líder militar que prevê cada golpe.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":134,"id":"CAN-KING-BRADLEY","name":"Conrado Silveira","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":"maldito","bodyNote":"homúnculo","affinityId":null,"akumaType":null,"stage":0,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Líder militar que prevê cada golpe.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao","governo"]} -->
 
-## CAN-VAN-HOHENHEIM — Van Hohenheim
-`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+## CAN-VAN-HOHENHEIM — Elias Dorneles
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Andarilho antigo que não envelhece e carrega nas costas uma dívida velha demais.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Andarilho antigo que não envelhece e carrega nas costas uma dívida velha demais.
@@ -176,7 +176,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Andarilho antigo que não envelhece e
 **Trato:** Desconhecido: um aviso barato e sincero. Aliado: segura a bronca sem querer nome no jornal. Inimigo: tristeza reta que não treme.
 - "Já enterrei muito trapiche bom nesse mesmo sal. Não gasta o pouco fôlego que te sobra brigando por orgulho pequeno."
 - "Afasta o pessoal das tábuas e deixa o giz quieto na sacola. Essa conta aí é velha e só eu posso encerrar."
-<!-- dados: {"_col":"NPC_BANK","_ord":135,"id":"CAN-VAN-HOHENHEIM","name":"Van Hohenheim","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","inventor"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":135,"id":"CAN-VAN-HOHENHEIM","name":"Elias Dorneles","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","inventor"]} -->
 
 ## NPC-011 — Sílvia Rocha
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · local: LOC-004 · coleção: NPC_BANK`
@@ -299,66 +299,66 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Segredo/Laço:** Usa solda alquímica só para fechar emendas sem ferir a pele; filha de Júlio Braga.
 **Costume:** Limpa as mãos em serragem fina antes de tocar qualquer junta de latão.
 **Pedido/Sem ajuda:** Óleo leve que não congela no North Blue; entrega próteses que travam no frio.
-**Marco 3 (Cerco do esconderijo de Greed):** Recebe encomendas de desertores feridos buscando conserto discreto.
+**Marco 3 (Cerco do esconderijo de Rocco Cordeiro):** Recebe encomendas de desertores feridos buscando conserto discreto.
 - "Prótese apertada demais machuca o ombro em dois dias. Volta aqui se beliscar."
 - "Não precisa de patente do Estado para fazer um braço que aguente remar."
 **Papel:** Montadora de próteses; quer criar próteses leves que não doam no frio.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":79,"id":"PESSOA-PALOMA-FREIRE","name":"Paloma Freire","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"montadora de próteses","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":1,"rank":"C","gift":"solda metal fino sem fogo nem fumaça","regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
-## OFI-CAN-olivier-mira-armstrong — Olivier Mira Armstrong
-`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-olivier-mira-armstrong — Olga Alencar
+`original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Fortaleza de Briggs
-**Facção:** Divisão da Muralha de Briggs
+**Facção:** Guarnição da Encosta Dura
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
 **Voz:** Frases secas de quem testa marinheiro novo pela forma como segura o remo no vento gelado.
 **Gesto:** Bate o cabo do machado curto na bota suja de neve e encara quem fala mole sem desviar.
 **Objetivo:** Segurar a muralha do norte inteira e deixar bem longe qualquer intriga de salão seco da capital.
-**Laços:** Alex Louis Armstrong (irmão mais novo, mole demais na conta dela, mas confiável no braço).
+**Laços:** Alcino Alencar (irmão mais novo, mole demais na conta dela, mas confiável no braço).
 **Aparência:** Mulher compacta de ombros largos e pele pálida curtida pelo vento, cabelo ruivo-escuro preso num coque apertado com grampo de ferro, sobrancelhas grossas, capote verde-musgo abotoado até o queixo e machado curto de abordagem no cinto.
 **Fonte:** criação do jogo
 
-## OFI-CAN-ling-yao — Ling Yao
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-ling-yao — Wen Zhao
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
-**Facção:** Clã Yao de Xing
+**Facção:** Casa da Seda do Leste
 **Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
 **Voz:** Mistura riso folgado de quem pede mais um prato com faro ligeiro de herdeiro que já contou todas as facas da sala.
 **Gesto:** Limpa os dedos na ponta do gibão verde-água e pisca em cumprimento antes de mudar de lado da mesa.
 **Objetivo:** Voltar ao oriente com acordo firme e gente aliada que dê respiro pros clãs pequenos.
-**Laços:** Lan Fan (escudo de toda hora) e Edward Elric (teimoso, mas bom de conta).
+**Laços:** Qiu Yan (escudo de toda hora) e Natan Vilela (teimoso, mas bom de conta).
 **Aparência:** Rapaz de corpo troncudo e pele amorenada, cabelo preto curto com risca lateral limpa, olhos redondos atentos, gibão verde-água acolchoado com gola alta de lã e dois punhais de lâmina curva enfiados na faixa.
 **Fonte:** criação do jogo
 
-## OFI-CAN-lan-fan — Lan Fan
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-lan-fan — Qiu Yan
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
-**Facção:** Clã Yao de Xing
-**Via e sistema:** Automail e Engenharia de Latão (alquimia)
+**Facção:** Casa da Seda do Leste
+**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
 **Voz:** Poucas sílabas duras de guarda que mede a sala inteira antes de deixar o herdeiro puxar a cadeira.
 **Gesto:** Ajeita a braçadeira de latão no antebraço esquerdo e desliza o lenço azul-petróleo até o nariz.
 **Objetivo:** Levar o senhor de volta ao cais de casa vivo, inteiro e sem dever favor pra pirata de fora.
-**Laços:** Ling Yao (guarda fiel desde cedo).
+**Laços:** Wen Zhao (guarda fiel desde cedo).
 **Aparência:** Jovem baixa e ágil de pele clara amarelada, cabelo castanho-escuro em trança curta batendo na nuca, casaco curto cinza-chumbo de pano grosso com braçadeira articulada de latão no antebraço esquerdo e lenço azul-petróleo no pescoço.
 **Fonte:** criação do jogo
 
-## OFI-CAN-may-chang — May Chang
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-may-chang — Hua Min
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
-**Facção:** Clã Yao de Xing
+**Facção:** Casa da Seda do Leste
 **Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
 **Voz:** Tom alegre e teimoso de menina que sonha alto, mas conhece remédio de erva e caminho de beira-mar melhor que muito marmanjo.
 **Gesto:** Prende a franja com a presilha de osso enquanto dá um pedacinho de fruta seca pro macaco-de-bolso no ombro.
 **Objetivo:** Garantir comida, navio próprio e respeito pro clã pequeno lá do oriente sem precisar derrubar muro nenhum.
-**Laços:** Alphonse Elric (amigo cuidadoso) e o pequeno macaco-de-bolso do embornal.
+**Laços:** Pietro Vilela (amigo cuidadoso) e o pequeno macaco-de-bolso do embornal.
 **Aparência:** Menina pequena de rosto redondo e pele clara, cabelo preto curto preso com duas presilhas de osso, túnica mostarda bem coberta com calça de sarja marrom e um pequeno macaco-de-bolso empoleirado na alça do embornal de couro.
 **Fonte:** criação do jogo
 
-## OFI-CAN-shau-tucker — Shou Tucker
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Laboratório de East City · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-shau-tucker — Ismael Rezende
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Laboratório de East City · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório de East City
 **Facção:** Central (Cais do Comando)
@@ -370,8 +370,8 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Aparência:** Homem corpulento de pele oliva e nariz afilado, calvo no topo com fios pretos lisos para trás, bigode ralo aparado, jaleco cinza manchado de tinta verde e lupa de relojoeiro pendurada num cordão de barbante.
 **Fonte:** criação do jogo
 
-## OFI-CAN-kimblee-solf — Solf J. Kimblee
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-kimblee-solf — Vicente Lemos
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Central (Cais do Comando)
@@ -379,103 +379,103 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Voz:** Cortesia limpa de corretor de seguros falando de explosão como se comentasse o preço da laranja.
 **Gesto:** Abotoa devagar as luvas de pelica vinho e alinha o punho do sobretudo antes de dar o primeiro passo no corredor.
 **Objetivo:** Testar até onde vai a fibra de quem enche a boca pra falar de honra quando o chão começa a ceder.
-**Laços:** Edward Elric, Scar e alguns oficiais que preferem manter ele bem trancado.
+**Laços:** Natan Vilela, Samir Haddad e alguns oficiais que preferem manter ele bem trancado.
 **Aparência:** Homem de estatura média e ombros retos, pele trigueira, cabelo grisalho curto penteado a seco, costeletas retas, sobretudo marrom-café abotoado com botões de osso e luvas de pelica vinho.
 **Fonte:** criação do jogo
 
-## OFI-CAN-envy — Envy
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-envy — Ariel Neves
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
-**Facção:** Círculo Oculto dos Homúnculos
+**Facção:** Roda do Vidro Quebrado
 **Via e sistema:** Síntese e Estudos de Quimera (alquimia)
 **Voz:** Riso azedo e piada fora de hora de quem finge não se importar com quem tem casa e bando de verdade.
 **Gesto:** Dobra a ponta do lenço xadrez no dedo e apoia o ombro torto no batente esperando alguém perder a paciência.
 **Objetivo:** Plantar intriga entre trapiches vizinhos para manter o plano do subsolo girando sem atraso.
-**Laços:** Círculo Oculto dos Homúnculos (parceiros de porão, não amigos).
+**Laços:** Roda do Vidro Quebrado (parceiros de porão, não amigos).
 **Aparência:** Figura esguia de pele morena clara e sorriso de lado, cabelos ruivos cacheados presos por um lenço xadrez de porto, colete bordô de botões soltos sobre camisa de linho mostarda e botinas gastas de bico fino.
 **Fonte:** criação do jogo
 
-## OFI-CAN-lust — Lust
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-lust — Cássia Lins
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
-**Facção:** Círculo Oculto dos Homúnculos
+**Facção:** Roda do Vidro Quebrado
 **Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
 **Voz:** Voz macia e curta de cobradora que nunca precisa repetir o preço duas vezes pra fechar a conversa.
 **Gesto:** Passa o dedo pelo cinto fino de latão sem levantar o queixo e devolve o silêncio até o outro se entregar.
 **Objetivo:** Cumprir os recados quietos do subsolo e apagar qualquer rastro que suba até a rua de cima.
-**Laços:** Gluttony (anda sempre no encalço dela) e o Círculo Oculto dos Homúnculos.
+**Laços:** Tonho Farias (anda sempre no encalço dela) e o Roda do Vidro Quebrado.
 **Aparência:** Mulher de estatura mediana e ombros marcados, pele parda quente, cabelo castanho-avermelhado curto até o queixo, olhar calmo de quem conta moedas, túnica comprida azul-petróleo de mangas largas e cinto fino de latão.
 **Fonte:** criação do jogo
 
-## OFI-CAN-gluttony — Gluttony
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-gluttony — Tonho Farias
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
-**Facção:** Círculo Oculto dos Homúnculos
+**Facção:** Roda do Vidro Quebrado
 **Via e sistema:** Síntese e Estudos de Quimera (alquimia)
 **Voz:** Fala mole e satisfeita de menino grande que mede qualquer conversa pelo cheiro da panela próxima.
 **Gesto:** Bate a caneca de folha no quadril esperando sinal e lambe uma migalha do bigode antes de rir.
 **Objetivo:** Andar junto dos colegas dos túneis e nunca ficar longe de uma caldeirada cheia.
-**Laços:** Lust e Envy (segue os dois sem perguntar pra onde).
+**Laços:** Cássia Lins e Ariel Neves (segue os dois sem perguntar pra onde).
 **Aparência:** Homem atarracado e largo de pele amorenada, bigode comprido caído e cabelo ralo cor de areia, avental grosso de pano cru salpicado de farinha sobre camisa listrada de marinheiro e caneca de folha amarrada no cinto.
 **Fonte:** criação do jogo
 
-## OFI-CAN-sloth — Sloth
-`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-sloth — Rufino Telles
+`original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
-**Facção:** Círculo Oculto dos Homúnculos
+**Facção:** Roda do Vidro Quebrado
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
 **Voz:** Resmungo grosso e cansado de carregador de cais reclamando que até piscar dá trabalho demais.
 **Gesto:** Escora a marreta de cunha no vão do tijolo e solta um bocejo longo antes de arrastar os pés.
 **Objetivo:** Acabar logo a escavação do porão pra finalmente deitar em paz no escuro fresco.
-**Laços:** Círculo Oculto dos Homúnculos (dão a ordem e ele empurra o carrinho).
+**Laços:** Roda do Vidro Quebrado (dão a ordem e ele empurra o carrinho).
 **Aparência:** Gigante de costas arqueadas e pele muito queimada de sol, totalmente careca com barba ruiva grisalha aparada rente, macacão cáqui rasgado nos joelhos com alça caída de um lado e marreta de cunha apoiada na cintura.
 **Fonte:** criação do jogo
 
-## OFI-CAN-pride-selim — Selim (Pride)
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-pride-selim — Gabriel Silveira
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
-**Facção:** Círculo Oculto dos Homúnculos
+**Facção:** Roda do Vidro Quebrado
 **Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
 **Voz:** Voz mansa e educada de menino de colégio que responde pergunta difícil rápido demais, sem piscar.
 **Gesto:** Gira a aba do boné de pano marinho no colo enquanto acompanha cada passo dos adultos pela sala.
 **Objetivo:** Seguir como o menino quieto da capital e ouvir quem fala demais fora de hora.
-**Laços:** King Bradley (pai de fachada dentro do casarão).
+**Laços:** Conrado Silveira (pai de fachada dentro do casarão).
 **Aparência:** Menino pequeno de olhos claros e pele clara, cabelo ruivo ondulado batendo na orelha, jaqueta de brim azul-escura bem fechada, calça cáqui comprida e boné de pano marinho apoiado no colo.
 **Fonte:** criação do jogo
 
-## OFI-CAN-father-anao — Father
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-father-anao — Aureliano
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Portão da Verdade do Abismo
-**Facção:** Círculo Oculto dos Homúnculos
+**Facção:** Roda do Vidro Quebrado
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
 **Voz:** Fala seca e baixa de quem se acha dono do próprio mar, mas fecha a cara quando lembram que também respira ar comum.
 **Gesto:** Passa o dedo lento pela pedra lisa da poltrona enquanto deixa quem entrou esperar de pé sem cadeira.
 **Objetivo:** Romper a última trava do pacto de troca mesmo que o porto inteiro abaixo vire cinza e entulho.
-**Laços:** Van Hohenheim (dívida antiga que nunca cicatrizou) e os demais do círculo oculto.
+**Laços:** Elias Dorneles (dívida antiga que nunca cicatrizou) e os demais do círculo oculto.
 **Aparência:** Homem mais velho, baixo e seco, de pele escura curtida, cabeça raspada brilhante, queixo liso sem barba e capa curta azul-chumbo sobre túnica de linho cor de barro.
 **Fonte:** criação do jogo
 
-## OFI-CAN-marco-tim — Tim Marcoh
-`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-marco-tim — Nestor Fagundes
+`original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
-**Facção:** Sobreviventes de Ishval
+**Facção:** Povo da Pedra Queimada
 **Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
 **Voz:** Voz mansa e carregada de culpa de médico cansado que prefere costurar ferida em silêncio a dar desculpa.
 **Gesto:** Enrola a atadura seca na mão antes de checar a febre do doente sem cobrar moeda.
 **Objetivo:** Gastar o resto do ofício só remendando família das ruínas e pagando a conta de anos ruins.
-**Laços:** Scar e os sobreviventes espalhados pelas tendas secas.
+**Laços:** Samir Haddad e os sobreviventes espalhados pelas tendas secas.
 **Aparência:** Homem atarracado de pele morena avermelhada, cabelo branco encaracolado curto, avental de pano grosso com bolsos para frascos de vidro e sacola de lona verde com alça de corda.
 **Fonte:** criação do jogo
 
-## OFI-CAN-yoki — Yoki
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: canônico · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-yoki — Célio Maia
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: canônico · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
 **Facção:** Sem bando
@@ -483,51 +483,51 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Voz:** Garganta cheia de vantagem boba de quem já mandou em pouca coisa e ainda tenta cobrar respeito de balcão.
 **Gesto:** Ajeita a flor seca na botoeira torta e limpa a garganta alto esperando alguém virar pra ele.
 **Objetivo:** Cavocar prato cheio, teto seco e ficar o mais longe possível de quem tá procurando briga.
-**Laços:** May Chang e Scar (anda atrás deles mais por abrigo que por coragem).
+**Laços:** Hua Min e Samir Haddad (anda atrás deles mais por abrigo que por coragem).
 **Aparência:** Homem baixo e barrigudo de pele pálida rosada, cabelo loiro ralo arrepiado na testa, casaco de lã xadrez remendado nos cotovelos e flor seca espetada na botoeira torta.
 **Fonte:** criação do jogo
 
-## OFI-CAN-havoc-jean — Jean Havoc
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-havoc-jean — Raul Siqueira
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Nau do Comando Central
-**Via e sistema:** Automail e Engenharia de Latão (alquimia)
+**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
 **Voz:** Resmungo bem-humorado de imediato cansado de assinar guia, mas que não arreda o pé quando a corda estoura.
 **Gesto:** Bate o cachimbo apagado na palma da mão e abre espaço no caixote pro visitante sentar.
 **Objetivo:** Dar cobertura pros velhos companheiros do comando e tocar uma venda limpa perto da doca.
-**Laços:** Roy Mustang e Riza Hawkeye (parceiros de mar ruim).
+**Laços:** Rui Breda e Elisa Marques (parceiros de mar ruim).
 **Aparência:** Homem alto e magro de pele parda, cabelo preto cacheado bem curto, uniforme cinza-chumbo de abotoamento reto com lenço de pescoço listrado e cachimbo apagado no bolso do peito.
 **Fonte:** criação do jogo
 
-## OFI-CAN-vato-falman — Vato Falman
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-vato-falman — Tadeu Braga
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
-**Facção:** Comando de Amestris
+**Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
 **Voz:** Fala quieta e certinha de quem guarda cada horário de barca e cada carga errada na ponta da língua.
 **Gesto:** Passa a unha no canto da prancheta de ferro presa no pulso antes de confirmar um nome.
 **Objetivo:** Manter os livros verdadeiros a salvo pra impedir que conversa mentirosa volte a mandar no cais.
-**Laços:** Roy Mustang e o punhado de oficiais que fecham com ele.
+**Laços:** Rui Breda e o punhado de oficiais que fecham com ele.
 **Aparência:** Sujeito robusto e quieto de pele clara, cabelo castanho crespo raspado nas laterais, túnica cinza de colarinho alto e prancheta de ferro amarrada num cordão no pulso.
 **Fonte:** criação do jogo
 
-## OFI-CAN-maria-ross — Maria Ross
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-maria-ross — Joana Moreira
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
-**Facção:** Comando de Amestris
-**Via e sistema:** Automail e Engenharia de Latão (alquimia)
+**Facção:** Quartel do Cais de Ferro
+**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
 **Voz:** Tom reto e honesto de oficial que já recusou papel sujo e não baixa a vista pra patente nenhuma.
 **Gesto:** Ajeita o botão dourado da manga e cruza o olhar direto antes de soltar a resposta curta.
 **Objetivo:** Trabalhar direito na linha de frente pra gente da doca voltar a confiar num uniforme.
-**Laços:** Edward Elric e Roy Mustang (aliados que já salvaram a pele dela).
+**Laços:** Natan Vilela e Rui Breda (aliados que já salvaram a pele dela).
 **Aparência:** Mulher de estatura mediana e ombros fortes, pele negra retinta, cabelo trançado rente à cabeça em quatro trancinhas grossas, casaco azul-marinho de botão dourado e bota alta de chuva.
 **Fonte:** criação do jogo
 
-## OFI-CAN-sig-curtis — Sig Curtis
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS`
+## OFI-CAN-sig-curtis — Clóvis Pacheco
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Resemble (Vila do Ferro)
 **Facção:** Vilas e Campos de Resemble
@@ -535,7 +535,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Voz:** Fala pouca, grave e mansa; resolve quase toda discussão só encostando o ombro largo no balcão.
 **Gesto:** Apoia dois sacos de sal nos braços como se fossem travesseiro e acena devagar com o queixo.
 **Objetivo:** Segurar o movimento da vila e ficar bem longe da gritaria da capital, junto de quem ama.
-**Laços:** Izumi Curtis (esposa e única que manda nele).
+**Laços:** Sueli Pacheco (esposa e única que manda nele).
 **Aparência:** Homem grande e manso de pele clara bronzeada, cabelo castanho comprido preso num rabo frouxo, rosto barbeado liso, colete de couro grosso sobre camisa xadrez vermelha e calça de lona preta.
 **Fonte:** criação do jogo
 
@@ -553,8 +553,8 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
-**Facção:** Guilda dos Mecânicos de Rush Valley
-**Via e sistema:** Automail e Engenharia de Latão (alquimia)
+**Facção:** Banca da Junta de Bronze
+**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
 **Voz:** Aperta parafusos finos com ouvido treinado ouvindo qualquer folga no latão.
 **Aparência:** Rapaz robusto de pele parda, cabelos escuros curtos com bandana azul na testa, macacão manchado de graxa e chave inglesa brilhante junto a bancada metálica.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -583,8 +583,8 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
-**Facção:** Guilda dos Mecânicos de Rush Valley
-**Via e sistema:** Automail e Engenharia de Latão (alquimia)
+**Facção:** Banca da Junta de Bronze
+**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
 **Voz:** Anota medidas de mola num caderno oleado rindo das apostas da feira.
 **Aparência:** Jovem esperta de pele retinta, tranças curtas presas por fita laranja, óculos de solda apoiados na testa e cronômetro simples em mãos sobre mesa cheia de peças.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -603,7 +603,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
-**Facção:** Comando de Amestris
+**Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Carimba guias de ferrovia rápido sabendo exatamente qual trem saiu atrasado.
 **Aparência:** Mulher séria de pele clara, óculos finos dourados, cabelos castanhos em coque alinhado e blazer azul simples diante de pilhas organizadas de papéis.
@@ -623,7 +623,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Laboratório de East City · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório de East City
-**Facção:** Comando de Amestris
+**Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
 **Voz:** Cataloga livros antigos em silêncio separando o que é útil do que deve ficar trancado.
 **Aparência:** Mulher calma de pele parda, cabelos pretos lisos na altura do queixo, casaco bege sobre blusa escura e caderno fechado diante de estantes altas.
@@ -663,7 +663,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
-**Facção:** Sobreviventes de Ishval
+**Facção:** Povo da Pedra Queimada
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Molda potes de água fresca com areia fina avermelhada mantendo o ofício dos avós.
 **Aparência:** Mulher serena de pele morena clara, cabelos escuros sob pano ocre claro, avental simples empoeirado e jarro fresco apoiado em muro restaurado.
@@ -673,7 +673,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
-**Facção:** Sobreviventes de Ishval
+**Facção:** Povo da Pedra Queimada
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
 **Voz:** Ergue paredes firmes ao lado de vizinhos usando mais calma que giz azul.
 **Aparência:** Homem alto de pele bronzeada, cabelo grisalho curto, túnica clara larga contra pó seco e colher de pedreiro junto a poço antigo de pedra.
@@ -713,7 +713,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
-**Facção:** Clã Yao de Xing
+**Facção:** Casa da Seda do Leste
 **Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
 **Voz:** Coloca agulhas leves e papéis riscados sem pressa para acalmar febres difíceis.
 **Aparência:** Mulher graciosa de pele clara, cabelos pretos presos em coque com fita dourada, túnica leve azul clara e pequeno estojo de papel dobrado.
@@ -733,8 +733,8 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Mina do Vapor Vermelho · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Mina do Vapor Vermelho
-**Facção:** Divisão da Muralha de Briggs
-**Via e sistema:** Automail e Engenharia de Latão (alquimia)
+**Facção:** Guarnição da Encosta Dura
+**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
 **Voz:** Ouve chiado de válvula torta no meio do barulho e para o turno sem hesitar.
 **Aparência:** Homem largo de pele rosada pelo frio, barba castanha fechada, casaco cinza grosso com luvas pesadas e chave metálica junto a tubo quente.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -753,7 +753,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Fortaleza de Briggs
-**Facção:** Divisão da Muralha de Briggs
+**Facção:** Guarnição da Encosta Dura
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Fala pouco no posto nevado e nunca aceita papel sem carimbo real de saída.
 **Aparência:** Homem robusto de pele clara, bigode grisalho curto, sobretudo pesado cinza com gola de pele e fuzil apoiado junto a muralha nevada.
@@ -783,7 +783,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: original · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
-**Facção:** Comando de Amestris
+**Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
 **Voz:** Testa o chão com vara comprida antes de qualquer passo dentro do subsolo escuro.
 **Aparência:** Mulher ágil de pele retinta, cabelos crespos curtos, uniforme azul escuro reforçado com botas altas e lanterna baixa diante de porta metálica.
@@ -793,7 +793,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
-**Facção:** Comando de Amestris
+**Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Alquimia de Terra e Aço (alquimia)
 **Voz:** Verifica fechos antigos anotando cada marca estranha em dois cadernos diferentes.
 **Aparência:** Homem alto de pele clara, cabelos escuros curtos bem alinhados, sobretudo azul sobre uniforme formal e luvas claras em corredor frio.
@@ -823,7 +823,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: original · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Portão da Verdade do Abismo
-**Facção:** Clã Yao de Xing
+**Facção:** Casa da Seda do Leste
 **Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
 **Voz:** Lembra cada pesquisador ansioso de que nada ali aceita pagamento em moeda.
 **Aparência:** Mulher serena de pele clara, cabelos pretos longos presos atrás, túnica branca longa de viagem com faixa dourada diante de entrada clara.

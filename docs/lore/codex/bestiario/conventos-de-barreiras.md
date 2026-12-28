@@ -78,7 +78,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fraqueza:** Água farta não basta sozinha; exige Espírito alto, energia positiva ou domínio superior.
 **Espólio e risco:** Extremamente letal para navios de madeira sem proteção.
 **Aparência:** Criatura baixa robusta de pele cinzenta com topo vulcânico brilhando perto de um barril para escala.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Jogo
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Borralho
 
 ## CON-BST-espirito-da-mare-funda — Espírito da Maré Funda
 `mar: Grand Line · bioma: oceano · tier: SS · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
@@ -89,7 +89,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fraqueza:** Requer exorcista de topo, Haki forte ou arma especial para atingir o corpo real.
 **Espólio e risco:** Ameaça mortal para qualquer escolta naval despreparada.
 **Aparência:** Entidade aquática encorpada avermelhada com tentáculos curtos junto a um bote partido para escala.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Dagon
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Sargaço
 
 ## CON-BST-espirito-da-mata-seca — Espírito da Mata Partida
 `mar: Novo Mundo · bioma: floresta · tier: SS · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
@@ -100,7 +100,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fraqueza:** Ataques contínuos com Haki ou ferramenta amaldiçoada concentrada.
 **Espólio e risco:** Não cobiça ouro; protege apenas o terreno ferido.
 **Aparência:** Figura alta branca de corpo de madeira retorcida e flores no ombro diante de uma pedra baixa para escala.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Hanami
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Alburno
 
 ## CON-BST-mariposa-da-febre — Mariposa de Poeira Ruim
 `mar: West Blue · bioma: urbana · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`

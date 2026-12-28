@@ -82,28 +82,28 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Konohamaru Sarutobi | Combatente/Lutador | Chakra (est. 1) | E | North Blue | Aprendiz barulhento de uma vila de selos. |
-| Iruka Umino | Especialista/Professor | Chakra (est. 2) | D | North Blue | Professor de academia que protege os órfãos da vila. |
-| Haku | Vigia/Infiltrador | Chakra (est. 2, gelo) | C | North Blue | Fiel a um único mestre; agulhas e espelhos de gelo. |
-| Zabuza Momochi | Combatente/Espadachim | Chakra (est. 3, água) | B | North Blue | Espadachim desertor da névoa, mercenário caro. |
-| Hinata Hyuga | Combatente/Lutador | Chakra (est. 3) | B | Grand Line | Herdeira tímida de um clã de olhos que veem o chakra. |
-| Rock Lee | Combatente/Lutador | Chakra (est. 3, só corpo) | B | Grand Line | Não molda chakra; vence por treino e portões do corpo. |
-| Shikamaru Nara | Especialista/Estrategista | Chakra (est. 3, sombras) | B | Grand Line | Estrategista preguiçoso que prende inimigos na sombra. |
-| Kakashi Hatake | Capitão/Estrategista | Chakra (est. 4, raio) | S | Grand Line | Mestre de equipe que copia técnicas alheias. |
-| Might Guy | Combatente/Lutador | Chakra (est. 4) | S | Grand Line | Lutador de corpo puro, rival eterno de Kakashi. |
-| Gaara | Capitão/Combatente | Chakra (est. 4, areia) | S | Grand Line | Líder de uma ilha de deserto que controla a areia. |
+| Taro Kinoshita | Combatente/Lutador | Chakra (est. 1) | E | North Blue | Aprendiz barulhento de uma vila de selos. |
+| Fumio Nakano | Especialista/Professor | Chakra (est. 2) | D | North Blue | Professor de academia que protege os órfãos da vila. |
+| Hanae Tanabe | Vigia/Infiltrador | Chakra (est. 2, gelo) | C | North Blue | Fiel a um único mestre; agulhas e espelhos de gelo. |
+| Genji Sakuma | Combatente/Espadachim | Chakra (est. 3, água) | B | North Blue | Espadachim desertor da névoa, mercenário caro. |
+| Yumi Morita | Combatente/Lutador | Chakra (est. 3) | B | Grand Line | Herdeira tímida de um clã de olhos que veem o chakra. |
+| Koji Hayakawa | Combatente/Lutador | Chakra (est. 3, só corpo) | B | Grand Line | Não molda chakra; vence por treino e portões do corpo. |
+| Renzo Shimada | Especialista/Estrategista | Chakra (est. 3, sombras) | B | Grand Line | Estrategista preguiçoso que prende inimigos na sombra. |
+| Seiji Okada | Capitão/Estrategista | Chakra (est. 4, raio) | S | Grand Line | Mestre de equipe que copia técnicas alheias. |
+| Takeshi Oshiro | Combatente/Lutador | Chakra (est. 4) | S | Grand Line | Lutador de corpo puro, rival eterno de Seiji Okada. |
+| Nabil Darwish | Capitão/Combatente | Chakra (est. 4, areia) | S | Grand Line | Líder de uma ilha de deserto que controla a areia. |
 
 ## Personagens — Novo Mundo
 Figuras de topo dos clãs de selos, restritas ao Novo Mundo (fora dele, apenas por evento raro com motivo próprio):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Kisame Hoshigaki | Combatente/Espadachim | Chakra (est. 4, água) | S | Novo Mundo | Espadachim de espada que devora chakra. |
-| Jiraiya | Especialista/Espião | Chakra (est. 5, sábio) | SS | Novo Mundo | Sábio errante que espiona organizações e escreve livros. |
-| Orochimaru | Especialista/Cientista | Chakra (est. 5) | SS | Novo Mundo | Cientista renegado que busca imortalidade. |
-| Itachi Uchiha | Vigia/Infiltrador | Chakra (est. 5, fogo, ilusões) | SS | Novo Mundo | Membro de uma organização secreta; esconde a verdade. |
-| Sasuke Uchiha | Combatente/Espadachim | Chakra (est. 5, fogo e raio) | SS | Novo Mundo | Vingador solitário com olhos de clã. |
-| Naruto Uzumaki | Capitão/Lutador | Chakra (est. 5, sábio) | SSS | Novo Mundo | Herói de uma vila com uma fera selada dentro de si. |
+| Daigo Mizuno | Combatente/Espadachim | Chakra (est. 4, água) | S | Novo Mundo | Espadachim de espada que devora chakra. |
+| Goro Ishida | Especialista/Espião | Chakra (est. 5, sábio) | SS | Novo Mundo | Sábio errante que espiona organizações e escreve livros. |
+| Kyosuke Sawada | Especialista/Cientista | Chakra (est. 5) | SS | Novo Mundo | Cientista renegado que busca imortalidade. |
+| Tetsuo Kagawa | Vigia/Infiltrador | Chakra (est. 5, fogo, ilusões) | SS | Novo Mundo | Membro de uma organização secreta; esconde a verdade. |
+| Jiro Kagawa | Combatente/Espadachim | Chakra (est. 5, fogo e raio) | SS | Novo Mundo | Vingador solitário com olhos de clã. |
+| Yuto Akiyama | Capitão/Lutador | Chakra (est. 5, sábio) | SSS | Novo Mundo | Herói de uma vila com uma fera selada dentro de si. |
 
 ## Síntese cultural, costumes e zonas — Clãs de Selos
 Nos arquipélagos de névoa do North Blue e nas rotas secretas da Grand Line, a vida dos Clãs de Selos gira em torno de papel impermeável, pincel fino e juramentos de portão. O idioma mistura termos de navegação costeira com códigos curtos para vento, sombra e tinta: uma saudação com dois dedos erguidos indica passagem pacífica, enquanto um laço vermelho na porta avisa sobre quarentena de selo.

@@ -5,20 +5,20 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 ## CAC-SUB-associacao-de-cacadores — Associação e Exames de Caçadores
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: B–SSS · coleção: CACADORES_SUBCULTURAS`
-**Governo:** Conselho presidido pelos Zodíacos sob as antigas leis do exame anual.
+**Governo:** Conselho presidido pelos Doze Cadeiras da Mesa Curta sob as antigas leis do exame anual.
 **Costumes:** Cumprir contratos escritos sem trair fiadores, respeitar o cartão de licença e treinar aprendizes longe de plateia civil.
 **Crenças:** Certeza prática de que curiosidade disciplinada e preparo batem força cega em qualquer travessia.
 **Tribos e grupos:** Examinadores veteranos, caçadores de relíquias, botânicos, guardas de contrato e candidatos.
 **Cidades e portos:** Sede da Associação, Ilha da Balança Torta e Torre do Truque e das Correntes.
-**Festas:** Exame anual de licença e Assembleia dos Zodíacos.
+**Festas:** Exame anual de licença e Assembleia dos Doze Cadeiras da Mesa Curta.
 **Culinária:** Caldo de peixe defumado, pão duro de trilha, arroz simples e café forte preto.
 **Roupas:** Jaquetas práticas de viagem, bolsas de couro com divisórias, botas resistentes e lenços leves.
 **Idioma e gírias:** Tom prático e objetivo; 'licença fria' zomba de quem comprou título sem encarar campo.
 **Conflitos:** Atritos entre facções pragmáticas e idealistas na disputa pela presidência e pelas expedições.
 **Fonte:** hunterxhunter.fandom.com/wiki/Hunter_Association
 
-## CAC-SUB-familia-zoldyck-monte — Casa Zoldyck do Monte Kukuroo
-`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Casa Zoldyck do Monte Kukuroo · tier: S–SSS · coleção: CACADORES_SUBCULTURAS`
+## CAC-SUB-familia-zoldyck-monte — Linhagem do Portão Pesado do Monte Kukuroo
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Linhagem do Portão Pesado do Monte Kukuroo · tier: S–SSS · coleção: CACADORES_SUBCULTURAS`
 **Governo:** Patriarca severo e avô antigo governando mansão murada acima de portões pesadíssimos.
 **Costumes:** Cumprir contratos até o último detalhe, nunca recusar treino de resistência e tratar visitantes por peso no portão.
 **Crenças:** Doutrina silenciosa de que emoção mal medida custa a vida de toda a família.
@@ -36,7 +36,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Governo:** Anciões invisíveis nos depósitos de lixo enquanto bandos livres impõem respeito pela astúcia.
 **Costumes:** Nunca revelar o rosto real em leilão aberto, repartir achados entre aliados e vingar ofensa ao próprio bairro.
 **Crenças:** Orgulho feroz de quem nasceu sem nome nem registro e aprendeu a sobreviver com as próprias mãos.
-**Tribos e grupos:** Catadores de sucata, ladrões refinados, forjadores de beco e membros da Trupe Fantasma.
+**Tribos e grupos:** Catadores de sucata, ladrões refinados, forjadores de beco e membros da Roda dos Doze Pés Sujos.
 **Cidades e portos:** Cidade Meteoro (Ilha de Sucata) e subsolos de Yorknew.
 **Festas:** Leilão clandestino de sucata rara e vigília fechada dos mortos da cidade.
 **Culinária:** Ensopado grosso de sobras temperadas, pão tostado em chapa velha e bebida quente apimentada.

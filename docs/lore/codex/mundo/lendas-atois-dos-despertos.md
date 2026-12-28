@@ -7,7 +7,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_LENDAS`
 **Rumor:** Barqueiros dizem que existe uma casa silenciosa atrás dos pinheiros onde jovens aprendem a não ter medo de si mesmos.
 **Fonte:** x-men.fandom.com/wiki/Xavier_Institute
-[mestre] **Lore confirmada:** Fundada por Charles Xavier, oferece acolhimento paciente sem cobrar fidelidade armada.
+[mestre] **Lore confirmada:** Fundada por Afonso Medeiros, oferece acolhimento paciente sem cobrar fidelidade armada.
 
 ## ATO-LND-02 — A Ilha que Respira
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_LENDAS`

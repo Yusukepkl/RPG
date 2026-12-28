@@ -15,12 +15,12 @@
 ## Local 1 — Tiras molhadas no beco do sal
 **Escopo:** Local · **Região:** West Blue (Porto das Tiras de Papel) · **Faixa de rank:** E–B.
 
-**Envolvidos:** **Nobara Kugisaki** (rank C) e **Panda** (rank C), pelo Convento das Maldições (`fac-juju`), precisam colar novos selos de papel num beco alagado onde marinheiros sumiram. O dono de um armazém vizinho (civil, apoiado por capangas rank D) manda arrancar as tiras porque espantam clientes da sua taverna.
+**Envolvidos:** **Rina Ozawa** (rank C) e **Gorobei** (rank C), pelo Convento das Maldições (`fac-juju`), precisam colar novos selos de papel num beco alagado onde marinheiros sumiram. O dono de um armazém vizinho (civil, apoiado por capangas rank D) manda arrancar as tiras porque espantam clientes da sua taverna.
 
 **Como chega ao capitão:** Encontro no cair da tarde: folhas de papel rasgadas flutuam na poça, o ar esfria de repente perto do galpão e uma jovem bate pregos num poste discutindo aos gritos com dois estivadores.
 
 **Três caminhos:**
-- **Cobrir o beco enquanto Nobara e Panda fecham a barreira:** risco de uma maldição miúda atacar quem não carrega espírito ou arma preparada; preço em ferida fria e tempo perdido até a noite cair.
+- **Cobrir o beco enquanto Rina Ozawa e Gorobei fecham a barreira:** risco de uma maldição miúda atacar quem não carrega espírito ou arma preparada; preço em ferida fria e tempo perdido até a noite cair.
 - **Apoiar o dono do armazém para manter a passagem aberta:** risco de a maldição vazar para o cais na madrugada; preço em bronca dura do Convento e risco real para os vigias do navio.
 - **Cobrar do dono para esvaziar o depósito antes do selamento:** risco de negociação travar sob pressão dos dois lados; preço em trabalho pesado de carga, mas sem comprar briga direta.
 
@@ -29,7 +29,7 @@
 ## Local 2 — Estaleiro depois das seis
 **Escopo:** Local · **Região:** Grand Line — Paraíso (porto próximo ao Atol de Cinza-Branca, `LOC-006`) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Kento Nanami** (rank A) recebeu encargo do Convento para exorcizar uma maldição nascida de acidentes num estaleiro antes das seis da tarde — hora em que seu voto de expediente vira. O dono do estaleiro (civil, com vigias rank C) tenta esconder os registros das mortes para não perder a licença naval.
+**Envolvidos:** **Saburo Arai** (rank A) recebeu encargo do Convento para exorcizar uma maldição nascida de acidentes num estaleiro antes das seis da tarde — hora em que seu voto de expediente vira. O dono do estaleiro (civil, com vigias rank C) tenta esconder os registros das mortes para não perder a licença naval.
 
 **Como chega ao capitão:** Boato entre carpinteiros no cais: ninguém aceita calafetar casco ali depois do pôr do sol porque "as vigas rangem sem vento e um homem de terno marcou hora para limpar o galpão".
 
@@ -43,7 +43,7 @@
 ## Local 3 — O embrulho frio na sucata
 **Escopo:** Local · **Região:** Grand Line — Paraíso (porto neutro de leilões) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Maki Zenin** (rank A) rastreia uma lança amaldiçoada roubada de um depósito do Convento. Um bando de sucateiros armados (rank B–C) guarda a peça enrolada em lona sem saber que o metal atrai pragas espirituais para o galpão todas as noites.
+**Envolvidos:** **Ayumi Hasegawa** (rank A) rastreia uma lança amaldiçoada roubada de um depósito do Convento. Um bando de sucateiros armados (rank B–C) guarda a peça enrolada em lona sem saber que o metal atrai pragas espirituais para o galpão todas as noites.
 
 **Como chega ao capitão:** Encontro ao buscar peças de reposição: pregos soltos tremem sobre uma mesa de ferro, o cachorro do ferro-velho se recusa a entrar e uma lanceira de óculos pergunta quem comprou caixas do West Blue.
 
@@ -71,27 +71,27 @@
 ## Regional 2 — Navios vazios na névoa cinza
 **Escopo:** Regional · **Região:** Grand Line — Paraíso (rota entre Atol de Cinza-Branca e portos vizinhos) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Yuji Itadori** (rank B), **Megumi Fushiguro** (rank B) e os **Monges da Maré Cinza** (`ORG-007`, sob **Haruki Nishi**, `NPC-009`, rank A) seguem o rastro de corpos deformados deixado por **Mahito** (rank S) em barcos de passagem. No meio da busca, **Toji Fushiguro** (rank S) surge contratado por terceiros para roubar uma urna selada do mosteiro durante o caos.
+**Envolvidos:** **Haruki Endo** (rank B), **Kaito Taniguchi** (rank B) e os **Monges da Maré Cinza** (`ORG-007`, sob **Haruki Nishi**, `NPC-009`, rank A) seguem o rastro de corpos deformados deixado por **Torquês** (rank S) em barcos de passagem. No meio da busca, **Daisuke Taniguchi** (rank S) surge contratado por terceiros para roubar uma urna selada do mosteiro durante o caos.
 
 **Como chega ao capitão:** Jornal noticia dois mercantes encontrados à deriva intactos, sem tripulação; no cais, marinheiros recusam embarcar na rota leste sem amuleto.
 
 **Três caminhos:**
-- **Sinalizar o paradeiro dos barcos e reforçar a guarda da urna:** risco de encarar Toji ou distrações de Mahito (inimigos de topo na região); preço em risco alto de ferida grave e reparos pesados.
+- **Sinalizar o paradeiro dos barcos e reforçar a guarda da urna:** risco de encarar Daisuke Taniguchi ou distrações de Torquês (inimigos de topo na região); preço em risco alto de ferida grave e reparos pesados.
 - **Aproveitar o desvio de guarda para saquear os barcos abandonados:** risco de topar com restos de maldição viva no porão; preço em carga amaldiçoada difícil de vender e má fama no Paraíso.
 - **Acompanhar a escolta civil desviando da rota afetada:** risco de tempestade fora da linha do Log Pose; preço em mais dias de mar e mantimentos extras.
 
-**Consequências:** Ajudar impede o roubo da urna e empurra Mahito para fora das rotas comerciais, reabrindo o tráfego. Atrapalhar espalha pânico na Grand Line e faz a Marinha exigir vistoria espiritual em cada escala. Ignorar resulta na perda da urna para o contratante de Toji e em fretes caríssimos no trecho.
+**Consequências:** Ajudar impede o roubo da urna e empurra Torquês para fora das rotas comerciais, reabrindo o tráfego. Atrapalhar espalha pânico na Grand Line e faz a Marinha exigir vistoria espiritual em cada escala. Ignorar resulta na perda da urna para o contratante de Daisuke Taniguchi e em fretes caríssimos no trecho.
 
 ## Raro 1 — O anel no cemitério de gelo
 **Escopo:** Raro · **Região:** North Blue (cemitério de navios congelados perto de um porto de pesca) · **Faixa de rank:** D–B no mar (visitante **SS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Yuta Okkotsu** (Novo Mundo, rank SS) veio até um banco de cascos presos no gelo recuperar um anel de voto de um antigo colega do Convento. Uma maldição errante (rank B) acordou no frio em volta do objeto e pescadores locais tentam resgatar um barco preso na mesma baía.
+**Envolvidos:** **Takumi Ogawa** (Novo Mundo, rank SS) veio até um banco de cascos presos no gelo recuperar um anel de voto de um antigo colega do Convento. Uma maldição errante (rank B) acordou no frio em volta do objeto e pescadores locais tentam resgatar um barco preso na mesma baía.
 
 **Como chega ao capitão:** Boato assustado numa taverna de pesca: um rapaz magro de olhos cansados entrou pedindo café quente e fez todos os copos da prateleira tremerem só de encostar a espada no balcão.
 
 **Três caminhos:**
-- **Puxar o barco dos pescadores enquanto Yuta vai direto ao casco congelado:** risco de respingos de frio e investida da maldição antes que ele a corte; preço em cabos arrebentados e gelo no convés (ele não escolta o grupo depois).
-- **Tentar alcançar o anel antes de Yuta para vendê-lo:** risco de sentir de perto uma pressão espiritual que trava os joelhos; preço em recuo humilhante e perda do bote no gelo.
+- **Puxar o barco dos pescadores enquanto Takumi Ogawa vai direto ao casco congelado:** risco de respingos de frio e investida da maldição antes que ele a corte; preço em cabos arrebentados e gelo no convés (ele não escolta o grupo depois).
+- **Tentar alcançar o anel antes de Takumi Ogawa para vendê-lo:** risco de sentir de perto uma pressão espiritual que trava os joelhos; preço em recuo humilhante e perda do bote no gelo.
 - **Avisar os pescadores para ficarem no porto e observar de longe:** risco de perder a chance de recompensa de resgate; preço em um dia parado esperando o degelo abrir a saída.
 
-**Consequências:** Ajudar salva o barco local, rende respeito no porto e gera manchete curiosa sobre um espadachim de aura pesada visto no norte. Atrapalhar termina com Yuta levando o anel sem ferir ninguém, mas o boato de covardia gruda no cais. Ignorar deixa o gelo limpo no dia seguinte — sem sinal do rapaz, mas com um barco a menos na vila.
+**Consequências:** Ajudar salva o barco local, rende respeito no porto e gera manchete curiosa sobre um espadachim de aura pesada visto no norte. Atrapalhar termina com Takumi Ogawa levando o anel sem ferir ninguém, mas o boato de covardia gruda no cais. Ignorar deixa o gelo limpo no dia seguinte — sem sinal do rapaz, mas com um barco a menos na vila.

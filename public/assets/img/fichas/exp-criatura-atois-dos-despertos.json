@@ -1,7 +1,7 @@
 [
   {
     "id": "ATO-BST-sentinela-caca-ferro",
-    "nome": "Sentinela Caça-Ferro",
+    "nome": "Autômato Rastreador de Recife",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
     "aparencia": "Autômato alto metálico antigo cinza-azulado parado imóvel entre rochas geladas costeiras com pequeno farol âmbar frontal, ao lado de âncora caída para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "ATO-BST-brood-parasita-mar",
-    "nome": "Parasita Abissal de Casca",
+    "nome": "Parasita Abissal de Helena Padilha",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
     "aparencia": "Crustáceo alongado marrom-avermelhado de patas curvas finas apoiado sobre tábua molhada de trapiche, ao lado de corda enrolada para mostrar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "ATO-BST-arvore-viva-krakoa",
-    "nome": "Árvore Viva de Krakoa",
+    "nome": "Mangue-Guarda do Atol",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
     "aparencia": "Tronco imenso de casca clara com raízes móveis grossas curvadas na margem do atol tropical, ao lado de cesto de palha indicando porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",

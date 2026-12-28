@@ -138,11 +138,11 @@
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Ilha dos Homens-Peixe e recifes abissais** · faixa B–A · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais crescem; depois, o golpe radical é derrotado e Jinbe fica mais perto do bando de chapéu de palha.  
+Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais crescem; depois, o golpe radical é derrotado e Damião Sarmento fica mais perto do bando de chapéu de palha.  
 
 **Aparência.** A pressão da água aperta os ouvidos até o casco atravessar a parede elástica da bolha dupla e cair num porto claro onde peixes passam voando no teto de ar. Cais de coral polido cercam ruas cheias de barracas de algas doces, conchas e guardas de tridente medindo cada navio humano que chega.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Reino dos Homens-Peixe (One Piece — Caratê de Homem-Peixe e Haki). No fundo do mar, quem manipula a própria água ao redor manda no combate e protege a bolha contra piratas que acham que o reino é só ponte de passagem.
+**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Caratê de Homem-Peixe e Haki). No fundo do mar, quem manipula a própria água ao redor manda no combate e protege a bolha contra piratas que acham que o reino é só ponte de passagem.
 
 **Quem manda.** O Palácio Real governa o reino pela Guarda de Netuno; no porto de entrada, oficiais da guarda registram cada navio e aplicam quarentena em bandeiras hostis.
 
@@ -152,7 +152,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Pappag**, estilista estrela-do-mar. Quer abrir uma filial da marca lá em cima na superfície sem ser tratado como mercadoria. Segredo: paga taxa por fora a um contrabandista pra trazer tecidos secos da Grand Line.
 3. **Damião**, estivador homem-peixe. Quer que o filho possa subir pra conhecer o sol de verdade sem levar pedra de humano no cais. Segredo: viu dois mercadores da superfície trocando correntes de ferro no trapiche 3.
 
-**Com poder.** **Jinbe (obra: One Piece)** · Timoneiro/Lutador · Haki (estágio 4) · Técnica: Caratê de Homem-Peixe · rank A. Mestre calmo e respeitado nos dois lados da Red Line; prefere evitar sangue com conversa firme, mas um golpe dele na água desloca navio inteiro.
+**Com poder.** **Damião Sarmento (obra: One Piece)** · Timoneiro/Lutador · Haki (estágio 4) · Técnica: Caratê de Homem-Peixe · rank A. Mestre calmo e respeitado nos dois lados da Red Line; prefere evitar sangue com conversa firme, mas um golpe dele na água desloca navio inteiro.
 
 **Conflito.** A guarda fechou o canal de entrada após um navio humano furar a fila e ferir um fiscal de cais, exigindo fiança alta em ouro ou entrega das armas de bordo pra liberar o ancoradouro. Entregar as armas deixa o bando vulnerável aos radicais da ilha; forçar entrada bota a Guarda de Netuno inteira em cima do navio.
 
@@ -340,7 +340,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** Chaminés vulcânicas submarinas sopram água fervente ao redor de uma bolha espessa onde o vapor mantém banhos medicinais e estufas de algas quentes o ano inteiro. As paredes de pedra negra suam gotas salgadas e o cheiro de enxofre se mistura ao de peixe cozido no vapor.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Reino dos Homens-Peixe (One Piece — Caratê de Homem-Peixe) com técnicas de fôlego em vapor denso. A energia térmica das fendas aquece metade das cúpulas do reino e permite curar ferimentos de pressão e frio extremo.
+**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Caratê de Homem-Peixe) com técnicas de fôlego em vapor denso. A energia térmica das fendas aquece metade das cúpulas do reino e permite curar ferimentos de pressão e frio extremo.
 
 **Quem manda.** Os Zeladores das Fontes, ligados ao Palácio Real, distribuem válvulas de calor e mantêm a casa de banho neutra pra feridos de qualquer mar que deixem as armas na porta.
 
@@ -502,7 +502,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Ilhas do Céu** · faixa B–SS · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 12 (a ilha no céu). Antes dele, a Patrulha Branca obedece a Enel; depois, a praia vive em paz.  
+Chapéu de Palha: Marco 12 (a ilha no céu). Antes dele, a Patrulha Branca obedece a Teobaldo Cordeiro; depois, a praia vive em paz.  
 
 **Aparência.** Areia de nuvem branca e macia curva ao redor de uma baía rasa onde waver-skis deslizam fazendo chiado fino de Dial de Vento. Casas redondas com telhado de concha penduram redes de abóbora celeste e roupas claras secando no sol limpo.
 
@@ -536,13 +536,13 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Antes dele, a Patrulha Branca obede
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Ilhas do Céu** · faixa B–SS · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, Enel cai e deixa o céu; o sino de ouro toca de novo.  
+Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, Teobaldo Cordeiro cai e deixa o céu; o sino de ouro toca de novo.  
 
 **Aparência.** Árvores gigantescas de tronco escuro crescem direto em terra marrom e pesada que não existe em nenhum outro ponto do céu, cercadas por neblina densa e ruínas de pedra cobertas de ouro velho. O cheiro de folha molhada e ozônio antes do raio deixa os pelos do braço arrepiados.
 
 **Poder dominante.** Corsários dos Mares Indomáveis (Akuma no Mi Logia raríssima somada a Haki da Observação amplificado por eletricidade). Quem ocupa o topo da ilha usa a própria atmosfera carregada das nuvens como caixa de ressonância pra ouvir e castigar qualquer voz no arquipélago.
 
-**Quem manda.** Enel se declara o senhor absoluto da terra real e trata invasores, padres e guerreiros locais como peças descartáveis de um jogo pessoal de domínio.
+**Quem manda.** Teobaldo Cordeiro se declara o senhor absoluto da terra real e trata invasores, padres e guerreiros locais como peças descartáveis de um jogo pessoal de domínio.
 
 **Gente comum.**
 
@@ -550,14 +550,14 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, Enel cai e deixa o cé
 2. **Mara**, coletora de musgo medicinal. Quer colher erva de terra real sem ser vista pelos vigias da floresta. Segredo: viu colunas inteiras de ouro sendo derretidas em fornalhas escondidas no alto do platô.
 3. **Jonas**, ex-carregador forçado. Quer fugir antes que terminem de montar o casco metálico estranho no fundo da ravina. Segredo: roubou um pedaço de fio de cobre queimado que mostra a escala da máquina sendo construída.
 
-**Com poder.** **Enel (obra: One Piece)** · Especialista/Tirano · Akuma no Mi Logia do raio (estágio 4) + Haki da Observação amplificado em alcance de ilha · rank S. Tirano veloz e intocável por aço comum sem Haki ou isolante adequado; pune insolência com colunas de relâmpago que descem do céu limpo sem aviso prévio.
+**Com poder.** **Teobaldo Cordeiro (obra: One Piece)** · Especialista/Tirano · Akuma no Mi Logia do raio (estágio 4) + Haki da Observação amplificado em alcance de ilha · rank S. Tirano veloz e intocável por aço comum sem Haki ou isolante adequado; pune insolência com colunas de relâmpago que descem do céu limpo sem aviso prévio.
 
 **Conflito.** Uma equipe de coletores civis ficou presa entre as patrulhas da floresta e o alcance dos raios do topo enquanto tenta resgatar relíquias de terra real pra comprar a liberdade de seus parentes. Entrar na mata pra tirá-los de lá chama atenção direta do tirano elétrico; ficar na borda da nuvem poupa a tripulação de um duelo suicida, mas condena o grupo preso na ravina.
 
 **Boato no porto.** Velhos da praia juram que, no centro da floresta antiga, existe um sino de ouro tão grande que um único toque dele seria ouvido até nos navios do Mar Azul lá embaixo.
 **História (lore nova):**
 **Origem:** Surgiu quando um pedaço imenso de terra marrom e pesada, com árvores gigantes e ruínas antigas, ficou preso entre as nuvens altas.
-**Dois casos antigos:** Há muitas gerações, guerreiros que viviam ali foram empurrados para fora durante guerras longas pela posse da terra real. Mais recentemente, Enel tomou o domínio da floresta, tratando moradores, padres e invasores sob o mesmo jugo de relâmpago.
+**Dois casos antigos:** Há muitas gerações, guerreiros que viviam ali foram empurrados para fora durante guerras longas pela posse da terra real. Mais recentemente, Teobaldo Cordeiro tomou o domínio da floresta, tratando moradores, padres e invasores sob o mesmo jugo de relâmpago.
 **Marca visível:** Troncos antigos partidos por raios secos ainda marcam as clareiras mais fundas da mata.
 **Discordância:** Os mais velhos discutem se a terra real subiu do mar por uma corrente antiga ou se sempre esteve guardada ali para alguém.
 **Ditado local:** "Terra de verdade no céu sempre custa sangue."
@@ -614,10 +614,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Gente comum.**
 
 1. **Sr. Popo**, zelador silencioso do platô. Quer manter o templo limpo, os tapetes secos e a paz longe de briga inútil. Segredo: conhece cada ponto cego da torre e desvia qualquer intrometido antes mesmo de ele pisar no primeiro azulejo.
-2. **Dende**, aprendiz curandeiro do povo verde. Quer fortalecer seu dom de cura pra aliviar ferimentos que remédio comum não fecha. Segredo: sente uma pressão estranha vindo do setor distante onde o mar encontra a fenda vermelha.
+2. **Jorel**, aprendiz curandeiro do povo verde. Quer fortalecer seu dom de cura pra aliviar ferimentos que remédio comum não fecha. Segredo: sente uma pressão estranha vindo do setor distante onde o mar encontra a fenda vermelha.
 3. **Mestre Karin**, gato ancião da torre intermediária. Quer cultivar suas sementes raras em paz e testar se quem escala a torre tem paciência de verdade. Segredo: só entrega uma semente inteira quando vê que a pessoa não vai desperdiçá-la por vaidade.
 
-**Com poder.** **Piccolo (obra: Dragon Ball)** · Especialista/Mestre · Ki (estágio 5, rajada focalizada, voo, extensão corporal e regeneração) · rank SS. Guerreiro austero de braços cruzados que mede caráter em três segundos de silêncio; treina apenas quem aguenta disciplina real e despacha arrogantes de volta pro Mar Branco sem levantar a voz.
+**Com poder.** **Zaren (obra: Dragon Ball)** · Especialista/Mestre · Ki (estágio 5, rajada focalizada, voo, extensão corporal e regeneração) · rank SS. Guerreiro austero de braços cruzados que mede caráter em três segundos de silêncio; treina apenas quem aguenta disciplina real e despacha arrogantes de volta pro Mar Branco sem levantar a voz.
 
 **Conflito.** Dois lutadores do Novo Mundo escalaram a torre exigindo sementes curativas pra uma guerra particular lá embaixo, ameaçando destruir os jardins da plataforma intermediária. Ajudar a expulsar os invasores exige aguentar pressão de Ki acima do limite comum; tentar barganhar com eles pra evitar luta irrita o mestre do templo e fecha as portas da torre pra tripulação por tempo indefinido.
 
@@ -630,7 +630,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Ditado local:** "Quem sobe a Torre levando orgulho desce sem fôlego."
 **Subcultura:** Templo da Torre e Santuário Celeste
 **Clima:** Ar fino fresco acima das nuvens com luz dourada quase constante
-**Vizinhos e rotas:** Acesso vertical raro nas Ilhas do Céu ligado à Base de Korin
+**Vizinhos e rotas:** Acesso vertical raro nas Ilhas do Céu ligado à Base de Muriti
 **Rivalidades:** Guardas barram quem sobe sem calma ou buscando apenas vantagem fácil
 
 ## atlas-ilha-nuvem-da-tormenta-de-vento-atelie-dos-dials — Ilha-Nuvem da Tormenta de Vento (Ateliê dos Dials)
@@ -807,7 +807,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 **Poder dominante.** Conventos de Barreiras & Votos (Jujutsu Kaisen — ancoragem de véu de longa distância) contrastado por caçadores sem energia amaldiçoada que usam arsenal maldito puro. Os sete pilares impedem que a pressão espiritual da Fenda Rubra vaze pro resto da Grand Line.
 
-**Quem manda.** Os monges de barreira cuidam da manutenção dos selos, mas nas pedras fora do círculo quem dá o preço das armas raras e dos contratos de caça é Toji Fushiguro.
+**Quem manda.** Os monges de barreira cuidam da manutenção dos selos, mas nas pedras fora do círculo quem dá o preço das armas raras e dos contratos de caça é Daisuke Taniguchi.
 
 **Gente comum.**
 
@@ -815,9 +815,9 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Vanessa**, mercadora de bainhas isolantes. Quer vender caixas de chumbo e madeira tratada pros caçadores que chegam da fenda. Segredo: está endividada até o pescoço com agiotas da Bastilha de Escória.
 3. **Jorge**, remador de apoio. Quer não dormir nunca no escolho depois da meia-noite. Segredo: jura que viu uma arma flutuando sozinha dentro da neblina até alguém puxá-la por uma corrente invisível.
 
-**Com poder.** **Toji Fushiguro (obra: Jujutsu Kaisen)** · Vigia/Caçador · Nenhuma (restrição celestial: zero energia amaldiçoada, corpo no limite do humano e arsenal de armas amaldiçoadas escondidas) · rank S. Caçador pragmático e cínico que passa direto por sensores espirituais como se fosse pedra morta; trabalha por pagamento alto e derruba feiticeiros arrogantes antes que eles terminem de levantar o braço.
+**Com poder.** **Daisuke Taniguchi (obra: Jujutsu Kaisen)** · Vigia/Caçador · Nenhuma (restrição celestial: zero energia amaldiçoada, corpo no limite do humano e arsenal de armas amaldiçoadas escondidas) · rank S. Caçador pragmático e cínico que passa direto por sensores espirituais como se fosse pedra morta; trabalha por pagamento alto e derruba feiticeiros arrogantes antes que eles terminem de levantar o braço.
 
-**Conflito.** A raspagem no quarto pilar enfraqueceu o véu do escolho e atraiu um enxame de entidades menores enquanto um contratante misterioso tenta contratar Toji pra sabotar o posto inteiro. Negociar um contra-contrato ou proteger os monges até o selo fechar custa dinheiro pesado ou sangue em luta veloz; sair do escolho antes do pôr do sol evita o duelo, mas deixa a barreira norte aberta pro setor inteiro.
+**Conflito.** A raspagem no quarto pilar enfraqueceu o véu do escolho e atraiu um enxame de entidades menores enquanto um contratante misterioso tenta contratar Daisuke Taniguchi pra sabotar o posto inteiro. Negociar um contra-contrato ou proteger os monges até o selo fechar custa dinheiro pesado ou sangue em luta veloz; sair do escolho antes do pôr do sol evita o duelo, mas deixa a barreira norte aberta pro setor inteiro.
 
 **Boato no porto.** Feiticeiros veteranos falam em voz baixa que o pior inimigo perto de GL-013 não é quem tem aura grande, mas o homem que não aparece em leitura espiritual nenhuma.
 **História (lore nova):**
@@ -840,7 +840,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 **Poder dominante.** Serras da Respiração & Forja Solar (Demon Slayer — lâminas solares, controle pulmonar de combate prolongado e barreira botânica contra criaturas noturnas). É a base avançada dos espadachins que caçam tudo o que escapa da Fenda Rubra tentando alcançar as ilhas habitadas da Grand Line.
 
-**Quem manda.** O bastião não tem título de nobreza nem imposto; quem segura a disciplina da patrulha costeira é Giyu Tomioka, calado na ponte de madeira de frente pro mar escuro.
+**Quem manda.** O bastião não tem título de nobreza nem imposto; quem segura a disciplina da patrulha costeira é Renato Remanso, calado na ponte de madeira de frente pro mar escuro.
 
 **Gente comum.**
 
@@ -848,9 +848,9 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Elisa**, botânica de estufa. Quer impedir que a cinza ácida do setor mate as raízes das flores que cercam a doca. Segredo: descobriu que uma muda cresceu diretamente sobre um osso escuro trazido pela maré.
 3. **Matias**, vigia de farol. Quer manter o sino de alerta funcionando sem enferrujar no ar salgado. Segredo: dormiu no turno passado e escondeu as marcas de garra na porta do paiol.
 
-**Com poder.** **Giyu Tomioka (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 4, água: defesa absoluta em calmaria e cortes fluidos em aço solar) · rank S. Espadachim reservado de poucas palavras que parece distante até o momento em que o aço sai da bainha; anula ataques frenéticos com economia brutal de movimento e nunca recua de um posto de guarda.
+**Com poder.** **Renato Remanso (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 4, água: defesa absoluta em calmaria e cortes fluidos em aço solar) · rank S. Espadachim reservado de poucas palavras que parece distante até o momento em que o aço sai da bainha; anula ataques frenéticos com economia brutal de movimento e nunca recua de um posto de guarda.
 
-**Conflito.** As marcas de garra no paiol provam que uma criatura ferida da fenda se infiltrou na estufa de glicínias e ameaça contaminar o estoque inteiro de carvão e mudas do bastião. Entrar na estufa escura ao lado de Giyu pra caçar a criatura antes que ela chegue à fornalha exige precisão e risco real de ferimento; queimar a estufa por fora elimina a ameaça sem luta, mas deixa o setor inteiro sem proteção de glicínias por meses.
+**Conflito.** As marcas de garra no paiol provam que uma criatura ferida da fenda se infiltrou na estufa de glicínias e ameaça contaminar o estoque inteiro de carvão e mudas do bastião. Entrar na estufa escura ao lado de Renato Remanso pra caçar a criatura antes que ela chegue à fornalha exige precisão e risco real de ferimento; queimar a estufa por fora elimina a ameaça sem luta, mas deixa o setor inteiro sem proteção de glicínias por meses.
 
 **Boato no porto.** Os ferreiros da ilhota contam que, abaixo da fenda, existe uma fornalha que arde sem calor algum e congela o aço comum no primeiro golpe.
 **História (lore nova):**
@@ -907,7 +907,7 @@ Códex: `ANT-04`, `EVT-003`
 
 **Poder dominante.** Fortalezas do Ferro Negro & Sobrevivência (Berserk — mineração de ferro denso que absorve consagração contra maldições) sob a sombra constante de entidades apóstolos atraídas pelo cheiro de batalha. O minério daqui é o único capaz de dar fio durável às armas usadas abaixo da fenda.
 
-**Quem manda.** Os mestres-ferreiros administram as galerias durante o dia; à noite, ninguém sobe pro topo plano do penhasco porque Nosferatu Zodd usa o platô como campo de espera por rivais dignos.
+**Quem manda.** Os mestres-ferreiros administram as galerias durante o dia; à noite, ninguém sobe pro topo plano do penhasco porque Gorrão usa o platô como campo de espera por rivais dignos.
 
 **Gente comum.**
 
@@ -915,7 +915,7 @@ Códex: `ANT-04`, `EVT-003`
 2. **Olga**, mestre de fole. Quer manter as forjas quentes pra entregar a encomenda da Cidadela da Fenda Rubra no prazo. Segredo: perdeu dois ajudantes que subiram o penhasco bêbados tentando espiar o gigante do topo.
 3. **Rui**, carregador de lingotes. Quer juntar dinheiro suficiente pra abrir uma ferraria comum longe deste mar maldito. Segredo: guarda um lingote pequeno escondido debaixo do piso da barraca.
 
-**Com poder.** **Nosferatu Zodd (obra: Berserk)** · — (apóstolo) · Energia Amaldiçoada (estágio 5, corpo de apóstolo: força titânica, regeneração brutal e forma bestial alada) · rank SS. Guerreiro imortal de sede de batalha pura que despreza covardes e massacres sem graça; respeita apenas quem levanta a arma contra ele sem recuar e costuma deixar fracos irem embora se não atrapalharem sua espera.
+**Com poder.** **Gorrão (obra: Berserk)** · — (apóstolo) · Energia Amaldiçoada (estágio 5, corpo de apóstolo: força titânica, regeneração brutal e forma bestial alada) · rank SS. Guerreiro imortal de sede de batalha pura que despreza covardes e massacres sem graça; respeita apenas quem levanta a arma contra ele sem recuar e costuma deixar fracos irem embora se não atrapalharem sua espera.
 
 **Conflito.** Um desmoronamento na galeria três bloqueou o carregamento de ferro consagrado da Cidadela e o barulho das explosões atraiu o olhar entediado do apóstolo no topo do penhasco. Resgatar os mineiros e tirar o minério exige trabalho rápido sob pressão e risco de precisar segurar um teste de força brutal contra Zodd; abandonar a galeria salva a tripulação inteira, mas deixa os defensores de GL-013 sem munição consagrada pro próximo turno.
 
@@ -941,7 +941,7 @@ Códex: `ORG-004`
 
 **Poder dominante.** Portos de Detetives & Cartéis Sombrios, no ramo do ocultismo (DC / Vertigo — contratos de mercenários, preparo tático extremo, sal consagrado e artefatos de contenção). É o ponto de informação cinzenta do setor, onde mapas de descida, segredos de entidades e contratos de resgate mudam de mão em silêncio.
 
-**Quem manda.** Não há governo oficial; quem dita o respeito na estalagem do farol é quem paga melhor ou sobrevive mais tempo — atualmente sob a sombra fria do Exterminador, Slade Wilson.
+**Quem manda.** Não há governo oficial; quem dita o respeito na estalagem do farol é quem paga melhor ou sobrevive mais tempo — atualmente sob a sombra fria do Evandro Macedo, Slade Evandro Macedo.
 
 **Gente comum.**
 
@@ -949,7 +949,7 @@ Códex: `ORG-004`
 2. **Cíntia da Cera**, fabricante de velas de barreira. Quer conseguir cera de abelha pura do Paraíso pra fazer pavios que não apaguem no vento frio. Segredo: descobriu um código escondido nas marcas deixadas por mercenários no pé do farol.
 3. **Renato**, garçom de olho fechado. Quer limpar as mesas sem ouvir o nome de quem vai morrer amanhã. Segredo: guarda uma chave de cofre deixada por um exorcista que desceu pela fenda e nunca voltou.
 
-**Com poder.** **Exterminador / Slade Wilson (obra: DC)** · Combatente/Mercenário · Arsenal do Vigilante (estágio 4, soro de guerra aprimorado, lâmina tratada contra maldição e leitura estratégica letal) · rank S. Mercenário metódico que já estudou a fraqueza da tripulação antes mesmo de o navio terminar de atracar; cumpre contrato até o fim, mas aceita acordo se o custo de cumprir o antigo ficar mais alto que o lucro.
+**Com poder.** **Evandro Macedo / Slade Evandro Macedo (obra: DC)** · Combatente/Mercenário · Arsenal do Vigilante (estágio 4, soro de guerra aprimorado, lâmina tratada contra maldição e leitura estratégica letal) · rank S. Mercenário metódico que já estudou a fraqueza da tripulação antes mesmo de o navio terminar de atracar; cumpre contrato até o fim, mas aceita acordo se o custo de cumprir o antigo ficar mais alto que o lucro.
 
 **Conflito.** Slade foi contratado pra interceptar os arquivos do Dr. Augusto que mostram um ponto fraco na vigilância da Cidadela, bem quando a tripulação precisa daqueles mesmos registros pra planejar uma travessia segura. Enfrentar o mercenário numa emboscada preparada no farol arrisca ferimentos severos e perda de equipamento; oferecer uma troca de informação ou pagamento pesado evita o duelo letal, mas entrega alavanca perigosa na mão de um assassino profissional.
 
@@ -974,7 +974,7 @@ Códex: `ORG-004`
 
 **Poder dominante.** Oficinas da Troca Equivalente (Fullmetal Alchemist — Alquimia de decomposição pura e contenção de transmutações ilegais). O recife abrigou no passado alquimistas clandestinos que tentaram usar resíduos de GL-013 pra quebrar a lei da troca — e pagaram caro pela ousadia.
 
-**Quem manda.** Nenhuma guilda ousa reabrir os laboratórios; Scar patrulha as ruínas sozinho destruindo qualquer círculo novo e despachando alquimistas gananciosos que tentam saquear anotações proibidas.
+**Quem manda.** Nenhuma guilda ousa reabrir os laboratórios; Samir Haddad patrulha as ruínas sozinho destruindo qualquer círculo novo e despachando alquimistas gananciosos que tentam saquear anotações proibidas.
 
 **Gente comum.**
 
@@ -982,14 +982,14 @@ Códex: `ORG-004`
 2. **Davi**, aprendiz fugitivo de alquimia. Quer encontrar uma fórmula capaz de curar a doença degenerativa do irmão sem cruzar a linha do tabu. Segredo: trouxe giz especial pra tentar reativar uma mesa antiga no porão norte.
 3. **Seu Osório**, barqueiro de recife. Quer tirar o barco inteiro dos corais afiados antes que a maré vire. Segredo: foi pago por um financista rico pra trazer Davi aqui e sumir se der errado.
 
-**Com poder.** **Scar (obra: Fullmetal Alchemist)** · Combatente/Lutador · Alquimia (estágio 4, etapa pura de decomposição no braço marcado e combate corpo a corpo implacável) · rank S. Sobrevivente severo que destrói alquimia profana em um toque; desconfia de qualquer um que carregue símbolo de transmutação, mas poupa quem prova que não está brincando com vidas humanas.
+**Com poder.** **Samir Haddad (obra: Fullmetal Alchemist)** · Combatente/Lutador · Alquimia (estágio 4, etapa pura de decomposição no braço marcado e combate corpo a corpo implacável) · rank S. Sobrevivente severo que destrói alquimia profana em um toque; desconfia de qualquer um que carregue símbolo de transmutação, mas poupa quem prova que não está brincando com vidas humanas.
 
-**Conflito.** Davi começou a ativar um círculo adulterado no porão norte usando cinza trazida da fenda, ameaçando abrir uma reação instável que derruba o recife inteiro — e Scar já entrou no corredor pra encerrar o experimento pela força. Deter o experimento a tempo e convencer Scar a poupar o rapaz exige coragem e intervenção rápida no meio da descarga alquímica; deixar Scar resolver do jeito dele protege o recife na hora, mas condena o aprendiz e perde as anotações de contenção.
+**Conflito.** Davi começou a ativar um círculo adulterado no porão norte usando cinza trazida da fenda, ameaçando abrir uma reação instável que derruba o recife inteiro — e Samir Haddad já entrou no corredor pra encerrar o experimento pela força. Deter o experimento a tempo e convencer Samir Haddad a poupar o rapaz exige coragem e intervenção rápida no meio da descarga alquímica; deixar Samir Haddad resolver do jeito dele protege o recife na hora, mas condena o aprendiz e perde as anotações de contenção.
 
 **Boato no porto.** Alquimistas velhos cochicham que, se alguém tentar repetir o tabu de troca humana perto de GL-013, o que sobra da porta quebrada acaba caindo pro lado de baixo do Inferno.
 **História (lore nova):**
 **Origem:** Recifes de osso marinho e pedra calcinada que cercam laboratórios explodidos por alquimistas que tentaram forçar trocas perto da Fenda.
-**Dois casos antigos:** Há duas gerações, um experimento grande deu rebote e calcificou dois galpões inteiros, afastando todas as guildas oficiais. Mais tarde, a presença de Scar patrulhando as ruínas impediu qualquer curioso de reabrir os círculos antigos.
+**Dois casos antigos:** Há duas gerações, um experimento grande deu rebote e calcificou dois galpões inteiros, afastando todas as guildas oficiais. Mais tarde, a presença de Samir Haddad patrulhando as ruínas impediu qualquer curioso de reabrir os círculos antigos.
 **Marca visível:** Círculos de giz antigo ainda aparecem queimados na pedra branca no meio dos escombros.
 **Discordância:** Sucateiros juram que ainda há livros valiosos sob os destroços; quem viu o rebote garante que nada ali vale o risco de virar pedra.
 **Ditado local:** "No Recife da Troca, quem desenha no chão não sai andando."
@@ -1007,7 +1007,7 @@ Códex: `ORG-004`
 
 **Poder dominante.** Reinos de Grimórios & Torres (Black Clover — Anti-Magia capaz de anular feitiços, barreiras corrompidas e ataques de mana densa). Perto de GL-013, onde magia e maldição se misturam em névoa letal, um posto de anulação pura vale mais do que dez canhões de bronze.
 
-**Quem manda.** O posto funciona por cooperação direta com a linha de contenção; quem puxa a frente nos treinamentos e nas patrulhas de quebra de feitiço é Asta.
+**Quem manda.** O posto funciona por cooperação direta com a linha de contenção; quem puxa a frente nos treinamentos e nas patrulhas de quebra de feitiço é Cadu Rebite.
 
 **Gente comum.**
 
@@ -1015,9 +1015,9 @@ Códex: `ORG-004`
 2. **Larissa**, escriba de grimórios rasgados. Quer catalogar feitiços corrompidos pra ensinar os vigias a reconhecê-los antes do disparo. Segredo: guarda uma folha solta de cor preta que sente frio quando alguém fala em voz alta perto dela.
 3. **Guto**, entregador de batata-doce e proteína. Quer manter o estoque da despensa cheio porque o treino aqui consome comida pra um regimento. Segredo: vende elixires falsos de "força rápida" pros novatos desavisados.
 
-**Com poder.** **Asta (obra: Black Clover)** · Combatente/Espadachim · Mana (Anti-Magia, estágio 4: espadas pesadas que anulam magia e energia arcana ao contato + físico explosivo) · rank S. Jovem barulhento e incansável sem uma gota de mana no corpo; nunca desiste nem contra adversário duas vezes maior e corta feitiços de grau altíssimo na marra se tiver abertura de meio segundo.
+**Com poder.** **Cadu Rebite (obra: Black Clover)** · Combatente/Espadachim · Mana (Anti-Magia, estágio 4: espadas pesadas que anulam magia e energia arcana ao contato + físico explosivo) · rank S. Jovem barulhento e incansável sem uma gota de mana no corpo; nunca desiste nem contra adversário duas vezes maior e corta feitiços de grau altíssimo na marra se tiver abertura de meio segundo.
 
-**Conflito.** A folha negra escondida por Larissa ressoou com uma rajada vinda de GL-013 e disparou selos de mana corrompida pela torre, trancando os aprendizes no andar de cima enquanto o prédio ameaça rachar. Subir junto com Asta quebrando as armadilhas de mana exige resistência física dura e coordenação rápida; evacuar o pátio e deixar a torre desabar controla o dano externo, mas destrói o único posto de contra-magia antes da descida final.
+**Conflito.** A folha negra escondida por Larissa ressoou com uma rajada vinda de GL-013 e disparou selos de mana corrompida pela torre, trancando os aprendizes no andar de cima enquanto o prédio ameaça rachar. Subir junto com Cadu Rebite quebrando as armadilhas de mana exige resistência física dura e coordenação rápida; evacuar o pátio e deixar a torre desabar controla o dano externo, mas destrói o único posto de contra-magia antes da descida final.
 
 **Boato no porto.** Magos veteranos juram que existe uma torre inteira de grimórios corrompidos no fundo do Inferno guardada por um demônio de cinco folhas negras.
 **História (lore nova):**
@@ -1106,7 +1106,7 @@ Códex: `ORG-004`
 
 **Poder dominante.** Conventos de Barreiras & Votos (Jujutsu Kaisen — Energia Amaldiçoada primordial em escala catastrófica, contida por camadas sobrepostas de selos antigos). A ilha inteira funciona como gaiola de contenção para uma maldição suprema presa há eras.
 
-**Quem manda.** Os selos antigos mantêm o centro travado, mas a vontade de Ryomen Sukuna atravessa as rachaduras da pedra e dobra a mente de qualquer intruso fraco que chegue perto demais do altar.
+**Quem manda.** Os selos antigos mantêm o centro travado, mas a vontade de Reizan atravessa as rachaduras da pedra e dobra a mente de qualquer intruso fraco que chegue perto demais do altar.
 
 **Gente comum.**
 
@@ -1114,14 +1114,14 @@ Códex: `ORG-004`
 2. **Nádia**, pesquisadora obcecada. Quer copiar a escrita antiga do altar pra entender a origem das maldições do mar. Segredo: começou a ouvir conselhos persuasivos na própria cabeça sempre que dorme na ilha.
 3. **Caio**, remador contratado por Nádia. Quer convencer a patroa a voltar pro barco antes que o nível da água vermelha suba. Segredo: escondeu metade das tochas da pesquisadora pra forçar a partida cedo.
 
-**Com poder.** **Ryomen Sukuna (obra: Jujutsu Kaisen — selado no altar)** · — (maldição) · Energia Amaldiçoada (estágio 5, cortes invisíveis absolutos e domínio de pressão mortal mesmo sob restrição de selo) · rank SSS. Entidade antiga de crueldade soberana presa sob selos pesados; mesmo parcialmente contido, basta um passo além da linha de proteção pra sentir cortes invisíveis rasgando pedra e aço no ar vazio.
+**Com poder.** **Reizan (obra: Jujutsu Kaisen — selado no altar)** · — (maldição) · Energia Amaldiçoada (estágio 5, cortes invisíveis absolutos e domínio de pressão mortal mesmo sob restrição de selo) · rank SSS. Entidade antiga de crueldade soberana presa sob selos pesados; mesmo parcialmente contido, basta um passo além da linha de proteção pra sentir cortes invisíveis rasgando pedra e aço no ar vazio.
 
 **Conflito.** Influenciada pelo sussurro do altar, Nádia está prestes a romper o quarto selo pra pegar uma relíquia caída perto dos degraus, enquanto o monge cego não tem força sozinho pra pará-la. Intervir rápido pra conter Nádia e restaurar a linha de selo exige resistir à pressão esmagadora do altar e perder tempo precioso no Inferno; deixá-la cruzar a linha evita conflito direto com ela, mas desperta um estouro de cortes invisíveis que varre metade da baía e destrói embarcações.
 
 **Boato no porto.** Os poucos exorcistas que voltaram daqui juram que ninguém jamais deve tentar fazer acordo com a voz do altar — porque ela cumpre a palavra exatamente do jeito que destrói quem pediu.
 **História (lore nova):**
 **Origem:** Pilares de osso petrificado erguidos em água rasa e vermelha por seladores antigos que precisavam afastar restos de maldições da superfície.
-**Dois casos antigos:** Há muitas gerações, um grupo de monges desceu para reforçar os talismãs gigantes e apenas dois voltaram para contar onde ficava o altar. Mais tarde, a água ao redor passou a tremer sempre que a vontade de Ryomen Sukuna atravessa as rachaduras.
+**Dois casos antigos:** Há muitas gerações, um grupo de monges desceu para reforçar os talismãs gigantes e apenas dois voltaram para contar onde ficava o altar. Mais tarde, a água ao redor passou a tremer sempre que a vontade de Reizan atravessa as rachaduras.
 **Marca visível:** Os talismãs largos cravados nos pilares de osso ainda vibram sem vento sobre a água vermelha.
 **Discordância:** Os estudiosos de cima discutem se o altar foi construído para prender algo ou se já estava ali antes dos primeiros selos.
 **Ditado local:** "Água vermelha quieta no altar não significa sono fundo."
@@ -1139,7 +1139,7 @@ Códex: `ORG-004`
 
 **Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu abissal e hipnose sensorial completa contida por selos de restrição). A prisão foi escavada sob a fenda justamente porque nenhuma fortaleza da superfície aguentava segurar a pressão espiritual do prisioneiro.
 
-**Quem manda.** Os selos da cadeira impedem que Sosuke Aizen se levante, mas qualquer visitante que converse com ele por mais de dois minutos sai em dúvida se o caminho de volta ainda é real.
+**Quem manda.** Os selos da cadeira impedem que Sadao Ueda se levante, mas qualquer visitante que converse com ele por mais de dois minutos sai em dúvida se o caminho de volta ainda é real.
 
 **Gente comum.**
 
@@ -1147,14 +1147,14 @@ Códex: `ORG-004`
 2. **Selma**, espiã perdida de uma facção do Novo Mundo. Quer descobrir se o prisioneiro sabe onde está a saída alternativa que seu chefe prometeu existir. Segredo: já descobriu que não existe outra saída, mas morre de medo de voltar de mãos vazias.
 3. **Breno**, mensageiro de lâmpada. Quer trocar o óleo das lanternas da escadaria e sair da ilha antes que o silêncio lhe dê enjoo. Segredo: ouviu o prisioneiro descrever com precisão um segredo que ele nunca contou a ninguém.
 
-**Com poder.** **Sosuke Aizen (obra: Bleach — selado na cadeira)** · Especialista/Estrategista · Reiatsu (estágio 5, pressão espiritual esmagadora e hipnose absoluta de todos os sentidos) · rank SSS. Prisioneiro calmo de voz educada que não precisa erguer a mão pra virar aliados uns contra os outros; quem baixa a guarda espiritual ou tenta barganhar poder descobre tarde demais que já está preso na ilusão.
+**Com poder.** **Sadao Ueda (obra: Bleach — selado na cadeira)** · Especialista/Estrategista · Reiatsu (estágio 5, pressão espiritual esmagadora e hipnose absoluta de todos os sentidos) · rank SSS. Prisioneiro calmo de voz educada que não precisa erguer a mão pra virar aliados uns contra os outros; quem baixa a guarda espiritual ou tenta barganhar poder descobre tarde demais que já está preso na ilusão.
 
 **Conflito.** Selma pretende enfraquecer um dos lacres externos pra forçar o prisioneiro a responder suas perguntas, arriscando soltar uma onda de Reiatsu que colapsa a escadaria inteira. Deter a espiã e selar a entrada exige sangue-frio sob pressão mental intensa e vigilância contra ilusão; ouvir o que Aizen oferece em troca de uma simples conversa pode render uma pista verdadeira sobre o núcleo do Inferno, mas planta uma semente de desconfiança perigosa dentro da própria tripulação.
 
 **Boato no porto.** Espadachins veteranos avisam que, se você sair desta ilha achando que ganhou uma discussão contra o homem da cadeira, é sinal certo de que perdeu na primeira frase.
 **História (lore nova):**
 **Origem:** Uma ilha lisa de rocha preta sem vegetação, cavada em espiral até um salão fundo destinado a isolar prisioneiros fortes demais para qualquer cela da superfície.
-**Dois casos antigos:** Há gerações, carceireiros selaram a descida com faixas espessas depois que conversas com o prisioneiro confundiram guardas veteranos. Mais recentemente, a prisão de Sosuke Aizen transformou a ilha inteira em aviso silencioso para quem navega por baixo.
+**Dois casos antigos:** Há gerações, carceireiros selaram a descida com faixas espessas depois que conversas com o prisioneiro confundiram guardas veteranos. Mais recentemente, a prisão de Sadao Ueda transformou a ilha inteira em aviso silencioso para quem navega por baixo.
 **Marca visível:** A boca lisa da espiral de pedra na superfície quase não mostra emenda, cercada por faixas gastas.
 **Discordância:** Quem voltou de perto diz que a cadeira segura tudo; os mais velhos temem que bastem cinco minutos de conversa para alguém sair mudado.
 **Ditado local:** "Na Cadeira Negra, ouvir demais machuca mais que espada."
@@ -1742,7 +1742,7 @@ Códex: `MYS-001`, `EVT-006`
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: SS · coleção: DOJOS_ZONAS`
 **Autoridade:** Disputado entre facções sobreviventes das dunas.
 **Perigo ambiental:** Cúpulas enormes onde o ar pesa com pressão espiritual densa e tempestades de areia cegam batedores.
-**Criaturas e eventos:** Criaturas envolvidas: Adjuchas Pantera e Escorpiões das Dunas Brancas. Eventos: duelo de sucessão, tempestade branca e resgate perdido.
+**Criaturas e eventos:** Criaturas envolvidas: Gato-de-Sal das Dunas e Escorpiões das Dunas Brancas. Eventos: duelo de sucessão, tempestade branca e resgate perdido.
 **História:** Antigo bastião erguido para concentrar portadores de máscara no deserto.
 **Fonte:** bleach.fandom.com/wiki/Las_Noches
 [mestre] **Segredo:** Sob os salões principais há câmaras antigas escondendo frascos vazios de pesquisa proibida.
@@ -1751,7 +1751,7 @@ Códex: `MYS-001`, `EVT-006`
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: S · coleção: DOJOS_ZONAS`
 **Autoridade:** Nenhuma autoridade fixa; vigiada apenas por boias de aviso.
 **Perigo ambiental:** Corredor estreito de névoa negra espessa onde vento some e bússolas param de responder.
-**Criaturas e eventos:** Criaturas envolvidas: Arraia da Garganta e Menos Grande da Neblina. Eventos: pane de leme, emboscada na névoa e desvio forçado.
+**Criaturas e eventos:** Criaturas envolvidas: Arraia da Garganta e Colosso de Velório da Barra. Eventos: pane de leme, emboscada na névoa e desvio forçado.
 **História:** Trecho hostil de correntes escuras usado para atalhos perigosos entre mares.
 **Fonte:** bleach.fandom.com/wiki/Garganta
 [mestre] **Segredo:** As correntes do fundo abrem breves janelas seguras sempre que a lua nova puxa a maré.
@@ -1832,7 +1832,7 @@ Códex: `MYS-001`, `EVT-006`
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SSS · coleção: KI_ZONAS`
 **Autoridade:** Sem bandeira firme; cobrado por tropas renegadas.
 **Perigo ambiental:** Crateras profundas marcadas por pressão bruta, tempestades secas e vento carregando faíscas.
-**Criaturas e eventos:** Criaturas envolvidas: Saibaiman Verde e Macaco Gigante da Lua. Eventos: desafio de elite, queda de pedra e resgate.
+**Criaturas e eventos:** Criaturas envolvidas: Broto-Garrão das Fendas Verde e Babuíno de Maré Cheia. Eventos: desafio de elite, queda de pedra e resgate.
 **História:** Antigo campo de batalha que jamais recuperou vegetação completa.
 **Fonte:** adaptacao/ilhas-templo-ki
 [mestre] **Segredo:** A lua cheia amplifica instintos perigosos nas tribos solitárias do fundo do vale.
@@ -1843,7 +1843,7 @@ Códex: `MYS-001`, `EVT-006`
 **Perigo ambiental:** Anel de pedra lisa cercado por correntes violentas onde golpes passados deixaram rachaduras fundas.
 **Criaturas e eventos:** Criaturas envolvidas: Tubarão de Torneio e Serpente da Estrada. Eventos: duelo clandestino, vento súbito e resgate.
 **História:** Cenário árido onde ocorreu um dos confrontos mais temidos da geração atual.
-**Fonte:** dragonball.fandom.com/wiki/Cell_Games_Arena
+**Fonte:** dragonball.fandom.com/wiki/Dórion_Games_Arena
 [mestre] **Segredo:** As fundações de pedra guardam restos metálicos que ainda atraem curiosos da antiga milícia.
 
 ## FER-ZNP-eclipse-do-lago-rubro — Eclipse do Lago Rubro
@@ -1904,7 +1904,7 @@ Códex: `MYS-001`, `EVT-006`
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SSS · coleção: DESPERTOS_ZONAS`
 **Autoridade:** Nenhuma autoridade; cercada por boias de aviso.
 **Perigo ambiental:** Muralhas derretidas, bolsões de calor residual e nuvens de cinza carregadas de metal torcido.
-**Criaturas e eventos:** Criaturas envolvidas: Caranguejo Blindado de Genosha e Sentinela Caça-Ferro. Eventos: tempestade metálica, eco de alarme e resgate urgente.
+**Criaturas e eventos:** Criaturas envolvidas: Caranguejo Blindado de Genosha e Autômato Rastreador de Recife. Eventos: tempestade metálica, eco de alarme e resgate urgente.
 **História:** Ruína sombria que lembra a destruição da antiga tentativa de pátria segura.
 **Fonte:** x-men.fandom.com/wiki/Genosha
 [mestre] **Segredo:** No fundo da cratera ainda descansam registros intactos das famílias salvas na véspera.
@@ -1913,7 +1913,7 @@ Códex: `MYS-001`, `EVT-006`
 `mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SS · coleção: DESPERTOS_ZONAS`
 **Autoridade:** Interditada por acordos de segurança naval.
 **Perigo ambiental:** Recife gelado cheio de carcaças metálicas ativas que disparam alerta a qualquer sinal biológico.
-**Criaturas e eventos:** Criaturas envolvidas: Sentinela Caça-Ferro e Águia de Alumínio. Eventos: varredura automática, chuva de faíscas e cerco frio.
+**Criaturas e eventos:** Criaturas envolvidas: Autômato Rastreador de Recife e Águia de Alumínio. Eventos: varredura automática, chuva de faíscas e cerco frio.
 **História:** Antigo depósito abandonado onde máquinas velhas continuam cumprindo ordens antigas.
 **Fonte:** x-men.fandom.com/wiki/Sentinels
 [mestre] **Segredo:** O comando central original desligou há anos mas um relé subterrâneo segue reativando unidades.
@@ -1947,7 +1947,7 @@ Códex: `MYS-001`, `EVT-006`
 
 ## DET-ZNP-pocos-de-lazaro-caverna — Caverna dos Poços de Lázaro
 `mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SSS · coleção: DETETIVES_ZONAS`
-**Autoridade:** Protegida dia e noite pela Liga das Sombras.
+**Autoridade:** Protegida dia e noite pela Irmandade do Passo Seco.
 **Perigo ambiental:** Fenda escura quente com lagos verdes borbulhantes soltando vapor amargo tóxico.
 **Criaturas e eventos:** Criaturas envolvidas: Cobra do Poço de Lázaro e Lobo de Nanda Parbat. Eventos: vapor delirante, emboscada silenciosa e teste de coragem.
 **História:** Nascente mineral rara cercada de mitos sobre vigor súbito seguido de loucura curta.

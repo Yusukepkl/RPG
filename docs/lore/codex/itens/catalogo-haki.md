@@ -1,10 +1,10 @@
 # Itens: haki
 
-## IT-0008 — Katana Enma (Tributo)
-`tipo: Katana · tier: SS · preço: 2000000 · sistema: haki · slot: arma · eixo: PD · poder: 19 · coleção: ITEMS_CATALOG`
+## IT-0008 — Katana Boca-de-Fornalha
+`original: sim · tipo: Katana · tier: SS · preço: 2000000 · sistema: haki · slot: arma · eixo: PD · poder: 19 · coleção: ITEMS_CATALOG`
 **Propriedades:** Katana de rank SS: +19 de dano físico (corpo a corpo); pede estágio 5.
 **História:** Lâmina de aço fosco em bainha de cedro queimado e cabo de couro marrom seco. Puxa a força do braço sem pedir licença e deixa quem não domina o próprio fôlego seco em poucos cortes.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":7,"id":"IT-0008","name":"Katana Enma (Tributo)","kind":"Katana","tier":"SS","price":2000000,"origin":"One Piece","method":"Recompensa heroica","owner":"Família de Samurai","system":"haki","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":19,"armor":0,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-385","islandName":"Porto do Vulcão Dourado"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":7,"id":"IT-0008","name":"Katana Boca-de-Fornalha","kind":"Katana","tier":"SS","price":2000000,"origin":"One Piece","method":"Recompensa heroica","owner":"Família de Samurai","system":"haki","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":19,"armor":0,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-385","islandName":"Porto do Vulcão Dourado"} -->
 
 ## IT-HAK-1-APR — Katana de bordo (feitura de aprendiz)
 `grau: aprendiz · tipo: Espada · tier: D · preço: 11910 · sistema: haki · slot: arma · eixo: PD · poder: 3 · coleção: ITEMS_CATALOG`
@@ -86,29 +86,29 @@
 **História:** Couro grosso forrado de lona; aguenta corte e sal.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":24,"id":"IT-HAK-3-LEN","baseId":"IB-HAK-3","grade":"lenda","name":"§Nome","kind":"Casaco","tier":"B","price":77100,"origin":"One Piece","method":"Mercado Negro (rara)","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"defesa","axis":"RV","power":0,"armor":30,"steps":0,"maxDurability":70,"minStage":3,"islandCode":"SB-191","islandName":"Forte do Vento Esmeraldo"} -->
 
-## IT-HAK-4-APR — Log Pose de pulso (feitura de aprendiz)
-`grau: aprendiz · tipo: Instrumento · tier: D · preço: 16160 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-HAK-4-APR — Agulha de Maré (feitura de aprendiz)
+`original: sim · grau: aprendiz · tipo: Instrumento · tier: D · preço: 16160 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Instrumento de rank D: +1 no eixo IP; pede estágio 1.
 **História:** Mostrador simples de vidro grosso preso em tira de couro cru; demora mais a assentar, mas segura o rumo em mar calmo.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":25,"id":"IT-HAK-4-APR","baseId":"IB-HAK-4","grade":"aprendiz","name":"Log Pose de pulso (feitura de aprendiz)","kind":"Instrumento","tier":"D","price":16160,"origin":"One Piece","method":"À venda por mercador","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":1,"maxDurability":50,"minStage":1,"islandCode":"NB-082","islandName":"Cabo do Naufrágio Esquecido"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":25,"id":"IT-HAK-4-APR","baseId":"IB-HAK-4","grade":"aprendiz","name":"Agulha de Maré (feitura de aprendiz)","kind":"Instrumento","tier":"D","price":16160,"origin":"One Piece","method":"À venda por mercador","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":1,"maxDurability":50,"minStage":1,"islandCode":"NB-082","islandName":"Cabo do Naufrágio Esquecido"} -->
 
-## IT-HAK-4-OFI — Log Pose de pulso (feitura de oficial)
-`grau: oficial · tipo: Instrumento · tier: C · preço: 37950 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-HAK-4-OFI — Agulha de Maré (feitura de oficial)
+`original: sim · grau: oficial · tipo: Instrumento · tier: C · preço: 37950 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Instrumento de rank C: +2 no eixo IP; pede estágio 2.
 **História:** Caixa selada com resina contra garoa salgada e agulha balanceada de latão que acalma antes da virada da maré.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":26,"id":"IT-HAK-4-OFI","baseId":"IB-HAK-4","grade":"oficial","name":"Log Pose de pulso (feitura de oficial)","kind":"Instrumento","tier":"C","price":37950,"origin":"One Piece","method":"À venda por mercador","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":60,"minStage":2,"islandCode":"EB-241","islandName":"Enseada do Coral Selvagem"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":26,"id":"IT-HAK-4-OFI","baseId":"IB-HAK-4","grade":"oficial","name":"Agulha de Maré (feitura de oficial)","kind":"Instrumento","tier":"C","price":37950,"origin":"One Piece","method":"À venda por mercador","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":60,"minStage":2,"islandCode":"EB-241","islandName":"Enseada do Coral Selvagem"} -->
 
-## IT-HAK-4-MES — Log Pose de pulso (feitura de mestre)
-`grau: mestre · tipo: Instrumento · tier: B · preço: 119400 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-HAK-4-MES — Agulha de Maré (feitura de mestre)
+`original: sim · grau: mestre · tipo: Instrumento · tier: B · preço: 119400 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Instrumento de rank B: +2 no eixo IP; pede estágio 3.
 **História:** Relojoaria fina em aro de bronze escurecido; aponta com firmeza mesmo perto de tempestade de ferro e recife metálico.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":27,"id":"IT-HAK-4-MES","baseId":"IB-HAK-4","grade":"mestre","name":"Log Pose de pulso (feitura de mestre)","kind":"Instrumento","tier":"B","price":119400,"origin":"One Piece","method":"Mercado Negro (rara)","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":70,"minStage":3,"islandCode":"SB-010","islandName":"Vila dos Golfinhos Dourada"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":27,"id":"IT-HAK-4-MES","baseId":"IB-HAK-4","grade":"mestre","name":"Agulha de Maré (feitura de mestre)","kind":"Instrumento","tier":"B","price":119400,"origin":"One Piece","method":"Mercado Negro (rara)","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":70,"minStage":3,"islandCode":"SB-010","islandName":"Vila dos Golfinhos Dourada"} -->
 
-## IT-HAK-4-LEN — Log Pose de pulso (feitura de lenda)
-`grau: lenda · tipo: Instrumento · tier: A · preço: 297000 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-HAK-4-LEN — Agulha de Maré (feitura de lenda)
+`original: sim · grau: lenda · tipo: Instrumento · tier: A · preço: 297000 · sistema: haki · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Instrumento de rank A: +3 no eixo IP; pede estágio 3.
 **História:** Peça calibrada em água oleosa que responde ao mais fraco chamado magnético; coisa que navegador veterano dorme segurando no pulso.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":28,"id":"IT-HAK-4-LEN","baseId":"IB-HAK-4","grade":"lenda","name":"Log Pose de pulso (feitura de lenda)","kind":"Instrumento","tier":"A","price":297000,"origin":"One Piece","method":"Mercado Negro (rara)","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":3,"maxDurability":80,"minStage":3,"islandCode":"GL-340","islandName":"Cais dos Naufragados Dourado"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":28,"id":"IT-HAK-4-LEN","baseId":"IB-HAK-4","grade":"lenda","name":"Agulha de Maré (feitura de lenda)","kind":"Instrumento","tier":"A","price":297000,"origin":"One Piece","method":"Mercado Negro (rara)","owner":"Sem dono","system":"haki","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":3,"maxDurability":80,"minStage":3,"islandCode":"GL-340","islandName":"Cais dos Naufragados Dourado"} -->
 
 ## IT-HAK-5-APR — Carne de porto defumada (feitura de aprendiz)
 `grau: aprendiz · tipo: Comida · tier: E · preço: 3860 · sistema: haki · slot: consumivel · eixo: RV · poder: 0 · coleção: ITEMS_CATALOG`

@@ -18,7 +18,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 ## SER-LND-03 — O Sonho no Trem de Ferro
 `mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_LENDAS`
 **Rumor:** Dizem que numa noite fria um vagão inteiro dormiu sob feitiço até o amanhecer.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Enmu
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Adão Dormente
 [mestre] **Lore confirmada:** O sacrifício de um Pilar protegeu cada passageiro daquela composição.
 
 ## SER-LND-04 — A Forja que Escondeu seu Porto

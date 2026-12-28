@@ -9,7 +9,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Velhos mestres de ilhas vizinhas criaram uma arena simples para encerrar rixas de cais sem matar pescadores.
 **Guerras e viradas:** A rivalidade alegre entre Tartaruga e Garça moldou duas gerações inteiras de lutadores.
 **Quedas e cicatrizes:** Alguns discípulos orgulhosos abandonaram o fair-play tentando vencer com veneno.
-**Figuras marcantes:** Mestre Kame e antigos campeões da praia.
+**Figuras marcantes:** Sabino Calixto e antigos campeões da praia.
 **Legado hoje:** A festa popular onde humildes aprendizes testam postura diante do oceano inteiro.
 **Fonte:** dragonball.fandom.com/wiki/World_Martial_Arts_Tournament
 
@@ -19,7 +19,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Uma milícia armada tomou ilhas geladas e estradas rurais em busca de esferas antigas de desejo.
 **Guerras e viradas:** Um único menino alegre de bastão simples derrubou torres inteiras com ajuda de amigos fiéis.
 **Quedas e cicatrizes:** Sobraram laboratórios abandonados que anos depois voltariam a dar dor de cabeça.
-**Figuras marcantes:** Goku, Bulma, Kuririn e Vila Jingle.
+**Figuras marcantes:** Léo Castilho, Lídia Mesquita, Tito Gandra e Vila Jingle.
 **Legado hoje:** O alerta contínuo contra máquinas militares escondidas sob ilhas desertas.
 **Fonte:** dragonball.fandom.com/wiki/Red_Ribbon_Army
 
@@ -29,7 +29,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** A frota do imperador frio cercou as ilhas verdes buscando as esferas que guardavam os ritos antigos.
 **Guerras e viradas:** Batalhas gigantescas nos recifes acabaram virando a maré quando guerreiros orgulhosos se uniram.
 **Quedas e cicatrizes:** Muitas aldeias tiveram de replantar árvores inteiras após a saída dos invasores.
-**Figuras marcantes:** Goku, Piccolo, Vegeta, Gohan, Dende e Freeza.
+**Figuras marcantes:** Léo Castilho, Zaren, Vasco Caires, Danilo Castilho, Jorel e Belchior Toledo.
 **Legado hoje:** A aliança duradoura entre o povo verde e os mestres das praias.
 **Fonte:** dragonball.fandom.com/wiki/Namek
 
@@ -39,9 +39,9 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Restos antigos da milícia soltaram máquinas poderosas e convocaram duelo mortal num atol deserto.
 **Guerras e viradas:** Jovens lutadores aprenderam a conter o Ki e deixar antigos inimigos escolherem vida pacata.
 **Quedas e cicatrizes:** Algumas ilhas ainda carregam crateras lisas lembrando aquele verão tenso.
-**Figuras marcantes:** Gohan, Trunks do Norte e Androides 16, 17 e 18.
+**Figuras marcantes:** Danilo Castilho, Artur Mesquita e Androides 16, 17 e 18.
 **Legado hoje:** O perdão difícil que transformou armas antigas em guardiões tranquilos de floresta.
-**Fonte:** dragonball.fandom.com/wiki/Cell_Games
+**Fonte:** dragonball.fandom.com/wiki/Dórion_Games
 
 ## TKI-HIS-05 — O Despertar da Criatura Rosada
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · era: era-05 · coleção: KI_HISTORIA`
@@ -49,7 +49,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Um feiticeiro irresponsável acordou uma besta de apetite e poder assustadores no coração dos mares.
 **Guerras e viradas:** Somente a confiança improvável entre rivais e a risada sincera de um povo comum acalmaram o caos.
 **Quedas e cicatrizes:** Vilarejos reconstruíram casas inteiras mantendo gratidão rara até por velhos fanfarrões.
-**Figuras marcantes:** Vegeta, Goku, Majin Buu e Mr. Satan.
+**Figuras marcantes:** Vasco Caires, Léo Castilho, Batu e Mr. Satan.
 **Legado hoje:** A lembrança viva de que alegria simples às vezes vence onde a força pura falha.
 **Fonte:** dragonball.fandom.com/wiki/Majin_Buu
 
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Hoje antigos rivais treinam lado a lado em pátios abertos enquanto engenheiros ajudam barcos civis.
 **Guerras e viradas:** As torres celestes vigiam qualquer alteração estranha de Ki vinda do leste.
 **Quedas e cicatrizes:** A paz segue animada, porém sempre interrompida quando o próximo torneio abre inscrições.
-**Figuras marcantes:** Goku, Vegeta, Piccolo, Bulma e a nova geração.
+**Figuras marcantes:** Léo Castilho, Vasco Caires, Zaren, Lídia Mesquita e a nova geração.
 **Legado hoje:** Uma cultura otimista onde toda derrota vira convite para comer bem e treinar mais.
 **Fonte:** dragonball.fandom.com/wiki/Z_Fighters

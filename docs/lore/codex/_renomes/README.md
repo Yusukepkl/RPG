@@ -6,7 +6,7 @@ visual próprios aqui, em 87 lotes. `lotes.json` diz os IDs de cada lote, na ord
 Cada lote tem um mapa `lote-NN.json`:
 
 ```json
-{ "lote": 7, "nomes": { "CAN-BUGGY": { "nome": "Nome Novo", "trocar": ["Buggy"] }, "VIA-HAK-OBSERVACAO": { "manter": true } } }
+{ "lote": 7, "nomes": { "CAN-BUGGY": { "nome": "Nome Novo", "trocar": ["Félix Palheta"] }, "VIA-HAK-OBSERVACAO": { "manter": true } } }
 ```
 
 - `nome`: o nome novo, que não lembra a obra.

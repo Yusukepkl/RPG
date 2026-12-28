@@ -18,7 +18,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** O pequeno preparo denuncia claramente o eixo da mira e consome boa parte do ar do peito logo na saída. Disparar com os pés sobre cordas soltas ou tábuas encharcadas derruba o equilíbrio no tranco de volta.
 **Contramedida:** Abandonar a linha reta antes que as mãos avancem para a frente livra do grosso do impacto. Atirar pedaço de madeira ou pressionar o flanco durante a concentração também obriga o atirador a cortar o disparo no meio.
 **Assinatura em cena:** Luz azulada intensa pulsa entre as mãos abertas e sobe pela pele dos braços em calor seco. Sob os calcanhares, as pranchas rangem e racham de leve enquanto o cabelo da testa se levanta com a carga.
-**Quem usa:** Mestre Kame e Goku
+**Quem usa:** Sabino Calixto e Léo Castilho
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-03 — Disco Cortante de Ki
@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Exige mira limpa e braço firme no arremesso, pois a trajetória reta quase não aceita correção depois de solta. O esforço cobra caro nos tendões dos dedos e deixa a palma exposta ao calor enquanto gira.
 **Contramedida:** Mergulhar raso no assoalho ou torcer o tronco pra baixo evita o corte horizontal sem depender de escudo. Como a lâmina atravessa madeira comum com facilidade, qualquer tentativa de aparar de frente termina mal.
 **Assinatura em cena:** Um zunido fino e agudo roda acima dos dedos erguidos e tinge as faces próximas com brilho dourado tenso. O chão trinca sob o pé firme no impulso e o vento salgado levanta fios soltos no rosto.
-**Quem usa:** Kuririn
+**Quem usa:** Tito Gandra
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-04 — Onda Plena do Oceano
@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Consome a reserva inteira e rasga fibras dos ombros logo após fechar a corrente, deixando o corpo esgotado por dias seguidos. Se o apoio sob as botas for frágil, o próprio convés de partida racha ao meio com o recuo.
 **Contramedida:** Impedir a longa concentração atacando sem pausa antes do avanço final das palmas é a única saída segura de perto. Quem já está distante precisa desviar a proa fora do eixo e buscar abrigo atrás de recife fundo ou encosta maciça.
 **Assinatura em cena:** Clarão branco-azulado acende nuvens distantes e faz a pele inteira reluzir como brasa limpa sob vento quente. Tábuas e pedras sob os pés abrem sulcos fundos enquanto os cabelos sobem retos para o céu.
-**Quem usa:** Goku e Gohan
+**Quem usa:** Léo Castilho e Danilo Castilho
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-05 — Passo Flutuante de Bukujutsu
@@ -63,7 +63,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Não causa corte nem pancada física e ofusca igualmente aliados que não tiverem aviso prévio para virar o rosto. Sob neblina muito espessa, a luz se perde depressa e dura menos tempo nos olhos rivais.
 **Contramedida:** Fechar as pálpebras ao ver as mãos subirem à testa e orientar a defesa pelos passos ou pela leitura de presença corta o efeito quase inteiro. Abaixar o chapéu largo ou virar o perfil também ajuda a manter o rumo.
 **Assinatura em cena:** Um branco repentino engole sombras de mastros, cabos e velas num único estalo silencioso. A pele da testa acende como metal ao sol enquanto os cabelos em volta do rosto se levantam com o choque seco.
-**Quem usa:** Tenshinhan e Kuririn
+**Quem usa:** Aldo Seixas e Tito Gandra
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-08 — Canhão Triangular de Kikoho
@@ -72,7 +72,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Sugando muito além da reserva comum, consome a própria vitalidade e deixa febre seca, sangramento leve e dor no peito por dias seguidos. Usar com insistência pode custar a vida e quase sempre afunda o tabuado onde o atirador apoia os pés.
 **Contramedida:** Fugir depressa da janela estreita antes que os polegares travem no ângulo final evita a pancada direta. Se o combate permitir aproximação, golpear os antebraços abertos força a armação a desfazer antes da descarga cair.
 **Assinatura em cena:** O piso inteiro cede sob um rugido grave e seco que vibra nos dentes de quem está na margem. A pele dos dedos brilha avermelhada no vão aberto e os cabelos da nuca se erguem retos antes da queda.
-**Quem usa:** Tenshinhan
+**Quem usa:** Aldo Seixas
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-09 — Toque Calmo de Alívio
@@ -81,7 +81,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Não apaga veneno antigo, febre de infecção nem junta deslocada fora do lugar. Cobra atenção serena do curandeiro, e qualquer tremor do mar ou empurrão corta a passagem da energia no meio.
 **Contramedida:** Pressionar o curandeiro com arremessos curtos ou forçar o barco a guinar brusco quebra a calma exigida pelas palmas. Afastar o ferido para longe do alcance do braço também interrompe o atendimento.
 **Assinatura em cena:** Um brilho esverdeado suave aquece as mãos unidas e devolve cor morna à pele pálida junto à ferida. Fios soltos junto à testa flutuam leve no ar calmo que se forma em redor da dupla.
-**Quem usa:** Dende e anciões
+**Quem usa:** Jorel e anciões
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-10 — Braço Longo de Retenção
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Enquanto permanece alongado, o membro afina e fica vulnerável a cortes secos de lâmina ou pregos soltos no caminho. Segurar peso bruto sob balanço forte puxa duro o ombro de apoio e esvazia o fôlego.
 **Contramedida:** Descer um corte firme sobre o trecho estirado ou atacar o tronco parado na base desmonta rápido a vantagem. Rodar um obstáculo duro no trajeto também trava a pega antes da mão fechar.
 **Assinatura em cena:** Um estalo elástico acompanha o avanço rápido enquanto a pele esticada ganha brilho claro em faixas tensas. As botas raspam e fissuram de leve a madeira sob os pés para segurar a força do puxão.
-**Quem usa:** Piccolo
+**Quem usa:** Zaren
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-11 — Feixe Perfurante Espiral
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Exige vários respiros com o corpo quase pregado no assoalho para enrolar a carga sem perder o fio central. Soltar o golpe antes da hora desperdiça energia pesada e o coice machuca os nervos do ombro e dos dedos.
 **Contramedida:** Manter pressão curta com dardos, golpes de raspão ou fumaça densa obriga o atirador a deslocar o pé e desmonta a carga. Como a espiral viaja reta, sair do alinhamento dos dedos no último respiro salva o alvo inteiro.
 **Assinatura em cena:** Luz amarela clara gira estreita em torno da mão erguida com assobio metálico fino que faz os cabelos chicotearem. Ao redor do calcanhar firme, a pedra ou madeira do piso abre pequenas rachaduras secas no instante do tiro.
-**Quem usa:** Piccolo
+**Quem usa:** Zaren
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-12 — Reunião Vital do Guardião
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** A passagem deixa o guardião exausto até os joelhos, sem energia sequer para correr ou aparar um golpe leve depois. Repetir o gesto no mesmo dia drena perigosamente a saúde do próprio curandeiro e atrasa sua recuperação.
 **Contramedida:** Isolar o guardião da linha de frente ou empurrar um ataque rápido contra ele antes que feche a entrega salva a vantagem numérica. Impedir que os aliados formem escudo em volta durante o socorro também corta a técnica.
 **Assinatura em cena:** Um halo esmeralda espesso banha a pele do ferido e das mãos abertas enquanto gotas no convés tremem em volta. O chão range e abre trincas finas sob os joelhos apoiados até a luz ceder por completo.
-**Quem usa:** Dende no auge
+**Quem usa:** Jorel no auge
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-13 — Sopro Quase Nulo
@@ -135,7 +135,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Errar o compasso por meio respiro entrega o tronco aberto sem proteção alguma diante do aço inimigo. Alternar picos tão bruscos repetidas vezes aperta o peito, estafa os músculos e faz o pulso falhar depois de poucas trocas.
 **Contramedida:** Aplicar fintas lentas, mudanças súbitas de velocidade ou ataques seguidos sem pausa força o usuário a gastar o pico cedo demais. Ler o peso dos ombros e a dobra dos joelhos em vez de confiar só no calor vital ajuda a prever a batida.
 **Assinatura em cena:** A pele acende viva e apaga de volta num único piscar de olhos enquanto os cabelos arrepiam apenas no estalo do golpe. Uma fissura curta nasce sob a bota apenas no instante seco do impacto e o ar logo torna ao silêncio.
-**Quem usa:** Trunks do Norte
+**Quem usa:** Artur Mesquita
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-16 — Ocultação Plena de Esquadra
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Segura mal rajadas concentradas de energia e cede rápido se encontrar lâmina pesada que parte o cabo no meio. Manter o giro apertado cansa logo os punhos e prende a visão atrás da própria roda.
 **Contramedida:** Atacar fora do raio do bastão com lança comprida ou mirar os tornozelos abaixo do círculo quebra fácil a postura. Travar a ponta com rede ou corrente também interrompe a defesa na hora.
 **Assinatura em cena:** Um assobio limpo e rápido corta o ar diante dos ombros enquanto a pele das mãos reluz de leve ao longo da madeira. Poeira miúda sobe das tábuas sob os pés firmados em compasso certo.
-**Quem usa:** Goku jovem
+**Quem usa:** Léo Castilho jovem
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-18 — Corte Limpo de Espada Curta
@@ -162,7 +162,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** O comprimento modesto obriga o espadachim a invadir de peito aberto a distância de porretes e lanças rivais. Errou o primeiro saque, o fôlego curto deixa pouca folga para repetir antes do troco chegar.
 **Contramedida:** Manter distância com ataques de varredura larga ou empurrar caixotes no meio da passagem impede a aproximação. Aparar bem junto ao cabo longo antes do giro completo neutraliza o fio curto sem grandes danos.
 **Assinatura em cena:** Um risco prateado seco risca o ar úmido enquanto brilho tênue corre da pele do pulso até a ponta do aço. O pé da frente deixa leve marca raspada nas pranchas na arrancada curta.
-**Quem usa:** Yajirobe e Trunks
+**Quem usa:** Guto Salgueiro e Artur Mesquita
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-19 — Sequência Rápida de Punhos
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Cobra pouca mossa em peitorais forrados de ferro grosso ou escudos maciços de casco. Sustentar tanta velocidade sobre madeira molhada que balança drena fôlego depressa e castiga tornozelos e canelas.
 **Contramedida:** Fechar os braços protegendo o eixo central e devolver um empurrão seco com o ombro no intervalo do chute desmonta a corrente. Recuar para um canto apertado cheio de barris também trava o avanço lateral.
 **Assinatura em cena:** Estalos seguidos levantam poeira fina e borrifos de água ao redor das botas enquanto a pele dos punhos brilha quente a cada acerto. As tábuas sob o pé tremem em compasso rápido e os cabelos voam para trás na corrida.
-**Quem usa:** Videl e campeões
+**Quem usa:** Débora Balbino e campeões
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-20 — Salto Alto de Quebra-Guarda
@@ -198,7 +198,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Esvazia o fôlego numa cadência cruel e levanta fumaça tão densa que cega até a própria mira do atirador. Muitos disparos se perdem no vazio ou castigam estruturas vizinhas sem acertar quem se encolheu atrás de pedra.
 **Contramedida:** Abaixar-se atrás de rocha maciça, casco espesso ou muralha de cais até a fumaça e a chuva cederem poupa o grupo inteiro. Avançar por fora da nuvem logo após a última explosão pega o atirador sem ar no peito.
 **Assinatura em cena:** Fileiras contínuas de clarões amarelados estouram no ar levantando poeira e sal por longa faixa da encosta. O chão racha em pontos sob os pés no recuo repetido e a pele dos braços brilha suada de tanto disparo.
-**Quem usa:** Vegeta
+**Quem usa:** Vasco Caires
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-23 — Explosão de Área Orgulhosa
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Cansa brutalmente o peito e abre fissuras doloridas nos músculos logo após a onda sumir, deixando o usuário quase sem ação por instantes longos. A expansão cega não escolhe lado e derruba igualmente aliados, lonas e carga solta por perto.
 **Contramedida:** Saltar rápido para trás ou buscar o lado de fora da amurada antes que a luz feche escapa do grosso da pancada. Quem mantém calma para voltar assim que o clarão apaga encontra o adversário exausto e de guarda caída.
 **Assinatura em cena:** Um clarão circular empurra sal, poeira e estilhaços para longe em anel violento que faz o velame estalar. Trincas abertas correm pelo piso a partir das botas e o cabelo sobe reto sob o calor que acende a pele inteira.
-**Quem usa:** Vegeta e Broly
+**Quem usa:** Vasco Caires e Ciro Cunha
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
 ## TKI-TEC-24 — Clarão Final Concentrado
@@ -216,5 +216,5 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Custo e limite:** Se o disparo falhar ou o rival escapar da linha, deixa o lutador sem energia alguma e com músculos queimados por dias inteiros de dor. A descarga consome tanta força que o convés ou píer de lançamento raramente sai inteiro debaixo das botas.
 **Contramedida:** Interromper a demorada reunião de energia com ataques contínuos e próximos impede que o feixe chegue a disparar. À distância, afastar a embarcação para fora da mira reta ou erguer cobertura atrás de promontório grosso são as saídas possíveis.
 **Assinatura em cena:** O horizonte inteiro acende dourado antes do impacto chegar e faz a pele do rosto e dos braços reluzir com brilho quase cegante. O cabelo se levanta reto sob ventania que rasga cabos enquanto rachaduras fundas cortam o chão muito além dos pés firmes.
-**Quem usa:** Vegeta no auge
+**Quem usa:** Vasco Caires no auge
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques

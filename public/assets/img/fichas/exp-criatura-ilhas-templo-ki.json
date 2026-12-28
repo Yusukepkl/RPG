@@ -1,7 +1,7 @@
 [
   {
     "id": "TKI-BST-dinossauro-paozu",
-    "nome": "Dinossauro Verde de Paozu",
+    "nome": "Lagartão de Grota do Riacho",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
     "aparencia": "Grande réptil verde-escuro de cauda grossa caminhando perto de riacho claro em mata alta úmida, ao lado de barraca simples de lona armada na margem para indicar grande escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "TKI-BST-saibaiman-verde",
-    "nome": "Saibaiman das Crateras",
+    "nome": "Broto-Garrão das Fendas",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
     "aparencia": "Criatura pequena verde enrugada com garras curtas em postura agachada entre fendas secas de rocha cinzenta, ao lado de capacete antigo caído na poeira para referência de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "TKI-BST-dragao-shenlong-lenda",
-    "nome": "Dragão Esmeralda das Lendas",
+    "nome": "Serpe de Chuva das Sete Pedras",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
     "aparencia": "Imenso dragão esmeralda longo de bigodes finos erguendo-se entre nuvens cinzentas pesadas e raios claros acima de pequena ilha verde lá embaixo mostrando proporção colossal. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "TKI-BST-macaco-gigante-lua",
-    "nome": "Macaco Gigante da Lua",
+    "nome": "Babuíno de Maré Cheia",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
     "aparencia": "Macaco gigantesco castanho escuro erguido entre rochas avermelhadas sob lua cheia brilhante e poeira baixa, diante de fileira de árvores pequenas na encosta para dar noção real de altura. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",

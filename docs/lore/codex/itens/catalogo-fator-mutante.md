@@ -1,22 +1,22 @@
 # Itens: fator_mutante
 
-## IT-0003 — Martelo do Trovão (Mjölnir-Inspirado)
-`tipo: Martelo · tier: SSS · preço: 10000000 · sistema: fator_mutante · slot: arma · eixo: PD · poder: 25 · coleção: ITEMS_CATALOG`
+## IT-0003 — Marreta de Casco-Frio
+`original: sim · tipo: Martelo · tier: SSS · preço: 10000000 · sistema: fator_mutante · slot: arma · eixo: PD · poder: 25 · coleção: ITEMS_CATALOG`
 **Propriedades:** Martelo de rank SSS: +25 de dano físico (corpo a corpo); pede estágio 5.
 **História:** Marreta de cabeça sextavada batida em ferro de meteorito e cabo curto de nogueira ferrada. Dizem nos trapiches que ela escolhe o pulso do dono e não sai do deck alagado de uma ilha varrida por vendaval.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":2,"id":"IT-0003","name":"Martelo do Trovão (Mjölnir-Inspirado)","kind":"Martelo","tier":"SSS","price":10000000,"origin":"Marvel","method":"Lendária escondida","owner":"Sem dono (escondido)","system":"fator_mutante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":25,"armor":0,"steps":0,"maxDurability":120,"minStage":5,"islandCode":"NM-355","islandName":"Porto das Gaivotas Esmeraldo"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":2,"id":"IT-0003","name":"Marreta de Casco-Frio","kind":"Martelo","tier":"SSS","price":10000000,"origin":"Marvel","method":"Lendária escondida","owner":"Sem dono (escondido)","system":"fator_mutante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":25,"armor":0,"steps":0,"maxDurability":120,"minStage":5,"islandCode":"NM-355","islandName":"Porto das Gaivotas Esmeraldo"} -->
 
-## IT-0004 — Escudo Redondo de Vibranium
-`tipo: Escudo · tier: SS · preço: 2000000 · sistema: fator_mutante · slot: defesa · eixo: RV · poder: 0 · coleção: ITEMS_CATALOG`
+## IT-0004 — Broquel de Casco-Mudo
+`original: sim · tipo: Escudo · tier: SS · preço: 2000000 · sistema: fator_mutante · slot: defesa · eixo: RV · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Escudo de rank SS: armadura 78 (corta 44% do dano físico); pede estágio 5.
 **História:** Broquel redondo de liga cinza-chumbo fosca, sem pintura nem brasão, só um rebite de cobre no meio. Engole porrada de ferro pesado sem tremer o braço e volta na curva exata quando jogado contra trave ou parede.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":3,"id":"IT-0004","name":"Escudo Redondo de Vibranium","kind":"Escudo","tier":"SS","price":2000000,"origin":"Marvel","method":"Recompensa heroica","owner":"Governo / Ilha Livre","system":"fator_mutante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"defesa","axis":"RV","power":0,"armor":78,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-048","islandName":"Abrigo do Horizonte Soberano"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":3,"id":"IT-0004","name":"Broquel de Casco-Mudo","kind":"Escudo","tier":"SS","price":2000000,"origin":"Marvel","method":"Recompensa heroica","owner":"Governo / Ilha Livre","system":"fator_mutante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"defesa","axis":"RV","power":0,"armor":78,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-048","islandName":"Abrigo do Horizonte Soberano"} -->
 
-## IT-0009 — Machado Storm-Forjado
+## IT-0009 — Machadinha Corta-Aguaceiro
 `tipo: Machado · tier: SSS · preço: 10000000 · sistema: fator_mutante · slot: arma · eixo: PD · poder: 25 · coleção: ITEMS_CATALOG`
 **Propriedades:** Machado de rank SSS: +25 de dano físico (corpo a corpo); pede estágio 5.
 **História:** Apenas relatos fragmentados falam de um machado capaz de abrir tempestades ao cortar o ar.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":8,"id":"IT-0009","name":"Machado Storm-Forjado","kind":"Machado","tier":"SSS","price":10000000,"origin":"Marvel","method":"Rumor","owner":"Não confirmado","system":"fator_mutante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":25,"armor":0,"steps":0,"maxDurability":120,"minStage":5,"islandCode":"NM-098","islandName":"Farol das Conchas Cinzento"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":8,"id":"IT-0009","name":"Machadinha Corta-Aguaceiro","kind":"Machado","tier":"SSS","price":10000000,"origin":"Marvel","method":"Rumor","owner":"Não confirmado","system":"fator_mutante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":25,"armor":0,"steps":0,"maxDurability":120,"minStage":5,"islandCode":"NM-098","islandName":"Farol das Conchas Cinzento"} -->
 
 ## IT-MUT-1-APR — Garras de liga reforçada (feitura de aprendiz)
 `grau: aprendiz · tipo: Garras · tier: C · preço: 53350 · sistema: fator_mutante · slot: arma · eixo: PD · poder: 5 · coleção: ITEMS_CATALOG`

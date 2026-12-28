@@ -1,7 +1,7 @@
 [
   {
     "id": "FER-CAN-farnese-vandimion",
-    "nome": "Farnese Vandimion",
+    "nome": "Beatriz Montalvo",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Jovem nobre de pele clara, cabelos loiro-escuros curtos com tiara discreta, olhos azuis atentos, túnica branca bem fechada sob capa cinzenta simples e pequeno cordão de sal preso à cintura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "FER-CAN-isidro",
-    "nome": "Isidro",
+    "nome": "Tomé Barroca",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Menino ágil de pele clara sardenta, cabelos castanhos espetados curtos, bandana simples na testa, colete cinza prático bem fechado sobre camisa bege e espada curta embainhada na cintura. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "FER-CAN-schierke",
-    "nome": "Schierke",
+    "nome": "Olívia Siqueira",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Jovem aprendiza de pele clara e postura serena, cabelos verde-escuros sob grande chapéu pontudo escuro, manto amplo cinzento de viagem cobrindo vestido simples e cajado claro de madeira. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "FER-CAN-puck",
-    "nome": "Puck",
+    "nome": "Pinhão",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Pequena figura alada de pele clara e cabelos claros espetados usando folhagem verde leve, flutuando próxima a mochila de viagem de couro para dar noção clara de seu tamanho diminuto. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "FER-CAN-corkus",
-    "nome": "Corkus",
+    "nome": "Geraldo Lemos",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem esguio de pele clara, cabelos castanhos curtos com franja torta, expressão cínica esperta, armadura leve gasta sobre camisa escura e cinto largo com bolsa simples de couro. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "FER-CAN-gaston",
-    "nome": "Gaston",
+    "nome": "Anselmo Rocha",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem alto e largo de pele bronzeada, cabelo escuro curto, sorriso leal simpático, couraça fosca de infantaria sobre gibão cinza gasto e escudo redondo simples nas costas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "FER-CAN-charlotte-midland",
-    "nome": "Charlotte de Midland",
+    "nome": "Constança Braga",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Jovem nobre de pele clara, cabelos longos castanhos ondulados presos com fita simples clara, olhos castanhos doces e vestido longo formal azul claro com mangas bordadas discretas. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "FER-CAN-mozgus",
-    "nome": "Mozgus",
+    "nome": "Domingos Ferreira",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem alto e largo de pele cinzenta, queixo quadrado austero, olhos fundos fixos, vestes religiosas escuras fechadas com capa branca pesada e grande livro de metal nas mãos. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "FER-CAN-luka",
-    "nome": "Luka",
+    "nome": "Rosa Baptista",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Mulher jovem de pele clara e expressão firme acolhedora, cabelos castanhos curtos presos por lenço cinza, vestido simples de viagem marrom com avental limpo e bolsa lateral pequena. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "FER-CAN-silat",
-    "nome": "Silat",
+    "nome": "Tariq Nadim",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem esbelto e atlético de pele morena clara, cabelos escuros compridos presos sob turbante claro ajustado, máscara fina escura no cinto, túnica leve creme e lâminas curvas gêmeas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "FER-CAN-ganishka",
-    "nome": "Ganishka",
+    "nome": "Karim Barakat",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem idoso alto de pele morena, barba branca comprida trançada, turbante escuro ornamentado, capa ampla roxa e dourada pesada sobre túnica fechada em neblina baixa. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "FER-CAN-grunbeld",
-    "nome": "Grunbeld",
+    "nome": "Konrad Lindner",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem gigantesco e largo de pele clara, cabelos ruivos espessos presos em trança curta, barba cheia, armadura escura pesada avermelhada com detalhes prateados e grande escudo metálico. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "FER-CAN-locus",
-    "nome": "Locus",
+    "nome": "Hermann Voigt",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem muito alto e esguio de pele clara, cabelos escuros lisos na altura do queixo, expressão serena fria, armadura prateada elegante bem ajustada com capa branca comprida. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "FER-CAN-irvine",
-    "nome": "Irvine",
+    "nome": "Ulrich Beck",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem magro de pele muito clara, cabelos castanho-escuros caindo sobre os olhos serenos, manto longo marrom com peles leves nos ombros e arco comprido de madeira escura. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "FER-CAN-rakshas",
-    "nome": "Rakshas",
+    "nome": "Salim Jaber",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Figura esbelta completamente envolta em capa escura larga fluida com máscara lisa branca de olhos escuros vazios parada em silêncio diante de muro frio enevoado. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "FER-CAN-slann-sombra",
-    "nome": "Slann das Sombras",
+    "nome": "Nádia da Fenda",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Figura esguia majestosa de pele muito pálida e longos cabelos escuros ondulados, vestindo manto longo escuro fechado de gola alta e capa de sombra diante de colunas cinzentas. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "FER-CAN-wyald",
-    "nome": "Wyald",
+    "nome": "Gedeão Brum",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
     "aparencia": "Homem robusto muito largo de pele escura curtida, cabelo preto desalinhado, expressão feroz irônica, colete grosso de couro gasto e manto escuro surrado apoiado em cajado pesado. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",

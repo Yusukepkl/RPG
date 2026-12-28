@@ -20,7 +20,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** onepiece.fandom.com/wiki/Heart_Pirates
 
 ## COR-TRP-piratas-kid — Piratas Kid
-`capitão: Eustass Kid · navio: Victoria Punk · mar: Novo Mundo · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
+`capitão: Cássio Ventura · navio: Victoria Punk · mar: Novo Mundo · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
 **Navio:** Victoria Punk
 **Bandeira:** Caveira com cabelo em chamas vermelhas sobre lâminas cruzadas e correntes
 **Tripulação:** Tripulação barulhenta e feroz especialista em combate direto e sucata pesada.
@@ -28,7 +28,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** onepiece.fandom.com/wiki/Kid_Pirates
 
 ## COR-TRP-piratas-barba-negra — Piratas do Barba Negra
-`capitão: Marshall D. Teach · navio: Sabre de Xebec · mar: Novo Mundo · tier: SSS · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
+`capitão: Hélio Barroso · navio: Sabre de Xebec · mar: Novo Mundo · tier: SSS · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
 **Navio:** Sabre de Xebec
 **Bandeira:** Três caveiras brancas unidas sobre ossos cruzados em pano negro
 **Tripulação:** Veteranos oportunistas e fugitivos de alta periculosidade reunidos por ambição.

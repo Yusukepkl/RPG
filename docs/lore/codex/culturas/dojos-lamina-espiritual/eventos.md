@@ -6,7 +6,7 @@
 - Dois eventos regionais espalhados pelo **Portal do Inferno** e pelo **Novo Mundo**, mexendo com rotas, sinos de proteção e honra.
 - Um evento raro no **South Blue** movido por fuga e perseguição pelos telhados, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras dos Treze Dojôs na região-base certa.
-- Nenhum evento repete a loja de Kisuke Urahara no East Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete a loja de Yoichi Kanno no East Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão entra por encontro no cais, boato de estalagem ou nota curta no jornal do oceano.
 - Todo evento oferece três caminhos com risco e preço claros, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda respeito nos dojôs, acesso a forjas frias, segurança perto da Fenda Rubra e manchetes.
@@ -43,16 +43,16 @@
 ## Local 3 — Aposta no pátio da geada
 **Escopo:** Local · **Região:** Grand Line — Paraíso (Mosteiro da Geada de Verão) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Ikkaku Madarame** (rank B) aceitou testar alunos do mosteiro em duelos de madeira só pelo prazer de lutar. Um mercador apostador (civil, com capangas rank B) espalhou bilhetes clandestinos pelo porto prometendo sangue real e subornou um juiz para trocar os bastões por aço sem corte cego.
+**Envolvidos:** **Kengo Shirai** (rank B) aceitou testar alunos do mosteiro em duelos de madeira só pelo prazer de lutar. Um mercador apostador (civil, com capangas rank B) espalhou bilhetes clandestinos pelo porto prometendo sangue real e subornou um juiz para trocar os bastões por aço sem corte cego.
 
 **Como chega ao capitão:** Boato animado na escadaria do mosteiro: marinheiros sobem correndo com bolsas de moedas falando que "um careca rindo à toa vai enfrentar três de uma vez".
 
 **Três caminhos:**
-- **Avisar Ikkaku da troca das lâminas antes do toque do gongo:** risco de Ikkaku rir e exigir testar o próprio capitão no pátio antes de encerrar a fraude; preço em hematomas certos.
+- **Avisar Kengo Shirai da troca das lâminas antes do toque do gongo:** risco de Kengo Shirai rir e exigir testar o próprio capitão no pátio antes de encerrar a fraude; preço em hematomas certos.
 - **Aproveitar a confusão para lucrar na banca do apostador:** risco de ser pego pelos monges quando o golpe estourar; preço em banimento do mosteiro e fama ruim na rota.
 - **Trocar as armas de volta nos bastidores sem chamar atenção:** risco de cruzar com os capangas no corredor de madeira; preço em luta curta no escuro sem agradecimento público.
 
-**Consequências:** Ajudar mantém o treino limpo e rende lições úteis de postura e respeito no mosteiro. Atrapalhar termina em alunos feridos e fechamento do pátio para estrangeiros. Ignorar faz Ikkaku descobrir o truque no meio da luta e quebrar a banca do apostador sozinho.
+**Consequências:** Ajudar mantém o treino limpo e rende lições úteis de postura e respeito no mosteiro. Atrapalhar termina em alunos feridos e fechamento do pátio para estrangeiros. Ignorar faz Kengo Shirai descobrir o truque no meio da luta e quebrar a banca do apostador sozinho.
 
 ## Regional 1 — O sino rachado da Fenda
 **Escopo:** Regional · **Região:** Portal do Inferno (Rocha do Sino de Cinza, setor GL-013) · **Faixa de rank:** S–SS.
@@ -71,26 +71,26 @@
 ## Regional 2 — Leilão de lâminas funerárias
 **Escopo:** Regional · **Região:** Novo Mundo (Fortaleza das Mil Pétalas e Arena de Ferro) · **Faixa de rank:** A–SSS.
 
-**Envolvidos:** **Byakuya Kuchiki** (rank SS) exige que uma casa mercante devolva cinco lâminas funerárias de dojôs antigos roubadas de túmulos marítimos. No mesmo cais, **Kenpachi Zaraki** (rank SS) sentou sobre os caixotes bloqueando a saída só porque ouviu dizer que a escolta dos mercadores tem um espadachim forte.
+**Envolvidos:** **Masaki Fujii** (rank SS) exige que uma casa mercante devolva cinco lâminas funerárias de dojôs antigos roubadas de túmulos marítimos. No mesmo cais, **Raizo Hori** (rank SS) sentou sobre os caixotes bloqueando a saída só porque ouviu dizer que a escolta dos mercadores tem um espadachim forte.
 
 **Como chega ao capitão:** Jornal noticia bloqueio no porto nobre das Mil Pétalas; ao atracar, pétalas secas giram no ar parado e ninguém ousa pisar no trapiche central.
 
 **Três caminhos:**
 - **Convencer a casa mercante a devolver as lâminas antes da noite:** risco de os mercadores tentarem usar o bando como escudo; preço em romper contrato comercial no Novo Mundo.
-- **Aceitar o teste curto de Kenpachi para distraí-lo do cais:** risco extremo de sair moído diante de uma pressão esmagadora; preço em dias de cama, mas respeito raro na arena.
+- **Aceitar o teste curto de Raizo Hori para distraí-lo do cais:** risco extremo de sair moído diante de uma pressão esmagadora; preço em dias de cama, mas respeito raro na arena.
 - **Escoar os civis presos no cais pelos barcos menores da lateral:** risco de levar corte de vento das disputas no píer; preço em tempo de viagem sem lucro financeiro.
 
-**Consequências:** Ajudar devolve as lâminas sem banho de sangue e reabre o comércio na fortaleza. Atrapalhar transforma o cais em campo de destroços e fecha o porto por semanas. Ignorar termina com Byakuya recuperando tudo à força e a casa mercante falida.
+**Consequências:** Ajudar devolve as lâminas sem banho de sangue e reabre o comércio na fortaleza. Atrapalhar transforma o cais em campo de destroços e fecha o porto por semanas. Ignorar termina com Masaki Fujii recuperando tudo à força e a casa mercante falida.
 
 ## Raro 1 — O gato preto no mastro principal
 **Escopo:** Raro · **Região:** South Blue (porto vulcânico de mercadores) · **Faixa de rank:** D–B no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Yoruichi Shihoin** (Grand Line, rank S), em forma de gato preto, fugiu de uma mansão após pregar uma peça humilhante num mercador arrogante e escolheu a cesta da gávea do navio do capitão para tirar um cochilo. Quatro caçadores contratados pelo mercador (rank B–C) cercam o cais exigindo revistar todos os barcos.
+**Envolvidos:** **Reika Mochizuki** (Grand Line, rank S), em forma de gato preto, fugiu de uma mansão após pregar uma peça humilhante num mercador arrogante e escolheu a cesta da gávea do navio do capitão para tirar um cochilo. Quatro caçadores contratados pelo mercador (rank B–C) cercam o cais exigindo revistar todos os barcos.
 
 **Como chega ao capitão:** Encontro ao subir a bordo: um gato preto de olhos dourados boceja na verga falando com voz grave que "não vale a pena brigar por tão pouco", enquanto os caçadores batem na prancha.
 
 **Três caminhos:**
-- **Barrar a revista no convés até o gato decidir pular para outro telhado:** risco de bate-boca virar luta contra caçadores armados; preço em multa portuária (Yoruichi some rindo sem pagar nada).
+- **Barrar a revista no convés até o gato decidir pular para outro telhado:** risco de bate-boca virar luta contra caçadores armados; preço em multa portuária (Reika Mochizuki some rindo sem pagar nada).
 - **Entregar o bicho aos caçadores pela recompensa:** risco de descobrir rápido demais que o gato não é bicho comum; preço em susto memorável e móveis da cabine virados do avesso.
 - **Levantar âncora cedo fingindo não ver nada na gávea:** risco de sair sem reabastecer água direito; preço em atraso de rota, mas evitando encrenca no cais.
 

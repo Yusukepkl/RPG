@@ -1,7 +1,7 @@
 [
   {
     "id": "SER-BST-corvo-kasugai",
-    "nome": "Corvo Mensageiro Kasugai",
+    "nome": "Gralha de Recado da Serra",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
     "aparencia": "Corvo preto liso de olhos brilhantes com pequena fita vermelha no peito pousado atento sobre galho claro de madeira, junto a moeda simples próxima para indicar porte real. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "SER-BST-oni-do-pantano",
-    "nome": "Oni do Pântano Escuro",
+    "nome": "Rastejador das Poças Frias",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
     "aparencia": "Vulto baixo escuro de pele cinzenta e olhos claros saindo da lama rasa entre juncos sob névoa fina, perto de lanterna pequena caída na beira para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "SER-BST-oni-do-tambor",
-    "nome": "Oni do Tambor das Dobras",
+    "nome": "Tocador de Caixa das Galerias",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
     "aparencia": "Criatura cinza robusta com pequenos tambores presos nos ombros agachada sobre tábua escura inclinada, junto a espada simples encostada para mostrar porte robusto. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",

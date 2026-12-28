@@ -4,34 +4,34 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 
 
 ## OFI-TEC-01 — Reparo Rápido de Latão
-`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Automail e Engenharia de Latão · estágio: 1 · rank: D · coleção: OFICINAS_TECNICAS`
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Prótese de Catraca e Latão e Engenharia de Latão · estágio: 1 · rank: D · coleção: OFICINAS_TECNICAS`
 **Efeito:** Encaixa chave ou junta as palmas sobre um ponto danificado de prótese, dobradiça de escotilha ou ferrolho torto e devolve o alinhamento em poucos segundos. A troca aproveita o próprio metal em volta ou um retalho pequeno de latão pra tapar fenda rasa e soltar pino travado. Não reforça couraça nem aumenta a resistência da peça, mas bota um braço mecânico ou uma porta de cabine de volta em uso antes que o combate aperte.
 **Custo e limite:** Pede óleo limpo, ferramenta enxuta e concentração calma, além de um pedaço de liga compatível quando falta massa. Não reconstrói engrenagem perdida no mar nem salva peça comida até o miolo pela maresia.
 **Contramedida:** Ferrugem funda e sal crostado impedem o ajuste limpo sem limpeza prévia da superfície. Atacar enquanto o artífice ainda mede o pino obriga o conserto a parar na metade e deixa a junta bamba.
 **Assinatura em cena:** Um cheiro rápido de ozônio sobe com o estalo seco do latão voltando pro lugar certo. Logo depois, a dobradiça gira macia sem chiar nem raspar no encaixe.
-**Quem usa:** Winry e mecânicos
+**Quem usa:** Elaine Ferraz e mecânicos
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-02 — Trava Firme de Articulação
-`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Automail e Engenharia de Latão · estágio: 2 · rank: C · coleção: OFICINAS_TECNICAS`
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Prótese de Catraca e Latão e Engenharia de Latão · estágio: 2 · rank: C · coleção: OFICINAS_TECNICAS`
 **Efeito:** Desloca a pressão dos pinos internos do antebraço mecânico e trava a chapa externa numa rigidez curta capaz de aparar tacape, remo grosso ou sabre pirata a distância de braço. A manobra segura o primeiro impacto direto sem deixar a prótese abrir nem perder o eixo do pulso. Em escaramuça apertada entre barris no convés, deixa o braço livre pra devolver um empurrão seco antes do oponente recolher a arma.
 **Custo e limite:** Cada choque desviado esquenta os rolamentos e castiga a musculatura do ombro onde a prótese ancora, limitando a trava a poucos golpes seguidos. A rigidez também deixa a mão lenta pra segurar corda fina enquanto dura o aperto.
 **Contramedida:** Frio agudo sem graxa adequada endurece o óleo e emperra o destravamento no meio da briga. Golpear com força nas laterais da dobra ou arrastar o combate pra água gelada quebra a postura depressa.
 **Assinatura em cena:** Um clique metálico limpo percorre o antebraço inteiro enquanto faísca curta estala na emenda da placa. Sobe um cheiro quente de graxa queimada e ferro batido pela fresta do cotovelo travado.
-**Quem usa:** Edward Elric
+**Quem usa:** Natan Vilela
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-03 — Lâmina Oculta de Antebraço
-`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Automail e Engenharia de Latão · estágio: 3 · rank: B · coleção: OFICINAS_TECNICAS`
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Prótese de Catraca e Latão e Engenharia de Latão · estágio: 3 · rank: B · coleção: OFICINAS_TECNICAS`
 **Efeito:** Comprime a liga da cobertura externa do antebraço e projeta pelo encaixe uma lâmina afiada de aço temperado com cerca de meio braço de extensão. A peça surge sem o rival ver a mão puxar cintura ou bainha, pegando duelistas desavisados numa troca curta no convés ou na passarela entre embarcações. Serve ainda pra cortar cabo esticado ou corda de abordagem no mesmo gesto em que abre a guarda adversária.
 **Custo e limite:** Reduz temporariamente a espessura da proteção do braço enquanto o gume fica de fora e exige concentração precisa pra não empenar o trilho na retração. Não alcança longe e costuma lascar se bater de frente contra ferro maciço.
 **Contramedida:** Manter distância acima de um passo largo ou girar por fora do cotovelo armado anula a surpresa inteira. Aparar a borda fina com escudo grosso ou golpear a base do pulso pode travar a lâmina aberta.
 **Assinatura em cena:** Palmas se roçam ou a junta vibra sob um clarão breve de ozônio, e um risco prateado escorrega liso ao longo do punho. O ar corta baixo com zumbido seco bem antes do gume parar firme diante do antebraço.
-**Quem usa:** Edward e Lan Fan
+**Quem usa:** Edward e Qiu Yan
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-04 — Blindagem Leve do Norte
-`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Automail e Engenharia de Latão · estágio: 4 · rank: A · coleção: OFICINAS_TECNICAS`
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · escola: Prótese de Catraca e Latão e Engenharia de Latão · estágio: 4 · rank: A · coleção: OFICINAS_TECNICAS`
 **Efeito:** Refaz a estrutura de próteses, escudos ou reforços de escotilha combinando liga leve de alumínio com graxa de inverno pra manter mobilidade inteira sob nevasca e vento cortante. Aplicada sobre o equipamento de um esquadrão antes da abordagem ou sobre as peças móveis de uma embarcação polar, evita que o gelo prenda leme, roldana e braço mecânico ao mesmo tempo. Aguenta bem rajadas de estilhaços e tiros de raspão sem pesar a passada nas tábuas escorregadias.
 **Custo e limite:** Pede liga rara de alto custo difícil de achar fora das ilhas mineiras do norte e exige horas de ajuste minucioso que esgotam a atenção do engenheiro. Por priorizar leveza, não segura pancadas de canhão nem calor de fornalha por muito tempo.
 **Contramedida:** Fogo contínuo amolece a mistura leve e derrete a película de graxa fria em poucos minutos. Descargas pesadas repetidas sobre a mesma chapa amassam a armação e obrigam a recuar pra recalibrar as dobras.
@@ -54,7 +54,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Não cria membro perdido, não tira a alma de volta e não corta veneno agressivo nem doença antiga. Pede silêncio relativo e gasta reserva funda de atenção da praticante, que fica com as mãos trêmulas logo após fechar o traço.
 **Contramedida:** Rasgar ou molhar um dos papéis riscados no meio do fluxo quebra o circuito inteiro antes de a pele selar. Pressionar a curandeira com flecha ou fumaça densa obriga o grupo a recuar e interrompe o socorro.
 **Assinatura em cena:** Um brilho esmeralda sereno corre dos talismãs até as palmas unidas, acompanhado de leve aroma de ozônio limpo e orvalho. A pele em volta esfria depressa enquanto o fio vermelho do corte encolhe e para de verter.
-**Quem usa:** May Chang
+**Quem usa:** Hua Min
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-07 — Rede de Kunais à Distância
@@ -63,7 +63,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Pede preparo ágil, visão livre do solo onde cada lâmina fincou e bastante matéria sólida entre os marcadores pra sustentar a troca. Em alto-mar longe de lastro firme ou se menos de cinco pontos estiverem intactos, a rede perde simetria e desaba fraca.
 **Contramedida:** Chutar, inundar ou soprar pra longe uma única lâmina marcada quebra o desenho e impede o disparo coletivo. Cortar a visão da usuária com neblina espessa ou pular por cima da área delimitada foge do alcance do leque.
 **Assinatura em cena:** Cinco riscos pálidos acendem juntos entre as adagas fincadas, ligados por faíscas finas que cheiram a ozônio lavado em chuva. O estalo das palmas ecoa antes que o piso inteiro entre os pontos estremeça e se erga num só puxão.
-**Quem usa:** May Chang
+**Quem usa:** Hua Min
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-08 — Harmonia da Corrente Plena
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Drena concentração pesada e deixa o braço trêmulo sob o coice quente, além de consumir o oxigênio do trajeto por um instante sufocante. Qualquer aliado parado na faixa traçada sofre a mesma queimadura que o inimigo, e chuva forte cala o gatilho.
 **Contramedida:** Rolar pra fora do eixo frontal antes do estalo escapa do núcleo da labareda sem encarar o calor bruto. Encharcar a luva do praticante, inundar as tábuas ou quebrar o traço de ar com rajada de vento forte desfaz a explosão.
 **Assinatura em cena:** Primeiro corre um sopro seco que arrepia os cabelos do pescoço e leva o cheiro súbito de ozônio até o peito. Em seguida, a faísca dispara um trovão quente que ilumina cordas e rosto num arco alaranjado bem reto.
-**Quem usa:** Roy Mustang
+**Quem usa:** Rui Breda
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-11 — Tiro Preciso de Ignição
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Pede calma extrema, respiração curta e linha de visão limpa; um único desvio de atenção ou rajada de través desvia o ponto quente pra longe. Repetir o truque em série fadiga a mente e deixa as luvas chamuscadas nas costuras.
 **Contramedida:** Levantar cortina grossa de fumaça, usar escudos largos ou empurrar a luta pra debaixo de temporal fechado cega a pontaria fina. Trocar rápido de posição entre pilares e velas impede que o canal de ar fixe no mesmo ponto.
 **Assinatura em cena:** Um estalo limpo corta o ar acima da espuma e faz estourar um clarão branco-avermelhado exato onde os olhos do usuário estavam cravados. Fica apenas um cheiro pontual de ozônio quente e fumaça fina subindo de um ponto só.
-**Quem usa:** Roy Mustang
+**Quem usa:** Rui Breda
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-12 — Tempestade Rubra Fechada
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Consome o oxigênio inteiro em volta e pode asfixiar o próprio usuário e os companheiros se for disparada em porão ou enseada sem vento. Queima as luvas ao limite, estafa a mente até o desmaio e ameaça incendiar o próprio casco aliado.
 **Contramedida:** Romper o abastecimento de ar com ventania contrária, abafar com água do mar em grande volume ou forçar o recuo pra fora do anel de fogo. Atacar a luva no primeiro instante de preparação impede a cadeia inteira de acender.
 **Assinatura em cena:** O vento roda em espiral rubra carregado de ozônio ardente enquanto o suor seca na pele a dezenas de passos dali. Um rugido baixo e contínuo tapa o barulho do mar até o clarão tomar o céu inteiro acima da amurada.
-**Quem usa:** Roy Mustang no auge
+**Quem usa:** Rui Breda no auge
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-13 — Ruptura de Pedra Única
@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Exige contato direto da pele ou da luva aberta e compreensão exata do material que está embaixo da mão. Errar a leitura da liga ou encostar em mistura desconhecida devolve o choque pro próprio pulso sem rachar o obstáculo.
 **Contramedida:** Reforçar portas e escudos com liga mista incomum ou placas alternadas de madeira e ferro confunde o desmonte. Impedir que a palma toque o alvo mantendo lança longa ou distância segura anula a manobra por inteiro.
 **Assinatura em cena:** Um risco azul claro e seco desenha uma fresta fina na pedra enquanto cheiro forte de ozônio escapa do pó solto. A laje se parte no meio com um estalo oco e cai em lascas retas sem espalhar fumaça.
-**Quem usa:** Scar
+**Quem usa:** Samir Haddad
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-14 — Quebra de Arma ao Toque
@@ -126,7 +126,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Pede leitura instantânea da composição da arma no breve segundo do toque e concentra grande tensão no braço. Falha diante de ligas raras, metais tratados com mineral estranho ou peças orgânicas que o praticante nunca estudou antes.
 **Contramedida:** Evitar cruzar o gume diretamente contra a palma aberta e apostar em fintas de lado ou armas de arremesso. Cobrir a haste com couro espesso ou trocar por bastão de osso e madeira mista tira a clareza da quebra.
 **Assinatura em cena:** Uma centelha elétrica salta no encontro do aço com os dedos e o ar estala com aroma metálico de ozônio puro. Antes que o rival recolha o punho, a lâmina se desfaz em cacos frios que chacoalham nas tábuas.
-**Quem usa:** Scar
+**Quem usa:** Samir Haddad
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-15 — Fissura em Leque no Chão
@@ -135,7 +135,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Pede piso sólido contínuo e deixa os joelhos e o peito baixos por um instante perigoso enquanto a mão pressiona o chão. O alcance morre em areia solta, lama funda ou água rasa, e o esforço cansa o antebraço inteiro até formigar.
 **Contramedida:** Saltar pra fora do leque aberto antes que as trincas ganhem largura ou golpear de cima a partir de mastros e telhados. Combater sobre deck instável ou prancha alagada impede a rachadura de correr em linha firme.
 **Assinatura em cena:** Riscos azulados disparam pelo chão em formato de mão aberta enquanto o cheiro agudo de ozônio sobe com poeira branca espessa. O piso geme grave e se parte em blocos largos que despencam em sequência rítmica.
-**Quem usa:** Scar
+**Quem usa:** Samir Haddad
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-16 — Explosão de Cadeia Controlada
@@ -144,7 +144,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Um erro mínimo no ritmo da decomposição joga a onda de choque pra cima do próprio praticante e do navio aliado, causando ferimentos graves e estilhaços. Cobra atenção brutal na leitura química e deixa os tímpanos zumbindo por longos dias.
 **Contramedida:** Afastar embarcações e tropas do terreno preparado antes que o primeiro estalo feche o ciclo reduz o alcance da corrente. Molhar pesadamente os minerais expostos ou atacar o alquimista no meio do desenho interrompe a reação antes do estouro.
 **Assinatura em cena:** Um clarão carmesim percorre a superfície e rasga o silêncio do mar com trovoadas encadeadas que sacodem o convés e o peito. Nuvens de pó quente e cheiro forte de ozônio com enxofre fecham a vista por vários segundos.
-**Quem usa:** Kimblee
+**Quem usa:** Vicente Lemos
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-17 — Muro Baixo de Pedra
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Não funciona onde falta pedra, tijolo ou areia compacta suficiente pro volume exigido na troca. A parede fina racha com facilidade sob machado pesado, bala de canhão ou pancada de força bruta no centro.
 **Contramedida:** Contornar o muro pela lateral, saltar por cima com impulso ou concentrar golpes de marreta na base até derrubar o apoio. Forçar a troca sobre pranchas nuas de madeira sem carga mineral deixa a técnica sem matéria-prima.
 **Assinatura em cena:** Poeira fina se ergue junto ao cheiro leve de ozônio enquanto a terra borbulha um segundo e trava em tijolo áspero. Um som surdo de pedra arrastada corta o convés e assenta a mureta firme na frente das botas.
-**Quem usa:** Edward e Alphonse
+**Quem usa:** Edward e Pietro Vilela
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-18 — Lança de Ferro do Solo
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Se faltar rocha sólida nas duas bordas ou se a carga passar do limite de peso do arco, o meio cede sem aviso. Manter a simetria de um vão largo consome foco intenso e atrasa o usuário caso precise defender a retaguarda ao mesmo tempo.
 **Contramedida:** Quebrar a pedra central do fecho ou lançar impacto pesado na base de apoio desfaz o arco inteiro em segundos. Bombardear a passagem com fogo ou canhão força o bando a abandonar a travessia antes da última prancha.
 **Assinatura em cena:** Poeira úmida e cheiro de ozônio varrem o canal enquanto duas fileiras de blocos escorrem pelas margens e travam com um baque firme no alto. Um estalo grave corre pelo arco inteiro quando a pedra encontra o próprio peso.
-**Quem usa:** Alphonse e engenheiros
+**Quem usa:** Pietro Vilela e engenheiros
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-20 — Martelo de Pedra de Armstrong
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Pede vigor físico fora do comum e solo abundante em rocha firme; sem massa mineral próxima, a troca nem começa. A cadência pesada desgasta ombros, costas e pulmões, abrindo espaço pra contra-ataque assim que o fôlego cai.
 **Contramedida:** Afastar-se pro mar aberto ou lutar sobre pranchas leves tira a munição sob os pés do combatente. Desviar fora da reta do soco aproveitando cortina de fumaça ou atacar de lado durante a preparação evita o golpe frontal.
 **Assinatura em cena:** Clarões brilhantes acompanham cada batida do punho na pedra enquanto o ar explode com cheiro de ozônio e poeira seca. Os blocos saem cortados com precisão de escultura e assobiando grave até rachar o alvo.
-**Quem usa:** Alex Louis Armstrong
+**Quem usa:** Alcino Alencar
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-21 — Sentido Aguçado de Fera
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `alquimia`, org
 **Custo e limite:** Endurecer áreas grandes rouba velocidade de deslocamento e deixa a respiração abafada dentro da própria rigidez. Manter o escudo ativo junto com esforço físico extremo cansa o coração e trava os ombros quando a camada se desfaz.
 **Contramedida:** Concentrar pancadas rápidas nas juntas móveis, pescoço e dobras descobertas antes que o revestimento cubra o corpo inteiro. Golpes pesados com força concentrada num ponto só ou calor extremo aceleram o desgaste da camada.
 **Assinatura em cena:** O tom da pele vira cinza metálico fosco em ondulação curta enquanto as palmas soltam leve faiscar com cheiro de ozônio. Cada facada comum rebate num tinido oco sem abrir nem fio de sangue.
-**Quem usa:** Greed e experimentos
+**Quem usa:** Rocco Cordeiro e experimentos
 **Fonte:** fma.fandom.com/wiki/Alchemy
 
 ## OFI-TEC-24 — Fúria de Sobrevivência

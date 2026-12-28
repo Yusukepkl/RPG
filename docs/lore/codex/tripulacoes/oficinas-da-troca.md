@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** fma.fandom.com/wiki/Amestris
 
 ## OFI-TRP-frota-do-leste-xing — Frota Oriental de Xing
-`capitão: Ling Yao · navio: Pétala Clara · mar: Grand Line · tier: S · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_TRIPULACOES`
+`capitão: Wen Zhao · navio: Pétala Clara · mar: Grand Line · tier: S · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_TRIPULACOES`
 **Navio:** Pétala Clara
 **Bandeira:** Pano dourado suave com pequeno dragão estilizado em preto
 **Tripulação:** Acrobatas discretos, médicas de corrente e navegadores serenos.
@@ -20,7 +20,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** fma.fandom.com/wiki/Xing
 
 ## OFI-TRP-patrulha-de-briggs — Patrulha do Norte de Briggs
-`capitão: Olivier Mira Armstrong · navio: Muralha Fria · mar: North Blue · tier: SS · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_TRIPULACOES`
+`capitão: Olga Alencar · navio: Muralha Fria · mar: North Blue · tier: SS · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_TRIPULACOES`
 **Navio:** Muralha Fria
 **Bandeira:** Bandeira cinza escura com faixa clara diagonal simples
 **Tripulação:** Veteranos austeros, artilheiros e mecânicos de neve.
@@ -44,7 +44,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** fma.fandom.com/wiki/Ishval
 
 ## OFI-TRP-nau-de-central — Nau do Comando Central
-`capitão: Roy Mustang · navio: Estrela de Aço · mar: West Blue · tier: SS · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_TRIPULACOES`
+`capitão: Rui Breda · navio: Estrela de Aço · mar: West Blue · tier: SS · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_TRIPULACOES`
 **Navio:** Estrela de Aço
 **Bandeira:** Bandeira branca nítida com pequena estrela azul-escura
 **Tripulação:** Oficiais reformistas, alquimistas e batedores leais.

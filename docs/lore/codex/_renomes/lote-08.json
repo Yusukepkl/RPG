@@ -3,99 +3,121 @@
   "nomes": {
     "CAN-TENGEN-UZUI": {
       "nome": "Sandro Repique",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yorimasa Uzui"
     },
     "CAN-MUICHIRO-TOKITO": {
       "nome": "Saulo Garoa",
       "trocar": [
         "Muichiro"
-      ]
+      ],
+      "antigo": "Muichiro Tokito"
     },
     "CAN-AKAZA": {
       "nome": "Nestor Tarimba",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Akaza"
     },
     "CAN-GYOMEI-HIMEJIMA": {
       "nome": "Benedito Sino",
       "trocar": [
         "Gyomei"
-      ]
+      ],
+      "antigo": "Gyomei Himejima"
     },
     "CAN-MUZAN-KIBUTSUJI": {
       "nome": "Virgílio Lacre",
       "trocar": [
         "Muzan"
-      ]
+      ],
+      "antigo": "Muzan Kibutsuji"
     },
     "SER-CAN-mitsuri-kanroji": {
       "nome": "Camila Canela",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mitsuri Kanroji"
     },
     "SER-CAN-obanai-iguro": {
       "nome": "Humberto Farpa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Obanai Iguro"
     },
     "SER-CAN-sanemi-shinazugawa": {
       "nome": "Mauro Costão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sanemi Shinazugawa"
     },
     "SER-CAN-kagaya-ubuyashiki": {
       "nome": "Américo Pomar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kagaya Ubuyashiki"
     },
     "SER-CAN-tamayo": {
       "nome": "Dalva Macela",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tamayo"
     },
     "SER-CAN-yushiro": {
       "nome": "Caio Pilão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yushiro"
     },
     "SER-CAN-genya-shinazugawa": {
       "nome": "Cauê Costão",
       "trocar": [
         "Genya"
-      ]
+      ],
+      "antigo": "Genya Shinazugawa"
     },
     "SER-CAN-sabito": {
       "nome": "Breno Talude",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sabito"
     },
     "SER-CAN-makomo": {
       "nome": "Nara Cedro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Makomo"
     },
     "SER-CAN-yoriichi-tsugikuni": {
       "nome": "Ezequiel Grotão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yoriichi Tsugikuni"
     },
     "SER-CAN-kokushibo": {
       "nome": "Lázaro Grotão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kokushibo"
     },
     "SER-CAN-doma": {
       "nome": "Silvano Veludo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Doma"
     },
     "SER-CAN-hantengu": {
       "nome": "Genésio Beco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hantengu"
     },
     "SER-CAN-gyokko": {
       "nome": "Eustáquio Caco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gyokko"
     },
     "SER-CAN-gyutaro": {
       "nome": "Lino Trapiche",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gyutaro"
     },
     "SER-CAN-daki": {
       "nome": "Soraia Trapiche",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Daki"
     },
     "SER-CAN-enmu": {
       "nome": "Adão Dormente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Enmu"
     },
     "SER-CAN-rui": {
       "nome": "Ciro Novelo",

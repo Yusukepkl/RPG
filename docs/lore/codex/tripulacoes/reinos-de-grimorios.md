@@ -4,15 +4,15 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## GRI-TRP-navio-touro-negro — Bando do Touro Negro
-`capitão: Yami Sukehiro · navio: Casco Torto · mar: Grand Line · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_TRIPULACOES`
+`capitão: Gerson Betume · navio: Casco Torto · mar: Grand Line · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_TRIPULACOES`
 **Navio:** Casco Torto
 **Bandeira:** Bandeira preta com touro dourado simples de olhos acesos
 **Tripulação:** Exilados, inventores, plebeus barulhentos e espadachins de coragem.
 **História:** Navio sempre em reforma cheia de remendos de madeira que mesmo assim vence tempestades.
 **Fonte:** blackclover.fandom.com/wiki/Black_Bull
 
-## GRI-TRP-esquadra-alvorecer — Esquadra Alvorecer Dourado
-`capitão: William Vengeance · navio: Sol de Prata · mar: Grand Line · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_TRIPULACOES`
+## GRI-TRP-esquadra-alvorecer — Esquadra Companhia da Maré Clara
+`capitão: Heitor Jacarandá · navio: Sol de Prata · mar: Grand Line · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_TRIPULACOES`
 **Navio:** Sol de Prata
 **Bandeira:** Pano dourado claro com sol estilizado e asa fina
 **Tripulação:** Magos de longo alcance, batedores rápidos e estrategistas formais.
@@ -28,7 +28,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** blackclover.fandom.com/wiki/Witches%27_Forest
 
 ## GRI-TRP-frota-real-do-trevo — Frota Real do Trevo
-`capitão: Fuegoleon / Nozel · navio: Leão de Prata · mar: Grand Line · tier: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_TRIPULACOES`
+`capitão: Vasco Basalto / Álvaro Enseada · navio: Leão de Prata · mar: Grand Line · tier: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_TRIPULACOES`
 **Navio:** Leão de Prata
 **Bandeira:** Pano azul claro com trevo branco simples bordado
 **Tripulação:** Patrulheiros reais, engenheiros e cavaleiros disciplinares.

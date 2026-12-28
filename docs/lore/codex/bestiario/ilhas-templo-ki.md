@@ -3,8 +3,8 @@
 Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradição marítima.
 
 
-## TKI-BST-dinossauro-paozu — Dinossauro Verde de Paozu
-`mar: East Blue · bioma: floresta · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+## TKI-BST-dinossauro-paozu — Lagartão de Grota do Riacho
+`original: sim · mar: East Blue · bioma: floresta · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Avança pelos riachos atrás de peixe gordo pisando em tudo e sacudindo o capim alto.
 **Lore confirmada:** Réptil grande e teimoso comum nos vales molhados do East Blue.
 **Ecologia:** Ronda matas fechadas perto de curva calma de rio.
@@ -47,8 +47,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Tubarão grande cinzento-escuro deslizando próximo à superfície clara junto a boia simples para referência de porte.
 **Fonte:** adaptacao/ilhas-templo-ki
 
-## TKI-BST-saibaiman-verde — Saibaiman das Crateras
-`mar: Novo Mundo · bioma: ruinas · tier: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+## TKI-BST-saibaiman-verde — Broto-Garrão das Fendas
+`original: sim · mar: Novo Mundo · bioma: ruinas · tier: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Brota da areia quente quando alguém derrama grão velho na poeira das crateras.
 **Lore confirmada:** Praga braba deixada para trás por testes antigos em solo seco.
 **Ecologia:** Dorme enterrado em fendas quentes nas crateras do Novo Mundo.
@@ -58,8 +58,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Bicho miúdo de raiz seca cor de ferrugem com espinhos nas costas, agachado junto a um capacete rachado para escala.
 **Fonte:** criação do jogo
 
-## TKI-BST-dragao-shenlong-lenda — Dragão Esmeralda das Lendas
-`mar: Grand Line · bioma: flutuante · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+## TKI-BST-dragao-shenlong-lenda — Serpe de Chuva das Sete Pedras
+`original: sim · mar: Grand Line · bioma: flutuante · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Canções antigas falam de uma serpente celeste que fecha o horizonte inteiro quando alguém reúne as pedras certas.
 **Lore confirmada:** Figura de mito amarrada às sete pedras guardadas longe de porto comum.
 **Ecologia:** Não caça, não faz ninho e não cruza rota normal de barco.
@@ -69,8 +69,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Serpe celeste azul-petróleo de escamas cor de ardósia e barbas brancas de espuma saindo das nuvens acima de uma ilha pequena para escala.
 **Fonte:** criação do jogo
 
-## TKI-BST-macaco-gigante-lua — Macaco Gigante da Lua
-`mar: Novo Mundo · bioma: montanha · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+## TKI-BST-macaco-gigante-lua — Babuíno de Maré Cheia
+`original: sim · mar: Novo Mundo · bioma: montanha · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Batedores juram ouvir rugido de pedra caindo quando a lua cheia clareia o desfiladeiro seco.
 **Lore confirmada:** Fera colossal lembrada em lamento velho dos clãs de luta do leste.
 **Ecologia:** Rara ao extremo; aparece apenas em encosta isolada sob lua cheia.
