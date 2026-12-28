@@ -1,0 +1,130 @@
+{
+  "lote": 38,
+  "nomes": {
+    "JT-0777": {
+      "nome": "Redemoinho de Cal que Apaga",
+      "trocar": [],
+      "antigo": "Poeira: Vórtice de Pólvora (Poeira) — Forma 4"
+    },
+    "JT-0778": {
+      "nome": "Bafo de Pó de Âncora",
+      "trocar": [],
+      "antigo": "Magnetismo: Sopro de Cinzas (Magnetismo) — Forma 10"
+    },
+    "JT-0779": {
+      "nome": "Vagalhão de Chapas Frias",
+      "trocar": [],
+      "antigo": "Aço: Onda de Aço (Aço) — Forma 9"
+    },
+    "JT-0780": {
+      "nome": "Chuva de Rabiscos Vivos",
+      "trocar": [],
+      "antigo": "Yin-Yang: Tempestade do Lobo — Forma 4"
+    },
+    "JT-0781": {
+      "nome": "Tranco de Corda Curta",
+      "trocar": [],
+      "antigo": "Espaço-Tempo: Serpente de Ferro — Forma 3"
+    },
+    "JT-0782": {
+      "nome": "Bocarra de Piche Negro",
+      "trocar": [],
+      "antigo": "Chama: Dragão de Obsidiana (Chama) — Forma 5"
+    },
+    "JT-0783": {
+      "nome": "Trado de Salmoura Negra",
+      "trocar": [],
+      "antigo": "Suiton: Espiral do Corvo (Suiton) — Forma 7"
+    },
+    "JT-0784": {
+      "nome": "Amarração de Maré Sem Vento",
+      "trocar": [],
+      "antigo": "Divino: Corrente do Leste — Forma 8"
+    },
+    "JT-0785": {
+      "nome": "Bicho de Tinta que Morde",
+      "trocar": [],
+      "antigo": "Yin: Dragão do Leão — Forma 3"
+    },
+    "JT-0786": {
+      "nome": "Queda de Limalha Cinza",
+      "trocar": [],
+      "antigo": "Magnetismo: Cascata de Fumaça (Magnetismo) — Forma 4"
+    },
+    "JT-0787": {
+      "nome": "Arpão de Fornalha Seca",
+      "trocar": [],
+      "antigo": "Calor: Lança de Espinhos (Calor) — Forma 7"
+    },
+    "JT-0788": {
+      "nome": "Mina de Geada Prensada",
+      "trocar": [],
+      "antigo": "Gelo: Esfera de Pólvora (Gelo) — Forma 7"
+    },
+    "JT-0789": {
+      "nome": "Descarga de Caldeira Aberta",
+      "trocar": [],
+      "antigo": "Vapor: Cascata do Relâmpago (Vapor) — Forma 8"
+    },
+    "JT-0790": {
+      "nome": "Bagaço de Faísca Molhada",
+      "trocar": [],
+      "antigo": "Tempestade: Bala do Dragão (Tempestade) — Forma 4"
+    },
+    "JT-0791": {
+      "nome": "Esguicho de Panela Furada",
+      "trocar": [],
+      "antigo": "Vapor: Cascata do Falcão (Vapor) — Forma 5"
+    },
+    "JT-0792": {
+      "nome": "Cortina de Sopro Quieto",
+      "trocar": [],
+      "antigo": "Divino: Nuvem da Neblina — Forma 9"
+    },
+    "JT-0793": {
+      "nome": "Carimbo de Giz que Dói",
+      "trocar": [],
+      "antigo": "Yin-Yang: Estrela da Tempestade — Forma 4"
+    },
+    "JT-0794": {
+      "nome": "Amarra de Sincelo Cinzento",
+      "trocar": [],
+      "antigo": "Gelo: Corrente do Corvo (Gelo) — Forma 8"
+    },
+    "JT-0795": {
+      "nome": "Vendaval de Pregos de Casco",
+      "trocar": [],
+      "antigo": "Aço: Sopro do Céu Aberto (Aço) — Forma 9"
+    },
+    "JT-0796": {
+      "nome": "Caramujo de Sonho Ruim",
+      "trocar": [],
+      "antigo": "Yin: Redemoinho da Maré Alta — Forma 9"
+    },
+    "JT-0797": {
+      "nome": "Pisca de Cais Curto",
+      "trocar": [],
+      "antigo": "Espaço-Tempo: Tempestade de Pólvora — Forma 4"
+    },
+    "JT-0798": {
+      "nome": "Cerca de Raízes de Teca",
+      "trocar": [],
+      "antigo": "Madeira: Anel de Chumbo (Madeira) — Forma 3"
+    },
+    "JT-0799": {
+      "nome": "Rasteira de Basalto Solto",
+      "trocar": [],
+      "antigo": "Doton: Sombra do Vendaval (Doton) — Forma 4"
+    },
+    "JT-0800": {
+      "nome": "Giro de Lona Rasgada",
+      "trocar": [],
+      "antigo": "Tufão: Dragão de Bronze (Tufão) — Forma 4"
+    },
+    "JT-0801": {
+      "nome": "Caroço de Vento Salgado",
+      "trocar": [],
+      "antigo": "Tufão: Bala da Neblina (Tufão) — Forma 2"
+    }
+  }
+}
