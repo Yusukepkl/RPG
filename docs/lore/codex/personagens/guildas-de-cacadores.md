@@ -25,80 +25,80 @@
 
 ## CAN-LEORIO-PARADINIGHT — Leorio Paradinight
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Médico/Cirurgião · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
-**Papel:** Quer ser médico de graça para quem não pode pagar.
+**Papel:** Quer se formar médico para atender de graça quem não tem moeda no bolso.
 **Voz (lore nova):**
-Rank: C · Região: West Blue · Papel: Quer ser médico de graça para quem não pode pagar.
-**Jeito:** Frases altas, francas e esquentadas; ritmo rápido, puxando preço justo, saúde e indignação.
-**Gesto:** Bate a maleta médica na mesa e ajeita os óculos escuros.
-**Quer / Evita:** Atender gente pobre e pagar os estudos / parecer frio ou ganancioso de verdade.
-**Trato:** Desconhecido: negocia mas ajuda. Aliado: barulhento. Inimigo: grito e soco.
-- "Dinheiro importa sim, porque remédio não cai do céu! Mas cobrar um braço de pescador doente é safadeza."
-- "Senta direito nesse banco que eu vou costurar isso de graça. Só não inventa de correr antes de secar!"
+Rank: C · Região: West Blue · Papel: Quer se formar médico para atender de graça quem não tem moeda no bolso.
+**Jeito:** Fala alta, franca e esquentada; puxa conta de remédio, injustiça de porto e indignação sem filtro.
+**Gesto:** Joga a bolsa de couro cheia de frascos sobre o balcão e conta notas amassadas na frente de todo mundo.
+**Quer / Evita:** Pagar o ofício e cuidar de gente sem dinheiro / parecer mesquinho ou indiferente de verdade.
+**Trato:** Desconhecido: discute preço mas ajuda. Aliado: barulhento e leal. Inimigo: grito e murro.
+- "Moeda importa sim, porque erva e linha não caem da nuvem! Mas esfolar pescador febril é covardia."
+- "Senta nesse caixote que eu dou ponto sem cobrar. Só não vai correr no trapiche antes de fechar!"
 <!-- dados: {"_col":"NPC_BANK","_ord":76,"id":"CAN-LEORIO-PARADINIGHT","name":"Leorio Paradinight","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Cirurgião","crewClass":"Médico/Cirurgião","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","medico"]} -->
 
 ## CAN-WING — Wing
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
-**Papel:** Mestre de Nen que ensina com paciência e severidade.
+**Papel:** Mestre de Nen que cobra fundamento, calma e paciência antes de qualquer truque.
 **Voz (lore nova):**
-Rank: B · Região: West Blue · Papel: Mestre de Nen que ensina com paciência e severidade.
-**Jeito:** Frases calmas, didáticas e firmes; ritmo medido, puxando base, paciência e perigo de atalhos.
-**Gesto:** Enfia a camisa para dentro da calça — sempre sobrando um canto — e ajeita os óculos.
-**Quer / Evita:** Formar alunos responsáveis / ensinar força sem disciplina.
-**Trato:** Desconhecido: cortês e reservado. Aliado: orienta sem pressa. Inimigo: postura dura e aviso claro.
-- "Antes de correr atrás de truques raros, aprenda a ficar quieto e respirar direito. Atalho aqui costuma aleijar."
-- "Não vou abrir porta nenhuma para quem só quer briga. Volte quando tiver paciência para aprender o básico."
+Rank: B · Região: West Blue · Papel: Mestre de Nen que cobra fundamento, calma e paciência antes de qualquer truque.
+**Jeito:** Frases calmas, curtas e firmes de professor antigo; puxa base, fôlego e o estrago que atalho causa.
+**Gesto:** Esfrega o pó de giz entre os dedos e alinha as duas pontas da faixa da cintura antes de responder.
+**Quer / Evita:** Preparar aprendizes responsáveis / entregar técnica pesada para quem só quer mostrar serviço.
+**Trato:** Desconhecido: educado e fechado. Aliado: corrige devagar sem pressa. Inimigo: postura dura e aviso seco.
+- "Antes de querer truque raro, aprende a respirar parado. Atalho nessa escola deixa marujo torto."
+- "Não abro caderno nenhum pra quem só procura briga de cais. Volta com calma no braço."
 <!-- dados: {"_col":"NPC_BANK","_ord":77,"id":"CAN-WING","name":"Wing","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
 
 ## CAN-GON-FREECSS — Gon Freecss
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Garoto de ilha procurando o pai caçador.
+**Papel:** Garoto de ilha atrás de pistas do pai caçador que sumiu no mar.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Garoto de ilha procurando o pai caçador.
-**Jeito:** Frases curtas, curiosas e diretas demais; ritmo vivo, puxando trilhas, bichos e promessas simples.
-**Gesto:** Inclina a cabeça para o lado com os olhos fixos e cheira o ar.
-**Quer / Evita:** Achar pistas do pai e ficar mais forte / aceitar mentira ou crueldade gratuita.
-**Trato:** Desconhecido: confiança aberta. Aliado: lealdade total. Inimigo: calma assustadora quando cruza o limite.
-- "Seu barco veio do mar norte? Você ouviu falar de um caçador que nunca para no mesmo porto?"
-- "Se você quebrou a palavra que deu para aquela família, não importa o tamanho da sua tripulação."
+Rank: B · Região: Grand Line · Papel: Garoto de ilha atrás de pistas do pai caçador que sumiu no mar.
+**Jeito:** Frases curtas, curiosas e diretas até demais; puxa rastro de bicho, barco que passou e promessa simples.
+**Gesto:** Senta na ponta da amarra balançando os pés enquanto presta atenção no nome de cada porto.
+**Quer / Evita:** Achar pista do pai e ganhar força no caminho / engolir mentira ou crueldade de graça.
+**Trato:** Desconhecido: confiança aberta. Aliado: teimosia leal. Inimigo: silêncio gelado quando alguém passa do limite.
+- "Esse casco veio do norte? Ouviu falar de um caçador que nunca ancora duas vezes no mesmo cais?"
+- "Se quebrou palavra com aquela família, não interessa quantas espadas tem no convés."
 <!-- dados: {"_col":"NPC_BANK","_ord":78,"id":"CAN-GON-FREECSS","name":"Gon Freecss","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KILLUA-ZOLDYCK — Killua Zoldyck
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Herdeiro fugido de uma família de assassinos.
+**Papel:** Herdeiro fugido de uma família famosa de assassinos de contrato.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Herdeiro fugido de uma família de assassinos.
-**Jeito:** Frases rápidas, irônicas e práticas; ritmo descolado que gela na hora, puxando doces, risco e fuga limpa.
-**Gesto:** Enfia as mãos nos bolsos com riso de canto.
-**Quer / Evita:** Viver livre com amigos longe da montanha / falar dos treinos da família.
-**Trato:** Desconhecido: calcula perigo em dois segundos. Aliado: protege sem drama. Inimigo: aviso frio e letal.
-- "Ei, essa emboscada na esquina está tão óbvia que dá vergonha. Quer dar a volta ou testar a sorte?"
-- "Não me importa quem pagou você. Encosta nos meus amigos e eu corto a conversa antes de terminar a frase."
+Rank: A · Região: Grand Line · Papel: Herdeiro fugido de uma família famosa de assassinos de contrato.
+**Jeito:** Frases rápidas, irônicas e soltas que esfriam num piscar; puxa aposta curta, risco e rota limpa de fuga.
+**Gesto:** Bate uma ficha de osso contra a palma aberta e olha o beco pelo reflexo da poça.
+**Quer / Evita:** Andar livre com amigos longe da casa da serra / comentar os treinos que recebeu criança.
+**Trato:** Desconhecido: mede ameaça em segundos. Aliado: cobre as costas sem drama. Inimigo: aviso curto e seco.
+- "Essa tocaia na curva tá amadora demais. Dá a volta pelo píer ou quer testar a sorte?"
+- "Pouco me importa quem te pagou. Encosta nos meus amigos que a conversa acaba aqui."
 <!-- dados: {"_col":"NPC_BANK","_ord":79,"id":"CAN-KILLUA-ZOLDYCK","name":"Killua Zoldyck","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-KURAPIKA — Kurapika
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Caçador de Recompensas · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Último de um clã; caça quem roubou os olhos do seu povo.
+**Papel:** Último de um clã saqueado; caça quem vendeu os medalhões antigos do seu povo.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Último de um clã; caça quem roubou os olhos do seu povo.
-**Jeito:** Frases formais, tensas e precisas; ritmo contido, puxando contratos, pistas e justiça dura.
-**Gesto:** Fecha a mão direita com correntes ocultas sob a manga.
-**Quer / Evita:** Recuperar o que pertence ao seu povo / deixar a raiva cegar o julgamento.
-**Trato:** Desconhecido: educado e impenetrável. Aliado: confiável, mas distante. Inimigo: frieza absoluta.
-- "Não tenho tempo para boatos sem prova. Se viu uma carga rara vinda de leilão, diga o porto e o preço."
-- "Pense bem antes de mentir para mim, capitão. Algumas dívidas não aceitam desculpa."
+Rank: A · Região: Grand Line · Papel: Último de um clã saqueado; caça quem vendeu os medalhões antigos do seu povo.
+**Jeito:** Frases formais, tensas e exatas; puxa contrato, leilão sujo e justiça cobrada sem choro.
+**Gesto:** Ajusta a luva de couro sobre o pulso direito onde a corrente dobrada tilinta baixo.
+**Quer / Evita:** Recuperar cada relíquia tomada do seu povo / deixar a raiva estragar o plano.
+**Trato:** Desconhecido: polido e fechado. Aliado: confiável, porém distante. Inimigo: frieza total.
+- "Não perco turno com boato vazio. Se viu carga suspeita saída de leilão, diz porto e preço."
+- "Pensa duas vezes antes de mentir aqui. Tem dívida velha que não aceita pedido de desculpa."
 <!-- dados: {"_col":"NPC_BANK","_ord":80,"id":"CAN-KURAPIKA","name":"Kurapika","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Caçador de Recompensas","crewClass":"Especialista/Caçador de Recompensas","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-FEITAN-PORTOR — Feitan Portor
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Torturador da Trupe Fantasma; quanto mais apanha, pior fica.
+**Papel:** Cobrador cruel da quadrilha; quanto mais apanha, mais quente e perigoso fica o revide.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Torturador da Trupe Fantasma; quanto mais apanha, pior fica.
-**Jeito:** Frases curtíssimas, quebradas e secas; ritmo áspero, puxando dor, impaciência e desprezo.
-**Gesto:** Sobe a gola alta sobre a boca e gira o guarda-chuva fechado.
-**Quer / Evita:** Terminar o serviço da Trupe e voltar ao saque / conversa fiada ou ser interrompido.
-**Trato:** Desconhecido: ignora ou ameaça seco. Aliado: frio até com colegas. Inimigo: saboreia devolver a dor.
-- "Você fala demais. Entrega a caixa logo ou eu testo quanto tempo aguenta gritar."
-- "Bate mais forte na próxima. Quando eu esquento de verdade, não sobra nada para enterrar."
+Rank: A · Região: Grand Line · Papel: Cobrador cruel da quadrilha; quanto mais apanha, mais quente e perigoso fica o revide.
+**Jeito:** Frases curtíssimas, secas e truncadas; puxa dor, impaciência e desprezo por conversa mole.
+**Gesto:** Gira um anel pesado de ferro no polegar e desembrulha devagar a faca curta do pano cru.
+**Quer / Evita:** Fechar o saque do bando e sumir / conversa fiada ou ser cortado no meio.
+**Trato:** Desconhecido: ignora ou ameaça seco. Aliado: frio até com os seus. Inimigo: devolve o dobro rindo baixo.
+- "Fala demais. Passa a caixa logo ou eu vejo quanto tempo esse peito aguenta berrar."
+- "Bate mais forte da próxima. Quando eu esquento mesmo, não sobra nada pra juntar."
 <!-- dados: {"_col":"NPC_BANK","_ord":81,"id":"CAN-FEITAN-PORTOR","name":"Feitan Portor","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-BISCUIT-KRUEGER — Biscuit Krueger
