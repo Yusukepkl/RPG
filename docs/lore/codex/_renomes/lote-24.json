@@ -125,6 +125,131 @@
       "nome": "Facão de Vento Cortante",
       "trocar": [],
       "antigo": "Lâmina de Chumbo (Tufão)"
+    },
+    "JT-2896": {
+      "nome": "Tromba de Ar Esfolante",
+      "trocar": [],
+      "antigo": "Pulso de Lava (Fūton)"
+    },
+    "JT-2897": {
+      "nome": "Cutelo de Osso Rubro",
+      "trocar": [],
+      "antigo": "Lâmina de Lava"
+    },
+    "JT-2898": {
+      "nome": "Caixa de Pó de Vidro",
+      "trocar": [],
+      "antigo": "Módulo de Fumaça (Cristal)"
+    },
+    "JT-2899": {
+      "nome": "Luneta de Faísca Azul",
+      "trocar": [],
+      "antigo": "Lente da Neblina (Raiton)"
+    },
+    "JT-2900": {
+      "nome": "Besouro de Estufa Seca",
+      "trocar": [],
+      "antigo": "Drone da Maré Alta (Calor)"
+    },
+    "JT-2901": {
+      "nome": "Astrolábio de Brasa Alta",
+      "trocar": [],
+      "antigo": "Sonda do Céu Aberto (Calor)"
+    },
+    "JT-2902": {
+      "nome": "Zangão de Pavio Curto",
+      "trocar": [],
+      "antigo": "Drone de Aço (Explosão)"
+    },
+    "JT-2903": {
+      "nome": "Adarga de Estouro Seco",
+      "trocar": [],
+      "antigo": "Escudo de Sangue (Explosão)"
+    },
+    "JT-2904": {
+      "nome": "Sarilho de Corda Nula",
+      "trocar": [],
+      "antigo": "Bobina de Espinhos"
+    },
+    "JT-2905": {
+      "nome": "Gaivota de Latão Calada",
+      "trocar": [],
+      "antigo": "Drone do Oeste"
+    },
+    "JT-2906": {
+      "nome": "Agulha de Cal Fina",
+      "trocar": [],
+      "antigo": "Vetor de Âmbar (Poeira)"
+    },
+    "JT-2907": {
+      "nome": "Farol de Casca Densa",
+      "trocar": [],
+      "antigo": "Sonda do Leão (Aço)"
+    },
+    "JT-2908": {
+      "nome": "Cofre de Cinza Translúcida",
+      "trocar": [],
+      "antigo": "Módulo de Cristal (Poeira)"
+    },
+    "JT-2909": {
+      "nome": "Luva de Sereno Frio",
+      "trocar": [],
+      "antigo": "Manopla de Geada (Suiton)"
+    },
+    "JT-2910": {
+      "nome": "Isqueiro de Breu Escuro",
+      "trocar": [],
+      "antigo": "Pulso da Cachoeira (Chama)"
+    },
+    "JT-2911": {
+      "nome": "Coruja de Cobre Apagada",
+      "trocar": [],
+      "antigo": "Drone do Trovão"
+    },
+    "JT-2912": {
+      "nome": "Canhão de Tendão Vivo",
+      "trocar": [],
+      "antigo": "Disparo do Abismo"
+    },
+    "JT-2913": {
+      "nome": "Meada de Templo Antigo",
+      "trocar": [],
+      "antigo": "Bobina do Horizonte"
+    },
+    "JT-2914": {
+      "nome": "Caldeira de Proa Aberta",
+      "trocar": [],
+      "antigo": "Pulso do Norte (Katon)"
+    },
+    "JT-2915": {
+      "nome": "Pavês de Sopro Firme",
+      "trocar": [],
+      "antigo": "Escudo do Sul"
+    },
+    "JT-2916": {
+      "nome": "Arcabuz de Fio de Cobre",
+      "trocar": [],
+      "antigo": "Disparo de Prata (Raiton)"
+    },
+    "JT-2917": {
+      "nome": "Adaga de Passo Trocado",
+      "trocar": [],
+      "antigo": "Lâmina do Lobo"
+    },
+    "JT-2918": {
+      "nome": "Tubo de Sombra Densa",
+      "trocar": [],
+      "antigo": "Cartucho de Sangue"
+    },
+    "JT-2919": {
+      "nome": "Carteira de Pedra Clara",
+      "trocar": [],
+      "antigo": "Módulo do Dragão (Cristal)"
+    },
+    "JT-2920": {
+      "nome": "Chicote de Nuvem Baixa",
+      "trocar": [],
+      "antigo": "Lâmina da Serpente (Tempestade)"
     }
   }
 }
