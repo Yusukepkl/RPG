@@ -109,215 +109,215 @@
 ## fruta-neko-neko-no-mi-modelo-quimera-carmesim — Neko Neko no Mi, Modelo: Quimera Carmesim
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Neko Neko no Mi, Modelo: Quimera Carmesim
-**Descrição:** Adaptação híbrida com força e cauda chicoteante. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Dobra o corpo em forma meio felina, meio réptil, com músculos densos e uma cauda longa que estala feito chicote de couro para quebrar guarda alheia. Exige controle fino para não acertar o próprio lado na varredura, cobra exaustão forte e trava na água do mar e na pedra do mar.
+**História:** Um ferreiro de porto trocou a peça por um jogo de bigornas depois de ver a cauda invisível abrir um rasgo de palmo na porta do barracão. Circulou entre brigões de cais até parar no leilão de uma ilha sem bandeira.
+**Descrição (2):** Fruta bojuda de casca cor de tijolo molhado, marcada por dois tipos de espiral que parecem misturar pelo curto com escama grossa. Pesa mais perto da base curvada.
+**traits:** Aguenta pancada e maresia sem rachar; quem conhece a peça desconfia logo do cheiro picante de ferro quente e canela.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":48,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-neko-neko-no-mi-modelo-esfinge-dourada — Neko Neko no Mi, Modelo: Esfinge Dourada
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Neko Neko no Mi, Modelo: Esfinge Dourada
-**Descrição:** Corpo pétreo blindado e pancadas sísmicas. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Endurece pele e ossos até lembrar cantaria de quebra-mar, soltando socos que abrem rachadura no cais e param lâmina comum sem recuar. A carcaça pesada cobra fôlego alto, desacelera corrida comprida e não resiste à água do mar nem à pedra do mar.
+**História:** Encontrada no alicerce de uma doca velha que nunca cedeu a ressaca nem a tiro de canhão de aviso. Dois engenheiros brigaram pelo achado até um contrabandista carregar o caixote durante a maré vazante.
+**Descrição (2):** Fruta maciça cor de arenito amarelado, cheia de dobras geométricas em volta da haste que parecem pedra talhada. Dá som oco e seco ao bater com a unha.
+**traits:** Resiste bem a viagem comprida no porão; precisa de estrado reforçado para não empenar prateleira fina.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":49,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-neko-neko-no-mi-modelo-pantera-astral — Neko Neko no Mi, Modelo: Pantera Astral
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Saltos silenciosos que deixam rastro luminoso. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Permite saltos silenciosos de mastro em mastro que deixam riscos claros no escuro, ótimos para enganar mira e cruzar linha inimiga sem fazer barulho. O brilho trai o rastro depois do pouso, cansa os tendões rápido e cede à água do mar e à pedra do mar.
+**História:** Um vigia noturno jura que o risco branco no cordame era o reflexo da lua, até a arca da carga sumir sem um único passo na tábua. Reapareceu anos depois dentro de um saco de veludo preto no mercado de porto.
+**Descrição (2):** Fruta escura feito breu polido, salpicada por pontinhas azuis e brancas que formam espirais cintilantes sob pouca luz. É fria ao toque e escorrega se pegar umidade.
+**traits:** O brilho fraco denuncia a caixa aberta à noite; cobradores e ladrões de cabine fazem fila por ela.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":50,"name":"Neko Neko no Mi, Modelo: Pantera Astral","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-neko-neko-no-mi-modelo-leao-nemeano — Neko Neko no Mi, Modelo: Leão Nemeano
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Pele quase impenetrável contra cortes comuns. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Fecha os ombros e o tronco em couro grosso quase impenetrável contra faca, sabre comum e bala gasta de longe. Não blinda contra impacto interno nem sufocamento, cobra cansaço pesado ao segurar a forma e apaga na água do mar e na pedra do mar.
+**História:** Um velho caçador de recompensas largou a profissão depois de quebrar três cutelos na casca dessa fruta tentando parti-la na ceia. Acabou vendendo a peça inteira para comprar um barco de pesca tranquilo.
+**Descrição (2):** Fruta redonda e pesada cor de bronze queimado, rodeada por tufos grossos em relevo que lembram juba aparada. Nem unha nem ponta de faca comum riscam a casca.
+**traits:** Dura muito tempo sem estragar mesmo sob sol e maresia; quem a põe à venda costuma exigir escolta até o trapiche.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":51,"name":"Neko Neko no Mi, Modelo: Leão Nemeano","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-garuda-tempestade — Tori Tori no Mi, Modelo: Garuda Tempestade
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Tori Tori no Mi, Modelo: Garuda Tempestade
-**Descrição:** Asas de vendaval e chutes descendentes violentos. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Abre asas compridas que puxam lufadas fortes de vento salgado e despejam chutes do alto capazes de jogar inimigo longe pela amurada. Vento cruzado de tempestade dificulta o pouso limpo, drena fôlego no ar e afunda diante da água do mar e da pedra do mar.
+**História:** Apareceu no baú de um capitão que atacava naus sempre com vento a favor mesmo em dia de calmaria. Quando o barco encalhou em banco de areia, um pescador levou a fruta achando que era coco estranho.
+**Descrição (2):** Fruta alongada em azul-chumbo com placas finas sobrepostas feito pena rija, riscada por espirais brancas no peito. Balança com um assobio leve quando passa corrente de ar.
+**traits:** Tolera maresia pesada sem perder viço; capitães que vivem de abordagem rápida oferecem navio inteiro em troca.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":52,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-roc-da-aurora — Tori Tori no Mi, Modelo: Roc da Aurora
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Mergulhos aéreos de impacto brutal em área. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Concede asas imensas feitas para mergulhos de cima para baixo que batem no convés com peso de âncora, espalhando poeira e lasca em volta. O giro para subir de novo deixa o flanco aberto, exige fôlego largo e some na água do mar e na pedra do mar.
+**História:** Trazida no cesto de um navegador que jurava ter visto um ninho feito de mastros inteiros numa ilha sem porto. Passou por duas oficinas de cais até parar no fundo de uma despensa seca.
+**Descrição (2):** Fruta grande de cor rosa-claro e dourado pálido, com veios abertos em forma de asa na ponta. Cheira a sol de manhã em madeira úmida.
+**traits:** As pontas delicadas pedem pano grosso no transporte; no mais aguenta viagem longa sem perder o perfume seco.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":53,"name":"Tori Tori no Mi, Modelo: Roc da Aurora","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-yatagarasu-solar — Tori Tori no Mi, Modelo: Yatagarasu Solar
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Tori Tori no Mi, Modelo: Yatagarasu Solar
-**Descrição:** Três impulsos de luz ardente no corpo a corpo. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Desperta três arranques curtos de luz ardente que cegam mira, aquecem o punho e empurram o usuário em zigue-zague na briga de perto. Depois da terceira rajada o corpo pede respiro fundo, além do limite eterno contra água do mar e pedra do mar.
+**História:** Achada em um baú de laca preta que nunca acumulava orvalho nem nas madrugadas mais úmidas do cais. Um vendedor de lanternas tentou copiá-la em vidro pintado, mas ninguém se enganou com a imitação.
+**Descrição (2):** Fruta compacta de casca preta-azulada marcada por três espirais amarelo-vivo que brilham quando recebem calor. Ao encostar no bolso, aquece de leve sem queimar o pano.
+**traits:** Resistente a chuva e poeira de viagem; deve ficar bem embrulhada para não chamar olho de pirata em trapiche escuro.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":54,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-simurgh-de-obsidiana — Tori Tori no Mi, Modelo: Simurgh de Obsidiana
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Tori Tori no Mi, Modelo: Simurgh de Obsidiana
-**Descrição:** Penas metálicas e resistência a toxinas marinhas. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Faz brotar penas escuras e afiadas feito lâmina de arremesso, além de blindar o sangue contra boa parte das peçonhas e miasmas de mar alto. Soltar penas demais deixa as asas ralas por um tempo, cansa o corpo e falha na água do mar e na pedra do mar.
+**História:** Um coletor de raridades encontrou-a num lote clandestino vindo de um arquipélago onde nenhum médico sobrevivia sem antídoto. Trocou de dono tantas vezes que metade dos negociantes já conta uma origem diferente.
+**Descrição (2):** Fruta em forma de gota preta brilhante, igual vidro de garrafa escura, com riscos prateados lembrando barbas de pena. As beiradas são secas e cortantes se apertadas sem jeito.
+**traits:** Manipular sempre com luva grossa; quem entende de veneno reconhece o brilho escuro na primeira olhada.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":55,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-thunderbird-azul — Tori Tori no Mi, Modelo: Thunderbird Azul
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Tori Tori no Mi, Modelo: Thunderbird Azul
-**Descrição:** Batida de asas que dispara trovões curtos. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Cada batida forte das asas arranca estalos curtos de raio no ar, derrubando alvo molhado e acendendo pânico no convés de madeira. A descarga não perdoa metal amigo por perto, gasta fôlego depressa e cai diante da água do mar e da pedra do mar.
+**História:** Apareceu dentro de uma caixa de bússolas cujos ponteiros giravam sem parar perto da janela da oficina. O relojoeiro quase deixou o estabelecimento falir antes de despachar o embrulho para o primeiro comprador.
+**Descrição (2):** Fruta oval azul-elétrica com penugem curta em espiral que levanta sozinha quando alguém aproxima a mão seca. Cheira a ferro frio e chuva de verão.
+**traits:** Não encostar em agulha náutica nem em barril de pólvora; rende melhor em estrado de madeira bem isolado.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":56,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-fenix-de-brasas-verdes — Tori Tori no Mi, Modelo: Fênix de Brasas Verdes
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Tori Tori no Mi, Modelo: Fênix de Brasas Verdes
-**Descrição:** Cura lenta com custo alto de stamina e fôlego. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Reveste as costas de plumas verde-claras que fecham cortes devagar durante a peleja, mas devoram fôlego e alimento em ritmo cruel. Abusar da cura deixa o usuário esgotado e fácil de derrubar, sem falar na perda total na água do mar e na pedra do mar.
+**História:** Um médico de convés tentou usá-la para estudar cicatrização e só conseguiu ver dois galhos quebrados no cais criarem broto novo em minutos. Mandou trancar o achado numa caixa de ferro antes que virasse briga de tripulação.
+**Descrição (2):** Fruta leve em verde-água com pontas que tremeluzem feito chama baixa de álcool sem soltar calor forte. As espirais no bojo têm tom amarelo-limão.
+**traits:** Precisa de cuidado para não amassar na arrumação; mantém-se intacta por muito tempo em quarto seco.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":57,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-hraesvelgr-artico — Tori Tori no Mi, Modelo: Hraesvelgr Ártico
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Tori Tori no Mi, Modelo: Hraesvelgr Ártico
-**Descrição:** Vento gelado em cada chute giratório. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Acopla asas cinzentas às pernas e aos braços, jogando rajadas geladas a cada chute giratório que endurecem roupa e travam articulação inimiga. Em clima muito quente perde fôlego antes da hora, cansa os joelhos e trava na água do mar e na pedra do mar.
+**História:** Encontrada no porão de uma escuna presa entre placas de gelo que só derreteu três meses depois de ser rebocada pro sul. A casca ainda soltava bafo branco quando o leiloeiro abriu o pano.
+**Descrição (2):** Fruta comprida e pálida em branco-sujo com veios azuis escuros formando penas fechadas. Gela a palma da mão igual copo de água do poço.
+**traits:** Solta umidade em dias abafados e pode mofar papel perto; guardar sobre pano de lã ou serragem seca.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":58,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-vermilion-suzaku — Tori Tori no Mi, Modelo: Vermilion Suzaku
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Tori Tori no Mi, Modelo: Vermilion Suzaku
-**Descrição:** Plumas incandescentes para combos aéreos. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Ergue asas vermelhas cobertas de plumas em brasa que queimam em rasantes curtos e encadeiam golpes no ar acima do cordame. O calor forte ameaça vela e madeira amiga, exige fôlego largo para segurar o voo e cede à água do mar e à pedra do mar.
+**História:** Um mercador trouxe-a de uma travessia onde a própria tripulação só falava do clarão rubro que riscou o mastaréu durante a neblina. Trocou por uma nau menor e mudou de porto na semana seguinte.
+**Descrição (2):** Fruta pequena cor de urucum aceso, com relevos finos em espiral que lembram rabo de arara em aberto. Pesa pouco e mantém um calor de sol mesmo dentro do saco.
+**traits:** Não guardar ao lado de pano embebido em óleo nem corda de cânhamo seca; brilha o bastante para denunciar baú mal fechado.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":59,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-jormungandr — Hebi Hebi no Mi, Modelo: Jormungandr
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Constrição colossal e escamas quase inquebráveis. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Estica o corpo num serpentão grosso de escamas rijas capaz de abraçar mastro, canhão e casco pequeno até estalar a madeira. O comprimento imenso cobra energia absurda para girar no convés e afunda sem saída na água do mar e na pedra do mar.
+**História:** Um arpoador de porto jurou ter pescado a fruta presa no couro seco de um barril quebrado que trazia marcas de aperto de duas voltas. Passou anos trancada num depósito antes de sair para venda discreta.
+**Descrição (2):** Fruta enrolada feito corda grossa, verde-petróleo com placas escuras em losango e espiral funda no topo. É pesada e fria como ferro molhado.
+**traits:** Suporta pancada e umidade de viagem longa; exige caixa comprida porque desenrola um pouco no calor.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":60,"name":"Hebi Hebi no Mi, Modelo: Jormungandr","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-quetzalcoatl — Hebi Hebi no Mi, Modelo: Quetzalcoatl
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Combate aéreo fluido com lufadas de ar quente. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Mistura corpo sinuoso com crista de penas coloridas que deslizam em correntes de ar quente sobre telhado e vela alta. Voo demorado esgota o peito depressa, vento de chuva quebra o ritmo e água do mar ou pedra do mar desligam tudo na hora.
+**História:** Veio escondida em um fardo de plumas de adorno que uma barca de pesca encontrou à deriva perto de recifes rasos. O capitão só soube o preço real quando um negociante ofereceu a carga inteira de rum em troca.
+**Descrição (2):** Fruta fina e sinuosa em verde-folha, enfeitada por anéis vermelhos e azuis que lembram penas empilhadas. Exala perfume seco de mato quente e pimenta doce.
+**traits:** Sensível a baque pesado nas abas finas; costuma chamar atenção de colecionador de raridades aladas.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":61,"name":"Hebi Hebi no Mi, Modelo: Quetzalcoatl","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-hidra-de-ambar — Hebi Hebi no Mi, Modelo: Hidra de Âmbar
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Regeneração parcial cara e bote múltiplo. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Dá bote múltiplo em ritmo rápido e ajuda a fechar feridas menores vertendo resina dourada por dentro da pele, embora cada remendo cobre caro do fôlego e da fome. Excesso de uso deixa o corpo duro e lento, além da fraqueza à água do mar e à pedra do mar.
+**História:** Achada em uma botija de seiva de pinheiro que nunca secava no sol do cais. Dois ajudantes tentaram vendê-la separados e quase acabaram na cadeia quando o dono do trapiche descobriu o rombo no depósito.
+**Descrição (2):** Fruta cheia de gomos tortos cor de mel escuro, quase transparente nas bordas, com três pequenos brotos em espiral saindo do cabo. Gruda de leve se apertada com força.
+**traits:** Não deixar exposta perto de areia nem fuligem; em porão seco conserva o brilho por muitas safras.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":62,"name":"Hebi Hebi no Mi, Modelo: Hidra de Âmbar","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-basilisco-de-bronze — Hebi Hebi no Mi, Modelo: Basilisco de Bronze
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Hebi Hebi no Mi, Modelo: Basilisco de Bronze
-**Descrição:** Couro metálico e olhar de intimidação pesada. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Reveste a pele de escamas cor de latão gasto e empresta um olhar seco capaz de travar marinheiro novato no primeiro susto. Não congela inimigo de verdade em pedra, pesa nas curvas e perde todo efeito diante da água do mar e da pedra do mar.
+**História:** Resgatada de uma embarcação mercante velha onde toda a carga metálica enferrujara, menos o estrado sob essa fruta. Negociantes de cais juram que até os cães da praça evitam latir perto do embrulho.
+**Descrição (2):** Fruta bojuda em tom de bronze velho, cortada por pequenas escamas triangulares que reluzem quando a lanterna vira. Pesa feito peça fundida de estaleiro.
+**traits:** Aguenta maresia forte sem perder a cor; quem a guarda numa banca percebe logo que o movimento em volta fica mais calado.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":63,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-orochi-da-nevoa — Hebi Hebi no Mi, Modelo: Orochi da Névoa
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Hebi Hebi no Mi, Modelo: Orochi da Névoa
-**Descrição:** Oito posturas rápidas em espaço fechado. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Permite alternar oito posturas velozes de ataque curto que cobrem flanco e retaguarda em corredor fechado ou dentro de cabine. O desgaste físico é brutal se segurar todas ao mesmo tempo, e água do mar ou pedra do mar encerram a defesa.
+**História:** Achada num baú de navegação coberto de sal grosso depois que uma galé passou dias perdida numa névoa parada. Nenhum tripulante quis tocar na casca antes de chegarem a porto seco.
+**Descrição (2):** Fruta cinza-esverdeada composta por oito pequenos gomos que se enrolam num mesmo cabo torto, cheios de espirais brancas bem finas. Cheira a erva úmida e água parada.
+**traits:** Conserva-se bem mesmo em neblina pesada; ladrões de carga rara costumam procurar esse formato exato.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":64,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-naga-das-mares — Hebi Hebi no Mi, Modelo: Naga das Marés
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Corpo flexível que esmaga armaduras em curta distância. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Dá tronco comprido e flexível que desliza por baixo de golpes altos e fecha abraço forte o bastante para amassar couraça e peitoral. Cobra muito ar em aperto prolongado, rende pouco quando o inimigo mantém distância e cede à água do mar e à pedra do mar.
+**História:** Um pescador tirou-a de dentro de uma concha gigante numa vazante fora do normal e escondeu no fundo do saco de ostras. Só contou do achado depois de trocar por um barco novo de tábuas boas.
+**Descrição (2):** Fruta esguia azul-acinzentada, com anéis claros bem juntos que lembram barriga de serpente de maré. Ao segurar na palma, parece escorregadia mesmo estando seca.
+**traits:** Manter em pano áspero para não rolar pelo convés inclinado; mercadores de porto pedem prova antes de fechar preço.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":65,"name":"Hebi Hebi no Mi, Modelo: Naga das Marés","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-uma-uma-no-mi-modelo-sleipnir — Uma Uma no Mi, Modelo: Sleipnir
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Arrancada instantânea em oito tempos de passo. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Entrega arrancada explosiva em oito passadas rápidas, cruzando praça, ponte e convés antes que a mira alheia feche. Derrapar em lama ou óleo derruba o embalo, cobra ar e perna tremendo depois, e falha na água do mar e na pedra do mar.
+**História:** Apareceu no feno de uma estrebaria de cais onde nenhum cavalo conseguia competir com o trote do menino que cuidava da limpeza. A carroça que levava o caixote sumiu na curva do porto sem levantar poeira.
+**Descrição (2):** Fruta oval castanho-avermelhada com oito pequenos calombos escuros em volta da base, cada um marcado por uma espiral fina. É leve e firme igual maçã verde.
+**traits:** O perfume de capim cortado denuncia fácil a peça; gera disputa entre mensageiros e piratas de fuga rápida.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":66,"name":"Uma Uma no Mi, Modelo: Sleipnir","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-uma-uma-no-mi-modelo-pegaso-de-prata — Uma Uma no Mi, Modelo: Pégaso de Prata
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Impulsos aéreos curtos e coices supersônicos. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Concede saltos altos com apoio de asa curta e coices secos que racham madeira e afastam cerco de perto. Não sustenta voo eterno sem pousar para tomar ar, cansa as coxas rápido e apaga na água do mar e na pedra do mar.
+**História:** Retirada de um baú de velas brancas resgatado após uma tempestade na barra. Os compradores brigaram tanto pelo brilho metálico da casca que o leilão acabou sendo transferido para um bote no meio da enseada.
+**Descrição (2):** Fruta clara cor de prata fosca, com duas saliências curvas de cada lado que parecem asinhas dobradas. As espirais azuis são quase invisíveis à sombra.
+**traits:** Risca fácil se bater em ferro solto; bom transportar embrulhada em estopa fina para manter o brilho limpo.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":67,"name":"Uma Uma no Mi, Modelo: Pégaso de Prata","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-uma-uma-no-mi-modelo-kirin-de-trovao — Uma Uma no Mi, Modelo: Kirin de Trovão
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Passos silenciosos seguidos de impacto elétrico. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Combina trote silencioso sobre madeira ou pedra com um estalo elétrico violento na hora exata do choque de frente. Usar o raio em convés molhado ameaça aliado descalço, drena fôlego rápido e sucumbe à água do mar e à pedra do mar.
+**História:** Passou por duas guildas de mensageiros que só viajavam sob nuvem pesada, jurando que nunca se perdiam no breu. Acabou largada numa pensão depois que o antigo dono fugiu sem pagar o quarto.
+**Descrição (2):** Fruta esguia de pele amarela-clara e escamas finas em espiral que parecem brilhar fraco antes de cada chuva. Cheira a ozônio leve e capim seco.
+**traits:** Guardar em caixa de madeira longe de fio de cobre; costuma virar assunto de taverna em qualquer porto onde aporta.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":68,"name":"Uma Uma no Mi, Modelo: Kirin de Trovão","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-uma-uma-no-mi-modelo-kelpie-do-breu — Uma Uma no Mi, Modelo: Kelpie do Breu
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Força bruta anfíbia com aderência em convés molhado. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Dá corpo pesado e casco aderente que não escorrega em convés encharcado, óleo derramado nem lama funda, junto de arrancada bruta em briga de perto. Apesar do nome de pântano, o mar e a pedra do mar seguem derrubando o usuário como qualquer fruta.
+**História:** Achada no meio de juncos secos em um cais de rio onde barcos encalhavam sempre no mesmo banco de lodo. Um barqueiro guardou-a na proa para dar sorte até um coletor oferecer boa soma em moeda limpa.
+**Descrição (2):** Fruta preta-esverdeada de casca úmida e lisa, cheia de tufos em relevo lembrando crina molhada. Cheira a barro de mangue e algas secas.
+**traits:** Não resseca fácil no salitre, mas gruda sujeira do chão; melhor manter suspensa ou em caixa fechada.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":69,"name":"Uma Uma no Mi, Modelo: Kelpie do Breu","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-ushi-ushi-no-mi-modelo-minotauro-de-magma — Ushi Ushi no Mi, Modelo: Minotauro de Magma
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Ushi Ushi no Mi, Modelo: Minotauro de Magma
-**Descrição:** Chifres em brasa e investidas que derrubam muralhas. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Brota chifres grossos aquecidos feito barra de forja para arrombar portão, escudo de ferro e linha fechada na investida reta. Erros contra pedra grossa atrasam a virada, o calor castiga os próprios braços e água do mar ou pedra do mar apagam o golpe.
+**História:** Um ferreiro jurou ter encontrado o fruto dormindo atrás da fornalha apagada depois que um casco queimado aportou sem velas. Acabou repassando à surdina por medo de incendiar a oficina inteira.
+**Descrição (2):** Fruta pesada cor de brasa escura, com duas pontas curvas no alto que ficam sempre mornas. As espirais alaranjadas brilham fraco embaixo da casca rija.
+**traits:** Longe de pano seco e depósito de pólvora; aguenta bem maresia, mas esquenta o fundo do baú se não houver areia.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":70,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-ushi-ushi-no-mi-modelo-behemoth-da-serra — Ushi Ushi no Mi, Modelo: Behemoth da Serra
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Ushi Ushi no Mi, Modelo: Behemoth da Serra
-**Descrição:** Peso imenso e socos que trincam pedra. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Enche peito e costas de músculo pesado e pele grossa, rendendo pancadas secas que trincam parede de pedra e seguram o chão em cerco. Anda devagar, pesa ao ponto de afundar balsa velha e perde tudo na água do mar e na pedra do mar.
+**História:** Trazida por tropeiros de uma ilha montanhosa onde os cargueiros recusavam subir com menos de quatro mulas. Trocada por uma dívida de porto, mudou de mãos antes mesmo de passar pela alfândega.
+**Descrição (2):** Fruta larga e achatada cor de cascalho pardo, com nervuras grossas em espiral e base chata igual pé de mesa. Pesa bem mais do que o tamanho engana.
+**traits:** Suporta tombos e maresia pesada; precisa de prateleira grossa porque já entortou fundo de cesto em viagem longa.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":71,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-ushi-ushi-no-mi-modelo-touro-celestial — Ushi Ushi no Mi, Modelo: Touro Celestial
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Ushi Ushi no Mi, Modelo: Touro Celestial
-**Descrição:** Fôlego de ferro para lutas longas em alto mar. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Fornece fôlego de ferro e ombros resistentes para empurrar, segurar e rebater golpes durante pelejas longas em convés aberto. Não dá salto leve nem rapidez de lâmina curta, cobra boa mesa depois da luta e cede à água do mar e à pedra do mar.
+**História:** Um velho remador conta que achou a fruta dentro de um caixote de carne salgada que atravessou duas calmarias sem estragar. Vendeu em segredo quando percebeu que ninguém na doca acreditava no fôlego dele.
+**Descrição (2):** Fruta redonda e firme cor de couro claro, cortada por faixas brancas em espiral e dois chifres curtos na haste. Cheira a feno fresco e sal de praia.
+**traits:** Dura muito tempo sem amassar e aguenta viagem fria; quem vê o porte grosso já oferece alto na primeira negociação.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":72,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"S","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-saru-saru-no-mi-modelo-sun-wukong-de-ouro — Saru Saru no Mi, Modelo: Sun Wukong de Ouro
