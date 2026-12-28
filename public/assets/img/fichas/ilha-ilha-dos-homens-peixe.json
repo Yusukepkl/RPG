@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de dentro do mar profundo aproximando-se de uma grande parede elástica de bolha dupla translúcida que guarda um porto submarino iluminado. Cais de coral polido cercam ruas coloridas com tendas de conchas sob um teto de água azul onde peixes nadam livremente. A luz filtrada do alto cria reflexos dourados e azul-turquesa sobre a membrana curva, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/porto-das-bolhas-duplas.webp"
   },
   {
     "id": "recife-do-coral-cantante",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma bolha baixa e quase escura assentada sobre lama preta e recifes de coral morto no fundo abissal. Montanhas de cascos podres empilhados formam cabanas tortas ao longo de becos úmidos iluminados apenas por poucas lanternas amareladas. O teto translúcido deixa passar um brilho frio azul-acinzentado sobre as tábuas rachadas, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cupula-dos-esqueletos-de-barco.webp"
   },
   {
     "id": "floresta-marinha-dos-cascos-antigos",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta na água quase negra de uma fenda submarina mostrando três domos metálicos redondos soldados diretamente à rocha vertical. Janelas circulares espessas emitem luz esverdeada quente contra o paredão úmido cercado por cabos e tubos grossos de bronze. Bolhas finas sobem pelo abismo azul-marinho iluminando o aço rebitado e a entrada selada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/atol-abissal-da-fenda-azul.webp"
   },
   {
     "id": "bolha-dos-revestidores-de-fundo",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma bolha espessa apoiada junto a chaminés vulcânicas submarinas que lançam jatos de água fervente e nuvens de vapor branco. Construções baixas de pedra negra guardam piscinas fumegantes e estufas de algas iluminadas por brasas naturais laranjas. O contraste entre o vapor quente âmbar e o oceano escuro azul-petróleo domina o horizonte, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/recife-das-fontes-quentes-do-abismo.webp"
   },
   {
     "id": "posto-de-vigia-da-corrente-ascendente",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma bolha remota imersa na escuridão oceânica, iluminada por fileiras de lanternas roxas e âmbar sobre barracas de lona espessa. Bancas baixas de coral escuro organizam-se ao redor de uma fonte seca onde cintilam reflexos violetas. Fora da membrana fina, a água abissal permanece azul-preta sem nenhum raio de sol, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/bolha-do-mercado-das-perolas-negras.webp"
   },
   {
     "id": "recife-dos-reis-do-mar-silenciosos",

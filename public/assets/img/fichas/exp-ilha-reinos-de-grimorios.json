@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Vista a partir do mar de grandes muralhas brancas concêntricas subindo até torres altas e castelo claro com estandartes coloridos tremulando no topo, cais organizado com barcos de esquadrão, céu azul limpo de primavera e nenhuma pessoa em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/capital-do-trevo-dourado.webp"
   },
   {
     "id": "GRI-ILH-vila-de-hage-campo",
@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Vista costeira de pequena aldeia rural com campos verdes bem cuidados, igreja modesta de pedra clara, casas de telhado simples e um grande crânio antigo de pedra erguido sobre colina seca sob sol suave da manhã e nuvens brancas. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vila-de-hage.webp"
   },
   {
     "id": "GRI-ILH-atrio-das-aguas-copas",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Ilhotas verdes cortadas por cachoeiras límpidas, arcos naturais de pedra cobertos de flores claras, canais tranquilos refletindo luz quente úmida, pequenas pontes de madeira curva e barcos baixos atracados sob céu tropical manso sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/atrio-das-aguas-de-copas.webp"
   },
   {
     "id": "GRI-ILH-templo-submerso-corrente",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Vista marítima mostrando uma grande cúpula luminosa sob águas azul-escuras agitadas, colunas antigas esculpidas aparecendo através da correnteza clara e recifes ao redor sob céu aberto de fim de tarde sem embarcações em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/templo-submerso-da-corrente.webp"
   },
   {
     "id": "GRI-ILH-rochedo-dos-touros",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Pequeno morro verde cercado de pinheiros onde repousa um casarão torto de madeira escura cheio de chaminés inclinadas, anexos desiguais e um pequeno pátio cercado, com trilha simples descendo até cais de tábuas velhas sob céu calmo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/rochedo-dos-touros-negros.webp"
   },
   {
     "id": "GRI-ILH-fortaleza-do-diamante",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Litoral coberto por árvores enormes de troncos retorcidos formando arcos sobre telhados pontudos quase ocultos, neblina verde-clara pairando baixa sobre água calma e um ancoradouro antigo de pedra úmida sem pessoas visíveis. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/floresta-das-bruxas.webp"
   },
   {
     "id": "GRI-ZNP-zona-de-mana-grande",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Grandes blocos antigos de pedra cinza suspensos acima de falésia costeira, ligados por pontes estreitas gastas e portas rúnicas quebradas, com poeira subindo das fendas sob céu claro seco e mar agitado na base. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/masmorra-flutuante-do-diamante.webp"
   },
   {
     "id": "GRI-ZNP-abismo-do-submundo-espadas",

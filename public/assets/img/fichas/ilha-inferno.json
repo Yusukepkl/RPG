@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de um mar negro e quase parado sob um teto distante de rocha escura, diante de um cais de basalto polvilhado de cinza branca. Correntes colossais de ferro sobem verticalmente desaparecendo numa fenda distante iluminada por brilho vermelho quente. Lampiões frios azulados marcam a borda da água espelhada e deserta, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cais-da-cinza-fria.webp"
   },
   {
     "id": "ilha-do-altar-dos-dedos-selados",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de uma ilha lisa de rocha negra completamente nua e sem árvores, onde uma escadaria larga em espiral desce para dentro do solo. Lá no centro vislumbra-se a abertura de um salão profundo iluminado apenas por fracas linhas frias azuladas ao redor de faixas escuras. A água imóvel reflete um céu subterrâneo cinza-preto, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/prisao-da-cadeira-negra.webp"
   },
   {
     "id": "ilha-do-eclipse-sem-lua",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de docas polidas cortadas em vidro vulcânico preto que refletem lanternas pálidas amarelo-esbranquiçadas sob um teto subterrâneo sem estrelas. Barcos estreitos sem vela descansam parados junto a mesas baixas cobertas por caixas seladas e frascos luminosos. O brilho frio na obsidiana contrasta com o mar negro espelhado, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/porto-dos-barqueiros-de-obsidiana.webp"
   },
   {
     "id": "ilha-da-fornalha-do-fogo-frio",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de um mar tão parado que parece óleo preto espelhado, cercado por um anel fechado de navios encalhados e podres com velas rasgadas caídas. Lanternas esverdeadas fracas balançam nos mastros inclinados em meio a uma névoa baixa cinzenta. O horizonte sem sol mistura tons de chumbo, azul-preto e madeira encharcada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/atol-dos-afogados-sem-nome.webp"
   },
   {
     "id": "ilha-da-porta-da-troca-quebrada",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta de um recife afiado de onde se ergue uma torre alta e espiralada de basalto negro com janelas estreitas soltando clarão roxo frio. Folhas queimadas escuras giram devagar no ar ao redor do topo em uma corrente seca sem cair na água. O brilho violeta corta a neblina escura e reflete nas ondas negras abaixo, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/torre-do-grimorio-de-cinco-folhas-negras.webp"
   },
   {
     "id": "nucleo-do-abismo-vermelho",

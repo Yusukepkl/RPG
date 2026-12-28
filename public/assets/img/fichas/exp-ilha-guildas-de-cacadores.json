@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/east-blue.md",
     "aparencia": "Enseada verde tranquila com pequeno trapiche de madeira clara, casas humildes de telhado inclinado e mata alta subindo a colina atrás, barcos pesqueiros amarrados em água mansa sob sol claro sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/porto-da-ilha-da-baleia.webp"
   },
   {
     "id": "CAC-ILH-torre-celestial-arena",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Ilha circular verde cercada por anel simétrico de recifes claros e pequenas vilas de telhados coloridos espalhadas junto a enseadas calmas, céu estrelado claro ou entardecer sereno sem navios grandes próximos. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-da-ganancia.webp"
   },
   {
     "id": "CAC-ILH-porto-de-kakin",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Grandes docas de pedra polida e guindastes altos erguidos para embarcações monumentais, bandeiras azul-escuras ao vento acima de edifícios claros alinhados sob céu limpo e mar firme sem gente em foco. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/porto-imperial-de-kakin.webp"
   },
   {
     "id": "CAC-ILH-arquipelago-ngl-verde",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Ilhas de floresta densa sem estradas de metal nem torres altas, pequenas cabanas de palha escondidas atrás de praias desertas e enseadas rasas sob chuva fina quente e nuvens baixas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/arquipelago-ngl.webp"
   },
   {
     "id": "CAC-ILH-sede-da-associacao",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Edifício moderno alto de linhas claras e janelas amplas junto a pátios limpos e cais organizado sobre canal azul largo, vento firme balançando bandeiras discretas sob luz diurna aberta. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/sede-da-associacao-dos-cacadores.webp"
   },
   {
     "id": "CAC-ILH-monte-kukuroo-portoes",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Pico vulcânico escuro cercado por floresta fechada sob neblina fria, enorme muro de pedra cinza com portões maciços de ferro no sopé e enseada solitária silenciosa em mar frio. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/monte-kukuroo.webp"
   },
   {
     "id": "CAC-ZNP-litoral-do-continente-proibido",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Grande palácio parcialmente rachado sobre colina verde cercada por muros quebrados e poeira fina baixa, torres escuras silenciosas sob céu cinza claro e acesso costeiro vazio sem pessoas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/palacio-abandonado-das-formigas.webp"
   },
   {
     "id": "CAC-ZNP-ninho-da-calamidade-bruma",

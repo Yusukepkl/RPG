@@ -149,7 +149,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem robusto de pele bronzeada, barba curta castanha, camisa clara aberta arregaçada e chapéu largo de palha gasto, segurando rede úmida junto a balde cheio na praia ensolarada de águas calmas. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/zeca-pescador.webp"
   },
   {
     "id": "TKI-ORG-02",
@@ -157,7 +157,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher alegre de pele parda, cabelos pretos em rabo curto, avental claro limpo sobre blusa azul e mãos fortes apoiando grade de madeira cheia de garrafas na areia clara. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/nilda-leiteira.webp"
   },
   {
     "id": "TKI-ORG-03",
@@ -165,7 +165,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem esguio de pele clara, óculos redondos finos, bigode aparado, terno claro simples bem passado com gravata escura e microfone de mão diante de arquibancada aberta e céu azul. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/geraldo-juiz.webp"
   },
   {
     "id": "TKI-ORG-04",
@@ -173,7 +173,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher de meia-idade de pele clara sardenta, cabelos castanhos presos em lenço verde, avental escuro e braços cheios segurando cesto largo de maçãs e peras silvestres sob toldo simples. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/claudia-feirante.webp"
   },
   {
     "id": "TKI-ORG-05",
@@ -181,7 +181,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem maduro de pele queimada pelo sal, cabelo grisalho curto, camisa cinza desbotada e boné azul gasto, segurando cabo grosso de amarração no trapiche ensolarado sobre mar manso. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/edson-barqueiro.webp"
   },
   {
     "id": "TKI-ORG-06",
@@ -189,7 +189,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Jovem simpática de pele morena clara, cabelos cacheados presos sob lenço branco, avental laranja limpo sobre blusa clara, equilibrando bandeja de madeira fumegante sob toldo festivo colorido. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/patricia-cozinheira.webp"
   },
   {
     "id": "TKI-ORG-07",
@@ -197,7 +197,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem magro de pele oliva, cabeça raspada, sobrancelhas grossas sérias, túnica verde-escura limpa com faixa preta e bastão curto apoiado junto a degraus largos de pedra clara. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/arlindo-monge.webp"
   },
   {
     "id": "TKI-ORG-08",
@@ -205,7 +205,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Senhora calma de pele clara, cabelos brancos presos em coque firme, óculos pequenos no nariz e avental marrom com ferramentas de couro diante de mesa clara de oficina. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ivone-sapateira.webp"
   },
   {
     "id": "TKI-ORG-09",
@@ -213,7 +213,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem alto de pele bronzeada, barba escura curta, colete de couro marrom sobre camisa clara e olhar atento, apoiando bastão simples no ombro junto a riacho limpo na mata. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/sergio-cacador.webp"
   },
   {
     "id": "TKI-ORG-10",
@@ -221,7 +221,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Jovem atlética de pele retinta, cabelos crespos curtos em duas maria-chiquinhas, quimono laranja simples com faixa azul escura e sorriso cansado sob sol aberto da praia clara. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/lilian-aprendiz.webp"
   },
   {
     "id": "TKI-ORG-11",
@@ -229,7 +229,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Rapaz esguio de pele clara, cabelos castanhos curtos com óculos redondos de proteção na testa, macacão azul claro manchado e chave metálica presa ao cinto em oficina limpa. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/marcio-tecnico.webp"
   },
   {
     "id": "TKI-ORG-12",
@@ -237,7 +237,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher ágil de pele parda, cabelos pretos em coque alto com lápis preso, camisa branca sob colete cinza técnico e prancheta aberta diante de bancada metálica polida. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/simone-engenheira.webp"
   },
   {
     "id": "TKI-ORG-13",
@@ -245,7 +245,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem maduro de pele queimada pelo vento, bigode grisalho aparado, jaqueta de aviador marrom fechada sobre camisa bege e óculos de aro escuro no pescoço sob céu cinzento. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/rodolfo-piloto.webp"
   },
   {
     "id": "TKI-ORG-14",
@@ -253,7 +253,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher forte de pele clara, cabelos castanho-avermelhados em trança longa, camisa verde-oliva prática com cinturão de ferramentas e botas altas de trilha diante de mata fechada úmida. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/cintia-guardia.webp"
   },
   {
     "id": "TKI-ORG-15",
@@ -261,7 +261,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem robusto de pele morena, cabelo preto curto com entradas, macacão cinza gasto com luvas grossas e lata pequena de óleo diante de galpão verde coberto de folhagens. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/humberto-mecanico.webp"
   },
   {
     "id": "TKI-ORG-16",
@@ -269,7 +269,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher jovem de pele clara, cabelos curtos escuros com chapéu leve creme, blusa azul clara sob jaqueta bege aberta e caderno pequeno com lápis no cais claro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/talita-reporter.webp"
   },
   {
     "id": "TKI-ORG-17",
@@ -277,7 +277,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Figura alta calma de pele verde clara, antenas finas curvas, túnica branca simples sem enfeites e pá leve de madeira apoiada no chão junto a lagoa cristalina. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/noro-plantador.webp"
   },
   {
     "id": "TKI-ORG-18",
@@ -285,7 +285,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Ancião sereno de pele verde enrugada, pequenas antenas finas na testa, capa clara leve sobre ombros estreitos e mãos longas segurando vaso branco simples diante de árvore jovem. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/velo-curador.webp"
   },
   {
     "id": "TKI-ORG-19",
@@ -293,7 +293,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem forte de pele retinta, cabeça raspada brilhante, colete azul escuro sobre camiseta clara e binóculo preso ao pescoço junto a paredão cinzento rachado sob céu claro. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/kleberson-vigia.webp"
   },
   {
     "id": "TKI-ORG-20",
@@ -301,7 +301,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher serena de pele clara, cabelos pretos em coque liso, túnica branca longa com faixa dourada discreta e rolo fino de corda em mãos sobre laje clara. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/joice-monja.webp"
   },
   {
     "id": "TKI-ORG-21",
@@ -309,7 +309,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem magro de pele bronzeada, barba branca rala, turbante claro simples sobre túnica bege larga e bastão liso apoiado diante de nuvens brancas baixas e horizonte limpo. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/everaldo-guideiro.webp"
   },
   {
     "id": "TKI-ORG-22",
@@ -317,7 +317,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Senhora gentil de pele clara rosada, cabelos grisalhos em trança lateral, avental claro sobre túnica verde suave e regador de cobre apoiado em varanda alta ensolarada sobre nuvens. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/marilda-botanica.webp"
   },
   {
     "id": "TKI-ORG-23",
@@ -325,7 +325,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem largo de pele rosada pelo frio, barba castanha cheia, casaco pesado marrom com gorro escuro de lã e machado simples apoiado junto a cabana baixa nevada. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/italo-lenhador.webp"
   },
   {
     "id": "TKI-ORG-24",
@@ -333,7 +333,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher madura de pele clara, cabelos castanhos presos em lenço vermelho grosso, casaco de lã cinza fechado e cachecol largo dobrado sobre banco simples diante de parede nevada. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/sueli-costureira.webp"
   },
   {
     "id": "TKI-ORG-25",
@@ -341,7 +341,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem alto musculoso de pele bronzeada, cabelos pretos curtos espetados, armadura leve escura de ombro aberto com faixa vermelha e luvas gastas diante de rocha avermelhada. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/gael-guerreiro.webp"
   },
   {
     "id": "TKI-ORG-26",
@@ -349,7 +349,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem forte de pele oliva, cicatriz fina sobre sobrancelha, cabelo escuro comprido preso atrás e camisa cinza simples gasta apoiado junto a bote e rocha avermelhada. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/romulo-desertor.webp"
   },
   {
     "id": "TKI-ORG-27",
@@ -357,7 +357,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Mulher atlética de pele parda, cabelos pretos curtos sob lenço areia, capa leve marrom e cantil grosso preso ao cinto diante de céu claro seco sobre crateras. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/brenda-batedora.webp"
   },
   {
     "id": "TKI-ORG-28",
@@ -365,7 +365,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem maduro de pele curtida pelo sol, bigode grosso escuro, casaco reforçado cáqui com gola alta e pano cinza no pescoço junto a paredão seco poeirento. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/clodoaldo-sentinela.webp"
   },
   {
     "id": "TKI-ORG-29",
@@ -373,7 +373,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Jovem ágil de pele clara, cabelos loiro-escuros em rabo sob gorro azul grosso, jaqueta acolchoada escura e mochila impermeável diante de pinheiros e trilha branca nevada. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/fabiana-mensageira.webp"
   },
   {
     "id": "TKI-ORG-30",
@@ -381,6 +381,6 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
     "aparencia": "Homem forte de pele retinta, braços largos brilhando de suor, avental escuro grosso gasto e tenaz metálica apoiada junto a pequeno sino de latão em pátio claro. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ademar-ferreiro.webp"
   }
 ]

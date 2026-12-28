@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/east-blue.md",
     "aparencia": "Pequena ilhota de areia clara dourada com uma única casa simples cor-de-rosa de telhado vermelho e dois coqueiros inclinados sob sol limpo forte, águas azul-claras rasas calmas ao redor sem embarcações grandes. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-kame-do-coqueiro.webp"
   },
   {
     "id": "TKI-ILH-arena-do-torneio-mundial",
@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/east-blue.md",
     "aparencia": "Ilha murada festiva repleta de arquibancadas claras, bandeirinhas coloridas e grande pátio quadrado central acima de cais movimentado por barcos pequenos, sol firme de verão sobre céu azul aberto sem gente em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/arena-do-torneio-mundial.webp"
   },
   {
     "id": "TKI-ILH-montanha-paozu-floresta",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/east-blue.md",
     "aparencia": "Vales verdes profundos cercados por morros arredondados, rios claros rápidos cortando pequenas casas simples de madeira e cais tranquilo na foz sob sol manso de manhã e nuvens claras esparsas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/montanha-paozu.webp"
   },
   {
     "id": "TKI-ILH-capital-do-oeste-capsula",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Cais moderno amplo cercado por prédios arredondados claros, hangares largos e jardins limpos descendo até o canal azul, céu temperado límpido com barcos leves alinhados sem pessoas em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/capital-do-oeste.webp"
   },
   {
     "id": "TKI-ILH-arquipelago-namek-verde",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Ilhotas gramadas em tom verde-água calmo com pequenas construções brancas arredondadas à beira de lagoas claras e árvores altas finas sob brisa morna serena e horizonte aberto azulado. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/arquipelago-namek-verde.webp"
   },
   {
     "id": "TKI-ILH-ilha-dos-androides-ferro",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Ilha verde coberta por floresta intacta densa com velhos galpões metálicos cobertos de hera perto de enseada tranquila sob garoa fina leve e céu suave nublado sem gente visível. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-dos-androides-de-ferro.webp"
   },
   {
     "id": "TKI-ILH-vila-jingle-neve",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/north-blue.md",
     "aparencia": "Pequeno agrupamento de casas baixas arredondadas cobertas por neve branca espessa ao lado de pinheiros escuros e cais simples de madeira limpa sob céu claro frio de inverno. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vila-jingle.webp"
   },
   {
     "id": "TKI-ILH-torre-korin-base",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/ilhas-do-ceu.md",
     "aparencia": "Coluna altíssima lisa de pedra clara atravessando nuvens brancas densas acima de floresta verde até uma pequena plataforma redonda no topo banhada por luz dourada limpa de altitude. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/base-de-korin.webp"
   },
   {
     "id": "TKI-ILH-pico-dos-guerreiros-sul",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Cadeia de rochas avermelhadas secas erguidas sobre nuvens baixas com enseada estreita escura na base, vento seco varrendo platôs vazios sob céu estrelado ou crepúsculo firme sem gente. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/pico-dos-guerreiros-do-sul.webp"
   },
   {
     "id": "TKI-ZNP-sala-do-tempo-branco",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Crateras profundas e paredões escuros partidos sob nuvens baixas secas soltando poeira clara quente, mar agitado longe da praia rochosa vazia sem sinal de navios próximos. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vale-dos-imperadores-de-ki.webp"
   },
   {
     "id": "TKI-ZNP-atol-da-celula-arena",

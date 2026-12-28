@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar encarando pequena ilha de pedra cinza coroada por uma única árvore branca muito alta sobre antigas entradas subterrâneas. Água limpa bate quieta nos paredões baixos sob céu claro frio e silêncio completo, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilhota-das-tumbas-tengen.webp"
   },
   {
     "id": "colonia-do-abismo-sul",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de trapiches gastos iluminados por dezenas de lanternas vermelhas baixas refletindo na água escura. Galpões fechados e becos estreitos somem em nevoeiro grosso sob chuva morna pesada de noite, sem pessoas em destaque. Vista ampla a partir do mar com horizonte limpo, cores quentes contra azul profundo e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cais-dos-amuletos-rotos.webp"
   },
   {
     "id": "mirante-dos-sinos-mudos",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar olhando para um terraço elevado de pedra limpa onde três grandes sinos escuros sem badalo pendem de traves antigas. O céu claro ventoso amplia a vista de penhascos íngremes e espuma branca embaixo, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/mirante-dos-sinos-mudos.webp"
   },
   {
     "id": "encosta-do-sangue-seco-bastiao-zenin",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar encarando muros escuros de pedra e corredores fechados de madeira polida erguidos sobre encosta árida. Portões duplos reforçados guardam o acesso íngreme sob céu seco azul-pálido e luz dura de tarde, sem pessoas em destaque. Enquadramento aberto marítimo destacando o marco principal sob a luz própria do clima regional, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/encosta-do-sangue-seco.webp"
   },
   {
     "id": "cratera-de-shibuya-veu-de-ferro",
@@ -77,7 +77,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta da costa em direção a uma grande bacia urbana afundada cercada por restos de prédios cinzentos e fumaça baixa constante. Uma película escura paira sobre as ruas partidas sob céu fechado cinza-azulado e água parada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cratera-de-shibuya.webp"
   },
   {
     "id": "tumbas-da-estrela-caida-camara-funda",
@@ -93,6 +93,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando um bairro portuário cercado por enorme redoma translúcida cinzenta refletindo nuvens escuras e relâmpagos mudos. Torres antigas e pontes partidas apontam para o centro quieto sob entardecer pesado, sem pessoas em destaque. Enquadramento aberto marítimo destacando o marco principal sob a luz própria do clima regional, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/colonia-dos-jogos-sombrios.webp"
   }
 ]

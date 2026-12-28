@@ -149,7 +149,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem robusto de pele queimada pelo calor, barba rala grisalha, lenço cinza na testa e quimono escuro remendado, segurando pá curta diante de cesto alto de carvão e fumaça branca na encosta. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/nivaldo-carvoeiro.webp"
   },
   {
     "id": "SER-ORG-02",
@@ -157,7 +157,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher forte de pele parda, cabelos castanhos amarrados em pano verde, camisa grossa arregaçada e botas gastas, apoiando machadinha junto a pilha de toras protegidas sob lona escura na serra. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/catarina-lenhadora.webp"
   },
   {
     "id": "SER-ORG-03",
@@ -165,7 +165,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem maduro de pele bronzeada, máscara divertida de barro empurrada no alto da testa, avental de couro grosso escuro e braços firmes segurando martelo junto ao braseiro aceso da oficina. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/teodoro-forjador.webp"
   },
   {
     "id": "SER-ORG-04",
@@ -173,7 +173,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Idosa simpática de pele clara sardenta, cabelos brancos presos sob lenço amarelo, avental simples claro sobre vestido azul gasto, segurando bandeja larga de frutas secas diante de pomar ensolarado. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/aparecida-pomareira.webp"
   },
   {
     "id": "SER-ORG-05",
@@ -181,7 +181,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem magro de pele clara rosada, bigode grisalho curto, casaco grosso marrom remendado e olhar tranquilo, apoiando bule escuro de ferro diante de fogão baixo de pedra em cabana rústica. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/marcelo-chaleiro.webp"
   },
   {
     "id": "SER-ORG-06",
@@ -189,7 +189,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher serena de pele morena clara, cabelos pretos presos em coque com flor roxa discreta, quimono lilás simples bem ajustado e tesoura de poda erguida junto a arcos floridos. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/iara-florista.webp"
   },
   {
     "id": "SER-ORG-07",
@@ -197,7 +197,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Rapaz ágil de pele clara, cabelo castanho curto, uniforme cinza leve com faixa clara e botas firmes, carregando lanterna de papel apagada em vara curta diante de escada de pedra. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/flavio-guia.webp"
   },
   {
     "id": "SER-ORG-08",
@@ -205,7 +205,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Senhora calma de pele parda, cabelos grisalhos em trança baixa, óculos pequenos e expressão gentil, costurando pano escuro cheio de linhas no colo junto a banco simples sob varanda. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/terezinha-costureira.webp"
   },
   {
     "id": "SER-ORG-09",
@@ -213,7 +213,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem largo de pele retinta, braços marcados por cinza, gorro simples escuro e avental grosso manchado, segurando pequeno saco de couro com minério diante de barranco vulcânico cinzento. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/sandro-minerador.webp"
   },
   {
     "id": "SER-ORG-10",
@@ -221,7 +221,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher jovem de pele clara, cabelos castanho-claros presos por fita lilás, vestido simples branco sob avental escuro e sorriso calmo, acomodando cesto cheio de flores frescas na entrada da horta. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/helena-ervanaria.webp"
   },
   {
     "id": "SER-ORG-11",
@@ -229,7 +229,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem alto de pele bronzeada, cabelo escuro preso em rabo curto, máscara oval clara levantada de lado no rosto e braços musculosos firmes agitando peneira fina sob luz aberta. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/vando-ferreiro.webp"
   },
   {
     "id": "SER-ORG-12",
@@ -237,7 +237,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher madura de pele clara, rosto firme rosado pelo frio, xale grosso cinza sobre vestido azul escuro bem fechado e bolsa simples de pano ao braço junto a pinheiros nevados. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/rosa-parteira.webp"
   },
   {
     "id": "SER-ORG-13",
@@ -245,7 +245,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem magro de pele oliva, cabelos escuros curtos, máscara úmida clara presa no pescoço, casaco cinza reforçado com bolsos e corda firme enrolada no ombro diante de entrada rochosa. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/mario-coletor.webp"
   },
   {
     "id": "SER-ORG-14",
@@ -253,7 +253,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher atlética de pele parda, cabelos pretos presos em coque baixo, capa impermeável cinza fechada no peito e olhar atento, segurando remo firme junto à amurada do barco na névoa. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/denise-barqueira.webp"
   },
   {
     "id": "SER-ORG-15",
@@ -261,7 +261,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem idoso firme de pele curtida, barba branca aparada, quimono azul-acinzentado com mangas presas e postura reta, apoiando espada de madeira sobre o ombro no pátio aberto. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/osvaldo-instrutor.webp"
   },
   {
     "id": "SER-ORG-16",
@@ -269,7 +269,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher elegante de pele clara, cabelos pretos presos com presilha vermelha, quimono vinho discreto e expressão acolhedora, apoiando bandeja pequena de madeira sob fileira de lanternas acesas no cais. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/yolanda-estalajadeira.webp"
   },
   {
     "id": "SER-ORG-17",
@@ -277,7 +277,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem robusto de pele queimada, bigode grosso escuro, boné azul gasto de maquinista e macacão cinza manchado de óleo, parado atento junto a trilho de ferro e fumaça clara. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/renato-maquinista.webp"
   },
   {
     "id": "SER-ORG-18",
@@ -285,7 +285,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher jovem de pele morena clara, cabelos escuros longos enfeitados com laço claro, quimono estampado leve bem alinhado e tamborim pequeno apoiado no braço diante de porta de madeira. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/lidia-musicista.webp"
   },
   {
     "id": "SER-ORG-19",
@@ -293,7 +293,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem magro de pele bronzeada, cabelo castanho espetado, uniforme escuro de gola alta coberto por capa verde-escura gasta e lanterna baixa presa no cinto junto a margem úmida. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/caio-rastreador.webp"
   },
   {
     "id": "SER-ORG-20",
@@ -301,7 +301,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Jovem de pele clara, cabelos castanhos curtos com laço branco discreto, uniforme branco de enfermaria sob avental limpo, segurando bacia de madeira e panos dobrados perto de janela clara. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/beatriz-enfermeira.webp"
   },
   {
     "id": "SER-ORG-21",
@@ -309,7 +309,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Rapaz esguio de pele clara, cabelos loiro-escuros, uniforme escuro simples, polainas brancas firmes bem amarradas e capa amarela gasta, parado atento entre árvores escuras úmidas. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/elias-batedor.webp"
   },
   {
     "id": "SER-ORG-22",
@@ -317,7 +317,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher forte de pele clara, cabelos ruivos presos em rabo alto, uniforme escuro sob haori curto alaranjado e bainha firme presa junto ao cinto diante de colina seca. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/natasha-vigia.webp"
   },
   {
     "id": "SER-ORG-23",
@@ -325,7 +325,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem largo de pele parda, cabelo crespo curto, camisa cinza escura aberta e boné gasto inclinado, equilibrando caixa pesada de madeira junto a plataforma antiga de tijolo. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/igor-carregador.webp"
   },
   {
     "id": "SER-ORG-24",
@@ -333,7 +333,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem ágil de pele clara, capuz escuro cobrindo cabeça e boca, uniforme preto simples sem enfeite nem brilho e maca dobrável firme presa nas costas em corredor tranquilo. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/sora-kakushi.webp"
   },
   {
     "id": "SER-ORG-25",
@@ -341,7 +341,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem alto e musculoso de pele retinta, cabeça raspada brilhante, uniforme escuro reforçado com polainas cinzentas e expressão decidida, carregando rolo pesado de corda sobre o ombro. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/fabio-escudeiro.webp"
   },
   {
     "id": "SER-ORG-26",
@@ -349,7 +349,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher serena de pele clara, cabelos escuros presos em coque baixo, óculos redondos finos e quimono azul claro bem passado, segurando pincel seco diante de pilha organizada de papéis. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/miriam-escriba.webp"
   },
   {
     "id": "SER-ORG-27",
@@ -357,7 +357,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem esguio de pele parda, cabelos pretos curtos com faixa branca na testa, uniforme escuro sob capa cinza gasta e mão segura na corda em corredor de tábuas escuras. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/douglas-guia.webp"
   },
   {
     "id": "SER-ORG-28",
@@ -365,7 +365,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher discreta de pele clara, cabelos castanhos escuros sob capuz simples, vestido cinza com avental escuro e bolsa pequena de couro com vidro âmbar junto a muro antigo. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/celia-boticaria.webp"
   },
   {
     "id": "SER-ORG-29",
@@ -373,7 +373,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem idoso alto de pele curtida pelo frio, barba branca curta, casaco pesado verde-escuro remendado com cordão e machado simples apoiado diante de cabana baixa de madeira. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/afonso-lenhador.webp"
   },
   {
     "id": "SER-ORG-30",
@@ -381,6 +381,6 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher ágil de pele clara, cabelos pretos curtos bem aparados, uniforme escuro ajustado sob capa azul escura gasta e katana apoiada firme no quadril diante da mata fechada. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/tais-sentinela.webp"
   }
 ]
