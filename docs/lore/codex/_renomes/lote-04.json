@@ -1,0 +1,223 @@
+{
+  "lote": 4,
+  "nomes": {
+    "DOJ-CAN-jushiro-ukitake": {
+      "nome": "Toshio Sakagami",
+      "trocar": []
+    },
+    "DOJ-CAN-retsu-unohana": {
+      "nome": "Fumiyo Tamura",
+      "trocar": []
+    },
+    "DOJ-CAN-mayuri-kurotsuchi": {
+      "nome": "Shigeru Matsubara",
+      "trocar": []
+    },
+    "DOJ-CAN-shinji-hirako": {
+      "nome": "Daichi Noguchi",
+      "trocar": []
+    },
+    "DOJ-CAN-soifon": {
+      "nome": "Aya Morimoto",
+      "trocar": []
+    },
+    "DOJ-CAN-rangiku-matsumoto": {
+      "nome": "Midori Kaneko",
+      "trocar": []
+    },
+    "DOJ-CAN-gin-ichimaru": {
+      "nome": "Wataru Fujishima",
+      "trocar": []
+    },
+    "DOJ-CAN-kaname-tosen": {
+      "nome": "Naoki Kuroda",
+      "trocar": []
+    },
+    "DOJ-CAN-ulquiorra-cifer": {
+      "nome": "Alonso Carvajal",
+      "trocar": [
+        "Ulquiorra"
+      ]
+    },
+    "DOJ-CAN-grimmjow-jaegerjaquez": {
+      "nome": "Héctor Bazán",
+      "trocar": [
+        "Grimmjow"
+      ]
+    },
+    "DOJ-CAN-starrk-coyote": {
+      "nome": "Nicolás Peñaloza",
+      "trocar": [
+        "Starrk"
+      ]
+    },
+    "DOJ-CAN-neliel-tu-odelschwanck": {
+      "nome": "Inés Montoya",
+      "trocar": [
+        "Neliel"
+      ]
+    },
+    "DOJ-CAN-yhwach": {
+      "nome": "Henrik Lindholm",
+      "trocar": []
+    },
+    "DOJ-CAN-yasutora-sado": {
+      "nome": "Ryuji Hase",
+      "trocar": []
+    },
+    "DOJ-CAN-shuhei-hisagi": {
+      "nome": "Osamu Takano",
+      "trocar": []
+    },
+    "DOJ-CAN-isane-kotetsu": {
+      "nome": "Emi Yoshida",
+      "trocar": [
+        "Isane"
+      ]
+    },
+    "CAN-GODOT": {
+      "nome": "Américo Bragança",
+      "trocar": []
+    },
+    "CAN-RICKERT": {
+      "nome": "Simão Gouveia",
+      "trocar": []
+    },
+    "CAN-PIPPIN": {
+      "nome": "Bóris Caldeira",
+      "trocar": []
+    },
+    "CAN-JUDEAU": {
+      "nome": "Nuno Mendanha",
+      "trocar": []
+    },
+    "CAN-CASCA": {
+      "nome": "Helena Padilha",
+      "trocar": []
+    },
+    "CAN-SERPICO": {
+      "nome": "Vasco Miranda",
+      "trocar": []
+    },
+    "CAN-GRIFFITH": {
+      "nome": "Vítor Alcântara",
+      "trocar": []
+    },
+    "CAN-GUTS": {
+      "nome": "Roque Valente",
+      "trocar": []
+    },
+    "CAN-NOSFERATU-ZODD": {
+      "nome": "Gorrão",
+      "trocar": []
+    },
+    "CAN-CAVALEIRO-DA-CAVEIRA": {
+      "nome": "Cristóvão da Cinza",
+      "trocar": []
+    },
+    "FER-CAN-farnese-vandimion": {
+      "nome": "Beatriz Montalvo",
+      "trocar": [
+        "Farnese"
+      ]
+    },
+    "FER-CAN-isidro": {
+      "nome": "Tomé Barroca",
+      "trocar": []
+    },
+    "FER-CAN-schierke": {
+      "nome": "Olívia Siqueira",
+      "trocar": []
+    },
+    "FER-CAN-puck": {
+      "nome": "Pinhão",
+      "trocar": []
+    },
+    "FER-CAN-corkus": {
+      "nome": "Geraldo Lemos",
+      "trocar": []
+    },
+    "FER-CAN-gaston": {
+      "nome": "Anselmo Rocha",
+      "trocar": []
+    },
+    "FER-CAN-charlotte-midland": {
+      "nome": "Constança Braga",
+      "trocar": []
+    },
+    "FER-CAN-mozgus": {
+      "nome": "Domingos Ferreira",
+      "trocar": []
+    },
+    "FER-CAN-luka": {
+      "nome": "Rosa Baptista",
+      "trocar": []
+    },
+    "FER-CAN-silat": {
+      "nome": "Tariq Nadim",
+      "trocar": []
+    },
+    "FER-CAN-ganishka": {
+      "nome": "Karim Barakat",
+      "trocar": []
+    },
+    "FER-CAN-grunbeld": {
+      "nome": "Konrad Lindner",
+      "trocar": []
+    },
+    "FER-CAN-locus": {
+      "nome": "Hermann Voigt",
+      "trocar": []
+    },
+    "FER-CAN-irvine": {
+      "nome": "Ulrich Beck",
+      "trocar": []
+    },
+    "FER-CAN-rakshas": {
+      "nome": "Salim Jaber",
+      "trocar": []
+    },
+    "FER-CAN-slann-sombra": {
+      "nome": "Nádia da Fenda",
+      "trocar": []
+    },
+    "FER-CAN-wyald": {
+      "nome": "Gedeão Brum",
+      "trocar": []
+    },
+    "FER-CAN-flora": {
+      "nome": "Zulmira Naves",
+      "trocar": []
+    },
+    "CAN-LEORIO-PARADINIGHT": {
+      "nome": "Fábio Correia",
+      "trocar": [
+        "Leorio"
+      ]
+    },
+    "CAN-WING": {
+      "nome": "Kazuo Yamada",
+      "trocar": []
+    },
+    "CAN-GON-FREECSS": {
+      "nome": "Téo Amaral",
+      "trocar": []
+    },
+    "CAN-KILLUA-ZOLDYCK": {
+      "nome": "Caio Vasques",
+      "trocar": [
+        "Killua"
+      ]
+    },
+    "CAN-KURAPIKA": {
+      "nome": "Estêvão Matos",
+      "trocar": []
+    },
+    "CAN-FEITAN-PORTOR": {
+      "nome": "Igor Savela",
+      "trocar": [
+        "Feitan"
+      ]
+    }
+  }
+}
