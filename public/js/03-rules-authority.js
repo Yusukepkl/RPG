@@ -253,7 +253,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'TTS Sanitizado & Som Ambiente OFF padrão', ok: sanitizeTtsText('500 B$').includes('berries') && splitTtsChunks('Teste um. Teste dois.', 80).length >= 1 },
     { name: 'Locais distintos por ilha com background & descoberta progressiva', ok: typeof generateDistinctIslandPlaces === 'function' && typeof islandPlacesView === 'function' && generateDistinctIslandPlaces({ code: 'T-1', name: 'Ilha Alfa', sea: 'East Blue', culture: 'Portuária', economy: 'Pesca', authority: 'Conselho' }).every(p => p.background && p.background.length > 30) },
     { name: 'Lore 3 camadas da ilha', ok: getIslandDeepLore3Layers({ name: 'Ilha Teste', sea: 'East Blue' }).layer3Timeline.length === 3 },
-    { name: 'Background rico de NPC', ok: Boolean(getNpcRichBackground({ name: 'Nami', role: 'Navegadora' }).moralLimit) },
+    { name: 'Background rico de NPC', ok: Boolean(getNpcRichBackground({ name: 'Lúcia Ribeiro', role: 'Navegadora' }).moralLimit) },
     { name: 'Lore de item/poder', ok: Boolean(getItemOrPowerLore('Manopla', 'Item').origin) },
     { name: 'Eras do mundo & facções', ok: WORLD_ERAS_TIMELINE.length === 3 && Boolean(getFactionDeepHistory('Marinha').hiddenTension) },
     { name: 'Abertura sensorial de cena', ok: composeSensoryOpening({ name: 'Cabo' }, 'Chuva leve', 20).includes('Noite') },

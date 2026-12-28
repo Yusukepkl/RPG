@@ -105,27 +105,27 @@
     "sampleItems": [
       {
         "id": "IT-0001",
-        "name": "Katana Kusanagi (Lâmina Shinobi)",
+        "name": "Sabre Garça-de-Cobre",
         "unique": false
       },
       {
         "id": "IT-0002",
-        "name": "Katana das Trevas",
+        "name": "Foice-Reta de Piche Vivo",
         "unique": false
       },
       {
         "id": "IT-0003",
-        "name": "Martelo do Trovão (Mjölnir-Inspirado)",
+        "name": "Marreta de Casco-Frio",
         "unique": false
       },
       {
         "id": "IT-0004",
-        "name": "Escudo Redondo de Vibranium",
+        "name": "Broquel de Casco-Mudo",
         "unique": false
       },
       {
         "id": "IT-0005",
-        "name": "Batarangue de Aço Negro (Lote)",
+        "name": "Meias-Luas de Arremesso (Lote)",
         "unique": false
       }
     ],
@@ -136,23 +136,23 @@
     "sampleChars": [
       {
         "id": "CAN-BUGGY",
-        "name": "Buggy"
+        "name": "Félix Palheta"
       },
       {
         "id": "CAN-KURO",
-        "name": "Kuro"
+        "name": "Osvaldo Pena"
       },
       {
         "id": "CAN-DON-KRIEG",
-        "name": "Don Krieg"
+        "name": "Baltazar Ferro"
       },
       {
         "id": "CAN-ARLONG",
-        "name": "Arlong"
+        "name": "Ramiro Salema"
       },
       {
         "id": "CAN-TASHIGI",
-        "name": "Tashigi"
+        "name": "Berenice Lacerda"
       }
     ],
     "fruitsCount": 376,

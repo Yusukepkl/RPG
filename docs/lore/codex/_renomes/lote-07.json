@@ -236,7 +236,8 @@
     },
     "GRI-CAN-grey": {
       "nome": "Nina Argila",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grey"
     },
     "GRI-CAN-henry-legolant": {
       "nome": "Simão Caibro",

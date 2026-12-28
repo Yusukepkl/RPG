@@ -329,7 +329,7 @@ t('NPC-12: save antigo — fig-*, localNpcs, relação em texto e classe Atirado
   const r = run(sb, `(() => {
     const st = {
       npcs: [
-        { id: 'fig-1', name: 'Sasuke Uchiha (rumor)', status: 'rumor', relation: 'neutro', alive: true },
+        { id: 'fig-1', name: 'Jiro Kagawa (rumor)', status: 'rumor', relation: 'neutro', alive: true },
         { id: 'npc-x', name: 'Aliado #7', status: 'ativo', relation: 'aliado', alive: true },
         { id: 'npc-y', name: 'Velho rival', status: 'conhecido', relation: 'rival', alive: true }
       ],
@@ -371,7 +371,7 @@ t('NPC-13: narração recebe pessoas como prosa curta, sem números nem siglas d
     const profiles = E.narrationProfiles(ids);
     const label = E.presenceLabel(ids[0]);
     const card = E.dossierCard(E.findKnown(ids[1]));
-    return { profiles, label, card: Boolean(card && card.title === 'Smoker' && card.lines.length >= 2) };
+    return { profiles, label, card: Boolean(card && card.title === 'Álvaro Trindade' && card.lines.length >= 2) };
   })()`);
   assert.ok(r.profiles.length >= 2 && r.profiles.length <= 4);
   r.profiles.forEach(p => {

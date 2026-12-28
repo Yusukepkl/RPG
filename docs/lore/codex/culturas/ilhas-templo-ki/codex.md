@@ -61,7 +61,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 
 ## Raridade real
 - **Ki acessível a todos:** todo ser vivo tem ki, mas poucos suportam a rotina física dos templos para tirar a energia do corpo.
-- **Campeão de torneio vs. mestre real:** a maioria dos lutadores famosos de porto (como Mr. Satan) brilha sem nunca dominar ki de verdade.
+- **Campeão de torneio vs. mestre real:** a maioria dos lutadores famosos de porto (como Gervásio Balbino) brilha sem nunca dominar ki de verdade.
 - **Linhagens raras `[adaptação]`:** restam pouquíssimos descendentes dos **saiyajins** (ilha extinta) e dos **namekuseijins** (ilha isolada).
 - **Multiplicação e Esfera Coletiva:** técnicas de escolas reclusas; forçar o corpo sem base destrói tendões e vasos sanguíneos.
 - **Eremitas de topo:** mestres antigos (como Sabino Calixto) costumam viver aposentados e raramente entram em brigas comuns.
@@ -80,7 +80,7 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Mr. Satan | Civil (lutador de palco) | — | — | East Blue | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
+| Gervásio Balbino | Civil (lutador de palco) | — | — | East Blue | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
 | Lídia Mesquita | Civil (Inventora) | — | — | East Blue | Gênia de engenhocas de uma família rica. |
 | Ramiro Freitas | Combatente/Lutador | Ki (est. 2) | C | East Blue | Ex-bandido do deserto; luta bem, perde na hora errada. |
 | Débora Balbino | Combatente/Lutador | Ki (est. 2) | C | East Blue | Filha do campeão; justiceira de cidade. |

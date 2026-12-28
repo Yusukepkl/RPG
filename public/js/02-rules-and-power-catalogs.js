@@ -224,7 +224,7 @@ const BACKSTAGE_TERMS = Object.freeze(['Ledger Encadeado', 'Arquivo de Arcos', '
 const PLAYER_GLOSSARY = Object.freeze({
   'Era Única do Oceano': { term: 'Oceano sem calendário', def: 'Ninguém no mar conta os anos. O passado vive em memória, lenda e cicatriz.' },
   'Haki (Arco Avançado)': { term: 'Haki', def: 'Domínio raro da vontade e da presença. Só se firma em quem já atravessou muita coisa.' },
-  'Pior Geração (Supernovas)': { term: 'Pior Geração', def: 'Os estreantes que o Governo Mundial mais queria presos. Cada bando cresce no seu canto do oceano.' },
+  'Pior Geração (Supernovas)': { term: 'Pior Geração', def: 'Os estreantes que a Mesa Alta dos Sete Portos mais queria presos. Cada bando cresce no seu canto do oceano.' },
   'Tropa de Patrulha': { term: 'Tropa de Patrulha', def: 'Navios menores da Marinha. Quanto mais procurado o bando, mais deles na água.' },
   'Buster Call': { term: 'Buster Call', def: 'A ordem que a Marinha guarda para o fim: uma frota inteira contra uma ilha só.' },
   'Reputação em 4 Eixos': { term: 'Reputação', def: 'O que se diz do bando: fama, infâmia, respeito na rua e honra.' },
@@ -720,7 +720,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   mentor_civil: { label: 'Treinar um amigo', port: true },
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
   straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
-  warlord_pact: { label: 'Tratar com o Governo Mundial', port: true },
+  warlord_pact: { label: 'Tratar com a Mesa Alta dos Sete Portos', port: true },
   culture_act: { label: 'Entrar na história de uma cultura', port: true },
   culture_event: { label: 'Tomar parte no que acontece no porto', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
@@ -1070,7 +1070,7 @@ const MASSIVE_WORLD_LORE = {
   era: 'Era Única do Oceano — tempo contínuo, sem datas',
   overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grand Line e o brutal Novo Mundo. Tudo acontece num só mundo: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
   pillars: [
-    { title: 'Geopolítica & Soberania', text: 'Governo Mundial, Marinha (QG + Almirantes), 7 assentos Shichibukai (exige convite oficial por feitos, fama e poder) e 4 Imperadores Yonkou (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
+    { title: 'Geopolítica & Soberania', text: 'Mesa Alta dos Sete Portos, Marinha (QG + Almirantes), 7 assentos Shichibukai (exige convite oficial por feitos, fama e poder) e 4 Imperadores Yonkou (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
     { title: 'Economia, Mercado Negro & Raridades', text: 'O comércio legítimo gira em torno de suprimentos, madeira, pólvora e mapas. Akuma no Mi são raríssimas em circulação, ainda mais raras em eventos, e quase incompráveis no Mercado Negro (260M a 5B B$). A única manopla de energia existente (1/1) é um projeto futuro da Inventora.' },
     { title: 'Equilíbrio de Poderes', text: 'Nenhum sistema anula completamente outro. Haki só é aprendido bem pra frente em arcos avançados (mas pode afetar maldições nas ilhas Jujutsu). No East Blue, o mar mais calmo possível, todos esses poderes são extremamente raros.' },
     { title: 'Culturas Integradas do Mesmo Mundo', text: 'Arquipélagos Shinobi (chakra, selos e clãs antigos), ilhas de Feitiçaria/Jujutsu (maldições e barreiras), reinos de Grimório (magia elemental e anti-magia), territórios Mutantes (fatores biológicos) e portos clássicos de One Piece.' }
@@ -1186,8 +1186,8 @@ const ISLAND_IMPACT = Object.freeze({
   'entregar-procurado': ['O procurado entregue.', 'A Marinha do porto.'],
   'delatar-lacre': ['A célula do Lacre.', 'Mercadores honestos.'],
   'feito-tripulante': ['Ninguém.', 'A gente do porto.'],
-  'ato-contra-governo': ['O Governo Mundial.', 'Quem esperava que alguém desafiasse o Governo.'],
-  'aceitar-pacto': ['Quem confiava no bando contra o Governo.', 'O Governo Mundial.'],
+  'ato-contra-governo': ['A Mesa Alta dos Sete Portos.', 'Quem esperava que alguém desafiasse o Governo.'],
+  'aceitar-pacto': ['Quem confiava no bando contra o Governo.', 'A Mesa Alta dos Sete Portos.'],
   'arco1-fim': ['Quem mandava no porto antes.', 'A gente que embarcou com o bando.'],
   PATRULHA: ['Quem vive de contrabando.', 'Mercadores com papel em dia.'],
   BLOQUEIO: ['Mercadores e pescadores, sem rota.', 'Quem tem estoque para vender caro.'],
@@ -3456,19 +3456,19 @@ const PROMISE_RULES = Object.freeze({
 const MENTOR_RULES = Object.freeze({ minRelation: 3, sessions: 3 });
 
 /**
- * Convite dos Corsários do Governo (faccoes-e-bandos.md, 3.4): só depois do arco 5, com assento vago,
+ * Convite dos Capitães de Carta Corrida (faccoes-e-bandos.md, 3.4): só depois do arco 5, com assento vago,
  * feitos, fama e poder. O pacto suspende os cartazes e cobra: de tempos em tempos o Governo manda
  * caçar um bando da região. Ordem ignorada, aviso descoberto ou rompimento acaba com o pacto de vez.
  */
 const WARLORD_RULES = Object.freeze({
   minBounty: 100000000, minFeats: 3, minStage: 3, offerDays: 20, retryDays: 45,
   loyaltyCost: 15, breakPosterSteps: 2, order: Object.freeze({ everyDays: 15, dueDays: 20, profit: 2, failSupplies: 8 }),
-  sign: 'Um funcionário de terno claro espera no cais com uma carta de selo azul. O Governo Mundial oferece um assento entre os seus Corsários, e a rua inteira finge que não viu.',
+  sign: 'Um funcionário de terno claro espera no cais com uma carta de selo azul. A Mesa Alta dos Sete Portos oferece um assento entre os seus Corsários, e a rua inteira finge que não viu.',
   orderSign: 'O homem de terno claro está de volta, com um nome num papel dobrado: ',
   choices: Object.freeze({
-    aceitar: Object.freeze({ label: 'Assinar o pacto e virar Corsário do Governo', rumo: 'Governo Mundial', risco: 'As letras miúdas da carta', preco: 'O respeito de quem confiava no bando', outcome: 'pega a pena e lê a carta até a última linha.',
+    aceitar: Object.freeze({ label: 'Assinar o pacto e virar Capitão de Carta Corrida', rumo: 'Mesa Alta dos Sete Portos', risco: 'As letras miúdas da carta', preco: 'O respeito de quem confiava no bando', outcome: 'pega a pena e lê a carta até a última linha.',
       after: 'A tinta seca. Os cartazes somem dos muros, e com eles alguns acenos no cais.' }),
-    recusar: Object.freeze({ label: 'Devolver a carta do Governo sem assinar', rumo: 'Governo Mundial', risco: 'O Governo não gosta de ouvir não', preco: 'Um mar sem perseguição', outcome: 'dobra a carta e a devolve.',
+    recusar: Object.freeze({ label: 'Devolver a carta do Governo sem assinar', rumo: 'Mesa Alta dos Sete Portos', risco: 'O Governo não gosta de ouvir não', preco: 'Um mar sem perseguição', outcome: 'dobra a carta e a devolve.',
       after: 'O homem guarda a carta, limpa os óculos e vai embora sem pressa. Na taverna, alguém paga uma rodada.' }),
     cumprir: Object.freeze({ label: 'Cumprir a ordem do Governo e caçar o bando do papel', rumo: 'Pacto', risco: 'Eles sabem que alguém vem', preco: 'Fazer o serviço sujo dos outros', outcome: 'manda içar a âncora antes do sol.',
       after: 'A luta é curta e feia. O homem de terno conta os presos e risca o nome do papel.', fail: 'Eles estavam esperando. O bando volta com a vela rasgada e o papel ainda no bolso.' }),
@@ -4328,23 +4328,23 @@ const CREW_AGENDA = Object.freeze([
   Object.freeze({ tipo: 'TOMADA', alvo: 'ilha_alheia' })
 ]);
 
-/** Assentos dos Corsários do Governo (seção 3.4). */
+/** Assentos dos Capitães de Carta Corrida (seção 3.4). */
 const SHICHIBUKAI_SEATS = Object.freeze([
-  [1, 'Dracule Mihawk', 'SSS', 'Novo Mundo', 'Maior espadachim conhecido.', null],
-  [2, 'Crocodile', 'S', 'Grand Line', 'Rede de influência clandestina no reino do deserto.', 10],
-  [3, 'Donquixote Doflamingo', 'SS', 'Novo Mundo', 'Submundo, armas e o corretor do Novo Mundo.', 22],
-  [4, 'Boa Hancock', 'S', 'Calm Belt (ilha das guerreiras)', 'Protetora de ilha fechada.', null],
-  [5, 'Bartholomew Kuma', 'S', 'Grand Line', 'Silencioso e obediente ao Governo.', null],
+  [1, 'Dante Vasconcelos', 'SSS', 'Novo Mundo', 'Maior espadachim conhecido.', null],
+  [2, 'Severino Maltez', 'S', 'Grand Line', 'Rede de influência clandestina no reino do deserto.', 10],
+  [3, 'Maurício Leal', 'SS', 'Novo Mundo', 'Submundo, armas e o corretor do Novo Mundo.', 22],
+  [4, 'Isadora Macedo', 'S', 'Calm Belt (ilha das guerreiras)', 'Protetora de ilha fechada.', null],
+  [5, 'Hermínio Galvão', 'S', 'Grand Line', 'Silencioso e obediente ao Governo.', null],
   [6, 'Gecko Moria', 'S', 'Grand Line (névoa)', 'Senhor do navio fantasma que rouba sombras.', 14],
   [7, null, '—', '—', 'O Governo oferece a quem servir aos interesses dele.', null]
 ].map(([seat, name, tier, base, note, leavesAt]) => Object.freeze({ seat, name, tier, base, note, leavesAt })));
 
 /** Imperadores (seção 8): assento, nome, território. O território no Novo Mundo segue o assento. */
 const YONKOU_SEATS = Object.freeze([
-  [1, 'Shanks / Piratas do Ruivo', 'Setor norte', 'Evita guerra; passa quem não faz bagunça.'],
+  [1, 'Rafael Monteiro / Piratas do Ruivo', 'Setor norte', 'Evita guerra; passa quem não faz bagunça.'],
   [2, 'Barba Branca / Edward Newgate', 'Setor central', 'Ilhas sob a bandeira dele são protegidas.'],
-  [3, 'Charlotte Linlin / Big Mom', 'Arquipélago doce', 'Cobra tributo em doce; quem não paga perde a ilha.'],
-  [4, 'Kaido / Piratas das Feras', 'Setor do ferro', 'Quer guerra; recruta os fortes.']
+  [3, 'Hortênsia Viana / a Senhora do Doce', 'Arquipélago doce', 'Cobra tributo em doce; quem não paga perde a ilha.'],
+  [4, 'Daiki Takemura / Piratas das Feras', 'Setor do ferro', 'Quer guerra; recruta os fortes.']
 ].map(([seat, name, territory, rule]) => Object.freeze({ seat, name, territory, rule })));
 
 /**
@@ -4358,17 +4358,17 @@ const STRAW_HAT_TUNING = Object.freeze({
   trainingDays: 45,
   effects: Object.freeze({
     1: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Base podre do East Blue cai; o capitão da base vai preso.' }]),
-    5: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Arlong cai; a ilha sai do controle dele; primeira recompensa do garoto de borracha.' }]),
-    6: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 1, text: 'Smoker passa a caçar o bando do Chapéu de Palha.' }]),
-    10: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 2, text: 'Crocodile preso; a Baroque Works acaba; o assento 2 dos Corsários fica vago.' }]),
-    13: Object.freeze([{ op: 'heat', fac: 'fac-gov', region: 'Grand Line', delta: 2, text: 'A ilha judicial cai; o Governo declara guerra ao bando; uma unidade do Cipher Pol é derrotada.' }, { op: 'setback', fac: 'fac-gov-cp', steps: 2 }]),
+    5: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Ramiro Salema cai; a ilha sai do controle dele; primeira recompensa do garoto de borracha.' }]),
+    6: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 1, text: 'Álvaro Trindade passa a caçar o bando do Chapéu de Palha.' }]),
+    10: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 2, text: 'Severino Maltez preso; a Baroque Works acaba; o assento 2 dos Corsários fica vago.' }]),
+    13: Object.freeze([{ op: 'heat', fac: 'fac-gov', region: 'Grand Line', delta: 2, text: 'A ilha judicial cai; o Governo declara guerra ao bando; uma unidade dos Agentes do Selo Sem Letra é derrotada.' }, { op: 'setback', fac: 'fac-gov-cp', steps: 2 }]),
     14: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 6, text: 'O senhor do navio fantasma cai; o assento 6 dos Corsários fica vago.' }]),
     17: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 2, text: 'Presos perigosos soltos: o mercado negro e os piratas ganham força; a Marinha fica em alerta.' }, { op: 'people', fac: 'fac-mn', delta: 4 }]),
     18: Object.freeze([{ op: 'seat', kind: 'yonkou', seat: 2, status: 'em disputa', text: 'Barba Branca morre; o território dele entra em disputa; a Marinha leva o QG para o Novo Mundo e recruta em massa.' }, { op: 'hq', fac: 'fac-mar', region: 'Novo Mundo' }, { op: 'people', fac: 'fac-mar', delta: 10 }]),
     20: Object.freeze([{ op: 'pact', a: 'fac-peixe', b: 'fac-gov', text: 'Os radicais homens-peixe caem; o reino se aproxima da superfície.' }]),
     22: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 3, text: 'Doflamingo cai; o assento 3 fica vago; o corretor do Novo Mundo some e o mercado negro se reorganiza.' }, { op: 'setback', fac: 'fac-mn', steps: 2 }]),
-    23: Object.freeze([{ op: 'heat', fac: 'fac-yonkou', region: 'Novo Mundo', delta: 1, text: 'Big Mom põe o bando do Chapéu de Palha na lista negra.' }]),
-    24: Object.freeze([{ op: 'seat', kind: 'yonkou', seat: 4, holder: 'Monkey D. Luffy / Chapéu de Palha', text: 'Kaido cai; o garoto de borracha vira Imperador.' }])
+    23: Object.freeze([{ op: 'heat', fac: 'fac-yonkou', region: 'Novo Mundo', delta: 1, text: 'Hortênsia Viana põe o bando do Chapéu de Palha na lista negra.' }]),
+    24: Object.freeze([{ op: 'seat', kind: 'yonkou', seat: 4, holder: 'Mateus Fagundes / Chapéu de Palha', text: 'Daiki Takemura cai; o garoto de borracha vira Imperador.' }])
   })
 });
 
@@ -4785,11 +4785,11 @@ const DEED_TYPES = freezeDeep({
   'feito-tripulante': { tipo: null, rep: { 'fac-mar': -3 }, povo: 6, feat: 1, econ: null, marineDefeat: false, verdade: '{membro}, do bando de {capitao}, resolveu sem ajuda um problema do porto em {ilha}.' },
   'resgate-preso': { tipo: 'fuga-prisao', rep: { 'fac-mar': -15, 'fac-gov': -10, 'fac-rev': 5 }, povo: 0, feat: 2, econ: null, marineDefeat: true, verdade: 'O bando de {capitao} tirou um dos seus da cela da Marinha em {ilha}.' },
   // Clímax do arco 5: o cartaz e a manchete saem do próprio marco (UVP_ARCS), não daqui.
-  'ato-contra-governo': { tipo: null, tag: 'ACT_AGAINST_WG', rep: { 'fac-mar': -30, 'fac-gov': -40, 'fac-rev': 15, 'fac-mn': 5 }, povo: 10, feat: 0, econ: 'guerra', marineDefeat: false, verdade: 'O bando de {capitao} desafiou o Governo Mundial diante de todos em {ilha}.' },
-  // Pacto dos Corsários do Governo (WARLORD_RULES): a manchete da posse sai do próprio pacto.
-  'aceitar-pacto': { tipo: null, rep: { 'fac-mar': 20, 'fac-gov': 30, 'fac-rev': -50 }, povo: -10, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} assinou o pacto do Governo Mundial em {ilha}.' },
-  'recusar-pacto': { tipo: null, rep: { 'fac-gov': -5, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} recusou o pacto do Governo Mundial em {ilha}.' },
-  'romper-pacto': { tipo: null, rep: { 'fac-mar': -15, 'fac-gov': -30, 'fac-rev': 10 }, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O pacto entre o Governo Mundial e o bando de {capitao} acabou.' },
+  'ato-contra-governo': { tipo: null, tag: 'ACT_AGAINST_WG', rep: { 'fac-mar': -30, 'fac-gov': -40, 'fac-rev': 15, 'fac-mn': 5 }, povo: 10, feat: 0, econ: 'guerra', marineDefeat: false, verdade: 'O bando de {capitao} desafiou a Mesa Alta dos Sete Portos diante de todos em {ilha}.' },
+  // Pacto dos Capitães de Carta Corrida (WARLORD_RULES): a manchete da posse sai do próprio pacto.
+  'aceitar-pacto': { tipo: null, rep: { 'fac-mar': 20, 'fac-gov': 30, 'fac-rev': -50 }, povo: -10, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} assinou o pacto da Mesa Alta dos Sete Portos em {ilha}.' },
+  'recusar-pacto': { tipo: null, rep: { 'fac-gov': -5, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} recusou o pacto da Mesa Alta dos Sete Portos em {ilha}.' },
+  'romper-pacto': { tipo: null, rep: { 'fac-mar': -15, 'fac-gov': -30, 'fac-rev': 10 }, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O pacto entre a Mesa Alta dos Sete Portos e o bando de {capitao} acabou.' },
   'avisar-procurado': { tipo: null, rep: { 'fac-mar': -10, 'fac-gov': -15, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} avisou {oficial} de que o Governo vinha atrás dele.' },
   'arco1-fim': { tipo: 'arco1-fim', rep: {}, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} deixou {ilha} com gente nova a bordo.' }
 });
@@ -5726,7 +5726,7 @@ const CONSPIRATOR_DATA = freezeDeep({
   ],
   sides: [
     { id: 'marinha', ladder: ['Capitão de patrulha da Marinha', 'Comodoro da Marinha', 'Contra-almirante da Marinha'], classes: ['combatente', 'vigia'] },
-    { id: 'governo', ladder: ['Fiscal do Governo Mundial', 'Inspetor-chefe do Governo Mundial', 'Comissário do Governo Mundial'], classes: ['especialista', 'vigia'] }
+    { id: 'governo', ladder: ['Fiscal da Mesa Alta dos Sete Portos', 'Inspetor-chefe da Mesa Alta dos Sete Portos', 'Comissário da Mesa Alta dos Sete Portos'], classes: ['especialista', 'vigia'] }
   ],
   bank: [{ id: 'ANT-01', motives: ['verba', 'cargo'], ladder: ['Comodoro da Marinha em inspeção', 'Comodoro da Marinha com poder de emergência', 'Comodoro da Marinha no comando da região'] }],
   first: ['Atento demais para uma ronda comum: anota o nome de cada barco e o rosto de cada capitão.', 'Cobra a taxa do porto com educação e guarda uma cópia de cada recibo.', 'Conduz um julgamento na praça e, no fim, pergunta de onde veio o navio do bando.']
@@ -5971,17 +5971,8 @@ const CULTURE_INJURIES = freezeDeep([
 
 /** Nome curto para a prosa, quando o primeiro nome não serve. */
 const CULTURE_SHORT_NAMES = freezeDeep({
-  'CAN-MIGHT-GUY': 'Guy', 'CAN-MR-SATAN': 'Mr. Satan', 'CAN-NOSFERATU-ZODD': 'Zodd', 'CAN-CAVALEIRO-DA-CAVEIRA': 'o Cavaleiro da Caveira',
-  'CAN-JEAN-GREY': 'Jean Grey', 'CAN-CHARLES-XAVIER': 'Xavier', 'CAN-VAMPIRA-ROGUE': 'Vampira', 'CAN-MISTICA': 'Mística',
-  'CAN-CICLOPE-SCOTT-SUMMERS': 'Ciclope', 'CAN-TEMPESTADE-ORORO': 'Tempestade', 'CAN-DENTES-DE-SABRE': 'Dentes de Sabre',
-  'CAN-HOMEM-DE-GELO-BOBBY-DRAKE': 'Bobby', 'CAN-NOTURNO-KURT-WAGNER': 'Kurt', 'CAN-LOGAN-WOLVERINE': 'Logan',
-  'CAN-JIM-GORDON': 'Gordon', 'CAN-BRUCE-WAYNE-BATMAN': 'o Morcego', 'CAN-OSWALD-COBBLEPOT-PINGUIM': 'o Pinguim', 'CAN-CORINGA': 'o Coringa',
-  'CAN-HARLEY-QUINN': 'Harley', 'CAN-SELINA-KYLE-MULHER-GATO': 'Selina', 'CAN-EXTERMINADOR-SLADE-WILSON': 'Slade',
-  'CAN-ARQUEIRO-VERDE-OLIVER-QUEEN': 'Oliver', 'CAN-JOHN-CONSTANTINE': 'Constantine', 'CAN-VAN-HOHENHEIM': 'Hohenheim',
-  'CAN-ROY-MUSTANG': 'Mustang', 'CAN-KING-BRADLEY': 'Bradley', 'CAN-ALEX-LOUIS-ARMSTRONG': 'Armstrong', 'CAN-MAES-HUGHES': 'Hughes',
-  'CAN-RIZA-HAWKEYE': 'Hawkeye', 'CAN-KISUKE-URAHARA': 'Urahara', 'CAN-SOSUKE-AIZEN': 'Aizen', 'CAN-ISAAC-NETERO': 'Netero',
-  'CAN-RYOMEN-SUKUNA': 'Sukuna', 'CAN-SATORU-GOJO': 'Gojo', 'CAN-KENTO-NANAMI': 'Nanami', 'CAN-AOI-TODO': 'Todo',
-  'CAN-EUSTASS-KID': 'Kid', 'CAN-HOTARU-HAGANEZUKA': 'Haganezuka', 'CAN-IRUKA-UMINO': 'Iruka', 'ANT-04': 'Kuroda', 'ANT-05': 'Irmão Caelo', 'ANT-06': 'a Sombra do Cais'
+  'CAN-VAMPIRA-ROGUE': 'Vampira', 'CAN-HOMEM-DE-GELO-BOBBY-DRAKE': 'Bobby', 'CAN-JIM-GORDON': 'Gordon', 'ANT-04': 'Kuroda',
+  'ANT-05': 'Irmão Caelo', 'ANT-06': 'a Sombra do Cais'
 });
 
 /** Facção que anda com cada cultura (índice de CULTURES), quando existe uma. */

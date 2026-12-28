@@ -4,7 +4,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## COR-TRP-piratas-do-ruivo — Piratas do Ruivo
-`capitão: Shanks · navio: Red Force · mar: Novo Mundo · tier: SSS · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
+`capitão: Rafael Monteiro · navio: Red Force · mar: Novo Mundo · tier: SSS · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
 **Navio:** Red Force
 **Bandeira:** Bandeira negra com caveira marcada por três riscos vermelhos sobre dois sabres cruzados
 **Tripulação:** Oficiais antigos e atiradores fiéis que prezam festa e paz entre aliados.
@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** onepiece.fandom.com/wiki/Red_Hair_Pirates
 
 ## COR-TRP-piratas-coracao — Piratas do Coração
-`capitão: Trafalgar Law · navio: Polar Tang · mar: Grand Line · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
+`capitão: Lúcio Alencar · navio: Polar Tang · mar: Grand Line · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
 **Navio:** Polar Tang
 **Bandeira:** Bandeira amarela e preta com círculo sorridente cercado por raios
 **Tripulação:** Médicos, mergulhadores e navegadores disciplinados vestidos em macacão claro.

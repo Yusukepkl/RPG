@@ -98,5 +98,5 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Culinária:** Semla doce em pilhas altas, perna assada de feras gigantes, hidromel encorpado em tonéis e peixe inteiro salgado na pedra.
 **Roupas:** Armaduras curtas de couro e ferro batido, elmos com chifres gastos, capas de lã espessa e cintos largos com fivelas de bronze.
 **Idioma e gírias:** Voz trovejante e gargalhada franca; chamam covarde de 'folha seca' e tratam promessa de centenário como coisa curta.
-**Conflitos:** Pressão do Governo Mundial sobre os portos vizinhos, brigas de honra que duram décadas e escolhas sobre o papel dos livros salvos.
+**Conflitos:** Pressão da Mesa Alta dos Sete Portos sobre os portos vizinhos, brigas de honra que duram décadas e escolhas sobre o papel dos livros salvos.
 **Fonte:** onepiece.fandom.com/wiki/Elbaf

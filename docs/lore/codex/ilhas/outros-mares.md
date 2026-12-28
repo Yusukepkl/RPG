@@ -222,7 +222,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Conflito.** O grupo radical bloqueou o túnel de carga que liga o distrito ao porto e cobra tributo em pólvora de qualquer navio humano pra não furar a bolha do casco no escuro. Pagar arma quem odeia a superfície; enfrentar a facção dentro da cúpula baixa bota a tripulação cercada em beco alagado.
 
-**Boato no porto.** Os mais velhos lembram que Arlong saiu daqui antes de ir oprimir ilhas lá no East Blue — e dizem que a turma nova de hoje tá muito mais armada e muito menos paciente que ele.
+**Boato no porto.** Os mais velhos lembram que Ramiro Salema saiu daqui antes de ir oprimir ilhas lá no East Blue — e dizem que a turma nova de hoje tá muito mais armada e muito menos paciente que ele.
 **História (lore nova):**
 **Origem:** Nasceu fora da luz principal, onde cascos podres trazidos pelas correntes foram empilhados por excluídos como moradia sobre a lama escura.
 **Dois casos antigos:** No tempo dos avós, um bloqueio de suprimentos fez gangues locais tomarem o controle das passagens baixas. Uma geração atrás, uma incursão pesada da Guarda Real acabou em impasse sangrento e desde então a farda só entra ali em esquadrão fechado.
@@ -774,7 +774,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 **Poder dominante.** Corsários dos Mares Indomáveis / Marinha (Akuma no Mi Paramecia rara + tática de bloqueio naval). O forte existe pra impedir que piratas despreparados entrem na zona da fenda e morram virando casca vazia pra entidades do fundo.
 
-**Quem manda.** O comando conjunto da quarentena naval cobra credencial de passagem; o portão principal fica sob a vigilância calada de Bartholomew Kuma.
+**Quem manda.** O comando conjunto da quarentena naval cobra credencial de passagem; o portão principal fica sob a vigilância calada de Hermínio Galvão.
 
 **Gente comum.**
 
@@ -782,7 +782,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Aline**, mecânica de holofotes. Quer manter as lâmpadas de arco acesas contra o nevoeiro espesso de cinza. Segredo: percebeu que certos pássaros que voam da fenda não projetam sombra na luz forte.
 3. **Seu Humberto**, cozinheiro da guarnição. Quer conseguir carne fresca e limão pra evitar escorbuto e desânimo no forte. Segredo: esconde no porão um marinheiro ferido que enlouqueceu depois de olhar demais pro redemoinho.
 
-**Com poder.** **Bartholomew Kuma (obra: One Piece)** · Especialista/Combatente · Akuma no Mi Paramecia de repulsão (estágio 4, deflexão de impacto, deslocamento instantâneo e extração de dor) · rank S. Gigante silencioso de bíblia na mão que nunca levanta a voz; repele navios inteiros pra fora da quarentena num toque de palma e só deixa avançar quem demonstra razão real pra cruzar a linha.
+**Com poder.** **Hermínio Galvão (obra: One Piece)** · Especialista/Combatente · Akuma no Mi Paramecia de repulsão (estágio 4, deflexão de impacto, deslocamento instantâneo e extração de dor) · rank S. Gigante silencioso de bíblia na mão que nunca levanta a voz; repele navios inteiros pra fora da quarentena num toque de palma e só deixa avançar quem demonstra razão real pra cruzar a linha.
 
 **Conflito.** Um navio mercante sem autorização ficou preso nas correntes congeladas carregando aço bruto encomendado pelas forjas do setor, enquanto a patrulha se prepara pra afundar o casco por violação de quarentena. Interceder e rebocar a carga sob vistoria exige entregar garantias reais da tripulação visitante; deixar o forte afundar o mercante evita atrito com a guarda, mas deixa as forjas do setor sem matéria-prima pra consagrar armas nesta semana.
 
@@ -1172,7 +1172,7 @@ Códex: `ORG-004`
 
 **Poder dominante.** Fortalezas do Ferro Negro & Sobrevivência (Berserk — terreno maldito de entidades apóstolos, enfrentado por lâminas antigas consagradas e vontade inquebrável). É a terra de ninguém mais violenta abaixo da fenda, onde apenas aço sagrado ou espírito de ápice fere as bestas da planície.
 
-**Quem manda.** Os apóstolos errantes caçam qualquer ser vivo na planície; quem mantém a trilha de passagem aberta nos momentos críticos é o Cavaleiro da Caveira, que sobe e desce do Novo Mundo sempre que os apóstolos se movem e surge em silêncio sobre a montaria escura.
+**Quem manda.** Os apóstolos errantes caçam qualquer ser vivo na planície; quem mantém a trilha de passagem aberta nos momentos críticos é o Cristóvão da Cinza, que sobe e desce do Novo Mundo sempre que os apóstolos se movem e surge em silêncio sobre a montaria escura.
 
 **Gente comum.**
 
@@ -1180,7 +1180,7 @@ Códex: `ORG-004`
 2. **Vera**, ferreira de campo. Quer consertar a rachadura no machado consagrado que herdou do pai. Segredo: usa sangue de cinza misturado a limalha pra remendar o fio provisoriamente.
 3. **Dário**, batedor calado. Quer marcar com pedras brancas um caminho seguro entre a planície e o porto de obsidiana. Segredo: viu duas bestas recuarem de repente apenas ao ouvir o passo de ferro do cavaleiro no nevoeiro.
 
-**Com poder.** **Cavaleiro da Caveira (obra: Berserk)** · Especialista/Guardião · nenhuma conhecida (mistério; lâmina consagrada que rasga carne maldita e desfaz armadilhas de causalidade) · rank SSS. Figura espectral de armadura espinhosa e voz ecoante que fala em frases curtas sobre destino e escolha; não salva covardes, mas corta o cerco de apóstolos inteiros quando vê alguém lutando contra o inevitável.
+**Com poder.** **Cristóvão da Cinza (obra: Berserk)** · Especialista/Guardião · nenhuma conhecida (mistério; lâmina consagrada que rasga carne maldita e desfaz armadilhas de causalidade) · rank SSS. Figura espectral de armadura espinhosa e voz ecoante que fala em frases curtas sobre destino e escolha; não salva covardes, mas corta o cerco de apóstolos inteiros quando vê alguém lutando contra o inevitável.
 
 **Conflito.** O pingente de Gerson atraiu uma matilha de apóstolos famintos pro abrigo de pedras onde os três sobreviventes se escondem, bem no meio da travessia da tripulação. Segurar a linha de aço consagrado pra evacuar os sobreviventes exige combate pesado de alto risco até a intervenção ou saída da planície; contornar o abrigo pelo escuro poupa sangue e equipamento, mas entrega o pingente e os três vivos pras bestas.
 
@@ -1644,7 +1644,7 @@ Códex: `MYS-001`, `EVT-006`
 **Autoridade:** Carcereiros navais de alta patente em anéis concêntricos de pedra e ferro negro.
 **Perigo ambiental:** Fossa vertical cercada por águas paradas cheias de colossos marinhos, onde cada andar castiga o corpo de um jeito diferente.
 **Criaturas e eventos:** Criaturas envolvidas: tubarões-martelo abissais, feras de guarda e monstros marinhos das águas calmas. Eventos: motim de cela, inspeção surpresa e fuga de prisioneiros famosos.
-**História:** Prisão submarina onde o Governo Mundial tranca piratas de peso, selada com algemas de Kairouseki e vigia contínua.
+**História:** Prisão submarina onde a Mesa Alta dos Sete Portos tranca piratas de peso, selada com algemas de Kairouseki e vigia contínua.
 **Fonte:** onepiece.fandom.com/wiki/Impel_Down
 [mestre] **Segredo:** Entre os níveis inferiores existe um andar escondido de exilados que vivem à margem dos registros da própria diretoria.
 

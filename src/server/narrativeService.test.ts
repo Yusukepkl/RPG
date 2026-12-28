@@ -209,7 +209,7 @@ test('validateNarrateRequest keeps the living world summary as short prose (max 
 
 test('validateNarrateRequest keeps up to 4 codexLore excerpts of 600 chars, without HTML', () => {
   const long = 'Ilha de Sal-Frio: falésias brancas de sal. '.repeat(30);
-  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', codexLore: [long, '<b>Sanji</b>: cozinheiro', 'a', 'b', 'c', 'd'] });
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', codexLore: [long, '<b>Gael Resende</b>: cozinheiro', 'a', 'b', 'c', 'd'] });
   assert.equal(res.ok, true);
   if (res.ok) {
     assert.equal(res.data.codexLore.length, 4);
@@ -218,7 +218,7 @@ test('validateNarrateRequest keeps up to 4 codexLore excerpts of 600 chars, with
 });
 
 test('buildNarrationPrompt passes codexLore as loreDoCodex with the no-codes rule', () => {
-  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', codexLore: ['Sanji: cozinheiro do restaurante flutuante.'] });
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', codexLore: ['Gael Resende: cozinheiro do restaurante flutuante.'] });
   assert.equal(res.ok, true);
   if (res.ok) {
     const { systemInstruction, userPrompt } = buildNarrationPrompt(res.data);

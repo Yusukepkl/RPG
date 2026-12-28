@@ -35,7 +35,7 @@
 
 ## base-NPC-002 — Verena Lacerda
 `tipo: NPC · coleção: DB.npcs`
-**Onde está:** Sob pressão discreta de auditores do Governo Mundial.
+**Onde está:** Sob pressão discreta de auditores da Mesa Alta dos Sete Portos.
 **Personalidade:** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
 **Ambição:** Reformar o Tratado da Balança de Prata para reduzir juros predatórios sobre estivadores.
 **Resumo público:** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
@@ -46,7 +46,7 @@
 **Personalidade (2):** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
 **Temperamento:** Frio e controlado mesmo sob ameaça direta.
 **Valores:** Equilíbrio fiscal, previsibilidade jurídica e soberania de LOC-002.
-**Medos:** Um colapso bancário que entregue LOC-002 a tropas diretas do Governo Mundial ou a um Yonkou.
+**Medos:** Um colapso bancário que entregue LOC-002 a tropas diretas da Mesa Alta dos Sete Portos ou a um Yonkou.
 **Ambições:** Reformar o Tratado da Balança de Prata para reduzir juros predatórios sobre estivadores.
 **Objetivos imediatos:** Descobrir quem vazou cópias parciais do livro-caixa secreto do porto (MYS-005).
 **Objetivos de longo prazo:** Garantir que a próxima geração de bancos oceânicos seja auditável por todas as culturas.
@@ -63,7 +63,7 @@
 **Reputação:** Temida e respeitada no West Blue e entre mercadores da Grand Line.
 **Recursos:** Acesso a cofres institucionais, rede de mensageiros rápidos e propriedade no anel alto de LOC-002.
 **Influência:** Alta no plano financeiro regional (pode congelar crédito de qualquer frota).
-**Situação atual:** Sob pressão discreta de auditores do Governo Mundial.
+**Situação atual:** Sob pressão discreta de auditores da Mesa Alta dos Sete Portos.
 **Possíveis desenvolvimentos:** Pode contratar discretamente investigadores externos, sobreviver a um atentado político ou fugir com o livro-caixa se LOC-002 cair.
 <!-- dados: {"_col":"DB.npcs","_ord":1,"id":"NPC-002","type":"NPC","name":"Verena Lacerda","role":"Alta Tesoureira de Porto de Cobre","fullName":"Verena Beatriz Lacerda","age":"41 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Verena Beatriz Lacerda","Idade":"41 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"Secularista pragmática.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"Conselho da Balança de Prata (ORG-001).","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"Nenhum.","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"§Influência","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
 
@@ -160,7 +160,7 @@
 **Fraquezas:** Problemas respiratórios crônicos agravados pela fuligem e dificuldade em delegar decisões.
 **Combate:** Força física bruta de ferreiro veterano com marreta de cabo curto (Tier C).
 **Equipamentos:** Marreta de forja, óculos de bronze e apito de turno da cratera.
-**Reputação:** Grande respeitabilidade no South Blue; visto como obstáculo por setores do Governo Mundial.
+**Reputação:** Grande respeitabilidade no South Blue; visto como obstáculo por setores da Mesa Alta dos Sete Portos.
 **Recursos:** Controle indireto dos maiores alto-fornos do South Blue e 900 milicianos.
 **Influência:** Alta no mercado mundial de aço naval e pólvora.
 **Situação atual:** Negociando preço de blindagens sob ameaça de bloqueio naval.
@@ -219,7 +219,7 @@
 **Objetivos de longo prazo:** Criar uma cópia distribuída em 3 continentes para tornar a censura impossível.
 **História pessoal:** Começou como aprendiz limpando poeira no nível 1 de LOC-005; descobriu uma rota esquecida para LOC-009.
 **Relações:** Correspondência cifrada com NPC-003 (Kaori) e respeito distante por NPC-002 (Verena).
-**Rivalidades:** Censores secretos do Governo Mundial e traficantes de páginas arrancadas.
+**Rivalidades:** Censores secretos da Mesa Alta dos Sete Portos e traficantes de páginas arrancadas.
 [mestre] **Segredos:** Possui um fragmento traduzido do mapa de duas Ilhas Secretas da Memória Esquecida (MYS-002).
 **Contradições internas:** Defende transparência total, mas mantém a quarta biblioteca escondida até dos próprios alunos.
 **Competências:** Magia de contenção/luz, paleografia, línguas antigas e administração acadêmica.

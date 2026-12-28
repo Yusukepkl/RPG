@@ -57,6 +57,38 @@ function noCodigo(nome) {
   } catch { return []; }
 }
 
+const ARTIGOS = 'pelos|pelas|pelo|pela|dos|das|do|da|nos|nas|no|na|aos|às|ao|à|os|as|o|a';
+const TABELA = {
+  m: { o: 'o', do: 'do', no: 'no', ao: 'ao', pelo: 'pelo' },
+  f: { o: 'a', do: 'da', no: 'na', ao: 'à', pelo: 'pela' },
+  mp: { o: 'os', do: 'dos', no: 'nos', ao: 'aos', pelo: 'pelos' },
+  fp: { o: 'as', do: 'das', no: 'nas', ao: 'às', pelo: 'pelas' }
+};
+const BASE = { o: 'o', a: 'o', os: 'o', as: 'o', do: 'do', da: 'do', dos: 'do', das: 'do', no: 'no', na: 'no', nos: 'no', nas: 'no',
+  ao: 'ao', 'à': 'ao', aos: 'ao', 'às': 'ao', pelo: 'pelo', pela: 'pelo', pelos: 'pelo', pelas: 'pelo' };
+function artigo(art, g) {
+  const novo = (TABELA[g] || TABELA.m)[BASE[art.toLowerCase()]] || art;
+  return art[0] === art[0].toUpperCase() ? novo[0].toUpperCase() + novo.slice(1) : novo;
+}
+
+let textoCodex = null;
+function palavraComum(nome) {
+  if (textoCodex === null) textoCodex = arquivosMd().map(f => fs.readFileSync(f, 'utf8')).join('\n');
+  return new RegExp(`(?<![\\p{L}])${esc(nome.toLowerCase())}(?![\\p{L}])`, 'u').test(textoCodex);
+}
+
+function arquivosCodigo() {
+  const out = [];
+  const anda = (d) => { for (const n of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, n.name);
+    if (n.isDirectory()) anda(p);
+    else if (/\.(js|ts|mjs)$/.test(n.name) && !/00-codex-dados\.js$|codex[\/]textos\.js$/.test(p)) out.push(p);
+  } };
+  for (const d of ['public/js', 'src']) anda(path.join(RAIZ, d));
+  if (fs.existsSync(path.join(RAIZ, 'server.ts'))) out.push(path.join(RAIZ, 'server.ts'));
+  return out;
+}
+
 function lerMapa(arq) {
   const mapa = JSON.parse(fs.readFileSync(arq, 'utf8'));
   if (!mapa || typeof mapa.nomes !== 'object') throw new Error(`${arq}: falta "nomes"`);
@@ -98,7 +130,11 @@ function conferir(arq, { silencioso = false } = {}) {
     for (const t of v.trocar || []) if (String(t).trim().length < 4) erros.push(`${id}: "${t}" em trocar é curto demais`);
     for (const antigo of [aplicado ? v.antigo : e.nome, ...(v.trocar || [])]) {
       const onde = noCodigo(antigo);
-      if (onde.length) avisos.push(`${id}: "${antigo}" aparece no código (${onde.join(', ')}); o nome fica como está`);
+      if (onde.length) avisos.push(`${id}: "${antigo}" aparece no código (${onde.join(', ')}); confira no código se é a mesma coisa`);
+    }
+    if (v.genero && !TABELA[v.genero]) erros.push(`${id}: genero deve ser m, f, mp ou fp`);
+    for (const [a] of Object.entries(v.trocar_por || {})) {
+      if (String(a).trim().length < 4) erros.push(`${id}: "${a}" em trocar_por é curto demais`);
     }
   }
   if (!silencioso) {
@@ -118,7 +154,13 @@ function trocarValores(v, pares, chave = '') {
   if (typeof v === 'string') return CHAVES_FIXAS.has(chave) ? v : trocarTexto(v, pares);
   if (Array.isArray(v)) return v.map(x => trocarValores(x, pares, chave));
   if (v && typeof v === 'object') {
-    for (const k of Object.keys(v)) v[k] = trocarValores(v[k], pares, k);
+    // As chaves também: o jogo procura por nome em listas como as fontes do jornal.
+    const out = {};
+    for (const k of Object.keys(v)) {
+      const nk = CHAVES_FIXAS.has(k) || k.startsWith('_') ? k : trocarTexto(k, pares);
+      out[nk] = trocarValores(v[k], pares, k);
+    }
+    return out;
   }
   return v;
 }
@@ -126,22 +168,31 @@ function trocarValores(v, pares, chave = '') {
 function aplicar(arq) {
   const { mapa, erros, avisos, idx } = conferir(arq, { silencioso: true });
   if (erros.length) { for (const e of erros) console.log('ERRO: ' + e); process.exit(1); }
-  const bloqueados = new Set(avisos.map(a => a.split(':')[0]));
   const porId = new Map(), pares = [];
   for (const [id, v] of Object.entries(mapa.nomes)) {
     const e = idx.get(id);
-    const renomeia = !v.manter && !bloqueados.has(id);
+    const renomeia = !v.manter;
     const antigo = v.antigo && normal(v.nome) === normal(e.nome) ? v.antigo : e.nome;
     porId.set(id, { ...e, nome: antigo, novo: renomeia ? v.nome.trim() : null });
     if (renomeia) {
       v.antigo = antigo;
-      for (const a of [antigo, ...(v.trocar || [])]) pares.push([a, v.nome.trim()]);
+      // Nome de uma palavra que também é palavra comum no códex (Marco, Flora) só troca no título e nos dados.
+      const comum = !/\s/.test(antigo) && palavraComum(antigo);
+      const porForma = Object.keys(v.trocar_por || {}).some(a => normal(a) === normal(antigo));
+      if (!comum && !porForma) pares.push([antigo, v.nome.trim(), v.genero || '']);
+      for (const a of v.trocar || []) pares.push([a, v.nome.trim(), v.genero || '']);
+      for (const [a, n] of Object.entries(v.trocar_por || {})) pares.push([a, n, '']);
     }
   }
   // Guarda o nome antigo no mapa: assim dá para aplicar de novo depois de outros lotes.
   fs.writeFileSync(arq, JSON.stringify(mapa, null, 2) + '\n');
   pares.sort((a, b) => b[0].length - a[0].length);
-  const regex = pares.map(([a, n]) => [new RegExp(`(?<![\\p{L}\\p{N}])${esc(a)}(?![\\p{L}\\p{N}])`, 'gu'), n]);
+  const regex = [];
+  for (const [a, n, g] of pares) {
+    // Com "genero" (m, f, mp, fp), o artigo antes do nome acompanha o nome novo: "do Governo" vira "da Mesa".
+    if (g) regex.push([new RegExp(`(?<![\\p{L}\\p{N}])(${ARTIGOS})\\s+${esc(a)}(?![\\p{L}\\p{N}])`, 'giu'), (_, art) => `${artigo(art, g)} ${n}`]);
+    regex.push([new RegExp(`(?<![\\p{L}\\p{N}])${esc(a)}(?![\\p{L}\\p{N}])`, 'gu'), n]);
+  }
   let trocas = 0;
   for (const f of arquivosMd()) {
     const antes = fs.readFileSync(f, 'utf8');
@@ -159,7 +210,6 @@ function aplicar(arq) {
         let obj;
         try { obj = JSON.parse(d[1]); } catch { return trocarTexto(l, regex); }
         if (atual && atual.novo) for (const k of Object.keys(obj)) if (CHAVES_NOME.has(k) && (obj[k] === atual.nome || obj[k] === atual.novo)) obj[k] = atual.novo;
-        if (atual && typeof obj.origin === 'string' && /can[oô]nic/i.test(obj.origin)) obj.origin = 'Original do jogo';
         return `<!-- dados: ${JSON.stringify(trocarValores(obj, regex))} -->`;
       }
       if (atual && /^`[^`]+`$/.test(l.trim())) {
@@ -182,8 +232,25 @@ function aplicar(arq) {
     }
     if (mudou) fs.writeFileSync(p, JSON.stringify(lista, null, 2) + '\n');
   }
+  // Código do jogo: troca o nome antigo nos textos quando ele tem mais de uma palavra; nome de uma
+  // palavra só vira aviso, porque pode ser outra coisa (um nome comum, uma palavra).
+  const pendentes = [];
+  for (const f of arquivosCodigo()) {
+    const antes = fs.readFileSync(f, 'utf8');
+    let depois = antes;
+    for (const [a, n, g] of pares) {
+      if (!/\s/.test(a)) continue;
+      const rs = regex.filter(([re]) => re.source.includes(esc(a)));
+      depois = trocarTexto(depois, rs);
+    }
+    if (depois !== antes) { fs.writeFileSync(f, depois); trocas++; }
+  }
+  for (const a of avisos) {
+    const nome = a.match(/"([^"]+)"/)[1];
+    if (!/\s/.test(nome) && noCodigo(nome).length) pendentes.push(a);
+  }
   const renomeadas = [...porId.values()].filter(e => e.novo).length;
-  for (const a of avisos) console.log('aviso: ' + a);
+  for (const a of pendentes) console.log('aviso: ' + a.replace('; o nome fica como está', '; confira no código se é a mesma coisa'));
   console.log(`Lote ${mapa.lote}: ${renomeadas} nomes trocados, ${porId.size - renomeadas} mantidos, ${trocas} arquivos do códex mudaram.`);
   console.log('Agora rode: npm run codex');
   return renomeadas;

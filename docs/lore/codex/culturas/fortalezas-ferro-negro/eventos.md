@@ -71,7 +71,7 @@
 ## Regional 2 — Corrida pelo Cais da Cinza Fria
 **Escopo:** Regional · **Região:** Inferno (Ilha do Eclipse Sem Lua rumo ao Cais da Cinza Fria) · **Faixa de rank:** SS–SSS.
 
-**Envolvidos:** Sobreviventes de uma expedição perdida (rank SS feridos) correm pela planície seca tentando alcançar as cordas de subida do Cais da Cinza Fria enquanto uma matilha de apóstolos (rank SS) fecha o cerco. Na neblina, o **Cavaleiro da Caveira** (rank SSS) corta o flanco para desviar um monstro maior, sem parar para escoltar ninguém.
+**Envolvidos:** Sobreviventes de uma expedição perdida (rank SS feridos) correm pela planície seca tentando alcançar as cordas de subida do Cais da Cinza Fria enquanto uma matilha de apóstolos (rank SS) fecha o cerco. Na neblina, o **Cristóvão da Cinza** (rank SSS) corta o flanco para desviar um monstro maior, sem parar para escoltar ninguém.
 
 **Como chega ao capitão:** Encontro brutal ao cruzar a planície inferior: gritos ecoam entre rochas quebradas, relâmpago de aço rasga o escuro longe e dois feridos acenam com lanterna quase apagada.
 

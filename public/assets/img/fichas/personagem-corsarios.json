@@ -25,7 +25,7 @@
   },
   {
     "id": "arlong",
-    "nome": "Arlong",
+    "nome": "Ramiro Salema",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem-peixe alto de ombros largos, pele azul-acinzentada, nariz longo e serrilhado, barbatanas dorsais discretas atrás da nuca e sorriso largo cheio de dentes afiados. Veste camisa clara aberta de gola larga com estampa geométrica e cordão grosso escuro, passando a língua pelos dentes antes de sorrir. Ao fundo, o pátio murado de pedra molhada sob céu ensolarado tropical.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "smoker",
-    "nome": "Smoker",
+    "nome": "Álvaro Trindade",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem robusto de pele bronzeada, cabelo grisalho curto e raspado nas laterais, olhos sérios e dois charutos grossos acesos presos no canto da boca. Veste casaco branco pesado aberto sobre camiseta escura e luvas sem dedos, apoiando um bastão longo de ponta cinzenta no ombro. Ao fundo, uma praça de pedra sob céu nublado com relâmpagos claros bem distantes.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "crocodile",
-    "nome": "Crocodile",
+    "nome": "Severino Maltez",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem alto de ombros largos e pele clara, cabelo escuro penteado para trás, cicatriz horizontal cruzando o rosto e sorriso calculado com charuto fino aceso. Veste casaco comprido de pele escura sobre terno escuro de listras e ostenta um gancho dourado liso no antebraço esquerdo. Ao fundo, o terraço ensolarado de um pátio de barro cozido sob céu ocre de deserto.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "bartholomew-kuma",
-    "nome": "Bartholomew Kuma",
+    "nome": "Hermínio Galvão",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem gigantesco de ombros imensos, pele clara, maxilar largo, óculos redondos brancos e boné escuro liso sobre o cabelo castanho ondulado. Veste jaqueta preta pesada de gola alta e segura um livro grosso fechado contra o peito enquanto retira uma luva escura devagar. Ao fundo, uma floresta nebulosa de mangues altos com bolhas translúcidas subindo entre troncos.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "trafalgar-law",
-    "nome": "Trafalgar Law",
+    "nome": "Lúcio Alencar",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem jovem magro e alto de pele clara, olheiras suaves, cavanhaque fino e chapéu felpudo claro manchado de preto sobre o cabelo escuro curto. Veste jaqueta amarela e preta de gola alta, apoiando uma espada longa curva de guarda peluda no ombro enquanto gira os dedos marcados com traços escuros. Ao fundo, um convés metálico molhado de garoa sob céu cinza-azulado.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "dracule-mihawk",
-    "nome": "Dracule Mihawk",
+    "nome": "Dante Vasconcelos",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem alto e esguio de pele clara, olhos amarelos agudos, cavanhaque fino perfeitamente aparado e cabelo preto curto sob chapéu preto de aba larga com pluma branca. Veste casaco longo escuro aberto com bordados claros e mantém uma mão firme no punho de uma espada negra descomunal presa às costas. Ao fundo, um corredor de pedra gótica úmida iluminado por névoa fria.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "shanks",
-    "nome": "Shanks",
+    "nome": "Rafael Monteiro",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem alto e firme de pele bronzeada, cabelo ruivo bagunçado na altura dos ombros, barba rala, três cicatrizes finas sobre o olho esquerdo e manga esquerda vazia dobrada junto ao corpo. Veste camisa branca simples sob capa longa preta, erguendo uma caneca de madeira com sorriso calmo. Ao fundo, o convés de um navio ao pôr do sol dourado e azul-marinho.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "monkey-d-luffy",
-    "nome": "Monkey D. Luffy",
+    "nome": "Mateus Fagundes",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Jovem esguio de pele bronzeada clara, sorriso muito aberto, cabelo preto bagunçado e pequena cicatriz abaixo do olho esquerdo. Veste colete vermelho aberto, calção azul simples e chapéu amarelo de palha com fita vermelha, segurando a aba enquanto olha animado para frente. Ao fundo, uma encosta verde com moinho de vento claro sob céu azul limpo de manhã.",
@@ -161,7 +161,7 @@
   },
   {
     "id": "sanji",
-    "nome": "Sanji",
+    "nome": "Gael Resende",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Jovem adulto alto e esguio de pele clara, cabelo loiro liso cobrindo um dos olhos, sobrancelha enrolada visível e cigarro fino aceso entre os dedos. Veste terno preto impecável de cozinheiro com gravata estreita escura, protegendo a chama do isqueiro com a mão em concha. Ao fundo, uma cozinha de convés cheia de panelas de cobre brilhantes e vapor quente de fogão.",

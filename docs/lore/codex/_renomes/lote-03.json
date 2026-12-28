@@ -3,7 +3,8 @@
   "nomes": {
     "CAN-CROCODILE": {
       "nome": "Severino Maltez",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Crocodile"
     },
     "CAN-ENEL": {
       "nome": "Teobaldo Cordeiro",
@@ -17,11 +18,13 @@
     },
     "CAN-BARTHOLOMEW-KUMA": {
       "nome": "Hermínio Galvão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bartholomew Kuma"
     },
     "CAN-TRAFALGAR-LAW": {
       "nome": "Lúcio Alencar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trafalgar Law"
     },
     "CAN-EUSTASS-KID": {
       "nome": "Cássio Ventura",
@@ -32,11 +35,13 @@
     },
     "CAN-MARCO": {
       "nome": "Gilmar Nogueira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marco"
     },
     "CAN-DRACULE-MIHAWK": {
       "nome": "Dante Vasconcelos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dracule Mihawk"
     },
     "CAN-MONKEY-D-GARP": {
       "nome": "Aníbal Fagundes",
@@ -47,11 +52,13 @@
     },
     "CAN-SHANKS": {
       "nome": "Rafael Monteiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Shanks"
     },
     "CAN-MONKEY-D-LUFFY": {
       "nome": "Mateus Fagundes",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Monkey D. Luffy"
     },
     "CAN-RORONOA-ZORO": {
       "nome": "Tobias Caldas",
@@ -63,7 +70,8 @@
     },
     "CAN-NAMI": {
       "nome": "Lúcia Ribeiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nami"
     },
     "CAN-USOPP": {
       "nome": "Bartolomeu Teles",
@@ -72,7 +80,8 @@
     },
     "CAN-SANJI": {
       "nome": "Gael Resende",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sanji"
     },
     "CAN-TONY-TONY-CHOPPER": {
       "nome": "Guto Esteves",
@@ -112,7 +121,8 @@
     },
     "COR-CAN-boa-hancock": {
       "nome": "Isadora Macedo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Boa Hancock"
     },
     "COR-CAN-silvers-rayleigh": {
       "nome": "Emanuel Borges",
@@ -135,11 +145,13 @@
     },
     "COR-CAN-charlotte-linlin": {
       "nome": "Hortênsia Viana",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Charlotte Linlin"
     },
     "COR-CAN-kaido": {
       "nome": "Daiki Takemura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kaido"
     },
     "COR-CAN-marshall-d-teach": {
       "nome": "Hélio Barroso",
@@ -193,7 +205,8 @@
     },
     "COR-CAN-doflamingo": {
       "nome": "Maurício Leal",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Donquixote Doflamingo"
     },
     "COR-CAN-perona": {
       "nome": "Júlia Pinheiro",

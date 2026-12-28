@@ -19,7 +19,7 @@
 **Sem o capitão:** Zeca Tição e Otávio Fresta impedem que a guarda queime as casas do cais baixo; o imposto é suspenso por trinta dias, mas parte dos plebeus zarpa virando corsários.
 **Outros 2 desfechos:** (1) A revolta vence nas docas e plebeus ganham assento no conselho portuário; (2) a Marinha esmaga o protesto e o imposto dobra para navios comuns.
 **Entradas e preços:** *Ajudar:* proteger as oficinas plebeias, arriscando multa e atrito com a Marinha. *Atrapalhar:* denunciar líderes do protesto aos nobres, perdendo apoio popular. *Lucrar:* contrabandear peças sem pagar taxa, virando alvo dos fiscais. *Assistir:* seguir viagem antes do toque de recolher.
-**O que muda depois:** Cresce o número de desertores sem mana no mar; os Touros Negros ganham fama entre trabalhadores dos Blues.
+**O que muda depois:** Cresce o número de desertores sem mana no mar; a Esquadra do Casco Torto ganham fama entre trabalhadores dos Blues.
 
 ## Marco 2 — A expedição da masmorra submersa
 **Região:** Grand Line — Paraíso (recife antigo próximo à Escarpa das Três Bibliotecas) · **Faixa de rank:** B–S · **Envolvidos:** **Cadu Rebite** (S), **Murilo Alísio** (S), **Clarice Enseada** (B), **Nino Estalo** (B), **Beatriz Alencar** (`NPC-007`, B, Pena Cinza) e espiões de um reino rival.
@@ -31,12 +31,12 @@
 **O que muda depois:** Cadu Rebite e Murilo Alísio viram manchete em toda a Grand Line; a Pena Cinza amplia seu acervo público.
 
 ## Marco 3 — O julgamento na Escarpa das Três Bibliotecas
-**Região:** Grand Line — Paraíso (Escarpa das Três Bibliotecas, `LOC-005`) · **Faixa de rank:** B–S · **Envolvidos:** **Ernesto Ponteiro** (SS), **Gerson Betume** (SS), **Cadu Rebite** (S), **Sônia Carretel** (B) e censores nobres apoiados por enviados da **Cipher Pol**.
+**Região:** Grand Line — Paraíso (Escarpa das Três Bibliotecas, `LOC-005`) · **Faixa de rank:** B–S · **Envolvidos:** **Ernesto Ponteiro** (SS), **Gerson Betume** (SS), **Cadu Rebite** (S), **Sônia Carretel** (B) e censores nobres apoiados por enviados da **Agentes do Selo Sem Letra**.
 **Antes no mundo:** Marco 2 resolvido; casas nobres acusam a Anti-Magia de heresia e tentam fechar as bibliotecas públicas.
 **Sinais antes:** *Boato:* dizem que vão prender o garoto da espada negra em praça pública. *Manchete:* "NOBREZA EXIGE PROIBIÇÃO DA ANTI-MAGIA NA GRAND LINE". *No porto:* escribas escondem livros velhos dentro de barris de peixe.
-**Sem o capitão:** Gerson Betume e os Touros Negros entram no tribunal sem pedir licença; Ernesto Ponteiro suspende o confisco exigindo provas reais, e os censores recuam humilhados.
+**Sem o capitão:** Gerson Betume e a Esquadra do Casco Torto entram no tribunal sem pedir licença; Ernesto Ponteiro suspende o confisco exigindo provas reais, e os censores recuam humilhados.
 **Outros 2 desfechos:** (1) Cadu Rebite é banido das torres oficiais e passa a operar em portos livres com apoio popular; (2) os censores queimam uma ala inteira da biblioteca, acendendo rebelião nas ilhas.
-**Entradas e preços:** *Ajudar:* entregar provas de campo em favor da Pena Cinza, atraindo olhar da Cipher Pol. *Atrapalhar:* testemunhar contra os plebeus por ouro nobre, fechando portas nos esquadrões. *Lucrar:* evacuar livros raros por frete pago, arriscando revista armada. *Assistir:* acompanhar o julgamento da ponte suspensa.
+**Entradas e preços:** *Ajudar:* entregar provas de campo em favor da Pena Cinza, atraindo olhar dos Agentes do Selo Sem Letra. *Atrapalhar:* testemunhar contra os plebeus por ouro nobre, fechando portas nos esquadrões. *Lucrar:* evacuar livros raros por frete pago, arriscando revista armada. *Assistir:* acompanhar o julgamento da ponte suspensa.
 **O que muda depois:** Ernesto Ponteiro reafirma abertura contra o preconceito; a tensão entre nobres e esquadrões vira racha aberto.
 
 ## Marco 4 — O cerco dos vulcões de mana

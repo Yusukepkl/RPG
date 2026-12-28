@@ -412,7 +412,7 @@ t('ARCS-17: crise fecha C1, C2 e C8; o códex mostra a versão oficial e guarda 
     return { ms: Object.keys(a.milestones), news, name: a.conspirator.name, truthLeak: pub.includes(CATASTROPHE_TYPES.find(t => t.id === a.typeId).truth), kinds: dyn.map(x => x.id.split('-')[0]), audit: C.auditReferences(), acts: H.beats().acts.length, rep: H.beats().replace, victims: [a.victims, a.saved, a.lost], notes };
   })()`);
   assert.deepEqual(r.ms, ['C1', 'C2', 'C8']);
-  assert.equal(r.news.fonte, 'Governo Mundial');
+  assert.equal(r.news.fonte, 'Mesa Alta dos Sete Portos');
   assert.equal(r.news.lugar, 'extra');
   assert.equal(r.truthLeak, false);
   ['EVT', 'MYS', 'PROP', 'NPC', 'ARC'].forEach(k => assert.ok(r.kinds.includes(k), k));

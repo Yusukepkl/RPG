@@ -106,9 +106,9 @@
 `original: sim · tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** haki
-**Origem:** Carceragem submersa do Governo Mundial
+**Origem:** Carceragem submersa da Mesa Alta dos Sete Portos
 **Quem usa:** Escoltadores da Marinha e carcereiros de navio-prisão.
-**Feito por:** Fundições do Governo Mundial
+**Feito por:** Fundições da Mesa Alta dos Sete Portos
 **Efeito:** Encostada na pele, corta os efeitos de Akuma no Mi e derruba o fôlego de quem carrega a fruta.
 **Custo e limite:** Não pesa contra quem luta só com Haki puro ou sem fruta; cada par anda contado em livro de chave.
 **Falsificação:** Cópia de chumbo engana no peso, mas aquece rápido no sol em vez de gelar a palma.

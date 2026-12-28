@@ -97,7 +97,7 @@ Entidades e figuras ligadas aos apóstolos e ao Portal do Inferno:
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Gorrão | — (apóstolo) | Energia Amaldiçoada (est. 5) | SS | Inferno (sobe pelo Portal) | Fera imortal que busca a luta perfeita. |
-| Cavaleiro da Caveira | Especialista/Guardião | — (mistério) | SSS | Novo Mundo | Figura antiga que aparece quando apóstolos se movem. |
+| Cristóvão da Cinza | Especialista/Guardião | — (mistério) | SSS | Novo Mundo | Figura antiga que aparece quando apóstolos se movem. |
 
 ## Síntese cultural, costumes e zonas — Fortalezas do Ferro Negro
 Nas costas pedregosas do North Blue e nas bordas duras próximas ao Portal, a vida nas Fortalezas do Ferro Negro cheira a carvão molhado, óleo de armadura e sopa grossa de pão preto. Quem vive sob muralhas frias mede respeito pela palavra cumprida na chuva, pela espessura do aço batido e pela disposição de vigiar a fogueira até o último clarão cinza da madrugada.

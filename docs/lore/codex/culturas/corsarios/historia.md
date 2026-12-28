@@ -16,7 +16,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 ## COR-HIS-02 — A Aliança das Coroas e a Fundação da Marinha
 `cultura: Corsários (One Piece) · era: era-02 · coleção: CORSARIOS_HISTORIA`
 **Era:** era-02
-**Resumo:** Reinos costeiros assinaram acordos para limpar rotas de saqueadores e criaram bases permanentes que mais tarde viraram o Governo Mundial e a Marinha.
+**Resumo:** Reinos costeiros assinaram acordos para limpar rotas de saqueadores e criaram bases permanentes que mais tarde viraram a Mesa Alta dos Sete Portos e a Marinha.
 **Guerras e viradas:** Campanhas navais empurraram bandos livres para mares distantes e padronizaram impostos, bandeiras brancas e registros de recompensa.
 **Quedas e cicatrizes:** Cidades que recusaram o pacto perderam o direito ao porto livre e tiveram seus registros riscados das cartas oficiais.
 **Figuras marcantes:** Primeiros almirantes de capa branca, diplomatas das coroas fundadoras e rebeldes que levantaram panos negros contra a taxa.

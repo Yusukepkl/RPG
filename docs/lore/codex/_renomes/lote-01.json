@@ -36,11 +36,13 @@
     },
     "CAN-MISTICA": {
       "nome": "Celeste Queiroz",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mística"
     },
     "CAN-DENTES-DE-SABRE": {
       "nome": "Gerson Valadares",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dentes de Sabre"
     },
     "CAN-TEMPESTADE-ORORO": {
       "nome": "Iara Fontes",
@@ -58,7 +60,8 @@
     },
     "CAN-JEAN-GREY": {
       "nome": "Verônica Paes",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jean Grey"
     },
     "CAN-CHARLES-XAVIER": {
       "nome": "Afonso Medeiros",

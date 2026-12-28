@@ -43,13 +43,13 @@
 ## Local 3 — A espada do avô no inventário
 **Escopo:** Local · **Região:** Grand Line — Paraíso (Porto da Fumaça Branca) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Smoker** (rank A) confiscou uma lâmina antiga de um armeiro suspeito de abastecer piratas. A neta do antigo dono (civil, apoiada por um espadachim contratado rank B) jura que a espada é relíquia de família roubada há anos e planeja invadir o depósito da Marinha à noite.
+**Envolvidos:** **Álvaro Trindade** (rank A) confiscou uma lâmina antiga de um armeiro suspeito de abastecer piratas. A neta do antigo dono (civil, apoiada por um espadachim contratado rank B) jura que a espada é relíquia de família roubada há anos e planeja invadir o depósito da Marinha à noite.
 
 **Como chega ao capitão:** Boato na taverna perto do quartel: o dono do balcão comenta que a fumaça branca desceu duas ruas hoje cedo e que uma moça desesperada oferece tudo o que tem por ajuda antes do embarque do lote.
 
 **Três caminhos:**
-- **Levar provas de cartório direto a Smoker antes da invasão:** risco de cair sob o olhar desconfiado do capitão da Marinha; preço em revista completa no próprio navio.
-- **Ajudar a moça a tirar a lâmina do depósito no escuro:** risco de topar com Smoker em patrulha e encarar Logia de fumaça; preço em cartaz de procurado subindo na região.
+- **Levar provas de cartório direto a Álvaro Trindade antes da invasão:** risco de cair sob o olhar desconfiado do capitão da Marinha; preço em revista completa no próprio navio.
+- **Ajudar a moça a tirar a lâmina do depósito no escuro:** risco de topar com Álvaro Trindade em patrulha e encarar Logia de fumaça; preço em cartaz de procurado subindo na região.
 - **Avisar a moça do perigo e convencê-la a desistir da invasão:** risco de o espadachim contratado perder a paciência no beco; preço em sair sem recompensa em moedas.
 
 **Consequências:** Ajudar pela via limpa devolve a lâmina à família e rende respeito silencioso na doca. Atrapalhar a Marinha aumenta patrulhas no Porto da Fumaça Branca por semanas. Ignorar termina em invasão frustrada, com a moça presa e o porto tenso.
@@ -85,7 +85,7 @@
 ## Raro 1 — A dívida do barril de rum
 **Escopo:** Raro · **Região:** East Blue (vila costeira de pesca) · **Faixa de rank:** E–C na vila (visitante **SSS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Shanks** (Novo Mundo, rank SSS) desceu numa praia calma apenas para quitar uma promessa de vinte anos — entregar um barril raro ao dono de uma taberna e beber até o sol nascer. Um tenente nervoso da Marinha (rank C) viu a bandeira vermelha de longe e prepara um cerco com canhões achando que a vila está sob saque.
+**Envolvidos:** **Rafael Monteiro** (Novo Mundo, rank SSS) desceu numa praia calma apenas para quitar uma promessa de vinte anos — entregar um barril raro ao dono de uma taberna e beber até o sol nascer. Um tenente nervoso da Marinha (rank C) viu a bandeira vermelha de longe e prepara um cerco com canhões achando que a vila está sob saque.
 
 **Como chega ao capitão:** Encontro ao entardecer: música alta e risadas ecoam da praia cheia de fogueiras, enquanto botes da Marinha remam em silêncio atrás do morro.
 
@@ -94,4 +94,4 @@
 - **Entrar na festa e avisar a taberna sobre os botes no morro:** risco de estragar o brinde ou levar olhar sério dos veteranos; preço em sair de ressaca e virar assunto do jornal local.
 - **Vender peixe fresco e gelo para a festa antes de levantar âncora:** risco de a patrulha anotar a bandeira do navio na saída; preço em zero favor de nenhum lado, mas caixa reforçado.
 
-**Consequências:** Ajudar a evitar o tiro poupa a vila de um desastre e vira boato alegre em todo o East Blue. Atrapalhar provoca um disparo de aviso que faz a pressão de Shanks derrubar metade da patrulha sem matar ninguém, gerando manchete enorme. Ignorar encerra a noite em paz: ao amanhecer só restam barris vazios e moedas de ouro sobre o balcão.
+**Consequências:** Ajudar a evitar o tiro poupa a vila de um desastre e vira boato alegre em todo o East Blue. Atrapalhar provoca um disparo de aviso que faz a pressão de Rafael Monteiro derrubar metade da patrulha sem matar ninguém, gerando manchete enorme. Ignorar encerra a noite em paz: ao amanhecer só restam barris vazios e moedas de ouro sobre o balcão.

@@ -270,10 +270,10 @@ t('IJ-21: registro guarda conserto e tem teto; saque mostra nome, nunca código'
 });
 
 t('IJ-22: peça com dono à mostra chama caçador; guardada, não; peça de loja nunca', () => {
-  const r = run(boot(), `H.start('IJ-22', { crew: [] }); H.go('EB-001'); const E = UVP_EQUIPMENT_ENGINE; const h = () => UVP_LIVING_WORLD.encounterPressureHere().heat['fac-hun'] || 0; const it = ensureItemsCatalog().find(i => i.owner === 'Sasuke Uchiha'); const g = E.acquire(it.id, { source: 'Relíquia' });
+  const r = run(boot(), `H.start('IJ-22', { crew: [] }); H.go('EB-001'); const E = UVP_EQUIPMENT_ENGINE; const h = () => UVP_LIVING_WORLD.encounterPressureHere().heat['fac-hun'] || 0; const it = ensureItemsCatalog().find(i => i.owner === 'Jiro Kagawa'); const g = E.acquire(it.id, { source: 'Relíquia' });
     const a = h(); const q = E.equip(g.instId); const b = h(); E.unequip('arma'); const c = h(); return { a, b, c, ok: q.ok, hunter: itemHunter(it), shop: ensureItemsCatalog().filter(i => ITEM_TUNING.shopMethods.includes(i.method) && itemHunter(i)).length, base: ensureItemsCatalog().filter(i => !i.curated && itemHunter(i)).length };`);
   assert.equal(r.ok, true);
-  assert.deepEqual([r.b - r.a, r.c - r.a, r.shop, r.base, r.hunter], [1, 0, 0, 0, 'Sasuke Uchiha']);
+  assert.deepEqual([r.b - r.a, r.c - r.a, r.shop, r.base, r.hunter], [1, 0, 0, 0, 'Jiro Kagawa']);
 });
 
 t('IJ-23: painel de equipamento desenha ficha, contramedida e procedência', () => {

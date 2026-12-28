@@ -85,7 +85,7 @@
 ## Raro 1 — Balões na feira de inverno
 **Escopo:** Raro · **Região:** North Blue (feira portuária de inverno) · **Faixa de rank:** D–B na feira (visitante **B** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Coringa** (West Blue, rank B) apareceu numa feira de inverno do North Blue só porque achou o porto "sério demais". Ele soltou balões cheios de gás do riso sobre a praça lotada, sem pedir dinheiro nem roubar nada, enquanto a guarda local (rank D–C) congela sem saber reagir.
+**Envolvidos:** **Osório Barroso** (West Blue, rank B) apareceu numa feira de inverno do North Blue só porque achou o porto "sério demais". Ele soltou balões cheios de gás do riso sobre a praça lotada, sem pedir dinheiro nem roubar nada, enquanto a guarda local (rank D–C) congela sem saber reagir.
 
 **Como chega ao capitão:** Encontro sob neve fina: risadas agudas tomam a feira, barracas viram e um homem de terno roxo acena rindo da torre do relógio.
 
@@ -94,4 +94,4 @@
 - **Subir a torre do relógio para encurralar o palhaço:** risco de cair em armadilha de choque ou pólvora na escada; preço em ferimento chato (ele foge de bote de qualquer jeito).
 - **Abrigar civis no convés até a brisa limpar a praça:** risco de o convés lotar de gente passando mal; preço em água e panos limpos, mas salvando vidas sem cair em truque.
 
-**Consequências:** Ajudar reduz intoxicados e vira manchete espantada no North Blue sobre "o palhaço sem bandeira". Atrapalhar deixa metade da praça rindo até desmaiar e fecha a feira. Ignorar termina com Coringa sumindo na neblina, deixando só cartas de baralho nos postes.
+**Consequências:** Ajudar reduz intoxicados e vira manchete espantada no North Blue sobre "o palhaço sem bandeira". Atrapalhar deixa metade da praça rindo até desmaiar e fecha a feira. Ignorar termina com Osório Barroso sumindo na neblina, deixando só cartas de baralho nos postes.

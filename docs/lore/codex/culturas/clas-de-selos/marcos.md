@@ -22,11 +22,11 @@
 **O que muda depois:** Se a Ordem vence, o tráfego do North Blue normaliza e Kaori sobe em prestígio; Genji Sakuma e Hanae Tanabe somem ou viram desertores foragidos.
 
 ## Marco 2 — Os exames do cais fechado
-**Região:** Grand Line — Paraíso (ilhas de floresta dos clãs) · **Faixa de rank:** B–S · **Envolvidos:** **Seiji Okada** (S), **Renzo Shimada** (B), **Koji Hayakawa** (B), **Yumi Morita** (B), **Nabil Darwish** (S) e agentes infiltrados de **Kyosuke Sawada** (SS, atuando por enviados B–A) junto à **Cipher Pol** observando de longe.
+**Região:** Grand Line — Paraíso (ilhas de floresta dos clãs) · **Faixa de rank:** B–S · **Envolvidos:** **Seiji Okada** (S), **Renzo Shimada** (B), **Koji Hayakawa** (B), **Yumi Morita** (B), **Nabil Darwish** (S) e agentes infiltrados de **Kyosuke Sawada** (SS, atuando por enviados B–A) junto à **Agentes do Selo Sem Letra** observando de longe.
 **Antes no mundo:** Marco 1 resolvido; a Ordem convoca provas conjuntas entre ilhas para testar jovens e negociar escoltas com reinos vizinhos.
 **Sinais antes:** *Boato:* navios cheios de aprendizes de três ilhas diferentes atracam sob escolta pesada. *Manchete:* "CLÃS ABREM PROVAS DE SELO NA GRAND LINE". *No porto:* selos frescos de alerta cobrem até postes de amarração.
 **Sem o capitão:** Os enviados de Kyosuke Sawada sabotam a etapa final no porto; Nabil Darwish perde o controle por minutos, Seiji Okada e Renzo Shimada contêm o estrago e o conselho descobre a infiltração.
-**Outros 2 desfechos:** (1) A sabotagem é exposta antes do gongo e Nabil Darwish sai aliado firme das ilhas de floresta; (2) parte do arquivo de selos é roubada e vai parar na Cipher Pol.
+**Outros 2 desfechos:** (1) A sabotagem é exposta antes do gongo e Nabil Darwish sai aliado firme das ilhas de floresta; (2) parte do arquivo de selos é roubada e vai parar nos Agentes do Selo Sem Letra.
 **Entradas e preços:** *Ajudar:* vigiar o perímetro contra infiltrados, arriscando ferida grave. *Atrapalhar:* vender passes falsos para espiões, comprando briga com Seiji Okada. *Lucrar:* apostar nas provas e vender remédios, pagando multa se pego. *Assistir:* acompanhar da muralha, perdendo chance de aliança.
 **O que muda depois:** Renzo Shimada ganha fama de estrategista; Nabil Darwish muda de postura hostil para aliado confiável; Kyosuke Sawada vira alvo prioritário no Paraíso.
 

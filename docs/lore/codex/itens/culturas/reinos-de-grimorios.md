@@ -210,7 +210,7 @@
 `tipo: comum · sistema: mana · rank: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
 **Tipo:** comum
 **Sistema:** mana
-**Origem:** Rochedo dos Touros Negros
+**Origem:** Rochedo da Esquadra do Casco Torto
 **Quem usa:** Tripulações e cavaleiros.
 **Feito por:** Costureiros locais
 **Efeito:** Aguenta chuva leve e vento de proa durante patrulhas noturnas.

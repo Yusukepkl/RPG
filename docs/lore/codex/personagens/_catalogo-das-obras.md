@@ -57,19 +57,19 @@ jornada (seções 2.1.1 e 4).
 | Félix Palheta | Capitão/Carismático | Akuma Paramecia (est. 2) | C | East Blue | Palhaço pirata barulhento que domina vilas costeiras. |
 | Kuro | Combatente/Lutador | — | C | East Blue | Ex-pirata escondido como mordomo, planejando um golpe. |
 | Baltazar Ferro | Capitão/Brutamontes | — | C | East Blue | Frota grande, coragem pequena; arma até os dentes. |
-| Arlong | Capitão/Brutamontes | — (homem-peixe) | B | East Blue (topo) | Homem-peixe vindo da Ilha dos Homens-Peixe; tirano de uma ilha do East Blue. |
+| Ramiro Salema | Capitão/Brutamontes | — (homem-peixe) | B | East Blue (topo) | Homem-peixe vindo da Ilha dos Homens-Peixe; tirano de uma ilha do East Blue. |
 | Berenice Lacerda | Combatente/Espadachim | Haki (est. 1) | C | Grand Line (entrada) | Sargento que caça espadas famosas das mãos erradas. |
-| Smoker | Capitão/Combatente | Akuma Logia (est. 3) + Haki | A | Grand Line | Caçador de piratas da Marinha na porta da Grand Line. |
-| Crocodile | Capitão/Estrategista | Akuma Logia (est. 4) | S | Grand Line | Corsário do governo que conspira por um reino do deserto. |
+| Álvaro Trindade | Capitão/Combatente | Akuma Logia (est. 3) + Haki | A | Grand Line | Caçador de piratas da Marinha na porta da Grand Line. |
+| Severino Maltez | Capitão/Estrategista | Akuma Logia (est. 4) | S | Grand Line | Corsário do governo que conspira por um reino do deserto. |
 | Teobaldo Cordeiro | Especialista/Tirano | Akuma Logia (est. 4) | S | Ilhas do Céu | Se diz deus de uma ilha do céu e ouve tudo o que se fala nela. |
 | Damião Sarmento | Timoneiro/Lutador | — (homem-peixe) + Haki (est. 4) | A | Ilha dos Homens-Peixe | Mestre de caratê de homem-peixe, respeitado nos dois lados da Red Line. |
-| Bartholomew Kuma | Especialista/Combatente | Akuma Paramecia (est. 4) | S | Grand Line | Gigante calado que serve ao governo por motivos ocultos. |
-| Trafalgar Law | Capitão/Médico | Akuma Paramecia (est. 4) + Haki | S | Grand Line | Cirurgião pirata frio, sempre com um plano longo. |
+| Hermínio Galvão | Especialista/Combatente | Akuma Paramecia (est. 4) | S | Grand Line | Gigante calado que serve ao governo por motivos ocultos. |
+| Lúcio Alencar | Capitão/Médico | Akuma Paramecia (est. 4) + Haki | S | Grand Line | Cirurgião pirata frio, sempre com um plano longo. |
 | Cássio Ventura | Capitão/Brutamontes | Akuma Paramecia (est. 4) + Haki | S | Grand Line | Capitão violento que atrai metal e briga. |
 | Marco | Médico/Combatente | Akuma Zoan (est. 5) + Haki | SS | Novo Mundo | Médico de uma ilha do Novo Mundo; ave de fogo que regenera. |
-| Dracule Mihawk | Combatente/Espadachim | Haki (est. 5) | SSS | Novo Mundo | O maior espadachim; vive sozinho num castelo em ruínas. |
+| Dante Vasconcelos | Combatente/Espadachim | Haki (est. 5) | SSS | Novo Mundo | O maior espadachim; vive sozinho num castelo em ruínas. |
 | Aníbal Fagundes | Combatente/Lutador | Haki (est. 5) | SSS | Novo Mundo (QG da Marinha) | Vice-almirante lendário que recusa promoção. |
-| Shanks | Capitão/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Imperador que evita guerra quando pode. |
+| Rafael Monteiro | Capitão/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Imperador que evita guerra quando pode. |
 
 #### 2.1.1 O bando do Chapéu de Palha
 
@@ -80,13 +80,13 @@ na própria ilha até o marco de entrada.
 
 | Personagem | Classe/Subclasse | Afinidade | Rank inicial | Onde começa | Entra no bando |
 |---|---|---|---|---|---|
-| Monkey D. Luffy | Capitão/Lutador | Akuma Zoan (borracha, est. 1) + Haki latente | D | East Blue (vila de moinhos) | Funda o bando (marco 1) |
+| Mateus Fagundes | Capitão/Lutador | Akuma Zoan (borracha, est. 1) + Haki latente | D | East Blue (vila de moinhos) | Funda o bando (marco 1) |
 | Tobias Caldas | Combatente/Espadachim | — (três espadas) | C | East Blue (base da Marinha, preso) | Marco 1 |
-| Nami | Navegador/Meteorologista | — | D | East Blue (ilha dominada por Arlong) | Marco 2, de vez no marco 5 |
+| Nami | Navegador/Meteorologista | — | D | East Blue (ilha dominada por Ramiro Salema) | Marco 2, de vez no marco 5 |
 | Bartolomeu Teles | Combatente/Atirador | — | E | East Blue (vila de Syrup) | Marco 3 |
-| Sanji | Cozinheiro/Combatente | — | C | East Blue (restaurante flutuante) | Marco 4 |
+| Gael Resende | Cozinheiro/Combatente | — | C | East Blue (restaurante flutuante) | Marco 4 |
 | Guto Esteves | Médico/Boticário | Akuma Zoan (est. 1) | D | Grand Line (ilha de inverno) | Marco 9 |
-| Amália Silveira | Especialista/Arqueóloga | Akuma Paramecia (est. 3) | B | Grand Line (a serviço de Crocodile) | Marco 10 |
+| Amália Silveira | Especialista/Arqueóloga | Akuma Paramecia (est. 3) | B | Grand Line (a serviço de Severino Maltez) | Marco 10 |
 | Breno Cavalcante | Carpinteiro Naval/Inventor | — (ciborgue) | B | Grand Line (cidade de estaleiros) | Marco 13 |
 | Valério Figueiredo | Músico/Espadachim | Akuma Paramecia (est. 2) | B | Grand Line (navio fantasma na névoa) | Marco 14 |
 | Damião Sarmento | Timoneiro/Lutador | — (homem-peixe) + Haki | A | Ilha dos Homens-Peixe | Marco 23 |
@@ -226,7 +226,7 @@ ilha isolada.
 
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
-| Mr. Satan | Civil (lutador de palco) | — | — | East Blue | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
+| Gervásio Balbino | Civil (lutador de palco) | — | — | East Blue | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
 | Lídia Mesquita | Civil (Inventora) | — | — | East Blue | Gênia de engenhocas de uma família rica. |
 | Ramiro Freitas | Combatente/Lutador | Ki (est. 2) | C | East Blue | Ex-bandido do deserto; luta bem, perde na hora errada. |
 | Débora Balbino | Combatente/Lutador | Ki (est. 2) | C | East Blue | Filha do campeão; justiceira de cidade. |
@@ -254,7 +254,7 @@ amaldiçoadas.
 | Vítor Alcântara | Capitão/Estrategista | Vontade de Ferro (est. 4) | S | Grand Line | Líder carismático de mercenários, com sonho de reino. |
 | Roque Valente | Combatente/Brutamontes | Vontade de Ferro (est. 4) | S | Grand Line | Espadachim de espada enorme e braço de ferro; não cede. |
 | Gorrão | — (apóstolo) | Energia Amaldiçoada (est. 5) | SS | Inferno (sobe pelo Portal) | Fera imortal que busca a luta perfeita. |
-| Cavaleiro da Caveira | Especialista/Guardião | — (mistério) | SSS | Novo Mundo | Figura antiga que aparece quando apóstolos se movem. |
+| Cristóvão da Cinza | Especialista/Guardião | — (mistério) | SSS | Novo Mundo | Figura antiga que aparece quando apóstolos se movem. |
 
 ### 2.10 Fullmetal Alchemist: Oficinas da Troca Equivalente
 
@@ -291,10 +291,10 @@ Atóis onde o gene desperta. Um dom por personagem, como na obra.
 | Olegário Bicalho | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grand Line | Gigante gentil de pele metálica. |
 | Caetano Duarte | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grand Line | Ladrão de cartas carregadas de energia. |
 | Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grand Line | Muda de rosto; espiã de causas próprias. |
-| Dentes de Sabre | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Logan. |
+| Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Logan. |
 | Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grand Line | Comanda ventos e raios; respeitada por marinheiros. |
 | Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grand Line | Sobrevivente velho de garras e memória quebrada. |
-| Jean Grey | Médico/Telepata | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Telepata poderosa que guarda uma força que assusta. |
+| Verônica Paes | Médico/Telepata | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Telepata poderosa que guarda uma força que assusta. |
 | Afonso Medeiros | Especialista/Professor | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Fundou um refúgio para jovens despertos. |
 | Salomão Peixoto | Capitão/Estrategista | Fator Mutante (est. 5, metal) | SSS | Novo Mundo | Domina o metal; quer os despertos acima de todos. |
 
@@ -309,7 +309,7 @@ crime e, nos becos, ocultismo de pacto.
 | Gastão Borba | Civil (chefe do crime) | — | — | West Blue | Dono de clube e de metade dos contrabandos do porto. |
 | Jim Gordon | Combatente/Duelista | — | C | West Blue | O único guarda honesto do porto. |
 | Gina Varga | Combatente/Brutamontes | Arsenal (est. 2) | C | West Blue | Ex-médica que virou caos com marreta. |
-| Coringa | Especialista/Sabotador | Arsenal (est. 3) | B | West Blue | Sem poder nenhum; só caos, venenos e planos sem sentido. |
+| Osório Barroso | Especialista/Sabotador | Arsenal (est. 3) | B | West Blue | Sem poder nenhum; só caos, venenos e planos sem sentido. |
 | Noemi Veloso | Vigia/Ladra | Arsenal (est. 3) | B | West Blue | Ladra de telhados com código próprio. |
 | Felipe Torres | Combatente/Acrobata | Arsenal (est. 4) | A | Grand Line | Ex-acrobata de circo que virou justiceiro. |
 | Sandro Vianna | Combatente/Arqueiro | Arsenal (est. 4) | A | Grand Line | Nobre falido de ilha que caça o crime de arco. |
@@ -339,7 +339,7 @@ Exemplos prontos:
 | Evento | Quem | Onde | O que busca |
 |---|---|---|---|
 | A névoa que fala | Tetsuo Kagawa | East Blue | Um pergaminho de selo vendido por engano num mercado de vila. |
-| O espadachim entediado | Dracule Mihawk | East Blue | Um boato de espadachim forte; desiste se ninguém for. |
+| O espadachim entediado | Dante Vasconcelos | East Blue | Um boato de espadachim forte; desiste se ninguém for. |
 | Visita ao neto | Aníbal Fagundes | East Blue | Ir para a vila natal; parte de uma base da Marinha no caminho. |
 | A loja que não existia | Yoichi Kanno | East Blue | Esconder um objeto perigoso longe dos poderosos. |
 | A família pede um alvo | Caio Vasques e Heitor Vasques | West Blue | Um contrato de assassinato num nobre local. |
@@ -348,7 +348,7 @@ Exemplos prontos:
 | O apóstolo à deriva | Gorrão | North Blue (subiu pelo Portal) | Um guerreiro de nome; deixa um rastro de navios afundados. |
 | Pedra vermelha | Elias Dorneles | South Blue | Restos de alquimia proibida numa mina. |
 | A ave que cura | Marco | Grand Line (entrada) | Remédio raro para a sua ilha. |
-| Caça ao desperto | Dentes de Sabre | East Blue | Uma criança cujo gene acabou de despertar. |
+| Caça ao desperto | Gerson Valadares | East Blue | Uma criança cujo gene acabou de despertar. |
 | O homem do sobretudo | Mílton Saraiva | East Blue | Desfazer um pacto que um pescador fez com o mar. |
 
 ## 4. Os marcos do Chapéu de Palha
@@ -368,13 +368,13 @@ dos mangues (marco 19).
 | 1 | O garoto de borracha zarpa | East Blue | Luffy sai da vila natal e liberta Tobias Caldas de uma base da Marinha corrupta. | Luffy, Tobias Caldas, capitão da base |
 | 2 | A cidade do palhaço | East Blue | Félix Palheta é derrotado; Nami acompanha o bando por interesse. | Félix Palheta, Nami |
 | 3 | O mordomo pirata | East Blue | O plano de Kuro contra a vila falha; Bartolomeu Teles entra e o bando ganha o primeiro navio. | Kuro, Bartolomeu Teles |
-| 4 | O restaurante no mar | East Blue | Baltazar Ferro cai; Mihawk vence Tobias Caldas sem matá-lo; Sanji entra. | Baltazar Ferro, Sanji, Tobias Caldas (ferido) |
-| 5 | A ilha libertada | East Blue | Arlong cai e a ilha da Nami fica livre; ela entra de vez. | Arlong, Nami, primeira recompensa do Luffy |
-| 6 | A cidade da execução | Grand Line (entrada) | Luffy escapa de Smoker e da execução; o bando entra na Grand Line. | Smoker passa a caçar o bando |
+| 4 | O restaurante no mar | East Blue | Baltazar Ferro cai; Mihawk vence Tobias Caldas sem matá-lo; Gael Resende entra. | Baltazar Ferro, Gael Resende, Tobias Caldas (ferido) |
+| 5 | A ilha libertada | East Blue | Ramiro Salema cai e a ilha da Nami fica livre; ela entra de vez. | Ramiro Salema, Nami, primeira recompensa do Luffy |
+| 6 | A cidade da execução | Grand Line (entrada) | Luffy escapa de Álvaro Trindade e da execução; o bando entra na Grand Line. | Álvaro Trindade passa a caçar o bando |
 | 7 | A baleia e a cidade dos caçadores | Grand Line | Passam pela montanha das correntes; a cidade de caçadores de recompensa cai. | — |
-| 8 | A ilha dos gigantes | Grand Line | Dois gigantes duelam há gerações; agentes de Crocodile atacam. | — |
+| 8 | A ilha dos gigantes | Grand Line | Dois gigantes duelam há gerações; agentes de Severino Maltez atacam. | — |
 | 9 | O reino de inverno | Grand Line | Um tirano é deposto; Guto Esteves entra. | Guto Esteves |
-| 10 | O reino do deserto | Grand Line | Crocodile é derrotado e a guerra civil termina; Amália Silveira entra. | Crocodile (preso), Amália Silveira |
+| 10 | O reino do deserto | Grand Line | Severino Maltez é derrotado e a guerra civil termina; Amália Silveira entra. | Severino Maltez (preso), Amália Silveira |
 | 11 | A cidade do mentiroso | Grand Line | Briga com um bando violento; pistas da ilha no céu. | — |
 | 12 | A ilha no céu | Ilhas do Céu | Teobaldo Cordeiro cai; os povos do céu ficam em paz. | Teobaldo Cordeiro |
 | 13 | A cidade dos estaleiros e a ilha judicial | Grand Line | O bando enfrenta o governo para resgatar Amália Silveira; Breno Cavalcante entra; o navio novo nasce. | Amália Silveira, Breno Cavalcante, guerra declarada ao governo |

@@ -45,7 +45,7 @@
 ## leg-08 — O Arquivo Apagado de Nove Ilhas
 `mar: North Blue · era: era-05 · coleção: LEGENDS_MYTHS_30`
 **Rumor:** Nove nomes somem juntos de todos os almanaques antigos.
-[mestre] **Lore confirmada:** Registros sobre linhagens mutantes despertadas após tempestades elétricas foram recolhidos sob sigilo pelo Governo Mundial.
+[mestre] **Lore confirmada:** Registros sobre linhagens mutantes despertadas após tempestades elétricas foram recolhidos sob sigilo pela Mesa Alta dos Sete Portos.
 <!-- dados: {"_col":"LEGENDS_MYTHS_30","_ord":7,"id":"leg-08","title":"O Arquivo Apagado de Nove Ilhas","sea":"North Blue","eraRef":"era-05","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## leg-09 — A Lâmina que Recusou a Coroa

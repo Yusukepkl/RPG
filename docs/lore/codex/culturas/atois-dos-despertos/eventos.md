@@ -6,7 +6,7 @@
 - Dois eventos regionais na **Grand Line** e no **Novo Mundo**, mexendo com rotas de refugiados e tempestades de ferro no atol.
 - Um evento raro no **South Blue** movido por luto e engano de mercenários, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras do Refúgio e da cultura na região-base certa.
-- Nenhum evento repete Dentes de Sabre no East Blue, usa marcos do Chapéu de Palha ou entrega segredos dos arcos 2 a 5.
+- Nenhum evento repete Gerson Valadares no East Blue, usa marcos do Chapéu de Palha ou entrega segredos dos arcos 2 a 5.
 - O capitão entra por encontro no cais, boato de estalagem ou nota curta no jornal do oceano.
 - Todo evento oferece três caminhos com risco e preço concretos, sem decidir pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda acolhimento nos refúgios, ação de caçadores de despertos, rotas seguras e manchetes.

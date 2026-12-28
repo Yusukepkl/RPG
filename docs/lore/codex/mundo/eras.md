@@ -37,7 +37,7 @@
 
 ## era-06 — Bandeiras e Lei Marítima
 `coleção: LORE_ERAS_7`
-**Resumo público:** O Governo Mundial padronizou recompensas, expandiu a Marinha e oficializou o equilíbrio das potências.
+**Resumo público:** A Mesa Alta dos Sete Portos padronizou recompensas, expandiu a Marinha e oficializou o equilíbrio das potências.
 **Lore confirmada:** Para conter frotas piratas e senhores de guerra, nasceram as bases da Marinha nos Quatro Blues, o pacto dos sete assentos Shichibukai (exigindo convite oficial) e o temor pelos quatro Imperadores Yonkou. O Jornal do Morgans tornou-se a artéria de informação — e distorção — do planeta inteiro.
 **mysteryHook:** Quantos acordos secretos sustentam o equilíbrio entre Marinha e Submundo?
 <!-- dados: {"_col":"LORE_ERAS_7","_ord":5,"id":"era-06","span":"Passado Recente","title":"Bandeiras e Lei Marítima","tone":"Épico Político","publicSummary":"§Resumo público","confirmedLore":"§Lore confirmada","relicsLeft":["Primeiras Cartas de Corso","Selo de Ferro do QG"],"culturesBorn":["Marinha dos Blues","Guilda dos Caçadores"],"mysteryHook":"§mysteryHook"} -->
@@ -55,7 +55,7 @@
 **Resumo:** Natureza: Período pré-cartográfico. As correntes da Grand Line ainda não tinham faróis nem bússolas fixas. As populações viviam em platôs basálticos, ilhas flutuantes de calcário e arquipélagos isolados por tempestades magnéticas permanentes.
 **Detalhe 1:** Natureza: Período pré-cartográfico. As correntes da Grand Line ainda não tinham faróis nem bússolas fixas. As populações viviam em platôs basálticos, ilhas flutuantes de calcário e arquipélagos isolados por tempestades magnéticas permanentes.
 **Detalhe 2:** Cosmologia da Origem (Três Versões Contraditórias):
-**Detalhe 3:** Versão Naval (Governo Mundial): O oceano sempre existiu; as ilhas emergiram como dádiva de ordem natural, e os mares devem ser unificados sob lei escrita.
+**Detalhe 3:** Versão Naval (Mesa Alta dos Sete Portos): O oceano sempre existiu; as ilhas emergiram como dádiva de ordem natural, e os mares devem ser unificados sob lei escrita.
 **Detalhe 4:** Versão dos Monges da Maré Cinza (ORG-007): O mundo já foi um continente único quebrado por Sete Campanários de Ressonância que cederam à pressão de uma energia negativa primordial — e a Fenda Rubra (GL-013) é a última cicatriz aberta.
 **Detalhe 5:** Versão dos Clãs do Vento Antigo (Arquipélago Shinobi): A terra não afundou por castigo, mas para separar linhagens que haviam aprendido a dobrar a própria vontade sobre a matéria (chakra, energia amaldiçoada e grimórios arcaicos).
 **Detalhe 6:** Consequência agora: Cada facção justifica sua soberania usando sua própria versão da origem. Arqueólogos que tentam comparar sedimentos entre GL-013 e as Ilhas do Céu frequentemente desaparecem ou têm suas cartas confiscadas.
@@ -88,7 +88,7 @@
 **Detalhe 1:** (Expansão direta da entrada canônica tempo das bandeiras em WORLD_ERAS_TIMELINE)
 **Detalhe 2:** Ascensão das Grandes Frotas: A expansão comercial gerou impostos sufocantes nos Quatro Blues. Piratas deixaram de ser apenas saqueadores locais e formaram confederações inteiras.
 **Detalhe 3:** Tratado da Balança de Prata (em antigos tratados): A liga de banqueiros de Porto de Cobre (LOC-002) padronizou o B$ (Belli-Prata) como moeda universal de portos reconhecidos, criando as bases do câmbio atual (1.0x no East Blue até 6.5x no Novo Mundo).
-**Detalhe 4:** A Noite da Tinta Queimada (outrora): Um ataque atribuído a piratas desconhecidos destruiu a Biblioteca Cartográfica Central do North Blue. Na verdade (Verdade Interna — ver MYS-004), foi uma operação encoberta de limpeza documental ligada ao Governo Mundial para apagar coordenadas de três Ilhas Secretas e relatórios sobre fatores mutantes hereditários.
+**Detalhe 4:** A Noite da Tinta Queimada (outrora): Um ataque atribuído a piratas desconhecidos destruiu a Biblioteca Cartográfica Central do North Blue. Na verdade (Verdade Interna — ver MYS-004), foi uma operação encoberta de limpeza documental ligada à Mesa Alta dos Sete Portos para apagar coordenadas de três Ilhas Secretas e relatórios sobre fatores mutantes hereditários.
 **Detalhe 5:** Consolidação dos Equilíbrios: Para conter a escalada no Novo Mundo, consolidou-se o tripé institucional: Marinha/QG, os 7 assentos Shichibukai e a vigilância contra os 4 Imperadores Yonkou.
 <!-- dados: {"_col":"DB.eras","_ord":3,"id":"MEM-01V","order":4,"title":"§Título","span":"antes do tempo atual","mappedLoreEras":["era-05","era-06"],"summary":"§Resumo","details":["§Detalhe 1","§Detalhe 2","§Detalhe 3","§Detalhe 4","§Detalhe 5"]} -->
 

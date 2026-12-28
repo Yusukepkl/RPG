@@ -3014,7 +3014,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Atividades ilegais:** Leilões subterrâneos no Anel Zero (armas raras, mapas rasgados e boatos de frutas falsificadas).
 **Problemas sociais:** Endividamento predatório de estivadores e desigualdade brutal entre os anéis altos e as docas alagadiças.
 **Conflitos internos:** Disputa entre bancos tradicionais e novos financiadores que lucram com seguro de navios piratas.
-**Ameaças externas:** Pressão do Governo Mundial por listas de correntistas e infiltração de espiões de Yonkou.
+**Ameaças externas:** Pressão da Mesa Alta dos Sete Portos por listas de correntistas e infiltração de espiões de Yonkou.
 **História da região:** Em em antigos tratados, sediou o tratado que padronizou o B$. Em há algum tempo, abrigou o infame Incidente do Cais de Vidro.
 **Personagens relevantes:** NPC-002 (Verena Lacerda), NPC-006 (Kiko Ferraz, leiloeiro clandestino) e CHAR-001 (quando em trânsito comercial).
 [mestre] **Segredos locais:** O cofre central guarda um livro-caixa provando que um alto oficial naval financia piratas para justificar aumento de orçamento militar (MYS-005).
@@ -3117,7 +3117,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Vera**, operária de tinturaria. Quer fechar a fábrica velha antes que a água do poço mate mais criança no bairro. Segredo: viu homens pintados entrarem no depósito de cloro de madrugada e fingiu não ver pra proteger o filho.
 3. **Chico Lata**, sucateiro de tambor. Quer juntar prata pra comprar um barco limpo. Segredo: vendeu vinte tambores vazios sem perguntar por que o comprador não parava de rir.
 
-**Com poder.** **Coringa (obra: DC)** · Especialista/Sabotador · Arsenal do Vigilante (estágio 3, sabotagem, gás irritante e armadilhas) · rank B. Sem poder sobrenatural nenhum; compensa com armadilha pronta em cada porta e zero apreço pela própria pele.
+**Com poder.** **Osório Barroso (obra: DC)** · Especialista/Sabotador · Arsenal do Vigilante (estágio 3, sabotagem, gás irritante e armadilhas) · rank B. Sem poder sobrenatural nenhum; compensa com armadilha pronta em cada porta e zero apreço pela própria pele.
 
 **Conflito.** Três barcaças de água potável foram minadas com cilindros de gás no meio do canal, e o sabotador exige que o chefe da guarda solte dois presos na praça antes de a maré virar. Desarmar no barco arrisca explosão e veneno; ceder abre precedente pra cidade inteira virar refém.
 

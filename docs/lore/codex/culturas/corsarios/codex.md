@@ -87,7 +87,7 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 - **Akuma no Mi:** vistas como lenda nos Blues e mais presentes na Grand Line e no Novo Mundo, valendo milhões ou bilhões de `B$`. Existe **uma única cópia** de cada fruta natural por vez (renasce após a morte do usuário).
 - **Limite de uma fruta:** comer uma segunda mata na hora (exceção única e inexplicada: Hélio Barroso, por anomalia corporal própria).
 - **Ordem de raridade:** Paramecia → Zoan comum → Zoan Ancestral → Logia → **Zoan Mítica** (mais rara que Logia). Frutas artificiais (SMILE) têm sucesso de apenas um décimo; o resto perde o nado e fica preso a um sorriso permanente.
-- **Kairouseki:** mineral raríssimo e duro como diamante vindo de terras de artesãos, controlado em massa pela Marinha e pelo Governo Mundial (celas, algemas, redes e fundos de navios no Calm Belt).
+- **Kairouseki:** mineral raríssimo e duro como diamante vindo de terras de artesãos, controlado em massa pela Marinha e pela Mesa Alta dos Sete Portos (celas, algemas, redes e fundos de navios no Calm Belt).
 
 ## Quem afeta quem — Haki e Akuma no Mi
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à One Piece Wiki:
@@ -106,12 +106,12 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 | Félix Palheta | Capitão/Carismático | Paramecia (est. 2) | C | East Blue | Palhaço pirata que domina vilas costeiras. |
 | Kuro | Combatente/Lutador | — | C | East Blue | Ex-pirata disfarçado de mordomo planejando um golpe. |
 | Baltazar Ferro | Capitão/Brutamontes | — | C | East Blue | Frota grande, coragem pequena; armado até os dentes. |
-| Arlong | Capitão/Brutamontes | — (homem-peixe) | B | East Blue (topo) | Homem-peixe tirano de uma ilha do East Blue. |
+| Ramiro Salema | Capitão/Brutamontes | — (homem-peixe) | B | East Blue (topo) | Homem-peixe tirano de uma ilha do East Blue. |
 | Berenice Lacerda | Combatente/Espadachim | Haki (est. 1) | C | Grand Line (entrada) | Sargento que caça espadas famosas das mãos erradas. |
-| Smoker | Capitão/Combatente | Logia (est. 3) + Haki | A | Grand Line | Caçador de piratas da Marinha na entrada da Grand Line. |
-| Crocodile | Capitão/Estrategista | Logia (est. 4) | S | Grand Line | Corsário do governo conspirando por um reino do deserto. |
-| Bartholomew Kuma | Especialista/Combatente | Paramecia (est. 4) | S | Grand Line | Gigante calado a serviço do governo por motivos ocultos. |
-| Trafalgar Law | Capitão/Médico | Paramecia (est. 4) + Haki | S | Grand Line | Cirurgião pirata frio, sempre com plano longo. |
+| Álvaro Trindade | Capitão/Combatente | Logia (est. 3) + Haki | A | Grand Line | Caçador de piratas da Marinha na entrada da Grand Line. |
+| Severino Maltez | Capitão/Estrategista | Logia (est. 4) | S | Grand Line | Corsário do governo conspirando por um reino do deserto. |
+| Hermínio Galvão | Especialista/Combatente | Paramecia (est. 4) | S | Grand Line | Gigante calado a serviço do governo por motivos ocultos. |
+| Lúcio Alencar | Capitão/Médico | Paramecia (est. 4) + Haki | S | Grand Line | Cirurgião pirata frio, sempre com plano longo. |
 | Cássio Ventura | Capitão/Brutamontes | Paramecia (est. 4) + Haki | S | Grand Line | Capitão violento que atrai metal e briga. |
 
 ## Personagens — Céu, Homens-Peixe e Novo Mundo
@@ -122,22 +122,22 @@ Figuras de regiões especiais e do topo do Novo Mundo (fora da região-base, só
 | Teobaldo Cordeiro | Especialista/Tirano | Logia (est. 4) | S | Ilhas do Céu | Se diz deus numa ilha do céu e ouve tudo ali. |
 | Damião Sarmento | Timoneiro/Lutador | Homem-peixe + Haki (est. 4) | A | Ilha dos Homens-Peixe | Mestre de caratê homem-peixe, respeitado nos dois lados da Red Line. |
 | Marco | Médico/Combatente | Zoan (est. 5) + Haki | SS | Novo Mundo | Médico de ilha do Novo Mundo; ave de fogo curativa. |
-| Dracule Mihawk | Combatente/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Maior espadachim; vive só num castelo em ruínas. |
+| Dante Vasconcelos | Combatente/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Maior espadachim; vive só num castelo em ruínas. |
 | Aníbal Fagundes | Combatente/Lutador | Haki (est. 5) | SSS | Novo Mundo (QG) | Vice-almirante que recusa promoção. |
-| Shanks | Capitão/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Imperador que evita guerra quando pode. |
+| Rafael Monteiro | Capitão/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Imperador que evita guerra quando pode. |
 
 ## Personagens — Bando do Chapéu de Palha
 O bando é **neutro** com o capitão e cumpre os próprios marcos pelo relógio do oceano; o jogador nunca ocupa o lugar do Luffy. Estado inicial:
 
 | Personagem | Classe/Subclasse | Afinidade / Fruta | Rank inicial | Região inicial |
 |---|---|---|---|---|
-| Monkey D. Luffy | Capitão/Lutador | Zoan (borracha, est. 1) + Haki latente | D | East Blue (vila de moinhos) |
+| Mateus Fagundes | Capitão/Lutador | Zoan (borracha, est. 1) + Haki latente | D | East Blue (vila de moinhos) |
 | Tobias Caldas | Combatente/Espadachim | — (três espadas) | C | East Blue (base da Marinha, preso) |
-| Nami | Navegador/Meteorologista | — | D | East Blue (ilha sob Arlong) |
+| Nami | Navegador/Meteorologista | — | D | East Blue (ilha sob Ramiro Salema) |
 | Bartolomeu Teles | Combatente/Atirador | — | E | East Blue (vila de Syrup) |
-| Sanji | Cozinheiro/Combatente | — | C | East Blue (restaurante flutuante) |
+| Gael Resende | Cozinheiro/Combatente | — | C | East Blue (restaurante flutuante) |
 | Guto Esteves | Médico/Boticário | Zoan (est. 1) | D | Grand Line (ilha de inverno) |
-| Amália Silveira | Especialista/Arqueóloga | Paramecia (est. 3) | B | Grand Line (sob Crocodile) |
+| Amália Silveira | Especialista/Arqueóloga | Paramecia (est. 3) | B | Grand Line (sob Severino Maltez) |
 | Breno Cavalcante | Carpinteiro Naval/Inventor | — (ciborgue) | B | Grand Line (cidade de estaleiros) |
 | Valério Figueiredo | Músico/Espadachim | Paramecia (est. 2) | B | Grand Line (navio fantasma na névoa) |
 | Damião Sarmento | Timoneiro/Lutador | Homem-peixe + Haki | A | Ilha dos Homens-Peixe |

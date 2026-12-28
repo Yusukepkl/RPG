@@ -29,7 +29,7 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 **Pergunta:** Quem apagou os arquivos de expedição de Loguetown?
 **O que o público sabe:** Historiadores culpam um incêndio de armazém causado por vela esquecida na mesa de registros.
 **Fonte:** onepiece.fandom.com/wiki/Loguetown
-[mestre] **Verdade do autor:** Ordens discretas do Cipher Pol removeram rotas e relatos sobre navegadores que cruzaram o fundo sem escolta.
+[mestre] **Verdade do autor:** Ordens discretas dos Agentes do Selo Sem Letra removeram rotas e relatos sobre navegadores que cruzaram o fundo sem escolta.
 
 ## COR-MYS-05 — Onde fica a saída secreta dos níveis fundos de Impel Down?
 `mar: Grand Line · cultura: Corsários (One Piece) · coleção: CORSARIOS_MISTERIOS`

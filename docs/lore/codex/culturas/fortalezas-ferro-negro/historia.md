@@ -29,7 +29,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Numa noite sem lua sob neblina espessa, o antigo bando ruiu por ambição e traição irreparável.
 **Guerras e viradas:** Poucos conseguiram escapar vivos, carregando marcas antigas e juramentos silenciosos.
 **Quedas e cicatrizes:** O velho estandarte virou lenda dolorosa e alerta contra promessas fáceis de poder.
-**Figuras marcantes:** Roque Valente, Helena Padilha, Vítor Alcântara e o Cavaleiro da Caveira.
+**Figuras marcantes:** Roque Valente, Helena Padilha, Vítor Alcântara e o Cristóvão da Cinza.
 **Legado hoje:** A vigília constante de guerreiros errantes contra horrores ocultos atrás das fortalezas.
 **Fonte:** berserk.fandom.com/wiki/Eclipse
 

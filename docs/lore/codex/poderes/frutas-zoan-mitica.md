@@ -3,7 +3,7 @@
 ## fruta-hito-hito-no-mi-modelo-nika-gomu-gomu — Hito Hito no Mi, Modelo: Nika (Gomu Gomu)
 `tipo: Zoan Mítica · tier: SSS · preço: 5000000000 · coleção: FRUITS_CATALOG`
 **Nome:** Hito Hito no Mi, Modelo: Nika (Gomu Gomu)
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":0,"name":"§Nome","type":"Zoan Mítica","tier":"SSS","origin":"Canônica","owner":"Monkey D. Luffy (usuário original)","status":"Com usuário","bmPrice":5000000000,"rarity":"Quase única (evento raríssimo)"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":0,"name":"§Nome","type":"Zoan Mítica","tier":"SSS","origin":"Canônica","owner":"Mateus Fagundes (usuário original)","status":"Com usuário","bmPrice":5000000000,"rarity":"Quase única (evento raríssimo)"} -->
 
 ## fruta-tori-tori-no-mi-modelo-fenix — Tori Tori no Mi, Modelo: Fênix
 `tipo: Zoan Mítica · tier: SS · preço: 3600000000 · coleção: FRUITS_CATALOG`
@@ -624,11 +624,11 @@
 
 ## fruta-gomu-gomu-no-mi-hito-hito-nika — Gomu Gomu no Mi (Hito Hito: Nika)
 `tipo: Zoan Mítica · tier: SS · preço: 3500000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Corpo elástico e despertar lendário da libertação. (Cânone: Monkey D. Luffy). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Corpo elástico e despertar lendário da libertação. (Cânone: Mateus Fagundes). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
 **Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
 **traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":238,"name":"Gomu Gomu no Mi (Hito Hito: Nika)","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Monkey D. Luffy","price":3500000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":238,"name":"Gomu Gomu no Mi (Hito Hito: Nika)","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Mateus Fagundes","price":3500000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hito-hito-no-mi-modelo-daibutsu — Hito Hito no Mi, Modelo: Daibutsu
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`

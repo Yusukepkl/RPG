@@ -13,11 +13,11 @@
 - Blocos de até 300 palavras prontos para consulta rápida da IA narradora em campanha.
 
 ## Marco 1 — O Grande Torneio do Sino Dourado
-**Região:** East Blue (Porto do Sino Dourado e Ilhota do Casco de Tartaruga) · **Faixa de rank:** E–C · **Envolvidos:** **Mr. Satan** (civil), **Lídia Mesquita** (civil), **Ramiro Freitas** (C), **Débora Balbino** (C), **Sabino Calixto** (S, aposentado na plateia) e apostadores ligados às **Guildas de Caçadores**.
+**Região:** East Blue (Porto do Sino Dourado e Ilhota do Casco de Tartaruga) · **Faixa de rank:** E–C · **Envolvidos:** **Gervásio Balbino** (civil), **Lídia Mesquita** (civil), **Ramiro Freitas** (C), **Débora Balbino** (C), **Sabino Calixto** (S, aposentado na plateia) e apostadores ligados às **Guildas de Caçadores**.
 **Antes no mundo:** Início da campanha; a Liga dos Templos abre a edição mais rica do torneio costeiro com cápsulas de Lídia Mesquita como prêmio extra.
 **Sinais antes:** *Boato:* o campeão de palco prometeu quebrar vinte telhas sem suar no domingo. *Manchete:* "TORNEIO DO SINO DOURADO LOTA DOCAS DO EAST BLUE". *No porto:* faixas amarelas e bancas de apostas ocupam cada esquina do cais.
-**Sem o capitão:** Um bando armado tenta roubar o cofre e as cápsulas na final; Débora Balbino e Ramiro Freitas contêm os ladrões fora das câmeras enquanto Mr. Satan leva os aplausos e o torneio encerra limpo.
-**Outros 2 desfechos:** (1) A fraude de Mr. Satan vaza no jornal e o torneio perde patrocinadores no East Blue; (2) os ladrões levam as cápsulas de Lídia Mesquita, encarecendo engenhocas no mar azul.
+**Sem o capitão:** Um bando armado tenta roubar o cofre e as cápsulas na final; Débora Balbino e Ramiro Freitas contêm os ladrões fora das câmeras enquanto Gervásio Balbino leva os aplausos e o torneio encerra limpo.
+**Outros 2 desfechos:** (1) A fraude de Gervásio Balbino vaza no jornal e o torneio perde patrocinadores no East Blue; (2) os ladrões levam as cápsulas de Lídia Mesquita, encarecendo engenhocas no mar azul.
 **Entradas e preços:** *Ajudar:* proteger o cofre dos fundos com Débora Balbino, pagando pancadas e tempo. *Atrapalhar:* sabotar a chave de lutas para lucrar nas apostas, comprando briga com a Liga. *Lucrar:* vender comida e ingressos extras na fila, pagando multa se pego. *Assistir:* curtir a final da arquibancada.
 **O que muda depois:** A Liga dos Templos cresce em fama; Lídia Mesquita amplia oficinas de cápsulas no East Blue.
 
@@ -58,10 +58,10 @@
 **O que muda depois:** Danilo Castilho ganha respeito de veteranos do Novo Mundo; a milícia mecânica desaparece de vez do mapa.
 
 ## Marco 6 — A esfera das mil ilhas
-**Região:** Novo Mundo (Ilhas-Templo centrais e rotas abertas) · **Faixa de rank:** A–SSS · **Envolvidos:** **Léo Castilho** (SSS), **Vasco Caires** (SSS), **Danilo Castilho** (SS), **Zaren** (SS), **Mr. Satan** (pelo rádio/jornal) e tripulações de várias culturas.
+**Região:** Novo Mundo (Ilhas-Templo centrais e rotas abertas) · **Faixa de rank:** A–SSS · **Envolvidos:** **Léo Castilho** (SSS), **Vasco Caires** (SSS), **Danilo Castilho** (SS), **Zaren** (SS), **Gervásio Balbino** (pelo rádio/jornal) e tripulações de várias culturas.
 **Antes no mundo:** Marco 5 concluído; uma criatura antiga de ki corrompido desperta de um selo submarino e avança devorando ilhas sem parar.
 **Sinais antes:** *Boato:* mestres de todos os templos pediram que as pessoas levantem as mãos ao céu ao meio-dia. *Manchete:* "MESTRES DE KI PEDEM FORÇA DOS MARES CONTRA PRAGA ANTIGA". *No porto:* faíscas brancas sobem dos ombros de marinheiros que aceitam ceder um pouco de vigor.
-**Sem o capitão:** Vasco Caires segura a criatura até o limite enquanto Léo Castilho reúne a esfera coletiva com ajuda do clamor de Mr. Satan nos portos; a praga é apagada em clarão visível de três mares.
+**Sem o capitão:** Vasco Caires segura a criatura até o limite enquanto Léo Castilho reúne a esfera coletiva com ajuda do clamor de Gervásio Balbino nos portos; a praga é apagada em clarão visível de três mares.
 **Outros 2 desfechos:** (1) A esfera parte a criatura sem destruí-la de vez, obrigando a selá-la de volta no fundo; (2) a falta de adesão nos portos cobra baixas pesadas antes da vitória final.
 **Entradas e preços:** *Ajudar:* ceder vigor (ficando exausto por dois dias) ou segurar o cais para civis, ganhando respeito geral. *Atrapalhar:* sabotar os sinais de convocação, atraindo repúdio dos templos. *Lucrar:* vender provisões durante o pânico, pagando má fama. *Assistir:* acompanhar o clarão no horizonte.
 **O que muda depois:** A Liga dos Templos vive sua era de maior prestígio; a cooperação entre marinheiros e templos deixa marca duradoura no Novo Mundo.

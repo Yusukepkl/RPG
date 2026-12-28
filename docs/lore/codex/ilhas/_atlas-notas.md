@@ -42,7 +42,7 @@
 | 11 | Porto de Cobre | West Blue | Detetives | Sombra do Cais (B) | LOC-002 |
 | 12 | Oásis de Marfim | West Blue | Alquimia | Mateus Lins (C) | LOC-011 |
 | 13 | Baía da Gárgula | West Blue | Detetives | Selina Noemi Veloso / Noemi Veloso (B) |  |
-| 14 | Ilha do Gasômetro | West Blue | Detetives | Coringa (B) |  |
+| 14 | Ilha do Gasômetro | West Blue | Detetives | Osório Barroso (B) |  |
 | 15 | Porto das Tiras de Papel | West Blue | Conventos | Rina Ozawa (C) |  |
 | 16 | Cais do Boneco de Pedra | West Blue | Conventos | Gorobei (C) |  |
 | 17 | Ilha da Arena Branca | West Blue | Caçadores | Kazuo Yamada (B) |  |
@@ -72,13 +72,13 @@
 | 41 | Escarpa das Três Bibliotecas | Grand Line | Grimórios | Beatriz Alencar (B) | LOC-005 |
 | 42 | Atol de Cinza-Branca | Grand Line | Conventos | Haruki Nishi (A) | LOC-006 |
 | 43 | Refúgio de Raiz-Dura | Grand Line | Despertos | Davi Cardoso (B) | LOC-008 |
-| 44 | Porto da Fumaça Branca | Grand Line | Corsários | Smoker (A) |  |
+| 44 | Porto da Fumaça Branca | Grand Line | Corsários | Álvaro Trindade (A) |  |
 | 45 | Reino das Dunas de Areia Viva | Grand Line | Clãs de Selos | Nabil Darwish (S) |  |
 | 46 | Cidade das Águas e dos Estaleiros | Grand Line | Corsários | Breno Cavalcante (B) |  |
 | 47 | Torre do Truque e das Correntes | Grand Line | Caçadores | Estêvão Matos (A) |  |
 | 48 | Mosteiro da Geada de Verão | Grand Line | Lâmina Espiritual | Rukia Kuchiki (A) |  |
 | 49 | Encosta da Chama e do Veneno | Grand Line | Respiração | Gonçalo Lareira (S) |  |
-| 50 | Arquipélago dos Mangues de Resina | Grand Line | Corsários | Trafalgar Law (S) |  |
+| 50 | Arquipélago dos Mangues de Resina | Grand Line | Corsários | Lúcio Alencar (S) |  |
 | 51 | Porto das Bolhas Duplas (Entrada do Reino) | Ilha dos Homens-Peixe e recifes abissais | Corsários | Damião Sarmento (A) |  |
 | 52 | Recife do Coral Cantante | Ilha dos Homens-Peixe e recifes abissais | Corsários | Tenente-Guarda Ostin Arraia (B) |  |
 | 53 | Cúpula dos Esqueletos de Barco (Distrito Submerso) | Ilha dos Homens-Peixe e recifes abissais | Corsários | Bruto Tubarão-Martelo (A) |  |
@@ -101,7 +101,7 @@
 | 70 | Nuvem-Tempestade do Trovão Calado | Ilhas do Céu | Ki | Sentinela-Mestre Raiden Koga (S) |  |
 | 71 | Bastilha de Escória | Novo Mundo | Caçadores | Marechal de Doca Vítor Andrade (A) | LOC-010 |
 | 72 | Ilha da Fênix Azul (Vale das Cinzas Quentes) | Novo Mundo | Corsários | Marco (SS) |  |
-| 73 | Castelo das Sombras Partidas | Novo Mundo | Corsários | Dracule Mihawk (SSS) |  |
+| 73 | Castelo das Sombras Partidas | Novo Mundo | Corsários | Dante Vasconcelos (SSS) |  |
 | 74 | Arquipélago da Vila do Sol Selado | Novo Mundo | Clãs de Selos | Jiro Kagawa (SS) |  |
 | 75 | Porto do Infinito Calado | Novo Mundo | Conventos | Takumi Ogawa (SS) |  |
 | 76 | Fortaleza das Mil Pétalas e da Arena de Ferro | Novo Mundo | Lâmina Espiritual | Raizo Hori (SS) |  |
@@ -110,7 +110,7 @@
 | 79 | Atol do Ferro Vivo | Novo Mundo | Despertos | Salomão Peixoto (SSS) |  |
 | 80 | Cratera do Punho do Céu | Novo Mundo | Ki | Vasco Caires (SSS) |  |
 | 81 | Cidadela da Fenda Rubra | Portal do Inferno | Ferro Negro | Roque Valente (S) | LOC-007 |
-| 82 | Forte das Correntes Frias (Anel de Quarentena Norte) | Portal do Inferno | Corsários | Bartholomew Kuma (S) |  |
+| 82 | Forte das Correntes Frias (Anel de Quarentena Norte) | Portal do Inferno | Corsários | Hermínio Galvão (S) |  |
 | 83 | Escolho dos Sete Selos | Portal do Inferno | Conventos | Daisuke Taniguchi (S) |  |
 | 84 | Ilhota da Fornalha Solar (Bastião das Glicínias Negras) | Portal do Inferno | Respiração | Renato Remanso (S) |  |
 | 85 | Rocha do Sino de Cinza | Portal do Inferno | Lâmina Espiritual | Mestre Gen Shirasagi (S) |  |
@@ -122,7 +122,7 @@
 | 91 | Cais da Cinza Fria (Boca Inferior de Gl-013) | Inferno | Ferro Negro | Guardião Caído Baltazar Ferro-Frio (SS) |  |
 | 92 | Ilha do Altar dos Dedos Selados (Cripta do Rei) | Inferno | Conventos | Reizan (SSS) |  |
 | 93 | Prisão da Cadeira Negra (Muken das Profundezas) | Inferno | Lâmina Espiritual | Sadao Ueda (SSS) |  |
-| 94 | Ilha do Eclipse Sem Lua (Planície dos Apóstolos) | Inferno | Ferro Negro | Cavaleiro da Caveira (SSS) |  |
+| 94 | Ilha do Eclipse Sem Lua (Planície dos Apóstolos) | Inferno | Ferro Negro | Cristóvão da Cinza (SSS) |  |
 | 95 | Porto dos Barqueiros de Obsidiana (Mercado das Dívidas) | Inferno | Detetives | Lorde-Cobrador Malcor das Dívidas (SS) |  |
 | 96 | Ilha da Fornalha do Fogo Frio | Inferno | Respiração | Kagero da Cinza Branca (SS) |  |
 | 97 | Atol dos Afogados Sem Nome (Mar Morto Inferior) | Inferno | Lâmina Espiritual | Almirante-Fantasma Henrique "Vontade-Cega" Albuquerque (SS) |  |
@@ -197,7 +197,7 @@ Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dial
 Coisas que este documento não resolve sozinho, porque mexem em dado do jogo ou em outro doc:
 
 1. **Rank fora da faixa no códex.** Kuroda (`ANT-04`) é rank S e mora no North Blue (D–B). Kaori (`NPC-003`) é A no North Blue. Íris (`NPC-012`) é A no Portal (S–SS). Ou a faixa ganha exceção para antagonista e NPC do códex, ou o rank muda.
-2. **Personagens que se movem.** Kuma está num forte fixo, mas aparece nos marcos 14 e 15. O Cavaleiro da Caveira mora no Novo Mundo e aparece no Inferno. Precisam de regra de "aparição por evento".
+2. **Personagens que se movem.** Kuma está num forte fixo, mas aparece nos marcos 14 e 15. O Cristóvão da Cinza mora no Novo Mundo e aparece no Inferno. Precisam de regra de "aparição por evento".
 3. **Ilhas de marco.** Orange Town, Syrup, o país da Onda, Loguetown, o vizinho de Alabasta, Water 7, Sabaody, Skypiea, o Mirante e outras recebem marcos do Chapéu de Palha. O motor de marcos precisa saber em qual ilha cada um acontece.
 4. **Homens-Peixe.** A tabela de pesos diz 100% Corsários, mas o atlas tem presença de Despertos (55), Alquimia (56), Caçadores (59) e Lâmina (60). Proposta: 80/20 em vez de 100.
 5. **Novo Mundo sem ilha de Imperador.** O atlas não tem território de Imperador; falta ao menos uma ilha de cada um, ligada a `faccoes-e-bandos.md`.

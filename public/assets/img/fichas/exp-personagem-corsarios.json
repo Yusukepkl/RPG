@@ -17,7 +17,7 @@
   },
   {
     "id": "boa-hancock",
-    "nome": "Boa Hancock",
+    "nome": "Isadora Macedo",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Mulher alta de pele clara, cabelo preto liso muito comprido com franja reta e olhos escuros firmes. Veste túnica longa vermelha de gola alta com capa curta branca presa aos ombros e brincos dourados em espiral, mantendo queixo erguido e postura altiva sob arcadas de pedra clara junto ao mar turquesa de tarde.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "charlotte-linlin",
-    "nome": "Charlotte Linlin",
+    "nome": "Hortênsia Viana",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Mulher gigantesca e larga de pele clara, cabelo rosa comprido encaracolado, sorriso imenso e olhar arregalado. Veste vestido claro largo com rendas, chapéu bicorne negro com enfeites dourados e capa vermelha pesada sobre os ombros, erguendo uma taça grande de bebida diante de telhados doces coloridos sob céu nublado de fim de tarde.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "donquixote-doflamingo",
-    "nome": "Donquixote Doflamingo",
+    "nome": "Maurício Leal",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem muito alto e esguio de pele clara, cabelo loiro curto espetado, óculos escuros angulares de lente rosa-escura e sorriso largo provocador. Veste camisa clara justa sob enorme casaco de penas cor-de-rosa apoiado nos ombros largos, gesticulando com os dedos abertos no terraço de uma cidade ensolarada de pedra branca.",
