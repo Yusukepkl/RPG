@@ -348,180 +348,180 @@
 ## JT-2851 — Câmara das Profundezas (Raiton) — Forma 10
 `categoria: Kekkei Tōta · rank: SS · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Câmara das Profundezas (Raiton) — Forma 10
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Raiton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome quase toda a reserva de chakra de uma só vez e torra a pele dos antebraços até sair fumaça de sal.
+**Limite:** Pede três naturezas básicas amarradas no mesmo instante; em casco molhado de chuva, a descarga foge pela ferragem e frita quem estiver descalço.
+**Descrição:** Fecha uma caixa de faíscas azuladas em volta de um convés inteiro, moendo corrente, âncora e armadura até sobrar cheiro de ozônio e cinza fina. Só um braço bem treinado segura a tranca sem desmaiar no meio do clarão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2850,"id":"JT-2851","name":"§Nome","category":"Kekkei Tōta","rank":"SS","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2852 — Triângulo da Alvorada (Magnetismo) — Forma 7
 `categoria: Kekkei Tōta · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Triângulo da Alvorada (Magnetismo) — Forma 7
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Magnetismo (Jiton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Rasga o fôlego como uma noite inteira de remo contra a maré e deixa as mãos tremendo por dias, sem firmeza nem para atar um nó.
+**Limite:** Precisa unir três naturezas básicas em compasso exato; perto de carga grande de ferro bruto, o campo puxa junto prego, faca e canhão do próprio bando.
+**Descrição:** Traça três linhas de limalha no ar que torcem tudo o que leva metal entre elas, dobrando mastro chapeado e espada num único estalo seco. Em porto cheio, os carpinteiros cobram adiantado antes mesmo de o mar acalmar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2851,"id":"JT-2852","name":"§Nome","category":"Kekkei Tōta","rank":"SS","nature":"Magnetismo (Jiton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2853 — Torre da Lua Negra (Tempestade) — Forma 3
 `categoria: Kekkei Tōta · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Torre da Lua Negra (Tempestade) — Forma 3
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Tempestade (Ranton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esgota o pulmão e o chakra em segundos, deixando gosto de cobre na boca e zumbido que só vai embora na manhã seguinte.
+**Limite:** Exige sustentar três naturezas básicas ao mesmo tempo; em dia de ventania cruzada, o topo da coluna entorta e derruba chuva elétrica fora do alvo.
+**Descrição:** Ergue um tubo de água carregada e relâmpago do chão até a nuvem, varrendo tudo no caminho como um guincho fora de controle. O clarão deixa vela branca cinzenta e marujo contando os dedos para saber se ainda estão inteiros.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2852,"id":"JT-2853","name":"§Nome","category":"Kekkei Tōta","rank":"SS","nature":"Tempestade (Ranton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2854 — Prisma de Areia (Doton) — Forma 5
 `categoria: Kekkei Tōta · rank: S · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Doton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra um baque sério nos ombros e deixa as juntas moídas, pedindo descanso longo na rede depois de um único disparo.
+**Limite:** Demanda fundir três naturezas básicas sem piscar; em lama funda ou mar aberto sem rocha por perto, o molde afina antes de fechar as faces.
+**Descrição:** Junta terra seca, brita e vento cortante numa ponta fina que trinca muralha de pedra e parte pedra de cais como biscoito velho. A poeira que sobe atrás tapa a vista até de quem disparou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2853,"id":"JT-2854","name":"Prisma de Areia (Doton) — Forma 5","category":"Kekkei Tōta","rank":"S","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2855 — Matriz da Fênix (Suiton) — Forma 5
 `categoria: Kekkei Tōta · rank: SS · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Suiton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Seca a reserva inteira e arranca sangue do nariz, obrigando o autor a ser carregado para baixo do convés quando a água baixa.
+**Limite:** Só fecha quando três naturezas básicas giram juntas sem folga; fora do alcance de mar, lago ou cisterna cheia, o disparo morre pela metade.
+**Descrição:** Prende centenas de barris de água em camadas apertadas que disparam num único jato grosso, capaz de afundar casco reforçado e desmanchar doca de madeira. Quem sobrevive à pancada ainda precisa saber nadar no meio da espuma pesada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2854,"id":"JT-2855","name":"Matriz da Fênix (Suiton) — Forma 5","category":"Kekkei Tōta","rank":"SS","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2856 — Esfera do Dragão (Calor) — Forma 10
 `categoria: Kekkei Tōta · rank: SS · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Calor (Shakuton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desidrata o autor na hora, rachando os lábios e queimando as pontas dos dedos até não sentir mais o cabo da faca.
+**Limite:** Requer três naturezas básicas atadas no ponto exato; se soltar em recinto fechado ou porão sem saída, cozinha todo mundo que respira ali dentro.
+**Descrição:** Fecha uma bola branca de ar ressecado que suga a umidade de barril, corda e carne num raio largo, deixando a madeira torrada sem precisar acender labareda. No fim da luta, o cais parece deserto recém-varrido.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2855,"id":"JT-2856","name":"Esfera do Dragão (Calor) — Forma 10","category":"Kekkei Tōta","rank":"SS","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2857 — Anel do Crepúsculo (Tempestade) — Forma 3
 `categoria: Kekkei Tōta · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Anel do Crepúsculo (Tempestade) — Forma 3
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Tempestade (Ranton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa fôlego fundo e queima os nervos do braço dominante, obrigando a segurar o braço quieto até a dormência ceder.
+**Limite:** Pede o equilíbrio simultâneo de três naturezas básicas; chuva fraca ajuda, mas aguaceiro fechado espalha o feixe e derruba o alcance.
+**Descrição:** Solta uma meia-lua de faísca e névoa salgada que faz curva no ar para pegar quem se escondeu atrás de mastro ou pedra. Não arrasa uma ilha inteira, mas deixa o convés inimigo cheirando a lona chamuscada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2856,"id":"JT-2857","name":"§Nome","category":"Kekkei Tōta","rank":"S","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2858 — Câmara do Horizonte (Lava) — Forma 7
 `categoria: Kekkei Tōta · rank: SS · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Lava (Yōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Sobe uma febre violenta que dura até o outro dia e consome quase todo o chakra, com risco sério de queimar a própria garganta.
+**Limite:** Exige três naturezas básicas presas no mesmo compasso; em mar fundo o bastante, a crosta esfria depressa e vira pedra flutuante em vez de cerca.
+**Descrição:** Espalha paredes de rocha derretida e vapor acre ao redor do alvo, fechando a saída e transformando areia úmida em vidro negro cheio de bolha. Até barco longe do foco sente o cheiro de enxofre colar na camisa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2857,"id":"JT-2858","name":"Câmara do Horizonte (Lava) — Forma 7","category":"Kekkei Tōta","rank":"SS","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2859 — Matriz de Lava — Forma 3
 `categoria: Kekkei Tōta · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Dá dor de cabeça de arrancar dente e deixa a vista turva por um bom tempo, custando a noção exata de distância logo depois.
+**Limite:** Exige entrelaçar três naturezas básicas de controle fino; quem fecha os olhos e ouve só o vento ou o chacoalho das ondas quebra o laço mais cedo.
+**Descrição:** Monta uma teia fina de Yin que faz a cena inteira parecer coberta de cinza e brasa, bagunçando passo, tempo de defesa e mira do adversário. Enquanto o alvo tenta fugir de uma chama que não queima, o soco real entra livre.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2858,"id":"JT-2859","name":"Matriz de Lava — Forma 3","category":"Kekkei Tōta","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2860 — Anel do Redemoinho (Fūton) — Forma 8
 `categoria: Kekkei Tōta · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Seca a garganta e esfria as extremidades de tanto empurrar ar, pedindo um prato quente e sono antes de tentar de novo.
+**Limite:** Pede três naturezas básicas girando juntas; dentro de corredor estreito ou caverna sem corrente, a lâmina de ar perde giro rápido.
+**Descrição:** Envolve o alvo numa argola de rajadas cheias de areia miúda que rói couro, cabo de aço e vela grossa como pedra de amolar. Basta encostar mal para perder meio pano ou a ponta da lança.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2859,"id":"JT-2860","name":"Anel do Redemoinho (Fūton) — Forma 8","category":"Kekkei Tōta","rank":"S","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2861 — Cone da Fênix (Aço) — Forma 7
 `categoria: Kekkei Tōta · rank: S · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Aço (Kōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa no peito como se carregasse uma âncora de ferro nas costas e trava as panturrilhas logo depois do impacto.
+**Limite:** Precisa fundir três naturezas básicas sem desandar a liga; se o chakra oscilar no meio do molde, a chapa trinca e estilhaça para trás.
+**Descrição:** Dispara uma cunha chapeada de metal vivo que amassa escudo grosso e abre rombo limpo em porta de armazém. O barulho reverbera no porto feito sino rachado e espanta toda gaivota num raio de meia légua.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2860,"id":"JT-2861","name":"Cone da Fênix (Aço) — Forma 7","category":"Kekkei Tōta","rank":"S","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2862 — Torre do Corvo (Explosão) — Forma 3
 `categoria: Kekkei Tōta · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Explosão (Bakuton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Estoura a reserva de uma vez e racha os tímpanos do próprio autor se ele não proteger o rosto a tempo, podendo deixá-lo surdo por semanas.
+**Limite:** Requer três naturezas básicas alinhadas num único estopim; chuva grossa abafa o pó antes da detonação e reduz o estrago a fumaça preta.
+**Descrição:** Empilha anéis invisíveis de pressão que não fazem barulho até fechar o círculo, quando o estouro rasga o ar e joga telhado e barrica longe. Os pescadores acham que um vulcão acordou debaixo da praia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2861,"id":"JT-2862","name":"Torre do Corvo (Explosão) — Forma 3","category":"Kekkei Tōta","rank":"SS","nature":"Explosão (Bakuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2863 — Esfera do Trovão (Poeira) — Forma 6
 `categoria: Kekkei Tōta · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Poeira (Jinton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena o fôlego fundo e deixa o braço trêmulo e gelado, sem chance de emendar outra técnica pesada na mesma maré.
+**Limite:** Exige três naturezas básicas unidas em simetria; o alcance é curto e qualquer movimento brusco antes do fecho faz o desenho desmanchar.
+**Descrição:** Suspende um globo transparente do tamanho de uma barrica que transforma corrente, escotilha e rocha em farinha fina no ponto em que toca. Não sobra nem lasca de madeira para consertar depois.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2862,"id":"JT-2863","name":"Esfera do Trovão (Poeira) — Forma 6","category":"Kekkei Tōta","rank":"S","nature":"Poeira (Jinton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2864 — Matriz do Sul (Poeira) — Forma 5
 `categoria: Kekkei Tōta · rank: SS · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Poeira (Jinton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o autor exausto a ponto de apagar em pé, com febre seca e perda de força nas pernas até o sol virar duas vezes.
+**Limite:** Só nasce quando três naturezas básicas se encaixam com precisão absoluta; em cima de barreira que absorve energia, a rede perde o corte antes de fechar.
+**Descrição:** Desdobra uma grade fina e translúcida que corta o cais em quadrados iguais e mói tudo dentro deles até virar pó solto que o vento carrega. Uma única passada bem posta apaga um forte de pedra sem deixar tijolo inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2863,"id":"JT-2864","name":"Matriz do Sul (Poeira) — Forma 5","category":"Kekkei Tōta","rank":"SS","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2865 — Prisma de Pólvora (Katon) — Forma 7
 `categoria: Kekkei Tōta · rank: SS · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Katon) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima quase todo o chakra e resseca as pálpebras e a língua, deixando o corpo mole e com sede de beber um barril inteiro.
+**Limite:** Requer três naturezas básicas fechadas no mesmo fôlego; contra maré alta ou rajada úmida bem no início do preparo, o miolo se apaga antes de morder o ar.
+**Descrição:** Abre uma caixa de fogo branco tão claro que tira a vista de quem encara sem chapéu, e logo escorre língua de brasa capaz de engolir um cais inteiro. Até pedra molhada estala com a quentura que sobe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2864,"id":"JT-2865","name":"Prisma de Pólvora (Katon) — Forma 7","category":"Kekkei Tōta","rank":"SS","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2866 — Matriz do Redemoinho (Tufão) — Forma 6
 `categoria: Kekkei Tōta · rank: SS · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Tufão (Taifū)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Rasga o fôlego e provoca tontura violenta por horas, deixando o praticante sem equilíbrio nem para andar numa prancha parada.
+**Limite:** Demanda três naturezas básicas amarradas num mesmo giro; vento real muito forte fora do compasso entorta os braços da grade e arrasta aliado junto.
+**Descrição:** Cruza cinco redemoinhos estreitos numa mesma malha que levanta tonel, bote e canhão pequeno do chão, girando tudo até jogar no mar. Depois que baixa, não sobra vela limpa num porto inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2865,"id":"JT-2866","name":"Matriz do Redemoinho (Tufão) — Forma 6","category":"Kekkei Tōta","rank":"SS","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2867 — Matriz de Chumbo (Chama) — Forma 4
 `categoria: Kekkei Tōta · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Chama (Enton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arrebenta os vasos dos olhos e seca a reserva de chakra até o fundo, forçando o praticante a vendar o rosto no escuro por vários dias.
+**Limite:** Pede três naturezas básicas juntas sem hesitar; a labareda pega mal em chapa de vidro grosso ou terra molhada em excesso e demora para apagar sozinha.
+**Descrição:** Ergue ripas baixas de chama espessa que grudam na madeira feito alcatrão quente e consomem até lenha molhada pela chuva. O truque real está em recuar antes que o próprio vento traga a quentura de volta para a cara.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2866,"id":"JT-2867","name":"Matriz de Chumbo (Chama) — Forma 4","category":"Kekkei Tōta","rank":"SS","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2868 — Anel da Lua Negra (Fūton) — Forma 10
 `categoria: Kekkei Tōta · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra um esforço severo dos pulmões e deixa os dedos dormentes de frio, encerrando a briga do autor se o corte não resolver rápido.
+**Limite:** Requer três naturezas básicas fundidas num único passo; contra quem veste blindagem muito espessa e firma o pé na pedra, o giro apenas empurra e lasca a borda.
+**Descrição:** Lança uma argola baixa e fina de ar prensado que passa rente às tábuas e decepa cabo, remo e escora antes que alguém note o zunido. O vento de sobra ainda arranca o chapéu de metade da tripulação.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2867,"id":"JT-2868","name":"Anel da Lua Negra (Fūton) — Forma 10","category":"Kekkei Tōta","rank":"S","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2869 — Esfera do Vendaval — Forma 5
 `categoria: Kekkei Tōta · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Espaço-Tempo) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Tira o chão da cabeça e faz o autor vomitar sangue logo ao desfazer o giro, pedindo dias de cama sem olhar para onda nenhuma.
+**Limite:** Exige três naturezas básicas atadas no ponto cego da respiração; basta errar um dedo da marcação para deslocar a carga para dentro de uma parede ou para o meio do mar.
+**Descrição:** Fecha uma curva invisível em redor de um barco médio ou de um grupo inteiro e despeja tudo a centenas de braças dali, sem passar pela água do meio. Quem chega vomita o almoço e jura que a ilha andou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2868,"id":"JT-2869","name":"Esfera do Vendaval — Forma 5","category":"Kekkei Tōta","rank":"SS","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2870 — Cone do Horizonte (Cristal) — Forma 7
 `categoria: Kekkei Tōta · rank: S · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Cristal (Shōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Resseca a garganta e corta as palmas quando o excesso vaza para fora, pedindo curativo limpo e água doce na volta.
+**Limite:** Exige três naturezas básicas bem dosadas; uma pancada forte de som grave ou tremor na pedra abaixo trinca a ponta antes do choque.
+**Descrição:** Projeta um bico translúcido e facetado que atravessa madeira dupla e trava porta de cais como cunha de carpinteiro. Quando alguém consegue quebrar, vira chuva de caco fino que não perdoa pé descalço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2869,"id":"JT-2870","name":"Cone do Horizonte (Cristal) — Forma 7","category":"Kekkei Tōta","rank":"S","nature":"Cristal (Shōton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2871 — Esfera do Lobo (Gelo) — Forma 5
 `categoria: Kekkei Tōta · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Gelo (Hyōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Abaixa o calor do próprio corpo a ponto de roxear as unhas e travar o maxilar, deixando quem executa perto de apagar no frio.
+**Limite:** Exige unir três naturezas básicas sem deixar a umidade se soltar; em cais seco de verão tórrido, o domo derrete rápido e vira neblina escorregadia.
+**Descrição:** Envolve um trecho inteiro de mar ou doca numa casca grossa de gelo branco-esverdeado que segura quilha, leme e remo no lugar num piscar de olhos. Soltar barco dali exige picareta, água quente e paciência de velho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2870,"id":"JT-2871","name":"Esfera do Lobo (Gelo) — Forma 5","category":"Kekkei Tōta","rank":"SS","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2872 — Cone de Lava (Doton) — Forma 4
 `categoria: Kekkei Tōta · rank: S · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Doton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima as costas das mãos e pesa nos joelhos, obrigando o autor a sentar no caixote mais perto assim que o pó abaixa.
+**Limite:** Precisa segurar três naturezas básicas sem perder a liga; chuva pesada endurece a casca por fora e reduz o impacto a uma pedra morna.
+**Descrição:** Vomita uma cunha de rocha funda e avermelhada que corre em linha reta pelo cais, partindo barrica e abrindo sulco raso no lajedo. Mesmo fria, a faixa de pedra serve de obstáculo até alguém quebrar a marreta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2871,"id":"JT-2872","name":"Cone de Lava (Doton) — Forma 4","category":"Kekkei Tōta","rank":"S","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2873 — Feixe da Neblina — Forma 6
 `categoria: Kekkei Tōta · rank: SS · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome quase toda a energia do corpo de uma vez só e deixa o autor com os músculos travados, incapaz até de erguer uma caneca.
+**Limite:** Pede três naturezas básicas costuradas em plena luz; em breu completo ou neblina espessa demais, a linha perde força mais rápido do que o esperado.
+**Descrição:** Estica uma faixa reta e grossa de Yang puro que empurra navio pequeno de volta para o largo e racha escotilha fechada como aríete branco. Não deixa cheiro de queimado, só madeira dobrada para dentro e tripulação tonta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2872,"id":"JT-2873","name":"Feixe da Neblina — Forma 6","category":"Kekkei Tōta","rank":"SS","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2874 — Prisma do Vendaval — Forma 5
 `categoria: Kekkei Tōta · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Embaralha a memória curta por horas e deixa a nuca latejando firme, cobrando silêncio e água fresca depois do uso.
+**Limite:** Requer três naturezas básicas afinadas com precisão; quem se orienta por dor, corda esticada ou toque direto escapa antes da segunda volta.
+**Descrição:** Abre faces invisíveis de Yin em volta do alvo que viram esquerda em direita e fazem o convés parecer inclinar sem uma onda sequer. Metade da briga termina com o inimigo tropeçando no próprio balde.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2873,"id":"JT-2874","name":"Prisma do Vendaval — Forma 5","category":"Kekkei Tōta","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2875 — Cone de Cristal (Magnetismo) — Forma 6
 `categoria: Kekkei Tōta · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige domínio simultâneo de três naturezas básicas.
-**Descrição:** Técnica de Kekkei Tōta (Magnetismo (Jiton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa os braços pesados e dormentes, puxando cãibra funda até o pulso quando o campo se desfaz de uma só vez.
+**Limite:** Exige três naturezas básicas sem desvio; em chão só de madeira sem prego nem pó metálico por perto, o disparo sai ralo e desmancha no ar.
+**Descrição:** Aspira ferro solto, poeira de oficina e caco de moeda para fora do chão e cospe tudo num jato estreito que crava igual chumbo grosso em tabuado. O carpinteiro chora olhando os pregos do cais fugindo sozinhos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2874,"id":"JT-2875","name":"Cone de Cristal (Magnetismo) — Forma 6","category":"Kekkei Tōta","rank":"S","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2876 — Triângulo de Sangue — Forma 5

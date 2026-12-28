@@ -1,0 +1,130 @@
+{
+  "lote": 28,
+  "nomes": {
+    "JT-2851": {
+      "nome": "Cofre do Raio Preso",
+      "trocar": [],
+      "antigo": "Câmara das Profundezas (Raiton) — Forma 10"
+    },
+    "JT-2852": {
+      "nome": "Esquadro da Bússola Morta",
+      "trocar": [],
+      "antigo": "Triângulo da Alvorada (Magnetismo) — Forma 7"
+    },
+    "JT-2853": {
+      "nome": "Coluna de Chumbo e Trovão",
+      "trocar": [],
+      "antigo": "Torre da Lua Negra (Tempestade) — Forma 3"
+    },
+    "JT-2854": {
+      "nome": "Cunha de Cascalho Vivo",
+      "trocar": [],
+      "antigo": "Prisma de Areia (Doton) — Forma 5"
+    },
+    "JT-2855": {
+      "nome": "Morteiro de Água Chumbada",
+      "trocar": [],
+      "antigo": "Matriz da Fênix (Suiton) — Forma 5"
+    },
+    "JT-2856": {
+      "nome": "Fornalha do Sol Encurralado",
+      "trocar": [],
+      "antigo": "Esfera do Dragão (Calor) — Forma 10"
+    },
+    "JT-2857": {
+      "nome": "Arco de Galerna Quebrada",
+      "trocar": [],
+      "antigo": "Anel do Crepúsculo (Tempestade) — Forma 3"
+    },
+    "JT-2858": {
+      "nome": "Crisol da Baía Fervente",
+      "trocar": [],
+      "antigo": "Câmara do Horizonte (Lava) — Forma 7"
+    },
+    "JT-2859": {
+      "nome": "Trama do Olho Apagado",
+      "trocar": [],
+      "antigo": "Matriz de Lava — Forma 3"
+    },
+    "JT-2860": {
+      "nome": "Cinta de Vento Esmeril",
+      "trocar": [],
+      "antigo": "Anel do Redemoinho (Fūton) — Forma 8"
+    },
+    "JT-2861": {
+      "nome": "Bigorna de Ponta Cega",
+      "trocar": [],
+      "antigo": "Cone da Fênix (Aço) — Forma 7"
+    },
+    "JT-2862": {
+      "nome": "Pilha de Pólvora Muda",
+      "trocar": [],
+      "antigo": "Torre do Corvo (Explosão) — Forma 3"
+    },
+    "JT-2863": {
+      "nome": "Orbe do Pó Limpo",
+      "trocar": [],
+      "antigo": "Esfera do Trovão (Poeira) — Forma 6"
+    },
+    "JT-2864": {
+      "nome": "Rede de Cinza Bruta",
+      "trocar": [],
+      "antigo": "Matriz do Sul (Poeira) — Forma 5"
+    },
+    "JT-2865": {
+      "nome": "Lanterna de Breu Branco",
+      "trocar": [],
+      "antigo": "Prisma de Pólvora (Katon) — Forma 7"
+    },
+    "JT-2866": {
+      "nome": "Grade de Vento Atravessado",
+      "trocar": [],
+      "antigo": "Matriz do Redemoinho (Tufão) — Forma 6"
+    },
+    "JT-2867": {
+      "nome": "Cerca de Breu Ardente",
+      "trocar": [],
+      "antigo": "Matriz de Chumbo (Chama) — Forma 4"
+    },
+    "JT-2868": {
+      "nome": "Roda de Rajada Curta",
+      "trocar": [],
+      "antigo": "Anel da Lua Negra (Fūton) — Forma 10"
+    },
+    "JT-2869": {
+      "nome": "Bolha de Passo Torto",
+      "trocar": [],
+      "antigo": "Esfera do Vendaval — Forma 5"
+    },
+    "JT-2870": {
+      "nome": "Bico de Quartzo Bruto",
+      "trocar": [],
+      "antigo": "Cone do Horizonte (Cristal) — Forma 7"
+    },
+    "JT-2871": {
+      "nome": "Câmara de Geada Salgada",
+      "trocar": [],
+      "antigo": "Esfera do Lobo (Gelo) — Forma 5"
+    },
+    "JT-2872": {
+      "nome": "Espora de Basalto Quente",
+      "trocar": [],
+      "antigo": "Cone de Lava (Doton) — Forma 4"
+    },
+    "JT-2873": {
+      "nome": "Vara de Luz Pesada",
+      "trocar": [],
+      "antigo": "Feixe da Neblina — Forma 6"
+    },
+    "JT-2874": {
+      "nome": "Vidraça de Juízo Torto",
+      "trocar": [],
+      "antigo": "Prisma do Vendaval — Forma 5"
+    },
+    "JT-2875": {
+      "nome": "Funil de Limalha Viva",
+      "trocar": [],
+      "antigo": "Cone de Cristal (Magnetismo) — Forma 6"
+    }
+  }
+}
