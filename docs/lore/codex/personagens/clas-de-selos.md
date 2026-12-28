@@ -25,208 +25,208 @@
 
 ## CAN-KONOHAMARU-SARUTOBI — Konohamaru Sarutobi
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: E · região: North Blue · coleção: NPC_BANK`
-**Papel:** Aprendiz barulhento de uma vila de selos.
+**Papel:** Aprendiz barulhento de uma enseada de selos.
 **Voz (lore nova):**
-Rank: E · Região: North Blue · Papel: Aprendiz barulhento de uma vila de selos.
-**Jeito:** Frases apressadas e cheias de entusiasmo; ritmo saltado, puxando desafios, treino e respeito de veteranos.
-**Gesto:** Ajeita o cachecol longo e apoia as mãos na cintura.
-**Quer / Evita:** Provar que já merece trabalho sério / ser tratado como criança de recado.
-**Trato:** Desconhecido: testa para ver se é forte. Aliado: corre para ajudar. Inimigo: encara mesmo em desvantagem.
-- "Ei, você chegou de barco hoje? Me mostra um golpe bom aí que eu já consigo acompanhar!"
-- "Não me chama de moleque só porque ainda erro dois selos. Na próxima semana eu passo os veteranos!"
+Rank: E · Região: North Blue · Papel: Aprendiz barulhento de uma enseada de selos.
+**Jeito:** Fala atropelada e cheia de gana; pula de assunto puxando treino, aposta de corrida e atenção dos mais velhos.
+**Gesto:** Reaperta o lenço curto no antebraço direito e apoia o pé em cima do barril vazio.
+**Quer / Evita:** Provar que já aguenta serviço pesado no trapiche / carregar embrulho fácil feito garoto de recado.
+**Trato:** Desconhecido: desafia logo pra ver se bate forte. Aliado: corre na frente sem pensar. Inimigo: encara mesmo perdendo no tamanho.
+- "Encostou hoje na barra? Me mostra um passo decente aí que eu já erro metade menos que ontem."
+- "Me chama de garoto só porque ainda tropeço em dois selos. Mês que vem eu passo os veteranos do píer."
 <!-- dados: {"_col":"NPC_BANK","_ord":25,"id":"CAN-KONOHAMARU-SARUTOBI","name":"Konohamaru Sarutobi","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"E","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-HAKU — Haku
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
-**Papel:** Fiel a um único mestre; agulhas e espelhos de gelo.
+**Papel:** Fiel a um único patrão; lascas de geada e laço de nevoeiro.
 **Voz (lore nova):**
-Rank: C · Região: North Blue · Papel: Fiel a um único mestre; agulhas e espelhos de gelo.
-**Jeito:** Frases suaves, longas e educadas; ritmo calmo de neve caindo, puxando dever, ervas e afeto.
-**Gesto:** Abaixa os olhos e junta as mãos dentro das mangas.
-**Quer / Evita:** Proteger Zabuza a qualquer custo / falar do próprio desejo fora da lealdade.
-**Trato:** Desconhecido: gentil e prestativo. Aliado: cuida em silêncio. Inimigo: pede desculpa antes de atacar.
-- "Se procura raiz contra febre, colhi um maço perto da ponte. A neblina aqui castiga quem chega sem agasalho."
-- "Não tenho raiva de você, capitão. Apenas não posso deixá-lo atravessar enquanto meu mestre precisar de mim."
+Rank: C · Região: North Blue · Papel: Fiel a um único patrão; lascas de geada e laço de nevoeiro.
+**Jeito:** Fala macia, pausada e bem-educada como neblina fina; puxa dever, raiz medicinal e calma antes do corte.
+**Gesto:** Cruza os dedos dentro das mangas compridas e inclina o rosto um pouco pro lado ao ouvir.
+**Quer / Evita:** Cobrir as costas de Zabuza Momochi custe o que custar / admitir o que quer fora dessa dívida.
+**Trato:** Desconhecido: cordial e prestativo. Aliado: traz remédio sem dizer nada. Inimigo: pede licença antes de fechar o cerco.
+- "Separei raiz contra febre perto do dique. Esse vento do norte derruba quem desce do barco sem agasalho."
+- "Não guardo raiva de você, capitão. Só não posso abrir passagem enquanto meu patrão precisar de mim inteiro."
 <!-- dados: {"_col":"NPC_BANK","_ord":26,"id":"CAN-HAKU","name":"Haku","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
 
 ## CAN-ZABUZA-MOMOCHI — Zabuza Momochi
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
-**Papel:** Espadachim desertor da névoa, mercenário caro.
+**Papel:** Espadachim desertor da névoa; mercenário de tabela cara.
 **Voz (lore nova):**
-Rank: B · Região: North Blue · Papel: Espadachim desertor da névoa, mercenário caro.
-**Jeito:** Frases secas, cortantes e cínicas; ritmo lento, puxando preço, névoa e sobrevivência sem ilusão.
-**Gesto:** Ajusta as faixas sobre a boca e firma a espada larga nas costas.
-**Quer / Evita:** Dinheiro para financiar sua causa / demonstrar qualquer apego em voz alta.
-**Trato:** Desconhecido: mede valor em moedas. Aliado: cobra silêncio e serviço. Inimigo: avança sem discurso longo.
-- "Fala quanto paga e quem precisa cair. O resto é conversa de gente que nunca dormiu no gelo."
-- "Na neblina grossa você só ouve o próprio medo. Se tremer a mão agora, nem puxa o aço."
+Rank: B · Região: North Blue · Papel: Espadachim desertor da névoa; mercenário de tabela cara.
+**Jeito:** Fala seca, rouca e sem enfeite; mede gente em moeda, neblina e chance de sair inteiro da emboscada.
+**Gesto:** Passa o polegar pela cicatriz no queixo e ajeita o cutelo pesado de abordagem nas costas.
+**Quer / Evita:** Juntar prata bastante pra bancar a própria gente / deixar escapar qualquer afeto em voz alta.
+**Trato:** Desconhecido: quer saber quanto tem na bolsa. Aliado: cobra silêncio e serviço direito. Inimigo: ataca sem aviso longo.
+- "Diz o valor na mesa e quem tem que ir ao chão. Discurso bonito é coisa de quem nunca dormiu no gelo."
+- "Na neblina fechada você só ouve o próprio fôlego. Se a mão tremer agora, nem puxa o ferro."
 <!-- dados: {"_col":"NPC_BANK","_ord":27,"id":"CAN-ZABUZA-MOMOCHI","name":"Zabuza Momochi","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-IRUKA-UMINO — Iruka Umino
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 2 · rank: D · região: North Blue · coleção: NPC_BANK`
-**Papel:** Professor de academia que protege os órfãos da vila.
+**Papel:** Mestre de escola costeira que segura os órfãos longe de mau negócio.
 **Voz (lore nova):**
-Rank: D · Região: North Blue · Papel: Professor de academia que protege os órfãos da vila.
-**Jeito:** Frases calorosas e firmes; ritmo paciente, puxando disciplina e cuidado.
-**Gesto:** Coça a cicatriz no nariz e segura uma pilha de cadernos.
-**Quer / Evita:** Manter os alunos vivos e fora de contratos sujos / reviver a perda da família.
-**Trato:** Desconhecido: protetor. Aliado: oferece sopa. Inimigo: defende os alunos.
-- "Se quiser conversar com os aprendizes, passa por mim primeiro. Aqui ninguém recruta garoto com promessa fácil."
-- "Acertar o selo exige calma, não pressa. Senta aí que sobrou caldo quente da cozinha da escola."
+Rank: D · Região: North Blue · Papel: Mestre de escola costeira que segura os órfãos longe de mau negócio.
+**Jeito:** Voz quente, firme e paciente; fala de rotina, erro consertado e cuidado com quem ainda tá crescendo.
+**Gesto:** Limpa o pó de giz na barra da camisa e amarra o livro de chamada com barbante de sisal.
+**Quer / Evita:** Ver os alunos vivos e fora de contrato podre / remexer no dia em que perdeu a própria família.
+**Trato:** Desconhecido: fecha a porta pros espertos. Aliado: divide sopa quente. Inimigo: planta o pé na frente dos aprendizes.
+- "Quer falar com os garotos? Passa antes na minha mesa. Ninguém recruta aluno meu com promessa de moeda fácil."
+- "Selo bom sai na calma, não no berro. Senta ali que sobrou caldo de peixe na panela da escola."
 <!-- dados: {"_col":"NPC_BANK","_ord":28,"id":"CAN-IRUKA-UMINO","name":"Iruka Umino","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","especialista"]} -->
 
 ## CAN-HINATA-HYUGA — Hinata Hyuga
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Herdeira tímida de um clã de olhos que veem o chakra.
+**Papel:** Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Herdeira tímida de um clã de olhos que veem o chakra.
-**Jeito:** Frases baixas e pausadas que firmam na crise; puxa cuidado e perseverança.
-**Gesto:** Encosta as pontas dos indicadores e desvia o olhar.
-**Quer / Evita:** Honrar seu próprio caminho sem endurecer o coração / falar das cobranças pesadas do clã.
-**Trato:** Desconhecido: cortês e atenta. Aliado: observa ferimentos ocultos. Inimigo: postura reta e guarda fechada.
-- "Desculpe atrapalhar, o fluxo perto do armazém norte está estranho. Talvez seja bom olhar antes de ancorar."
-- "Não gosto de briga, mas não vou recuar se vocês tentarem ferir quem está atrás de mim."
+Rank: B · Região: Grand Line · Papel: Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
+**Jeito:** Fala baixa e cuidadosa que vira pedra na hora ruim; puxa atenção ao detalhe, respeito e fôlego firme.
+**Gesto:** Alisa a dobra da manga de linho e firma os pés sem tirar o olho do ponto onde o ar ondula.
+**Quer / Evita:** Seguir o próprio passo sem perder a calma / ouvir as cobranças antigas da casa onde nasceu.
+**Trato:** Desconhecido: educada e observadora. Aliado: nota ferida escondida. Inimigo: fecha a guarda sem piscar.
+- "Com licença, o fluxo perto da doca norte tá torcido. Vale olhar antes de soltar a âncora."
+- "Não procuro briga no porto. Ainda assim, não saio daqui se mexerem com quem tá atrás de mim."
 <!-- dados: {"_col":"NPC_BANK","_ord":29,"id":"CAN-HINATA-HYUGA","name":"Hinata Hyuga","aliases":[],"gender":"f","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ROCK-LEE — Rock Lee
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Não molda chakra; vence por treino e portões do corpo.
+**Papel:** Não molda chakra; vence no calo, na corrida e na força do corpo.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Não molda chakra; vence por treino e portões do corpo.
-**Jeito:** Frases diretas, formais e cheias de ardor; ritmo cadenciado de contagem, puxando esforço, suor e disciplina.
-**Gesto:** Ergue o polegar com os olhos arregalados e dá dois pulos no lugar.
-**Quer / Evita:** Superar talento nato com treino diário / inventar desculpa quando falha.
-**Trato:** Desconhecido: cumprimenta com respeito sincero. Aliado: chama para correr. Inimigo: encara com espírito limpo.
-- "Se hoje não consigo quebrar essa pedra em cem golpes, faço duzentos amanhã! Quer aquecer comigo no cais?"
-- "Não preciso de truque de selo para ficar de pé. Vamos ver se sua guarda aguenta velocidade pura."
+Rank: B · Região: Grand Line · Papel: Não molda chakra; vence no calo, na corrida e na força do corpo.
+**Jeito:** Frases limpas, formais e empolgadas; conta repetição em voz alta e fala de suor, disciplina e pé no chão.
+**Gesto:** Dá um tapa seco nas tiras de pano das canelas e bate o calcanhar duas vezes nas tábuas.
+**Quer / Evita:** Alcançar quem nasceu com dom na base da rotina diária / inventar desculpa quando erra um passo.
+**Trato:** Desconhecido: saúda com respeito reto. Aliado: chama pra correr na praia. Inimigo: cai dentro sem jogo sujo.
+- "Se o tronco não racha hoje, racha amanhã depois da corrida da maré baixa. Topa aquecer no trapiche?"
+- "Não preciso de truque de selo pra ficar em pé. Segura firme e vê se sua guarda acompanha."
 <!-- dados: {"_col":"NPC_BANK","_ord":30,"id":"CAN-ROCK-LEE","name":"Rock Lee","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-SHIKAMARU-NARA — Shikamaru Nara
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Estrategista preguiçoso que prende inimigos na sombra.
+**Papel:** Estrategista sossegado que laça o alvo pela sombra no chão.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Estrategista preguiçoso que prende inimigos na sombra.
-**Jeito:** Frases curtas, arrastadas e cheias de suspiros; ritmo lento, puxando problemas evitáveis, nuvens e jogadas seguintes.
-**Gesto:** Coça a nuca olhando para o céu antes de responder.
-**Quer / Evita:** Resolver tudo com o menor esforço possível / assumir comando quando há gente demais gritando.
-**Trato:** Desconhecido: avalia saídas e sombras. Aliado: monta o plano inteiro. Inimigo: prende antes de explicar.
-- "Que trabalheira... Se você der mais dois passos para a esquerda, entra na sombra do poste e a conversa acaba."
-- "Não precisa correr. Já fechei as três rotas de fuga do cais enquanto você escolhia o discurso."
+Rank: B · Região: Grand Line · Papel: Estrategista sossegado que laça o alvo pela sombra no chão.
+**Jeito:** Fala curta, arrastada e cheia de suspiro; calcula atalho, problema que dá pra evitar e erro antes da hora.
+**Gesto:** Empurra uma pedrinha com a ponta da bota até a linha de giz e olha a sombra dos postes no cais.
+**Quer / Evita:** Encerrar a encrenca com metade do trabalho / herdar chefia numa doca onde todo mundo grita.
+**Trato:** Desconhecido: lê as saídas e a luz. Aliado: arma o plano em três linhas. Inimigo: prende antes de explicar.
+- "Que preguiça... Mais dois passos pro lado e seu pé entra na sombra do guindaste. Daí acaba a conversa."
+- "Não adianta correr pro trapiche leste. Já fechei as três saídas enquanto você escolhia a ameaça."
 <!-- dados: {"_col":"NPC_BANK","_ord":31,"id":"CAN-SHIKAMARU-NARA","name":"Shikamaru Nara","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-KAKASHI-HATAKE — Kakashi Hatake
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Mestre de equipe que copia técnicas alheias.
+**Papel:** Mestre de grupo veterano que copia truques e selos alheios de olho vivo.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Mestre de equipe que copia técnicas alheias.
-**Jeito:** Frases relaxadas que ficam afiadas em alerta; puxa grupo e desculpas.
-**Gesto:** Fecha um livrinho gasto e guarda no colete.
-**Quer / Evita:** Proteger companheiros e evitar tragédias repetidas / falar dos túmulos que visita sozinho.
-**Trato:** Desconhecido: sorriso preguiçoso sob a máscara. Aliado: confia e cobre falhas. Inimigo: olho frio e leitura imediata.
-- "Desculpa a demora, um gato preto atravessou a ponte e tive que dar a volta. Então, qual é o problema?"
-- "Quem abandona companheiro por dinheiro não dura dois mares. Pensa bem antes de sacar essa lâmina."
+Rank: S · Região: Grand Line · Papel: Mestre de grupo veterano que copia truques e selos alheios de olho vivo.
+**Jeito:** Fala mole e cheia de desculpa boba até o caldo entornar; vira frio e preciso quando o bando corre risco.
+**Gesto:** Mastiga um talo de canela, passa a mão no cabelo grisalho curto e aperta a fivela da mochila.
+**Quer / Evita:** Voltar pro porto com toda a equipe inteira / passar perto do paredão onde deixou nomes gravados.
+**Trato:** Desconhecido: sorri torto e observa. Aliado: cobre a falha sem dar lição comprida. Inimigo: corta o ritmo no primeiro golpe.
+- "Cheguei atrasado porque uma carroça de peixe tombou na rampa. Agora conta curto: quem trancou a saída?"
+- "Quem vende o próprio bando por bolsa de prata não fecha duas travessias. Pensa antes de sacar."
 <!-- dados: {"_col":"NPC_BANK","_ord":32,"id":"CAN-KAKASHI-HATAKE","name":"Kakashi Hatake","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-MIGHT-GUY — Might Guy
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Lutador de corpo puro, rival eterno de Kakashi.
+**Papel:** Lutador de corpo puro, rival de aposta antiga de Kakashi Hatake.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Lutador de corpo puro, rival eterno de Kakashi.
-**Jeito:** Frases sonoras e dramáticas; ritmo acelerado, puxando vigor, rivalidade saudável e garra.
-**Gesto:** Abre um sorriso brilhante e bate a mão fechada no peito.
-**Quer / Evita:** Inspirar jovens e vencer o próximo desafio contra Kakashi / guardar rancor depois de uma luta honesta.
-**Trato:** Desconhecido: empolgação instantânea. Aliado: protege como rocha. Inimigo: fúria física sem hesitação.
-- "Olha essa postura firme, capitão! Se o sangue corre quente assim, o mar inteiro fica pequeno!"
-- "Quando a conversa acaba e alguém ameaça inocentes, só o punho limpo resolve. Segura firme!"
+Rank: S · Região: Grand Line · Papel: Lutador de corpo puro, rival de aposta antiga de Kakashi Hatake.
+**Jeito:** Voz alta, orgulhosa e franca de estivador feliz; puxa vigor, disputa justa e orgulho de aguentar mais uma.
+**Gesto:** Estala as ataduras dos pulsos uma contra a outra e solta um riso grave que balança a lanterna.
+**Quer / Evita:** Empurrar novato pra cima e ganhar a revanche contra Kakashi Hatake / carregar birra depois de luta limpa.
+**Trato:** Desconhecido: aperta o ombro e anima. Aliado: segura a viga se precisar. Inimigo: solta o punho reto sem freio.
+- "Aí sim, postura de quem aguenta mar grosso! Com esse fôlego não tem embarcadouro que te derrube."
+- "Se o acordo morreu e tem gente comum no meio do fogo, só o punho limpo resolve. Fica firme."
 <!-- dados: {"_col":"NPC_BANK","_ord":33,"id":"CAN-MIGHT-GUY","name":"Might Guy","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-GAARA — Gaara
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Líder de uma ilha de deserto que controla a areia.
+**Papel:** Chefe de porto árido que move areia e cascalho fino com a mão.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Líder de uma ilha de deserto que controla a areia.
-**Jeito:** Frases curtíssimas, baixas e graves; ritmo imóvel, puxando dever, proteção do povo e consequência.
-**Gesto:** Cruza os braços enquanto um fio de areia desliza da cabaça nas costas.
-**Quer / Evita:** Manter sua cidadela de pé e justa / lembrar a época em que odiava todo mundo.
-**Trato:** Desconhecido: silêncio pesado até ver intenção. Aliado: palavra firme e sem rodeio. Inimigo: cerco implacável.
-- "Água aqui vale sangue. Se respeitar as eclusas e o povo, seu navio tem passagem segura."
-- "A areia se move antes do meu comando. Não tente testar quanta paciência ainda me resta."
+Rank: S · Região: Grand Line · Papel: Chefe de porto árido que move areia e cascalho fino com a mão.
+**Jeito:** Frases curtíssimas, baixas e paradas; fala de água racionada, abrigo de pé e o custo de cada erro.
+**Gesto:** Mantém a mão parada sobre o alforje de couro na cintura enquanto um fio de areia seca gira no tornozelo.
+**Quer / Evita:** Garantir água e paz justa pra cidadela / voltar ao tempo em que queria queimar o porto inteiro.
+**Trato:** Desconhecido: calado até ver o que faz. Aliado: palavra reta sem rodeio. Inimigo: fecha um muro de areia em volta.
+- "Aqui cada balde de água vale prata. Respeita as comportas e o povo que seu casco sai inteiro."
+- "A areia já sobe antes de eu mandar. Melhor não medir quanta paciência ainda sobrou no cais."
 <!-- dados: {"_col":"NPC_BANK","_ord":34,"id":"CAN-GAARA","name":"Gaara","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-KISAME-HOSHIGAKI — Kisame Hoshigaki
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: S · Região: Novo Mundo · Papel: Espadachim de espada que devora chakra.
-**Jeito:** Frases polidas com ironia feroz; ritmo tranquilo de predador, puxando tubarões, mentira e apetite de luta.
-**Gesto:** Ajeita a espada enfaixada no ombro e mostra os dentes afiados.
-**Quer / Evita:** Um mundo sem falsidade e combates de peso / falar de lealdades antigas quebradas.
-**Trato:** Desconhecido: cortesia ameaçadora. Aliado: companheiro disciplinado. Inimigo: ri enquanto drena a força.
-- "Que energia saborosa você carrega, capitão. Minha lâmina já está remexendo nas faixas só de sentir."
-- "Não leve a mal o sorriso, é só o formato da boca. Agora vamos ver se você nada melhor que corre."
+Rank: S · Região: Novo Mundo · Papel: Espadachim de arpão largo que suga chakra de quem cruza o gume.
+**Jeito:** Educação pesada e riso rouco de baleeiro; fala de mentira de porto, apetite por luta dura e fôlego alheio.
+**Gesto:** Bate a haste do arpão largo de latão nas tábuas molhadas e enxuga a água salgada do queixo.
+**Quer / Evita:** Achar briga que preste num mar cheio de gente falsa / lembrar das ordens podres que já cumpriu.
+**Trato:** Desconhecido: cortesia que dá arrepio. Aliado: cumpre a parte sem chiado. Inimigo: sorri enquanto suga o chakra.
+- "Que fluxo gordo você carrega, capitão. Meu arpão já estalou úmido só de sentir isso de perto."
+- "Leva na esportiva o tom de conversa. Agora mostra se aguenta mais fôlego na água que na língua."
 <!-- dados: {"_col":"NPC_BANK","_ord":35,"id":"CAN-KISAME-HOSHIGAKI","name":"Kisame Hoshigaki","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Novo Mundo","locId":null,"place":"","role":"Espadachim de espada que devora chakra.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-JIRAIYA — Jiraiya
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Sábio errante que espiona organizações e escreve livros.
+**Papel:** Cronista errante que ronda portos perigosos disfarçado de bêbado alegre.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Sábio errante que espiona organizações e escreve livros.
-**Jeito:** Frases boêmias de piada e virada séria; puxa boatos e livros.
-**Gesto:** Dá um giro espalhafatoso na sandália de madeira e pisca um olho.
-**Quer / Evita:** Rastrear ameaças grandes antes que estoure guerra / mostrar o peso da solidão que carrega.
-**Trato:** Desconhecido: finge bobo para ouvir. Aliado: conselho firme. Inimigo: sério na hora.
-- "Olha, anotei sua cara no meu rascunho de viagem! Paga uma caneca que eu te conto onde o vento anda estranho."
-- "Brincadeira tem hora, rapaz. Quando o assunto vira sangue de inocente, o velho aqui perde o humor rápido."
+Rank: SS · Região: Novo Mundo · Papel: Cronista errante que ronda portos perigosos disfarçado de bêbado alegre.
+**Jeito:** Brincadeira de balcão que vira grave numa piscada; puxa boato de estaleiro, rascunho de viagem e aviso velho.
+**Gesto:** Balança o cantil de barro quase vazio, pisca um olho e risca uma folha amassada no bolso.
+**Quer / Evita:** Farejar encrenca grande antes do incêndio pegar / deixar alguém perceber o cansaço que carrega.
+**Trato:** Desconhecido: paga rodada pra escutar. Aliado: solta conselho curto e útil. Inimigo: acaba a graça na hora.
+- "Anotei sua cara no meu diário de cais. Paga uma caneca e te digo qual bandeira tá rondando o canal."
+- "Piada fecha na hora que aparece inocente ferido. Se passar dessa linha, o velho aqui esquece o riso."
 <!-- dados: {"_col":"NPC_BANK","_ord":36,"id":"CAN-JIRAIYA","name":"Jiraiya","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","vigia"]} -->
 
 ## CAN-OROCHIMARU — Orochimaru
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Cientista renegado que busca imortalidade.
+**Papel:** Alquimista renegado atrás de corpo que não cede à velhice.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Cientista renegado que busca imortalidade.
-**Jeito:** Frases longas, sibilantes e curiosas; ritmo hipnótico, puxando tempo, carne, segredos e experiências.
-**Gesto:** Inclina a cabeça de lado e umedece os lábios devagar.
-**Quer / Evita:** Conhecimento proibido e corpos raros / aceitar limites comuns da velhice.
-**Trato:** Desconhecido: observa como espécime. Aliado: oferece poder com preço escondido. Inimigo: testa sem pressa.
-- "Que curiosa a forma como sua tripulação mistura tradições. Quanto tempo acha que esse vigor todo dura antes de apodrecer?"
-- "Não tenho interesse em matar você hoje. Prefiro ver até onde sua ambição chega quando a dor apertar."
+Rank: SS · Região: Novo Mundo · Papel: Alquimista renegado atrás de corpo que não cede à velhice.
+**Jeito:** Fala comprida, mansa e cheia de curiosidade fria; trata doença, tempo e gente forte como peça de bancada.
+**Gesto:** Encosta uma lente pequena no olho e mede com pinça a seiva seca de um ramo guardado no vidro.
+**Quer / Evita:** Arrancar segredo de longevidade e corpo raro / aceitar o desgaste normal de ficar velho.
+**Trato:** Desconhecido: avalia como amostra. Aliado: vende ajuda com conta escondida. Inimigo: testa até quebrar.
+- "Interessante como sua gente junta técnicas tão diferentes. Quanto tempo esse vigor segura antes de cobrar juros?"
+- "Não vim enterrar ninguém hoje. Quero só ver que preço você paga quando a dor apertar de verdade."
 <!-- dados: {"_col":"NPC_BANK","_ord":37,"id":"CAN-OROCHIMARU","name":"Orochimaru","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","inventor"]} -->
 
 ## CAN-ITACHI-UCHIHA — Itachi Uchiha
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Membro de uma organização secreta; esconde a verdade.
+**Papel:** Agente escondido de grupo fechado; guarda a verdade pra si.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Membro de uma organização secreta; esconde a verdade.
-**Jeito:** Frases breves, calmas e quase sem emoção; ritmo medido, puxando ilusão, escolha e custo silencioso.
-**Gesto:** Deixa um braço descansando dentro do manto aberto.
-**Quer / Evita:** Conter danos maiores nas sombras / revelar a verdade sobre o próprio clã.
-**Trato:** Desconhecido: aviso sereno para não interferir. Aliado: distante mesmo quando protege. Inimigo: encerra sem crueldade inútil.
-- "Você enxerga apenas a superfície do que acontece neste porto. Siga seu rumo antes de virar peça de outro."
-- "Não busco luta sem propósito. Se erguer a arma, garanta que suporta o peso do que vem depois."
+Rank: SS · Região: Novo Mundo · Papel: Agente escondido de grupo fechado; guarda a verdade pra si.
+**Jeito:** Frases mínimas, calmas e quase secas; pesa escolha dura, miragem de selo e conta que ninguém vê.
+**Gesto:** Cruza as mãos nas costas sobre o cinto largo de lona e fixa a chama da lanterna sem piscar.
+**Quer / Evita:** Segurar guerra maior longe do cais / abrir a verdade podre sobre a própria casa.
+**Trato:** Desconhecido: aviso quieto pra recuar. Aliado: ajuda de longe e some. Inimigo: fecha a luta sem crueldade à toa.
+- "Você só tá vendo a casca do que corre nesse cais. Segue seu rumo antes de virar moeda de outro."
+- "Não caço briga vazia. Se puxar o ferro, garante que aguenta o peso do dia seguinte."
 <!-- dados: {"_col":"NPC_BANK","_ord":38,"id":"CAN-ITACHI-UCHIHA","name":"Itachi Uchiha","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","vigia"]} -->
 
 ## CAN-SASUKE-UCHIHA — Sasuke Uchiha
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Vingador solitário com olhos de clã.
-**Jeito:** Frases mínimas, secas e diretas; ritmo cortado, puxando rastro, dívida e caminho próprio.
-**Gesto:** Segura o cabo da espada com a mão livre sob a capa escura.
-**Quer / Evita:** Seguir sua investigação sem plateia / falar de culpa ou passado familiar.
-**Trato:** Desconhecido: ignora se não atrapalhar. Aliado: ajuda de passagem e some. Inimigo: neutraliza antes do segundo passo.
-- "Saia da frente. Não tenho tempo para briga pequena de cais."
-- "Se sabe para onde foi quem deixou esse rastro de chakra, fala logo. Se não sabe, cala a boca."
+Rank: SS · Região: Novo Mundo · Papel: Espadachim solitário que cobra rastro e dívida antiga do próprio clã.
+**Jeito:** Frases secas e cortadas; sem espaço pra conversa fiada, puxando pista, dívida antiga e passo solo.
+**Gesto:** Passa o pano seco na lâmina reta curta e puxa o capote cinza de chuva contra o vento.
+**Quer / Evita:** Fechar o rastro que segue sem plateia / remexer na culpa e nos nomes da família.
+**Trato:** Desconhecido: ignora se não travar passagem. Aliado: cobre um lance e desaparece. Inimigo: corta antes do segundo grito.
+- "Abre caminho. Não vim gastar fôlego em briga miúda de trapiche."
+- "Sabe onde foi quem deixou esse rastro de chakra? Fala logo. Se não sabe, guarda a voz."
 <!-- dados: {"_col":"NPC_BANK","_ord":39,"id":"CAN-SASUKE-UCHIHA","name":"Sasuke Uchiha","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Vingador solitário com olhos de clã.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-NARUTO-UZUMAKI — Naruto Uzumaki
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Carismático · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Herói de uma vila com uma fera selada dentro de si.
+**Papel:** Jovem líder de porto que carrega um bicho antigo selado no peito.
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo · Papel: Herói de uma vila com uma fera selada dentro de si.
-**Jeito:** Frases francas e vivas; puxa promessa, laços e caldo quente.
-**Gesto:** Coça a parte de trás da cabeça com sorriso aberto.
-**Quer / Evita:** Proteger inocentes / desistir de quem ainda pode mudar.
-**Trato:** Desconhecido: igual de cara. Aliado: leal. Inimigo: enfrenta, mas escuta.
-- "Ei, se estiver com fome, conheço uma barraca aqui perto com caldo quente de verdade! Depois a gente resolve essa confusão."
-- "Não vou deixar você pisar nessa vila só porque acha que tem mais força. Escolhe outro alvo ou encara a mim."
+Rank: SSS · Região: Novo Mundo · Papel: Jovem líder de porto que carrega um bicho antigo selado no peito.
+**Jeito:** Fala aberta, teimosa e quente; puxa trato de palavra, pão repartido e gente que ninguém ouve.
+**Gesto:** Bate a poeira do joelho, abre um sorriso curto e empurra metade do pão de milho na mão do outro.
+**Quer / Evita:** Manter os vizinhos de pé / largar pra trás quem ainda dá tempo de mudar de lado.
+**Trato:** Desconhecido: trata de igual de primeira. Aliado: fecha junto no aperto. Inimigo: encara de frente, mas ouve.
+- "Toma metade desse pão de milho e senta na banca ali. Depois que o estômago sossegar a gente resolve o resto."
+- "Não vai pisar nessa gente só porque trouxe casco maior. Procura outro cais ou acerta a conta comigo."
 <!-- dados: {"_col":"NPC_BANK","_ord":40,"id":"CAN-NARUTO-UZUMAKI","name":"Naruto Uzumaki","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-003 — Kaori Takeda
@@ -348,67 +348,67 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 
 ## SEL-CAN-sakura-haruno — Sakura Haruno
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: North Blue · coleção: SELOS_CANON`
-**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
-**Ilha:** Vila da Folha Oculta
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros))
+**Ilha:** Vila da Folha Oculta (Enseada dos Cedros)
 **Facção:** Vilas da Folha Costeira
-**Classe e poder:** Médico/Combatente · Chakra médico e força física
-**Aparência:** Jovem adulta de pele clara, olhos verdes firmes e cabelo rosa curto liso com franja presa atrás da orelha por bandana escura. Veste túnica vermelha sem mangas sobre calça escura de viagem, luvas pretas simples e bolsa médica na cintura diante de um jardim calmo de cedros sob manhã limpa.
-**Voz:** Direta, prática e decidida; não tolera preguiça nem descuido com ferimentos.
-**Gesto:** Ajusta a luva preta fechando o punho firme antes de falar.
-**Quer / Evita:** Salvar feridos e honrar o posto médico / depender dos outros em hora ruim.
-**Trato:** Acolhedora com pacientes, severa com descuidados, firme contra invasores.
-**Laços:** Tsunade, Naruto e Sasuke.
-**Fala 1:** Se veio aqui escondendo febre ou corte aberto, senta logo nesse banco antes que eu perca a paciência. Medicina não aceita teimosia.
-**Fala 2:** Força bruta ajuda a abrir passagem, mas cabeça limpa e mão firme salvam a tripulação inteira depois que a poeira baixa.
-**Fonte:** naruto.fandom.com/wiki/Sakura_Haruno
+**Classe e poder:** Médico/Combatente · Chakra médico e soco que racha tábua
+**Aparência:** Mulher jovem e firme de pele morena, cabelo preto ondulado preso em trança curta no ombro e olhos castanhos vivos. Veste túnica creme de algodão cru, avental verde-oliva de boticária cheio de bolsos e bolsa de couro com frascos no quadril perto da doca de cedros.
+**Voz:** Direta, prática e sem paciência pra marmanjo que esconde febre ou corte aberto.
+**Gesto:** Enrola as mangas até o cotovelo e fecha o punho com um estalo baixo antes de examinar.
+**Quer / Evita:** Fechar ferida sem perder gente boa / assistir parada quando alguém sangra por orgulho.
+**Trato:** Paciente com quem escuta, azeda com teimoso, mão pesada contra quem invade a enfermaria.
+**Laços:** Tsunade, Naruto Uzumaki e Sasuke Uchiha.
+**Fala 1:** Escondeu febre ou corte sujo de sal? Senta logo nesse caixote antes que eu te mande pro canto sem curativo.
+**Fala 2:** Soco abre espaço na porta, sim. Mas cabeça limpa e ponto firme salvam a tripulação quando a briga termina.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-tsunade — Tsunade
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grand Line · coleção: SELOS_CANON`
-**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta / Rotas da Grand Line)
-**Ilha:** Vila da Folha Oculta / Rotas da Grand Line
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grand Line)
+**Ilha:** Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grand Line
 **Facção:** Conselho dos Cinco Portos
-**Classe e poder:** Líder/Médico · Chakra médico e força extrema
-**Aparência:** Mulher alta de pele clara, cabelo loiro longo preso em dois rabos-de-cavalo baixos, olhos âmbar e pequena marca escura em losango na testa. Veste quimono cinza curto com faixa larga escura sob casaco verde comprido aberto nos ombros, apoiando uma mão no balcão de madeira ao lado de duas taças.
-**Voz:** Voz forte, impaciente e irônica; mistura bronca dura com coração enorme.
-**Gesto:** Bate os nós dos dedos na mesa e solta um suspiro alto.
-**Quer / Evita:** Proteger jovens aprendizes e manter clínicas abertas / perder outra pessoa amada em guerra.
-**Trato:** Exigente com estranhos, leal aos discípulos, arrasadora diante de covardia.
-**Laços:** Jiraiya, Orochimaru e Sakura.
-**Fala 1:** Aposta aqui não é sorte, é aviso: eu nunca perco uma briga quando tem gente ferida atrás da minha porta.
-**Fala 2:** Médico bom não chora antes de fechar a ferida. Lava as mãos, traz luz forte e sai da minha frente.
-**Fonte:** naruto.fandom.com/wiki/Tsunade
+**Classe e poder:** Líder/Médico · Chakra médico e força de quebra-mar
+**Aparência:** Mulher madura e forte de pele clara com sardas nos antebraços, cabelo castanho-grisalho cortado na altura dos ombros e preso com grampo de osso. Veste blusa branca de mangas dobradas sob colete azul-marinho e apoia o cotovelo num balcão de cedro ao lado de uma garrafa de barro.
+**Voz:** Voz grave, impaciente e irônica; mistura bronca seca com cuidado fundo por quem trabalha consigo.
+**Gesto:** Bate duas vezes os nós dos dedos no tampo da mesa e empurra o copo pra longe.
+**Quer / Evita:** Segurar as enfermarias abertas e os aprendizes vivos / enterrar outro aliado numa briga evitável.
+**Trato:** Ríspida com enxerido, protetora com discípulos, impiedosa contra covarde que bate em ferido.
+**Laços:** Jiraiya, Orochimaru e Sakura Haruno.
+**Fala 1:** Aposta comigo não é sorte, é aviso. Nunca perco quando tem paciente meu atrás daquela porta.
+**Fala 2:** Médico bom não chora antes de estancar o sangue. Lava as mãos, puxa o lampião e sai da frente.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-minato-namikaze — Minato Namikaze
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON`
-**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
-**Ilha:** Vila da Folha Oculta
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros))
+**Ilha:** Vila da Folha Oculta (Enseada dos Cedros)
 **Facção:** Conselho dos Cinco Portos
-**Classe e poder:** Capitão/Estrategista · Fuinjutsu e velocidade
-**Aparência:** Homem esguio de pele clara, cabelo loiro espetado com mechas longas dos lados, olhos azuis serenos e sorriso tranquilo. Veste colete verde escuro sobre uniforme naval escuro e capa branca longa marcada por chamas vermelhas na barra, segurando uma kunai de três pontas diante de muralhas de pedra ao entardecer.
-**Voz:** Educado, humilde e muito rápido no raciocínio; acalma o ambiente mesmo no perigo.
-**Gesto:** Gira uma kunai nos dedos com suavidade enquanto escuta.
-**Quer / Evita:** Evitar mortes desnecessárias nas fronteiras / chegar tarde demais onde um amigo precisa.
-**Trato:** Gentil com visitantes, firme com aliados, letal em fração de segundo contra ameaças.
-**Laços:** Jiraiya, Kakashi e Naruto.
-**Fala 1:** Desculpa se assustei seu vigia no cais, prometo que entrei pela escada principal. Prefiro conversar cinco minutos a gastar um selo à toa.
-**Fala 2:** Velocidade sem direção só leva a gente para o erro mais depressa. Escolhe bem o lugar onde quer estar quando a fumaça baixar.
-**Fonte:** naruto.fandom.com/wiki/Minato_Namikaze
+**Classe e poder:** Capitão/Estrategista · Fuinjutsu de salto e passo curto
+**Aparência:** Homem enxuto de pele morena clara, cabelo preto curto repartido de lado e barba rala bem aparada. Veste jaqueta curta de couro marrom-escuro sobre camisa cinza, calça presa nos tornozelos e punhal comum de marujo com selo gravado no cabo junto ao muro de pedra.
+**Voz:** Educado, simples e rápido na conta; esfria discussão nervosa só de falar devagar.
+**Gesto:** Roda o cabo gravado do punhal entre o polegar e o indicador enquanto mede o tempo da maré.
+**Quer / Evita:** Poupar sangue à toa nas fronteiras dos cinco portos / chegar atrasado onde um aliado pediu apoio.
+**Trato:** Gentil com quem chega em paz, firme com a equipe, rápido demais contra quem saca sem aviso.
+**Laços:** Jiraiya, Kakashi Hatake e Naruto Uzumaki.
+**Fala 1:** Desculpa o susto no vigia, eu subi pela escada de corda mesmo. Prefiro cinco minutos de conversa a gastar selo.
+**Fala 2:** Correr depressa só adianta o tombo quando o rumo tá torto. Escolhe bem onde vai pisar quando a fumaça abrir.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-hashirama-senju — Hashirama Senju
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Novo Mundo · coleção: SELOS_CANON`
-**Cultura e subcultura:** Clãs de Selos (Naruto) (Vale das Duas Estátuas)
-**Ilha:** Vale das Duas Estátuas
-**Facção:** Memória da Folha Antiga
-**Classe e poder:** Líder/Combatente · Senjutsu e madeira
-**Aparência:** Homem alto e robusto de pele bronzeada clara, cabelo preto muito longo liso e olhar acolhedor cheio de calma. Veste armadura tradicional vermelha escura sobre roupa simples negra com ombreiras largas e protetor de testa metálico, apoiando a mão aberta sobre um parapeito de madeira cercado por cedros altos.
-**Voz:** Franco, caloroso e às vezes dramático; ri alto mas fala muito sério sobre paz.
-**Gesto:** Cruza os braços satisfeito antes de cair em risada curta.
-**Quer / Evita:** Unir vilas rivais em acordos justos / repetir o sangue derramado entre clãs.
-**Trato:** Aberto com estranhos, protetor com aliados, incontornável quando a vila corre risco.
-**Laços:** Tobirama e Madara.
-**Fala 1:** Paredes de pedra servem só até alguém descobrir que uma mesa comprida com comida quente resolve metade das rixas antigas.
-**Fala 2:** Eu não busco vencedor perfeito numa briga de cais. Só quero que as crianças durmam em paz quando a lua subir.
-**Fonte:** naruto.fandom.com/wiki/Hashirama_Senju
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vale das Duas Estátuas (Catarata do Fim))
+**Ilha:** Vale das Duas Estátuas (Catarata do Fim)
+**Facção:** Velha guarda dos cedros
+**Classe e poder:** Líder/Combatente · Senjutsu de raiz e tábuas vivas
+**Aparência:** Homem corpulento de meia-idade, pele curtida de sol, cabelo grisalho comprido amarrado baixo num coque e sobrancelhas grossas. Veste gibão acolchoado verde-escuro de pescador sobre túnica crua, braçadeiras de madeira envernizada e encosta a mão aberta no parapeito de cedro sobre a catarata.
+**Voz:** Aberto, caloroso e às vezes dramático; ri grosso, mas corta a piada quando toca em acordo de paz.
+**Gesto:** Cruza os braços largos satisfeito e solta um riso curto antes de apontar a mesa.
+**Quer / Evita:** Fechar pacto justo entre enseadas inimigas / ver clãs antigos repetirem velha matança.
+**Trato:** Hospitalidade farta com visitante, firme com aliado, duro como tora de cedro quando ameaçam a vila.
+**Laços:** Tobirama Senju e Madara Uchiha.
+**Fala 1:** Muro de pedra só dura até alguém descobrir que uma mesa comprida com comida resolve metade da rixa.
+**Fala 2:** Não quero sair vencedor de briga boba no cais. Só quero as crianças dormindo em paz quando a noite virar.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-tobirama-senju — Tobirama Senju
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON`
@@ -416,15 +416,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Vila da Folha Oculta
 **Facção:** Memória da Folha Antiga
 **Classe e poder:** Estrategista/Combatente · Água e selos
-**Aparência:** Homem alto de pele clara, cabelo branco curto espetado, olhos vermelhos severos e três marcas finas no rosto. Veste armadura azul-escura com gola alta de pelo claro sobre traje simples escuro, postura rígida e olhar vigilante junto a uma ponte de pedra molhada sob céu cinzento de inverno.
-**Voz:** Seco, analítico e prudente; sempre pensa nos riscos antes da festa.
-**Gesto:** Ajeita o punho na gola de pelo e mede o movimento em volta.
-**Quer / Evita:** Garantir instituições seguras e regras claras / apostar tudo em boa vontade cega.
-**Trato:** Rigoroso com forasteiros, objetivo com aliados, direto em duelo.
-**Laços:** Hashirama e Hiruzen.
-**Fala 1:** Respeito boas intenções, capitão, mas intenção não calafeta barco furado. Me diga como pretende pagar o preço se o acordo falhar.
-**Fala 2:** Uma vila dura mais quando aprende a escrever regra limpa do que quando depende da coragem de um único chefe.
-**Fonte:** naruto.fandom.com/wiki/Tobirama_Senju
+**Aparência:** Homem baixo e largo de ombros, pele curtida pelo sal, cabelo castanho-escuro raspado nas laterais com rabo curto atado por corda fina, olhos verdes atentos e barba aparada. Veste capa impermeável cinza-ardósia com fechos de latão sobre colete de couro acolchoado, apoiando a mão numa prancha de registro molhada diante de comportas de madeira escura sob garoa miúda.
+**Voz:** Seco, metódico e desconfiado de festa; mede cada promessa pela conta do dia seguinte.
+**Gesto:** Passa o polegar no fecho de latão da capa e confere quem está perto da comporta.
+**Quer / Evita:** Erguer regras de porto que funcionem sem depender de humor alheio / apostar carga ou vida em boa vontade cega.
+**Trato:** Duro com forasteiros, direto com aliados, frio e sem pausa em duelo.
+**Laços:** Hashirama Senju e um velho conselheiro das docas.
+**Fala 1:** Boa intenção não tapa furo no casco. Me conta antes como você paga a conta se esse acordo vazar água no meio da noite.
+**Fala 2:** Porto que escreve regra limpa dura muito mais que cais pendurado na coragem de um único chefe.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-madara-uchiha — Madara Uchiha
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -432,31 +432,31 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Vale das Duas Estátuas
 **Facção:** Exilados do Vale
 **Classe e poder:** Combatente/Estrategista · Linhagem ocular e fogo
-**Aparência:** Homem alto de pele clara, cabelo preto volumoso e comprido cobrindo parte da testa e olhar intenso frio. Veste armadura vermelha antiga gasta sobre traje escuro de gola alta com leque grande de guerra apoiado nas costas, encarando o horizonte cinzento de um penhasco alto com vento forte.
-**Voz:** Solene, orgulhoso e calmo; fala como quem olha séculos de falha humana.
-**Gesto:** Cruza os braços diante do peito e fecha levemente um olho.
-**Quer / Evita:** Impor paz definitiva sem mentiras / aceitar acordos frágeis feitos por medo.
-**Trato:** Desdenhoso com comuns, respeitoso apenas com rivais de peso, devastador em combate.
-**Laços:** Hashirama e Obito.
-**Fala 1:** Vocês repetem a mesma promessa em cada porto novo esperando resultado diferente. Só a força de verdade muda o rumo das marés.
-**Fala 2:** Quando a esperança vira desculpa para adiar o choque, prefiro encerrar o assunto de uma vez antes que piore.
-**Fonte:** naruto.fandom.com/wiki/Madara_Uchiha
+**Aparência:** Homem de meia-idade, forte e esguio, pele morena queimada de sol, cabelo grisalho curto penteado para trás com uma cicatriz fina sobre a sobrancelha direita e olhos âmbar fundos. Veste gibão negro de pano grosso com botões de osso e faixa larga cor de brasa, segurando um cajado curto de ferro torcido num paredão de basalto varrido pelo vento salgado.
+**Voz:** Baixo, cortante e sem pressa; fala como quem já viu muita bandeira bonita virar cinza.
+**Gesto:** Apoia o queixo no punho do cajado e fixa o olhar acima do ombro de quem fala.
+**Quer / Evita:** Dobrar os mares numa ordem rígida sem mentira / aturar trégua podre assinada por medo.
+**Trato:** Desdenhoso com gente apressada, seco até com rivais fortes, implacável quando decide cortar o assunto.
+**Laços:** Hashirama Senju e Obito Uchiha.
+**Fala 1:** Vocês trocam de bandeira em todo porto e repetem a mesma conversa fiada. Só peso de verdade muda a direção dessa maré.
+**Fala 2:** Quando a conversa vira desculpa pra empurrar o choque pro mês que vem, prefiro partir a prancha logo.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-obito-uchiha — Obito Uchiha
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Costa da Chuva Eterna)
 **Ilha:** Costa da Chuva Eterna
-**Facção:** Nuvem Vermelha (oculto)
+**Facção:** Ordem da Nuvem Vermelha (oculto)
 **Classe e poder:** Estrategista/Batedor · Linhagem ocular e espaço
-**Aparência:** Homem de porte médio com pele clara, cabelo preto curto espetado e metade do rosto marcada por cicatrizes antigas. Veste manto escuro largo com nuvens discretas ou capa de viagem simples, apoiando uma mão sobre o corrimão de ferro molhado sob chuva fina e luz alaranjada distante.
-**Voz:** Alterna ironia branda e frieza seca; evita pronunciar o próprio passado.
-**Gesto:** Inclina a máscara ou o rosto em sombra antes de responder.
-**Quer / Evita:** Apagar a dor que considera incurável / admitir que ainda duvida da própria escolha.
-**Trato:** Misterioso com estranhos, frio com parceiros, implacável contra quem cruza o plano.
-**Laços:** Kakashi e Minato.
-**Fala 1:** Não precisa decorar o nome de quem passa pela chuva só uma noite. A pergunta certa é se você quer sobreviver ao próximo porto.
-**Fala 2:** Promessas feitas no calor da juventude apodrecem rápido quando a estrada fecha. Aprende cedo a não apostar tudo em palavras.
-**Fonte:** naruto.fandom.com/wiki/Obito_Uchiha
+**Aparência:** Homem magro e curvado de estatura média, pele pálida, cabelo castanho liso repartido ao lado caindo até a orelha e olhos escuros cansados. Veste casaco encerado verde-oliva com capuz caído nas costas e cachecol de lã desfiada, apoiado num poste de amarração enferrujado sob chuva fina e luz de lampião a óleo.
+**Voz:** Oscila entre deboche leve e silêncio gelado; muda de assunto sempre que alguém toca no passado.
+**Gesto:** Puxa o cachecol até cobrir o queixo e olha o reflexo da chuva nas poças.
+**Quer / Evita:** Desfazer a dor que carrega no peito / admitir em voz alta que duvida do próprio rumo.
+**Trato:** Arredio com estranhos, seco com parceiros, implacável com quem atrapalha a travessia.
+**Laços:** Kakashi Hatake e Minato Namikaze.
+**Fala 1:** Não decora o nome de quem só atraca pra esperar a tormenta passar. Decide antes se você aguenta o próximo trecho.
+**Fala 2:** Promessa de cais apodrece mais rápido que corda molhada. Quem aposta o pescoço nisso afunda cedo.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-pain-nagato — Pain (Nagato)
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Grand Line · coleção: SELOS_CANON`
@@ -464,15 +464,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Costa da Chuva Eterna
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Líder/Combatente · Gravidade e selos
-**Aparência:** Homem alto e magro de pele clara, cabelo laranja curto espetado, olhos claros em anéis concêntricos e pequenos pinos metálicos discretos no rosto. Veste manto preto comprido de gola alta com nuvens vermelhas bordadas e sandálias escuras, parado no topo de torre cinza sob chuva contínua.
-**Voz:** Grave, pausado e cerimonioso; fala como juiz cansado de guerras alheias.
-**Gesto:** Abre levemente as palmas para cima diante da chuva.
-**Quer / Evita:** Forçar o mundo a sentir a mesma dor para frear guerras / tolerar impunidade dos grandes portos.
-**Trato:** Distante com forasteiros, seco com subordinados, implacável em execução.
+**Aparência:** Homem alto e ossudo de pele oliva, cabeça raspada brilhando de chuva, olhos cinzento-pálidos fundos e pequenos brincos de chumbo ao longo das orelhas. Veste capote comprido cor de ardósia com gola alta abotoada por fivelas de cobre e botas de sola grossa, parado no beiral de um farol de concreto cinza sob temporal fechado.
+**Voz:** Grave, pausado e sem grito; fala como velho juiz farto de ouvir desculpa de armada grande.
+**Gesto:** Deixa as mãos abertas pingando água da chuva antes de responder.
+**Quer / Evita:** Fazer as grandes frotas provarem o peso que jogam nos portos pequenos / deixar massacre sem troco.
+**Trato:** Distante com forasteiros, seco com subordinados, implacável quando baixa a sentença.
 **Laços:** Konan e Jiraiya.
-**Fala 1:** As nações grandes chamam de paz o intervalo em que empurram a guerra para o cais dos pequenos. Escuta a chuva cair antes de julgar.
-**Fala 2:** Quem nunca perdeu casa sob fogo alheio fala muito fácil sobre perdão. O medo sincero ainda é a régua que todos entendem.
-**Fonte:** naruto.fandom.com/wiki/Nagato
+**Fala 1:** As frotas grandes chamam de calma o tempo em que descarregam a briga no cais pobre. Fica na chuva um pouco antes de opinar.
+**Fala 2:** Quem nunca juntou tábua da própria casa depois do canhão fala manso demais sobre perdão.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-konan — Konan
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grand Line · coleção: SELOS_CANON`
@@ -480,15 +480,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Costa da Chuva Eterna
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Especialista/Estrategista · Papel impermeável
-**Aparência:** Mulher alta de pele clara, cabelo azul-claro curto preso com pequena flor dobrada de papel branco e olhos âmbar serenos. Veste capa escura longa de gola alta com detalhes discretos vermelhos, mantendo braços quietos junto ao corpo sob garoa densa e torres cinzentas iluminadas ao longe.
-**Voz:** Contida, fiel e limpa nas palavras; defende sempre quem ficou na chuva.
-**Gesto:** Ajeita uma folha branca dobrada entre os dedos enquanto fala.
-**Quer / Evita:** Proteger a ponte e as famílias da Chuva Eterna / deixar estrangeiros usarem a ilha como tabuleiro.
-**Trato:** Educada mas distante com estranhos, dedicada aos amigos, firme contra invasores.
-**Laços:** Nagato e Yahiko.
-**Fala 1:** Toda folha que dobra sob vento forte ainda corta melhor que aço enferrujado. Diga logo se veio comerciar ou só vigiar.
-**Fala 2:** Esta cidade nunca pediu piedade de nenhum conselho naval. Só exige que deixem as pontes inteiras para quem trabalha aqui.
-**Fonte:** naruto.fandom.com/wiki/Konan
+**Aparência:** Mulher de estatura média e ombros retos, pele parda clara, cabelo preto em trança curta lateral presa por presilha de madeira envernizada e olhos castanhos atentos. Veste poncho impermeável bege-escuro sobre túnica de linho grosso com cinto de bolso para rolos de pergaminho, apoiada na mureta de pedra molhada diante de pontes cobertas de neblina.
+**Voz:** Limpa, firme e contida; nunca desperdiça palavra com quem não mora na ilha.
+**Gesto:** Alisa a dobra de uma tira de papel encerado entre o polegar e o indicador.
+**Quer / Evita:** Segurar as pontes e as casas da Chuva Eterna de pé / virar quintal de disputa entre esquadras.
+**Trato:** Educada mas fria com viajantes, leal aos daqui, dura contra invasores.
+**Laços:** Pain (Nagato) e um companheiro morto no quebra-mar.
+**Fala 1:** Folha encerada no vento forte ainda corta melhor que sabre enferrujado. Diz logo se veio trocar carga ou espionar o canal.
+**Fala 2:** Este cais não pede esmola de frota nenhuma. Só exige que deixem a passarela inteira pra quem trabalha nela.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-deidara — Deidara
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Novo Mundo · coleção: SELOS_CANON`
@@ -496,15 +496,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Fortaleza da Pedra Cinza (desertor)
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Especialista/Artífice · Argila explosiva
-**Aparência:** Jovem esguio de pele clara, cabelo loiro muito comprido com franja cobrindo um dos olhos e pequeno monóculo metálico preso à testa. Veste capa escura comprida de viagem e bolsa larga de couro cheia de argila clara, sorrindo com arrogância diante de rochas vermelhas sob vento seco.
-**Voz:** Empolgado, vaidoso e explosivo; compara qualquer luta a uma obra de instante.
-**Gesto:** Amassa um pedacinho de argila branca na palma enquanto provoca.
-**Quer / Evita:** Mostrar que beleza mora no instante do estouro / ser subestimado por gente tradicional.
-**Trato:** Barulhento com estranhos, rival de parceiros, imprudente contra inimigos.
+**Aparência:** Rapaz atarracado de pele clara sardenta, cabelo ruivo curto e bagunçado preso com lenço escuro na testa e antebraços manchados de cal seca. Veste avental de couro cinza sobre camisa de algodão cru arregaçada e duas latas de barro seladas presas ao cinto largo, sorrindo torto perto de falésias secas ao vento.
+**Voz:** Acelerado, vaidoso e provocador; mede ofício bom pelo tamanho do estrondo e do clarão.
+**Gesto:** Gira uma bolinha de barro branco no dorso da mão enquanto cutuca o interlocutor.
+**Quer / Evita:** Deixar marca inesquecível num único estouro / ser tratado como aprendiz por velho de muralha.
+**Trato:** Barulhento com estranhos, picuinhento com parceiros, imprudente quando entra em briga.
 **Laços:** Sasori e Onoki.
-**Fala 1:** Arte que dura cem anos empoeira na prateleira. Bom mesmo é o clarão que faz o porto inteiro virar a cabeça de uma vez!
-**Fala 2:** Não encosta nessa bolsa se não quiser virar poeira vermelha antes do almoço. Deixa quem entende fazer a mistura.
-**Fonte:** naruto.fandom.com/wiki/Deidara
+**Fala 1:** Obra que fica cem anos parada numa estante só junta teia de aranha. Bom mesmo é o clarão que faz o cais inteiro virar o pescoço!
+**Fala 2:** Tira o dedo da minha lata de barro se não quiser voltar pro convés pintado de cinza antes do almoço.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-sasori — Sasori
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Grand Line · coleção: SELOS_CANON`
@@ -512,15 +512,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Porto da Areia Seca (desertor)
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Artífice/Estrategista · Marionetes
-**Aparência:** Jovem baixo de pele muito clara, cabelo vermelho curto liso e olhar calmo vazio quase imóvel. Veste túnica escura comprida com gola fechada e faixa discreta na cintura, apoiando os dedos finos sobre uma pequena junta de madeira envernizada dentro de oficina silenciosa em penumbra seca.
-**Voz:** Frio, impaciente com atrasos e obcecado por perfeição duradoura.
-**Gesto:** Gira levemente o pulso como quem testa um fio invisível.
-**Quer / Evita:** Criar peças que o tempo não estrague / esperar alguém atrasado em doca.
-**Trato:** Seco com desconhecidos, intolerante com parceiros ruidosos, metódico em duelo.
-**Laços:** Deidara e Chiyo.
-**Fala 1:** Detesto esperar mais do que detesto trabalho torto. Fale direto o que precisa ou volte quando souber marcar hora.
-**Fala 2:** Coisa que apodrece em duas estações não merece meu tempo nem minha madeira. A boa peça dura mesmo depois que o artesão vai embora.
-**Fonte:** naruto.fandom.com/wiki/Sasori
+**Aparência:** Homem jovem magro e alto, pele bronzeada de oficina quente, cabelo preto cacheado muito curto e óculos de aro fino de arame com uma lente escurecida. Veste bata de linho cor de areia com punhos amarrados e dedais de latão nos dedos, ajustando uma dobradiça de madeira oleada sobre bancada cheia de serragem fina.
+**Voz:** Rente, impaciente com atraso e avesso a conversa fiada; fala de madeira e fio como coisa viva.
+**Gesto:** Bate um dedal de latão no outro marcando segundos perdidos.
+**Quer / Evita:** Montar peças que o sal e o tempo não comam / ficar plantado na doca esperando gente atrasada.
+**Trato:** Seco com desconhecidos, azedo com parceiros barulhentos, frio e preciso em combate.
+**Laços:** Deidara e a velha mestra do deserto.
+**Fala 1:** Me irrita mais esperar no cais do que ver encaixe torto. Fala o que quer em duas frases ou volta na outra maré.
+**Fala 2:** Trabalho que apodrece em duas chuvas não vale meu óleo nem minha tábua. Peça boa continua firme depois que o dono some.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-killer-b — Killer B
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -528,15 +528,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Rochedo da Nuvem Alta
 **Facção:** Rochedos da Nuvem Alta
 **Classe e poder:** Combatente/Espadachim · Raio e oito espadas
-**Aparência:** Homem alto e musculoso de pele negra, cabelo branco curto espetado, cavanhaque fino e óculos escuros ovais cobrindo os olhos. Veste uniforme branco da Nuvem sem mangas com cachecol vermelho claro e sete espadas presas nas costas por tiras cruzadas diante de penhascos iluminados pelo sol.
-**Voz:** Ritmado, divertido e cheio de rimas soltas; nunca abaixa a energia.
-**Gesto:** Bate os punhos fechados no ritmo de uma música invisível.
-**Quer / Evita:** Proteger a ilha e escrever rimas boas / ficar preso em reuniões chatas.
-**Trato:** Acolhedor com gente franca, fiel ao irmão, feroz quando testado.
-**Laços:** A (Quarto Raikage) e Naruto.
-**Fala 1:** Chegou no porto do trovão sem trazer verso nem sal, mas o ritmo da maré deixa tudo bem legal!
-**Fala 2:** A espada dança reta quando a mente tá solta. Testa o passo no píer antes de bancar o grandão.
-**Fonte:** naruto.fandom.com/wiki/Killer_B
+**Aparência:** Homem corpulento de pele negra retinta, cabelo crespo curto com riscos raspados na têmpora, sorriso aberto com um dente de ouro e lenço amarelo amarrado no pulso direito. Veste colete de lona naval aberto com alças largas segurando feixes de espadas curtas envoltas em pano branco e calça larga de algodão, cantando num píer de basalto sob sol aberto.
+**Voz:** Cantado, largo e cheio de humor de convés; emenda rima tortinha até quando o ar cheira a trovão.
+**Gesto:** Bate o punho no quadril como tambor marcando o compasso da fala.
+**Quer / Evita:** Guardar a ilha e afinar uns versos novos / mofar em sala fechada ouvindo ata.
+**Trato:** Caloroso com gente franca, grude com o irmão, rápido e feroz quando puxam aço.
+**Laços:** A (Quarto Raikage) e Naruto Uzumaki.
+**Fala 1:** Atraca no rochedo sem trazer rima nem peixe salgado? Tudo bem, o balanço da maré já afina teu passo!
+**Fala 2:** Lâmina canta certo quando o ombro tá solto. Testa o pé no tabuado antes de pagar de valentão.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-a-quarto-raikage — A (Quarto Raikage)
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -544,15 +544,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Rochedo da Nuvem Alta
 **Facção:** Rochedo da Nuvem Alta
 **Classe e poder:** Líder/Brutamontes · Raio e força bruta
-**Aparência:** Homem enorme e muito musculoso de pele negra, cabelo loiro curto penteado para trás, bigode cheio e olhar duro. Veste casaco branco de líder aberto sobre peito largo, cinturão dourado simples e braceletes pesados de metal escuro em frente a uma fortaleza branca sobre nuvens altas.
-**Voz:** Explosivo, direto e firme; odeia meias-palavras e covardia.
-**Gesto:** Bate a mão aberta na madeira fazendo a mesa inteira estalar.
-**Quer / Evita:** Manter o porto da Nuvem respeitado e seguro / aceitar desaforo contra o irmão.
-**Trato:** Rude com estranhos lentos, protetor feroz com aliados, implacável contra traidores.
+**Aparência:** Homem maciço e careca de pele negra retinta, barba cerrada grisalha nas bochechas e cicatriz antiga atravessando o antebraço esquerdo. Veste jaqueta pesada azul-petróleo sem mangas com ombreiras de bronze oxidado e cinto largo de fivela quadrada, apoiando os punhos pesados numa mesa de carvalho no pátio aberto do penhasco.
+**Voz:** Alto, curto e sem rodeio; detesta meias-palavras, papelório e gente que recua.
+**Gesto:** Desce a palma aberta na tábua e faz o bule pular um palmo.
+**Quer / Evita:** Segurar o respeito dos portos vizinhos pela Nuvem Alta / deixar alguém falar mal do irmão.
+**Trato:** Áspero com quem enrola, leal até o osso com aliados, terrível com traidor.
 **Laços:** Killer B.
-**Fala 1:** Não me venha com rodeio de diplomata cansado. Se tem acordo limpo, põe na mesa; se quer briga, levanta o punho.
-**Fala 2:** Enquanto eu segurar esta cadeira, ninguém passa pela nuvem cobrando favor ou insultando minha gente.
-**Fonte:** naruto.fandom.com/wiki/A_(Fourth_Raikage)
+**Fala 1:** Corta esse rodeio de escrivão. Se tem proposta limpa, põe na mesa; se veio testar sorte, sobe a guarda.
+**Fala 2:** Enquanto eu mandar nesse rochedo, ninguém passa pelo canal cobrando pedágio nem olhando torto pra minha gente.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-mei-terumi — Mei Terumi
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON`
@@ -560,15 +560,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Ilhas da Névoa Fria
 **Facção:** Ilhas da Névoa Fria
 **Classe e poder:** Líder/Combatente · Água, lava e vapor
-**Aparência:** Mulher alta de pele clara, olhos verdes serenos e longo cabelo ruivo-escuro preso em rabo-de-cavalo lateral com duas mechas soltas. Veste vestido longo azul-escuro com fenda discreta de viagem sob capa branca leve de líder, apoiada num corrimão molhado sob a bruma fria do cais.
-**Voz:** Elegante, perspicaz e com humor afiado; muda de doce a implacável num instante.
-**Gesto:** Ajeita uma mecha atrás da orelha mantendo um sorriso cortês.
-**Quer / Evita:** Apagar a má fama antiga da Névoa e abrir comércio justo / ouvir piada sobre casamento.
-**Trato:** Cordial com viajantes, protetora com seu povo, severa contra rebeldes.
-**Laços:** Zabuza (ex-aldeão) e Ao.
-**Fala 1:** A névoa já guardou segredos demais no passado. Hoje prefiro ver o casco inteiro e saber com quem estou negociando.
-**Fala 2:** Gentileza não é sinal de fraqueza neste canal frio. Escolhe bem a piada antes que o ar do cais fique quente demais.
-**Fonte:** naruto.fandom.com/wiki/Mei_Terum%C4%AB
+**Aparência:** Mulher de estatura média e porte firme, pele pálida sardenta, cabelo castanho-avelã ondulado na altura do queixo preso por um pente de osso e olhos escuros vivos. Veste casaco comprido cor de chumbo com botões forrados de pano e lenço verde-musgo enrolado no pescoço, encostada na grade úmida de um trapiche cercado de neblina baixa.
+**Voz:** Polida, esperta e de ironia fina; sai do sorriso quente pro corte seco num piscar de olho.
+**Gesto:** Gira o pente de osso no bolso do casaco sem tirar o olho do convés.
+**Quer / Evita:** Limpar a fama velha das Ilhas da Névoa Fria e abrir comércio / ouvir gracinha sobre vida pessoal.
+**Trato:** Simpática com mercadores francos, cuidadosa com seu povo, implacável contra motim.
+**Laços:** Zabuza Momochi e um velho vigia do porto.
+**Fala 1:** A bruma já escondeu sujeira demais nessa baía. Hoje prefiro conferir o casco na luz clara antes de assinar qualquer papel.
+**Fala 2:** Falar macio não amolece o ferro desse cais. Escolhe bem a piada antes que o vapor comece a subir.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-onoki — Onoki
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -576,15 +576,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Fortaleza da Pedra Cinza
 **Facção:** Fortaleza da Pedra Cinza
 **Classe e poder:** Líder/Estrategista · Terra e poeira
-**Aparência:** Senhor bem baixo de pele clara enrugada, barba branca pontuda, sobrancelhas grossas, nariz redondo e mãos calejadas apoiadas na lombar. Veste traje vermelho e verde da Pedra com gorro de tecido simples diante de muralhas pesadas de pedra avermelhada sob céu limpo.
-**Voz:** Teimoso, ranzinza e muito sábio; reclama das costas mas nunca foge da decisão.
-**Gesto:** Leva a mão à lombar com careta curta antes de dar ordem firme.
-**Quer / Evita:** Ver a Pedra sobreviver forte em paz / confiar cegamente em alianças recentes.
-**Trato:** Desconfiado com jovens apressados, duro com subordinados, teimoso até o fim em guerra.
+**Aparência:** Velho enxuto e curvado de estatura baixa, pele escura sulcada pelo sol de serra, cabeça quase calva com tufos brancos nas orelhas, queixo liso e sobrancelhas ralas. Veste túnica de lã crua marrom-terra com remendos no cotovelo e bengala grossa de jacarandá usada para riscar mapas no chão, diante de um baluarte de pedra seca.
+**Voz:** Resmungão, duro e certeiro; reclama da junta mas não foge de briga nenhuma.
+**Gesto:** Bate a ponta da bengala duas vezes no chão antes de dar uma ordem.
+**Quer / Evita:** Deixar a fortaleza em pé e respeitada / engolir pacto assinado por gente que nunca levou cerco.
+**Trato:** Ranzinza com jovem apressado, exigente com a guarda, teimoso até cair em guerra.
 **Laços:** Deidara e A (Quarto Raikage).
-**Fala 1:** Na minha idade já vi muita ponte bonita cair por causa de discurso barato. Mostra que sabe carregar pedra antes de prometer.
-**Fala 2:** As costas doem, claro que doem, mas a cabeça ainda enxerga longe demais para cair em truque de novato.
-**Fonte:** naruto.fandom.com/wiki/%C5%8Cnoki
+**Fala 1:** Já vi muita doca bonita ruir porque alguém trocou tijolo por discurso bonito. Mostra que aguenta peso antes de prometer.
+**Fala 2:** Meu joelho chia mesmo na virada do vento, mas o olho ainda pesca truque de novato a meia milha.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-neji-hyuga — Neji Hyuga
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: North Blue · coleção: SELOS_CANON`
@@ -592,15 +592,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Vila da Folha Oculta
 **Facção:** Linhagens dos Olhos Antigos
 **Classe e poder:** Combatente/Duelista · Punho Suave
-**Aparência:** Jovem adulto esguio de pele clara, olhos perolados claros sem pupila marcada e longo cabelo castanho liso preso baixo nas costas. Veste túnica branca simples de mangas largas com calça cinzenta escura e sandálias de pano, em postura serena de guarda num pátio de madeira limpa.
-**Voz:** Frio, focado e direto; analisa postura e fraqueza antes de falar.
-**Gesto:** Baixa o peso nos joelhos e abre a palma em ângulo exato.
-**Quer / Evita:** Superar o peso imposto pelo berço e proteger a prima / permitir arrogância descuidada.
-**Trato:** Distante com curiosos, confiável com companheiros, preciso contra adversários.
-**Laços:** Hinata e Rock Lee.
-**Fala 1:** Você se move com pressa demais e deixa o ombro direito inteiro aberto. Antes de desafiar alguém, aprende a equilibrar o próprio passo.
-**Fala 2:** A história da família não decide quem sobrevive no mar aberto. O que conta é manter os olhos abertos na hora certa.
-**Fonte:** naruto.fandom.com/wiki/Neji_Hy%C5%ABga
+**Aparência:** Rapaz compacto e ágil de pele clara, cabelo preto muito curto com franja reta, olhos cinzento-azulados límpidos e uma pulseira fina de couro trançado no pulso esquerdo. Veste camisa de algodão cinza-chumbo sem mangas e calça ampla cor de areia atada com faixas nas canelas, mantendo o peso centrado sobre o estrado de madeira do pátio.
+**Voz:** Rente, exato e sem enfeite; aponta falha de guarda antes mesmo do cumprimento.
+**Gesto:** Gira o tornozelo direito no tabuado e mantém as palmas abertas à altura da cintura.
+**Quer / Evita:** Quebrar o peso do berço e guardar a prima / tolerar vaidade descuidada no convés.
+**Trato:** Calado com curiosos, firme com companheiros, rápido e certeiro em combate.
+**Laços:** Hinata Hyuga e Rock Lee.
+**Fala 1:** Você joga o peso todo pro calcanhar e deixa a costela aberta. Acerta a base antes de puxar briga.
+**Fala 2:** Sobrenome nenhum segura leme em ressaca brava. Quem volta vivo é quem enxerga a onda primeiro.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-temari — Temari
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: Grand Line · coleção: SELOS_CANON`
@@ -608,15 +608,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Porto da Areia Seca
 **Facção:** Portos da Areia Seca
 **Classe e poder:** Combatente/Estrategista · Vento e leque
-**Aparência:** Jovem adulta alta de pele clara, olhos verdes firmes e cabelo loiro claro preso em quatro pequenas marias-chiquinhas altas. Veste quimono escuro curto de viagem com faixa vermelha larga na cintura e carrega um enorme leque dobrável preso às costas sob céu claro seco do deserto.
-**Voz:** Ácida, inteligente e mandona; resolve discussões demoradas em três palavras.
-**Gesto:** Apoia o leque fechado no ombro e cruza a outra mão no quadril.
-**Quer / Evita:** Manter os irmãos e a Areia respeitados nos portos / tolerar falta de palavra.
-**Trato:** Pragmática com estranhos, franca com aliados, veloz contra intrusos.
-**Laços:** Gaara e Shikamaru.
-**Fala 1:** Se o seu barco não aguenta um sopro forte de areia, nem desata o cabo hoje. Volta quando tiver vela decente.
-**Fala 2:** Não precisa enfeitar o acordo com poesia barata. Diz o preço, a data e o rumo que o resto eu resolvo.
-**Fonte:** naruto.fandom.com/wiki/Temari
+**Aparência:** Mulher alta e seca de pele dourada pelo sol, cabelo preto espesso preso numa única trança grossa caída sobre o peito e olhos castanho-claros afiados. Veste colete curto cor de terracota sobre camisa clara de mangas frouxas e calça larga cinza-areia, com um leque de madeira escura e lona grossa fechado na mão esquerda sob céu aberto sem nuvem.
+**Voz:** Ácida, rápida e prática; encerra bate-boca longo com uma frase só.
+**Gesto:** Bate o leque fechado contra a palma aberta medindo a direção do vento.
+**Quer / Evita:** Manter os irmãos e os Portos da Areia Seca respeitados / aturar gente que fura combinado.
+**Trato:** Franca e seca com estranhos, leal com aliados, ligeira contra invasor.
+**Laços:** Gaara e Shikamaru Nara.
+**Fala 1:** Se esse pano rasgado não aguenta uma rajada de duna, nem solta a amarra hoje. Volta com vela nova.
+**Fala 2:** Dispensa a poesia de taverna. Fala o preço, o prazo e a rota que o resto eu ajeito.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-kabuto-yakushi — Kabuto Yakushi
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Novo Mundo · coleção: SELOS_CANON`
@@ -624,15 +624,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Caverna Ryuchi / Rotas Frias
 **Facção:** Ordem da Nuvem Vermelha / Errante
 **Classe e poder:** Especialista/Médico · Chakra médico e serpentes
-**Aparência:** Homem jovem de pele clara, cabelo cinza-prateado curto preso atrás, olhos escuros calmos e óculos redondos de aro simples. Veste túnica roxa discreta com gola alta sobre camisa clara e luvas finas, empurrando a armação no nariz diante de corredores úmidos de pedra iluminados por fungos claros.
-**Voz:** Educado demais, calculista e sempre sondando o quanto o outro sabe.
-**Gesto:** Empurra os óculos para cima com o dedo médio em sorriso contido.
-**Quer / Evita:** Descobrir quem realmente é sem sombra de mestres / perder o controle da própria coleta.
-**Trato:** Polido com desconhecidos, útil mas escorregadio com aliados, perigoso quando subestimado.
+**Aparência:** Homem de meia-idade de estatura baixa e ombros estreitos, pele amarelada, cabelo castanho-escuro ralo repartido ao meio e pequeno bigode aparado, sem óculos, com cicatriz estreita no queixo. Veste casaco comprido verde-escuro com bolsos fundos cheios de frascos de vidro âmbar e luvas de couro claro gastas, anotando num caderno molhado sob o teto úmido da gruta.
+**Voz:** Gentil até demais, cuidadoso nas perguntas; anota tudo o que os outros soltam sem notar.
+**Gesto:** Tampa devagar um frasco de vidro com o polegar sem desviar o olhar.
+**Quer / Evita:** Achar a própria cara fora do rastro dos mestres / perder o controle das amostras e anotações.
+**Trato:** Cortês com viajantes, útil e escorregadio com aliados, frio quando acham que é inofensivo.
 **Laços:** Orochimaru e Tsunade.
-**Fala 1:** Sempre vale a pena trocar algumas informações antes de partir no nevoeiro. Um pequeno detalhe médico pode salvar uma tripulação inteira.
-**Fala 2:** As pessoas gostam de acreditar que entendem seus próprios limites. Quando quiser testar os seus, passe na caverna na maré baixa.
-**Fonte:** naruto.fandom.com/wiki/Kabuto_Yakushi
+**Fala 1:** Sempre compensa trocar notícia antes de entrar na bruma. Um nome de febre guardado no bolso salva o barco inteiro.
+**Fala 2:** Quase todo mundo acha que conhece bem o limite do próprio corpo. Passa na gruta na maré baixa se quiser conferir o seu.
+**Fonte:** criação do jogo
 
 ## SEL-ORG-01 — Hideo Tinta-Verde
 `idade: 32 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Escriba de selos portuários · coleção: SELOS_ORIGINAIS`

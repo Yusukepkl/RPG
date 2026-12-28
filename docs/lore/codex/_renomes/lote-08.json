@@ -1,0 +1,105 @@
+{
+  "lote": 8,
+  "nomes": {
+    "CAN-TENGEN-UZUI": {
+      "nome": "Sandro Repique",
+      "trocar": []
+    },
+    "CAN-MUICHIRO-TOKITO": {
+      "nome": "Saulo Garoa",
+      "trocar": [
+        "Muichiro"
+      ]
+    },
+    "CAN-AKAZA": {
+      "nome": "Nestor Tarimba",
+      "trocar": []
+    },
+    "CAN-GYOMEI-HIMEJIMA": {
+      "nome": "Benedito Sino",
+      "trocar": [
+        "Gyomei"
+      ]
+    },
+    "CAN-MUZAN-KIBUTSUJI": {
+      "nome": "Virgílio Lacre",
+      "trocar": [
+        "Muzan"
+      ]
+    },
+    "SER-CAN-mitsuri-kanroji": {
+      "nome": "Camila Canela",
+      "trocar": []
+    },
+    "SER-CAN-obanai-iguro": {
+      "nome": "Humberto Farpa",
+      "trocar": []
+    },
+    "SER-CAN-sanemi-shinazugawa": {
+      "nome": "Mauro Costão",
+      "trocar": []
+    },
+    "SER-CAN-kagaya-ubuyashiki": {
+      "nome": "Américo Pomar",
+      "trocar": []
+    },
+    "SER-CAN-tamayo": {
+      "nome": "Dalva Macela",
+      "trocar": []
+    },
+    "SER-CAN-yushiro": {
+      "nome": "Caio Pilão",
+      "trocar": []
+    },
+    "SER-CAN-genya-shinazugawa": {
+      "nome": "Cauê Costão",
+      "trocar": [
+        "Genya"
+      ]
+    },
+    "SER-CAN-sabito": {
+      "nome": "Breno Talude",
+      "trocar": []
+    },
+    "SER-CAN-makomo": {
+      "nome": "Nara Cedro",
+      "trocar": []
+    },
+    "SER-CAN-yoriichi-tsugikuni": {
+      "nome": "Ezequiel Grotão",
+      "trocar": []
+    },
+    "SER-CAN-kokushibo": {
+      "nome": "Lázaro Grotão",
+      "trocar": []
+    },
+    "SER-CAN-doma": {
+      "nome": "Silvano Veludo",
+      "trocar": []
+    },
+    "SER-CAN-hantengu": {
+      "nome": "Genésio Beco",
+      "trocar": []
+    },
+    "SER-CAN-gyokko": {
+      "nome": "Eustáquio Caco",
+      "trocar": []
+    },
+    "SER-CAN-gyutaro": {
+      "nome": "Lino Trapiche",
+      "trocar": []
+    },
+    "SER-CAN-daki": {
+      "nome": "Soraia Trapiche",
+      "trocar": []
+    },
+    "SER-CAN-enmu": {
+      "nome": "Adão Dormente",
+      "trocar": []
+    },
+    "SER-CAN-rui": {
+      "nome": "Ciro Novelo",
+      "trocar": []
+    }
+  }
+}

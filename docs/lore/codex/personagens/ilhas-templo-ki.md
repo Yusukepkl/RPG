@@ -25,143 +25,143 @@
 
 ## CAN-MR-SATAN — Mr. Satan
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
-**Papel:** Campeão de torneio famoso que nunca enfrentou ninguém forte.
+**Papel:** Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
 **Voz (lore nova):**
-Rank: — · Região: East Blue · Papel: Campeão de torneio famoso que nunca enfrentou ninguém forte.
-**Jeito:** Frases pomposas de palanque; puxa fama, cinturão e "truques".
-**Gesto:** Ergue os braços para uma plateia imaginária e alisa o bigode.
-**Quer / Evita:** Manter aplausos / encarar quem usa energia real.
-**Trato:** Desconhecido: oferece autógrafo. Aliado: paga bem para manter o segredo. Inimigo: inventa dor de barriga.
-- "Calma, pessoal, o campeão chegou! Tudo isso que vocês viram aí no cais foi só truque de espelho e pólvora!"
-- "Ai, minha coluna travou bem na hora da luta! Segure essa confusão aí que eu cuido da plateia."
+Rank: — · Região: East Blue · Papel: Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
+**Jeito:** Fala alto como leiloeiro de feira; promete espetáculo, vende retrato e chama golpe real de corda bamba.
+**Gesto:** Bate no próprio cinturão de couro brilhante e pisca para a multidão antes de recuar meio passo.
+**Quer / Evita:** Aplauso fácil e barraca cheia / topar com alguém que racha pedra sem truque.
+**Trato:** Desconhecido: empurra retrato autografado por umas moedas. Aliado: paga caro para o segredo não sair do cais. Inimigo: inventa tornozelo virado na rampa.
+- "Atenção na doca que a atração principal chegou! Esse clarão na água foi só pólvora barata de teatro!"
+- "Vixe, virei o tornozelo bem aqui na prancha! Segurem a briga aí que eu acalmo a plateia."
 <!-- dados: {"_col":"NPC_BANK","_ord":103,"id":"CAN-MR-SATAN","name":"Mr. Satan","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lutador de palco","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## CAN-BULMA — Bulma
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
-**Papel:** Gênia de engenhocas de uma família rica.
+**Papel:** Inventora de máquinas de oficina e herdeira de uma casa rica de comércio.
 **Voz (lore nova):**
-Rank: — · Região: East Blue · Papel: Gênia de engenhocas de uma família rica.
-**Jeito:** Frases rápidas e afiadas; puxa peças, cápsulas e pressa.
-**Gesto:** Bate a chave de fenda na palma e ajeita o lenço.
-**Quer / Evita:** Inventar soluções práticas e proteger sua gente / lidar com marmanjo que quebra o que ela monta.
-**Trato:** Desconhecido: mede utilidade na hora. Aliado: equipa o bando. Inimigo: manda sair da oficina aos gritos.
-- "Quem mexeu no regulador dessa cápsula? Se apertar esse parafuso errado, seu barco vira foguete sem leme!"
-- "Para de olhar com essa cara e passa a graxa. Eu conserto seu equipamento, mas o frete é caro."
+Rank: — · Região: East Blue · Papel: Inventora de máquinas de oficina e herdeira de uma casa rica de comércio.
+**Jeito:** Fala ligeira e cortante, sem paciência para enrolação; puxa válvula, graxa, caldeira e prazo de entrega.
+**Gesto:** Limpa os dedos sujos de óleo numa estopa e bate um paquímetro de latão na bancada.
+**Quer / Evita:** Tirar projeto novo do papel e proteger quem trabalha com ela / marujo curioso mexendo em peça calibrada.
+**Trato:** Desconhecido: avalia se traz dinheiro ou sucata boa. Aliado: melhora o barco inteiro. Inimigo: toca pra fora do galpão a vassourada.
+- "Tira a mão dessa válvula antes que a mola escape na sua testa! Um aperto errado aqui transforma seu leme em lenha."
+- "Me passa a lata de sebo e para de bufar. Eu conserto a engrenagem, mas o serviço não sai fiado."
 <!-- dados: {"_col":"NPC_BANK","_ord":104,"id":"CAN-BULMA","name":"Bulma","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"inventora","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## CAN-YAMCHA — Yamcha
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
-**Papel:** Ex-bandido do deserto; luta bem, perde na hora errada.
+**Papel:** Antigo salteador de dunas; tem boa mão para briga, mas derrapa no pior momento.
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Ex-bandido do deserto; luta bem, perde na hora errada.
-**Jeito:** Frases descontraídas e confiantes que ficam nervosas em apuro; puxa lutas antigas, sorte e companheirismo.
-**Gesto:** Passa a mão no cabelo espetado e dá um sorriso largo.
-**Quer / Evita:** Provar valor em campo e viver bem / lembrar as derrotas mais vergonhosas.
-**Trato:** Desconhecido: amigável e falante. Aliado: cobre os amigos. Inimigo: avança rápido antes de pensar demais.
-- "Pode deixar comigo que eu já enfrentei coisa pior no deserto! Só me dá um segundo para aquecer o ombro."
-- "Ei, essa emboscada não estava no combinado! Fica atento que eu cubro o lado direito do cais."
+Rank: C · Região: East Blue · Papel: Antigo salteador de dunas; tem boa mão para briga, mas derrapa no pior momento.
+**Jeito:** Conversa solta e vaidosa que gagueja quando o cerco aperta; puxa história de estrada seca, aposta e companheiro antigo.
+**Gesto:** Bate a areia das luvas de couro gasto e abre um meio sorriso torto.
+**Quer / Evita:** Mostrar serviço limpo e comer bem no porto / ouvir piada sobre seus piores tombos.
+**Trato:** Desconhecido: puxa papo fácil como velho cliente. Aliado: segura o flanco sem reclamar. Inimigo: avança antes de contar quantos vieram.
+- "Já escapei de emboscada bem pior nas dunas de sal! Só me dá um respiro pra soltar o ombro."
+- "Essa tocaia aí não tava no trato! Fica atrás da caixa que eu seguro a entrada do beco."
 <!-- dados: {"_col":"NPC_BANK","_ord":105,"id":"CAN-YAMCHA","name":"Yamcha","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-VIDEL — Videl
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Filha do campeão; justiceira de cidade.
-**Jeito:** Frases firmes, diretas e teimosas; ritmo enérgico, puxando justiça local, treino e independência.
-**Gesto:** Ajusta as luvas sem dedos e firma a base dos pés.
-**Quer / Evita:** Proteger a cidade com as próprias mãos / viver à sombra da fama exagerada do pai.
-**Trato:** Desconhecido: desconfiada de piratas. Aliado: parceira confiável. Inimigo: parte para cima sem esperar guarda.
-- "Não interessa quem é o seu capitão: quem rouba mercador neste porto responde na hora."
-- "Esquece o nome do meu pai. Eu cheguei aqui sozinha e vou encerrar essa bagunça agora."
+Rank: C · Região: East Blue · Papel: Filha do fanfarrão famoso; patrulheira brava do cais.
+**Jeito:** Fala reta, teimosa e sem rodeio; puxa segurança do bairro, treino diário e raiva de favor dado pelo sobrenome.
+**Gesto:** Amarra tiras de pano nos nós dos dedos e testa a distância do passo no ladrilho.
+**Quer / Evita:** Limpar o cais com o próprio punho / ser tratada como enfeite da fama do pai.
+**Trato:** Desconhecido: desconfia de qualquer bandeira sem papel. Aliado: vira parceria dura de quebrar. Inimigo: encurta a distância sem esperar sinal.
+- "Não me importa de que porto você vem: quem toma carga de pescador aqui responde antes da maré subir."
+- "Deixa o nome do meu pai fora dessa conversa. Vim sozinha e resolvo essa conta agora."
 <!-- dados: {"_col":"NPC_BANK","_ord":106,"id":"CAN-VIDEL","name":"Videl","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"Filha do campeão; justiceira de cidade.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-MESTRE-KAME-ROSHI — Mestre Kame (Roshi)
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: S · região: East Blue · coleção: NPC_BANK`
-**Papel:** Eremita velho numa ilhota; só luta se o mundo pedir.
+**Papel:** Eremita de ilhota que larga a rede de pesca só quando a costa inteira corre risco.
 **Voz (lore nova):**
-Rank: S · Região: East Blue (aposentado) · Papel: Eremita velho numa ilhota; só luta se o mundo pedir.
-**Jeito:** Frases malandras e brincalhonas que ficam solenes de repente; puxa descanso, praia e base bem feita.
-**Gesto:** Abaixa os óculos escuros e apoia o peso no cajado de madeira.
-**Quer / Evita:** Ler na varanda em paz / entrar em guerras jovens sem motivo real.
-**Trato:** Desconhecido: finge ser um velho comum. Aliado: conselho certeiro. Inimigo: sereno e devastador.
-- "Trabalhar duro, comer bem e dormir direito: o resto é pressa de gente que esquece de viver."
-- "Não me faça largar o cajado à toa, rapaz. Ossos velhos ainda lembram como derrubar fanfarrão."
+Rank: S · Região: East Blue (aposentado) · Papel: Eremita de ilhota que larga a rede de pesca só quando a costa inteira corre risco.
+**Jeito:** Brincalhão e esperto até cortar o riso de uma vez; puxa comida salgada, descanso curto e respiração firme.
+**Gesto:** Puxa o chapéu de palha furado para trás enquanto dá mais um nó na rede da varanda.
+**Quer / Evita:** Passar a tarde na sombra com peixe frito / briga de jovem teimoso que não dá descanso aos ossos.
+**Trato:** Desconhecido: finge ser pescador surdo e cansado. Aliado: solta uma dica que salva o pescoço. Inimigo: fica quieto e resolve em um passo.
+- "Respira pelo nariz, come prato quente e dorme quando a lua baixa. Pressa demais só quebra o remo antes da hora."
+- "Não me faz largar essa rede à toa. Joelho velho ainda acerta queixo de valentão."
 <!-- dados: {"_col":"NPC_BANK","_ord":107,"id":"CAN-MESTRE-KAME-ROSHI","name":"Mestre Kame (Roshi)","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"S","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-KURIRIN — Kuririn
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Monge baixinho e leal, cheio de truques.
+**Papel:** Lutador baixo e leal, cheio de manha de rua e olho vivo para saída.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Monge baixinho e leal, cheio de truques.
-**Jeito:** Frases práticas, bem-humoradas e cautelosas; ritmo ágil, puxando família, bom senso e plano de fuga.
-**Gesto:** Coça a cabeça raspada e olha ao redor medindo a saída.
-**Quer / Evita:** Voltar vivo para casa e ajudar os amigos / bancar o valente sem plano.
-**Trato:** Desconhecido: simpático e pé no chão. Aliado: nunca abandona. Inimigo: usa truque de luz e corte.
-- "Olha, esse cara parece bem mais pesado do que a gente. Vamos usar a cabeça antes de levar soco de graça?"
-- "Eu posso ser o menor do grupo, mas quem subestima meu disco costuma perder o chapéu."
+Rank: A · Região: Grand Line · Papel: Lutador baixo e leal, cheio de manha de rua e olho vivo para saída.
+**Jeito:** Tom prático e bem-humorado de quem já sobreviveu a muito susto; puxa conta de risco, volta segura e família.
+**Gesto:** Esfrega a nuca e conta os postes do píer para marcar por onde escapar.
+**Quer / Evita:** Voltar inteiro pra casa com os amigos / bancar o herói sem pensar na maré.
+**Trato:** Desconhecido: fala macio e confere o bolso. Aliado: nunca solta a corda. Inimigo: joga sal no rosto e desloca o ar no ponto cego.
+- "Aquele sujeito pesa o dobro do nosso bote. Bora bolar um jeito esperto antes de levar pancada de graça?"
+- "Pode rir da minha altura à vontade. Só não pisca quando eu atirar areia e rodar a palma."
 <!-- dados: {"_col":"NPC_BANK","_ord":108,"id":"CAN-KURIRIN","name":"Kuririn","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TENSHINHAN — Tenshinhan
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Disciplina rígida e terceiro olho.
-**Jeito:** Frases curtas, sérias e econômicas; ritmo marcial, puxando treino, foco e dívidas de honra.
-**Gesto:** Fecha os dois olhos por um segundo deixando o terceiro atento.
-**Quer / Evita:** Aperfeiçoar o corpo no templo / perder tempo com vaidade ou festa.
-**Trato:** Desconhecido: reservado e reto. Aliado: lealdade silenciosa. Inimigo: aviso direto antes do ataque total.
-- "Sua postura oscila quando muda de passo. Treine o equilíbrio antes de procurar briga na Grand Line."
-- "Não recuo quando há inocentes atrás de mim, mesmo que o preço cobre o fôlego inteiro."
+Rank: A · Região: Grand Line · Papel: Guerreiro de disciplina seca e olhar de vigia constante.
+**Jeito:** Frases secas, sérias e curtas; fala de repetição, silêncio no pátio e dívida paga com suor.
+**Gesto:** Alinha os calcanhares e segura a respiração um instante antes de levantar o queixo.
+**Quer / Evita:** Apurar o corpo até o último fôlego / festejo vazio e conversa de vaidade.
+**Trato:** Desconhecido: educado e distante feito vigia de farol. Aliado: fica até o fim sem falar muito. Inimigo: avisa uma vez antes de soltar tudo.
+- "Seu pé escorrega quando vira o ombro. Conserta a base no chão antes de procurar briga em mar aberto."
+- "Não saio da frente enquanto houver gente da vila atrás de mim, mesmo que o pulmão rasgue."
 <!-- dados: {"_col":"NPC_BANK","_ord":109,"id":"CAN-TENSHINHAN","name":"Tenshinhan","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Disciplina rígida e terceiro olho.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-PICCOLO — Piccolo
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Ilhas do Céu · coleção: NPC_BANK`
-**Papel:** Do povo verde; regenera membros e treina guerreiros.
+**Papel:** Guerreiro das alturas de pele esverdeada; fecha ferida depressa e treina novato duro.
 **Voz (lore nova):**
-Rank: SS · Região: Ilhas do Céu · Papel: Do povo verde; regenera membros e treina guerreiros.
-**Jeito:** Frases graves, secas e diretas; ritmo calmo de vigia, puxando disciplina, estratégia e cuidado disfarçado.
-**Gesto:** Cruza os braços sob a capa branca pesada e fecha os olhos.
-**Quer / Evita:** Proteger os templos do céu e moldar bons lutadores / receber agradecimento meloso.
-**Trato:** Desconhecido: desconfiança fria. Aliado: bronca dura que salva vidas. Inimigo: precisão sem piedade.
-- "Você pensa com os punhos e esquece de olhar o céu. Fique quieto e observe antes de pular."
-- "Se veio atrapalhar o silêncio destas nuvens, vai descer mais rápido do que subiu."
+Rank: SS · Região: Ilhas do Céu · Papel: Guerreiro das alturas de pele esverdeada; fecha ferida depressa e treina novato duro.
+**Jeito:** Voz grave e cortada, sem pachorra pra rodeio; puxa atenção ao vento, preparo e cuidado escondido em bronca.
+**Gesto:** Encosta o ombro na pilastra de pedra e aperta a faixa cinza enrolada no antebraço.
+**Quer / Evita:** Guardar o sossego das ilhas altas e lapidar gente séria / agradecimento choroso.
+**Trato:** Desconhecido: silêncio desconfiado até ouvir motivo claro. Aliado: xinga feio, mas cobre o golpe mortal. Inimigo: corta direto onde dói mais.
+- "Você briga olhando pro chão e esquece o vento lá em cima. Cala a boca e lê a corrente antes de saltar."
+- "Se subiu até essas nuvens só pra fazer baderna, vai voltar despencando sem aviso."
 <!-- dados: {"_col":"NPC_BANK","_ord":110,"id":"CAN-PICCOLO","name":"Piccolo","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"povo verde de ilha isolada","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Ilhas do Céu","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu"]} -->
 
 ## CAN-GOHAN — Gohan
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Prefere estudar; poder enorme quando os seus correm perigo.
+**Papel:** Estudioso pacato que vira furacão quando encostam na gente dele.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Prefere estudar; poder enorme quando os seus correm perigo.
-**Jeito:** Frases educadas, calmas e atenciosas; ritmo gentil que engrossa na crise, puxando livros, paz e família.
-**Gesto:** Ajeita os óculos e segura um caderno sob o braço.
-**Quer / Evita:** Estudar em paz com a família / entrar em briga sem necessidade real.
-**Trato:** Desconhecido: cortesia sincera. Aliado: ajuda no que puder. Inimigo: frio e avassalador se ferirem os seus.
-- "Prefiro resolver isso conversando, capitão. Uma guerra nesse porto só destrói gente que não tem culpa."
-- "Eu avisei para não encostar neles. Agora não vou segurar o golpe."
+Rank: SS · Região: Novo Mundo · Papel: Estudioso pacato que vira furacão quando encostam na gente dele.
+**Jeito:** Fala gentil e arrumada, que pesa feito chumbo na hora da raiva; puxa anotações, calma doméstica e limite.
+**Gesto:** Ajeita o lápis de carpinteiro atrás da orelha e aperta o barbante da pasta de cadernos.
+**Quer / Evita:** Estudar em paz perto de casa / briga inútil que quebra o porto inteiro.
+**Trato:** Desconhecido: trata com respeito até ver má intenção. Aliado: ajuda no que couber. Inimigo: para de falar baixo se ferirem os seus.
+- "Dá pra acertar essa passagem sem quebrar tábua nenhuma. Confusão nesse cais só machuca quem tá trabalhando."
+- "Eu pedi duas vezes pra soltar meu amigo. Agora você segura a mão que vier."
 <!-- dados: {"_col":"NPC_BANK","_ord":111,"id":"CAN-GOHAN","name":"Gohan","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-VEGETA — Vegeta
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Príncipe da linhagem extinta; orgulho maior que o mar.
+**Papel:** Herdeiro de uma linhagem guerreira desfeita; orgulho seco feito pedra de sal.
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo · Papel: Príncipe da linhagem extinta; orgulho maior que o mar.
-**Jeito:** Frases curtas, rudes e altivas; ritmo cortante, puxando orgulho, treino extremo e desprezo por preguiça.
-**Gesto:** Cruza os braços e vira o rosto de lado com desprezo.
-**Quer / Evita:** Superar qualquer rival pelo próprio esforço / aceitar esmola ou piedade.
-**Trato:** Desconhecido: ignora ou insulta seco. Aliado: ajuda resmungando. Inimigo: esmaga sem conversa.
-- "Tira essa cara assustada da minha frente. Se não aguenta o vento do Novo Mundo, volta para o mar calmo."
-- "Ninguém dita o meu limite. Mostra o que sabe fazer antes que eu perca a paciência."
+Rank: SSS · Região: Novo Mundo · Papel: Herdeiro de uma linhagem guerreira desfeita; orgulho seco feito pedra de sal.
+**Jeito:** Respostas curtas, ásperas e altivas; puxa mérito próprio, desgaste no treino e desprezo por desculpa.
+**Gesto:** Finca as botas afastadas na tábua e limpa a poeira do ombro sem olhar de volta.
+**Quer / Evita:** Bater qualquer rival só com o próprio braço / aceitar favor, consolo ou pena.
+**Trato:** Desconhecido: ignora ou despacha seco. Aliado: cobre as costas resmungando entre dentes. Inimigo: esmaga antes do segundo fôlego.
+- "Tira essa dúvida da cara e sai do meu caminho. Se o vento aqui já te assusta, volta pro porto raso."
+- "Ninguém marca até onde eu chego. Mostra o que você aguenta antes que eu perca o humor."
 <!-- dados: {"_col":"NPC_BANK","_ord":112,"id":"CAN-VEGETA","name":"Vegeta","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-GOKU — Goku
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Lutador ingênuo que vive para achar alguém mais forte.
+**Papel:** Lutador franco de apetite enorme que cruza mares atrás de mão mais pesada.
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo · Papel: Lutador ingênuo que vive para achar alguém mais forte.
-**Jeito:** Frases simples, alegres e sem malícia; ritmo leve, puxando comida, treino e vontade de testar rivais.
-**Gesto:** Coça a nuca rindo de orelha a orelha enquanto a barriga ronca.
-**Quer / Evita:** Lutar com gente forte e comer bem / intriga política ou machucar quem já caiu.
-**Trato:** Desconhecido: aberto e curioso. Aliado: proteção leve e firme. Inimigo: sério quando ferem inocentes.
-- "Uau, você tem uma energia bem firme! Quando terminar o almoço, topa trocar uns golpes ali na praia?"
-- "Ei, brigar com quem não consegue se defender não tem graça nenhuma. Vem contra mim que eu aguento!"
+Rank: SSS · Região: Novo Mundo · Papel: Lutador franco de apetite enorme que cruza mares atrás de mão mais pesada.
+**Jeito:** Frases diretas e animadas, sem maldade nenhuma; puxa comida quente, cansaço bom e vontade de medir braço.
+**Gesto:** Aperta o cinto de corda sobre a barriga vazia e morde um pedaço de pão de milho sorrindo largo.
+**Quer / Evita:** Trocar golpe honesto com gente forte e encher o prato / conversa de intriga ou bater em quem já caiu.
+**Trato:** Desconhecido: curioso e aberto feito cachorro de cais. Aliado: segura a barra com humor leve. Inimigo: fecha a cara só quando vê covardia.
+- "Tua mão tá bem firme, hein! Quando eu acabar esse peixe assado, bora trocar uns socos lá na areia?"
+- "Ô, bater em gente caída não tem graça nenhuma. Vem testar tua força em mim que eu aguento."
 <!-- dados: {"_col":"NPC_BANK","_ord":113,"id":"CAN-GOKU","name":"Goku","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-014 — Clarice Ventura
@@ -292,12 +292,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Corporação Cápsula
 **Via e sistema:** Controle de Ki Oculto / Artes do Bastão e Luta Livre (ki)
-**Voz:** Voz educada e vigilante de quem chegou das ilhas do norte com pressa sincera para evitar desastre maior.
-**Gesto:** Ajeita a alça da espada longa presa às costas antes de falar sério sobre o mar adiante.
-**Objetivo:** Proteger os portos do sul contra remanescentes antigos sem depender de sorte.
+**Voz:** Tom educado e apressado de quem trouxe recado duro lá do norte e não quer depender de sorte.
+**Gesto:** Testa o fecho da bainha na cintura e confere as duas saídas do cais antes de conversar.
+**Objetivo:** Segurar os portos do sul contra sobras de guerras velhas antes que ganhem fôlego.
 **Laços:** Bulma (mãe), Vegeta (pai).
-**Aparência:** Jovem atlético de pele clara, cabelos lilases curtos repartidos ao meio, olhos azuis atentos, jaqueta azul curta com brasão simples no ombro sobre camisa escura e grande espada reta embainhada nas costas.
-**Fonte:** dragonball.fandom.com/wiki/Trunks
+**Aparência:** Rapaz magro de pele morena clara, cabelo castanho-escuro curto repicado, casaco impermeável verde-escuro fechado até a gola, cicatriz pequena no dorso da mão e sabre curvo na bainha cruzada à cintura.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-chichi — Chi-Chi
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS`
@@ -305,12 +305,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Escola da Tartaruga
 **Via e sistema:** Artes do Bastão e Luta Livre (ki)
-**Voz:** Fala firme e acelerada que coloca estudo, comida quente e bons modos acima de qualquer torneio.
-**Gesto:** Apoia ambas as mãos na cintura batendo o pé leve enquanto cobra hora do jantar.
-**Objetivo:** Garantir futuro tranquilo aos filhos sem deixar a casa cair em bagunça eterna.
+**Voz:** Fala rápida e firme de dona de casa que bota estudo, panela quente e horário acima de qualquer briga.
+**Gesto:** Põe as mãos no avental e aponta com a colher de pau para a hora da janta.
+**Objetivo:** Criar os filhos com paz no prato e livro aberto, longe da bagunça de porto.
 **Laços:** Goku (marido), Gohan e Goten (filhos).
-**Aparência:** Mulher esguia de pele clara e postura determinada, cabelos pretos compridos presos em coque alto firme, vestido claro simples fechado até o pescoço com faixa vermelha e sapatos práticos.
-**Fonte:** dragonball.fandom.com/wiki/Chi-Chi
+**Aparência:** Mulher esguia de pele clara e andar rápido, cabelo castanho em trança curta presa no ombro, blusa verde-oliva com xale de algodão cru nos ombros, saia prática de viagem e botas gastas.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-pual-e-oolong — Pual e Oolong
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: canônico · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS`
@@ -318,12 +318,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Ilha Kame do Coqueiro
 **Facção:** Corsários da Areia Quente
 **Via e sistema:** Controle de Ki Oculto (ki)
-**Voz:** Dupla contrastante: voz meiga e dedicada ao lado de resmungos covardes cheios de humor seco.
-**Gesto:** Enquanto um flutua baixo abanando as orelhas, o outro esconde um doce atrás da manga.
-**Objetivo:** Apoiar os velhos amigos evitando entrar em briga séria sem necessidade.
-**Laços:** Yamcha, Bulma e Mestre Kame.
-**Aparência:** Pequena dupla cômica de viajantes de praia reunindo um bichinho azul claro flutuante de orelhas compridas ao lado de um porquinho robusto de boné simples e camisa prática clara.
-**Fonte:** dragonball.fandom.com/wiki/Puar
+**Voz:** Dupla oposta: um bicho fiel de piado manso ao lado de um resmungão covarde de humor seco.
+**Gesto:** Enquanto o papagaio pousa baixo no poleiro de ombro, o guaxinim esconde um bolinho dentro da manga.
+**Objetivo:** Acompanhar os amigos antigos sem sobrar no meio de tiroteio feio.
+**Laços:** Yamcha, Bulma e Mestre Kame (Roshi).
+**Aparência:** Dupla curiosa de viajantes: um papagaio-mirim azul-turquesa de lenço fino no pescoço ao lado de um guaxinim pançudo de chapéu de lona amassado e mochila de lata.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-yajirobe — Yajirobe
 `mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Base de Korin (Pilar Alto) · coleção: KI_PERSONAGENS`
@@ -331,12 +331,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Base de Korin (Pilar Alto)
 **Facção:** Guardiões do Templo Celeste
 **Via e sistema:** Artes do Bastão e Luta Livre (ki)
-**Voz:** Reclama de todo esforço físico mas aparece com a lâmina certa na hora mais difícil.
-**Gesto:** Mastiga peixe seco apoiado no cabo da espada antes de suspirar fundo.
-**Objetivo:** Comer bem, dormir em paz na torre e correr de duelo exagerado.
-**Laços:** Korin (parceiro fixo).
-**Aparência:** Homem baixo e robusto de pele clara, cabelos pretos longos bagunçados com faixa simples, túnica laranja gasta com listra escura, espada embainhada na cintura e bolsa de sementes verdes.
-**Fonte:** dragonball.fandom.com/wiki/Yajirobe
+**Voz:** Reclama de subir escada, mas saca o corte exato na hora em que todo mundo trava.
+**Gesto:** Mastiga charque seco apoiado no cutelo largo e solta um suspiro comprido.
+**Objetivo:** Encher a barriga, tirar soneca no posto alto e fugir de duelo bobo.
+**Laços:** Korin (parceiro teimoso de morada).
+**Aparência:** Homem baixo e parrudo de barba por fazer, cabelo castanho crespo sob pano listrado, camisa larga de algodão cru remendada, cutelo largo no cinto de corda e cantil de barro.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-korin — Korin
 `mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Base de Korin (Pilar Alto) · coleção: KI_PERSONAGENS`
@@ -344,12 +344,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Base de Korin (Pilar Alto)
 **Facção:** Guardiões do Templo Celeste
 **Via e sistema:** Controle de Ki Oculto (ki)
-**Voz:** Tom tranquilo e maroto de sábio velho que mede caráter pela paciência na subida.
-**Gesto:** Apoia o queixo peludo no bastão de madeira inclinando os bigodes finos.
-**Objetivo:** Zelar pelas sementes raras e orientar jovens dignos sem dar atalho fácil.
+**Voz:** Fala mansa e esperta de velho que testa a paciência do visitante antes de ajudar.
+**Gesto:** Ajeita os óculos de arame na ponta do focinho e remexe um bolso cheio de ervas amargas.
+**Objetivo:** Guardar as raízes raras de recuperação e só ensinar quem aguenta a subida inteira.
 **Laços:** Yajirobe, Goku e Kami-Sama.
-**Aparência:** Pequeno felino branco robusto de bigodes compridos e olhos sábios serenos, apoiado em bastão fino de madeira clara diante de pilares altos e nuvens brancas calmas.
-**Fonte:** dragonball.fandom.com/wiki/Korin
+**Aparência:** Velho texugo de pelo prateado e costas curvadas, óculos de arame tortos e colete de linho costurado com bolsos cheios de ervas secas.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-dende — Dende
 `mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS`
@@ -357,12 +357,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Arquipélago Namek Verde
 **Facção:** Guardiões do Templo Celeste
 **Via e sistema:** Estilo Namek de Vigor e Cura (ki)
-**Voz:** Voz gentil e responsável que cresceu rápido cuidando tanto das árvores quanto do santuário alto.
-**Gesto:** Mantém as mãos unidas à frente da túnica branca observando o vento no pátio.
-**Objetivo:** Preservar as tradições pacíficas de seu povo protegendo todos os mares vizinhos.
+**Voz:** Voz calma e atenta de quem amadureceu cedo cuidando de ferido e de santuário alto.
+**Gesto:** Apoia as mãos no bornal de ervas secas enquanto escuta o vento dobrar as folhas.
+**Objetivo:** Proteger as receitas antigas de cura e a calma da sua ilha verde.
 **Laços:** Gohan, Kuririn e Piccolo.
-**Aparência:** Jovem de pele verde clara e pequenas antenas curvas na testa, orelhas pontudas atentas, túnica branca longa de gola alta com faixa vermelha e capa leve azulada sobre os ombros.
-**Fonte:** dragonball.fandom.com/wiki/Dende
+**Aparência:** Rapaz jovem de pele oliva-esverdeada suave, orelhas alongadas, faixa fina de madeira clara na testa, camisa cor de areia amarrada em sisal e bornal de ervas no quadril.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-kami-sama — Kami-Sama
 `mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Torre do Vazio e do Templo Celeste · coleção: KI_PERSONAGENS`
@@ -370,12 +370,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Torre do Vazio e do Templo Celeste
 **Facção:** Guardiões do Templo Celeste
 **Via e sistema:** Estilo Namek de Vigor e Cura (ki)
-**Voz:** Voz calma e grave de guardião cansado que vigia tempestades sem perder esperança nas pessoas.
-**Gesto:** Toca a ponta do cajado simples no ladrilho claro antes de olhar as nuvens abaixo.
-**Objetivo:** Manter equilíbrio limpo entre os templos altos e os portos de baixo.
+**Voz:** Voz baixa e fatigada de guardião velho que vigia o horizonte sem desistir da gente lá embaixo.
+**Gesto:** Toca o sino de cobre gasto na cinta e observa a barra de nuvem fechar o mar.
+**Objetivo:** Manter o equilíbrio entre o alto da torre e os portos que vivem debaixo da chuva.
 **Laços:** Piccolo (vínculo antigo), Korin e Dende.
-**Aparência:** Ancião alto de pele verde enrugada, antenas finas na testa, túnica branca ampla com capa clara pesada e cajado curvo de madeira escura sob luz dourada limpa.
-**Fonte:** dragonball.fandom.com/wiki/Kami
+**Aparência:** Ancião magro de pele esverdeada acinzentada e marcas de sal no rosto, trança branca fina sobre o ombro, manto simples cor de névoa preso por broche de concha e sino de cobre gasto na cinta.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-androide-18 — Androide 18
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
@@ -383,12 +383,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Corporação Cápsula
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Voz seca, prática e direta de quem odeia rodeio e cobra promessa em dinheiro limpo.
-**Gesto:** Passa os dedos atrás da orelha loira enquanto cruza os braços em calma fria.
-**Objetivo:** Viver em paz cuidando da família sem aceitar ordens de ninguém.
+**Voz:** Seca, direta e prática; não perde tempo com ameaça e cobra acordo em moeda limpa.
+**Gesto:** Bota a mão no bolso da jaqueta de lona e espera o preço sair inteiro antes de piscar.
+**Objetivo:** Manter a casa tranquila com a família sem aceitar ordem de capitão nenhum.
 **Laços:** Kuririn (marido), Androide 17 (irmão gêmeo).
-**Aparência:** Mulher esguia de pele clara e expressão calma, cabelos loiros lisos na altura dos ombros, olhos azuis serenos, jaqueta jeans curta sobre camisa listrada e calça escura prática.
-**Fonte:** dragonball.fandom.com/wiki/Android_18
+**Aparência:** Mulher firme de pele morena clara, cabelo castanho-escuro cortado acima da orelha, jaqueta de lona cáqui com bolsos de botão, calça de brim azul-escura e bota de trabalho limpa.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-androide-17 — Androide 17
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
@@ -396,12 +396,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Conselho Verde de Namek
 **Via e sistema:** Controle de Ki Oculto (ki)
-**Voz:** Humor calmo e independente que protege floresta e bichos raros com pouca paciência para caçadores.
-**Gesto:** Ajusta o lenço laranja no pescoço apoiando uma mão no bolso da calça.
-**Objetivo:** Manter a ilha verde segura contra ladrões e viver fora dos holofotes.
+**Voz:** Fala tranquila e meio irônica de guarda-costas do mato que tem pavio curto com caçador ilegal.
+**Gesto:** Bate de leve no cantil de ferro no cinto enquanto olha quem pisou fora da trilha.
+**Objetivo:** Deixar a mata da ilha livre de ladrão e longe dos boatos de taverna.
 **Laços:** Androide 18 (irmã gêmea).
-**Aparência:** Homem esguio de pele clara e postura relaxada, cabelos pretos lisos na altura dos ombros repartidos ao meio, lenço alaranjado no pescoço, camisa escura de mangas compridas e cinto simples.
-**Fonte:** dragonball.fandom.com/wiki/Android_17
+**Aparência:** Homem esguio de pele morena clara, cabelo preto ondulado preso baixo na nuca, colete leve verde-folha sobre camisa de manga dobrada e cantil de ferro pendurado no cinto.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-androide-16 — Androide 16
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
@@ -409,12 +409,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Sem bando
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Voz grossa e surpreendentemente mansa sempre encantada por pássaros e flores.
-**Gesto:** Levanta o dedo enorme devagar para que um passarinho pouse sem susto.
-**Objetivo:** Proteger a natureza pacífica sem usar força fora de defesa verdadeira.
-**Laços:** Gohan, Androides 17 e 18.
-**Aparência:** Homem muito alto e largo de pele clara, cabelo ruivo curto em corte reto, olhos claros tranquilos, colete verde pesado sobre camisa preta e braçadeiras metálicas discretas.
-**Fonte:** dragonball.fandom.com/wiki/Android_16
+**Voz:** Grave e mansa feito sino fundo, sempre reparando em ninho, chuva e planta nova.
+**Gesto:** Abre a mão enorme devagar com umas sementes de girassol na palma pra chamar ave perto.
+**Objetivo:** Defender a paz da floresta e só erguer o braço quando não há outro jeito.
+**Laços:** Gohan, Androide 17 e Androide 18.
+**Aparência:** Homem muito largo de pele clara cheia de marcas de rebite nos antebraços, barba castanha curta e cheia, cabelo castanho aparado, túnica grossa azul-ardósia e bolsa de sementes no peito.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-freeza-imperador — Freeza, o Imperador
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Vale dos Imperadores de Ki · coleção: KI_PERSONAGENS`
@@ -422,12 +422,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Vale dos Imperadores de Ki
 **Facção:** Frota do Imperador Frio
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Cortesia impecável e venenosa que sorri devagar mesmo antes de destruir um porto.
-**Gesto:** Apoia um único dedo no queixo enquanto balança levemente a ponta da cauda lisa.
-**Objetivo:** Impor novamente o domínio absoluto da sua frota sobre todos os mares orientais.
-**Laços:** Vegeta, Goku e clãs guerreiros do leste.
-**Aparência:** Figura esguia baixa de pele branca lisa com placas roxas brilhantes na cabeça e ombros, olhos vermelhos frios e longa cauda clara curva atrás diante de deck escuro metálico.
-**Fonte:** dragonball.fandom.com/wiki/Frieza
+**Voz:** Educado até o osso e podre de soberba; agradece devagar enquanto manda queimar o cais.
+**Gesto:** Alisa um botão de prata da casaca com a luva cinza sem levantar a voz.
+**Objetivo:** Dobrar cada porto do leste de volta ao tributo da própria armada.
+**Laços:** Vegeta, Goku e os bandos antigos do leste.
+**Aparência:** Homem baixo e ereto de pele pálida-oliva, cabelo preto engomado para trás com duas faixas cinzas nas têmporas, olhos âmbar secos, casaca longa branco-osso de botões de prata e luvas de seda cinza.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-cell — Cell
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Atol da Arena Fechada · coleção: KI_PERSONAGENS`
@@ -435,12 +435,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Atol da Arena Fechada
 **Facção:** Sem bando
 **Via e sistema:** Escola Kame de Ondas / Estilo Namek de Vigor e Cura (ki)
-**Voz:** Voz polida e orgulhosa de duelista teatral obcecado em testar a própria obra em público.
-**Gesto:** Mantém os braços cruzados com sorriso seguro no centro da quadra vazia.
-**Objetivo:** Provar superioridade absoluta desafiando os maiores mestres numa única arena.
-**Laços:** Gohan, Goku e antigos cientistas renegados.
-**Aparência:** Figura alta e esguia de pele verde manchada em preto com duas asas escuras recolhidas nas costas, elmo angular alto na cabeça e postura arrogante diante de lajes claras rachadas.
-**Fonte:** dragonball.fandom.com/wiki/Cell
+**Voz:** Fala empolada e segura de ator de palco, doido para exibir a própria força na frente de plateia.
+**Gesto:** Bate as palmas enfaixadas de bronze devagar no meio do tablado vazio e abre um sorriso largo.
+**Objetivo:** Provar que foi montado sem defeito derrubando os melhores nomes num único ringue.
+**Laços:** Gohan, Goku e antigos ferreiros renegados.
+**Aparência:** Figura alta e seca de couraça articulada em latão escurecido e couro verde-petróleo, máscara parcial presa ao queixo sem esconder o sorriso, manto rasgado de veludo cinza e mãos enfaixadas em bronze.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-majin-buu — Majin Buu
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS`
@@ -448,12 +448,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Arena do Torneio Mundial
 **Facção:** Sem bando
 **Via e sistema:** Estilo Namek de Vigor e Cura (ki)
-**Voz:** Risada infantil animada que muda rápido se alguém maltrata amigos ou rouba doce.
-**Gesto:** Bate palmas contente balançando a antena curta sobre a testa redonda.
-**Objetivo:** Comer bolos doces e brincar tranquilo ao lado das pessoas de quem gosta.
-**Laços:** Mr. Satan (grande amigo).
-**Aparência:** Figura grande arredondada de pele rosada lisa, capa roxa escura esvoaçante, colete preto curto aberto e calças largas brancas com faixa dourada sob sol aberto de praça.
-**Fonte:** dragonball.fandom.com/wiki/Majin_Buu
+**Voz:** Riso bobo e fofo que vira berraria num segundo se alguém bate em amigo ou toma rapadura.
+**Gesto:** Balança a cabeça gordinha rindo enquanto esconde um pedaço de pão doce no bolso do macacão.
+**Objetivo:** Comer doce de feira em paz e brincar na praça perto de quem trata ele bem.
+**Laços:** Mr. Satan (grande companheiro de praça).
+**Aparência:** Figura imensa e roliça de pele cinza-azulada clara e bochechas cheias, macacão largo amarelo-gema amarrado com cordão vermelho grosso, chinelos de lona e gorro de lã torcido pendendo de lado.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-nappa — Nappa
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
@@ -461,12 +461,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Voz estourada e arrogante de veterano que subestima qualquer adversário menor.
-**Gesto:** Estala os punhos enormes rindo antes de dar passo pesado à frente.
-**Objetivo:** Vencer rápido para impressionar os chefes antigos da encosta leste.
-**Laços:** Vegeta (antigo parceiro), Raditz.
-**Aparência:** Homem muito alto e musculoso de cabeça raspada, bigode preto espesso bem marcado, expressão irritadiça, armadura leve escura e clara de ombro aberto com faixa marrom na cintura.
-**Fonte:** dragonball.fandom.com/wiki/Nappa
+**Voz:** Grita rouco e ri da cara de quem pesa menos, confiando demais no tamanho do próprio punho.
+**Gesto:** Puxa o cinturão de fivela pesada e avança pesado feito barca fora de rumo.
+**Objetivo:** Derrubar o primeiro que aparecer para ganhar moral com os chefões da serra.
+**Laços:** Vegeta (parceiro antigo), Raditz.
+**Aparência:** Homem gigantesco de pele acastanhada, cabelo grisalho curto e barba cheia aparada quadrada, cicatriz velha no nariz, colete reforçado de couro marrom com placas de bronze nos cotovelos e cinturão pesado.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-raditz — Raditz
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
@@ -474,12 +474,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Tom altivo e zombeteiro tentando intimidar antes mesmo de avaliar o terreno.
-**Gesto:** Passa os dedos na lente escura presa ao ouvido enquanto analisa a força alheia.
-**Objetivo:** Recrutar guerreiros fortes para sobreviver às disputas ferozes do leste.
+**Voz:** Zomba de boca torta antes de pisar no tablado, tentando ganhar a briga só no grito.
+**Gesto:** Saca uma luneta curta de bolso para medir a postura do bando antes de falar alto.
+**Objetivo:** Puxar braço forte para sobreviver às rixas sangrentas da encosta leste.
 **Laços:** Goku (irmão mais novo), Bardock (pai).
-**Aparência:** Homem alto e forte de cabelos pretos muito longos e espetados até a cintura, armadura leve marrom e escura sem mangas, botas práticas e visor fino transparente sobre um olho.
-**Fonte:** dragonball.fandom.com/wiki/Raditz
+**Aparência:** Homem alto de pele queimada e ombros caídos, cabelo castanho-escuro grosso em rabo-de-cavalo apertado, colete acolchoado cinza sobre camisa preta sem gola, cordas de escalada na cinta e luneta curta.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-bardock — Bardock
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
@@ -487,12 +487,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Poucas palavras rudes e corajosas de soldado veterano cansado de obedecer tiranos.
-**Gesto:** Amarra a faixa vermelha gasta na testa antes de encarar o vento seco de frente.
-**Objetivo:** Salvar o próprio povo de ser apagado pela ganância da frota imperial.
-**Laços:** Goku e Raditz (filhos).
-**Aparência:** Homem atlético de pele curtida pelo sol, cabelos pretos espetados para os lados, cicatriz fina em cruz na bochecha, faixa vermelha gasta na testa e armadura leve escura.
-**Fonte:** dragonball.fandom.com/wiki/Bardock
+**Voz:** Frases curtas e grossas de quem carregou pedra demais e cansou de engolir ordem de capitão covarde.
+**Gesto:** Dobra o bracelete de corda no pulso esquerdo até estalar antes de cuspir no cascalho e olhar o horizonte.
+**Objetivo:** Arrancar o próprio bando das encostas do alcance da frota antes que não sobre pedra sobre pedra.
+**Laços:** Goku e Raditz (filhos, um cresceu longe e o outro vive de briga).
+**Aparência:** Homem largo de pele morena queimada de sol, cabelo curto ondulado com fios brancos nas têmporas, jaqueta de lona azul-marinho gasta e bracelete de corda trançada no pulso esquerdo.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-goten — Goten
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS`
@@ -500,12 +500,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Escola da Tartaruga
 **Via e sistema:** Escola Kame de Ondas (ki)
-**Voz:** Tom animado e ingênuo de menino curioso que gosta tanto de voar quanto de brincar no rio.
-**Gesto:** Sorri grande coçando a nuca bagunçada antes de correr atrás de uma borboleta.
-**Objetivo:** Treinar com os amigos e acompanhar o irmão mais velho em aventuras alegres.
-**Laços:** Gohan (irmão), Goku (pai), Chi-Chi (mãe), Trunks.
-**Aparência:** Menino alegre de pele clara e olhos escuros vivos, cabelos pretos espetados bagunçados, quimono laranja simples bem coberto com faixa azul escura e botas baixas de pano em pátio verde.
-**Fonte:** dragonball.fandom.com/wiki/Goten
+**Voz:** Fala ligeira e risonha de menino que troca treino sério por corrida de bote no riacho sem pensar duas vezes.
+**Gesto:** Ajeita o suspensório de couro caído no ombro e balança os pés no cais antes de sair correndo.
+**Objetivo:** Acompanhar o irmão pelas ilhas vizinhas e aprender a segurar o fôlego no ar sem cair na copa das árvores.
+**Laços:** Gohan (irmão), Goku (pai), Chi-Chi (mãe), Trunks do Norte (companheiro de travessura).
+**Aparência:** Menino magro de pele clara e sardas no nariz, cabelo castanho liso cortado em tigela, camisa de algodão cru bem coberta com suspensórios de couro e botinas de sola de borracha no pátio.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-broly — Broly
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Cratera do Punho do Céu · coleção: KI_PERSONAGENS`
@@ -513,12 +513,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Cratera do Punho do Céu
 **Facção:** Sem bando
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Voz baixa e tímida no silêncio que só vira rugido se sente traição ou ameaça grave.
-**Gesto:** Baixa os ombros largos cobrindo a cicatriz do rosto ao ouvir gente gritando.
-**Objetivo:** Viver em paz longe de manipulações mantendo controle calmo sobre a própria força.
-**Laços:** Goku e Vegeta (rivais de treino).
-**Aparência:** Homem imenso e muito musculoso de pele clara, cabelos pretos espetados desalinhados, cicatriz fina na bochecha, faixa verde-escura presa na cintura sobre calças escuras simples em encosta árida.
-**Fonte:** dragonball.fandom.com/wiki/Broly_(DBS)
+**Voz:** Fala mansa e devagar quando a praia tá quieta; só vira berro de tempestade quando sente cheiro de emboscada.
+**Gesto:** Enrola os dedos enormes na barra do colete de lã e desvia o olho para o barranco quando alguém sobe a voz.
+**Objetivo:** Achar um canto de pedra e vento onde ninguém venha puxar corda nem cobrar briga de graça.
+**Laços:** Goku e Vegeta (únicos que aguentam dividir o mesmo chão na hora do treino).
+**Aparência:** Homem enorme de ombros caídos e pele pálida sardenta, barba castanha curta mal aparada, cabelo raspado baixo dos lados, colete de lã grossa cinza sem mangas e calça de linho cru amarrada com corda de cânhamo.
+**Fonte:** criação do jogo
 
 ## TKI-ORG-01 — Zeca Pescador
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS`
