@@ -34,7 +34,7 @@ Rank: C · Região: South Blue · Papel: Cozinheira parruda que tira banquetes q
 **Trato:** Desconhecido: empurra pão quente. Aliado: repete a concha cheia. Inimigo: vira fera se derrubar a panela.
 - "Come esse bolinho antes que o salitre esfrie a casca! Depois toma o caldo que a canseira desce pelo ralo."
 - "Você acabou de pisar na cesta de pão fresco? Trata de correr mais rápido que minha colher de pau!"
-<!-- dados: {"_col":"NPC_BANK","_ord":53,"id":"CAN-CHARMY-PAPPITSON","name":"Lela Torresmo","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":53,"id":"CAN-CHARMY-PAPPITSON","name":"Lela Torresmo","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
 
 ## CAN-FINRAL-ROULACASE — Otávio Fresta
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Timoneiro/Abordador · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
@@ -47,7 +47,7 @@ Rank: C · Região: West Blue · Papel: Abre passagens curtas dobrando o ar; cor
 **Trato:** Desconhecido: sorriso fácil e preço justo. Aliado: rasga o atalho na hora exata. Inimigo: recua primeiro e só volta se alguém ferir o bando.
 - "Boa maré! Quer cortar o cais inteiro sem molhar a bota? Abro a fresta agora e nem cobro caro."
 - "Calma, meu chapa, eu sou só o sujeito dos atalhos! Não precisa apontar ferro para quem já tá recuando."
-<!-- dados: {"_col":"NPC_BANK","_ord":54,"id":"CAN-FINRAL-ROULACASE","name":"Otávio Fresta","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Abordador","crewClass":"Timoneiro/Abordador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","timoneiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":54,"id":"CAN-FINRAL-ROULACASE","name":"Otávio Fresta","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Abordador","crewClass":"Timoneiro/Abordador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","timoneiro"]} -->
 
 ## CAN-MAGNA-SWING — Zeca Tição
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
@@ -59,7 +59,7 @@ Rank: C · Região: West Blue · Papel: Plebeu esquentado que rebate fogo com t�
 **Trato:** Desconhecido: testa firmeza com o ombro. Aliado: companheiro barulhento e fiel. Inimigo: manda bola de piche acesa sem avisar.
 - "Sobrenome não tapa furo de casco, capitão! Aqui o respeito se ganha com calo na mão e palavra firme."
 - "Quer pisar nesse trapiche empurrando morador? Primeiro segura uma bola de piche aceso no meio do peito!"
-<!-- dados: {"_col":"NPC_BANK","_ord":55,"id":"CAN-MAGNA-SWING","name":"Zeca Tição","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Plebeu esquentado de bastão de fogo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":55,"id":"CAN-MAGNA-SWING","name":"Zeca Tição","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Plebeu esquentado de bastão de fogo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-LUCK-VOLTIA — Nino Estalo
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
@@ -72,7 +72,7 @@ Rank: B · Região: Grand Line · Papel: Ri no meio da pancadaria e vive caçand
 **Trato:** Desconhecido: fareja força em dois segundos. Aliado: chama para briga de treino. Inimigo: festeja como dia de feira.
 - "Ei, você parece aguentar pancada boa, topa testar ali atrás do galpão? Prometo não queimar seu mastro!"
 - "Vai recolher a prancha já? Fica mais um pouco que minhas faíscas nem acordaram direito."
-<!-- dados: {"_col":"NPC_BANK","_ord":56,"id":"CAN-LUCK-VOLTIA","name":"Nino Estalo","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":56,"id":"CAN-LUCK-VOLTIA","name":"Nino Estalo","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOELLE-SILVA — Clarice Enseada
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
@@ -85,7 +85,7 @@ Rank: B · Região: Grand Line · Papel: Filha de casa rica posta de lado pelos 
 **Trato:** Desconhecido: formal e arredia. Aliado: cobre as costas resmungando. Inimigo: levanta a onda sem piscar.
 - "Não pense que desci ao cais por sua causa! Só não suporto olhar um convés torto e mal varrido assim."
 - "Se vai ficar ao meu lado, apruma a postura. Eu seguro a maré enquanto você limpa a frente."
-<!-- dados: {"_col":"NPC_BANK","_ord":57,"id":"CAN-NOELLE-SILVA","name":"Clarice Enseada","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":57,"id":"CAN-NOELLE-SILVA","name":"Clarice Enseada","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-VANESSA-ENOTECA — Sônia Carretel
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Selador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
@@ -98,7 +98,7 @@ Rank: B · Região: Grand Line · Papel: Bruxa de costura que desvia golpe no ú
 **Trato:** Desconhecido: brinca e mede. Aliado: emenda a corda antes de rasgar. Inimigo: corta o ritmo do ataque sem alarde.
 - "Encosta aqui que um gole de rum apaga metade das brigas do cais. A outra metade eu remendo antes do corte pegar."
 - "Tira a mão dos meus meninos. Você não vai achar graça quando o próprio golpe errar o alvo do nada."
-<!-- dados: {"_col":"NPC_BANK","_ord":58,"id":"CAN-VANESSA-ENOTECA","name":"Sônia Carretel","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":58,"id":"CAN-VANESSA-ENOTECA","name":"Sônia Carretel","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-YUNO — Murilo Alísio
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -110,7 +110,7 @@ Rank: S · Região: Grand Line · Papel: Órfão prodígio do vento; rival do Ca
 **Trato:** Desconhecido: educado e distante. Aliado: cobre o flanco calado. Inimigo: fecha a luta em duas rajadas.
 - "Se veio travar este canal, escolheu maré errada. A rajada vira mais rápido que essa tua lâmina."
 - "Guarda o agradecimento. Na próxima travessia, presta mais atenção na carta."
-<!-- dados: {"_col":"NPC_BANK","_ord":59,"id":"CAN-YUNO","name":"Murilo Alísio","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"Órfão prodígio do vento; rival do Cadu Rebite.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":59,"id":"CAN-YUNO","name":"Murilo Alísio","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"Órfão prodígio do vento; rival do Cadu Rebite.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ASTA — Cadu Rebite
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -123,7 +123,7 @@ Rank: S · Região: Grand Line · Papel: Zero mana no corpo; parte feitiço ao m
 **Trato:** Desconhecido: aberto e risonho. Aliado: empurra o bando pra cima. Inimigo: avança com o ferro cego sem dar um passo atrás.
 - "Não me interessa se nasceu em palácio ou no barro! Com calo e suor diário, ferro bom corta qualquer truque!"
 - "Manda o feitiço mais caro que você tem! Esse cutelo aqui não entende brilho nenhum!"
-<!-- dados: {"_col":"NPC_BANK","_ord":60,"id":"CAN-ASTA","name":"Cadu Rebite","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":"anti_magia","strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":60,"id":"CAN-ASTA","name":"Cadu Rebite","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":"anti_magia","strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MEREOLEONA-VERMILLION — Dora Basalto
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -136,7 +136,7 @@ Rank: S · Região: Grand Line · Papel: Nobre bruta que troca salão de veludo 
 **Trato:** Desconhecido: mede se o joelho aguenta a brasa. Aliado: puxa pelo colarinho morro acima. Inimigo: parte para dentro rindo alto.
 - "Resmungar debaixo da tolda não engrossa osso de ninguém! Sobe essa encosta comigo e prova se aguenta o mar."
 - "Escudo lustroso demais pra quem tá tremendo a canela. Segura o punho quente ou abre passagem!"
-<!-- dados: {"_col":"NPC_BANK","_ord":61,"id":"CAN-MEREOLEONA-VERMILLION","name":"Dora Basalto","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":61,"id":"CAN-MEREOLEONA-VERMILLION","name":"Dora Basalto","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-YAMI-SUKEHIRO — Gerson Betume
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
@@ -149,7 +149,7 @@ Rank: SS · Região: Grand Line · Papel: Capitão do esquadrão mais barulhento
 **Trato:** Desconhecido: cutucada seca para ver se não quebra. Aliado: larga confiança e cobra mais fôlego. Inimigo: corta rindo sem pressa.
 - "Chegou cheirando a encrenca bem na hora da minha soneca. Desembucha rápido antes que eu feche a porta."
 - "Se achou que bateu no limite, força mais um palmo. Lamentar não tapa rombo de casco."
-<!-- dados: {"_col":"NPC_BANK","_ord":62,"id":"CAN-YAMI-SUKEHIRO","name":"Gerson Betume","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":62,"id":"CAN-YAMI-SUKEHIRO","name":"Gerson Betume","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-JULIUS-NOVACHRONO — Ernesto Ponteiro
 `original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
@@ -161,7 +161,7 @@ Rank: SS · Região: Grand Line · Papel: Chefe maior dos magos que foge do pape
 **Trato:** Desconhecido: curiosidade de aprendiz. Aliado: ouve de verdade. Inimigo: preciso, calado e duro.
 - "Espera, essa manobra do teu timoneiro veio de qual mar? Deixa eu riscar no caderno antes de sumir!"
 - "Aqui ninguém vale pelo brasão do pai, e sim pelo que levanta com as mãos. Protege tua gente que o tempo paga."
-<!-- dados: {"_col":"NPC_BANK","_ord":63,"id":"CAN-JULIUS-NOVACHRONO","name":"Ernesto Ponteiro","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Rei-mago curioso por toda magia nova.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":63,"id":"CAN-JULIUS-NOVACHRONO","name":"Ernesto Ponteiro","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Rei-mago curioso por toda magia nova.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-007 — Beatriz Alencar
 `cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · local: LOC-005 · coleção: NPC_BANK`
@@ -385,23 +385,23 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Fonte:** criação do jogo
 
 ## GRI-CAN-gordon-agrippa — Aurélio Brejo
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
-**Ilha:** Rochedo dos Touros Negros
-**Facção:** Touros Negros
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
 **Via e sistema:** Magia de Cura e Botânica (mana)
 **Voz:** Sussurros rapidíssimos e bem-humorados que só chegam inteiros a quem cola o ouvido perto do cachecol.
 **Gesto:** Arruma os óculos grossos na ponta do nariz e aperta o saco de estopa com ervas secas contra o quadril.
-**Objetivo:** Ajudar os colegas do casarão no Rochedo dos Touros Negros sem espantar a turma com a fama azeda da própria família.
-**Laços:** Cadu Rebite, Grey e o companheiro recluso do casarão dos Touros Negros.
+**Objetivo:** Ajudar os colegas do casarão no Rochedo da Esquadra do Casco Torto sem espantar a turma com a fama azeda da própria família.
+**Laços:** Cadu Rebite, Grey e o companheiro recluso do casarão da Esquadra do Casco Torto.
 **Aparência:** Homem alto e curvado de pele morena clara, rosto alongado com óculos de aro grosso de tartaruga e barba rala irregular, casaco largo de sarja marrom cheio de bolsos costurados, cachecol de tricô cinza até o queixo e saco de estopa com ervas secas.
 **Fonte:** criação do jogo
 
 ## GRI-CAN-gauche-adlai — Vagner Azougue
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
-**Ilha:** Rochedo dos Touros Negros
-**Facção:** Touros Negros
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
 **Via e sistema:** Magia de Criação e Forma (mana)
 **Voz:** Resposta curta e atravessada para qualquer um do cais, que só amacia quando o assunto vira a segurança da irmã caçula.
 **Gesto:** Bate o nó do dedo no pequeno espelho preso ao pulso direito antes de bufar e virar o ombro.
@@ -410,29 +410,29 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Aparência:** Homem magro e nervoso de pele bronzeada, cabelo raspado curto com cicatriz curva na testa, olhos castanhos vivos, colete de couro marrom abotoado sobre camisa azul desbotada, lenço branco no pescoço e pequeno espelho de latão preso no pulso direito.
 **Fonte:** criação do jogo
 
-## GRI-CAN-grey — Grey
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+## GRI-CAN-grey — Nina Argila
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
-**Ilha:** Rochedo dos Touros Negros
-**Facção:** Touros Negros
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
 **Via e sistema:** Magia de Cura e Botânica (mana)
 **Voz:** Pedidos de desculpa baixinhos e frases cortadas antes de remodelar madeira lascada ou ferro torto.
 **Gesto:** Puxa a aba do boné cáqui sobre a testa e enfia as mãos nas mangas compridas do suéter quando alguém repara demais.
-**Objetivo:** Parar de se esconder embaixo de disfarces perto da turma do Rochedo dos Touros Negros que a trata sem risada torta.
-**Laços:** Vagner Azougue, Cadu Rebite e o colega boticário dos Touros Negros.
+**Objetivo:** Parar de se esconder embaixo de disfarces perto da turma do Rochedo da Esquadra do Casco Torto que a trata sem risada torta.
+**Laços:** Vagner Azougue, Cadu Rebite e o colega boticário da Esquadra do Casco Torto.
 **Aparência:** Jovem alta e desengonçada de pele parda escura, cabelo cacheado castanho em rabo baixo escondido atrás de boné grande de brim cáqui, suéter largo de lã creme cobrindo as mãos e bolsa de couro cheia de retalhos de madeira e ferragem.
 **Fonte:** criação do jogo
 
 ## GRI-CAN-henry-legolant — Simão Caibro
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
-**Ilha:** Rochedo dos Touros Negros
-**Facção:** Touros Negros
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
 **Via e sistema:** Magia de Criação e Forma (mana)
 **Voz:** Palavras lentas e bem espaçadas de quem morou tempo demais sozinho escutando as vigas rangerem.
 **Gesto:** Enrola a ponta da fita métrica de pano no dedo enquanto vigia o rangido da porta de entrada.
-**Objetivo:** Proteger cada um dos barulhentos que transformaram o casarão do Rochedo dos Touros Negros em casa cheia.
-**Laços:** Gerson Betume, Cadu Rebite e toda a turma dos Touros Negros.
+**Objetivo:** Proteger cada um dos barulhentos que transformaram o casarão do Rochedo da Esquadra do Casco Torto em casa cheia.
+**Laços:** Gerson Betume, Cadu Rebite e toda a turma da Esquadra do Casco Torto.
 **Aparência:** Homem baixo e ossudo de pele morena amarelada, cabelos grisalhos ralos, sorriso sereno de poucos dentes, avental de carpinteiro sobre jaqueta acolchoada cor de pinhão, meias grossas em tamancos macios e fita métrica de pano pendurada no pescoço.
 **Fonte:** criação do jogo
 
@@ -440,7 +440,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Vila de Hage (Campos de Batata)
-**Facção:** Touros Negros
+**Facção:** Esquadra do Casco Torto
 **Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
 **Voz:** Ironia ácida e xingamento curto contra gente de casaco limpo que esquece quem segura o arado e paga imposto.
 **Gesto:** Risca um sinal torto com giz branco numa tábua solta e ajeita o cachecol de estopa antes de soltar riso seco.
@@ -453,7 +453,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
-**Facção:** Touros Negros
+**Facção:** Esquadra do Casco Torto
 **Via e sistema:** Esgrima de Anti-Magia (mana)
 **Voz:** Tom educado, seco e sem conforto algum de quem odeia barulho e diz o pior cenário logo de saída.
 **Gesto:** Confere os ganchos de escalada presos ao cinto e olha só de canto de olho para o beco de saída.
@@ -675,10 +675,10 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-17 — Ícaro Carpinteiro
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
-**Ilha:** Rochedo dos Touros Negros
-**Facção:** Touros Negros
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Vive com prego entre os dentes reclamando das paredes tortas que reconstrói toda semana.
 **Aparência:** Rapaz largo de pele parda, sorriso cansado simpático, cabelos castanhos curtos com serragem, camisa cinza aberta e cinto pesado de ferramentas, apoiando martelo no ombro diante de tábuas tortas e parede de madeira escura.

@@ -20,7 +20,7 @@ Cada desperto manifesta **um único dom** (às vezes acompanhado de traço físi
 **Na prosa:** cheiro de enxofre onde alguém some num estalo, estalo de metal dobrando no convés e vidro vibrando quando um telepata perde a calma.
 
 ## Visão geral — Atóis, Refúgios e Patamar Ômega
-Pela X-Men Wiki, os mutantes dividem-se entre quem busca convivência pacífica (como as escolas de refúgio fundadas por mentores telepatas) e facções radicais que colocam os despertos acima de todos. No extremo superior existe a classe **Ômega**: dons sem teto registrável na própria especialidade (ex.: magnetismo de Salomão Peixoto, telepatia de Jean Grey, gelo em escala extrema).
+Pela X-Men Wiki, os mutantes dividem-se entre quem busca convivência pacífica (como as escolas de refúgio fundadas por mentores telepatas) e facções radicais que colocam os despertos acima de todos. No extremo superior existe a classe **Ômega**: dons sem teto registrável na própria especialidade (ex.: magnetismo de Salomão Peixoto, telepatia de Verônica Paes, gelo em escala extrema).
 
 `[adaptação]` **Neste oceano:** o gene desperta com mais frequência em atóis isolados. A Marinha vigia esses arquipélagos de perto, ora caçando despertos perigosos, ora tentando recrutá-los como armas de frota.
 
@@ -95,10 +95,10 @@ Veteranos da Grand Line e líderes despertos do Novo Mundo:
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grand Line | Muda de rosto; espiã de causas próprias. |
-| Dentes de Sabre | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Logan. |
+| Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Logan. |
 | Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grand Line | Comanda ventos e raios; respeitada por marinheiros. |
 | Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grand Line | Sobrevivente velho de garras e memória quebrada. |
-| Jean Grey | Médico/Telepata | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Telepata poderosa que guarda uma força que assusta. |
+| Verônica Paes | Médico/Telepata | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Telepata poderosa que guarda uma força que assusta. |
 | Afonso Medeiros | Especialista/Professor | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Fundou um refúgio para jovens despertos. |
 | Salomão Peixoto | Capitão/Estrategista | Fator Mutante (est. 5, metal) | SSS | Novo Mundo | Domina o metal; quer os despertos acima de todos. |
 

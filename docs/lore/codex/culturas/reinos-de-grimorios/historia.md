@@ -40,7 +40,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Guerras e viradas:** Torre após torre foi atacada até esquadrões rivais aprenderem a lutar lado a lado.
 **Quedas e cicatrizes:** O antigo capitão traído deixou a capital dividida entre raiva e desejo de perdão.
 **Figuras marcantes:** Ernesto Ponteiro, Gerson Betume, Dora Basalto e os jovens cavaleiros.
-**Legado hoje:** O fortalecimento inesperado de esquadrões rejeitados como os Touros Negros.
+**Legado hoje:** O fortalecimento inesperado de esquadrões rejeitados como a Esquadra do Casco Torto.
 **Fonte:** blackclover.fandom.com/wiki/Eye_of_the_Midnight_Sun
 
 ## GRI-HIS-05 — A Ocupação de Espadas pela Tríade
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Pela primeira vez jovens sem sangue nobre ou sem mana provam que esforço e companheirismo derrubam velhos muros.
 **Guerras e viradas:** As torres discutem abrir vagas reais para vilas esquecidas enquanto novas ameaças rondam os mares.
 **Quedas e cicatrizes:** Nobres conservadores ainda resistem à perda de privilégios em conselhos fechados.
-**Figuras marcantes:** Os Touros Negros, o Companhia da Maré Clara e os aliados de Copas e Diamante.
+**Figuras marcantes:** A Esquadra do Casco Torto, o Companhia da Maré Clara e os aliados de Copas e Diamante.
 **Legado hoje:** Portos mais atentos a quem faz o serviço do que à cor da capa do livro.
 **Fonte:** blackclover.fandom.com/wiki/Black_Bull

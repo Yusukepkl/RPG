@@ -72,7 +72,7 @@ racha interno aparece, sai curto e quase sempre baixo.
 | Capitão de base | C–B | Bate o carimbo na prancheta sem erguer a vista. | "Pirata sem bandeira conhecida só dá trabalho de papelada. Some deste porto antes da maré alta." |
 | Oficial da Grand Line | B–A | Para a três passos, com a mão solta perto do punho da espada. | "O relatório de vocês chegou antes do navio. Escolham se descem andando ou carregados." |
 | Alquimista do Estado | C–A | Ajeita a luva marcada e checa um caderno fino. | "Todo praticante da troca assina o registro do quartel. Recusa não é crime — é motivo pra escolta." |
-| Agente discreto (sem dizer Cipher Pol) | B–S | Não usa farda; fecha o paletó como quem sente frio. | "Essa folha que vocês tiraram do arquivo não pertence a pirata. Devolvam agora e o porto esquece o nome de vocês." |
+| Agente discreto (sem dizer Agentes do Selo Sem Letra) | B–S | Não usa farda; fecha o paletó como quem sente frio. | "Essa folha que vocês tiraram do arquivo não pertence a pirata. Devolvam agora e o porto esquece o nome de vocês." |
 
 ---
 
@@ -104,7 +104,7 @@ obra original.
 
 - **Marinheiro de taverna (aviso):** "Quem zomba de Log Pose velho aprende a nadar no meio do nada. Confia na agulha, não no orgulho."
 - **Contramestre de cais (atrito):** "Bandeira nova todo mês aparece uma. Quero ver é qual chega inteira depois da primeira calmaria."
-- **Figura conhecida — Smoker (Grand Line, rank A):** *Solta fumaça densa pelo canto da boca e bloqueia a saída do beco.* "Vocês fizeram barulho demais pra quem diz que tá só de passagem. Deixem as armas no chão."
+- **Figura conhecida — Álvaro Trindade (Grand Line, rank A):** *Solta fumaça densa pelo canto da boca e bloqueia a saída do beco.* "Vocês fizeram barulho demais pra quem diz que tá só de passagem. Deixem as armas no chão."
 
 ### 5.2 Clãs de Selos & Névoa Costeira
 

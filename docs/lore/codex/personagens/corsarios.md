@@ -34,9 +34,9 @@ Rank: C · Região: East Blue · Papel: Pirata fanfarrão de palanque que achaca
 **Trato:** Desconhecido: enche o peito de vento. Aliado: cobra aplauso e lealdade cara. Inimigo: ameaça de longe atrás do canhão.
 - "Olha essa flâmula de veludo antes de amarrar o bote! Esse cais tem espetáculo pago e eu cobro entrada cara!"
 - "Quem deu risadinha da minha bengala ali no fundo? Aponta o dedo que o pavio já tá aceso!"
-<!-- dados: {"_col":"NPC_BANK","_ord":0,"id":"CAN-BUGGY","name":"Félix Palheta","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":0,"id":"CAN-BUGGY","name":"Félix Palheta","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
 
-## CAN-KURO — Kuro
+## CAN-KURO — Osvaldo Pena
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
 **Voz (lore nova):**
@@ -47,7 +47,7 @@ Rank: C · Região: East Blue · Papel: Ex-pirata disfarçado de caseiro de quin
 **Trato:** Desconhecido: educação gelada de portão. Aliado: trata como peça pra descartar. Inimigo: despreza antes de atacar.
 - "A casa segue horário certo. Limpa a bota no capacho e resume teu recado em cinco minutos."
 - "Gente barulhenta estraga plano que levou anos pra calafetar. Não me faz perder a calma antes da ceia."
-<!-- dados: {"_col":"NPC_BANK","_ord":1,"id":"CAN-KURO","name":"Kuro","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":1,"id":"CAN-KURO","name":"Osvaldo Pena","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-DON-KRIEG — Baltazar Ferro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
@@ -60,9 +60,9 @@ Rank: C · Região: East Blue · Papel: Frota inchada, peito curto; entra em bri
 **Trato:** Desconhecido: exige pedágio na cara. Aliado: manda na frente pra testar bala. Inimigo: despeja truque escondido no cinto.
 - "Cinquenta cascos ou cinco mil remos, a conta sempre fecha pro meu lado. Passa as velas e sai andando."
 - "Chapa boa tampa o que coragem boba não segura. Tenta furar esse aço se trouxer braço."
-<!-- dados: {"_col":"NPC_BANK","_ord":2,"id":"CAN-DON-KRIEG","name":"Baltazar Ferro","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":2,"id":"CAN-DON-KRIEG","name":"Baltazar Ferro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
 
-## CAN-ARLONG — Arlong
+## CAN-ARLONG — Ramiro Salema
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: B · região: East Blue · coleção: NPC_BANK`
 **Papel:** Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do East Blue.
 **Voz (lore nova):**
@@ -73,7 +73,7 @@ Rank: B · Região: East Blue (topo) · Papel: Homem-peixe vindo da Ilha dos Hom
 **Trato:** Desconhecido: mede como mercadoria mole. Aliado: cobra obediência seca. Inimigo: esmaga rindo aberto.
 - "Gente de terra seca se arrasta na água que dá dó. Trouxe o tributo do mês ou veio boiar?"
 - "Cada telhado dessa costa continua de pé porque eu deixei. Não testa meu humor por trocado."
-<!-- dados: {"_col":"NPC_BANK","_ord":3,"id":"CAN-ARLONG","name":"Arlong","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"East Blue","locId":null,"place":"topo do East Blue","role":"§Papel","bandException":"tirano_local","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":3,"id":"CAN-ARLONG","name":"Ramiro Salema","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"East Blue","locId":null,"place":"topo do East Blue","role":"§Papel","bandException":"tirano_local","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
 
 ## CAN-TASHIGI — Berenice Lacerda
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 1 · rank: C · região: Grand Line · coleção: NPC_BANK`
@@ -86,9 +86,9 @@ Rank: C · Região: Grand Line (entrada) · Papel: Sargento naval que caça lâm
 **Trato:** Desconhecido: educada e de olho no ferro. Aliado: anota cada detalhe no caderno. Inimigo: firme mesmo sem fôlego.
 - "Espera aí! Essa guarda em latão não é de ferreiro comum. Você sabe de que forja saiu essa lâmina?"
 - "Aço bom não foi feito pra pegar ferrugem em mão de saqueador. Entrega logo ou a gente decide nesse trapiche."
-<!-- dados: {"_col":"NPC_BANK","_ord":4,"id":"CAN-TASHIGI","name":"Berenice Lacerda","aliases":[],"gender":"f","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"C","regionBase":"Grand Line","locId":null,"place":"entrada da Grand Line","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","marinha"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":4,"id":"CAN-TASHIGI","name":"Berenice Lacerda","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"C","regionBase":"Grand Line","locId":null,"place":"entrada da Grand Line","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","marinha"]} -->
 
-## CAN-SMOKER — Smoker
+## CAN-SMOKER — Álvaro Trindade
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Caçador de piratas da Marinha estacionado na boca da Grand Line.
 **Voz (lore nova):**
@@ -99,9 +99,9 @@ Rank: A · Região: Grand Line · Papel: Caçador de piratas da Marinha estacion
 **Trato:** Desconhecido: desconfiado até conferir o mastro. Aliado: seco mas protege as costas. Inimigo: caça sem soltar o rastro.
 - "Não me interessa quem pagou teu rancho ontem. Levantou bandeira preta na minha frente, não sai da baía."
 - "O papel oficial conta uma coisa e o cais cheira a outra. Solta o que viu antes que eu perca a tarde."
-<!-- dados: {"_col":"NPC_BANK","_ord":5,"id":"CAN-SMOKER","name":"Smoker","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Logia","stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","marinha"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":5,"id":"CAN-SMOKER","name":"Álvaro Trindade","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Logia","stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","marinha"]} -->
 
-## CAN-CROCODILE — Crocodile
+## CAN-CROCODILE — Severino Maltez
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Corsário do governo que compra dívidas inteiras para engolir um arquipélago seco.
 **Voz (lore nova):**
@@ -112,7 +112,7 @@ Rank: S · Região: Grand Line · Papel: Corsário do governo que manobra por um
 **Trato:** Desconhecido: cordial e frio. Aliado: só dura enquanto dá lucro. Inimigo: corta água, crédito e saída.
 - "Amizade não paga calafeto nem compra poço. Bota a carga na mesa e deixa conversa de taverna pro cais."
 - "Você tapa uma fresta no casco e esquece a poeira que entra pelo convés. Quando percebe, já tá afundando no seco."
-<!-- dados: {"_col":"NPC_BANK","_ord":6,"id":"CAN-CROCODILE","name":"Crocodile","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":6,"id":"CAN-CROCODILE","name":"Severino Maltez","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
 
 ## CAN-ENEL — Teobaldo Cordeiro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 4 · rank: S · região: Ilhas do Céu · coleção: NPC_BANK`
@@ -125,7 +125,7 @@ Rank: S · Região: Ilhas do Céu · Papel: Se proclama dono de uma ilha das nuv
 **Trato:** Desconhecido: olha por cima do ombro. Aliado: exige tributo e obediência. Inimigo: descarrega o raio sem mudar o tom.
 - "Seu plano atravessou três bancos de nuvem antes de você fechar a boca. Gente de baixo confia demais em parede fina."
 - "Chama isso de peito aberto? É só falta de juízo de quem nunca viu o céu rachar em cima do mastro."
-<!-- dados: {"_col":"NPC_BANK","_ord":7,"id":"CAN-ENEL","name":"Teobaldo Cordeiro","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Ilhas do Céu","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":7,"id":"CAN-ENEL","name":"Teobaldo Cordeiro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Ilhas do Céu","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu","capitao"]} -->
 
 ## CAN-JINBE — Damião Sarmento
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Timoneiro/Piloto de Tempestade · estágio: 4 · rank: A · região: Ilha dos Homens-Peixe · coleção: NPC_BANK`
@@ -138,9 +138,9 @@ Rank: A · Região: Ilha dos Homens-Peixe · Papel: Mestre das correntes entre o
 **Trato:** Desconhecido: educado e atento ao vento. Aliado: segura o barco até o último prego. Inimigo: avisa antes de acertar.
 - "Essa maré vira rápido e leva casco distraído pros arrecifes. Segura o leme, respira fundo e diz o que veio buscar."
 - "Não caço encrenca por vaidade. Mas quem encosta em pescador desarmado descobre o peso do mar inteiro de uma vez."
-<!-- dados: {"_col":"NPC_BANK","_ord":8,"id":"CAN-JINBE","name":"Damião Sarmento","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Piloto de Tempestade","crewClass":"Timoneiro/Piloto de Tempestade","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":"haki","akumaType":null,"stage":4,"rank":"A","regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":23,"startPlace":"Ilha dos Homens-Peixe"},"tags":["combatente","Ilha dos Homens-Peixe","timoneiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":8,"id":"CAN-JINBE","name":"Damião Sarmento","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Piloto de Tempestade","crewClass":"Timoneiro/Piloto de Tempestade","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":"haki","akumaType":null,"stage":4,"rank":"A","regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":23,"startPlace":"Ilha dos Homens-Peixe"},"tags":["combatente","Ilha dos Homens-Peixe","timoneiro"]} -->
 
-## CAN-BARTHOLOMEW-KUMA — Bartholomew Kuma
+## CAN-BARTHOLOMEW-KUMA — Hermínio Galvão
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Homem enorme e calado que cumpre ordens do governo por razões que ninguém arranca dele.
 **Voz (lore nova):**
@@ -151,9 +151,9 @@ Rank: S · Região: Grand Line · Papel: Gigante silencioso preso a ordens do go
 **Trato:** Desconhecido: silêncio fechado. Aliado: paga o preço sem cobrar volta. Inimigo: dá um único aviso antes do empurrão.
 - "Se o vento soprasse pra qualquer enseada longe desta briga, onde você escolheria ancorar?"
 - "Não carrego recado pra discutir no cais. Sai da linha enquanto a prancha ainda tá firme."
-<!-- dados: {"_col":"NPC_BANK","_ord":9,"id":"CAN-BARTHOLOMEW-KUMA","name":"Bartholomew Kuma","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":9,"id":"CAN-BARTHOLOMEW-KUMA","name":"Hermínio Galvão","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
-## CAN-TRAFALGAR-LAW — Trafalgar Law
+## CAN-TRAFALGAR-LAW — Lúcio Alencar
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Médico pirata de fala fria que não dá um passo sem mapa de fuga e plano de prazo curto.
 **Voz (lore nova):**
@@ -164,7 +164,7 @@ Rank: S · Região: Grand Line · Papel: Cirurgião pirata frio que só navega c
 **Trato:** Desconhecido: distância seca. Aliado: trato claro e data pra acabar. Inimigo: abre a brecha sem fazer barulho.
 - "Guarda a história triste pra noite de chuva. Me interessa saber se você cumpre o trato sem estragar a linha."
 - "Quem pula no convés alheio sem olhar o buraco volta de maca. Fica quieto e deixa quem conhece anatomia trabalhar."
-<!-- dados: {"_col":"NPC_BANK","_ord":10,"id":"CAN-TRAFALGAR-LAW","name":"Trafalgar Law","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":10,"id":"CAN-TRAFALGAR-LAW","name":"Lúcio Alencar","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-EUSTASS-KID — Cássio Ventura
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -177,9 +177,9 @@ Rank: S · Região: Grand Line · Papel: Capitão briguento que dobra ferro e su
 **Trato:** Desconhecido: provoca pra medir coragem. Aliado: disputa quem bate primeiro. Inimigo: amassa junto com o casco.
 - "Todo mundo conta vantagem no balcão até o primeiro canhão levar o mastro. Vai segurar o aço ou voltar nadando?"
 - "Deixa conversa de honra pros oficiais da Marinha. Aqui quem fica de pé no convés leva a carga inteira."
-<!-- dados: {"_col":"NPC_BANK","_ord":11,"id":"CAN-EUSTASS-KID","name":"Cássio Ventura","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":11,"id":"CAN-EUSTASS-KID","name":"Cássio Ventura","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
-## CAN-MARCO — Marco
+## CAN-MARCO — Gilmar Nogueira
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Médico de uma ilha isolada do Novo Mundo que fecha feridas usando uma chama clara e teimosa.
 **Voz (lore nova):**
@@ -190,9 +190,9 @@ Rank: SS · Região: Novo Mundo · Papel: Médico de uma ilha no Novo Mundo cuja
 **Trato:** Desconhecido: recebe com café, mas sem soltar a guarda. Aliado: ombro firme e piada seca. Inimigo: corta o estrago sem perder a calma.
 - "Encosta nessa bancada antes que a costura abra de vez. Nenhuma bandeira vale sangrar no chão por teimosia."
 - "Ando fora das brigas faz tempo. Mesmo assim, mexer com o pessoal daqui ainda me tira o sono bem rápido."
-<!-- dados: {"_col":"NPC_BANK","_ord":12,"id":"CAN-MARCO","name":"Marco","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Zoan","stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":12,"id":"CAN-MARCO","name":"Gilmar Nogueira","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Zoan","stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
 
-## CAN-DRACULE-MIHAWK — Dracule Mihawk
+## CAN-DRACULE-MIHAWK — Dante Vasconcelos
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Espadachim solitário tido como o mais fino do mar; mora entre ruínas úmidas longe das rotas.
 **Voz (lore nova):**
@@ -203,7 +203,7 @@ Rank: SSS · Região: Novo Mundo · Papel: O maior espadachim deste oceano; vive
 **Trato:** Desconhecido: avalia da ponta do sapato à guarda. Aliado: respeito seco. Inimigo: encerra sem elevar o tom.
 - "Você ergue essa lâmina sem sequer firmar o calcanhar no tabuado. Volta quando aprender a pesar o próprio braço."
 - "Não atravesso três mares por boato de porto pequeno. Desocupa a vista da janela e segue sua maré."
-<!-- dados: {"_col":"NPC_BANK","_ord":13,"id":"CAN-DRACULE-MIHAWK","name":"Dracule Mihawk","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":13,"id":"CAN-DRACULE-MIHAWK","name":"Dante Vasconcelos","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-MONKEY-D-GARP — Aníbal Fagundes
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
@@ -216,9 +216,9 @@ Rank: SSS · Região: Novo Mundo (QG da Marinha) · Papel: Vice-almirante teimos
 **Trato:** Desconhecido: mede a postura com um tapa no ombro. Aliado: cobra dureza sorrindo. Inimigo: avança de punho limpo.
 - "Hah! Essa casca aguenta onda atravessada mesmo ou vira lenha no primeiro estalo de vento?"
 - "Posto alto na Marinha só dá dor de cabeça e papel pra assinar. Prefiro ajeitar o cais na mão!"
-<!-- dados: {"_col":"NPC_BANK","_ord":14,"id":"CAN-MONKEY-D-GARP","name":"Aníbal Fagundes","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"QG da Marinha","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","marinha"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":14,"id":"CAN-MONKEY-D-GARP","name":"Aníbal Fagundes","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"QG da Marinha","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","marinha"]} -->
 
-## CAN-SHANKS — Shanks
+## CAN-SHANKS — Rafael Monteiro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Grande capitão do Novo Mundo que segura a mão antes da guerra estourar.
@@ -228,9 +228,9 @@ Rank: SSS · Região: Novo Mundo · Papel: Grande capitão do Novo Mundo que seg
 **Trato:** Desconhecido: divide a mesa e ouve. Aliado: farra e confiança. Inimigo: vira pedra se encostarem nos seus.
 - "Puxa o banco aí que bebida fria estraga em discurso comprido. Depois a gente conversa se o negócio é sério."
 - "Pode derrubar meu copo que eu dou risada junto. Encosta num companheiro meu e a noite acaba agora."
-<!-- dados: {"_col":"NPC_BANK","_ord":15,"id":"CAN-SHANKS","name":"Shanks","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Imperador que evita guerra quando pode.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":15,"id":"CAN-SHANKS","name":"Rafael Monteiro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Imperador que evita guerra quando pode.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
-## CAN-MONKEY-D-LUFFY — Monkey D. Luffy
+## CAN-MONKEY-D-LUFFY — Mateus Fagundes
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK`
 **Papel:** Jovem de corpo elástico que junta o próprio bando e mira o posto mais livre do mar.
 **Voz (lore nova):**
@@ -241,7 +241,7 @@ Rank: D · Região: East Blue (vila de moinhos) · Papel: Ergue o próprio bando
 **Trato:** Desconhecido: aberto e neutro. Aliado: divide o prato sem contar. Inimigo: só fecha a cara se ferirem os seus.
 - "Ei, cheiro bom vindo da sua cozinha! Tem sopa quente aí ou vocês só carregam biscoito duro?"
 - "Cada bando puxa a própria corda e segura o próprio leme. Não atravessa a nossa rota que a gente segue em paz."
-<!-- dados: {"_col":"NPC_BANK","_ord":16,"id":"CAN-MONKEY-D-LUFFY","name":"Monkey D. Luffy","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"vila de moinhos"},"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":16,"id":"CAN-MONKEY-D-LUFFY","name":"Mateus Fagundes","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"vila de moinhos"},"tags":["combatente","East Blue","capitao"]} -->
 
 ## CAN-RORONOA-ZORO — Tobias Caldas
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
@@ -254,20 +254,20 @@ Rank: C · Região: East Blue (base da Marinha, preso) · Papel: Espadachim de t
 **Trato:** Desconhecido: calado e neutro. Aliado: segura a porta nas costas. Inimigo: encara reto sem piscar.
 - "Jurava que o estaleiro ficava do lado esquerdo do farol. Tanto faz, segue seu barco que eu acho a saída."
 - "Não devo favor pro seu bando e não cobro nada. Só sai da frente enquanto eu passo a pedra na lâmina."
-<!-- dados: {"_col":"NPC_BANK","_ord":17,"id":"CAN-RORONOA-ZORO","name":"Tobias Caldas","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"base da Marinha (preso)"},"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":17,"id":"CAN-RORONOA-ZORO","name":"Tobias Caldas","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"base da Marinha (preso)"},"tags":["combatente","East Blue"]} -->
 
-## CAN-NAMI — Nami
+## CAN-NAMI — Lúcia Ribeiro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 0 · rank: D · região: East Blue · coleção: NPC_BANK`
 **Papel:** Navegadora astuta e mão-leve que junta moeda para comprar a liberdade da própria vila.
 **Voz (lore nova):**
-Rank: D · Região: East Blue (ilha dominada por Arlong) · Papel: Navegadora do Chapéu de Palha (neutra).
+Rank: D · Região: East Blue (ilha dominada por Ramiro Salema) · Papel: Navegadora do Chapéu de Palha (neutra).
 **Jeito:** Rápida, direta e boa de conta; cobra cada palpite bom sobre chuva e vento.
 **Gesto:** Morde a ponta do lápis de carvão e corrige uma dobra na carta náutica.
 **Quer / Evita:** Mapa exato e cofre trancado / trabalhar de favor pra gente teimosa.
 **Trato:** Desconhecido: pergunta o preço antes do nome. Aliado: corrige o rumo e a gastança. Inimigo: vende rota furada e some.
 - "A pressão caiu e essa vela tá aberta demais pro través. Aviso grátis só desta vez; o mapa custa caro."
 - "Cada navio segura as próprias contas neste porto. Vocês ficam na doca de vocês e a gente na nossa."
-<!-- dados: {"_col":"NPC_BANK","_ord":18,"id":"CAN-NAMI","name":"Nami","aliases":[],"gender":"f","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":2,"joinsForGoodAt":5,"startPlace":"ilha dominada por Arlong"},"tags":["combatente","East Blue","navegador"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":18,"id":"CAN-NAMI","name":"Lúcia Ribeiro","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":2,"joinsForGoodAt":5,"startPlace":"ilha dominada por Ramiro Salema"},"tags":["combatente","East Blue","navegador"]} -->
 
 ## CAN-USOPP — Bartolomeu Teles
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: E · região: East Blue · coleção: NPC_BANK`
@@ -280,9 +280,9 @@ Rank: E · Região: East Blue (vila de Syrup) · Papel: Atirador e inventor do C
 **Trato:** Desconhecido: inventa proeza pra espantar briga. Aliado: conserta tralha e vigia de cima. Inimigo: blefa até sobrar abertura.
 - "Se eu contasse a serpente que afundei na terça, você virava o barco aqui mesmo! Mas olha: tem cabo fino pra vender?"
 - "Hoje é dia de comprar prego e ir embora sossegado, tá? Nada de confusão com o pessoal de vocês."
-<!-- dados: {"_col":"NPC_BANK","_ord":19,"id":"CAN-USOPP","name":"Bartolomeu Teles","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"E","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":3,"startPlace":"vila de Syrup"},"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":19,"id":"CAN-USOPP","name":"Bartolomeu Teles","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"E","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":3,"startPlace":"vila de Syrup"},"tags":["combatente","East Blue"]} -->
 
-## CAN-SANJI — Sanji
+## CAN-SANJI — Gael Resende
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Cozinheiro que briga só com os pés e não deixa prato voltar frio nem barriga vazia.
 **Voz (lore nova):**
@@ -293,7 +293,7 @@ Rank: C · Região: East Blue (restaurante flutuante) · Papel: Cozinheiro e com
 **Trato:** Desconhecido: serve se pagar e comer direito. Aliado: separa o melhor corte. Inimigo: tira do salão a chute.
 - "Não pergunto bandeira na porta da cozinha. Se senta direito, come quente e não desperdiça uma folha no prato."
 - "Esse bonito saiu da água faz uma hora e tem gente querendo frigir sem sal. Segue viagem que o fogão chama."
-<!-- dados: {"_col":"NPC_BANK","_ord":20,"id":"CAN-SANJI","name":"Sanji","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":4,"startPlace":"restaurante flutuante"},"tags":["combatente","East Blue","cozinheiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":20,"id":"CAN-SANJI","name":"Gael Resende","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":4,"startPlace":"restaurante flutuante"},"tags":["combatente","East Blue","cozinheiro"]} -->
 
 ## CAN-TONY-TONY-CHOPPER — Guto Esteves
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Boticário · estágio: 1 · rank: D · região: Grand Line · coleção: NPC_BANK`
@@ -306,20 +306,20 @@ Rank: D · Região: Grand Line (ilha de inverno) · Papel: Médico do Chapéu de
 **Trato:** Desconhecido: desconfiado e neutro. Aliado: não larga a beira do catre. Inimigo: entra na frente de quem tá fraco.
 - "Ei, não tô bisbilhotando seu convés não! Só vi que aquele homem lá embaixo tá apoiando o pé errado."
 - "Não faz festa por uma atadura limpa. Cada bando trata dos próprios joelhos, pronto!"
-<!-- dados: {"_col":"NPC_BANK","_ord":21,"id":"CAN-TONY-TONY-CHOPPER","name":"Guto Esteves","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":9,"startPlace":"ilha de inverno"},"tags":["combatente","Grand Line","medico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":21,"id":"CAN-TONY-TONY-CHOPPER","name":"Guto Esteves","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":9,"startPlace":"ilha de inverno"},"tags":["combatente","Grand Line","medico"]} -->
 
 ## CAN-NICO-ROBIN — Amália Silveira
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Arqueóloga perseguida por saber ler tábuas de pedra que o governo manda enterrar.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line (a serviço de Crocodile) · Papel: Arqueóloga do Chapéu de Palha (neutra).
+Rank: B · Região: Grand Line (a serviço de Severino Maltez) · Papel: Arqueóloga do Chapéu de Palha (neutra).
 **Jeito:** Calma, polida e direta; encaixa observações secas sobre ruínas e naufrágios no meio da prosa.
 **Gesto:** Passa o polegar devagar sobre a beira lascada de uma pedra antiga.
 **Quer / Evita:** Estudar letras antigas sem vigia na porta / contar o passado inteiro pra estranhos.
 **Trato:** Desconhecido: educada e impenetrável. Aliado: acha pistas que passaram batidas. Inimigo: prende sem alterar o tom.
 - "Esse paredão da doca tem cinzelado bem mais velho que os mercadores daqui. Pena que ninguém olha abaixo da linha d'água."
 - "Fiquem tranquilos, não queremos nada do seu porão. Só torço pra que a sua gente saiba boiar caso a maré suba."
-<!-- dados: {"_col":"NPC_BANK","_ord":22,"id":"CAN-NICO-ROBIN","name":"Amália Silveira","aliases":[],"gender":"f","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":10,"startPlace":"a serviço de Crocodile"},"tags":["combatente","Grand Line","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":22,"id":"CAN-NICO-ROBIN","name":"Amália Silveira","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":10,"startPlace":"a serviço de Severino Maltez"},"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-FRANKY — Breno Cavalcante
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Carpinteiro Naval/Mestre de Casco · estágio: 0 · rank: B · região: Grand Line · coleção: NPC_BANK`
@@ -332,7 +332,7 @@ Rank: B · Região: Grand Line (cidade de estaleiros) · Papel: Carpinteiro nava
 **Trato:** Desconhecido: inspeciona a quilha antes de cumprimentar. Aliado: reforça o convés inteiro. Inimigo: encara de frente.
 - "Essa prancha de estibordo tá chorando água faz duas travessias! Sem calafeto novo, o mar manda a conta no meio do canal."
 - "Bom acabamento nesse leme, capitão. Vento firme pra vocês que minha bancada já tá cheia de serragem."
-<!-- dados: {"_col":"NPC_BANK","_ord":23,"id":"CAN-FRANKY","name":"Breno Cavalcante","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Mestre de Casco","crewClass":"Carpinteiro Naval/Mestre de Casco","profession":"","entity":null,"body":null,"bodyNote":"ciborgue","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":13,"startPlace":"cidade de estaleiros"},"tags":["combatente","Grand Line","carpinteiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":23,"id":"CAN-FRANKY","name":"Breno Cavalcante","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Mestre de Casco","crewClass":"Carpinteiro Naval/Mestre de Casco","profession":"","entity":null,"body":null,"bodyNote":"ciborgue","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":13,"startPlace":"cidade de estaleiros"},"tags":["combatente","Grand Line","carpinteiro"]} -->
 
 ## CAN-BROOK — Valério Figueiredo
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Músico/Bardo de Guerra · estágio: 2 · rank: B · região: Grand Line · coleção: NPC_BANK`
@@ -345,7 +345,7 @@ Rank: B · Região: Grand Line (navio fantasma na névoa) · Papel: Músico e es
 **Trato:** Desconhecido: reverência larga e calma. Aliado: levanta o ânimo no convés. Inimigo: passe de aço rápido e calado.
 - "Boa maré, capitão! Se o vento diminuir um pouco, arranho uma polca — só não espere fôlego de peito cheio."
 - "Um prazer cruzar proa no cais. Desejo convés seco ao seu bando, que junta rangendo não combina com inverno."
-<!-- dados: {"_col":"NPC_BANK","_ord":24,"id":"CAN-BROOK","name":"Valério Figueiredo","aliases":[],"gender":"m","origin":"Original do jogo","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"musico","subclass":"Bardo de Guerra","crewClass":"Músico/Bardo de Guerra","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":14,"startPlace":"navio fantasma na névoa"},"tags":["combatente","Grand Line","musico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":24,"id":"CAN-BROOK","name":"Valério Figueiredo","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"musico","subclass":"Bardo de Guerra","crewClass":"Músico/Bardo de Guerra","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":14,"startPlace":"navio fantasma na névoa"},"tags":["combatente","Grand Line","musico"]} -->
 
 ## NPC-001 — Dário Mendonça
 `cultura: Corsários (One Piece) · tipo: civil · estágio: 0 · região: East Blue · local: LOC-001 · coleção: NPC_BANK`
@@ -500,7 +500,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Ajeita o nó do punho direito e bate o pé na tábua do cais antes de falar.
 **Quer / Evita:** Aliviar portos sufocados por taxa abusiva / voltar pros salões nobres que deixou para trás.
 **Trato:** Respeitoso com civis, firme com os seus, implacável contra quem cobra fome.
-**Laços:** Tiago Neves, Monkey D. Luffy e o comandante insurgente.
+**Laços:** Tiago Neves, Mateus Fagundes e o comandante insurgente.
 **Fala 1:** Porta trancada por ganância tem dobradiça frouxa em algum canto. Não precisa gritar pra derrubar taxa abusiva.
 **Fala 2:** Meus irmãos sabem que fogo não serve só pra queimar bandeira. Às vezes basta acender a lanterna na rua certa.
 **Fonte:** criação do jogo
@@ -516,12 +516,12 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Bate o punho fechado na palma aberta e coça a nuca antes de responder.
 **Quer / Evita:** Honrar a mesa que o acolheu / dar as costas quando um companheiro fica cercado.
 **Trato:** Aberto com estranhos, caloroso com aliados, direto contra quem ameaça os seus.
-**Laços:** Monkey D. Luffy, Leandro Fonseca e Marco.
+**Laços:** Mateus Fagundes, Leandro Fonseca e Marco.
 **Fala 1:** Foi mal pelo estardalhaço na doca, meu bote costuma chegar antes do freio. Se tiver ensopado quente no balcão, a parada já valeu.
 **Fala 2:** Ninguém escolhe o sobrenome no nascimento, mas escolhe bem a mesa onde reparte o pão. Encosta nos meus pra ver o sol cair cedo.
 **Fonte:** criação do jogo
 
-## COR-CAN-boa-hancock — Boa Hancock
+## COR-CAN-boa-hancock — Isadora Macedo
 `original: sim · cultura: Corsários (One Piece) · rank: S · região: Grand Line · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Mar da Calmaria / Ilha Fechada)
 **Ilha:** Mar da Calmaria / Ilha Fechada
@@ -532,7 +532,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Fecha o leque com um estalo seco e apoia o dedo no peitoril sem piscar.
 **Quer / Evita:** Manter a enseada fechada contra frota alheia / mostrar marcas velhas do tempo de cativeiro.
 **Trato:** Gelada com estranhos, leal às suas irmãs, cruel contra invasor.
-**Laços:** Monkey D. Luffy, Emanuel Borges e as irmãs da ilha.
+**Laços:** Mateus Fagundes, Emanuel Borges e as irmãs da ilha.
 **Fala 1:** Baixar a cabeça ou virar o barco de volta são as únicas formas sensatas de falar comigo. Não confunda paciência com convite.
 **Fala 2:** Essa ilha não deve favor pra nenhum conselho do mar e não baixa a guarda agora. Fala curto o que quer ou puxa âncora.
 **Fonte:** criação do jogo
@@ -548,7 +548,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Limpa resina escura do polegar num trapo de estopa antes de erguer o olho.
 **Quer / Evita:** Revestir cascos em sossego e apontar caminho pra quem escuta / carregar timão de frota outra vez.
 **Trato:** Leve com novatos, leal a velhos amigos, seco como fio de aço contra ameaça.
-**Laços:** Shanks, o antigo capitão já falecido e a dona da taberna do estaleiro.
+**Laços:** Rafael Monteiro, o antigo capitão já falecido e a dona da taberna do estaleiro.
 **Fala 1:** O mar não abre exceção pra quem sai correndo sem olhar a espuma. Senta aí e repara no tempo da maré antes de falar em briga.
 **Fala 2:** Jovem adora empurrar a espada mais forte quando bastava ouvir o silêncio do outro. Quem pega esse jeito volta inteiro pro próximo cais.
 **Fonte:** criação do jogo
@@ -564,7 +564,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Bate o cabo da lança na lajota úmida e abre o sorriso inteiro antes de perguntar.
 **Quer / Evita:** Sair pra conhecer cada porto depois das quedas d'água / aceitar papel decidido pelo pai.
 **Trato:** Acolhedora com visitante, protetora com moradores, dura contra quem oprime a vila.
-**Laços:** Monkey D. Luffy e os espadachins da ilha das cachoeiras.
+**Laços:** Mateus Fagundes e os espadachins da ilha das cachoeiras.
 **Fala 1:** Vocês atravessaram mesmo as quedas lá de fora? Me diz logo que cheiro tem o pão de outro porto antes que eu esqueça!
 **Fala 2:** Não me prende promessa velha nem coroa de papelão. Quem aporta por aqui querendo paz acha meu ombro na porta.
 **Fonte:** criação do jogo
@@ -580,12 +580,12 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Passa o nó do dedo na borda da gola fechada e respira fundo antes de responder.
 **Quer / Evita:** Segurar os irmãos longe do perigo / mostrar cansaço ou dúvida na frente de desconhecidos.
 **Trato:** Atento a intrusos, protetor com a família, justo contra duelista que encara reto.
-**Laços:** Charlotte Linlin e os irmãos mais novos da própria casa.
+**Laços:** Hortênsia Viana e os irmãos mais novos da própria casa.
 **Fala 1:** Chegou até esse trapiche achando que teimosia adivinha o próximo passo. Firma a bota, que eu não erro o golpe seguinte.
 **Fala 2:** Não brinco de esgrima quando meus irmãos dormem atrás desse muro. Quer passar pelo canal? Prova que merece seguir de pé.
 **Fonte:** criação do jogo
 
-## COR-CAN-charlotte-linlin — Charlotte Linlin
+## COR-CAN-charlotte-linlin — Hortênsia Viana
 `original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Novo Mundo · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Arquipélagos de Ferro (Novo Mundo))
 **Ilha:** Arquipélagos de Ferro (Novo Mundo)
@@ -601,7 +601,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fala 2:** Todo canto do mar cabe na minha mesa enquanto paga sua parte. Não me faz quebrar o telhado por causa de um caldeirão vazio.
 **Fonte:** criação do jogo
 
-## COR-CAN-kaido — Kaido
+## COR-CAN-kaido — Daiki Takemura
 `original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Novo Mundo · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Rochedo Partido / Costas das Cachoeiras)
 **Ilha:** Rochedo Partido / Costas das Cachoeiras
@@ -612,7 +612,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Dá um gole demorado no cantil de lata e limpa o bigode com as costas do pulso.
 **Quer / Evita:** Topar com alguém capaz de lhe arrancar fôlego / mofar em paz barata sem briga de verdade.
 **Trato:** Corta fora gente mole, cobra caro dos oficiais, entra no meio da pancada sem piscar.
-**Laços:** Akemi Takemura e Charlotte Linlin.
+**Laços:** Akemi Takemura e Hortênsia Viana.
 **Fala 1:** Nome grande em jornal rasga na primeira onda pesada. Só me mostra o aço quando estiver disposto a perder o casco.
 **Fala 2:** Nesse oceano direito nenhum anda solto sem um punho segurando. Acha que aguenta o vento de cima? Sobe aqui e prova.
 **Fonte:** criação do jogo
@@ -628,7 +628,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Esfrega as mãos gordas devagar e inclina a orelha pro lado pra não perder fofoca.
 **Quer / Evita:** Juntar as frutas mais raras do mar e sentar no posto mais alto / entrar em briga parelha sem truque guardado.
 **Trato:** Puxa assunto com todo mundo, pragmático com sócio, sem dó quando percebe fraqueza.
-**Laços:** Tiago Neves e Shanks.
+**Laços:** Tiago Neves e Rafael Monteiro.
 **Fala 1:** Ninguém precisa torcer o nariz pra torta bem feita nem pra plano torto, capitão. Cada um escolhe a hora de virar a maré.
 **Fala 2:** Hoje a gente ri e bebe junto; amanhã o vento vira e fica de pé quem armou a rede mais forte. Escolhe direito onde joga âncora.
 **Fonte:** criação do jogo
@@ -692,7 +692,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Gira o pomo de madeira com o polegar e vira o ouvido atento antes de responder.
 **Quer / Evita:** Tirar o povo da chuva antes de salvar a imagem da coroa / engolir abuso escondido em farda branca.
 **Trato:** Educado com qualquer pessoa, firme na defesa de moradores, duro contra mandão.
-**Laços:** Heitor Drumond, Danilo Cunha e Monkey D. Luffy.
+**Laços:** Heitor Drumond, Danilo Cunha e Mateus Fagundes.
 **Fala 1:** Sem olhar cara de nobre, a gente escuta melhor quem perdeu o telhado. Que lado dos dados te trouxe até essa doca?
 **Fala 2:** Não salvo honra de papel se a vila vizinha vai pro fundo. Mais cedo ou mais tarde, a sorte vira pro lado de quem trabalha.
 **Fonte:** criação do jogo
@@ -708,7 +708,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Fecha o caderno contra o peito e endireita os ombros antes de responder.
 **Quer / Evita:** Honrar a farda protegendo quem não sabe brigar / calar a boca diante de injustiça.
 **Trato:** Prestativo com civil, leal aos colegas, enfrenta gigante mesmo de joelho tremendo.
-**Laços:** Aníbal Fagundes, Monkey D. Luffy e o parceiro de ronda.
+**Laços:** Aníbal Fagundes, Mateus Fagundes e o parceiro de ronda.
 **Fala 1:** Não precisa derrubar um muro no grito pra ajudar a vila. Se tirar o pessoal da enchente hoje, amanhã o resto muda.
 **Fala 2:** Sinto frio na barriga sim, mas dar as costas deixa o cais sem ninguém. Conta comigo se o assunto for tirar gente do fogo.
 **Fonte:** criação do jogo
@@ -729,7 +729,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fala 2:** Coroa nenhuma presta se ouve o salão de pedra antes da fila do poço. Não deixo mercador nenhum vender nossa esperança.
 **Fonte:** criação do jogo
 
-## COR-CAN-doflamingo — Donquixote Doflamingo
+## COR-CAN-doflamingo — Maurício Leal
 `original: sim · cultura: Corsários (One Piece) · rank: S · região: Novo Mundo · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Rotas do Submundo / Novo Mundo)
 **Ilha:** Rotas do Submundo / Novo Mundo
@@ -740,7 +740,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Desliza os dedos pelo ar como se conferisse a tensão de uma linha invisível.
 **Quer / Evita:** Mandar no comércio de armas e segurar seu cartel de pé / sair do palco sem plateia.
 **Trato:** Charme com quem dá lucro, seco com empregado, cruel com quem desafia de frente.
-**Laços:** Trafalgar Law e Kaido.
+**Laços:** Lúcio Alencar e Kaido.
 **Fala 1:** Curioso como o discurso de honra dura até a hora que eu abro o livro de dívidas. Diz logo o que veio negociar.
 **Fala 2:** Quem sai vivo da briga escreve a cantiga do cais no dia seguinte. Não reclama da regra se você mesmo subiu a escada.
 **Fonte:** criação do jogo
@@ -756,7 +756,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Bate o lampião contra a barra da saia e vira o ombro pro visitante.
 **Quer / Evita:** Quarto seco, doce bom e sossego longe de guerra / virar piada na boca de visitante.
 **Trato:** Desconfiada no portão, fiel até o fim pros de casa, chata com intruso.
-**Laços:** Dracule Mihawk e o antigo senhor da neblina.
+**Laços:** Dante Vasconcelos e o antigo senhor da neblina.
 **Fala 1:** Tira essa bota cheia de barro do meu degrau! Veio com chá doce ou pode voltar pro bote agora mesmo.
 **Fala 2:** Não se cresce só porque traz espada larga e cara amarrada. Mais um passo torto e você pede desculpa pro chão a tarde toda.
 **Fonte:** criação do jogo

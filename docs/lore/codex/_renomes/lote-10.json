@@ -64,15 +64,25 @@
     },
     "ficha-fac-gov": {
       "nome": "Mesa Alta dos Sete Portos",
-      "trocar": []
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Governo Mundial"
     },
     "ficha-fac-gov-cp": {
       "nome": "Agentes do Selo Sem Letra",
-      "trocar": []
+      "trocar": [],
+      "genero": "mp",
+      "antigo": "Cipher Pol"
     },
     "ficha-fac-gov-cors": {
       "nome": "Capitania de Carta Corrida",
-      "trocar": []
+      "trocar": [],
+      "trocar_por": {
+        "Corsários do Governo": "Capitães de Carta Corrida",
+        "Corsário do Governo": "Capitão de Carta Corrida",
+        "Corsária do Governo": "Capitã de Carta Corrida"
+      },
+      "antigo": "Corsários do Governo"
     },
     "ficha-fac-mar": {
       "manter": true
@@ -268,7 +278,9 @@
     },
     "GRI-FAC-esquadrao-touros-negros": {
       "nome": "Esquadra do Casco Torto",
-      "trocar": []
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Touros Negros"
     },
     "GRI-FAC-esquadrao-alvorecer-dourado": {
       "nome": "Companhia da Maré Clara",

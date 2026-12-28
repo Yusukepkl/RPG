@@ -147,7 +147,7 @@
 
 ## gl-selo-de-cera-imperial — Selo de Cera Imperial
 `categoria: Política · coleção: GLOSSARY_EXT_60`
-**Definição:** Marca oficial usada em documentos de alto nível do Governo Mundial.
+**Definição:** Marca oficial usada em documentos de alto nível da Mesa Alta dos Sete Portos.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":29,"term":"Selo de Cera Imperial","category":"Política","def":"§Definição"} -->
 
 ## gl-cais-velho — Cais Velho

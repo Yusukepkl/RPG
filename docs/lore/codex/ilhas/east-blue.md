@@ -1774,7 +1774,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** Comerciantes influentes fecham os olhos para pequenas infrações enquanto enchem bolsos gananciosos com subornos amigáveis.
 **Economia:** Ninjas vendem rolos de papiro inscritos, shurikens forjadas e segurança particular para mercadores covardes.
 **Conflito atual:** Patrulhas de caçadores reviram docas em busca do renegado que fugiu levando documentos proibidos da biblioteca.
-**História:** O Cabo da Calmaria Sereno repousa sobre rochedos imensos cercados por brumas que confundem bússolas comuns. Sobreviventes de guerras distantes fundaram refúgios ocultos para treinar habilidades secretas sem interferência do governo mundial. Visitantes são tolerados apenas na periferia do porto, sob olhares atentos de sentinelas escondidos nas árvores.
+**História:** O Cabo da Calmaria Sereno repousa sobre rochedos imensos cercados por brumas que confundem bússolas comuns. Sobreviventes de guerras distantes fundaram refúgios ocultos para treinar habilidades secretas sem interferência da Mesa Alta dos Sete Portos. Visitantes são tolerados apenas na periferia do porto, sob olhares atentos de sentinelas escondidos nas árvores.
 **Boato:** Há conversas de que desertores deixaram pergaminhos enterrados na areia molhada que ativam ilusões na mente de curiosos.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":211,"id":212,"code":"EB-212","name":"Cabo da Calmaria Sereno","sea":"East Blue","culture":"Clãs de Selos (Naruto)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -1820,7 +1820,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-218 — Farol das Estrelas Selvagem
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** A ausência completa do governo mundial deixa ancoradouros escuros sob domínio brutal de quadrilhas rivais.
+**Autoridade:** A ausência completa da Mesa Alta dos Sete Portos deixa ancoradouros escuros sob domínio brutal de quadrilhas rivais.
 **Conflito atual:** Rebeldes do cais atacam agentes fardados que tentam impor impostos sobre bens não registrados.
 **História:** O Farol das Estrelas Selvagem projeta feixes de luz cruzados através de lentes multifacetadas construídas em cristal bruto. Saqueadores dominaram essa maravilha da engenharia para extorquir rotas noturnas das frotas ricas. Ninguém confia no vizinho e as traições correm soltas nas noites mais escuras.
 **Boato:** Espiões garantem que reflexos das lentes revelam mapas astrais indicando cavernas cheias de tesouros pilhados.
@@ -3172,7 +3172,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 
 **Gente comum.**
 
-1. **Mr. Satan (obra: Dragon Ball)**, civil (lutador de palco). Quer manter o cinturão e os patrocinadores sem nunca pisar no tatame com alguém que solta luz da mão. Segredo: paga em silêncio um médico de beco pra ajeitar a coluna travada antes de cada aparição pública.
+1. **Gervásio Balbino (obra: Dragon Ball)**, civil (lutador de palco). Quer manter o cinturão e os patrocinadores sem nunca pisar no tatame com alguém que solta luz da mão. Segredo: paga em silêncio um médico de beco pra ajeitar a coluna travada antes de cada aparição pública.
 2. **Lídia Mesquita (obra: Dragon Ball)**, civil (inventora). Quer testar um radar de campo energético compacto sem a Marinha confiscar o protótipo. Segredo: está no porto rastreando uma assinatura estranha de energia que cruzou o East Blue há quatro dias e sumiu perto do mar aberto.
 3. **Seu Osvaldo**, bilheteiro da arena. Quer aposentar sem dever nada pros agiotas do cais. Segredo: vende vinte entradas falsas por noite pra pagar o remédio do neto.
 

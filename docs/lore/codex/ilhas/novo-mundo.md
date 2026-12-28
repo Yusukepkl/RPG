@@ -3461,7 +3461,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Poder dominante.** Corsários dos Mares Indomáveis (Haki da Armadura e Observação no ápice absoluto da esgrima). Não há exército nem canhão nesta ilha: a própria presença do único morador humano do castelo mantém navios de guerra a milhas de distância.
 
-**Quem manda.** Dracule Mihawk vive no salão escuro do castelo sem pedir obediência a ninguém; quem entra sem convite ou destrói sua plantação pequena descobre em um corte o peso de um espadachim supremo.
+**Quem manda.** Dante Vasconcelos vive no salão escuro do castelo sem pedir obediência a ninguém; quem entra sem convite ou destrói sua plantação pequena descobre em um corte o peso de um espadachim supremo.
 
 **Gente comum.**
 
@@ -3469,14 +3469,14 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Clara**, historiadora de batalhas antigas. Quer copiar as inscrições do portão derrubado pra descobrir que reino morreu aqui. Segredo: trouxe um caderno cheio de retratos de grandes espadachins e espera ver um corte real antes de partir.
 3. **Pedro**, pescador arrastado por tempestade. Quer conseguir água doce sem subir até os degraus do castelo. Segredo: deixou um sinalizador aceso na pedra que atraiu um barco pirata curioso pro horizonte.
 
-**Com poder.** **Dracule Mihawk (obra: One Piece)** · Combatente/Espadachim · Haki (estágio 5, Armamento supremo em lâmina negra e Observação de precisão absoluta) · rank SSS. Espadachim solitário de olhar amarelo imóvel; não desperdiça força contra fracos, usa uma adaga pequena se o desafiante não merece a lâmina negra e parte navios ao meio com um único gesto quando resolve agir.
+**Com poder.** **Dante Vasconcelos (obra: One Piece)** · Combatente/Espadachim · Haki (estágio 5, Armamento supremo em lâmina negra e Observação de precisão absoluta) · rank SSS. Espadachim solitário de olhar amarelo imóvel; não desperdiça força contra fracos, usa uma adaga pequena se o desafiante não merece a lâmina negra e parte navios ao meio com um único gesto quando resolve agir.
 
 **Conflito.** Um bando de piratas barulhentos desembarcou atraído pelo sinalizador de Pedro e encurralou os náufragos perto da horta do castelo, prestes a acordar a fúria do dono da ilha. Tirar os náufragos em silêncio antes que o caos suba aos degraus exige sangue-frio e combate curto longe das muralhas; chamar o duelo aberto no pátio arrisca atrair um corte de aviso que parte o cais e o barco junto.
 
 **Boato no porto.** Espadachins de todos os mares repetem que o aço de uma espada só vira negro de verdade quando a vontade do dono nunca treme — e que ninguém voltou de lá sem mudar a forma de segurar o punho.
 **História (lore nova):**
 **Origem:** Era a sede de um reino antigo que ruiu em guerra interna, deixando torres góticas quebradas sob neblina baixa e babuínos armados.
-**Dois casos antigos:** No tempo dos avós, o último conflito da ilha esvaziou as vilas e ensinou os bichos das ruínas a imitar golpes de espada. Mais tarde, Dracule Mihawk tomou o salão escuro sem pedir obediência nem cobrar imposto, afastando saqueadores apenas pelo nome.
+**Dois casos antigos:** No tempo dos avós, o último conflito da ilha esvaziou as vilas e ensinou os bichos das ruínas a imitar golpes de espada. Mais tarde, Dante Vasconcelos tomou o salão escuro sem pedir obediência nem cobrar imposto, afastando saqueadores apenas pelo nome.
 **Marca visível:** Escudos partidos ao meio e muralhas cortadas em linha reta ainda cercam o caminho até o castelo.
 **Discordância:** Alguns juram que o reino caiu por maldição; os marinheiros mais velhos dizem que caiu por orgulho e ferro demais.
 **Ditado local:** "Na ilha do castelo, até macaco segura espada melhor que novato."

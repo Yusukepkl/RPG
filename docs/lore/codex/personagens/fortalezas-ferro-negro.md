@@ -34,7 +34,7 @@ Rank: — · Região: North Blue · Papel: Ferreiro velho em mina parada; bate f
 **Trato:** Desconhecido: testa se entende de ferraria. Aliado: xinga e conserta tudo. Inimigo: empurra barra em brasa.
 - "Lâmina enfeitada só serve pra pendurar em sala de patrão. Traz ferro rachado de uso que eu doblo."
 - "Para de olhar pro teto e puxa o fole se quer sair com essa peça hoje."
-<!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Américo Bragança","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Américo Bragança","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","North Blue"]} -->
 
 ## CAN-RICKERT — Simão Gouveia
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: North Blue · coleção: NPC_BANK`
@@ -47,7 +47,7 @@ Rank: D · Região: North Blue · Papel: Jovem aprendiz de ferreiro; bom de mola
 **Trato:** Desconhecido: solícito e educado. Aliado: ajeita o equipamento inteiro. Inimigo: arma trava ou isca mecânica e some.
 - "Essa trava emperra na chuva por causa do sal. Troco a mola por pino oleado antes da maré subir."
 - "Não tenho ombro de estivador, mas quem rir de catraca bem montada aprende feio no meio do beco."
-<!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Simão Gouveia","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Simão Gouveia","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
 
 ## CAN-PIPPIN — Bóris Caldeira
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
@@ -60,7 +60,7 @@ Rank: C · Região: North Blue · Papel: Estivador gigante e calado; virou merce
 **Trato:** Desconhecido: mede em silêncio. Aliado: puxa o peso dobrado. Inimigo: fecha a passagem como parede de pedra.
 - "O gelo cobriu a ladeira do cais. Vai na frente que eu seguro a carroça."
 - "Menos conversa e guarda em cima. O vento do norte tá virando."
-<!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Bóris Caldeira","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Bóris Caldeira","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-JUDEAU — Nuno Mendanha
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
@@ -73,7 +73,7 @@ Rank: C · Região: North Blue · Papel: Batedor ágil que acerta longe com faca
 **Trato:** Desconhecido: conversa fácil para medir intenções. Aliado: aviso discreto antes do erro. Inimigo: acerta de longe onde dói.
 - "Seu barco tem casco bom, mas o vigia tá cochilando sentado perto da amarra."
 - "Morrer por orgulho em beco frio é péssimo negócio. Conta até três antes de puxar ferro."
-<!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Nuno Mendanha","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Nuno Mendanha","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
 
 ## CAN-CASCA — Helena Padilha
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
@@ -86,7 +86,7 @@ Rank: B · Região: North Blue · Papel: Comandante seca de tropa mercenária; s
 **Trato:** Desconhecido: desconfia até ver postura. Aliado: cobra alto e cobre as costas. Inimigo: fecha espaço sem hesitar.
 - "Se essa turma não segura fila no cais, não aguenta meio turno de carga sob chuva e tiro."
 - "Não quero pena nem discurso bonito. Cumpre o combinado ou pega a estrada."
-<!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Helena Padilha","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Helena Padilha","aliases":[],"gender":"f","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-SERPICO — Vasco Miranda
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
@@ -99,7 +99,7 @@ Rank: A · Região: Grand Line · Papel: Esgrimista de boas maneiras e manto lev
 **Trato:** Desconhecido: polido e escorregadio. Aliado: limpa o problema antes de virar briga. Inimigo: escolhe a quina e corta.
 - "Que rajada boa nesta ponta de píer, não acha? Quem trouxe ferro pesado demais vai sofrer."
 - "Um chá resolvendo isso sairia mais barato. Mesmo assim, desta porta não passa."
-<!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Vasco Miranda","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Vasco Miranda","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-GRIFFITH — Vítor Alcântara
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -112,7 +112,7 @@ Rank: S · Região: Grand Line · Papel: Líder de mercenários de fala serena q
 **Trato:** Desconhecido: charme calmo e escuta atenta. Aliado: arranca fidelidade fácil. Inimigo: frio, seco e direto.
 - "Todo navio sai do cais carregando um sonho curto demais ou grande demais. Qual empurra a sua vela?"
 - "Não guardo raiva de quem trava a estrada. Só não dá pra parar por causa de pedra no meio."
-<!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Vítor Alcântara","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Vítor Alcântara","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-GUTS — Roque Valente
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -125,7 +125,7 @@ Rank: S · Região: Grand Line · Papel: Mercenário de espadão largo de quilha
 **Trato:** Desconhecido: manda afastar. Aliado: resmunga e segura o tranco. Inimigo: entra de cabeça e não recua.
 - "Não arma rede perto de mim hoje. O que me segue de noite não confere rosto antes de morder."
 - "Quer tentar me botar no chão? Traz aço mais grosso, que essa faca aí nem risca."
-<!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Roque Valente","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Roque Valente","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOSFERATU-ZODD — Gorrão
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · estágio: 5 · rank: SS · região: Inferno · coleção: NPC_BANK`
@@ -137,9 +137,9 @@ Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Entidade antiga de gue
 **Trato:** Desconhecido: fareja se há coragem. Aliado: não cultiva amigo, só respeita rival. Inimigo: ri grosso e avança.
 - "Muito inverno de guerra e quase ninguém fica de pé depois da segunda marretada. Você aguenta?"
 - "Corre agora que eu deixo o pescoço inteiro por tédio. Fica, se esse ferro não for enfeite."
-<!-- dados: {"_col":"NPC_BANK","_ord":122,"id":"CAN-NOSFERATU-ZODD","name":"Gorrão","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"apóstolo","body":"maldito","bodyNote":"apóstolo","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Inferno","locId":null,"place":"sobe pelo Portal","role":"Fera imortal que busca a luta perfeita.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":122,"id":"CAN-NOSFERATU-ZODD","name":"Gorrão","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"apóstolo","body":"maldito","bodyNote":"apóstolo","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Inferno","locId":null,"place":"sobe pelo Portal","role":"Fera imortal que busca a luta perfeita.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
-## CAN-CAVALEIRO-DA-CAVEIRA — Cavaleiro da Caveira
+## CAN-CAVALEIRO-DA-CAVEIRA — Cristóvão da Cinza
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Cavaleiro antigo que cruza a neblina sempre que feras da fenda sobem para a costa.
 **Voz (lore nova):**
@@ -150,7 +150,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Cavaleiro antigo que cruza a neblina 
 **Trato:** Desconhecido: aviso curto antes da chuva. Aliado: aparece na curva e some. Inimigo: golpe limpo sem trégua.
 - "A maré grossa traz coisa ruim lá do fundo outra vez. Não dorme sem vigia nessa proa."
 - "Empurra o próprio remo. Quem fica esperando milagre do céu vira destroço na arrebentação."
-<!-- dados: {"_col":"NPC_BANK","_ord":123,"id":"CAN-CAVALEIRO-DA-CAVEIRA","name":"Cavaleiro da Caveira","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"mistério","affinityId":null,"akumaType":null,"stage":0,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":123,"id":"CAN-CAVALEIRO-DA-CAVEIRA","name":"Cristóvão da Cinza","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"mistério","affinityId":null,"akumaType":null,"stage":0,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-012 — Íris Monteiro
 `cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Sentinela · estágio: 4 · rank: A · região: Portal do Inferno · local: LOC-007 · coleção: NPC_BANK`
@@ -490,7 +490,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Aparência:** Homem atarracado de pescoço enorme e pele clara queimada de sol, careca com tatuagem apagada na têmpora, barba ruiva desalinhada, gibão de couro rasgado com ombreira de ferro enferrujado e machadinha de abordagem no cinto.
 **Fonte:** criação do jogo
 
-## FER-CAN-flora — Flora
+## FER-CAN-flora — Zulmira Naves
 `original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
@@ -499,7 +499,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Voz:** Calma, doce e certeira de avó parteira; enxerga medo por baixo de bravata e não desperdiça bronca.
 **Gesto:** Tira uma folha seca do ombro da aprendiz e serve chá amargo numa tigela rachada.
 **Objetivo:** Passar adiante cada receita e cuidado da floresta antes que o inverno dela feche de vez.
-**Laços:** Olívia Siqueira (pupila aplicada), Cavaleiro da Caveira.
+**Laços:** Olívia Siqueira (pupila aplicada), Cristóvão da Cinza.
 **Aparência:** Senhora baixa e curvada de pele morena enrugada, cabelo grisalho enrolado num lenço xadrez desbotado, avental de pano cru sobre saia longa de lã marrom e bengala de raiz torcida apoiada no batente.
 **Fonte:** criação do jogo
 

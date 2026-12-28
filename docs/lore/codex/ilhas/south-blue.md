@@ -3209,7 +3209,7 @@ Códex: `CHAR-002`
 
 **Conflito.** Dois navios de cobrança da Marinha ancoraram fora do alcance dos canhões dando até amanhã pro porto pagar três anos de tributo atrasado ou enfrentar bombardeio. Ajudar na defesa dá aliança firme no South Blue mas coloca o navio na folha de procurados; negociar entrega dos rebeldes rende passe livre e inimigos pro resto da viagem.
 
-**Boato no porto.** Corre a boca pequena que um capitão da Grand Line chamado Smoker anda limpando a entrada do Paraíso — quem chega lá sem saber lutar de verdade acaba na cela antes de ver a primeira ilha. E dizem que, lá no North Blue, um nobre rebelde chamado Alec Draven batizou o próprio bando de Coroa Quebrada por causa desta revolta.
+**Boato no porto.** Corre a boca pequena que um capitão da Grand Line chamado Álvaro Trindade anda limpando a entrada do Paraíso — quem chega lá sem saber lutar de verdade acaba na cela antes de ver a primeira ilha. E dizem que, lá no North Blue, um nobre rebelde chamado Alec Draven batizou o próprio bando de Coroa Quebrada por causa desta revolta.
 **História (lore nova):**
 **Origem:** Era a sede costeira de uma família nobre até o palacete no penhasco vermelho arder durante uma revolta de pescadores e guardas.
 **Dois casos antigos:** No tempo dos avós, impostos pesados sobre redes e barcos provocaram a noite em que guardas baixaram as armas e abriram o portão. Uma geração depois, os moradores criaram o conselho eleito do cais e proibiram qualquer título de nobreza nas ruas.

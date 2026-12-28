@@ -25,7 +25,7 @@
 **História:** Surgiu entre 1020–outrora na fundação de LOC-005.
 **Hierarquia:** Reitoria das Três Cátedras → Arquivistas Sêniores → Escribas → Mensageiros.
 **Recursos:** Acervos únicos, tintas de LOC-003 e prestígio diplomático.
-**Relações:** Disputa silenciosa com censores do Governo Mundial; diálogo com ORG-007.
+**Relações:** Disputa silenciosa com censores da Mesa Alta dos Sete Portos; diálogo com ORG-007.
 **Inimigos:** Queimadores de arquivo e traficantes de páginas de grimório.
 [mestre] **Segredos:** Quarta biblioteca submersa sob LOC-005 (MYS-002).
 **Conflitos internos:** Publicar tudo imediatamente vs. esconder parte para evitar destruição em massa.
@@ -208,7 +208,7 @@
 **Símbolo:** Espiral de tinta vermelha dividida por lâmina curta.
 **Doutrina pública:** Preservar pergaminhos antigos, executar escoltas silenciosas e conter técnicas perigosas em ilhas nebulosas.
 **Tensão oculta:** Disputa interna entre o ramo tradicional (isolacionista) e discípulos que desejam vender conhecimento para enfrentar a nova era.
-**rivals:** Ordens do Grimório e colecionadores do Governo Mundial.
+**rivals:** Ordens do Grimório e colecionadores da Mesa Alta dos Sete Portos.
 <!-- dados: {"_col":"FACTION_CHRONICLES","_ord":2,"_k":"Ordem dos Selos Ocultos","_v":{"name":"Ordem dos Selos Ocultos","founded":"Tempos antigos de clãs e cinzas","symbol":"§Símbolo","publicDoctrine":"§Doutrina pública","hiddenTension":"§Tensão oculta","rivals":"§rivals"}} -->
 
 ## faccao-convento-das-maldicoes — Convento das Maldições

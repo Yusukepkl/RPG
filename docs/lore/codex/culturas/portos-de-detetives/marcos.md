@@ -22,13 +22,13 @@
 **O que muda depois:** Gordon ganha força para montar uma equipe limpa; o Pinguim troca força bruta por jogo político mais fino.
 
 ## Marco 2 — A noite das risadas no Gasômetro
-**Região:** West Blue (Ilha do Gasômetro e Baía da Gárgula) · **Faixa de rank:** E–B · **Envolvidos:** **Coringa** (B), **Gina Varga** (C), **Noemi Veloso** (B), **Jim Gordon** (C) e **Ricardo Montenegro** (SS, contendo o caos urbano).
-**Antes no mundo:** Marco 1 concluído; incomodado com o porto ficando "organizado demais", o Coringa sabota os tanques de gás de iluminação da ilha.
+**Região:** West Blue (Ilha do Gasômetro e Baía da Gárgula) · **Faixa de rank:** E–B · **Envolvidos:** **Osório Barroso** (B), **Gina Varga** (C), **Noemi Veloso** (B), **Jim Gordon** (C) e **Ricardo Montenegro** (SS, contendo o caos urbano).
+**Antes no mundo:** Marco 1 concluído; incomodado com o porto ficando "organizado demais", o Osório Barroso sabota os tanques de gás de iluminação da ilha.
 **Sinais antes:** *Boato:* lampiões de rua começaram a queimar com chama verde na parte baixa do porto. *Manchete:* "APAGÃO E PÂNICO TOMAM ILHA DO GASÔMETRO". *No porto:* cartas pintadas à mão entopem os bueiros perto das docas.
-**Sem o capitão:** A cidade mergulha no escuro por uma noite inteira; Ricardo Montenegro neutraliza a válvula principal antes do veneno atingir a água, enquanto Selina e Gordon tiram civis das ruas e o Coringa escapa rindo.
-**Outros 2 desfechos:** (1) Harley e Coringa são cercados e presos numa cela reforçada da Marinha por semanas; (2) um tanque explode quebrando metade do cais e encarecendo óleo de lamparina no West Blue.
+**Sem o capitão:** A cidade mergulha no escuro por uma noite inteira; Ricardo Montenegro neutraliza a válvula principal antes do veneno atingir a água, enquanto Selina e Gordon tiram civis das ruas e o Osório Barroso escapa rindo.
+**Outros 2 desfechos:** (1) Harley e Osório Barroso são cercados e presos numa cela reforçada da Marinha por semanas; (2) um tanque explode quebrando metade do cais e encarecendo óleo de lamparina no West Blue.
 **Entradas e preços:** *Ajudar:* fechar registros secundários com Gordon, arriscando inalar gás e levar marretada. *Atrapalhar:* aproveitar o apagão para saquear lojas, virando alvo de Selina e das vigílias. *Lucrar:* vender máscaras e lanternas de óleo caro, pagando má fama. *Assistir:* afastar o navio da fumaça verde.
-**O que muda depois:** A população passa a temer o nome do Coringa em todo o West Blue; as vigílias ganham mais apoio popular.
+**O que muda depois:** A população passa a temer o nome do Osório Barroso em todo o West Blue; as vigílias ganham mais apoio popular.
 
 ## Marco 3 — O contrato do mercenário de um olho só
 **Região:** Grand Line — Paraíso (rotas comerciais entre portos urbanos) · **Faixa de rank:** B–S · **Envolvidos:** **Evandro Macedo** (S), **Felipe Torres** (A), **Sandro Vianna** (A) e chefes da **Rede do Lacre** operando na Grand Line.

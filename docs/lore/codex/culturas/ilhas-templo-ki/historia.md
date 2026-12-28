@@ -49,7 +49,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Um feiticeiro irresponsável acordou uma besta de apetite e poder assustadores no coração dos mares.
 **Guerras e viradas:** Somente a confiança improvável entre rivais e a risada sincera de um povo comum acalmaram o caos.
 **Quedas e cicatrizes:** Vilarejos reconstruíram casas inteiras mantendo gratidão rara até por velhos fanfarrões.
-**Figuras marcantes:** Vasco Caires, Léo Castilho, Batu e Mr. Satan.
+**Figuras marcantes:** Vasco Caires, Léo Castilho, Batu e Gervásio Balbino.
 **Legado hoje:** A lembrança viva de que alegria simples às vezes vence onde a força pura falha.
 **Fonte:** dragonball.fandom.com/wiki/Majin_Buu
 

@@ -1140,7 +1140,7 @@
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
 **Resumo:** Lê emoções, troca mensagens silenciosas e ergue barreiras psíquicas para proteger aliados.
 **Limite:** Esgota a mente depressa; vontade férrea e capacetes isolantes bloqueiam o contato.
-**Quem usa:** Afonso Medeiros, Jean Grey, Cláudia Diniz e Soraya Brandão.
+**Quem usa:** Afonso Medeiros, Verônica Paes, Cláudia Diniz e Soraya Brandão.
 **Fonte:** x-men.fandom.com/wiki/Telepathy
 
 ## ATO-VIA-controle-climatico — Controle Climático e Ventos
@@ -1161,7 +1161,7 @@
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
 **Resumo:** Fecha cortes depressa, resiste a venenos leves e aguça olfato e audição em campo.
 **Limite:** Dor física real permanece; afogamento prolongado e fogo contínuo vencem a cura.
-**Quem usa:** Bento Arruda e Dentes de Sabre.
+**Quem usa:** Bento Arruda e Gerson Valadares.
 **Fonte:** x-men.fandom.com/wiki/Healing_Factor
 
 ## ATO-VIA-energia-cinetica-e-otica — Energia Cinética e Óptica

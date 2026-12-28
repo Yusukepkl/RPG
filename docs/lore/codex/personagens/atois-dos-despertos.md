@@ -46,7 +46,7 @@ Rank: B · Região: Grand Line · Papel: Batedora ágil; atravessa tábuas, trav
 **Trato:** Desconhecido: cordial e de olho no bolso. Aliado: busca papelada e passa por baixo da grade. Inimigo: atravessa a guarda e desmonta a arma.
 - "Cadeado de bronze só atrasa quem gira chave. Me aponta onde guardaram os manifestos que eu volto antes do apito."
 - "Nem tenta segurar meu punho. Você fecha os dedos no ar e beija as tábuas do convés."
-<!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Catarina Prado","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Catarina Prado","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-HOMEM-DE-GELO-BOBBY-DRAKE — Homem de Gelo (Bobby Drake)
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
@@ -71,7 +71,7 @@ Rank: A · Região: Grand Line · Papel: Comandante de campo; dispara pulsos cla
 **Trato:** Desconhecido: pesa postura e silêncio. Aliado: divide o risco sem rodeio. Inimigo: dá um aviso curto antes do disparo.
 - "Fecha o flanco perto dos guindastes e mantém distância da água. Improviso bonito só enche a enfermaria de trabalho."
 - "Não me faz destravar a luva dentro deste trapiche, chefe. Recolhe sua gente pro bote e ninguém sai chamuscado."
-<!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Arnaldo Bastos","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Arnaldo Bastos","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-VAMPIRA-ROGUE — Vampira (Rogue)
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
@@ -97,7 +97,7 @@ Rank: A · Região: Grand Line · Papel: Saltador de convés de pele oliva manch
 **Trato:** Desconhecido: estende a mão sem frescura. Aliado: arranca amigo do aperto num piscar. Inimigo: vira o rumo da briga sem matar.
 - "Estranha não o estouro de sal grosso no ar, parceiro. É só o jeito mais barato de evitar escada podre."
 - "Eu topo dividir uma tigela de caldeirada na boa. Agora, se puxar faca, vai cortar só o lugar onde eu tava."
-<!-- dados: {"_col":"NPC_BANK","_ord":141,"id":"CAN-NOTURNO-KURT-WAGNER","name":"Benito Salgado","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":141,"id":"CAN-NOTURNO-KURT-WAGNER","name":"Benito Salgado","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-COLOSSUS — Olegário Bicalho
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
@@ -109,7 +109,7 @@ Rank: A · Região: Grand Line · Papel: Gigante paciente que endurece o corpo c
 **Trato:** Desconhecido: trata com respeito tranquilo. Aliado: escora o mastro se ele rachar. Inimigo: endurece a pele feito casco de ferro.
 - "Deixa os carregadores passarem pela prancha primeiro. A gente acerta essa dívida sem deixar dente na areia."
 - "Não vim atrás de briga neste estaleiro. Mesmo assim, ninguém pisa naquela escotilha enquanto eu segurar a borda."
-<!-- dados: {"_col":"NPC_BANK","_ord":142,"id":"CAN-COLOSSUS","name":"Olegário Bicalho","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Gigante gentil de pele metálica.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":142,"id":"CAN-COLOSSUS","name":"Olegário Bicalho","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Gigante gentil de pele metálica.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-GAMBIT — Caetano Duarte
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
@@ -121,9 +121,9 @@ Rank: A · Região: Grand Line · Papel: Apostador malandro; carrega moedas e fi
 **Trato:** Desconhecido: conversa fiada enquanto calcula o ganho. Aliado: destrava portão de serviço. Inimigo: arremessa ficha acesa sorrindo.
 - "Dobra a aposta com cuidado, capitão. Esse cais já vicia os dados antes de você pagar a cerveja."
 - "Baixa o cutelo que essa moeda no meu polegar já tá cantando calor. Não cabe no seu bolso inteiro."
-<!-- dados: {"_col":"NPC_BANK","_ord":143,"id":"CAN-GAMBIT","name":"Caetano Duarte","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Ladrão de cartas carregadas de energia.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":143,"id":"CAN-GAMBIT","name":"Caetano Duarte","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Ladrão de cartas carregadas de energia.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-MISTICA — Mística
+## CAN-MISTICA — Celeste Queiroz
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Espiã de vários rostos; trabalha só pra causa que escolhe.
 **Voz (lore nova):**
@@ -134,9 +134,9 @@ Rank: A · Região: Grand Line · Papel: Espiã de vários rostos; trabalha só 
 **Trato:** Desconhecido: aparece com o rosto que abre a porta. Aliado: dura enquanto o negócio rende. Inimigo: engoda e corta pelo flanco.
 - "Tem certeza de que foi com o contramestre que você bebeu hoje cedo? Repara melhor no jeito que eu seguro a taça."
 - "Não me vende papo de lealdade eterna. No porto, cada um anda com a cara que o bolso consegue pagar."
-<!-- dados: {"_col":"NPC_BANK","_ord":144,"id":"CAN-MISTICA","name":"Mística","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":144,"id":"CAN-MISTICA","name":"Celeste Queiroz","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
-## CAN-DENTES-DE-SABRE — Dentes de Sabre
+## CAN-DENTES-DE-SABRE — Gerson Valadares
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no sapato de Bento Arruda.
@@ -146,7 +146,7 @@ Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no
 **Trato:** Desconhecido: mede se foge ou encara. Aliado: morde até a mão que paga o frete. Inimigo: avança pra partir o casco.
 - "Sua gente cheira a sabão barato e pouca porrada. Vai escolher quem abre o baile ou decido eu?"
 - "Corre logo pro bote, capitão. Perseguir quem cai no primeiro soco estraga a graça da noite."
-<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Dentes de Sabre","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Logan.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Gerson Valadares","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Logan.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TEMPESTADE-ORORO — Iara Fontes
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -159,7 +159,7 @@ Rank: S · Região: Grand Line · Papel: Dona de ventos e trovões; respeitada a
 **Trato:** Desconhecido: ouve antes de pesar. Aliado: solta brisa de popa na saída. Inimigo: junta nuvem de raio sem aviso comprido.
 - "O céu avisa quem presta atenção nas velas. Escuta essa rajada antes de empurrar o barco pra fora da barra."
 - "Tira esses canhões da linha dos botes de refúgio agora. Se disparar um tiro, o temporal cai inteiro na sua gávea."
-<!-- dados: {"_col":"NPC_BANK","_ord":146,"id":"CAN-TEMPESTADE-ORORO","name":"Iara Fontes","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","navegador"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":146,"id":"CAN-TEMPESTADE-ORORO","name":"Iara Fontes","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","navegador"]} -->
 
 ## CAN-LOGAN-WOLVERINE — Bento Arruda
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
@@ -172,9 +172,9 @@ Rank: S · Região: Grand Line · Papel: Veterano calejado que fecha ferida depr
 **Trato:** Desconhecido: manda seguir caminho. Aliado: guarda as costas resmungando. Inimigo: chega junto e fecha a conta rápido.
 - "Tá tapando a pouca luz dessa mesa e trazendo cheiro de encrenca. Desembucha o que veio buscar."
 - "Manda seus marujos guardarem as pistolas agora. Não quero limpar tábua ensanguentada antes de terminar meu copo."
-<!-- dados: {"_col":"NPC_BANK","_ord":147,"id":"CAN-LOGAN-WOLVERINE","name":"Bento Arruda","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":147,"id":"CAN-LOGAN-WOLVERINE","name":"Bento Arruda","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
-## CAN-JEAN-GREY — Jean Grey
+## CAN-JEAN-GREY — Verônica Paes
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Curandeira de mente firme que segura uma brasa perigosa no peito.
 **Voz (lore nova):**
@@ -185,7 +185,7 @@ Rank: SS · Região: Novo Mundo · Papel: Curandeira de mente firme que segura u
 **Trato:** Desconhecido: calma, mas lê cada receio. Aliado: apazigua a cabeça cansada. Inimigo: baixa o peso no ar até doer.
 - "Não gasta saliva inventando rota limpa, capitão. O tremor de quem tá atrás de você já contou a história toda."
 - "Dá meia-volta enquanto ainda tô falando baixo. Ninguém neste trapiche aguenta o tranco se eu soltar o freio."
-<!-- dados: {"_col":"NPC_BANK","_ord":148,"id":"CAN-JEAN-GREY","name":"Jean Grey","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":148,"id":"CAN-JEAN-GREY","name":"Verônica Paes","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
 
 ## CAN-CHARLES-XAVIER — Afonso Medeiros
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
@@ -198,7 +198,7 @@ Rank: SS · Região: Novo Mundo · Papel: Fundou um abrigo costeiro para jovens 
 **Trato:** Desconhecido: oferece cadeira e água fria. Aliado: aponta saída sensata. Inimigo: conversa até a última trava antes de agir.
 - "Quase toda briga de porto nasce do medo do que a gente não conhece. Senta cinco minutos e escuta quem mora aqui."
 - "Não quero ferir sua guarnição no cais. Só não levo nenhum aprendiz meu embora nesse seu porão."
-<!-- dados: {"_col":"NPC_BANK","_ord":149,"id":"CAN-CHARLES-XAVIER","name":"Afonso Medeiros","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":149,"id":"CAN-CHARLES-XAVIER","name":"Afonso Medeiros","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-MAGNETO — Salomão Peixoto
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
@@ -211,7 +211,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Mestre do ferro; exige lugar acima da
 **Trato:** Desconhecido: testa de que lado sopra. Aliado: palavra de chumbo. Inimigo: dobra o ferro do convés ao redor.
 - "Você subiu essa prancha carregando sabre de aço e corrente de âncora pra negociar comigo? Coragem ou distração?"
 - "Já paguei caro demais por acordo de papel molhado. Libera o canal ou vê seu casco abraçar as próprias cavilhas."
-<!-- dados: {"_col":"NPC_BANK","_ord":150,"id":"CAN-MAGNETO","name":"Salomão Peixoto","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":150,"id":"CAN-MAGNETO","name":"Salomão Peixoto","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-013 — Davi Cardoso
 `cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · local: LOC-008 · coleção: NPC_BANK`
@@ -352,7 +352,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Voz:** Vocabulário arrumado e bom humor seco de mestre que prefere chá quente a barulho de canhão no cais.
 **Gesto:** Pousa a lupa de latão na página aberta e limpa a tinta dos dedos no avental de lona.
 **Objetivo:** Escrever cartas e livretos simples que reduzam a desconfiança nos portos vizinhos antes que estoure cerco.
-**Laços:** Afonso Medeiros, Arnaldo Bastos e Jean Grey.
+**Laços:** Afonso Medeiros, Arnaldo Bastos e Verônica Paes.
 **Aparência:** Homem corpulento de ombros largos, pele morena marcada por manchas de salitre nos braços, cabeça raspada com barba ruiva aparada curta, óculos de aro de tartaruga, colete de couro cinza sobre camisa aberta e avental de oficina manchado de tinta.
 **Fonte:** criação do jogo
 
@@ -365,7 +365,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Voz:** Tom calmo e educado de herdeiro de estaleiro que paga resgate de bote sem exigir placa com o próprio nome.
 **Gesto:** Confere as amarras do manto de lona nos antebraços e solta um estalo curto no ar para testar o vento.
 **Objetivo:** Sustentar botes rápidos de socorro pra tirar despertos encurralados antes que a patrulha feche a barra.
-**Laços:** Arnaldo Bastos, Jean Grey e Teodoro Pimenta.
+**Laços:** Arnaldo Bastos, Verônica Paes e Teodoro Pimenta.
 **Aparência:** Homem alto e enxuto de pele parda clara, cabelo castanho-escuro cacheado bem curto, jaqueta azul-marinho curta com fivelas de cobre, manto leve de lona cinza preso aos punhos e botas gastas de convés limpo.
 **Fonte:** criação do jogo
 

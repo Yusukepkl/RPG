@@ -290,7 +290,8 @@
     },
     "CAN-KURO": {
       "nome": "Osvaldo Pena",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kuro"
     },
     "CAN-DON-KRIEG": {
       "nome": "Baltazar Ferro",
@@ -301,7 +302,8 @@
     },
     "CAN-ARLONG": {
       "nome": "Ramiro Salema",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Arlong"
     },
     "CAN-TASHIGI": {
       "nome": "Berenice Lacerda",
@@ -310,7 +312,8 @@
     },
     "CAN-SMOKER": {
       "nome": "Álvaro Trindade",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Smoker"
     }
   }
 }

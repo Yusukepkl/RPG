@@ -3540,7 +3540,7 @@ Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`
 **Comércio:** Mapas corrigidos, tintas raras, óculos de precisão, manuais técnicos e cópias de tratados.
 **Atividades ilegais:** Roubo de páginas arrancadas de grimórios antigos e falsificação de selos de autenticidade.
 **Problemas sociais:** Atraso no envio de comida na maré baixa e discriminação sutil contra moradores da base.
-**Conflitos internos:** Debates ferozes sobre entregar ou não cópias da Guerra dos Cem Selos a diplomatas do Governo Mundial.
+**Conflitos internos:** Debates ferozes sobre entregar ou não cópias da Guerra dos Cem Selos a diplomatas da Mesa Alta dos Sete Portos.
 **Ameaças externas:** Espiões que desejam incendiar ou sabotar os elevadores hidráulicos para isolar o topo.
 **História da região:** Erguida entre outrora e outrora por sobreviventes da Guerra dos Cem Selos que juraram nunca mais deixar a história ser apagada.
 **Personagens relevantes:** NPC-007 (Beatriz Alencar) e NPC-010 (Tomás Nogueira, cartógrafo renegado).
@@ -3594,7 +3594,7 @@ Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`
 ## LOC-007 — Cidadela da Fenda Rubra
 `mar: Grand Line · tier: S–SS · região: Portal do Inferno · tradição: Fortalezas do Ferro Negro (Berserk) · coleção: DB.locations`
 **Nome:** Cidadela da Fenda Rubra (expansão direta da canônica GL-013 — Ilha-Portal da Fenda Rubra)
-**Localização:** Ponto isolado da Grand Line fora das rotas comerciais oficiais, marcada como "vulcão instável" nos mapas do Governo Mundial.
+**Localização:** Ponto isolado da Grand Line fora das rotas comerciais oficiais, marcada como "vulcão instável" nos mapas da Mesa Alta dos Sete Portos.
 **Dimensões aproximadas:** 11 km × 11 km em cratera cercada por recifes de obsidiana.
 **Clima:** Árido quente, céu avermelhado ao entardecer e rajadas secas carregando cinza escura.
 **Geografia:** Cone truncado de obsidiana e basalto; no centro, uma fenda vertical de luz rubra pulsante selada por anéis de ferro negro.
@@ -3705,7 +3705,7 @@ Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Grand Line (Paraíso)** · faixa B–S · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Berenice Lacerda saem da cidade atrás do bando de chapéu de palha e a patrulha fica nas mãos de oficiais menores.  
+Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Álvaro Trindade e Berenice Lacerda saem da cidade atrás do bando de chapéu de palha e a patrulha fica nas mãos de oficiais menores.  
 
 **Aparência.** Muralhas de pedra clara cercam a última grande cidade antes da Montanha Reversa, na entrada da Grand Line, onde relâmpagos caem em mar calmo e barcos de todos os Blues fazem fila pra comprar Log Pose. A praça do porto tem um palanque de madeira antiga e patrulhas da Marinha dobradas em cada esquina.
 
@@ -3719,11 +3719,11 @@ Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Bereni
 2. **Sônia**, dona de estalagem do beco. Quer manter o teto inteiro durante as tempestades súbitas que arrancam telha toda semana. Segredo: tem uma passagem pela cisterna que liga os fundos da casa direto ao trapiche velho.
 3. **Caetano**, ferreiro de espadas. Quer reconhecer uma lâmina de linhagem famosa antes de morrer. Segredo: vendeu sem saber uma espada rara por preço comum semana passada e agora tá sendo interrogado por uma sargento de óculos.
 
-**Com poder.** **Smoker (obra: One Piece)** · Capitão/Combatente · Akuma no Mi Logia (fumaça, estágio 3) + Haki · rank A. Caçador incansável da Marinha que não liga pra condecoração nem pra política de superior; se travar o olho num pirata, persegue até o fundo do mar.
+**Com poder.** **Álvaro Trindade (obra: One Piece)** · Capitão/Combatente · Akuma no Mi Logia (fumaça, estágio 3) + Haki · rank A. Caçador incansável da Marinha que não liga pra condecoração nem pra política de superior; se travar o olho num pirata, persegue até o fundo do mar.
 
 **Conflito.** Uma tempestade magnética atrasou a carga dos Log Poses em um dia inteiro bem quando o quartel fechou a saída da baía pra caçar dois bandos recém-chegados. Furar o cerco exige passar pela fumaça sólida e por arma com ponta de kairouseki; ficar escondido na cidade custa suborno alto e risco de delação.
 
-**Boato no porto.** Antes do marco 6, o boato é outro: uma sargento teimosa chamada Berenice Lacerda anda revistando loja por loja atrás de espadas famosas em mãos erradas. Depois do marco 6, todo mundo conta que um novato de chapéu de palha escapou do palanque por um fio, debaixo de um raio, e que Smoker largou a cidade pra caçar o bando.
+**Boato no porto.** Antes do marco 6, o boato é outro: uma sargento teimosa chamada Berenice Lacerda anda revistando loja por loja atrás de espadas famosas em mãos erradas. Depois do marco 6, todo mundo conta que um novato de chapéu de palha escapou do palanque por um fio, debaixo de um raio, e que Álvaro Trindade largou a cidade pra caçar o bando.
 **História (lore nova):**
 **Origem:** Erguido como última parada de abastecimento antes da Montanha Reversa, aproveitando a pedra clara da encosta para muralhas largas.
 **Dois casos antigos:** Há duas gerações, tempestades de relâmpago frequentes incendiaram metade dos depósitos até o porto instalar para-raios de cobre nas torres. Tempos depois, a Marinha assumiu o cais com mão firme para filtrar quem tentava cruzar para a Grand Line.
@@ -3739,7 +3739,7 @@ Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Bereni
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Grand Line (Paraíso)** · faixa B–S · tradição: Clãs de Selos & Névoa Costeira (Naruto)  
-Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depois dele, Crocodile está preso e a seca de lá acaba; o boato desta ilha muda.  
+Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depois dele, Severino Maltez está preso e a seca de lá acaba; o boato desta ilha muda.  
 
 **Aparência.** Muralhas de barro cozido seguram tempestades de areia dourada fora de um porto seco onde barcaças de carga sobem um rio largo cortado por eclusas. O ar arde na garganta de dia e gela de madrugada, com cheiro de cominho, suor de camelo e água racionada.
 
@@ -3757,7 +3757,7 @@ Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depoi
 
 **Conflito.** Agentes infiltrados entupiram a comporta principal do rio pra culpar um bando estrangeiro e forçar guerra comercial no porto. Limpar a comporta sob ataque no túnel seco exige fôlego e custa emboscada; ignorar deixa o navio preso no rio baixo sem água pra cruzar o mar.
 
-**Boato no porto.** No reino deserto duas ilhas à frente, um corsário do governo chamado Crocodile é tratado como herói na praça — mas os marinheiros de carga juram que a seca de lá tem dono e cobra em sangue.
+**Boato no porto.** No reino deserto duas ilhas à frente, um corsário do governo chamado Severino Maltez é tratado como herói na praça — mas os marinheiros de carga juram que a seca de lá tem dono e cobra em sangue.
 **História (lore nova):**
 **Origem:** Cresceu ao redor de um rio largo que corta o deserto costeiro, protegido por muralhas de barro cozido contra a areia dourada.
 **Dois casos antigos:** No tempo dos avós, o desvio ilegal de um canal quase matou três vilas de sede e originou a lei dura do conselho de irrigação. Uma geração atrás, barqueiros fluviais descobriram rotas noturnas para cruzar tempestades de areia levando grãos ao cais.
@@ -3920,7 +3920,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 2. **Vera**, garçonete de bar nos bosques sem lei. Quer manter o balcão inteiro quando dois bandos rivais sentam no mesmo salão. Segredo: vende aviso adiantado de batida da Marinha pra quem deixa gorjeta gorda.
 3. **Lino**, guia de bolha-bicicleta. Quer juntar berries pra sair dos bosques baixos antes da próxima confusão com nobre. Segredo: viu um mercenário solitário de espada gigante embarcar carga de ferro negro no bosque 42 sem falar uma palavra.
 
-**Com poder.** **Trafalgar Law (obra: One Piece)** · Capitão/Médico · Akuma no Mi Paramecia (estágio 4, sala cirúrgica) + Haki · rank S. Cirurgião frio de plano longo; ajuda ou corta conforme o tabuleiro dele, e nunca entra numa briga sem saber exatamente o que vai ganhar no fim.
+**Com poder.** **Lúcio Alencar (obra: One Piece)** · Capitão/Médico · Akuma no Mi Paramecia (estágio 4, sala cirúrgica) + Haki · rank S. Cirurgião frio de plano longo; ajuda ou corta conforme o tabuleiro dele, e nunca entra numa briga sem saber exatamente o que vai ganhar no fim.
 
 **Conflito.** A fila de revestimento tá travada por cinco dias porque um capitão violento tomou o estaleiro de resina à força enquanto agentes do governo fecham as pontes do bosque central. Pagar revestidor clandestino arrisca o casco estourar no fundo do mar; peitar o estaleiro puxa briga com gente de rank S bem na porta da Marinha.
 
@@ -4717,7 +4717,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Rivalidades:** Cautela firme com forasteiros que ignoram os ritos do templo.
 **Fonte:** blackclover.fandom.com/wiki/Underwater_Temple
 
-## GRI-ILH-rochedo-dos-touros — Rochedo dos Touros Negros
+## GRI-ILH-rochedo-dos-touros — Rochedo da Esquadra do Casco Torto
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Reino do Trevo e Torres Altas · tier: A · tipo: ilha · coleção: GRIMORIOS_ILHAS`
 **Autoridade:** Capitão desleixado e tripulação barulhenta
 **Economia:** Quase nenhuma comercial; oficinas tortas e horta improvisada

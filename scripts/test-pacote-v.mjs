@@ -417,7 +417,7 @@ t('V2-06', 'Assentos só mudam por marco: o assento 2 dos Corsários fica vago n
   const after = run(sb, `(() => { UVP_WORLD_SIM.advanceDays(1, 'dia do marco'); return { day: state.enginesV6.worldSim.day, seat2: state.shichibukai[1].status, prev: state.shichibukai[1].prevHolder, done: state.enginesV6.living.strawHat.done, news: state.morgansNews.some(n => /assento 2 dos Corsários/.test(n.headline)) }; })()`);
   assert.equal(after.day, m10.day);
   assert.equal(after.seat2, 'vago');
-  assert.equal(after.prev, 'Crocodile');
+  assert.equal(after.prev, 'Severino Maltez');
   assert.equal(after.done, 10);
   assert.equal(after.news, true);
   const src = run(sb, 'String(stepLivingWorldDay)');
@@ -498,7 +498,7 @@ t('V2-11', 'Outras tripulações com os ajustes da seção 11.5, também em save
     ];
     delete state.enginesV6.living.crewRev;
     UVP_ENGINES_V6.ensureState ? UVP_ENGINES_V6.ensureState() : UVP_LIVING_WORLD.ensure();
-    return { fresh, ids: state.otherCrews.map(c => c.id), oc4: state.otherCrews.find(c => c.id === 'oc-4'), oc5: state.otherCrews.find(c => c.id === 'oc-5'), oc6: state.otherCrews.find(c => c.id === 'oc-6'), yonkou1: state.yonkou[0].name, yami: FACTION_SHEETS.find(f => f.id === 'fac-bc').rostos.includes('Yami Sukehiro') };
+    return { fresh, ids: state.otherCrews.map(c => c.id), oc4: state.otherCrews.find(c => c.id === 'oc-4'), oc5: state.otherCrews.find(c => c.id === 'oc-5'), oc6: state.otherCrews.find(c => c.id === 'oc-6'), yonkou1: state.yonkou[0].name, yami: FACTION_SHEETS.find(f => f.id === 'fac-bc').rostos.includes('Gerson Betume') };
   })()`);
   assert.ok(!r.fresh.some(x => /^oc-1|^oc-3|Renzo|Logan/.test(x)), JSON.stringify(r.fresh));
   assert.deepEqual(r.ids, ['oc-4', 'oc-5', 'oc-6']);
@@ -506,7 +506,7 @@ t('V2-11', 'Outras tripulações com os ajustes da seção 11.5, também em save
   assert.equal(r.oc5.tier, 'C');
   assert.ok(r.oc5.bounty >= 10000000 && r.oc5.bounty <= 50000000);
   assert.ok(!/Logan|Wolverine/.test(r.oc6.captain) && !/Matilha/.test(r.oc6.name));
-  assert.match(r.yonkou1, /Shanks/);
+  assert.match(r.yonkou1, /Rafael Monteiro/);
   assert.equal(r.yami, true);
 });
 
@@ -862,7 +862,7 @@ t('V4-04', 'Vitória sobre a Marinha com testemunha: Morgans e Governo contam di
   assert.equal(r.ok, true);
   assert.equal(r.witnessed, true);
   const morgans = r.news.find(n => n.fonte === 'Jornal do Morgans');
-  const gov = r.news.find(n => n.fonte === 'Governo Mundial');
+  const gov = r.news.find(n => n.fonte === 'Mesa Alta dos Sete Portos');
   assert.ok(morgans && gov, 'duas versões');
   assert.equal(morgans.vies, 'exagera');
   assert.equal(gov.vies, 'encobre');

@@ -8,7 +8,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Ideologia:** Derrubar nobres que sugam imposto de ilha pobre e devolver a chave do cais a quem trabalha.
 **Líder:** Leandro Fonseca (chefe de gabinete) e comando fora de vista
 **Territórios:** Esconderijos rotativos em ilhas pequenas e contatos nos Blues
-**Inimigos:** Governo Mundial, Cipher Pol e frotas de cobrança.
+**Inimigos:** Mesa Alta dos Sete Portos, Agentes do Selo Sem Letra e frotas de cobrança.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Gente infiltrada em cargueiro mercante desvia farinha e pólvora semanas antes de cada levante.
 
@@ -23,7 +23,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## COR-FAC-cipher-pol-sombra — Escritório da Tinta Apagada
 `original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: S · poder militar: SS · coleção: CORSARIOS_FACCOES`
-**Ideologia:** Limpar rastros antes que o papel seque e manter os podres de Governo Mundial longe dos jornais de cais.
+**Ideologia:** Limpar rastros antes que o papel seque e manter os podres de Mesa Alta dos Sete Portos longe dos jornais de cais.
 **Líder:** Mesa fechada de despachantes que trocam de rosto e de nome a cada troca de maré
 **Territórios:** Galpões de fachada em portos de canal, ancoradouros de passagem e entrepostos de fronteira
 **Inimigos:** Pesquisadores sem licença, rebeldes de porto e espiões de outra folha de pagamento.

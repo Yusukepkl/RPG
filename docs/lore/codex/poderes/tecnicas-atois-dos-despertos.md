@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** A carga drena o Vigor Genético até a raspa, faz o nariz verter sangue ralo e derruba o usuário numa tontura funda que dura horas ou dias inteiros. Se o pânico ou o choque de vários feridos cair de uma vez pela rede, o retorno martela a cabeça do condutor até apagá-lo.
 **Contramedida:** Só quem se fecha em isolamento mental rigoroso escapa da malha, enquanto atiradores longe do porto miram o ponto calado onde o telepata se apoia pra forçar o corte. Derrubar a concentração por cansaço ou causar alvoroço repentino na embarcação vizinha desmancha o coro na hora.
 **Assinatura em cena:** Um silêncio brusco assenta sobre o cais inteiro, como se todas as gaivotas e ondas perdessem a voz no mesmo segundo. Os olhos dos marinheiros ligados piscam juntos enquanto o sangue pinga manso do queixo do telepata, traído pelo próprio sangue quente.
-**Quem usa:** Afonso Medeiros e Jean Grey
+**Quem usa:** Afonso Medeiros e Verônica Paes
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-05 — Brisa Favorável de Vela
@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Forçar o faro cansa o nariz e o fundo da cabeça com o passar das horas, consumindo Vigor Genético aos poucos e trazendo irritação constante. Pimenta moída, breu queimado, óleo rançoso ou fumaça grossa de fornalha cegam a leitura na mesma hora.
 **Contramedida:** Basta estourar um saco de especiaria forte, derramar querosene barato ou queimar pano oleado a favor do vento pra afogar o rastro. Andar dentro de água corrente também ajuda a apagar as pistas mais fundas.
 **Assinatura em cena:** A cabeça ergue quieta contra a brisa enquanto as narinas alargam num puxão seco e fundo, travando os ombros feito bicho de caça. Mesmo que a pessoa queira disfarçar o incômodo, os olhos semicerram e a mão procura a cicatriz ou o colarinho por reflexo.
-**Quem usa:** Logan e Dentes de Sabre
+**Quem usa:** Logan e Gerson Valadares
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-14 — Fecho Rápido de Corte
@@ -135,7 +135,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** O salto gasta Vigor Genético depressa e expõe as costelas e o flanco no instante em que os pés saem do tabuado. Num convés liso de óleo ou água parada, errar a passada manda o atacante direto pro meio das tábuas sem tempo de recolher os braços.
 **Contramedida:** Aparar a arrancada com lança de madeira comprida ou espetar um gancho naval longo segura o corpo longe da roupa. Jogar lona pesada sobre os ombros ou ficar atrás de um barril grosso também quebra o embalo da corrida.
 **Assinatura em cena:** Um risco claro e veloz atravessa baixo rente aos joelhos acompanhado por um rosno curto que escapa antes do soco. O sangue quente pulsa nos nós dos dedos e a mão treme de leve depois, como se o impulso ainda quisesse morder.
-**Quem usa:** Logan e Dentes de Sabre
+**Quem usa:** Logan e Gerson Valadares
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-16 — Sobrevivência Imparável

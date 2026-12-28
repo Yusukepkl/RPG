@@ -4,7 +4,7 @@
 - Seis grandes marcos em ordem que conduzem o choque entre alquimistas livres, o Estado e os homúnculos pelo mar.
 - Inspiram-se nas grandes viradas de Fullmetal Alchemist adaptadas a ilhas mineiras, estaleiros, minas de vapor e o Inferno.
 - Evoluem da fraude na mina do South Blue até a revelação do grande círculo sob os mares do Novo Mundo.
-- Cruzam diretamente com a **Marinha**, a **Cipher Pol**, os **Reinos de Grimórios** e os **Guardiões da Cinza** (Ferro Negro).
+- Cruzam diretamente com a **Marinha**, a **Agentes do Selo Sem Letra**, os **Reinos de Grimórios** e os **Guardiões da Cinza** (Ferro Negro).
 - Todo marco traz sinais prévios (boato, manchete e detalhe de porto) para o capitão escolher se entra ou segue viagem.
 - Sem trilho: sem a tripulação, o desfecho padrão roda e transforma preços de metal, oficinas do Estado e segurança naval.
 - Cada marco oferece quatro entradas (ajudar, atrapalhar, lucrar ou assistir) com preço concreto e dois desfechos alternativos.
@@ -22,12 +22,12 @@
 **O que muda depois:** O South Blue ganha oferta estável de metal; Edward e Pietro Vilela ganham fama entre trabalhadores livres.
 
 ## Marco 2 — O dossiê do investigador honesto
-**Região:** Grand Line — Paraíso (porto administrativo da Divisão do Estado) · **Faixa de rank:** B–S · **Envolvidos:** **Júlio Caldas** (C, investigador), **Rui Breda** (S), **Elisa Marques** (A), **Alcino Alencar** (A) e agentes encobertos da **Cipher Pol**.
+**Região:** Grand Line — Paraíso (porto administrativo da Divisão do Estado) · **Faixa de rank:** B–S · **Envolvidos:** **Júlio Caldas** (C, investigador), **Rui Breda** (S), **Elisa Marques** (A), **Alcino Alencar** (A) e agentes encobertos da **Agentes do Selo Sem Letra**.
 **Antes no mundo:** Marco 1 concluído; ao cruzar registros de oficinas do South Blue e da Grand Line, Hughes descobre um padrão suspeito de túneis sob cinco portos industriais.
 **Sinais antes:** *Boato:* dizem que um oficial falante anda trancado no arquivo há três noites seguidas. *Manchete:* "INVESTIGADOR DO ESTADO SOME APÓS DENÚNCIA DE DESVIO". *No porto:* guardas queimam mapas de esgoto em tonéis perto da doca militar.
 **Sem o capitão:** Hughes consegue enviar metade do mapa cifrado para Mustang e Hawkeye antes de sofrer emboscada grave; Mustang inicia investigação secreta contra a cúpula militar.
-**Outros 2 desfechos:** (1) Hughes escapa vivo da emboscada com ajuda externa e o escândalo explode cedo no jornal; (2) o mapa inteiro some nos cofres da Cipher Pol, atrasando Mustang em meses.
-**Entradas e preços:** *Ajudar:* levar o envelope cifrado até Elisa Marques, virando alvo da Cipher Pol. *Atrapalhar:* vender a rota de Hughes aos perseguidores, comprando ódio frio de Mustang. *Lucrar:* copiar rotas de esgoto para contrabando, pagando risco alto. *Assistir:* acompanhar o caso pelo jornal.
+**Outros 2 desfechos:** (1) Hughes escapa vivo da emboscada com ajuda externa e o escândalo explode cedo no jornal; (2) o mapa inteiro some nos cofres dos Agentes do Selo Sem Letra, atrasando Mustang em meses.
+**Entradas e preços:** *Ajudar:* levar o envelope cifrado até Elisa Marques, virando alvo dos Agentes do Selo Sem Letra. *Atrapalhar:* vender a rota de Hughes aos perseguidores, comprando ódio frio de Mustang. *Lucrar:* copiar rotas de esgoto para contrabando, pagando risco alto. *Assistir:* acompanhar o caso pelo jornal.
 **O que muda depois:** Mustang e Hawkeye mudam de ambição política para guerra oculta contra a cúpula; revistas militares apertam no Paraíso.
 
 ## Marco 3 — O cerco do esconderijo de Rocco Cordeiro

@@ -17,17 +17,17 @@
 
 ## CHAPEU-04 — O restaurante no mar
 `região: East Blue · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Baltazar Ferro cai; Mihawk vence Tobias Caldas sem matá-lo; Sanji entra.
+**Resultado:** Baltazar Ferro cai; Mihawk vence Tobias Caldas sem matá-lo; Gael Resende entra.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":3,"n":4,"title":"O restaurante no mar","region":"East Blue","outcome":"§Resultado"} -->
 
 ## CHAPEU-05 — A ilha libertada
 `região: East Blue · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Arlong cai e a ilha da Nami fica livre; ela entra de vez.
+**Resultado:** Ramiro Salema cai e a ilha da Nami fica livre; ela entra de vez.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":4,"n":5,"title":"A ilha libertada","region":"East Blue","outcome":"§Resultado"} -->
 
 ## CHAPEU-06 — A cidade da execução
 `região: Grand Line · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Luffy escapa de Smoker e da execução; o bando entra na Grand Line.
+**Resultado:** Luffy escapa de Álvaro Trindade e da execução; o bando entra na Grand Line.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":5,"n":6,"title":"A cidade da execução","region":"Grand Line","outcome":"§Resultado"} -->
 
 ## CHAPEU-07 — A baleia e a cidade dos caçadores
@@ -37,7 +37,7 @@
 
 ## CHAPEU-08 — A ilha dos gigantes
 `região: Grand Line · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Dois gigantes duelam há gerações; agentes de Crocodile atacam.
+**Resultado:** Dois gigantes duelam há gerações; agentes de Severino Maltez atacam.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":7,"n":8,"title":"A ilha dos gigantes","region":"Grand Line","outcome":"§Resultado"} -->
 
 ## CHAPEU-09 — O reino de inverno
@@ -46,7 +46,7 @@
 
 ## CHAPEU-10 — O reino do deserto
 `região: Grand Line · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Crocodile é derrotado e a guerra civil termina; Amália Silveira entra.
+**Resultado:** Severino Maltez é derrotado e a guerra civil termina; Amália Silveira entra.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":9,"n":10,"title":"O reino do deserto","region":"Grand Line","outcome":"§Resultado"} -->
 
 ## CHAPEU-11 — A cidade do mentiroso

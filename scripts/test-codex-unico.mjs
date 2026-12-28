@@ -102,7 +102,7 @@ await t('CU-04 texto de mestre nunca vai para o texto público', () => {
 });
 
 await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de cada ID', () => {
-  const sanji = g(`UVP_CODEX_UNICO.buscar('Sanji cozinheiro', { topK: 3 })`);
+  const sanji = g(`UVP_CODEX_UNICO.buscar('Gael Resende cozinheiro', { topK: 3 })`);
   assert.equal(sanji[0].id, 'CAN-SANJI');
   // Poder que ganhou nome próprio do jogo (versões originais); o ID não muda.
   const poder = g(`UVP_CODEX_UNICO.buscar('Audiência da Balança Seca', { cats: ['poderes'], topK: 3 })`);

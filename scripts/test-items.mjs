@@ -57,7 +57,7 @@ t('IT-01: catálogo íntegro — curados + 12 sistemas × 5 bases × 4 graus + e
       ranks: RANK_TIERS.filter(r => L.some(i => i.tier === r)),
       slots: Array.from(new Set(L.map(i => i.slot))).sort(),
       curatedIds: L.filter(i => i.curated).map(i => i.id),
-      kusanagiOwner: L.find(i => /Kusanagi/.test(i.name)).owner,
+      kusanagiOwner: L.find(i => i.id === 'IT-0001').owner,
       gauntlets: L.filter(i => i.kind === 'Manopla').length,
       names: new Set(L.map(i => i.name)).size,
       legacyGone: typeof ITEMS_5000 === 'undefined' && typeof ensureItems5000 === 'undefined'
@@ -70,7 +70,7 @@ t('IT-01: catálogo íntegro — curados + 12 sistemas × 5 bases × 4 graus + e
   assert.deepEqual(r.ranks, ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS']);
   assert.deepEqual(r.slots, ['acessorio', 'arma', 'consumivel', 'defesa']);
   assert.equal(r.curatedIds[0], 'IT-0001');
-  assert.equal(r.kusanagiOwner, 'Sasuke Uchiha');
+  assert.equal(r.kusanagiOwner, 'Jiro Kagawa');
   assert.equal(r.gauntlets, 1);
   assert.equal(r.names, r.count, 'nomes únicos');
   assert.equal(r.legacyGone, true, 'enchimento ITEMS_5000 retirado');

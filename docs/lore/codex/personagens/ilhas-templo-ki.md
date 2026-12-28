@@ -23,7 +23,7 @@
 - Todos os pedidos são opcionais: ignorar não trava nada, mas cobra atraso, prejuízo ou esforço dobrado do morador.
 - Blocos de até 150 palavras escritos para a IA narradora dar rosto vivo às ilhas de disciplina e torneio.
 
-## CAN-MR-SATAN — Mr. Satan
+## CAN-MR-SATAN — Gervásio Balbino
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
 **Papel:** Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
 **Voz (lore nova):**
@@ -34,7 +34,7 @@ Rank: — · Região: East Blue · Papel: Fanfarrão de palanque famoso por venc
 **Trato:** Desconhecido: empurra retrato autografado por umas moedas. Aliado: paga caro para o segredo não sair do cais. Inimigo: inventa tornozelo virado na rampa.
 - "Atenção na doca que a atração principal chegou! Esse clarão na água foi só pólvora barata de teatro!"
 - "Vixe, virei o tornozelo bem aqui na prancha! Segurem a briga aí que eu acalmo a plateia."
-<!-- dados: {"_col":"NPC_BANK","_ord":103,"id":"CAN-MR-SATAN","name":"Mr. Satan","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lutador de palco","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":103,"id":"CAN-MR-SATAN","name":"Gervásio Balbino","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lutador de palco","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## CAN-BULMA — Lídia Mesquita
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
@@ -47,7 +47,7 @@ Rank: — · Região: East Blue · Papel: Inventora de máquinas de oficina e he
 **Trato:** Desconhecido: avalia se traz dinheiro ou sucata boa. Aliado: melhora o barco inteiro. Inimigo: toca pra fora do galpão a vassourada.
 - "Tira a mão dessa válvula antes que a mola escape na sua testa! Um aperto errado aqui transforma seu leme em lenha."
 - "Me passa a lata de sebo e para de bufar. Eu conserto a engrenagem, mas o serviço não sai fiado."
-<!-- dados: {"_col":"NPC_BANK","_ord":104,"id":"CAN-BULMA","name":"Lídia Mesquita","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"inventora","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":104,"id":"CAN-BULMA","name":"Lídia Mesquita","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"inventora","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## CAN-YAMCHA — Ramiro Freitas
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
@@ -60,7 +60,7 @@ Rank: C · Região: East Blue · Papel: Antigo salteador de dunas; tem boa mão 
 **Trato:** Desconhecido: puxa papo fácil como velho cliente. Aliado: segura o flanco sem reclamar. Inimigo: avança antes de contar quantos vieram.
 - "Já escapei de emboscada bem pior nas dunas de sal! Só me dá um respiro pra soltar o ombro."
 - "Essa tocaia aí não tava no trato! Fica atrás da caixa que eu seguro a entrada do beco."
-<!-- dados: {"_col":"NPC_BANK","_ord":105,"id":"CAN-YAMCHA","name":"Ramiro Freitas","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":105,"id":"CAN-YAMCHA","name":"Ramiro Freitas","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-VIDEL — Débora Balbino
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
@@ -72,7 +72,7 @@ Rank: C · Região: East Blue · Papel: Filha do fanfarrão famoso; patrulheira 
 **Trato:** Desconhecido: desconfia de qualquer bandeira sem papel. Aliado: vira parceria dura de quebrar. Inimigo: encurta a distância sem esperar sinal.
 - "Não me importa de que porto você vem: quem toma carga de pescador aqui responde antes da maré subir."
 - "Deixa o nome do meu pai fora dessa conversa. Vim sozinha e resolvo essa conta agora."
-<!-- dados: {"_col":"NPC_BANK","_ord":106,"id":"CAN-VIDEL","name":"Débora Balbino","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"Filha do campeão; justiceira de cidade.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":106,"id":"CAN-VIDEL","name":"Débora Balbino","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"Filha do campeão; justiceira de cidade.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-MESTRE-KAME-ROSHI — Sabino Calixto
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: S · região: East Blue · coleção: NPC_BANK`
@@ -85,7 +85,7 @@ Rank: S · Região: East Blue (aposentado) · Papel: Eremita de ilhota que larga
 **Trato:** Desconhecido: finge ser pescador surdo e cansado. Aliado: solta uma dica que salva o pescoço. Inimigo: fica quieto e resolve em um passo.
 - "Respira pelo nariz, come prato quente e dorme quando a lua baixa. Pressa demais só quebra o remo antes da hora."
 - "Não me faz largar essa rede à toa. Joelho velho ainda acerta queixo de valentão."
-<!-- dados: {"_col":"NPC_BANK","_ord":107,"id":"CAN-MESTRE-KAME-ROSHI","name":"Sabino Calixto","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"S","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":107,"id":"CAN-MESTRE-KAME-ROSHI","name":"Sabino Calixto","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"S","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-KURIRIN — Tito Gandra
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
@@ -98,7 +98,7 @@ Rank: A · Região: Grand Line · Papel: Lutador baixo e leal, cheio de manha de
 **Trato:** Desconhecido: fala macio e confere o bolso. Aliado: nunca solta a corda. Inimigo: joga sal no rosto e desloca o ar no ponto cego.
 - "Aquele sujeito pesa o dobro do nosso bote. Bora bolar um jeito esperto antes de levar pancada de graça?"
 - "Pode rir da minha altura à vontade. Só não pisca quando eu atirar areia e rodar a palma."
-<!-- dados: {"_col":"NPC_BANK","_ord":108,"id":"CAN-KURIRIN","name":"Tito Gandra","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":108,"id":"CAN-KURIRIN","name":"Tito Gandra","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TENSHINHAN — Aldo Seixas
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
@@ -110,7 +110,7 @@ Rank: A · Região: Grand Line · Papel: Guerreiro de disciplina seca e olhar de
 **Trato:** Desconhecido: educado e distante feito vigia de farol. Aliado: fica até o fim sem falar muito. Inimigo: avisa uma vez antes de soltar tudo.
 - "Seu pé escorrega quando vira o ombro. Conserta a base no chão antes de procurar briga em mar aberto."
 - "Não saio da frente enquanto houver gente da vila atrás de mim, mesmo que o pulmão rasgue."
-<!-- dados: {"_col":"NPC_BANK","_ord":109,"id":"CAN-TENSHINHAN","name":"Aldo Seixas","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Disciplina rígida e terceiro olho.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":109,"id":"CAN-TENSHINHAN","name":"Aldo Seixas","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Disciplina rígida e terceiro olho.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-PICCOLO — Zaren
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Ilhas do Céu · coleção: NPC_BANK`
@@ -123,7 +123,7 @@ Rank: SS · Região: Ilhas do Céu · Papel: Guerreiro das alturas de pele esver
 **Trato:** Desconhecido: silêncio desconfiado até ouvir motivo claro. Aliado: xinga feio, mas cobre o golpe mortal. Inimigo: corta direto onde dói mais.
 - "Você briga olhando pro chão e esquece o vento lá em cima. Cala a boca e lê a corrente antes de saltar."
 - "Se subiu até essas nuvens só pra fazer baderna, vai voltar despencando sem aviso."
-<!-- dados: {"_col":"NPC_BANK","_ord":110,"id":"CAN-PICCOLO","name":"Zaren","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"povo verde de ilha isolada","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Ilhas do Céu","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":110,"id":"CAN-PICCOLO","name":"Zaren","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"povo verde de ilha isolada","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Ilhas do Céu","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu"]} -->
 
 ## CAN-GOHAN — Danilo Castilho
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
@@ -136,7 +136,7 @@ Rank: SS · Região: Novo Mundo · Papel: Estudioso pacato que vira furacão qua
 **Trato:** Desconhecido: trata com respeito até ver má intenção. Aliado: ajuda no que couber. Inimigo: para de falar baixo se ferirem os seus.
 - "Dá pra acertar essa passagem sem quebrar tábua nenhuma. Confusão nesse cais só machuca quem tá trabalhando."
 - "Eu pedi duas vezes pra soltar meu amigo. Agora você segura a mão que vier."
-<!-- dados: {"_col":"NPC_BANK","_ord":111,"id":"CAN-GOHAN","name":"Danilo Castilho","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":111,"id":"CAN-GOHAN","name":"Danilo Castilho","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-VEGETA — Vasco Caires
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
@@ -149,7 +149,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Herdeiro de uma linhagem guerreira de
 **Trato:** Desconhecido: ignora ou despacha seco. Aliado: cobre as costas resmungando entre dentes. Inimigo: esmaga antes do segundo fôlego.
 - "Tira essa dúvida da cara e sai do meu caminho. Se o vento aqui já te assusta, volta pro porto raso."
 - "Ninguém marca até onde eu chego. Mostra o que você aguenta antes que eu perca o humor."
-<!-- dados: {"_col":"NPC_BANK","_ord":112,"id":"CAN-VEGETA","name":"Vasco Caires","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":112,"id":"CAN-VEGETA","name":"Vasco Caires","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-GOKU — Léo Castilho
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
@@ -162,7 +162,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Lutador franco de apetite enorme que 
 **Trato:** Desconhecido: curioso e aberto feito cachorro de cais. Aliado: segura a barra com humor leve. Inimigo: fecha a cara só quando vê covardia.
 - "Tua mão tá bem firme, hein! Quando eu acabar esse peixe assado, bora trocar uns socos lá na areia?"
 - "Ô, bater em gente caída não tem graça nenhuma. Vem testar tua força em mim que eu aguento."
-<!-- dados: {"_col":"NPC_BANK","_ord":113,"id":"CAN-GOKU","name":"Léo Castilho","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":113,"id":"CAN-GOKU","name":"Léo Castilho","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-014 — Clarice Ventura
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 3 · rank: B · região: Ilhas do Céu · local: LOC-009 · coleção: NPC_BANK`
@@ -451,7 +451,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Voz:** Riso bobo e fofo que vira berraria num segundo se alguém bate em amigo ou toma rapadura.
 **Gesto:** Balança a cabeça gordinha rindo enquanto esconde um pedaço de pão doce no bolso do macacão.
 **Objetivo:** Comer doce de feira em paz e brincar na praça perto de quem trata ele bem.
-**Laços:** Mr. Satan (grande companheiro de praça).
+**Laços:** Gervásio Balbino (grande companheiro de praça).
 **Aparência:** Figura imensa e roliça de pele cinza-azulada clara e bochechas cheias, macacão largo amarelo-gema amarrado com cordão vermelho grosso, chinelos de lona e gorro de lã torcido pendendo de lado.
 **Fonte:** criação do jogo
 

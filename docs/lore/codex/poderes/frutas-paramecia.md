@@ -6,7 +6,7 @@
 
 ## fruta-ope-ope-no-mi — Ope Ope no Mi
 `tipo: Paramecia · tier: SSS · preço: 5000000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":3,"name":"Ope Ope no Mi","type":"Paramecia","tier":"SSS","origin":"Canônica","owner":"Trafalgar Law (usuário original)","status":"Com usuário","bmPrice":5000000000,"rarity":"Quase única"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":3,"name":"Ope Ope no Mi","type":"Paramecia","tier":"SSS","origin":"Canônica","owner":"Lúcio Alencar (usuário original)","status":"Com usuário","bmPrice":5000000000,"rarity":"Quase única"} -->
 
 ## fruta-ito-ito-no-mi — Ito Ito no Mi
 `tipo: Paramecia · tier: S · preço: 1800000000 · coleção: FRUITS_CATALOG`
@@ -14,7 +14,7 @@
 
 ## fruta-nikyu-nikyu-no-mi — Nikyu Nikyu no Mi
 `tipo: Paramecia · tier: SS · preço: 2900000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":13,"name":"Nikyu Nikyu no Mi","type":"Paramecia","tier":"SS","origin":"Canônica","owner":"Bartholomew Kuma (usuário original)","status":"Com usuário","bmPrice":2900000000,"rarity":"Extremamente rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":13,"name":"Nikyu Nikyu no Mi","type":"Paramecia","tier":"SS","origin":"Canônica","owner":"Hermínio Galvão (usuário original)","status":"Com usuário","bmPrice":2900000000,"rarity":"Extremamente rara"} -->
 
 ## fruta-zushi-zushi-no-mi — Zushi Zushi no Mi
 `tipo: Paramecia · tier: SS · preço: 3100000000 · coleção: FRUITS_CATALOG`
@@ -255,11 +255,11 @@
 
 ## fruta-nikyu-nikyu-no-mi-pata — Nikyu Nikyu no Mi (Pata)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Repele qualquer coisa: golpes, ar e até dor. (Cânone: Bartholomew Kuma). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Repele qualquer coisa: golpes, ar e até dor. (Cânone: Hermínio Galvão). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
 **Descrição (2):** Peça funcional (Paramecia) com acabamento gasto pelo tempo, mas estrutura preservada.
 **traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":261,"name":"Nikyu Nikyu no Mi (Pata)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Bartholomew Kuma","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":261,"name":"Nikyu Nikyu no Mi (Pata)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Hermínio Galvão","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-ope-ope-no-mi-operacao — Ope Ope no Mi (Operação)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -447,11 +447,11 @@
 
 ## fruta-ito-ito-no-mi-fio — Ito Ito no Mi (Fio)
 `tipo: Paramecia · tier: A · preço: 685000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Controla fios cortantes, clones e marionetes. (Cânone: Donquixote Doflamingo). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Controla fios cortantes, clones e marionetes. (Cânone: Maurício Leal). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
 **Descrição (2):** Peça funcional (Paramecia) com acabamento gasto pelo tempo, mas estrutura preservada.
 **traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":285,"name":"Ito Ito no Mi (Fio)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Donquixote Doflamingo","price":685000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":285,"name":"Ito Ito no Mi (Fio)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Maurício Leal","price":685000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-zushi-zushi-no-mi-gravidade — Zushi Zushi no Mi (Gravidade)
 `tipo: Paramecia · tier: A · preço: 690000000 · coleção: FRUITS_CATALOG`
@@ -463,11 +463,11 @@
 
 ## fruta-soru-soru-no-mi-alma — Soru Soru no Mi (Alma)
 `tipo: Paramecia · tier: A · preço: 695000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Manipula expectativa de vida e cria Homies. (Cânone: Charlotte Linlin (Big Mom)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Manipula expectativa de vida e cria Homies. (Cânone: Hortênsia Viana (Big Mom)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
 **Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
 **traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":287,"name":"Soru Soru no Mi (Alma)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Charlotte Linlin (Big Mom)","price":695000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":287,"name":"Soru Soru no Mi (Alma)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Hortênsia Viana (Big Mom)","price":695000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-mochi-mochi-no-mi-mochi — Polpa da Massa Pesada (Mochi)
 `tipo: Paramecia · tier: A · preço: 700000000 · coleção: FRUITS_CATALOG`

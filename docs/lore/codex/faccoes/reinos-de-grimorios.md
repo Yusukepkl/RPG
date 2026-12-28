@@ -3,11 +3,11 @@
 Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 
-## GRI-FAC-esquadrao-touros-negros — Touros Negros
+## GRI-FAC-esquadrao-touros-negros — Esquadra do Casco Torto
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: SS · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Abrigar quem levou porta na cara e defender vila pobre na teimosia e no ombro.
 **Líder:** Gerson Betume e Augusto Porão
-**Territórios:** Rochedo dos Touros Negros
+**Territórios:** Rochedo da Esquadra do Casco Torto
 **Inimigos:** Três Cadeados de Gelo e nobres de mão leve.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Atrás da mesa virada e da bagunça diária, guardam livros velhos sobre pacto proibido e anulação de magia.

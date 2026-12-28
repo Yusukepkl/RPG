@@ -58,10 +58,10 @@
 **O que muda depois:** A Ordem dos Guardiões da Cinza amplia recrutamento; a rota de GL-013 exige revista de armas consagradas.
 
 ## Marco 6 — A marcha da Planície dos Apóstolos
-**Região:** Inferno e Novo Mundo (Ilha do Eclipse Sem Lua e mar vizinho à Fenda) · **Faixa de rank:** SS–SSS · **Envolvidos:** **Cavaleiro da Caveira** (SSS), **Gorrão** (SS), **Roque Valente** (S, em apoio de linha de frente) e o **novo Bando do Falcão** de **Vítor Alcântara** (S).
-**Antes no mundo:** Marco 5 resolvido; Vítor Alcântara surge como salvador de portos destruídos comandando um exército estranhamente disciplinado, enquanto o Cavaleiro da Caveira alerta para uma grande reunião no Inferno.
+**Região:** Inferno e Novo Mundo (Ilha do Eclipse Sem Lua e mar vizinho à Fenda) · **Faixa de rank:** SS–SSS · **Envolvidos:** **Cristóvão da Cinza** (SSS), **Gorrão** (SS), **Roque Valente** (S, em apoio de linha de frente) e o **novo Bando do Falcão** de **Vítor Alcântara** (S).
+**Antes no mundo:** Marco 5 resolvido; Vítor Alcântara surge como salvador de portos destruídos comandando um exército estranhamente disciplinado, enquanto o Cristóvão da Cinza alerta para uma grande reunião no Inferno.
 **Sinais antes:** *Boato:* mercenários falam de um reino branco erguido sobre cinzas onde até monstros obedecem fila. *Manchete:* "NOVO EXÉRCITO DO FALCÃO REDESENHA ROTAS DO MAR". *No porto:* bandeiras brancas com falcão dourado substituem brasões antigos nos cais.
-**Sem o capitão:** O Cavaleiro da Caveira intercepta a reunião na Planície dos Apóstolos impedindo que o Inferno invada o mar em massa; Vítor Alcântara firma seu território influente na superfície, deixando a guerra em empate tenso.
+**Sem o capitão:** O Cristóvão da Cinza intercepta a reunião na Planície dos Apóstolos impedindo que o Inferno invada o mar em massa; Vítor Alcântara firma seu território influente na superfície, deixando a guerra em empate tenso.
 **Outros 2 desfechos:** (1) Parte da verdade sobre o exército de Vítor Alcântara vaza, dividindo reinos aliados; (2) a planície entra em caos aberto e o Portal do Inferno fecha temporariamente para qualquer descida.
 **Entradas e preços:** *Ajudar:* cobrir a retirada de exploradores vivos no Cais da Cinza Fria, pagando perigo mortal. *Atrapalhar:* jurar serviço cego ao novo exército em troca de ouro, comprando inimizade de Roque Valente. *Lucrar:* mapear rotas seguras da planície para vender a guildas, arriscando a pele. *Assistir:* navegar observando o novo mapa político.
-**O que muda depois:** O novo Bando do Falcão vira potência naval temida; Roque Valente e o Cavaleiro da Caveira seguem como contrapeso solitário.
+**O que muda depois:** O novo Bando do Falcão vira potência naval temida; Roque Valente e o Cristóvão da Cinza seguem como contrapeso solitário.

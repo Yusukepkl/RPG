@@ -5,7 +5,7 @@
 - Três eventos locais em torres, cais agrícolas e bibliotecas (**West Blue**, **South Blue** e **Grand Line**).
 - Dois eventos regionais que mexem com estaleiros, pedras de mana e rotas da **Grand Line**.
 - Um evento raro no **East Blue** com passagem breve de uma figura de topo da Grand Line por curiosidade própria.
-- Envolve as **Ordens do Grimório**, os **Touros Negros**, os **Lanças da Brasa Curta**, a **Guilda da Pena Cinza** e nobres magos.
+- Envolve as **Ordens do Grimório**, os **Esquadra do Casco Torto**, os **Lanças da Brasa Curta**, a **Guilda da Pena Cinza** e nobres magos.
 - O capitão descobre por encontro no cais, boato entre artesãos ou manchete no jornal do mar.
 - Todo evento abre três caminhos com risco e preço claros, sem empurrar escolha nenhuma.
 - Ajudar, atrapalhar ou ignorar muda taxas portuárias, abastecimento, acesso a arquivos e humor dos esquadrões.
@@ -15,13 +15,13 @@
 ## Local 1 — A aposta do bastão de fogo
 **Escopo:** Local · **Região:** West Blue (Ilha das Duas Torres) · **Faixa de rank:** E–B.
 
-**Envolvidos:** **Zeca Tição** (rank C) e **Otávio Fresta** (rank C), dos Touros Negros, vieram cobrar de um comerciante trapaceiro pedras de mana roubadas de uma aldeia plebeia. Um fidalgo menor da torre alta (rank C) quer prender a dupla por "desacato à nobreza" para ficar com as pedras como multa oficial.
+**Envolvidos:** **Zeca Tição** (rank C) e **Otávio Fresta** (rank C), da Esquadra do Casco Torto, vieram cobrar de um comerciante trapaceiro pedras de mana roubadas de uma aldeia plebeia. Um fidalgo menor da torre alta (rank C) quer prender a dupla por "desacato à nobreza" para ficar com as pedras como multa oficial.
 
 **Como chega ao capitão:** Encontro na praça do cais: bolas de fogo passam raspando num poste de amarração, portais curtos piscam atrás das barracas e guardas de capa limpa cercam o tablado.
 
 **Três caminhos:**
 - **Segurar os guardas do fidalgo enquanto Zeca Tição recupera o baú:** risco de levar queimadura de mana e multa de atracação; preço em encrenca com a administração da torre alta.
-- **Entregar a posição de Otávio Fresta ao fidalgo por salvo-conduto:** risco de atrair raiva imediata dos Touros Negros; preço em fama de puxa-saco de nobre nos bares do cais.
+- **Entregar a posição de Otávio Fresta ao fidalgo por salvo-conduto:** risco de atrair raiva imediata da Esquadra do Casco Torto; preço em fama de puxa-saco de nobre nos bares do cais.
 - **Apostar no desfecho e oferecer carona rápida pelo cais dos fundos:** risco de sair sob rajada de aviso dos guardas; preço em cobrança de favor futuro com a dupla, mas sem moedas adiantadas.
 
 **Consequências:** Ajudar devolve as pedras à aldeia e garante abrigo barato com plebeus na ilha. Atrapalhar dá ao fidalgo mais poder local e encarece taxas para navios sem grimório. Ignorar termina em fuga caótica pelo portal de Otávio Fresta, deixando a praça interditada por dois dias.

@@ -24,7 +24,7 @@
 ## MYS-004 — Quem mandou incendiar a Biblioteca do North Blue em outrora?
 `coleção: DB.mysteries`
 **Pergunta:** Quem mandou incendiar a Biblioteca do North Blue em outrora?
-[mestre] **Verdade do autor:** Um conselho secreto ligado ao Governo Mundial para apagar registros de Ilhas Secretas e fatores mutantes.
+[mestre] **Verdade do autor:** Um conselho secreto ligado à Mesa Alta dos Sete Portos para apagar registros de Ilhas Secretas e fatores mutantes.
 **O que o público sabe:** Versão oficial culpa "piratas desconhecidos". Só o caderno-chave prova o oposto.
 <!-- dados: {"_col":"DB.mysteries","_ord":3,"id":"MYS-004","question":"§Pergunta","authorTruth":"§Verdade do autor","publicKnowledge":"§O que o público sabe","links":"ITEM-018, NPC-003, NPC-013.","initialStatus":"Oculto","linkedLoreId":"mys-08"} -->
 

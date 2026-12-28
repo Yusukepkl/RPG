@@ -31,17 +31,17 @@
 **O que muda depois:** Renya Komatsu consolida liderança na Grand Line; a Lâmina Muda passa a agir na clandestinidade.
 
 ## Marco 3 — A fuga da ex-capitã
-**Região:** Grand Line — Paraíso (Mosteiro da Geada de Verão e portos neutros) · **Faixa de rank:** B–S · **Envolvidos:** **Reika Mochizuki** (S), **Yoichi Kanno** (SS, por mensagens cifradas vindas do East Blue), **Riku Narita** (A), **Rukia Kuchiki** (A) e agentes da **Cipher Pol**.
-**Antes no mundo:** Marco 2 concluído; a Cipher Pol descobre a ligação de Reika Mochizuki com o exilado do East Blue e exige sua extradição aos Treze Dojôs.
+**Região:** Grand Line — Paraíso (Mosteiro da Geada de Verão e portos neutros) · **Faixa de rank:** B–S · **Envolvidos:** **Reika Mochizuki** (S), **Yoichi Kanno** (SS, por mensagens cifradas vindas do East Blue), **Riku Narita** (A), **Rukia Kuchiki** (A) e agentes da **Agentes do Selo Sem Letra**.
+**Antes no mundo:** Marco 2 concluído; os Agentes do Selo Sem Letra descobre a ligação de Reika Mochizuki com o exilado do East Blue e exige sua extradição aos Treze Dojôs.
 **Sinais antes:** *Boato:* um gato preto anda deixando bilhetes zombeteiros na porta do quartel. *Manchete:* "GOVERNO EXIGE ENTREGA DE EX-CAPITÃ DOS DOJÔS". *No porto:* agentes de terno branco revistam bagagens atrás de bengalas e leques.
-**Sem o capitão:** Reika Mochizuki despista o cerco inteiro em uma noite com ajuda discreta de Rukia e Renji, humilhando a Cipher Pol e reforçando a autonomia dos mosteiros.
-**Outros 2 desfechos:** (1) O mosteiro cede à pressão e rompe de vez com exilados, endurecendo a fronteira; (2) um confronto aberto no cais expõe agentes corruptos da Cipher Pol no jornal.
-**Entradas e preços:** *Ajudar:* oferecer barco de distração na baía, ganhando ficha na Cipher Pol. *Atrapalhar:* entregar a pista do esconderijo por ouro, virando alvo da velocidade de Reika Mochizuki. *Lucrar:* cobrar frete alto por carga que precisa furar o bloqueio, perdendo tempo. *Assistir:* aguardar a retirada dos agentes no cais.
+**Sem o capitão:** Reika Mochizuki despista o cerco inteiro em uma noite com ajuda discreta de Rukia e Renji, humilhando os Agentes do Selo Sem Letra e reforçando a autonomia dos mosteiros.
+**Outros 2 desfechos:** (1) O mosteiro cede à pressão e rompe de vez com exilados, endurecendo a fronteira; (2) um confronto aberto no cais expõe agentes corruptos dos Agentes do Selo Sem Letra no jornal.
+**Entradas e preços:** *Ajudar:* oferecer barco de distração na baía, ganhando ficha nos Agentes do Selo Sem Letra. *Atrapalhar:* entregar a pista do esconderijo por ouro, virando alvo da velocidade de Reika Mochizuki. *Lucrar:* cobrar frete alto por carga que precisa furar o bloqueio, perdendo tempo. *Assistir:* aguardar a retirada dos agentes no cais.
 **O que muda depois:** Os Treze Dojôs passam a desconfiar abertamente do Governo; Reika Mochizuki circula livre como aliada nas sombras.
 
 ## Marco 4 — O choque dos três capitães
 **Região:** Novo Mundo (Fortaleza das Mil Pétalas e Arena de Ferro) · **Faixa de rank:** A–SSS · **Envolvidos:** **Masaki Fujii** (SS), **Raizo Hori** (SS), **Hayato Iwata** (SS) e enviados dos **Clãs de Selos** observando a disputa.
-**Antes no mundo:** Marco 3 resolvido; o alto conselho da fortaleza tenta confiscar armas de guerreiros fora das casas nobres após o incidente com a Cipher Pol.
+**Antes no mundo:** Marco 3 resolvido; o alto conselho da fortaleza tenta confiscar armas de guerreiros fora das casas nobres após o incidente com os Agentes do Selo Sem Letra.
 **Sinais antes:** *Boato:* o pátio de ferro tremeu tão forte ontem que rachou três tonéis de saquê. *Manchete:* "NOBRES E PLEBEUS MEDEM AÇO NA FORTALEZA DAS MIL PÉTALAS". *No porto:* pétalas secas e lascas de pedra cobrem a escadaria principal.
 **Sem o capitão:** Hayato Iwata enfrenta Masaki Fujii no pátio aberto enquanto Raizo Hori segura os guardas nobres por pura diversão; o decreto cai e as casas antigas aceitam abrir o comando.
 **Outros 2 desfechos:** (1) Masaki Fujii impõe ordem dura e Hayato Iwata recua formando aliança de portos livres no Novo Mundo; (2) Raizo Hori derruba parte da muralha no duelo, fechando o estaleiro da fortaleza por semanas.

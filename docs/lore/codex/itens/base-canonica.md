@@ -247,7 +247,7 @@
 **Aparência:** Caderno pequeno com metade das folhas chamuscadas e anotações em código.
 **Função:** Chave de leitura para cruzar mapas de LOC-003, LOC-005 e LOC-008.
 **Limitações:** Escrito em cifra antiga — inutilizável sem ajuda de NPC-003 ou NPC-007.
-**Valor econômico:** Inestimável para historiadores e alvo de censura fatal do Governo Mundial.
+**Valor econômico:** Inestimável para historiadores e alvo de censura fatal da Mesa Alta dos Sete Portos.
 **Riscos:** Perseguição imediata por agentes secretos se exposto.
 **Obtenção:** Arco avançado ligando LOC-001, LOC-003 e LOC-008.
 **Resumo:** Chave de leitura para cruzar mapas de LOC-003, LOC-005 e LOC-008.

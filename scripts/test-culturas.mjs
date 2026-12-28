@@ -96,12 +96,13 @@ t('CU-04: o ato pesa no fim, o fim anterior puxa, a falta da figura atrapalha; n
 
 t('CU-05: texto troca nomes, contrai o artigo, põe maiúscula e diz quem ficou no lugar de quem falta', () => {
   const r = run(boot(), `return [
-    cultureText('{1} chega. Perto de {1}, {2} ri em {ilha}.', { ilha: 'Porto X', figures: ['CAN-CORINGA', 'CAN-GAARA'] }),
-    cultureText('{1} acena para {2}.', { figures: ['CAN-CORINGA', 'CAN-GAARA'], absent: ['CAN-CORINGA'] }),
+    cultureText('{1} chega. Perto de {1}, {2} ri em {ilha}.', { ilha: 'Porto X', figures: ['ANT-06', 'CAN-GAARA'] }),
+    cultureText('{1} acena para {2}.', { figures: ['ANT-06', 'CAN-GAARA'], absent: ['ANT-06'] }),
     CULTURE_MILESTONES.concat(CULTURE_EVENTS).flatMap(m => { const v = { ilha: 'Porto', figures: m.figures }; const all = []; const walk = x => typeof x === 'string' ? all.push(x) : x && typeof x === 'object' && Object.values(x).forEach(walk); walk(m.t); return [v, Object.assign({ absent: m.figures }, v)].flatMap(vv => all.map(x => cultureText(x, vv))); }).filter(x => /\\{|undefined|alguém no lugar|\b(?:de|em|a|por) [oa] [A-Z]/.test(x))
   ];`);
-  assert.equal(r[0], 'O Coringa chega. Perto do Coringa, Gaara ri em Porto X.');
-  assert.equal(r[1], 'Quem ficou no lugar do Coringa acena para Gaara.');
+  // CAN-GAARA ganhou nome próprio do jogo (versões originais): a prosa usa o primeiro nome dele.
+  assert.equal(r[0], 'A Sombra do Cais chega. Perto da Sombra do Cais, Nabil ri em Porto X.');
+  assert.equal(r[1], 'Quem ficou no lugar da Sombra do Cais acena para Nabil.');
   assert.deepEqual(r[2], []);
 });
 

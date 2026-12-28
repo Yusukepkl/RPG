@@ -5,84 +5,84 @@
 **Custo:** Sem olhos raros capazes de medir cada fio de fôlego, seca o corpo inteiro em poucos respiros.
 **Limite:** Não segura ataque lançado dentro de cercado de domínio fechado nem aço feito para furar feitiço.
 **Descrição:** Cria um vão invisível entre quem usa e qualquer golpe de fora, travando punho e bala a um dedo da pele.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":0,"id":"JJ-001","name":"Vão que Não Encosta","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":0,"id":"JJ-001","name":"Vão que Não Encosta","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-002 — Puxão do Redemoinho Seco
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Puxa bastante energia negativa de uma só vez e dá dor de cabeça feia depois.
 **Limite:** Se abrir o ponto no lugar errado, arrasta barril, cordame e aliado para o mesmo bolo.
 **Descrição:** Abre um buraco de sucção no ar que arrasta gente, tábua e ferro para um único centro apertado.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":1,"id":"JJ-002","name":"Puxão do Redemoinho Seco","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":1,"id":"JJ-002","name":"Puxão do Redemoinho Seco","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-003 — Coice de Maré Virada
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Gasta o dobro do fôlego porque obriga a virar energia ruim em sopro de cura antes de atirar.
 **Limite:** Se o braço tremer na hora de inverter o fluxo, a esfera murcha na palma e não sai nada.
 **Descrição:** Cuspida seca de força ao contrário que arremessa monstro pesado através de parede de pedra.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":2,"id":"JJ-003","name":"Coice de Maré Virada","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":2,"id":"JJ-003","name":"Coice de Maré Virada","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-004 — Risco de Nada e Chumbo
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede juntar puxão e repulsão na mesma mão sem perder o compasso; cansa os ossos e os olhos.
 **Limite:** Leva um piscar demorado para juntar — adversário ligeiro percebe a carga e pula para o lado.
 **Descrição:** Joga uma bola pesada que arranca tudo pela frente, deixando só um corredor raspado de pedra e madeira.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":3,"id":"JJ-004","name":"Risco de Nada e Chumbo","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":3,"id":"JJ-004","name":"Risco de Nada e Chumbo","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-005 — Matilha do Chão Escuro
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Cada bicho precisa ser dobrado sozinho num duelo seco antes de atender ao assobio.
 **Limite:** Criatura abatida não volta mais; a sobra de força dela só se espalha para os bichos que ficam.
 **Descrição:** Tira até dez feras feitas de mancha preta do chão e deixa o dono mergulhar no próprio breu para mudar de lugar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":4,"id":"JJ-005","name":"Matilha do Chão Escuro","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":4,"id":"JJ-005","name":"Matilha do Chão Escuro","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-006 — Oito-Voltas da Roda Torta
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Começa fora de coleira — vira as garras contra quem chamou até cair no convés ou ser domado.
 **Limite:** Tem de ir abaixo num golpe inédito antes que o aro de ferro no ombro complete a volta e aprenda o truque.
 **Descrição:** Um bruto cinza nascido da escuridão que lê cada pancada levada e endurece o couro contra ela segundos depois.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":5,"id":"JJ-006","name":"Oito-Voltas da Roda Torta","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":5,"id":"JJ-006","name":"Oito-Voltas da Roda Torta","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-007 — Navalha de Vento Raso
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede gasto mediano de fôlego para atirar fios afiados depressa.
 **Limite:** Risca pouco quem endurece o corpo com disciplina firme ou ergue guarda contra feitiçaria.
 **Descrição:** Despacha cortes que o olho não pega de longe, rachando vela, viga e casco no mesmo instante.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":6,"id":"JJ-007","name":"Navalha de Vento Raso","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":6,"id":"JJ-007","name":"Navalha de Vento Raso","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-008 — Corte de Medida Exata
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Só fecha quando a mão encosta no alvo ou dentro de cercado onde todo golpe pega certo.
 **Limite:** Longe demais do inimigo e fora de domínio fechado, perde a serventia inteira.
 **Descrição:** Acerto de curta distância que mede na hora a dureza de quem apanha para passar a lâmina no ponto justo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":7,"id":"JJ-008","name":"Corte de Medida Exata","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":7,"id":"JJ-008","name":"Corte de Medida Exata","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-009 — Seta de Brasa da Caldeira
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Só destrava por trato duro de juramento depois de já abrir caminho com os dois cortes antes.
 **Limite:** Em campo aberto, sem poeira seca nem entulho de cerca, viaja devagar e dá chance de escape.
 **Descrição:** Seta de fogueira grossa que incendeia a poeira da área e varre o pátio inteiro em calor de caldeira.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":8,"id":"JJ-009","name":"Seta de Brasa da Caldeira","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":8,"id":"JJ-009","name":"Seta de Brasa da Caldeira","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-010 — Saco de Pragas Engolidas
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Obriga a engolir cada praga moída até o tamanho de uma bola amarga de piche.
 **Limite:** Só engole direto criatura bem mais fraca; bicho forte exige apanhar antes até arriar.
 **Descrição:** Prende no estômago e cospe de volta dezenas de assombrações sob o apito do dono.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":9,"id":"JJ-010","name":"Saco de Pragas Engolidas","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":9,"id":"JJ-010","name":"Saco de Pragas Engolidas","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-011 — Funil de Cinza Espremida
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Queima de uma só vez todas as pragas enfiadas na mistura como lenha de fornalha.
 **Limite:** Esvazia o fôlego guardado no bucho e deixa quem atirou sem reserva por horas.
 **Descrição:** Espreme um bando de assombrações num funil apertado, cospe um feixe que rasga o convés e rouba o truque das mais fortes.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":10,"id":"JJ-011","name":"Funil de Cinza Espremida","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":10,"id":"JJ-011","name":"Funil de Cinza Espremida","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-012 — Espelho de Dente Emprestado
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede que a criatura guardada no vínculo engula um pedaço do alvo; o auge só segura cinco minutos no relógio.
 **Limite:** Passados os cinco minutos, a porta das técnicas emprestadas bate na cara e só reabre depois de descanso.
 **Descrição:** Permite imitar e emendar truques alheios num mesmo combate, trocando de ferramenta sem soltar a lâmina.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":11,"id":"JJ-012","name":"Espelho de Dente Emprestado","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":11,"id":"JJ-012","name":"Espelho de Dente Emprestado","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-013 — Ofício da Veia Aberta
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -90,90 +90,90 @@
 **Custo:** Sangria seguida derruba pressão, dá tontura e apaga quem tem corpo comum antes do fim da briga.
 **Limite:** Piora feio em água salgada ou quando um torniquete fecha o corte de repente.
 **Descrição:** Regula corrida, calor e aperto do próprio sangue para endurecer fio de faca, firmar o músculo e disparar jato fino.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":12,"id":"JJ-013","name":"§Nome","category":"Técnica Inata","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":12,"id":"JJ-013","name":"§Nome","category":"Técnica Inata","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-014 — Agulha de Soro Sob Pressão
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Exige espremer o fluxo entre as duas palmas até a veia arder.
 **Limite:** Sai sempre em linha reta — depois do primeiro tiro, qualquer marujo atento antecipa o risco.
 **Descrição:** Fio fino de sangue em disparada tão alta que fura chapa de ferro e colete grosso.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":13,"id":"JJ-014","name":"Agulha de Soro Sob Pressão","category":"Técnica Inata","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":13,"id":"JJ-014","name":"Agulha de Soro Sob Pressão","category":"Técnica Inata","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-015 — Bate-Palma de Troca
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Precisa bater palma limpa no compasso; só pega quem carrega energia amaldiçoada no corpo.
 **Limite:** Tábua, pedra e barril sem energia não entram na dança.
 **Descrição:** Troca de lugar, no estalo de uma palma, quaisquer duas pessoas ou cargas energizadas dentro da vista.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":14,"id":"JJ-015","name":"Bate-Palma de Troca","category":"Técnica Inata","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":14,"id":"JJ-015","name":"Bate-Palma de Troca","category":"Técnica Inata","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-016 — Dedos de Barro Vivo
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Limite:** Custa dobrado para pegar quem sabe travar o contorno da própria alma com disciplina.
 **Descrição:** Estica e entorta a forma da alma de quem leva o toque, mudando carne e osso sem volta.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":15,"id":"JJ-016","name":"Dedos de Barro Vivo","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"Exige tocar o alvo com a palma da mão.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":15,"id":"JJ-016","name":"Dedos de Barro Vivo","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"Exige tocar o alvo com a palma da mão.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-017 — Risqueiro de Três Partes
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede olho firme e compasso seco para enxergar o risco invisível no alvo.
 **Limite:** Se a faca bater fora da marcação, é só um corte comum sem estrago extra.
 **Descrição:** Reparte o alvo na proporção 7:3 e transforma essa marca em rachadura pronta para quebrar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":16,"id":"JJ-017","name":"Risqueiro de Três Partes","category":"Técnica Inata","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":16,"id":"JJ-017","name":"Risqueiro de Três Partes","category":"Técnica Inata","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-018 — Passo de Fita Picada
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Um passo fora da coreografia de vinte e quatro poses por segundo trava o próprio dono num vidro quebradiço.
 **Limite:** Quem entende o ritmo da passada consegue fincar o cotovelo na frente da rota.
 **Descrição:** Fatia cada segundo em vinte e quatro movimentos curtos e corre acima da bala quando acerta a marcação inteira.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":17,"id":"JJ-018","name":"Passo de Fita Picada","category":"Técnica Inata","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":17,"id":"JJ-018","name":"Passo de Fita Picada","category":"Técnica Inata","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-019 — Garganta de Ordem Seca
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Arranha e rasga a garganta na medida da força de quem escuta a ordem.
 **Limite:** Contra gente muito mais bruta, a boca enche de sangue na mesma sílaba.
 **Descrição:** Embrulha uma palavra curta em energia ruim e obriga o corpo de quem ouviu a obedecer sem pensar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":18,"id":"JJ-019","name":"Garganta de Ordem Seca","category":"Técnica Inata","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":18,"id":"JJ-019","name":"Garganta de Ordem Seca","category":"Técnica Inata","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-020 — Prego de Conta Cobrada
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Precisa de um pedaço do alvo — mecha de cabelo, lasca de osso ou pano sujo de sangue.
 **Limite:** Sem esse fio preso à pessoa, o martelo bate só no vazio.
 **Descrição:** Crava prego num boneco de estopa para mandar a ferroada direto na carne e na alma de longe.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":19,"id":"JJ-020","name":"Prego de Conta Cobrada","category":"Técnica Inata","grade":"Grau 2","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":19,"id":"JJ-020","name":"Prego de Conta Cobrada","category":"Técnica Inata","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-021 — Fundo de Bolso Caro
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Gasto brutal de fôlego — gente comum derrete as pernas só para moldar uma única bala por dia.
 **Limite:** Não compensa sem um reservatório de energia fora da curva.
 **Descrição:** Fabrica ferro, chumbo ou corda de verdade a partir do próprio cansaço acumulado.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":20,"id":"JJ-021","name":"Fundo de Bolso Caro","category":"Técnica Inata","grade":"Grau 2","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":20,"id":"JJ-021","name":"Fundo de Bolso Caro","category":"Técnica Inata","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-022 — Bafo de Cais Travado
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Obriga a esfriar o ar úmido sem parar e sustentar o fôlego gelado até a trava fechar.
 **Limite:** Racha e escorre como manteiga diante de fogueira forte de alta categoria.
 **Descrição:** Transforma garoa, marola e suor em bloco duro de gelo que prende perna e braço na mesma respiração.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":21,"id":"JJ-022","name":"Bafo de Cais Travado","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":21,"id":"JJ-022","name":"Bafo de Cais Travado","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-023 — Sola Sem Peso no Pátio
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Pega curto e exige pequeno respiro entre uma virada e outra.
 **Limite:** Só tem força inteira a poucos passos ao redor da bota de quem usa.
 **Descrição:** Tira ou dobra o peso do chão num círculo pequeno, socando atacante direto nas tábuas.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":22,"id":"JJ-023","name":"Sola Sem Peso no Pátio","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":22,"id":"JJ-023","name":"Sola Sem Peso no Pátio","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-024 — Risada que Vira Coisa
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Só pega se quem solta o gracejo achar graça de verdade na própria palhaçada.
 **Limite:** Bateu medo, vergonha ou cara séria, a piada perde a força e tudo volta ao normal.
 **Descrição:** Faz virar cena concreta qualquer absurdo de circo que o dono imagine no meio do aperto.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":23,"id":"JJ-024","name":"Risada que Vira Coisa","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":23,"id":"JJ-024","name":"Risada que Vira Coisa","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-025 — Cordão das Cinco Marcas
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede encostar antes na energia de cada pessoa ou objeto para pregar o sinal.
 **Limite:** Quem saca a ordem certa das cinco marcas anda até o dono sem esbarrar em trava nenhuma.
 **Descrição:** Prende cinco sinais de bússola e obriga qualquer um a encostar nos pontos na sequência exata para conseguir avançar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":24,"id":"JJ-025","name":"Cordão das Cinco Marcas","category":"Técnica Inata","grade":"Grau 2","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":24,"id":"JJ-025","name":"Cordão das Cinco Marcas","category":"Técnica Inata","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-026 — Pano de Céu Dobrado
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -181,27 +181,27 @@
 **Custo:** Puxa os braços sem parar em briga comprida até o ombro tremer.
 **Limite:** Não segura ataque que explode sem caminho nem vento que cobre o convés inteiro.
 **Descrição:** Pega o ar como pano de mesa e dobra o espaço para desviar pancada e devolver estalo seco no rosto do agressor.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":25,"id":"JJ-026","name":"§Nome","category":"Técnica Inata","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":25,"id":"JJ-026","name":"§Nome","category":"Técnica Inata","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-027 — Caldeirão de Bicho Salgado
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Limite:** Fora do cercado fechado, perde parte da mordida contra adversário ágil de pé leve.
 **Descrição:** Abre bica de água escura cheia de cardumes com dente de serra que caçam sem perder o cheiro.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":26,"id":"JJ-027","name":"Caldeirão de Bicho Salgado","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"Volume imenso de energia maldita.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":26,"id":"JJ-027","name":"Caldeirão de Bicho Salgado","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"Volume imenso de energia maldita.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-028 — Cuspida de Serra em Brasa
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Consome reserva pesada quando faz o pátio inteiro estourar em lava.
 **Limite:** Encalha diante de trancas de espaço que nunca deixam o fogo encostar na pele.
 **Descrição:** Joga pedra derretida, mosquitos em brasa e blocos de escória quente que derretem mastro e alvenaria.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":27,"id":"JJ-028","name":"Cuspida de Serra em Brasa","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":27,"id":"JJ-028","name":"Cuspida de Serra em Brasa","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-029 — Cerca de Raiz Faminta
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Para chegar no auge, precisa chupar o viço do mato vivo em volta.
 **Limite:** Cipó grosso dá para picar no facão ou tostar com tocha antes de enrolar o joelho.
 **Descrição:** Brota raiz comprida no soalho, pólen que dá sono ruim e sementes que comem a energia de quem leva mordida.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":28,"id":"JJ-029","name":"Cerca de Raiz Faminta","category":"Técnica Inata","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":28,"id":"JJ-029","name":"Cerca de Raiz Faminta","category":"Técnica Inata","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-030 — Quarto de Barulho Sem Fim
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -209,14 +209,14 @@
 **Custo:** Dreno brutal; segurar até 0,2s exige cabeça firme e treino duro.
 **Limite:** Quem encosta o peito ou a mão direto no dono escapa da onda.
 **Descrição:** Entope a cabeça do adversário com tanta imagem junta que o corpo trava de pé sem piscar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":29,"id":"JJ-030","name":"Quarto de Barulho Sem Fim","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":29,"id":"JJ-030","name":"Quarto de Barulho Sem Fim","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-031 — Pátio de Faca Aberta
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede pulmão e estoque imenso para manter a lâmina correndo sem descanso.
 **Limite:** Como não sobe parede por fora, quem aguenta dor consegue tentar fugir para longe do círculo de duzentos metros.
 **Descrição:** Cercado sem muro que pica sem parar gente, madeira e pedra num raio de duzentos metros.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":30,"id":"JJ-031","name":"Pátio de Faca Aberta","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Sim — Clivar e Desmantelar contínuos","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":30,"id":"JJ-031","name":"Pátio de Faca Aberta","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Sim — Clivar e Desmantelar contínuos","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-032 — Charco de Poça Negra
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -225,7 +225,7 @@
 **Custo:** Desgaste pesado para deixar o chão inteiro alagado de piche vivo.
 **Limite:** Só segura de pé dentro de caverna, galpão ou porão fechado que faça as vezes de parede.
 **Descrição:** Afunda o piso em caldo escuro fundo e espalha cópias do dono junto com a matilha.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":31,"id":"JJ-032","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":31,"id":"JJ-032","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-033 — Oficina de Mão Dentro da Caixa
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -233,7 +233,7 @@
 **Custo:** Arrisca caro quando o oponente sabe devolver golpe direto na alma.
 **Limite:** Cede a pancada dada pelo lado de fora ou a choque de dois cercados fechados ao mesmo tempo.
 **Descrição:** Põe a palma do dono sobre a alma de todo mundo que ficou preso dentro da parede do feitiço.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":32,"id":"JJ-033","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Sim — Transfiguração Ociosa garantida","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":32,"id":"JJ-033","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Sim — Transfiguração Ociosa garantida","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-034 — Forno de Pedra Fechado
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -241,7 +241,7 @@
 **sureHit:** Sim — Bafo de brasa e pedra quente sem pausa
 **Limite:** Perde queda-de-braço contra cercados mais limpos e apertados que dobram o espaço.
 **Descrição:** Enche o ar como barriga de vulcão aceso onde aprendiz fraco vira cinza antes mesmo da primeira investida.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":33,"id":"JJ-034","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"Consumo severo de energia.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":33,"id":"JJ-034","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"Consumo severo de energia.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-035 — Praia de Areia que Morde
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -249,7 +249,7 @@
 **Custo:** Gasto enorme para segurar o cenário de praia calma de pé.
 **Limite:** Se o adversário desarmar o acerto certo com círculo próprio ou rede trançada de proteção, a vantagem cai pela metade.
 **Descrição:** Pinta uma enseada ensolarada bonita cheia de monstros de fundo de mar que mordem sem errar o alvo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":34,"id":"JJ-035","name":"Praia de Areia que Morde","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":34,"id":"JJ-035","name":"Praia de Areia que Morde","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-036 — Audiência da Balança Seca
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -257,7 +257,7 @@
 **Custo:** Segura qualquer soco ou lâmina do próprio conjurador até a sentença sair.
 **Limite:** Precisa de prova concreta de culpa; réu com boa conversa e argumento firme sai livre.
 **Descrição:** Fecha os dois numa câmara de madeira úmida com balança de ferro e livros de registro abertos. A leitura pesa os atos do acusado e pode calar a técnica inata dele ou decretar execução em um só golpe.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":35,"id":"JJ-036","name":"Audiência da Balança Seca","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":35,"id":"JJ-036","name":"Audiência da Balança Seca","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-037 — Roda de Marfim da Maré
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -265,20 +265,20 @@
 **Custo:** Tudo depende da sequência de lances nos dados de marfim antes do tranco pesado entrar.
 **Limite:** Enquanto a banca ainda gira os dados, o conjurador fica exposto e sem fôlego infinito.
 **Descrição:** Abre uma sala de taverna fechada com mesa de pano verde e copo de couro balançando sem parar. Se a trinca fechada bate a conta, o corpo recebe energia amaldiçoada sem fim e fecha qualquer corte por 4m11s.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":36,"id":"JJ-037","name":"Roda de Marfim da Maré","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":36,"id":"JJ-037","name":"Roda de Marfim da Maré","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-038 — Pátio das Lâminas Alheias
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Limite:** Cada espada espetada no chão só revela qual truque guarda depois que a mão fecha no cabo.
 **Descrição:** Ergue um pátio de areia escura coalhado de sabres, terçados e arpões gastos pela maresia. Cada ferro cravado ali segura uma técnica copiada de outro lutador, sorteada ao acaso no instante do saque.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":37,"id":"JJ-038","name":"Pátio das Lâminas Alheias","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Sim — Técnica escolhida das espadas","cost":"Energia extrema e coordenação com Rika.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":37,"id":"JJ-038","name":"Pátio das Lâminas Alheias","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Sim — Técnica escolhida das espadas","cost":"Energia extrema e coordenação com Rika.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-039 — Prensa da Quilha Aberta
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **sureHit:** Sim — Esmagamento bruto sem paredes fechando o terreno
 **Limite:** Desmonta mais cedo se alguém com domínio de barreira antiga — como Yorimasa — ou com círculo anti-domínio torcer o apoio por fora.
 **Descrição:** Abre um domínio sem cúpula que dobra o peso do ar em cima de tudo o que respira por perto. O chão de pedra racha sob o joelho e a quilha do convés range até ceder.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":38,"id":"JJ-039","name":"Prensa da Quilha Aberta","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"Energia colossal nível antigo.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":38,"id":"JJ-039","name":"Prensa da Quilha Aberta","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"Energia colossal nível antigo.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-040 — Torno da Esfera Cega
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -286,13 +286,13 @@
 **Custo:** Consome quase toda a reserva de uma vez ao unir domínio e construção de metal.
 **Limite:** Perde efeito se uma criatura já tiver se acostumado àquela liga líquida antes do fechamento.
 **Descrição:** Trava o alvo dentro de uma forja escura e garante o toque da esfera de chumbo e liga fundida que não tem quina nem aresta. Onde a bola encosta, madeira, ferro e carne viram pó fino.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":39,"id":"JJ-040","name":"Torno da Esfera Cega","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":39,"id":"JJ-040","name":"Torno da Esfera Cega","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-041 — Câmara do Pulso Medido
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Limite:** Passa batido por quem não carrega um fio de energia amaldiçoada por causa de Restrição Celestial completa.
 **Descrição:** Fecha uma câmara cheia de engrenagens e batidas secas que ditam o ritmo de cada músculo e cada veia. Quem mexe o corpo fora do compasso rápido do relógio rasga por dentro sem aviso.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":40,"id":"JJ-041","name":"Câmara do Pulso Medido","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Sim — Divisão celular em 24 quadros","cost":"Alto gasto de energia.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":40,"id":"JJ-041","name":"Câmara do Pulso Medido","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Sim — Divisão celular em 24 quadros","cost":"Alto gasto de energia.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-042 — Salina do Lastro Pesado
 `original: sim · categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -307,7 +307,7 @@
 **Custo:** Exige plantar os dois pés no chão sem tirar o calcanhar da tábua, salvo exceções raras.
 **Limite:** Racha depressa quando esbarra numa Expansão de Domínio de Grau Especial.
 **Descrição:** Risca um aro curto de energia amaldiçoada em volta do corpo, feito giz grosso no convés. Onde o círculo fecha, o acerto garantido do domínio inimigo perde a mira.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":42,"id":"JJ-043","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original do jogo","sureHit":"Anula o acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":42,"id":"JJ-043","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Anula o acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-044 — Giro de Bainha Curta
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -316,21 +316,21 @@
 **Custo:** Pede espada dentro da bainha, ombro solto e atenção contínua sem piscar.
 **Limite:** Se o aço trinca, a bainha prende ou o pé escorrega na água, o bote para pela metade.
 **Descrição:** Liga o círculo anti-domínio direto ao punho da espada guardada. Qualquer ameaça que cruza o risco aciona o saque e o corte antes mesmo do pensamento terminar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":43,"id":"JJ-044","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":43,"id":"JJ-044","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-045 — Aro do Fio Estendido
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Aro do Fio Estendido
 **Limite:** Não segura choque comprido contra maldições de Grau Especial.
 **Descrição:** Estica o aro de proteção ao longo do fio da lâmina em vez de deixá-lo parado nos pés. A espada ganha alcance maior e empurra pra fora a pressão do domínio inimigo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":44,"id":"JJ-045","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original do jogo","sureHit":"Anula técnicas e amplia a lâmina","cost":"Elevado desgaste muscular.","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":44,"id":"JJ-045","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Anula técnicas e amplia a lâmina","cost":"Elevado desgaste muscular.","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-046 — Rede de Nós Fechados
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Prende os dedos no selo de mão durante todo o tempo em que a rede fica de pé.
 **Limite:** Deixa os braços ocupados enquanto segura a trama, a não ser que o lutador tenha quatro braços livres.
 **Descrição:** Defesa velha de porto e convento que trança fios de energia amaldiçoada numa malha fechada em volta do tronco. Segura o acerto garantido de qualquer domínio enquanto o nó não se solta.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":45,"id":"JJ-046","name":"Rede de Nós Fechados","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original do jogo","sureHit":"Anula acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":45,"id":"JJ-046","name":"Rede de Nós Fechados","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Anula acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-047 — Casca de Rebote Seco
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -338,21 +338,21 @@
 **Custo:** Queima fôlego sem parar enquanto o manto fino cobre a pele.
 **Limite:** Não barra ataque que entra direto na cabeça sem encostar no corpo, como pressão mental ou enxurrada de sentido.
 **Descrição:** Espalha uma casca fina de energia amaldiçoada pelos ombros e pelo peito. Mal o golpe garantido toca a roupa, a casca estala de volta pra anular o estrago.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":46,"id":"JJ-047","name":"Casca de Rebote Seco","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":46,"id":"JJ-047","name":"Casca de Rebote Seco","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-048 — Capa de Água Morta
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Desliga a própria técnica inata enquanto o revestimento estiver ligado.
 **Limite:** Não segura técnica carregada no máximo com força inteira de saída.
 **Descrição:** Envolve punhos e braços num domínio vazio, fino como película d'água parada. Ao encostar no inimigo, o revestimento bebe e apaga a técnica dele na hora.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":47,"id":"JJ-048","name":"Capa de Água Morta","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original do jogo","sureHit":"Neutraliza técnicas inatas ao contato","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":47,"id":"JJ-048","name":"Capa de Água Morta","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Neutraliza técnicas inatas ao contato","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-049 — Clarão de Breu
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** A energia amaldiçoada precisa bater num espaço de 0,000001 segundo depois do golpe físico.
 **Limite:** Não sai sob encomenda nem sob ordem; depende de um foco fechado e raro no meio da briga.
 **Descrição:** Um estalo de luz negra que entorta o ar no exato instante do soco e joga a pancada à potência de 2,5. Depois do primeiro acerto, a pele entende o fluxo da maldição com clareza assustadora.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":48,"id":"JJ-049","name":"Clarão de Breu","category":"Energia Amaldiçoada / Voto","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":48,"id":"JJ-049","name":"Clarão de Breu","category":"Energia Amaldiçoada / Voto","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-050 — Inversão do Pulso Limpo
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -360,14 +360,14 @@
 **Custo:** Vira energia negativa contra si mesma e por isso consome o dobro do fôlego.
 **Limite:** Veneno fino e estrago direto na cabeça pedem domínio raro até entre os melhores.
 **Descrição:** Gera uma carga limpa e quente que emenda osso rachado, fecha rasgo fundo e recompõe até membro decepado. Em maldição, o toque desse pulso queima igual cal viva.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":49,"id":"JJ-050","name":"§Nome","category":"Energia Amaldiçoada / Voto","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":49,"id":"JJ-050","name":"§Nome","category":"Energia Amaldiçoada / Voto","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-051 — Lona de Chumbo
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Custo:** Gasto curto pra tapar um beco, uma taverna ou metade de um cais.
 **Limite:** Cúpula grande demais vira alvo fácil pra pancada bruta ou regra mal costurada.
 **Descrição:** Estica uma lona escura e fosca sobre o terreno pra esconder briga, fumaça e maldição dos olhos de quem passa na rua. De fora, só se vê um breu parado, como noite fora de hora.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":50,"id":"JJ-051","name":"Lona de Chumbo","category":"Energia Amaldiçoada / Voto","grade":"Grau 3","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":50,"id":"JJ-051","name":"Lona de Chumbo","category":"Energia Amaldiçoada / Voto","grade":"Grau 3","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-052 — Juramento da Carta Aberta
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
@@ -375,21 +375,21 @@
 **Custo:** Entrega de bandeja ao inimigo como o truque funciona e onde mora a brecha.
 **Limite:** Quebrar promessa consigo mesmo só derruba o ganho; trair acordo firmado com outra pessoa cobra punição feia na carne.
 **Descrição:** Contar em voz alta o funcionamento da própria técnica aumenta o risco da luta e, em troca, engorda alcance e peso da próxima investida.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":51,"id":"JJ-052","name":"§Nome","category":"Energia Amaldiçoada / Voto","grade":"Grau 2","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":51,"id":"JJ-052","name":"§Nome","category":"Energia Amaldiçoada / Voto","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-053 — Selo do Turno Dobrado
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Amarra parte da energia amaldiçoada enquanto dura o horário normal de lida.
 **Limite:** O ganho só acorda depois que o sino bate o fim do expediente combinado.
 **Descrição:** Segura a mão durante o turno claro pra trabalhar com sobra contida. Passado o horário acertado no voto, a reserva solta de uma vez e dobra a brutalidade dos golpes.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":52,"id":"JJ-053","name":"Selo do Turno Dobrado","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":52,"id":"JJ-053","name":"Selo do Turno Dobrado","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-054 — Soco de Duas Marolas
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Atraso pensado no fluxo de energia logo depois que a junta dos dedos acerta.
 **Limite:** Perde em estrago bruto pra um acerto de foco perfeito que entorta o ar.
 **Descrição:** Primeiro vem o peso seco do punho, depois a segunda pancada de energia amaldiçoada que alcança o alvo atrasada. Quem segurou só o primeiro soco vira as costas pro segundo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":53,"id":"JJ-054","name":"Soco de Duas Marolas","category":"Energia Amaldiçoada / Voto","grade":"Grau 2","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":53,"id":"JJ-054","name":"Soco de Duas Marolas","category":"Energia Amaldiçoada / Voto","grade":"Grau 2","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-055 — Círculo de Mastro Firme
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
@@ -406,7 +406,7 @@
 **Custo:** Abre mão de 100% da energia amaldiçoada e de qualquer técnica inata pro resto da vida.
 **Limite:** Não vê maldição a olho nu sem sentido afiado no limite ou lente própria.
 **Descrição:** Em troca de nascer sem um pingo de maldição na veia, o corpo ganha osso de ferro, arranque que some da vista, cura ligeira e faro de caça. Dentro de domínio fechado, a barreira trata o sujeito feito viga ou pedra.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":55,"id":"JJ-056","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original do jogo","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":55,"id":"JJ-056","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-057 — Fardo do Corpo de Vidro
 `original: sim · categoria: Restrição Celestial · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -414,14 +414,14 @@
 **Custo:** O corpo de verdade vive frágil, preso ao descanso e incapaz de lutar de perto.
 **Limite:** Precisa de bonecos de madeira, ferro ou corda espalhados em campo pra fazer o trabalho sujo.
 **Descrição:** Paga com carne quebradiça o direito de esticar a energia amaldiçoada por costas e arquipélagos inteiros. De longe, os fios guiam marionetes pesadas como se fossem marinheiros de carne.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":56,"id":"JJ-057","name":"§Nome","category":"Restrição Celestial","grade":"Grau 1","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":56,"id":"JJ-057","name":"§Nome","category":"Restrição Celestial","grade":"Grau 1","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-058 — Punhal Quebra-Feitiço
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Punhal Quebra-Feitiço
 **Limite:** Peça única no oceano; sumiu e reapareceu em mãos perigosas demais pra ter preço comum.
 **Descrição:** Punhal curto, feio de tão gasto, feito pra furar qualquer técnica amaldiçoada que toque a ponta. Onde esse aço encosta, barreira, escudo ou truque inato apaga na hora.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":57,"id":"JJ-058","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Anula técnicas ativas ao contato","cost":"Exige combate corpo a corpo próximo.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":57,"id":"JJ-058","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Anula técnicas ativas ao contato","cost":"Exige combate corpo a corpo próximo.","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-059 — Sabre do Fio Oco
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -429,7 +429,7 @@
 **Custo:** Só corta fundo de verdade na mão de quem enxerga a costura fina da alma nas coisas e nas pessoas.
 **Limite:** Pra um marujo comum, não passa de um sabre firme e bem afiado.
 **Descrição:** Lâmina pesada que atravessa couro, ferro batido e placa de casco como se não existissem. A ferida cai direto na alma do alvo e demora a fechar mesmo com cura.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":58,"id":"JJ-059","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Ignora dureza física","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":58,"id":"JJ-059","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Ignora dureza física","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-060 — Mangual de Três Elos
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -437,7 +437,7 @@
 **Custo:** Não esconde truque nem selo nenhum; cobra pura força no braço e nas costas.
 **Limite:** Não salva quem falta de fôlego, peso ou treino bruto de convés.
 **Descrição:** Três bastões de madeira dura ligados por corrente curta que transformam cada ombrada em marretada. Quanto mais forte o braço que gira, maior o rombo na costela ou na amurada.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":59,"id":"JJ-060","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original do jogo","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":59,"id":"JJ-060","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Canônico (JJK)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-061 — Fundeio no Corpo
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
