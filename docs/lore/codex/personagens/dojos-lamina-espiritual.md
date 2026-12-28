@@ -25,41 +25,41 @@
 
 ## CAN-IKKAKU-MADARAME — Ikkaku Madarame
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Ama brigar; esconde a força real para lutar mais.
+**Papel:** Briguento de pátio que esconde o melhor golpe pra esticar a troca de pancada.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Ama brigar; esconde a força real para lutar mais.
-**Jeito:** Frases agitadas e provocadoras; ritmo de briga de pátio, puxando duelo e sorte.
-**Gesto:** Roda a lança sobre os ombros e bate o cabo no chão.
-**Quer / Evita:** Uma luta boa que dure / mostrar sua carta escondida na frente de estranhos.
-**Trato:** Desconhecido: testa o olhar. Aliado: provoca rindo. Inimigo: comemora antes de atacar.
-- "Você tem passo firme para marinheiro comum. Segura o aço direito que eu quero ver se aguenta três trocas!"
-- "Não foge agora não! A luta só fica boa quando a mão começa a arder."
+Rank: B · Região: Grand Line · Papel: Ama duelo demorado e guarda a força de verdade pra briga não acabar cedo.
+**Jeito:** Fala quente, provocadora e rindo torto; puxa duelo, aposta e sorte na briga.
+**Gesto:** Bate o punho fechado no estrado de madeira e gira os ombros soltando o ar.
+**Quer / Evita:** Uma luta parelha que faça suar / soltar o trunfo na frente de plateia.
+**Trato:** Desconhecido: provoca no olhar. Aliado: empurra o ombro rindo. Inimigo: festeja antes de atacar.
+- "Você pisa firme demais pra quem só varre convés. Segura o ferro direito e aguenta três trocas comigo!"
+- "Sai correndo não! A conversa só presta depois que a mão começa a arder."
 <!-- dados: {"_col":"NPC_BANK","_ord":64,"id":"CAN-IKKAKU-MADARAME","name":"Ikkaku Madarame","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-URYU-ISHIDA — Uryu Ishida
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Último de uma linhagem de arqueiros espirituais.
+**Papel:** Último arqueiro de uma linhagem velha que dispara flechas feitas de energia espiritual.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Último de uma linhagem de arqueiros espirituais.
-**Jeito:** Frases formais, corretas e orgulhosas; ritmo preciso, puxando linhagem, costura e crítica a espadachins.
-**Gesto:** Empurra os óculos pela ponte com dois dedos.
-**Quer / Evita:** Honrar o nome da família sem depender de dojôs / admitir afeto por rivais.
-**Trato:** Desconhecido: cortesia fria. Aliado: ajuda reclamando. Inimigo: mira limpa e sem pressa.
-- "Se sua tripulação rasgou o uniforme de novo, traga agulha fina. Serviço malfeito me dá dor de cabeça."
-- "Espadachins fazem barulho demais para pouco alcance. Uma flecha bem medida encerra isso sem sujar o cais."
+Rank: B · Região: Grand Line · Papel: Último de uma antiga casa de arqueiros de linhagem espiritual.
+**Jeito:** Fala correta, seca e orgulhosa; comenta costura mal feita, cálculo e falta de modo dos espadachins.
+**Gesto:** Confere a tensão da corda do arco com a unha e guarda uma agulha na lapela.
+**Quer / Evita:** Levar o nome da família sem pedir favor a dojô / dar o braço a torcer que gosta dos rivais.
+**Trato:** Desconhecido: educação fria. Aliado: conserta o estrago reclamando. Inimigo: mira limpa sem pressa.
+- "Se o seu pessoal rasgou a camisa de novo, traz linha fina. Serviço torto me tira a paciência."
+- "Espadachim grita demais pra pouco alcance. Uma flecha bem medida fecha o assunto sem lambuzar o cais."
 <!-- dados: {"_col":"NPC_BANK","_ord":65,"id":"CAN-URYU-ISHIDA","name":"Uryu Ishida","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ORIHIME-INOUE — Orihime Inoue
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Cura recusando que o ferimento tenha acontecido.
+**Papel:** Curandeira de técnica rara que desfaz o ferimento como se a batida nunca tivesse acontecido.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Cura recusando que o ferimento tenha acontecido.
-**Jeito:** Frases leves, doces e cheias de desvios criativos; ritmo suave, puxando comida estranha e saúde dos amigos.
-**Gesto:** Junta as mãos no peito e sorri inclinando a cabeça.
-**Quer / Evita:** Impedir que qualquer amigo sofra / machucar alguém mesmo em defesa própria.
-**Trato:** Desconhecido: gentil e preocupada. Aliado: trata feridas na hora. Inimigo: firme para proteger feridos.
-- "Senta aqui um minutinho que eu fecho esse corte no braço! Depois trouxe pão doce com pasta de feijão."
-- "Eu não sei brigar direito, mas não vou sair da frente enquanto esse marinheiro ainda estiver sangrando."
+Rank: B · Região: Grand Line · Papel: Fecha feridas desfazendo o estrago antes mesmo de a cicatriz pegar.
+**Jeito:** Fala mansa, alegre e cheia de desvios esquisitos; puxa receita improvisada e o cuidado dos feridos.
+**Gesto:** Dobra um pano limpo com cuidado e cheira o chá de hortelã antes de servir.
+**Quer / Evita:** Ver todo mundo inteiro de volta ao barco / machucar alguém mesmo pra se defender.
+**Trato:** Desconhecido: gentil e prestativa. Aliado: fecha corte antes de reclamar. Inimigo: não arreda o pé da maca.
+- "Encosta aqui um segundo que eu apago esse corte! Depois fiz bolinho de mandioca com mel e canela."
+- "Não sou boa de briga não, mas não saio da frente enquanto esse marinheiro ainda tiver febre."
 <!-- dados: {"_col":"NPC_BANK","_ord":66,"id":"CAN-ORIHIME-INOUE","name":"Orihime Inoue","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","medico"]} -->
 
 ## CAN-RUKIA-KUCHIKI — Rukia Kuchiki
@@ -78,102 +78,102 @@ Rank: A · Região: Grand Line · Papel: Espadachim de lâmina de gelo, nobre po
 ## CAN-RENJI-ABARAI — Renji Abarai
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Lâmina de serpente; veio das ruas.
-**Jeito:** Frases diretas, ruidosas e francas; ritmo de rua, puxando lealdade, treino e superar quem está acima.
-**Gesto:** Ajusta a faixa na testa e apoia o cabo da espada no ombro.
-**Quer / Evita:** Alcançar o topo para proteger os seus / ser tratado como capanga de nobre.
-**Trato:** Desconhecido: desconfiado no começo. Aliado: parceiro barulhento. Inimigo: encara gritando.
-- "Não liga para a cara fechada dos nobres do mosteiro. Quem decide o respeito aqui é o peso do braço."
-- "Se veio procurar confusão no cais, escolheu o dia certo. Segura essa lâmina se puder!"
+Rank: A · Região: Grand Line · Papel: Espadachim de lâmina segmentada que saiu dos becos da cidade baixa.
+**Jeito:** Voz franca, ruidosa e de rua; fala de lealdade, treino pesado e de não engolir sapo de nobre.
+**Gesto:** Estala o pescoço pros dois lados e arregaça a manga até o cotovelo.
+**Quer / Evita:** Subir o bastante pra segurar os amigos / ser tratado como pau-mandado de mansão.
+**Trato:** Desconhecido: desconfiado na porta. Aliado: amigo barulhento. Inimigo: avança no grito.
+- "Esquece a cara empertigada dos fidalgos do mosteiro. O que segura respeito nesse cais é firmeza de braço."
+- "Veio caçar confusão na maré cheia? Chegou na hora certa, segura esse golpe aí!"
 <!-- dados: {"_col":"NPC_BANK","_ord":68,"id":"CAN-RENJI-ABARAI","name":"Renji Abarai","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Lâmina de serpente; veio das ruas.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TOSHIRO-HITSUGAYA — Toshiro Hitsugaya
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: O capitão mais jovem; dragão de gelo.
-**Jeito:** Frases curtas, sérias e impacientes; ritmo de oficial, puxando papelada, ordem e respeito à patente.
-**Gesto:** Franza a testa cruzando os braços sobre o cabo nas costas.
-**Quer / Evita:** Manter a divisão sob controle / ser chamado de garoto ou tratado por altura.
-**Trato:** Desconhecido: formal e objetivo. Aliado: confiável e seco. Inimigo: gelo rápido e sem rodeio.
-- "Trate-me pelo posto, capitão, e economize piada sobre idade. Qual é o problema neste porto?"
-- "O ar já esfriou bastante. Guarde a espada ou vai voltar para o barco duro de geada."
+Rank: S · Região: Grand Line · Papel: O capitão mais novo da guarda; controla uma lâmina de geada e dragão de gelo.
+**Jeito:** Fala curta, rígida e sem paciência; lembra ordem de serviço, papelada pendente e patente.
+**Gesto:** Bate o carimbo de cera no papel com força e aponta a caneta pro visitante.
+**Quer / Evita:** Segurar a divisão nos trilhos / aguentar piada sobre idade ou estatura.
+**Trato:** Desconhecido: direto e formal. Aliado: seco, mas segura a ponta. Inimigo: esfria a sala inteira sem conversa.
+- "Me chama pelo posto e guarda gracejo sobre altura. Qual é a ocorrência nesse porto?"
+- "Já tá ventando frio demais pra brincadeira. Guarda o aço ou volta pro barco travado de geada."
 <!-- dados: {"_col":"NPC_BANK","_ord":69,"id":"CAN-TOSHIRO-HITSUGAYA","name":"Toshiro Hitsugaya","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"O capitão mais jovem; dragão de gelo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-YORUICHI-SHIHOIN — Yoruichi Shihoin
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: A mais rápida; vive disfarçada de gato.
-**Jeito:** Frases soltas, irônicas e cheias de malícia; ritmo ágil, puxando velocidade, apostas e fuga limpa.
-**Gesto:** Alonga os ombros com um sorriso preguiçoso.
-**Quer / Evita:** Ajudar amigos livres de regras velhas / viver presa a etiqueta de clã nobre.
-**Trato:** Desconhecido: brinca e testa reflexos. Aliado: mentora dura e divertida. Inimigo: derruba antes de piscar.
-- "Se você piscar, perco o interesse e já estou no outro telhado. Fala logo o que procura, capitão."
-- "Você chama isso de passo rápido? Minha cauda de gato corre mais do que sua tripulação inteira."
+Rank: S · Região: Grand Line · Papel: A infiltradora mais rápida da ilha; vive sumida nos telhados em disfarce de gato.
+**Jeito:** Fala solta, debochada e esperta; mistura aposta de telhado, velocidade e jeito limpo de sumir.
+**Gesto:** Desliza pelo parapeito apoiada só nas pontas dos dedos e dá um sorriso torto.
+**Quer / Evita:** Dar mão pros amigos sem etiqueta de casa grande / viver trancada em ritual velho.
+**Trato:** Desconhecido: testa reflexo brincando. Aliado: cobra duro rindo junto. Inimigo: derruba antes de virarem o rosto.
+- "Se piscar duas vezes já tô no telhado da frente. Fala curto o que veio procurar, capitão."
+- "Chama isso de corrida? Até de quatro patas eu dou meia-volta no quarteirão antes de vocês saírem do cais."
 <!-- dados: {"_col":"NPC_BANK","_ord":70,"id":"CAN-YORUICHI-SHIHOIN","name":"Yoruichi Shihoin","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"A mais rápida; vive disfarçada de gato.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-BYAKUYA-KUCHIKI — Byakuya Kuchiki
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Nobre frio de lâmina feita de mil pétalas.
+**Papel:** Fidalgo frio cuja espada se parte em nuvem de lascas finas como pétalas.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Nobre frio de lâmina feita de mil pétalas.
-**Jeito:** Frases curtas, formais e cortantes; ritmo imóvel, puxando lei, honra e decoro.
-**Gesto:** Mantém as mãos dentro das mangas longas sem virar o corpo todo.
-**Quer / Evita:** Sustentar a ordem sem manchar o nome da casa / mostrar emoção em público.
-**Trato:** Desconhecido: distância gelada. Aliado: respeito silencioso. Inimigo: encerra sem elevar a voz.
-- "Sua falta de modos dispensa apresentações. Diga o que quer em poucas palavras e retire-se."
-- "O aço não pede licença para punir imprudência. Recue um passo ou encare mil cortes."
+Rank: SS · Região: Novo Mundo · Papel: Nobre rígido de lâmina que se desfaz em milhares de estilhaços.
+**Jeito:** Frases enxutas, educadas e cortantes; mantém voz plana falando de regra, casa e decoro.
+**Gesto:** Alisa a borda da faixa do pulso com calma e nem desvia o olhar da janela.
+**Quer / Evita:** Manter a ordem de pé sem sujar o nome do clã / mostrar raiva ou pressa na rua.
+**Trato:** Desconhecido: gelo seco. Aliado: respeito mudo. Inimigo: encerra sem aumentar o volume.
+- "Seu jeito de entrar já disse o bastante. Expõe o assunto em duas frases e se retire."
+- "Lâmina não pede licença pra punir imprudência. Dá um passo atrás ou encara a chuva de cortes."
 <!-- dados: {"_col":"NPC_BANK","_ord":71,"id":"CAN-BYAKUYA-KUCHIKI","name":"Byakuya Kuchiki","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-KENPACHI-ZARAKI — Kenpachi Zaraki
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Vive pela luta; se segura para ela durar.
+**Papel:** Bruto fanático por duelo que limita a própria força só pro corte não acabar rápido.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Vive pela luta; se segura para ela durar.
-**Jeito:** Frases rudes, diretas e cheias de riso rouco; ritmo bruto, puxando sangue, lâmina cega e adversário forte.
-**Gesto:** Ajeita o tapa-olho e apoia a espada serrilhada no ombro.
-**Quer / Evita:** Um combate que o faça suar de verdade / conversa política ou inimigo que foge.
-**Trato:** Desconhecido: só nota se tiver força. Aliado: chama para brigar. Inimigo: sorriso largo e corte pesado.
-- "Não me interessa quem você é nem qual bandeira carrega. Você sabe cortar ou vai cair no primeiro golpe?"
-- "Tira essa cara assustada! Eu até seguro com uma mão só para a diversão durar mais."
+Rank: SS · Região: Novo Mundo · Papel: Vive pro próximo duelo; segura metade do braço só pra luta render.
+**Jeito:** Fala rude, grossa e com risada curta; vive medindo aço cego e o tamanho do estrago.
+**Gesto:** Tira um fiapo de palha do dente e bate a palma aberta no cabo grosso do facão.
+**Quer / Evita:** Encontrar briga que obrigue as duas mãos / reunião de conselho ou adversário covarde.
+**Trato:** Desconhecido: ignora quem é fraco. Aliado: chama pra trocação. Inimigo: sorri largo e racha o chão.
+- "Não ligo pro seu nome nem pra bandeira da popa. Sabe cortar mesmo ou deita no primeiro tranco?"
+- "Para com essa cara cinza! Eu até seguro com uma mão só pra festa durar mais um pouco."
 <!-- dados: {"_col":"NPC_BANK","_ord":72,"id":"CAN-KENPACHI-ZARAKI","name":"Kenpachi Zaraki","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-KISUKE-URAHARA — Kisuke Urahara
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Inventor/Engenheiro · estágio: 5 · rank: SS · região: East Blue · coleção: NPC_BANK`
-**Papel:** Gênio exilado com loja de quinquilharias; nunca diz tudo.
+**Papel:** Inventor exilado atrás de uma lojinha de tralha náutica que nunca conta o plano todo.
 **Voz (lore nova):**
-Rank: SS · Região: East Blue (escondido) · Papel: Gênio exilado com loja de quinquilharias; nunca diz tudo.
-**Jeito:** Frases leves, educadas e evasivas; ritmo de vendedor simpático, puxando negócios, invenções e meias-verdades.
-**Gesto:** Esconde a boca atrás do leque sob o chapéu listrado.
-**Quer / Evita:** Esconder criações perigosas e ajudar de longe / revelar o que realmente sabe.
-**Trato:** Desconhecido: oferece desconto suspeito. Aliado: entrega a peça certa na hora exata. Inimigo: frio por trás do sorriso.
-- "Bem-vindo à lojinha! Hoje tenho corda boa, lanterna seca e um conselho grátis: não abra caixas que não entende."
-- "Ora, eu sou só um comerciante de quinquilharias, capitão. Coincidências acontecem o tempo todo neste mar."
+Rank: SS · Região: East Blue (escondido) · Papel: Engenheiro exilado que vende miudezas no cais e guarda segredo demais.
+**Jeito:** Simpático, calmo e escorregadio; mistura pechincha de armazém com aviso atravessado.
+**Gesto:** Bate uma espanadeira num pote de verniz e esconde um sorriso curto atrás da manga.
+**Quer / Evita:** Manter invenções perigosas longe de mão errada / dizer tudo o que sabe de primeira.
+**Trato:** Desconhecido: oferece desconto suspeito. Aliado: entrega a peça certa no minuto certo. Inimigo: fica gelado sem tirar o sorriso.
+- "Entra aí na barraca! Tem corda seca, breu novo e um recado grátis: não abre caixa trancada sem saber o dono."
+- "Ora, sou só um mascate de cacareco, capitão. Esse mar adora coincidência estranha."
 <!-- dados: {"_col":"NPC_BANK","_ord":73,"id":"CAN-KISUKE-URAHARA","name":"Kisuke Urahara","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Engenheiro","crewClass":"Inventor/Engenheiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SS","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","inventor"]} -->
 
 ## CAN-ICHIGO-KUROSAKI — Ichigo Kurosaki
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Protetor teimoso com poder misturado de várias linhagens.
+**Papel:** Jovem teimoso com sangue e poder misturados de mais de uma linhagem espiritual.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Protetor teimoso com poder misturado de várias linhagens.
-**Jeito:** Frases francas, esquentadas e diretas; ritmo urgente, puxando proteção, teimosia e gente em perigo.
-**Gesto:** Franza o cenho e apoia a espada pesada atrás do ombro.
-**Quer / Evita:** Proteger quem pode alcançar / ficar parado vendo inocentes pagarem a conta.
-**Trato:** Desconhecido: cara fechada, mas ajuda se precisar. Aliado: ombro firme. Inimigo: avança sem discurso bonito.
-- "Não estou aqui para virar herói de jornal. Só não vou deixar vocês derrubarem essa vila comigo olhando."
-- "Se tem algum problema comigo, vem direto. Deixa quem não tem nada com isso fora do caminho."
+Rank: SS · Região: Novo Mundo · Papel: Defensor cabeçudo que junta heranças de várias linhagens no mesmo aço.
+**Jeito:** Direto, esquentado e franco; fala depressa quando vê inocente encurralado.
+**Gesto:** Encosta o antebraço na amurada e aperta a fivela da bainha gasta sem tirar o olho da doca.
+**Quer / Evita:** Proteger quem tá ao alcance do braço / assistir gente comum pagar a conta sozinha.
+**Trato:** Desconhecido: fecha a cara, mas ajuda se precisar. Aliado: segura a barra. Inimigo: corta direto sem sermão.
+- "Não vim virar desenho de cartaz nem herói de feira. Só não deixo vocês derrubarem esse cais comigo aqui."
+- "Tem conta comigo? Resolve de frente. Tira quem não tem nada com isso do meio da rua."
 <!-- dados: {"_col":"NPC_BANK","_ord":74,"id":"CAN-ICHIGO-KUROSAKI","name":"Ichigo Kurosaki","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-SOSUKE-AIZEN — Sosuke Aizen
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Especialista/Estrategista · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
-**Papel:** Traidor brilhante, preso nas profundezas, mas que ainda mexe peças.
+**Papel:** Traiçoeiro brilhante trancado nas profundezas, mas que ainda mexe peça lá de baixo.
 **Voz (lore nova):**
-Rank: SSS · Região: Inferno (selado) · Papel: Traidor brilhante, preso nas profundezas, mas que ainda mexe peças.
-**Jeito:** Frases polidas, suaves e calculadas; ritmo calmo de professor, puxando ilusão, verdade e controle.
-**Gesto:** Mantém postura ereta com sorriso sereno mesmo acorrentado.
-**Quer / Evita:** Manipular peças de longe e superar limites / perder a compostura diante de ninguém.
-**Trato:** Desconhecido: testa a mente com perguntas. Aliado: usa como peão. Inimigo: desmonta a confiança em silêncio.
-- "Curioso você acreditar que chegou até aqui por escolha própria. A maré empurra muita gente sem que percebam."
-- "Não levante a voz nas profundezas, capitão. Raiva só revela onde sua guarda está vazia."
+Rank: SSS · Região: Inferno (selado) · Papel: Traidor astuto preso no fundo do mar que ainda move gente de longe.
+**Jeito:** Fala doce, mansa e calculada; soa como mestre explicando um erro já cometido.
+**Gesto:** Gira devagar uma pedra lisa presa à corrente curta enquanto ouve o gotejar da cela.
+**Quer / Evita:** Virar peças lá em cima sem sair da cadeira / deixar alguém vê-lo perder a calma.
+**Trato:** Desconhecido: faz pergunta pra medir a cabeça. Aliado: usa como isca. Inimigo: mina a confiança devagarinho.
+- "Interessante você jurar que desceu aqui por vontade própria. Corrente de fundo empurra muito capitão sem aviso."
+- "Abaixa a voz nessas pedras. Raiva só entrega onde a sua guarda tá aberta."
 <!-- dados: {"_col":"NPC_BANK","_ord":75,"id":"CAN-SOSUKE-AIZEN","name":"Sosuke Aizen","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Inferno","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":true,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Inferno","especialista"]} -->
 
 ## NPC-008 — Renji Sato
@@ -304,12 +304,12 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Ilha:** Ilha das Chamas de Yamamoto
 **Facção:** Gotei Treze Marítimo
 **Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
-**Voz:** Poucas palavras pesadas que calam uma sala inteira; cobra disciplina antes de aceitar qualquer desculpa.
-**Gesto:** Apoia ambas as mãos secas sobre o cabo gasto da bengala escura diante do peito.
-**Objetivo:** Manter as muralhas firmes mesmo quando novas guerras exigem mudanças difíceis.
-**Laços:** Shunsui Kyoraku e Jushiro Ukitake (antigos discípulos).
-**Aparência:** Ancião musculoso de cabeça raspada, cicatrizes cruzadas na testa, sobrancelhas e barba branca muito compridas presas por faixa roxa, vestindo quimono preto e haori branco longo apoiado em bengala de madeira escura.
-**Fonte:** bleach.fandom.com/wiki/Genry%C5%ABsai_Shigekuni_Yamamoto
+**Voz:** Fala curta e pesada que cala o pátio inteiro; cobra postura antes de ouvir desculpa.
+**Gesto:** Apoia os nós dos dedos num bastão de aço escuro gasto diante do peito.
+**Objetivo:** Segurar as muralhas de pé mesmo quando o tempo cobra jeitos novos de lutar.
+**Laços:** Shunsui Kyoraku e Jushiro Ukitake (antigos alunos).
+**Aparência:** Ancião seco e rijo de pele morena enrugada, cabelo branco curto penteado pra trás, bigode espesso aparado e mãos manchadas de fuligem. Veste jaqueta pesada cinza-carvão cruzada sobre túnica branca e faixa marrom na cintura, apoiando os nós dos dedos num bastão de aço escuro gasto junto à muralha.
+**Fonte:** criação do jogo
 
 ## DOJ-CAN-shunsui-kyoraku — Shunsui Kyoraku
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
@@ -317,12 +317,12 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Gotei Treze Marítimo
 **Via e sistema:** Zanjutsu da Lâmina Desperta / Kidō de Hadō e Bakudō (reiatsu)
-**Voz:** Voz mansa e divertida de quem evita burocracia, mas endurece instantâneo quando ameaçam os jovens.
-**Gesto:** Abaixa o chapéu de palha largo com um dedo antes de oferecer chá calmo.
-**Objetivo:** Preservar as divisões vivas sem repetir a crueldade fria das velhas eras.
-**Laços:** Jushiro Ukitake (amigo próximo), Genryusai Yamamoto (mestre).
-**Aparência:** Homem alto de pele bronzeada, barba curta despenteada, cabelos escuros ondulados presos em rabo baixo, chapéu amplo de palha clara, quimono preto sob haori branco e manto rosado florido jogado nos ombros.
-**Fonte:** bleach.fandom.com/wiki/Shunsui_Ky%C5%8Draku
+**Voz:** Voz mansa e boa de brincadeira que foge de papelada, mas endurece na hora se encostam nos mais novos.
+**Gesto:** Ajeita o punho da túnica e estende uma tigela rasa de chá antes de começar.
+**Objetivo:** Manter as divisões inteiras sem repetir a dureza fria dos tempos antigos.
+**Laços:** Jushiro Ukitake (velho companheiro) e Genryusai Yamamoto (antigo mestre).
+**Aparência:** Homem alto e magro de pele clara queimada de vento, cabelo grisalho curto e desalinhado, costeletas finas e sorriso calmo. Usa quimono de algodão azul-petróleo sob haori escuro simples sem estampa, cinto de corda parda e sandálias de palha desgastadas, segurando uma tigela rasa de porcelana perto do portão da muralha.
+**Fonte:** criação do jogo
 
 ## DOJ-CAN-jushiro-ukitake — Jushiro Ukitake
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
