@@ -216,8 +216,8 @@
 **Resumo:** Nenhuma real — causa apenas náusea severa por 12 horas!
 <!-- dados: {"_col":"DB.items","_ord":14,"id":"ITEM-015","name":"Frasco de \"Fruta Pintada\"","tag":"Falsificação do Anel Zero","rarity":"Fraude recorrente.","origin":"§Origem","value":"","fields":{"Origem":"§Origem (2)","Criador":"§Criador","História":"§História","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Perecível em 3 semanas.","Raridade":"Fraude recorrente.","Valor econômico":"§Valor econômico","Condições de uso":"Engano puro.","Compatibilidade":"Nenhuma.","Riscos":"§Riscos","Obtenção":"NPC-006 / leilões duvidosos.","Proprietários anteriores":"Vítimas variadas.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
-## ITEM-016 — Algema de Kairouseki Curto
-`coleção: DB.items`
+## ITEM-016 — Algema de Ardósia do Fundo
+`original: sim · coleção: DB.items`
 **História:** Ardósia escura tirada de trincheira funda e trabalhada sob guarda de estaleiros navais para conter usuários de Akuma no Mi.
 **Aparência:** Par curto de algemas cinza-chumbo sem brilho, com pinos rebatidos e chave redonda de três dentes.
 **Função:** Ao tocar a pele de quem carrega Akuma no Mi, corta na hora o efeito do poder e rouba o fôlego do preso.
@@ -226,7 +226,7 @@
 **Obtenção:** Contratos altos de escolta naval, apreensões em cais fechado ou tomada direta de prisão.
 **Relevância:** Mostra no ferro que nenhuma arte do mar vence todas as outras.
 **Resumo:** Ao tocar a pele de quem carrega Akuma no Mi, corta na hora o efeito do poder e rouba o fôlego do preso.
-<!-- dados: {"_col":"DB.items","_ord":15,"id":"ITEM-016","name":"Algema de Kairouseki Curto","tag":"Militar","rarity":"Muito rara / restrita.","origin":"Arsenaís de alto nível da Marinha.","value":"","fields":{"Origem":"Arsenaís de alto nível da Marinha.","Criador":"Forjas governamentais.","História":"§História","Material":"Aço reforçado com liga de pedra do mar.","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Extrema.","Raridade":"Muito rara / restrita.","Valor econômico":"14.000.000 B$ no Mercado Negro.","Condições de uso":"Chave compatível.","Compatibilidade":"Anti-SYS-002.","Riscos":"§Riscos","Obtenção":"§Obtenção","Proprietários anteriores":"Marinha.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
+<!-- dados: {"_col":"DB.items","_ord":15,"id":"ITEM-016","name":"Algema de Ardósia do Fundo","tag":"Militar","rarity":"Muito rara / restrita.","origin":"Arsenaís de alto nível da Marinha.","value":"","fields":{"Origem":"Arsenaís de alto nível da Marinha.","Criador":"Forjas governamentais.","História":"§História","Material":"Aço reforçado com liga de pedra do mar.","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Extrema.","Raridade":"Muito rara / restrita.","Valor econômico":"14.000.000 B$ no Mercado Negro.","Condições de uso":"Chave compatível.","Compatibilidade":"Anti-SYS-002.","Riscos":"§Riscos","Obtenção":"§Obtenção","Proprietários anteriores":"Marinha.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
 ## ITEM-017 — Sextante de Precisão Estrela-Dura
 `coleção: DB.items`

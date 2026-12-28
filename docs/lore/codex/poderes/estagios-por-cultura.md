@@ -195,7 +195,7 @@
 
 ## RUN-EST-vazio — O Vazio: Fenda e Simbiose (Eco Roxo a Sombra da Fenda)
 `cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
-**Estágios:** Eco Roxo → Casca Dura → Sede Contida → Limiar Aberto → Sombra da Fenda
+**Estágios:** Eco Roxo → Helena Padilha Dura → Sede Contida → Limiar Aberto → Sombra da Fenda
 **Virada do terceiro estágio:** A primeira exposição cobra sono e cor; só passa quem volta da borda lembrando quem é.
 **Virada do quarto estágio:** Falta dobrar o instinto de consumo para proteger o navio sem virar parte da maré violeta.
 **Virada do quinto estágio:** Os monstros param de testar o casco e passam a vigiá-lo como ameaça igual.
@@ -276,7 +276,7 @@
 
 ## DOJ-EST-capitao-de-divisao — Ascensão nas Treze Divisões
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ESTAGIOS`
-**Estágios:** Aprendiz de Asauchi → Oficial Numerado → Tenente → Candidato a Capitão → Capitão de Divisão
+**Estágios:** Aprendiz de Lâmina Branca de Novato → Oficial Numerado → Tenente → Candidato a Capitão → Capitão de Divisão
 **Virada do terceiro estágio:** Sustentar o próprio esquadrão no mar aberto sem ceder ao medo vale mais que duelo de pátio.
 **Virada do quarto estágio:** Falta segurar a calma sob pressão pesada enquanto protege feridos no convés.
 **Virada do quinto estágio:** O posto máximo exige ouvir o espírito inteiro da lâmina e arcar com vidas de todo um porto.
@@ -407,7 +407,7 @@
 **Virada do quarto estágio:** Falta segurar calma fria quando o plano quebra em meio a chuva e tiros.
 **Virada do quinto estágio:** O auge contém adversários acima da força humana apenas com preparo e precisão.
 **Sinal do dom:** Silêncio rápido sobre telhado molhado seguido de pista clara largada na mesa.
-**Fonte:** dc.fandom.com/wiki/Batman_(Bruce_Wayne)
+**Fonte:** dc.fandom.com/wiki/Ricardo Montenegro_(Ricardo Montenegro_Wayne)
 
 ## DET-EST-pacto-de-ocultista — Trilha do Pacto de Ocultista
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_ESTAGIOS`

@@ -10,7 +10,7 @@
 - **Condições, votos e limitações** multiplicam o poder conforme o risco assumido; quebrar um voto desliga ou pune o próprio usuário.
 - Natureza **Vital**: afeta corpos e objetos com aura; contra maldições, alcança apenas em parte ou via habilidades de exorcismo.
 - Emoções extremas moldam o fluxo, e rancor ou lealdade absolutos podem manter um **Nen pós-morte** ainda mais forte e difícil de remover.
-- Talento é congênito e raro (prodígios como Gon e Killua surgem em um a cada dez milhões), mas treino errado trava até gênios.
+- Talento é congênito e raro (prodígios como Gon e Caio Vasques surgem em um a cada dez milhões), mas treino errado trava até gênios.
 
 ## Visão geral — Aura, Poros e Despertar
 Todo ser vivo produz **aura**, energia vital ligada ao vigor que vaza lentamente pelos poros do corpo (*Shōkō*). Quem não abriu os poros dos olhos não a vê, embora pessoas sensíveis sintam sua presença. Aura não treinada escapa como vapor de chaleira; se todos os poros se abrem sem controle, a exaustão derruba o corpo em minutos.
@@ -58,14 +58,14 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 | **1** | Desperto | Poros abertos, **Ten** estável e **Zetsu** básico. | Meses de meditação (ou dias via Batismo, com risco de sequela grave). |
 | **2** | Treinado | **Ren** firme, **Gyo** nos olhos e início de **Shu**. | Meses a anos sob instrutor de guilda. |
 | **3** | Veterano | **Ko**, **Ken**, **En** curto e esboço do primeiro **Hatsu**. | Anos de treino específico na categoria natural e contratos reais. |
-| **4** | Mestre | **Hatsu** próprio com votos bem calibrados, **Ryu** fluido e **En** amplo. | Longos anos de disciplina extrema (como o treino de Biscuit) e lutas mortais. |
+| **4** | Mestre | **Hatsu** próprio com votos bem calibrados, **Ryu** fluido e **En** amplo. | Longos anos de disciplina extrema (como o treino de Beatriz Nóbrega) e lutas mortais. |
 | **5** | Lendário *(topo)* | Habilidade de patamar **Extremo**, capaz de virar combates inteiros. | Vida inteira de prática somada a talento raro ou voto gravíssimo. |
 
 `[adaptação]` **Ritmo na narração:** sem salto de anos; o Hatsu só nasce em cena após escolha de regra e preço real.
 
 ## Raridade real
 - **Conhecimento oculto:** o Nen é mantido fora do olhar comum; a licença de caçador só abre a porta para o exame secreto.
-- **Potencial congênito:** a taxa de aprendizado e o teto máximo nascem com a pessoa. Prodígios como **Gon e Killua** representam um em dez milhões; casos de talento mais modesto ainda levam anos para o básico.
+- **Potencial congênito:** a taxa de aprendizado e o teto máximo nascem com a pessoa. Prodígios como **Gon e Caio Vasques** representam um em dez milhões; casos de talento mais modesto ainda levam anos para o básico.
 - **Risco do Batismo:** despertar à força aleija ou mata quem não tem físico e talento incomuns.
 - **Especialização:** surge quase só por herança ou circunstância extrema de vida; não se treina do zero.
 - **Exorcistas de Nen:** menos de dez no mundo inteiro conseguem remover uma maldição de **Nen pós-morte**.
@@ -85,24 +85,24 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Leorio Paradinight | Médico/Combatente | Nen (est. 2) | C | West Blue | Quer ser médico de graça para quem não pode pagar. |
-| Wing | Especialista/Professor | Nen (est. 3) | B | West Blue | Mestre de Nen que ensina com paciência e severidade. |
-| Gon Freecss | Combatente/Lutador | Nen (est. 3) | B | Grand Line | Garoto de ilha procurando o pai caçador. |
-| Killua Zoldyck | Vigia/Infiltrador | Nen (est. 4, raio) | A | Grand Line | Herdeiro fugido de uma família de assassinos. |
-| Kurapika | Especialista/Caçador | Nen (est. 4, correntes) | A | Grand Line | Último de um clã; caça quem roubou os olhos do seu povo. |
-| Feitan Portor | Combatente/Lutador | Nen (est. 4) | A | Grand Line | Torturador da Trupe Fantasma; quanto mais apanha, pior fica. |
-| Biscuit Krueger | Especialista/Professor | Nen (est. 4) | S | Grand Line | Mestra que parece criança; caçadora de joias. |
-| Hisoka Morow | Combatente/Duelista | Nen (est. 4) | S | Grand Line | Mágico que caça lutadores fortes por diversão. |
+| Fábio Correia | Médico/Combatente | Nen (est. 2) | C | West Blue | Quer ser médico de graça para quem não pode pagar. |
+| Kazuo Yamada | Especialista/Professor | Nen (est. 3) | B | West Blue | Mestre de Nen que ensina com paciência e severidade. |
+| Téo Amaral | Combatente/Lutador | Nen (est. 3) | B | Grand Line | Garoto de ilha procurando o pai caçador. |
+| Caio Vasques | Vigia/Infiltrador | Nen (est. 4, raio) | A | Grand Line | Herdeiro fugido de uma família de assassinos. |
+| Estêvão Matos | Especialista/Caçador | Nen (est. 4, correntes) | A | Grand Line | Último de um clã; caça quem roubou os olhos do seu povo. |
+| Igor Savela | Combatente/Lutador | Nen (est. 4) | A | Grand Line | Torturador da Roda dos Doze Pés Sujos; quanto mais apanha, pior fica. |
+| Beatriz Nóbrega | Especialista/Professor | Nen (est. 4) | S | Grand Line | Mestra que parece criança; caçadora de joias. |
+| César Palhares | Combatente/Duelista | Nen (est. 4) | S | Grand Line | Mágico que caça lutadores fortes por diversão. |
 
 ## Personagens — Novo Mundo
 Figuras de topo das guildas e famílias do Novo Mundo:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Silva Zoldyck | Vigia/Assassino | Nen (est. 5) | SS | Novo Mundo | Chefe da família de assassinos, numa montanha murada. |
-| Chrollo Lucilfer | Capitão/Ladrão | Nen (est. 5, livro) | SS | Novo Mundo | Líder da Trupe Fantasma; rouba habilidades. |
-| Ging Freecss | Especialista/Arqueólogo | Nen (est. 5) | SS | Novo Mundo | Caçador de renome que some quando é procurado. |
-| Isaac Netero | Especialista/Mestre | Nen (est. 5) | SSS | Novo Mundo | Velho presidente das guildas, mais rápido que a oração. |
+| Heitor Vasques | Vigia/Assassino | Nen (est. 5) | SS | Novo Mundo | Chefe da família de assassinos, numa montanha murada. |
+| Tomás Alvim | Capitão/Ladrão | Nen (est. 5, livro) | SS | Novo Mundo | Líder da Roda dos Doze Pés Sujos; rouba habilidades. |
+| Dante Amaral | Especialista/Arqueólogo | Nen (est. 5) | SS | Novo Mundo | Caçador de renome que some quando é procurado. |
+| Aurélio Fontoura | Especialista/Mestre | Nen (est. 5) | SSS | Novo Mundo | Velho presidente das guildas, mais rápido que a oração. |
 
 ## Síntese cultural, costumes e zonas — Guildas de Caçadores
 Dos ancoradouros verdes da Ilha da Baleia aos leilões cerrados de Yorknew e aos navios colossais de Kakin, a cultura dos caçadores gira em torno de contrato, licença e silêncio. Uma plaquinha fina de cartão no bolso abre portas de banco, docas proibidas e arquivos fechados, mas todo veterano sabe que a licença só garante entrada: quem sobrevive lá fora é quem mede o passo e respeita o limite do próprio Nen.

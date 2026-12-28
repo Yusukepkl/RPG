@@ -80,34 +80,34 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Hotaru Haganezuka | Civil | — | — | South Blue | Ferreiro de lâminas solares; furioso com quem quebra espada. |
-| Nezuko Kamado | — (demônio) | Energia Amaldiçoada (est. 2) | C | South Blue | Demônio que não come gente e protege o irmão. |
-| Sakonji Urokodaki | Especialista/Professor | Respiração (est. 4, água) | B | South Blue (aposentado) | Mestre mascarado que treina órfãos numa montanha. |
-| Tanjiro Kamado | Combatente/Espadachim | Respiração (est. 3, água e sol) | B | South Blue | Caçador gentil de olfato apurado; busca a cura da irmã. |
-| Zenitsu Agatsuma | Combatente/Espadachim | Respiração (est. 3, trovão) | B | South Blue | Medroso acordado, relâmpago dormindo. |
-| Inosuke Hashibira | Combatente/Brutamontes | Respiração (est. 3, fera) | B | Grand Line | Criado por javalis; duas lâminas serrilhadas. |
-| Kanao Tsuyuri | Combatente/Espadachim | Respiração (est. 3, flor) | B | Grand Line | Decide tudo jogando moeda até aprender a escolher. |
-| Shinobu Kocho | Médico/Boticário | Respiração (est. 4, inseto) | A | Grand Line | Fraca para cortar cabeças; mata com veneno. |
+| Geraldo Têmpera | Civil | — | — | South Blue | Ferreiro de lâminas solares; furioso com quem quebra espada. |
+| Rosa Serrano | — (demônio) | Energia Amaldiçoada (est. 2) | C | South Blue | Demônio que não come gente e protege o irmão. |
+| Aníbal Lajeado | Especialista/Professor | Respiração (est. 4, água) | B | South Blue (aposentado) | Mestre mascarado que treina órfãos numa montanha. |
+| Téo Serrano | Combatente/Espadachim | Respiração (est. 3, água e sol) | B | South Blue | Caçador gentil de olfato apurado; busca a cura da irmã. |
+| Filipe Corisco | Combatente/Espadachim | Respiração (est. 3, trovão) | B | South Blue | Medroso acordado, relâmpago dormindo. |
+| Guga Matagal | Combatente/Brutamontes | Respiração (est. 3, fera) | B | Grand Line | Criado por javalis; duas lâminas serrilhadas. |
+| Lívia Orvalho | Combatente/Espadachim | Respiração (est. 3, flor) | B | Grand Line | Decide tudo jogando moeda até aprender a escolher. |
+| Emília Malva | Médico/Boticário | Respiração (est. 4, inseto) | A | Grand Line | Fraca para cortar cabeças; mata com veneno. |
 
 ## Personagens — Pilares e Novo Mundo
 Pilares da Grand Line e figuras de topo do Novo Mundo:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Giyu Tomioka | Combatente/Espadachim | Respiração (est. 4, água) | S | Grand Line | Pilar calado que acha que não merece o posto. |
-| Kyojuro Rengoku | Combatente/Espadachim | Respiração (est. 4, chama) | S | Grand Line | Pilar caloroso que protege todos a qualquer custo. |
-| Tengen Uzui | Combatente/Espadachim | Respiração (est. 4, som) | S | Grand Line | Ex-shinobi espalhafatoso de lâminas duplas. |
-| Muichiro Tokito | Combatente/Espadachim | Respiração (est. 4, névoa) | S | Grand Line | Prodígio que esquece tudo e luta como névoa. |
-| Akaza | — (demônio) | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Demônio lutador que despreza os fracos. |
-| Gyomei Himejima | Combatente/Brutamontes | Respiração (est. 5, pedra) | SS | Novo Mundo | Monge cego e gigante, o mais forte dos pilares. |
-| Muzan Kibutsuji | — (demônio) | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | Primeiro demônio; se esconde entre humanos e teme o sol. |
+| Renato Remanso | Combatente/Espadachim | Respiração (est. 4, água) | S | Grand Line | Pilar calado que acha que não merece o posto. |
+| Gonçalo Lareira | Combatente/Espadachim | Respiração (est. 4, chama) | S | Grand Line | Pilar caloroso que protege todos a qualquer custo. |
+| Sandro Repique | Combatente/Espadachim | Respiração (est. 4, som) | S | Grand Line | Ex-shinobi espalhafatoso de lâminas duplas. |
+| Saulo Garoa | Combatente/Espadachim | Respiração (est. 4, névoa) | S | Grand Line | Prodígio que esquece tudo e luta como névoa. |
+| Nestor Tarimba | — (demônio) | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Demônio lutador que despreza os fracos. |
+| Benedito Sino | Combatente/Brutamontes | Respiração (est. 5, pedra) | SS | Novo Mundo | Monge cego e gigante, o mais forte dos pilares. |
+| Virgílio Lacre | — (demônio) | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | Primeiro demônio; se esconde entre humanos e teme o sol. |
 
 ## Síntese cultural, costumes e zonas — Serras da Respiração
 Nos arquipélagos montanhosos do South Blue, da Grand Line e do Novo Mundo, o cheiro de glicínia seca na soleira da porta indica que a casa espera a madrugada em vigília. Os espadachins aprendem cedo que a espada não cria fogo nem água de verdade: ela transforma fôlego, postura e sangue quente em ritmo de corte exato para proteger vilas que dormem cedo demais.
 
 No vestuário do dia a dia aparecem haoris xadrezes ou pintados com nuvens claras sobre uniformes escuros grossos, polainas amarradas até os joelhos, máscaras brancas simples nas oficinas de forja e cestas trançadas de carvão nas costas dos moradores de serra. À mesa chegam arroz com batata-doce quente, espetinhos de peixe com gengibre, sopas claras de rabanete branco, bolinhos doces de feijão e chá morno de pêssego seco.
 
-As sete subculturas reúnem a Corporação Ubuyashiki, os ferreiros ocultos das lâminas Nichirin, o Monte Fujikasane florido, o Distrito das Lanternas, as encostas enevoadas de Sagiri, o clã de carvoeiros da serra e a ordem clandestina das Luas Demoníacas, vigiando três zonas perigosas: o Castelo Infinito das Dobras, o Pântano das Luas Altas e a Caverna da Glicínia Negra. Na regra do mundo, toda técnica nasce exclusivamente do sistema `respiracao` — esforço pulmonar, físico e disciplina de aço solar.
+As sete subculturas reúnem a Bando das Lanternas de Cedro, os ferreiros ocultos das lâminas Nichirin, o Monte Fujikasane florido, o Distrito das Lanternas, as encostas enevoadas de Sagiri, o clã de carvoeiros da serra e a ordem clandestina das Luas Demoníacas, vigiando três zonas perigosas: o Castelo Infinito das Dobras, o Pântano das Luas Altas e a Caverna da Glicínia Negra. Na regra do mundo, toda técnica nasce exclusivamente do sistema `respiracao` — esforço pulmonar, físico e disciplina de aço solar.
 
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Kimetsu no Yaiba Wiki:

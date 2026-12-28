@@ -145,7 +145,7 @@
 `tipo: ferramenta · sistema: energia_amaldicoada · rank: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** energia_amaldicoada
-**Origem:** Ilhota das Tumbas Tengen
+**Origem:** Ilhota das Tumbas Yorimasa
 **Quem usa:** Correios e arquivistas.
 **Feito por:** Monges guardiões
 **Efeito:** Guarda talismãs e objetos amaldiçoados isolando seu cheiro do porto.

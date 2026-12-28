@@ -19,7 +19,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Para evitar que cada ilha improvisasse exorcismos perigosos, mestres antigos ergueram as escolas e dividiram arquivos entre três grandes clãs.
 **Guerras e viradas:** Votos de sigilo e tabelas de grau organizaram a patrulha e esconderam relíquias de perigo extremo.
 **Quedas e cicatrizes:** Clãs menores que recusaram o registro foram empurrados para a margem ou sumiram nos registros oficiais.
-**Figuras marcantes:** Tengen e os ancestrais das casas Gojo, Zenin e Kamo.
+**Figuras marcantes:** Yorimasa e os ancestrais das casas Gojo, Zenin e Kamo.
 **Legado hoje:** A divisão rígida em graus e o controle rigoroso sobre ferramentas malditas.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Big_Three_Sorcerer_Families
 
@@ -31,7 +31,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Quedas e cicatrizes:** A perda gradual de alguns mapas criou roubos clandestinos e surtos inesperados em portos pobres.
 **Figuras marcantes:** Monges da Cinza, ferreiros do norte e aliados shinobi especializados em contenção.
 **Legado hoje:** Os santuários lacrados perto do Portal do Inferno e a caça permanente por amuletos roubados.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Ryomen_Sukuna
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Reizan_Sukuna
 
 ## CON-HIS-04 — A Ruptura dos Antigos Colegas
 `cultura: Conventos de Barreiras (Jujutsu) · era: era-04 · coleção: CONVENTOS_HISTORIA`
@@ -39,7 +39,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** A falha na escolta de um rito importante separou dois grandes talentos e abalou a confiança no Alto Conselho.
 **Guerras e viradas:** Um deles seguiu protegendo o convento pela força do ensino; o outro reuniu seguidores renegados contra os não-feiticeiros.
 **Quedas e cicatrizes:** Pequenos santuários perderam alunos e a fé cega nos superiores rachou para sempre.
-**Figuras marcantes:** Satoru Gojo, Suguru Geto e velhos mestres das duas escolas.
+**Figuras marcantes:** Muneo Iwashita, Kazuma Fukuda e velhos mestres das duas escolas.
 **Legado hoje:** A divisão profunda entre reformadores jovens e conselheiros conservadores.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Star_Plasma_Vessel
 
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Hoje pequenas áreas fechadas desafiam qualquer barco despreparado enquanto jovens exorcistas correm contra o tempo para conter novos surtos.
 **Guerras e viradas:** Alianças raras com Sentinelas de Runeterra e clãs de selos reforçam as rondas perto da Fenda Rubra.
 **Quedas e cicatrizes:** Mercenários sem voto lucram vendendo proteção cara para vilas abandonadas pelos superiores.
-**Figuras marcantes:** Yuji, Megumi, Nobara, Yuta e os capitães de campo ainda de pé.
+**Figuras marcantes:** Haruki Endo, Kaito Taniguchi, Rina Ozawa, Takumi Ogawa e os capitães de campo ainda de pé.
 **Legado hoje:** Um equilíbrio tenso onde cada noite silenciosa já é comemorada como vitória.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Culling_Game

@@ -104,8 +104,9 @@ await t('CU-04 texto de mestre nunca vai para o texto público', () => {
 await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de cada ID', () => {
   const sanji = g(`UVP_CODEX_UNICO.buscar('Sanji cozinheiro', { topK: 3 })`);
   assert.equal(sanji[0].id, 'CAN-SANJI');
-  const mera = g(`UVP_CODEX_UNICO.buscar('Mera Mera no Mi', { cats: ['poderes'], topK: 3 })`);
-  assert.ok(mera.some(h => /Mera Mera/.test(h.nome)));
+  // Poder que ganhou nome próprio do jogo (versões originais); o ID não muda.
+  const poder = g(`UVP_CODEX_UNICO.buscar('Audiência da Balança Seca', { cats: ['poderes'], topK: 3 })`);
+  assert.ok(poder.some(h => h.id === 'JJ-036'));
   assert.ok(g(`UVP_CODEX_UNICO.buscar('Fenda Rubra verdade', { topK: 20 })`).every(h => !h.mestre), 'sem mestre por padrão');
   const lista = g(`UVP_CODEX_UNICO.listar({ cat: 'ilhas', mar: 'East Blue', pagina: 2, porPagina: 10 })`);
   assert.equal(lista.itens.length, 10);

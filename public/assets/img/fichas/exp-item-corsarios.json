@@ -17,7 +17,7 @@
   },
   {
     "id": "algemas-de-kairouseki-da-marinha",
-    "nome": "Algemas de Kairouseki da Marinha",
+    "nome": "Grilhões de Ardósia da Armada",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
     "aparencia": "Par grosso de algemas cinzentas foscas com rebites quadrados, corrente curta reforçada e fecho pesado sem enfeite. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "concha-dial-de-vento-guardado",
-    "nome": "Concha Dial de Vento Guardado",
+    "nome": "Ampola Celeste de Sopro",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
     "aparencia": "Concha branca em espiral perfeita, lisa na base e amarrada por tiras estreitas de couro claro com pequeno tampão de madeira. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "concha-dial-de-impacto-curto",
-    "nome": "Concha Dial de Impacto Curto",
+    "nome": "Fole de Recuo das Nuvens",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
     "aparencia": "Concha compacta de tons creme e âmbar escuro, envolta em faixas de pano grosso para proteger os dedos no disparo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "log-pose-de-uma-agulha",
-    "nome": "Log Pose de Uma Agulha",
+    "nome": "Bússola de Maré Simples",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
     "aparencia": "Pulseira de couro escuro segurando uma esfera de vidro límpido onde uma agulha fina de cobre repousa dentro de líquido claro. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "log-pose-de-tres-agulhas",
-    "nome": "Log Pose de Três Agulhas",
+    "nome": "Triângulo de Maré Brava",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
     "aparencia": "Caixa estreita de latão fosco presa ao pulso por duas fivelas, exibindo três esferas alinhadas com agulhas finas e móveis. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",

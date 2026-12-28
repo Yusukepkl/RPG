@@ -7,7 +7,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_LENDAS`
 **Rumor:** Todo novato ouve que um ferro silencioso esconde voz própria se o dono parar de mentir para si.
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
-[mestre] **Lore confirmada:** A Asauchi grava caráter, medo e teimosia até responder como espelho vivo da alma.
+[mestre] **Lore confirmada:** A Lâmina Branca de Novato grava caráter, medo e teimosia até responder como espelho vivo da alma.
 
 ## DOJ-LND-02 — A Guerra Antiga dos Arcos Brancos
 `mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_LENDAS`

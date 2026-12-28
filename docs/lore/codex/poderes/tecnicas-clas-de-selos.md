@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** Esvazia a reserva de chakra até o último fio e derruba o conjurador em exaustão profunda, exigindo muitos dias de repouso e vigia antes de voltar a segurar uma espada. Em madeira podre ou superfície instável batida pelo mar agitado, o traço cede e racha o convés debaixo dos próprios pés.
 **Contramedida:** Como a execução leva fôlegos seguidos e exige encostar ambas as mãos no ponto final, uma investida implacável ou salva concentrada de longe antes do último toque aborta o fechamento. Nenhum oponente isolado consegue arrancar o lacre depois de selado sem ajuda externa de mestres.
 **Assinatura em cena:** Um silêncio pesado engole os gritos do porto e até as gaivotas fogem do telhado quando um anel preto afunda na pedra com cheiro de ferro e ozônio frio. Pequenas plumas alvas brotam dos pulsos do escriba e somem quietas no ar parado.
-**Quem usa:** Mestres Uzumaki e Minato
+**Quem usa:** Mestres Uzumaki e Haruo Nishimura
 **Fonte:** naruto.fandom.com/wiki/Jutsu
 
 ## SEL-TEC-05 — Reflexo Trocado na Bruma
@@ -63,7 +63,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** A mente do conjurador pesa depressa quando tenta emaranhar vários marinheiros de uma vez, causando dor aguda atrás dos olhos e enjoo que lembra ressaca de temporal. Como exige foco contínuo, um tropeço ou golpe raspando na pele desmonta a cena.
 **Contramedida:** Socar as tábuas com força para sentir a vibração real da madeira, jogar água do mar no rosto ou ouvir o grito certeiro de alguém de fora da área quebra o circuito mental. Um usuário experiente em chakra também pode interromper o próprio fluxo e soltar um pulso curto para limpar a vista.
 **Assinatura em cena:** O mesmo cabeço enferrujado e a mesma poça oleosa passam a se repetir em fila torta enquanto o som das ondas parece distante e metálico. Quem observa de fora só vê o alvo suando frio e girando em volta de uma pilha vazia de cordas.
-**Quem usa:** Itachi e veteranos
+**Quem usa:** Tetsuo Kagawa e veteranos
 **Fonte:** naruto.fandom.com/wiki/Jutsu
 
 ## SEL-TEC-08 — Teatro da Lua Fria
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** Pede reserva firme de chakra e respeito ao contrato; se o invocador hesitar, tremer a voz ou demonstrar fraqueza, a criatura pode se recusar a morder ou sumir no meio da briga. Em convés muito apertado e cheio de caixotes baixos, o corpo longo atrapalha os próprios aliados tanto quanto os adversários.
 **Contramedida:** Chegar com tochas, óleo em chamas ou rajadas quentes empurra o animal para trás de imediato, pois o calor seco queima sua pele fina. Um golpe vertical bem medido logo atrás da cabeça ou interromper a mão do invocador antes do sangue encostar na madeira encerra a ameaça.
 **Assinatura em cena:** Um estalo grosso sacode as pranchas enquanto fumaça branca pesada rola e desaparece sem correr com o vento, revelando escamas úmidas e cheiro de chuva velha. O chiado frio raspa o ouvido de quem segura o remo antes mesmo de a cabeça surgir.
-**Quem usa:** Orochimaru e Kabuto
+**Quem usa:** Kyosuke Sawada e Isao Kuroiwa
 **Fonte:** naruto.fandom.com/wiki/Jutsu
 
 ## SEL-TEC-11 — Chamado da Lesma Médica
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** A cura suga o chakra do invocador em jorros constantes, esvaziando até reservas fundas quando os feridos são muitos e o embate se arrasta além de alguns minutos. Não devolve membros decepados nem levanta quem já perdeu o pulso antes do muco encostar.
 **Contramedida:** Atacar diretamente quem sustenta o vínculo ou isolá-lo com fumaça e disparos contínuos corta o fio que alimenta as cópias ao mesmo tempo. Separar o grupo ferido em botes distintos também impede a divisão rápida do muco curativo.
 **Assinatura em cena:** O ar fica fresco e limpo sobre a coberta ensanguentada enquanto pequenos flocos claros grudam nos cortes com umidade macia que não arde nem aperta. Um aroma suave de folha molhada substitui o cheiro ruim de ferrugem e pólvora queimada.
-**Quem usa:** Tsunade e Sakura
+**Quem usa:** Mieko Sakamoto e Kana Watanabe
 **Fonte:** naruto.fandom.com/wiki/Jutsu
 
 ## SEL-TEC-12 — Aliança dos Guardiões de Pacto
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** Cobra uma parcela esmagadora de chakra e deixa o invocador ofegante, quase sem força para firmar outro selo no mesmo dia. Em porão fechado, enseada rasa cheia de recifes ou convés frágil, o próprio peso da fera racha quilhas amigas e derruba mastros aliados.
 **Contramedida:** Como a abertura pede tempo de sangue, postura firme e área larga, atingir os braços do invocador ou tomar o pergaminho antes da palma encostar no piso cancela o chamado inteiro. Em águas sem fundo onde o bicho perde apoio, obrigá-lo a nadar sob fogo cruzado consome a aliança depressa.
 **Assinatura em cena:** Uma cortina densa de vapor alvo cobre o horizonte e evapora quieta no ar enquanto uma sombra descomunal desaba sobre a maré, erguendo ondas que jogam botes contra o cais. O estrondo grave bate no peito antes mesmo de o vulto sair da nuvem.
-**Quem usa:** Jiraiya e Naruto
+**Quem usa:** Goro Ishida e Naruto
 **Fonte:** naruto.fandom.com/wiki/Jutsu
 
 ## SEL-TEC-13 — Palma de Desvio Limpo
@@ -126,7 +126,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** Manter o giro cobra fôlego constante e drena chakra sem pausa, deixando a nuca e os joelhos pesados depois de poucos usos seguidos. A cúpula não resiste bem a marteladas verticais maciças nem a fogo ou gás que engolem o chão de fora a fora.
 **Contramedida:** Esperar o exato instante em que os pés param para retomar o equilíbrio entrega uma brecha franca para golpe direto no peito ou nas costelas. Um adversário paciente pode ainda lançar fumaça espessa antes de forçar o giro em falso e atacar de cima para baixo.
 **Assinatura em cena:** Um redemoinho claro risca as tábuas em círculo limpo e joga poeira, cavacos e água parada para fora num assobio contínuo. O ar em volta vibra azulado e deixa um cheiro frio de chuva batendo em pedra lisa antes de murchar de repente.
-**Quem usa:** Neji e veteranos Hyuga
+**Quem usa:** Ryohei Morita e veteranos Hyuga
 **Fonte:** naruto.fandom.com/wiki/Jutsu
 
 ## SEL-TEC-15 — Série de Toques nos Pontos
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** Em alto-mar fundo, longe de rocha, praia ou madeira bastante para servir de semente, a técnica morre antes de brotar um único galho. O esforço extremo suga quase toda a vitalidade e a reserva do mestre, que precisa se sentar com os braços pesados por um longo tempo depois do último estalo.
 **Contramedida:** Derramar óleo quente e sustentar fogo contínuo — o elemento que castiga a madeira e o crescimento vivo — abre corredor e quebra o cerco antes que os ramos engrossem. Puxar o combate para longe da ilha em águas profundas também tira do usuário a base necessária.
 **Assinatura em cena:** O piso range baixo como casco prestes a partir enquanto o ar enche de cheiro forte de seiva fresca e terra revirada no meio do sal. Em seguida, colunas de madeira áspera rompem as fendas sem dar tempo nem de soltar a âncora.
-**Quem usa:** Hashirama
+**Quem usa:** Noboru Morikawa
 **Fonte:** naruto.fandom.com/wiki/Jutsu
 
 ## SEL-TEC-21 — Fio Metálico de Desarme
@@ -216,5 +216,5 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `chakra`, organ
 **Custo e limite:** Exige treino longo entre dono e animal e fica vulnerável quando fumaça apimentada, peixe podre derramado ou vento cheio de salmoura atrapalham o faro do cão. Se o parceiro levar golpe duro primeiro, o ritmo da pinça cai e deixa o espadachim exposto no meio do convés.
 **Contramedida:** Erguer uma porta tombada, rede grossa ou qualquer barreira leve entre o guia e o cão corta a coordenação e transforma dois ataques num só fácil de ler. Jogar pó de pimenta ou piche quente no chão diante da investida também faz o animal perder o eixo na hora.
 **Assinatura em cena:** Um latido seco corta o estalar das velas enquanto um vulto baixo rasga a poeira da doca sem dar tempo de girar o ombro. Antes de o rastro se desfazer, o cheiro de sal e suor se mistura ao ar frio passando rápido atrás da nuca do alvo.
-**Quem usa:** Kakashi e clãs rastreadores
+**Quem usa:** Seiji Okada e clãs rastreadores
 **Fonte:** naruto.fandom.com/wiki/Jutsu

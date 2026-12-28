@@ -6,7 +6,7 @@
 - Feiticeiros contêm essa energia dentro do corpo para reforçar golpes, erguer barreiras e ativar uma **Técnica Inata** única gravada desde a infância.
 - Assinatura na prosa: cheiro de ferro na boca, sombra no lugar errado, lanterna que escurece sem vento e cansaço que pesa na alma.
 - **Votos Vinculantes (`Shibari`)** trocam risco e restrição por poder; `[adaptação]` quebrar o próprio voto desliga a técnica ligada a ele por um tempo.
-- **Lampejo Negro (`Kokusen`)** amplifica o golpe num microssegundo raro (ninguém usa à vontade); **Técnica Reversa** gera Energia Positiva para curar e destruir maldições.
+- **Lampejo Negro (`Clarão de Breu`)** amplifica o golpe num microssegundo raro (ninguém usa à vontade); **Técnica Reversa** gera Energia Positiva para curar e destruir maldições.
 - **Expansão de Domínio (`Ryōiki Tenkai`)** é o auge: ergue barreira com acerto garantido, mas gasta reserva colossal e esgota a técnica ao fechar.
 - `[adaptação]` Maldições são intocáveis a Chakra elemental, Logia sem Haki, Alquimia e aço comum; **Haki e Reiatsu** as vencem com vantagem.
 - **Restrição Celestial** de energia zero (apenas dois casos históricos) dá corpo de aço e ignora barreiras e a maioria dos domínios.
@@ -28,7 +28,7 @@ Duas leis regem o ofício: **Votos Vinculantes (`Shibari`)**, nos quais assumir 
 |---|---|---|---|
 | **Percepção e Resíduos** | Enxerga maldições, lê o fluxo alheio e segue rastros (`Zan'e`). | Lutadores velozes com energia baixa ou nula burlam a leitura de fluxo. | E–D |
 | **Reforço e Imbuição** | Endurece corpo e armas com energia amaldiçoada para ferir maldições. | Fluxo atrasado reduz impacto; energia excessiva de uma vez quebra arma comum (imbuição gradual cria Ferramenta Amaldiçoada). | E–A |
-| **Barreiras e Cortinas (`Tobari`)** | Isola ruas ou cais, oculta lutas de civis e impõe regras de passagem. | Expor o conjurador fora da cortina fortalece a casca ao aumentar o risco. | D–A |
+| **Barreiras e Cortinas (`Lona de Chumbo`)** | Isola ruas ou cais, oculta lutas de civis e impõe regras de passagem. | Expor o conjurador fora da cortina fortalece a casca ao aumentar o risco. | D–A |
 | **Shikigami e Corpos Amaldiçoados** | Invoca criaturas por talismãs ou anima marionetes com núcleos conscientes. | Depende da reserva e das regras próprias da invocação. | D–S |
 | **Técnica Inata** | Poder gravado no feiticeiro (pregos/boneco, sombras, ponto fraco 7:3, troca por palmas, cortes, espaço). | Única por pessoa; exige reserva contínua e condições da fórmula. | C–SSS |
 | **Votos Vinculantes (`Shibari`)** | Contratos consigo mesmo (horário, divulgar regras) ou com terceiros por mais saída/alcance. | Quebrar voto consigo tira o ganho; com terceiros cobra punição severa. `[adaptação]` Quebrar o próprio voto desliga a técnica ligada a ele por um tempo. | C–SS |
@@ -38,9 +38,9 @@ Duas leis regem o ofício: **Votos Vinculantes (`Shibari`)**, nos quais assumir 
 
 | Técnica / Ramo | O que faz | Custo e limite | Rank `[adaptação]` |
 |---|---|---|---|
-| **Lampejo Negro (`Kokusen`)** | Distorção espacial quando a energia acerta a um microssegundo do golpe físico, multiplicando o impacto e colocando o usuário "na zona". | **Ninguém usa à vontade**, nem os maiores mestres; eleva drasticamente a compreensão da energia após o primeiro acerto. | B–SSS |
-| **Técnicas Antidomínio** | Domínio Simples, Cesta de Vime Oca, Emoção da Flor Caída e Amplificação: neutralizam o acerto garantido de Domínios. | Novatos costumam depender de voto (ex.: não mover os pés); Amplificação desliga a técnica inata enquanto ativa. | B–S |
-| **Técnica Reversa (`Hanten Jutsushiki`)** | Multiplica energia negativa no cérebro para gerar **Energia Positiva**, curando carne/ossos/membros e desintegrando maldições ao toque. | Consumo altíssimo (especialmente repor sangue); raríssimos curam terceiros. Destruir a cabeça mata antes da cura; venenos e feridas na alma resistem. | A–SSS |
+| **Lampejo Negro (`Clarão de Breu`)** | Distorção espacial quando a energia acerta a um microssegundo do golpe físico, multiplicando o impacto e colocando o usuário "na zona". | **Ninguém usa à vontade**, nem os maiores mestres; eleva drasticamente a compreensão da energia após o primeiro acerto. | B–SSS |
+| **Técnicas Antidomínio** | Domínio Simples, Rede de Nós Fechados, Emoção da Flor Caída e Amplificação: neutralizam o acerto garantido de Domínios. | Novatos costumam depender de voto (ex.: não mover os pés); Amplificação desliga a técnica inata enquanto ativa. | B–S |
+| **Técnica Reversa (`Inversão do Pulso Limpo`)** | Multiplica energia negativa no cérebro para gerar **Energia Positiva**, curando carne/ossos/membros e desintegrando maldições ao toque. | Consumo altíssimo (especialmente repor sangue); raríssimos curam terceiros. Destruir a cabeça mata antes da cura; venenos e feridas na alma resistem. | A–SSS |
 | **Reversão de Técnica** | Injeta Energia Positiva na Técnica Inata para gerar o efeito oposto. | Exige Técnica Reversa dominada e gasto dobrado. | S–SSS |
 | **Expansão de Domínio (`Ryōiki Tenkai`)** | Projeta o domínio interior numa barreira com **acerto garantido** (`Hitchū Hissatsu`) e técnica amplificada. | Quase ninguém abre mais de uma vez ao dia; esgota a técnica inata ao fechar; casca reforçada por dentro fica mais frágil por fora. | S–SSS |
 | **Domínio de Barreira Aberta** | Expande o domínio no ar sem casca fechada, dando rota de fuga em troca de alcance imenso. | Feito raríssimo (apenas dois usuários conhecidos na wiki). | SSS |
@@ -62,9 +62,9 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 - **Feiticeiros são minoria absoluta:** quase todo humano vaza energia, mas nascer com volume para enxergar maldições e moldar feitiçaria é muito raro.
 - **Teto inato:** a reserva vem do talento e do sangue, não da intensidade da raiva; a técnica inata compõe cerca de quatro quintos do potencial, e muitos nascem sem nenhuma, dependendo de reforço, barreiras, votos e ferramentas.
 - **Traços especiais:** casos raríssimos nascem com energia de textura áspera ou eletrificada, difícil de bloquear com reforço comum.
-- **Restrição Celestial (`Ten'yo Jubaku`):** voto de nascimento irremovível. Ter **zero absoluto** de energia em troca de corpo de aço, sentidos aguçados e invisibilidade a barreiras/domínios tem **apenas dois registros históricos** (Toji Fushiguro e Maki Zenin). O inverso (corpo gravemente debilitado por alcance imenso) é igualmente raro.
+- **Restrição Celestial (`Ten'yo Jubaku`):** voto de nascimento irremovível. Ter **zero absoluto** de energia em troca de corpo de aço, sentidos aguçados e invisibilidade a barreiras/domínios tem **apenas dois registros históricos** (Daisuke Taniguchi e Ayumi Hasegawa). O inverso (corpo gravemente debilitado por alcance imenso) é igualmente raro.
 - **Técnica Reversa e Domínio:** curar terceiros com Energia Positiva tem apenas três usuários vivos na wiki; a maioria dos veteranos nunca completa um Domínio letal; abrir mais de uma vez ao dia ou usar barreira aberta pertence ao rank SSS.
-- **Relíquias:** maldições de medos coletivos e objetos indestrutíveis (como os dedos de Ryomen Sukuna) são ameaças de Grand Line, Novo Mundo e Inferno.
+- **Relíquias:** maldições de medos coletivos e objetos indestrutíveis (como os dedos de Reizan) são ameaças de Grand Line, Novo Mundo e Inferno.
 
 ## Quem afeta quem — Maldições, Barreiras e Anulações
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Jujutsu Kaisen Wiki:
@@ -80,24 +80,24 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Nobara Kugisaki | Combatente/Duelista | Energia Amaldiçoada (est. 2) | C | West Blue | Estudante de interior; martelo, pregos e boneco de palha. |
-| Panda | Combatente/Brutamontes | — (corpo amaldiçoado) | C | West Blue | Corpo feito por feitiçaria que pensa e sente. |
-| Yuji Itadori | Combatente/Lutador | Energia Amaldiçoada (est. 3) | B | Grand Line | Jovem forte demais que carrega um rei amaldiçoado dentro de si. |
-| Megumi Fushiguro | Especialista/Invocador | Energia Amaldiçoada (est. 3, sombras) | B | Grand Line | Invoca feras de sombra; sério e protetor. |
-| Kento Nanami | Combatente/Duelista | Energia Amaldiçoada (est. 4) | A | Grand Line | Ex-funcionário de escritório; luta por hora marcada. |
-| Aoi Todo | Combatente/Lutador | Energia Amaldiçoada (est. 4) | A | Grand Line | Lutador excêntrico que troca de lugar com um bater de palmas. |
-| Maki Zenin | Combatente/Lanceira | — (restrição celestial) | A | Grand Line | Nasceu sem energia; compensa com corpo e armas amaldiçoadas. |
-| Mahito | Combatente (maldição) | Energia Amaldiçoada (est. 4) | S | Grand Line | Maldição que remodela a carne de quem toca. |
-| Toji Fushiguro | Vigia/Caçador | — (restrição celestial) | S | Grand Line | Assassino de aluguel sem energia, que caça feiticeiros. |
+| Rina Ozawa | Combatente/Duelista | Energia Amaldiçoada (est. 2) | C | West Blue | Estudante de interior; martelo, pregos e boneco de palha. |
+| Gorobei | Combatente/Brutamontes | — (corpo amaldiçoado) | C | West Blue | Corpo feito por feitiçaria que pensa e sente. |
+| Haruki Endo | Combatente/Lutador | Energia Amaldiçoada (est. 3) | B | Grand Line | Jovem forte demais que carrega um rei amaldiçoado dentro de si. |
+| Kaito Taniguchi | Especialista/Invocador | Energia Amaldiçoada (est. 3, sombras) | B | Grand Line | Invoca feras de sombra; sério e protetor. |
+| Saburo Arai | Combatente/Duelista | Energia Amaldiçoada (est. 4) | A | Grand Line | Ex-funcionário de escritório; luta por hora marcada. |
+| Tadashi Honma | Combatente/Lutador | Energia Amaldiçoada (est. 4) | A | Grand Line | Lutador excêntrico que troca de lugar com um bater de palmas. |
+| Ayumi Hasegawa | Combatente/Lanceira | — (restrição celestial) | A | Grand Line | Nasceu sem energia; compensa com corpo e armas amaldiçoadas. |
+| Torquês | Combatente (maldição) | Energia Amaldiçoada (est. 4) | S | Grand Line | Maldição que remodela a carne de quem toca. |
+| Daisuke Taniguchi | Vigia/Caçador | — (restrição celestial) | S | Grand Line | Assassino de aluguel sem energia, que caça feiticeiros. |
 
 ## Personagens — Novo Mundo e Inferno
 Figuras de topo da cultura amaldiçoada (fora da região-base, só por evento raro com motivo próprio):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Yuta Okkotsu | Combatente/Espadachim | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Feiticeiro de reserva enorme, assombrado por uma amiga. |
-| Satoru Gojo | Especialista/Professor | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | O feiticeiro mais forte; ninguém consegue tocá-lo. |
-| Ryomen Sukuna | — (maldição) | Energia Amaldiçoada (est. 5) | SSS | Inferno (selado) | Rei das maldições; corpo selado no Inferno e dedos espalhados pelo mundo. |
+| Takumi Ogawa | Combatente/Espadachim | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Feiticeiro de reserva enorme, assombrado por uma amiga. |
+| Muneo Iwashita | Especialista/Professor | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | O feiticeiro mais forte; ninguém consegue tocá-lo. |
+| Reizan | — (maldição) | Energia Amaldiçoada (est. 5) | SSS | Inferno (selado) | Rei das maldições; corpo selado no Inferno e dedos espalhados pelo mundo. |
 
 ## Síntese cultural, costumes e zonas — Conventos de Barreiras
 Nos portos fechados do West Blue e nas ilhas próximas ao Portal do Inferno, os Conventos de Barreiras tratam o silêncio noturno como questão de sobrevivência. Quando o sino de cobre toca ao pôr do sol, janelas recebem tiras de papel encerado, barracas fecham sem discussão e pescadores caminham em duplas sem gritar nomes sobre a água parada.

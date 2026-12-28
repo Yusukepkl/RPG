@@ -18,15 +18,15 @@
 
 ## fruta-zushi-zushi-no-mi — Zushi Zushi no Mi
 `tipo: Paramecia · tier: SS · preço: 3100000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":16,"name":"Zushi Zushi no Mi","type":"Paramecia","tier":"SS","origin":"Canônica","owner":"Fujitora (usuário original)","status":"Com usuário","bmPrice":3100000000,"rarity":"Extremamente rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":16,"name":"Zushi Zushi no Mi","type":"Paramecia","tier":"SS","origin":"Canônica","owner":"Joaquim Rangel (usuário original)","status":"Com usuário","bmPrice":3100000000,"rarity":"Extremamente rara"} -->
 
 ## fruta-hana-hana-no-mi — Hana Hana no Mi
 `tipo: Paramecia · tier: A · preço: 850000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":17,"name":"Hana Hana no Mi","type":"Paramecia","tier":"A","origin":"Canônica","owner":"Nico Robin (usuário original)","status":"Com usuário","bmPrice":850000000,"rarity":"Rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":17,"name":"Hana Hana no Mi","type":"Paramecia","tier":"A","origin":"Canônica","owner":"Amália Silveira (usuário original)","status":"Com usuário","bmPrice":850000000,"rarity":"Rara"} -->
 
 ## fruta-bara-bara-no-mi — Bara Bara no Mi
 `tipo: Paramecia · tier: B · preço: 400000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":18,"name":"Bara Bara no Mi","type":"Paramecia","tier":"B","origin":"Canônica","owner":"Buggy (usuário original)","status":"Com usuário","bmPrice":400000000,"rarity":"Rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":18,"name":"Bara Bara no Mi","type":"Paramecia","tier":"B","origin":"Canônica","owner":"Félix Palheta (usuário original)","status":"Com usuário","bmPrice":400000000,"rarity":"Rara"} -->
 
 ## fruta-bari-bari-no-mi — Bari Bari no Mi
 `tipo: Paramecia · tier: S · preço: 1500000000 · coleção: FRUITS_CATALOG`
@@ -42,7 +42,7 @@
 
 ## fruta-yomi-yomi-no-mi — Yomi Yomi no Mi
 `tipo: Paramecia · tier: A · preço: 750000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":23,"name":"Yomi Yomi no Mi","type":"Paramecia","tier":"A","origin":"Canônica","owner":"Brook (usuário original)","status":"Com usuário","bmPrice":750000000,"rarity":"Rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":23,"name":"Yomi Yomi no Mi","type":"Paramecia","tier":"A","origin":"Canônica","owner":"Valério Figueiredo (usuário original)","status":"Com usuário","bmPrice":750000000,"rarity":"Rara"} -->
 
 ## fruta-suke-suke-no-mi — Suke Suke no Mi
 `tipo: Paramecia · tier: A · preço: 1100000000 · coleção: FRUITS_CATALOG`
@@ -79,11 +79,11 @@
 
 ## fruta-bara-bara-no-mi-divisao — Bara Bara no Mi (Divisão)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Divide o corpo em pedaços imunes a cortes. (Cânone: Buggy). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Divide o corpo em pedaços imunes a cortes. (Cânone: Félix Palheta). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
 **Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
 **traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":239,"name":"Bara Bara no Mi (Divisão)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Buggy","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":239,"name":"Bara Bara no Mi (Divisão)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Félix Palheta","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-sube-sube-no-mi-liso — Sube Sube no Mi (Liso)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -111,11 +111,11 @@
 
 ## fruta-hana-hana-no-mi-flor — Hana Hana no Mi (Flor)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Faz partes do corpo brotarem em superfícies à vista. (Cânone: Nico Robin). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Faz partes do corpo brotarem em superfícies à vista. (Cânone: Amália Silveira). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
 **Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
 **traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":243,"name":"Hana Hana no Mi (Flor)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Nico Robin","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":243,"name":"Hana Hana no Mi (Flor)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Amália Silveira","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-doru-doru-no-mi-cera — Doru Doru no Mi (Cera)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -165,13 +165,13 @@
 **traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":249,"name":"Ori Ori no Mi (Jaula)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Hina","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
-## fruta-bane-bane-no-mi-mola — Bane Bane no Mi (Mola)
+## fruta-bane-bane-no-mi-mola — Ramiro Manilha Ramiro Manilha no Mi (Mola)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
 **Descrição:** Transforma membros em molas de alta propulsão. (Cânone: Bellamy). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
 **Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
 **traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":250,"name":"Bane Bane no Mi (Mola)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Bellamy","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":250,"name":"Ramiro Manilha Ramiro Manilha no Mi (Mola)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Bellamy","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-noro-noro-no-mi-lentidao — Noro Noro no Mi (Lentidão)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -223,11 +223,11 @@
 
 ## fruta-yomi-yomi-no-mi-ressurreicao — Yomi Yomi no Mi (Ressurreição)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Segunda vida e poder sobre o frio do submundo. (Cânone: Brook). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Segunda vida e poder sobre o frio do submundo. (Cânone: Valério Figueiredo). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
 **Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
 **traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":257,"name":"Yomi Yomi no Mi (Ressurreição)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Brook","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":257,"name":"Yomi Yomi no Mi (Ressurreição)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Valério Figueiredo","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-kage-kage-no-mi-sombra — Kage Kage no Mi (Sombra)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -239,11 +239,11 @@
 
 ## fruta-horo-horo-no-mi-fantasma — Horo Horo no Mi (Fantasma)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Fantasmas negativos que drenam vontade de lutar. (Cânone: Perona). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Fantasmas negativos que drenam vontade de lutar. (Cânone: Júlia Pinheiro). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
 **Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
 **traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":259,"name":"Horo Horo no Mi (Fantasma)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Perona","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":259,"name":"Horo Horo no Mi (Fantasma)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Júlia Pinheiro","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-suke-suke-no-mi-invisibilidade — Suke Suke no Mi (Invisibilidade)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -271,11 +271,11 @@
 
 ## fruta-jiki-jiki-no-mi-magnetismo — Jiki Jiki no Mi (Magnetismo)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Atrai e repele grandes massas metálicas. (Cânone: Eustass Kid). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Atrai e repele grandes massas metálicas. (Cânone: Cássio Ventura). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
 **Descrição (2):** Peça funcional (Paramecia) com acabamento gasto pelo tempo, mas estrutura preservada.
 **traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":263,"name":"Jiki Jiki no Mi (Magnetismo)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Eustass Kid","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":263,"name":"Jiki Jiki no Mi (Magnetismo)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Cássio Ventura","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-doku-doku-no-mi-veneno — Doku Doku no Mi (Veneno)
 `tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -455,11 +455,11 @@
 
 ## fruta-zushi-zushi-no-mi-gravidade — Zushi Zushi no Mi (Gravidade)
 `tipo: Paramecia · tier: A · preço: 690000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Invoca gravidade esmagadora e meteoros. (Cânone: Issho (Fujitora)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Invoca gravidade esmagadora e meteoros. (Cânone: Joaquim Rangel (Joaquim Rangel)). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
 **Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
 **traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":286,"name":"Zushi Zushi no Mi (Gravidade)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Issho (Fujitora)","price":690000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":286,"name":"Zushi Zushi no Mi (Gravidade)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Joaquim Rangel (Joaquim Rangel)","price":690000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-soru-soru-no-mi-alma — Soru Soru no Mi (Alma)
 `tipo: Paramecia · tier: A · preço: 695000000 · coleção: FRUITS_CATALOG`
@@ -469,13 +469,13 @@
 **traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":287,"name":"Soru Soru no Mi (Alma)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Charlotte Linlin (Big Mom)","price":695000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
-## fruta-mochi-mochi-no-mi-mochi — Mochi Mochi no Mi (Mochi)
+## fruta-mochi-mochi-no-mi-mochi — Polpa da Massa Pesada (Mochi)
 `tipo: Paramecia · tier: A · preço: 700000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Paramecia especial maleável como Logia. (Cânone: Charlotte Katakuri). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Paramecia especial maleável como Logia. (Cânone: Rodolfo Viana). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
 **Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
 **traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":288,"name":"Mochi Mochi no Mi (Mochi)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Charlotte Katakuri","price":700000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":288,"name":"Polpa da Massa Pesada (Mochi)","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Rodolfo Viana","price":700000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-pero-pero-no-mi-doce — Pero Pero no Mi (Doce)
 `tipo: Paramecia · tier: A · preço: 705000000 · coleção: FRUITS_CATALOG`

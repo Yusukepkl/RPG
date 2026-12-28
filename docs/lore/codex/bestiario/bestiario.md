@@ -362,7 +362,7 @@
 <!-- dados: {"_col":"BESTIARY_CATALOG_60","_ord":41,"id":"bst-42","name":"Drone-Bússola de Maré","family":"Constructos Antigos","sea":"Grand Line","biome":"oceano","tier":"C","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada","ecology":"Ativada quando o vento sopra de leste.","warningSigns":"§Sinais de alerta","weakness":"Rede de captura leve sem dano.","lootRisk":"§lootRisk","eraRef":"era-02","seen":false} -->
 
 ## bst-43 — Sentinela de Farol Zero
-`família: Constructos Antigos · mar: Grand Line · bioma: fortificada · tier: S · era: era-02 · coleção: BESTIARY_CATALOG_60`
+`original: sim · família: Constructos Antigos · mar: Grand Line · bioma: fortificada · tier: S · era: era-02 · coleção: BESTIARY_CATALOG_60`
 **Rumor:** Uma coluna de bronze mexe o ombro sozinha e cospe jato de ar capaz de jogar gente para fora da murada.
 **Lore confirmada:** Guarda antigo dos laboratórios do fundo, feito para proteger planta e instrumento que nenhum estaleiro atual sabe refazer.
 **Ecologia:** Dorme quieto até sentir fonte forte de energia chegando perto da pedra.
@@ -420,7 +420,7 @@
 <!-- dados: {"_col":"BESTIARY_CATALOG_60","_ord":48,"id":"bst-49","name":"Guardião da Manopla","family":"Constructos Antigos","sea":"Grand Line","biome":"ruinas","tier":"SS","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada","ecology":"§Ecologia","warningSigns":"§Sinais de alerta","weakness":"§Fraqueza","lootRisk":"§lootRisk","eraRef":"era-02","seen":false} -->
 
 ## bst-50 — Arca-Sentinela Silenciosa
-`família: Constructos Antigos · mar: Novo Mundo · bioma: flutuante · tier: SSS · era: era-02 · coleção: BESTIARY_CATALOG_60`
+`original: sim · família: Constructos Antigos · mar: Novo Mundo · bioma: flutuante · tier: SSS · era: era-02 · coleção: BESTIARY_CATALOG_60`
 **Rumor:** Marujo jura ter visto um casco preto parado acima das nuvens de tempestade, sem flâmula nem farol aceso.
 **Lore confirmada:** Fortaleza que navega sozinha e calou desde a queda do Grande Relógio; metade dos velhos de porto trata como conversa de rum.
 **Ecologia:** Vaga em deriva alta, fora do alcance de qualquer luneta de convés baixo.

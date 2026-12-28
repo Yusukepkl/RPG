@@ -1,7 +1,7 @@
 [
   {
     "id": "sakura-haruno",
-    "nome": "Sakura Haruno",
+    "nome": "Kana Watanabe",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem adulta de pele clara, olhos verdes firmes e cabelo rosa curto liso com franja presa atrás da orelha por bandana escura. Veste túnica vermelha sem mangas sobre calça escura de viagem, luvas pretas simples e bolsa médica na cintura diante de um jardim calmo de cedros sob manhã limpa.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "tsunade",
-    "nome": "Tsunade",
+    "nome": "Mieko Sakamoto",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Mulher alta de pele clara, cabelo loiro longo preso em dois rabos-de-cavalo baixos, olhos âmbar e pequena marca escura em losango na testa. Veste quimono cinza curto com faixa larga escura sob casaco verde comprido aberto nos ombros, apoiando uma mão no balcão de madeira ao lado de duas taças.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "minato-namikaze",
-    "nome": "Minato Namikaze",
+    "nome": "Haruo Nishimura",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem esguio de pele clara, cabelo loiro espetado com mechas longas dos lados, olhos azuis serenos e sorriso tranquilo. Veste colete verde escuro sobre uniforme naval escuro e capa branca longa marcada por chamas vermelhas na barra, segurando uma kunai de três pontas diante de muralhas de pedra ao entardecer.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "hashirama-senju",
-    "nome": "Hashirama Senju",
+    "nome": "Noboru Morikawa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e robusto de pele bronzeada clara, cabelo preto muito longo liso e olhar acolhedor cheio de calma. Veste armadura tradicional vermelha escura sobre roupa simples negra com ombreiras largas e protetor de testa metálico, apoiando a mão aberta sobre um parapeito de madeira cercado por cedros altos.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "tobirama-senju",
-    "nome": "Tobirama Senju",
+    "nome": "Satoshi Morikawa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto de pele clara, cabelo branco curto espetado, olhos vermelhos severos e três marcas finas no rosto. Veste armadura azul-escura com gola alta de pelo claro sobre traje simples escuro, postura rígida e olhar vigilante junto a uma ponte de pedra molhada sob céu cinzento de inverno.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "madara-uchiha",
-    "nome": "Madara Uchiha",
+    "nome": "Hideki Kagawa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto de pele clara, cabelo preto volumoso e comprido cobrindo parte da testa e olhar intenso frio. Veste armadura vermelha antiga gasta sobre traje escuro de gola alta com leque grande de guerra apoiado nas costas, encarando o horizonte cinzento de um penhasco alto com vento forte.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "obito-uchiha",
-    "nome": "Obito Uchiha",
+    "nome": "Masaru Kagawa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem de porte médio com pele clara, cabelo preto curto espetado e metade do rosto marcada por cicatrizes antigas. Veste manto escuro largo com nuvens discretas ou capa de viagem simples, apoiando uma mão sobre o corrimão de ferro molhado sob chuva fina e luz alaranjada distante.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "pain-nagato",
-    "nome": "Pain (Nagato)",
+    "nome": "Eizo Tsuchiya",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e magro de pele clara, cabelo laranja curto espetado, olhos claros em anéis concêntricos e pequenos pinos metálicos discretos no rosto. Veste manto preto comprido de gola alta com nuvens vermelhas bordadas e sandálias escuras, parado no topo de torre cinza sob chuva contínua.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "konan",
-    "nome": "Konan",
+    "nome": "Noriko Araki",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Mulher alta de pele clara, cabelo azul-claro curto preso com pequena flor dobrada de papel branco e olhos âmbar serenos. Veste capa escura longa de gola alta com detalhes discretos vermelhos, mantendo braços quietos junto ao corpo sob garoa densa e torres cinzentas iluminadas ao longe.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "deidara",
-    "nome": "Deidara",
+    "nome": "Kenjirou Matsuda",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem esguio de pele clara, cabelo loiro muito comprido com franja cobrindo um dos olhos e pequeno monóculo metálico preso à testa. Veste capa escura comprida de viagem e bolsa larga de couro cheia de argila clara, sorrindo com arrogância diante de rochas vermelhas sob vento seco.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "sasori",
-    "nome": "Sasori",
+    "nome": "Shunpei Fujimoto",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem baixo de pele muito clara, cabelo vermelho curto liso e olhar calmo vazio quase imóvel. Veste túnica escura comprida com gola fechada e faixa discreta na cintura, apoiando os dedos finos sobre uma pequena junta de madeira envernizada dentro de oficina silenciosa em penumbra seca.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "killer-b",
-    "nome": "Killer B",
+    "nome": "Dário Santana",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e musculoso de pele negra, cabelo branco curto espetado, cavanhaque fino e óculos escuros ovais cobrindo os olhos. Veste uniforme branco da Nuvem sem mangas com cachecol vermelho claro e sete espadas presas nas costas por tiras cruzadas diante de penhascos iluminados pelo sol.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "a-quarto-raikage",
-    "nome": "A (Quarto Raikage)",
+    "nome": "Raimundo Santana",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem enorme e muito musculoso de pele negra, cabelo loiro curto penteado para trás, bigode cheio e olhar duro. Veste casaco branco de líder aberto sobre peito largo, cinturão dourado simples e braceletes pesados de metal escuro em frente a uma fortaleza branca sobre nuvens altas.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "mei-terumi",
-    "nome": "Mei Terumi",
+    "nome": "Fumika Shimizu",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Mulher alta de pele clara, olhos verdes serenos e longo cabelo ruivo-escuro preso em rabo-de-cavalo lateral com duas mechas soltas. Veste vestido longo azul-escuro com fenda discreta de viagem sob capa branca leve de líder, apoiada num corrimão molhado sob a bruma fria do cais.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "onoki",
-    "nome": "Onoki",
+    "nome": "Jubei Nagashima",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Senhor bem baixo de pele clara enrugada, barba branca pontuda, sobrancelhas grossas, nariz redondo e mãos calejadas apoiadas na lombar. Veste traje vermelho e verde da Pedra com gorro de tecido simples diante de muralhas pesadas de pedra avermelhada sob céu limpo.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "neji-hyuga",
-    "nome": "Neji Hyuga",
+    "nome": "Ryohei Morita",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem adulto esguio de pele clara, olhos perolados claros sem pupila marcada e longo cabelo castanho liso preso baixo nas costas. Veste túnica branca simples de mangas largas com calça cinzenta escura e sandálias de pano, em postura serena de guarda num pátio de madeira limpa.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "temari",
-    "nome": "Temari",
+    "nome": "Layla Darwish",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem adulta alta de pele clara, olhos verdes firmes e cabelo loiro claro preso em quatro pequenas marias-chiquinhas altas. Veste quimono escuro curto de viagem com faixa vermelha larga na cintura e carrega um enorme leque dobrável preso às costas sob céu claro seco do deserto.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "kabuto-yakushi",
-    "nome": "Kabuto Yakushi",
+    "nome": "Isao Kuroiwa",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem jovem de pele clara, cabelo cinza-prateado curto preso atrás, olhos escuros calmos e óculos redondos de aro simples. Veste túnica roxa discreta com gola alta sobre camisa clara e luvas finas, empurrando a armação no nariz diante de corredores úmidos de pedra iluminados por fungos claros.",

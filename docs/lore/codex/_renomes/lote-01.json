@@ -3,23 +3,36 @@
   "nomes": {
     "CAN-KITTY-PRYDE": {
       "nome": "Catarina Prado",
-      "trocar": ["Kitty", "Pryde"]
+      "trocar": [
+        "Kitty",
+        "Pryde"
+      ],
+      "antigo": "Kitty Pryde"
     },
     "CAN-CICLOPE-SCOTT-SUMMERS": {
       "nome": "Arnaldo Bastos",
-      "trocar": ["Scott Summers"]
+      "trocar": [
+        "Scott Summers"
+      ],
+      "antigo": "Ciclope (Scott Summers)"
     },
     "CAN-NOTURNO-KURT-WAGNER": {
       "nome": "Benito Salgado",
-      "trocar": ["Kurt Wagner", "Wagner"]
+      "trocar": [
+        "Kurt Wagner",
+        "Wagner"
+      ],
+      "antigo": "Noturno (Kurt Wagner)"
     },
     "CAN-COLOSSUS": {
       "nome": "Olegário Bicalho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Colossus"
     },
     "CAN-GAMBIT": {
       "nome": "Caetano Duarte",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gambit"
     },
     "CAN-MISTICA": {
       "nome": "Celeste Queiroz",
@@ -31,11 +44,17 @@
     },
     "CAN-TEMPESTADE-ORORO": {
       "nome": "Iara Fontes",
-      "trocar": ["Ororo"]
+      "trocar": [
+        "Ororo"
+      ],
+      "antigo": "Tempestade (Ororo)"
     },
     "CAN-LOGAN-WOLVERINE": {
       "nome": "Bento Arruda",
-      "trocar": ["Wolverine"]
+      "trocar": [
+        "Wolverine"
+      ],
+      "antigo": "Logan (Wolverine)"
     },
     "CAN-JEAN-GREY": {
       "nome": "Verônica Paes",
@@ -43,163 +62,282 @@
     },
     "CAN-CHARLES-XAVIER": {
       "nome": "Afonso Medeiros",
-      "trocar": ["Charles"]
+      "trocar": [
+        "Charles"
+      ],
+      "antigo": "Charles Xavier"
     },
     "CAN-MAGNETO": {
       "nome": "Salomão Peixoto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Magneto"
     },
     "ATO-CAN-moira-mactaggert": {
       "nome": "Mônica Couto",
-      "trocar": ["Moira", "MacTaggert"]
+      "trocar": [
+        "Moira",
+        "MacTaggert"
+      ],
+      "antigo": "Moira MacTaggert"
     },
     "ATO-CAN-fera-hank-mccoy": {
       "nome": "Teodoro Pimenta",
-      "trocar": ["Hank McCoy", "McCoy"]
+      "trocar": [
+        "Hank McCoy",
+        "McCoy"
+      ],
+      "antigo": "Fera (Hank McCoy)"
     },
     "ATO-CAN-anjo-warren": {
       "nome": "Lauro Camargo",
-      "trocar": ["Warren Worthington", "Worthington"]
+      "trocar": [
+        "Warren Worthington",
+        "Worthington"
+      ],
+      "antigo": "Anjo (Warren Worthington)"
     },
     "ATO-CAN-psylocke-betsy": {
       "nome": "Soraya Brandão",
-      "trocar": ["Psylocke", "Betsy Braddock", "Braddock"]
+      "trocar": [
+        "Psylocke",
+        "Betsy Braddock",
+        "Braddock"
+      ],
+      "antigo": "Psylocke (Betsy Braddock)"
     },
     "ATO-CAN-cable-nathan": {
       "nome": "Válter Furtado",
-      "trocar": ["Cable", "Nathan Summers"]
+      "trocar": [
+        "Cable",
+        "Nathan Summers"
+      ],
+      "antigo": "Cable (Nathan Summers)"
     },
     "ATO-CAN-bishop-lucas": {
       "nome": "Ezequiel Paiva",
-      "trocar": ["Bishop", "Lucas Bishop"]
+      "trocar": [
+        "Bishop",
+        "Lucas Bishop"
+      ],
+      "antigo": "Bishop (Lucas Bishop)"
     },
     "ATO-CAN-emma-frost": {
       "nome": "Cláudia Diniz",
-      "trocar": ["Emma"]
+      "trocar": [
+        "Emma"
+      ],
+      "antigo": "Emma Frost"
     },
     "ATO-CAN-apocalipse-en-sabah": {
       "nome": "Balthazar Sampaio",
-      "trocar": ["Apocalipse", "En Sabah Nur"]
+      "trocar": [
+        "Apocalipse",
+        "En Sabah Nur"
+      ],
+      "antigo": "Apocalipse (En Sabah Nur)"
     },
     "ATO-CAN-senhor-sinistro": {
       "nome": "Gaspar Tavares",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Senhor Sinistro"
     },
     "ATO-CAN-juggernaut-cain": {
       "nome": "Rômulo Bezerra",
-      "trocar": ["Juggernaut", "Cain Marko"]
+      "trocar": [
+        "Juggernaut",
+        "Cain Marko"
+      ],
+      "antigo": "Juggernaut (Cain Marko)"
     },
     "ATO-CAN-banshee-sean": {
       "nome": "Galdino Moraes",
-      "trocar": ["Sean Cassidy", "Cassidy"]
+      "trocar": [
+        "Sean Cassidy",
+        "Cassidy"
+      ],
+      "antigo": "Banshee (Sean Cassidy)"
     },
     "ATO-CAN-magia-illyana": {
       "nome": "Lívia Bicalho",
-      "trocar": ["Illyana Rasputin", "Illyana", "Magik"]
+      "trocar": [
+        "Illyana Rasputin",
+        "Illyana",
+        "Magik"
+      ],
+      "antigo": "Magia (Illyana Rasputin)"
     },
     "ATO-CAN-dazzler-alison": {
       "nome": "Mirela Salles",
-      "trocar": ["Dazzler", "Alison Blaire", "Blaire"]
+      "trocar": [
+        "Dazzler",
+        "Alison Blaire",
+        "Blaire"
+      ],
+      "antigo": "Dazzler (Alison Blaire)"
     },
     "ATO-CAN-polaris-lorna": {
       "nome": "Estela Peixoto",
-      "trocar": ["Polaris", "Lorna Dane"]
+      "trocar": [
+        "Polaris",
+        "Lorna Dane"
+      ],
+      "antigo": "Polaris (Lorna Dane)"
     },
     "ATO-CAN-havok-alex": {
       "nome": "Murilo Bastos",
-      "trocar": ["Havok", "Alex Summers"]
+      "trocar": [
+        "Havok",
+        "Alex Summers"
+      ],
+      "antigo": "Havok (Alex Summers)"
     },
     "ATO-CAN-forge": {
       "nome": "Nélson Barreto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Forge"
     },
     "ATO-CAN-toad-mortimer": {
       "nome": "Cícero Guedes",
-      "trocar": ["Mortimer Toynbee", "Toynbee"]
+      "trocar": [
+        "Mortimer Toynbee",
+        "Toynbee"
+      ],
+      "antigo": "Toad (Mortimer Toynbee)"
     },
     "ATO-CAN-pyro-st-john": {
       "nome": "Otávio Mendonça",
-      "trocar": ["Pyro", "Allerdyce"]
+      "trocar": [
+        "Pyro",
+        "Allerdyce"
+      ],
+      "antigo": "Pyro (St. John Allerdyce)"
     },
     "CAN-KONOHAMARU-SARUTOBI": {
       "nome": "Taro Kinoshita",
-      "trocar": ["Konohamaru"]
+      "trocar": [
+        "Konohamaru"
+      ],
+      "antigo": "Konohamaru Sarutobi"
     },
     "CAN-HAKU": {
       "nome": "Hanae Tanabe",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Haku"
     },
     "CAN-ZABUZA-MOMOCHI": {
       "nome": "Genji Sakuma",
-      "trocar": ["Zabuza", "Momochi"]
+      "trocar": [
+        "Zabuza",
+        "Momochi"
+      ],
+      "antigo": "Zabuza Momochi"
     },
     "CAN-IRUKA-UMINO": {
       "nome": "Fumio Nakano",
-      "trocar": ["Umino"]
+      "trocar": [
+        "Umino"
+      ],
+      "antigo": "Iruka Umino"
     },
     "CAN-HINATA-HYUGA": {
       "nome": "Yumi Morita",
-      "trocar": ["Hinata"]
+      "trocar": [
+        "Hinata"
+      ],
+      "antigo": "Hinata Hyuga"
     },
     "CAN-ROCK-LEE": {
       "nome": "Koji Hayakawa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rock Lee"
     },
     "CAN-SHIKAMARU-NARA": {
       "nome": "Renzo Shimada",
-      "trocar": ["Shikamaru"]
+      "trocar": [
+        "Shikamaru"
+      ],
+      "antigo": "Shikamaru Nara"
     },
     "CAN-KAKASHI-HATAKE": {
       "nome": "Seiji Okada",
-      "trocar": ["Kakashi", "Hatake"]
+      "trocar": [
+        "Kakashi",
+        "Hatake"
+      ],
+      "antigo": "Kakashi Hatake"
     },
     "CAN-MIGHT-GUY": {
       "nome": "Takeshi Oshiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Might Guy"
     },
     "CAN-GAARA": {
       "nome": "Nabil Darwish",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gaara"
     },
     "CAN-KISAME-HOSHIGAKI": {
       "nome": "Daigo Mizuno",
-      "trocar": ["Kisame", "Hoshigaki"]
+      "trocar": [
+        "Kisame",
+        "Hoshigaki"
+      ],
+      "antigo": "Kisame Hoshigaki"
     },
     "CAN-JIRAIYA": {
       "nome": "Goro Ishida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jiraiya"
     },
     "CAN-OROCHIMARU": {
       "nome": "Kyosuke Sawada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Orochimaru"
     },
     "CAN-ITACHI-UCHIHA": {
       "nome": "Tetsuo Kagawa",
-      "trocar": ["Itachi"]
+      "trocar": [
+        "Itachi"
+      ],
+      "antigo": "Itachi Uchiha"
     },
     "CAN-SASUKE-UCHIHA": {
       "nome": "Jiro Kagawa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sasuke Uchiha"
     },
     "CAN-NARUTO-UZUMAKI": {
       "nome": "Yuto Akiyama",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Naruto Uzumaki"
     },
     "SEL-CAN-sakura-haruno": {
       "nome": "Kana Watanabe",
-      "trocar": ["Sakura", "Haruno"]
+      "trocar": [
+        "Sakura",
+        "Haruno"
+      ],
+      "antigo": "Sakura Haruno"
     },
     "SEL-CAN-tsunade": {
       "nome": "Mieko Sakamoto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tsunade"
     },
     "SEL-CAN-minato-namikaze": {
       "nome": "Haruo Nishimura",
-      "trocar": ["Minato", "Namikaze"]
+      "trocar": [
+        "Minato",
+        "Namikaze"
+      ],
+      "antigo": "Minato Namikaze"
     },
     "SEL-CAN-hashirama-senju": {
       "nome": "Noboru Morikawa",
-      "trocar": ["Hashirama"]
+      "trocar": [
+        "Hashirama"
+      ],
+      "antigo": "Hashirama Senju"
     }
   }
 }

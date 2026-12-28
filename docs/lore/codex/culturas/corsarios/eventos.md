@@ -71,7 +71,7 @@
 ## Regional 2 — Aço tirado do memorial
 **Escopo:** Regional · **Região:** Novo Mundo (Ilha da Fênix Azul e canal vizinho) · **Faixa de rank:** A–SSS.
 
-**Envolvidos:** **Eustass Kid** (rank S) ancorou na costa exigindo o aço antigo de um monumento aos mortos para reforçar seu navio. **Marco** (rank SS) e os médicos da vila recusam entregar o memorial, pois o metal segura o barranco que protege o hospital da ilha contra a maré alta.
+**Envolvidos:** **Cássio Ventura** (rank S) ancorou na costa exigindo o aço antigo de um monumento aos mortos para reforçar seu navio. **Marco** (rank SS) e os médicos da vila recusam entregar o memorial, pois o metal segura o barranco que protege o hospital da ilha contra a maré alta.
 
 **Como chega ao capitão:** Manchete no jornal noticia choque iminente entre o bando de Kid e uma vila médica do Novo Mundo; no porto anterior, mercadores evitam a rota.
 

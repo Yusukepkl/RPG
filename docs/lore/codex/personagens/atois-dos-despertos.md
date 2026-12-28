@@ -36,8 +36,8 @@ Rank: D · Região: East Blue · Papel: Garota de rua que solta faíscas colorid
 - "Se vier com papo de captura, vai sair daqui enxergando estrelinha até amanhã!"
 <!-- dados: {"_col":"NPC_BANK","_ord":136,"id":"CAN-JUBILEU","name":"Jubileu","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
-## CAN-KITTY-PRYDE — Kitty Pryde
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+## CAN-KITTY-PRYDE — Catarina Prado
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Batedora ágil; atravessa tábuas, travas e cascos de navio.
 **Jeito:** Fala rápido e direto, com humor de quem já abriu porão trancado no braço; puxa rotas escondidas, alçapões e bom senso.
@@ -46,7 +46,7 @@ Rank: B · Região: Grand Line · Papel: Batedora ágil; atravessa tábuas, trav
 **Trato:** Desconhecido: cordial e de olho no bolso. Aliado: busca papelada e passa por baixo da grade. Inimigo: atravessa a guarda e desmonta a arma.
 - "Cadeado de bronze só atrasa quem gira chave. Me aponta onde guardaram os manifestos que eu volto antes do apito."
 - "Nem tenta segurar meu punho. Você fecha os dedos no ar e beija as tábuas do convés."
-<!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Kitty Pryde","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Catarina Prado","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-HOMEM-DE-GELO-BOBBY-DRAKE — Homem de Gelo (Bobby Drake)
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
@@ -61,8 +61,8 @@ Rank: B · Região: Grand Line · Papel: Brincalhão que congela pontes sobre o 
 - "Calma aí, amigo, você está nervoso demais. Um banho gelado resolve essa pressa rapidinho."
 <!-- dados: {"_col":"NPC_BANK","_ord":138,"id":"CAN-HOMEM-DE-GELO-BOBBY-DRAKE","name":"Homem de Gelo (Bobby Drake)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-CICLOPE-SCOTT-SUMMERS — Ciclope (Scott Summers)
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-CICLOPE-SCOTT-SUMMERS — Arnaldo Bastos
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Comandante de campo; dispara pulsos claros pelas luvas travadas.
 **Jeito:** Frases curtas, secas e de mando; ritmo de oficial de quarto, puxando cobertura, linha de tiro e conta do estrago.
@@ -71,7 +71,7 @@ Rank: A · Região: Grand Line · Papel: Comandante de campo; dispara pulsos cla
 **Trato:** Desconhecido: pesa postura e silêncio. Aliado: divide o risco sem rodeio. Inimigo: dá um aviso curto antes do disparo.
 - "Fecha o flanco perto dos guindastes e mantém distância da água. Improviso bonito só enche a enfermaria de trabalho."
 - "Não me faz destravar a luva dentro deste trapiche, chefe. Recolhe sua gente pro bote e ninguém sai chamuscado."
-<!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Ciclope (Scott Summers)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Arnaldo Bastos","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-VAMPIRA-ROGUE — Vampira (Rogue)
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
@@ -86,8 +86,8 @@ Rank: A · Região: Grand Line · Papel: Absorve poder e memória pelo toque; vi
 - "Você bate forte, mas eu aguento bem mais. Quer testar ou prefere deixar a rua livre?"
 <!-- dados: {"_col":"NPC_BANK","_ord":140,"id":"CAN-VAMPIRA-ROGUE","name":"Vampira (Rogue)","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-NOTURNO-KURT-WAGNER — Noturno (Kurt Wagner)
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-NOTURNO-KURT-WAGNER — Benito Salgado
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Saltador de convés de pele oliva manchada; some num estouro de sal.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Saltador de convés de pele oliva manchada; some num estouro de sal.
@@ -97,10 +97,10 @@ Rank: A · Região: Grand Line · Papel: Saltador de convés de pele oliva manch
 **Trato:** Desconhecido: estende a mão sem frescura. Aliado: arranca amigo do aperto num piscar. Inimigo: vira o rumo da briga sem matar.
 - "Estranha não o estouro de sal grosso no ar, parceiro. É só o jeito mais barato de evitar escada podre."
 - "Eu topo dividir uma tigela de caldeirada na boa. Agora, se puxar faca, vai cortar só o lugar onde eu tava."
-<!-- dados: {"_col":"NPC_BANK","_ord":141,"id":"CAN-NOTURNO-KURT-WAGNER","name":"Noturno (Kurt Wagner)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":141,"id":"CAN-NOTURNO-KURT-WAGNER","name":"Benito Salgado","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
-## CAN-COLOSSUS — Colossus
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-COLOSSUS — Olegário Bicalho
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Gigante paciente que endurece o corpo como ferro forjado.
 **Jeito:** Voz grave, calma e educada de marceneiro de cais; fala sem pressa sobre desenho a carvão, família e o peso da própria mão.
@@ -109,10 +109,10 @@ Rank: A · Região: Grand Line · Papel: Gigante paciente que endurece o corpo c
 **Trato:** Desconhecido: trata com respeito tranquilo. Aliado: escora o mastro se ele rachar. Inimigo: endurece a pele feito casco de ferro.
 - "Deixa os carregadores passarem pela prancha primeiro. A gente acerta essa dívida sem deixar dente na areia."
 - "Não vim atrás de briga neste estaleiro. Mesmo assim, ninguém pisa naquela escotilha enquanto eu segurar a borda."
-<!-- dados: {"_col":"NPC_BANK","_ord":142,"id":"CAN-COLOSSUS","name":"Colossus","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Gigante gentil de pele metálica.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":142,"id":"CAN-COLOSSUS","name":"Olegário Bicalho","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Gigante gentil de pele metálica.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-GAMBIT — Gambit
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-GAMBIT — Caetano Duarte
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Apostador malandro; carrega moedas e fichas de latão até estourar.
 **Jeito:** Lábia solta de apostador de mesa de porto; ritmo preguiçoso, cheio de aposta, blefe e riso curto no canto da boca.
@@ -121,10 +121,10 @@ Rank: A · Região: Grand Line · Papel: Apostador malandro; carrega moedas e fi
 **Trato:** Desconhecido: conversa fiada enquanto calcula o ganho. Aliado: destrava portão de serviço. Inimigo: arremessa ficha acesa sorrindo.
 - "Dobra a aposta com cuidado, capitão. Esse cais já vicia os dados antes de você pagar a cerveja."
 - "Baixa o cutelo que essa moeda no meu polegar já tá cantando calor. Não cabe no seu bolso inteiro."
-<!-- dados: {"_col":"NPC_BANK","_ord":143,"id":"CAN-GAMBIT","name":"Gambit","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Ladrão de cartas carregadas de energia.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":143,"id":"CAN-GAMBIT","name":"Caetano Duarte","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Ladrão de cartas carregadas de energia.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MISTICA — Mística
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Espiã de vários rostos; trabalha só pra causa que escolhe.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Espiã de vários rostos; trabalha só pra causa que escolhe.
@@ -134,22 +134,22 @@ Rank: A · Região: Grand Line · Papel: Espiã de vários rostos; trabalha só 
 **Trato:** Desconhecido: aparece com o rosto que abre a porta. Aliado: dura enquanto o negócio rende. Inimigo: engoda e corta pelo flanco.
 - "Tem certeza de que foi com o contramestre que você bebeu hoje cedo? Repara melhor no jeito que eu seguro a taça."
 - "Não me vende papo de lealdade eterna. No porto, cada um anda com a cara que o bolso consegue pagar."
-<!-- dados: {"_col":"NPC_BANK","_ord":144,"id":"CAN-MISTICA","name":"Mística","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":144,"id":"CAN-MISTICA","name":"Mística","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-DENTES-DE-SABRE — Dentes de Sabre
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no sapato de Logan (Wolverine).
+Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no sapato de Bento Arruda.
 **Jeito:** Rosnado áspero e deboche curto; fala em pedaços de frase, farejando briga, dívida e medo fresco.
 **Gesto:** Bate as botas sujas de piche no soalho e rasga com a unha uma lasca do corrimão.
 **Quer / Evita:** Caçada boa no breu e tirar o rival do sério / receber ordem de chefe medroso ou mofar em espera.
 **Trato:** Desconhecido: mede se foge ou encara. Aliado: morde até a mão que paga o frete. Inimigo: avança pra partir o casco.
 - "Sua gente cheira a sabão barato e pouca porrada. Vai escolher quem abre o baile ou decido eu?"
 - "Corre logo pro bote, capitão. Perseguir quem cai no primeiro soco estraga a graça da noite."
-<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Dentes de Sabre","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Logan.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Dentes de Sabre","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Logan.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-TEMPESTADE-ORORO — Tempestade (Ororo)
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-TEMPESTADE-ORORO — Iara Fontes
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Dona de ventos e trovões; respeitada até por capitão velho.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Dona de ventos e trovões; respeitada até por capitão velho.
@@ -159,10 +159,10 @@ Rank: S · Região: Grand Line · Papel: Dona de ventos e trovões; respeitada a
 **Trato:** Desconhecido: ouve antes de pesar. Aliado: solta brisa de popa na saída. Inimigo: junta nuvem de raio sem aviso comprido.
 - "O céu avisa quem presta atenção nas velas. Escuta essa rajada antes de empurrar o barco pra fora da barra."
 - "Tira esses canhões da linha dos botes de refúgio agora. Se disparar um tiro, o temporal cai inteiro na sua gávea."
-<!-- dados: {"_col":"NPC_BANK","_ord":146,"id":"CAN-TEMPESTADE-ORORO","name":"Tempestade (Ororo)","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","navegador"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":146,"id":"CAN-TEMPESTADE-ORORO","name":"Iara Fontes","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","navegador"]} -->
 
-## CAN-LOGAN-WOLVERINE — Logan (Wolverine)
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-LOGAN-WOLVERINE — Bento Arruda
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Veterano calejado que fecha ferida depressa e briga curto.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Veterano calejado que fecha ferida depressa e briga curto.
@@ -172,10 +172,10 @@ Rank: S · Região: Grand Line · Papel: Veterano calejado que fecha ferida depr
 **Trato:** Desconhecido: manda seguir caminho. Aliado: guarda as costas resmungando. Inimigo: chega junto e fecha a conta rápido.
 - "Tá tapando a pouca luz dessa mesa e trazendo cheiro de encrenca. Desembucha o que veio buscar."
 - "Manda seus marujos guardarem as pistolas agora. Não quero limpar tábua ensanguentada antes de terminar meu copo."
-<!-- dados: {"_col":"NPC_BANK","_ord":147,"id":"CAN-LOGAN-WOLVERINE","name":"Logan (Wolverine)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":147,"id":"CAN-LOGAN-WOLVERINE","name":"Bento Arruda","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-JEAN-GREY — Jean Grey
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Curandeira de mente firme que segura uma brasa perigosa no peito.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Curandeira de mente firme que segura uma brasa perigosa no peito.
@@ -185,10 +185,10 @@ Rank: SS · Região: Novo Mundo · Papel: Curandeira de mente firme que segura u
 **Trato:** Desconhecido: calma, mas lê cada receio. Aliado: apazigua a cabeça cansada. Inimigo: baixa o peso no ar até doer.
 - "Não gasta saliva inventando rota limpa, capitão. O tremor de quem tá atrás de você já contou a história toda."
 - "Dá meia-volta enquanto ainda tô falando baixo. Ninguém neste trapiche aguenta o tranco se eu soltar o freio."
-<!-- dados: {"_col":"NPC_BANK","_ord":148,"id":"CAN-JEAN-GREY","name":"Jean Grey","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":148,"id":"CAN-JEAN-GREY","name":"Jean Grey","aliases":[],"gender":"f","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
 
-## CAN-CHARLES-XAVIER — Charles Xavier
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+## CAN-CHARLES-XAVIER — Afonso Medeiros
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Fundou um abrigo costeiro para jovens despertos aprenderem a viver.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Fundou um abrigo costeiro para jovens despertos aprenderem a viver.
@@ -198,10 +198,10 @@ Rank: SS · Região: Novo Mundo · Papel: Fundou um abrigo costeiro para jovens 
 **Trato:** Desconhecido: oferece cadeira e água fria. Aliado: aponta saída sensata. Inimigo: conversa até a última trava antes de agir.
 - "Quase toda briga de porto nasce do medo do que a gente não conhece. Senta cinco minutos e escuta quem mora aqui."
 - "Não quero ferir sua guarnição no cais. Só não levo nenhum aprendiz meu embora nesse seu porão."
-<!-- dados: {"_col":"NPC_BANK","_ord":149,"id":"CAN-CHARLES-XAVIER","name":"Charles Xavier","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":149,"id":"CAN-CHARLES-XAVIER","name":"Afonso Medeiros","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
-## CAN-MAGNETO — Magneto
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+## CAN-MAGNETO — Salomão Peixoto
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Mestre do ferro; exige lugar acima da água para os despertos.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Mestre do ferro; exige lugar acima da água para os despertos.
@@ -211,7 +211,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Mestre do ferro; exige lugar acima da
 **Trato:** Desconhecido: testa de que lado sopra. Aliado: palavra de chumbo. Inimigo: dobra o ferro do convés ao redor.
 - "Você subiu essa prancha carregando sabre de aço e corrente de âncora pra negociar comigo? Coragem ou distração?"
 - "Já paguei caro demais por acordo de papel molhado. Libera o canal ou vê seu casco abraçar as próprias cavilhas."
-<!-- dados: {"_col":"NPC_BANK","_ord":150,"id":"CAN-MAGNETO","name":"Magneto","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":150,"id":"CAN-MAGNETO","name":"Salomão Peixoto","aliases":[],"gender":"m","origin":"Original do jogo","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-013 — Davi Cardoso
 `cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · local: LOC-008 · coleção: NPC_BANK`
@@ -330,8 +330,8 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Papel:** Lavadeira de uniformes; quer manter a lavanderia neutra.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":87,"id":"PESSOA-DALIA-SOARES","name":"Dália Soares","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lavadeira de uniformes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Atol do Ferro Vivo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
-## ATO-CAN-moira-mactaggert — Moira MacTaggert
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-moira-mactaggert — Mônica Couto
+`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -339,51 +339,51 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Voz:** Fala firme e direta de médica de porto frio que desmancha conversa mole com ficha clínica e bom senso.
 **Gesto:** Tranca o livro de registros no gancho do cinto e empurra os óculos de aro fino pra cima antes de responder.
 **Objetivo:** Manter os arquivos de sangue longe de espião e segurar o abrigo funcionando durante o inverno fechado.
-**Laços:** Charles Xavier e os vigias de Ilha Muir (Laboratório).
+**Laços:** Afonso Medeiros e os vigias de Ilha Muir (Laboratório).
 **Aparência:** Mulher madura de pele clara curtida de vento, cabelo castanho-avermelhado curto preso com presilha de osso, capa encerada verde-escura sobre camisa de flanela cinza e pasta de couro amarrada ao braço na doca de pedra.
 **Fonte:** criação do jogo
 
-## ATO-CAN-fera-hank-mccoy — Fera (Hank McCoy)
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-fera-hank-mccoy — Teodoro Pimenta
+`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
 **Voz:** Vocabulário arrumado e bom humor seco de mestre que prefere chá quente a barulho de canhão no cais.
 **Gesto:** Pousa a lupa de latão na página aberta e limpa a tinta dos dedos no avental de lona.
 **Objetivo:** Escrever cartas e livretos simples que reduzam a desconfiança nos portos vizinhos antes que estoure cerco.
-**Laços:** Charles Xavier, Ciclope (Scott Summers) e Jean Grey.
+**Laços:** Afonso Medeiros, Arnaldo Bastos e Jean Grey.
 **Aparência:** Homem corpulento de ombros largos, pele morena marcada por manchas de salitre nos braços, cabeça raspada com barba ruiva aparada curta, óculos de aro de tartaruga, colete de couro cinza sobre camisa aberta e avental de oficina manchado de tinta.
 **Fonte:** criação do jogo
 
-## ATO-CAN-anjo-warren — Anjo (Warren Worthington)
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-anjo-warren — Lauro Camargo
+`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Controle Climático e Ventos (fator_mutante)
 **Voz:** Tom calmo e educado de herdeiro de estaleiro que paga resgate de bote sem exigir placa com o próprio nome.
 **Gesto:** Confere as amarras do manto de lona nos antebraços e solta um estalo curto no ar para testar o vento.
 **Objetivo:** Sustentar botes rápidos de socorro pra tirar despertos encurralados antes que a patrulha feche a barra.
-**Laços:** Ciclope (Scott Summers), Jean Grey e Fera (Hank McCoy).
+**Laços:** Arnaldo Bastos, Jean Grey e Teodoro Pimenta.
 **Aparência:** Homem alto e enxuto de pele parda clara, cabelo castanho-escuro cacheado bem curto, jaqueta azul-marinho curta com fivelas de cobre, manto leve de lona cinza preso aos punhos e botas gastas de convés limpo.
 **Fonte:** criação do jogo
 
-## ATO-CAN-psylocke-betsy — Psylocke (Betsy Braddock)
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-psylocke-betsy — Soraya Brandão
+`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Telepatia e Controle Mental (fator_mutante)
 **Voz:** Poucas palavras limpas e sem rodeio; fala como vigia que não precisa repetir ameaça duas vezes.
 **Gesto:** Mantém o polegar encostado no cabo de madeira sem lâmina e testa o foco no brilho quieto dos olhos.
 **Objetivo:** Limpar os armazéns baixos de Porto de Madripoor de espiões pagos sem deixar civil no meio do tiroteio.
-**Laços:** Logan (Wolverine) e Noturno (Kurt Wagner).
+**Laços:** Bento Arruda e Benito Salgado.
 **Aparência:** Mulher esguia de pele clara, cabelo preto ondulado preso em rabo baixo lateral, sobretudo curto cor de vinho desbotado sobre camisa cinza de tecido grosso, calça escura justa pra correr em telhado e bota sem salto.
 **Fonte:** criação do jogo
 
-## ATO-CAN-cable-nathan — Cable (Nathan Summers)
-`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-cable-nathan — Válter Furtado
+`original: sim · mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Sobreviventes de Genosha
@@ -391,12 +391,12 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Voz:** Voz rouca e econômica de veterano que aprendeu a dormir com um olho aberto em trapiche quebrado.
 **Gesto:** Bate a coronha de ferro do trabuco no chão de tábuas e conta rápido as saídas da doca.
 **Objetivo:** Impedir que os jovens de Genosha (Porto Partido) caiam nas mesmas armadilhas que arruinaram seu antigo atol.
-**Laços:** Ciclope (Scott Summers) e Bishop (Lucas Bishop).
+**Laços:** Arnaldo Bastos e Ezequiel Paiva.
 **Aparência:** Homem largo e grisalho de pele morena, barba cerrada branca no queixo, ombro direito enfaixado por velha faixa de lona, jaqueta militar cor de areia cheia de bolsos gastos e espingarda dupla de cano grosso presa à bandoleira.
 **Fonte:** criação do jogo
 
-## ATO-CAN-bishop-lucas — Bishop (Lucas Bishop)
-`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-bishop-lucas — Ezequiel Paiva
+`original: sim · mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Sobreviventes de Genosha
@@ -404,64 +404,64 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Voz:** Fala seca e direta de patrulheiro que prefere ler a maré antes de confiar em assinatura de tratado.
 **Gesto:** Cruza os antebraços largos no peito e observa cada bote que entra na barra sem desviar o olhar.
 **Objetivo:** Barrar navios de caça e impedir que perseguições voltem a crescer pelos portos do Novo Mundo.
-**Laços:** Cable (Nathan Summers) e Tempestade (Ororo).
+**Laços:** Válter Furtado e Iara Fontes.
 **Aparência:** Homem alto e compacto de pele negra, cabeça raspada e bigode fino bem aparado, lenço cor de ocre no pescoço, colete acolchoado verde-escuro sobre camiseta cinza e botas altas de borracha grossa de doca.
 **Fonte:** criação do jogo
 
-## ATO-CAN-emma-frost — Emma Frost
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-emma-frost — Cláudia Diniz
+`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Clube do Inferno
+**Facção:** Salão dos Anéis de Cera
 **Via e sistema:** Telepatia e Controle Mental (fator_mutante)
 **Voz:** Ironia fina e educada de dona de salão; corta arrogância de capitão metido e protege os alunos sem fazer alarde.
 **Gesto:** Toca a aba do leque fechado no queixo e pesa em silêncio o valor da roupa de quem acaba de entrar.
 **Objetivo:** Usar dinheiro de salão e favor de comerciante pra bancar escolas e passagens seguras para jovens despertos.
-**Laços:** Ciclope (Scott Summers) e Conselho de Krakoa.
+**Laços:** Arnaldo Bastos e Junta das Raízes Vivas.
 **Aparência:** Mulher elegante de pele morena clara, cabelo preto volumoso preso em coque alto com pente de marfim, vestido comprido azul-petróleo de corte reto sob xale curto de lã grafite e luvas de renda preta até o punho.
 **Fonte:** criação do jogo
 
-## ATO-CAN-apocalipse-en-sabah — Apocalipse (En Sabah Nur)
-`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SSS · papel: canônico · ilha: Cratera de Genosha · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-apocalipse-en-sabah — Balthazar Sampaio
+`original: sim · mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SSS · papel: canônico · ilha: Cratera de Genosha · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Cratera de Genosha
-**Facção:** Conselho de Krakoa
+**Facção:** Junta das Raízes Vivas
 **Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
 **Voz:** Voz baixa e antiga de comandante cansado de desculpa; cobra preparo duro de quem quer segurar ilha própria.
 **Gesto:** Fica imóvel na beira da pedra com as mãos cruzadas atrás das costas enquanto poeira de ferro gruda nas botas.
 **Objetivo:** Testar se os atóis aguentam bloqueio naval comprido sem pedir socorro nem abrir mão da própria terra.
-**Laços:** Senhor Sinistro (velha rixa de negócios e linhagem) e Conselho de Krakoa.
+**Laços:** Gaspar Tavares (velha rixa de negócios e linhagem) e Junta das Raízes Vivas.
 **Aparência:** Homem muito alto e ossudo de pele bronzeada escura, cabelo branco longo amarrado em trança grossa nas costas, olhos claros duros, manto longo cor de chumbo sobre gibão de couro marrom com placas de bronze martelado nos ombros.
 **Fonte:** criação do jogo
 
-## ATO-CAN-senhor-sinistro — Senhor Sinistro
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-senhor-sinistro — Gaspar Tavares
+`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Clube do Inferno
+**Facção:** Salão dos Anéis de Cera
 **Via e sistema:** Telepatia e Controle Mental (fator_mutante)
 **Voz:** Polidez exagerada e riso seco de colecionador que trata gente desperta como amostra em gaveta de farmácia.
 **Gesto:** Endireita os botões de madrepérola do punho e rabisca uma linha curta no caderno de capa dura antes de sorrir.
 **Objetivo:** Mapear linhagens raras até achar um jeito de remendar fraqueza de corpo e esticar a vida sem cobrar preço alto.
-**Laços:** Apocalipse (En Sabah Nur) e velhos boticários da costa.
+**Laços:** Balthazar Sampaio e velhos boticários da costa.
 **Aparência:** Homem alto e magro de pele oliva pálida, cabelo castanho ondulado repartido ao meio e bigode curto aparado, monóculo de aro dourado, casaca comprida bordô sobre colete bege liso e bengala de osso apoiada no tapete.
 **Fonte:** criação do jogo
 
-## ATO-CAN-juggernaut-cain — Juggernaut (Cain Marko)
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-juggernaut-cain — Rômulo Bezerra
+`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Irmandade de Magneto
+**Facção:** Liga do Ferro Livre
 **Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
 **Voz:** Gargalhada grossa e fala impaciente de estivador que acha parede de pedra apenas um jeito barulhento de abrir porta.
 **Gesto:** Bate as costas da mão larga no próprio peito fazendo tilintar as argolas de ferro presas ao cinto.
 **Objetivo:** Provar que aguenta o tranco de qualquer guarnição e conseguir um canto sossegado longe de apito de quartel.
-**Laços:** Charles Xavier (meio-irmão com conta antiga em aberto).
+**Laços:** Afonso Medeiros (meio-irmão com conta antiga em aberto).
 **Aparência:** Homem enorme e atarracado de pele rosada curtida, barba cheia cinza-escura, boina de pano alcatroado sobre cicatriz no supercílio, colete grosso de lona preta reforçado com chapa cinza de navio nos ombros e calça de trabalho com cinto largo de corda.
 **Fonte:** criação do jogo
 
-## ATO-CAN-banshee-sean — Banshee (Sean Cassidy)
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-banshee-sean — Galdino Moraes
+`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -469,98 +469,98 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Voz:** Tom acolhedor e rouco de velho faroleiro que gosta de café preto e confere cada corda antes de o nevoeiro baixar.
 **Gesto:** Concha a mão atrás da orelha e inclina o rosto pra ouvir o assobio da maré nos arrecifes.
 **Objetivo:** Guiar aprendizes pelas rotas geladas sem deixar barco novo cair em emboscada de patrulha ou arrecife falso.
-**Laços:** Moira MacTaggert e Patrulha do Norte (Sede da Neblina).
+**Laços:** Mônica Couto e Patrulha do Norte (Sede da Neblina).
 **Aparência:** Homem maduro de pele bronzeada de sal, cabelos grisalhos curtos e barba limpa, cachimbo apagado preso no bolso do peito, casaco pesado azul-ardósia com cachecol xadrez marrom enrolado no pescoço e botas forradas de lã.
 **Fonte:** criação do jogo
 
-## ATO-CAN-magia-illyana — Magia (Illyana Rasputin)
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-magia-illyana — Lívia Bicalho
+`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Sede da Ilha da Neblina
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
 **Voz:** Humor seco e língua curta de quem aprendeu cedo a ler neblina fechada e não se impressiona com grito de porto.
 **Gesto:** Gira o punho do sabre curto no indicador enquanto marca com o olho a fresta mais perto pra saltar.
 **Objetivo:** Cobrir as travessias frias do norte e segurar o irmão mais velho longe de armadilha disfarçada de acordo.
-**Laços:** Colossus (irmão mais velho) e Kitty Pryde.
+**Laços:** Olegário Bicalho (irmão mais velho) e Catarina Prado.
 **Aparência:** Jovem firme de pele morena clara, cabelo castanho-escuro batido curto atrás da orelha, jaqueta impermeável verde-musgo sobre suéter cru, luva de couro numa mão só e sabre curto de abordador de lâmina curva na bainha lateral.
 **Fonte:** criação do jogo
 
-## ATO-CAN-dazzler-alison — Dazzler (Alison Blaire)
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-dazzler-alison — Mirela Salles
+`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Voz leve e animada de cantora de taverna que transforma noite pesada de cais em risada rápida e pista cheia.
 **Gesto:** Bate um ritmo curto no tampo do balcão e solta um lampejo claro na ponta dos dedos sem queimar o pano.
 **Objetivo:** Fazer o povo do porto enxergar despertos como vizinhos comuns de boa música, em vez de bicho de boato.
-**Laços:** Jubileu e Ciclope (Scott Summers).
+**Laços:** Jubileu e Arnaldo Bastos.
 **Aparência:** Mulher jovem de pele negra dourada e sorriso aberto, cabelos trançados curtos com argolinha de latão, blusa mostarda sob colete de brim desbotado, saia rodada de algodão escuro e botinas curtas de couro marrom em cais com lanternas.
 **Fonte:** criação do jogo
 
-## ATO-CAN-polaris-lorna — Polaris (Lorna Dane)
-`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-polaris-lorna — Estela Peixoto
+`original: sim · mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
-**Facção:** Irmandade de Magneto
+**Facção:** Liga do Ferro Livre
 **Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
 **Voz:** Fala firme e direta, um pouco tensa, de quem carrega o cais quebrado nas costas sem querer repetir a teimosia do pai.
 **Gesto:** Fecha a palma sobre um punhado de cavilhas soltas e faz todas rodarem num anel calmo acima do punho.
 **Objetivo:** Segurar Genosha (Porto Partido) de pé por conta própria sem arrastar a doca pra guerra de frota.
-**Laços:** Magneto (pai distante) e Havok (Alex Summers).
+**Laços:** Salomão Peixoto (pai distante) e Murilo Bastos.
 **Aparência:** Mulher alta de pele morena, cabelos pretos cacheados presos num lenço azul-petróleo, olhos castanhos atentos, casaco comprido cor de ferrugem com botões de latão sobre blusa preta e luvas de couro cru no trapiche salgado.
 **Fonte:** criação do jogo
 
-## ATO-CAN-havok-alex — Havok (Alex Summers)
-`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-havok-alex — Murilo Bastos
+`original: sim · mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Fala aberta e meio inquieta de quem ainda briga pra ser visto pelo próprio serviço, não pelo nome do irmão.
 **Gesto:** Afasta os antebraços do tronco pra segurar o calor que sobe entre as costelas antes de responder.
 **Objetivo:** Medir força e diálogo pra defender as ilhas pequenas sem acender incêndio à toa nos cais vizinhos.
-**Laços:** Ciclope (Scott Summers), que é seu irmão mais velho, e Polaris (Lorna Dane).
+**Laços:** Arnaldo Bastos, que é seu irmão mais velho, e Estela Peixoto.
 **Aparência:** Homem magro e firme de pele clara queimada de sol, cabelo castanho liso cortado curto, jaqueta de lona cinza-escura com fivela redonda de cobre no peito, calça marrom de serviço e botinas gastas de cais.
 **Fonte:** criação do jogo
 
-## ATO-CAN-forge — Forge
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-forge — Nélson Barreto
+`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Voz curta e prática de torneiro de estaleiro que desmonta um relógio no olho antes de terminar o café.
 **Gesto:** Limpa uma lente grossa de vidro na barra da camisa e aperta o pino lateral da peça sem parar de falar.
 **Objetivo:** Montar lunetas, sinos e travas simples pros vigias do abrigo nunca levarem susto na neblina.
-**Laços:** Tempestade (Ororo) e Charles Xavier.
+**Laços:** Iara Fontes e Afonso Medeiros.
 **Aparência:** Homem maduro de pele negra, cabelo curto grisalho com entradas, óculos de soldador pendurados no pescoço, avental grosso de couro marrom cheio de chaves sobre camisa verde-clara de manga dobrada e braçadeira de madeira com engrenagens na mão esquerda.
 **Fonte:** criação do jogo
 
-## ATO-CAN-toad-mortimer — Toad (Mortimer Toynbee)
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: canônico · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-toad-mortimer — Cícero Guedes
+`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: canônico · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
-**Facção:** Comunidade Morlock
+**Facção:** Povo das Galerias Baixas
 **Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
 **Voz:** Voz baixa e arisca que abaixa a guarda depressa assim que vê alguém tratar o pessoal dos canais sem nojo.
 **Gesto:** Agacha nos calcanhares na borda da laje úmida, apoia os dedos no chão e mede o próximo salto pro vão seco.
 **Objetivo:** Achar galeria enxuta e comida fresca pra segurar os moradores de Túneis Morlock do Cais durante a maré cheia.
-**Laços:** Irmandade de Magneto, Comunidade Morlock e Magneto.
+**Laços:** Liga do Ferro Livre, Povo das Galerias Baixas e Salomão Peixoto.
 **Aparência:** Homem baixo e magro de pele amarelada curtida de sombra, cabelos castanhos ralos e sobrancelhas grossas, capote cinza de lã remendado nos cotovelos, calça enrolada na canela e galochas pretas de lama.
 **Fonte:** criação do jogo
 
-## ATO-CAN-pyro-st-john — Pyro (St. John Allerdyce)
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Atol do Ferro Vivo · coleção: DESPERTOS_PERSONAGENS`
+## ATO-CAN-pyro-st-john — Otávio Mendonça
+`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Atol do Ferro Vivo · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol do Ferro Vivo
-**Facção:** Irmandade de Magneto
+**Facção:** Liga do Ferro Livre
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Tom de cronista debochado e meio teatral, sempre anotando uma frase boa no meio de duas labaredas.
 **Gesto:** Puxa uma brasa de um fósforo molhado, faz girar entre os dedos e rabisca uma linha no caderno.
 **Objetivo:** Deixar uma história que o cais inteiro repita sem virar lenha descartável nos planos de capitão grande.
-**Laços:** Irmandade de Magneto e Magneto.
+**Laços:** Liga do Ferro Livre e Salomão Peixoto.
 **Aparência:** Homem esguio de pele clara sardenta, cabelo ruivo bagunçado na nuca e cavanhaque fino, colete vinho de botões tortos sobre camisa preta suja de fuligem e pequeno isqueiro de latão preso por corrente na cintura.
 **Fonte:** criação do jogo
 
@@ -568,7 +568,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol da Maré Rasa
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Voz mansa que avisa quando a maré baixa esconde pedra lisa.
 **Aparência:** Homem de meia-idade pele clara bronzeada, cabelos castanhos curtos, camisa bege simples aberta no colarinho e calça enrolada até a canela segurando remo de madeira gasta.
@@ -578,7 +578,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Telepatia e Controle Mental (fator_mutante)
 **Voz:** Fala paciente sempre lembrando jovens novatos a respirar antes de falar.
 **Aparência:** Mulher serena pele morena clara, cabelos pretos cacheados presos com grampo simples, óculos leves e blusa azul-marinho sob casaco de tricô creme no pátio.
@@ -588,7 +588,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Controle Climático e Ventos (fator_mutante)
 **Voz:** Poucas palavras atentas sobre chuva de outono e raiz forte.
 **Aparência:** Idoso baixo pele parda, chapéu de palha gasto, bigode branco cheio, avental de pano escuro com bolsos e tesoura pequena de poda junto ao cinto.
@@ -598,7 +598,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Humor acolhedor servindo chá doce em caneca quente aos assustados.
 **Aparência:** Mulher forte pele negra retinta, lenço estampado claro no cabelo, avental branco engomado sobre vestido azul simples e sorriso aberto diante de bandeja limpa.
@@ -608,7 +608,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol da Maré Rasa
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
 **Voz:** Fala rápida curiosa perguntando como evitar tropeçar atravessando porta.
 **Aparência:** Rapaz adolescente pele clara sardenta, cabelos ruivos bagunçados, moletom azul-escuro simples com bolso frontal e mochila leve de lona nos ombros.
@@ -618,7 +618,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
-**Facção:** Escola de Xavier
+**Facção:** Colégio do Refúgio Alto
 **Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
 **Voz:** Olhar quieto que avisa passos estranhos muito antes do portão abrir.
 **Aparência:** Homem alto pele morena, cabelos castanhos curtos com barba rasa, capa leve escura sobre camisa cinza e lanterna pequena apagada na cintura.
@@ -628,7 +628,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
-**Facção:** Conselho de Krakoa
+**Facção:** Junta das Raízes Vivas
 **Via e sistema:** Controle Climático e Ventos (fator_mutante)
 **Voz:** Voz gentil cheirando a erva doce e folha recém-colhida.
 **Aparência:** Mulher alta pele parda clara, cabelos negros compridos em trança única grossa, túnica verde clara solta de fibra vegetal e pequena bolsa de frascos.
@@ -638,7 +638,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
-**Facção:** Conselho de Krakoa
+**Facção:** Junta das Raízes Vivas
 **Via e sistema:** Telepatia e Controle Mental (fator_mutante)
 **Voz:** Cortesia equilibrada defendendo o atol sem levantar a voz na mesa.
 **Aparência:** Homem maduro pele clara, cabelos grisalhos alinhados para trás, capa fina verde-musgo sobre colete dourado discreto e caderno limpo dobrado no braço.
@@ -648,7 +648,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
-**Facção:** Conselho de Krakoa
+**Facção:** Junta das Raízes Vivas
 **Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
 **Voz:** Empolgação serena descrevendo cada broto novo que surge após chuva.
 **Aparência:** Jovem pele negra escura, cabelos crespos em dois coques altos, avental claro de lona sobre túnica verde e pequenos ramos guardados no cesto.
@@ -658,7 +658,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
-**Facção:** Conselho de Krakoa
+**Facção:** Junta das Raízes Vivas
 **Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
 **Voz:** Fala curta garantindo que ninguém pisa nas raízes sagradas sem aviso.
 **Aparência:** Homem robusto pele morena, barba fechada escura, faixa larga verde no peito descoberto parcialmente por túnica leve de fibra e bastão liso de madeira.
@@ -698,7 +698,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
-**Facção:** Irmandade de Magneto
+**Facção:** Liga do Ferro Livre
 **Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
 **Voz:** Poucas palavras pesadas sobre vigas retas que não cedem na tempestade.
 **Aparência:** Homem largo pele branca queimada de sol, cabelos escuros curtos, avental escuro longo sobre camisa preta e martelo simples de cabo liso.
@@ -708,7 +708,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: original · ilha: Asteroide Flutuante de Ferro · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Asteroide Flutuante de Ferro
-**Facção:** Irmandade de Magneto
+**Facção:** Liga do Ferro Livre
 **Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
 **Voz:** Disciplina fria checando bússolas e fendas no minério a cada turno.
 **Aparência:** Mulher ereta pele negra clara, cabelos pretos curtos lisos, casaco longo cinza-escuro de ombro reto e botas altas limpas sem metal solto.
@@ -718,7 +718,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Ilhas do Céu · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Asteroide Flutuante de Ferro · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Asteroide Flutuante de Ferro
-**Facção:** Irmandade de Magneto
+**Facção:** Liga do Ferro Livre
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Voz grave elogiando liga metálica que aguenta vento cortante alto.
 **Aparência:** Homem maduro pele clara robusta, barba cheia castanha, jaqueta grossa vinho fechada com cinto simples de couro escuro e luvas reforçadas.
@@ -728,7 +728,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
-**Facção:** Comunidade Morlock
+**Facção:** Povo das Galerias Baixas
 **Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
 **Voz:** Sussurro calmo guiando botes baixos pelos arcos escuros do canal.
 **Aparência:** Mulher jovem pele parda, cabelos pretos presos sob capuz de lona cinza, capa remendada seca e vara longa de madeira para empurrar barca.
@@ -738,7 +738,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
-**Facção:** Comunidade Morlock
+**Facção:** Povo das Galerias Baixas
 **Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
 **Voz:** Orgulho quieto costurando lona que aguenta frio de inverno inteiro.
 **Aparência:** Idoso magro pele clara pálida, óculos de aro fino, casaco grosso marrom gasto com fita de medir no pescoço e agulha simples.
@@ -748,7 +748,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
-**Facção:** Comunidade Morlock
+**Facção:** Povo das Galerias Baixas
 **Via e sistema:** Telepatia e Controle Mental (fator_mutante)
 **Voz:** Sempre escuta eco de bota no piso acima antes de abrir a grade.
 **Aparência:** Mulher esguia pele negra escura, cabelos trançados curtos, capa preta impermeável fechada sobre blusa cinza e pequena corda enrolada na mão.
@@ -798,7 +798,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Clube do Inferno
+**Facção:** Salão dos Anéis de Cera
 **Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
 **Voz:** Educação fria pedindo convite sem levantar um tom acima do necessário.
 **Aparência:** Homem largo pele branca, cabelos escuros lisos curtos, terno preto bem cortado com camisa branca fechada e postura imóvel junto à porta.
@@ -808,7 +808,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Clube do Inferno
+**Facção:** Salão dos Anéis de Cera
 **Via e sistema:** Telepatia e Controle Mental (fator_mutante)
 **Voz:** Voz aveludada conduzindo lances altos sem jamais piscar primeiro.
 **Aparência:** Mulher elegante pele morena, cabelos pretos longos em coque alto, vestido comprido cinza-prateado sob xale branco leve e leque simples fechado.
@@ -818,7 +818,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Clube do Inferno
+**Facção:** Salão dos Anéis de Cera
 **Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
 **Voz:** Fala mansa negociando cartas de crédito e sedas sem revelar nome.
 **Aparência:** Homem de meia-idade pele clara, bigode fino aparado, colete escuro bordado sobre camisa branca e chapéu baixo apoiado no braço.
@@ -828,7 +828,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
-**Facção:** Clube do Inferno
+**Facção:** Salão dos Anéis de Cera
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Entrega cartas seladas depressa sumindo na curva antes da resposta.
 **Aparência:** Mulher ágil pele parda, cabelos castanhos curtos, capa curta azul-petróleo sobre blusa clara e bolsa fina de couro presa ao ombro.
@@ -838,7 +838,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 `mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Zona das Sentinelas de Ferro · coleção: DESPERTOS_PERSONAGENS`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Zona das Sentinelas de Ferro
-**Facção:** Programa das Sentinelas
+**Facção:** Ofício das Caças de Bronze
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
 **Voz:** Tom burocrático tenso tentando manter máquinas velhas apenas isoladas.
 **Aparência:** Homem maduro pele clara, cabelos cinzentos curtos, uniforme naval cinza-aço com quepe baixo e pasta metálica simples sob o braço.

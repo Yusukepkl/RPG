@@ -1,7 +1,7 @@
 # Fichas das facções (metas, presença e segredos)
 
 ## ficha-fac-gov — Governo Mundial
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Decreto impresso, prêmio em cartaz, propaganda de cais, cofre aberto para Marinha e carta de Corsários do Governo
 **agrada:** Trazer procurado amarrado no convés e responder convocação sem discutir frete
 **ofende:** Bater em nobre de colar alto, folhear crônica proibida e soltar ilha de tirano aliado
@@ -12,7 +12,7 @@
 <!-- dados: {"_col":"FACTION_SHEETS","_ord":0,"id":"fac-gov","art":"o","nome":"Governo Mundial","tipo":"governo","ritmo":"governo","tradicao":"Corsários (One Piece)","sede":"Terra Santa, sobre a Red Line","sedeRegiao":"Grand Line","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":{"min":"C","max":"S"},"topo":"SSS","pessoas":30,"rostos":[],"metodos":"§metodos","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"PROPAGANDA","regiao":"presenca","alvo":"manchete"},{"tipo":"CARTAZ","regiao":"presenca","alvo":"bando"},{"tipo":"SABOTAGEM","regiao":"Grand Line","alvo":"faccao:fac-rev"}]},{"meta":"§metas 2 › Meta","passos":[{"tipo":"PACTO","regiao":"Grand Line","alvo":"faccao:fac-gov-cors"},{"tipo":"CARTAZ","regiao":"presenca","alvo":"bando"},{"tipo":"BLOQUEIO","regiao":"presenca","alvo":"regiao"}]}]} -->
 
 ## ficha-fac-gov-cp — Cipher Pol
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Disfarce de estiva, faca curta sem plateia, rapto limpo, sabotagem de porão e papel forjado
 **racha:** Operadores fiéis ao despacho de Governo Mundial contra os que só obedecem à corte nobre
 [mestre] **segredo:** Assinam os laudos falsos do grande escândalo quando o traidor veste roupa do próprio alto escalão
@@ -21,7 +21,7 @@
 <!-- dados: {"_col":"FACTION_SHEETS","_ord":1,"id":"fac-gov-cp","art":"a","nome":"Cipher Pol","tipo":"espionagem","ritmo":"espionagem","tradicao":"Corsários (One Piece)","sede":"Terra Santa","sedeRegiao":"Grand Line","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":{"min":"B","max":"S"},"topo":"SS","pessoas":4,"rostos":[],"metodos":"§metodos","agrada":"Entregar quem lê a história apagada","ofende":"Expor um agente, proteger arqueólogo","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"CACADA","regiao":"presenca","alvo":"bando"},{"tipo":"SABOTAGEM","regiao":"Grand Line","alvo":"faccao:fac-rev"},{"tipo":"PROPAGANDA","regiao":"presenca","alvo":"manchete"}]},{"meta":"§metas 2 › Meta","passos":[{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-mn"},{"tipo":"CACADA","regiao":"presenca","alvo":"bando"}]}]} -->
 
 ## ficha-fac-gov-cors — Corsários do Governo
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Carta oficial de Governo Mundial, casco próprio bem armado e negócio pouco limpo em enseada cega
 **racha:** Capitães que cumprem a assinatura à risca contra os que usam o selo só como guarda-chuva
 [mestre] **segredo:** MYS-006: linhas escondidas no contrato obrigam a perseguir quem a mesa mandar, mesmo velho conhecido
@@ -29,25 +29,25 @@
 <!-- dados: {"_col":"FACTION_SHEETS","_ord":2,"id":"fac-gov-cors","plural":true,"art":"os","nome":"Corsários do Governo","tipo":"pacto","ritmo":"frota","tradicao":"Corsários (One Piece)","sede":"Nenhuma","sedeRegiao":"Grand Line","presenca":["Grand Line","Novo Mundo"],"faixaLocal":{"min":"S","max":"SSS"},"topo":"SSS","pessoas":12,"rostos":["Dracule Mihawk","Crocodile","Donquixote Doflamingo","Boa Hancock","Bartholomew Kuma","Gecko Moria"],"metodos":"§metodos","agrada":"Não atrapalhar os negócios deles","ofende":"Atacar território de um Corsário","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"TOMADA","regiao":"Grand Line","alvo":"ilha_alheia"},{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"bando"},{"tipo":"RUPTURA","regiao":"Grand Line","alvo":"faccao:fac-mar"}]}]} -->
 
 ## ficha-fac-mar — Marinha
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Ronda de escolta, cerco de boca de baía, cartaz pregado no mastro, corrente e cadafalso de praça
 **racha:** Braço duro que não pisca, oficiais que pesam a maré e patrulha que abre preço na doca
 **metas 1 › Meta:** Estreitar a boca da Grand Line para bando recém-pintado
 **metas 2 › Meta:** Sustentar nos cartazes a ideia de que toda água salgada tem patrão
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":3,"id":"fac-mar","art":"a","nome":"Marinha","tipo":"militar","ritmo":"marinha","tradicao":"Corsários (One Piece)","sede":"QG da Marinha, Grand Line","sedeRegiao":"Grand Line","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SSS","pessoas":40,"rostos":["Garp","Smoker","Tashigi","NPC-004","ANT-01"],"metodos":"§metodos","agrada":"Entregar procurado, salvar civis","ofende":"Atacar navio da Marinha, soltar preso","racha":"§racha","segredo":"MYS-005: verba naval financiando pirata","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"CARTAZ","regiao":"presenca","alvo":"bando"},{"tipo":"BLOQUEIO","regiao":"Grand Line","alvo":"regiao"},{"tipo":"CACADA","regiao":"presenca","alvo":"bando"}]},{"meta":"§metas 2 › Meta","passos":[{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"TOMADA","regiao":"presenca","alvo":"ilha_alheia"},{"tipo":"PROPAGANDA","regiao":"presenca","alvo":"manchete"},{"tipo":"CARTAZ","regiao":"presenca","alvo":"bando"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":3,"id":"fac-mar","art":"a","nome":"Marinha","tipo":"militar","ritmo":"marinha","tradicao":"Corsários (One Piece)","sede":"QG da Marinha, Grand Line","sedeRegiao":"Grand Line","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SSS","pessoas":40,"rostos":["Aníbal Fagundes","Smoker","Berenice Lacerda","NPC-004","ANT-01"],"metodos":"§metodos","agrada":"Entregar procurado, salvar civis","ofende":"Atacar navio da Marinha, soltar preso","racha":"§racha","segredo":"MYS-005: verba naval financiando pirata","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"CARTAZ","regiao":"presenca","alvo":"bando"},{"tipo":"BLOQUEIO","regiao":"Grand Line","alvo":"regiao"},{"tipo":"CACADA","regiao":"presenca","alvo":"bando"}]},{"meta":"§metas 2 › Meta","passos":[{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"TOMADA","regiao":"presenca","alvo":"ilha_alheia"},{"tipo":"PROPAGANDA","regiao":"presenca","alvo":"manchete"},{"tipo":"CARTAZ","regiao":"presenca","alvo":"bando"}]}]} -->
 
 ## ficha-fac-hun — Guildas de Caçadores
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **sede:** Bastilha de Escória (LOC-010), Novo Mundo
 **agrada:** Honrar bilhete de caça, descer alvo vivo no trapiche e deixar a parte da casa na mesa
 **ofende:** Passar a mão na presa de colega com selo e mexer nas trancas da arena
 **racha:** Gente que só conta moeda contra veteranos que ainda escolhem contrato pela causa
 [mestre] **segredo:** Chegam encomendas de cofre alto pagando caro por desperto vivo, sem dizer o destino do porão
 **metas 1 › Meta:** Fechar o caderno de licença na mão da casa e morder comissão em cada viagem
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":4,"id":"fac-hun","plural":true,"art":"as","nome":"Guildas de Caçadores","tipo":"guilda","ritmo":"guilda","tradicao":"Guildas de Caçadores (Hunter x Hunter)","sede":"§sede","sedeRegiao":"Novo Mundo","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SSS","pessoas":10,"rostos":["Gon","Killua","Kurapika","Hisoka"],"metodos":"Licença, contrato, caçada, arena","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"CACADA","regiao":"presenca","alvo":"bando"},{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"CACADA","regiao":"presenca","alvo":"bando"},{"tipo":"PACTO","regiao":"presenca","alvo":"faccao:fac-mar"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":4,"id":"fac-hun","plural":true,"art":"as","nome":"Guildas de Caçadores","tipo":"guilda","ritmo":"guilda","tradicao":"Guildas de Caçadores (Hunter x Hunter)","sede":"§sede","sedeRegiao":"Novo Mundo","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SSS","pessoas":10,"rostos":["Gon","Caio Vasques","Estêvão Matos","César Palhares"],"metodos":"Licença, contrato, caçada, arena","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"CACADA","regiao":"presenca","alvo":"bando"},{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"CACADA","regiao":"presenca","alvo":"bando"},{"tipo":"PACTO","regiao":"presenca","alvo":"faccao:fac-mar"}]}]} -->
 
 ## ficha-fac-mn — Rede do Lacre de Chumbo
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Baú de fundo falso, carimbo copiado, espera em beco sem lua e gota silenciosa no copo
 **agrada:** Moeda na data certa, boca fechada e caixa entregue com o barbante intacto
 **ofende:** Vender nome de correio, espiar dentro do caixote e dar desfalque em lote
@@ -56,54 +56,54 @@
 **metas 1 › Meta:** Ficar com a chave do contrabando de cartas náuticas, passaportes falsos e ferramenta rara
 <!-- dados: {"_col":"FACTION_SHEETS","_ord":5,"id":"fac-mn","art":"a","nome":"Rede do Lacre de Chumbo","tipo":"crime","ritmo":"crime","tradicao":"Corsários (One Piece)","sede":"Sem sede (células)","sedeRegiao":"West Blue","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line"],"faixaLocal":{"min":"D","max":"A"},"topo":"SS","pessoas":8,"rostos":["ORG-003"],"metodos":"§metodos","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"LEILAO","regiao":"presenca","alvo":"ilha"},{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-mar"},{"tipo":"TOMADA","regiao":"presenca","alvo":"ilha_alheia"}]},{"meta":"Fazer o porto inteiro depender do porão","passos":[{"tipo":"PACTO","regiao":"Grand Line","alvo":"faccao:fac-gov-cors"},{"tipo":"LEILAO","regiao":"presenca","alvo":"ilha"},{"tipo":"RUPTURA","regiao":"presenca","alvo":"faccao:fac-hun"}]}]} -->
 
-## ficha-fac-rev — Exército Revolucionário
-`coleção: FACTION_SHEETS`
+## ficha-fac-rev — Levante da Corda Solta
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Greve de cais, resgate de prisão, sabotagem de arsenal, caixa de mosquetes sem marca e ouvido nos portos
 **agrada:** Quebrar grilhão de ilha, tirar perseguido da mira de Governo Mundial e recusar carta dos Corsários do Governo
 **ofende:** Vender companheiro por prêmio, carregar bagagem de nobre e assinar o selo dos Corsários do Governo
 **racha:** Ala que aceita ferro quente em rua cheia contra gente que se recusa a pôr civil na linha de tiro
 **metas 1 › Meta:** Virar a mesa dos reis que sustentam Governo Mundial, um ancoradouro de cada vez
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":6,"id":"fac-rev","art":"o","nome":"Exército Revolucionário","tipo":"rebelde","ritmo":"rebelde","tradicao":"Corsários (One Piece)","sede":"Escondida, Grand Line","sedeRegiao":"Grand Line","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":{"min":"C","max":"S"},"topo":"SSS","pessoas":6,"rostos":[],"metodos":"§metodos","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"O líder só existe como rumor","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-gov"},{"tipo":"LEVANTE","regiao":"presenca","alvo":"ilha_do_governo"}]},{"meta":"Revelar a história apagada","passos":[{"tipo":"PROPAGANDA","regiao":"presenca","alvo":"manchete"},{"tipo":"SABOTAGEM","regiao":"Grand Line","alvo":"faccao:fac-gov-cp"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":6,"id":"fac-rev","art":"o","nome":"Levante da Corda Solta","tipo":"rebelde","ritmo":"rebelde","tradicao":"Corsários (One Piece)","sede":"Escondida, Grand Line","sedeRegiao":"Grand Line","presenca":["East Blue","West Blue","North Blue","South Blue","Grand Line","Novo Mundo"],"faixaLocal":{"min":"C","max":"S"},"topo":"SSS","pessoas":6,"rostos":[],"metodos":"§metodos","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"O líder só existe como rumor","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-gov"},{"tipo":"LEVANTE","regiao":"presenca","alvo":"ilha_do_governo"}]},{"meta":"Revelar a história apagada","passos":[{"tipo":"PROPAGANDA","regiao":"presenca","alvo":"manchete"},{"tipo":"SABOTAGEM","regiao":"Grand Line","alvo":"faccao:fac-gov-cp"}]}]} -->
 
-## ficha-fac-yonkou — Os quatro Imperadores
-`coleção: FACTION_SHEETS`
+## ficha-fac-yonkou — Os Quatro Cascos do Fundo
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Bandeira pregada em farol, tributo em espécie e briga de frota inteira
 **racha:** Quatro capitães orgulhosos que só dividem a mesma mesa quando Governo Mundial aperta o cerco
 [mestre] **segredo:** Cada um guarda um rumo diferente na carta — e nenhum conta o que quer achar no fim da travessia
 **metas 1 › Meta:** Defender cada enseada paga com pólvora e empurrar a fronteira mais um palmo no Novo Mundo
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":7,"id":"fac-yonkou","plural":true,"art":"","nome":"Os quatro Imperadores","tipo":"frotas piratas","ritmo":"frota","tradicao":"Corsários (One Piece)","sede":"Novo Mundo","sedeRegiao":"Novo Mundo","presenca":["Novo Mundo"],"faixaLocal":{"min":"A","max":"SS"},"topo":"SSS","pessoas":60,"rostos":["Shanks","Barba Branca","Big Mom","Kaido","Marco"],"metodos":"§metodos","agrada":"Respeitar a bandeira","ofende":"Tocar numa ilha sob a bandeira","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"PATRULHA","regiao":"Novo Mundo","alvo":"regiao"},{"tipo":"TOMADA","regiao":"Novo Mundo","alvo":"ilha_alheia"},{"tipo":"RECRUTAMENTO","regiao":"Novo Mundo","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"Novo Mundo","alvo":"faccao:fac-mar"},{"tipo":"RUPTURA","regiao":"Novo Mundo","alvo":"faccao:fac-gov-cors"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":7,"id":"fac-yonkou","plural":true,"art":"","nome":"Os Quatro Cascos do Fundo","tipo":"frotas piratas","ritmo":"frota","tradicao":"Corsários (One Piece)","sede":"Novo Mundo","sedeRegiao":"Novo Mundo","presenca":["Novo Mundo"],"faixaLocal":{"min":"A","max":"SS"},"topo":"SSS","pessoas":60,"rostos":["Shanks","Barba Branca","Big Mom","Kaido","Marco"],"metodos":"§metodos","agrada":"Respeitar a bandeira","ofende":"Tocar numa ilha sob a bandeira","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"PATRULHA","regiao":"Novo Mundo","alvo":"regiao"},{"tipo":"TOMADA","regiao":"Novo Mundo","alvo":"ilha_alheia"},{"tipo":"RECRUTAMENTO","regiao":"Novo Mundo","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"Novo Mundo","alvo":"faccao:fac-mar"},{"tipo":"RUPTURA","regiao":"Novo Mundo","alvo":"faccao:fac-gov-cors"}]}]} -->
 
-## ficha-fac-peixe — Reino dos Homens-Peixe
-`coleção: FACTION_SHEETS`
+## ficha-fac-peixe — Corte do Recife Fundo
+`original: sim · coleção: FACTION_SHEETS`
 **metodos:** Guarda de coral, guia de corrente funda e mesa de conversa seca com os portos de cima
 **agrada:** Falar de igual para igual com o povo das marés e arrancar coleira de cativo
 **racha:** Gente que quer abrir docas à luz do dia contra rancorosos que preferem acerto de contas no ferro
 [mestre] **segredo:** Há uma promessa velha de arrastar o reino inteiro das funduras para uma baía sob o sol
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":8,"id":"fac-peixe","art":"o","nome":"Reino dos Homens-Peixe","tipo":"reino","ritmo":"reino","tradicao":"Corsários (One Piece)","sede":"Ilha dos Homens-Peixe","sedeRegiao":"Ilha dos Homens-Peixe","presenca":["Ilha dos Homens-Peixe"],"faixaLocal":{"min":"B","max":"A"},"topo":"S","pessoas":50,"rostos":["Jinbe"],"metodos":"§metodos","agrada":"§agrada","ofende":"Preconceito, caça de sereia","racha":"§racha","segredo":"§segredo","metas":[{"meta":"Guardar a passagem e o reino","passos":[{"tipo":"PATRULHA","regiao":"Ilha dos Homens-Peixe","alvo":"regiao"},{"tipo":"RECRUTAMENTO","regiao":"Ilha dos Homens-Peixe","alvo":"ilha"},{"tipo":"PACTO","regiao":"Ilha dos Homens-Peixe","alvo":"faccao:fac-gov"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":8,"id":"fac-peixe","art":"o","nome":"Corte do Recife Fundo","tipo":"reino","ritmo":"reino","tradicao":"Corsários (One Piece)","sede":"Ilha dos Homens-Peixe","sedeRegiao":"Ilha dos Homens-Peixe","presenca":["Ilha dos Homens-Peixe"],"faixaLocal":{"min":"B","max":"A"},"topo":"S","pessoas":50,"rostos":["Damião Sarmento"],"metodos":"§metodos","agrada":"§agrada","ofende":"Preconceito, caça de sereia","racha":"§racha","segredo":"§segredo","metas":[{"meta":"Guardar a passagem e o reino","passos":[{"tipo":"PATRULHA","regiao":"Ilha dos Homens-Peixe","alvo":"regiao"},{"tipo":"RECRUTAMENTO","regiao":"Ilha dos Homens-Peixe","alvo":"ilha"},{"tipo":"PACTO","regiao":"Ilha dos Homens-Peixe","alvo":"faccao:fac-gov"}]}]} -->
 
 ## ficha-fac-shino — Ordem dos Selos Ocultos
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **racha:** Casas que vivem de contrato rápido contra o conselho que prefere cofre fechado
 [mestre] **segredo:** As folhas de selo que os desertores costuraram no forro da capa antes de sumir
 **metas 1 › Meta:** Achar os fugitivos antes que um único pergaminho pare em leilão de beco
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":9,"id":"fac-shino","art":"a","nome":"Ordem dos Selos Ocultos","tipo":"ordem","ritmo":"ordem","tradicao":"Clãs de Selos (Naruto)","sede":"Névoa-Tinta (LOC-003), North Blue","sedeRegiao":"North Blue","presenca":["North Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SS","pessoas":12,"rostos":["NPC-003","Kakashi","Iruka"],"metodos":"Escolta, selo, perseguição de desertor","agrada":"Devolver pergaminho, respeitar o clã","ofende":"Vender selo ao mercado negro","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"CACADA","regiao":"presenca","alvo":"bando"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-mn"},{"tipo":"RECRUTAMENTO","regiao":"North Blue","alvo":"ilha"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":9,"id":"fac-shino","art":"a","nome":"Ordem dos Selos Ocultos","tipo":"ordem","ritmo":"ordem","tradicao":"Clãs de Selos (Naruto)","sede":"Névoa-Tinta (LOC-003), North Blue","sedeRegiao":"North Blue","presenca":["North Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SS","pessoas":12,"rostos":["NPC-003","Seiji Okada","Iruka"],"metodos":"Escolta, selo, perseguição de desertor","agrada":"Devolver pergaminho, respeitar o clã","ofende":"Vender selo ao mercado negro","racha":"§racha","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"CACADA","regiao":"presenca","alvo":"bando"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-mn"},{"tipo":"RECRUTAMENTO","regiao":"North Blue","alvo":"ilha"}]}]} -->
 
 ## ficha-fac-juju — Convento das Maldições
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **racha:** Velhos do pátio que não mudam uma vírgula contra instrutores que querem reescrever o caderno
 **metas 1 › Meta:** Trancar os restos do antigo senhor das pragas antes que alguém una todas as peças numa mesma arca
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":10,"id":"fac-juju","art":"o","nome":"Convento das Maldições","tipo":"ordem","ritmo":"ordem","tradicao":"Conventos de Barreiras (Jujutsu)","sede":"Escolas do West Blue","sedeRegiao":"West Blue","presenca":["West Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SSS","pessoas":10,"rostos":["Nobara","Panda","Gojo","ORG-007"],"metodos":"Exorcismo, barreira, voto","agrada":"Entregar relíquia, isolar maldição","ofende":"Vender relíquia, soltar maldição","racha":"§racha","segredo":"O rei das maldições selado no Inferno","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-mn"},{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"RECRUTAMENTO","regiao":"West Blue","alvo":"ilha"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":10,"id":"fac-juju","art":"o","nome":"Convento das Maldições","tipo":"ordem","ritmo":"ordem","tradicao":"Conventos de Barreiras (Jujutsu)","sede":"Escolas do West Blue","sedeRegiao":"West Blue","presenca":["West Blue","Grand Line","Novo Mundo"],"faixaLocal":"regiao","topo":"SSS","pessoas":10,"rostos":["Rina Ozawa","Gorobei","Gojo","ORG-007"],"metodos":"Exorcismo, barreira, voto","agrada":"Entregar relíquia, isolar maldição","ofende":"Vender relíquia, soltar maldição","racha":"§racha","segredo":"O rei das maldições selado no Inferno","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-mn"},{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"RECRUTAMENTO","regiao":"West Blue","alvo":"ilha"}]}]} -->
 
 ## ficha-fac-bc — Ordens do Grimório
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 **agrada:** Devolver caderno de feitiço perdido e pôr o escudo na frente de aldeia pobre
 **ofende:** Raptar tomo de biblioteca e servir Governo Mundial contra o próprio povo
 **racha:** Sobrenomes de salão alto torcem o nariz para recruta que nasceu sem gota de mana
 **metas 1 › Meta:** Recolher livros raros em águas fora do alcance de Governo Mundial antes que os fiscais cheguem
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":11,"id":"fac-bc","plural":true,"art":"as","nome":"Ordens do Grimório","tipo":"ordem","ritmo":"ordem","tradicao":"Reinos de Grimórios (Black Clover)","sede":"Reino de ilha continental, Grand Line","sedeRegiao":"Grand Line","presenca":["Grand Line","West Blue","Novo Mundo"],"faixaLocal":"regiao","topo":"SS","pessoas":20,"rostos":["Yami Sukehiro","Asta","Noelle","Mereoleona","ORG-002"],"metodos":"Esquadrões de cavaleiros magos","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"Relíquias guardadas longe do Governo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-gov-cp"},{"tipo":"RECRUTAMENTO","regiao":"Grand Line","alvo":"ilha"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":11,"id":"fac-bc","plural":true,"art":"as","nome":"Ordens do Grimório","tipo":"ordem","ritmo":"ordem","tradicao":"Reinos de Grimórios (Black Clover)","sede":"Reino de ilha continental, Grand Line","sedeRegiao":"Grand Line","presenca":["Grand Line","West Blue","Novo Mundo"],"faixaLocal":"regiao","topo":"SS","pessoas":20,"rostos":["Gerson Betume","Cadu Rebite","Clarice Enseada","Dora Basalto","ORG-002"],"metodos":"Esquadrões de cavaleiros magos","agrada":"§agrada","ofende":"§ofende","racha":"§racha","segredo":"Relíquias guardadas longe do Governo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-gov-cp"},{"tipo":"RECRUTAMENTO","regiao":"Grand Line","alvo":"ilha"}]}]} -->
 
 ## ficha-fac-x — Refúgio dos Despertos
-`coleção: FACTION_SHEETS`
+`original: sim · coleção: FACTION_SHEETS`
 [mestre] **segredo:** Governo Mundial paga bolsa gorda por desperto vivo, mas o manifesto do navio nunca diz para que porto vão
 **metas 1 › Meta:** Tirar criança desperta das vilas no meio da noite antes que o apito dos caçadores chegue ao píer
-<!-- dados: {"_col":"FACTION_SHEETS","_ord":12,"id":"fac-x","art":"o","nome":"Refúgio dos Despertos","tipo":"ordem","ritmo":"ordem","tradicao":"Atóis dos Despertos (X-Men / Marvel)","sede":"Atol do Refúgio, Grand Line","sedeRegiao":"Grand Line","presenca":["Grand Line","East Blue","West Blue","North Blue","South Blue"],"faixaLocal":"regiao","topo":"SS","pessoas":8,"rostos":["Charles Xavier","Ciclope","Tempestade","ORG-006"],"metodos":"Resgate, abrigo, ensino","agrada":"Proteger desperto, esconder fugitivo","ofende":"Entregar desperto aos caçadores","racha":"O Refúgio contra a Irmandade de Magneto","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-hun"},{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"}]}]} -->
+<!-- dados: {"_col":"FACTION_SHEETS","_ord":12,"id":"fac-x","art":"o","nome":"Refúgio dos Despertos","tipo":"ordem","ritmo":"ordem","tradicao":"Atóis dos Despertos (X-Men / Marvel)","sede":"Atol do Refúgio, Grand Line","sedeRegiao":"Grand Line","presenca":["Grand Line","East Blue","West Blue","North Blue","South Blue"],"faixaLocal":"regiao","topo":"SS","pessoas":8,"rostos":["Afonso Medeiros","Ciclope","Tempestade","ORG-006"],"metodos":"Resgate, abrigo, ensino","agrada":"Proteger desperto, esconder fugitivo","ofende":"Entregar desperto aos caçadores","racha":"O Refúgio contra a Liga do Ferro Livre","segredo":"§segredo","metas":[{"meta":"§metas 1 › Meta","passos":[{"tipo":"RECRUTAMENTO","regiao":"presenca","alvo":"ilha"},{"tipo":"SABOTAGEM","regiao":"presenca","alvo":"faccao:fac-hun"},{"tipo":"PATRULHA","regiao":"presenca","alvo":"regiao"}]}]} -->

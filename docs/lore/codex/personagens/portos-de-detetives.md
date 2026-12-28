@@ -8,7 +8,7 @@
 - Sem alienígenas nem deuses vindos de fora: tudo gira em torno de preparo, crime urbano, dívida e pactos de beco.
 - Cada entrada traz gesto característico antes da fala, desejo imediato, assunto evitado e trato em três relações.
 - Duas falas originais por personagem, de até 2 frases e 30 palavras cada, livres de termos de jogo.
-- Batman atua apenas no crime da própria cidade e nunca assume o lugar do capitão na história.
+- Ricardo Montenegro atua apenas no crime da própria cidade e nunca assume o lugar do capitão na história.
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
 ### Resumo das pessoas comuns
@@ -23,21 +23,21 @@
 - Todos os pedidos são opcionais: ignorar não trava nada, mas cobra atraso, prejuízo ou susto real.
 - Blocos de até 150 palavras feitos para a IA narradora povoar cais urbanos com rostos e falas próprias.
 
-## CAN-ALFRED-PENNYWORTH — Alfred Pennyworth
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
+## CAN-ALFRED-PENNYWORTH — Eustáquio Rangel
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
 **Papel:** Encarregado da casa que costura ferida ruim e enterra segredo debaixo de carpete seco.
 **Voz (lore nova):**
 Rank: — · Região: West Blue · Papel: Encarregado da casa que costura ferida ruim e enterra segredo debaixo de carpete seco.
 **Jeito:** Polidez afiada de mordomo velho; puxa água fervida, ponto cirúrgico e juízo que ninguém escuta.
 **Gesto:** Enfia o fio na agulha curva sem tremer e olha pro sangue no piso como quem olha barro de bota.
-**Quer / Evita:** Manter Bruce Wayne (Batman) voltando vivo pra casa / gente intrometida rondando o porão.
+**Quer / Evita:** Manter Ricardo Montenegro voltando vivo pra casa / gente intrometida rondando o porão.
 **Trato:** Desconhecido: cortesia seca que não abre porta. Aliado: pano limpo e caldo quente. Inimigo: calma de gelo e tranca passada.
 - "Já que resolveu pingar sal e sangue na escada, senta nesse banco antes que eu estrague o piso de verdade."
 - "A porta só abre depois que o patrão manda, capitão. Volta pro cais enquanto a neblina ainda deixa ver a prancha."
-<!-- dados: {"_col":"NPC_BANK","_ord":151,"id":"CAN-ALFRED-PENNYWORTH","name":"Alfred Pennyworth","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mordomo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":151,"id":"CAN-ALFRED-PENNYWORTH","name":"Eustáquio Rangel","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mordomo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue"]} -->
 
-## CAN-OSWALD-COBBLEPOT-PINGUIM — Oswald Cobblepot (Pinguim)
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
+## CAN-OSWALD-COBBLEPOT-PINGUIM — Gastão Borba
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
 **Papel:** Dono de clube noturno e de metade dos caixotes sem carimbo que encostam no porto.
 **Voz (lore nova):**
 Rank: — · Região: West Blue · Papel: Dono de clube noturno e de metade dos caixotes sem carimbo que encostam no porto.
@@ -47,7 +47,7 @@ Rank: — · Região: West Blue · Papel: Dono de clube noturno e de metade dos 
 **Trato:** Desconhecido: oferece taça e calcula quanto rende. Aliado: empresta caro. Inimigo: chama os dois seguranças sem tirar o sorriso.
 - "Puxa uma cadeira, que casa de negócio respeita gente de apetite. Só lê o juro no verso antes de pedir bebida."
 - "Trazer bota suja e briga pro meu salão sai caro. Rapazes, mostrem ao visitante o lado mais fundo do cais."
-<!-- dados: {"_col":"NPC_BANK","_ord":152,"id":"CAN-OSWALD-COBBLEPOT-PINGUIM","name":"Oswald Cobblepot (Pinguim)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"chefe do crime","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue","crime"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":152,"id":"CAN-OSWALD-COBBLEPOT-PINGUIM","name":"Gastão Borba","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"chefe do crime","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue","crime"]} -->
 
 ## CAN-JIM-GORDON — Jim Gordon
 `obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
@@ -61,8 +61,8 @@ Rank: C · Região: West Blue · Papel: O único guarda honesto do porto.
 - "Metade do cais está comprada, mas eu ainda tenho crachá. Abaixa essa arma antes que piore."
 <!-- dados: {"_col":"NPC_BANK","_ord":153,"id":"CAN-JIM-GORDON","name":"Jim Gordon","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"O único guarda honesto do porto.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
-## CAN-HARLEY-QUINN — Harley Quinn
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
+## CAN-HARLEY-QUINN — Gina Varga
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Ex-enfermeira de cais que perdeu o prumo e virou bagunça de clava em punho.
 **Jeito:** Fala acelerada, saltitante e sem freio; pula de conselho de enfermaria torta pra ameaça de riso aberto.
@@ -71,10 +71,10 @@ Rank: C · Região: West Blue · Papel: Ex-enfermeira de cais que perdeu o prumo
 **Trato:** Desconhecido: inventa apelido na hora. Aliado: barulhenta, mas leal do jeito torto dela. Inimigo: ri alto antes de balançar a clava.
 - "Tira essa cara amarrada, capitão! Mais um minuto assim e eu te dou uma batidinha leve pra destravar a nuca."
 - "Poxa, vai mesmo chamar guarda logo agora? A gente nem tirou a primeira tábua da janela do armazém ainda!"
-<!-- dados: {"_col":"NPC_BANK","_ord":154,"id":"CAN-HARLEY-QUINN","name":"Harley Quinn","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Ex-médica que virou caos com marreta.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","crime"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":154,"id":"CAN-HARLEY-QUINN","name":"Gina Varga","aliases":[],"gender":"f","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Ex-médica que virou caos com marreta.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","crime"]} -->
 
 ## CAN-CORINGA — Coringa
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Artilheiro/Sabotador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Artilheiro/Sabotador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
 **Papel:** Sem dom nenhum de luta; só veneno barato, armadilha torta e plano que não faz conta de lucro.
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Sem dom nenhum de luta; só veneno barato, armadilha torta e plano que não faz conta de lucro.
@@ -84,10 +84,10 @@ Rank: B · Região: West Blue · Papel: Sem dom nenhum de luta; só veneno barat
 **Trato:** Desconhecido: conversa como velho colega de copo. Aliado: vira a mesa se achar graça. Inimigo: transforma o beco num palco.
 - "Esse cais anda duro demais contando cada moeda. Que tal trocar os rótulos dos barris de rum e de vinagre só pra ver?"
 - "Não fecha a cara assim. A graça inteira começa na hora em que todo mundo percebe que trancaram a saída errada."
-<!-- dados: {"_col":"NPC_BANK","_ord":155,"id":"CAN-CORINGA","name":"Coringa","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"artilheiro","subclass":"Sabotador","crewClass":"Artilheiro/Sabotador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","artilheiro","crime"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":155,"id":"CAN-CORINGA","name":"Coringa","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"artilheiro","subclass":"Sabotador","crewClass":"Artilheiro/Sabotador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","artilheiro","crime"]} -->
 
-## CAN-SELINA-KYLE-MULHER-GATO — Selina Kyle (Mulher-Gato)
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
+## CAN-SELINA-KYLE-MULHER-GATO — Noemi Veloso
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Ladra de sótão e telhado molhado que só carrega o que cabe na regra dela.
 **Jeito:** Voz macia e ágil de quem testa a fechadura só conversando; puxa telhado liso, peça fina e regra própria.
@@ -96,10 +96,10 @@ Rank: B · Região: West Blue · Papel: Ladra de sótão e telhado molhado que s
 **Trato:** Desconhecido: sorriso de lado e passo atrás. Aliado: divide se o corte for justo. Inimigo: some pelo beiral da casa.
 - "Belo cofre no fundo da cabine, capitão. Fica tranquilo que eu só pego o que não vai faltar na janta de ninguém."
 - "Se fechar esse beco agora, você descobre no fim da rua que o relógio mudou de bolso."
-<!-- dados: {"_col":"NPC_BANK","_ord":156,"id":"CAN-SELINA-KYLE-MULHER-GATO","name":"Selina Kyle (Mulher-Gato)","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"Ladra de telhados com código próprio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":156,"id":"CAN-SELINA-KYLE-MULHER-GATO","name":"Noemi Veloso","aliases":[],"gender":"f","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"Ladra de telhados com código próprio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","vigia"]} -->
 
-## CAN-DICK-GRAYSON — Dick Grayson
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-DICK-GRAYSON — Felipe Torres
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ex-trapezista de porto que largou a lona pra correr beiral atrás de ladrão.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ex-trapezista de porto que largou a lona pra correr beiral atrás de ladrão.
@@ -109,10 +109,10 @@ Rank: A · Região: Grand Line · Papel: Ex-trapezista de porto que largou a lon
 **Trato:** Desconhecido: cumprimenta sorrindo e observa o pé. Aliado: puxa o flanco sem reclamar. Inimigo: provoca até o erro sair.
 - "Emboscada nota quatro, deixou o bote com o remo pra fora. Quer largar a corda ou prefere nadar de volta?"
 - "Andar sozinho cansa rápido nesse mar. Segura a escada de baixo que eu resolvo o pessoal do sótão."
-<!-- dados: {"_col":"NPC_BANK","_ord":157,"id":"CAN-DICK-GRAYSON","name":"Dick Grayson","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":157,"id":"CAN-DICK-GRAYSON","name":"Felipe Torres","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-ARQUEIRO-VERDE-OLIVER-QUEEN — Arqueiro Verde (Oliver Queen)
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-ARQUEIRO-VERDE-OLIVER-QUEEN — Sandro Vianna
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Herdeiro falido que voltou de naufrágio caçando gente suja com arco de madeira.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Herdeiro falido que voltou de naufrágio caçando gente suja com arco de madeira.
@@ -122,10 +122,10 @@ Rank: A · Região: Grand Line · Papel: Herdeiro falido que voltou de naufrági
 **Trato:** Desconhecido: desconfia de casaco novo demais. Aliado: fala na cara e protege firme. Inimigo: prega a manga na trave antes do aviso.
 - "Barco brilhando demais num cais passando fome sempre carrega conta torta. Abre o livro de manifesto sem enrolar."
 - "Corre não, que a minha corda atravessa esse trapiche mais rápido que a tua bota molhada."
-<!-- dados: {"_col":"NPC_BANK","_ord":158,"id":"CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","name":"Arqueiro Verde (Oliver Queen)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":158,"id":"CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","name":"Sandro Vianna","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-JOHN-CONSTANTINE — John Constantine
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: West Blue · coleção: NPC_BANK`
+## CAN-JOHN-CONSTANTINE — Mílton Saraiva
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: West Blue · coleção: NPC_BANK`
 **Papel:** Vigarista de feitiço cansado que sempre dá um jeito de outra pessoa quitar o recibo.
 **Voz (lore nova):**
 Rank: A · Região: West Blue · Papel: Vigarista de feitiço cansado que sempre dá um jeito de outra pessoa quitar o recibo.
@@ -135,10 +135,10 @@ Rank: A · Região: West Blue · Papel: Vigarista de feitiço cansado que sempre
 **Trato:** Desconhecido: vende amuleto caro e sem garantia. Aliado: avisa que a maré dele dá azar. Inimigo: vira o feitiço na malandragem.
 - "Quer selo contra praga? Paga adiantado, e nem pergunta com que sangue eu misturei a tinta."
 - "Faz o que eu digo e larga essa maçaneta. Você não aguenta dever favor pro que tá raspando do outro lado."
-<!-- dados: {"_col":"NPC_BANK","_ord":159,"id":"CAN-JOHN-CONSTANTINE","name":"John Constantine","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":159,"id":"CAN-JOHN-CONSTANTINE","name":"Mílton Saraiva","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
 
-## CAN-EXTERMINADOR-SLADE-WILSON — Exterminador (Slade Wilson)
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-EXTERMINADOR-SLADE-WILSON — Evandro Macedo
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mercenário de corpo reforçado por soro velho de guerra, caro e pontual.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mercenário de corpo reforçado por soro velho de guerra, caro e pontual.
@@ -148,10 +148,10 @@ Rank: S · Região: Grand Line · Papel: Mercenário de corpo reforçado por sor
 **Trato:** Desconhecido: mede onde fica o seu lado fraco. Aliado: só enquanto o relógio valer. Inimigo: lê o ombro antes da faca subir.
 - "Nada contra você, capitão. Alguém pagou em ouro pela tua demora nesse porto, e eu não atraso entrega."
 - "Esse ombro denunciou o golpe faz tempo. Muda o passo agora ou nem volta inteiro pra prancha."
-<!-- dados: {"_col":"NPC_BANK","_ord":160,"id":"CAN-EXTERMINADOR-SLADE-WILSON","name":"Exterminador (Slade Wilson)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":160,"id":"CAN-EXTERMINADOR-SLADE-WILSON","name":"Evandro Macedo","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-BRUCE-WAYNE-BATMAN — Bruce Wayne (Batman)
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Detetive · estágio: 5 · rank: SS · região: West Blue · coleção: NPC_BANK`
+## CAN-BRUCE-WAYNE-BATMAN — Ricardo Montenegro
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Detetive · estágio: 5 · rank: SS · região: West Blue · coleção: NPC_BANK`
 **Papel:** Herdeiro quieto que limpa o crime na calada da noite com plano pronto pra qualquer beco.
 **Voz (lore nova):**
 Rank: SS · Região: West Blue · Papel: Herdeiro quieto que limpa o crime na calada da noite com plano pronto pra qualquer beco.
@@ -161,7 +161,7 @@ Rank: SS · Região: West Blue · Papel: Herdeiro quieto que limpa o crime na ca
 **Trato:** Desconhecido: checa antes de dar bom-dia. Aliado: deixa a rota escrita sem elogio. Inimigo: vence metade da briga calado.
 - "Compra água, fecha a escotilha e sai da barra. O lixo desse porto não é serviço da tua gente."
 - "Já sei por onde o bote entrou e quanto ferro vem no porão. Só responde o que eu perguntei."
-<!-- dados: {"_col":"NPC_BANK","_ord":161,"id":"CAN-BRUCE-WAYNE-BATMAN","name":"Bruce Wayne (Batman)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":5,"rank":"SS","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"recluso","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":161,"id":"CAN-BRUCE-WAYNE-BATMAN","name":"Ricardo Montenegro","aliases":[],"gender":"m","origin":"Original do jogo","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":5,"rank":"SS","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"recluso","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
 
 ## NPC-002 — Verena Lacerda
 `cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · local: LOC-002 · coleção: NPC_BANK`
@@ -283,190 +283,190 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Papel:** Arquivista de seguros; quer desmontar fraudes de seguros sem perder o emprego.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":95,"id":"PESSOA-ZULEICA-MATOS","name":"Zuleica Matos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"arquivista de seguros","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":25,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
-## DET-CAN-barbara-gordon — Barbara Gordon
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-barbara-gordon — Renata Borges
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Fala rápida e seca que arruma mapa, maré e mentira em fila sem perder o humor ácido.
 **Gesto:** Desdobra um mapa de bolso tirado do cano da bota e risca um porto com a ponta da unha.
 **Objetivo:** Segurar os parceiros vivos e um quarteirão na frente de qualquer tocaia dos cartéis.
-**Laços:** Jim Gordon (pai) e Bruce Wayne (Batman) (que divide plano com ela).
+**Laços:** Jim Gordon (pai) e Ricardo Montenegro (que divide plano com ela).
 **Aparência:** Mulher baixa de pele parda clara e queixo fino, trança preta comprida presa com elástico de pano, colete de brim verde-oliva com bolsos de lupa e mapa dobrado no cano da bota.
 **Fonte:** criação do jogo
 
-## DET-CAN-tim-drake — Tim Drake
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-tim-drake — Mauro Mendes
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Tom educado e metódico de quem desmonta um álibi inteiro só perguntando o horário duas vezes.
 **Gesto:** Abre e fecha um compasso de latão na corrente do cinto sem tirar o olho da pegada molhada.
 **Objetivo:** Desenterrar caso engavetado pela patrulha antes que gente limpa pague a fiança.
-**Laços:** Bruce Wayne (Batman) e Dick Grayson (escola dura e ombro amigo).
+**Laços:** Ricardo Montenegro e Felipe Torres (escola dura e ombro amigo).
 **Aparência:** Rapaz magro de pele negra clara e sardas sob os olhos, cabelo castanho crespo cortado rente, blusão de lã cinza-ferro com cachecol xadrez verde e compasso de latão pendurado na corrente do cinto.
 **Fonte:** criação do jogo
 
-## DET-CAN-jason-todd — Jason Todd
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-jason-todd — Vagner Novais
+`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Fala áspera e torta de quem apanhou cedo no trapiche e aprendeu que pena mata.
 **Gesto:** Puxa o poncho azul-ferro pro ombro e aperta a soqueira de couro batido na mão direita.
 **Objetivo:** Travar na força os contrabandistas do cais sujo sem esperar sentença de juiz comprado.
-**Laços:** Bruce Wayne (Batman) (acerto sempre torto) e Barbara Gordon.
+**Laços:** Ricardo Montenegro (acerto sempre torto) e Renata Borges.
 **Aparência:** Sujeito robusto de pele bronzeada, cabelo loiro-escuro desgrenhado e cicatriz curta no queixo, poncho de lona azul-ferro sobre camisa de flanela e soqueira de couro batido na mão.
 **Fonte:** criação do jogo
 
-## DET-CAN-damian-wayne — Damian Wayne
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-damian-wayne — Cauê Montenegro
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Mansão do Morcego (Penhasco)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Orgulho curto e afiado de menino treinado cedo demais que ainda estranha gente oferecendo mão.
 **Gesto:** Ajeita a fivela de osso do casaco verde e bate a ponta da vara nas tábuas mirando o porto lá embaixo.
 **Objetivo:** Provar que aguenta o tranco pela própria regra, sem copiar a dureza do avô.
-**Laços:** Bruce Wayne (Batman) (pai) e Talia al Ghul (mãe).
+**Laços:** Ricardo Montenegro (pai) e Naila Mansur (mãe).
 **Aparência:** Menino magro de pele clara e nariz adunco, cabelo castanho ondulado até a nuca, casaco de linho verde-escuro fechado com fivelas de osso e vara curta de madeira tratada atravessada nas costas.
 **Fonte:** criação do jogo
 
-## DET-CAN-ra-s-al-ghul — Ra's al Ghul
-`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SSS · papel: canônico · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-ra-s-al-ghul — Hamza Mansur
+`original: sim · mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SSS · papel: canônico · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Nanda Parbat (Mosteiro)
-**Facção:** Liga das Sombras
+**Facção:** Irmandade do Passo Seco
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
 **Voz:** Voz calma e seca de jardineiro velho que fala em arrancar porto podre como quem poda galho morto.
 **Gesto:** Bate a base do cajado de oliveira na neve batida e cruza o olhar sem levantar o tom.
 **Objetivo:** Impor disciplina seca pelas rotas do oceano mesmo se tiver que derrubar dois ou três cais.
-**Laços:** Talia al Ghul (filha) e Bruce Wayne (Batman) (adversário que respeita).
+**Laços:** Naila Mansur (filha) e Ricardo Montenegro (adversário que respeita).
 **Aparência:** Homem alto e ossudo de pele escura seca, totalmente careca com sobrancelhas brancas espessas, túnica bege de tecido pesado amarrada por faixa vermelha-ferrugem e cajado liso de oliveira.
 **Fonte:** criação do jogo
 
-## DET-CAN-talia-al-ghul — Talia al Ghul
-`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-talia-al-ghul — Naila Mansur
+`original: sim · mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Nanda Parbat (Mosteiro)
-**Facção:** Liga das Sombras
+**Facção:** Irmandade do Passo Seco
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Cortesia fria de negociante que pesa cada acordo pelo estrago que vai sobrar pro próprio filho.
 **Gesto:** Alisa o nó do lenço ocre preso na nuca e confere o cabo da faca na faixa da perna.
 **Objetivo:** Equilibrar o voto antigo do mosteiro enquanto mantém o filho fora da linha de fogo direta.
-**Laços:** Ra's al Ghul (pai) e Bruce Wayne (Batman) (ligação complicada).
+**Laços:** Hamza Mansur (pai) e Ricardo Montenegro (ligação complicada).
 **Aparência:** Mulher compacta e firme de pele clara rosada, cabelo preto cacheado preso alto com lenço de seda ocre, jaqueta curta de couro cru sobre calça larga de lã azul e faca de marfim na faixa da perna.
 **Fonte:** criação do jogo
 
-## DET-CAN-duas-caras-harvey — Duas-Caras (Harvey Dent)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-duas-caras-harvey — Plínio Padilha
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
 **Voz:** Troca discurso sério de promotor por risada seca e deixa a sorte escolher quem sai preso.
 **Gesto:** Roda um dado de chumbo gasto entre o indicador e o polegar antes de responder sim ou não.
 **Objetivo:** Mostrar pro cais inteiro que lei sem aposta dura não segura barco nenhum.
-**Laços:** Jim Gordon e Bruce Wayne (Batman) (velhos amigos de outro tempo).
+**Laços:** Jim Gordon e Ricardo Montenegro (velhos amigos de outro tempo).
 **Aparência:** Homem encorpado de pele morena avermelhada, cabelo grisalho curto com falha numa sobrancelha, queixo quadrado, terno marrom-escuro bem cortado com lenço dourado no bolso e dado de chumbo gasto na mão.
 **Fonte:** criação do jogo
 
-## DET-CAN-charada-edward — Charada (Edward Nygma)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-charada-edward — Lúcio Verbete
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
 **Voz:** Tagarelice vaidosa de contador de cais, cheia de ironia azeda, que azeda de vez quando ninguém entende o truque no livro de caixa.
 **Gesto:** Dá dois toques no fecho do caderno preso na cintura e gira um lápis de carpinteiro entre os dedos manchados de grafite.
 **Objetivo:** Passar a perna nos fiscais e nos donos de trapiche na mesma maré, deixando recados cifrados para provar quem faz a conta melhor.
-**Laços:** Atravessadores rivais das docas de Gotham (Porto Nevoeiro) e escrivães comprados pelo Cartel Falcone.
+**Laços:** Atravessadores rivais das docas de Gotham (Porto Nevoeiro) e escrivães comprados pelo Companhia do Cais Cinzento.
 **Aparência:** Homem corpulento de pele parda clara e bigode aparado, cabelos castanhos raspados nas laterais, jaleco cinza de guarda-livros com botões de latão, caderno de capa dura preso por corrente na cintura e lápis de carpinteiro atrás da orelha.
 **Fonte:** criação do jogo
 
-## DET-CAN-espantalho-jonathan — Espantalho (Jonathan Crane)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-espantalho-jonathan — Tadeu Valeriana
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Arkham (Ilha Asilo)
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Tom manso e seco de boticário impaciente que pergunta, sem piscar, que barulho de casco tira o sono de quem está na frente dele.
 **Gesto:** Tira uma luva de borracha com o dente e confere a altura do óleo âmbar numa ampola fosca.
 **Objetivo:** Testar vapores de raiz fermentada e salitre nos becos chuvosos para medir até onde a cabeça de um marinheiro aguenta antes de quebrar.
-**Laços:** Enfermarias desativadas de Arkham (Ilha Asilo) e contrabandistas químicos do Cartel Falcone.
+**Laços:** Enfermarias desativadas de Arkham (Ilha Asilo) e contrabandistas químicos do Companhia do Cais Cinzento.
 **Aparência:** Homem baixo e atarracado de pele escura, careca com óculos de lupa dobrável presos na testa, avental de lona encerada bege-azulado manchado de tintura, luvas grossas de borracha preta e maleta de latão com alça de couro.
 **Fonte:** criação do jogo
 
-## DET-CAN-bane — Bane
-`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-bane — Ramiro Manilha
+`original: sim · mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Arkham (Ilha Asilo)
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
 **Voz:** Fala baixa, pausada e polida de ex-contramestre de prisão, que parece dar aula de marinharia enquanto fecha o cerco.
 **Gesto:** Aperta a tarraxa da pulseira de ferro no antebraço e conta em silêncio as saídas de madeira do trapiche.
 **Objetivo:** Derrubar no cansaço e no cálculo os justiceiros que acham que mandam nos cais só por saber sumir no nevoeiro.
-**Laços:** Veteranos de prisão de Arkham (Ilha Asilo) e capitães mercenários pagos pelo Cartel Falcone.
+**Laços:** Veteranos de prisão de Arkham (Ilha Asilo) e capitães mercenários pagos pelo Companhia do Cais Cinzento.
 **Aparência:** Homem largo de ombros quadrados e meia-idade, pele morena curtida de sal, barba cerrada grisalha, cabeça raspada com tatuagem de âncora partida no ombro direito, casaco aberto de lã azul-petróleo sobre camisa listrada e pulseira pesada de ferro com ampolas de óleo escuro.
 **Fonte:** criação do jogo
 
-## DET-CAN-hera-venenosa-pamela — Hera Venenosa (Pamela Isley)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-hera-venenosa-pamela — Dália Carqueja
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Voz macia de cuidadora de horta que vira lâmina no instante em que alguém derrama piche perto de um canteiro ou arranca folha nova.
 **Gesto:** Sacode a terra seca das unhas e aperta um grampo de cobre no coque antes de abrir o vidro de sementes.
 **Objetivo:** Guardar as estufas costeiras e os mangues das docas contra o despejo de óleo barato e a ganância das fábricas.
-**Laços:** Harley Quinn e botânicos de galpão ligados à Rede de Soho.
+**Laços:** Gina Varga e botânicos de galpão ligados à Roda das Velas Molhadas.
 **Aparência:** Mulher compacta e firme de pele negra brilhante, cabelos pretos em tranças grossas presas num coque baixo com grampo de cobre, camisa de algodão cru de mangas dobradas, jardineira de sarja terracota cheia de bolsos de sementes e botas sujas de barro da maré.
 **Fonte:** criação do jogo
 
-## DET-CAN-senhor-frio-victor — Senhor Frio (Victor Fries)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-senhor-frio-victor — Nicanor Vidral
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Gasômetro
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Fala curta, cansada e sem pressa de quem carrega luto antigo atrás da ferragem e só quer pagar o remédio antes do inverno virar.
 **Gesto:** Abaixa a válvula de cobre no pulso até sair um fiapo branco de vapor e checa o mostrador embaçado de latão.
 **Objetivo:** Juntar moeda e tranquilidade nas oficinas da Ilha do Gasômetro para bancar uma cura rara sem a ronda do porto meter o nariz.
-**Laços:** Caldeireiros endividados da Ilha do Gasômetro e atravessadores do Cartel Falcone.
+**Laços:** Caldeireiros endividados da Ilha do Gasômetro e atravessadores do Companhia do Cais Cinzento.
 **Aparência:** Homem baixo e ossudo de pele oliva pálida, bigode fino e cabelos ralos acinzentados, casacão acolchoado de camurça ocre com forro de estanho batido, gola alta de lã branca e luvas articuladas de latão ligadas por mangueiras a um cilindro de zinco na cintura.
 **Fonte:** criação do jogo
 
-## DET-CAN-zatanna-zatara — Zatanna Zatara
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-zatanna-zatara — Ofélia Ribalta
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Becos de Soho na Neblina
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
 **Voz:** Humor leve e ritmo de palco de cabaré portuário, mas solta palavras truncadas ao contrário quando o truque deixa de ser brincadeira.
 **Gesto:** Abre e fecha um leque de madeira pintada com um estalo seco enquanto observa quem está mentindo na mesa.
-**Objetivo:** Tirar o nó de maldições baratas de cima de gente comum antes que John Constantine empurre a conta para quem não deve nada.
-**Laços:** John Constantine e artistas de rua dos Becos de Soho na Neblina.
+**Objetivo:** Tirar o nó de maldições baratas de cima de gente comum antes que Mílton Saraiva empurre a conta para quem não deve nada.
+**Laços:** Mílton Saraiva e artistas de rua dos Becos de Soho na Neblina.
 **Aparência:** Mulher de estatura média e ombros retos, pele parda clara, cabelos castanho-claros curtos acima do queixo com franja de lado, jaqueta de veludo bordô sobre colete xadrez bege, calça de montaria cinza, botas de fivela e leque dobrável preso no cinto.
 **Fonte:** criação do jogo
 
-## DET-CAN-etrigan-jasao — Etrigan (Jasão Blood)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-etrigan-jasao — Ambrósio Sinete
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
 **Voz:** Voz rouca e cansada no trato diário; quando chama o espírito pactuado, sai em quadras rimadas e grossas que vibram no peito.
 **Gesto:** Passa o polegar pela cicatriz na mão esquerda e trava o arame de bronze da caixa de cedro antes de responder.
 **Objetivo:** Segurar as coisas ruins que escapam das águas perto do Portal enquanto mantém na rédea curta o pacto que ferve no próprio peito.
-**Laços:** John Constantine e os guardiões discretos da Rede de Soho na Ilha do Farol de Sal e Cera.
+**Laços:** Mílton Saraiva e os guardiões discretos da Roda das Velas Molhadas na Ilha do Farol de Sal e Cera.
 **Aparência:** Homem corpulento de meia-idade com pele muito bronzeada e sobrancelhas espessas, cabeça raspada, cicatriz fina no dorso da mão esquerda, capa impermeável de lona verde-oliva sobre túnica cor de areia e caixa quadrada de cedro trancada por arame de bronze.
 **Fonte:** criação do jogo
 
-## DET-CAN-questao-vic-sage — Questão (Vic Sage)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-questao-vic-sage — Plínio Gazeta
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
 **Facção:** Guarda Honesta do Porto
@@ -478,42 +478,42 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Aparência:** Homem baixo e encorpado de pele amarelada, cabelos grisalhos em corte reto, nariz torto de briga antiga, avental comprido de tipógrafo sobre camisa de flanela listrada azul e cinza, lenço xadrez no pescoço e bolsa transversal de couro marrom cheia de recibos.
 **Fonte:** criação do jogo
 
-## DET-CAN-canario-negro-dinah — Canário Negro (Dinah Lance)
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-canario-negro-dinah — Renata Campana
+`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Star City (Porto Verde)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Jeito franco e caloroso de quem treina estivador no soco e não foge de beco feio quando um bairro pede socorro.
 **Gesto:** Gira os punhos enfaixados em silêncio e firma o calcanhar nas tábuas molhadas antes de testar a distância do rival.
 **Objetivo:** Garantir que o trabalhador comum de Star City (Porto Verde) volte vivo para casa e ensinar os novatos a lutar sem virar bicho pela raiva.
-**Laços:** Barbara Gordon e patrulheiros veteranos dos Vigias da Família Morcego.
+**Laços:** Renata Borges e patrulheiros veteranos dos Sentinela da Beira da Noite.
 **Aparência:** Mulher compacta e forte de pele retinta, cabelo crespo curto com raspado lateral, macacão de estiva verde-musgo com mangas cortadas até o ombro, cinto largo de lona com fivelas de cobre e sapatilhas de sola grossa próprias para corda e telhado molhado.
 **Fonte:** criação do jogo
 
-## DET-CAN-cacadora-helena — Caçadora (Helena Bertinelli)
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-cacadora-helena — Mônica Virol
+`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
 **Voz:** Fala seca e sem rodeio de quem perde a paciência na primeira promessa bonita de chefe de doca.
 **Gesto:** Testa a corda encerada da besta com o polegar e encosta o ombro no batente úmido para vigiar a travessa.
 **Objetivo:** Cobrar no osso as dívidas velhas das famílias que mandam em Blüdhaven (Cais Sujo) sem arrastar inocente para o tiroteio.
-**Laços:** Barbara Gordon e a parceira de cordas dos Vigias da Família Morcego em Star City.
+**Laços:** Renata Borges e a parceira de cordas dos Sentinela da Beira da Noite em Star City.
 **Aparência:** Mulher de estatura mediana e ombros largos, pele clara com sardas fundas, cabelo castanho-avermelhado curto e bagunçado, colete acolchoado mostarda sobre camisa xadrez chumbo, calça cinza reforçada nos joelhos e besta dobrável de madeira escura a tiracolo.
 **Fonte:** criação do jogo
 
-## DET-CAN-mulher-gaviao-shayera — Mulher-Gavião (Shayera)
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+## DET-CAN-mulher-gaviao-shayera — Inês Prumo
+`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Tom firme e objetivo de guerreira vinda das Ilhas do Céu que mede o tempo pela virada do vento, não pelo relógio do porto.
 **Gesto:** Recolhe as asas de penas cinza com um estalo seco e apoia a cabeça do martelo de bronze no degrau de pedra.
 **Objetivo:** Vigiar a faixa fria onde as correntes do céu encostam na névoa da Ilha do Farol de Sal e Cera perto do Portal.
-**Laços:** Exorcistas da Rede de Soho e sentinelas das rotas altas.
+**Laços:** Exorcistas da Roda das Velas Molhadas e sentinelas das rotas altas.
 **Aparência:** Mulher alta e esguia de pele clara sardenta, cabelos pretos muito curtos e crespos, grandes asas de penas cinza-ardósia com pontas brancas dobradas nas costas, couraça de couro azul-marinho com correias cruzadas e martelo de guerra curto de bronze oxidado.
 **Fonte:** criação do jogo
 
@@ -521,7 +521,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Voz cansada reclamando de chuva molhando carimbo importante na gaveta.
 **Aparência:** Idoso magro de pele clara com óculos de aro fino, casaco cinza escuro gasto sobre colete marrom e grande pasta de couro presa firme sob o braço.
@@ -531,7 +531,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Sabe exatamente onde fica cada recibo perdido mesmo com metade da sala apagada.
 **Aparência:** Mulher jovem pele parda clara, cabelos pretos presos em coque baixo simples, suéter azul-marinho sob avental claro de bolso fundo e lupa pequena na mão.
@@ -541,7 +541,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Fala rouca direta oferecendo café preto ralo antes de cada depoimento.
 **Aparência:** Homem de meia-idade pele clara, bigode grisalho grosso, chapéu de feltro molhado cinza, gabardina longa amarrotada e distintivo pequeno preso na lapela.
@@ -551,7 +551,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Analisa manchas de graxa e cinza com calma de professora paciente.
 **Aparência:** Mulher alta pele negra retinta, cabelos crespos curtos, jaleco claro limpo sobre blusa preta fechada e pequena maleta escura de vidro apoiada na cintura.
@@ -561,7 +561,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Nunca vira as costas para beco escuro depois da troca de turno.
 **Aparência:** Rapaz forte pele clara bronzeada, cabelos castanhos curtos, capa cinza impermeável sobre uniforme azul-escuro gasto e apito metálico no cordão.
@@ -571,7 +571,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Pergunta rápido e anota cada nome sem medo de cara fechada.
 **Aparência:** Jovem pele morena clara, cabelos curtos ondulados, boina escura simples, casaco bege de chuva e pequeno caderno aberto encostado no peito.
@@ -581,7 +581,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Mansão do Morcego (Penhasco)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Cortesia impecável servindo chá morno sem comentar manchas de barro nas botas.
 **Aparência:** Homem idoso ereto pele clara, cabelos brancos bem penteados, terno preto clássico limpo com luvas brancas discretas diante de bandeja pequena prateada.
@@ -591,7 +591,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Fala firme limpando cortes de madrugada sem perguntar onde ocorreu a briga.
 **Aparência:** Mulher serena pele parda, cabelos pretos em trança baixa, avental branco simples sobre blusa verde-escura com bolsa de ataduras pendurada no ombro.
@@ -601,7 +601,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Arkham (Ilha Asilo)
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Voz baixa firme conferindo trancas pesadas três vezes por ronda.
 **Aparência:** Homem robusto pele clara marcada pelo frio, barba curta castanha, uniforme cinza escuro acolchoado, máscara de carvão no pescoço e chaveiro pesado na cintura.
@@ -611,7 +611,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Arkham (Ilha Asilo)
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Cansaço sincero no olhar tentando manter pacientes calmos sem abuso.
 **Aparência:** Mulher madura pele clara, óculos redondos leves, cabelos loiros grisalhos presos atrás e jaleco longo sobre camisa azul simples segurando prancheta.
@@ -621,7 +621,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Baía da Gárgula
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
 **Voz:** Resmunga contra juros altos mas fecha boca quando o terno caro passa.
 **Aparência:** Homem largo pele morena queimada de sol, gorro cinza gasto, camisa xadrez escura aberta sobre regata branca e corda grossa no ombro.
@@ -631,7 +631,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Gasômetro
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
 **Voz:** Voz mansa conferindo coluna por coluna sem deixar passar uma moeda.
 **Aparência:** Mulher elegante pele clara, cabelos pretos presos em coque rígido, terno vinho escuro com camisa clara fechada e óculos finos dourados.
@@ -641,7 +641,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Baía da Gárgula
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Frases curtas e olhar quieto bloqueando a porta do clube fechado.
 **Aparência:** Homem alto e largo pele branca, nariz quebrado antigo, sobretudo preto comprido sobre terno riscado cinza e chapéu de aba curta.
@@ -651,7 +651,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Becos de Soho na Neblina
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
 **Voz:** Humor ácido vendendo giz grosso para marujos assustados sem prometer milagre.
 **Aparência:** Mulher madura pele clara sardenta, cabelos ruivos presos com lápis, xale escuro de lã sobre vestido simples marrom segurando livro velho amarrado.
@@ -661,7 +661,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Catedral das Corujas
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
 **Voz:** Voz grave falando baixo para não acordar ecos antigos no alto dos pilares.
 **Aparência:** Idoso alto pele negra escura, barba curta branca, batina simples cinza-escura gasta e pequeno castiçal apagado nas mãos firmes.
@@ -671,7 +671,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Becos de Soho na Neblina
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Mistura sálvia, sal e cera quente avisando quem entra com passo apressado.
 **Aparência:** Mulher baixa pele parda clara, cabelos castanhos grisalhos sob lenço escuro, avental verde oliva com bolsos cheios de saquinhos e vidrinhos simples.
@@ -681,7 +681,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
 **Voz:** Fala mansa lembrando navios a reforçar sal no casco antes da névoa.
 **Aparência:** Homem maduro pele clara corada pelo vento, gorro azul-marinho gasto, casaco grosso impermeável amarelo-escuro e lanterna metálica firme na mão.
@@ -691,7 +691,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Sorriso curto confiante testando cordas presas entre dois galpões úmidos.
 **Aparência:** Rapaz ágil pele morena, cabelos pretos curtos bagunçados, jaqueta azul-escura justa sobre blusa cinza e bobina pequena de cabo na cintura.
@@ -701,7 +701,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Star City (Porto Verde)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
 **Voz:** Exige madeira seca e cera boa em todo arco antes de liberar entrega.
 **Aparência:** Mulher forte pele parda escura, bandana verde escura na testa, avental de couro sobre camisa bege e arco inacabado apoiado no ombro.
@@ -711,7 +711,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Star City (Porto Verde)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
 **Voz:** Poucas palavras atentas testando direção da brisa entre pinheiros altos.
 **Aparência:** Homem atlético pele clara bronzeada, cabelos castanhos curtos, capuz verde musgo sobre túnica leve de lona e aljava simples nas costas.
@@ -721,7 +721,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Riso franco reparando rede furada enquanto vigia barco suspeito na entrada.
 **Aparência:** Jovem pele negra clara, tranças curtas presas com fita simples, camisa larga clara arregaçada e bota baixa de borracha junto ao trapiche.
@@ -731,7 +731,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
-**Facção:** Cartel Falcone
+**Facção:** Companhia do Cais Cinzento
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
 **Voz:** Fala mansa demais quando oferece travessia noturna sem cobrar recibo.
 **Aparência:** Homem magro pele clara, chapéu de palha escuro molhado, capa preta gasta sobre camisa listrada e vara comprida de conduzir balsa.
@@ -741,7 +741,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Docas de Metrópolis Alta
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Voz decidida exigindo datas limpas antes de publicar denúncia no papel.
 **Aparência:** Mulher alta pele clara, cabelos castanhos lisos médios, blazer cinza elegante sobre blusa branca e bloco de notas aberto seguro na mão.
@@ -751,7 +751,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Docas de Metrópolis Alta
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Explica projetos de ponte e iluminação com orgulho calmo e objetivo.
 **Aparência:** Homem de meia-idade pele parda, bigode aparado, capacete simples claro preso no cinto, camisa azul clara e rolo de papel cinza sob o braço.
@@ -761,7 +761,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Docas de Metrópolis Alta
-**Facção:** Guarda Honesta de Gordon
+**Facção:** Ronda da Vela Limpa
 **Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
 **Voz:** Postura reta vigiando cais ensolarado sem relaxar diante de barco rico.
 **Aparência:** Mulher firme pele negra escura, cabelos curtos crespos, uniforme azul-claro alinhado com cinturão escuro e binóculo compacto pendurado no peito.
@@ -771,7 +771,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Catedral das Corujas
-**Facção:** Corte das Corujas
+**Facção:** Sindicato da Chave de Cera
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Sussurro educado demais escondendo adaga curta na dobra da capa.
 **Aparência:** Homem esguio pele parda clara, cabelos pretos penteados para trás, terno cinza escuro impecável e pequena máscara branca lisa presa no bolso.
@@ -781,7 +781,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: original · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Nanda Parbat (Mosteiro)
-**Facção:** Liga das Sombras
+**Facção:** Irmandade do Passo Seco
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
 **Voz:** Fala mínima firme seguindo passos silenciosos sobre neve fina.
 **Aparência:** Jovem atlética pele morena, cabelos pretos presos em coque alto, roupa escura ajustada com faixa cinza na cintura e espada curta limpa.
@@ -791,7 +791,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: original · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Nanda Parbat (Mosteiro)
-**Facção:** Liga das Sombras
+**Facção:** Irmandade do Passo Seco
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
 **Voz:** Voz mansa alertando novatos a jamais encostar no vapor verde do fundo.
 **Aparência:** Homem maduro pele clara curtida pelo frio, cabeça raspada, túnica escura grossa de montanha e pano claro enrolado junto ao ombro.
@@ -801,7 +801,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
-**Facção:** Rede de Soho
+**Facção:** Roda das Velas Molhadas
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
 **Voz:** Entrega cartas seladas com cera fria correndo depressa contra o anoitecer.
 **Aparência:** Jovem pele clara sardenta, cabelos castanhos curtos, capa vermelha escura curta sobre roupa preta e bolsa de couro cruzada no peito.
@@ -811,7 +811,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Gasômetro
-**Facção:** Vigias da Família Morcego
+**Facção:** Sentinela da Beira da Noite
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
 **Voz:** Trabalha à noite ajustando ganchos sem nunca perguntar o nome do freguês.
 **Aparência:** Homem robusto pele morena, barba espessa cinza, avental escuro queimado sobre camisa cinza grossa e martelo liso curto apoiado no quadril.

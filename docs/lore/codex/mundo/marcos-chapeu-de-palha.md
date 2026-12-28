@@ -2,22 +2,22 @@
 
 ## CHAPEU-01 — O garoto de borracha zarpa
 `região: East Blue · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Luffy sai da vila natal e liberta Zoro de uma base da Marinha corrupta.
+**Resultado:** Luffy sai da vila natal e liberta Tobias Caldas de uma base da Marinha corrupta.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":0,"n":1,"title":"O garoto de borracha zarpa","region":"East Blue","outcome":"§Resultado"} -->
 
 ## CHAPEU-02 — A cidade do palhaço
 `região: East Blue · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Buggy é derrotado; Nami acompanha o bando por interesse.
+**Resultado:** Félix Palheta é derrotado; Nami acompanha o bando por interesse.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":1,"n":2,"title":"A cidade do palhaço","region":"East Blue","outcome":"§Resultado"} -->
 
 ## CHAPEU-03 — O mordomo pirata
 `região: East Blue · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** O plano de Kuro contra a vila falha; Usopp entra e o bando ganha o primeiro navio.
+**Resultado:** O plano de Kuro contra a vila falha; Bartolomeu Teles entra e o bando ganha o primeiro navio.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":2,"n":3,"title":"O mordomo pirata","region":"East Blue","outcome":"§Resultado"} -->
 
 ## CHAPEU-04 — O restaurante no mar
 `região: East Blue · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Don Krieg cai; Mihawk vence Zoro sem matá-lo; Sanji entra.
+**Resultado:** Baltazar Ferro cai; Mihawk vence Tobias Caldas sem matá-lo; Sanji entra.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":3,"n":4,"title":"O restaurante no mar","region":"East Blue","outcome":"§Resultado"} -->
 
 ## CHAPEU-05 — A ilha libertada
@@ -42,11 +42,11 @@
 
 ## CHAPEU-09 — O reino de inverno
 `região: Grand Line · coleção: STRAW_HAT_MILESTONES`
-<!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":8,"n":9,"title":"O reino de inverno","region":"Grand Line","outcome":"Um tirano é deposto; Chopper entra."} -->
+<!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":8,"n":9,"title":"O reino de inverno","region":"Grand Line","outcome":"Um tirano é deposto; Guto Esteves entra."} -->
 
 ## CHAPEU-10 — O reino do deserto
 `região: Grand Line · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Crocodile é derrotado e a guerra civil termina; Robin entra.
+**Resultado:** Crocodile é derrotado e a guerra civil termina; Amália Silveira entra.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":9,"n":10,"title":"O reino do deserto","region":"Grand Line","outcome":"§Resultado"} -->
 
 ## CHAPEU-11 — A cidade do mentiroso
@@ -56,17 +56,17 @@
 
 ## CHAPEU-12 — A ilha no céu
 `região: Ilhas do Céu · coleção: STRAW_HAT_MILESTONES`
-<!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":11,"n":12,"title":"A ilha no céu","region":"Ilhas do Céu","outcome":"Enel cai; os povos do céu ficam em paz."} -->
+<!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":11,"n":12,"title":"A ilha no céu","region":"Ilhas do Céu","outcome":"Teobaldo Cordeiro cai; os povos do céu ficam em paz."} -->
 
 ## CHAPEU-13 — A cidade dos estaleiros e a ilha judicial
 `região: Grand Line · coleção: STRAW_HAT_MILESTONES`
 **Título:** A cidade dos estaleiros e a ilha judicial
-**Resultado:** O bando enfrenta o governo para resgatar Robin; Franky entra; o navio novo nasce.
+**Resultado:** O bando enfrenta o governo para resgatar Amália Silveira; Breno Cavalcante entra; o navio novo nasce.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":12,"n":13,"title":"§Título","region":"Grand Line","outcome":"§Resultado"} -->
 
 ## CHAPEU-14 — O navio fantasma
 `região: Grand Line · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Um senhor da guerra que rouba sombras cai; Brook entra; Kuma aparece.
+**Resultado:** Um senhor da guerra que rouba sombras cai; Valério Figueiredo entra; Kuma aparece.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":13,"n":14,"title":"O navio fantasma","region":"Grand Line","outcome":"§Resultado"} -->
 
 ## CHAPEU-15 — O arquipélago dos mangues
@@ -101,7 +101,7 @@
 
 ## CHAPEU-21 — A ilha meio fogo meio gelo
 `região: Novo Mundo · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Aliança com Law contra um laboratório; Jinbe se aproxima do bando.
+**Resultado:** Aliança com Law contra um laboratório; Damião Sarmento se aproxima do bando.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":20,"n":21,"title":"A ilha meio fogo meio gelo","region":"Novo Mundo","outcome":"§Resultado"} -->
 
 ## CHAPEU-22 — O reino dos brinquedos
@@ -111,7 +111,7 @@
 
 ## CHAPEU-23 — O reino dos doces
 `região: Novo Mundo · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** Fuga do território de uma imperatriz; Jinbe entra de vez.
+**Resultado:** Fuga do território de uma imperatriz; Damião Sarmento entra de vez.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":22,"n":23,"title":"O reino dos doces","region":"Novo Mundo","outcome":"§Resultado"} -->
 
 ## CHAPEU-24 — O país dos samurais

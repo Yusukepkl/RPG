@@ -25,8 +25,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Sapo gigantesco verde-oliva parado em lama escura com olhos atentos perto de bota simples caída para escala.
 **Fonte:** adaptacao/guildas-de-cacadores
 
-## CAC-BST-kiriko-metamorfose — Kiriko das Neblinas
-`mar: Grand Line · bioma: floresta · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+## CAC-BST-kiriko-metamorfose — Trocador de Rosto das Grotas
+`original: sim · mar: Grand Line · bioma: floresta · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Muda voz, postura e cara inteira para medir o caráter de quem se perde na serra fechada.
 **Lore confirmada:** Espécie esperta que há gerações ajuda os examinadores da guilda a peneirar candidato.
 **Ecologia:** Prefere mata enevoada perto de encruzilhada de prova e cabana velha.

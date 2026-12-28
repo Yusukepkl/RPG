@@ -1216,7 +1216,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-BST-devorador-das-profundezas` — **Devorador das Profundezas** (bilgewater) · fonte: `lor/set2/02BW056`
 - `RUN-BST-submiaurino` — **Submiaurino** (piltover-zaun) · fonte: `lor/set2/02PZ001`
 - `RUN-BST-terror-das-mares` — **Terror das Marés** (shadow-isles) · fonte: `lor/set2/02SI003`
-- `RUN-BST-fera-da-casca` — **Fera da Casca** (shadow-isles) · fonte: `lor/set2/02SI006`
+- `RUN-BST-fera-da-casca` — **Fera da Helena Padilha** (shadow-isles) · fonte: `lor/set2/02SI006`
 - `RUN-BST-sapo-espinhoso` — **Sapo Espinhoso** (shadow-isles) · fonte: `lor/set2/02SI007`
 - `RUN-BST-lagarto-boemio` — **Lagarto Boêmio** (bilgewater) · fonte: `lor/set3/03BW002`
 - `RUN-BST-polvo-boxeador` — **Polvo Boxeador** (bilgewater) · fonte: `lor/set3/03BW007`
@@ -1967,7 +1967,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-seraphine-bis` — **Bis (Seraphine R)** (Seraphine R) · fonte: `lol-ddragon/16.24.1/Seraphine#R`
 - `RUN-HAB-sett-ousadia-da-arena` — **Ousadia da Arena (Sett P)** (Sett P) · fonte: `lol-ddragon/16.24.1/Sett#P`
 - `RUN-HAB-sett-pancadaria` — **Pancadaria (Sett Q)** (Sett Q) · fonte: `lol-ddragon/16.24.1/Sett#Q`
-- `RUN-HAB-sett-casca-grossa` — **Casca-Grossa (Sett W)** (Sett W) · fonte: `lol-ddragon/16.24.1/Sett#W`
+- `RUN-HAB-sett-casca-grossa` — **Helena Padilha-Grossa (Sett W)** (Sett W) · fonte: `lol-ddragon/16.24.1/Sett#W`
 - `RUN-HAB-sett-quebra-cranio` — **Quebra-Crânio (Sett E)** (Sett E) · fonte: `lol-ddragon/16.24.1/Sett#E`
 - `RUN-HAB-sett-hora-do-show` — **Hora do Show (Sett R)** (Sett R) · fonte: `lol-ddragon/16.24.1/Sett#R`
 - `RUN-HAB-shaco-apunhalar` — **Apunhalar (Shaco P)** (Shaco P) · fonte: `lol-ddragon/16.24.1/Shaco#P`
@@ -2564,7 +2564,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-FEI-apressar` — **Apressar** (bandle-city) · fonte: `lor/set5/05BC180`
 - `RUN-FEI-postura-da-nuvem` — **Postura da Nuvem** (bandle-city) · fonte: `lor/set5/05BC181`
 - `RUN-FEI-investida-relampago` — **Investida Relâmpago** (bandle-city) · fonte: `lor/set5/05BC182`
-- `RUN-FEI-jogo-das-conchas` — **Jogo das Conchas** (bandle-city) · fonte: `lor/set5/05BC185`
+- `RUN-FEI-jogo-das-conchas` — **Borralho das Conchas** (bandle-city) · fonte: `lor/set5/05BC185`
 - `RUN-FEI-veredito-da-guardia` — **Veredito da Guardiã** (bandle-city) · fonte: `lor/set5/05BC191`
 - `RUN-FEI-foto-da-galera` — **Foto da Galera** (bandle-city) · fonte: `lor/set5/05BC198`
 - `RUN-FEI-portal-yordle` — **Portal Yordle** (bandle-city) · fonte: `lor/set5/05BC200`

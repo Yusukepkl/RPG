@@ -64,9 +64,9 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 
 ## Raridade real
 - **Hierarquia hereditária:** quase todo cidadão nos reinos de grimório tem alguma mana, mas famílias nobres concentram reservas altas por sangue, enquanto plebeus costumam nascer com reserva baixa (ainda assim, controle vence reserva bruta mal domada).
-- **Atributo único:** quase todo mago tem **um só atributo**. Ter **dois atributos** só ocorre em anomalias extremas (híbrido de linhagens como Charmy, experimento artificial, reencarnação ou pacto com demônio).
+- **Atributo único:** quase todo mago tem **um só atributo**. Ter **dois atributos** só ocorre em anomalias extremas (híbrido de linhagens como Lela Torresmo, experimento artificial, reencarnação ou pacto com demônio).
 - **Atributos raros:** Fogo, Água, Vento e Terra são comuns; **Luz, Espaço, Tempo, Trevas e Fios** são raríssimos e visados politicamente.
-- **Trevo de 4 e 5 folhas:** quatro folhas surgem em pouquíssimos magos por geração; cinco folhas + zero absoluto de mana ("odiado pela mana") para empunhar **Anti-Magia** é caso praticamente único (como Asta).
+- **Trevo de 4 e 5 folhas:** quatro folhas surgem em pouquíssimos magos por geração; cinco folhas + zero absoluto de mana ("odiado pela mana") para empunhar **Anti-Magia** é caso praticamente único (como Cadu Rebite).
 - **Estágio Arcano, Santo e Zona de Mana:** restritos a um punhado de capitães, escolhidos por espíritos elementais e mestres antigos.
 - **Magia Proibida:** banida pelos reinos; exige pedras mágicas ou acesso a Mana Negativa e cobra corrupção irreversível.
 
@@ -83,23 +83,23 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Charmy Pappitson | Cozinheiro/Combatente | Mana (est. 2, algodão) | C | South Blue | Cozinheira faminta que cria comida com magia. |
-| Finral Roulacase | Timoneiro/Abordador | Mana (est. 2, espaço) | C | West Blue | Abre portais curtos; foge de briga e corre atrás de romance. |
-| Magna Swing | Combatente/Brutamontes | Mana (est. 2, fogo) | C | West Blue | Plebeu esquentado de bastão de fogo. |
+| Lela Torresmo | Cozinheiro/Combatente | Mana (est. 2, algodão) | C | South Blue | Cozinheira faminta que cria comida com magia. |
+| Otávio Fresta | Timoneiro/Abordador | Mana (est. 2, espaço) | C | West Blue | Abre portais curtos; foge de briga e corre atrás de romance. |
+| Zeca Tição | Combatente/Brutamontes | Mana (est. 2, fogo) | C | West Blue | Plebeu esquentado de bastão de fogo. |
 
 ## Personagens — Grand Line
 Figuras dos esquadrões e reinos de grimórios na Grand Line:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Luck Voltia | Combatente/Lutador | Mana (est. 3, raio) | B | Grand Line | Ri enquanto luta; quer sempre o rival mais forte. |
-| Noelle Silva | Combatente/Arcano | Mana (est. 3, água) | B | Grand Line | Nobre desprezada pela família que aprende a controlar o poder. |
-| Vanessa Enoteca | Especialista/Tecelã | Mana (est. 3, fios) | B | Grand Line | Bruxa de fios que mexe no destino de perto. |
-| Yuno | Combatente/Espadachim | Mana (est. 4, vento) | S | Grand Line | Órfão prodígio do vento; rival do Asta. |
-| Asta | Combatente/Espadachim | Mana (Anti-Magia, est. 4) | S | Grand Line | Sem mana nenhuma; corta feitiços com espadas negras. |
-| Mereoleona Vermillion | Combatente/Lutador | Mana (est. 4, fogo) | S | Grand Line | Nobre selvagem que treina na selva vulcânica. |
-| Yami Sukehiro | Capitão/Espadachim | Mana (est. 5, trevas) | SS | Grand Line | Capitão do esquadrão mais bagunçado e mais leal. |
-| Julius Novachrono | Capitão/Diplomata | Mana (est. 5, tempo) | SS | Grand Line | Rei-mago curioso por toda magia nova. |
+| Nino Estalo | Combatente/Lutador | Mana (est. 3, raio) | B | Grand Line | Ri enquanto luta; quer sempre o rival mais forte. |
+| Clarice Enseada | Combatente/Arcano | Mana (est. 3, água) | B | Grand Line | Nobre desprezada pela família que aprende a controlar o poder. |
+| Sônia Carretel | Especialista/Tecelã | Mana (est. 3, fios) | B | Grand Line | Bruxa de fios que mexe no destino de perto. |
+| Murilo Alísio | Combatente/Espadachim | Mana (est. 4, vento) | S | Grand Line | Órfão prodígio do vento; rival do Cadu Rebite. |
+| Cadu Rebite | Combatente/Espadachim | Mana (Anti-Magia, est. 4) | S | Grand Line | Sem mana nenhuma; corta feitiços com espadas negras. |
+| Dora Basalto | Combatente/Lutador | Mana (est. 4, fogo) | S | Grand Line | Nobre selvagem que treina na selva vulcânica. |
+| Gerson Betume | Capitão/Espadachim | Mana (est. 5, trevas) | SS | Grand Line | Capitão do esquadrão mais bagunçado e mais leal. |
+| Ernesto Ponteiro | Capitão/Diplomata | Mana (est. 5, tempo) | SS | Grand Line | Rei-mago curioso por toda magia nova. |
 
 ## Síntese cultural, costumes e zonas — Reinos de Grimórios
 Nos arquipélagos de torres da Grand Line e do West Blue, o livro que cada jovem recebe na torre define desde o tamanho da mesa até a vaga no barco. Nas capitais muradas, a fala é cerimoniosa e cheia de títulos de esquadrão; nas vilas camponesas, o sotaque é aberto e desconfiado, trocando zombaria sobre nobres de capa limpa que nunca sujaram as botas de barro.

@@ -76,8 +76,8 @@
 **Quem procura:** Masao Fujita e a guarnição do Portal do Inferno.
 **Descrição:** "Uma lanterna pesada de bronze gasto com vidro espesso e chama pálida quase sem calor. Na névoa fechada, a luz recorta vultos que o olho comum não alcança."
 
-## DOJ-ITM-01 — Asauchi de Cabo Preto
-`tipo: arma · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+## DOJ-ITM-01 — Lâmina Branca de Novato
+`original: sim · tipo: arma · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
 **Sistema:** reiatsu
 **Origem:** Ilha da Forja Silenciosa
@@ -102,8 +102,8 @@
 **Aparência:** Bastão liso de madeira clara com ponta escura de ferro e alça discreta perto do punho.
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
-## DOJ-ITM-03 — Haori Branco de Capitão
-`tipo: comum · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+## DOJ-ITM-03 — Tabardo de Cal do Comando
+`original: sim · tipo: comum · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** comum
 **Sistema:** reiatsu
 **Origem:** Seireitei (Ilha da Muralha)
@@ -115,8 +115,8 @@
 **Aparência:** Tabardo curto cor de cal, abotoado no ombro esquerdo com cordão preto grosso e barra reforçada contra vento.
 **Fonte:** criação do jogo
 
-## DOJ-ITM-04 — Cruz de Prata da Ordem
-`tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+## DOJ-ITM-04 — Broche de Cinco Espigões
+`original: sim · tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** reiatsu
 **Origem:** Santuário de Wahrwelt
@@ -289,7 +289,7 @@
 **Tipo:** arma
 **Sistema:** reiatsu
 **Origem:** Porto de Karakura Velha
-**Quem usa:** Fullbringers e marujos.
+**Quem usa:** Oficina dos Pertences Velhos e marujos.
 **Feito por:** Oficina de cais
 **Efeito:** Boa para cortar cabos enroscados ou se defender em beco estreito.
 **Custo e limite:** Alcance curto demais contra lanças e katanas.

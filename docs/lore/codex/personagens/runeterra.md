@@ -390,7 +390,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Fogolumes de Zaun
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Líder dos Fogolumes nas Fendas Baixas de Zaun e filho dos operários Inna e Wyeth; amigo de infância de Vi e da hoje inimiga trágica Jinx, colabora com Heimerdinger e Scar para enfrentar Barões da Química, Renata Glasc e abusos de Piltover.
+**Laços:** Líder dos Fogolumes nas Fendas Baixas de Zaun e filho dos operários Inna e Wyeth; amigo de infância de Vi e da hoje inimiga trágica Jinx, colabora com Heimerdinger e Samir Haddad para enfrentar Barões da Química, Renata Glasc e abusos de Piltover.
 **Voz:** Rápida, esperta e cheia de ritmo de rua, conta segundos de folga como quem conta moeda curta. Dá corda no relógio do pulso e olha por cima do ombro já prevendo a saída.
 **Fonte:** lol-ddragon/16.24.1/Ekko
 - "Já ensaiei a entrada nessa doca na cabeça antes de descer a escada: o guarda sempre cochila atrás do terceiro barril."
@@ -3922,7 +3922,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 ## RUN-CRT-crustageist — Crustageist
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
 **Papel:** Caranguejo gigante possuído pela Névoa Negra que arrasta restos de casco e âncoras quebradas pelas praias mortas das Ilhas das Sombras.
-**Aparência:** Casca cinzenta rachada cheia de brilho verde-pálido nas juntas, pinça direita maior que um escudo e cracas espectrais brilhando no dorso.
+**Aparência:** Helena Padilha cinzenta rachada cheia de brilho verde-pálido nas juntas, pinça direita maior que um escudo e cracas espectrais brilhando no dorso.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)

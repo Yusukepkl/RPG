@@ -76,12 +76,12 @@
 **Quem procura:** A mesa diretora da Bastilha e colecionadores do Novo Mundo.
 **Descrição:** "Uma ficha redonda de marfim gasto, lisa nas bordas de tanto passar de mão em mão. O símbolo central ainda guarda traços de tinta vermelha seca."
 
-## CAC-ITM-01 — Cartão de Licença de Caçador
-`tipo: ferramenta · sistema: nen · rank: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+## CAC-ITM-01 — Selo de Ofício da Guilda
+`original: sim · tipo: ferramenta · sistema: nen · rank: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
 **Tipo:** ferramenta
 **Sistema:** nen
-**Origem:** Sede da Associação dos Caçadores
-**Quem usa:** Sócios registrados da Associação dos Caçadores.
+**Origem:** Sede da Banca do Selo de Caça
+**Quem usa:** Sócios registrados da Banca do Selo de Caça.
 **Feito por:** Casa de cunhagem da guilda
 **Efeito:** Libera crédito curto, doca reservada e consulta em arquivos fechados de porto.
 **Custo e limite:** Não ajuda em briga; emprestar ou falsificar põe meia guilda no seu rastro.
@@ -128,8 +128,8 @@
 **Aparência:** Conjunto curto de agulhas escuras com cabeça redonda polida guardadas em pequeno pano dobrado.
 **Fonte:** adaptacao/guildas-de-cacadores
 
-## CAC-ITM-05 — Carta de Navegação de Yorknew
-`tipo: ferramenta · sistema: nen · rank: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+## CAC-ITM-05 — Roteiro dos Pregões do Oeste
+`original: sim · tipo: ferramenta · sistema: nen · rank: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
 **Tipo:** ferramenta
 **Sistema:** nen
 **Origem:** Yorknew (Porto dos Leilões)
@@ -249,7 +249,7 @@
 `tipo: ferramenta · sistema: nen · rank: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
 **Tipo:** ferramenta
 **Sistema:** nen
-**Origem:** Sede da Associação dos Caçadores
+**Origem:** Sede da Banca do Selo de Caça
 **Quem usa:** Batedores e examinadores.
 **Feito por:** Artífices da guilda
 **Efeito:** Mostra detalhes nítidos de costas e navios distantes sem reflexo exagerado.
@@ -289,7 +289,7 @@
 **Tipo:** reliquia
 **Sistema:** nen
 **Origem:** Arquipélago NGL (Costa Verde)
-**Quem usa:** Historiadores e Zodíacos.
+**Quem usa:** Historiadores e Doze Cadeiras da Mesa Curta.
 **Feito por:** Guia anônimo
 **Efeito:** Contém notas práticas sobre fauna rara e abrigos naturais no leste.
 **Custo e limite:** Sem tinta certa, páginas velhas se partem fácil.
@@ -301,7 +301,7 @@
 `tipo: comum · sistema: nen · rank: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
 **Tipo:** comum
 **Sistema:** nen
-**Origem:** Sede da Associação dos Caçadores
+**Origem:** Sede da Banca do Selo de Caça
 **Quem usa:** Todo caçador novato.
 **Feito por:** Oficina local
 **Efeito:** Resiste a quedas, fogo baixo e décadas de viagem de bordo.

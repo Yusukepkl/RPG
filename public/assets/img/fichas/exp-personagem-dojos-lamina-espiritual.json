@@ -1,7 +1,7 @@
 [
   {
     "id": "DOJ-CAN-genryusai-yamamoto",
-    "nome": "Genryusai Yamamoto",
+    "nome": "Bunzo Okamoto",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Ancião musculoso de cabeça raspada, cicatrizes cruzadas na testa, sobrancelhas e barba branca muito compridas presas por faixa roxa, vestindo quimono preto e haori branco longo apoiado em bengala de madeira escura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "DOJ-CAN-shunsui-kyoraku",
-    "nome": "Shunsui Kyoraku",
+    "nome": "Kotaro Maeda",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem alto de pele bronzeada, barba curta despenteada, cabelos escuros ondulados presos em rabo baixo, chapéu amplo de palha clara, quimono preto sob haori branco e manto rosado florido jogado nos ombros. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "DOJ-CAN-jushiro-ukitake",
-    "nome": "Jushiro Ukitake",
+    "nome": "Toshio Sakagami",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem alto e pálido de longos cabelos brancos lisos caindo soltos pelas costas, expressão branda e cansada, vestindo quimono preto bem fechado e haori branco limpo sob luz suave de pátio. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "DOJ-CAN-retsu-unohana",
-    "nome": "Retsu Unohana",
+    "nome": "Fumiyo Tamura",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher madura de pele clara e feições serenas, cabelos pretos muito longos em trança grossa repousando sobre o ombro dianteiro, olhos azuis tranquilos, quimono preto e haori branco impecável diante da enfermaria. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "DOJ-CAN-mayuri-kurotsuchi",
-    "nome": "Mayuri Kurotsuchi",
+    "nome": "Shigeru Matsubara",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Figura esguia de pele inteiramente branca e marcas negras finas em torno dos olhos dourados atentos, touca escura larga em formato de leque curto, quimono preto decorado e haori branco de ombros largos. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "DOJ-CAN-shinji-hirako",
-    "nome": "Shinji Hirako",
+    "nome": "Daichi Noguchi",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem magro de pele clara, cabelos loiros lisos cortados na altura do queixo, olhos castanhos estreitos com sorriso largo irônico, camisa clara de colarinho aberto sob casaco escuro simples e gravata torta. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "DOJ-CAN-soifon",
-    "nome": "Soifon",
+    "nome": "Aya Morimoto",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher baixa e ágil de pele clara, cabelos pretos curtos com duas tranças longas presas por anéis brancos claros, olhar severo atento, uniforme escuro sem mangas com faixa clara e haori branco curto. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "DOJ-CAN-rangiku-matsumoto",
-    "nome": "Rangiku Matsumoto",
+    "nome": "Midori Kaneko",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher alta de pele clara e postura relaxada, cabelos loiro-alaranjados ondulados até a cintura, olhos cinza-azulados expressivos, quimono preto ajustado por faixa clara larga e pequeno colar simples junto ao pescoço. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "DOJ-CAN-gin-ichimaru",
-    "nome": "Gin Ichimaru",
+    "nome": "Wataru Fujishima",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem esguio de pele muito pálida, cabelos prateados curtos liso-espetados, olhos quase sempre fechados com sorriso fino largo, vestindo quimono preto bem passado sob manto branco simples em cais enevoado. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "DOJ-CAN-kaname-tosen",
-    "nome": "Kaname Tosen",
+    "nome": "Naoki Kuroda",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem alto de pele retinta e postura muito serena, cabelos escuros curtos em tranças finas presas para trás, visor liso cobrindo os olhos, cachecol claro no pescoço e quimono escuro sem mangas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "DOJ-CAN-ulquiorra-cifer",
-    "nome": "Ulquiorra Cifer",
+    "nome": "Alonso Carvajal",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem magro de pele branca pálida, cabelos pretos bagunçados em mechas curtas, linhas verdes escorrendo sob olhos claros melancólicos, metade de elmo ósseo branco no lado da cabeça e túnica alva de gola alta. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "DOJ-CAN-grimmjow-jaegerjaquez",
-    "nome": "Grimmjow Jaegerjaquez",
+    "nome": "Héctor Bazán",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem atlético de pele clara, cabelos azul-elétricos espetados para trás, olhos felinos azuis intensos, fragmento branco ósseo na mandíbula direita e jaqueta branca aberta sobre faixa preta na cintura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "DOJ-CAN-starrk-coyote",
-    "nome": "Coyote Starrk",
+    "nome": "Nicolás Peñaloza",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem alto e desleixado de pele clara, cabelos castanhos ondulados até os ombros, cavanhaque fino ralo, colar ósseo pequeno junto à gola alta aberta e casaco branco gasto com faixa escura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "DOJ-CAN-neliel-tu-odelschwanck",
-    "nome": "Neliel Tu Odelschwanck",
+    "nome": "Inés Montoya",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher alta e atlética de pele clara, longos cabelos verde-claros soltos até a cintura, faixa rosada cruzando o rosto, restos de máscara branca no alto da cabeça e túnica verde gasta com capa leve. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "DOJ-CAN-yhwach",
-    "nome": "Yhwach",
+    "nome": "Henrik Lindholm",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem alto de presença severa e pele clara, cabelos negros longos caindo sobre os ombros, bigode escuro espesso unido à barba curta, olhos escuros calmos e capa branca e preta militar de gola alta. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "DOJ-CAN-yasutora-sado",
-    "nome": "Yasutora Sado",
+    "nome": "Ryuji Hase",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Rapaz muito alto e largo de pele morena, cabelos castanhos escuros ondulados cobrindo parcialmente os olhos calmos, camisa aberta simples escura, calça prática e pequeno colar metálico discreto junto ao peito. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "DOJ-CAN-shuhei-hisagi",
-    "nome": "Shuhei Hisagi",
+    "nome": "Osamu Takano",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem atlético de pele clara, cabelos escuros curtos espetados, três riscos de cicatriz no lado direito do rosto, marca escura pequena na bochecha esquerda e quimono preto sem mangas sobre braços fortes. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "DOJ-CAN-isane-kotetsu",
-    "nome": "Isane Kotetsu",
+    "nome": "Emi Yoshida",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher muito alta de pele clara e postura doce, cabelos prateados curtos com pequenas tranças laterais presas por broches simples, olhos castanhos calmos, quimono preto e capa branca de enfermaria limpa. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -161,7 +161,7 @@
   },
   {
     "id": "DOJ-ORG-03",
-    "nome": "Satoru Hasegawa",
+    "nome": "Muneo Iwashita Hasegawa",
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem magro de pele bronzeada, bigode ralo grisalho, quimono simples verde-musgo preso por faixa crua e tamancos de madeira gastos, segurando corda de cão branco diante de portão antigo. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",

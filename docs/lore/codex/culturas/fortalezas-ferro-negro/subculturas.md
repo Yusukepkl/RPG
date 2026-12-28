@@ -85,10 +85,10 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Roupas:** Aventais pesados de couro queimado, camisas grossas escuras e luvas de trabalho.
 **Idioma e gírias:** Humor ranzinza e leal; 'ferro mole' critica lâmina feita só para enfeite.
 **Conflitos:** Escassez de bom minério e pedidos insistentes de oficiais querendo armas às pressas.
-**Fonte:** berserk.fandom.com/wiki/Godot
+**Fonte:** berserk.fandom.com/wiki/Américo Bragança
 
-## FER-SUB-cavaleiros-corrente-ferro — Ordem da Corrente de Ferro
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Ordem da Corrente de Ferro · tier: C–A · coleção: FERRO_SUBCULTURAS`
+## FER-SUB-cavaleiros-corrente-ferro — Escolta da Amarra Nova
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Escolta da Amarra Nova · tier: C–A · coleção: FERRO_SUBCULTURAS`
 **Governo:** Guarda cerimonial ligada à Santa Sé, dividida entre pompa nobre e desejo de coragem real.
 **Costumes:** Limpar armaduras brilhantes até reluzir, marchar em fila exata e nunca largar a guarda no cais.
 **Crenças:** Idealismo duro tentando equilibrar medo do escuro e honra de cavalaria.

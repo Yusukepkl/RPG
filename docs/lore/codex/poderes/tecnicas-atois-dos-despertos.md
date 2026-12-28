@@ -18,7 +18,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Sustentar o bloqueio vai sugando o Vigor Genético aos poucos e deixa a nuca dura como se alguém apertasse o crânio com corda molhada. Uma pancada súbita no peito, um corte fundo ou dor aguda fora da expectativa desmancham a barreira sem aviso.
 **Contramedida:** Em vez de insistir no duelo mental, basta atacar de lado com coronha, remo ou chute nas costelas pra quebrar o foco pelo susto físico. Lançar óleo quente ou um estouro perto do ouvido também obriga o corpo a ceder antes da mente.
 **Assinatura em cena:** Uma película azulada tremeluz rente às sobrancelhas e abafa qualquer eco estranho no olhar de quem se fecha. As pupilas contraem de repente e o suor escorre frio pela gola, sinal claro de que o dom tá segurando o corpo no limite.
-**Quem usa:** Emma Frost e Xavier
+**Quem usa:** Cláudia Diniz e Xavier
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-03 — Lâmina Psíquica Concentrada
@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Cada estocada cobra uma lasca pesada de Vigor Genético e embaralha a própria vista de quem ataca por alguns fôlegos depois da descarga. O golpe obriga a entrar no alcance do braço inimigo e deixa o tronco inteiro descoberto se a primeira investida passar no vazio.
 **Contramedida:** Elmos forrados de metal denso isolam boa parte da agulhada, assim como disciplina ferrenha capaz de mastigar a dor sem perder o passo. Fora isso, manter o duelista afastado com lança longa ou puxar o apoio com corda solta evita o contato fatal.
 **Assinatura em cena:** Um risco lilás estreito risca o ar quieto ao redor dos dedos fechados, acompanhado pelo som oco de vidro trincando dentro da cabeça. Quem tá perto vê a mandíbula do usuário repuxar sem controle enquanto o alvo desaba de olhos abertos.
-**Quem usa:** Psylocke
+**Quem usa:** Soraya Brandão
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-04 — Coro de Mentes
@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** A carga drena o Vigor Genético até a raspa, faz o nariz verter sangue ralo e derruba o usuário numa tontura funda que dura horas ou dias inteiros. Se o pânico ou o choque de vários feridos cair de uma vez pela rede, o retorno martela a cabeça do condutor até apagá-lo.
 **Contramedida:** Só quem se fecha em isolamento mental rigoroso escapa da malha, enquanto atiradores longe do porto miram o ponto calado onde o telepata se apoia pra forçar o corte. Derrubar a concentração por cansaço ou causar alvoroço repentino na embarcação vizinha desmancha o coro na hora.
 **Assinatura em cena:** Um silêncio brusco assenta sobre o cais inteiro, como se todas as gaivotas e ondas perdessem a voz no mesmo segundo. Os olhos dos marinheiros ligados piscam juntos enquanto o sangue pinga manso do queixo do telepata, traído pelo próprio sangue quente.
-**Quem usa:** Charles Xavier e Jean Grey
+**Quem usa:** Afonso Medeiros e Jean Grey
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-05 — Brisa Favorável de Vela
@@ -81,7 +81,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Drena pouco Vigor Genético, mas não tem serventia nenhuma diante de porrete de carvalho, pedra lascada, lança de bambu ou arma de osso. Se o metal vier em movimento rápido demais ou tiver peso de machadão, só muda a ponta por um dedo e deixa o susto do mesmo jeito.
 **Contramedida:** Trocar o aço por bastão de madeira dura, funda de pedra ou rede de cânhamo apaga a vantagem inteira sem exigir truque. Encurtar o espaço de mãos nuas também impede que o ferro faça diferença.
 **Assinatura em cena:** Um estalo fino vibra no ar e faz a ponta metálica guinar meio palmo pro lado como se escorregasse num trilho invisível. O pulso de quem desvia dá um solavanco seco pra trás, com o antebraço inteiro arrepiado de repente.
-**Quem usa:** Polaris e aprendizes
+**Quem usa:** Estela Peixoto e aprendizes
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-10 — Ponte de Vigas Torcidas
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Consome boa fatia do Vigor Genético e faz os tendões da mão arderem conforme o peso do ferro aumenta na travessia. Sem sucata metálica ou ferragem solta por perto, a habilidade não encontra matéria pra dobrar e sobra só o esforço seco.
 **Contramedida:** Derrubar os pilares de pedra, cais podre ou caibros de madeira onde a passarela se apoia desaba a estrutura inteira na água. Quem vigia de longe também pode disparar contra os elos frouxos nas pontas antes do peso da tripulação entrar.
 **Assinatura em cena:** Um gemido grave de metal torcido reverbera pela doca enquanto placas ressecadas rangem, soltam escamas de ferrugem e travam uma na outra. As veias saltam quentes na testa do usuário junto de um tremor curto nos dedos abertos.
-**Quem usa:** Polaris
+**Quem usa:** Estela Peixoto
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-11 — Bolha de Polaridade
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Segurar a esfera aberta castiga o Vigor Genético sem trégua e esquenta o suor na nuca até dar enjoo forte em poucos minutos. Fumaça sufocante, flecha de ponta de osso, pedra de estilingue, fogo líquido e gás atravessam o perímetro como se não houvesse nada.
 **Contramedida:** O jeito limpo de quebrar a guarda é chover flechas inteiras de madeira, potes de óleo aceso ou bombas de fumaça que não levam um grama de ferro. Forçar disparos de vários ângulos sem metal obriga o defensor a fechar a cúpula e correr.
 **Assinatura em cena:** Ondas cinzas e trêmulas vibram em volta dos ombros, puxando pregos soltos e moedas do piso que ficam pairando em círculos lentos. O cheiro de ferro quente sobe das tábuas junto com o bater pesado do coração do mutante.
-**Quem usa:** Magneto e Polaris
+**Quem usa:** Salomão Peixoto e Estela Peixoto
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-12 — Maré de Ferro Ômega
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** A escala cobra um preço brutal no Vigor Genético, estourando vasos nos olhos e derrubando o corpo numa exaustão crua que pode travar os joelhos por dias seguidos. Se o foco escapar um fio por cima de tanta ferragem erguida, os pedaços caem de volta sem discriminar aliado de inimigo.
 **Contramedida:** Não há escudo capaz de aparar tanto aço voando; a chance real é tirar a atenção do usuário de fora do eixo metálico, usando atirador oculto com dardo de madeira ou fumaça densa. Romper o compasso mental do condutor despenca as toneladas pro chão na hora.
 **Assinatura em cena:** Correntes, âncoras e cravos enormes tremem juntos nas tábuas e sobem em procissão barulhenta debaixo de um céu chumbado. A pele ao redor da boca empalidece enquanto os braços do mutante tremem violentos sob o peso invisível que acorda no sangue.
-**Quem usa:** Magneto
+**Quem usa:** Salomão Peixoto
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-13 — Farol de Olfato Apurado
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Consome pouco Vigor Genético, mas quase não machuca quem tá além da distância de um remo e perde efeito sob sol forte de meio-dia. Usar perto demais de pólvora seca espalhada nas tábuas pode provocar chama sem querer e queimar a própria manga.
 **Contramedida:** Baixar a cabeça, fechar as pálpebras a tempo ou usar lente escura corta quase a metade do susto. Esperar meio fôlego com o antebraço erguido deixa o clarão apagar sozinho antes de devolver o passo.
 **Assinatura em cena:** Clarões rosa e amarelos estalam secos no ar frio, deixando manchas dançantes na vista e cheiro fraco de pedra batida. As pontas dos dedos formigam nervosas depois da descarga, como se ainda segurassem calor indesejado sob a pele.
-**Quem usa:** Jubileu e Dazzler
+**Quem usa:** Jubileu e Mirela Salles
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-18 — Carta Carregada em Arco
@@ -162,7 +162,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Precisa encostar fisicamente no objeto pra injetar a carga, sugando Vigor Genético a cada peça armada e deixando as palmas quentes e formigando. Sem coisa solta nos bolsos ou no chão, a mão fica vazia e só sobra a esquiva; segurar demais o item carregado queima os dedos e pode explodir junto ao pulso.
 **Contramedida:** Afastar o alvo das caixas soltas, recolher miudezas do tabuado ou forçar a guarda num piso nu de areia molhada tira quase a munição inteira. Escudos largos levantados no alto ainda desviam o arco antes da detonação chegar perto do tronco.
 **Assinatura em cena:** Um brilho lilás vibra nervoso na beirada do objeto arremessado, zunindo agudo até estourar num estalo quente que sacode o pó do chão. Antes do lançamento, o pulso estala leve e a ponta dos dedos brilha contra a vontade de quem tenta esconder o dom.
-**Quem usa:** Gambit
+**Quem usa:** Caetano Duarte
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-19 — Rajada Óptica Limpa
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Cobra uma parcela severa do Vigor Genético e faz os ouvidos apitarem por horas, com o peito dolorido feito pancada de remo. A onda se espalha sem escolher lado, então soltá-la junto de aliados, mastro rachado ou paiol frágil ameaça desmontar a própria embarcação.
 **Contramedida:** Como a expansão perde força à medida que alarga, recuar pra fora do alcance ou abaixar atrás de quina maciça de pedra reduz bastante o tranco. Pressionar antes do acúmulo terminar também atrapalha o compasso do estouro.
 **Assinatura em cena:** Um estalo branco e seco varre o pátio num clarão breve, erguendo poeira, lascas e água num círculo quase desenhado no chão. A camisa cola suada no peito ofegante e a pele formiga quente muito depois de o barulho morrer na baía.
-**Quem usa:** Havok e Dazzler
+**Quem usa:** Murilo Bastos e Mirela Salles
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-21 — Passo em Fase Silenciosa
@@ -189,7 +189,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Consome Vigor Genético contínuo enquanto atravessa a matéria e exige prender o fôlego do início ao fim; faltar ar no meio da travessia deixa o usuário em pânico e sem controle da passagem. Paredes muito espessas ou placas densas demais encurtam a distância segura e cobram tontura forte ao firmar o pé.
 **Contramedida:** Espalhar fumaça picante, gás de enxofre ou poeira grossa na sala força a tosse e quebra o fôlego antes da fuga. Vigias espertos também guardam as duas faces da parede mais fina e atacam logo que o corpo reaparece firme.
 **Assinatura em cena:** O contorno da roupa fica translúcido feito fumaça fina e atravessa a madeira fechada sem ranger prego nem dobradiça. Ao sair do outro lado, a pessoa puxa o ar num tranco desesperado enquanto os joelhos tremem por causa do esforço seco do corpo.
-**Quem usa:** Kitty Pryde
+**Quem usa:** Catarina Prado
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-22 — Máscara de Voz e Porte
@@ -216,5 +216,5 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Exige preparo anterior nos pontos de partida e chegada e cobra uma dose pesada do Vigor Genético, deixando os dedos dormentes e o suor escorrendo frio pela testa. O corte no ar dura só alguns fôlegos e fecha com violência se o esforço falhar, podendo prender quem vacilar no meio da borda.
 **Contramedida:** Riscar, molhar ou quebrar o disco rúnico antes da abertura corta o vínculo e deixa a usuária parada sem saída. Pressionar a abertura com disparos rápidos também empurra quem tenta cruzar pro lado de fora antes que o anel se feche.
 **Assinatura em cena:** Um aro dourado vibra ao lado do mastro e rasga a brisa com estalo de corda arrebentando, cheirando a cinza quente e metal torrado. O pulso da mutante lateja visível no pescoço, porque abrir o caminho puxa força direto da carne.
-**Quem usa:** Magia (Illyana)
+**Quem usa:** Magia (Lívia Bicalho)
 **Fonte:** x-men.fandom.com/wiki/Mutants

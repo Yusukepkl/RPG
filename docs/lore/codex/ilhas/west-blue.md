@@ -1197,7 +1197,7 @@
 ## WB-144 — Península dos Corvos Velha
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Um chefe do crime chamado Velho Corvo governa a península com espiões em cada beco e aves em cada telhado.
-**Economia:** Jogo ilegal, extorsão e informação recolhida por uma rede de órfãos e corvos amestrados.
+**Economia:** Borralho ilegal, extorsão e informação recolhida por uma rede de órfãos e corvos amestrados.
 **Conflito atual:** Um vigilante começou a caçar os espiões do Velho Corvo, e a guerra de becos deixou a península sob toque de recolher.
 **História:** A península é uma cidade velha de telhados pontudos e torres tortas, onde corvos pousam em bandos e parecem vigiar todo mundo. O Velho Corvo tomou o lugar depois de eliminar as famílias rivais e fez das aves seus mensageiros e olhos. Quem desembarca é seguido desde o cais, e quem faz pergunta some.
 **Boato:** Um dos corvos do chefe é branco e carrega no bico a chave do arquivo onde estão anotados os crimes de toda a península.
@@ -3080,11 +3080,11 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 **Gente comum.**
 
-1. **Oswald Cobblepot / Pinguim (obra: DC)**, civil (dono de clube e chefe do crime). Quer abocanhar o último píer livre de contrabando sem chamar atenção do morcego. Segredo: negocia rotas paralelas com corretores da Grand Line usando caixas de peixe congelado.
-2. **Alfred Pennyworth (obra: DC)**, civil (mordomo). Quer convencer o patrão a dormir pelo menos quatro horas seguidas e deixar as costelas fecharem. Segredo: compra fio cirúrgico e pólvora fina no porto usando nomes diferentes toda quinzena.
+1. **Gastão Borba Gastão Borba / Pinguim (obra: DC)**, civil (dono de clube e chefe do crime). Quer abocanhar o último píer livre de contrabando sem chamar atenção do morcego. Segredo: negocia rotas paralelas com corretores da Grand Line usando caixas de peixe congelado.
+2. **Eustáquio Rangel (obra: DC)**, civil (mordomo). Quer convencer o patrão a dormir pelo menos quatro horas seguidas e deixar as costelas fecharem. Segredo: compra fio cirúrgico e pólvora fina no porto usando nomes diferentes toda quinzena.
 3. **Marta**, garçonete do clube do cais. Quer pagar a passagem pra sair da ilha com a irmã mais nova. Segredo: ouviu o Pinguim marcar a entrega de um cofre roubado na doca 9 na próxima maré cheia.
 
-**Com poder.** **Selina Kyle / Mulher-Gato (obra: DC)** · Vigia/Ladra · Arsenal do Vigilante (estágio 3, chicote, garras de escalada e infiltração) · rank B. Rouba só de quem pode sangrar e tem código próprio; nunca fecha acordo onde ela seja a isca.
+**Com poder.** **Selina Noemi Veloso / Noemi Veloso (obra: DC)** · Vigia/Ladra · Arsenal do Vigilante (estágio 3, chicote, garras de escalada e infiltração) · rank B. Rouba só de quem pode sangrar e tem código próprio; nunca fecha acordo onde ela seja a isca.
 
 **Conflito.** Um carregamento de remédios destinado ao bairro das docas foi desviado pro porão do clube do Pinguim pra ser revendido pelo triplo. Roubar de volta exige invadir um galpão cheio de capangas armados; delatar à polícia só faz a caixa sumir antes do amanhecer.
 
@@ -3150,7 +3150,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Célia**, vendedora de velas e papel. Quer mandar o filho estudar numa ilha sem toque de recolher. Segredo: mistura tinta comum na metade dos talismãs falsos que vende pra marinheiros de passagem.
 3. **Paulo**, jovem estivador. Quer entender por que só ele enxerga um vulto magro sentado em cima dos caixotes do trapiche 2. Segredo: esconde que tá vendo sombras por medo de ser trancado no convento.
 
-**Com poder.** **Nobara Kugisaki (obra: Jujutsu Kaisen)** · Combatente/Duelista · Energia Amaldiçoada (estágio 2, martelo, pregos e boneco de palha) · rank C. Mandada do convento pra limpar o trapiche; sem paciência pra enrolação e cobra caro de quem finge que o problema não existe.
+**Com poder.** **Rina Ozawa (obra: Jujutsu Kaisen)** · Combatente/Duelista · Energia Amaldiçoada (estágio 2, martelo, pregos e boneco de palha) · rank C. Mandada do convento pra limpar o trapiche; sem paciência pra enrolação e cobra caro de quem finge que o problema não existe.
 
 **Conflito.** Uma maldição nascida da raiva de estivadores sem salário se instalou no galpão de carga e tá adoecendo quem encosta nas cordas. Entrar sem poder espiritual ou ajuda de exorcista custa ferimento invisível; fechar o galpão trava o comércio do porto e enfurece os mercadores.
 
@@ -3183,11 +3183,11 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Renato**, talhador de madeira. Quer vender suas estátuas pro mercado da Grand Line. Segredo: usou madeira retirada de um casco afundado e uma das peças amanheceu virada pra parede sozinha.
 3. **Bia**, menina entregadora de chá (12 anos). Quer aprender a ler os selos das portas do santuário. Segredo: viu um mercador estrangeiro subornar o vigia do depósito menor com moedas de ouro.
 
-**Com poder.** **Panda (obra: Jujutsu Kaisen)** · Combatente/Brutamontes · Nenhuma (corpo amaldiçoado que pensa, sente e golpeia com força brutal) · rank C. Guarda o pátio do anexo e resolve confusão na conversa antes de usar a mão; odeia quem trata o porto como vitrine de aberração.
+**Com poder.** **Gorobei (obra: Jujutsu Kaisen)** · Combatente/Brutamontes · Nenhuma (corpo amaldiçoado que pensa, sente e golpeia com força brutal) · rank C. Guarda o pátio do anexo e resolve confusão na conversa antes de usar a mão; odeia quem trata o porto como vitrine de aberração.
 
 **Conflito.** Uma caixa selada com resíduo amaldiçoado sumiu do depósito e tá sendo leiloada num barco ancorado fora da barra por ladrões que acham que é joia. Abrir a caixa solta praga no cais; interceptar o barco de noite exige briga no escuro sem quebrar o lacre.
 
-**Boato no porto.** Um sujeito cínico de sobretudo velho e cigarro torto passou pelo beco ontem prometendo desfazer pacto de marinheiro — quem faz negócio com John Constantine sempre descobre depois qual parte da conta ficou no próprio nome.
+**Boato no porto.** Um sujeito cínico de sobretudo velho e cigarro torto passou pelo beco ontem prometendo desfazer pacto de marinheiro — quem faz negócio com Mílton Saraiva sempre descobre depois qual parte da conta ficou no próprio nome.
 **História (lore nova):**
 **Origem:** Começou como oficina de entalhadores que esculpiam pequenas estátuas de pedra para marcar caminhos em fontes termais.
 **Dois casos antigos:** Há duas gerações, um tremor abriu novas nascentes quentes e atraiu viajantes e aprendizes de barreiras para a enseada. Anos depois, um roubo de cargas sagradas levou o anexo e os artesãos a dividir as chaves de todos os depósitos.
@@ -3216,7 +3216,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Camila**, enfermeira de ringue. Quer comprar bandagem limpa e remédio de verdade pra parar de remendar osso com tala improvisada. Segredo: trata de graça um lutador banido que dorme no porão da arena.
 3. **Diego**, garoto engraxate. Quer juntar o suficiente pra fazer a inscrição do exame de caçador quando crescer. Segredo: conhece as passagens de serviço atrás das arquibancadas onde os organizadores combinam chaves.
 
-**Com poder.** **Wing (obra: Hunter x Hunter)** · Especialista/Professor · Nen (estágio 3, Ten/Zetsu/Ren/Gyo/Ko — Reforço) · rank B. Ensina aura devagar e recusa abrir nós à força de quem chega com pressa ou sangue nos olhos; severo quando alguém usa Nen contra civil.
+**Com poder.** **Kazuo Yamada (obra: Hunter x Hunter)** · Especialista/Professor · Nen (estágio 3, Ten/Zetsu/Ren/Gyo/Ko — Reforço) · rank B. Ensina aura devagar e recusa abrir nós à força de quem chega com pressa ou sangue nos olhos; severo quando alguém usa Nen contra civil.
 
 **Conflito.** Um lutador veterano sem licença tá intimidando novatos no corredor usando aura hostil pra forçar desistência e faturar nas apostas paralelas. Expor o esquema sem prova irrita os donos da casa de apostas; subir no ringue contra ele sem preparo custa lesão séria de vários dias.
 
@@ -3249,7 +3249,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Marcos**, remador de barcaça. Quer pagar a dívida da cirurgia da mãe que já dobrou de juros em dois meses. Segredo: aceitou transportar uma carga sem rótulo pro bando Bruma de Esmeralda pra quitar a dívida.
 3. **Aline**, balconista da botica. Quer abrir o próprio ponto sem depender do patrão ganancioso. Segredo: sabe que o patrão dilui metade dos remédios vendidos pros pescadores.
 
-**Com poder.** **Leorio Paradinight (obra: Hunter x Hunter)** · Médico/Combatente · Nen (estágio 2, Emissão inicial) · rank C. Atende quem não tem dinheiro, grita quando vê exploração no preço de remédio e resolve na mão se o atravessador pagar capanga pra fechar a clínica.
+**Com poder.** **Fábio Correia (obra: Hunter x Hunter)** · Médico/Combatente · Nen (estágio 2, Emissão inicial) · rank C. Atende quem não tem dinheiro, grita quando vê exploração no preço de remédio e resolve na mão se o atravessador pagar capanga pra fechar a clínica.
 
 **Conflito.** Um surto de febre portuária atingiu os estivadores e o único carregamento de remédio da semana tá retido no barco de um mercador exigindo o triplo do preço. Tomar a carga à força traz a Marinha atrás do navio; pagar do próprio bolso quebra o caixa da tripulação.
 
@@ -3282,11 +3282,11 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Heloísa**, costureira de mantos. Quer receber pelos uniformes entregues há três meses pra casa do barão. Segredo: escuta todas as conversas da sala de mapas enquanto ajusta os mantos da nobreza.
 3. **Caio**, ajudante de estábulo. Quer um dia provar que dá pra vencer um mago metido usando só braço e coragem. Segredo: esconde no feno folhetos de um grupo rebelde que pede fim do imposto sobre plebeus.
 
-**Com poder.** **Finral Roulacase (obra: Black Clover)** · Timoneiro/Abordador · Mana (estágio 2, magia de espaço — portais curtos até onde já viu) · rank C. De passagem pelo entreposto fugindo de cobrança da família e correndo atrás de conversa fácil; evita briga direta, mas tira um bando inteiro de emboscada em dois segundos se pagar direito.
+**Com poder.** **Otávio Fresta (obra: Black Clover)** · Timoneiro/Abordador · Mana (estágio 2, magia de espaço — portais curtos até onde já viu) · rank C. De passagem pelo entreposto fugindo de cobrança da família e correndo atrás de conversa fácil; evita briga direta, mas tira um bando inteiro de emboscada em dois segundos se pagar direito.
 
 **Conflito.** O barão fechou o canal principal pra exigir exame obrigatório de mana em todo tripulante estrangeiro e multar quem recusar. Submeter-se expõe segredos da tripulação ao registro local; furar o bloqueio do canal atrai feitiços das torres contra o casco.
 
-**Boato no porto.** Na ilha vizinha um plebeu esquentado de bastão de fogo, chamado Magna, botou uma quadrilha inteira pra correr — e os nobres das Duas Torres tão furiosos porque a história virou música nas tavernas das docas.
+**Boato no porto.** Na ilha vizinha um plebeu esquentado de bastão de fogo, chamado Zeca Tição, botou uma quadrilha inteira pra correr — e os nobres das Duas Torres tão furiosos porque a história virou música nas tavernas das docas.
 **História (lore nova):**
 **Origem:** Fundada por duas casas nobres de grimórios que ergueram torres gêmeas para vigiar os canais e cobrar pedágio de barcos civis.
 **Dois casos antigos:** No tempo dos avós, as duas torres guerrearam entre si por um inverno inteiro até um temporal derrubar a ponte que as ligava. Uma geração depois, os plebeus cavaram canais estreitos nos fundos para circular sem passar pela praça alta.
@@ -3560,7 +3560,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Tokyo_Jujutsu_High
 
 ## CON-ILH-capela-das-escadas-de-ferro — Capela das Escadas de Ferro
-`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Irmandade de Quioto · tier: B · tipo: ilha · coleção: CONVENTOS_ILHAS`
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Colégio do Sino Calado · tier: B · tipo: ilha · coleção: CONVENTOS_ILHAS`
 **Autoridade:** Conselho tradicional e mestras da irmandade
 **Economia:** Sinos de bronze, incensos secos e escolta cerimonial
 **Conflito atual:** Conservadores resistem a reformas enquanto maldições menores testam os portões velhos.
@@ -3690,7 +3690,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Fonte:** fma.fandom.com/wiki/East_City
 
 ## ATO-ILH-tuneis-morlock-cais — Túneis Morlock do Cais
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Comunidade Morlock dos Cais Baixos · tier: D–B · tipo: ilha · coleção: DESPERTOS_ILHAS`
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Povo das Galerias Baixas dos Cais Baixos · tier: D–B · tipo: ilha · coleção: DESPERTOS_ILHAS`
 **Autoridade:** Conselho simples de moradores antigos
 **Economia:** Coleta de sucata útil, ervas de sombra e consertos
 **Conflito atual:** Sobreviver sob a cidade alta evitando prisões e enchentes da maré cheia.

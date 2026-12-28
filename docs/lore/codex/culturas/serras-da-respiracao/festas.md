@@ -36,7 +36,7 @@
 **Porto nesses dias:** Forjas apagam os foles por um dia, carvão seco sobe de preço, as ruas ficam quietas e a vigia reforça as lanternas nas esquinas.
 **Gancho opcional:** O lote de carvão limpo acabou antes da madrugada; ceder um saco do porão garante polimento gratuito nas armas do convés.
 
-## Comida: Chá de Casca e Arroz de Serra
+## Comida: Chá de Helena Padilha e Arroz de Serra
 **Onde/Quando/Organização:** Cidadela da Forja Salgada (South Blue), servido todo fim de turno nas bancas perto da oficina de Vânia Magalhães e do cais de Jurema Brito.
 **Cena:** Chaleiras de ferro fumegam sobre pedras quentes; ouve-se pedra de amolar raspando aço e conversa curta de estivadores; come-se arroz quente com peixe defumado e chá forte de casca de pêssego.
 **Origem:** Surgiu para limpar a garganta cheia de pó de carvão e areia salgada de quem trabalha o dia todo perto das forjas costeiras.

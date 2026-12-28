@@ -87,8 +87,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Pressão diária entre mafiosos perigosos e chefes de polícia corrompidos.
 **Fonte:** dc.fandom.com/wiki/Gotham_City_Police_Department
 
-## DET-SUB-liga-das-sombras — Mosteiros da Liga das Sombras
-`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Mosteiros da Liga das Sombras · tier: A–SSS · coleção: DETETIVES_SUBCULTURAS`
+## DET-SUB-liga-das-sombras — Mosteiros da Irmandade do Passo Seco
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Mosteiros da Irmandade do Passo Seco · tier: A–SSS · coleção: DETETIVES_SUBCULTURAS`
 **Governo:** Ordem fechada de mestres e discípulos disciplinados obedecendo ao comando antigo de Nanda Parbat.
 **Costumes:** Treinar silêncio total na neve, respeitar hierarquia rígida e deixar zero rastro após passagem.
 **Crenças:** Visão severa de que cidades podres devem cair para que o mundo recomece limpo.

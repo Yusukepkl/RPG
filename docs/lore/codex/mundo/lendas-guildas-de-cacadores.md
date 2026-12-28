@@ -24,11 +24,11 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 ## CAC-LND-04 — A Ilha Criada para Jogadores
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_LENDAS`
 **Rumor:** Corretores cobram fortunas por boatos de um anel verde onde cartas salvam navios.
-**Fonte:** hunterxhunter.fandom.com/wiki/Greed_Island
+**Fonte:** hunterxhunter.fandom.com/wiki/Rocco Cordeiro_Island
 [mestre] **Lore confirmada:** Foi montada como escola severa para ensinar jovens a pensar antes de golpear.
 
 ## CAC-LND-05 — A Última Reverência do Velho Presidente
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_LENDAS`
 **Rumor:** Marujos lembram com respeito o homem que enfrentou uma fera imensa em silêncio no palácio verde.
-**Fonte:** hunterxhunter.fandom.com/wiki/Isaac_Netero
+**Fonte:** hunterxhunter.fandom.com/wiki/Aurélio Fontoura_Netero
 [mestre] **Lore confirmada:** Sua escolha extrema encerrou o cerco mas deixou a guilda em disputa por direção.

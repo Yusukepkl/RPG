@@ -4184,7 +4184,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/Sett#Q
 
-## RUN-HAB-sett-casca-grossa — Casca-Grossa (Sett W)
+## RUN-HAB-sett-casca-grossa — Helena Padilha-Grossa (Sett W)
 `sistema: ki · escola: Pugilistas de Arena de Noxus e Ionia · estágio: 2 · rank: B · campeão: Sett · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Toda pancada sofrida se acumula como brasa no peito de Sett. Ao descarregar a raiva, ele ganha uma carapaça grossa provisória e dispara um cone largo de impacto cujas bordas machucam forte — e cujo miolo reto rasga sem piedade através de qualquer armadura.
 **Custo e limite:** A brasa esfria rápido se ele demorar a soltar o soco, e o escudo some depressa logo depois. Durante a postura aberta de descarga, Sett fica parado no lugar e fácil de contornar fora do eixo central.

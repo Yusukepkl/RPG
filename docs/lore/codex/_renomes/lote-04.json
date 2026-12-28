@@ -3,113 +3,138 @@
   "nomes": {
     "DOJ-CAN-jushiro-ukitake": {
       "nome": "Toshio Sakagami",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jushiro Ukitake"
     },
     "DOJ-CAN-retsu-unohana": {
       "nome": "Fumiyo Tamura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Retsu Unohana"
     },
     "DOJ-CAN-mayuri-kurotsuchi": {
       "nome": "Shigeru Matsubara",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mayuri Kurotsuchi"
     },
     "DOJ-CAN-shinji-hirako": {
       "nome": "Daichi Noguchi",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Shinji Hirako"
     },
     "DOJ-CAN-soifon": {
       "nome": "Aya Morimoto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Soifon"
     },
     "DOJ-CAN-rangiku-matsumoto": {
       "nome": "Midori Kaneko",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rangiku Matsumoto"
     },
     "DOJ-CAN-gin-ichimaru": {
       "nome": "Wataru Fujishima",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gin Ichimaru"
     },
     "DOJ-CAN-kaname-tosen": {
       "nome": "Naoki Kuroda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kaname Tosen"
     },
     "DOJ-CAN-ulquiorra-cifer": {
       "nome": "Alonso Carvajal",
       "trocar": [
         "Ulquiorra"
-      ]
+      ],
+      "antigo": "Ulquiorra Cifer"
     },
     "DOJ-CAN-grimmjow-jaegerjaquez": {
       "nome": "Héctor Bazán",
       "trocar": [
         "Grimmjow"
-      ]
+      ],
+      "antigo": "Grimmjow Jaegerjaquez"
     },
     "DOJ-CAN-starrk-coyote": {
       "nome": "Nicolás Peñaloza",
       "trocar": [
         "Starrk"
-      ]
+      ],
+      "antigo": "Coyote Starrk"
     },
     "DOJ-CAN-neliel-tu-odelschwanck": {
       "nome": "Inés Montoya",
       "trocar": [
         "Neliel"
-      ]
+      ],
+      "antigo": "Neliel Tu Odelschwanck"
     },
     "DOJ-CAN-yhwach": {
       "nome": "Henrik Lindholm",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yhwach"
     },
     "DOJ-CAN-yasutora-sado": {
       "nome": "Ryuji Hase",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yasutora Sado"
     },
     "DOJ-CAN-shuhei-hisagi": {
       "nome": "Osamu Takano",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Shuhei Hisagi"
     },
     "DOJ-CAN-isane-kotetsu": {
       "nome": "Emi Yoshida",
       "trocar": [
         "Isane"
-      ]
+      ],
+      "antigo": "Isane Kotetsu"
     },
     "CAN-GODOT": {
       "nome": "Américo Bragança",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Godot"
     },
     "CAN-RICKERT": {
       "nome": "Simão Gouveia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rickert"
     },
     "CAN-PIPPIN": {
       "nome": "Bóris Caldeira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pippin"
     },
     "CAN-JUDEAU": {
       "nome": "Nuno Mendanha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Judeau"
     },
     "CAN-CASCA": {
       "nome": "Helena Padilha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Casca"
     },
     "CAN-SERPICO": {
       "nome": "Vasco Miranda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Serpico"
     },
     "CAN-GRIFFITH": {
       "nome": "Vítor Alcântara",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Griffith"
     },
     "CAN-GUTS": {
       "nome": "Roque Valente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guts"
     },
     "CAN-NOSFERATU-ZODD": {
       "nome": "Gorrão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nosferatu Zodd"
     },
     "CAN-CAVALEIRO-DA-CAVEIRA": {
       "nome": "Cristóvão da Cinza",
@@ -119,71 +144,88 @@
       "nome": "Beatriz Montalvo",
       "trocar": [
         "Farnese"
-      ]
+      ],
+      "antigo": "Farnese Vandimion"
     },
     "FER-CAN-isidro": {
       "nome": "Tomé Barroca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Isidro"
     },
     "FER-CAN-schierke": {
       "nome": "Olívia Siqueira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Schierke"
     },
     "FER-CAN-puck": {
       "nome": "Pinhão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Puck"
     },
     "FER-CAN-corkus": {
       "nome": "Geraldo Lemos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corkus"
     },
     "FER-CAN-gaston": {
       "nome": "Anselmo Rocha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gaston"
     },
     "FER-CAN-charlotte-midland": {
       "nome": "Constança Braga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Charlotte de Midland"
     },
     "FER-CAN-mozgus": {
       "nome": "Domingos Ferreira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mozgus"
     },
     "FER-CAN-luka": {
       "nome": "Rosa Baptista",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Luka"
     },
     "FER-CAN-silat": {
       "nome": "Tariq Nadim",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Silat"
     },
     "FER-CAN-ganishka": {
       "nome": "Karim Barakat",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Ganishka"
     },
     "FER-CAN-grunbeld": {
       "nome": "Konrad Lindner",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grunbeld"
     },
     "FER-CAN-locus": {
       "nome": "Hermann Voigt",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Locus"
     },
     "FER-CAN-irvine": {
       "nome": "Ulrich Beck",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Irvine"
     },
     "FER-CAN-rakshas": {
       "nome": "Salim Jaber",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rakshas"
     },
     "FER-CAN-slann-sombra": {
       "nome": "Nádia da Fenda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Slann das Sombras"
     },
     "FER-CAN-wyald": {
       "nome": "Gedeão Brum",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Wyald"
     },
     "FER-CAN-flora": {
       "nome": "Zulmira Naves",
@@ -193,31 +235,37 @@
       "nome": "Fábio Correia",
       "trocar": [
         "Leorio"
-      ]
+      ],
+      "antigo": "Leorio Paradinight"
     },
     "CAN-WING": {
       "nome": "Kazuo Yamada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Wing"
     },
     "CAN-GON-FREECSS": {
       "nome": "Téo Amaral",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gon Freecss"
     },
     "CAN-KILLUA-ZOLDYCK": {
       "nome": "Caio Vasques",
       "trocar": [
         "Killua"
-      ]
+      ],
+      "antigo": "Killua Zoldyck"
     },
     "CAN-KURAPIKA": {
       "nome": "Estêvão Matos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kurapika"
     },
     "CAN-FEITAN-PORTOR": {
       "nome": "Igor Savela",
       "trocar": [
         "Feitan"
-      ]
+      ],
+      "antigo": "Feitan Portor"
     }
   }
 }

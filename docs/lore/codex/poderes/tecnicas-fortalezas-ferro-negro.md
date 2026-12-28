@@ -18,7 +18,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** A manobra castiga as costas e queima a fúria muscular num ritmo pesado quando repetida sem respiro. Em porão apertado ou perto da própria tripulação, o arco sem distinção ameaça derrubar aliados e entortar cordas vitais do mastro.
 **Contramedida:** Rente ao assoalho ou agarrado às costas antes da volta completar, o rival foge do trecho mais violento do giro. Atirar rede de peso sobre a ponta da espada também trava o balanço e joga o atacante fora do eixo.
 **Assinatura em cena:** Faíscas curtas espirram do aço quando a lâmina raspa pregos salgados e pedras do trapiche. O ar deslocado chicoteia as capas molhadas e um rangido longo de dobradiça velha ecoa nos ombros de quem segura o tranco.
-**Quem usa:** Guts e veteranos
+**Quem usa:** Roque Valente e veteranos
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-03 — Impacto Quebra-Couraça
@@ -27,7 +27,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Cobra ambos os punhos firmes e assoalho sólido sob as botas; um salto fora de tempo ou tranco no mar picado parte o ritmo e esgota os braços na hora. Se o ferro afundar na madeira velha, arrancar a peça custa segundos preciosos sob chuva de setas.
 **Contramedida:** Pular em diagonal para o lado vazio faz a descida morder a viga errada e prende o atacante atrás do próprio cabo. Disparar estilhaço ou forçar lodo escorregadio sob o calcanhar desmonta a base antes do golpe cair.
 **Assinatura em cena:** Um estampido surdo estremece os caixotes e levanta gotas dos vãos do tabuado por vários passos ao redor. O metal dobrado canta agudo enquanto os punhos do guerreiro seguem fechados em cima do cabo rangendo de dor contida.
-**Quem usa:** Guts
+**Quem usa:** Roque Valente
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-04 — Investida da Armadura Negra
@@ -36,7 +36,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** A carapaça força articulações e ossos além do que a carne suporta, deixando rachaduras reais e incapacidade de parar enquanto a fúria queima. Depois que o transe arrefece, o usuário mal sustenta o próprio peso por dias inteiros e perde discernimento para poupar quem cruza a frente.
 **Contramedida:** Encarar a carga peito a peito leva à ruína certa; a saída é abrir espaço, derrubar mastros no trajeto e deixar o excesso de violência moer o próprio corpo do atacante. Cercar com armadilhas baixas e manter embarcações distantes esgota a investida longe da tripulação.
 **Assinatura em cena:** Placas escuras estalam e rangem como casco esmagado por recife enquanto o guerreiro segue correndo com os ombros tortos que já deveriam ter cedido. Um eco metálico grosso atravessa a neblina e faz até veteranos recuarem meio passo do parapeito.
-**Quem usa:** Guts no auge
+**Quem usa:** Roque Valente no auge
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-05 — Rajada Rápida de Besta
@@ -45,7 +45,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Os dardos perdem força rápido acima de uns poucos comprimentos de bote e quicam feio contra carvalho grosso ou broquel forrado. Esvaziar o carregador obriga uma pausa desconfortável para rearmar molas e pinos sob fogo inimigo.
 **Contramedida:** Progredir encolhido atrás de tampa de barril, tábua solta ou escudo reforçado anula os primeiros tiros sem gastar sangue. Quebrar a linha reta saltando pelas caixas até encostar no atirador tira qualquer folga da mira curta.
 **Assinatura em cena:** Estalos metálicos curtos e repetidos raspam o silêncio úmido enquanto as cordas batem no batente de ferro. Uma fileira de pontas treme espetada na madeira fresca com cheiro leve de graxa queimada.
-**Quem usa:** Batedores e Guts
+**Quem usa:** Batedores e Roque Valente
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-06 — Estouro Curto de Pólvora
@@ -54,7 +54,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** A carga depende inteiramente de pólvora enxuta e estopim íntegro; borrifo alto de onda ou garoa fechada apaga o pavio antes do estouro. Usar dentro de paiol ou junto a barris abertos transforma o truque em incêndio na própria popa.
 **Contramedida:** Molhar o chão com balde de água salgada ou arrastar a briga para proa varrida por ressaca inutiliza a espoleta no ato. Cobrir olhos e ouvidos atrás de mastro largo permite contra-atacar ainda durante a névoa cinzenta.
 **Assinatura em cena:** Uma labareda laranja curta rasga o ar seguida por um estalo que deixa o ouvido zunindo seco por alguns instantes. Cheiro picante de enxofre e papel torrado cobre a maresia bem onde os estilhaços riscam as tábuas.
-**Quem usa:** Guts e Rickert
+**Quem usa:** Roque Valente e Simão Gouveia
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-07 — Rede de Virotes Cruzados
@@ -72,7 +72,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** O coice brutal castiga o ombro, trava a junta metálica e ameaça deslocar a clavícula se a base das pernas falhar na hora do disparo. A recarga lenta de pólvora grossa e chumbo torna impossível repetir o estrago durante o mesmo avanço.
 **Contramedida:** Nunca encostar frente a frente quando o antebraço metálico descer imóvel rumo ao peito; manter distância de lança ou sair rápido pro flanco desperdiça o tiro único. Borrifar água nos fechos ou travar o pulso com corrente também evita que o mecanismo abra.
 **Assinatura em cena:** Um engate duro range no pulso antes que o estampido abafe até o rugido do mar aberto. Fumaça preta espessa engole a proa enquanto brasa quente cai sobre a madeira e o braço do atirador treme vermelho até o cotovelo.
-**Quem usa:** Guts
+**Quem usa:** Roque Valente
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-09 — Parede de Escudos Alinhados
@@ -90,7 +90,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Se o oponente vence a distância da ponta e cola na madeira da haste, o golpe perde quase a alavanca inteira. A lâmina também engancha fácil em redes de pesca e cordas baixas esticadas sobre o convés.
 **Contramedida:** Aparar em diagonal e correr rápido abaixo do cabo deixa o lanceiro sem espaço para puxar nova estocada. Usar arma curta ou empurrão de escudo força o recuo contra a amurada e quebra o alcance.
 **Assinatura em cena:** A ponteira clara risca o vento salgado num estalo seco antes de recolher direto para a linha do ombro. O atrito da luva de couro correndo pela haste seca ressoa baixo enquanto os olhos do guarda medem o próximo passo.
-**Quem usa:** Casca e soldados
+**Quem usa:** Helena Padilha e soldados
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-11 — Avanço de Estandarte
@@ -99,7 +99,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Toda a coragem do movimento repousa sobre a bandeira levantada e a postura de quem guia na frente sem vacilar. Se o porta-estandarte dobra o joelho ou o pano rasga e cai na água, a linha perde o compasso e desmorona mais depressa do que subiu.
 **Contramedida:** Focar virotes, arremessos ou carga de flanco diretamente no ponto alto da bandeira quebra o ânimo inteiro antes do choque principal. Partir a formação pelas laterais também impede que o avanço mantenha pressão contínua no gargalo.
 **Assinatura em cena:** Um grito unido sai do peito seco de soldados cansados e encobre o barulho grosso da chuva batendo no convés. O tecido molhado estala forte contra a haste de ferro enquanto botas pesadas acertam as tábuas no mesmo compasso duro.
-**Quem usa:** Griffith e Casca
+**Quem usa:** Vítor Alcântara e Helena Padilha
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-12 — Carga do Falcão de Gelo
@@ -108,7 +108,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** A arrancada pede pista desimpedida, cavalos treinados ou corredor amplo e cobra desgaste brutal nos membros e no fôlego de cada guerreiro da frente. Depois de varar o núcleo inimigo, a própria cunha fica com a retaguarda exposta até conseguir dar meia-volta.
 **Contramedida:** Cavar valas escondidas, esticar cabos baixos de âncora ou empilhar vigas em ângulo trava a ponta e derruba o embalo numa fração de respiro. Atacar de cima dos telhados ou esperar a passagem para fechar atrás das costas pune o preço inteiro da investida.
 **Assinatura em cena:** Passos pesados, cascos e estribos rangem juntos como trovão corrido chacoalhando as pedras do ancoradouro. O ar gela na pele quando a linha de pontas prateadas risca a bruma sem que um único soldado recue o queixo.
-**Quem usa:** Locus e elite
+**Quem usa:** Hermann Voigt e elite
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-13 — Círculo Simples de Sal
@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Qualquer falha na linha, bota arrastada ou rajada de maré apaga o rito e zera a proteção sem aviso. Demora alguns fôlegos agachado para espalhar o pó direito, cobrando tempo e punhado generoso de sal da despensa.
 **Contramedida:** Atirar água suja, soprar vento forte ou pisar distraído sobre a beira rompe o risco branco num instante. Um inimigo de carne e osso atravessa sem sentir sequer ardência nos olhos.
 **Assinatura em cena:** O fio branco reluz fraco à beira da brasa mesmo sob o breu fechado da costa, com leve cheiro seco de salmoura quente. Ouve-se apenas o chiado baixo do grão raspando na pedra ou no assoalho gasto da cabine.
-**Quem usa:** Farnese e viajantes
+**Quem usa:** Beatriz Montalvo e viajantes
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-14 — Lanterna de Vigília Clara
@@ -144,7 +144,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Montar o desenho inteiro consome materiais escassos e minutos valiosos de preparo silencioso sob risco constante de emboscada. Abandonar o círculo ou deixar uma fresta suja de sangue rasgado desfaz o abrigo antes do amanhecer.
 **Contramedida:** Forçar o grupo a sair dali usando fogo, fumaça ou pedras jogadas do alto anula a vantagem sem precisar cruzar a borda. Inimigos de ferro e carne podem quebrar o giz com uma só varrida de chute ou disparo pesado.
 **Assinatura em cena:** Uma claridade mansa descansa rente aos traços brancos e ilumina as lonas molhadas sem ofuscar quem tenta dormir sentado. Cheiro de giz seco e sal quente segura a umidade do lado de fora enquanto o resto da praia afunda em quietude pesada.
-**Quem usa:** Farnese
+**Quem usa:** Beatriz Montalvo
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-17 — Brisa Guia da Floresta
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** A escuta exige cabeça quieta longe de gritaria, disparos ou pancadas de remo desordenadas no casco. Vento violento demais ou tempestade aberta embaralha as correntes finas e cala o aviso antes da curva.
 **Contramedida:** Estourar tambores, sinos ou pólvora seca na distância quebra o foco delicado e cega a leitura do rumo. Forçar fumaça espessa com cheiro forte também confunde o movimento natural da brisa ao redor do leme.
 **Assinatura em cena:** Folhas secas e fiapos de corda giram devagar rente ao piso antes de apontarem juntos pro canal livre. Um sopro fresco traz cheiro de pinho molhado e musgo através da maresia salgada.
-**Quem usa:** Schierke
+**Quem usa:** Olívia Siqueira
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-18 — Muralha de Raízes Úmidas
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Pede postura centrada e gasto alto de vigor interior, deixando o corpo trêmulo e a respiração rasa quando o vento fecha. Dentro de caverna fechada ou porão apertado, a rajada volta sobre quem lançou e castiga as próprias costas.
 **Contramedida:** Agachar atrás de muralha maciça, escotilha trancada ou porão de pedra deixa o pior da força passar por cima até o fôlego acabar. Atirar frentes pesadas de fogo ou atacar o flanco antes do giro se armar quebra a correnteza na origem.
 **Assinatura em cena:** Um assobio agudo rasga o ar parado trazendo cheiro forte de mata verde e chuva recém-caída para cima do sal. Folhas giram em lâminas rápidas deixando riscos claros nas camisas e sacudindo todas as amarras do cais ao mesmo tempo.
-**Quem usa:** Schierke
+**Quem usa:** Olívia Siqueira
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-20 — Círculo Maior de Serenidade
@@ -180,7 +180,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** O esforço drena o corpo quase inteiro e deixa a conjuradora fraca, tonta e indefesa durante longos minutos depois que a calma fecha. Um único verso cortado ou pisada de inimigo sobre a borda desfaz o círculo inteiro antes da hora.
 **Contramedida:** Disparar projétil de longe ou investir com lança para quebrar o traço antes que a fala final feche impede o efeito de nascer. Pressionar sem pausa contra os protetores ao redor força o abandono da cerimônia no meio do caminho.
 **Assinatura em cena:** Um clarão verde macio escorre sobre os mastros e a água turbulenta até que as ondas pesadas cedam em marola curta. O vento grosso abaixa de repente deixando cheiro limpo de erva úmida e o silêncio fundo de quem respira após o afogamento.
-**Quem usa:** Flora e Schierke
+**Quem usa:** Flora e Olívia Siqueira
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-21 — Salto Duplo de Corda
@@ -198,7 +198,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Brisa forte de mar aberto ou chuvarada constante varre a fumaça depressa demais e deixa o usuário exposto no meio do recuo. Quebrar a bolsa perto demais do próprio rosto arde os olhos e atrapalha quem soltou o pó.
 **Contramedida:** Segurar posição firme de escudo baixo e esperar o vento abrir a cortina evita cair cego numa emboscada montada. Cobrir o nariz com pano molhado e ouvir o passo na madeira ajuda a ler quem tentou escorregar pela borda.
 **Assinatura em cena:** Um estalo baixo lembra noz seca quebrando no chão antes da nuvem grossa engolir lanternas e rostos ao alcance do braço. O aroma quente e picante de cravo torrado mistura-se ao sal e arde rápido no fundo da garganta.
-**Quem usa:** Silat
+**Quem usa:** Tariq Nadim
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-23 — Giro de Lâminas Curvas
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Lâminas leves sofrem para atravessar couraças grossas de ferro batido e podem trincar se apararem machado colossal de frente. O movimento cobra pulsos livres e espaço lateral; agarrão fechado ou queda sobre destroços interrompe o giro inteiro.
 **Contramedida:** Encarar a dança com golpe pesado vindo fora da linha, escudada dura ou empurrão de lança longa quebra o compasso das curvas. Atirar areia nos olhos ou travar um dos cabos com gancho tira metade da força do atacante.
 **Assinatura em cena:** Dois riscos prateados brilham cruzados em volta dos ombros enquanto o ferro fino canta rápido demais para contar cada passada. Faíscas miúdas pingam das pontas desviadas e a sola desliza macia marcando meia-lua no assoalho.
-**Quem usa:** Silat
+**Quem usa:** Tariq Nadim
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-24 — Emaranhado de Névoa Negra

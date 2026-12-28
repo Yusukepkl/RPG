@@ -3016,7 +3016,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 2. **Inari**, garoto do cais (10 anos). Quer parar de ter medo toda vez que alguém grita na entrada da vila. Segredo: esconde embaixo da cama o machado quebrado do padrasto que enfrentou os cobradores sozinho.
 3. **Marina**, cozinheira do acampamento. Quer fazer a sopa render até o fim da semana com metade da farinha molhada. Segredo: aceitou dinheiro de um olheiro pra dizer que horas os operários voltam da ponte.
 
-**Com poder.** **Zabuza Momochi (obra: Naruto)** · Combatente/Espadachim · Chakra (estágio 3, água e névoa densa) · rank B. Desertor caro de lâmina enorme que some na bruma e corta pelo som da respiração; não liga pra moral, só pro contrato e pro próprio nome.
+**Com poder.** **Genji Sakuma (obra: Naruto)** · Combatente/Espadachim · Chakra (estágio 3, água e névoa densa) · rank B. Desertor caro de lâmina enorme que some na bruma e corta pelo som da respiração; não liga pra moral, só pro contrato e pro próprio nome.
 
 **Conflito.** Os capangas da companhia de balsas cercaram o depósito de madeira da ponte e deixaram um mercenário de névoa vigiando a margem. Queimar a obra paga em ouro vivo; defender os operários bota o bando de frente com uma espada enorme no meio da neblina cega.
 
@@ -3049,11 +3049,11 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 2. **Gilberto**, lenheiro. Quer derrubar árvores na encosta norte sem levar multa por pisar em área de armadilha de treino. Segredo: achou um bilhete cifrado preso numa flecha no mato e guardou no bolso sem saber pra quem dar.
 3. **Rute**, costureira de capas de chuva. Quer mandar um lote de capas pro porto vizinho sem perder metade no pedágio. Segredo: costura bolsos ocultos pra alunos escondendo bombas de fumaça fora da aula.
 
-**Com poder.** **Iruka Umino (obra: Naruto)** · Especialista/Professor · Chakra (estágio 2, selos de contenção e clones simples) · rank D. Professor paciente que se mete na frente de lâmina sem pensar duas vezes se alguém ameaçar um órfão ou aluno da vila.
+**Com poder.** **Fumio Nakano (obra: Naruto)** · Especialista/Professor · Chakra (estágio 2, selos de contenção e clones simples) · rank D. Professor paciente que se mete na frente de lâmina sem pensar duas vezes se alguém ameaçar um órfão ou aluno da vila.
 
 **Conflito.** Um contramestre pirata tenta recrutar adolescentes da academia oferecendo fama fácil e roubou dois selos básicos do depósito da escola pra provar força. Ajudar a recuperar sem barulho ganha abrigo seguro no inverno; acobertar o roubo fecha a ilha inteira pro navio.
 
-**Boato no porto.** Um aprendiz barulhento chamado Konohamaru anda desafiando todo marinheiro que desce na doca pra provar que já sabe controlar chakra melhor que os veteranos.
+**Boato no porto.** Um aprendiz barulhento chamado Taro Kinoshita anda desafiando todo marinheiro que desce na doca pra provar que já sabe controlar chakra melhor que os veteranos.
 **História (lore nova):**
 **Origem:** Nasceu como vila de lenhadores e curandeiros protegida por pinheiros altos e muros baixos de tronco.
 **Dois casos antigos:** No tempo dos avós, o povoado acolheu instrutores de chakra que ergueram a pequena academia perto da mata. Uma geração depois, uma nevasca dura isolou a ilha por semanas e salvou a vila só porque as reservas de ervas e caldo foram divididas por igual.
@@ -3078,11 +3078,11 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 
 **Gente comum.**
 
-1. **Godot (obra: Berserk)**, civil (ferreiro velho na mina abandonada). Quer terminar as últimas lâminas de aço limpo antes que as mãos travem de vez. Segredo: guarda escondida na cinza uma espada larga demais pra humano comum que ainda espera alguém louco o bastante pra levantar.
+1. **Américo Bragança (obra: Berserk)**, civil (ferreiro velho na mina abandonada). Quer terminar as últimas lâminas de aço limpo antes que as mãos travem de vez. Segredo: guarda escondida na cinza uma espada larga demais pra humano comum que ainda espera alguém louco o bastante pra levantar.
 2. **Erica**, menina ajudante da forja (12 anos). Quer convencer o velho ferreiro a descansar uma tarde inteira sem tossir sangue. Segredo: troca ferraduras velhas no porto por remédio quente pro peito dele sem ele saber.
 3. **Osório**, capataz de vagonete. Quer escorar o túnel 3 antes que desabe em cima da turma da noite. Segredo: escondeu três barras de aço bom no carro de rejeito pra pagar a dívida de jogo do irmão.
 
-**Com poder.** **Rickert (obra: Berserk)** · Inventor/Armeiro · Nenhuma (engenharia mecânica, bestas de repetição e explosivos de curto alcance) · rank D. Aprendiz teimoso com olho afiado pra mecanismo; repara arma e peça naval melhor que muito mestre velho se confiar no cliente.
+**Com poder.** **Simão Gouveia (obra: Berserk)** · Inventor/Armeiro · Nenhuma (engenharia mecânica, bestas de repetição e explosivos de curto alcance) · rank D. Aprendiz teimoso com olho afiado pra mecanismo; repara arma e peça naval melhor que muito mestre velho se confiar no cliente.
 
 **Conflito.** Uma companhia mercenária cercou o embarcadouro exigindo toda a produção de aço do mês a preço de banana pra abastecer o cerco da ilha vizinha. Peitar a tropa arrisca combate em terreno estreito; vender a produção de fora fecha a mina e deixa a vila sem carvão.
 
@@ -3115,7 +3115,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 2. **Lídia**, lavadeira do acampamento. Quer juntar moedas pra comprar passagem pro East Blue com os dois filhos. Segredo: encontra cartas de traição nos bolsos das túnicas ensanguentadas e guarda as que valem chantagem.
 3. **Túlio**, ferreiro de ferradura. Quer escapar da convocação forçada pra linha de frente no mês que vem. Segredo: manca de propósito quando oficial passa perto da tenda.
 
-**Com poder.** **Casca (obra: Berserk)** · Combatente/Espadachim · Vontade de Ferro (estágio 3, lâmina firme e resistência sob dor) · rank B. Comandante respeitada pela tropa; não aceita covardia nem arrogância de nobre e bota a própria pele na frente pra tirar os seus de emboscada.
+**Com poder.** **Helena Padilha (obra: Berserk)** · Combatente/Espadachim · Vontade de Ferro (estágio 3, lâmina firme e resistência sob dor) · rank B. Comandante respeitada pela tropa; não aceita covardia nem arrogância de nobre e bota a própria pele na frente pra tirar os seus de emboscada.
 
 **Conflito.** Um carregamento de pólvora e trigo atrasou no estreito e o barão ordenou um ataque suicida amanhã de madrugada pra forçar o inimigo a recuar antes de a tropa passar fome. Furar o bloqueio por mar rende prata alta mas expõe o navio a catapulta da muralha; ficar de fora significa ver o cais ser saqueado por soldados famintos.
 
@@ -3148,11 +3148,11 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 2. **Nico**, catador de elmos e fivelas. Quer achar um anel de oficial que pague sua dívida de taverna. Segredo: vende mapas das trincheiras rasas pros dois lados na mesma semana.
 3. **Padre Jonas**, coveiro do porto. Quer que o chão descongele o suficiente pra enterrar os mortos do mês passado com dignidade. Segredo: esconde um desertor ferido dentro da capela de tábuas.
 
-**Com poder.** **Judeau (obra: Berserk)** · Vigia/Atirador · Vontade de Ferro (estágio 2, arremesso cirúrgico de facas e leitura de campo) · rank C. Mercenário esperto que prefere tirar gente viva de cilada do que posar de herói; sempre tem uma rota de saída pronta e uma faca escondida na manga.
+**Com poder.** **Nuno Mendanha (obra: Berserk)** · Vigia/Atirador · Vontade de Ferro (estágio 2, arremesso cirúrgico de facas e leitura de campo) · rank C. Mercenário esperto que prefere tirar gente viva de cilada do que posar de herói; sempre tem uma rota de saída pronta e uma faca escondida na manga.
 
 **Conflito.** A trégua das seis horas acaba em quarenta minutos com metade da carga do porto ainda no cais porque alguém sabotou o guindaste principal. Consertar sob pressão arrisca fogo cruzado quando o sino bater; largar a carga no cais custa todo o lucro da viagem.
 
-**Boato no porto.** Um gigante calado chamado Pippin, antigo mineiro de ombro largo, anda escoltando caravanas de aço na rota oeste — e chegam da Grand Line histórias de uma fera imortal de chifres que sobe pela Fenda Rubra e afunda navio de guerra sem deixar sobrevivente.
+**Boato no porto.** Um gigante calado chamado Bóris Caldeira, antigo mineiro de ombro largo, anda escoltando caravanas de aço na rota oeste — e chegam da Grand Line histórias de uma fera imortal de chifres que sobe pela Fenda Rubra e afunda navio de guerra sem deixar sobrevivente.
 **História (lore nova):**
 **Origem:** Era um campo de desembarque raso onde duas companhias mercenárias se enfrentaram num inverno sem sobreviventes de mando.
 **Dois casos antigos:** Há duas gerações, os sobreviventes fincaram as lâminas quebradas na neve dura e ergueram paliçadas em lados opostos da baía. Tempos depois, a falta de comida obrigou os dois lados a criar a trégua de semana alternada no cais.
@@ -3513,7 +3513,7 @@ Códex: `MYS-004`, `ITEM-018`
 **História:** Oficina baixa de pedra e madeira escura junto a mina calma e riacho gelado.
 **Clima e vizinhos:** Noites frias silenciosas iluminadas apenas pela brasa da fornalha.
 **Rivalidades:** Desconfiança direta de agentes tentando comprar aço sem licença.
-**Fonte:** berserk.fandom.com/wiki/Godot
+**Fonte:** berserk.fandom.com/wiki/Américo Bragança
 
 ## FER-ILH-campo-das-cem-lancas — Campo das Cem Lanças
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Veteranos e Sobreviventes do Falcão · tier: C–B · tipo: ilha · coleção: FERRO_ILHAS`

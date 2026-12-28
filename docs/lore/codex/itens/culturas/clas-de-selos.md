@@ -115,8 +115,8 @@
 **Aparência:** Rolo médio de papel espesso bege enrolado em bastões de madeira escura com fita vermelha fina.
 **Fonte:** naruto.fandom.com/wiki/Scroll
 
-## SEL-ITM-04 — Protetor de Testa em Aço Escovado
-`tipo: comum · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+## SEL-ITM-04 — Fita de Estanho de Porto
+`original: sim · tipo: comum · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** comum
 **Sistema:** chakra
 **Origem:** Docas dos Cinco Selos
@@ -211,7 +211,7 @@
 **Tipo:** arma
 **Sistema:** chakra
 **Origem:** Porto da Areia Seca
-**Quem usa:** Guerreiros da areia como Temari.
+**Quem usa:** Guerreiros da areia como Layla Darwish.
 **Feito por:** Artesãos das dunas
 **Efeito:** Amplia cortes de vento para empurrar fumaça, afastar flechas e balançar velas inimigas.
 **Custo e limite:** Incomoda muito em corredores fechados e pesa em chuva densa.
@@ -302,10 +302,10 @@
 **Tipo:** ferramenta
 **Sistema:** chakra
 **Origem:** Porto da Areia Seca
-**Quem usa:** Guardas das dunas e Gaara.
+**Quem usa:** Guardas das dunas e Nabil Darwish.
 **Feito por:** Artesãos das dunas
 **Efeito:** Reserva areia leve pronta para defesa ou sinalização em lugares úmidos.
 **Custo e limite:** Pesa bastante nos ombros de quem não domina o fluxo próprio.
 **Falsificação:** Areia comum de praia gruda molhada e não escorre limpa pelo gargalo.
 **Aparência:** Cabaça grande curvilínea cor de barro seco presa por corda grossa e faixa larga sobre o ombro.
-**Fonte:** naruto.fandom.com/wiki/Gaara%27s_Gourd
+**Fonte:** naruto.fandom.com/wiki/Nabil Darwish%27s_Gourd

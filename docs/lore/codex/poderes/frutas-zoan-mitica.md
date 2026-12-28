@@ -375,7 +375,7 @@
 ## fruta-kuma-kuma-no-mi-modelo-kodama-guardiao — Kuma Kuma no Mi, Modelo: Kodama Guardião
 `tipo: Zoan Mítica · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Nome:** Kuma Kuma no Mi, Modelo: Kodama Guardião
-**Descrição:** Casca lenhosa viva que absorve pancadas. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
+**Descrição:** Helena Padilha lenhosa viva que absorve pancadas. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
 **História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
 **Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
 **traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
@@ -657,11 +657,11 @@
 
 ## fruta-inu-inu-no-mi-modelo-okuchi-no-makami — Inu Inu no Mi, Modelo: Okuchi no Makami
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Lobo guardião divino com controle de gelo. (Cânone: Yamato). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Lobo guardião divino com controle de gelo. (Cânone: Akemi Takemura). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
 **Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
 **traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":371,"name":"Inu Inu no Mi, Modelo: Okuchi no Makami","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Yamato","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":371,"name":"Inu Inu no Mi, Modelo: Okuchi no Makami","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Canônica (One Piece)","user":"Akemi Takemura","price":3999999999,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-hito-hito-no-mi-modelo-onyudo — Hito Hito no Mi, Modelo: Onyudo
 `tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`

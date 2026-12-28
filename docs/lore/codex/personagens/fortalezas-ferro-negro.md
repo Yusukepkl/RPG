@@ -8,7 +8,7 @@
 - Figuras ligadas a apóstolos e ao Novo Mundo carregam voz grave e seca, sem entregar segredos futuros.
 - Cada entrada traz gesto característico antes da fala, desejo imediato, assunto evitado e trato em três relações.
 - Duas falas originais por personagem, com até 2 frases e 30 palavras cada, livres de jargão de jogo.
-- Griffith mantém encanto polido que esconde cálculo frio, sem revelar o preço oculto do seu sonho.
+- Vítor Alcântara mantém encanto polido que esconde cálculo frio, sem revelar o preço oculto do seu sonho.
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
 ### Resumo das pessoas comuns
@@ -23,8 +23,8 @@
 - Todos os pedidos são opcionais: se o capitão ignorar, a rotina segue com cicatriz, atraso ou prejuízo real.
 - Blocos de até 150 palavras feitos para a IA narradora povoar fortalezas do ferro com sobreviventes de verdade.
 
-## CAN-GODOT — Godot
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · estágio: 0 · região: North Blue · coleção: NPC_BANK`
+## CAN-GODOT — Américo Bragança
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · estágio: 0 · região: North Blue · coleção: NPC_BANK`
 **Papel:** Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
 **Voz (lore nova):**
 Rank: — · Região: North Blue · Papel: Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
@@ -34,10 +34,10 @@ Rank: — · Região: North Blue · Papel: Ferreiro velho em mina parada; bate f
 **Trato:** Desconhecido: testa se entende de ferraria. Aliado: xinga e conserta tudo. Inimigo: empurra barra em brasa.
 - "Lâmina enfeitada só serve pra pendurar em sala de patrão. Traz ferro rachado de uso que eu doblo."
 - "Para de olhar pro teto e puxa o fole se quer sair com essa peça hoje."
-<!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Godot","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Américo Bragança","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","North Blue"]} -->
 
-## CAN-RICKERT — Rickert
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: North Blue · coleção: NPC_BANK`
+## CAN-RICKERT — Simão Gouveia
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: North Blue · coleção: NPC_BANK`
 **Papel:** Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
 **Voz (lore nova):**
 Rank: D · Região: North Blue · Papel: Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
@@ -47,10 +47,10 @@ Rank: D · Região: North Blue · Papel: Jovem aprendiz de ferreiro; bom de mola
 **Trato:** Desconhecido: solícito e educado. Aliado: ajeita o equipamento inteiro. Inimigo: arma trava ou isca mecânica e some.
 - "Essa trava emperra na chuva por causa do sal. Troco a mola por pino oleado antes da maré subir."
 - "Não tenho ombro de estivador, mas quem rir de catraca bem montada aprende feio no meio do beco."
-<!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Rickert","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Simão Gouveia","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
 
-## CAN-PIPPIN — Pippin
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
+## CAN-PIPPIN — Bóris Caldeira
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
@@ -60,10 +60,10 @@ Rank: C · Região: North Blue · Papel: Estivador gigante e calado; virou merce
 **Trato:** Desconhecido: mede em silêncio. Aliado: puxa o peso dobrado. Inimigo: fecha a passagem como parede de pedra.
 - "O gelo cobriu a ladeira do cais. Vai na frente que eu seguro a carroça."
 - "Menos conversa e guarda em cima. O vento do norte tá virando."
-<!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Pippin","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Bóris Caldeira","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
-## CAN-JUDEAU — Judeau
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
+## CAN-JUDEAU — Nuno Mendanha
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
@@ -73,10 +73,10 @@ Rank: C · Região: North Blue · Papel: Batedor ágil que acerta longe com faca
 **Trato:** Desconhecido: conversa fácil para medir intenções. Aliado: aviso discreto antes do erro. Inimigo: acerta de longe onde dói.
 - "Seu barco tem casco bom, mas o vigia tá cochilando sentado perto da amarra."
 - "Morrer por orgulho em beco frio é péssimo negócio. Conta até três antes de puxar ferro."
-<!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Judeau","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Nuno Mendanha","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
 
-## CAN-CASCA — Casca
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
+## CAN-CASCA — Helena Padilha
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
 **Papel:** Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
 **Voz (lore nova):**
 Rank: B · Região: North Blue · Papel: Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
@@ -86,10 +86,10 @@ Rank: B · Região: North Blue · Papel: Comandante seca de tropa mercenária; s
 **Trato:** Desconhecido: desconfia até ver postura. Aliado: cobra alto e cobre as costas. Inimigo: fecha espaço sem hesitar.
 - "Se essa turma não segura fila no cais, não aguenta meio turno de carga sob chuva e tiro."
 - "Não quero pena nem discurso bonito. Cumpre o combinado ou pega a estrada."
-<!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Casca","aliases":[],"gender":"f","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Helena Padilha","aliases":[],"gender":"f","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
-## CAN-SERPICO — Serpico
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
+## CAN-SERPICO — Vasco Miranda
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
@@ -99,10 +99,10 @@ Rank: A · Região: Grand Line · Papel: Esgrimista de boas maneiras e manto lev
 **Trato:** Desconhecido: polido e escorregadio. Aliado: limpa o problema antes de virar briga. Inimigo: escolhe a quina e corta.
 - "Que rajada boa nesta ponta de píer, não acha? Quem trouxe ferro pesado demais vai sofrer."
 - "Um chá resolvendo isso sairia mais barato. Mesmo assim, desta porta não passa."
-<!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Serpico","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Vasco Miranda","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-GRIFFITH — Griffith
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-GRIFFITH — Vítor Alcântara
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
@@ -112,10 +112,10 @@ Rank: S · Região: Grand Line · Papel: Líder de mercenários de fala serena q
 **Trato:** Desconhecido: charme calmo e escuta atenta. Aliado: arranca fidelidade fácil. Inimigo: frio, seco e direto.
 - "Todo navio sai do cais carregando um sonho curto demais ou grande demais. Qual empurra a sua vela?"
 - "Não guardo raiva de quem trava a estrada. Só não dá pra parar por causa de pedra no meio."
-<!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Griffith","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Vítor Alcântara","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
-## CAN-GUTS — Guts
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+## CAN-GUTS — Roque Valente
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
@@ -125,10 +125,10 @@ Rank: S · Região: Grand Line · Papel: Mercenário de espadão largo de quilha
 **Trato:** Desconhecido: manda afastar. Aliado: resmunga e segura o tranco. Inimigo: entra de cabeça e não recua.
 - "Não arma rede perto de mim hoje. O que me segue de noite não confere rosto antes de morder."
 - "Quer tentar me botar no chão? Traz aço mais grosso, que essa faca aí nem risca."
-<!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Guts","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Roque Valente","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
-## CAN-NOSFERATU-ZODD — Nosferatu Zodd
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · estágio: 5 · rank: SS · região: Inferno · coleção: NPC_BANK`
+## CAN-NOSFERATU-ZODD — Gorrão
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · estágio: 5 · rank: SS · região: Inferno · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Entidade antiga de guerra que sobe do Inferno atrás de duelo que aguente mais de dois golpes.
 **Jeito:** Frases graves, lentas e grossas que vibram na tábua do cais; puxa guerra antiga, sangue frio e falta de rival à altura.
@@ -137,10 +137,10 @@ Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Entidade antiga de gue
 **Trato:** Desconhecido: fareja se há coragem. Aliado: não cultiva amigo, só respeita rival. Inimigo: ri grosso e avança.
 - "Muito inverno de guerra e quase ninguém fica de pé depois da segunda marretada. Você aguenta?"
 - "Corre agora que eu deixo o pescoço inteiro por tédio. Fica, se esse ferro não for enfeite."
-<!-- dados: {"_col":"NPC_BANK","_ord":122,"id":"CAN-NOSFERATU-ZODD","name":"Nosferatu Zodd","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"apóstolo","body":"maldito","bodyNote":"apóstolo","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Inferno","locId":null,"place":"sobe pelo Portal","role":"Fera imortal que busca a luta perfeita.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":122,"id":"CAN-NOSFERATU-ZODD","name":"Gorrão","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"apóstolo","body":"maldito","bodyNote":"apóstolo","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Inferno","locId":null,"place":"sobe pelo Portal","role":"Fera imortal que busca a luta perfeita.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
 ## CAN-CAVALEIRO-DA-CAVEIRA — Cavaleiro da Caveira
-`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Cavaleiro antigo que cruza a neblina sempre que feras da fenda sobem para a costa.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Cavaleiro antigo que cruza a neblina sempre que feras da fenda sobem para a costa.
@@ -150,7 +150,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Cavaleiro antigo que cruza a neblina 
 **Trato:** Desconhecido: aviso curto antes da chuva. Aliado: aparece na curva e some. Inimigo: golpe limpo sem trégua.
 - "A maré grossa traz coisa ruim lá do fundo outra vez. Não dorme sem vigia nessa proa."
 - "Empurra o próprio remo. Quem fica esperando milagre do céu vira destroço na arrebentação."
-<!-- dados: {"_col":"NPC_BANK","_ord":123,"id":"CAN-CAVALEIRO-DA-CAVEIRA","name":"Cavaleiro da Caveira","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"mistério","affinityId":null,"akumaType":null,"stage":0,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":123,"id":"CAN-CAVALEIRO-DA-CAVEIRA","name":"Cavaleiro da Caveira","aliases":[],"gender":"m","origin":"Original do jogo","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"mistério","affinityId":null,"akumaType":null,"stage":0,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-012 — Íris Monteiro
 `cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Sentinela · estágio: 4 · rank: A · região: Portal do Inferno · local: LOC-007 · coleção: NPC_BANK`
@@ -269,21 +269,21 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Papel:** Cozinheira de carne salgada; quer manter a despensa seca.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":71,"id":"PESSOA-NEIDE-FARIAS","name":"Neide Farias","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de carne salgada","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
-## FER-CAN-farnese-vandimion — Farnese Vandimion
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: canônico · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+## FER-CAN-farnese-vandimion — Beatriz Montalvo
+`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: canônico · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Porto de Vritannis
-**Facção:** Ordem da Corrente de Ferro
+**Facção:** Escolta da Amarra Nova
 **Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
 **Voz:** Tensa e travada no começo, mas ganha voz firme e prática quando aprende a ajudar gente de carne e osso.
 **Gesto:** Enrola o terço de conchas e corda no punho direito antes de levantar o lampião baixo.
 **Objetivo:** Deixar para trás o pavor antigo aprendendo ofício de verdade para segurar o tranco pelos companheiros.
-**Laços:** Serpico (companheiro de todas as horas), Schierke (mestra de pulso calmo).
+**Laços:** Vasco Miranda (companheiro de todas as horas), Olívia Siqueira (mestra de pulso calmo).
 **Aparência:** Mulher jovem de pele parda-clara, cabelo preto crespo cortado na altura da nuca, sardas leves no nariz, blusão de lã cinza-azul fechado até o pescoço, cinto grosso de couro com saco de sal e botas gastas de cais.
 **Fonte:** criação do jogo
 
-## FER-CAN-isidro — Isidro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
+## FER-CAN-isidro — Tomé Barroca
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Campo das Cem Lanças
 **Facção:** Companhia Negra do Mar
@@ -291,38 +291,38 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Voz:** Fala rápida, fanfarrona e cheia de plano maior que o braço; conta vantagem no cais pra esconder o medo.
 **Gesto:** Equilibra um punhal curto no dorso da mão esperando ver se alguém no trapiche reparou.
 **Objetivo:** Aprender corte limpo na dureza do convés em vez de depender só de sorte de moleque.
-**Laços:** Guts (espelho de aço que tenta alcançar), Puck.
+**Laços:** Roque Valente (espelho de aço que tenta alcançar), Pinhão.
 **Aparência:** Garoto magro e ligeiro de pele queimada de sol, cabelo ruivo bagunçado sem lenço, dente lascado no sorriso, jaqueta curta de brim verde-oliva cheia de remendos, calça dobrada no tornozelo e adaga simples presa às costas.
 **Fonte:** criação do jogo
 
-## FER-CAN-schierke — Schierke
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: S · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+## FER-CAN-schierke — Olívia Siqueira
+`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: S · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
-**Facção:** Guardiões da Árvore de Skellig
+**Facção:** Sitiantes da Clareira Branda
 **Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
 **Voz:** Educada, séria e com vocabulário maior que o tamanho; perde a postura e gagueja quando recebe elogio sincero.
 **Gesto:** Empurra os óculos de aro fino, fecha o caderno encadernado em lona e limpa a manga de cinza.
 **Objetivo:** Honrar o ensino da mestra acalmando ressaca ruim e mantendo o grupo inteiro longe de febre e surto.
-**Laços:** Flora (mestra), Farnese Vandimion e Guts.
+**Laços:** Flora (mestra), Beatriz Montalvo e Roque Valente.
 **Aparência:** Menina miúda de pele oliva, cabelo castanho-escuro em trança curta lateral com fita de algodão cru, óculos redondos de aro de ferro, capa curta marrom de viagem sobre túnica azul-marinho simples e bolsa de ervas a tiracolo.
 **Fonte:** criação do jogo
 
-## FER-CAN-puck — Puck
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+## FER-CAN-puck — Pinhão
+`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
-**Facção:** Guardiões da Árvore de Skellig
+**Facção:** Sitiantes da Clareira Branda
 **Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
 **Voz:** Língua rápida e humor leve de batedor de cozinha; corta qualquer silêncio azedo no acampamento antes que vire briga.
 **Gesto:** Pousa na borda da caneca de lata batendo as asas transparentes devagar e sacode pó de pinha no ar.
 **Objetivo:** Manter os companheiros de viagem inteiros e rindo nem que o porto só tenha chuva e sopa fria.
-**Laços:** Guts (parceiro teimoso), Isidro.
+**Laços:** Roque Valente (parceiro teimoso), Tomé Barroca.
 **Aparência:** Criaturinha alada do tamanho de um punho, pele cor de casca de carvalho clara, asas finas de libélula, gorro feito de semente de pinha e tanga de pano cru, sempre pairando perto de uma caneca de lata para mostrar o porte.
 **Fonte:** criação do jogo
 
-## FER-CAN-corkus — Corkus
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+## FER-CAN-corkus — Geraldo Lemos
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Castelo Doldrey da Ponte
 **Facção:** Veteranos e Sobreviventes do Falcão
@@ -330,12 +330,12 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Voz:** Azeda, prática e cheia de reclamação; cobra moeda na mão antes de sair e ri de discurso bonito.
 **Gesto:** Chacoalha o saquinho de moedas dentro do punho e entorta a boca medindo quem promete demais.
 **Objetivo:** Arrumar canto seco, teto firme e rancho quente para si e para os velhos camaradas.
-**Laços:** Guts, Casca e Judeau.
+**Laços:** Roque Valente, Helena Padilha e Nuno Mendanha.
 **Aparência:** Homem seco e comprido de pele avermelhada, cabelo louro-sujo ralo e barba mal feita, colete acolchoado cinza-ferrugem sobre camisa preta de mangas arregaçadas e bolsa de couro presa por fivela larga no quadril.
 **Fonte:** criação do jogo
 
-## FER-CAN-gaston — Gaston
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+## FER-CAN-gaston — Anselmo Rocha
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
 **Facção:** Veteranos e Sobreviventes do Falcão
@@ -343,38 +343,38 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Voz:** Franca, larga e de gente boa; soldado leal que faz conta do dia em que vai abrir uma alfaiataria de bairro.
 **Gesto:** Bate o pó da mão direita na coxa e ri curto segurando o cantil de estanho.
 **Objetivo:** Levar os colegas de pelotão de volta vivos para a terra firme sem deixar ninguém na estrada.
-**Laços:** Guts (chefe que respeita até no aperto).
+**Laços:** Roque Valente (chefe que respeita até no aperto).
 **Aparência:** Homem atarracado e forte de pele clara, cabelo castanho-avermelhado curto, nariz achatado de briga antiga, jaqueta grossa de couro curtido sobre suéter de lã ocre e cinturão simples sem brasão.
 **Fonte:** criação do jogo
 
-## FER-CAN-charlotte-midland — Charlotte de Midland
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+## FER-CAN-charlotte-midland — Constança Braga
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
-**Facção:** Exército de Midland
+**Facção:** Piques do Vale Seco
 **Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
 **Voz:** Calma, tímida e bem-criada; tenta segurar a cara limpa da corte quando as muralhas já cheiram a fumaça.
 **Gesto:** Dobra a borda do lenço de linho entre os dedos e desvia o olho para o lado da baía.
 **Objetivo:** Ver as docas e a cidadela de pé de novo sem jogar o povo no moedor de mais um cerco.
-**Laços:** Griffith (acordo político difícil de desfazer).
+**Laços:** Vítor Alcântara (acordo político difícil de desfazer).
 **Aparência:** Jovem de estatura baixa e pele morena-clara, cabelo preto preso em coque firme com grampo de madeira escura, olhos amendoados tranquilos e saia longa de lã verde-escura com corpete bege e xale simples.
 **Fonte:** criação do jogo
 
-## FER-CAN-mozgus — Mozgus
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
+## FER-CAN-mozgus — Domingos Ferreira
+`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Torre da Convicção
-**Facção:** Santa Sé e Tribunal Costeiro
+**Facção:** Cartório do Sínodo de Pedra
 **Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
 **Voz:** Grave, alta e sem freio; trata toda dúvida de cais como crime e acha que paz só entra no couro duro.
 **Gesto:** Crava o punho fechado sobre a tampa de madeira da escrivaninha e alinha os selos de cera em fileira.
 **Objetivo:** Apagar qualquer agitação nas docas apertando o regulamento da torre até ninguém mais tossir fora de hora.
-**Laços:** Farnese Vandimion e os guardas do tribunal.
+**Laços:** Beatriz Montalvo e os guardas do tribunal.
 **Aparência:** Homem corpulento de pescoço largo e pele corada, rosto redondo marcado de veias, barba grisalha cheia bem aparada, batina marrom-escura abotoada até o queixo e bastão curto de ferro enegrecido preso à cinta.
 **Fonte:** criação do jogo
 
-## FER-CAN-luka — Luka
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: canônico · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+## FER-CAN-luka — Rosa Baptista
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: canônico · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Vila Enoch da Colina
 **Facção:** Sem bando
@@ -386,86 +386,86 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Aparência:** Mulher jovem de ombros firmes e pele morena, cabelo castanho-escuro cacheado preso com tira azul desbotada, olhos atentos, blusa branca simples de algodão sob colete vinho remendado e bolsa funda de pano cru.
 **Fonte:** criação do jogo
 
-## FER-CAN-silat — Silat
-`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+## FER-CAN-silat — Tariq Nadim
+`original: sim · mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
-**Facção:** Clã Guerreiro Bakiraka
+**Facção:** Gente do Leme Dobrado
 **Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
 **Voz:** Seca, orgulhosa e econômica; respeita adversário de mão limpa e ignora falastrão de doca.
 **Gesto:** Aperta a tira de pano no pulso esquerdo enquanto pesa o cabo de uma faca curva sem levantar o queixo.
 **Objetivo:** Segurar a autonomia do próprio clã longe de patrões que tratam gente como munição barata.
-**Laços:** Guts (rival que ele mede de igual para igual), clã Bakiraka.
+**Laços:** Roque Valente (rival que ele mede de igual para igual), clã Gente do Leme Dobrado.
 **Aparência:** Homem compacto e nervoso de pele oliva escura, cabelo preto raspado curto com pequena trança na nuca, cicatriz fina atravessando o antebraço direito, camisa preta justa sem gola, faixa ocre na cintura e duas lâminas curvas curtas.
 **Fonte:** criação do jogo
 
-## FER-CAN-ganishka — Ganishka
-`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+## FER-CAN-ganishka — Karim Barakat
+`original: sim · mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
-**Facção:** Clã Guerreiro Bakiraka
+**Facção:** Gente do Leme Dobrado
 **Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
 **Voz:** Rouca, calma e cortante; fala como dono do porto que deixa o vento trabalhar antes de levantar a mão.
 **Gesto:** Bate o anel pesado de ferro na lateral da cadeira e aguarda o silêncio dos oficiais.
 **Objetivo:** Submeter os portos do oeste e quebrar o braço da Santa Sé nas rotas de sal e pólvora.
-**Laços:** Silat e o Novo Bando do Falcão.
+**Laços:** Tariq Nadim e o Regimento do Passo Frio.
 **Aparência:** Homem idoso e magro de pele escura marcada pelo sol, cabeça raspada, bigode grisalho curto sem barba longa, olhos fundos desconfiados, casaco longo de veludo verde-garrafa com botões de cobre e cachimbo comprido de madeira.
 **Fonte:** criação do jogo
 
-## FER-CAN-grunbeld — Grunbeld
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+## FER-CAN-grunbeld — Konrad Lindner
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
-**Facção:** Novo Bando do Falcão
+**Facção:** Regimento do Passo Frio
 **Via e sistema:** Aço Pesado de Campo (ferro_negro)
 **Voz:** Roncada, direita e educada no combate; prefere pancada de frente e despreza armadilha de beco.
 **Gesto:** Crava a ponta da clava de ferro na pedra do pátio e espera o adversário endireitar a postura.
 **Objetivo:** Segurar a muralha da nova fortaleza sem perder o código duro de duelo limpo.
-**Laços:** Griffith e Locus.
+**Laços:** Vítor Alcântara e Hermann Voigt.
 **Aparência:** Homem imenso de costas largas e pele curtida, cabelo castanho-escuro curto quase raspado, nariz quebrado, costeletas grossas cinzentas, peitoral de ferro escuro fosco sobre pelica marrom e escudo retangular pesado de rebite.
 **Fonte:** criação do jogo
 
-## FER-CAN-locus — Locus
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+## FER-CAN-locus — Hermann Voigt
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
-**Facção:** Novo Bando do Falcão
+**Facção:** Regimento do Passo Frio
 **Via e sistema:** Guarda de Cavalaria e Lança (ferro_negro)
 **Voz:** Pausada, polida e firme como chamada de tombadilho; não ergue a voz porque sabe que ninguém discute.
 **Gesto:** Limpa o punho da luva de ferro com um retalho de pano e apoia o bastão da lança rente ao ombro.
 **Objetivo:** Pôr ordem e compasso de parada entre os novos recrutas da fortaleza gelada.
-**Laços:** Griffith e Grunbeld.
+**Laços:** Vítor Alcântara e Konrad Lindner.
 **Aparência:** Homem alto de tronco reto e pele pálida sardenta, cabelo louro-acinzentado preso em rabo curto, bigode fino aparado, cota de malha sob tabardo azul-escuro com bordas de lata polida e lança comprida de madeira escura.
 **Fonte:** criação do jogo
 
-## FER-CAN-irvine — Irvine
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+## FER-CAN-irvine — Ulrich Beck
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
-**Facção:** Novo Bando do Falcão
+**Facção:** Regimento do Passo Frio
 **Via e sistema:** Balestra e Mecanismos de Cerco (ferro_negro)
 **Voz:** Quase não conversa com quem chegou ontem; só abre a boca se houver erro de vento ou marca fresca no mato.
 **Gesto:** Testa a tensão da corda encerada com o polegar e desvia o olho para a crista das pedras.
 **Objetivo:** Manter os acessos da serra vigiados em silêncio e ficar longe do barulho das tavernas.
-**Laços:** Novo Bando do Falcão.
+**Laços:** Regimento do Passo Frio.
 **Aparência:** Homem baixo e seco de pele avermelhada do frio, cabelo ruivo-castanho ralo preso em touca de tricô cinza, cicatriz pequena perto da orelha, jaqueta acolchoada marrom sem peles e arco curto composto de madeira clara.
 **Fonte:** criação do jogo
 
-## FER-CAN-rakshas — Rakshas
-`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+## FER-CAN-rakshas — Salim Jaber
+`original: sim · mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
-**Facção:** Novo Bando do Falcão
+**Facção:** Regimento do Passo Frio
 **Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
 **Voz:** Sussurro leve e debochado saindo debaixo da gola alta; fala de derrota dos outros como se lesse fofoca de porto.
 **Gesto:** Dobra os punhos dentro das mangas largas e inclina a cabeça devagar escutando atrás da parede.
 **Objetivo:** Acompanhar de perto a queda de gente vaidosa sem prometer fidelidade eterna a bandeira alguma.
-**Laços:** Silat e o clã Bakiraka.
+**Laços:** Tariq Nadim e o clã Gente do Leme Dobrado.
 **Aparência:** Homem esguio de pele morena pálida, rosto parcialmente escondido por lenço de algodão tingido de anil escuro, cabelo raspado, túnica longa cor de ferrugem com duas faixas cruzadas no peito e olhar atento acima do pano.
 **Fonte:** criação do jogo
 
-## FER-CAN-slann-sombra — Slann das Sombras
-`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Cidadela da Mão Escura · coleção: FERRO_PERSONAGENS`
+## FER-CAN-slann-sombra — Nádia da Fenda
+`original: sim · mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Cidadela da Mão Escura · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela da Mão Escura
 **Facção:** Sem bando
@@ -477,8 +477,8 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Aparência:** Mulher alta e magra de pele oliva marcada por cinzas, cabelo prateado curto espetado para trás, sorriso fino sem calor, casaco longo de couro cinza-chumbo fechado por botões de osso e luvas escuras gastas.
 **Fonte:** criação do jogo
 
-## FER-CAN-wyald — Wyald
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
+## FER-CAN-wyald — Gedeão Brum
+`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Abismo da Convicção
 **Facção:** Sem bando
@@ -491,15 +491,15 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-flora — Flora
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
-**Facção:** Guardiões da Árvore de Skellig
+**Facção:** Sitiantes da Clareira Branda
 **Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
 **Voz:** Calma, doce e certeira de avó parteira; enxerga medo por baixo de bravata e não desperdiça bronca.
 **Gesto:** Tira uma folha seca do ombro da aprendiz e serve chá amargo numa tigela rachada.
 **Objetivo:** Passar adiante cada receita e cuidado da floresta antes que o inverno dela feche de vez.
-**Laços:** Schierke (pupila aplicada), Cavaleiro da Caveira.
+**Laços:** Olívia Siqueira (pupila aplicada), Cavaleiro da Caveira.
 **Aparência:** Senhora baixa e curvada de pele morena enrugada, cabelo grisalho enrolado num lenço xadrez desbotado, avental de pano cru sobre saia longa de lã marrom e bengala de raiz torcida apoiada no batente.
 **Fonte:** criação do jogo
 
@@ -587,7 +587,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
-**Facção:** Exército de Midland
+**Facção:** Piques do Vale Seco
 **Via e sistema:** Nenhuma (civil) (ferro_negro)
 **Voz:** Escova cavalos blindados com calma sabendo reconhecer medo antes da marcha.
 **Aparência:** Homem atarracado de pele bronzeada, cabelo grisalho curto, gibão de couro gasto sobre camisa bege simples e escova firme de crina diante de estábulo escuro de madeira.
@@ -617,7 +617,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Castelo Doldrey da Ponte
-**Facção:** Exército de Midland
+**Facção:** Piques do Vale Seco
 **Via e sistema:** Guarda de Cavalaria e Lança (ferro_negro)
 **Voz:** Conta cada carroça na chuva e não deixa ninguém atravessar com roda rachada.
 **Aparência:** Mulher alta e firme de pele clara, cabelos loiro-escuros presos em trança curta, elmo simples preso ao braço e capa vermelha escura diante da ponte cinzenta.
@@ -677,7 +677,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Porto de Vritannis
-**Facção:** Santa Sé e Tribunal Costeiro
+**Facção:** Cartório do Sínodo de Pedra
 **Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
 **Voz:** Conferindo selos de carga com calma fria, evita confusão no cais cheio.
 **Aparência:** Homem esguio de pele clara, cabelos pretos bem penteados, batina escura simples de gola fechada e rolo de pergaminho lacrado diante de arco claro.
@@ -697,7 +697,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Abismo da Convicção
-**Facção:** Santa Sé e Tribunal Costeiro
+**Facção:** Cartório do Sínodo de Pedra
 **Via e sistema:** Balestra e Mecanismos de Cerco (ferro_negro)
 **Voz:** Testa pedras e cordas antes de descer na fenda fria abaixo da torre.
 **Aparência:** Homem firme de pele clara, barba curta castanha, jaqueta cinza cheia de bolsos com martelo e corda enrolada diante de rocha escura muito úmida.
@@ -717,7 +717,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
-**Facção:** Guardiões da Árvore de Skellig
+**Facção:** Sitiantes da Clareira Branda
 **Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
 **Voz:** Varre folhas limpas no círculo e estuda ervas em silêncio paciente.
 **Aparência:** Jovem de pele morena clara, cabelos escuros lisos sob chapéu largo cinza, túnica verde suave bem fechada e caderno fino junto a árvore enorme.
@@ -737,7 +737,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
-**Facção:** Guardiões da Árvore de Skellig
+**Facção:** Sitiantes da Clareira Branda
 **Via e sistema:** Nenhuma (civil) (ferro_negro)
 **Voz:** Prepara unguentos de mel e pinho guardados em potes claros de cerâmica.
 **Aparência:** Mulher calma de pele clara, cabelos ruivo-escuros presos em trança lateral, avental claro sobre vestido verde e almofariz pequeno em mesa iluminada de madeira.
@@ -747,7 +747,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: original · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
-**Facção:** Clã Guerreiro Bakiraka
+**Facção:** Gente do Leme Dobrado
 **Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
 **Voz:** Escuta passos na pedra molhada sem precisar levantar a lanterna.
 **Aparência:** Homem ágil de pele morena escura, turbante cinza enrolado firme, manto escuro amplo de viagem e cabo curvo aparecendo na cintura sob neblina.
@@ -757,7 +757,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
-**Facção:** Clã Guerreiro Bakiraka
+**Facção:** Gente do Leme Dobrado
 **Via e sistema:** Nenhuma (civil) (ferro_negro)
 **Voz:** Temperou tantas lâminas curvas que reconhece aço fraco pelo tilintar fino.
 **Aparência:** Homem forte de pele bronzeada, cabeça raspada com lenço preto, avental pesado de couro escuro e tenaz firme apoiada junto a braseiro baixo quente.
@@ -767,7 +767,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 `mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: original · ilha: Cais da Cinza Fria · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais da Cinza Fria
-**Facção:** Santa Sé e Tribunal Costeiro
+**Facção:** Cartório do Sínodo de Pedra
 **Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
 **Voz:** Reforça estacas de corrente e sacos de sal antes da maré cinzenta subir.
 **Aparência:** Mulher forte de pele retinta, cabelos crespos curtos, armadura escura leve sobre capa cinza grossa e saco de sal firme diante de rocha cinza.

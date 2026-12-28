@@ -20,7 +20,7 @@ Cada desperto manifesta **um único dom** (às vezes acompanhado de traço físi
 **Na prosa:** cheiro de enxofre onde alguém some num estalo, estalo de metal dobrando no convés e vidro vibrando quando um telepata perde a calma.
 
 ## Visão geral — Atóis, Refúgios e Patamar Ômega
-Pela X-Men Wiki, os mutantes dividem-se entre quem busca convivência pacífica (como as escolas de refúgio fundadas por mentores telepatas) e facções radicais que colocam os despertos acima de todos. No extremo superior existe a classe **Ômega**: dons sem teto registrável na própria especialidade (ex.: magnetismo de Magneto, telepatia de Jean Grey, gelo em escala extrema).
+Pela X-Men Wiki, os mutantes dividem-se entre quem busca convivência pacífica (como as escolas de refúgio fundadas por mentores telepatas) e facções radicais que colocam os despertos acima de todos. No extremo superior existe a classe **Ômega**: dons sem teto registrável na própria especialidade (ex.: magnetismo de Salomão Peixoto, telepatia de Jean Grey, gelo em escala extrema).
 
 `[adaptação]` **Neste oceano:** o gene desperta com mais frequência em atóis isolados. A Marinha vigia esses arquipélagos de perto, ora caçando despertos perigosos, ora tentando recrutá-los como armas de frota.
 
@@ -81,13 +81,13 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Jubileu | Combatente/Lutador | Fator Mutante (est. 1, fogos) | D | East Blue | Garota de rua que solta faíscas coloridas. |
-| Kitty Pryde | Vigia/Infiltrador | Fator Mutante (est. 3, atravessar) | B | Grand Line | Atravessa paredes e cascos de navio. |
+| Catarina Prado | Vigia/Infiltrador | Fator Mutante (est. 3, atravessar) | B | Grand Line | Atravessa paredes e cascos de navio. |
 | Homem de Gelo (Bobby Drake) | Combatente/Duelista | Fator Mutante (est. 3, gelo) | B | Grand Line | Brincalhão que congela pontes sobre o mar. |
-| Ciclope (Scott Summers) | Capitão/Atirador | Fator Mutante (est. 4, rajada óptica) | A | Grand Line | Líder de campo; nunca tira o visor. |
+| Arnaldo Bastos | Capitão/Atirador | Fator Mutante (est. 4, rajada óptica) | A | Grand Line | Líder de campo; nunca tira o visor. |
 | Vampira (Rogue) | Combatente/Lutador | Fator Mutante (est. 4, absorver) | A | Grand Line | Absorve poder e memória pelo toque; vive de luvas. |
-| Noturno (Kurt Wagner) | Vigia/Infiltrador | Fator Mutante (est. 4, teleporte) | A | Grand Line | Acrobata azul de fé profunda; some num estalo. |
-| Colossus | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grand Line | Gigante gentil de pele metálica. |
-| Gambit | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grand Line | Ladrão de cartas carregadas de energia. |
+| Benito Salgado | Vigia/Infiltrador | Fator Mutante (est. 4, teleporte) | A | Grand Line | Acrobata azul de fé profunda; some num estalo. |
+| Olegário Bicalho | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grand Line | Gigante gentil de pele metálica. |
+| Caetano Duarte | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grand Line | Ladrão de cartas carregadas de energia. |
 
 ## Personagens — Grand Line e Novo Mundo
 Veteranos da Grand Line e líderes despertos do Novo Mundo:
@@ -96,18 +96,18 @@ Veteranos da Grand Line e líderes despertos do Novo Mundo:
 |---|---|---|---|---|---|
 | Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grand Line | Muda de rosto; espiã de causas próprias. |
 | Dentes de Sabre | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Logan. |
-| Tempestade (Ororo) | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grand Line | Comanda ventos e raios; respeitada por marinheiros. |
-| Logan (Wolverine) | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grand Line | Sobrevivente velho de garras e memória quebrada. |
+| Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grand Line | Comanda ventos e raios; respeitada por marinheiros. |
+| Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grand Line | Sobrevivente velho de garras e memória quebrada. |
 | Jean Grey | Médico/Telepata | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Telepata poderosa que guarda uma força que assusta. |
-| Charles Xavier | Especialista/Professor | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Fundou um refúgio para jovens despertos. |
-| Magneto | Capitão/Estrategista | Fator Mutante (est. 5, metal) | SSS | Novo Mundo | Domina o metal; quer os despertos acima de todos. |
+| Afonso Medeiros | Especialista/Professor | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Fundou um refúgio para jovens despertos. |
+| Salomão Peixoto | Capitão/Estrategista | Fator Mutante (est. 5, metal) | SSS | Novo Mundo | Domina o metal; quer os despertos acima de todos. |
 
 ## Síntese cultural, costumes e zonas — Atóis dos Despertos
 Entre atóis de areia clara, recifes magnéticos e ilhas-refúgio escondidas na neblina do East Blue, da Grand Line e do Novo Mundo, os Atóis dos Despertos reúnem povos marcados pelo Gene-X: famílias que aprenderam a conviver com dons biológicos raros, escolas que acolhem jovens assustados na adolescência e fortificações costeiras erguidas contra caçadores oficiais.
 
-As roupas misturam disciplina prática e identidade de abrigo: uniformes leves azul-amarelos na escola de refúgio, sobretudos escuros e capacetes metálicos nos seguidores do ferro, tecidos naturais de fibra viva em Krakoa, roupas remendadas secas nos túneis úmidos dos Morlocks, alfaiataria sóbria de veludo nos salões do Clube do Inferno e casacos grossos de lã no posto frio do norte. À mesa servem peixe grelhado com limão, sopa quente de algas, pão integral escuro, frutas tropicais do atol vivo e chá verde fresco de folha larga.
+As roupas misturam disciplina prática e identidade de abrigo: uniformes leves azul-amarelos na escola de refúgio, sobretudos escuros e capacetes metálicos nos seguidores do ferro, tecidos naturais de fibra viva em Krakoa, roupas remendadas secas nos túneis úmidos dos Morlocks, alfaiataria sóbria de veludo nos salões do Salão dos Anéis de Cera e casacos grossos de lã no posto frio do norte. À mesa servem peixe grelhado com limão, sopa quente de algas, pão integral escuro, frutas tropicais do atol vivo e chá verde fresco de folha larga.
 
-As sete subculturas abrigam a Escola de Westchester no refúgio alto, a Irmandade de Magneto, o Atol Vivo de Krakoa, a Comunidade Morlock dos cais baixos, o Reino Caído de Genosha, a patrulha fria do norte e o Salão do Clube do Inferno, vigiando três zonas perigosas: a Cratera de Genosha, a Zona das Sentinelas de Ferro e a Caldeira da Terra Selvagem. Na regra do mundo, toda habilidade nasce exclusivamente do sistema `fator_mutante` — traço biológico herdado, enraizado apenas nas ilhas e linhagens deste oceano.
+As sete subculturas abrigam a Escola de Westchester no refúgio alto, a Liga do Ferro Livre, o Atol Vivo de Krakoa, a Povo das Galerias Baixas dos cais baixos, o Reino Caído de Genosha, a patrulha fria do norte e o Salão do Salão dos Anéis de Cera, vigiando três zonas perigosas: a Cratera de Genosha, a Zona das Sentinelas de Ferro e a Caldeira da Terra Selvagem. Na regra do mundo, toda habilidade nasce exclusivamente do sistema `fator_mutante` — traço biológico herdado, enraizado apenas nas ilhas e linhagens deste oceano.
 
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da X-Men Wiki e Marvel Database:

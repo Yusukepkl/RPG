@@ -44,7 +44,7 @@
 **Quem procura:** A guilda dos revestidores, que controla a saída dessas agulhas para fora do fundo.
 **Descrição:** "Uma agulha grossa de osso claro com três canais minúsculos para guiar resina fresca. Na luz fraca do fundo, a ponta brilha com resto seco de mangue."
 
-## Tintura de Casca de Laranja Amarga
+## Tintura de Helena Padilha de Laranja Amarga
 **Ficha:** Remédio ou consumível · Rank E · Vila do Laranjal (East Blue)
 **Histórico:** Receita antiga das famílias dos pomares, engarrafada por curandeiras e vendida em caixas de madeira a cargueiros civis.
 **Uso/Custo/Limite/Contra:** Espanta tontura de mar, febre leve e fraqueza de viagem longa; gosto ardido que dá ânsia em estômago vazio; não cura corte fundo nem veneno forte; contramedida é calor excessivo que azeda o frasco.
@@ -102,8 +102,8 @@
 **Aparência:** Bastão longo de madeira clara marcada por uso diário, ponteiras de ferro escurecido e tiras finas de couro na pega.
 **Fonte:** adaptacao/corsarios
 
-## COR-ITM-03 — Algemas de Kairouseki da Marinha
-`tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+## COR-ITM-03 — Grilhões de Ardósia da Armada
+`original: sim · tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** haki
 **Origem:** Carceragem submersa do Governo Mundial
@@ -115,8 +115,8 @@
 **Aparência:** Argolas quadradas de cinza morto ligadas por três elos grossos, pino embutido e tranca sem desenho.
 **Fonte:** criação do jogo
 
-## COR-ITM-04 — Concha Dial de Vento Guardado
-`tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+## COR-ITM-04 — Ampola Celeste de Sopro
+`original: sim · tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
 **Origem:** Oficinas suspensas das Ilhas do Céu
@@ -128,8 +128,8 @@
 **Aparência:** Cantil chato de porcelana branca com bocal de cortiça, alça de crina trançada e válvula pequena de latão.
 **Fonte:** criação do jogo
 
-## COR-ITM-05 — Concha Dial de Impacto Curto
-`tipo: arma · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+## COR-ITM-05 — Fole de Recuo das Nuvens
+`original: sim · tipo: arma · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
 **Origem:** Praia dos Anjos
@@ -141,8 +141,8 @@
 **Aparência:** Disco grosso de pedra-pomes e osso preso num aro de latão, enrolado em tiras grossas de couro cru para poupar os dedos.
 **Fonte:** criação do jogo
 
-## COR-ITM-06 — Log Pose de Uma Agulha
-`tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+## COR-ITM-06 — Bússola de Maré Simples
+`original: sim · tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
 **Origem:** Porto da Fumaça Branca
@@ -154,8 +154,8 @@
 **Aparência:** Caixa redonda de cobre baço presa em pulseira de lona pichada, com agulha de latão boiando em óleo claro.
 **Fonte:** criação do jogo
 
-## COR-ITM-07 — Log Pose de Três Agulhas
-`tipo: ferramenta · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+## COR-ITM-07 — Triângulo de Maré Brava
+`original: sim · tipo: ferramenta · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
 **Origem:** Estaleiros dos mangues altos do Novo Mundo

@@ -76,8 +76,8 @@
 **Quem procura:** Osmar Assis e os estudiosos livres do Recife da Troca Proibida.
 **Descrição:** "Uma chapa octogonal de cobre escuro coberta por sulcos geométricos finos e uma trinca antiga no canto. Fica fria na palma, mas zumbe perto de giz recém-riscado."
 
-## OFI-ITM-01 — Relógio de Prata de Estado
-`tipo: reliquia · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+## OFI-ITM-01 — Medalha de Balança Oficial
+`original: sim · tipo: reliquia · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
 **Tipo:** reliquia
 **Sistema:** alquimia
 **Origem:** Central (Cais do Comando)
@@ -89,8 +89,8 @@
 **Aparência:** Placa oitavada de latão escovado com gravação de balança, presa em cordão trançado de couro e chumbo.
 **Fonte:** criação do jogo
 
-## OFI-ITM-02 — Luva Branca de Ignição
-`tipo: arma · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+## OFI-ITM-02 — Dedeiras de Pederneira Seca
+`original: sim · tipo: arma · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
 **Tipo:** arma
 **Sistema:** alquimia
 **Origem:** Central (Cais do Comando)
@@ -107,16 +107,16 @@
 **Tipo:** ferramenta
 **Sistema:** alquimia
 **Origem:** Rush Valley (Oficinas)
-**Quem usa:** Winry e mecânicos.
+**Quem usa:** Elaine Ferraz e mecânicos.
 **Feito por:** Oficinas locais
 **Efeito:** Aperta juntas de prótese, parafusos de leme e molas finas sem escorregar.
 **Custo e limite:** Pesa demais para carregar várias juntas.
 **Falsificação:** Ferro fundido barato entorta na primeira torção forte.
 **Aparência:** Chave metálica reta brilhante de cabo gasto com marcas leves de graxa na ponta.
-**Fonte:** fma.fandom.com/wiki/Winry_Rockbell
+**Fonte:** fma.fandom.com/wiki/Elaine Ferraz_Elaine Ferraz
 
-## OFI-ITM-04 — Braço Simples de Automail
-`tipo: ferramenta · sistema: alquimia · rank: B · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+## OFI-ITM-04 — Prótese de Catraca e Latão
+`original: sim · tipo: ferramenta · sistema: alquimia · rank: B · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** alquimia
 **Origem:** Porto das Próteses de Latão

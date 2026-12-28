@@ -110,55 +110,55 @@ obra original.
 
 - **Vigia de arquipélago (aviso):** "Na névoa daqui, quem pisa sem guia acorda sem bolsa — ou não acorda. Fiquem na linha das lanternas."
 - **Escrevente de pergaminhos (atrito):** "Tinta de selo não se vende a forasteiro sem aval dos anciões. Pra comprar, traga um nome que a vila respeite."
-- **Figura conhecida — Kakashi Hatake (Grand Line, rank S):** *Fecha o livrinho devagar, sem tirar o olho descoberto do cais.* "Se vocês só vieram comprar mantimento, ótimo. Se vieram atrás do pergaminho, chegaram atrasados."
+- **Figura conhecida — Seiji Okada (Grand Line, rank S):** *Fecha o livrinho devagar, sem tirar o olho descoberto do cais.* "Se vocês só vieram comprar mantimento, ótimo. Se vieram atrás do pergaminho, chegaram atrasados."
 
 ### 5.3 Conventos de Barreiras & Votos
 
 - **Zelador de santuário (aviso):** "Depois que o sino bate, ninguém grita na rua. Barulho de medo engorda o que ronda os becos."
 - **Feiticeira de contrato (atrito):** "A Marinha paga pra gente limpar o cais e finge que não viu nada. Quem quer proteção de graça escolheu a ilha errada."
-- **Figura conhecida — Kento Nanami (Grand Line, rank A):** *Confere o relógio de pulso e afrouxa a gravata.* "Faltam vinte minutos pro fim do meu expediente. Resolvam isso depressa ou eu passo a cobrar hora extra."
+- **Figura conhecida — Saburo Arai (Grand Line, rank A):** *Confere o relógio de pulso e afrouxa a gravata.* "Faltam vinte minutos pro fim do meu expediente. Resolvam isso depressa ou eu passo a cobrar hora extra."
 
 ### 5.4 Reinos de Grimórios & Torres
 
 - **Plebeu de porto (aviso):** "Esconde qualquer livro estranho antes da muralha. Cavaleiro de torre vê capa velha e já pergunta quem te deu licença."
 - **Escrevente da nobreza (atrito):** "Sem selo de esquadrão vocês atracam no píer de carga, lá atrás. O cais de pedra é pra quem tem sangue e página."
-- **Figura conhecida — Yami Sukehiro (Grand Line, rank SS):** *Bate a cinza do cigarro na amurada e mede o navio do bando.* "Casco remendado, cara de problema e zero juízo. Até que vocês lembram o meu pessoal."
+- **Figura conhecida — Gerson Betume (Grand Line, rank SS):** *Bate a cinza do cigarro na amurada e mede o navio do bando.* "Casco remendado, cara de problema e zero juízo. Até que vocês lembram o meu pessoal."
 
 ### 5.5 Dojôs da Lâmina Espiritual
 
 - **Coveiro de afogados (aviso):** "Não pise nas pedras molhadas do cais velho. Os mortos da tempestade ainda cobram passagem de quem passa correndo."
 - **Discípulo de dojô (atrito):** "Aço comprado em feira serve pra cortar corda. Se não sabe o peso do que carrega, não desembainha na frente do mosteiro."
-- **Figura conhecida — Kisuke Urahara (East Blue, escondido, rank SS):** *Ajeita o chapéu listrado atrás do balcão cheio de tralha.* "Ah, isso aí é só um amuleto velho pra espantar ferrugem. Não recomendo abrir antes de sair da ilha."
+- **Figura conhecida — Yoichi Kanno (East Blue, escondido, rank SS):** *Ajeita o chapéu listrado atrás do balcão cheio de tralha.* "Ah, isso aí é só um amuleto velho pra espantar ferrugem. Não recomendo abrir antes de sair da ilha."
 
 ### 5.6 Guildas de Caçadores & Contratos
 
 - **Porteiro de arena (aviso):** "Aqui dentro o nome do capitão não vale um berrie. Subiu no chão de pedra, vale o que aguenta em pé."
 - **Avaliador de leilão (atrito):** "Lote falso me custa a mão e a você a viagem. Mostra a peça na luz ou libera a fila."
-- **Figura conhecida — Kurapika (Grand Line, rank A):** *Ajeita o punho do casaco; um elo frio encosta na madeira da mesa.* "Eu não caço pirata por esporte. Só quero um nome da lista de embarque de ontem."
+- **Figura conhecida — Estêvão Matos (Grand Line, rank A):** *Ajeita o punho do casaco; um elo frio encosta na madeira da mesa.* "Eu não caço pirata por esporte. Só quero um nome da lista de embarque de ontem."
 
 ### 5.7 Serras da Respiração & Forja Solar
 
 - **Ferreiro de vila alta (aviso):** "Sobe antes do sol cair e fica perto da glicínia. De noite a serra tem dente."
 - **Carvoeiro (atrito):** "Carvão bom vai primeiro pra forja do topo. Navio de fora leva a sobra, e só se pagar sem chorar."
-- **Figura conhecida — Hotaru Haganezuka (South Blue, civil):** *Segura a lâmina lascada contra a luz com as veias do pescoço saltando.* "Você usou aço de forja solar pra abrir cadeado? Sai correndo enquanto eu ainda tô pegando o martelo."
+- **Figura conhecida — Geraldo Têmpera (South Blue, civil):** *Segura a lâmina lascada contra a luz com as veias do pescoço saltando.* "Você usou aço de forja solar pra abrir cadeado? Sai correndo enquanto eu ainda tô pegando o martelo."
 
 ### 5.8 Ilhas-Templo de Disciplina & Ki
 
 - **Juiz de torneio (aviso):** "Inscrição fecha ao meio-dia e não devolvo dinheiro de quem desistir no primeiro golpe. Chão quebrado sai da bolsa do perdedor."
 - **Vendedor de água na arquibancada (atrito):** "Um nobre já comprou três lutas de hoje. Se vocês quiserem aposta limpa, apostem em quem chegou de barco sem padrinho."
-- **Figura conhecida — Mestre Kame (East Blue, aposentado, rank S):** *Bate o cajado na areia sem largar o jornal.* "Quer aprender a bater forte? Começa carregando esses cinco baldes morro acima e para de fazer cara feia."
+- **Figura conhecida — Sabino Calixto (East Blue, aposentado, rank S):** *Bate o cajado na areia sem largar o jornal.* "Quer aprender a bater forte? Começa carregando esses cinco baldes morro acima e para de fazer cara feia."
 
 ### 5.9 Fortalezas do Ferro Negro & Sobrevivência
 
 - **Sentinela de muralha (aviso):** "O cerco parou faz uma semana porque acabou flecha dos dois lados. Não confunda silêncio com paz."
 - **Mercenário ferido (atrito):** "Ninguém aqui luta por bandeira bonita. Mostra a prata, mostra a saída e diz quem cobre as costas."
-- **Figura conhecida — Godot (North Blue, civil):** *Bate o martelo na bigorna e nem olha pra quem entrou na mina.* "Espada de enfeite quebra no primeiro osso. Se quiser ferro que aguente o que vem do mar, espera até esfriar."
+- **Figura conhecida — Américo Bragança (North Blue, civil):** *Bate o martelo na bigorna e nem olha pra quem entrou na mina.* "Espada de enfeite quebra no primeiro osso. Se quiser ferro que aguente o que vem do mar, espera até esfriar."
 
 ### 5.10 Oficinas da Troca Equivalente
 
 - **Operária de mina (aviso):** "Não encosta nos riscos de giz no chão da oficina. Uma linha borrada ontem arrancou metade do telhado."
 - **Mecânico de porto (atrito):** "Tudo cobra troca, amigo. Guindaste pronto hoje custa cobre limpo e o fiscal longe do meu pé."
-- **Figura conhecida — Winry Rockbell (South Blue, civil):** *Já tá com a chave inglesa apoiada no ombro.* "Se você mergulhou essa junta na água salgada sem passar óleo, nem senta na cadeira antes de pedir desculpa."
+- **Figura conhecida — Elaine Ferraz (South Blue, civil):** *Já tá com a chave inglesa apoiada no ombro.* "Se você mergulhou essa junta na água salgada sem passar óleo, nem senta na cadeira antes de pedir desculpa."
 
 ### 5.11 Atóis dos Despertos & Linhagem Rara
 
@@ -170,7 +170,7 @@ obra original.
 
 - **Engraxate de beco (aviso):** "Na neblina do cais três, quem anda olhando pro chão perde a carteira. Quem olha pros telhados às vezes escapa."
 - **Guarda de porto comprado (atrito):** "O cartel paga o aluguel do meu posto e o prefeito finge que não vê. Vai me dizer que vocês pagam melhor?"
-- **Figura conhecida — John Constantine (West Blue, rank A):** *Acende o isqueiro duas vezes contra o vento úmido.* "Eu posso tirar essa marca do casco de vocês hoje à noite. Só não me pergunta quem vai pagar a conta depois."
+- **Figura conhecida — Mílton Saraiva (West Blue, rank A):** *Acende o isqueiro duas vezes contra o vento úmido.* "Eu posso tirar essa marca do casco de vocês hoje à noite. Só não me pergunta quem vai pagar a conta depois."
 
 ---
 

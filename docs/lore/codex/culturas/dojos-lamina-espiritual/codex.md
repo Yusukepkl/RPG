@@ -4,7 +4,7 @@
 - Cultura de dojôs em ilhas de samurai e mosteiros que guiam almas de afogados e mortos do mar, com base na **Grand Line** e no **Novo Mundo**.
 - **Reiryoku** é a reserva de poder espiritual guardada na alma; **Reiatsu** é a pressão física exercida quando essa reserva é liberada.
 - O sentido espiritual (**Reikaku**) permite sentir presença e força à distância; em combate intenso, chega a se sobrepor à própria visão.
-- O espadachim canaliza o Reiatsu numa **Zanpakutō**, lâmina forjada a partir de uma **Asauchi** sem nome que absorve a essência do dono.
+- O espadachim canaliza o Reiatsu numa **Zanpakutō**, lâmina forjada a partir de uma **Lâmina Branca de Novato** sem nome que absorve a essência do dono.
 - Aprender o nome da lâmina em meditação (**Jinzen**) libera o **Shikai**; materializar e subjugar o espírito leva ao **Bankai** (5 a 10 vezes mais forte).
 - Completam o repertório o **Kidō** (feitiços recitados de ligação, destruição e cura), o **Shunpo** (passo relâmpago) e o combate corporal (**Hakuda**).
 - Em choque espiritual, a pressão maior esmaga ou fere a mais fraca; Reiatsu elevado intimida, atordoa, paralisa e provoca dor fantasma.
@@ -20,7 +20,7 @@ Cada alma tem cor própria de pressão, e mestres raros projetam sua forma no ar
 **Na prosa:** suor que escorre para cima contra a gravidade, ar grosso que falta no peito e joelhos cedendo antes da espada sair da bainha.
 
 ## Visão geral — Zanpakutō, Shikai e Bankai
-A **Zanpakutō** nasce de uma lâmina em branco (**Asauchi**) com a qual o discípulo vive até imprimir nela a própria alma. Ela não é mera ferramenta: tem espírito, humor e mundo interior, acessado pela meditação **Jinzen**. Se o dono duvida de si ou trata mal o espírito, a lâmina cala ou libera só uma fração do poder.
+A **Zanpakutō** nasce de uma lâmina em branco (**Lâmina Branca de Novato**) com a qual o discípulo vive até imprimir nela a própria alma. Ela não é mera ferramenta: tem espírito, humor e mundo interior, acessado pela meditação **Jinzen**. Se o dono duvida de si ou trata mal o espírito, a lâmina cala ou libera só uma fração do poder.
 
 - **Selada:** katana, wakizashi, ōdachi, tantō ou disfarce (como bengala).
 - **Shikai:** primeira liberação, ativada pelo comando e nome verdadeiro; muda a forma (lança, chicote, leque) ou canaliza poder (gelo, fogo, ilusão).
@@ -56,7 +56,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 
 | Estágio | Nome `[adaptação]` | O que domina | Tempo e treino necessários |
 |---|---|---|---|
-| **1** | Desperto | Lâmina selada, Reikaku inicial e pressão que trava os fracos. | Meses de meditação e esgrima básica com uma Asauchi no dojô. |
+| **1** | Desperto | Lâmina selada, Reikaku inicial e pressão que trava os fracos. | Meses de meditação e esgrima básica com uma Lâmina Branca de Novato no dojô. |
 | **2** | Treinado | Kidō de ligação, Shunpo curto e diálogo inicial no mundo interior (**Jinzen**). | Anos de disciplina em esgrima e recitação sob mestre. |
 | **3** | Veterano | **Shikai** desperto com nome verdadeiro e Kidō de combate estável. | Anos de convívio com o espírito da lâmina e duelos reais. |
 | **4** | Mestre | Máscara interior por segundos, Kidō sem encantamento e Shikai no auge. | Longos anos de treino severo e crises de vida ou morte. |
@@ -68,8 +68,8 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 - **Sensibilidade espiritual:** toda alma possui Reiryoku, mas poucos viventes chegam a perceber ou moldar Reiatsu em combate.
 - **Lâmina com nome:** a maioria dos esgrimistas de porto jamais passa da lâmina selada; ouvir o espírito pede silêncio, disciplina e respeito.
 - **Shikai** marca veteranos de respeito na Grand Line; **Bankai** é raridade histórica — mesmo entre famílias nobres de alta reserva, surge um mestre a cada várias gerações.
-- **Reserva anômala de nascença:** aparece em linhagens antigas ou em misturas raras de origens espirituais (como Ichigo Kurosaki).
-- **Reiatsu elemental natural** (calor ou frio que escapa até sem liberar a lâmina, como em Toshiro) é exceção raríssima.
+- **Reserva anômala de nascença:** aparece em linhagens antigas ou em misturas raras de origens espirituais (como Hayato Iwata).
+- **Reiatsu elemental natural** (calor ou frio que escapa até sem liberar a lâmina, como em Renya Komatsu) é exceção raríssima.
 - **Atalhos forçados** para materializar o espírito (como o boneco de treino *Tenshintai* de Urahara) matam quem falha em três dias.
 
 ## Quem afeta quem — Espírito e Vontade
@@ -86,31 +86,31 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Ikkaku Madarame | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grand Line | Ama brigar; esconde a força real para lutar mais. |
-| Uryu Ishida | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
-| Orihime Inoue | Médico/Curandeiro | Reiatsu (est. 3) | B | Grand Line | Cura recusando que o ferimento tenha acontecido. |
+| Kengo Shirai | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grand Line | Ama brigar; esconde a força real para lutar mais. |
+| Makoto Sano | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
+| Saki Murata | Médico/Curandeiro | Reiatsu (est. 3) | B | Grand Line | Cura recusando que o ferimento tenha acontecido. |
 | Rukia Kuchiki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
-| Renji Abarai | Combatente/Espadachim | Reiatsu (est. 4) | A | Grand Line | Lâmina de serpente; veio das ruas. |
-| Toshiro Hitsugaya | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grand Line | O capitão mais jovem; dragão de gelo. |
-| Yoruichi Shihoin | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grand Line | A mais rápida; vive disfarçada de gato. |
+| Riku Narita | Combatente/Espadachim | Reiatsu (est. 4) | A | Grand Line | Lâmina de serpente; veio das ruas. |
+| Renya Komatsu | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grand Line | O capitão mais jovem; dragão de gelo. |
+| Reika Mochizuki | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grand Line | A mais rápida; vive disfarçada de gato. |
 
 ## Personagens — Novo Mundo, East Blue e Inferno
 Mestres de topo e figuras fora da Grand Line:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Byakuya Kuchiki | Capitão/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Nobre frio de lâmina feita de mil pétalas. |
-| Kenpachi Zaraki | Capitão/Brutamontes | Reiatsu (est. 5) | SS | Novo Mundo | Vive pela luta; se segura para ela durar. |
-| Kisuke Urahara | Inventor/Cientista | Reiatsu (est. 5) | SS | East Blue (escondido) | Gênio exilado com loja de quinquilharias; nunca diz tudo. |
-| Ichigo Kurosaki | Combatente/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Protetor teimoso com poder misturado de várias linhagens. |
-| Sosuke Aizen | Especialista/Estrategista | Reiatsu (est. 5, ilusão) | SSS | Inferno (selado) | Traidor brilhante, preso nas profundezas, mas que ainda mexe peças. |
+| Masaki Fujii | Capitão/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Nobre frio de lâmina feita de mil pétalas. |
+| Raizo Hori | Capitão/Brutamontes | Reiatsu (est. 5) | SS | Novo Mundo | Vive pela luta; se segura para ela durar. |
+| Yoichi Kanno | Inventor/Cientista | Reiatsu (est. 5) | SS | East Blue (escondido) | Gênio exilado com loja de quinquilharias; nunca diz tudo. |
+| Hayato Iwata | Combatente/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Protetor teimoso com poder misturado de várias linhagens. |
+| Sadao Ueda | Especialista/Estrategista | Reiatsu (est. 5, ilusão) | SSS | Inferno (selado) | Traidor brilhante, preso nas profundezas, mas que ainda mexe peças. |
 
 ## Síntese cultural, costumes e zonas — Dojôs da Lâmina Espiritual
 Dos cais enevoados do East Blue às muralhas brancas da Grand Line e do Novo Mundo, os dojôs da lâmina cuidam tanto da esgrima quanto da despedida dos afogados. O respeito começa na maneira de amarrar a faixa da katana, lavar as mãos antes de atravessar o portão de madeira e baixar a voz perto das lanternas de papel branco que marcam funerais de marinheiro.
 
 Nas vestes do dia a dia aparecem quimonos pretos ou cinzentos presos por faixa larga, haoris brancos reservados a mestres de divisão, sandálias de palha seca nos pátios secos e mantos grossos de viagem nas travessias geladas do North Blue. A mesa serve caldos claros de alga com gengibre, arroz branco recém-cozido, peixe grelhado no sal grosso, bolinhos simples de arroz macio e chá verde servido sem pressa.
 
-As sete subculturas mantêm equilíbrio delicado entre as Treze Divisões costeiras, os bairros humildes de Rukongai, os arcos claros da ordem Quincy, as dunas brancas onde erram os portadores de máscara e os cais independentes de Fullbringers, vigiando três zonas perigosas: as Dunas de Las Noches, a Garganta Entre Mares e os Portões do Inferno das Almas. Na regra do mundo, **Reiatsu** toca o imaterial — fere maldições e corpos Logia — e o **Selo Shinobi** nunca sela Reiatsu nem Zanpakutō.
+As sete subculturas mantêm equilíbrio delicado entre as Treze Divisões costeiras, os bairros humildes de Rukongai, os arcos claros da ordem Quincy, as dunas brancas onde erram os portadores de máscara e os cais independentes de Oficina dos Pertences Velhos, vigiando três zonas perigosas: as Dunas de Las Noches, a Garganta Entre Mares e os Portões do Inferno das Almas. Na regra do mundo, **Reiatsu** toca o imaterial — fere maldições e corpos Logia — e o **Selo Shinobi** nunca sela Reiatsu nem Zanpakutō.
 
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Bleach Wiki:

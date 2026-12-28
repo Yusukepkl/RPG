@@ -6,7 +6,7 @@
 - Dois eventos regionais na **Grand Line** e no **Portal do Inferno**, envolvendo perseguição militar e um rebote que petrifica cascos.
 - Um evento raro no **West Blue** movido por festa num cassino e fuga, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras da cultura dentro da região-base certa.
-- Nenhum evento repete Van Hohenheim no South Blue, usa marcos do Chapéu de Palha ou entrega segredos dos arcos 2 a 5.
+- Nenhum evento repete Elias Dorneles no South Blue, usa marcos do Chapéu de Palha ou entrega segredos dos arcos 2 a 5.
 - O capitão descobre cada situação por encontro na oficina, boato de cais ou nota no jornal do oceano.
 - Todo evento abre três caminhos com risco e preço claros, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda preços de reparo naval, oferta de água no oásis, bloqueios militares e manchetes.
@@ -43,7 +43,7 @@
 ## Local 3 — O muro que caiu na ressaca
 **Escopo:** Local · **Região:** Grand Line — Paraíso (porto de engenharia naval) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Alex Louis Armstrong** (rank A) ergue muros de pedra transmutada sem cobrar nada depois que uma ressaca destruiu três casas de pescadores. Fiscais da prefeitura portuária (civis com escolta rank B) tentam embargar a obra porque querem repassar o contrato de reconstrução a uma empreiteira amiga pelo triplo do valor.
+**Envolvidos:** **Alcino Alencar** (rank A) ergue muros de pedra transmutada sem cobrar nada depois que uma ressaca destruiu três casas de pescadores. Fiscais da prefeitura portuária (civis com escolta rank B) tentam embargar a obra porque querem repassar o contrato de reconstrução a uma empreiteira amiga pelo triplo do valor.
 
 **Como chega ao capitão:** Encontro no quebra-mar: estalos azuis de alquimia levantam blocos perfeitos enquanto um homem musculoso chora emocionado abraçando um pescador e fiscais agitam papéis selados.
 
@@ -57,13 +57,13 @@
 ## Regional 1 — Cais fechado na caça ao vingador
 **Escopo:** Regional · **Região:** Grand Line — Paraíso (rotas de portos industriais) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Scar** (rank S) destruiu duas oficinas militares de alquimia na mesma semana usando decomposição pura. **Roy Mustang** (rank S) decretou revista rigorosa em três portos industriais para cercá-lo, travando cargas de peças navais civis e deixando capitães impacientes parados no canal.
+**Envolvidos:** **Samir Haddad** (rank S) destruiu duas oficinas militares de alquimia na mesma semana usando decomposição pura. **Rui Breda** (rank S) decretou revista rigorosa em três portos industriais para cercá-lo, travando cargas de peças navais civis e deixando capitães impacientes parados no canal.
 
 **Como chega ao capitão:** Manchete no jornal noticia "oficinas do Estado atacadas na Grand Line"; ao chegar, botes militares barram a entrada exigindo vistoria em cada caixa de ferro.
 
 **Três caminhos:**
-- **Ajudar Mustang a checar rotas de saída para encerrar o cerco rápido:** risco de cruzar o caminho de Scar num beco chuvoso (inimigo letal no toque); preço em risco sério de ferida e desconfiança de civis contrários ao Estado.
-- **Dar passagem discreta a operários civis presos no bloqueio:** risco de ser confundido com cúmplice de Scar pelos soldados; preço em interrogatório tenso e atraso na fila de saída.
+- **Ajudar Mustang a checar rotas de saída para encerrar o cerco rápido:** risco de cruzar o caminho de Samir Haddad num beco chuvoso (inimigo letal no toque); preço em risco sério de ferida e desconfiança de civis contrários ao Estado.
+- **Dar passagem discreta a operários civis presos no bloqueio:** risco de ser confundido com cúmplice de Samir Haddad pelos soldados; preço em interrogatório tenso e atraso na fila de saída.
 - **Esperar a chuva cair e aproveitar a folga de Mustang para zarpar sem fila:** risco de colisão na neblina sem prático do porto; preço em raspar o casco e deixar cargas pendentes.
 
 **Consequências:** Ajudar libera o comércio industrial em dois dias e rende salvo-conduto nas docas do Estado. Atrapalhar o bloqueio prolonga a caçada e dobra tarifas de ferro na região. Ignorar mantém três portos travados durante a semana inteira.
@@ -85,13 +85,13 @@
 ## Raro 1 — Rodada por conta do fugitivo
 **Escopo:** Raro · **Região:** West Blue (porto de cassinos e docas neutras) · **Faixa de rank:** E–B no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Greed** (Grand Line, rank S) entrou num salão de jogos fugindo de batedores do Estado, comprou todas as garrafas do bar para festejar a fuga com o salão inteiro e negocia passagem falsa num cargueiro. Quatro agentes de perseguição (rank B) cercam as saídas do prédio prontos para invadir.
+**Envolvidos:** **Rocco Cordeiro** (Grand Line, rank S) entrou num salão de jogos fugindo de batedores do Estado, comprou todas as garrafas do bar para festejar a fuga com o salão inteiro e negocia passagem falsa num cargueiro. Quatro agentes de perseguição (rank B) cercam as saídas do prédio prontos para invadir.
 
 **Como chega ao capitão:** Encontro na rua iluminada: música alta e taças batendo vazam das janelas do cassino, enquanto um sujeito de jaqueta de pele brinda no balcão e homens de uniforme fecham a esquina.
 
 **Três caminhos:**
-- **Avisar o dono do salão para esvaziar os fundos antes da invasão:** risco de os agentes barrarem o grupo achando que são cúmplices; preço em perder a noite no posto da guarda (Greed some pela claraboia sem pagar escolta).
-- **Negociar passagem no próprio navio em troca de ouro vivo de Greed:** risco de atrair os batedores do Estado para cima da própria bandeira; preço em patrulha colada na popa por duas ilhas.
+- **Avisar o dono do salão para esvaziar os fundos antes da invasão:** risco de os agentes barrarem o grupo achando que são cúmplices; preço em perder a noite no posto da guarda (Rocco Cordeiro some pela claraboia sem pagar escolta).
+- **Negociar passagem no próprio navio em troca de ouro vivo de Rocco Cordeiro:** risco de atrair os batedores do Estado para cima da própria bandeira; preço em patrulha colada na popa por duas ilhas.
 - **Aproveitar a bebida paga e sair pela porta lateral antes do tiro:** risco de sair sem notícia nem ganho extra; preço em zero risco, mas perder boa pista de rotas da Grand Line.
 
-**Consequências:** Ajudar os civis evita feridos quando Greed derruba a porta com pele dura como ferro e desaparece no cais. Atrapalhar ou denunciar sua saída provoca estrago no cassino e manchete estranha no West Blue. Ignorar deixa o prédio fechado por uma semana e a conta do bar paga em moedas antigas.
+**Consequências:** Ajudar os civis evita feridos quando Rocco Cordeiro derruba a porta com pele dura como ferro e desaparece no cais. Atrapalhar ou denunciar sua saída provoca estrago no cassino e manchete estranha no West Blue. Ignorar deixa o prédio fechado por uma semana e a conta do bar paga em moedas antigas.

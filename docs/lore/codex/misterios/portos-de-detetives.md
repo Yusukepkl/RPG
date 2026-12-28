@@ -3,9 +3,9 @@
 Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas nas notas reservadas ao mestre.
 
 
-## DET-MYS-01 — Quem ainda financia a Corte das Corujas hoje?
+## DET-MYS-01 — Quem ainda financia a Sindicato da Chave de Cera hoje?
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_MISTERIOS`
-**Pergunta:** Quem ainda financia a Corte das Corujas hoje?
+**Pergunta:** Quem ainda financia a Sindicato da Chave de Cera hoje?
 **O que o público sabe:** Tribunais afirmam que o grupo sumiu depois das antigas reformas.
 **Fonte:** dc.fandom.com/wiki/Court_of_Owls
 [mestre] **Verdade do autor:** Alguns bancos navais continuam pagando taxas discretas em contas sem nome.

@@ -1,7 +1,7 @@
 [
   {
     "id": "DOJ-BST-hollow-pescador-cais",
-    "nome": "Hollow Pescador do Cais",
+    "nome": "Vulto de Isca do Trapiche",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Silhueta alta e curva negra usando máscara branca rachada com olhos escuros sobre cais úmido enevoado à noite, ombros estreitos tensionados, ao lado de um remo simples caído na madeira para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "DOJ-BST-menos-grande-neblina",
-    "nome": "Menos Grande da Neblina",
+    "nome": "Colosso de Velório da Barra",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Gigante encapuzado negro de máscara pálida comprida erguendo-se acima de neblina densa sobre água parada cinzenta, manto escuro caindo reto, diante de pequeno barco à vela afastado para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "DOJ-BST-adjuchas-pantera",
-    "nome": "Adjuchas Pantera",
+    "nome": "Gato-de-Sal das Dunas",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Grande pantera magra coberta por placas brancas ósseas agachada atenta em duna de areia clara sob luar frio, cauda firme estendida, ao lado de espada simples cravada no chão para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "DOJ-BST-vasto-lorde-espirito",
-    "nome": "Soberano Vasto Lorde",
+    "nome": "Rei-Seco do Vento Morto",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Figura esguia branca de máscara fechada com dois chifres curtos claros parada imóvel sob luar cinza entre pedras secas, manto esfarrapado parado, diante de rocha alta para referência de porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",

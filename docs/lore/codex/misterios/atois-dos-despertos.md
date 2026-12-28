@@ -17,19 +17,19 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 **Fonte:** x-men.fandom.com/wiki/Magnetism_Manipulation
 [mestre] **Verdade do autor:** Veios magnéticos naturais amplificam dons de metal naquela faixa do oceano.
 
-## ATO-MYS-03 — De onde vêm as runas usadas por Illyana nas travessias?
+## ATO-MYS-03 — De onde vêm as runas usadas por Lívia Bicalho nas travessias?
 `mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_MISTERIOS`
-**Pergunta:** De onde vêm as runas usadas por Illyana nas travessias?
+**Pergunta:** De onde vêm as runas usadas por Lívia Bicalho nas travessias?
 **O que o público sabe:** Estudiosos falam de antigas escolas isoladas de costas geladas.
-**Fonte:** x-men.fandom.com/wiki/Magik
+**Fonte:** x-men.fandom.com/wiki/Lívia Bicalho
 [mestre] **Verdade do autor:** São sigilos raros de contenção unidos ao próprio fator biológico da espadachim.
 
-## ATO-MYS-04 — A trégua do Conselho de Krakoa vai resistir ao comércio?
+## ATO-MYS-04 — A trégua do Junta das Raízes Vivas vai resistir ao comércio?
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_MISTERIOS`
-**Pergunta:** A trégua do Conselho de Krakoa vai resistir ao comércio?
+**Pergunta:** A trégua do Junta das Raízes Vivas vai resistir ao comércio?
 **O que o público sabe:** Rivais velhos sentam juntos mas poucos confiam no vizinho de cadeira.
 **Fonte:** x-men.fandom.com/wiki/Quiet_Council
-[mestre] **Verdade do autor:** Acordos secretos com o Clube do Inferno já ameaçam rachar a unidade.
+[mestre] **Verdade do autor:** Acordos secretos com o Salão dos Anéis de Cera já ameaçam rachar a unidade.
 
 ## ATO-MYS-05 — Existem outros vales quentes escondidos como a Terra Selvagem?
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_MISTERIOS`

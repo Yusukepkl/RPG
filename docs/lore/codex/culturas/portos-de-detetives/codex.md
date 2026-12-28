@@ -20,7 +20,7 @@ O cérebro decide antes do primeiro soco. Um vigilante veterano cria **planos de
 **Na prosa:** neblina molhada nos telhados, gancho mordendo a gárgula de pedra e um clarão de fumaça onde havia dois vigias.
 
 ## Visão geral — Ocultismo de Beco e Pactos
-Nos becos dos mesmos portos vive a vertente ocultista (representada por figuras cínicas como **John Constantine**): magia de sigilos, círculos de proteção, divinação, exorcismo e banimento de entidades. Não funciona como mana limpa de torre — baseia-se em trapaça, rituais apressados e **pactos** com entidades perigosas.
+Nos becos dos mesmos portos vive a vertente ocultista (representada por figuras cínicas como **Mílton Saraiva**): magia de sigilos, círculos de proteção, divinação, exorcismo e banimento de entidades. Não funciona como mana limpa de torre — baseia-se em trapaça, rituais apressados e **pactos** com entidades perigosas.
 
 A regra da vertente Vertigo é dura: **todo feitiço cobra conta**. Quem abusa de pactos acumula inimigos invisíveis, perde sorte, memória ou vê amigos pagarem o preço no seu lugar.
 
@@ -82,37 +82,37 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Alfred Pennyworth | Civil (mordomo) | — | — | West Blue | Mordomo que sabe costurar ferida e guardar segredo. |
-| Oswald Cobblepot (Pinguim) | Civil (chefe do crime) | — | — | West Blue | Dono de clube e de metade dos contrabandos do porto. |
+| Eustáquio Rangel | Civil (mordomo) | — | — | West Blue | Mordomo que sabe costurar ferida e guardar segredo. |
+| Gastão Borba | Civil (chefe do crime) | — | — | West Blue | Dono de clube e de metade dos contrabandos do porto. |
 | Jim Gordon | Combatente/Duelista | — | C | West Blue | O único guarda honesto do porto. |
-| Harley Quinn | Combatente/Brutamontes | Arsenal (est. 2) | C | West Blue | Ex-médica que virou caos com marreta. |
+| Gina Varga | Combatente/Brutamontes | Arsenal (est. 2) | C | West Blue | Ex-médica que virou caos com marreta. |
 | Coringa | Especialista/Sabotador | Arsenal (est. 3) | B | West Blue | Sem poder nenhum; só caos, venenos e planos sem sentido. |
-| Selina Kyle (Mulher-Gato) | Vigia/Ladra | Arsenal (est. 3) | B | West Blue | Ladra de telhados com código próprio. |
-| John Constantine | Especialista/Exorcista | Arsenal (est. 4, ocultismo) | A | West Blue | Ocultista cínico que sempre deixa alguém pagar a conta. |
-| Bruce Wayne (Batman) | Vigia/Detetive | Arsenal (est. 5) | SS | West Blue | Herdeiro rico que caça o crime à noite com plano para tudo. |
+| Noemi Veloso | Vigia/Ladra | Arsenal (est. 3) | B | West Blue | Ladra de telhados com código próprio. |
+| Mílton Saraiva | Especialista/Exorcista | Arsenal (est. 4, ocultismo) | A | West Blue | Ocultista cínico que sempre deixa alguém pagar a conta. |
+| Ricardo Montenegro | Vigia/Detetive | Arsenal (est. 5) | SS | West Blue | Herdeiro rico que caça o crime à noite com plano para tudo. |
 
 ## Personagens — Grand Line
 Vigilantes e mercenários de arsenal atuando na Grand Line:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Dick Grayson | Combatente/Acrobata | Arsenal (est. 4) | A | Grand Line | Ex-acrobata de circo que virou justiceiro. |
-| Arqueiro Verde (Oliver Queen) | Combatente/Arqueiro | Arsenal (est. 4) | A | Grand Line | Nobre falido de ilha que caça o crime de arco. |
-| Exterminador (Slade Wilson) | Combatente/Mercenário | Arsenal (est. 4) | S | Grand Line | Mercenário com corpo alterado por soro de guerra. |
+| Felipe Torres | Combatente/Acrobata | Arsenal (est. 4) | A | Grand Line | Ex-acrobata de circo que virou justiceiro. |
+| Sandro Vianna | Combatente/Arqueiro | Arsenal (est. 4) | A | Grand Line | Nobre falido de ilha que caça o crime de arco. |
+| Evandro Macedo | Combatente/Mercenário | Arsenal (est. 4) | S | Grand Line | Mercenário com corpo alterado por soro de guerra. |
 
-`[adaptação]` **Regra do porto calmo:** Batman é SS no West Blue, mas age apenas no crime da própria cidade e nunca resolve as batalhas de outras tripulações.
+`[adaptação]` **Regra do porto calmo:** Ricardo Montenegro é SS no West Blue, mas age apenas no crime da própria cidade e nunca resolve as batalhas de outras tripulações.
 
 ## Síntese cultural, costumes e zonas — Portos de Detetives
 Sob neblina baixa, lampiões a gás e chuva constante nos cais de pedra do West Blue e da Grand Line, os Portos de Detetives movem-se entre contratos de doca, cartéis de armazém, arquivos de polícia cansada e telhados vigiados em silêncio. Nenhuma capa ali substitui treino, fôlego e mapa: o poder humano nasce de disciplina noturna, estudo de pistas, preparo antes da briga e um cinto bem arrumado.
 
 O vestuário denuncia logo o lado da calçada: capas escuras impermeáveis e botas macias nos vigias noturnos, sobretudos amarrotados com cigarreira nos investigadores de beco, ternos riscados de lã nas mesas de cartel, uniformes cinzentos gastos nos guardas honestos e túnicas discretas com capuz nos monges de Nanda Parbat. Na mesa quente servem café preto forte, pão de centeio escuro, ensopado grosso de carne com ervilha, torta salgada de rim ou peixe e chá amargo para segurar a vigília até a aurora.
 
-As sete subculturas ligam as docas de neblina de Gotham, o cais baixo de Blüdhaven, as florestas costeiras de Star City, os becos ocultistas de Soho, os cartéis de ferro, a guarda honesta e os mosteiros da Liga das Sombras, vigiando três zonas perigosas: o Pavilhão Fundo de Arkham, a Catedral das Corujas e a Caverna dos Poços de Lázaro. Na regra do mundo, toda habilidade e até o ocultismo de beco — feito de talismãs, círculos de sal e pactos cobrados caro — operam exclusivamente dentro do sistema `arsenal_vigilante`, sem sistemas paralelos, fiel ao preparo humano e aos contratos de beco deste mar.
+As sete subculturas ligam as docas de neblina de Gotham, o cais baixo de Blüdhaven, as florestas costeiras de Star City, os becos ocultistas de Soho, os cartéis de ferro, a guarda honesta e os mosteiros da Irmandade do Passo Seco, vigiando três zonas perigosas: o Pavilhão Fundo de Arkham, a Catedral das Corujas e a Caverna dos Poços de Lázaro. Na regra do mundo, toda habilidade e até o ocultismo de beco — feito de talismãs, círculos de sal e pactos cobrados caro — operam exclusivamente dentro do sistema `arsenal_vigilante`, sem sistemas paralelos, fiel ao preparo humano e aos contratos de beco deste mar.
 
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da DC Database e referências:
-- DC Database — [Batman (Bruce Wayne)](https://dc.fandom.com/wiki/Batman_(Bruce_Wayne))
+- DC Database — [Ricardo Montenegro (Ricardo Montenegro Wayne)](https://dc.fandom.com/wiki/Ricardo Montenegro_(Ricardo Montenegro_Wayne))
 - DC Database — [Utility Belt](https://dc.fandom.com/wiki/Utility_Belt)
-- DC Database — [John Constantine (Prime Earth)](https://dc.fandom.com/wiki/John_Constantine_(Prime_Earth))
-- DC Database — [John Constantine](https://dc.fandom.com/wiki/John_Constantine)
-- Wikipedia — [Batman's utility belt](https://en.wikipedia.org/wiki/Batman%27s_utility_belt)
+- DC Database — [Mílton Saraiva (Prime Earth)](https://dc.fandom.com/wiki/John_Constantine_(Prime_Earth))
+- DC Database — [Mílton Saraiva](https://dc.fandom.com/wiki/John_Constantine)
+- Wikipedia — [Ricardo Montenegro's utility belt](https://en.wikipedia.org/wiki/Ricardo Montenegro%27s_utility_belt)

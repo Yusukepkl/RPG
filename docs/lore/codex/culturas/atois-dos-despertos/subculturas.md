@@ -5,7 +5,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 ## ATO-SUB-escola-charles-westchester — Escola de Refúgio do Alto
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Escola de Refúgio do Alto · tier: B–SS · coleção: DESPERTOS_SUBCULTURAS`
-**Governo:** Conselho de professores e tutores guiados por Charles Xavier em regime aberto de estudo.
+**Governo:** Conselho de professores e tutores guiados por Afonso Medeiros em regime aberto de estudo.
 **Costumes:** Ensinar jovens recém-despertos a conter o próprio dom antes de sair para o porto e jamais ferir vizinhos.
 **Crenças:** Fé paciente na convivência calma entre despertos e humanos comuns apesar do medo alheio.
 **Tribos e grupos:** Jovens estudantes, instrutores veteranos, enfermeiras de campo e barqueiros discretos.
@@ -45,8 +45,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Tensão oculta entre membros do conselho disputando rumo diplomático.
 **Fonte:** x-men.fandom.com/wiki/Krakoa
 
-## ATO-SUB-morlocks-tuneis-cais — Comunidade Morlock dos Cais Baixos
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Comunidade Morlock dos Cais Baixos · tier: D–B · coleção: DESPERTOS_SUBCULTURAS`
+## ATO-SUB-morlocks-tuneis-cais — Povo das Galerias Baixas dos Cais Baixos
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Povo das Galerias Baixas dos Cais Baixos · tier: D–B · coleção: DESPERTOS_SUBCULTURAS`
 **Governo:** Líderes práticos escolhidos entre moradores veteranos dos antigos canais subterrâneos.
 **Costumes:** Dividir velas, mantas secas e comida quente longe da vista de patrulhas superficiais.
 **Crenças:** Solidariedade silenciosa entre pessoas cujo corpo diferente impede trabalho normal na rua alta.
@@ -87,8 +87,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Pressão constante de burocratas querendo listas nominais de despertos abrigados.
 **Fonte:** marvel.fandom.com/wiki/Alpha_Flight
 
-## ATO-SUB-cla-hellfire-salao — Salão do Clube do Inferno
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Salão do Clube do Inferno · tier: A–SS · coleção: DESPERTOS_SUBCULTURAS`
+## ATO-SUB-cla-hellfire-salao — Salão do Salão dos Anéis de Cera
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Salão do Salão dos Anéis de Cera · tier: A–SS · coleção: DESPERTOS_SUBCULTURAS`
 **Governo:** Aristocracia fechada de banqueiros e mercadores que negocia influência atrás de portas de cedro.
 **Costumes:** Reuniões em salões iluminados com chá caro, música suave e cartas de crédito seladas.
 **Crenças:** Crença fria de que informação, ouro e alianças silenciosas valem mais que canhão de guerra.

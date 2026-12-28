@@ -122,7 +122,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fraqueza:** Enfrentá-lo exige exército preparado ou retirada rápida.
 **Espólio e risco:** Sem caça comercial; ameaça lendária.
 **Aparência:** Dragão grande de escamas escuras avermelhadas parecendo aço grosso sobre paredão rochoso diante de tenda pequena para escala.
-**Fonte:** berserk.fandom.com/wiki/Grunbeld
+**Fonte:** berserk.fandom.com/wiki/Konrad Lindner
 
 ## FER-BST-cao-de-fogo-sombra — Cão Cinzento das Brasas
 `mar: Portal do Inferno · bioma: ruinas · tier: SS · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`

@@ -10,11 +10,11 @@
 
 ## fruta-hito-hito-no-mi-humano — Hito Hito no Mi (Humano)
 `tipo: Zoan · tier: A · preço: 975000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Intelecto humano e formas de combate. (Cânone: Tony Tony Chopper). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
+**Descrição:** Intelecto humano e formas de combate. (Cânone: Guto Esteves). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
 **História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
 **Descrição (2):** Peça funcional (Zoan) com acabamento gasto pelo tempo, mas estrutura preservada.
 **traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":343,"name":"Hito Hito no Mi (Humano)","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Tony Tony Chopper","price":975000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":343,"name":"Hito Hito no Mi (Humano)","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Guto Esteves","price":975000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-tori-tori-no-mi-modelo-falcao — Tori Tori no Mi, Modelo: Falcão
 `tipo: Zoan · tier: A · preço: 980000000 · coleção: FRUITS_CATALOG`

@@ -43,7 +43,7 @@
 ## Local 3 — A tenda do remédio de graça
 **Escopo:** Local · **Região:** West Blue (Porto da Cruz de Sal) · **Faixa de rank:** E–B.
 
-**Envolvidos:** **Leorio Paradinight** (rank C) montou uma barraca de lona no cais para tratar de graça estivadores intoxicados por peixe mal conservado. O dono da botica principal (civil, apoiado por três capangas rank D) tenta derrubar a tenda alegando concorrência ilegal.
+**Envolvidos:** **Fábio Correia** (rank C) montou uma barraca de lona no cais para tratar de graça estivadores intoxicados por peixe mal conservado. O dono da botica principal (civil, apoiado por três capangas rank D) tenta derrubar a tenda alegando concorrência ilegal.
 
 **Como chega ao capitão:** Encontro ao buscar suprimentos médicos: um rapaz alto de óculos e terno discute aos berros com três brutamontes enquanto segura uma maleta cheia de frascos.
 
@@ -52,7 +52,7 @@
 - **Comprar o lote de remédios do boticário e doar à tenda:** risco de o comerciante inflar o preço na cara dura; preço alto em moedas, mas sem briga no porto.
 - **Oferecer o convés do navio como enfermaria longe da rua:** risco de atrair doentes demais e atrasar a saída; preço em limpeza pesada e um dia parado no cais.
 
-**Consequências:** Ajudar salva os estivadores e garante desconto na carga e amizade sincera de Leorio. Atrapalhar fecha a tenda e espalha intoxicação pelo porto, parando o comércio por dias. Ignorar faz Leorio segurar a briga no braço, mas metade dos frascos se quebra no chão.
+**Consequências:** Ajudar salva os estivadores e garante desconto na carga e amizade sincera de Fábio Correia. Atrapalhar fecha a tenda e espalha intoxicação pelo porto, parando o comércio por dias. Ignorar faz Fábio Correia segurar a briga no braço, mas metade dos frascos se quebra no chão.
 
 ## Regional 1 — Os envelopes trocados da guilda
 **Escopo:** Regional · **Região:** Grand Line — Paraíso (Torre do Truque e portos neutros vizinhos) · **Faixa de rank:** B–S.
@@ -71,7 +71,7 @@
 ## Regional 2 — A farsa da Bastilha de Escória
 **Escopo:** Regional · **Região:** Novo Mundo (Bastilha de Escória, `LOC-010`) · **Faixa de rank:** A–SSS.
 
-**Envolvidos:** A **Companhia do Albatroz Negro** (`ORG-008`, guardas rank A–S) organiza o maior leilão de peças antigas da estação. **Ging Freecss** (rank SS) aparece no fundo do salão, aponta em voz alta que a relíquia principal é falsificação barata e some pela janela — deixando dois sindicatos armados (rank A–S) se acusando de golpe.
+**Envolvidos:** A **Companhia do Albatroz Negro** (`ORG-008`, guardas rank A–S) organiza o maior leilão de peças antigas da estação. **Dante Amaral** (rank SS) aparece no fundo do salão, aponta em voz alta que a relíquia principal é falsificação barata e some pela janela — deixando dois sindicatos armados (rank A–S) se acusando de golpe.
 
 **Como chega ao capitão:** Manchete quente no jornal do Novo Mundo seguida de sirene tocando no cais da Bastilha, onde todos os portões baixaram de repente.
 
@@ -85,13 +85,13 @@
 ## Raro 1 — A dívida da joalheria
 **Escopo:** Raro · **Região:** East Blue (porto comercial pequeno) · **Faixa de rank:** E–C no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Biscuit Krueger** (Grand Line, rank S), mantendo aparência de menina mimada, entrou numa joalheria antiga para cobrar uma dívida de vinte anos de um ourives aposentado que forjou a própria morte para sumir com uma safira. Três ladrões de porto (rank C) viram a garota sozinha com bolsa cheia e decidiram cercar a porta.
+**Envolvidos:** **Beatriz Nóbrega** (Grand Line, rank S), mantendo aparência de menina mimada, entrou numa joalheria antiga para cobrar uma dívida de vinte anos de um ourives aposentado que forjou a própria morte para sumir com uma safira. Três ladrões de porto (rank C) viram a garota sozinha com bolsa cheia e decidiram cercar a porta.
 
 **Como chega ao capitão:** Encontro na rua do mercado: um velhinho pálido implora atrás do balcão enquanto uma menina de laço no cabelo dá risada seca e três sujeitos de faca fecham a saída.
 
 **Três caminhos:**
-- **Avisar os ladrões para saírem antes que se machuquem de verdade:** risco de os sujeitos rirem e partirem para cima do capitão; preço em briga rápida de rua (Biscuit só assiste divertida).
-- **Ajudar o ourives a negociar pagamento parcelado em trabalho:** risco de Biscuit testar a paciência do mediador com um empurrão nada leve; preço em assumir fiança moral pela dívida.
+- **Avisar os ladrões para saírem antes que se machuquem de verdade:** risco de os sujeitos rirem e partirem para cima do capitão; preço em briga rápida de rua (Beatriz Nóbrega só assiste divertida).
+- **Ajudar o ourives a negociar pagamento parcelado em trabalho:** risco de Beatriz Nóbrega testar a paciência do mediador com um empurrão nada leve; preço em assumir fiança moral pela dívida.
 - **Ficar fora da loja e comprar ferramentas boas do estoque que sobrou:** risco de a confusão derrubar a vitrine na calçada; preço em nenhum ganho de fama, mas sem ferimento.
 
 **Consequências:** Ajudar o acordo salva o ourives e deixa no porto o boato bizarro de uma "criança que rachou o balcão de mármore com um dedo". Atrapalhar termina com os três ladrões jogados no telhado vizinho e manchete assustada no East Blue. Ignorar encerra o caso em minutos: a joalheria fecha as portas e a menina embarca no primeiro pacote rumo à Grand Line.

@@ -85,7 +85,7 @@
 ## Raro 1 — Um brinde no túmulo do ferreiro
 **Escopo:** Raro · **Região:** South Blue (porto mineiro tranquilo) · **Faixa de rank:** D–B no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Logan (Wolverine)** (Grand Line, rank S) desceu num porto simples apenas para deixar uma garrafa no túmulo de um velho amigo ferreiro e beber em silêncio na taverna. Um bando de mercenários locais (rank B) confundiu seu barco com o de um desertor procurado e cercou a porta exigindo que ele saia de mãos erguidas.
+**Envolvidos:** **Bento Arruda** (Grand Line, rank S) desceu num porto simples apenas para deixar uma garrafa no túmulo de um velho amigo ferreiro e beber em silêncio na taverna. Um bando de mercenários locais (rank B) confundiu seu barco com o de um desertor procurado e cercou a porta exigindo que ele saia de mãos erguidas.
 
 **Como chega ao capitão:** Encontro na rua de terra batida: um homem baixo, peludo e mal-humorado acende um charuto no balcão sem olhar para trás, enquanto seis mercenários engatilham bestas na calçada.
 

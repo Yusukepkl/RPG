@@ -3,256 +3,315 @@
   "nomes": {
     "ITEM-016": {
       "nome": "Algema de Ardósia do Fundo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Algema de Kairouseki Curto"
     },
     "IB-HAK-4": {
       "nome": "Agulha de Maré",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Log Pose de pulso"
     },
     "IB-NEN-4": {
       "nome": "Salvo-Conduto de Guilda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Licença de caçador"
     },
     "IB-VIG-4": {
       "nome": "Talabarte de Bolsos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cinto de utilidades"
     },
     "IT-0005": {
       "nome": "Meias-Luas de Arremesso (Lote)",
       "trocar": [
         "Batarangue"
-      ]
+      ],
+      "antigo": "Batarangue de Aço Negro (Lote)"
     },
     "IT-0006": {
       "nome": "Cabresto de Latão Fiel",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Laço Dourado da Verdade"
     },
     "IT-VIG-4-APR": {
       "nome": "Talabarte de Bolsos (feitura de aprendiz)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cinto de utilidades (feitura de aprendiz)"
     },
     "IT-VIG-4-OFI": {
       "nome": "Talabarte de Bolsos (feitura de oficial)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cinto de utilidades (feitura de oficial)"
     },
     "IT-VIG-4-MES": {
       "nome": "Talabarte de Bolsos (feitura de mestre)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cinto de utilidades (feitura de mestre)"
     },
     "IT-VIG-4-LEN": {
       "nome": "Talabarte de Bolsos (feitura de lenda)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cinto de utilidades (feitura de lenda)"
     },
     "IT-0001": {
       "nome": "Sabre Garça-de-Cobre",
       "trocar": [
         "Kusanagi"
-      ]
+      ],
+      "antigo": "Katana Kusanagi (Lâmina Shinobi)"
     },
     "IT-0003": {
       "nome": "Marreta de Casco-Frio",
       "trocar": [
         "Mjölnir",
         "Mjolnir"
-      ]
+      ],
+      "antigo": "Martelo do Trovão (Mjölnir-Inspirado)"
     },
     "IT-0004": {
       "nome": "Broquel de Casco-Mudo",
       "trocar": [
         "Vibranium"
-      ]
+      ],
+      "antigo": "Escudo Redondo de Vibranium"
     },
     "IT-0007": {
       "nome": "Cutelo de Vigia de Quilhas",
       "trocar": [
         "Guts"
-      ]
+      ],
+      "antigo": "Espada Grande de Ferro (Roque Valente-Inspirada)"
     },
     "IT-0008": {
       "nome": "Katana Boca-de-Fornalha",
       "trocar": [
         "Enma"
-      ]
+      ],
+      "antigo": "Katana Enma (Tributo)"
     },
     "IT-HAK-4-APR": {
       "nome": "Agulha de Maré (feitura de aprendiz)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Log Pose de pulso (feitura de aprendiz)"
     },
     "IT-HAK-4-OFI": {
       "nome": "Agulha de Maré (feitura de oficial)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Log Pose de pulso (feitura de oficial)"
     },
     "IT-HAK-4-MES": {
       "nome": "Agulha de Maré (feitura de mestre)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Log Pose de pulso (feitura de mestre)"
     },
     "IT-HAK-4-LEN": {
       "nome": "Agulha de Maré (feitura de lenda)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Log Pose de pulso (feitura de lenda)"
     },
     "IT-NEN-4-APR": {
       "nome": "Salvo-Conduto de Guilda (feitura de aprendiz)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Licença de caçador (feitura de aprendiz)"
     },
     "IT-NEN-4-OFI": {
       "nome": "Salvo-Conduto de Guilda (feitura de oficial)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Licença de caçador (feitura de oficial)"
     },
     "IT-NEN-4-MES": {
       "nome": "Salvo-Conduto de Guilda (feitura de mestre)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Licença de caçador (feitura de mestre)"
     },
     "IT-NEN-4-LEN": {
       "nome": "Salvo-Conduto de Guilda (feitura de lenda)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Licença de caçador (feitura de lenda)"
     },
     "ATO-ITM-01": {
       "nome": "Monóculo de Brasa Contida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Visor de Quartzo Rubi"
     },
     "ATO-ITM-06": {
       "nome": "Resina Verde de Raiz-Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Seiva Medicinal de Krakoa"
     },
     "SEL-ITM-04": {
       "nome": "Fita de Estanho de Porto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Protetor de Testa em Aço Escovado"
     },
     "COR-ITM-03": {
       "nome": "Grilhões de Ardósia da Armada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Algemas de Kairouseki da Marinha"
     },
     "COR-ITM-04": {
       "nome": "Ampola Celeste de Sopro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Concha Dial de Vento Guardado"
     },
     "COR-ITM-05": {
       "nome": "Fole de Recuo das Nuvens",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Concha Dial de Impacto Curto"
     },
     "COR-ITM-06": {
       "nome": "Bússola de Maré Simples",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Log Pose de Uma Agulha"
     },
     "COR-ITM-07": {
       "nome": "Triângulo de Maré Brava",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Log Pose de Três Agulhas"
     },
     "DOJ-ITM-01": {
       "nome": "Lâmina Branca de Novato",
       "trocar": [
         "Asauchi"
-      ]
+      ],
+      "antigo": "Asauchi de Cabo Preto"
     },
     "DOJ-ITM-03": {
       "nome": "Tabardo de Cal do Comando",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Haori Branco de Capitão"
     },
     "DOJ-ITM-04": {
       "nome": "Broche de Cinco Espigões",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cruz de Prata da Ordem"
     },
     "CAC-ITM-01": {
       "nome": "Selo de Ofício da Guilda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cartão de Licença de Caçador"
     },
     "CAC-ITM-05": {
       "nome": "Roteiro dos Pregões do Oeste",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Carta de Navegação de Yorknew"
     },
     "TKI-ITM-01": {
       "nome": "Vara de Jacarandá Vivo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bastão Vermelho de Madeira"
     },
     "TKI-ITM-02": {
       "nome": "Castanha de Alento do Pilar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Semente Verde de Muriti"
     },
     "TKI-ITM-03": {
       "nome": "Marmita de Travas de Cais",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estojo Simples de Cápsulas"
     },
     "TKI-ITM-04": {
       "nome": "Sonda de Chifre de Boia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Radar Redondo de Pulso"
     },
     "TKI-ITM-05": {
       "nome": "Jaleco de Algodão Cru de Treino",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Quimono Laranja de Treino"
     },
     "OFI-ITM-01": {
       "nome": "Medalha de Balança Oficial",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Relógio de Prata de Estado"
     },
     "OFI-ITM-02": {
       "nome": "Dedeiras de Pederneira Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Luva Branca de Ignição"
     },
     "OFI-ITM-04": {
       "nome": "Prótese de Catraca e Latão",
       "trocar": [
         "Automail"
-      ]
+      ],
+      "antigo": "Braço Simples de Automail"
     },
     "DET-ITM-01": {
       "nome": "Arreio de Ronda em Couro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cinto de Utilidades Reforçado"
     },
     "DET-ITM-06": {
       "nome": "Pote de Breu Fumegante",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cápsula de Fumaça Densa"
     },
     "GRI-ITM-04": {
       "nome": "Fivela de Companhia do Porto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Broche de Esquadrão em Latão"
     },
     "SER-ITM-01": {
       "nome": "Lâmina de Areia de Meio-Dia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espada Nichirin Padrão"
     },
     "SER-ITM-07": {
       "nome": "Tônico Amargo da Estufa Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Antídoto da Mansão Borboleta"
     },
     "icone-katana-kusanagi-lamina-shinobi": {
       "nome": "Garça-de-Cobre, Exemplar de Nevoeiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Katana Kusanagi (Lâmina Shinobi)"
     },
     "icone-katana-das-trevas": {
       "nome": "Foice-Reta de Piche Vivo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Katana das Trevas"
     },
     "icone-martelo-do-trovao-mjolnir-inspirado": {
       "nome": "Malho de Ventania Bruta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Martelo do Trovão (Mjölnir-Inspirado)"
     },
     "icone-escudo-redondo-de-vibranium": {
       "nome": "Rodela de Ferro Surdo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Escudo Redondo de Vibranium"
     },
     "icone-batarangue-de-aco-negro-lote": {
       "nome": "Foice-Disco do Cais Fechado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Batarangue de Aço Negro (Lote)"
     },
     "icone-laco-dourado-da-verdade": {
       "nome": "Corda de Sino da Palavra Dura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Laço Dourado da Verdade"
     },
     "icone-espada-grande-de-ferro-guts-inspirada": {
       "nome": "Lâmina de Quilha Quebra-Casco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espada Grande de Ferro (Roque Valente-Inspirada)"
     },
     "icone-katana-enma-tributo": {
       "nome": "Lâmina Suga-Braço de Cedro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Katana Enma (Tributo)"
     },
     "icone-machado-storm-forjado": {
       "nome": "Machadinha Corta-Aguaceiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Machado Storm-Forjado"
     },
     "icone-manopla-prototipo-arcana-unica-1-1": {
       "nome": "Luva de Caldeira da Inventora (ÚNICA 1/1)",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Manopla Protótipo Arcana (ÚNICA 1/1)"
     },
     "icone-chinelo-dourado-da-justica-meme": {
       "manter": true
@@ -265,11 +324,13 @@
     },
     "ATO-BST-sentinela-caca-ferro": {
       "nome": "Autômato Rastreador de Recife",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sentinela Caça-Ferro"
     },
     "ATO-BST-arvore-viva-krakoa": {
       "nome": "Mangue-Guarda do Atol",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Árvore Viva de Krakoa"
     },
     "bst-43": {
       "manter": true
@@ -279,158 +340,192 @@
     },
     "DOJ-BST-hollow-pescador-cais": {
       "nome": "Vulto de Isca do Trapiche",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hollow Pescador do Cais"
     },
     "DOJ-BST-menos-grande-neblina": {
       "nome": "Colosso de Velório da Barra",
       "trocar": [
         "Menos Grande",
         "Gillian"
-      ]
+      ],
+      "antigo": "Menos Grande da Neblina"
     },
     "DOJ-BST-adjuchas-pantera": {
       "nome": "Gato-de-Sal das Dunas",
       "trocar": [
         "Adjuchas"
-      ]
+      ],
+      "antigo": "Adjuchas Pantera"
     },
     "DOJ-BST-vasto-lorde-espirito": {
       "nome": "Rei-Seco do Vento Morto",
       "trocar": [
         "Vasto Lorde"
-      ]
+      ],
+      "antigo": "Soberano Vasto Lorde"
     },
     "CAC-BST-kiriko-metamorfose": {
       "nome": "Trocador de Rosto das Grotas",
       "trocar": [
         "Kiriko"
-      ]
+      ],
+      "antigo": "Kiriko das Neblinas"
     },
     "TKI-BST-dinossauro-paozu": {
       "nome": "Lagartão de Grota do Riacho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dinossauro Verde de Paozu"
     },
     "TKI-BST-saibaiman-verde": {
       "nome": "Broto-Garrão das Fendas",
       "trocar": [
         "Saibaiman",
         "Saibaman"
-      ]
+      ],
+      "antigo": "Saibaiman das Crateras"
     },
     "TKI-BST-dragao-shenlong-lenda": {
       "nome": "Serpe de Chuva das Sete Pedras",
       "trocar": [
         "Shenlong",
         "Shenron"
-      ]
+      ],
+      "antigo": "Dragão Esmeralda das Lendas"
     },
     "TKI-BST-macaco-gigante-lua": {
       "nome": "Babuíno de Maré Cheia",
       "trocar": [
         "Oozaru"
-      ]
+      ],
+      "antigo": "Macaco Gigante da Lua"
     },
     "OFI-BST-quimera-urso-briggs": {
       "nome": "Plantígrado de Gelo dos Túneis",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Urso Blindado de Briggs"
     },
     "DET-BST-morcego-gigante-caverna": {
       "nome": "Asa-de-Couro das Grutas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Morcego Gigante da Caverna"
     },
     "SER-BST-corvo-kasugai": {
       "nome": "Gralha de Recado da Serra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corvo Mensageiro Kasugai"
     },
     "SER-BST-oni-do-pantano": {
       "nome": "Rastejador das Poças Frias",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Oni do Pântano Escuro"
     },
     "SER-BST-oni-do-tambor": {
       "nome": "Tocador de Caixa das Galerias",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Oni do Tambor das Dobras"
     },
     "ATO-FAC-escola-de-xavier": {
       "nome": "Colégio do Refúgio Alto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Escola de Xavier"
     },
     "ATO-FAC-irmandade-de-magneto": {
       "nome": "Liga do Ferro Livre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Irmandade de Salomão Peixoto"
     },
     "ATO-FAC-conselho-de-krakoa": {
       "nome": "Junta das Raízes Vivas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Conselho de Krakoa"
     },
     "ATO-FAC-clube-do-inferno-salao": {
       "nome": "Salão dos Anéis de Cera",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Clube do Inferno"
     },
     "ATO-FAC-comunidade-morlock": {
       "nome": "Povo das Galerias Baixas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Comunidade Morlock"
     },
     "ATO-FAC-programa-sentinelas": {
       "nome": "Ofício das Caças de Bronze",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Programa das Sentinelas"
     },
     "SEL-FAC-conselho-dos-cinco-portos": {
       "nome": "Mesa dos Cinco Cais",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Conselho dos Cinco Portos"
     },
     "SEL-FAC-esquadrao-anbu": {
       "nome": "Ronda Sem Nome do Conselho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Esquadrão ANBU das Máscaras"
     },
     "SEL-FAC-nuvem-vermelha": {
       "nome": "Irmandade do Saco de Cinzas",
       "trocar": [
         "Akatsuki"
-      ]
+      ],
+      "antigo": "Ordem da Nuvem Vermelha"
     },
     "SEL-FAC-sete-espadachins-nevoa": {
       "nome": "Bando dos Sete Ferros do Canal",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Irmandade das Sete Lâminas da Névoa"
     },
     "SEL-FAC-cla-uzumaki-disperso": {
       "nome": "Casa das Tintas Costuradas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rede do Redemoinho Disperso"
     },
     "SEL-FAC-oficina-cientifica-ninja": {
       "nome": "Cooperativa de Papel e Cola do Norte",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Oficina de Tintas e Ferramentas Costeiras"
     },
     "CON-FAC-alto-conselho-de-jujutsu": {
       "nome": "Cúria das Correntes Velhas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Alto Conselho dos Conventos"
     },
     "CON-FAC-faccao-de-geto": {
       "nome": "Procissão da Fumaça Branca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Seguidores de Geto"
     },
     "CON-FAC-cla-zenin-maritimo": {
       "nome": "Casa da Encosta Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Clã Zenin"
     },
     "CON-FAC-cla-kamo-sangue": {
       "nome": "Casa do Lacre Vermelho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Clã Kamo"
     },
     "CON-FAC-escola-irma-quioto": {
       "nome": "Colégio do Sino Calado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Irmandade de Quioto"
     },
     "CON-FAC-corretores-de-reliquias": {
       "nome": "Leiloeiros do Pano Rasgado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corretores de Relíquias do Véu"
     },
     "COR-FAC-frota-revolucionaria": {
       "nome": "Armada dos Sem-Coroa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Exército Revolucionário"
     },
     "COR-FAC-marinha-qg-central": {
       "nome": "Forte Central da Armada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Quartel-General da Marinha"
     }
   }
 }

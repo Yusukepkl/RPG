@@ -1,10 +1,10 @@
 # Itens: mana
 
-## IT-0002 — Katana das Trevas
+## IT-0002 — Foice-Reta de Piche Vivo
 `tipo: Espada · tier: SS · preço: 2000000 · sistema: mana · slot: arma · eixo: PD · poder: 19 · coleção: ITEMS_CATALOG`
 **Propriedades:** Espada de rank SS: +19 de dano físico (corpo a corpo); pede estágio 5.
 **História:** Espada simples reforçada constantemente por magia das trevas; conhecida por cortar até distâncias consideradas impossíveis.
-<!-- dados: {"_col":"ITEMS_CATALOG","_ord":1,"id":"IT-0002","name":"Katana das Trevas","kind":"Espada","tier":"SS","price":2000000,"origin":"Anime (Grimório)","method":"Com dono / personagem","owner":"Yami Sukehiro","system":"mana","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":19,"armor":0,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-125","islandName":"Atol do Faroleiro Sombrio"} -->
+<!-- dados: {"_col":"ITEMS_CATALOG","_ord":1,"id":"IT-0002","name":"Foice-Reta de Piche Vivo","kind":"Espada","tier":"SS","price":2000000,"origin":"Anime (Grimório)","method":"Com dono / personagem","owner":"Gerson Betume","system":"mana","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":19,"armor":0,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-125","islandName":"Atol do Faroleiro Sombrio"} -->
 
 ## IT-MAN-1-APR — Grimório de capa gasta (feitura de aprendiz)
 `grau: aprendiz · tipo: Grimório · tier: D · preço: 24150 · sistema: mana · slot: arma · eixo: EI · poder: 3 · coleção: ITEMS_CATALOG`

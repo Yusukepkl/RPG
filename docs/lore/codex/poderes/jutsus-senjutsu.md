@@ -14,11 +14,11 @@
 **Descrição:** Concede regeneração, visão térmica e capacidade de animar matéria inorgânica.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":81,"id":"JT-0082","name":"Modo Sábio das Cobras","category":"Senjutsu","rank":"S","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0083 — Modo Sábio de Hashirama
+## JT-0083 — Modo Sábio de Noboru Morikawa
 `categoria: Senjutsu · rank: SS · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Controle imediato da energia natural em pleno combate.
 **Descrição:** Eleva o Mokuton ao ápice divino e permite criar o colosso Shinsūsenju.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":82,"id":"JT-0083","name":"Modo Sábio de Hashirama","category":"Senjutsu","rank":"SS","nature":"Madeira (Mokuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"Raridade absoluta na história shinobi.","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":82,"id":"JT-0083","name":"Modo Sábio de Noboru Morikawa","category":"Senjutsu","rank":"SS","nature":"Madeira (Mokuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"Raridade absoluta na história shinobi.","desc":"§Descrição"} -->
 
 ## JT-0084 — Senpō: Mokuton — Shinsūsenju
 `categoria: Senjutsu · rank: SS · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`

@@ -6,7 +6,7 @@
 - Dois eventos regionais nas **Ilhas do Céu** e no **Novo Mundo**, mexendo com tempestades elétricas e torneios comprados.
 - Um evento raro na **Grand Line** movido por erro de rota e orgulho ferido, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona apenas com gente original; os demais usam figuras da cultura na região-base certa.
-- Nenhum evento repete Goku no torneio do East Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete Léo Castilho no torneio do East Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão descobre cada cena por encontro no cais, boato de taverna ou manchete no jornal do oceano.
 - Todo evento traz três caminhos com risco e preço claros, deixando a decisão inteira para o capitão.
 - Ajudar, atrapalhar ou ignorar muda prestígio nos torneios, acesso a templos do céu, bolsas de prêmio e manchetes.
@@ -43,21 +43,21 @@
 ## Local 3 — Bilheteria na ilha da tartaruga
 **Escopo:** Local · **Região:** East Blue (Ilhota do Casco de Tartaruga) · **Faixa de rank:** E–C.
 
-**Envolvidos:** **Yamcha** (rank C) e **Videl** (rank C) montaram uma exibição aberta de artes marciais na praia para arrecadar dinheiro e refazer o telhado da escola da vila. Um promotor charlatão (civil, com dois capangas rank D) trocou o cofre de doações por uma caixa cheia de pedras e corre para um bote nos fundos.
+**Envolvidos:** **Ramiro Freitas** (rank C) e **Débora Balbino** (rank C) montaram uma exibição aberta de artes marciais na praia para arrecadar dinheiro e refazer o telhado da escola da vila. Um promotor charlatão (civil, com dois capangas rank D) trocou o cofre de doações por uma caixa cheia de pedras e corre para um bote nos fundos.
 
 **Como chega ao capitão:** Encontro na areia lotada de famílias: palmas estalam para os saltos no tablado enquanto um sujeito de chapéu branco arrasta um baú pesado atrás das palmeiras.
 
 **Três caminhos:**
 - **Cortar o caminho do bote e devolver o cofre antes do fim do show:** risco de luta curta com os dois capangas na rebentação; preço em roupa molhada e risco de corte leve.
-- **Avisar Videl discretamente no intervalo para que ela mesma resolva:** risco de o promotor ganhar tempo e remar para fora da enseada; preço em perseguição apressada de bote.
-- **Cobrar metade do cofre do charlatão para deixá-lo fugir:** risco de Yamcha e Videl descobrirem o rastro no cais vizinho; preço em fama péssima no East Blue, mas dinheiro fácil.
+- **Avisar Débora Balbino discretamente no intervalo para que ela mesma resolva:** risco de o promotor ganhar tempo e remar para fora da enseada; preço em perseguição apressada de bote.
+- **Cobrar metade do cofre do charlatão para deixá-lo fugir:** risco de Ramiro Freitas e Débora Balbino descobrirem o rastro no cais vizinho; preço em fama péssima no East Blue, mas dinheiro fácil.
 
 **Consequências:** Ajudar entrega o telhado novo à escola e garante comida boa e amizade dos lutadores. Atrapalhar deixa a escola alagada na próxima chuva e gera boato feio sobre o navio. Ignorar permite a fuga do golpista, obrigando a vila a fazer outra coleta no mês seguinte.
 
 ## Regional 1 — Relâmpagos em Nuvem-de-Âmbar
 **Escopo:** Regional · **Região:** Ilhas do Céu (Nuvem-de-Âmbar, `LOC-009`, e Torre do Vazio) · **Faixa de rank:** B–SS.
 
-**Envolvidos:** Uma frente de nuvens elétricas anormais ameaça rachar a plataforma sul de Nuvem-de-Âmbar. **Piccolo** (rank SS) coordena a retirada dos discípulos para a Torre do Vazio, mas corsários das nuvens (rank B–A) aproveitam a tempestade para saquear os reservatórios de água doce do templo.
+**Envolvidos:** Uma frente de nuvens elétricas anormais ameaça rachar a plataforma sul de Nuvem-de-Âmbar. **Zaren** (rank SS) coordena a retirada dos discípulos para a Torre do Vazio, mas corsários das nuvens (rank B–A) aproveitam a tempestade para saquear os reservatórios de água doce do templo.
 
 **Como chega ao capitão:** Estrondos secos acima do mar branco e sinal de evacuação erguido na estação dos balões, seguido de pedido de socorro dos barqueiros celestes.
 
@@ -66,7 +66,7 @@
 - **Barrar os corsários nos reservatórios de água doce:** risco de combate duro em piso escorregadio contra bandidos armados de Dials; preço em ferimentos e inimizade de piratas do céu.
 - **Aprovar frete pago para carregar arquivos do templo fora da tempestade:** risco de o peso atrasar a fuga da frente elétrica; preço em manobra perigosa, mas pagamento certo em ouro celeste.
 
-**Consequências:** Ajudar salva os reservatórios e garante respeito duradouro na Liga dos Templos do Céu. Atrapalhar seca Nuvem-de-Âmbar por semanas, disparando o preço da água doce nas nuvens. Ignorar obriga Piccolo a intervir no saque deixando parte da plataforma rachar.
+**Consequências:** Ajudar salva os reservatórios e garante respeito duradouro na Liga dos Templos do Céu. Atrapalhar seca Nuvem-de-Âmbar por semanas, disparando o preço da água doce nas nuvens. Ignorar obriga Zaren a intervir no saque deixando parte da plataforma rachar.
 
 ## Regional 2 — Cartel no Grande Torneio da Cratera
 **Escopo:** Regional · **Região:** Novo Mundo (Cratera do Punho do Céu) · **Faixa de rank:** A–SSS.
@@ -85,13 +85,13 @@
 ## Raro 1 — Mau humor fora de rota
 **Escopo:** Raro · **Região:** Grand Line — Paraíso (porto de escala movimentado) · **Faixa de rank:** B–S no porto (visitante **SSS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Vegeta** (Novo Mundo, rank SSS) acabou jogado fora de rota por uma corrente ascendente e atracou de péssimo humor num porto comum do Paraíso apenas para comer carne assada e esperar o casco secar. Dois capitães piratas barulhentos (rank B) zombam do tamanho dele na taverna e decidem arranjar briga.
+**Envolvidos:** **Vasco Caires** (Novo Mundo, rank SSS) acabou jogado fora de rota por uma corrente ascendente e atracou de péssimo humor num porto comum do Paraíso apenas para comer carne assada e esperar o casco secar. Dois capitães piratas barulhentos (rank B) zombam do tamanho dele na taverna e decidem arranjar briga.
 
 **Como chega ao capitão:** Encontro no salão cheio: o chão de madeira estala sob as botas de um sujeito de braços cruzados e testa franzida, enquanto os dois capitães riem batendo canecas na mesa dele.
 
 **Três caminhos:**
-- **Tirar o taverneiro e os clientes da linha antes que o salão vire pó:** risco de levar um esbarrão dos piratas bêbados na porta; preço em perder o jantar (Vegeta não agradece nem ajuda ninguém).
+- **Tirar o taverneiro e os clientes da linha antes que o salão vire pó:** risco de levar um esbarrão dos piratas bêbados na porta; preço em perder o jantar (Vasco Caires não agradece nem ajuda ninguém).
 - **Tentar acalmar os dois capitães avisando com quem estão mexendo:** risco de virar alvo da piada deles na hora; preço em bate-boca tenso, mas chance de evitar a demolição do prédio.
 - **Pagar a conta do carpinteiro rápido e sair do porto antes do estrondo:** risco de pagar mais caro pela pressa; preço em moedas extras, mas navio inteiro longe da confusão.
 
-**Consequências:** Ajudar a esvaziar o salão evita feridos civis quando Vegeta derruba os dois capitães com um golpe seco e parte. Atrapalhar ou provocar o visitante acaba com metade da taverna no chão e manchete assustada no Paraíso. Ignorar deixa o caso resolvido em dez segundos, com dois navios piratas sem capitão no cais.
+**Consequências:** Ajudar a esvaziar o salão evita feridos civis quando Vasco Caires derruba os dois capitães com um golpe seco e parte. Atrapalhar ou provocar o visitante acaba com metade da taverna no chão e manchete assustada no Paraíso. Ignorar deixa o caso resolvido em dez segundos, com dois navios piratas sem capitão no cais.

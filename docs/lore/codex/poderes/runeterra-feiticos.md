@@ -2294,7 +2294,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 **Sistema base:** mana
 **Fonte:** lor/set5/05BC182
 
-## RUN-FEI-jogo-das-conchas — Jogo das Conchas
+## RUN-FEI-jogo-das-conchas — Borralho das Conchas
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Três conchas furta-cor giram depressa numa confusão de brilho e cascalho que confunde os olhos da guarda inimiga. Um aliado escapa por trás das sombras para atacar sem ser barrado, enquanto o truque ainda renova o fôlego reservado para feitiços.
 **Custo e limite:** A manobra súbita engata instantaneamente e não abre flanco para interrupção antes de a ilusão fechar. Pede gasto inicial alto de mana para compensar o retorno rápido, mas o disfarce escorregadio dura só até o fim daquela investida.

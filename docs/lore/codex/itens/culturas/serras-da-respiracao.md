@@ -76,8 +76,8 @@
 **Quem procura:** Os vigias da Fornalha Solar e Rubens Braga, que conhece o código gravado na base.
 **Descrição:** "Uma lanterna maciça de cobre escurecido com refletor dourado fosco e alça envolta em couro grosso. Quando acesa, a luz aquece o rosto como sol nascendo na serra."
 
-## SER-ITM-01 — Espada Nichirin Padrão
-`tipo: arma · sistema: respiracao · rank: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ITENS`
+## SER-ITM-01 — Lâmina de Areia de Meio-Dia
+`original: sim · tipo: arma · sistema: respiracao · rank: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ITENS`
 **Tipo:** arma
 **Sistema:** respiracao
 **Origem:** Vila Oculta dos Ferreiros
@@ -154,8 +154,8 @@
 **Aparência:** Sachê pequeno de pano claro amarrado deixando escapar flores roxas secas perfumadas.
 **Fonte:** adaptacao/serras-da-respiracao
 
-## SER-ITM-07 — Antídoto da Mansão Borboleta
-`tipo: consumivel · sistema: respiracao · rank: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ITENS`
+## SER-ITM-07 — Tônico Amargo da Estufa Alta
+`original: sim · tipo: consumivel · sistema: respiracao · rank: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ITENS`
 **Tipo:** consumivel
 **Sistema:** respiracao
 **Origem:** Mansão Borboleta das Ervas

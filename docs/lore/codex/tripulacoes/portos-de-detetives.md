@@ -4,7 +4,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## DET-TRP-barca-preta-gotham — Barca Preta do Cais
-`capitão: Bruce Wayne (Batman) · navio: Asa da Neblina · mar: West Blue · tier: SS · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
+`capitão: Ricardo Montenegro · navio: Asa da Neblina · mar: West Blue · tier: SS · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
 **Navio:** Asa da Neblina
 **Bandeira:** Pano preto fosco liso recortado com silhueta simples de asa escura.
 **Tripulação:** Vigilantes de cinto, peritos discretos e engenheiros silenciosos.
@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** dc.fandom.com/wiki/Batboat
 
 ## DET-TRP-escuna-arqueira — Escuna de Star City
-`capitão: Arqueiro Verde (Oliver Queen) · navio: Flecha Verde · mar: Grand Line · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
+`capitão: Sandro Vianna · navio: Flecha Verde · mar: Grand Line · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
 **Navio:** Flecha Verde
 **Bandeira:** Tecido verde escuro limpo com ponta branca simples apontando para cima.
 **Tripulação:** Arqueiros urbanos, vigias e guardas florestais.
@@ -20,7 +20,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** dc.fandom.com/wiki/Green_Arrow
 
 ## DET-TRP-frota-do-pinguim — Frota do Guarda-Chuva
-`capitão: Oswald Cobblepot (Pinguim) · navio: Salão de Prata · mar: West Blue · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
+`capitão: Gastão Borba · navio: Salão de Prata · mar: West Blue · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
 **Navio:** Salão de Prata
 **Bandeira:** Bandeira vinho escura com haste fina prateada desenhada ao centro.
 **Tripulação:** Contadores, vigias elegantes e tripulantes pagos em dia.
@@ -44,7 +44,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** dc.fandom.com/wiki/Court_of_Owls
 
 ## DET-TRP-chalupa-dos-detetives — Chalupa de Soho
-`capitão: John Constantine · navio: Cinza e Sal · mar: West Blue · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
+`capitão: Mílton Saraiva · navio: Cinza e Sal · mar: West Blue · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_TRIPULACOES`
 **Navio:** Cinza e Sal
 **Bandeira:** Tecido marrom gasto com pequeno risco amarelo torto de giz.
 **Tripulação:** Ocultistas cínicos, livreiros e barqueiros acostumados ao Portal.

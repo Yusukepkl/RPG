@@ -11,8 +11,8 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **História:** Navio monumental com andares fechados que separam corte nobre e convés comum.
 **Fonte:** hunterxhunter.fandom.com/wiki/Black_Whale
 
-## CAC-TRP-escuna-dos-zodiacos — Escuna dos Zodíacos
-`capitão: Conselho dos Zodíacos · navio: Estrela de Doze Pontas · mar: Grand Line · tier: SS · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_TRIPULACOES`
+## CAC-TRP-escuna-dos-zodiacos — Escuna dos Doze Cadeiras da Mesa Curta
+`capitão: Doze Cadeiras da Mesa Curta · navio: Estrela de Doze Pontas · mar: Grand Line · tier: SS · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_TRIPULACOES`
 **Navio:** Estrela de Doze Pontas
 **Bandeira:** Pano claro com pequena estrela cinza sem letras
 **Tripulação:** Veteranos disciplinares, médicos de campo e navegadores exatos.
@@ -20,7 +20,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** hunterxhunter.fandom.com/wiki/Zodiacs
 
 ## CAC-TRP-barco-da-trupe — Barco da Aranha
-`capitão: Chrollo Lucilfer · navio: Pata Negra · mar: West Blue · tier: SS · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_TRIPULACOES`
+`capitão: Tomás Alvim · navio: Pata Negra · mar: West Blue · tier: SS · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_TRIPULACOES`
 **Navio:** Pata Negra
 **Bandeira:** Pano preto simples com oito traços brancos curtos
 **Tripulação:** Membros independentes que entram e saem de portos sem registro.
@@ -36,7 +36,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** hunterxhunter.fandom.com/wiki/Yorknew_City
 
 ## CAC-TRP-patrulha-ngl — Patrulha Verde de NGL
-`capitão: Morel Mackernasey · navio: Folha Calma · mar: Grand Line · tier: S · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_TRIPULACOES`
+`capitão: Valmir Cardoso · navio: Folha Calma · mar: Grand Line · tier: S · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_TRIPULACOES`
 **Navio:** Folha Calma
 **Bandeira:** Pano verde-oliva com folha clara simples
 **Tripulação:** Caçadores cautelosos, guias de floresta e médicos sem motor barulhento.

@@ -3,8 +3,8 @@
 Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradição marítima.
 
 
-## DOJ-BST-hollow-pescador-cais — Hollow Pescador do Cais
-`mar: East Blue · bioma: costeira · tier: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
+## DOJ-BST-hollow-pescador-cais — Vulto de Isca do Trapiche
+`original: sim · mar: East Blue · bioma: costeira · tier: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
 **Rumor:** Gente do píer jura que um vulto de trapo podre imita voz de marujo perdido para chamar bote na neblina.
 **Lore confirmada:** Espírito faminto que ronda trapiche molhado atrás de quem baixa a guarda no turno da noite.
 **Ecologia:** Aparece na garoa rasa perto dos cais velhos e do lado pobre das docas de madeira.
@@ -14,8 +14,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Corpo alto de pano podre com ossos de baleia presos no rosto e anzóis enferrujados nos dedos, agachado junto a um remo partido para escala.
 **Fonte:** criação do jogo
 
-## DOJ-BST-menos-grande-neblina — Menos Grande da Neblina
-`mar: Grand Line · bioma: oceano · tier: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
+## DOJ-BST-menos-grande-neblina — Colosso de Velório da Barra
+`original: sim · mar: Grand Line · bioma: oceano · tier: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
 **Rumor:** Um vulto da altura de mastro atravessa o nevoeiro pesado arrastando correntes e velas apagadas.
 **Lore confirmada:** Aglomeração gigante de espíritos perdidos costurados sob manto de rede encharcada.
 **Ecologia:** Só dá as caras em estreitos fechados de névoa grossa ou dunas fundas fora da rota.
@@ -25,8 +25,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Colosso de redes pretas encharcadas e velas frias com cara de gesso trincado subindo acima da neblina perto de um bote para escala.
 **Fonte:** criação do jogo
 
-## DOJ-BST-adjuchas-pantera — Adjuchas Pantera
-`mar: Novo Mundo · bioma: deserto · tier: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
+## DOJ-BST-adjuchas-pantera — Gato-de-Sal das Dunas
+`original: sim · mar: Novo Mundo · bioma: deserto · tier: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
 **Rumor:** Um felino magro cruza as dunas tão rápido que o rastro só cai na areia depois que ele já sumiu.
 **Lore confirmada:** Caçador de sangue frio que segura astúcia inteira mesmo depois de virar bicho de deserto.
 **Ecologia:** Ronda o limite seco ao redor do Palácio Branco de Las Noches.
@@ -36,8 +36,8 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Felino largo de patas chatas e crina de ossos de costela cor de marfim, encolhido na duna perto de um sabre cravado para escala.
 **Fonte:** criação do jogo
 
-## DOJ-BST-vasto-lorde-espirito — Soberano Vasto Lorde
-`mar: Novo Mundo · bioma: deserto · tier: SSS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
+## DOJ-BST-vasto-lorde-espirito — Rei-Seco do Vento Morto
+`original: sim · mar: Novo Mundo · bioma: deserto · tier: SSS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
 **Rumor:** Tropeiros falam de uma figura alta que deixa a duna inteira muda antes mesmo de cruzar o cume.
 **Lore confirmada:** Espírito no topo da podridão, raro de ver e com peso de presença que dobra o joelho de novato.
 **Ecologia:** Fica nas depressões mais secas, bem longe das rondas normais de patrulha.

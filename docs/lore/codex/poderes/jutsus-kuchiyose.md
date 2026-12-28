@@ -21,11 +21,11 @@
 **Descrição:** Invoca a serpente colossal mais veloz da Caverna Ryūchi.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":108,"id":"JT-0109","name":"Kuchiyose: Manda","category":"Kuchiyose","rank":"S","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0110 — Kuchiyose: Enma
+## JT-0110 — Kuchiyose: Katana Boca-de-Fornalha
 `categoria: Kuchiyose · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto chakra e aliança de confiança com Konoha.
 **Descrição:** Rei Macaco que se transforma no Bastão Adamantino indestrutível.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":109,"id":"JT-0110","name":"Kuchiyose: Enma","category":"Kuchiyose","rank":"S","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"Só atende invocadores honrados.","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":109,"id":"JT-0110","name":"Kuchiyose: Katana Boca-de-Fornalha","category":"Kuchiyose","rank":"S","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"Só atende invocadores honrados.","desc":"§Descrição"} -->
 
 ## JT-0111 — Kuchiyose: Rashōmon
 `categoria: Kuchiyose · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
@@ -37,7 +37,7 @@
 ## JT-0112 — Kuchiyose: Gedō Mazō
 `categoria: Kuchiyose · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Consome energia de invocadores não preparados.
-**Descrição:** Casca vazia do Dez-Caudas usada para selar e armazenar Bestas com Cauda.
+**Descrição:** Helena Padilha vazia do Dez-Caudas usada para selar e armazenar Bestas com Cauda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":111,"id":"JT-0112","name":"Kuchiyose: Gedō Mazō","category":"Kuchiyose","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Exige Rinnegan e força vital imensa.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2982 — Invocação do Juramento (Chama)

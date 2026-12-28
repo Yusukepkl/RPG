@@ -6,7 +6,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 ## DOJ-SUB-treze-divisoes-costa — Treze Divisões da Costa Murada
 `mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: A–SS · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Conselho de capitães reunido sob o comandante-geral dentro das muralhas de Seireitei.
-**Costumes:** Cumprimentar o pavilhão ao amanhecer, polir a Asauchi antes do jantar e registrar cada patrulha marítima em tinta preta.
+**Costumes:** Cumprimentar o pavilhão ao amanhecer, polir a Lâmina Branca de Novato antes do jantar e registrar cada patrulha marítima em tinta preta.
 **Crenças:** Fé de que a disciplina da lâmina mantém o oceano seguro para vivos e almas errantes.
 **Tribos e grupos:** Capitães veteranos, tenentes, esquadrões de cura, vigias de portão e forjadores de lâmina.
 **Cidades e portos:** Seireitei (Ilha da Muralha), Baía da Quarta Enfermaria e Cemitério de Sokkyoku.
@@ -15,7 +15,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Roupas:** Quimono preto amplo com faixa branca, sandálias de palha e haori branco para capitães.
 **Idioma e gírias:** Tom calmo e cerimonioso; 'espada seca' aponta guerreiro sem vínculo real com o espírito da lâmina.
 **Conflitos:** Disputas entre divisões agressivas e pacificadoras, além da ameaça antiga de desertores.
-**Fonte:** bleach.fandom.com/wiki/Gotei_13
+**Fonte:** bleach.fandom.com/wiki/Treze Lanternas da Muralha_13
 
 ## DOJ-SUB-distrito-pobre-rukongai — Distritos Populares de Rukongai
 `mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Distritos Populares de Rukongai · tier: E–C · coleção: DOJOS_SUBCULTURAS`
@@ -59,8 +59,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Conflitos contínuos pela sucessão das dunas e emboscadas contra patrulhas costeiras.
 **Fonte:** bleach.fandom.com/wiki/Hueco_Mundo
 
-## DOJ-SUB-fullbringers-porto — Irmandades Fullbringers dos Portos
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Fullbringers dos Portos · tier: D–A · coleção: DOJOS_SUBCULTURAS`
+## DOJ-SUB-fullbringers-porto — Irmandades Oficina dos Pertences Velhos dos Portos
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Oficina dos Pertences Velhos dos Portos · tier: D–A · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Pequenos círculos fechados em sótãos e oficinas perto de cais velhos.
 **Costumes:** Guardar com cuidado o objeto afetivo mais antigo, conversar só com gente testada e evitar registro oficial.
 **Crenças:** Apego real às memórias guardadas em cada anel, colar, ferramenta ou caderno de família.
@@ -87,8 +87,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Tensão entre manter tradições rígidas ou flexibilizar regras em tempos de crise.
 **Fonte:** bleach.fandom.com/wiki/Four_Noble_Houses
 
-## DOJ-SUB-divisao-zero-alta — Guarda Real da Lagoa Alta
-`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Guarda Real da Lagoa Alta · tier: SS–SSS · coleção: DOJOS_SUBCULTURAS`
+## DOJ-SUB-divisao-zero-alta — Zeladores da Forja de Cima
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Zeladores da Forja de Cima · tier: SS–SSS · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Cinco guardiões excêntricos que raramente descem ao mar comum.
 **Costumes:** Cuidar de lagos termais, forjar lâminas puras em silêncio e recusar visitas sem autorização rara.
 **Crenças:** Certeza absoluta de que preservar a raiz das lâminas vale mais que disputas entre portos.

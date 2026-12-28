@@ -94,7 +94,7 @@
 **Tipo:** arma
 **Sistema:** mana
 **Origem:** Torre do Trevo Rachado
-**Quem usa:** Portadores raros como Asta.
+**Quem usa:** Portadores raros como Cadu Rebite.
 **Feito por:** Forja antiga esquecida
 **Efeito:** Lâmina pesada e áspera usada em Anti-Magia para cortar feitiços ativos de mana.
 **Custo e limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; pesa demais para mãos comuns.
@@ -115,8 +115,8 @@
 **Aparência:** Cabo comprido de madeira polida escura com feixe firme de cerdas claras presas por aro metálico.
 **Fonte:** blackclover.fandom.com/wiki/Magic_Broom
 
-## GRI-ITM-04 — Broche de Esquadrão em Latão
-`tipo: comum · sistema: mana · rank: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+## GRI-ITM-04 — Fivela de Companhia do Porto
+`original: sim · tipo: comum · sistema: mana · rank: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
 **Tipo:** comum
 **Sistema:** mana
 **Origem:** Capital do Trevo Dourado
@@ -198,7 +198,7 @@
 **Tipo:** ferramenta
 **Sistema:** mana
 **Origem:** Baía do Forno Doce
-**Quem usa:** Zora e aprendizes.
+**Quem usa:** Jairo Ratoeira e aprendizes.
 **Feito por:** Mercadores de Copas
 **Efeito:** Permite desenhar armadilhas simples em pisos secos de madeira ou pedra.
 **Custo e limite:** Dissolve na primeira chuva ou balde de água salgada.

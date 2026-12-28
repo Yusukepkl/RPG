@@ -7,11 +7,13 @@
     },
     "CAN-ENEL": {
       "nome": "Teobaldo Cordeiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Enel"
     },
     "CAN-JINBE": {
       "nome": "Damião Sarmento",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jinbe"
     },
     "CAN-BARTHOLOMEW-KUMA": {
       "nome": "Hermínio Galvão",
@@ -25,7 +27,8 @@
       "nome": "Cássio Ventura",
       "trocar": [
         "Eustass"
-      ]
+      ],
+      "antigo": "Eustass Kid"
     },
     "CAN-MARCO": {
       "nome": "Gilmar Nogueira",
@@ -39,7 +42,8 @@
       "nome": "Aníbal Fagundes",
       "trocar": [
         "Garp"
-      ]
+      ],
+      "antigo": "Monkey D. Garp"
     },
     "CAN-SHANKS": {
       "nome": "Rafael Monteiro",
@@ -54,7 +58,8 @@
       "trocar": [
         "Roronoa",
         "Zoro"
-      ]
+      ],
+      "antigo": "Roronoa Zoro"
     },
     "CAN-NAMI": {
       "nome": "Lúcia Ribeiro",
@@ -62,7 +67,8 @@
     },
     "CAN-USOPP": {
       "nome": "Bartolomeu Teles",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Usopp"
     },
     "CAN-SANJI": {
       "nome": "Gael Resende",
@@ -72,31 +78,37 @@
       "nome": "Guto Esteves",
       "trocar": [
         "Chopper"
-      ]
+      ],
+      "antigo": "Tony Tony Chopper"
     },
     "CAN-NICO-ROBIN": {
       "nome": "Amália Silveira",
       "trocar": [
         "Robin"
-      ]
+      ],
+      "antigo": "Nico Robin"
     },
     "CAN-FRANKY": {
       "nome": "Breno Cavalcante",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Franky"
     },
     "CAN-BROOK": {
       "nome": "Valério Figueiredo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Brook"
     },
     "COR-CAN-sabo": {
       "nome": "Leandro Fonseca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sabo"
     },
     "COR-CAN-portgas-d-ace": {
       "nome": "Tiago Neves",
       "trocar": [
         "Portgas"
-      ]
+      ],
+      "antigo": "Portgas D. Ace"
     },
     "COR-CAN-boa-hancock": {
       "nome": "Isadora Macedo",
@@ -106,17 +118,20 @@
       "nome": "Emanuel Borges",
       "trocar": [
         "Rayleigh"
-      ]
+      ],
+      "antigo": "Silvers Rayleigh"
     },
     "COR-CAN-yamato": {
       "nome": "Akemi Takemura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yamato"
     },
     "COR-CAN-katakuri": {
       "nome": "Rodolfo Viana",
       "trocar": [
         "Katakuri"
-      ]
+      ],
+      "antigo": "Charlotte Katakuri"
     },
     "COR-CAN-charlotte-linlin": {
       "nome": "Hortênsia Viana",
@@ -131,43 +146,50 @@
       "trocar": [
         "Marshall",
         "Teach"
-      ]
+      ],
+      "antigo": "Marshall D. Teach"
     },
     "COR-CAN-kuzan-aokiji": {
       "nome": "Ernesto Coelho",
       "trocar": [
         "Kuzan"
-      ]
+      ],
+      "antigo": "Kuzan (Aokiji)"
     },
     "COR-CAN-borsalino-kizaru": {
       "nome": "Silvio Marinho",
       "trocar": [
         "Borsalino"
-      ]
+      ],
+      "antigo": "Borsalino (Kizaru)"
     },
     "COR-CAN-sakazuki-akainu": {
       "nome": "Heitor Drumond",
       "trocar": [
         "Sakazuki"
-      ]
+      ],
+      "antigo": "Sakazuki (Akainu)"
     },
     "COR-CAN-fujitora-issho": {
       "nome": "Joaquim Rangel",
       "trocar": [
         "Fujitora",
         "Issho"
-      ]
+      ],
+      "antigo": "Fujitora (Issho)"
     },
     "COR-CAN-koby": {
       "nome": "Danilo Cunha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Koby"
     },
     "COR-CAN-vivi-nefertari": {
       "nome": "Samira Haddad",
       "trocar": [
         "Nefertari",
         "Vivi"
-      ]
+      ],
+      "antigo": "Nefertari Vivi"
     },
     "COR-CAN-doflamingo": {
       "nome": "Maurício Leal",
@@ -175,95 +197,110 @@
     },
     "COR-CAN-perona": {
       "nome": "Júlia Pinheiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Perona"
     },
     "COR-CAN-carrot": {
       "nome": "Clarice Nobre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Carrot"
     },
     "CAN-IKKAKU-MADARAME": {
       "nome": "Kengo Shirai",
       "trocar": [
         "Ikkaku",
         "Madarame"
-      ]
+      ],
+      "antigo": "Ikkaku Madarame"
     },
     "CAN-URYU-ISHIDA": {
       "nome": "Makoto Sano",
       "trocar": [
         "Uryu"
-      ]
+      ],
+      "antigo": "Uryu Ishida"
     },
     "CAN-ORIHIME-INOUE": {
       "nome": "Saki Murata",
       "trocar": [
         "Orihime"
-      ]
+      ],
+      "antigo": "Orihime Inoue"
     },
     "CAN-RENJI-ABARAI": {
       "nome": "Riku Narita",
       "trocar": [
         "Abarai"
-      ]
+      ],
+      "antigo": "Renji Abarai"
     },
     "CAN-TOSHIRO-HITSUGAYA": {
       "nome": "Renya Komatsu",
       "trocar": [
         "Toshiro",
         "Hitsugaya"
-      ]
+      ],
+      "antigo": "Toshiro Hitsugaya"
     },
     "CAN-YORUICHI-SHIHOIN": {
       "nome": "Reika Mochizuki",
       "trocar": [
         "Yoruichi",
         "Shihoin"
-      ]
+      ],
+      "antigo": "Yoruichi Shihoin"
     },
     "CAN-BYAKUYA-KUCHIKI": {
       "nome": "Masaki Fujii",
       "trocar": [
         "Byakuya"
-      ]
+      ],
+      "antigo": "Byakuya Kuchiki"
     },
     "CAN-KENPACHI-ZARAKI": {
       "nome": "Raizo Hori",
       "trocar": [
         "Kenpachi",
         "Zaraki"
-      ]
+      ],
+      "antigo": "Kenpachi Zaraki"
     },
     "CAN-KISUKE-URAHARA": {
       "nome": "Yoichi Kanno",
       "trocar": [
         "Kisuke"
-      ]
+      ],
+      "antigo": "Kisuke Urahara"
     },
     "CAN-ICHIGO-KUROSAKI": {
       "nome": "Hayato Iwata",
       "trocar": [
         "Ichigo",
         "Kurosaki"
-      ]
+      ],
+      "antigo": "Ichigo Kurosaki"
     },
     "CAN-SOSUKE-AIZEN": {
       "nome": "Sadao Ueda",
       "trocar": [
         "Sosuke"
-      ]
+      ],
+      "antigo": "Sosuke Aizen"
     },
     "DOJ-CAN-genryusai-yamamoto": {
       "nome": "Bunzo Okamoto",
       "trocar": [
         "Genryusai"
-      ]
+      ],
+      "antigo": "Genryusai Yamamoto"
     },
     "DOJ-CAN-shunsui-kyoraku": {
       "nome": "Kotaro Maeda",
       "trocar": [
         "Shunsui",
         "Kyoraku"
-      ]
+      ],
+      "antigo": "Shunsui Kyoraku"
     }
   }
 }

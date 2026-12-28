@@ -1,7 +1,7 @@
 [
   {
     "id": "CAC-CAN-illumi-zoldyck",
-    "nome": "Illumi Zoldyck",
+    "nome": "Álvaro Vasques",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem alto e esguio de pele muito clara, cabelos pretos longos e lisos até a cintura, olhos escuros vazios e roupa justa escura com botões dourados redondos e pequenas agulhas no peito. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "CAC-CAN-zeno-zoldyck",
-    "nome": "Zeno Zoldyck",
+    "nome": "Osvaldo Vasques",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Senhor baixo e ágil de pele clara, cabeça branca raspada no alto com cabelos ralos compridos atrás, bigode branco caído fino, olhos estreitos vivos e quimono simples de gola alta bordado discretamente. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "CAC-CAN-kalluto-zoldyck",
-    "nome": "Kalluto Zoldyck",
+    "nome": "Luan Vasques",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Jovem de pele muito clara e postura formal, cabelos pretos lisos curtos com franja reta, olhos escuros atentos e quimono escuro decorado com motivos leves segurando pequeno leque claro dobrável. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "CAC-CAN-machi-komacine",
-    "nome": "Machi Komacine",
+    "nome": "Olívia Dantas",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Mulher ágil de pele clara e feições firmes, cabelos rosados presos em rabo alto com mechas frontais, olhos claros frios, blusa escura justa de mangas compridas e faixa branca fina na cintura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "CAC-CAN-nobunaga-hazama",
-    "nome": "Nobunaga Hazama",
+    "nome": "Sérgio Faria",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem magro de pele clara e postura relaxada, cabelos pretos compridos presos em coque alto desalinhado, barba rala curta, quimono escuro largo gasto e katana simples presa na faixa. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "CAC-CAN-phinks-magcub",
-    "nome": "Phinks Magcub",
+    "nome": "Rogério Campos",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem alto e musculoso de pele clara, cabelos loiros curtos penteados para trás, expressão carrancuda direta e agasalho esportivo escuro aberto sobre camisa clara simples de punhos firmes. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "CAC-CAN-uvogin",
-    "nome": "Uvogin",
+    "nome": "Breno Galhardo",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem gigantesco e muito musculoso de pele bronzeada, cabelos escuros grossos arrepiados para cima, rosto angular de sorriso largo, vestes rústicas sem mangas com pele clara sobre os ombros largos. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "CAC-CAN-shalnark",
-    "nome": "Shalnark",
+    "nome": "Válber Pimentel",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Rapaz de estatura média e pele clara, cabelos loiros curtos bem repartidos com sorriso tranquilo, camisa clara simples sobre calças práticas escuras e pequeno dispositivo antigo preso à cintura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "CAC-CAN-pakunoda",
-    "nome": "Pakunoda",
+    "nome": "Helena Moura",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Mulher alta e serena de pele clara, cabelos loiros lisos cortados na altura dos ombros, nariz fino marcado, casaco elegante escuro aberto com gola alta e olhar atento calmo. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "CAC-CAN-knuckle-bine",
-    "nome": "Knuckle Bine",
+    "nome": "Jonas Azevedo",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem forte e expressivo de pele bronzeada, cabelo escuro armado em topete comprido, casaco branco aberto sobre calças escuras largas e postura relaxada pronta para correr. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "CAC-CAN-shoot-mcmahon",
-    "nome": "Shoot McMahon",
+    "nome": "Nícolas Paixão",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem magro de pele clara e postura reservada, cabelos azul-escuros bagunçados caindo sobre um dos olhos, túnica clara de viagem com mangas largas e olhar atento sobressaltado. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "CAC-CAN-morel-mackernasey",
-    "nome": "Morel Mackernasey",
+    "nome": "Valmir Cardoso",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem alto e largo de pele bronzeada, cabelos brancos compridos presos atrás, óculos escuros redondos pequenos, camisa aberta escura e grande cachimbo apoiado com naturalidade no ombro. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "CAC-CAN-knov",
-    "nome": "Knov",
+    "nome": "Eduardo Noronha",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem alto e esguio de pele clara, cabelos escuros curtos bem alinhados, óculos finos retangulares, terno escuro impecável com gravata simples e postura sempre ereta. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "CAC-CAN-kite",
-    "nome": "Kite",
+    "nome": "Simão Veríssimo",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem muito alto e esguio de pele clara, cabelos brancos muito compridos soltos abaixo da cintura, boina cinza simples, camisa clara ajustada com faixa azul e olhos calmos firmes. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "CAC-CAN-meruem",
-    "nome": "Meruem",
+    "nome": "Azmar",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Figura esguia e atlética de pele esverdeada clara com placas escuras rígidas no rosto e tórax, formato de coroa natural na cabeça, cauda firme curva atrás e postura imóvel soberana. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "CAC-CAN-neferpitou",
-    "nome": "Neferpitou",
+    "nome": "Talin",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Figura ágil andrógina de pele muito clara, cabelos brancos cacheados curtos, orelhas felinas claras acima da testa, olhos grandes atentos e casaco escuro curto de mangas compridas. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "CAC-CAN-shaiapouf",
-    "nome": "Shaiapouf",
+    "nome": "Oriel",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem esbelto de pele clara, cabelos loiros ondulados na altura do queixo, antenas finas discretas, asas grandes claras parecidas com borboleta dobradas atrás e camisa social clara elegante. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "CAC-CAN-razor",
-    "nome": "Razor",
+    "nome": "Gilmar Brito",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem muito alto e musculoso de pele bronzeada, cabelo escuro curto bem aparado, cicatriz fina no rosto, camisa clara justa com listra lateral escura e olhar calmo firme. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",

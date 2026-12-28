@@ -15,10 +15,10 @@
 **Nota:** Couro grosso forrado de lona; aguenta corte e sal.
 <!-- dados: {"_col":"ITEM_BASES","_ord":2,"id":"IB-HAK-3","name":"Casaco de capitão reforçado","slot":"defesa","kind":"Casaco","system":"haki","axis":"RV","baseRank":"E","note":"§Nota"} -->
 
-## IB-HAK-4 — Log Pose de pulso
-`slot: acessorio · tipo: Instrumento · sistema: haki · eixo: IP · rank: D · coleção: ITEM_BASES`
+## IB-HAK-4 — Agulha de Maré
+`original: sim · slot: acessorio · tipo: Instrumento · sistema: haki · eixo: IP · rank: D · coleção: ITEM_BASES`
 **Nota:** Bússola de pulso com vidro grosso e agulha de latão que trava no campo magnético da próxima ilha.
-<!-- dados: {"_col":"ITEM_BASES","_ord":3,"id":"IB-HAK-4","name":"Log Pose de pulso","slot":"acessorio","kind":"Instrumento","system":"haki","axis":"IP","baseRank":"D","note":"§Nota"} -->
+<!-- dados: {"_col":"ITEM_BASES","_ord":3,"id":"IB-HAK-4","name":"Agulha de Maré","slot":"acessorio","kind":"Instrumento","system":"haki","axis":"IP","baseRank":"D","note":"§Nota"} -->
 
 ## IB-HAK-5 — Carne de porto defumada
 `slot: consumivel · tipo: Comida · sistema: haki · eixo: RV · rank: E · coleção: ITEM_BASES`
@@ -139,10 +139,10 @@
 **Nota:** Traje de viagem resistente, com bolsos escondidos.
 <!-- dados: {"_col":"ITEM_BASES","_ord":27,"id":"IB-NEN-3","name":"Roupa de caçador licenciado","slot":"defesa","kind":"Roupa","system":"nen","axis":"RV","baseRank":"D","note":"§Nota"} -->
 
-## IB-NEN-4 — Licença de caçador
-`slot: acessorio · tipo: Licença · sistema: nen · eixo: IP · rank: C · coleção: ITEM_BASES`
+## IB-NEN-4 — Salvo-Conduto de Guilda
+`original: sim · slot: acessorio · tipo: Licença · sistema: nen · eixo: IP · rank: C · coleção: ITEM_BASES`
 **Nota:** Chapa de osso prensado e latão com selo gravado que abre docas fechadas, arquivos e pregões restritos.
-<!-- dados: {"_col":"ITEM_BASES","_ord":28,"id":"IB-NEN-4","name":"Licença de caçador","slot":"acessorio","kind":"Licença","system":"nen","axis":"IP","baseRank":"C","note":"§Nota"} -->
+<!-- dados: {"_col":"ITEM_BASES","_ord":28,"id":"IB-NEN-4","name":"Salvo-Conduto de Guilda","slot":"acessorio","kind":"Licença","system":"nen","axis":"IP","baseRank":"C","note":"§Nota"} -->
 
 ## IB-NEN-5 — Ração de caçador
 `slot: consumivel · tipo: Comida · sistema: nen · eixo: RV · rank: E · coleção: ITEM_BASES`
@@ -285,10 +285,10 @@
 **Nota:** Capa escura com fibra que para lâmina e bala leve.
 <!-- dados: {"_col":"ITEM_BASES","_ord":57,"id":"IB-VIG-3","name":"Capa blindada","slot":"defesa","kind":"Capa","system":"arsenal_vigilante","axis":"RV","baseRank":"C","note":"§Nota"} -->
 
-## IB-VIG-4 — Cinto de utilidades
-`slot: acessorio · tipo: Cinto · sistema: arsenal_vigilante · eixo: IP · rank: D · coleção: ITEM_BASES`
+## IB-VIG-4 — Talabarte de Bolsos
+`original: sim · slot: acessorio · tipo: Cinto · sistema: arsenal_vigilante · eixo: IP · rank: D · coleção: ITEM_BASES`
 **Nota:** Talabarte de lona encerada e couro grosso com bolsos para gancho, cápsula de fumaça, cabo curto e chaves.
-<!-- dados: {"_col":"ITEM_BASES","_ord":58,"id":"IB-VIG-4","name":"Cinto de utilidades","slot":"acessorio","kind":"Cinto","system":"arsenal_vigilante","axis":"IP","baseRank":"D","note":"§Nota"} -->
+<!-- dados: {"_col":"ITEM_BASES","_ord":58,"id":"IB-VIG-4","name":"Talabarte de Bolsos","slot":"acessorio","kind":"Cinto","system":"arsenal_vigilante","axis":"IP","baseRank":"D","note":"§Nota"} -->
 
 ## IB-VIG-5 — Kit tático de primeiros socorros
 `slot: consumivel · tipo: Kit · sistema: arsenal_vigilante · eixo: RV · rank: D · coleção: ITEM_BASES`

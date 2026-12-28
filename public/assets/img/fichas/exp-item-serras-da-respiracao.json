@@ -1,7 +1,7 @@
 [
   {
     "id": "SER-ITM-01",
-    "nome": "Espada Nichirin Padrão",
+    "nome": "Lâmina de Areia de Meio-Dia",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
     "aparencia": "Katana limpa de lâmina escura polida, guarda oval simples metálica e cabo enrolado em cordão escuro trançado, inteira sobre pano cru dobrado limpo sob luz natural lateral, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "SER-ITM-07",
-    "nome": "Antídoto da Mansão Borboleta",
+    "nome": "Tônico Amargo da Estufa Alta",
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
     "aparencia": "Frasco pequeno de vidro claro fechado com rolha simples contendo líquido lilás translúcido, pousado sobre pano cru limpo de oficina sob luz lateral morna, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",

@@ -260,7 +260,7 @@ dado (`CATASTROPHE_TYPES`), não código fixo: dá para somar tipos depois.
 - Se o marco 15 estiver ativo no mesmo lugar e nos mesmos dias, o diretor adia a
   catástrofe alguns dias ou passa para a ilha vizinha. Os dois eventos nunca se
   misturam, e o jogador nunca toma o lugar do Luffy.
-- Luffy, Zoro e os outros entram na lista da Pior Geração pelos próprios marcos,
+- Luffy, Tobias Caldas e os outros entram na lista da Pior Geração pelos próprios marcos,
   não pelo arco do jogador.
 
 ---

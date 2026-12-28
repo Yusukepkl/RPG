@@ -82,7 +82,7 @@
 **Sistema:** ferro_negro
 **Origem:** Cabana da Forja Velha
 **Quem usa:** Guerreiros excepcionais.
-**Feito por:** Mestre Godot
+**Feito por:** Mestre Américo Bragança
 **Efeito:** Bloco colossal de aço temperado capaz de quebrar escudos grossos e afastar horrores.
 **Custo e limite:** Pesada demais para braços comuns; atrasa o passo em terreno mole.
 **Falsificação:** Réplica de ferro oco soa fina e entorta na primeira pancada.
@@ -95,7 +95,7 @@
 **Sistema:** ferro_negro
 **Origem:** Cabana da Forja Velha
 **Quem usa:** Batedores e caçadores.
-**Feito por:** Rickert
+**Feito por:** Simão Gouveia
 **Efeito:** Dispara virotes rápidos em sequência curta durante emboscadas.
 **Custo e limite:** Exige manutenção contra sal e mola reserva.
 **Falsificação:** Madeira mole racha sob tensão do arco.

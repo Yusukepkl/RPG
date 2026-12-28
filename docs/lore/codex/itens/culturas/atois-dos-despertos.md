@@ -76,10 +76,10 @@
 **Quem procura:** Eliane Lacerda, Miriam Porto e os líderes dos refúgios do Novo Mundo.
 **Descrição:** "Uma lanterna de madeira dura e osso com vidro verde grosso sem nenhuma peça de ferro. A chama lá dentro brilha firme e calma mesmo quando o vento assobia."
 
-## ATO-ITM-01 — Visor de Quartzo Rubi
-`tipo: arma · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
+## ATO-ITM-01 — Monóculo de Brasa Contida
+`original: sim · tipo: arma · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
 **Origem:** Mansão do Refúgio Alto
-**Artesão:** Forge e a bancada de solda da casa
+**Artesão:** Nélson Barreto e a bancada de solda da casa
 **Efeito:** Fecha e dosa o disparo óptico em uma fenda curta, deixando o tiro reto sem torrar o próprio convés.
 **Custo e limite:** Se o pino da tranca enche de sal ou folga na mola, o feixe escapa inteiro de uma vez.
 **Falsificação:** Lente de vidro tingido racha ou vira pó no primeiro sopro quente.
@@ -90,22 +90,22 @@
 ## ATO-ITM-02 — Capacete de Liga Isolante
 `tipo: reliquia · rank: S · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Asteroide Flutuante de Ferro · coleção: DESPERTOS_ITENS`
 **Origem:** Asteroide Flutuante de Ferro
-**Artesão:** Forjas de Magneto
+**Artesão:** Forjas de Salomão Peixoto
 **Efeito:** Impede invasão telepática comum e leitura direta de pensamentos.
 **Custo e limite:** Bloqueia também recados mentais aliados e pesa nos ombros.
 **Falsificação:** Metal comum sem liga dupla vibra diante de ondas mentais.
-**Quem quer:** Magneto.
+**Quem quer:** Salomão Peixoto.
 **Descrição curta:** Capacete arredondado metálico vinho e prata com abertura frontal curva simples.
-**Fonte:** x-men.fandom.com/wiki/Magneto%27s_Helmet
+**Fonte:** x-men.fandom.com/wiki/Salomão Peixoto%27s_Helmet
 
 ## ATO-ITM-03 — Espada Rúnica de Maré
 `tipo: arma · rank: S · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Ilha Muir (Laboratório) · coleção: DESPERTOS_ITENS`
 **Origem:** Ilha Muir (Laboratório)
-**Artesão:** Magia (Illyana)
+**Artesão:** Magia (Lívia Bicalho)
 **Efeito:** Lâmina curva forjada para cortar barreiras mágicas simples e proteger travessias.
 **Custo e limite:** Cobra concentração emocional firme e não fere matéria sem motivo.
 **Falsificação:** Cópia de ferro polido não mantém runa acesa no fio.
-**Quem quer:** Magia (Illyana).
+**Quem quer:** Magia (Lívia Bicalho).
 **Descrição curta:** Espada longa reta de guarda clara simples com pequenos sulcos riscados perto da base.
 **Fonte:** x-men.fandom.com/wiki/Soulsword
 
@@ -131,14 +131,14 @@
 **Descrição curta:** Óculos leves de aro amarelo estreito e lentes escuras redondas limpas.
 **Fonte:** adaptacao/atois-dos-despertos
 
-## ATO-ITM-06 — Seiva Medicinal de Krakoa
-`tipo: consumivel · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Krakoa (Atol Vivo) · coleção: DESPERTOS_ITENS`
+## ATO-ITM-06 — Resina Verde de Raiz-Alta
+`original: sim · tipo: consumivel · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Krakoa (Atol Vivo) · coleção: DESPERTOS_ITENS`
 **Origem:** Krakoa (Atol Vivo)
 **Artesão:** Ervanários e cuidadores da raiz alta
 **Efeito:** Baixa febre braba, estanca corte limpo e devolve cor a quem chegou moído de travessia longa.
 **Custo e limite:** Perde a força se ferver na chaleira ou levar salmoura pura.
 **Falsificação:** Seiva de árvore comum escurece logo, endurece na borda e fede a casca azeda.
-**Quem quer:** Conselho de Krakoa.
+**Quem quer:** Junta das Raízes Vivas.
 **Descrição curta:** Pote baixo de barro vidrado com rolha de cortiça e lacre de breu guardando resina espessa cor de musgo.
 **Fonte:** criação do jogo
 
@@ -160,14 +160,14 @@
 **Efeito:** Cartas flexíveis resistentes à umidade do mar ideais para treino de precisão.
 **Custo e limite:** Rasgam sob corte afiado de ferro.
 **Falsificação:** Papel barato dobra e absorve água no primeiro minuto.
-**Quem quer:** Gambit.
+**Quem quer:** Caetano Duarte.
 **Descrição curta:** Maço compacto de cartas lisas escuras presas por faixa estreita de pano.
-**Fonte:** x-men.fandom.com/wiki/Gambit
+**Fonte:** x-men.fandom.com/wiki/Caetano Duarte
 
 ## ATO-ITM-09 — Detector de Ferro de Bolso
 `tipo: peca_navio · rank: B · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Ilha Muir (Laboratório) · coleção: DESPERTOS_ITENS`
 **Origem:** Ilha Muir (Laboratório)
-**Artesão:** Forge e técnicos
+**Artesão:** Nélson Barreto e técnicos
 **Efeito:** Bússola dupla que alerta quando campo magnético altera o rumo do casco.
 **Custo e limite:** Não indica posição de inimigo sem metal.
 **Falsificação:** Bússola comum gira cega perto do atol magnético.
@@ -215,7 +215,7 @@
 **Efeito:** Repele goteira fria e esconde brilho de roupa clara na ronda noturna.
 **Custo e limite:** Pesado quando molhado em tempestade forte.
 **Falsificação:** Lona fina nova rasga em pedra pontuda.
-**Quem quer:** Comunidade Morlock.
+**Quem quer:** Povo das Galerias Baixas.
 **Descrição curta:** Capa longa cinzenta escura com capuz largo e remendos simples limpos.
 **Fonte:** adaptacao/atois-dos-despertos
 
@@ -255,18 +255,18 @@
 ## ATO-ITM-17 — Lente de Ampliação Telepática
 `tipo: reliquia · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
 **Origem:** Mansão do Refúgio Alto
-**Artesão:** Forge
+**Artesão:** Nélson Barreto
 **Efeito:** Aumenta alcance de mensagens mentais em áreas calmas sobre o mar aberto.
 **Custo e limite:** Não substitui treino mental e cansa se usada por horas.
 **Falsificação:** Cópia de latão simples não ressoa com o usuário.
-**Quem quer:** Charles Xavier.
+**Quem quer:** Afonso Medeiros.
 **Descrição curta:** Arco fino metálico com placa lisa clara no centro e fiação discreta.
 **Fonte:** x-men.fandom.com/wiki/Cerebro
 
 ## ATO-ITM-18 — Tônico de Repouso Pós-Despertar
 `tipo: consumivel · rank: C · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Ilha Muir (Laboratório) · coleção: DESPERTOS_ITENS`
 **Origem:** Ilha Muir (Laboratório)
-**Artesão:** Moira MacTaggert
+**Artesão:** Mônica Couto
 **Efeito:** Diminui tremores e enxaqueca depois de esforço intenso com o dom biológico.
 **Custo e limite:** Causa sono pesado por horas exigindo local seguro.
 **Falsificação:** Líquido falso tem gosto doce enjoativo e nenhum efeito.

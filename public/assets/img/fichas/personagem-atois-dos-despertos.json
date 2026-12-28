@@ -9,7 +9,7 @@
   },
   {
     "id": "kitty-pryde",
-    "nome": "Kitty Pryde",
+    "nome": "Catarina Prado",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Adolescente esguia de pele clara, olhos castanhos vivos e cabelo castanho comprido preso num rabo-de-cavalo alto com pequena franja solta. Veste jaqueta clara prática de mangas dobradas sobre calça escura, apoiando a palma contra uma parede grossa de madeira onde a ponta dos dedos parece atravessar de leve. Ao fundo, o corredor iluminado de uma casa costeira simples.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "ciclope",
-    "nome": "Ciclope (Scott Summers)",
+    "nome": "Arnaldo Bastos",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem jovem alto e atlético de pele clara, cabelo castanho curto bem cortado e postura reta de quem lidera em campo. Veste jaqueta escura simples de couro sobre camisa azul e usa um visor retangular fino dourado cobrindo os olhos inteiros, tocando a lateral dele com dois dedos. Ao fundo, um pátio aberto de pedra sob céu limpo.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "noturno",
-    "nome": "Noturno (Kurt Wagner)",
+    "nome": "Benito Salgado",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem jovem ágil de pele azul profunda aveludada, olhos amarelos luminosos, orelhas pontudas, mãos e pés de três dedos e cauda fina comprida terminando em ponta triangular. Veste traje escuro leve com gola vermelha simples, apoiado num pé sobre um caixote enquanto faz pequena reverência sorrindo. Ao fundo, um telhado alto de pedra ao entardecer.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "colossus",
-    "nome": "Colossus",
+    "nome": "Olegário Bicalho",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem muito alto e extremamente musculoso com corpo inteiro revestido de metal cinza-prateado articulado em faixas suaves, olhos claros gentis e cabelo preto muito curto quadrado. Veste camisa clara sem mangas rasgada nos ombros e calça escura simples, fechando as mãos enormes com cuidado para não amassar um caderno pequeno. Ao fundo, um jardim calmo de escola com árvores verdes.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "gambit",
-    "nome": "Gambit",
+    "nome": "Caetano Duarte",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem jovem alto e esguio de pele clara, cabelo castanho bagunçado até o pescoço, barba fina rala e olhos avermelhados em sorriso confiante. Veste casaco comprido marrom de couro aberto sobre traje escuro e luvas sem dedos, fazendo uma carta de baralho brilhar com leve aura rosada girar entre os dedos. Ao fundo, uma doca movimentada ao cair da tarde.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "tempestade",
-    "nome": "Tempestade (Ororo)",
+    "nome": "Iara Fontes",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher alta e altiva de pele negra escura, olhos claros serenos e longos cabelos brancos esvoaçantes na brisa. Veste traje escuro simples com capa longa presa nos ombros e pequenos braceletes dourados lisos, erguendo o rosto para nuvens carregadas enquanto o vento agita seu manto. Ao fundo, um penhasco aberto diante do oceano azul profundo antes da chuva.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "logan",
-    "nome": "Logan (Wolverine)",
+    "nome": "Bento Arruda",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem baixo e muito atarracado de pele bronzeada clara, ombros imensos, cabelo preto despenteado em pontas laterais altas, costeletas espessas e olhar endurecido. Veste camisa xadrez gasta sob jaqueta marrom pesada de couro e fecha os punhos onde três pequenas lâminas de aço despontam curtas entre os nós dos dedos. Ao fundo, o balcão de uma taverna rústica de madeira.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "charles-xavier",
-    "nome": "Charles Xavier",
+    "nome": "Afonso Medeiros",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem de meia-idade de porte sereno e pele clara, cabeça inteiramente careca, rosto limpo e olhar muito atento e acolhedor. Veste terno escuro simples com colete e gravata discreta, sentado em cadeira de rodas metálica de encosto baixo com as mãos apoiadas nos braços da cadeira. Ao fundo, um escritório espaçoso cheio de estantes de livros e janela ensolarada.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "magneto",
-    "nome": "Magneto",
+    "nome": "Salomão Peixoto",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem idoso alto e firme de pele clara, cabelos prateados curtos penteados para trás e sobrancelhas grossas marcando olhar determinado. Veste armadura vermelha e roxa de placas lisas com capa longa presa nos ombros e luvas escuras, erguendo a palma aberta fazendo pequenas moedas e pregos flutuarem no ar. Ao fundo, um atol de aço curvo acima da água cinzenta.",

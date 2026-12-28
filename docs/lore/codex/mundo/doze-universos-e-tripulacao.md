@@ -582,7 +582,7 @@ das wikis. Para conferir detalhes, consulte:
 - Berserk Wiki: [Cerimônia de sacrifício](https://berserk.fandom.com/wiki/Sacrificial_Ceremony), [Armadura Berserker](https://berserk.fandom.com/wiki/Berserker_Armor)
 - Fullmetal Alchemist Wiki: [Alquimia](https://fma.fandom.com/wiki/Alchemy)
 - X-Men Wiki e Marvel Database: [Mutantes](https://x-men.fandom.com/wiki/Mutants), [Mutante (Wikipedia)](https://en.wikipedia.org/wiki/Mutant_(Marvel_Comics))
-- DC Database: [John Constantine](https://dc.fandom.com/wiki/John_Constantine), [Batman (Wikipedia: cinto de utilidades)](https://en.wikipedia.org/wiki/Batman%27s_utility_belt)
+- DC Database: [Mílton Saraiva](https://dc.fandom.com/wiki/John_Constantine), [Ricardo Montenegro (Wikipedia: cinto de utilidades)](https://en.wikipedia.org/wiki/Ricardo Montenegro%27s_utility_belt)
 
 Consultado em 2026-12-20. As obras pertencem a seus autores e editoras; o jogo usa
 apenas conceitos gerais como homenagem, com nomes e textos próprios para o que é
