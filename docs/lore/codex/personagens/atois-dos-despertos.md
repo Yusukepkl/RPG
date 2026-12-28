@@ -505,12 +505,12 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Irmandade de Magneto
 **Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
-**Voz:** Tom firme e emotivo carregando o peso de reconstruir Genosha sem repetir erros antigos.
-**Gesto:** Fecha a mão fazendo pequenas limalhas metálicas girarem calmas acima dos dedos.
-**Objetivo:** Defender a independência do porto partido evitando guerras desnecessárias.
-**Laços:** Magneto (pai distante) e Havok.
-**Aparência:** Mulher alta de pele clara, cabelos verde-esmeralda longos ondulados, traje escuro prático com manto verde longo e luvas simples sob brisa salgada.
-**Fonte:** x-men.fandom.com/wiki/Polaris
+**Voz:** Fala firme e direta, um pouco tensa, de quem carrega o cais quebrado nas costas sem querer repetir a teimosia do pai.
+**Gesto:** Fecha a palma sobre um punhado de cavilhas soltas e faz todas rodarem num anel calmo acima do punho.
+**Objetivo:** Segurar Genosha (Porto Partido) de pé por conta própria sem arrastar a doca pra guerra de frota.
+**Laços:** Magneto (pai distante) e Havok (Alex Summers).
+**Aparência:** Mulher alta de pele morena, cabelos pretos cacheados presos num lenço azul-petróleo, olhos castanhos atentos, casaco comprido cor de ferrugem com botões de latão sobre blusa preta e luvas de couro cru no trapiche salgado.
+**Fonte:** criação do jogo
 
 ## ATO-CAN-havok-alex — Havok (Alex Summers)
 `mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
@@ -518,12 +518,12 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Escola de Xavier
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
-**Voz:** Voz franca e algo inquieta tentando viver além da sombra do irmão mais velho.
-**Gesto:** Mantém os braços abertos para conter calor claro saindo do centro do peito.
-**Objetivo:** Equilibrar paz e força firme na defesa de ilhas pequenas.
-**Laços:** Ciclope (irmão) e Polaris.
-**Aparência:** Homem atlético de pele clara, cabelos loiros curtos bagunçados, casaco preto fechado com pequeno círculo branco claro no centro do peito e calça escura de viagem.
-**Fonte:** x-men.fandom.com/wiki/Havok
+**Voz:** Fala aberta e meio inquieta de quem ainda briga pra ser visto pelo próprio serviço, não pelo nome do irmão.
+**Gesto:** Afasta os antebraços do tronco pra segurar o calor que sobe entre as costelas antes de responder.
+**Objetivo:** Medir força e diálogo pra defender as ilhas pequenas sem acender incêndio à toa nos cais vizinhos.
+**Laços:** Ciclope (Scott Summers), que é seu irmão mais velho, e Polaris (Lorna Dane).
+**Aparência:** Homem magro e firme de pele clara queimada de sol, cabelo castanho liso cortado curto, jaqueta de lona cinza-escura com fivela redonda de cobre no peito, calça marrom de serviço e botinas gastas de cais.
+**Fonte:** criação do jogo
 
 ## ATO-CAN-forge — Forge
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
@@ -531,12 +531,12 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Escola de Xavier
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
-**Voz:** Fala prática de artesão que entende mecanismos num olhar rápido.
-**Gesto:** Passa um pano limpo na lente de vidro antes de apertar o parafuso lateral.
-**Objetivo:** Criar ferramentas úteis e sensores seguros para que ninguém seja surpreendido.
-**Laços:** Tempestade e Charles Xavier.
-**Aparência:** Homem maduro de pele morena avermelhada, cabelos pretos longos presos em rabo com faixa vermelha, bigode fino, colete de oficina azul-amarelo e mão mecânica escura limpa.
-**Fonte:** x-men.fandom.com/wiki/Forge
+**Voz:** Voz curta e prática de torneiro de estaleiro que desmonta um relógio no olho antes de terminar o café.
+**Gesto:** Limpa uma lente grossa de vidro na barra da camisa e aperta o pino lateral da peça sem parar de falar.
+**Objetivo:** Montar lunetas, sinos e travas simples pros vigias do abrigo nunca levarem susto na neblina.
+**Laços:** Tempestade (Ororo) e Charles Xavier.
+**Aparência:** Homem maduro de pele negra, cabelo curto grisalho com entradas, óculos de soldador pendurados no pescoço, avental grosso de couro marrom cheio de chaves sobre camisa verde-clara de manga dobrada e braçadeira de madeira com engrenagens na mão esquerda.
+**Fonte:** criação do jogo
 
 ## ATO-CAN-toad-mortimer — Toad (Mortimer Toynbee)
 `mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: canônico · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
@@ -544,12 +544,12 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Comunidade Morlock
 **Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
-**Voz:** Voz baixa e desconfiada que amolece rápido quando alguém trata seu povo com respeito.
-**Gesto:** Agacha-se rápido perto do barranco apoiando as mãos nos joelhos para pular.
-**Objetivo:** Garantir rotas secas e alimento simples para os moradores sob o cais.
-**Laços:** Irmandade de Magneto e Morlocks.
-**Aparência:** Homem baixo e magro de pele esverdeada clara e olhos atentos, cabelos escuros despenteados, jaqueta cinza larga remendada e botas altas de canal.
-**Fonte:** x-men.fandom.com/wiki/Toad
+**Voz:** Voz baixa e arisca que abaixa a guarda depressa assim que vê alguém tratar o pessoal dos canais sem nojo.
+**Gesto:** Agacha nos calcanhares na borda da laje úmida, apoia os dedos no chão e mede o próximo salto pro vão seco.
+**Objetivo:** Achar galeria enxuta e comida fresca pra segurar os moradores de Túneis Morlock do Cais durante a maré cheia.
+**Laços:** Irmandade de Magneto, Comunidade Morlock e Magneto.
+**Aparência:** Homem baixo e magro de pele amarelada curtida de sombra, cabelos castanhos ralos e sobrancelhas grossas, capote cinza de lã remendado nos cotovelos, calça enrolada na canela e galochas pretas de lama.
+**Fonte:** criação do jogo
 
 ## ATO-CAN-pyro-st-john — Pyro (St. John Allerdyce)
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Atol do Ferro Vivo · coleção: DESPERTOS_PERSONAGENS`
@@ -557,12 +557,12 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Ilha:** Atol do Ferro Vivo
 **Facção:** Irmandade de Magneto
 **Via e sistema:** Energia Cinética e Óptica (fator_mutante)
-**Voz:** Tom teatral e sarcástico sempre escrevendo anotações entre uma faísca e outra.
-**Gesto:** Gira uma pequena chama acesa na palma esquerda rindo baixo.
-**Objetivo:** Escrever histórias grandiosas e provar coragem sem virar peça descartável.
-**Laços:** Irmandade de Magneto.
-**Aparência:** Homem esguio de pele clara, cabelos loiros compridos para trás, sorriso irônico, casaco longo escuro amarelo e preto com pequeno reservatório lateral preso nas costas.
-**Fonte:** x-men.fandom.com/wiki/Pyro
+**Voz:** Tom de cronista debochado e meio teatral, sempre anotando uma frase boa no meio de duas labaredas.
+**Gesto:** Puxa uma brasa de um fósforo molhado, faz girar entre os dedos e rabisca uma linha no caderno.
+**Objetivo:** Deixar uma história que o cais inteiro repita sem virar lenha descartável nos planos de capitão grande.
+**Laços:** Irmandade de Magneto e Magneto.
+**Aparência:** Homem esguio de pele clara sardenta, cabelo ruivo bagunçado na nuca e cavanhaque fino, colete vinho de botões tortos sobre camisa preta suja de fuligem e pequeno isqueiro de latão preso por corrente na cintura.
+**Fonte:** criação do jogo
 
 ## ATO-ORG-01 — Aldo Barqueiro
 `mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS`
