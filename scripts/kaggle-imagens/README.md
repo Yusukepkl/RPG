@@ -23,3 +23,5 @@ existente (anime, mangá, quadrinhos, League of Legends). Hoje: 4.821 imagens.
 1. O Qwen2.5-7B tira da descrição em português só o que se vê e escreve tags em inglês.
 2. O Animagine desenha (Euler a, 28 passos; refaz uma vez quando a nota CLIP fica baixa, CFG 5), 1024x1024 ou 1344x768 nas ilhas.
 3. Corte para o tamanho da fila e WebP qualidade 80, no caminho `public/assets/img/...`.
+
+Para gerar de novo imagens que ficaram ruins, ponha os IDs em `refazer` no `estado.json`: entram na próxima parte, antes do resto, e substituem a imagem antiga.

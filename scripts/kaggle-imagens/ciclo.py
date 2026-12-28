@@ -67,6 +67,8 @@ def metadados():
 def candidatos(estado):
     meta = metadados()
     feitos = set(estado["feitos"])
+    # Imagens que ficaram ruins na conferência: entram primeiro, mesmo já existindo no repo.
+    refazer = set(estado.get("refazer", []))
     por_tipo = {}
     for arq in filtro.TIPOS_ORDEM:
         caminho = os.path.join(FILA, f"{arq}.jsonl")
@@ -75,6 +77,9 @@ def candidatos(estado):
             if not linha.strip():
                 continue
             it = json.loads(linha)
+            if it["id"] in refazer:
+                lista.insert(sum(1 for x in lista if x in refazer), it["id"])
+                continue
             if it["id"] in feitos or os.path.exists(os.path.join("public", it["arquivo"])):
                 continue
             if filtro.entra(arq, it, meta):
@@ -173,6 +178,7 @@ def buscar(estado, atual, ok_final):
     sh("git", "switch", "-", check=True)
     if not atual.get("teste"):
         estado["feitos"] = sorted(set(estado["feitos"]) | {r["id"] for r in prontos})
+        estado["refazer"] = sorted(set(estado.get("refazer", [])) - {r["id"] for r in prontos})
     return len(prontos)
 
 
