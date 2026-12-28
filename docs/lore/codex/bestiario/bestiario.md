@@ -363,10 +363,10 @@
 
 ## bst-43 — Sentinela de Farol Zero
 `família: Constructos Antigos · mar: Grand Line · bioma: fortificada · tier: S · era: era-02 · coleção: BESTIARY_CATALOG_60`
-**Rumor:** Coluna de bronze articulada que dispara ar comprimido.
-**Lore confirmada:** Guardião de elite dos laboratórios oceânicos; protege plantas de engenharia perdidas.
-**Ecologia:** Reativa ao detectar fontes energéticas próximas.
-**Fraqueza:** Água salgada nos eixos e cortes de energia simultâneos.
+**Rumor:** Uma coluna de bronze mexe o ombro sozinha e cospe jato de ar capaz de jogar gente para fora da murada.
+**Lore confirmada:** Guarda antigo dos laboratórios do fundo, feito para proteger planta e instrumento que nenhum estaleiro atual sabe refazer.
+**Ecologia:** Dorme quieto até sentir fonte forte de energia chegando perto da pedra.
+**Fraqueza:** Água salgada jogada nos eixos junto de cortes ao mesmo tempo no cabo de força.
 <!-- dados: {"_col":"BESTIARY_CATALOG_60","_ord":42,"id":"bst-43","name":"Sentinela de Farol Zero","family":"Constructos Antigos","sea":"Grand Line","biome":"fortificada","tier":"S","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada","ecology":"§Ecologia","warningSigns":"Chão aquece em linhas geométricas.","weakness":"§Fraqueza","lootRisk":"Peças de engenharia da Memória Antiga.","eraRef":"era-02","seen":false} -->
 
 ## bst-44 — Peão de Ferro-Vazio
@@ -421,11 +421,11 @@
 
 ## bst-50 — Arca-Sentinela Silenciosa
 `família: Constructos Antigos · mar: Novo Mundo · bioma: flutuante · tier: SSS · era: era-02 · coleção: BESTIARY_CATALOG_60`
-**Rumor:** Um casco negro acima das tempestades que não responde a nenhuma bandeira.
-**Lore confirmada:** Fortaleza autônoma inativa desde o colapso do Grande Relógio; poucos acreditam que realmente exista.
-**Ecologia:** Permanece em deriva alta acima das nuvens.
-**Fraqueza:** Inacessível a navios comuns sem rota aérea confirmada.
-**lootRisk:** O maior segredo tecnológico da Memória Antiga.
+**Rumor:** Marujo jura ter visto um casco preto parado acima das nuvens de tempestade, sem flâmula nem farol aceso.
+**Lore confirmada:** Fortaleza que navega sozinha e calou desde a queda do Grande Relógio; metade dos velhos de porto trata como conversa de rum.
+**Ecologia:** Vaga em deriva alta, fora do alcance de qualquer luneta de convés baixo.
+**Fraqueza:** Navio comum não sobe até lá sem rota de vento firme confirmada.
+**lootRisk:** Segredo maior da Memória Antiga.
 <!-- dados: {"_col":"BESTIARY_CATALOG_60","_ord":49,"id":"bst-50","name":"Arca-Sentinela Silenciosa","family":"Constructos Antigos","sea":"Novo Mundo","biome":"flutuante","tier":"SSS","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada","ecology":"§Ecologia","warningSigns":"Sombra circular perfeita mesmo sem lua.","weakness":"§Fraqueza","lootRisk":"§lootRisk","eraRef":"era-02","seen":false} -->
 
 ## bst-51 — Cinzal do Limiar

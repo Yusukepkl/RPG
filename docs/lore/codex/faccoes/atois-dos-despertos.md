@@ -6,41 +6,41 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 ## ATO-FAC-escola-de-xavier — Escola de Xavier
 `mar: Grand Line · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_FACCOES`
 **Liderança:** Charles Xavier
-**Objetivo:** Educar jovens despertos em paz e defender inocentes sem começar guerras.
-**Base:** Mansão do Refúgio Alto e docas seguras no East Blue.
-**Fonte:** x-men.fandom.com/wiki/X-Men
+**Objetivo:** Ensinar jovens despertos a segurar o próprio dom sem causar estrago e proteger gente comum fora de guerra aberta.
+**Base:** Mansão do Refúgio Alto e docas calmas no East Blue.
+**Fonte:** criação do jogo
 
 ## ATO-FAC-irmandade-de-magneto — Irmandade de Magneto
 `mar: Novo Mundo · tier: SSS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_FACCOES`
 **Liderança:** Magneto
-**Objetivo:** Garantir independência firme dos despertos mesmo enfrentando frotas da Marinha.
+**Objetivo:** Arrancar autonomia para os despertos na marra, nem que precise bater de frente com navio da Marinha.
 **Base:** Asteroide Flutuante de Ferro e Atol do Ferro Vivo.
-**Fonte:** x-men.fandom.com/wiki/Brotherhood_of_Mutants
+**Fonte:** criação do jogo
 
 ## ATO-FAC-conselho-de-krakoa — Conselho de Krakoa
 `mar: Novo Mundo · tier: SSS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_FACCOES`
-**Liderança:** Lideranças do Atol
-**Objetivo:** Manter ilha soberana segura negociando remédios em troca de paz naval.
+**Liderança:** Vozes antigas do atol
+**Objetivo:** Sustentar um atol independente trocando remédio raro por respeito nas rotas navais.
 **Base:** Krakoa (Atol Vivo).
-**Fonte:** x-men.fandom.com/wiki/Quiet_Council
+**Fonte:** criação do jogo
 
 ## ATO-FAC-clube-do-inferno-salao — Clube do Inferno
 `mar: West Blue · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_FACCOES`
-**Liderança:** Emma Frost e nobres
-**Objetivo:** Influenciar mercados, tribunais e rotas navais através de ouro e acordos fechados.
-**Base:** Porto de Madripoor e salões costeiros.
-**Fonte:** x-men.fandom.com/wiki/Hellfire_Club
+**Liderança:** Emma Frost e nobres de salão
+**Objetivo:** Comprar vaga em tribunais, leilões e tabelas de frete com ouro discreto e favores fechados.
+**Base:** Porto de Madripoor e casas fechadas da costa.
+**Fonte:** criação do jogo
 
 ## ATO-FAC-comunidade-morlock — Comunidade Morlock
 `mar: West Blue · tier: B · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_FACCOES`
-**Liderança:** Anciões dos túneis
-**Objetivo:** Proteger moradores que vivem abaixo dos trapiches longe de perseguições.
+**Liderança:** Velhos das galerias
+**Objetivo:** Esconder e cuidar de quem mora por baixo dos trapiches longe de ronda e perseguição.
 **Base:** Túneis Morlock do Cais.
-**Fonte:** x-men.fandom.com/wiki/Morlocks
+**Fonte:** criação do jogo
 
 ## ATO-FAC-programa-sentinelas — Programa das Sentinelas
 `mar: North Blue · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_FACCOES`
-**Liderança:** Oficiais antigos de registro
-**Objetivo:** Vigiar fronteiras e conter despertos considerados perigosos usando autômatos.
+**Liderança:** Escrivães e oficiais de cadastro antigo
+**Objetivo:** Travar fronteiras navais e prender despertos marcados no papel usando autômatos de recife.
 **Base:** Zona das Sentinelas de Ferro.
-**Fonte:** x-men.fandom.com/wiki/Sentinels
+**Fonte:** criação do jogo

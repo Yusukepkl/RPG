@@ -5,47 +5,47 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## DOJ-BST-hollow-pescador-cais — Hollow Pescador do Cais
 `mar: East Blue · bioma: costeira · tier: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
-**Rumor:** Dizem que um vulto de máscara branca imita voz de marinheiro para atrair botes na garoa.
-**Lore confirmada:** Espírito corrompido faminto que ronda portos úmidos atrás de almas distraídas.
-**Ecologia:** Aparece na neblina rasa perto de Rukongai e Karakura Velha.
-**Sinais de alerta:** Cheiro frio repentino e lanternas piscando fracas na ponta do píer.
-**Fraqueza:** Corte limpo de Zanpakutō ou flecha Quincy direta na máscara.
-**Espólio e risco:** Perigo real aos civis; sem valor comercial.
-**Aparência:** Silhueta alta e curva negra usando máscara branca rachada sobre cais molhado ao lado de um remo caído para escala.
-**Fonte:** bleach.fandom.com/wiki/Hollow
+**Rumor:** Gente do píer jura que um vulto de trapo podre imita voz de marujo perdido para chamar bote na neblina.
+**Lore confirmada:** Espírito faminto que ronda trapiche molhado atrás de quem baixa a guarda no turno da noite.
+**Ecologia:** Aparece na garoa rasa perto dos cais velhos e do lado pobre das docas de madeira.
+**Sinais de alerta:** Frio seco fora de hora e lampião tremendo no fim do píer sem vento.
+**Fraqueza:** Corte limpo de lâmina espiritual ou seta de luz acertando direto o rosto de osso.
+**Espólio e risco:** Ameaça séria para civil e ronda pequena; não rende moeda no mercado.
+**Aparência:** Corpo alto de pano podre com ossos de baleia presos no rosto e anzóis enferrujados nos dedos, agachado junto a um remo partido para escala.
+**Fonte:** criação do jogo
 
 ## DOJ-BST-menos-grande-neblina — Menos Grande da Neblina
 `mar: Grand Line · bioma: oceano · tier: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
-**Rumor:** Um paredão negro de ombros curvos atravessa a Garganta passo a passo.
-**Lore confirmada:** Fusão gigantesca de incontáveis espíritos perdidos sob manto escuro.
-**Ecologia:** Surge apenas nas águas fechadas da Garganta ou dunas profundas.
-**Sinais de alerta:** Som grave constante fazendo tábuas e sinos tremerem.
-**Fraqueza:** União de espadachins veteranos ou disparos fortes na máscara alta.
-**Espólio e risco:** Ameaça mortal para navios isolados.
-**Aparência:** Gigante encapuzado negro de máscara pálida comprida erguendo-se acima de neblina densa diante de um pequeno barco para escala.
-**Fonte:** bleach.fandom.com/wiki/Gillian
+**Rumor:** Um vulto da altura de mastro atravessa o nevoeiro pesado arrastando correntes e velas apagadas.
+**Lore confirmada:** Aglomeração gigante de espíritos perdidos costurados sob manto de rede encharcada.
+**Ecologia:** Só dá as caras em estreitos fechados de névoa grossa ou dunas fundas fora da rota.
+**Sinais de alerta:** Ronco baixo que faz o sino da igreja e as tábuas do porão vibrarem.
+**Fraqueza:** Fogo cruzado de espadachins velhos ou disparos fortes no rosto alto de gesso.
+**Espólio e risco:** Perda certa para embarcação isolada sem escolta.
+**Aparência:** Colosso de redes pretas encharcadas e velas frias com cara de gesso trincado subindo acima da neblina perto de um bote para escala.
+**Fonte:** criação do jogo
 
 ## DOJ-BST-adjuchas-pantera — Adjuchas Pantera
 `mar: Novo Mundo · bioma: deserto · tier: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
-**Rumor:** Um felino branco corre tão depressa nas dunas que só se vê poeira parada atrás.
-**Lore confirmada:** Caçador ágil intermediário que mantém inteligência feroz no deserto.
-**Ecologia:** Vaga pelas bordas do Palácio Branco de Las Noches.
-**Sinais de alerta:** Riscos fundos em pedras claras e silêncio repentino dos bichos menores.
-**Fraqueza:** Trabalho em dupla e golpes concentrados nas articulações dianteiras.
-**Espólio e risco:** Terrível caçador noturno; fugir na areia fofa quase sempre falha.
-**Aparência:** Grande pantera magra de placas brancas ósseas agachada em duna clara ao lado de uma espada cravada para escala.
-**Fonte:** bleach.fandom.com/wiki/Adjuchas
+**Rumor:** Um felino magro cruza as dunas tão rápido que o rastro só cai na areia depois que ele já sumiu.
+**Lore confirmada:** Caçador de sangue frio que segura astúcia inteira mesmo depois de virar bicho de deserto.
+**Ecologia:** Ronda o limite seco ao redor do Palácio Branco de Las Noches.
+**Sinais de alerta:** Arranhões fundos nas pedras claras e silêncio repentino dos lagartos pequenos.
+**Fraqueza:** Ataque em dupla mirando seco nas patas da frente para cortar o salto.
+**Espólio e risco:** Pior caçador da noite no areal; correr em linha reta quase nunca salva.
+**Aparência:** Felino largo de patas chatas e crina de ossos de costela cor de marfim, encolhido na duna perto de um sabre cravado para escala.
+**Fonte:** criação do jogo
 
 ## DOJ-BST-vasto-lorde-espirito — Soberano Vasto Lorde
 `mar: Novo Mundo · bioma: deserto · tier: SSS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
-**Rumor:** Lendas contam de vultos quase humanos que silenciam todas as dunas ao passar.
-**Lore confirmada:** Ápice raríssimo de espírito corrompido com presença esmagadora.
-**Ecologia:** Esconde-se nas áreas mais secas longe das patrulhas comuns.
-**Sinais de alerta:** O ar inteiro esfria e pesa até antes de surgir silhueta.
-**Fraqueza:** Somente capitães plenos unidos em combate direto.
-**Espólio e risco:** Catástrofe ambulante sem utilidade comercial.
-**Aparência:** Figura esguia branca de máscara fechada com chifres curtos parada sob luar cinza diante de rocha alta para escala.
-**Fonte:** bleach.fandom.com/wiki/Vasto_Lorde
+**Rumor:** Tropeiros falam de uma figura alta que deixa a duna inteira muda antes mesmo de cruzar o cume.
+**Lore confirmada:** Espírito no topo da podridão, raro de ver e com peso de presença que dobra o joelho de novato.
+**Ecologia:** Fica nas depressões mais secas, bem longe das rondas normais de patrulha.
+**Sinais de alerta:** O ar gela e pesa no peito muito antes de surgir qualquer sombra no morro.
+**Fraqueza:** Só capitães inteiros lutando juntos dão conta sem virar baixa.
+**Espólio e risco:** Calamidade que anda; não existe comprador para resto dele.
+**Aparência:** Vulto esguio enfaixado em cordas cinza com placa de sal no peito e chifres retos para trás, parado sob luar diante de rocha alta para escala.
+**Fonte:** criação do jogo
 
 ## DOJ-BST-borboleta-infernal — Borboleta Negra dos Avisos
 `mar: Grand Line · bioma: urbana · tier: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`

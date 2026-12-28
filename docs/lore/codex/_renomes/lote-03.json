@@ -1,0 +1,269 @@
+{
+  "lote": 3,
+  "nomes": {
+    "CAN-CROCODILE": {
+      "nome": "Severino Maltez",
+      "trocar": []
+    },
+    "CAN-ENEL": {
+      "nome": "Teobaldo Cordeiro",
+      "trocar": []
+    },
+    "CAN-JINBE": {
+      "nome": "Damião Sarmento",
+      "trocar": []
+    },
+    "CAN-BARTHOLOMEW-KUMA": {
+      "nome": "Hermínio Galvão",
+      "trocar": []
+    },
+    "CAN-TRAFALGAR-LAW": {
+      "nome": "Lúcio Alencar",
+      "trocar": []
+    },
+    "CAN-EUSTASS-KID": {
+      "nome": "Cássio Ventura",
+      "trocar": [
+        "Eustass"
+      ]
+    },
+    "CAN-MARCO": {
+      "nome": "Gilmar Nogueira",
+      "trocar": []
+    },
+    "CAN-DRACULE-MIHAWK": {
+      "nome": "Dante Vasconcelos",
+      "trocar": []
+    },
+    "CAN-MONKEY-D-GARP": {
+      "nome": "Aníbal Fagundes",
+      "trocar": [
+        "Garp"
+      ]
+    },
+    "CAN-SHANKS": {
+      "nome": "Rafael Monteiro",
+      "trocar": []
+    },
+    "CAN-MONKEY-D-LUFFY": {
+      "nome": "Mateus Fagundes",
+      "trocar": []
+    },
+    "CAN-RORONOA-ZORO": {
+      "nome": "Tobias Caldas",
+      "trocar": [
+        "Roronoa",
+        "Zoro"
+      ]
+    },
+    "CAN-NAMI": {
+      "nome": "Lúcia Ribeiro",
+      "trocar": []
+    },
+    "CAN-USOPP": {
+      "nome": "Bartolomeu Teles",
+      "trocar": []
+    },
+    "CAN-SANJI": {
+      "nome": "Gael Resende",
+      "trocar": []
+    },
+    "CAN-TONY-TONY-CHOPPER": {
+      "nome": "Guto Esteves",
+      "trocar": [
+        "Chopper"
+      ]
+    },
+    "CAN-NICO-ROBIN": {
+      "nome": "Amália Silveira",
+      "trocar": [
+        "Robin"
+      ]
+    },
+    "CAN-FRANKY": {
+      "nome": "Breno Cavalcante",
+      "trocar": []
+    },
+    "CAN-BROOK": {
+      "nome": "Valério Figueiredo",
+      "trocar": []
+    },
+    "COR-CAN-sabo": {
+      "nome": "Leandro Fonseca",
+      "trocar": []
+    },
+    "COR-CAN-portgas-d-ace": {
+      "nome": "Tiago Neves",
+      "trocar": [
+        "Portgas"
+      ]
+    },
+    "COR-CAN-boa-hancock": {
+      "nome": "Isadora Macedo",
+      "trocar": []
+    },
+    "COR-CAN-silvers-rayleigh": {
+      "nome": "Emanuel Borges",
+      "trocar": [
+        "Rayleigh"
+      ]
+    },
+    "COR-CAN-yamato": {
+      "nome": "Akemi Takemura",
+      "trocar": []
+    },
+    "COR-CAN-katakuri": {
+      "nome": "Rodolfo Viana",
+      "trocar": [
+        "Katakuri"
+      ]
+    },
+    "COR-CAN-charlotte-linlin": {
+      "nome": "Hortênsia Viana",
+      "trocar": []
+    },
+    "COR-CAN-kaido": {
+      "nome": "Daiki Takemura",
+      "trocar": []
+    },
+    "COR-CAN-marshall-d-teach": {
+      "nome": "Hélio Barroso",
+      "trocar": [
+        "Marshall",
+        "Teach"
+      ]
+    },
+    "COR-CAN-kuzan-aokiji": {
+      "nome": "Ernesto Coelho",
+      "trocar": [
+        "Kuzan"
+      ]
+    },
+    "COR-CAN-borsalino-kizaru": {
+      "nome": "Silvio Marinho",
+      "trocar": [
+        "Borsalino"
+      ]
+    },
+    "COR-CAN-sakazuki-akainu": {
+      "nome": "Heitor Drumond",
+      "trocar": [
+        "Sakazuki"
+      ]
+    },
+    "COR-CAN-fujitora-issho": {
+      "nome": "Joaquim Rangel",
+      "trocar": [
+        "Fujitora",
+        "Issho"
+      ]
+    },
+    "COR-CAN-koby": {
+      "nome": "Danilo Cunha",
+      "trocar": []
+    },
+    "COR-CAN-vivi-nefertari": {
+      "nome": "Samira Haddad",
+      "trocar": [
+        "Nefertari",
+        "Vivi"
+      ]
+    },
+    "COR-CAN-doflamingo": {
+      "nome": "Maurício Leal",
+      "trocar": []
+    },
+    "COR-CAN-perona": {
+      "nome": "Júlia Pinheiro",
+      "trocar": []
+    },
+    "COR-CAN-carrot": {
+      "nome": "Clarice Nobre",
+      "trocar": []
+    },
+    "CAN-IKKAKU-MADARAME": {
+      "nome": "Kengo Shirai",
+      "trocar": [
+        "Ikkaku",
+        "Madarame"
+      ]
+    },
+    "CAN-URYU-ISHIDA": {
+      "nome": "Makoto Sano",
+      "trocar": [
+        "Uryu"
+      ]
+    },
+    "CAN-ORIHIME-INOUE": {
+      "nome": "Saki Murata",
+      "trocar": [
+        "Orihime"
+      ]
+    },
+    "CAN-RENJI-ABARAI": {
+      "nome": "Riku Narita",
+      "trocar": [
+        "Abarai"
+      ]
+    },
+    "CAN-TOSHIRO-HITSUGAYA": {
+      "nome": "Renya Komatsu",
+      "trocar": [
+        "Toshiro",
+        "Hitsugaya"
+      ]
+    },
+    "CAN-YORUICHI-SHIHOIN": {
+      "nome": "Reika Mochizuki",
+      "trocar": [
+        "Yoruichi",
+        "Shihoin"
+      ]
+    },
+    "CAN-BYAKUYA-KUCHIKI": {
+      "nome": "Masaki Fujii",
+      "trocar": [
+        "Byakuya"
+      ]
+    },
+    "CAN-KENPACHI-ZARAKI": {
+      "nome": "Raizo Hori",
+      "trocar": [
+        "Kenpachi",
+        "Zaraki"
+      ]
+    },
+    "CAN-KISUKE-URAHARA": {
+      "nome": "Yoichi Kanno",
+      "trocar": [
+        "Kisuke"
+      ]
+    },
+    "CAN-ICHIGO-KUROSAKI": {
+      "nome": "Hayato Iwata",
+      "trocar": [
+        "Ichigo",
+        "Kurosaki"
+      ]
+    },
+    "CAN-SOSUKE-AIZEN": {
+      "nome": "Sadao Ueda",
+      "trocar": [
+        "Sosuke"
+      ]
+    },
+    "DOJ-CAN-genryusai-yamamoto": {
+      "nome": "Bunzo Okamoto",
+      "trocar": [
+        "Genryusai"
+      ]
+    },
+    "DOJ-CAN-shunsui-kyoraku": {
+      "nome": "Kotaro Maeda",
+      "trocar": [
+        "Shunsui",
+        "Kyoraku"
+      ]
+    }
+  }
+}

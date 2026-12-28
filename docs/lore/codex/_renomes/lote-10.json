@@ -1,0 +1,465 @@
+{
+  "lote": 10,
+  "nomes": {
+    "COR-FAC-cipher-pol-sombra": {
+      "nome": "Escritório da Tinta Apagada",
+      "trocar": []
+    },
+    "COR-FAC-corsarios-do-governo": {
+      "nome": "Frota do Alvará de Ferro",
+      "trocar": []
+    },
+    "COR-FAC-frota-dos-imperadores": {
+      "nome": "Junta das Quatro Âncoras",
+      "trocar": []
+    },
+    "COR-FAC-guilda-dos-carpinteiros": {
+      "nome": "Sociedade da Quilha Firme",
+      "trocar": [
+        "Galley-La"
+      ]
+    },
+    "DOJ-FAC-gotei-treze-maritimo": {
+      "nome": "Treze Lanternas da Muralha",
+      "trocar": [
+        "Gotei"
+      ]
+    },
+    "DOJ-FAC-ordem-quincy-cruz": {
+      "nome": "Fraternidade da Flecha de Sal",
+      "trocar": [
+        "Wandenreich"
+      ]
+    },
+    "DOJ-FAC-espadas-das-dunas": {
+      "nome": "Corte do Salitre Seco",
+      "trocar": []
+    },
+    "DOJ-FAC-visoreds-exilados": {
+      "nome": "Remadores da Cara Partida",
+      "trocar": [
+        "Visored"
+      ]
+    },
+    "DOJ-FAC-xcution-fullbringers": {
+      "nome": "Oficina dos Pertences Velhos",
+      "trocar": [
+        "Xcution",
+        "Fullbringers"
+      ]
+    },
+    "DOJ-FAC-divisao-real-alta": {
+      "nome": "Zeladores da Forja de Cima",
+      "trocar": []
+    },
+    "ficha-fac-gov": {
+      "nome": "Mesa Alta dos Sete Portos",
+      "trocar": []
+    },
+    "ficha-fac-gov-cp": {
+      "nome": "Agentes do Selo Sem Letra",
+      "trocar": []
+    },
+    "ficha-fac-gov-cors": {
+      "nome": "Capitania de Carta Corrida",
+      "trocar": []
+    },
+    "ficha-fac-mar": {
+      "manter": true
+    },
+    "ficha-fac-hun": {
+      "manter": true
+    },
+    "ficha-fac-mn": {
+      "manter": true
+    },
+    "ficha-fac-rev": {
+      "nome": "Levante da Corda Solta",
+      "trocar": []
+    },
+    "ficha-fac-yonkou": {
+      "nome": "Os Quatro Cascos do Fundo",
+      "trocar": []
+    },
+    "ficha-fac-peixe": {
+      "nome": "Corte do Recife Fundo",
+      "trocar": []
+    },
+    "ficha-fac-shino": {
+      "manter": true
+    },
+    "ficha-fac-juju": {
+      "manter": true
+    },
+    "ficha-fac-bc": {
+      "manter": true
+    },
+    "ficha-fac-x": {
+      "manter": true
+    },
+    "FER-FAC-novo-bando-do-falcao": {
+      "nome": "Regimento do Passo Frio",
+      "trocar": []
+    },
+    "FER-FAC-cavaleiros-corrente-ferro": {
+      "nome": "Escolta da Amarra Nova",
+      "trocar": []
+    },
+    "FER-FAC-santa-se-tribunal": {
+      "nome": "Cartório do Sínodo de Pedra",
+      "trocar": []
+    },
+    "FER-FAC-exercito-de-midland": {
+      "nome": "Piques do Vale Seco",
+      "trocar": []
+    },
+    "FER-FAC-guerreiros-bakiraka": {
+      "nome": "Gente do Leme Dobrado",
+      "trocar": [
+        "Bakiraka"
+      ]
+    },
+    "FER-FAC-ordem-da-arvore-elfica": {
+      "nome": "Sitiantes da Clareira Branda",
+      "trocar": []
+    },
+    "CAC-FAC-associacao-dos-cacadores": {
+      "nome": "Banca do Selo de Caça",
+      "trocar": []
+    },
+    "CAC-FAC-zodiacos-do-conselho": {
+      "nome": "Doze Cadeiras da Mesa Curta",
+      "trocar": [
+        "Zodíacos"
+      ]
+    },
+    "CAC-FAC-trupe-fantasma": {
+      "nome": "Roda dos Doze Pés Sujos",
+      "trocar": [
+        "Trupe Fantasma"
+      ]
+    },
+    "CAC-FAC-casa-zoldyck": {
+      "nome": "Linhagem do Portão Pesado",
+      "trocar": []
+    },
+    "CAC-FAC-exercito-kakin": {
+      "nome": "Armada do Trono Pintado",
+      "trocar": []
+    },
+    "CAC-FAC-mafia-de-yorknew": {
+      "nome": "Dez Balcões da Maré Alta",
+      "trocar": []
+    },
+    "TKI-FAC-corporacao-capsula": {
+      "nome": "Oficinas do Casco Dobrável",
+      "trocar": []
+    },
+    "TKI-FAC-exercito-laco-vermelho": {
+      "nome": "Bando da Fivela de Cobre",
+      "trocar": []
+    },
+    "TKI-FAC-guilda-do-torneio": {
+      "nome": "Mesa da Arena de Areia",
+      "trocar": []
+    },
+    "TKI-FAC-guardioes-da-torre": {
+      "nome": "Vigias do Telhado do Vento",
+      "trocar": []
+    },
+    "TKI-FAC-conselho-namek": {
+      "nome": "Junta do Coqueiral Fundo",
+      "trocar": []
+    },
+    "TKI-FAC-frota-do-imperador-ki": {
+      "nome": "Frota do Dízimo Branco",
+      "trocar": []
+    },
+    "OFI-FAC-comando-de-amestris": {
+      "nome": "Quartel do Cais de Ferro",
+      "trocar": []
+    },
+    "OFI-FAC-divisao-da-muralha-briggs": {
+      "nome": "Guarnição da Encosta Dura",
+      "trocar": []
+    },
+    "OFI-FAC-clan-yao-de-xing": {
+      "nome": "Casa da Seda do Leste",
+      "trocar": []
+    },
+    "OFI-FAC-sobreviventes-de-ishval": {
+      "nome": "Povo da Pedra Queimada",
+      "trocar": []
+    },
+    "OFI-FAC-guilda-dos-mecanicos-rush": {
+      "nome": "Banca da Junta de Bronze",
+      "trocar": []
+    },
+    "OFI-FAC-ordem-dos-homunculos": {
+      "nome": "Roda do Vidro Quebrado",
+      "trocar": []
+    },
+    "DET-FAC-gcpd-guarda-gordon": {
+      "nome": "Ronda da Vela Limpa",
+      "trocar": []
+    },
+    "DET-FAC-corte-das-corujas": {
+      "nome": "Sindicato da Chave de Cera",
+      "trocar": []
+    },
+    "DET-FAC-liga-dos-assassinos": {
+      "nome": "Irmandade do Passo Seco",
+      "trocar": []
+    },
+    "DET-FAC-cartel-falcone": {
+      "nome": "Companhia do Cais Cinzento",
+      "trocar": []
+    },
+    "DET-FAC-ordem-de-constantine": {
+      "nome": "Roda das Velas Molhadas",
+      "trocar": []
+    },
+    "DET-FAC-vigias-da-familia-morcego": {
+      "nome": "Sentinela da Beira da Noite",
+      "trocar": []
+    },
+    "GRI-FAC-esquadrao-touros-negros": {
+      "nome": "Esquadra do Casco Torto",
+      "trocar": []
+    },
+    "GRI-FAC-esquadrao-alvorecer-dourado": {
+      "nome": "Companhia da Maré Clara",
+      "trocar": []
+    },
+    "GRI-FAC-leoes-carmesins": {
+      "nome": "Lanças da Brasa Curta",
+      "trocar": []
+    },
+    "GRI-FAC-aguias-de-prata": {
+      "nome": "Casa do Espigão Fino",
+      "trocar": []
+    },
+    "GRI-FAC-triade-de-espadas": {
+      "nome": "Três Cadeados de Gelo",
+      "trocar": []
+    },
+    "GRI-FAC-olho-do-sol-nascente": {
+      "nome": "Sitiantes do Morro Sem Sino",
+      "trocar": []
+    },
+    "SER-FAC-corporacao-ubuyashiki": {
+      "nome": "Bando das Lanternas de Cedro",
+      "trocar": []
+    },
+    "SER-FAC-guilda-dos-ferreiros-sol": {
+      "nome": "Martelos da Rocha Quente",
+      "trocar": []
+    },
+    "SER-FAC-ordem-das-luas-altas": {
+      "nome": "Corte das Doze Noites Frias",
+      "trocar": []
+    },
+    "SER-FAC-medicos-da-glicinia": {
+      "nome": "Boticários da Folha Roxa",
+      "trocar": []
+    },
+    "SER-FAC-vigias-da-flor-azul": {
+      "nome": "Guardas da Trilha de Inverno",
+      "trocar": []
+    },
+    "SER-FAC-guilda-do-carvao": {
+      "nome": "Fornos da Ladeira Preta",
+      "trocar": []
+    },
+    "JJ-001": {
+      "nome": "Vão que Não Encosta",
+      "trocar": [
+        "Mukagen"
+      ]
+    },
+    "JJ-002": {
+      "nome": "Puxão do Redemoinho Seco",
+      "trocar": []
+    },
+    "JJ-003": {
+      "nome": "Coice de Maré Virada",
+      "trocar": []
+    },
+    "JJ-004": {
+      "nome": "Risco de Nada e Chumbo",
+      "trocar": [
+        "Murasaki"
+      ]
+    },
+    "JJ-005": {
+      "nome": "Matilha do Chão Escuro",
+      "trocar": [
+        "Tokusa no Kage Bōjutsu"
+      ]
+    },
+    "JJ-006": {
+      "nome": "Oito-Voltas da Roda Torta",
+      "trocar": [
+        "Mahoraga"
+      ]
+    },
+    "JJ-007": {
+      "nome": "Navalha de Vento Raso",
+      "trocar": []
+    },
+    "JJ-008": {
+      "nome": "Corte de Medida Exata",
+      "trocar": []
+    },
+    "JJ-009": {
+      "nome": "Seta de Brasa da Caldeira",
+      "trocar": [
+        "Kamino"
+      ]
+    },
+    "JJ-010": {
+      "nome": "Saco de Pragas Engolidas",
+      "trocar": []
+    },
+    "JJ-011": {
+      "nome": "Funil de Cinza Espremida",
+      "trocar": []
+    },
+    "JJ-012": {
+      "nome": "Espelho de Dente Emprestado",
+      "trocar": [
+        "Mimicry"
+      ]
+    },
+    "JJ-013": {
+      "nome": "Ofício da Veia Aberta",
+      "trocar": [
+        "Sekketsu Sōjutsu"
+      ]
+    },
+    "JJ-014": {
+      "nome": "Agulha de Soro Sob Pressão",
+      "trocar": [
+        "Senketsu"
+      ]
+    },
+    "JJ-015": {
+      "nome": "Bate-Palma de Troca",
+      "trocar": [
+        "Boogie Woogie"
+      ]
+    },
+    "JJ-016": {
+      "nome": "Dedos de Barro Vivo",
+      "trocar": [
+        "Muitenpen"
+      ]
+    },
+    "JJ-017": {
+      "nome": "Risqueiro de Três Partes",
+      "trocar": [
+        "Tookaku"
+      ]
+    },
+    "JJ-018": {
+      "nome": "Passo de Fita Picada",
+      "trocar": [
+        "Tōsha Juhō"
+      ]
+    },
+    "JJ-019": {
+      "nome": "Garganta de Ordem Seca",
+      "trocar": [
+        "Jugon"
+      ]
+    },
+    "JJ-020": {
+      "nome": "Prego de Conta Cobrada",
+      "trocar": [
+        "Karametou"
+      ]
+    },
+    "JJ-021": {
+      "nome": "Fundo de Bolso Caro",
+      "trocar": [
+        "Kōchiku"
+      ]
+    },
+    "JJ-022": {
+      "nome": "Bafo de Cais Travado",
+      "trocar": [
+        "Kōgi"
+      ]
+    },
+    "JJ-023": {
+      "nome": "Sola Sem Peso no Pátio",
+      "trocar": []
+    },
+    "JJ-024": {
+      "nome": "Risada que Vira Coisa",
+      "trocar": [
+        "Takaba"
+      ]
+    },
+    "JJ-025": {
+      "nome": "Cordão das Cinco Marcas",
+      "trocar": []
+    },
+    "JJ-026": {
+      "nome": "Pano de Céu Dobrado",
+      "trocar": [
+        "Sky Manipulation"
+      ]
+    },
+    "JJ-027": {
+      "nome": "Caldeirão de Bicho Salgado",
+      "trocar": [
+        "Disaster Tides"
+      ]
+    },
+    "JJ-028": {
+      "nome": "Cuspida de Serra em Brasa",
+      "trocar": []
+    },
+    "JJ-029": {
+      "nome": "Cerca de Raiz Faminta",
+      "trocar": []
+    },
+    "JJ-030": {
+      "nome": "Quarto de Barulho Sem Fim",
+      "trocar": [
+        "Muryōkūsho"
+      ]
+    },
+    "JJ-031": {
+      "nome": "Pátio de Faca Aberta",
+      "trocar": [
+        "Fukuma Mizushi"
+      ]
+    },
+    "JJ-032": {
+      "nome": "Charco de Poça Negra",
+      "trocar": [
+        "Kangō An'eitei"
+      ]
+    },
+    "JJ-033": {
+      "nome": "Oficina de Mão Dentro da Caixa",
+      "trocar": [
+        "Jihei Endonka"
+      ]
+    },
+    "JJ-034": {
+      "nome": "Forno de Pedra Fechado",
+      "trocar": [
+        "Gaikan Tecchisen"
+      ]
+    },
+    "JJ-035": {
+      "nome": "Praia de Areia que Morde",
+      "trocar": [
+        "Skandha"
+      ]
+    }
+  }
+}

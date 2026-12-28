@@ -17,7 +17,7 @@
 
 ## IB-HAK-4 — Log Pose de pulso
 `slot: acessorio · tipo: Instrumento · sistema: haki · eixo: IP · rank: D · coleção: ITEM_BASES`
-**Nota:** Bússola de agulha magnética que aponta a próxima ilha.
+**Nota:** Bússola de pulso com vidro grosso e agulha de latão que trava no campo magnético da próxima ilha.
 <!-- dados: {"_col":"ITEM_BASES","_ord":3,"id":"IB-HAK-4","name":"Log Pose de pulso","slot":"acessorio","kind":"Instrumento","system":"haki","axis":"IP","baseRank":"D","note":"§Nota"} -->
 
 ## IB-HAK-5 — Carne de porto defumada
@@ -141,7 +141,7 @@
 
 ## IB-NEN-4 — Licença de caçador
 `slot: acessorio · tipo: Licença · sistema: nen · eixo: IP · rank: C · coleção: ITEM_BASES`
-**Nota:** Cartão que abre portas, arquivos e leilões fechados.
+**Nota:** Chapa de osso prensado e latão com selo gravado que abre docas fechadas, arquivos e pregões restritos.
 <!-- dados: {"_col":"ITEM_BASES","_ord":28,"id":"IB-NEN-4","name":"Licença de caçador","slot":"acessorio","kind":"Licença","system":"nen","axis":"IP","baseRank":"C","note":"§Nota"} -->
 
 ## IB-NEN-5 — Ração de caçador
@@ -287,7 +287,7 @@
 
 ## IB-VIG-4 — Cinto de utilidades
 `slot: acessorio · tipo: Cinto · sistema: arsenal_vigilante · eixo: IP · rank: D · coleção: ITEM_BASES`
-**Nota:** Cinto com gancho, fumaça, corda e ferramentas.
+**Nota:** Talabarte de lona encerada e couro grosso com bolsos para gancho, cápsula de fumaça, cabo curto e chaves.
 <!-- dados: {"_col":"ITEM_BASES","_ord":58,"id":"IB-VIG-4","name":"Cinto de utilidades","slot":"acessorio","kind":"Cinto","system":"arsenal_vigilante","axis":"IP","baseRank":"D","note":"§Nota"} -->
 
 ## IB-VIG-5 — Kit tático de primeiros socorros

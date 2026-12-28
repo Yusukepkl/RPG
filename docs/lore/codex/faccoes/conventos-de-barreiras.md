@@ -5,54 +5,54 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## CON-FAC-alto-conselho-de-jujutsu — Alto Conselho dos Conventos
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · poder econômico: S · poder militar: SS · coleção: CONVENTOS_FACCOES`
-**Ideologia:** Preservar o sigilo das barreiras e punir qualquer desvio que ameace a ordem antiga.
-**Líder:** Conselho fechado de anciões
+**Ideologia:** Trancar o segredo das barreiras e cortar pela raiz qualquer mudança que tire poder das casas velhas.
+**Líder:** Mesa fechada de velhos abades
 **Territórios:** Mosteiros do West Blue e arquivos da Grand Line
-**Inimigos:** Usuários renegados, usurpadores e jovens reformadores.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Jujutsu_Headquarters
-[mestre] **Segredos:** Esconde ordens severas contra estudantes sempre que teme perder controle das grandes casas.
+**Inimigos:** Exorcistas fora da lei, usurpadores e jovens que pedem reforma.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Assinam ordens duras contra novato toda vez que sentem uma grande família escapando do cabresto.
 
 ## CON-FAC-faccao-de-geto — Seguidores de Geto
 `mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · poder econômico: A · poder militar: SS · coleção: CONVENTOS_FACCOES`
-**Ideologia:** Reunir feiticeiros fora do sistema oficial para criar um mundo livre de maldições comuns.
+**Ideologia:** Juntar feiticeiros largados fora dos conventos para limpar o mar de maldição comum do jeito deles.
 **Líder:** Suguru Geto e acólitos
-**Territórios:** Refúgios móveis entre o West Blue e o Novo Mundo
-**Inimigos:** Escolas oficiais e caçadores de recompensas.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Suguru_Geto%27s_group
-[mestre] **Segredos:** Muitos seguidores desconhecem os planos antigos que ainda circulam em torno de seu nome.
+**Territórios:** Ancoradouros móveis entre o West Blue e o Novo Mundo
+**Inimigos:** Colégios oficiais e caçadores de prêmio.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Boa parte dos adeptos não faz ideia dos acordos velhos que já correram por baixo do nome dele.
 
 ## CON-FAC-cla-zenin-maritimo — Clã Zenin
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · poder econômico: S · poder militar: S · coleção: CONVENTOS_FACCOES`
-**Ideologia:** Concentrar técnicas herdadas e ferramentas raras nas mãos dos mais fortes da linhagem.
-**Líder:** Liderança patriarcal da Encosta do Sangue Seco
-**Territórios:** Encosta do Sangue Seco
-**Inimigos:** Ramos rejeitados e rivais da Casa Gojo.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Zenin_Clan
-[mestre] **Segredos:** O depósito central guarda armas perigosas que nem os anciões concordam como destruir.
+**Ideologia:** Prender arte de sangue e arma perigosa na mão de quem nasceu forte dentro da casa.
+**Líder:** Patriarcas da encosta árida
+**Territórios:** Encosta de pedra seca na Grand Line
+**Inimigos:** Ramos expulsos e famílias rivais da alta barreira.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** O paiol de baixo guarda peças tão ruins que nem os chefes sabem como jogar fora.
 
 ## CON-FAC-cla-kamo-sangue — Clã Kamo
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · poder econômico: A · poder militar: A · coleção: CONVENTOS_FACCOES`
-**Ideologia:** Zelar pela pureza ritual e manter influência estável junto às altas decisões.
-**Líder:** Anciões Kamo
-**Territórios:** Santuário de Kamo
-**Inimigos:** Usurpadores de sangue antigo e renegados.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kamo_Clan
-[mestre] **Segredos:** Arquivos velhos revelam pactos vergonhosos que os jovens tentam consertar em silêncio.
+**Ideologia:** Segurar o rito limpo e manter cadeira cativa em toda votação de convento.
+**Líder:** Velhos do lacre
+**Territórios:** O mosteiro alto do oeste
+**Inimigos:** Impostores de linhagem e renegados.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Livros de ata antigos trazem tratos sujos que a turma mais nova tenta apagar sem fazer alarde.
 
 ## CON-FAC-escola-irma-quioto — Irmandade de Quioto
 `mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · poder econômico: B · poder militar: A · coleção: CONVENTOS_FACCOES`
-**Ideologia:** Formar exorcistas disciplinados fiéis ao código tradicional dos sinos.
-**Líder:** Direção da Capela das Escadas de Ferro
+**Ideologia:** Formar exorcistas duros no código antigo dos sinos e na disciplina de pátio.
+**Líder:** Reitoria da Capela das Escadas de Ferro
 **Territórios:** Capela das Escadas de Ferro
-**Inimigos:** Maldições de rua e rivais barulhentos.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kyoto_Jujutsu_High
-[mestre] **Segredos:** Algumas alunas já trocam informação discreta com a escola rival fora dos olhos da direção.
+**Inimigos:** Maldições de cais e escolas rivais barulhentas.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Metade da turma nova troca recado escondido com a escola concorrente sem a direção saber.
 
 ## CON-FAC-corretores-de-reliquias — Corretores de Relíquias do Véu
 `mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · poder econômico: S · poder militar: A · coleção: CONVENTOS_FACCOES`
-**Ideologia:** Comprar e revender amuletos, informações e serviços discretos sem voto nenhum.
-**Líder:** Rede dispersa de leiloeiros
+**Ideologia:** Comprar e repassar amuleto, aviso de porto e serviço sujo sem dar satisfação a bandeira nenhuma.
+**Líder:** Rede solta de leiloeiros
 **Territórios:** Cais dos Amuletos Rotos e Colônia do Abismo Sul
-**Inimigos:** Conventos oficiais e piratas gananciosos.
-**Fonte:** adaptacao/conventos-de-barreiras
-[mestre] **Segredos:** Metade das peças vendidas em leilão são cópias inofensivas misturadas a relíquias reais.
+**Inimigos:** Conventos oficiais e capitães de mão leve.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Metade do que bate o martelo no leilão é vidro comum embrulhado junto de peça de verdade.

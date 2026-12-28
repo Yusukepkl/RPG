@@ -106,66 +106,66 @@
 `tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** haki
-**Origem:** Impel Down
-**Quem usa:** Quartéis da Marinha e carcereiros de alto escalão.
+**Origem:** Carceragem submersa do Governo Mundial
+**Quem usa:** Escoltadores da Marinha e carcereiros de navio-prisão.
 **Feito por:** Fundições do Governo Mundial
-**Efeito:** Em contato contínuo com a pele, desliga os poderes de Akuma no Mi e drena as forças do portador da fruta.
-**Custo e limite:** Não afeta quem não comeu fruta nem desliga Haki puro sem fruta; extremamente raras e vigiadas.
-**Falsificação:** A versão falsa pesa igual a chumbo comum e não esfria a palma ao contato.
-**Aparência:** Par grosso de algemas cinzentas foscas com rebites quadrados, corrente curta reforçada e fecho pesado sem enfeite.
-**Fonte:** onepiece.fandom.com/wiki/Seastone
+**Efeito:** Encostada na pele, corta os efeitos de Akuma no Mi e derruba o fôlego de quem carrega a fruta.
+**Custo e limite:** Não pesa contra quem luta só com Haki puro ou sem fruta; cada par anda contado em livro de chave.
+**Falsificação:** Cópia de chumbo engana no peso, mas aquece rápido no sol em vez de gelar a palma.
+**Aparência:** Argolas quadradas de cinza morto ligadas por três elos grossos, pino embutido e tranca sem desenho.
+**Fonte:** criação do jogo
 
 ## COR-ITM-04 — Concha Dial de Vento Guardado
 `tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Ateliê dos Dials (Ilhas do Céu)
-**Quem usa:** Pilotos de nuvem e navegadores.
-**Feito por:** Artesãos celestes
-**Efeito:** Solta rajada limpa de ar quando apertada, útil para empurrar velas ou limpar fumaça.
-**Custo e limite:** Gasta a carga após disparos seguidos e precisa ficar dias aberta ao vento alto.
-**Falsificação:** Concha comum de praia não guarda pressão nem emite assobio baixo ao sacudir.
-**Aparência:** Concha branca em espiral perfeita, lisa na base e amarrada por tiras estreitas de couro claro com pequeno tampão de madeira.
-**Fonte:** onepiece.fandom.com/wiki/Dials
+**Origem:** Oficinas suspensas das Ilhas do Céu
+**Quem usa:** Timoneiros de nuvem e pilotos de balsa alta.
+**Feito por:** Oleiros do alto
+**Efeito:** Solta uma lufada seca de vento ao destravar a rolha, boa para encher vela morta ou varrer fumaça de convés.
+**Custo e limite:** Esvazia após poucos sopros e pede dias presa no mastro sob rajada alta para carregar de novo.
+**Falsificação:** Cantil comum só chia quando sacodem e não empurra nem folha no chão.
+**Aparência:** Cantil chato de porcelana branca com bocal de cortiça, alça de crina trançada e válvula pequena de latão.
+**Fonte:** criação do jogo
 
 ## COR-ITM-05 — Concha Dial de Impacto Curto
 `tipo: arma · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Praia dos Anjos (Ilhas do Céu)
-**Quem usa:** Guerreiros das ruínas e capitães experientes.
-**Feito por:** Artesãos celestes
-**Efeito:** Guarda energia de um impacto direto e devolve quando pressionada contra madeira ou alvo.
-**Custo e limite:** Trinca o pulso de quem dispara sem faixa grossa ou preparo muscular.
-**Falsificação:** A imitação aquece demais na palma antes mesmo de absorver qualquer batida.
-**Aparência:** Concha compacta de tons creme e âmbar escuro, envolta em faixas de pano grosso para proteger os dedos no disparo.
-**Fonte:** onepiece.fandom.com/wiki/Dials
+**Origem:** Praia dos Anjos
+**Quem usa:** Batedores das ruínas altas e capitães de mão pesada.
+**Feito por:** Artesãos das nuvens
+**Efeito:** Recolhe o tranco de uma batida seca e devolve a pancada inteira quando apertado contra casco, porta ou corpo.
+**Custo e limite:** Desloca o pulso de quem aperta sem faixa firme e preparo no antebraço.
+**Falsificação:** Peça falsa esquenta na palma antes mesmo de tomar o primeiro murro.
+**Aparência:** Disco grosso de pedra-pomes e osso preso num aro de latão, enrolado em tiras grossas de couro cru para poupar os dedos.
+**Fonte:** criação do jogo
 
 ## COR-ITM-06 — Log Pose de Uma Agulha
 `tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
 **Origem:** Porto da Fumaça Branca
-**Quem usa:** Navegadores da Grand Line.
+**Quem usa:** Navegadores que cruzam a Grand Line.
 **Feito por:** Relojoeiros do Paraíso
-**Efeito:** Fixa o campo magnético da ilha atual e aponta o rumo da próxima sem depender do norte.
-**Custo e limite:** Inútil no Novo Mundo onde as ilhas alternam magnetismo, e demora a carregar em cada escala.
-**Falsificação:** O vidro barato embassa fácil e a agulha balança sem parar perto de facas comuns.
-**Aparência:** Pulseira de couro escuro segurando uma esfera de vidro límpido onde uma agulha fina de cobre repousa dentro de líquido claro.
-**Fonte:** onepiece.fandom.com/wiki/Log_Pose
+**Efeito:** Decora o campo magnético do porto atual e vira a agulha para a próxima ilha sem olhar estrela.
+**Custo e limite:** Fica louca no Novo Mundo, onde as ilhas trocam de sinal, e exige espera parada em cada ancoragem.
+**Falsificação:** Vidro fino embaça no primeiro vapor e a agulha corre atrás de qualquer faca de cozinha.
+**Aparência:** Caixa redonda de cobre baço presa em pulseira de lona pichada, com agulha de latão boiando em óleo claro.
+**Fonte:** criação do jogo
 
 ## COR-ITM-07 — Log Pose de Três Agulhas
 `tipo: ferramenta · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Sabaody
-**Quem usa:** Capitães do Novo Mundo.
-**Feito por:** Mestres de navegação do Novo Mundo
-**Efeito:** Mostra ao mesmo tempo três destinos possíveis, indicando o mais instável pela vibração.
-**Custo e limite:** Custa caro para consertar e pode confundir marinheiros sem experiência em tempestade.
-**Falsificação:** As cópias têm agulhas soldadas no mesmo eixo que giram juntas sem reagir ao mar.
-**Aparência:** Caixa estreita de latão fosco presa ao pulso por duas fivelas, exibindo três esferas alinhadas com agulhas finas e móveis.
-**Fonte:** onepiece.fandom.com/wiki/Log_Pose
+**Origem:** Estaleiros dos mangues altos do Novo Mundo
+**Quem usa:** Capitães que disputam rota aberta no Novo Mundo.
+**Feito por:** Mestres de agulha do Novo Mundo
+**Efeito:** Mostra três rumos ao mesmo tempo e faz tremer com força a ponta do caminho mais perigoso.
+**Custo e limite:** Conserto sai caro demais e marujo sem olho de mar acaba virando para o lado errado no temporal.
+**Falsificação:** Imitação traz as três pontas coladas no mesmo eixo, virando todas iguais sem ler a água.
+**Aparência:** Suporte triangular de madeira preta e latão preso por duas correias no braço, com três cúpulas baixas independentes.
+**Fonte:** criação do jogo
 
 ## COR-ITM-08 — Bússola Eterna em Estojo de Cobre
 `tipo: reliquia · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`

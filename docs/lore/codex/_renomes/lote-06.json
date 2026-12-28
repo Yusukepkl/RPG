@@ -1,0 +1,267 @@
+{
+  "lote": 6,
+  "nomes": {
+    "TKI-CAN-bardock": {
+      "nome": "Amaro Castilho",
+      "trocar": []
+    },
+    "TKI-CAN-goten": {
+      "nome": "Nino Castilho",
+      "trocar": []
+    },
+    "TKI-CAN-broly": {
+      "nome": "Ciro Cunha",
+      "trocar": []
+    },
+    "CAN-WINRY-ROCKBELL": {
+      "nome": "Elaine Ferraz",
+      "trocar": [
+        "Winry",
+        "Rockbell"
+      ]
+    },
+    "CAN-MAES-HUGHES": {
+      "nome": "Júlio Caldas",
+      "trocar": [
+        "Maes"
+      ]
+    },
+    "CAN-RIZA-HAWKEYE": {
+      "nome": "Elisa Marques",
+      "trocar": [
+        "Riza"
+      ]
+    },
+    "CAN-ALPHONSE-ELRIC": {
+      "nome": "Pietro Vilela",
+      "trocar": [
+        "Alphonse"
+      ]
+    },
+    "CAN-EDWARD-ELRIC": {
+      "nome": "Natan Vilela",
+      "trocar": []
+    },
+    "CAN-ALEX-LOUIS-ARMSTRONG": {
+      "nome": "Alcino Alencar",
+      "trocar": [
+        "Alex Louis"
+      ]
+    },
+    "CAN-IZUMI-CURTIS": {
+      "nome": "Sueli Pacheco",
+      "trocar": []
+    },
+    "CAN-SCAR": {
+      "nome": "Samir Haddad",
+      "trocar": []
+    },
+    "CAN-ROY-MUSTANG": {
+      "nome": "Rui Breda",
+      "trocar": []
+    },
+    "CAN-GREED": {
+      "nome": "Rocco Cordeiro",
+      "trocar": []
+    },
+    "CAN-KING-BRADLEY": {
+      "nome": "Conrado Silveira",
+      "trocar": []
+    },
+    "CAN-VAN-HOHENHEIM": {
+      "nome": "Elias Dorneles",
+      "trocar": []
+    },
+    "OFI-CAN-olivier-mira-armstrong": {
+      "nome": "Olga Alencar",
+      "trocar": [
+        "Olivier"
+      ]
+    },
+    "OFI-CAN-ling-yao": {
+      "nome": "Wen Zhao",
+      "trocar": []
+    },
+    "OFI-CAN-lan-fan": {
+      "nome": "Qiu Yan",
+      "trocar": []
+    },
+    "OFI-CAN-may-chang": {
+      "nome": "Hua Min",
+      "trocar": []
+    },
+    "OFI-CAN-shau-tucker": {
+      "nome": "Ismael Rezende",
+      "trocar": [
+        "Shou",
+        "Tucker"
+      ]
+    },
+    "OFI-CAN-kimblee-solf": {
+      "nome": "Vicente Lemos",
+      "trocar": [
+        "Kimblee",
+        "Solf"
+      ]
+    },
+    "OFI-CAN-envy": {
+      "nome": "Ariel Neves",
+      "trocar": []
+    },
+    "OFI-CAN-lust": {
+      "nome": "Cássia Lins",
+      "trocar": []
+    },
+    "OFI-CAN-gluttony": {
+      "nome": "Tonho Farias",
+      "trocar": []
+    },
+    "OFI-CAN-sloth": {
+      "nome": "Rufino Telles",
+      "trocar": []
+    },
+    "OFI-CAN-pride-selim": {
+      "nome": "Gabriel Silveira",
+      "trocar": [
+        "Selim",
+        "Pride"
+      ]
+    },
+    "OFI-CAN-father-anao": {
+      "nome": "Aureliano",
+      "trocar": []
+    },
+    "OFI-CAN-marco-tim": {
+      "nome": "Nestor Fagundes",
+      "trocar": [
+        "Marcoh"
+      ]
+    },
+    "OFI-CAN-yoki": {
+      "nome": "Célio Maia",
+      "trocar": []
+    },
+    "OFI-CAN-havoc-jean": {
+      "nome": "Raul Siqueira",
+      "trocar": [
+        "Havoc"
+      ]
+    },
+    "OFI-CAN-vato-falman": {
+      "nome": "Tadeu Braga",
+      "trocar": [
+        "Vato",
+        "Falman"
+      ]
+    },
+    "OFI-CAN-maria-ross": {
+      "nome": "Joana Moreira",
+      "trocar": [
+        "Ross"
+      ]
+    },
+    "OFI-CAN-sig-curtis": {
+      "nome": "Clóvis Pacheco",
+      "trocar": []
+    },
+    "CAN-ALFRED-PENNYWORTH": {
+      "nome": "Eustáquio Rangel",
+      "trocar": [
+        "Alfred",
+        "Pennyworth"
+      ]
+    },
+    "CAN-OSWALD-COBBLEPOT-PINGUIM": {
+      "nome": "Gastão Borba",
+      "trocar": [
+        "Oswald",
+        "Cobblepot"
+      ]
+    },
+    "CAN-HARLEY-QUINN": {
+      "nome": "Gina Varga",
+      "trocar": []
+    },
+    "CAN-CORINGA": {
+      "nome": "Osório Barroso",
+      "trocar": []
+    },
+    "CAN-SELINA-KYLE-MULHER-GATO": {
+      "nome": "Noemi Veloso",
+      "trocar": [
+        "Kyle",
+        "Mulher-Gato"
+      ]
+    },
+    "CAN-DICK-GRAYSON": {
+      "nome": "Felipe Torres",
+      "trocar": [
+        "Dick",
+        "Grayson"
+      ]
+    },
+    "CAN-ARQUEIRO-VERDE-OLIVER-QUEEN": {
+      "nome": "Sandro Vianna",
+      "trocar": [
+        "Arqueiro Verde"
+      ]
+    },
+    "CAN-JOHN-CONSTANTINE": {
+      "nome": "Mílton Saraiva",
+      "trocar": []
+    },
+    "CAN-EXTERMINADOR-SLADE-WILSON": {
+      "nome": "Evandro Macedo",
+      "trocar": [
+        "Exterminador",
+        "Wilson"
+      ]
+    },
+    "CAN-BRUCE-WAYNE-BATMAN": {
+      "nome": "Ricardo Montenegro",
+      "trocar": [
+        "Bruce",
+        "Batman"
+      ]
+    },
+    "DET-CAN-barbara-gordon": {
+      "nome": "Renata Borges",
+      "trocar": []
+    },
+    "DET-CAN-tim-drake": {
+      "nome": "Mauro Mendes",
+      "trocar": []
+    },
+    "DET-CAN-jason-todd": {
+      "nome": "Vagner Novais",
+      "trocar": [
+        "Jason",
+        "Todd"
+      ]
+    },
+    "DET-CAN-damian-wayne": {
+      "nome": "Cauê Montenegro",
+      "trocar": [
+        "Damian"
+      ]
+    },
+    "DET-CAN-ra-s-al-ghul": {
+      "nome": "Hamza Mansur",
+      "trocar": [
+        "Ra's"
+      ]
+    },
+    "DET-CAN-talia-al-ghul": {
+      "nome": "Naila Mansur",
+      "trocar": []
+    },
+    "DET-CAN-duas-caras-harvey": {
+      "nome": "Plínio Padilha",
+      "trocar": [
+        "Duas-Caras",
+        "Harvey",
+        "Dent"
+      ]
+    }
+  }
+}

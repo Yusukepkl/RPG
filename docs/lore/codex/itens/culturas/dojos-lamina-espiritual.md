@@ -81,13 +81,13 @@
 **Tipo:** arma
 **Sistema:** reiatsu
 **Origem:** Ilha da Forja Silenciosa
-**Quem usa:** Discípulos novos.
-**Feito por:** Mestres forjadores
-**Efeito:** Espada em branco capaz de absorver aos poucos a essência espiritual de um aprendiz.
-**Custo e limite:** Sem vínculo, corta apenas como aço firme comum.
-**Falsificação:** Espada comum de porto não vibra na palma sob silêncio.
-**Aparência:** Katana simples de lâmina clara limpa, guarda circular escura e cabo enrolado em cordão preto gasto.
-**Fonte:** bleach.fandom.com/wiki/Asauchi
+**Quem usa:** Recém-chegados aos dojôs de costa.
+**Feito por:** Ferreiros silenciosos
+**Efeito:** Aço nu que bebe devagar o jeito e a presença espiritual de quem dorme e treina com ela.
+**Custo e limite:** Antes de criar vínculo, não passa de uma espada honesta de aço firme.
+**Falsificação:** Ferro de cais nunca responde com zumbido seco dentro de sala calada.
+**Aparência:** Espada reta de lâmina fosca, guarda pequena sem enfeite e cabo amarrado em barbante cru cinza.
+**Fonte:** criação do jogo
 
 ## DOJ-ITM-02 — Bengala Oca de Madeira Clara
 `tipo: arma · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
@@ -107,26 +107,26 @@
 **Tipo:** comum
 **Sistema:** reiatsu
 **Origem:** Seireitei (Ilha da Muralha)
-**Quem usa:** Capitães das divisões.
+**Quem usa:** Comandantes de divisão e chefes de cais aliado.
 **Feito por:** Alfaiates da muralha
-**Efeito:** Identifica patente alta e impõe respeito imediato nos cais aliados.
-**Custo e limite:** Não confere força; falsificar acarreta captura imediata.
-**Falsificação:** Tecido simples amassa fácil e não traz o losango bordado nas costas.
-**Aparência:** Casaco curto branco sem mangas, bem cortado, trazendo número discreto nas costas sobre barra limpa.
-**Fonte:** bleach.fandom.com/wiki/Haori
+**Efeito:** Corta discussão em porto aliado e abre passagem só pela patente à vista.
+**Custo e limite:** Não apara lâmina nem aumenta força; vestir sem cargo dá cadeia certa.
+**Falsificação:** Pano leve amarrota na mochila e falta o nó de corda preta tecido no ombro.
+**Aparência:** Tabardo curto cor de cal, abotoado no ombro esquerdo com cordão preto grosso e barra reforçada contra vento.
+**Fonte:** criação do jogo
 
 ## DOJ-ITM-04 — Cruz de Prata da Ordem
 `tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** reiatsu
 **Origem:** Santuário de Wahrwelt
-**Quem usa:** Arqueiros da ordem.
-**Feito por:** Ourives Quincy
-**Efeito:** Serve como ponto de apoio para concentrar energia ambiente e formar arco de luz.
-**Custo e limite:** Perde brilho em porões úmidos fechados sem ar limpo.
-**Falsificação:** Metal comum fica quente rápido e sem corte fino.
-**Aparência:** Pequena cruz de prata clara com cinco pontas delicadas presa a corrente fina escura.
-**Fonte:** bleach.fandom.com/wiki/Quincy_Cross
+**Quem usa:** Atiradores da ordem do arco.
+**Feito por:** Ourives da muralha alta
+**Efeito:** Serve de âncora na mão para juntar energia do ar aberto e armar arco firme de luz.
+**Custo e limite:** Apaga em porão abafado ou nevoeiro salgado sem ar livre.
+**Falsificação:** Estanho comum ferve nos dedos e solta só faísca torta.
+**Aparência:** Medalhão de prata escurecida em formato de roda com cinco espigões curtos, pendurado em cordão fino de lã preta.
+**Fonte:** criação do jogo
 
 ## DOJ-ITM-05 — Lanterna de Papel Oleado Branco
 `tipo: ferramenta · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
