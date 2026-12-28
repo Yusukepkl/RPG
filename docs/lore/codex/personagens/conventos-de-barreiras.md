@@ -168,15 +168,15 @@ Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; n
 
 ## CAN-RYOMEN-SUKUNA — Ryomen Sukuna
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
-**Papel:** Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.
+**Papel:** Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
 **Voz (lore nova):**
-Rank: SSS · Região: Inferno (selado) · Papel: Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.
-**Jeito:** Frases lentas, majestosas e brutais; ritmo de quem saboreia o medo, puxando fraqueza, carne e tédio.
-**Gesto:** Apoia o queixo na mão e sorri com desprezo absoluto.
-**Quer / Evita:** Poder pleno e duelo digno / súplicas ou sermões.
-**Trato:** Desconhecido: desprezo. Aliado: só servos úteis. Inimigo: corta sem pressa.
-- "Você arrastou esse corpo frágil até aqui só para falar? Faz tempo que não vejo tanta falta de noção."
-- "Ajoelha ou tenta cortar. Qualquer das duas opções me distrai por três segundos."
+Rank: SSS · Região: Inferno (selado) · Papel: Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
+**Jeito:** Fala lenta, arrastada e cruel; trata medo alheio como petisco e se entedia fácil com quem treme.
+**Gesto:** Descansa o punho fechado no joelho e mede o visitante como formiga na tábua.
+**Quer / Evita:** Força inteira e duelo à altura / choradeira, súplica e lição de moral.
+**Trato:** Desconhecido: desprezo aberto. Aliado: só aguenta quem serve. Inimigo: retalha sem pressa.
+- "Você remou com esse corpo mole até aqui só pra puxar conversa? Faz tempo que não vejo tanta falta de juízo."
+- "Ajoelha ou tenta me cortar. Tanto faz: qualquer uma das duas me ocupa uns três segundos."
 <!-- dados: {"_col":"NPC_BANK","_ord":52,"id":"CAN-RYOMEN-SUKUNA","name":"Ryomen Sukuna","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Inferno","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":true,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
 ## NPC-009 — Haruki Nishi
@@ -307,15 +307,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Cais dos Amuletos Rotos / Rotas Ocultas
 **Facção:** Seguidores de Geto
 **Classe e poder:** Capitão/Estrategista · Manipulação de maldições
-**Aparência:** Homem alto e sereno de pele clara, cabelo preto comprido preso em coque alto com franja longa sobre a testa e sorriso suave triste. Veste hábito escuro monástico sob faixa larga dourada e sandálias baixas diante de um santuário calmo coberto por neblina fina de fim de tarde.
-**Voz:** Voz gentil e cansada; nunca grita mesmo ao dizer algo terrível.
-**Gesto:** Aperta as mãos juntas dentro das mangas largas antes de responder.
-**Quer / Evita:** Criar refúgio só para usuários / aceitar o ciclo eterno de perdas civis.
-**Trato:** Educado com jovens, caloroso com seguidores, frio e implacável contra quem desdenha seu povo.
+**Aparência:** Homem corpulento de meia-idade, pele morena clara, cabelo castanho-escuro muito curto com têmporas grisalhas, barba rala aparada e olhos pretos fundos. Veste casaco naval azul-escuro sem gola sobre camisa clara de linho e cordão de contas de osso no punho, parado num cais de pedra úmido sob névoa rasa.
+**Voz:** Baixa, cansada e cortês; não levanta o tom nem quando anuncia coisa dura.
+**Gesto:** Corre o polegar pelas contas de osso no punho antes de responder.
+**Quer / Evita:** Abrir um abrigo fechado só pra gente do ofício / continuar enterrando aprendiz por susto de civil.
+**Trato:** Educado com jovens, quente com quem segue seu bando, frio e implacável com quem cospe no seu povo.
 **Laços:** Satoru Gojo e Shoko Ieiri.
-**Fala 1:** Sorrio por educação, mas já cansei de enterrar jovens por causa do medo de gente distraída. Escolhe bem de que lado da cortina quer ficar.
-**Fala 2:** O gosto que fica depois de engolir cada praga alheia nunca sai da língua. Não me peça paciência quando a mesa já virou.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Suguru_Geto
+**Fala 1:** Falo baixo por costume, mas já enterrei gente demais por causa de medo alheio. Escolhe bem de que lado da cortina vai ficar.
+**Fala 2:** O amargor de carregar cada praga que o porto joga fora não sai nunca da boca. Não cobra paciência depois que a água virou.
+**Fonte:** criação do jogo
 
 ## CON-CAN-kenjaku — Kenjaku
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -323,15 +323,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Usurpadores das Colônias
 **Classe e poder:** Estrategista/Mestre · Barreiras e corpos antigos
-**Aparência:** Homem alto de aparência calma, cabelo escuro preso em coque com cicatriz horizontal fina cruzando toda a testa e sorriso curioso. Veste traje monástico escuro limpo com faixa dourada gasta, parado sob arcadas antigas de pedra fria iluminadas por luz cinza de chuva.
-**Voz:** Cortês, curioso e irônico; trata tragédias como experimentos de mesa.
-**Gesto:** Passa o dedo distraído sobre o próprio punho inclinando a cabeça.
-**Quer / Evita:** Observar novas combinações de energia / deixar planos velhos morrerem cedo.
-**Trato:** Conversador com desconhecidos, frio com aliados descartáveis, implacável em duelo.
+**Aparência:** Mulher baixa e magra de idade indefinida, pele oliva marcada por sardas, cabelo castanho-claro raspado bem curto e um sinal escuro redondo perto da maçã do rosto esquerda. Veste capa de viagem cinza-ocre com bolsos forrados de barbante e cinto largo de couro gasto, apoiada numa coluna lascada de um mercado antigo sob garoa fria.
+**Voz:** Simpática, curiosa e ferina; fala de desgraça alheia como quem testa isca nova no anzol.
+**Gesto:** Risca a pedra úmida com um pedaço de giz cinza enquanto faz perguntas.
+**Quer / Evita:** Ver que misturas estranhas brotam quando uma barreira rompe / deixar trabalho velho morrer pela metade.
+**Trato:** Puxa conversa com qualquer estranho, descarta aliado gasto sem pena, seca e dura em briga.
 **Laços:** Tengen e Choso.
-**Fala 1:** Os séculos passam e todo mundo constrói as mesmas muralhas achando que vão durar. Conte para mim o que acha que está protegendo.
-**Fala 2:** Não se irrite comigo por abrir uma porta que você nunca teve coragem de testar. A curiosidade custa caro mas ensina muito.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kenjaku
+**Fala 1:** As gerações passam e todo cais levanta o mesmo muro jurando que não cai. Me conta o que você jura que tá protegendo.
+**Fala 2:** Não fecha a cara só porque abri uma comporta que ninguém quis testar. Curiosidade cobra caro, mas ensina melhor que sermão.
+**Fonte:** criação do jogo
 
 ## CON-CAN-toge-inumaki — Toge Inumaki
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
@@ -339,15 +339,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
 **Classe e poder:** Especialista/Controle · Fala Amaldiçoada
-**Aparência:** Jovem esguio de pele clara, cabelo cinza-prateado curto espetado e olhos castanhos atentos. Veste jaqueta azul-escura de gola muito alta cobrindo totalmente a boca e queixo, carregando pequeno frasco de xarope no bolso em frente a um pátio de madeira clara.
-**Voz:** Comunica-se apenas com poucas palavras de ingrediente de comida para evitar ativar a técnica.
-**Gesto:** Aponta para a própria gola alta e acena com os dedos.
-**Quer / Evita:** Proteger amigos sem machucá-los com a própria voz / falar sem cuidado em público.
-**Trato:** Gentil e brincalhão com colegas, firme e protetor em combate.
-**Laços:** Yuta, Panda e Maki.
-**Fala 1:** Salmão. Alga seca, ovas frescas.
-**Fala 2:** Flocos de atum... mostarda!
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Toge_Inumaki
+**Aparência:** Rapaz baixo e robusto de pele bronzeada, cabelo castanho-escuro cacheado curto e olhos castanhos vivos, usando uma máscara de pano azul-marinho lisa amarrada atrás da cabeça sobre camisa larga de pescador e cordão fino com apito de madeira no pescoço, encostado num muro de sal seco.
+**Voz:** Fala apenas com termos soltos de cabo, vento e maré para não disparar a própria voz por acidente.
+**Gesto:** Dá dois toques leves no apito de madeira e assente com o queixo.
+**Quer / Evita:** Defender os colegas sem ferir ninguém com a voz / abrir a boca sem cuidado no meio da feira.
+**Trato:** Amigo e brincalhão com o bando, firme e ligeiro quando a briga aperta.
+**Laços:** Yuta Okkotsu, Panda e Maki Zenin.
+**Fala 1:** Nó de correr. Estibordo, maré rasa.
+**Fala 2:** Vento de proa... ancora!
+**Fonte:** criação do jogo
 
 ## CON-CAN-hakari-kinji — Hakari Kinji
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Grand Line · coleção: CONVENTOS_CANON`
@@ -355,15 +355,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Porto de Shibuya Velha / Docas Clandestinas
 **Facção:** Independente (ex-Mosteiro)
 **Classe e poder:** Combatente/Brutamontes · Energia e aposta
-**Aparência:** Homem jovem alto e forte de pele bronzeada, cabelo claro raspado nas laterais com topo curto espetado e barba rala cuidada. Veste jaqueta clara aberta sobre camiseta escura e corrente grossa dourada, sorrindo empolgado diante de galpões iluminados por lanternas quentes.
-**Voz:** Barulhento, animado e confiante; transforma qualquer risco em mesa de jogo.
-**Gesto:** Bate as palmas uma na outra abrindo sorriso largo.
-**Quer / Evita:** Viver livre do conselho e proteger sua casa de apostas / aceitar ordem hipócrita.
-**Trato:** Divertido com ousados, generoso com leais, arrasador contra trapaceiros.
-**Laços:** Yuta e Kirara.
-**Fala 1:** Se o mar fechou e a moeda sumiu, aí é que a aposta fica boa de verdade. Entra na roda ou sai da frente.
-**Fala 2:** Eu não sigo regra escrita por velho que nunca pisou em poça fria. Aqui manda quem segura o fôlego até a última virada.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kinji_Hakari
+**Aparência:** Homem jovem magro e comprido de pele clara sardenta, cabelo ruivo-escuro em tranças curtas soltas, bigode fino e argola pequena de cobre na orelha esquerda. Veste colete listrado de taverna aberto sobre camiseta encardida e calça de lona enrolada na canela, rindo com um punhado de dados de osso na mão sob lanterna de óleo do armazém.
+**Voz:** Alto, animado e abusado; vira qualquer enrascada numa rodada de mesa quente.
+**Gesto:** Sacode os dados de osso no punho fechado e estala a língua.
+**Quer / Evita:** Tocar sua casa de apostas longe do conselho / engolir ordem falsa de velho engravatado.
+**Trato:** Boa praça com quem tem coragem, largo com gente leal, pesado contra quem trapaça.
+**Laços:** Yuta Okkotsu e uma sócia da casa de apostas.
+**Fala 1:** Quando o canal fecha e a moeda some é que a rodada fica gostosa de verdade. Senta na banca ou dá licença.
+**Fala 2:** Não sigo regra escrita por quem nunca tomou respingo frio na cara. Aqui manda quem aguenta o fôlego até a última virada.
+**Fonte:** criação do jogo
 
 ## CON-CAN-choso — Choso
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -371,15 +371,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Colônia do Abismo Sul
 **Facção:** Errante aliado dos jovens
 **Classe e poder:** Combatente/Controle · Sangue Manipulado
-**Aparência:** Homem magro de pele muito clara, cabelo preto preso em duas marias-chiquinhas grossas altas e faixa escura horizontal atravessando o nariz. Veste traje escuro simples com mangas largas e cinto claro, mantendo postura séria em rua úmida de pedra ao entardecer.
-**Voz:** Grave, pausado e sincero; sempre traz a conversa de volta à família.
-**Gesto:** Apoia uma mão firme diante do peito fechando os olhos brevemente.
-**Quer / Evita:** Proteger seus irmãos a qualquer custo / permitir que usem os pequenos como ferramenta.
-**Trato:** Reservado com estranhos, devotado aos irmãos, brutal contra quem ameaça família.
-**Laços:** Yuji e Kenjaku.
-**Fala 1:** Não ligo para bandeira nem para ouro neste porto. Só me diga se viu algum dos meus irmãos passando pela ponte.
-**Fala 2:** Um irmão mais velho aguenta qualquer peso para que o mais novo consiga dormir inteiro. Quem esquecer isso responde para mim.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Choso
+**Aparência:** Homem alto e ombrudo de pele parda, cabelo castanho-avermelhado solto até o ombro e rosto largo, com uma tatuagem de âncora pequena no pulso direito. Veste jaqueta pesada cinza-musgo abotoada até o peito e botas altas enlameadas, parado na esquina de uma rua de paralelepípedo úmido.
+**Voz:** Grave, calmo e franco; puxa quase toda conversa de volta pros irmãos.
+**Gesto:** Aperta o pulso marcado contra a própria costela e fecha os olhos por um segundo.
+**Quer / Evita:** Manter os irmãos inteiros custe o que custar / ver alguém tratar os menores como isca.
+**Trato:** Quieto com estranhos, dedicado ao extremo aos irmãos, brutal com quem encosta na família.
+**Laços:** Yuji Itadori e Kenjaku.
+**Fala 1:** Não ligo pra bandeira nem pra arca cheia nesse porto. Só me diz se viu algum dos meus irmãos cruzando a ponte.
+**Fala 2:** Irmão mais velho segura qualquer carga pro mais novo dormir quente. Quem esquecer isso acerta a conta comigo.
+**Fonte:** criação do jogo
 
 ## CON-CAN-mei-mei — Mei Mei
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -387,15 +387,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Cais dos Amuletos Rotos
 **Facção:** Mercenários do Véu
 **Classe e poder:** Especialista/Estrategista · Corvos e machado
-**Aparência:** Mulher alta de pele clara, cabelo azul-prateado muito comprido preso numa grossa trança caída sobre o rosto e sorriso sereno. Veste traje escuro elegante com cinto de couro largo e apoia um machado longo no ombro num terraço iluminado por lanternas vermelhas.
-**Voz:** Educada, fria e prática; traduz favor, perigo e lealdade em preço justo.
-**Gesto:** Enrola a ponta da trança no indicador enquanto calcula o valor.
-**Quer / Evita:** Acumular segurança e autonomia financeira / trabalhar de graça em causa alheia.
-**Trato:** Polida com pagantes, calculista com todos, letal quando o contrato fecha.
-**Laços:** Ui Ui e Gojo.
-**Fala 1:** Agradeço o elogio sincero, capitão, mas elogio não calafeta casco nem compra comida seca. Mostre o preço antes da conversa seguir.
-**Fala 2:** Tudo tem peso certo quando se tira o drama da mesa. Se quiser um trabalho limpo, paga adiantado e dorme tranquilo.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Mei_Mei
+**Aparência:** Mulher baixa e seca de pele dourada, cabelo preto curto com ondas bem presas atrás da orelha, olhos escuros miúdos e um lenço vinho dobrado no pescoço. Veste capa curta cor de mostarda sobre calça reforçada e carrega uma foice curta de cabo de freixo na cintura, sentada na mureta de um terraço de cais contando moedas num pano.
+**Voz:** Educada, seca e de balcão; traduz favor, susto e amizade em preço redondo.
+**Gesto:** Alinha três moedas no pano dobrado sem parar de sorrir.
+**Quer / Evita:** Juntar caixa e nunca depender de porto alheio / trabalhar de graça por drama dos outros.
+**Trato:** Cortês com quem paga em dia, fria no cálculo com todos, rápida e letal depois que fecha o valor.
+**Laços:** Satoru Gojo e um irmão caçula que leva os recados.
+**Fala 1:** Agradeço o elogio, mas palavra boa não calafeta convés nem enche saco de farinha. Mostra a prata antes de seguir.
+**Fala 2:** Tudo fica leve quando você tira o teatro da mesa. Quer serviço limpo? Paga adiantado e dorme em paz.
+**Fonte:** criação do jogo
 
 ## CON-CAN-nanako-e-mimiko — Nanako e Mimiko
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · coleção: CONVENTOS_CANON`
@@ -403,15 +403,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Porto das Tiras de Papel
 **Facção:** Seguidoras de Geto
 **Classe e poder:** Especialistas/Apoio · Amuletos e registros
-**Aparência:** Duas jovens irmãs de pele clara e olhares atentos lado a lado, uma com cabelo louro curto e jaqueta clara leve, outra com cabelo preto liso e uniforme escuro com pequeno boneco de pano nos braços, em rua portuária úmida sob tarde nublada.
-**Voz:** Uma é afiada e impaciente; a outra é quieta e protetora, sempre completando a frase da irmã.
-**Gesto:** Seguram-se próximas pela manga sempre que desconhecidos se aproximam.
-**Quer / Evita:** Ficar juntas em segurança honrando quem as acolheu / serem separadas ou zombadas.
-**Trato:** Ariscas com forasteiros, inseparáveis uma com a outra, hostis contra inimigos do grupo.
+**Aparência:** Duas irmãs parecidas de pele morena clara lado a lado: uma alta de cabelo castanho em rabo baixo vestindo blusão impermeável ocre com caderno de couro amarrado à cintura, e a outra menor de tranças pretas finas usando suéter verde-escuro com uma caixinha de latão pendurada no pescoço, sob toldo pingando chuva perto do trapiche.
+**Voz:** Uma corta curto e reclama primeiro; a outra fala baixo e fecha a frase da irmã.
+**Gesto:** A mais nova encosta o ombro no braço da irmã sempre que alguém estranho chega perto.
+**Quer / Evita:** Seguir juntas honrando quem tirou as duas da rua / serem separadas ou virar piada de cais.
+**Trato:** Ariscas com forasteiro, coladas uma na outra, ácidas contra quem fala mal do grupo.
 **Laços:** Suguru Geto.
-**Fala 1:** Não encara demais se não tiver assunto sério com a gente. Esse porto não gosta de gente curiosa demais.
-**Fala 2:** Quem cuidou da gente quando ninguém abriu a porta merece nosso respeito para sempre. Dá licença que vamos sair antes da chuva.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Mimiko_and_Nanako_Hasaba
+**Fala 1:** Para de encarar se não tem recado de verdade. Esse cais já cansou de gente xereta.
+**Fala 2:** Quem abriu a porta pra gente na tormenta merece respeito sempre. Dá licença que vamos voltar antes do aguaceiro.
+**Fonte:** criação do jogo
 
 ## CON-CAN-jogo — Jogo
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -419,15 +419,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Cratera de Shibuya
 **Facção:** Espíritos do Desastre
 **Classe e poder:** Entidade · Maldição vulcânica
-**Aparência:** Criatura baixa e curvada de pele cinza-escura, um único olho enorme no rosto e topo da cabeça moldado como pequeno vulcão soltando vapor quente. Veste capa simples clara sobre túnica escura e carrega cachimbo longo de pedra em galpão chamuscado sob céu cinza.
-**Voz:** Irritadiço, orgulhoso e direto; despeja desprezo sobre a pressa humana.
-**Gesto:** Bufa fumaça cinza do topo da cabeça ao perder a paciência.
-**Quer / Evita:** Dar lugar definitivo às maldições reais / aceitar ser tratado como lenda fraca.
-**Trato:** Hostil com humanos comuns, respeitoso apenas com força verdadeira.
+**Aparência:** Criatura esguia e alta de tronco coberto por crostas de pedra porosa cor de ferrugem, dois olhos estreitos amarelos afundados numa fenda no rosto e chaminés curtas nos ombros soltando fiapos de vapor quente. Veste trapo largo de lona chamuscada amarrado por correntes e carrega uma vareta de ferro incandescente perto de tonéis tortos no armazém.
+**Voz:** Irritadiço, seco e orgulhoso; não esconde o nojo pela correria humana.
+**Gesto:** Bate a vareta de ferro no chão fazendo subir cheiro de enxofre.
+**Quer / Evita:** Dar chão firme às maldições reais / ouvir gente chamá-las de conto pra assustar criança.
+**Trato:** Duro e agressivo com humano comum, só respeita quem aguenta calor de verdade.
 **Laços:** Hanami e Dagon.
-**Fala 1:** Vocês se escondem atrás de papel fino e rezam para o vulcão dormir. Quando o chão abre de verdade, não sobra discurso.
-**Fala 2:** Eu não busco desculpa nem simpatia de porto nenhum. O calor aqui não escolhe rosto antes de queimar.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Jogo
+**Fala 1:** Vocês pregam talismã em tábua podre e rezam pro monte dormir. Quando a crosta racha, não sobra nem o sino.
+**Fala 2:** Não quero desculpa nem simpatia de porto nenhum. Brasa não pergunta sobrenome antes de torrar.
+**Fonte:** criação do jogo
 
 ## CON-CAN-hanami — Hanami
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -435,15 +435,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Ilhas de Mata Fechada
 **Facção:** Espíritos do Desastre
 **Classe e poder:** Entidade · Maldição florestal
-**Aparência:** Entidade alta e magra de pele clara quase branca, galhos escuros crescendo no lugar dos olhos e ombros cobertos por raízes retorcidas. Veste túnica curta cinzenta envolta por panos naturais e está parada sob árvores escuras em neblina silenciosa.
-**Voz:** Voz calma e grave; quase fala como quem pede cuidado com a mata.
-**Gesto:** Toca devagar a casca da árvore mais próxima antes de responder.
-**Quer / Evita:** Proteger florestas e mares contra ganância humana / ver incêndio sem causa.
-**Trato:** Fria com invasores armados, paciente com aliados naturais.
+**Aparência:** Criatura baixa e atarracada com costas arqueadas cobertas por casca de mangue e fungos cinzentos, face lisa de madeira clara rachada e braços longos entrelaçados de cipó escuro. Arrasta pedaços de rede velha presa ao quadril e observa imóvel a água parada entre raízes aéreas ao amanhecer.
+**Voz:** Lenta, funda e calma; parece vento passando em copa fechada antes da chuva.
+**Gesto:** Roça os dedos de cipó na lama úmida antes de soltar resposta.
+**Quer / Evita:** Guardar mata e mangue da cobiça dos estaleiros / assistir machado e fogo entrarem sem freio.
+**Trato:** Fria com lenhador armado, paciente com quem respeita o mato e os iguais.
 **Laços:** Jogo e Dagon.
-**Fala 1:** Cada navio que queima uma mata inteira só para carregar mais barris paga o preço na volta. Escutem as raízes enquanto ainda há tempo.
-**Fala 2:** A raiva não é o meu começo, mas a defesa não recua quando a lâmina corta o que está vivo.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Hanami
+**Fala 1:** Todo barco que derruba metade do mangue pra sair cheio de tora paga o juro na volta. Escuta a raiz enquanto dá tempo.
+**Fala 2:** Não começo na raiva, mas não recuo quando a serra morde o que ainda tá vivo.
+**Fonte:** criação do jogo
 
 ## CON-CAN-dagon — Dagon
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Grand Line · coleção: CONVENTOS_CANON`
@@ -451,15 +451,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Cratera de Shibuya / Recifes
 **Facção:** Espíritos do Desastre
 **Classe e poder:** Entidade · Maldição oceânica
-**Aparência:** Criatura volumosa avermelhada com traços marinhos, pequenos tentáculos ao redor do rosto e olhos grandes atentos. Usa túnica clara simples encharcada sobre ombros largos diante de rochas molhadas cobertas por espuma densa em fim de tarde nublado.
-**Voz:** Sombrio e protetor com seus iguais; quase infantil até ficar furioso.
-**Gesto:** Fecha os punhos largos fazendo a água próxima vibrar.
-**Quer / Evita:** Vingar seus companheiros e tomar mares livres / ver os seus destruídos por humanos.
-**Trato:** Arredio com estranhos, unido aos companheiros de desastre.
+**Aparência:** Criatura comprida e curvada de pele azul-esverdeada fosca cheia de cracas nas costas, maxilar largo e nadadeiras curtas nos antebraços. Veste faixa de lona podre presa ao peito e apoia as mãos grossas em recifes baixos cobertos de espuma suja sob céu fechado.
+**Voz:** Rente, pesada e apegada aos seus; parece quieto até alguém encostar no grupo.
+**Gesto:** Afunda as mãos grossas na espuma e faz a poça inteira tremer.
+**Quer / Evita:** Vingar os companheiros e abrir o mar pro seu bando / ver os seus caçados em rede humana.
+**Trato:** Fechado com estranhos, unido aos companheiros de desastre, furioso quando provocam perda.
 **Laços:** Jogo e Hanami.
-**Fala 1:** Vocês acham que o mar pertence só aos cascos de madeira que navegam em cima. A água lembra cada nome que afundou.
-**Fala 2:** Mexeu com um dos meus, chama a maré inteira para a conversa. Não sobra cais seco quando a onda vira.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Dagon
+**Fala 1:** Vocês pensam que o mar é só dos cascos de pinho que boiam em cima. A água guarda o rosto de quem afundou.
+**Fala 2:** Bate num dos meus e chama a ressaca inteira pra conversa. Não fica uma estaca seca quando vira a maré.
+**Fonte:** criação do jogo
 
 ## CON-CAN-uraume — Uraume
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -467,15 +467,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Servo do Rei das Maldições
 **Classe e poder:** Especialista/Controle · Gelo amaldiçoado
-**Aparência:** Figura esguia de pele muito clara, cabelo branco curto com uma mecha vermelha na lateral e olhar sereno gélido. Veste quimono branco longo de mangas amplas preso por faixa escura, segurando um leque dobrado sob vento congelante e flocos leves.
-**Voz:** Polido e cortante; trata quase todos como gente abaixo da nota.
-**Gesto:** Mantém o queixo erguido e deixa uma névoa fria escapar da fala.
-**Quer / Evita:** Preparar o caminho para seu antigo senhor / tolerar desrespeito perto da mesa.
-**Trato:** Distante com estranhos, servil apenas ao seu senhor, gélido contra adversários.
+**Aparência:** Pessoa de estatura média e porte firme, pele morena clara, cabelo preto liso preso num nó apertado na nuca e olhos castanhos frios. Veste jaqueta pesada cinza-azulada com gola de couro escuro e luvas de lã fina, segurando um pequeno braseiro apagado de cobre em pátio varrido por geada seca.
+**Voz:** Fina, polida e gelada; trata quase todo mundo como bota suja na soleira.
+**Gesto:** Passa o dedo na borda apagada do braseiro sem levantar o rosto.
+**Quer / Evita:** Aplainar a rota pro antigo senhor / ouvir falta de jeito perto da mesa dele.
+**Trato:** Distante com estranhos, leal apenas ao seu senhor, cortante contra qualquer rival.
 **Laços:** Ryomen Sukuna e Kenjaku.
-**Fala 1:** Não se aproxime com botas sujas nem voz alta demais. A comida daqui só serve para quem conhece o próprio lugar.
-**Fala 2:** Frio de verdade não avisa quando vai partir o ferro. Se não trouxe assunto importante, volta para o sol.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Uraume
+**Fala 1:** Tira essa bota cheia de barro do pátio e baixa a voz. A mesa aqui não foi posta pra gente de passagem.
+**Fala 2:** Geada boa não avisa quando racha o ferro. Se não trouxe serviço de peso, volta pro sol.
+**Fonte:** criação do jogo
 
 ## CON-CAN-kusakabe-atsuya — Atsuya Kusakabe
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: West Blue · coleção: CONVENTOS_CANON`
@@ -483,15 +483,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
 **Classe e poder:** Combatente/Espadachim · Domínio Simples
-**Aparência:** Homem adulto alto de pele clara, cabelo castanho bagunçado, barba rala cansada e expressão prática resignada. Veste terno escuro amarrotado com gravata frouxa e carrega espada simples na bainha junto ao peito num cais cinzento sob chuva leve.
-**Voz:** Pragmático, reclama de risco mas sempre entra na frente dos alunos.
-**Gesto:** Coça a nuca suspirando pesado antes de desembainhar.
-**Quer / Evita:** Chegar vivo em casa no fim do turno / deixar jovem morrer por ordem idiota.
-**Trato:** Franco com colegas, protetor com novatos, confiável quando a briga aperta.
-**Laços:** Utahime e alunos de Tókio.
-**Fala 1:** Olha, eu não ganho bem o suficiente para bancar herói de cantiga. Mas se o bicho veio para cima dos garotos, deixa comigo.
-**Fala 2:** Sabe o melhor truque de sobrevivência nesse serviço? Não fingir valentia quando basta um passo firme e uma defesa limpa.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Atsuya_Kusakabe
+**Aparência:** Homem baixo e atarracado, pele clara avermelhada de vento frio, cabelo grisalho curto e barba cheia aparada, com pequena marca de queimadura na sobrancelha. Veste casaco impermeável marrom-escuro com botões de madeira sobre camisa flanelada e leva espada de lâmina reta envolta em pano encerado a tiracolo num píer molhado.
+**Voz:** Cansado, resmungão e honesto; vive dizendo que não paga pra arriscar, mas fica sempre na frente.
+**Gesto:** Solta um suspiro comprido e desamarra a ponta do pano encerado da bainha.
+**Quer / Evita:** Bater ponto inteiro no fim da semana / assistir aprendiz morrer por ordem torta.
+**Trato:** Franco com colegas, protetor com novato, firme feito estaca quando a briga encosta.
+**Laços:** Utahime Iori e aprendizes do Mosteiro Costeiro de Tókio.
+**Fala 1:** Olha, ninguém me paga o bastante pra virar cantiga de cais. Mas se a criatura veio pros garotos, sai da frente.
+**Fala 2:** Quer segredo pra durar nesse ofício? Larga a pose de valente, firma o pé e fecha a guarda limpa.
+**Fonte:** criação do jogo
 
 ## CON-CAN-naoya-zenin — Naoya Zenin
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · coleção: CONVENTOS_CANON`
@@ -499,15 +499,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Encosta do Sangue Seco
 **Facção:** Clã Zenin
 **Classe e poder:** Combatente/Duelista · Velocidade de projeção
-**Aparência:** Homem jovem esguio de pele clara, cabelo loiro claro liso com pontas escuras e sorriso arrogante de canto. Veste quimono tradicional claro sob capa escura curta com faixa firme na cintura, mãos escondidas nas mangas diante de corredor polido de madeira.
-**Voz:** Zombeteiro e apressado; mede todo mundo por berço e pressa.
-**Gesto:** Ergue uma sobrancelha e sorri sem mostrar respeito nenhum.
-**Quer / Evita:** Garantir o comando do clã / ser superado por quem ele desprezou.
-**Trato:** Insolente com desconhecidos, frio com rivais, vingativo quando humilhado.
-**Laços:** Maki e Toji.
-**Fala 1:** Você se move tão devagar que dá tempo de fechar a conta antes do soco chegar. Não confunde coragem com talento.
-**Fala 2:** Tradição existe para impedir gente sem preparo de sentar na cadeira errada. Guarda sua opinião para quem pediu.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Naoya_Zenin
+**Aparência:** Homem alto e ombrudo de pele pálida, cabelo preto encaracolado cortado rente, bigode fino aparado e olhar de tédio impaciente. Veste sobrecasaca vinho de gola dura com botões de latão e botas lustrosas de couro preto, segurando um chicote curto de guarda enrolado na mão esquerda num corredor de pedra lavada.
+**Voz:** Afiada, impaciente e debochada; mede cada pessoa pelo berço e pelo passo.
+**Gesto:** Bate o cabo do chicote na palma aberta como quem apressa um criado.
+**Quer / Evita:** Tomar a cadeira principal do clã / ser passado pra trás por quem sempre olhou de cima.
+**Trato:** Insolente com estranho, seco com rival, rancoroso quando sai machucado.
+**Laços:** Maki Zenin e Toji Fushiguro.
+**Fala 1:** Você tá tão lento que dá pra fechar o frete antes do soco encostar. Não confunde teimosia com jeito pra briga.
+**Fala 2:** Regra antiga existe pra barrar gente sem calo na mão de sentar na cadeira errada. Guarda o palpite.
+**Fonte:** criação do jogo
 
 ## CON-CAN-utahime-iori — Utahime Iori
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
@@ -515,15 +515,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Capela das Escadas de Ferro
 **Facção:** Irmandade de Quioto
 **Classe e poder:** Especialista/Suporte · Canto de reforço
-**Aparência:** Mulher de estatura média e pele clara, cabelo preto muito longo preso em laço branco e cicatriz horizontal fina atravessando o nariz. Veste túnica clara superior e saia longa vermelha tradicional, segurando pequena varinha de papel diante de escadaria antiga de pedra.
-**Voz:** Dedicada, séria e fácil de irritar quando provam sua paciência.
-**Gesto:** Cruza os braços batendo o pé quando alguém atrasa.
-**Quer / Evita:** Guiar suas alunas com segurança / aturar piadas ruins de veteranos.
-**Trato:** Cuidadosa com aprendizes, franca com colegas, firme em cerimônia.
-**Laços:** Gojo e Shoko.
-**Fala 1:** Chega na hora marcada, limpa os sapatos e escuta o aviso inteiro antes de sair correndo. Ninguém aqui aguenta mais improviso.
-**Fala 2:** Meu trabalho não é brilhar sozinha na praça. É garantir que quem está ao meu lado saia inteiro quando a cortina fechar.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Utahime_Iori
+**Aparência:** Mulher alta e magra de pele clara, cabelo castanho-escuro na altura dos ombros solto sob um lenço azul-claro amarrado na testa e olhos firmes. Veste casaco de lã cinza sobre saia comprida azul-petróleo e carrega uma sineta de latão presa ao cinto diante de degraus gastos pela maresia.
+**Voz:** Dedicada, séria e pavio curto quando veterano vem atrapalhar a hora marcada.
+**Gesto:** Segura a sineta de latão parada com os dedos pra não tocar fora do tempo.
+**Quer / Evita:** Trazer as alunas vivas de volta à capela / aguentar brincadeira fora de hora no serviço.
+**Trato:** Atenta com aprendiz, franca com colega, rígida quando o rito começa.
+**Laços:** Satoru Gojo e Shoko Ieiri.
+**Fala 1:** Chega na hora, limpa a sola e ouve o recado inteiro antes de correr pro cais. Ninguém aqui tem paciência pra improviso.
+**Fala 2:** Não trabalho pra aparecer na gazeta. Trabalho pra garantir que meu bando desça inteiro quando a cortina abaixar.
+**Fonte:** criação do jogo
 
 ## CON-CAN-shoko-ieiri — Shoko Ieiri
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
@@ -531,15 +531,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
 **Classe e poder:** Médico/Suporte · Cura Reversa
-**Aparência:** Mulher esguia de pele clara, olhos castanhos cansados com olheiras leves e cabelo castanho comprido liso solto. Veste jaleco branco comprido aberto sobre roupa escura simples, segurando uma caneca de café preto em sala clara de madeira com prateleiras de frascos.
-**Voz:** Seca, cansada e direta; trata emergências com humor ácido leve.
-**Gesto:** Dá um gole rápido no café enquanto examina o curativo.
-**Quer / Evita:** Manter a enfermaria abastecida e alunos vivos / ver gente repetindo o mesmo erro.
-**Trato:** Franca com qualquer paciente, fiel aos velhos amigos, fria contra descuido.
-**Laços:** Gojo e Geto.
-**Fala 1:** Não precisa me explicar como quebrou a costela de novo. Senta ali, fica quieto e agradece se o café estiver quente.
-**Fala 2:** Eu fecho ferida, não conserto teimosia. Se continuar desafiando bicho maior que o seu tamanho, vai faltar atadura no porto.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shoko_Ieiri
+**Aparência:** Mulher robusta de meia-idade, pele morena queimada de sol, cabelo preto curto com alguns fios brancos e óculos de leitura pendurados por cordão no pescoço. Veste avental de lona crua manchado de iodo sobre blusa verde-oliva de mangas dobradas, anotando num bloco perto de prateleiras de ervas secas e jarros de vinagre.
+**Voz:** Seca, bem-humorada na azedume e sem paciência pra choro; fala rápido enquanto dá ponto.
+**Gesto:** Empurra os óculos pro peito e aponta o banco de madeira sem levantar a cabeça.
+**Quer / Evita:** Segurar o estoque de atadura e os garotos de pé / costurar a mesma teimosia toda semana.
+**Trato:** Franca com todo paciente, leal aos velhos camaradas, ríspida com descuido.
+**Laços:** Satoru Gojo e Suguru Geto.
+**Fala 1:** Poupa a história de como trincou a costela de novo. Senta ali, aperta o pano e me deixa trabalhar.
+**Fala 2:** Eu fecho corte e estanco sangue, não conserto cabeça dura. Se continuar caçando bicho maior, vai faltar linha no porto.
+**Fonte:** criação do jogo
 
 ## CON-CAN-hiromi-higuruma — Hiromi Higuruma
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -547,15 +547,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Independente nas Colônias
 **Classe e poder:** Estrategista/Combatente · Julgamento e martelo
-**Aparência:** Homem alto e magro de pele clara, cabelo escuro penteado para trás com olheiras profundas e olhar melancólico firme. Veste terno escuro completo de alfaiataria gasta com gravata estreita, segurando um pequeno martelo de madeira em pátio úmido iluminado por poste baixo.
-**Voz:** Reflexivo, articulado e direto; enxerga contradições em toda regra.
-**Gesto:** Ajusta o punho da camisa com cansaço antes de falar.
-**Quer / Evita:** Defender justiça real em meio ao caos / aceitar veredito injusto comprado.
-**Trato:** Respeitoso com gente comum, incisivo com mentirosos, justo mesmo em duelo.
+**Aparência:** Homem atarracado de pele clara pálida, cabeça raspada dos lados com cabelo castanho curto em cima, bigode grosso grisalho e olhar firme. Veste sobretudo de feltro azul-marinho com lapelas largas e colete de linho abotoado, levando um maço curto de madeira escura preso à correia de couro num pátio de ladrilhos úmidos.
+**Voz:** Calmo, bem articulado e direto; enxerga furo em qualquer justificativa de balcão.
+**Gesto:** Encosta a palma na alça do maço de madeira enquanto escuta o relato.
+**Quer / Evita:** Fazer a balança valer igual pra pobre e capitão rico / engolir sentença comprada.
+**Trato:** Respeitoso com gente comum, duro com mentiroso, justo mesmo na hora da briga.
 **Laços:** Yuji Itadori.
-**Fala 1:** A lei escrita funciona só enquanto alguém aceita pagar o preço igual para todos. Me conta os fatos limpos sem tentar enfeitar.
-**Fala 2:** Não gosto de levantar este martelo, mas também não vou fechar os olhos diante de quem abusa da fraqueza alheia.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Hiromi_Higuruma
+**Fala 1:** Lei no papel só funciona enquanto todo mundo paga a mesma multa. Me dá os fatos crus sem enfeitar o canto.
+**Fala 2:** Não gosto de tirar o maço da correia, mas também não olho pro lado enquanto esmagam quem não tem defesa.
+**Fonte:** criação do jogo
 
 ## CON-CAN-hajime-kashimo — Hajime Kashimo
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
@@ -563,15 +563,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Combatente errante
 **Classe e poder:** Combatente/Duelista · Descarga elétrica
-**Aparência:** Homem esguio de pele clara, cabelo azul-claro preso em dois pequenos coques altos e olhar afiado inquieto. Veste túnica clara simples presa por faixa escura e segura um bastão comprido fino num cais ventoso sob céu cinza claro.
-**Voz:** Direto, inquieto e ávido por duelo honesto contra fortes.
-**Gesto:** Gira o bastão entre os dedos sentindo estalo leve no ar.
-**Quer / Evita:** Encontrar oponente que teste todo o seu limite / perder tempo com fracos.
-**Trato:** Desinteressado em política, objetivo com aliados eventuais, feroz contra fortes.
-**Laços:** Hakari e Sukuna.
-**Fala 1:** Não me interessa saber quanto imposto esse porto cobra nem quem manda no armazém. Só aponta onde fica quem aguenta uma briga séria.
-**Fala 2:** Vitória fácil esfria o sangue mais rápido que chuva de inverno. Quando quiser testar o pulso de verdade, eu estou bem aqui.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Hajime_Kashimo
+**Aparência:** Homem alto e seco de pele bronzeada, cabelo grisalho espetado bem curto com costeletas grossas e sorriso seco de canto. Veste casaco curto de lona cor de grafite sem mangas sobre calça larga de algodão cru e segura um arpão sem ponta de cobre batido num cais ventoso de madeira gasta.
+**Voz:** Curto, inquieto e ávido; corta papo de política pra achar quem bate forte.
+**Gesto:** Gira o arpão de cobre nos dedos fazendo o ar chiar baixinho.
+**Quer / Evita:** Topar com alguém que force todo o seu fôlego / desperdiçar tarde com fraco.
+**Trato:** Nem ouve conversa de imposto, direto com parceiro ocasional, feroz contra forte.
+**Laços:** Hakari Kinji e Ryomen Sukuna.
+**Fala 1:** Não quero saber quanto pedágio cobra essa doca nem quem assina o livro. Só aponta onde tá quem aguenta porrada.
+**Fala 2:** Briga fácil esfria o braço mais rápido que garoa de sul. Quando aparecer alguém de peso, me chama.
+**Fonte:** criação do jogo
 
 ## CON-CAN-tengen — Tengen
 `obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Grand Line · coleção: CONVENTOS_CANON`
@@ -579,15 +579,15 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Ilha:** Ilhota das Tumbas Tengen
 **Facção:** Clero das Tumbas e Guardiões
 **Classe e poder:** Guardião/Mestre · Barreiras mundiais
-**Aparência:** Figura ancestral alta e serena envolta em túnicas claras compridas sobre piso de pedra pálida, com rosto de traços antigos calmos e olhos atentos em meio a raízes brancas monumentais iluminadas por luz suave prateada.
-**Voz:** Voz calma que ecoa suave; fala por imagens de raízes, portas e tempo longo.
-**Gesto:** Pousa as duas mãos juntas diante do manto em silêncio curto.
-**Quer / Evita:** Sustentar o equilíbrio das grandes barreiras sem colapso / deixar usurpadores abrirem o fundo.
-**Trato:** Paciente com guardiões sinceros, cauteloso com todos os estranhos.
-**Laços:** Clero das Tumbas e Kenjaku.
-**Fala 1:** Muitas gerações passam sem jamais notar a trama quieta que segura o mar do lado de fora. Escute com atenção antes de julgar o silêncio.
-**Fala 2:** Quando uma parede tão antiga treme, não basta reforçar só uma tábua. É preciso entender quem soltou o nó lá embaixo.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tengen
+**Aparência:** Figura encurvada e baixa vestindo manto de estopa cinzenta cheio de sinetes de barro cozido, pele seca como cortiça velha e barba fina que desce até a cintura, sentada sob arcos de pedra cobertos de salitre e raízes secas iluminadas por lampiões de óleo.
+**Voz:** Baixa, pausada e de eco leve; fala por imagem de nó de corda, raiz velha e comporta.
+**Gesto:** Ajeita um sinete de barro solto no colo antes de falar.
+**Quer / Evita:** Manter de pé o trançado das grandes barreiras / deixar usurpador cavar o fundo.
+**Trato:** Paciente com quem vigia em silêncio, desconfiado de todo barco estranho.
+**Laços:** Clero das Tumbas e Guardiões e Kenjaku.
+**Fala 1:** Gerações passam no convés sem reparar na corda silenciosa que segura o mar do lado de fora. Escuta antes de cutucar.
+**Fala 2:** Quando uma muralha velha assim estala, pregar tábua solta não resolve. Tem que achar quem desatou o nó lá embaixo.
+**Fonte:** criação do jogo
 
 ## CON-ORG-01 — Miyo Costura
 `idade: 31 · cultura: Conventos de Barreiras (Jujutsu) · rank: D · região: West Blue · profissão: Confeccionadora de tiras e papel ritual · coleção: CONVENTOS_ORIGINAIS`
