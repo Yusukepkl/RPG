@@ -25,118 +25,118 @@
 
 ## CAN-GODOT — Godot
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · estágio: 0 · região: North Blue · coleção: NPC_BANK`
-**Papel:** Ferreiro velho numa mina abandonada; forja aço que ninguém levanta.
+**Papel:** Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
 **Voz (lore nova):**
-Rank: — · Região: North Blue · Papel: Ferreiro velho numa mina abandonada; forja aço que ninguém levanta.
-**Jeito:** Frases secas, curtas e ranzinzas; ritmo de martelo no ferro, puxando liga, têmpera e desgaste humano.
-**Gesto:** Cospe na brasa e bate o martelo uma vez na bigorna.
-**Quer / Evita:** Bater ferro bom em paz / forjar arma para exibido que só quer fama.
-**Trato:** Desconhecido: testa se entende de aço. Aliado: resmunga mas conserta tudo. Inimigo: expulsa com barra quente.
-- "Espada bonita demais só serve para parede de nobre. Me traz ferro rachado de uso que eu trabalho."
-- "Fica aí olhando não: pega o fole se quer sair com essa lâmina ainda hoje."
+Rank: — · Região: North Blue · Papel: Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
+**Jeito:** Frases secas, curtas e mal-humoradas; compasso de marreta no ferro, puxando liga, têmpera e desgaste de mão.
+**Gesto:** Bate o tição apagado na bigorna e cospe longe perto do balde de água suja.
+**Quer / Evita:** Trabalhar aço honesto no silêncio da serra / enfeitar arma para fanfarrão de taberna.
+**Trato:** Desconhecido: testa se entende de ferraria. Aliado: xinga e conserta tudo. Inimigo: empurra barra em brasa.
+- "Lâmina enfeitada só serve pra pendurar em sala de patrão. Traz ferro rachado de uso que eu doblo."
+- "Para de olhar pro teto e puxa o fole se quer sair com essa peça hoje."
 <!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Godot","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","North Blue"]} -->
 
 ## CAN-RICKERT — Rickert
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: North Blue · coleção: NPC_BANK`
-**Papel:** Aprendiz de ferreiro, engenhoso com mecanismos.
+**Papel:** Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
 **Voz (lore nova):**
-Rank: D · Região: North Blue · Papel: Aprendiz de ferreiro, engenhoso com mecanismos.
-**Jeito:** Frases francas, curiosas e práticas; ritmo de oficina, puxando molas, engrenagens e companheiros.
-**Gesto:** Limpa graxa da testa com o dorso da mão e segura uma chave.
-**Quer / Evita:** Criar ferramentas que salvem vidas / ver amigos partirem sem volta.
-**Trato:** Desconhecido: educado e prestativo. Aliado: melhora o equipamento. Inimigo: usa truque mecânico para fugir ou travar.
-- "Se a trava dessa besta emperra na chuva, troco a mola por aço oleado em vinte minutos."
-- "Não tenho braço de gigante, mas quem subestima engenho bom costuma levar surpresa no cais."
+Rank: D · Região: North Blue · Papel: Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
+**Jeito:** Frases francas, curiosas e práticas; ritmo de oficina cheia, puxando pino, engrenagem e quem ele precisa proteger.
+**Gesto:** Esfrega a testa suja de graxa no punho da camisa e gira uma chave de ferro entre os dedos.
+**Quer / Evita:** Montar ferramenta que tire gente viva do aperto / ver companheiro partir sem voltar pro porto.
+**Trato:** Desconhecido: solícito e educado. Aliado: ajeita o equipamento inteiro. Inimigo: arma trava ou isca mecânica e some.
+- "Essa trava emperra na chuva por causa do sal. Troco a mola por pino oleado antes da maré subir."
+- "Não tenho ombro de estivador, mas quem rir de catraca bem montada aprende feio no meio do beco."
 <!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Rickert","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
 
 ## CAN-PIPPIN — Pippin
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
-**Papel:** Gigante calado, mineiro antes de mercenário.
+**Papel:** Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
 **Voz (lore nova):**
-Rank: C · Região: North Blue · Papel: Gigante calado, mineiro antes de mercenário.
-**Jeito:** Frases raríssimas e curtíssimas; ritmo lento e pesado, puxando serviço, comida e proteção silenciosa.
-**Gesto:** Cruza os braços enormes e faz um aceno curto de cabeça.
-**Quer / Evita:** Cumprir o turno e manter os companheiros inteiros / discursos compridos.
-**Trato:** Desconhecido: observa quieto. Aliado: carrega o peso dobrado. Inimigo: avança como muralha.
-- "A estrada está escorregadia. Vai na frente que eu seguro a carroça."
-- "Fala pouco e levanta a guarda. O frio já está subindo."
+Rank: C · Região: North Blue · Papel: Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
+**Jeito:** Fala raro e curto; compasso lento e pesado, puxando turno, panela quente e proteção sem alarde.
+**Gesto:** Ajeita o saco pesado no ombro esquerdo e faz um único aceno firme de cabeça.
+**Quer / Evita:** Fechar o dia com o bando inteiro em pé / conversa longa e vazia de porto.
+**Trato:** Desconhecido: mede em silêncio. Aliado: puxa o peso dobrado. Inimigo: fecha a passagem como parede de pedra.
+- "O gelo cobriu a ladeira do cais. Vai na frente que eu seguro a carroça."
+- "Menos conversa e guarda em cima. O vento do norte tá virando."
 <!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Pippin","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-JUDEAU — Judeau
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
-**Papel:** Mercenário esperto de facas de arremesso.
+**Papel:** Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
 **Voz (lore nova):**
-Rank: C · Região: North Blue · Papel: Mercenário esperto de facas de arremesso.
-**Jeito:** Frases leves, observadoras e amigáveis; ritmo ágil, puxando leitura de pessoas, rotas e humor seco.
-**Gesto:** Gira uma faca curta nos dedos sem olhar para a lâmina.
-**Quer / Evita:** Manter o bando unido e inteiro / deixar transparecer quando carrega dúvida.
-**Trato:** Desconhecido: quebra o gelo rápido. Aliado: amigo atento. Inimigo: acerta o ponto fraco à distância.
-- "Você tem olho bom para navio, capitão, mas seu vigia está cochilando perto da corda."
-- "Não vale morrer por orgulho numa esquina gelada. Pensa um segundo antes de puxar a espada."
+Rank: C · Região: North Blue · Papel: Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
+**Jeito:** Frases leves, atentas e com humor seco; ritmo rápido de quem confere porta, janela e bolso numa olhada.
+**Gesto:** Passa uma moeda velha pelos nós dos dedos enquanto repara em quem entrou por último.
+**Quer / Evita:** Segurar o bando junto e inteiro / mostrar na cara quando tá sem saída.
+**Trato:** Desconhecido: conversa fácil para medir intenções. Aliado: aviso discreto antes do erro. Inimigo: acerta de longe onde dói.
+- "Seu barco tem casco bom, mas o vigia tá cochilando sentado perto da amarra."
+- "Morrer por orgulho em beco frio é péssimo negócio. Conta até três antes de puxar ferro."
 <!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Judeau","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
 
 ## CAN-CASCA — Casca
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
-**Papel:** Comandante de tropa mercenária; firme e leal.
+**Papel:** Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
 **Voz (lore nova):**
-Rank: B · Região: North Blue · Papel: Comandante de tropa mercenária; firme e leal.
-**Jeito:** Frases firmes, diretas e severas; ritmo de comando, puxando disciplina, provisões e responsabilidade.
-**Gesto:** Firma a mão no cabo da espada e ergue o queixo.
-**Quer / Evita:** Manter a tropa viva e organizada / ouvir piada sobre comando feminino.
-**Trato:** Desconhecido: desconfiada até ver disciplina. Aliado: exige padrão alto. Inimigo: corta sem recuar.
-- "Se sua tripulação não segura formação no cais, não vai durar dez minutos numa carga real."
-- "Ninguém aqui precisa da sua pena. Mantém a palavra ou sai do acampamento."
+Rank: B · Região: North Blue · Papel: Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
+**Jeito:** Frases curtas, duras e organizadas; ritmo de chamada no cais, puxando disciplina, rancho e palavra empenhada.
+**Gesto:** Ajeita a alça da bainha no quadril e crava o pé na tábua sem recuar meio palmo.
+**Quer / Evita:** Devolver a tropa inteira após o contrato / piada torta sobre mulher dar ordem.
+**Trato:** Desconhecido: desconfia até ver postura. Aliado: cobra alto e cobre as costas. Inimigo: fecha espaço sem hesitar.
+- "Se essa turma não segura fila no cais, não aguenta meio turno de carga sob chuva e tiro."
+- "Não quero pena nem discurso bonito. Cumpre o combinado ou pega a estrada."
 <!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Casca","aliases":[],"gender":"f","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-SERPICO — Serpico
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Esgrimista irônico com espada e capa de vento.
+**Papel:** Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Esgrimista irônico com espada e capa de vento.
-**Jeito:** Frases educadas, leves e cheias de ironia fina; ritmo tranquilo, puxando clima, terreno e boas maneiras.
-**Gesto:** Sorri de olhos quase fechados ajustando o manto leve.
-**Quer / Evita:** Proteger quem escolheu servir sem chamar atenção / revelar toda a frieza de que é capaz.
-**Trato:** Desconhecido: polido e evasivo. Aliado: resolve o problema antes de virar crise. Inimigo: escolhe o terreno e corta.
-- "Que vento agradável neste cais, não acha? Pena que atrapalhe tanto quem usa armas pesadas demais."
-- "Prefiro resolver isso num chá calmo, capitão. Mas não posso deixá-lo passar desta porta."
+Rank: A · Região: Grand Line · Papel: Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
+**Jeito:** Frases educadas, leves e cortantes por baixo; ritmo macio, puxando clima, piso molhado e etiqueta.
+**Gesto:** Abotoa o punho do casaco leve sorrindo sem mostrar os dentes, atento ao lado da lona que balança.
+**Quer / Evita:** Proteger quem decidiu acompanhar sem chamar atenção / mostrar quão frio fica quando encurralado.
+**Trato:** Desconhecido: polido e escorregadio. Aliado: limpa o problema antes de virar briga. Inimigo: escolhe a quina e corta.
+- "Que rajada boa nesta ponta de píer, não acha? Quem trouxe ferro pesado demais vai sofrer."
+- "Um chá resolvendo isso sairia mais barato. Mesmo assim, desta porta não passa."
 <!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Serpico","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-GRIFFITH — Griffith
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Líder carismático de mercenários, com sonho de reino.
+**Papel:** Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Líder carismático de mercenários, com sonho de reino.
-**Jeito:** Frases serenas, cultas e envolventes; ritmo hipnótico, puxando ambição, destino e escolha própria.
-**Gesto:** Afasta uma mecha clara do rosto e sustenta o olhar calmo.
-**Quer / Evita:** Conquistar seu próprio reino / mostrar o que está disposto a sacrificar por ele.
-**Trato:** Desconhecido: charme tranquilo. Aliado: inspira devoção. Inimigo: frio e cirúrgico.
-- "Todo capitão carrega um sonho pequeno demais ou grande demais. Qual dos dois move o seu navio?"
-- "Não guardo rancor de quem cruza meu caminho. Apenas não posso parar por causa de um obstáculo."
+Rank: S · Região: Grand Line · Papel: Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
+**Jeito:** Frases mansas, medidas e bem encaixadas; ritmo calmo que puxa ambição, custo e escolha de convés.
+**Gesto:** Endireita os punhos do casaco de linho cinza e sustenta o olhar imóvel sem piscar.
+**Quer / Evita:** Erguer a própria bandeira sobre um reino de verdade / mostrar o preço que aceita pagar por isso.
+**Trato:** Desconhecido: charme calmo e escuta atenta. Aliado: arranca fidelidade fácil. Inimigo: frio, seco e direto.
+- "Todo navio sai do cais carregando um sonho curto demais ou grande demais. Qual empurra a sua vela?"
+- "Não guardo raiva de quem trava a estrada. Só não dá pra parar por causa de pedra no meio."
 <!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Griffith","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-GUTS — Guts
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Espadachim de espada enorme e braço de ferro; não cede.
+**Papel:** Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Espadachim de espada enorme e braço de ferro; não cede.
-**Jeito:** Frases ásperas, curtas e diretas; ritmo pesado de quem dormiu mal, puxando sobrevivência, noite e ferro.
-**Gesto:** Estala os dedos do braço de ferro e apoia o espadão no ombro.
-**Quer / Evita:** Seguir vivo e proteger quem resta / arrastar inocentes para perto da sua Marca.
-**Trato:** Desconhecido: manda manter distância. Aliado: protege resmungando. Inimigo: parte para cima sem ceder.
-- "Não dorme perto de mim esta noite, capitão. O que me segue no escuro não escolhe alvo."
-- "Se quiser tentar me derrubar, traz aço mais grosso. Isso aí nem arranha."
+Rank: S · Região: Grand Line · Papel: Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
+**Jeito:** Frases curtas, ásperas e cansadas de quem dorme de olho aberto; puxa noite fria, ferrugem e sobreviver.
+**Gesto:** Aperta a tira da manopla de couro rebitado até ranger e encosta a prancha de aço no ombro.
+**Quer / Evita:** Seguir inteiro e guardar quem ainda restou / trazer gente comum pra perto da dívida de sangue que o segue.
+**Trato:** Desconhecido: manda afastar. Aliado: resmunga e segura o tranco. Inimigo: entra de cabeça e não recua.
+- "Não arma rede perto de mim hoje. O que me segue de noite não confere rosto antes de morder."
+- "Quer tentar me botar no chão? Traz aço mais grosso, que essa faca aí nem risca."
 <!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Guts","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOSFERATU-ZODD — Nosferatu Zodd
 `obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · estágio: 5 · rank: SS · região: Inferno · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Fera imortal que busca a luta perfeita.
-**Jeito:** Frases graves, lentas e trovejantes; ritmo de predador antigo, puxando guerra, coragem e raridade de fortes.
-**Gesto:** Cruza os braços enormes soltando um bufo pesado pelo nariz.
-**Quer / Evita:** Encontrar um guerreiro digno de sangue / perder tempo com covardes.
-**Trato:** Desconhecido: cheira se há coragem. Aliado: não faz amigos, só respeita rivais. Inimigo: ruge satisfeito.
-- "Séculos de campos de guerra e quase ninguém fica de pé no segundo golpe. Você aguenta?"
-- "Se correr agora, poupo seu pescoço por tédio. Se ficar, honre o aço que carrega."
+Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Entidade antiga de guerra que sobe do Inferno atrás de duelo que aguente mais de dois golpes.
+**Jeito:** Frases graves, lentas e grossas que vibram na tábua do cais; puxa guerra antiga, sangue frio e falta de rival à altura.
+**Gesto:** Cruza os braços cheios de cicatriz soltando um sopro quente pelo nariz como touro antes da carga.
+**Quer / Evita:** Achar um lutador que aguente trocar ferro até o fim / gastar sola com quem corre no primeiro grito.
+**Trato:** Desconhecido: fareja se há coragem. Aliado: não cultiva amigo, só respeita rival. Inimigo: ri grosso e avança.
+- "Muito inverno de guerra e quase ninguém fica de pé depois da segunda marretada. Você aguenta?"
+- "Corre agora que eu deixo o pescoço inteiro por tédio. Fica, se esse ferro não for enfeite."
 <!-- dados: {"_col":"NPC_BANK","_ord":122,"id":"CAN-NOSFERATU-ZODD","name":"Nosferatu Zodd","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"apóstolo","body":"maldito","bodyNote":"apóstolo","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Inferno","locId":null,"place":"sobe pelo Portal","role":"Fera imortal que busca a luta perfeita.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
 ## CAN-CAVALEIRO-DA-CAVEIRA — Cavaleiro da Caveira
