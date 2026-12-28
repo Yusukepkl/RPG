@@ -813,74 +813,74 @@
 
 ## JJ-111 — Técnica Amaldiçoada #27: Domínio do Mar
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Domínio Simples / Anti-Domínio (Grau 2) com custo e limitação rígidos.
+**Custo:** Amarra um dos braços no apoio de madeira ou pedra e puxa fôlego firme pra manter o arco aberto.
+**Limite:** Não acompanha corrida rápida e racha com facilidade quando um domínio de Grau Especial força a ponta.
+**Descrição:** Firma o cotovelo na amurada ou no batente e levanta um escudo curto anti-domínio largo o bastante pra cobrir quem tá agachado do lado.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":110,"id":"JJ-111","name":"Técnica Amaldiçoada #27: Domínio do Mar","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-112 — Técnica Amaldiçoada #28: Energia do Mar
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Energia Amaldiçoada / Voto (Grau 1) com custo e limitação rígidos.
+**Custo:** Abre mão da técnica inata inteira sempre que a canela molha em água do mar, rio ou chuva grossa.
+**Limite:** Em convés varrido por onda ou temporal de verão, o usuário vira só braço e osso.
+**Descrição:** Jura feita em doca seca: quanto mais enxuta a tábua debaixo da bota, mais limpa e forte a energia amaldiçoada responde no golpe.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":111,"id":"JJ-112","name":"Técnica Amaldiçoada #28: Energia do Mar","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-113 — Técnica Amaldiçoada #29: Restrição do Mar
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #29: Restrição do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Restrição Celestial (Grau Especial) com custo e limitação rígidos.
+**Custo:** Perde arranque e velocidade final; chega sempre por último em fuga ou perseguição.
+**Limite:** Qualquer combate onde seja preciso saltar telhado ou correr atrás de bote castiga o defeito.
+**Descrição:** Quando os dois pés plantam firmes na prancha, nem coice de canhão ou marretada pesada desloca o corpo meio palmo do lugar.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":112,"id":"JJ-113","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-114 — Técnica Amaldiçoada #30: Técnica do Mar
 `categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Técnica Inata (Grau 4) com custo e limitação rígidos.
+**Custo:** Puxa uma gota pequena de fôlego pra cada mancha aberta e dura pouco em piso seco.
+**Limite:** Areia absorve na hora; só serve pra atrasar perseguição em madeira lisa ou pedra úmida.
+**Descrição:** Espalha um borrão escuro e escorregadio no degrau da escada ou no corrimão do convés. Quem corre atrás sem olhar pros pés escorrega feio e perde o fôlego na quina.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":113,"id":"JJ-114","name":"Técnica Amaldiçoada #30: Técnica do Mar","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-115 — Técnica Amaldiçoada #31: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #31: Expansão do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Gasta reserva média pra levantar o barracão e enche a própria boca de poeira fina.
+**Limite:** Sem acerto garantido; uma baldeada de água ou rajada forte limpa o ar em dois tempos.
+**Descrição:** Cerca a briga num estaleiro fechado com monte alto de serragem seca nos cantos. Cada pisada forte ou golpe raspado joga nuvem densa que faz o inimigo tossir e errar o tempo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":114,"id":"JJ-115","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-116 — Técnica Amaldiçoada #32: Domínio do Mar
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Domínio Simples / Anti-Domínio (Grau 2) com custo e limitação rígidos.
+**Custo:** Protege só o membro enfaixado e cobra concentração firme no punho pra não afrouxar.
+**Limite:** Deixa peito e pernas descobertos e cede rápido se esmagado por domínio de Grau Especial.
+**Descrição:** Encolhe o círculo anti-domínio até virar uma argola apertada em volta do braço armado. Menos proteção pro corpo inteiro, mas libera as pernas pra correr e aparar golpe na corrida.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":115,"id":"JJ-116","name":"Técnica Amaldiçoada #32: Domínio do Mar","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-117 — Técnica Amaldiçoada #33: Energia do Mar
 `categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Energia Amaldiçoada / Voto (Grau 1) com custo e limitação rígidos.
+**Custo:** Enquanto o dedo aponta pra um único alvo, o resto do bando inimigo não leva arranhão da energia amaldiçoada.
+**Limite:** Péssimo em emboscada ou luta contra três lados ao mesmo tempo; quebrar o foco encerra o voto na hora.
+**Descrição:** Fecha a reserva inteira sobre uma pessoa só escolhida no meio da confusão. Todo bloqueio e soco direcionado a ela sai pesado demais pra ignorar.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":116,"id":"JJ-117","name":"Técnica Amaldiçoada #33: Energia do Mar","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-118 — Técnica Amaldiçoada #34: Restrição do Mar
 `categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #34: Restrição do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Restrição Celestial (Grau Especial) com custo e limitação rígidos.
+**Custo:** Vive magro, com dor no estômago e fome constante mesmo depois de limpar duas panelas de ensopado.
+**Limite:** Sem rancho farto a bordo, o corpo fraqueja feio em poucos dias de travessia.
+**Descrição:** Troca a paz do estômago por recuperação muscular curta no calor da briga. Bastam uns poucos segundos fora do alcance pra perna voltar inteira pro próximo salto.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":117,"id":"JJ-118","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-119 — Técnica Amaldiçoada #35: Técnica do Mar
 `categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Técnica Inata (Grau 4) com custo e limitação rígidos.
+**Custo:** Arde de leve na palma da mão e perde graça depois de repetido no mesmo oponente.
+**Limite:** Em sol alto quase não incomoda; truque pequeno feito pra briga noturna.
+**Descrição:** Solta um clarão breve e branco entre os dedos que ofusca quem mira de luneta ou bacamarte no escuro do cais.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":118,"id":"JJ-119","name":"Técnica Amaldiçoada #35: Técnica do Mar","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-120 — Técnica Amaldiçoada #36: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Nome:** Técnica Amaldiçoada #36: Expansão do Mar
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Pesa na reserva pra erguer as pranchas podres e exige ficar quieto pra não cair na própria armadilha.
+**Limite:** Domínio simples sem golpe garantido; quem testa o piso com cabo de vassoura ou remo atravessa sem susto.
+**Descrição:** Monta um trapiche velho de madeira molhada cheio de vãos falsos cobertos de lodo. Quem corre sem medir o peso afunda o joelho na tábua oca.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":119,"id":"JJ-120","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
