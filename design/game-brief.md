@@ -1,7 +1,7 @@
 # Game Brief: Uma Vida de Pirata — Mundo Vivo
 
 <!-- Reverse-documented on 2026-12-20 from the existing game (public/game.html,
-     public/js/01..13), UVP_V5_EXECUTION_MANIFEST.md and docs/master/. Every field
+     public/js/01..13), docs/arquivo/UVP_V5_EXECUTION_MANIFEST.md and docs/master/. Every field
      below is *(inferred (strong))* from the code and docs unless marked otherwise;
      the person has not yet reviewed it. docs/master/ stays the detailed record. -->
 
