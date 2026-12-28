@@ -95,7 +95,7 @@ ENQUADRAMENTO = {
     "poderes": "magic effect, energy in action, glowing aura, hands only, no face",
 }
 FOCO = {
-    "personagens": "one person: age group, body, hair, face details, clothes, colors, one or two items they carry, background place",
+    "personagens": "one person: if not human, first tag is what they are (fish-man, mermaid, giant, dwarf, small furry humanoid, demon, troll...); then age group, body, hair, face details, clothes, colors, one or two items they carry, background place",
     "ilhas": "the place: landmark, buildings, nature, sea, light, weather",
     "itens": "exactly one object, never two. First tag: what the object is, in 1 to 3 words. Then shape, material, colors. At most 8 tags. No game terms, no codes",
     "bestiario": "only the creature. First tag: what animal it looks like. Then body, size, skin or fur, colors, habitat. No objects",
@@ -186,6 +186,40 @@ def gerar_tags(itens):
 
 
 # Idade avançada que o Animagine ignora e desenha jovem (parte 1, 28 dez).
+# Raça que não é humana, tirada da Aparência da ficha (o modelo de texto às vezes esquece).
+# (padrão, tags que vão na frente, se o corpo deixa de ser de gente)
+RACAS = [
+    (r"\b(sereias?|trit[ãa]o|trit[õo]es)\b", "mermaid, fish tail, fins on arms", False),
+    (r"\b(hom(em|ens)|mulher(es)?)[- ]peixe\b", "fishman, fish-like face, gills, fins on arms, scaled skin", False),
+    (r"\bminks?\b", "furry, anthro, animal ears, animal nose, fur", True),
+    (r"\byordles?\b", "small furry humanoid, very short stature, large animal ears, fur, big eyes", True),
+    (r"\bvastaya\b", "animal ears, animal tail, feathers", False),
+    (r"\bdarkin\b", "demon, horns, red glowing eyes, dark spiked armor", True),
+    (r"\bdem[ôo]nios?\b", "demon, horns, glowing eyes", False),
+    (r"\btrolls?\b", "troll, large tusks, gray skin, huge body", True),
+    (r"\bminotauros?\b", "minotaur, bull head, horns", True),
+    (r"\bcentauros?\b", "centaur, horse lower body", True),
+    (r"\bfantasmas?\b", "ghost, translucent body, pale glow", False),
+    (r"\b(ciborgues?|androides?)\b", "cyborg, mechanical parts, metal limbs", False),
+    (r"\b(an[ãa]o|an[ãa]s|an[õo]es)\b", "dwarf, short stature, stocky", False),
+    (r"\belf[oa]s?\b", "elf, pointy ears", False),
+    (r"\borcs?\b", "orc, green skin, tusks", True),
+    (r"\bgigantes?\b", "giant, huge body, towering", False),
+    (r"\bgigantesc[oa]\b", "huge muscular body, very tall", False),
+]
+
+
+def raca_de(it):
+    """Tags da raça, lidas só na Aparência (o resto do texto cita outros povos)."""
+    t = it.get("aparencia") or it.get("texto") or ""
+    i = t.find("Aparência:")
+    t = t[i + 10:i + 130].strip() if i >= 0 else t[:120]
+    for padrao, tags, fera in RACAS:
+        if re.search(padrao, t, re.I):
+            return tags, fera
+    return "", False
+
+
 VELHO = re.compile(r"\b(elderly|old man|old woman|old age|aged|wrinkl\w*|white hair|gray hair|grey hair|white beard|gray beard|grey beard)\b")
 
 # Tons de pele que o Animagine desenha errado (rosto todo preto ou vermelho; parte 1, 28 dez).
@@ -238,8 +272,12 @@ def montar_prompt(it):
         partes.append(f"flag with a flat {emblema} logo printed in the center")
     if it["_arq"] == "personagens":
         sujeito = it.get("_sujeito") or "1boy"
+        raca, fera = raca_de(it)
         partes.append(sujeito)
-        partes.append("male focus, man" if sujeito == "1boy" else "female focus, woman")
+        if raca:
+            partes.append(raca)
+        if not fera:
+            partes.append(("male focus" if sujeito == "1boy" else "female focus") + ("" if raca else (", man" if sujeito == "1boy" else ", woman")))
     partes.append(ENQUADRAMENTO[it["_arq"]])
     if it.get("_tags"):
         partes.append(it["_tags"])
@@ -260,7 +298,9 @@ def negativo_de(it):
     neg = NEGATIVO + ", " + NEGATIVO_TIPO[it["_arq"]]
     if it["_arq"] == "personagens":
         # Homem saindo como mulher e vice-versa (parte 1, 28 dez).
-        neg += ", 1girl, female, woman" if (it.get("_sujeito") or "1boy") == "1boy" else ", 1boy, male, man, beard"
+        neg += ", 1girl, female" if (it.get("_sujeito") or "1boy") == "1boy" else ", 1boy, male, beard"
+        if raca_de(it)[0]:
+            neg += ", normal human, plain human"
         if VELHO.search(it.get("_tags", "")):
             neg += ", young, teenager, child, smooth skin"
     return neg
