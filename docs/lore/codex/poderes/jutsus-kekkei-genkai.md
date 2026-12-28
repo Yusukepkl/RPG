@@ -1186,11 +1186,11 @@
 **Descrição:** Técnica de Kekkei Genkai (Tufão (Taifū)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2734,"id":"JT-2735","name":"Prisão do Tigre (Tufão) — Forma 4","category":"Kekkei Genkai","rank":"B","nature":"Tufão (Taifū)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2736 — Lâmina de Lava (Raiton) — Forma 2
+## JT-2736 — Cutelo de Osso Rubro (Raiton) — Forma 2
 `categoria: Kekkei Genkai · rank: D · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Restrito a portadores de linhagem genética dupla compatível.
 **Descrição:** Técnica de Kekkei Genkai (Raiton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2735,"id":"JT-2736","name":"Lâmina de Lava (Raiton) — Forma 2","category":"Kekkei Genkai","rank":"D","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2735,"id":"JT-2736","name":"Cutelo de Osso Rubro (Raiton) — Forma 2","category":"Kekkei Genkai","rank":"D","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2737 — Lâmina de Âmbar (Raiton) — Forma 6
 `categoria: Kekkei Genkai · rank: E · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`

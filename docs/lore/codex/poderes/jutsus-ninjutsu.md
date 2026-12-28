@@ -1363,9 +1363,9 @@
 **Descrição:** Técnica de Ninjutsu (Poeira (Jinton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":287,"id":"JT-0288","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0289 — Tempestade: Lâmina da Alvorada (Tempestade) — Forma 7
+## JT-0289 — Tempestade: Navalha de Chuva Azulada — Forma 7
 `categoria: Ninjutsu · rank: E · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Tempestade: Lâmina da Alvorada (Tempestade) — Forma 7
+**Nome:** Tempestade: Navalha de Chuva Azulada — Forma 7
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Tempestade (Ranton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":288,"id":"JT-0289","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Tempestade (Ranton)","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->

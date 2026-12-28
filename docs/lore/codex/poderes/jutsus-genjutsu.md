@@ -1895,8 +1895,8 @@
 **Descrição:** Troca o dia inteiro pela maré falsa de uma noite onde a água parece subir acima do céu e as ondas pesam como chumbo parado. Exércitos inteiros em cais aberto perdem noção de cima, baixo, frente e lado até quebrar a própria coragem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1554,"id":"JT-1555","name":"Despertar da Maré Invertida","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1556 — Vulto do Lobo — Forma 6
-`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1555,"id":"JT-1556","name":"Vulto do Lobo — Forma 6","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+## JT-1556 — Degrau Falso na Prancha
+`original: sim · categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Cai por terra com um beliscão firme, um Kai bem dado ou o toque de chakra de um companheiro atento.
+**Descrição:** Truque curto de Yin que faz o alvo enxergar o próximo degrau ou prancha um palmo fora do lugar. Bom para derrubar vigia distraído no cais sem levantar barulho nem gastar pólvora.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1555,"id":"JT-1556","name":"Degrau Falso na Prancha","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->

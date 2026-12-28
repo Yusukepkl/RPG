@@ -1,0 +1,505 @@
+{
+  "lote": 24,
+  "nomes": {
+    "JT-1556": {
+      "nome": "Degrau Falso na Prancha",
+      "trocar": [],
+      "antigo": "Vulto do Lobo — Forma 6"
+    },
+    "JT-0102": {
+      "nome": "Carimbo da Vigília Quente",
+      "trocar": [],
+      "antigo": "Karma (Fase 1 — Marca Ativa)"
+    },
+    "JT-0103": {
+      "nome": "Garganta de Palma Seca",
+      "trocar": [],
+      "antigo": "Karma: Absorção de Ninjutsu"
+    },
+    "JT-0104": {
+      "nome": "Rasgo entre Dois Cais",
+      "trocar": [],
+      "antigo": "Karma: Fenda Espaço-Temporal"
+    },
+    "JT-0105": {
+      "nome": "Cano de Pulso da Oficina",
+      "trocar": [],
+      "antigo": "Kote (Lançador de Pergaminhos)"
+    },
+    "JT-0106": {
+      "nome": "Terçado de Fio Claro",
+      "trocar": [],
+      "antigo": "Sabre de Chakra (Protótipo Scientific)"
+    },
+    "JT-2877": {
+      "nome": "Pêndulo de Limalha Fina",
+      "trocar": [],
+      "antigo": "Sonda de Prata (Magnetismo)"
+    },
+    "JT-2878": {
+      "nome": "Navalha de Chuva Azulada",
+      "trocar": [],
+      "antigo": "Lâmina da Alvorada (Tempestade)"
+    },
+    "JT-2879": {
+      "nome": "Prumo de Osso Branco",
+      "trocar": [],
+      "antigo": "Vetor da Alvorada"
+    },
+    "JT-2880": {
+      "nome": "Estalo de Cera Turva",
+      "trocar": [],
+      "antigo": "Disparo de Areia"
+    },
+    "JT-2881": {
+      "nome": "Bússola de Trava Curta",
+      "trocar": [],
+      "antigo": "Vetor de Prata"
+    },
+    "JT-2882": {
+      "nome": "Ampola de Limalha Cinzenta",
+      "trocar": [],
+      "antigo": "Cartucho de Fumaça (Aço)"
+    },
+    "JT-2883": {
+      "nome": "Luva de Estalo Grosso",
+      "trocar": [],
+      "antigo": "Manopla do Dragão (Raiton)"
+    },
+    "JT-2884": {
+      "nome": "Sino de Quartzo Partido",
+      "trocar": [],
+      "antigo": "Pulso do Abismo (Cristal)"
+    },
+    "JT-2885": {
+      "nome": "Punho de Fornalha Baixa",
+      "trocar": [],
+      "antigo": "Manopla de Cristal (Calor)"
+    },
+    "JT-2886": {
+      "nome": "Carretel de Arame Teso",
+      "trocar": [],
+      "antigo": "Bobina do Norte (Aço)"
+    },
+    "JT-2887": {
+      "nome": "Broquel de Garoa Alta",
+      "trocar": [],
+      "antigo": "Escudo de Areia (Tempestade)"
+    },
+    "JT-2888": {
+      "nome": "Bico de Mangueira Fria",
+      "trocar": [],
+      "antigo": "Disparo de Aço (Suiton)"
+    },
+    "JT-2889": {
+      "nome": "Martelo de Cal e Ferro",
+      "trocar": [],
+      "antigo": "Pulso de Prata"
+    },
+    "JT-2890": {
+      "nome": "Alfanje de Tempestade Seca",
+      "trocar": [],
+      "antigo": "Lâmina do Leão (Raiton)"
+    },
+    "JT-2891": {
+      "nome": "Soqueira de Chaveta",
+      "trocar": [],
+      "antigo": "Manopla de Bronze"
+    },
+    "JT-2892": {
+      "nome": "Anel de Puxão Curto",
+      "trocar": [],
+      "antigo": "Sino de Veia Aberta (Magnetismo)"
+    },
+    "JT-2893": {
+      "nome": "Sopro de Pó Sagrado",
+      "trocar": [],
+      "antigo": "Disparo de Cinzas"
+    },
+    "JT-2894": {
+      "nome": "Gavião de Lata Trovejante",
+      "trocar": [],
+      "antigo": "Drone da Raposa (Raiton)"
+    },
+    "JT-2895": {
+      "nome": "Facão de Vento Cortante",
+      "trocar": [],
+      "antigo": "Lâmina de Chumbo (Tufão)"
+    },
+    "JT-2896": {
+      "nome": "Tromba de Ar Esfolante",
+      "trocar": [],
+      "antigo": "Pulso de Lava (Fūton)"
+    },
+    "JT-2897": {
+      "nome": "Cutelo de Osso Rubro",
+      "trocar": [],
+      "antigo": "Lâmina de Lava"
+    },
+    "JT-2898": {
+      "nome": "Caixa de Pó de Vidro",
+      "trocar": [],
+      "antigo": "Módulo de Fumaça (Cristal)"
+    },
+    "JT-2899": {
+      "nome": "Luneta de Faísca Azul",
+      "trocar": [],
+      "antigo": "Lente da Neblina (Raiton)"
+    },
+    "JT-2900": {
+      "nome": "Besouro de Estufa Seca",
+      "trocar": [],
+      "antigo": "Drone da Maré Alta (Calor)"
+    },
+    "JT-2901": {
+      "nome": "Astrolábio de Brasa Alta",
+      "trocar": [],
+      "antigo": "Sonda do Céu Aberto (Calor)"
+    },
+    "JT-2902": {
+      "nome": "Zangão de Pavio Curto",
+      "trocar": [],
+      "antigo": "Drone de Aço (Explosão)"
+    },
+    "JT-2903": {
+      "nome": "Adarga de Estouro Seco",
+      "trocar": [],
+      "antigo": "Escudo de Sangue (Explosão)"
+    },
+    "JT-2904": {
+      "nome": "Sarilho de Corda Nula",
+      "trocar": [],
+      "antigo": "Bobina de Espinhos"
+    },
+    "JT-2905": {
+      "nome": "Gaivota de Latão Calada",
+      "trocar": [],
+      "antigo": "Drone do Oeste"
+    },
+    "JT-2906": {
+      "nome": "Agulha de Cal Fina",
+      "trocar": [],
+      "antigo": "Vetor de Âmbar (Poeira)"
+    },
+    "JT-2907": {
+      "nome": "Farol de Casca Densa",
+      "trocar": [],
+      "antigo": "Sonda do Leão (Aço)"
+    },
+    "JT-2908": {
+      "nome": "Cofre de Cinza Translúcida",
+      "trocar": [],
+      "antigo": "Módulo de Cristal (Poeira)"
+    },
+    "JT-2909": {
+      "nome": "Luva de Sereno Frio",
+      "trocar": [],
+      "antigo": "Manopla de Geada (Suiton)"
+    },
+    "JT-2910": {
+      "nome": "Isqueiro de Breu Escuro",
+      "trocar": [],
+      "antigo": "Pulso da Cachoeira (Chama)"
+    },
+    "JT-2911": {
+      "nome": "Coruja de Cobre Apagada",
+      "trocar": [],
+      "antigo": "Drone do Trovão"
+    },
+    "JT-2912": {
+      "nome": "Canhão de Tendão Vivo",
+      "trocar": [],
+      "antigo": "Disparo do Abismo"
+    },
+    "JT-2913": {
+      "nome": "Meada de Templo Antigo",
+      "trocar": [],
+      "antigo": "Bobina do Horizonte"
+    },
+    "JT-2914": {
+      "nome": "Caldeira de Proa Aberta",
+      "trocar": [],
+      "antigo": "Pulso do Norte (Katon)"
+    },
+    "JT-2915": {
+      "nome": "Pavês de Sopro Firme",
+      "trocar": [],
+      "antigo": "Escudo do Sul"
+    },
+    "JT-2916": {
+      "nome": "Arcabuz de Fio de Cobre",
+      "trocar": [],
+      "antigo": "Disparo de Prata (Raiton)"
+    },
+    "JT-2917": {
+      "nome": "Adaga de Passo Trocado",
+      "trocar": [],
+      "antigo": "Lâmina do Lobo"
+    },
+    "JT-2918": {
+      "nome": "Tubo de Sombra Densa",
+      "trocar": [],
+      "antigo": "Cartucho de Sangue"
+    },
+    "JT-2919": {
+      "nome": "Carteira de Pedra Clara",
+      "trocar": [],
+      "antigo": "Módulo do Dragão (Cristal)"
+    },
+    "JT-2920": {
+      "nome": "Chicote de Nuvem Baixa",
+      "trocar": [],
+      "antigo": "Lâmina da Serpente (Tempestade)"
+    },
+    "JT-2921": {
+      "nome": "Estalinho de Névoa Doce",
+      "trocar": [],
+      "antigo": "Pulso de Fumaça"
+    },
+    "JT-2922": {
+      "nome": "Placa de Geada Salgada",
+      "trocar": [],
+      "antigo": "Escudo do Norte (Gelo)"
+    },
+    "JT-2923": {
+      "nome": "Retorta de Fio Duplo",
+      "trocar": [],
+      "antigo": "Bobina do Norte"
+    },
+    "JT-2924": {
+      "nome": "Trombeta de Vento Cru",
+      "trocar": [],
+      "antigo": "Disparo da Tempestade (Tufão)"
+    },
+    "JT-2925": {
+      "nome": "Cunha de Cascalho Solto",
+      "trocar": [],
+      "antigo": "Vetor do Sol Poente (Doton) — Forma 5"
+    },
+    "JT-2926": {
+      "nome": "Alçapão de Bolso Curto",
+      "trocar": [],
+      "antigo": "Módulo do Corvo — Forma 5"
+    },
+    "JT-2927": {
+      "nome": "Maçarico de Pulso Curto",
+      "trocar": [],
+      "antigo": "Disparo de Prata (Katon) — Forma 9"
+    },
+    "JT-2928": {
+      "nome": "Rolo de Fio Vítreo",
+      "trocar": [],
+      "antigo": "Bobina da Cachoeira (Cristal) — Forma 6"
+    },
+    "JT-2929": {
+      "nome": "Válvula de Chaleira Curta",
+      "trocar": [],
+      "antigo": "Pulso do Abismo (Vapor) — Forma 8"
+    },
+    "JT-2930": {
+      "nome": "Óculo de Raiz Maciça",
+      "trocar": [],
+      "antigo": "Lente de Âmbar (Madeira) — Forma 9"
+    },
+    "JT-2931": {
+      "nome": "Espeto de Forja Quente",
+      "trocar": [],
+      "antigo": "Lâmina do Lobo (Calor) — Forma 7"
+    },
+    "JT-2932": {
+      "nome": "Grade de Bobina Viva",
+      "trocar": [],
+      "antigo": "Escudo de Jade (Raiton) — Forma 3"
+    },
+    "JT-2933": {
+      "nome": "Meada de Quartzo Fino",
+      "trocar": [],
+      "antigo": "Bobina da Cicatriz (Cristal) — Forma 4"
+    },
+    "JT-2934": {
+      "nome": "Catavento de Latão Leve",
+      "trocar": [],
+      "antigo": "Drone do Juramento (Tufão) — Forma 10"
+    },
+    "JT-2935": {
+      "nome": "Barril de Músculo Vivo",
+      "trocar": [],
+      "antigo": "Cartucho das Profundezas — Forma 8"
+    },
+    "JT-2936": {
+      "nome": "Braçal de Para-Raio",
+      "trocar": [],
+      "antigo": "Escudo do Céu Aberto (Raiton) — Forma 4"
+    },
+    "JT-2937": {
+      "nome": "Molinete de Ressaca Alta",
+      "trocar": [],
+      "antigo": "Bobina do Eclipse (Suiton) — Forma 5"
+    },
+    "JT-2938": {
+      "nome": "Monóculo de Ímã Pesado",
+      "trocar": [],
+      "antigo": "Lente do Trovão (Magnetismo) — Forma 2"
+    },
+    "JT-2939": {
+      "nome": "Sextante de Corte Liso",
+      "trocar": [],
+      "antigo": "Lente do Oeste (Fūton) — Forma 6"
+    },
+    "JT-2940": {
+      "nome": "Condor de Trovão Mudo",
+      "trocar": [],
+      "antigo": "Drone de Fumaça (Raiton) — Forma 3"
+    },
+    "JT-2941": {
+      "nome": "Balestra de Limalha Pesada",
+      "trocar": [],
+      "antigo": "Disparo da Raposa (Magnetismo) — Forma 6"
+    },
+    "JT-2942": {
+      "nome": "Muralha de Cal Cinzenta",
+      "trocar": [],
+      "antigo": "Escudo de Areia (Poeira) — Forma 8"
+    },
+    "JT-2943": {
+      "nome": "Espelho de Vigília Antiga",
+      "trocar": [],
+      "antigo": "Lente do Crepúsculo — Forma 10"
+    },
+    "JT-2944": {
+      "nome": "Arado de Escória Fluida",
+      "trocar": [],
+      "antigo": "Vetor do Sul (Lava) — Forma 2"
+    },
+    "JT-2945": {
+      "nome": "Lupa de Orvalho Frio",
+      "trocar": [],
+      "antigo": "Lente do Leste (Gelo) — Forma 5"
+    },
+    "JT-2946": {
+      "nome": "Punho de Drusa Partida",
+      "trocar": [],
+      "antigo": "Manopla do Redemoinho (Cristal) — Forma 4"
+    },
+    "JT-2947": {
+      "nome": "Estalo de Dobra Curta",
+      "trocar": [],
+      "antigo": "Pulso da Fênix — Forma 3"
+    },
+    "JT-2948": {
+      "nome": "Tampa de Pólvora Clara",
+      "trocar": [],
+      "antigo": "Escudo de Cristal (Explosão) — Forma 7"
+    },
+    "JT-2949": {
+      "nome": "Binóculo de Detonação",
+      "trocar": [],
+      "antigo": "Lente da Maré Alta (Explosão) — Forma 6"
+    },
+    "JT-2950": {
+      "nome": "Serpentina de Caldeira Fina",
+      "trocar": [],
+      "antigo": "Bobina de Sangue (Vapor) — Forma 4"
+    },
+    "JT-2951": {
+      "nome": "Rodela de Osso Firme",
+      "trocar": [],
+      "antigo": "Escudo da Cachoeira — Forma 9"
+    },
+    "JT-2952": {
+      "nome": "Astrolábio de Ametista Viva",
+      "trocar": [],
+      "antigo": "Sonda da Tempestade (Cristal) — Forma 6"
+    },
+    "JT-2953": {
+      "nome": "Caldeirão de Fumaça Alta",
+      "trocar": [],
+      "antigo": "Bobina do Juramento (Vapor) — Forma 5"
+    },
+    "JT-2954": {
+      "nome": "Andorinha de Ferro Quente",
+      "trocar": [],
+      "antigo": "Drone do Sol Poente — Forma 3"
+    },
+    "JT-2955": {
+      "nome": "Besouro de Barro Seco",
+      "trocar": [],
+      "antigo": "Drone do Abismo (Doton) — Forma 7"
+    },
+    "JT-2956": {
+      "nome": "Morteiro de Noite Calada",
+      "trocar": [],
+      "antigo": "Disparo da Fênix — Forma 6"
+    },
+    "JT-2957": {
+      "nome": "Baú de Bosque Feroz",
+      "trocar": [],
+      "antigo": "Módulo do Oeste (Madeira) — Forma 5"
+    },
+    "JT-2958": {
+      "nome": "Garrafa de Mira Molhada",
+      "trocar": [],
+      "antigo": "Lente do Redemoinho (Suiton) — Forma 2"
+    },
+    "JT-2959": {
+      "nome": "Lanterna de Breu Negro",
+      "trocar": [],
+      "antigo": "Sonda do Leão (Chama) — Forma 4"
+    },
+    "JT-2960": {
+      "nome": "Ampola de Altar Calado",
+      "trocar": [],
+      "antigo": "Cartucho do Leste — Forma 4"
+    },
+    "JT-2961": {
+      "nome": "Bico de Alcatrão Quente",
+      "trocar": [],
+      "antigo": "Tranco de Linha D'Água (Lava) — Forma 4"
+    },
+    "JT-2962": {
+      "nome": "Fole de Rajada Suja",
+      "trocar": [],
+      "antigo": "Pulso de Lava (Tufão) — Forma 8"
+    },
+    "JT-2963": {
+      "nome": "Carretilha de Vento Liso",
+      "trocar": [],
+      "antigo": "Bobina de Jade (Fūton) — Forma 2"
+    },
+    "JT-2964": {
+      "nome": "Fornilho de Bolso Leve",
+      "trocar": [],
+      "antigo": "Módulo de Fumaça (Fūton) — Forma 3"
+    },
+    "JT-2965": {
+      "nome": "Visor de Pulso Forte",
+      "trocar": [],
+      "antigo": "Lente da Cicatriz — Forma 2"
+    },
+    "JT-2966": {
+      "nome": "Tambor de Fogo Enrolado",
+      "trocar": [],
+      "antigo": "Bobina de Geada (Katon) — Forma 5"
+    },
+    "JT-2967": {
+      "nome": "Ponta de Geodo Curto",
+      "trocar": [],
+      "antigo": "Vetor da Alvorada (Cristal) — Forma 7"
+    },
+    "JT-2968": {
+      "nome": "Parapeito de Cinza Fina",
+      "trocar": [],
+      "antigo": "Escudo do Relâmpago (Poeira) — Forma 9"
+    },
+    "JT-2969": {
+      "nome": "Pipa de Recado Dobrado",
+      "trocar": [],
+      "antigo": "Drone do Sul — Forma 6"
+    },
+    "JT-2970": {
+      "nome": "Gaveta de Passo Curto",
+      "trocar": [],
+      "antigo": "Módulo do Leão — Forma 4"
+    }
+  }
+}
