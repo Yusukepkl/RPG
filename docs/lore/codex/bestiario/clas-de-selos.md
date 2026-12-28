@@ -34,7 +34,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fraqueza:** Sal grosso e calor extremo a forçam a recuar de imediato.
 **Espólio e risco:** Ajudante médica inestimável em epidemias e batalhas duras.
 **Aparência:** Lesma grande branca com faixas azul-claras sobre pedra molhada perto de um pequeno cesto de ervas para escala.
-**Fonte:** naruto.fandom.com/wiki/Katsuyu
+**Fonte:** naruto.fandom.com/wiki/Chamado da Anêmona-de-Maré
 
 ## SEL-BST-cao-farejador-ninja — Cão Farejador de Costa
 `mar: North Blue · bioma: portuaria · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`

@@ -1,0 +1,513 @@
+{
+  "lote": 30,
+  "nomes": {
+    "JT-2565": {
+      "nome": "Juramento do Nervo em Brasa",
+      "trocar": [],
+      "antigo": "Pacto Sombrio do Trovão — Forma 3"
+    },
+    "JT-2566": {
+      "nome": "Asa de Grilhão Partido",
+      "trocar": [],
+      "antigo": "Eco Proibido do Corvo (Aço) — Forma 10"
+    },
+    "JT-2567": {
+      "nome": "Brecha do Horizonte Rasgado",
+      "trocar": [],
+      "antigo": "Pacto Sombrio do Céu Aberto — Forma 10"
+    },
+    "JT-2568": {
+      "nome": "Desvio da Revoada Torta",
+      "trocar": [],
+      "antigo": "Tormenta Proibida do Corvo — Forma 3"
+    },
+    "JT-2569": {
+      "nome": "Costura de Carne Quente",
+      "trocar": [],
+      "antigo": "Corrupção da Cicatriz — Forma 7"
+    },
+    "JT-2570": {
+      "nome": "Maré de Azinhavre e Trovão",
+      "trocar": [],
+      "antigo": "Sombra Morta de Bronze (Tempestade) — Forma 5"
+    },
+    "JT-0107": {
+      "nome": "Chamado do Casco-de-Cutelo",
+      "trocar": [
+        "Gamabunta"
+      ],
+      "antigo": "Kuchiyose: Gamabunta"
+    },
+    "JT-0108": {
+      "nome": "Chamado da Anêmona-de-Maré",
+      "trocar": [
+        "Katsuyu"
+      ],
+      "antigo": "Kuchiyose: Katsuyu"
+    },
+    "JT-0109": {
+      "nome": "Tributo da Moreia-de-Fossa",
+      "trocar": [],
+      "antigo": "Kuchiyose: Manda"
+    },
+    "JT-0110": {
+      "nome": "Pacto do Bode-de-Bigorna",
+      "trocar": [],
+      "antigo": "Kuchiyose: Katana Boca-de-Fornalha"
+    },
+    "JT-0111": {
+      "nome": "Comporta da Doca Afogada",
+      "trocar": [
+        "Rashōmon"
+      ],
+      "antigo": "Kuchiyose: Rashōmon"
+    },
+    "JT-0112": {
+      "nome": "Carranca do Porão Selado",
+      "trocar": [
+        "Gedō Mazō"
+      ],
+      "antigo": "Kuchiyose: Gedō Mazō"
+    },
+    "JT-2982": {
+      "nome": "Promessa da Garça-Tição",
+      "trocar": [],
+      "antigo": "Invocação do Juramento (Chama)"
+    },
+    "JT-2983": {
+      "nome": "Alcatraz da Caldeira Acesa",
+      "trocar": [],
+      "antigo": "Fera do Falcão (Lava)"
+    },
+    "JT-2984": {
+      "nome": "Ronda da Serpe-de-Bordo",
+      "trocar": [],
+      "antigo": "Chamado do Dragão"
+    },
+    "JT-2985": {
+      "nome": "Urro da Onça-de-Forno",
+      "trocar": [],
+      "antigo": "Chamado do Tigre (Calor)"
+    },
+    "JT-2986": {
+      "nome": "Sentinela de Arame-Vivo",
+      "trocar": [],
+      "antigo": "Guardião de Aço (Raiton)"
+    },
+    "JT-2987": {
+      "nome": "Juba de Ferro-Cru",
+      "trocar": [],
+      "antigo": "Pacto do Leão (Aço)"
+    },
+    "JT-2988": {
+      "nome": "Broto do Ouriço-de-Cipó",
+      "trocar": [],
+      "antigo": "Chamado de Espinhos (Madeira)"
+    },
+    "JT-2989": {
+      "nome": "Revoada dos Pardais-de-Chumbo",
+      "trocar": [],
+      "antigo": "Bando da Cachoeira (Aço)"
+    },
+    "JT-2990": {
+      "nome": "Uivo da Matilha-Corisco",
+      "trocar": [],
+      "antigo": "Pacto do Lobo (Raiton)"
+    },
+    "JT-2991": {
+      "nome": "Arco do Javali-de-Giz",
+      "trocar": [],
+      "antigo": "Portal do Leão"
+    },
+    "JT-2992": {
+      "nome": "Trato da Borrasca Salgada",
+      "trocar": [],
+      "antigo": "Selo de Sangue da Tempestade (Tempestade)"
+    },
+    "JT-2993": {
+      "nome": "Estouro do Sapo-de-Pólvora",
+      "trocar": [],
+      "antigo": "Selo de Sangue da Cachoeira (Explosão)"
+    },
+    "JT-2994": {
+      "nome": "Vigília da Gralha-Chaleira",
+      "trocar": [],
+      "antigo": "Guardião do Corvo (Vapor)"
+    },
+    "JT-2995": {
+      "nome": "Bússola da Coruja-Branca",
+      "trocar": [],
+      "antigo": "Sentinela do Norte"
+    },
+    "JT-2996": {
+      "nome": "Pena do Andorinhão-Raso",
+      "trocar": [],
+      "antigo": "Selo de Sangue do Norte (Fūton)"
+    },
+    "JT-2997": {
+      "nome": "Escama da Salamandra-de-Breu",
+      "trocar": [],
+      "antigo": "Sentinela do Dragão (Chama)"
+    },
+    "JT-2998": {
+      "nome": "Faro do Chacal-de-Cinza",
+      "trocar": [],
+      "antigo": "Fera da Raposa (Katon)"
+    },
+    "JT-2999": {
+      "nome": "Juramento do Cão-de-Bordo",
+      "trocar": [],
+      "antigo": "Invocação do Juramento"
+    },
+    "JT-3000": {
+      "nome": "Laje do Lontrão-de-Espuma",
+      "trocar": [],
+      "antigo": "Chamado do Céu Aberto (Suiton)"
+    },
+    "JT-3001": {
+      "nome": "Fornalha do Caimão-Rubro",
+      "trocar": [],
+      "antigo": "Invocação de Fumaça (Katon)"
+    },
+    "JT-3002": {
+      "nome": "Vulto do Camaleão-de-Duna",
+      "trocar": [],
+      "antigo": "Pacto de Areia"
+    },
+    "JT-3003": {
+      "nome": "Manto da Enguia-de-Céu",
+      "trocar": [],
+      "antigo": "Avatar do Dragão (Tempestade)"
+    },
+    "JT-3004": {
+      "nome": "Pacto do Lagarto-Pavio",
+      "trocar": [],
+      "antigo": "Pacto do Juramento (Chama)"
+    },
+    "JT-3005": {
+      "nome": "Salto do Tubarão-Nuvem",
+      "trocar": [],
+      "antigo": "Pacto da Cachoeira (Tempestade)"
+    },
+    "JT-3006": {
+      "nome": "Clamor da Fragata-de-Raio",
+      "trocar": [],
+      "antigo": "Guardião da Fênix (Tempestade)"
+    },
+    "JT-3007": {
+      "nome": "Atalho do Pássaro-Correio",
+      "trocar": [],
+      "antigo": "Avatar do Corvo"
+    },
+    "JT-3008": {
+      "nome": "Arremetida do Cachalote-de-Sal",
+      "trocar": [],
+      "antigo": "Guardião de Areia (Suiton)"
+    },
+    "JT-3009": {
+      "nome": "Passagem do Lince-da-Vazante",
+      "trocar": [],
+      "antigo": "Portal da Lua Negra"
+    },
+    "JT-3010": {
+      "nome": "Peso do Mamute-de-Recife",
+      "trocar": [],
+      "antigo": "Invocação do Oeste"
+    },
+    "JT-3011": {
+      "nome": "Mordida do Polvo-de-Vala",
+      "trocar": [],
+      "antigo": "Selo de Sangue do Abismo (Suiton)"
+    },
+    "JT-3012": {
+      "nome": "Batedor do Besouro-de-Cal",
+      "trocar": [],
+      "antigo": "Guardião de Aço (Poeira)"
+    },
+    "JT-3013": {
+      "nome": "Tronco do Castor-de-Cerca",
+      "trocar": [],
+      "antigo": "Fera de Ferro (Madeira)"
+    },
+    "JT-3014": {
+      "nome": "Escudo do Pangolim-Férreo",
+      "trocar": [],
+      "antigo": "Invocação do Vendaval (Magnetismo)"
+    },
+    "JT-3015": {
+      "nome": "Ponta do Camarão-Quartzo",
+      "trocar": [],
+      "antigo": "Selo de Sangue de Jade (Cristal)"
+    },
+    "JT-3016": {
+      "nome": "Aríete do Escorpião-Mina",
+      "trocar": [],
+      "antigo": "Guardião do Sul (Explosão)"
+    },
+    "JT-3017": {
+      "nome": "Voo do Condor-de-Piche",
+      "trocar": [],
+      "antigo": "Avatar do Vendaval (Chama)"
+    },
+    "JT-3018": {
+      "nome": "Estalo da Vespeira-de-Raio",
+      "trocar": [],
+      "antigo": "Avatar do Relâmpago (Explosão)"
+    },
+    "JT-3019": {
+      "nome": "Augúrio do Íbis-Dourado",
+      "trocar": [],
+      "antigo": "Sentinela do Falcão"
+    },
+    "JT-3020": {
+      "nome": "Nado do Peixe-Lança",
+      "trocar": [],
+      "antigo": "Invocação do Vendaval (Suiton)"
+    },
+    "JT-3021": {
+      "nome": "Sino do Colhereiro-Alvo",
+      "trocar": [],
+      "antigo": "Selo de Sangue do Sul"
+    },
+    "JT-3022": {
+      "nome": "Bolha do Baiacu-de-Poça",
+      "trocar": [],
+      "antigo": "Guardião da Tempestade (Suiton) — Forma 9"
+    },
+    "JT-3023": {
+      "nome": "Couraça do Rinoceronte-Naval",
+      "trocar": [],
+      "antigo": "Selo de Sangue de Bronze (Aço) — Forma 7"
+    },
+    "JT-3024": {
+      "nome": "Garra da Pantera-de-Lima",
+      "trocar": [],
+      "antigo": "Fera de Cinzas (Aço) — Forma 6"
+    },
+    "JT-3025": {
+      "nome": "Pulso do Alce-de-Seiva",
+      "trocar": [],
+      "antigo": "Fera de Jade — Forma 7"
+    },
+    "JT-3026": {
+      "nome": "Estilhaço do Tatu-Bomba",
+      "trocar": [],
+      "antigo": "Invocação de Geada (Explosão) — Forma 5"
+    },
+    "JT-3027": {
+      "nome": "Escavação do Texugo-de-Pedra",
+      "trocar": [],
+      "antigo": "Fera da Raposa (Doton) — Forma 4"
+    },
+    "JT-3028": {
+      "nome": "Círculo da Gaivota-de-Óleo",
+      "trocar": [],
+      "antigo": "Avatar da Maré Alta (Chama) — Forma 9"
+    },
+    "JT-3029": {
+      "nome": "Rastro da Iguana-de-Escória",
+      "trocar": [],
+      "antigo": "Sentinela de Areia (Lava) — Forma 2"
+    },
+    "JT-3030": {
+      "nome": "Faca do Gavião-Vidro",
+      "trocar": [],
+      "antigo": "Avatar de Areia (Cristal) — Forma 8"
+    },
+    "JT-3031": {
+      "nome": "Bastião da Tartaruga-de-Barro",
+      "trocar": [],
+      "antigo": "Guardião da Lua Negra (Doton) — Forma 2"
+    },
+    "JT-3032": {
+      "nome": "Alarme dos Morcegos-de-Porão",
+      "trocar": [],
+      "antigo": "Bando da Neblina — Forma 5"
+    },
+    "JT-3033": {
+      "nome": "Véu da Arraia-Bruma",
+      "trocar": [],
+      "antigo": "Invocação do Vazio — Forma 9"
+    },
+    "JT-3034": {
+      "nome": "Bater da Águia-de-Tromba",
+      "trocar": [],
+      "antigo": "Pacto de Cristal (Tempestade) — Forma 7"
+    },
+    "JT-3035": {
+      "nome": "Bico da Cegonha-de-Fornalha",
+      "trocar": [],
+      "antigo": "Avatar da Fênix (Lava) — Forma 8"
+    },
+    "JT-3036": {
+      "nome": "Marcha do Tatu-de-Falésia",
+      "trocar": [],
+      "antigo": "Avatar do Dragão (Doton) — Forma 9"
+    },
+    "JT-3037": {
+      "nome": "Chuva dos Besouros-Rojão",
+      "trocar": [],
+      "antigo": "Portal de Prata (Explosão) — Forma 6"
+    },
+    "JT-3038": {
+      "nome": "Tiro do Caranguejo-Prego",
+      "trocar": [],
+      "antigo": "Invocação de Jade (Aço) — Forma 10"
+    },
+    "JT-3039": {
+      "nome": "Garoa da Foca-de-Geada",
+      "trocar": [],
+      "antigo": "Pacto de Bronze (Gelo) — Forma 4"
+    },
+    "JT-3040": {
+      "nome": "Lente da Libélula-de-Sal",
+      "trocar": [],
+      "antigo": "Chamado do Juramento (Cristal) — Forma 3"
+    },
+    "JT-3041": {
+      "nome": "Dente da Doninha-de-Rebite",
+      "trocar": [],
+      "antigo": "Portal de Geada (Aço) — Forma 10"
+    },
+    "JT-3042": {
+      "nome": "Peneira da Mariposa-de-Cinza",
+      "trocar": [],
+      "antigo": "Invocação da Fênix (Poeira) — Forma 5"
+    },
+    "JT-3043": {
+      "nome": "Passo do Grou-de-Vela",
+      "trocar": [],
+      "antigo": "Chamado do Vendaval — Forma 3"
+    },
+    "JT-3044": {
+      "nome": "Ímã da Rã-de-Limadura",
+      "trocar": [],
+      "antigo": "Invocação de Geada (Magnetismo) — Forma 7"
+    },
+    "JT-3045": {
+      "nome": "Enxame dos Marimbondos-Prego",
+      "trocar": [],
+      "antigo": "Bando do Abismo (Aço) — Forma 8"
+    },
+    "JT-3046": {
+      "nome": "Chiado da Serpente-Chaleira",
+      "trocar": [],
+      "antigo": "Sentinela do Oeste (Vapor) — Forma 4"
+    },
+    "JT-3047": {
+      "nome": "Botada do Touro-de-Raio",
+      "trocar": [],
+      "antigo": "Chamado da Lua Negra (Raiton) — Forma 2"
+    },
+    "JT-3048": {
+      "nome": "Casca do Escaravelho-Brasa",
+      "trocar": [],
+      "antigo": "Guardião de Bronze (Katon) — Forma 7"
+    },
+    "JT-3049": {
+      "nome": "Redemoinho do Abutre-de-Cal",
+      "trocar": [],
+      "antigo": "Portal da Cicatriz (Poeira) — Forma 10"
+    },
+    "JT-3050": {
+      "nome": "Oráculo da Quimera-de-Maré",
+      "trocar": [],
+      "antigo": "Invocação do Sol Poente — Forma 3"
+    },
+    "JT-3051": {
+      "nome": "Jorro da Narval-de-Fervura",
+      "trocar": [],
+      "antigo": "Avatar da Maré Alta (Vapor) — Forma 8"
+    },
+    "JT-3052": {
+      "nome": "Salto do Puma-de-Alcatrão",
+      "trocar": [],
+      "antigo": "Fera do Tigre (Katon) — Forma 8"
+    },
+    "JT-3053": {
+      "nome": "Jardim da Baleia-de-Mangue",
+      "trocar": [],
+      "antigo": "Chamado da Raposa (Madeira) — Forma 3"
+    },
+    "JT-3054": {
+      "nome": "Forno do Búfalo-de-Cobre",
+      "trocar": [],
+      "antigo": "Portal da Cachoeira (Calor) — Forma 7"
+    },
+    "JT-3055": {
+      "nome": "Enrosco da Víbora-de-Forno",
+      "trocar": [],
+      "antigo": "Fera da Serpente (Calor) — Forma 2"
+    },
+    "JT-3056": {
+      "nome": "Arrasto do Peixe-Serra",
+      "trocar": [],
+      "antigo": "Avatar do Juramento (Suiton) — Forma 8"
+    },
+    "JT-3057": {
+      "nome": "Vigia do Pelicano-de-Prumo",
+      "trocar": [],
+      "antigo": "Invocação do Juramento — Forma 4"
+    },
+    "JT-3058": {
+      "nome": "Bico do Tucano-de-Prego",
+      "trocar": [],
+      "antigo": "Fera do Falcão (Magnetismo) — Forma 7"
+    },
+    "JT-3059": {
+      "nome": "Nuvem das Andorinhas-de-Raio",
+      "trocar": [],
+      "antigo": "Bando de Areia (Tempestade) — Forma 9"
+    },
+    "JT-3060": {
+      "nome": "Vulto da Marreca-de-Giz",
+      "trocar": [],
+      "antigo": "Portal do Eclipse — Forma 9"
+    },
+    "JT-3061": {
+      "nome": "Estrondo do Hipopótamo-de-Cais",
+      "trocar": [],
+      "antigo": "Portal do Dragão — Forma 8"
+    },
+    "JT-3062": {
+      "nome": "Bigorna do Elefante-de-Ferro",
+      "trocar": [],
+      "antigo": "Pacto da Lua Negra (Aço) — Forma 2"
+    },
+    "JT-3063": {
+      "nome": "Bufada da Morsa-de-Caldeira",
+      "trocar": [],
+      "antigo": "Selo de Sangue das Profundezas (Vapor) — Forma 10"
+    },
+    "JT-3064": {
+      "nome": "Pira do Albatroz-de-Cinza",
+      "trocar": [],
+      "antigo": "Pacto de Geada (Chama) — Forma 5"
+    },
+    "JT-3065": {
+      "nome": "Risca da Traça-de-Gesso",
+      "trocar": [],
+      "antigo": "Invocação do Horizonte (Poeira) — Forma 3"
+    },
+    "JT-3066": {
+      "nome": "Nevoeiro da Perereca-de-Fornalha",
+      "trocar": [],
+      "antigo": "Selo de Sangue de Lava (Vapor) — Forma 9"
+    },
+    "JT-3067": {
+      "nome": "Fenda da Aranha-de-Mastro",
+      "trocar": [],
+      "antigo": "Sentinela da Lua Negra — Forma 8"
+    },
+    "JT-3068": {
+      "nome": "Tranco da Lagosta-Estalo",
+      "trocar": [],
+      "antigo": "Guardião do Dragão (Explosão) — Forma 5"
+    },
+    "JT-3069": {
+      "nome": "Aguaceiro do Marreco-de-Raio",
+      "trocar": [],
+      "antigo": "Sentinela das Profundezas (Tempestade) — Forma 2"
+    }
+  }
+}

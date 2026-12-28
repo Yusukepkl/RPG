@@ -112,7 +112,7 @@ t('RNK-04: preço segue o rank — faixas encostadas e crescentes, e todo preço
     const inBand = (kind, x, price) => { const b = RANK_RULES.priceBand[kind][x.tier]; return price >= b[0] && price < b[1]; };
     out.fruitsOut = FRUITS_CATALOG.filter(f => ['price', 'bmPrice'].some(k => k in f && !inBand('fruit', f, f[k]))).map(f => f.name).slice(0, 3);
     out.itemsOut = ensureItemsCatalog().filter(i => !inBand('item', i, i.price)).map(i => i.name).slice(0, 3);
-    out.nikaVsMythic = [FRUITS_CATALOG.find(f => /Nika/.test(f.name)).bmPrice, Math.max(...MYTHIC_FRUITS_200.filter(f => f.tier === 'S').map(f => f.price))];
+    out.nikaVsMythic = [Math.min(...FRUITS_CATALOG.filter(f => f.tier === 'SSS').map(f => f.bmPrice || f.price)), Math.max(...MYTHIC_FRUITS_200.filter(f => f.tier === 'S').map(f => f.price))];
     return out;
   })()`);
   r.fruit.concat(r.item).forEach(([ok, touches]) => { assert.equal(ok, true); assert.equal(touches, true, 'faixas encostadas, sem buraco'); });
