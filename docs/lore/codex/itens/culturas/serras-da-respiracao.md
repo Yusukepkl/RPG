@@ -81,13 +81,13 @@
 **Tipo:** arma
 **Sistema:** respiracao
 **Origem:** Vila Oculta dos Ferreiros
-**Quem usa:** Espadachins da corporação.
+**Quem usa:** Espadachins de ronda contra criaturas da noite.
 **Feito por:** Ferreiros do sol
-**Efeito:** Lâmina forjada em areia solar capaz de ferir definitivamente criaturas da noite.
-**Custo e limite:** Trinca se golpeada em ângulo torto por descuido.
-**Falsificação:** Aço pintado comum não muda de cor nem segura brilho solar.
-**Aparência:** Katana limpa de lâmina escura polida, guarda oval simples e cabo enrolado em cordão trançado.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Nichirin_Sword
+**Efeito:** Forjada em areia de meio-dia, corta fundo o que se esconde da luz e não fecha fácil a ferida.
+**Custo e limite:** Trinca na hora se o dono desce o golpe torto em osso duro.
+**Falsificação:** Ferro pintado não esquenta ao sol nem segura corte limpo em pele grossa.
+**Aparência:** Sabre de dorso largo e fosco, guarda quadrada vazada de bronze e cabo enrolado em palha curtida.
+**Fonte:** criação do jogo
 
 ## SER-ITM-02 — Chicote de Lâmina Dobrável
 `tipo: arma · sistema: respiracao · rank: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ITENS`
@@ -159,13 +159,13 @@
 **Tipo:** consumivel
 **Sistema:** respiracao
 **Origem:** Mansão Borboleta das Ervas
-**Quem usa:** Espadachins e viajantes.
-**Feito por:** Médicas da borboleta
-**Efeito:** Corta venenos leves e alivia febre rápida depois de combates noturnos.
-**Custo e limite:** Não substitui repouso para feridas fundas.
-**Falsificação:** Líquido turvo comum não deixa sabor fresco amargo.
-**Aparência:** Frasco pequeno de vidro claro com rolha simples contendo líquido lilás translúcido.
-**Fonte:** adaptacao/serras-da-respiracao
+**Quem usa:** Batedores de estrada e viajantes de mata úmida.
+**Feito por:** Médicas da estufa alta
+**Efeito:** Corta veneno leve de mordida e derruba febre de madrugada depois de encontro no escuro.
+**Custo e limite:** Ajuda no aperto, mas não substitui cama limpa para talho fundo.
+**Falsificação:** Água de erva velha desce doce e não amarga na língua.
+**Aparência:** Garrafinha âmbar achatada com rolha de madeira encerada cheia de líquido turvo cor de casca de chá.
+**Fonte:** criação do jogo
 
 ## SER-ITM-08 — Unguento Quente de Pêssego
 `tipo: consumivel · sistema: respiracao · rank: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ITENS`

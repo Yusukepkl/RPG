@@ -1,0 +1,254 @@
+{
+  "lote": 5,
+  "nomes": {
+    "CAN-BISCUIT-KRUEGER": {
+      "nome": "Beatriz Nóbrega",
+      "trocar": [
+        "Biscuit",
+        "Krueger"
+      ]
+    },
+    "CAN-HISOKA-MOROW": {
+      "nome": "César Palhares",
+      "trocar": [
+        "Hisoka",
+        "Morow"
+      ]
+    },
+    "CAN-SILVA-ZOLDYCK": {
+      "nome": "Heitor Vasques",
+      "trocar": []
+    },
+    "CAN-CHROLLO-LUCILFER": {
+      "nome": "Tomás Alvim",
+      "trocar": [
+        "Chrollo",
+        "Lucilfer"
+      ]
+    },
+    "CAN-GING-FREECSS": {
+      "nome": "Dante Amaral",
+      "trocar": [
+        "Ging"
+      ]
+    },
+    "CAN-ISAAC-NETERO": {
+      "nome": "Aurélio Fontoura",
+      "trocar": [
+        "Isaac"
+      ]
+    },
+    "CAC-CAN-illumi-zoldyck": {
+      "nome": "Álvaro Vasques",
+      "trocar": [
+        "Illumi"
+      ]
+    },
+    "CAC-CAN-zeno-zoldyck": {
+      "nome": "Osvaldo Vasques",
+      "trocar": [
+        "Zeno"
+      ]
+    },
+    "CAC-CAN-kalluto-zoldyck": {
+      "nome": "Luan Vasques",
+      "trocar": [
+        "Kalluto"
+      ]
+    },
+    "CAC-CAN-machi-komacine": {
+      "nome": "Olívia Dantas",
+      "trocar": [
+        "Machi",
+        "Komacine"
+      ]
+    },
+    "CAC-CAN-nobunaga-hazama": {
+      "nome": "Sérgio Faria",
+      "trocar": [
+        "Nobunaga",
+        "Hazama"
+      ]
+    },
+    "CAC-CAN-phinks-magcub": {
+      "nome": "Rogério Campos",
+      "trocar": [
+        "Phinks",
+        "Magcub"
+      ]
+    },
+    "CAC-CAN-uvogin": {
+      "nome": "Breno Galhardo",
+      "trocar": []
+    },
+    "CAC-CAN-shalnark": {
+      "nome": "Válber Pimentel",
+      "trocar": []
+    },
+    "CAC-CAN-pakunoda": {
+      "nome": "Helena Moura",
+      "trocar": []
+    },
+    "CAC-CAN-knuckle-bine": {
+      "nome": "Jonas Azevedo",
+      "trocar": [
+        "Knuckle",
+        "Bine"
+      ]
+    },
+    "CAC-CAN-shoot-mcmahon": {
+      "nome": "Nícolas Paixão",
+      "trocar": [
+        "McMahon"
+      ]
+    },
+    "CAC-CAN-morel-mackernasey": {
+      "nome": "Valmir Cardoso",
+      "trocar": [
+        "Morel",
+        "Mackernasey"
+      ]
+    },
+    "CAC-CAN-knov": {
+      "nome": "Eduardo Noronha",
+      "trocar": []
+    },
+    "CAC-CAN-kite": {
+      "nome": "Simão Veríssimo",
+      "trocar": []
+    },
+    "CAC-CAN-meruem": {
+      "nome": "Azmar",
+      "trocar": []
+    },
+    "CAC-CAN-neferpitou": {
+      "nome": "Talin",
+      "trocar": []
+    },
+    "CAC-CAN-shaiapouf": {
+      "nome": "Oriel",
+      "trocar": []
+    },
+    "CAC-CAN-razor": {
+      "nome": "Gilmar Brito",
+      "trocar": []
+    },
+    "CAN-MR-SATAN": {
+      "nome": "Gervásio Balbino",
+      "trocar": []
+    },
+    "CAN-BULMA": {
+      "nome": "Lídia Mesquita",
+      "trocar": []
+    },
+    "CAN-YAMCHA": {
+      "nome": "Ramiro Freitas",
+      "trocar": []
+    },
+    "CAN-VIDEL": {
+      "nome": "Débora Balbino",
+      "trocar": []
+    },
+    "CAN-MESTRE-KAME-ROSHI": {
+      "nome": "Sabino Calixto",
+      "trocar": [
+        "Mestre Kame",
+        "Roshi"
+      ]
+    },
+    "CAN-KURIRIN": {
+      "nome": "Tito Gandra",
+      "trocar": []
+    },
+    "CAN-TENSHINHAN": {
+      "nome": "Aldo Seixas",
+      "trocar": []
+    },
+    "CAN-PICCOLO": {
+      "nome": "Zaren",
+      "trocar": []
+    },
+    "CAN-GOHAN": {
+      "nome": "Danilo Castilho",
+      "trocar": []
+    },
+    "CAN-VEGETA": {
+      "nome": "Vasco Caires",
+      "trocar": []
+    },
+    "CAN-GOKU": {
+      "nome": "Léo Castilho",
+      "trocar": []
+    },
+    "TKI-CAN-trunks-do-norte": {
+      "nome": "Artur Mesquita",
+      "trocar": [
+        "Trunks"
+      ]
+    },
+    "TKI-CAN-chichi": {
+      "nome": "Marta Castilho",
+      "trocar": [
+        "Chichi"
+      ]
+    },
+    "TKI-CAN-pual-e-oolong": {
+      "nome": "Neco e Bolota",
+      "trocar": [
+        "Pual",
+        "Puar",
+        "Oolong"
+      ]
+    },
+    "TKI-CAN-yajirobe": {
+      "nome": "Guto Salgueiro",
+      "trocar": []
+    },
+    "TKI-CAN-korin": {
+      "nome": "Muriti",
+      "trocar": []
+    },
+    "TKI-CAN-dende": {
+      "nome": "Jorel",
+      "trocar": []
+    },
+    "TKI-CAN-kami-sama": {
+      "nome": "Omir",
+      "trocar": []
+    },
+    "TKI-CAN-androide-18": {
+      "nome": "Camila Aguiar",
+      "trocar": []
+    },
+    "TKI-CAN-androide-17": {
+      "nome": "Lucas Aguiar",
+      "trocar": []
+    },
+    "TKI-CAN-androide-16": {
+      "nome": "Humberto Franco",
+      "trocar": []
+    },
+    "TKI-CAN-freeza-imperador": {
+      "nome": "Belchior Toledo",
+      "trocar": [
+        "Freeza"
+      ]
+    },
+    "TKI-CAN-cell": {
+      "nome": "Dórion",
+      "trocar": []
+    },
+    "TKI-CAN-majin-buu": {
+      "nome": "Batu",
+      "trocar": []
+    },
+    "TKI-CAN-nappa": {
+      "nome": "Tarcísio Barros",
+      "trocar": []
+    },
+    "TKI-CAN-raditz": {
+      "nome": "Valdo Castilho",
+      "trocar": []
+    }
+  }
+}

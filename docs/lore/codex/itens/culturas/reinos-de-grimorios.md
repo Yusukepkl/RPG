@@ -120,13 +120,13 @@
 **Tipo:** comum
 **Sistema:** mana
 **Origem:** Capital do Trevo Dourado
-**Quem usa:** Oficiais e cavaleiros.
+**Quem usa:** Oficiais e cavaleiros jurados da coroa.
 **Feito por:** Ourives da capital
-**Efeito:** Identifica o bando e facilita passagem livre em portos aliados ao Trevo.
-**Custo e limite:** Não dá poder nenhum; usar sem licença gera prisão.
-**Falsificação:** Liga barata descasca rápido sob chuva salgada.
-**Aparência:** Pequeno broche circular de latão brilhante com brasão simples de esquadrão e agulha traseira.
-**Fonte:** adaptacao/reinos-de-grimorios
+**Efeito:** Mostra a companhia do portador e corta fila de inspeção em portos ligados ao reino.
+**Custo e limite:** Não fortalece feitiço; usar sem nome no livro rende cela na certa.
+**Falsificação:** Liga barata fica verde na borda após duas chuvas no convés.
+**Aparência:** Fivela quadrada de cobre batido para capa ou cinto, com marca funda de nó de âncora.
+**Fonte:** criação do jogo
 
 ## GRI-ITM-05 — Gema de Mana Bruta do Diamante
 `tipo: ferramenta · sistema: mana · rank: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`

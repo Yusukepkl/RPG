@@ -79,13 +79,13 @@
 ## DET-ITM-01 — Cinto de Utilidades Reforçado
 `tipo: ferramenta · rank: A · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
 **Origem:** Mansão do Morcego (Penhasco)
-**Artesão:** Oficinas discretas de Wayne
-**Efeito:** Organiza gancho, fumaça, lupa e antídotos de acesso imediato no escuro.
-**Custo e limite:** Peso limitado e exige reposição constante em porto.
-**Falsificação:** Imitação de couro fino rasga bolsos na primeira queda.
-**Quem quer:** Batman e aliados.
-**Descrição curta:** Cinto grosso de couro escuro e fivelas de latão fosco com oito estojos pequenos.
-**Fonte:** dc.fandom.com/wiki/Utility_Belt
+**Artesão:** Oficinas discretas do penhasco
+**Efeito:** Mantém gancho, fumaça, lupa e antídotos prontos no escuro sem barulho de ferragem solta.
+**Custo e limite:** Carrega peso chato nas costas e seca depressa sem parada de porto para repor.
+**Falsificação:** Couro fino rasga na primeira corrida sobre telhado molhado.
+**Quem quer:** O vigilante noturno do penhasco e agentes de confiança.
+**Descrição curta:** Bandoleira diagonal de couro marrom com pequenos cofres de lata forrada e fechos mudos.
+**Fonte:** criação do jogo
 
 ## DET-ITM-02 — Bumerangue de Aço Escuro
 `tipo: arma · rank: C · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
@@ -134,13 +134,13 @@
 ## DET-ITM-06 — Cápsula de Fumaça Densa
 `tipo: consumivel · rank: D · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Gotham (Porto Nevoeiro) · coleção: DETETIVES_ITENS`
 **Origem:** Gotham (Porto Nevoeiro)
-**Artesão:** Laboratório secreto
-**Efeito:** Cobre fuga silenciosa em beco ou convés em segundos.
-**Custo e limite:** Incomoda quem está perto sem máscara de pano.
-**Falsificação:** Mistura úmida solta só chiado fraco.
-**Quem quer:** Vigilantes e ladrões.
-**Descrição curta:** Cilindro pequeno metálico cinza fosco lacrado com anel curto superior.
-**Fonte:** adaptacao/portos-de-detetives
+**Artesão:** Fundo de farmácia clandestina
+**Efeito:** Quebra no ladrilho e levanta nuvem espessa de breu para sumir em beco ou convés.
+**Custo e limite:** Arde nos olhos de quem solta sem pano úmido na cara.
+**Falsificação:** Bola úmida só solta chiado pobre e cheiro de papel queimado.
+**Quem quer:** Vigilantes, contrabandistas e fugitivos de porto.
+**Descrição curta:** Esfera de barro cozido e cera cinza que arrebenta em cacos pequenos ao bater no chão.
+**Fonte:** criação do jogo
 
 ## DET-ITM-07 — Frasco de Antídoto Geral
 `tipo: consumivel · rank: B · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`

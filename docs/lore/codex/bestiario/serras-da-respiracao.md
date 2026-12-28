@@ -5,14 +5,14 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## SER-BST-corvo-kasugai — Corvo Mensageiro Kasugai
 `mar: Grand Line · bioma: montanha · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
-**Rumor:** Fala frases curtas repetidas até o espadachim acordar para a ronda.
-**Lore confirmada:** Ave inteligente treinada pela corporação para ligar patrulhas e vilas.
-**Ecologia:** Voa entre serras e mansões médicas o dia inteiro.
-**Sinais de alerta:** Grasnado rouco e pousar insistente no ombro.
-**Fraqueza:** Fumaça densa e vento ciclônico atrapalham seu voo.
-**Espólio e risco:** Essencial para avisos rápidos entre Pilares.
-**Aparência:** Corvo preto liso de olhos brilhantes com pequena fita vermelha no peito pousado em galho perto de moeda simples para escala.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Kasugai_Crow
+**Rumor:** Grita o mesmo aviso na janela até o espadachim pular da rede e calçar a bota.
+**Lore confirmada:** Ave esperta criada nas serras para levar recado curto entre vigias, estufas e vilas.
+**Ecologia:** Cruza vales fechados e telhados médicos da manhã até cair a noite.
+**Sinais de alerta:** Guizo batendo rápido e bico cutucando a alça do chapéu sem parar.
+**Fraqueza:** Fumaça grossa de breu e rajada lateral tiram a ave do rumo.
+**Espólio e risco:** Vale ouro para passar alerta urgente entre os chefes de serra.
+**Aparência:** Gralha azul-petróleo de cauda curta com pequeno guizo de latão na perna, pousada perto de uma moeda para escala.
+**Fonte:** criação do jogo
 
 ## SER-BST-pardal-mensageiro — Pardal Mensageiro da Serra
 `mar: South Blue · bioma: floresta · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
@@ -49,25 +49,25 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## SER-BST-oni-do-pantano — Oni do Pântano Escuro
 `mar: Grand Line · bioma: pantano · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
-**Rumor:** Mergulha em poças pequenas no meio da estrada puxando distraídos para baixo.
-**Lore confirmada:** Criatura noturna traiçoeira que caça sempre em escuridão fechada.
-**Ecologia:** Ronda vales encharcados longe de glicínias.
-**Sinais de alerta:** Rastro úmido parando de repente numa poça limpa.
-**Fraqueza:** Espada Nichirin e segurar o alvo até a manhã.
-**Espólio e risco:** Perigo sério em viagens noturnas.
-**Aparência:** Vulto baixo escuro de pele cinzenta e olhos claros saindo da lama rasa perto de lanterna pequena caída para escala.
-**Fonte:** adaptacao/serras-da-respiracao
+**Rumor:** Afunda em poça de água rasa no meio do caminho e puxa pelo tornozelo quem olha só para a frente.
+**Lore confirmada:** Bicho noturno arisco que espera noite fechada para caçar em trilha alagada.
+**Ecologia:** Ronda baixios encharcados onde não crescem ervas amargas da serra.
+**Sinais de alerta:** Pegada molhada morrendo seca na borda de uma poça parada.
+**Fraqueza:** Lâmina de areia solar e manter o bicho preso até o primeiro sol.
+**Espólio e risco:** Estrada mortal para viajante descuidado depois do escurecer.
+**Aparência:** Corpo magro de lodo verde-oliva com dentes chatos de arraia saindo da lama rasa perto de uma lanterna tombada para escala.
+**Fonte:** criação do jogo
 
 ## SER-BST-oni-do-tambor — Oni do Tambor das Dobras
 `mar: Novo Mundo · bioma: ruinas · tier: S · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
-**Rumor:** Bate um tambor baixo virando corredores inteiros de lado num instante.
-**Lore confirmada:** Sentinela rara que protege câmaras antigas dentro do castelo.
-**Ecologia:** Vive entre passarelas escuras sem janelas.
-**Sinais de alerta:** Batida seca única antes do piso inclinar.
-**Fraqueza:** Antecipar o som e atacar direto o pulso.
-**Espólio e risco:** Não se caça por ganho; apenas obstáculo mortal.
-**Aparência:** Criatura cinza robusta com pequenos tambores presos nos ombros agachada sobre tábua escura junto a espada simples para escala.
-**Fonte:** adaptacao/serras-da-respiracao
+**Rumor:** Bate no próprio peito e o corredor inteiro vira de ponta-cabeça em menos de um suspiro.
+**Lore confirmada:** Guardião raro que tranca câmaras fundas dentro das ruínas sem janela.
+**Ecologia:** Fica em passarelas de madeira seca onde a luz do dia nunca chega.
+**Sinais de alerta:** Badalada abafada de chumbo um segundo antes de o assoalho inclinar.
+**Fraqueza:** Ler o ritmo da batida e cortar direto o braço que puxa o sino.
+**Espólio e risco:** Ninguém sai para caçá-lo; é obstáculo que se atravessa vivo ou não se volta.
+**Aparência:** Criatura larga de couro cinza com sinos de chumbo amarrados no tórax, agachada sobre tábua escura perto de uma espada para escala.
+**Fonte:** criação do jogo
 
 ## SER-BST-cao-da-serra — Cão Branco da Serra
 `mar: South Blue · bioma: montanha · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`

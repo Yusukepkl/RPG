@@ -5,10 +5,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 ## DET-BST-morcego-gigante-caverna — Morcego Gigante da Caverna
 `mar: West Blue · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
-**Resumo:** Morcego grande que nidifica nas grutas sob falésias úmidas evitando luz direta.
-**Aparência:** Asas largas escuras e olhos brilhantes discretos.
-**Fraqueza e habitat:** Recua diante de flash luminoso brusco ou fogo forte.
-**Fonte:** adaptacao/portos-de-detetives
+**Resumo:** Bicho de envergadura larga que faz ninho nas fendas úmidas sob falésia e foge de sol aberto.
+**Aparência:** Asas grossas cor de couro molhado, orelha curta e pelo pardo riscado de cal.
+**Fraqueza e habitat:** Vive em gruta fria do West Blue e recua na hora quando leva clarão súbito ou tocha acesa na cara.
+**Fonte:** criação do jogo
 
 ## DET-BST-coruja-de-mascara — Coruja de Máscara
 `mar: West Blue · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`

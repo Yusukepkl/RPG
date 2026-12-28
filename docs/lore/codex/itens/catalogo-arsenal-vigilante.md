@@ -3,13 +3,13 @@
 ## IT-0005 — Batarangue de Aço Negro (Lote)
 `tipo: Adaga / Arremesso · tier: A · preço: 150000 · sistema: arsenal_vigilante · slot: arma · eixo: HT · poder: 10 · coleção: ITEMS_CATALOG`
 **Propriedades:** Adaga / Arremesso de rank A: +10 de dano físico (à distância); pede estágio 3.
-**História:** Lâminas equilibradas em formato de asa, forjadas para silêncio e desarme sem letalidade desnecessária.
+**História:** Lote de meias-luas de ferro batido, sem brilho e com o centro pesado para girar reto no vento de viela. Forjadas em oficina de porto para derrubar arma de mão sem furar peito quando não precisa; uma Adaga comum não volta tão limpa para o cinto.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":4,"id":"IT-0005","name":"Batarangue de Aço Negro (Lote)","kind":"Adaga / Arremesso","tier":"A","price":150000,"origin":"DC","method":"Mercado Negro (rara)","owner":"Sem dono (lote raro)","system":"arsenal_vigilante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"HT","power":10,"armor":0,"steps":0,"maxDurability":80,"minStage":3,"islandCode":"NM-097","islandName":"Pontal do Dragão Feroz"} -->
 
 ## IT-0006 — Laço Dourado da Verdade
 `tipo: Corrente / Laço · tier: SS · preço: 2000000 · sistema: arsenal_vigilante · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Corrente / Laço de rank SS: +4 no eixo IP; pede estágio 5.
-**História:** Corda metálica dourada inquebrável que vibra quando quem a segura enfrenta uma mentira direta.
+**História:** Cabo trançado com fio de sino e latão velho que não arrebenta nem sob tração de cabrestante. Em interrogatório de convés, vibra quente no punho de quem segura sempre que a resposta vem torta.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":5,"id":"IT-0006","name":"Laço Dourado da Verdade","kind":"Corrente / Laço","tier":"SS","price":2000000,"origin":"DC","method":"Depende de evento","owner":"Guardiões de Ilha Antiga","system":"arsenal_vigilante","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":4,"maxDurability":100,"minStage":5,"islandCode":"NM-369","islandName":"Rocha do Faroleiro Vibrante"} -->
 
 ## IT-VIG-1-APR — Bumerangue de asa (feitura de aprendiz)
@@ -84,26 +84,26 @@
 `grau: aprendiz · tipo: Cinto · tier: D · preço: 21260 · sistema: arsenal_vigilante · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Nome:** Cinto de utilidades (feitura de aprendiz)
 **Propriedades:** Cinto de rank D: +1 no eixo IP; pede estágio 1.
-**História:** Cinto com gancho, fumaça, corda e ferramentas.
+**História:** Talabarte de lona barata com quatro bolsos costurados à mão, gancho de ferro doce e pavio curto de fumaça.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":245,"id":"IT-VIG-4-APR","baseId":"IB-VIG-4","grade":"aprendiz","name":"§Nome","kind":"Cinto","tier":"D","price":21260,"origin":"DC / Vertigo","method":"À venda por mercador","owner":"Sem dono","system":"arsenal_vigilante","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":1,"maxDurability":50,"minStage":1,"islandCode":"WB-319","islandName":"Rocha do Temporal Vibrante"} -->
 
 ## IT-VIG-4-OFI — Cinto de utilidades (feitura de oficial)
 `grau: oficial · tipo: Cinto · tier: C · preço: 30250 · sistema: arsenal_vigilante · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Nome:** Cinto de utilidades (feitura de oficial)
 **Propriedades:** Cinto de rank C: +2 no eixo IP; pede estágio 2.
-**História:** Cinto com gancho, fumaça, corda e ferramentas.
+**História:** Versão de couro curtido ao sal, com fivelas surdas, cabo fino de cânhamo e trava rápida para não bater na amurada.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":246,"id":"IT-VIG-4-OFI","baseId":"IB-VIG-4","grade":"oficial","name":"§Nome","kind":"Cinto","tier":"C","price":30250,"origin":"DC / Vertigo","method":"À venda por mercador","owner":"Sem dono","system":"arsenal_vigilante","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":60,"minStage":2,"islandCode":"WB-212","islandName":"Planalto de Prata Esmeraldo"} -->
 
 ## IT-VIG-4-MES — Cinto de utilidades (feitura de mestre)
 `grau: mestre · tipo: Cinto · tier: B · preço: 139200 · sistema: arsenal_vigilante · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Cinto de rank B: +2 no eixo IP; pede estágio 3.
-**História:** Cinto com gancho, fumaça, corda e ferramentas.
+**História:** Feito por seleiro veterano em duas tiras duplas; carrega gancho articulado, estojos estanques e pinça curta de fechadura.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":247,"id":"IT-VIG-4-MES","baseId":"IB-VIG-4","grade":"mestre","name":"Cinto de utilidades (feitura de mestre)","kind":"Cinto","tier":"B","price":139200,"origin":"DC / Vertigo","method":"Mercado Negro (rara)","owner":"Sem dono","system":"arsenal_vigilante","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":2,"maxDurability":70,"minStage":3,"islandCode":"WB-084","islandName":"Península do Coral Silenciosa"} -->
 
 ## IT-VIG-4-LEN — Cinto de utilidades (feitura de lenda)
 `grau: lenda · tipo: Cinto · tier: A · preço: 346000 · sistema: arsenal_vigilante · slot: acessorio · eixo: IP · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Cinto de rank A: +3 no eixo IP; pede estágio 3.
-**História:** Cinto com gancho, fumaça, corda e ferramentas.
+**História:** Oito compartimentos de latão escovado forrados de camurça para o metal não tinir na corrida; aguenta queda em cais molhado sem rasgar.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":248,"id":"IT-VIG-4-LEN","baseId":"IB-VIG-4","grade":"lenda","name":"Cinto de utilidades (feitura de lenda)","kind":"Cinto","tier":"A","price":346000,"origin":"DC / Vertigo","method":"Mercado Negro (rara)","owner":"Sem dono","system":"arsenal_vigilante","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"acessorio","axis":"IP","power":0,"armor":0,"steps":3,"maxDurability":80,"minStage":3,"islandCode":"NM-154","islandName":"Ilha do Tubarão Esquecida"} -->
 
 ## IT-VIG-5-APR — Kit tático de primeiros socorros (feitura de aprendiz)
