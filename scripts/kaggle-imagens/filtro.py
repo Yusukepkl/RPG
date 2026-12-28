@@ -26,8 +26,15 @@ BICHOS_FORA = re.compile(
 )
 
 
+def original(item, meta):
+    """Entrada de obra que já ganhou versão própria (scripts/codex/originais.mjs)."""
+    return "original: sim" in meta.get(item["id"], "")
+
+
 def de_obra(item, meta):
     i = item["id"]
+    if original(item, meta):
+        return False
     if re.search(r"(^|-)(CAN|RUN)-", i) or "runeterra" in item["fonte"]:
         return True
     return "obra:" in meta.get(i, "")
@@ -37,6 +44,8 @@ def entra(arquivo, item, meta):
     """arquivo: nome do .jsonl sem extensão; meta: id -> linha de metadados do códex."""
     if de_obra(item, meta):
         return False
+    if original(item, meta):
+        return True
     base = item["fonte"].rsplit("/", 1)[-1]
     nome = item["nome"]
     if arquivo == "poderes":
