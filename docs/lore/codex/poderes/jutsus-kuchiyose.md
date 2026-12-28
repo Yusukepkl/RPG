@@ -9,7 +9,7 @@
 
 ## JT-0108 — Kuchiyose: Katsuyu
 `categoria: Kuchiyose · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Depende do selo de controle Yin/Byakugō.
+**Custo:** Depende do selo de controle Yin/Lacra-Veia do Fundo.
 **Limite:** Seu poder de cura acompanha diretamente o chakra compartilhado.
 **Descrição:** Invoca a grande lesma curandeira capaz de se dividir para proteger um exército.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":107,"id":"JT-0108","name":"Kuchiyose: Katsuyu","category":"Kuchiyose","rank":"S","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
