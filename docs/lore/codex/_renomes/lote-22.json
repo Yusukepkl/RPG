@@ -1,0 +1,130 @@
+{
+  "lote": 22,
+  "nomes": {
+    "JT-1356": {
+      "nome": "Tinta de Sombra Esticada",
+      "trocar": [],
+      "antigo": "Sombra do Leão"
+    },
+    "JT-1357": {
+      "nome": "Garoa de Cheiro Doce",
+      "trocar": [],
+      "antigo": "Chuva do Norte"
+    },
+    "JT-1358": {
+      "nome": "Costura de Madrugada Falsa",
+      "trocar": [],
+      "antigo": "Fio da Alvorada"
+    },
+    "JT-1359": {
+      "nome": "Aguaceiro do Quarto Minguante",
+      "trocar": [],
+      "antigo": "Chuva do Sol Poente"
+    },
+    "JT-1360": {
+      "nome": "Meia-Noite de Lamparina Baixa",
+      "trocar": [],
+      "antigo": "Sombra da Lua Negra — Forma 5"
+    },
+    "JT-1361": {
+      "nome": "Cortina de Duna Salgada",
+      "trocar": [],
+      "antigo": "Véu de Areia — Forma 8"
+    },
+    "JT-1362": {
+      "nome": "Sopro de Serpente Pintada",
+      "trocar": [],
+      "antigo": "Miragem do Dragão — Forma 8"
+    },
+    "JT-1363": {
+      "nome": "Cantiga de Cão de Borda",
+      "trocar": [],
+      "antigo": "Canção do Lobo — Forma 7"
+    },
+    "JT-1364": {
+      "nome": "Bafo de Carvão no Convés",
+      "trocar": [],
+      "antigo": "Véu de Fumaça — Forma 2"
+    },
+    "JT-1365": {
+      "nome": "Trama do Primeiro Brilho",
+      "trocar": [],
+      "antigo": "Fio da Alvorada — Forma 5"
+    },
+    "JT-1366": {
+      "nome": "Bate-Folha de Rajada Seca",
+      "trocar": [],
+      "antigo": "Miragem do Vendaval — Forma 6"
+    },
+    "JT-1367": {
+      "nome": "Cordame de Estanho Frio",
+      "trocar": [],
+      "antigo": "Fio de Prata — Forma 6"
+    },
+    "JT-1368": {
+      "nome": "Pingo de Resina Morna",
+      "trocar": [],
+      "antigo": "Fio de Âmbar — Forma 6"
+    },
+    "JT-1369": {
+      "nome": "Espelho de Janela Torta",
+      "trocar": [],
+      "antigo": "Reflexo do Oeste — Forma 9"
+    },
+    "JT-1370": {
+      "nome": "Badalada do Cabo Longe",
+      "trocar": [],
+      "antigo": "Sino do Horizonte — Forma 2"
+    },
+    "JT-1371": {
+      "nome": "Bica de Breu na Vista",
+      "trocar": [],
+      "antigo": "Eclipse da Cachoeira — Forma 8"
+    },
+    "JT-1372": {
+      "nome": "Murmúrio de Ouriço-do-Mar",
+      "trocar": [],
+      "antigo": "Sussurro de Espinhos — Forma 5"
+    },
+    "JT-1373": {
+      "nome": "Dédalo de Areia Vermelha",
+      "trocar": [],
+      "antigo": "Labirinto de Areia — Forma 3"
+    },
+    "JT-1374": {
+      "nome": "Lago de Fuligem Espelhada",
+      "trocar": [],
+      "antigo": "Reflexo de Fumaça — Forma 9"
+    },
+    "JT-1375": {
+      "nome": "Beco de Âmbar Pegajoso",
+      "trocar": [],
+      "antigo": "Labirinto de Âmbar — Forma 6"
+    },
+    "JT-1376": {
+      "nome": "Vidro de Tardinha Roxa",
+      "trocar": [],
+      "antigo": "Espelho do Crepúsculo — Forma 2"
+    },
+    "JT-1377": {
+      "nome": "Tormenta de Bússola Muda",
+      "trocar": [],
+      "antigo": "Labirinto da Tempestade — Forma 8"
+    },
+    "JT-1378": {
+      "nome": "Cinza de Fogueira Apagada",
+      "trocar": [],
+      "antigo": "Eclipse de Cinzas — Forma 6"
+    },
+    "JT-1379": {
+      "nome": "Silhueta de Âncora Pesada",
+      "trocar": [],
+      "antigo": "Vulto de Ferro — Forma 10"
+    },
+    "JT-1380": {
+      "nome": "Vão de Névoa Rasa",
+      "trocar": [],
+      "antigo": "Vazio da Neblina — Forma 2"
+    }
+  }
+}
