@@ -1,0 +1,505 @@
+{
+  "lote": 26,
+  "nomes": {
+    "JT-2652": {
+      "nome": "Zigue-Zague de Salmoura",
+      "trocar": [],
+      "antigo": "Núcleo de Âmbar (Tempestade) — Forma 5"
+    },
+    "JT-2653": {
+      "nome": "Véu de Marezia Turva",
+      "trocar": [],
+      "antigo": "Armadura de Fumaça — Forma 10"
+    },
+    "JT-2654": {
+      "nome": "Fio do Sussurro Curto",
+      "trocar": [],
+      "antigo": "Arte de Linhagem do Juramento — Forma 7"
+    },
+    "JT-2655": {
+      "nome": "Crosta de Escarcha Rasa",
+      "trocar": [],
+      "antigo": "Arte de Linhagem de Ferro (Gelo) — Forma 9"
+    },
+    "JT-2656": {
+      "nome": "Bola de Ar Quente",
+      "trocar": [],
+      "antigo": "Explosão da Maré Alta (Calor) — Forma 3"
+    },
+    "JT-2657": {
+      "nome": "Estalo de Pederneira Fria",
+      "trocar": [],
+      "antigo": "Armadura do Eclipse (Explosão) — Forma 5"
+    },
+    "JT-2658": {
+      "nome": "Miragem do Convés Duplo",
+      "trocar": [],
+      "antigo": "Prisão da Raposa — Forma 6"
+    },
+    "JT-2659": {
+      "nome": "Juízo do Casco Rachado",
+      "trocar": [],
+      "antigo": "Arte de Linhagem de Cinzas — Forma 4"
+    },
+    "JT-2660": {
+      "nome": "Gaiola de Bigorna",
+      "trocar": [],
+      "antigo": "Prisão de Âmbar (Aço) — Forma 7"
+    },
+    "JT-2661": {
+      "nome": "Coluna de Trovão Encharcado",
+      "trocar": [],
+      "antigo": "Pilar do Vazio (Tempestade) — Forma 5"
+    },
+    "JT-2662": {
+      "nome": "Cuspe de Escória Quente",
+      "trocar": [],
+      "antigo": "Sopro da Lua Negra (Lava) — Forma 5"
+    },
+    "JT-2663": {
+      "nome": "Caldeira do Convés Fechado",
+      "trocar": [],
+      "antigo": "Prisão da Raposa (Vapor) — Forma 9"
+    },
+    "JT-2664": {
+      "nome": "Coração de Maré Viva",
+      "trocar": [],
+      "antigo": "Núcleo da Neblina — Forma 6"
+    },
+    "JT-2665": {
+      "nome": "Ralo de Proa",
+      "trocar": [],
+      "antigo": "Vórtice do Eclipse (Tufão) — Forma 8"
+    },
+    "JT-2666": {
+      "nome": "Decreto do Sol de Cinza",
+      "trocar": [],
+      "antigo": "Sopro de Lava — Forma 7"
+    },
+    "JT-2667": {
+      "nome": "Estilhaço de Cabo Vivo",
+      "trocar": [],
+      "antigo": "Explosão de Jade (Raiton) — Forma 10"
+    },
+    "JT-2668": {
+      "nome": "Fornalha de Areia Seca",
+      "trocar": [],
+      "antigo": "Arte de Linhagem do Crepúsculo (Calor) — Forma 2"
+    },
+    "JT-2669": {
+      "nome": "Dobra de Meia Braça",
+      "trocar": [],
+      "antigo": "Prisão do Lobo — Forma 7"
+    },
+    "JT-2670": {
+      "nome": "Pele de Chapa Rebitada",
+      "trocar": [],
+      "antigo": "Explosão de Espinhos (Aço) — Forma 5"
+    },
+    "JT-2671": {
+      "nome": "Enxurrada de Ruído Falso",
+      "trocar": [],
+      "antigo": "Torrente do Sul — Forma 2"
+    },
+    "JT-2672": {
+      "nome": "Jato de Bomba de Porão",
+      "trocar": [],
+      "antigo": "Arte de Linhagem das Profundezas (Suiton) — Forma 6"
+    },
+    "JT-2673": {
+      "nome": "Trava de Sombra e Osso",
+      "trocar": [],
+      "antigo": "Prisão do Corvo — Forma 4"
+    },
+    "JT-2674": {
+      "nome": "Catarata de Engano",
+      "trocar": [],
+      "antigo": "Torrente da Cachoeira — Forma 7"
+    },
+    "JT-2675": {
+      "nome": "Voto da Mão Firme",
+      "trocar": [],
+      "antigo": "Núcleo do Juramento — Forma 5"
+    },
+    "JT-2676": {
+      "nome": "Chaminé de Caldeira",
+      "trocar": [],
+      "antigo": "Pilar de Cinzas (Vapor) — Forma 2"
+    },
+    "JT-2677": {
+      "nome": "Viga de Nervo Vivo",
+      "trocar": [],
+      "antigo": "Pilar do Falcão — Forma 7"
+    },
+    "JT-2678": {
+      "nome": "Solavanco do Fim da Linha",
+      "trocar": [],
+      "antigo": "Explosão do Sol Poente — Forma 9"
+    },
+    "JT-2679": {
+      "nome": "Fresta de Água Turva",
+      "trocar": [],
+      "antigo": "Explosão da Cachoeira — Forma 6"
+    },
+    "JT-2680": {
+      "nome": "Enchente de Sangue Quente",
+      "trocar": [],
+      "antigo": "Torrente do Vazio — Forma 9"
+    },
+    "JT-2681": {
+      "nome": "Casco de Quartzo Trancado",
+      "trocar": [],
+      "antigo": "Armadura do Horizonte (Cristal) — Forma 8"
+    },
+    "JT-2682": {
+      "nome": "Bica de Caldeira Fervendo",
+      "trocar": [],
+      "antigo": "Pilar do Tigre (Vapor) — Forma 3"
+    },
+    "JT-2683": {
+      "nome": "Correnteza de Dois Lados",
+      "trocar": [],
+      "antigo": "Torrente do Norte — Forma 3"
+    },
+    "JT-2684": {
+      "nome": "Faca de Arco Azul",
+      "trocar": [],
+      "antigo": "Lâmina de Cinzas (Raiton) — Forma 2"
+    },
+    "JT-2685": {
+      "nome": "Cerca de Lima e Cravo",
+      "trocar": [],
+      "antigo": "Prisão da Maré Alta (Magnetismo) — Forma 5"
+    },
+    "JT-2686": {
+      "nome": "Miolo de Ferro Batido",
+      "trocar": [],
+      "antigo": "Núcleo do Vendaval (Aço) — Forma 8"
+    },
+    "JT-2687": {
+      "nome": "Cota de Rebenta-Mar",
+      "trocar": [],
+      "antigo": "Manto de Aço (Suiton) — Forma 5"
+    },
+    "JT-2688": {
+      "nome": "Ruptura do Paiol Inteiro",
+      "trocar": [],
+      "antigo": "Explosão do Falcão (Explosão) — Forma 8"
+    },
+    "JT-2689": {
+      "nome": "Nó de Basalto Mole",
+      "trocar": [],
+      "antigo": "Sinete de Céu Partido (Lava) — Forma 10"
+    },
+    "JT-2690": {
+      "nome": "Pavio de Alcatrão Bravo",
+      "trocar": [],
+      "antigo": "Vórtice da Alvorada (Chama) — Forma 8"
+    },
+    "JT-2691": {
+      "nome": "Sopro de Chapa Molhada",
+      "trocar": [],
+      "antigo": "Torrente do Vazio (Vapor) — Forma 10"
+    },
+    "JT-2692": {
+      "nome": "Fundição do Punho Cinza",
+      "trocar": [],
+      "antigo": "Arte de Linhagem de Cristal (Aço) — Forma 8"
+    },
+    "JT-2693": {
+      "nome": "Mordaça da Maré Morta",
+      "trocar": [],
+      "antigo": "Prisão do Dragão — Forma 5"
+    },
+    "JT-2694": {
+      "nome": "Braseiro de Sal Grosso",
+      "trocar": [],
+      "antigo": "Núcleo de Cristal (Calor) — Forma 5"
+    },
+    "JT-2695": {
+      "nome": "Pingo de Granizo Duro",
+      "trocar": [],
+      "antigo": "Explosão do Norte (Gelo) — Forma 2"
+    },
+    "JT-2696": {
+      "nome": "Chaminé de Boca Rubra",
+      "trocar": [],
+      "antigo": "Pilar do Trovão (Katon) — Forma 3"
+    },
+    "JT-2697": {
+      "nome": "Esporão de Osso Duro",
+      "trocar": [],
+      "antigo": "Lâmina de Espinhos — Forma 6"
+    },
+    "JT-2698": {
+      "nome": "Atalho da Agulha Curta",
+      "trocar": [],
+      "antigo": "Espinho do Tigre — Forma 4"
+    },
+    "JT-2699": {
+      "nome": "Xale de Balanço Fechado",
+      "trocar": [],
+      "antigo": "Manto do Sol Poente — Forma 7"
+    },
+    "JT-2700": {
+      "nome": "Cegueira de Espelho Seco",
+      "trocar": [],
+      "antigo": "Armadura da Fênix — Forma 5"
+    },
+    "JT-2701": {
+      "nome": "Revestimento de Quilha Fria",
+      "trocar": [],
+      "antigo": "Arte de Linhagem do Corvo (Aço) — Forma 5"
+    },
+    "JT-2702": {
+      "nome": "Redemoinho de Pó e Passo",
+      "trocar": [],
+      "antigo": "Vórtice do Lobo — Forma 8"
+    },
+    "JT-2703": {
+      "nome": "Dilúvio de Raios Gêmeos",
+      "trocar": [],
+      "antigo": "Sopro da Tempestade (Tempestade) — Forma 9"
+    },
+    "JT-2704": {
+      "nome": "Ímã de Baleia de Ferro",
+      "trocar": [],
+      "antigo": "Núcleo do Lobo (Magnetismo) — Forma 6"
+    },
+    "JT-2705": {
+      "nome": "Arreio de Faísca Curta",
+      "trocar": [],
+      "antigo": "Sopro da Neblina (Raiton) — Forma 2"
+    },
+    "JT-2706": {
+      "nome": "Caleidoscópio de Sal Duro",
+      "trocar": [],
+      "antigo": "Arte de Linhagem de Sangue (Cristal) — Forma 3"
+    },
+    "JT-2707": {
+      "nome": "Sentença do Peso Inverso",
+      "trocar": [],
+      "antigo": "Núcleo do Dragão — Forma 8"
+    },
+    "JT-2708": {
+      "nome": "Raspagem de Lixa Seca",
+      "trocar": [],
+      "antigo": "Armadura do Corvo (Poeira) — Forma 5"
+    },
+    "JT-2709": {
+      "nome": "Muralha de Vento Encerrado",
+      "trocar": [],
+      "antigo": "Prisão do Abismo (Fūton) — Forma 8"
+    },
+    "JT-2710": {
+      "nome": "Bafo de Forno de Bordo",
+      "trocar": [],
+      "antigo": "Sopro do Norte (Calor) — Forma 3"
+    },
+    "JT-2711": {
+      "nome": "Peitoral de Chumbo Bruto",
+      "trocar": [],
+      "antigo": "Armadura de Obsidiana (Aço) — Forma 10"
+    },
+    "JT-2712": {
+      "nome": "Pote de Névoa Corrosiva",
+      "trocar": [],
+      "antigo": "Vórtice da Lua Negra (Vapor) — Forma 6"
+    },
+    "JT-2713": {
+      "nome": "Muralha de Carne Férrea",
+      "trocar": [],
+      "antigo": "Manto do Trovão — Forma 2"
+    },
+    "JT-2714": {
+      "nome": "Vaga de Água Cortada",
+      "trocar": [],
+      "antigo": "Arte de Linhagem de Cinzas (Suiton) — Forma 10"
+    },
+    "JT-2715": {
+      "nome": "Espiral do Juízo Quebrado",
+      "trocar": [],
+      "antigo": "Vórtice de Espinhos — Forma 6"
+    },
+    "JT-2716": {
+      "nome": "Tromba de Arranca-Doca",
+      "trocar": [],
+      "antigo": "Pilar da Serpente (Tufão) — Forma 5"
+    },
+    "JT-2717": {
+      "nome": "Curral de Piche Aceso",
+      "trocar": [],
+      "antigo": "Prisão do Céu Aberto (Chama) — Forma 2"
+    },
+    "JT-2718": {
+      "nome": "Capa de Neve Molhada",
+      "trocar": [],
+      "antigo": "Manto de Cristal (Gelo) — Forma 6"
+    },
+    "JT-2719": {
+      "nome": "Agulha de Respingo Frio",
+      "trocar": [],
+      "antigo": "Espinho do Leste (Suiton) — Forma 9"
+    },
+    "JT-2720": {
+      "nome": "Guilhotina de Fogo Branco",
+      "trocar": [],
+      "antigo": "Lâmina da Serpente (Katon) — Forma 7"
+    },
+    "JT-2721": {
+      "nome": "Giro da Mente Dupla",
+      "trocar": [],
+      "antigo": "Vórtice de Fumaça — Forma 4"
+    },
+    "JT-2722": {
+      "nome": "Fivela de Limalha Fina",
+      "trocar": [],
+      "antigo": "Manto da Tempestade (Magnetismo) — Forma 8"
+    },
+    "JT-2723": {
+      "nome": "Cutelo de Deserto Seco",
+      "trocar": [],
+      "antigo": "Lâmina de Sangue (Calor) — Forma 5"
+    },
+    "JT-2724": {
+      "nome": "Broquel de Vidro Salgado",
+      "trocar": [],
+      "antigo": "Manto da Raposa (Cristal) — Forma 10"
+    },
+    "JT-2725": {
+      "nome": "Floresta de Estacas de Âmbar",
+      "trocar": [],
+      "antigo": "Espinho do Oeste (Cristal) — Forma 4"
+    },
+    "JT-2726": {
+      "nome": "Arrastão de Prego Solto",
+      "trocar": [],
+      "antigo": "Torrente do Leste (Magnetismo) — Forma 6"
+    },
+    "JT-2727": {
+      "nome": "Couraça de Berilo Cinza",
+      "trocar": [],
+      "antigo": "Armadura de Ferro (Cristal) — Forma 9"
+    },
+    "JT-2728": {
+      "nome": "Caixa de Dobra Curta",
+      "trocar": [],
+      "antigo": "Prisão da Fênix — Forma 7"
+    },
+    "JT-2729": {
+      "nome": "Roda de Geada Pesada",
+      "trocar": [],
+      "antigo": "Torrente do Redemoinho (Gelo) — Forma 2"
+    },
+    "JT-2730": {
+      "nome": "Manto de Rosto Trocado",
+      "trocar": [],
+      "antigo": "Armadura do Céu Aberto — Forma 10"
+    },
+    "JT-2731": {
+      "nome": "Arfada de Pólvora Seca",
+      "trocar": [],
+      "antigo": "Sopro do Vendaval (Explosão) — Forma 4"
+    },
+    "JT-2732": {
+      "nome": "Bomba de Breu Preto",
+      "trocar": [],
+      "antigo": "Explosão da Raposa (Chama) — Forma 3"
+    },
+    "JT-2733": {
+      "nome": "Furna do Coral Derretido",
+      "trocar": [],
+      "antigo": "Pilar do Vendaval (Lava) — Forma 6"
+    },
+    "JT-2734": {
+      "nome": "Respingo de Nuvem Baixa",
+      "trocar": [],
+      "antigo": "Torrente de Pólvora (Tempestade) — Forma 5"
+    },
+    "JT-2735": {
+      "nome": "Jaula de Vento Torcido",
+      "trocar": [],
+      "antigo": "Prisão do Tigre (Tufão) — Forma 4"
+    },
+    "JT-2736": {
+      "nome": "Fio de Raio Estalado",
+      "trocar": [],
+      "antigo": "Cutelo de Osso Rubro (Raiton) — Forma 2"
+    },
+    "JT-2737": {
+      "nome": "Picada de Lata Molhada",
+      "trocar": [],
+      "antigo": "Lâmina de Âmbar (Raiton) — Forma 6"
+    },
+    "JT-2738": {
+      "nome": "Redemoinho de Chuva Fina",
+      "trocar": [],
+      "antigo": "Vórtice do Redemoinho (Tempestade) — Forma 3"
+    },
+    "JT-2739": {
+      "nome": "Nó de Caldeira Presa",
+      "trocar": [],
+      "antigo": "Núcleo do Eclipse (Vapor) — Forma 7"
+    },
+    "JT-2740": {
+      "nome": "Broto de Estiva Verde",
+      "trocar": [],
+      "antigo": "Espinho de Obsidiana (Madeira) — Forma 3"
+    },
+    "JT-2741": {
+      "nome": "Salto da Bússola Partida",
+      "trocar": [],
+      "antigo": "Arte de Linhagem do Sul — Forma 4"
+    },
+    "JT-2742": {
+      "nome": "Lança de Tempestade Seca",
+      "trocar": [],
+      "antigo": "Espinho da Cachoeira (Raiton) — Forma 3"
+    },
+    "JT-2743": {
+      "nome": "Rede de Cobre Vivo",
+      "trocar": [],
+      "antigo": "Prisão do Relâmpago (Raiton) — Forma 8"
+    },
+    "JT-2744": {
+      "nome": "Fio de Brisa Amolada",
+      "trocar": [],
+      "antigo": "Arte de Linhagem do Sol Poente (Fūton) — Forma 7"
+    },
+    "JT-2745": {
+      "nome": "Aguilhão de Juízo Duplo",
+      "trocar": [],
+      "antigo": "Espinho da Raposa — Forma 6"
+    },
+    "JT-2746": {
+      "nome": "Mastro de Raiz Brava",
+      "trocar": [],
+      "antigo": "Espinho do Vendaval (Madeira) — Forma 6"
+    },
+    "JT-2747": {
+      "nome": "Coração de Cabo Partido",
+      "trocar": [],
+      "antigo": "Núcleo do Abismo (Raiton) — Forma 8"
+    },
+    "JT-2748": {
+      "nome": "Língua do Beco Torto",
+      "trocar": [],
+      "antigo": "Vórtice do Horizonte — Forma 6"
+    },
+    "JT-2749": {
+      "nome": "Casulo de Prisma Frio",
+      "trocar": [],
+      "antigo": "Armadura do Redemoinho (Cristal) — Forma 3"
+    },
+    "JT-2750": {
+      "nome": "Torre de Arco Chispante",
+      "trocar": [],
+      "antigo": "Pilar do Tigre (Raiton) — Forma 6"
+    },
+    "JT-2751": {
+      "nome": "Esmagamento de Convés Nu",
+      "trocar": [],
+      "antigo": "Vórtice de Geada — Forma 6"
+    }
+  }
+}
