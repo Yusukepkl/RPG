@@ -1237,45 +1237,45 @@
 **Descrição:** Desmancha uma cunha de madeira, tijolo fino ou calço velho em pó seco com um aperto bem dosado. Útil para abrir caminho quieto quando a chave ficou no outro bolso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2563,"id":"JT-2564","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2565 — Pacto Sombrio do Trovão — Forma 3
-`categoria: Kinjutsu · rank: C · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2564,"id":"JT-2565","name":"Pacto Sombrio do Trovão — Forma 3","category":"Kinjutsu","rank":"C","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+## JT-2565 — Juramento do Nervo em Brasa
+`original: sim · categoria: Kinjutsu · rank: C · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Cobra fôlego firme e dormência nos antebraços até o fim do combate; o corpo sente como se tivesse segurado uma corrente elétrica por tempo demais.
+**Limite:** Técnica proibida nos portos das ilhas: repetir no mesmo dia abre tremor nas mãos e queima a sensibilidade da pele por horas.
+**Descrição:** Cruza energia espiritual e vital para prender um golpe de choque no próprio pulso e devolver o tranco direto no contato. Serve para quebrar guarda fechada em briga de convés, desde que o usuário aceite sair com os dedos duros e o nariz sangrando.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2564,"id":"JT-2565","name":"Juramento do Nervo em Brasa","category":"Kinjutsu","rank":"C","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2566 — Eco Proibido do Corvo (Aço) — Forma 10
-`categoria: Kinjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2565,"id":"JT-2566","name":"Eco Proibido do Corvo (Aço) — Forma 10","category":"Kinjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+## JT-2566 — Asa de Grilhão Partido
+`original: sim · categoria: Kinjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Puxa uma reserva alta de chakra e deixa os tendões do ombro rígidos, exigindo descanso curto antes de tentar outra manobra pesada.
+**Limite:** Proibida pelos mestres de forja porque a lâmina de aço nascida do próprio corpo racha os músculos se o usuário apressar o corte.
+**Descrição:** Condensa chakra endurecido em formato de penas metálicas e estreitas que voam como estilhaços de lima sobre o alvo. Funciona bem para varrer cordame e armadura leve a média distância, mas cobra um rasgo dolorido na palma toda vez que dispara.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2565,"id":"JT-2566","name":"Asa de Grilhão Partido","category":"Kinjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2567 — Pacto Sombrio do Céu Aberto — Forma 10
-`categoria: Kinjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2566,"id":"JT-2567","name":"Pacto Sombrio do Céu Aberto — Forma 10","category":"Kinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+## JT-2567 — Brecha do Horizonte Rasgado
+`original: sim · categoria: Kinjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Suga quase toda a reserva disponível e provoca tontura pesada, deixando o corpo mole como vela caída sem vento.
+**Limite:** Uso vedado em navios lotados: o golpe não escolhe quem está perto e pode abrir rombo no casco junto com o alvo.
+**Descrição:** Sem depender de elemento, concentra força bruta num ponto acima da cabeça e solta uma onda de pressão que rasga o ar em linha reta. Dá conta de abrir passagem em barricada pesada ou derrubar mastro inteiro, ao custo de quase desmaiar quem puxa o gatilho.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2566,"id":"JT-2567","name":"Brecha do Horizonte Rasgado","category":"Kinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2568 — Tormenta Proibida do Corvo — Forma 3
-`categoria: Kinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2567,"id":"JT-2568","name":"Tormenta Proibida do Corvo — Forma 3","category":"Kinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+## JT-2568 — Desvio da Revoada Torta
+`original: sim · categoria: Kinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Exige fôlego e cabeça fria para dobrar um trecho curto do percurso, saindo com o estômago embrulhado e visão turva.
+**Limite:** Se o ponto de chegada cair em piso instável ou no meio de fumaça fechada, o salto corta o ar e joga o corpo direto no mar ou contra a madeira.
+**Descrição:** Mistura engano rápido com deslocamento de espaço-tempo para espalhar silhuetas falsas no ar enquanto o usuário troca de posição por trás da nuvem. Ótima para escapar de cerco em cais estreito, mas usar duas vezes seguidas embaralha a noção de distância.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2567,"id":"JT-2568","name":"Desvio da Revoada Torta","category":"Kinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2569 — Corrupção da Cicatriz — Forma 7
-`categoria: Kinjutsu · rank: C · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2568,"id":"JT-2569","name":"Corrupção da Cicatriz — Forma 7","category":"Kinjutsu","rank":"C","nature":"Yang","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+## JT-2569 — Costura de Carne Quente
+`original: sim · categoria: Kinjutsu · rank: C · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Consome energia vital moderada e deixa uma febre baixa no peito que passa apenas depois de água, sombra e umas horas sentado.
+**Limite:** Só fecha cortes frescos; tentar remendar ferida velha ou osso torto deixa cicatriz repuxada que trava o braço por semanas.
+**Descrição:** Empurra força vital bruta sobre um rasgo aberto para colar a carne em segundos, trocando o sangramento por dor aguda e pele marcada. Quebra um galho feio em abordagem sem médico a bordo, mas nenhum cirurgião de porto aprova o remédio.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2568,"id":"JT-2569","name":"Costura de Carne Quente","category":"Kinjutsu","rank":"C","nature":"Yang","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2570 — Sombra Morta de Bronze (Tempestade) — Forma 5
-`categoria: Kinjutsu · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Sombra Morta de Bronze (Tempestade) — Forma 5
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
-**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+## JT-2570 — Maré de Azinhavre e Trovão
+`original: sim · categoria: Kinjutsu · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Maré de Azinhavre e Trovão
+**Custo:** Drena o corpo até o osso, queima a garganta com gosto de cobre e exige repouso longo antes que o usuário consiga firmar o pé no convés.
+**Limite:** Técnica proibida por atrair descarga cega em qualquer ferro próximo; perto de canhões ou correntes molhadas, pode fritar a própria tripulação.
+**Descrição:** Alia água carregada e relâmpago em uma nuvem baixa de cheiro metálico que cai sobre toda a área com estalos secos e peso de maré cheia. Limpa praça de cais ou convés inteiro num golpe só, mas cobra preço duro no pulmão e nos nervos de quem chama a tempestade.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2569,"id":"JT-2570","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
