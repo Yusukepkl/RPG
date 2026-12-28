@@ -125,6 +125,131 @@
       "nome": "Vão de Névoa Rasa",
       "trocar": [],
       "antigo": "Vazio da Neblina — Forma 2"
+    },
+    "JT-1381": {
+      "nome": "Bandeja de Basalto Polido",
+      "trocar": [],
+      "antigo": "Espelho de Obsidiana — Forma 8"
+    },
+    "JT-1382": {
+      "nome": "Selo de Maré Prometida",
+      "trocar": [],
+      "antigo": "Eclipse do Juramento — Forma 5"
+    },
+    "JT-1383": {
+      "nome": "Galo de Cais Quebrado",
+      "trocar": [],
+      "antigo": "Eco da Alvorada — Forma 3"
+    },
+    "JT-1384": {
+      "nome": "Juba de Bruma Vermelha",
+      "trocar": [],
+      "antigo": "Vulto do Leão — Forma 4"
+    },
+    "JT-1385": {
+      "nome": "Clarão de Concha Aberta",
+      "trocar": [],
+      "antigo": "Reflexo da Alvorada — Forma 10"
+    },
+    "JT-1386": {
+      "nome": "Cova de Cascalho Seco",
+      "trocar": [],
+      "antigo": "Pesadelo de Areia — Forma 6"
+    },
+    "JT-1387": {
+      "nome": "Risca de Cabo Torto",
+      "trocar": [],
+      "antigo": "Sombra do Horizonte — Forma 10"
+    },
+    "JT-1388": {
+      "nome": "Muralha de Quilha Podre",
+      "trocar": [],
+      "antigo": "Miragem de Ferro — Forma 6"
+    },
+    "JT-1389": {
+      "nome": "Cerração de Chumbo Doce",
+      "trocar": [],
+      "antigo": "Nevoeiro de Chumbo — Forma 8"
+    },
+    "JT-1390": {
+      "nome": "Corte de Pupila Rachada",
+      "trocar": [],
+      "antigo": "Olhar da Cicatriz — Forma 8"
+    },
+    "JT-1391": {
+      "nome": "Chocalho de Boia Solta",
+      "trocar": [],
+      "antigo": "Sino da Neblina — Forma 2"
+    },
+    "JT-1392": {
+      "nome": "Ausência do Vento Alísio",
+      "trocar": [],
+      "antigo": "Vazio do Leste — Forma 5"
+    },
+    "JT-1393": {
+      "nome": "Rubor de Caldeira Aberta",
+      "trocar": [],
+      "antigo": "Miragem de Sangue — Forma 7"
+    },
+    "JT-1394": {
+      "nome": "Rasante de Pena Chata",
+      "trocar": [],
+      "antigo": "Vulto do Falcão — Forma 9"
+    },
+    "JT-1395": {
+      "nome": "Fresta de Porão Fechado",
+      "trocar": [],
+      "antigo": "Sombra do Vazio — Forma 8"
+    },
+    "JT-1396": {
+      "nome": "Bico de Marfim Molhado",
+      "trocar": [],
+      "antigo": "Olhar do Corvo — Forma 5"
+    },
+    "JT-1397": {
+      "nome": "Argola de Sombra Curta",
+      "trocar": [],
+      "antigo": "Prisão da Lua Negra — Forma 4"
+    },
+    "JT-1398": {
+      "nome": "Assobio de Níquel Fino",
+      "trocar": [],
+      "antigo": "Eco de Prata — Forma 9"
+    },
+    "JT-1399": {
+      "nome": "Sopro de Lona Rasgada",
+      "trocar": [],
+      "antigo": "Vulto do Vendaval — Forma 8"
+    },
+    "JT-1400": {
+      "nome": "Fio de Sarça no Calcanhar",
+      "trocar": [],
+      "antigo": "Vazio de Espinhos — Forma 7"
+    },
+    "JT-1401": {
+      "nome": "Silhueta de Poente Longo",
+      "trocar": [],
+      "antigo": "Espectro do Oeste — Forma 4"
+    },
+    "JT-1402": {
+      "nome": "Sorvedouro de Mesa Doida",
+      "trocar": [],
+      "antigo": "Pesadelo do Redemoinho — Forma 6"
+    },
+    "JT-1403": {
+      "nome": "Zunido de Caracol Vazio",
+      "trocar": [],
+      "antigo": "Sussurro do Redemoinho — Forma 2"
+    },
+    "JT-1404": {
+      "nome": "Linha de Algas Verdes",
+      "trocar": [],
+      "antigo": "Fio de Jade — Forma 4"
+    },
+    "JT-1405": {
+      "nome": "Rosnado de Barril Cheio",
+      "trocar": [],
+      "antigo": "Sussurro do Tigre — Forma 3"
     }
   }
 }
