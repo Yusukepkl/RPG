@@ -25,142 +25,142 @@
 
 ## CAN-CHARMY-PAPPITSON — Charmy Pappitson
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK`
-**Papel:** Cozinheira faminta que cria comida com magia.
+**Papel:** Cozinheira parruda que tira banquetes quentes da própria mana.
 **Voz (lore nova):**
-Rank: C · Região: South Blue · Papel: Cozinheira faminta que cria comida com magia.
-**Jeito:** Frases alegres de boca cheia que viram trovão; puxa comida e safra.
-**Gesto:** Dá uma mordida generosa num pão quente e limpa o farelo do queixo.
-**Quer / Evita:** Provar pratos novos e manter o porão farto / dividir comida com quem trata o prato mal.
-**Trato:** Desconhecido: oferece pão. Aliado: prato cheio. Inimigo: fúria se derrubar comida.
-- "Experimenta esse bolinho de carne antes que esfrie! Um gole de caldo depois e o cansaço some inteiro."
-- "Você acabou de pisar numa cesta de pão bom? Reze para correr mais rápido do que eu!"
+Rank: C · Região: South Blue · Papel: Cozinheira parruda que tira banquetes quentes da própria mana.
+**Jeito:** Fala animada de boca cheia que vira ronco bravo se alguém desperdiça comida; puxa tempero, safra e panela.
+**Gesto:** Assopra um bolinho de bacalhau quente e bate a colher de pau na beira da tina enfarinhada.
+**Quer / Evita:** Provar peixe raro e manter o porão abarrotado / olhar cara de quem larga prato pela metade.
+**Trato:** Desconhecido: empurra pão quente. Aliado: repete a concha cheia. Inimigo: vira fera se derrubar a panela.
+- "Come esse bolinho antes que o salitre esfrie a casca! Depois toma o caldo que a canseira desce pelo ralo."
+- "Você acabou de pisar na cesta de pão fresco? Trata de correr mais rápido que minha colher de pau!"
 <!-- dados: {"_col":"NPC_BANK","_ord":53,"id":"CAN-CHARMY-PAPPITSON","name":"Charmy Pappitson","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
 
 ## CAN-FINRAL-ROULACASE — Finral Roulacase
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Timoneiro/Abordador · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
-**Papel:** Abre portais curtos; foge de briga e corre atrás de romance.
+**Papel:** Abre passagens curtas dobrando o ar; corre de soco e não perde uma conversa de taverna.
 **Voz (lore nova):**
-Rank: C · Região: West Blue · Papel: Abre portais curtos; foge de briga e corre atrás de romance.
-**Jeito:** Frases rápidas que gaguejam no perigo; puxa romance e atalhos.
-**Gesto:** Passa a mão no cabelo e espia a saída mais próxima.
-**Quer / Evita:** Paz, romance e apoio à distância / luta corpo a corpo.
-**Trato:** Desconhecido: simpático e falante. Aliado: abre portal na hora certa. Inimigo: recua primeiro e protege depois.
-- "Boa tarde! Se precisarem de atalho pelo cais sem molhar a bota, eu cobro barato — e sem briga."
-- "Ei, espera! Eu sou só o cara dos portais, não aponta essa lâmina para quem já está indo embora!"
+Rank: C · Região: West Blue · Papel: Abre passagens curtas dobrando o ar; corre de soco e não perde uma conversa de taverna.
+**Jeito:** Frases rápidas que falham a voz quando aparece aço; puxa atalho, elogio barato e saída pelos fundos.
+**Gesto:** Alisa a barra da camisa engomada e escorrega meio passo para perto do primeiro barril ou porta livre.
+**Quer / Evita:** Viajar em paz, flertar no cais e ajudar de longe / levar murro em briga de convés.
+**Trato:** Desconhecido: sorriso fácil e preço justo. Aliado: rasga o atalho na hora exata. Inimigo: recua primeiro e só volta se alguém ferir o bando.
+- "Boa maré! Quer cortar o cais inteiro sem molhar a bota? Abro a fresta agora e nem cobro caro."
+- "Calma, meu chapa, eu sou só o sujeito dos atalhos! Não precisa apontar ferro para quem já tá recuando."
 <!-- dados: {"_col":"NPC_BANK","_ord":54,"id":"CAN-FINRAL-ROULACASE","name":"Finral Roulacase","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Abordador","crewClass":"Timoneiro/Abordador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","timoneiro"]} -->
 
 ## CAN-MAGNA-SWING — Magna Swing
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: C · Região: West Blue · Papel: Plebeu esquentado de bastão de fogo.
-**Jeito:** Frases altas, francas e desafiadoras; ritmo agitado, puxando respeito, honra de plebeu e duelos justos.
-**Gesto:** Ajeita os óculos escuros e apoia o bastão aceso no ombro.
-**Quer / Evita:** Mostrar que plebeu vale tanto quanto nobre / baixar a cabeça para arrogante de capa limpa.
-**Trato:** Desconhecido: testa firmeza no olhar. Aliado: irmão barulhento e leal. Inimigo: parte para cima no fogo.
-- "Não vem medir a gente pelo sobrenome não, capitão! Aqui respeito se ganha no braço e na palavra."
-- "Se quiser passar por este cais humilhando morador, vai ter que segurar bola de fogo no peito primeiro!"
+Rank: C · Região: West Blue · Papel: Plebeu esquentado que rebate fogo com tábua ferrada.
+**Jeito:** Voz alta, franca e encrenqueira de plebeu de doca; puxa suor, duelo limpo e raiva de patrão.
+**Gesto:** Cospe de lado nas tábuas e gira uma corrente de ferro chamuscada no antebraço enquanto a bola de fogo crepita.
+**Quer / Evita:** Provar que quem nasce sem brasão vale tanto quanto nobre / abaixar o olho para gente de luva limpa.
+**Trato:** Desconhecido: testa firmeza com o ombro. Aliado: companheiro barulhento e fiel. Inimigo: manda bola de piche acesa sem avisar.
+- "Sobrenome não tapa furo de casco, capitão! Aqui o respeito se ganha com calo na mão e palavra firme."
+- "Quer pisar nesse trapiche empurrando morador? Primeiro segura uma bola de piche aceso no meio do peito!"
 <!-- dados: {"_col":"NPC_BANK","_ord":55,"id":"CAN-MAGNA-SWING","name":"Magna Swing","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Plebeu esquentado de bastão de fogo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-LUCK-VOLTIA — Luck Voltia
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Ri enquanto luta; quer sempre o rival mais forte.
+**Papel:** Ri no meio da pancadaria e vive caçando quem aguenta um choque mais forte.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Ri enquanto luta; quer sempre o rival mais forte.
-**Jeito:** Frases leves, animadas e inquietas; ritmo saltitante, puxando duelos, força e emoção do combate.
-**Gesto:** Abre um sorriso largo enquanto faíscas elétricas estalam nas botas.
-**Quer / Evita:** Encontrar alguém forte o bastante para lutar a sério / ficar parado ouvindo reunião chata.
-**Trato:** Desconhecido: fareja força na hora. Aliado: convida para sparring. Inimigo: comemora como se fosse festa.
-- "Ei, você tem cara de quem aguenta pancada boa, vamos lutar ali fora? Prometo não quebrar seu barco!"
-- "Fugir agora estraga a graça! Fica mais dois minutos que meus raios nem esquentaram direito."
+Rank: B · Região: Grand Line · Papel: Ri no meio da pancadaria e vive caçando quem aguenta um choque mais forte.
+**Jeito:** Fala leve e distraída que acelera do nada; puxa faísca, duelo e quem está mais forte no píer.
+**Gesto:** Tamborila os dedos num trilho de cobre até cheirar a ozônio e inclina a cabeça medindo a guarda do outro.
+**Quer / Evita:** Topar com um oponente que obrigue o corpo a ir no limite / mofar em reunião parada de porto.
+**Trato:** Desconhecido: fareja força em dois segundos. Aliado: chama para briga de treino. Inimigo: festeja como dia de feira.
+- "Ei, você parece aguentar pancada boa, topa testar ali atrás do galpão? Prometo não queimar seu mastro!"
+- "Vai recolher a prancha já? Fica mais um pouco que minhas faíscas nem acordaram direito."
 <!-- dados: {"_col":"NPC_BANK","_ord":56,"id":"CAN-LUCK-VOLTIA","name":"Luck Voltia","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOELLE-SILVA — Noelle Silva
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Nobre desprezada pela família que aprende a controlar o poder.
+**Papel:** Filha de casa rica posta de lado pelos parentes que domina a própria maré na marra.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Nobre desprezada pela família que aprende a controlar o poder.
-**Jeito:** Frases altivas que suavizam depois; puxa etiqueta e orgulho.
-**Gesto:** Joga a trança para trás e cruza os braços erguendo o queixo.
-**Quer / Evita:** Dominar sua água e provar valor próprio / admitir que se importa com os colegas.
-**Trato:** Desconhecido: formal e defensiva. Aliado: ajuda fingindo que não queria. Inimigo: firme e protetora.
-- "Não pense que vim aqui por sua causa! Apenas não suporto ver um porto inteiro bagunçado desse jeito."
-- "Se vai lutar ao nosso lado, mantenha a postura. Eu seguro a maré enquanto você abre caminho."
+Rank: B · Região: Grand Line · Papel: Filha de casa rica posta de lado pelos parentes que domina a própria maré na marra.
+**Jeito:** Frases secas e empinadas que baixam o tom quando alguém precisa de ajuda; puxa postura e orgulho.
+**Gesto:** Limpa um respingo invisível do punho da camisa e fecha o leque de marfim com um estalo seco.
+**Quer / Evita:** Firmar a mão na água sob pressão e valer por si só / admitir em voz alta que gosta da bagunça do bando.
+**Trato:** Desconhecido: formal e arredia. Aliado: cobre as costas resmungando. Inimigo: levanta a onda sem piscar.
+- "Não pense que desci ao cais por sua causa! Só não suporto olhar um convés torto e mal varrido assim."
+- "Se vai ficar ao meu lado, apruma a postura. Eu seguro a maré enquanto você limpa a frente."
 <!-- dados: {"_col":"NPC_BANK","_ord":57,"id":"CAN-NOELLE-SILVA","name":"Noelle Silva","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-VANESSA-ENOTECA — Vanessa Enoteca
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Selador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Bruxa de fios que mexe no destino de perto.
+**Papel:** Bruxa de costura que desvia golpe no último fio sem largar a caneca.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Bruxa de fios que mexe no destino de perto.
-**Jeito:** Frases calmas e protetoras; puxa vinho, liberdade e sorte.
-**Gesto:** Balança a garrafa vazia e deixa um fio fino correr entre os dedos.
-**Quer / Evita:** Proteger o esquadrão como família e beber em paz / lembrar a gaiola de onde fugiu.
-**Trato:** Desconhecido: humor leve. Aliado: segura a corda. Inimigo: frio se tocarem nos seus.
-- "Senta aqui, capitão, vinho bom resolve metade das brigas do mar. A outra metade eu costuro antes de rasgar."
-- "Não encosta nos meus meninos. Você não vai gostar de ver o rumo do golpe mudar no último segundo."
+Rank: B · Região: Grand Line · Papel: Bruxa de costura que desvia golpe no último fio sem largar a caneca.
+**Jeito:** Voz mansa e folgada que vira gelo se encostam nos seus; puxa rum, liberdade e remendo.
+**Gesto:** Encaixa um dedal de latão no polegar, entorna um gole na caneca amassada e puxa uma linha invisível no ar.
+**Quer / Evita:** Ver o bando inteiro rindo em mesa cheia / lembrar a tranca do quarto onde foi criada.
+**Trato:** Desconhecido: brinca e mede. Aliado: emenda a corda antes de rasgar. Inimigo: corta o ritmo do ataque sem alarde.
+- "Encosta aqui que um gole de rum apaga metade das brigas do cais. A outra metade eu remendo antes do corte pegar."
+- "Tira a mão dos meus meninos. Você não vai achar graça quando o próprio golpe errar o alvo do nada."
 <!-- dados: {"_col":"NPC_BANK","_ord":58,"id":"CAN-VANESSA-ENOTECA","name":"Vanessa Enoteca","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-YUNO — Yuno
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Órfão prodígio do vento; rival do Asta.
-**Jeito:** Frases curtíssimas, serenas e diretas; ritmo frio, puxando objetivo, vento e resultados sem alarde.
-**Gesto:** Mantém o rosto imóvel enquanto o vento levanta a barra da capa.
-**Quer / Evita:** Alcançar o topo para proteger sua gente / desperdiçar fôlego com provocações vazias.
-**Trato:** Desconhecido: educado e reservado. Aliado: protege em silêncio. Inimigo: encerra rápido com precisão.
-- "Se veio atrapalhar o porto, perdeu a viagem. O vento aqui muda mais rápido do que sua espada."
-- "Não precisa agradecer. Só cuida melhor da sua rota da próxima vez."
+**Jeito:** Frases curtíssimas, secas e bem assentadas; puxa direção do vento, promessa e resultado sem barulho.
+**Gesto:** Mantém uma pena seca parada no dorso da mão sem olhar e só vira o rosto quando termina a frase.
+**Quer / Evita:** Chegar ao topo para erguer quem cresceu com ele / gastar saliva com bravata de píer.
+**Trato:** Desconhecido: educado e distante. Aliado: cobre o flanco calado. Inimigo: fecha a luta em duas rajadas.
+- "Se veio travar este canal, escolheu maré errada. A rajada vira mais rápido que essa tua lâmina."
+- "Guarda o agradecimento. Na próxima travessia, presta mais atenção na carta."
 <!-- dados: {"_col":"NPC_BANK","_ord":59,"id":"CAN-YUNO","name":"Yuno","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"Órfão prodígio do vento; rival do Asta.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ASTA — Asta
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Sem mana nenhuma; corta feitiços com espadas negras.
+**Papel:** Zero mana no corpo; parte feitiço ao meio com ferro grosso e teimosia.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Sem mana nenhuma; corta feitiços com espadas negras.
-**Jeito:** Frases diretas, gritadas e teimosas; ritmo acelerado, puxando treino físico, igualdade e nunca ceder.
-**Gesto:** Ergue a espada negra pesada no ombro e fecha o punho com força.
-**Quer / Evita:** Quebrar o preconceito contra quem não tem magia / aceitar que alguém já nasceu derrotado.
-**Trato:** Desconhecido: franco e caloroso. Aliado: anima todo mundo. Inimigo: encara de frente sem recuar um passo.
-- "Não importa se você nasceu nobre ou sem nada! Se treinar o corpo todo dia, o aço corta qualquer barreira!"
-- "Pode mandar o feitiço mais bonito que tiver! Essa lâmina aqui não liga para brilho nenhum!"
+Rank: S · Região: Grand Line · Papel: Zero mana no corpo; parte feitiço ao meio com ferro grosso e teimosia.
+**Jeito:** Voz gritada, franca e sem rodeio; puxa calo na mão, igualdade no cais e recusa de recuar.
+**Gesto:** Bate a sola da bota na prancha para testar o apoio e desenrola o pano velho do cutelo quadrado de ferro.
+**Quer / Evita:** Acabar com a ideia de que quem nasce sem dom já nasce vencido / aceitar desaforo de nobre de mão limpa.
+**Trato:** Desconhecido: aberto e risonho. Aliado: empurra o bando pra cima. Inimigo: avança com o ferro cego sem dar um passo atrás.
+- "Não me interessa se nasceu em palácio ou no barro! Com calo e suor diário, ferro bom corta qualquer truque!"
+- "Manda o feitiço mais caro que você tem! Esse cutelo aqui não entende brilho nenhum!"
 <!-- dados: {"_col":"NPC_BANK","_ord":60,"id":"CAN-ASTA","name":"Asta","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":"anti_magia","strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MEREOLEONA-VERMILLION — Mereoleona Vermillion
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Nobre selvagem que treina na selva vulcânica.
+**Papel:** Nobre bruta que troca salão de veludo por encosta vulcânica e caça.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Nobre selvagem que treina na selva vulcânica.
-**Jeito:** Frases curtas, rudes e incendiárias; ritmo brutal, puxando fogo, caça e desprezo por frescura da corte.
-**Gesto:** Estala os nós dos dedos envoltos em brasa viva.
-**Quer / Evita:** Empurrar limites no calor e enfrentar presas fortes / reuniões políticas em salão fechado.
-**Trato:** Desconhecido: mede se aguenta o calor. Aliado: arrasta para o treino à força. Inimigo: avança rindo nas chamas.
-- "Ficar chorando na sombra não fortalece osso nenhum! Sobe esse morro comigo e mostra se serve para o mar."
-- "Escudo bonito demais para quem treme o joelho. Segura o punho quente ou sai do caminho!"
+Rank: S · Região: Grand Line · Papel: Nobre bruta que troca salão de veludo por encosta vulcânica e caça.
+**Jeito:** Frases secas, grossas e quentes; puxa brasa, trilha dura e zero paciência para frescura de corte.
+**Gesto:** Bate a palma aberta no corrimão seco deixando marca de chamusco e limpa suor com cinza do antebraço.
+**Quer / Evita:** Testar o couro no calor bravo contra bicho grande / perder tarde inteira em sala de papel.
+**Trato:** Desconhecido: mede se o joelho aguenta a brasa. Aliado: puxa pelo colarinho morro acima. Inimigo: parte para dentro rindo alto.
+- "Resmungar debaixo da tolda não engrossa osso de ninguém! Sobe essa encosta comigo e prova se aguenta o mar."
+- "Escudo lustroso demais pra quem tá tremendo a canela. Segura o punho quente ou abre passagem!"
 <!-- dados: {"_col":"NPC_BANK","_ord":61,"id":"CAN-MEREOLEONA-VERMILLION","name":"Mereoleona Vermillion","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-YAMI-SUKEHIRO — Yami Sukehiro
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Capitão do esquadrão mais bagunçado e mais leal.
+**Papel:** Capitão do esquadrão mais barulhento e mais unido da capital.
 **Voz (lore nova):**
-Rank: SS · Região: Grand Line · Papel: Capitão do esquadrão mais bagunçado e mais leal.
-**Jeito:** Frases grossas e arrastadas; puxa cigarro, apostas e humor seco.
-**Gesto:** Bate a cinza do cigarro e apoia a katana no ombro.
-**Quer / Evita:** Cuidar dos desajustados do esquadrão sem fazer discurso / formalidades de nobre.
-**Trato:** Desconhecido: provocação seca para ver se aguenta. Aliado: confia e cobra superação. Inimigo: corta rindo frio.
-- "Olha a cara de problema que acabou de descer da prancha. Fala rápido o que quer antes que eu vá dormir."
-- "Se achou que já bateu no teto, tenta de novo com mais vontade. Choramingar não salva navio nenhum."
+Rank: SS · Região: Grand Line · Papel: Capitão do esquadrão mais barulhento e mais unido da capital.
+**Jeito:** Voz arrastada, grave e direta; puxa soneca, dívida de aposta e humor seco.
+**Gesto:** Coça a nuca com cara de quem saiu do porão agora e atira uma moeda torta sobre a mesa antes de puxar o sabre curto.
+**Quer / Evita:** Segurar os desajustados sob o próprio teto sem discurso bonito / etiqueta de nobre em festa de salão.
+**Trato:** Desconhecido: cutucada seca para ver se não quebra. Aliado: larga confiança e cobra mais fôlego. Inimigo: corta rindo sem pressa.
+- "Chegou cheirando a encrenca bem na hora da minha soneca. Desembucha rápido antes que eu feche a porta."
+- "Se achou que bateu no limite, força mais um palmo. Lamentar não tapa rombo de casco."
 <!-- dados: {"_col":"NPC_BANK","_ord":62,"id":"CAN-YAMI-SUKEHIRO","name":"Yami Sukehiro","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-JULIUS-NOVACHRONO — Julius Novachrono
 `obra: Black Clover · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: SS · Região: Grand Line · Papel: Rei-mago curioso por toda magia nova.
-**Jeito:** Frases animadas e cheias de perguntas que viram solenes na hora séria; ritmo curioso, puxando dons raros e justiça.
-**Gesto:** Inclina o corpo para frente com os olhos brilhando.
-**Quer / Evita:** Conhecer técnicas novas e construir um reino sem preconceito / ficar trancado assinando papelada.
-**Trato:** Desconhecido: entusiasmo quase infantil. Aliado: escuta com respeito. Inimigo: calmo, preciso e implacável.
-- "Espera, essa técnica que seu timoneiro usou é tradição de qual mar? Posso ver mais uma vez de perto?"
-- "Valor aqui não vem de sangue nobre, mas do que você constrói. Proteja sua gente e o tempo recompensará."
+Rank: SS · Região: Grand Line · Papel: Chefe maior dos magos que foge do papel atrás de técnica nova.
+**Jeito:** Fala animada cheia de perguntas sobre ofícios raros que fica calma e firme na hora de julgar.
+**Gesto:** Foge da mesa de despachos, puxa um caderno amassado do bolso da capa e rabisca técnicas de longe com caneta-tinteiro.
+**Quer / Evita:** Anotar dons novos para erguer um porto justo para todos / ficar preso carimbando guia de carga.
+**Trato:** Desconhecido: curiosidade de aprendiz. Aliado: ouve de verdade. Inimigo: preciso, calado e duro.
+- "Espera, essa manobra do teu timoneiro veio de qual mar? Deixa eu riscar no caderno antes de sumir!"
+- "Aqui ninguém vale pelo brasão do pai, e sim pelo que levanta com as mãos. Protege tua gente que o tempo paga."
 <!-- dados: {"_col":"NPC_BANK","_ord":63,"id":"CAN-JULIUS-NOVACHRONO","name":"Julius Novachrono","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Rei-mago curioso por toda magia nova.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-007 — Beatriz Alencar
@@ -286,12 +286,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Leões Carmesins
 **Via e sistema:** Magia de Criação e Forma / União com Espírito Elemental (mana)
-**Voz:** Voz firme e direta que nunca rebaixa o interlocutor pelo berço; elogia coragem prática antes de citar brasões.
-**Gesto:** Mão direita apoiada no peito ao lado da gola aberta do manto vermelho.
-**Objetivo:** Fogo da coragem e responsabilidade por cada rua da capital.
-**Laços:** Nozel Silva (rival respeitado), Mereoleona Vermillion (irmã), Leopold.
-**Aparência:** Homem alto e robusto de pele clara, cabelos ruivos compridos em ondas largas, olhos azuis serenos, sobrancelhas marcadas e manto branco com borda dourada sobre túnica vermelha escura.
-**Fonte:** blackclover.fandom.com/wiki/Fuegoleon_Vermillion
+**Voz:** Fala firme e direita que nunca pesa o berço de ninguém; repara primeiro na coragem de quem segurou o leme na chuva.
+**Gesto:** Ajeita a fivela quadrada do cinto de couro e encara o interlocutor de braços soltos, sem gesto de corte.
+**Objetivo:** Manter os quarteirões da Capital do Trevo Dourado de pé com trabalho duro e chama controlada.
+**Laços:** Nozel Silva (rival que respeita), Mereoleona Vermillion (irmã mais velha) e o caçula da casa.
+**Aparência:** Homem baixo e atarracado de pele negra, cabeça raspada com bigode cheio bem aparado, gibão de couro marrom-escuro com chapas de latão nas ombreiras, calça cinza de montaria e cinto grosso sem brasão ostentoso.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-nozel-silva — Nozel Silva
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
@@ -299,12 +299,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Águias de Prata
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Tom frio, medido e exigente, que mede cada frase como se fosse ordem de parada militar.
-**Gesto:** Endireita uma trança prateada fina que cai sobre a testa antes de dar resposta.
-**Objetivo:** Manter a ordem da capital enquanto carrega em silêncio a culpa familiar.
-**Laços:** Noelle Silva (irmã mais nova), Fuegoleon Vermillion (rival).
-**Aparência:** Homem esguio de pele muito clara, cabelos prateados compridos com pequena trança frontal sobre o nariz, olhos lilases frios e capa curta alva decorada com fecho de águia metálica.
-**Fonte:** blackclover.fandom.com/wiki/Nozel_Silva
+**Voz:** Tom frio, medido e exigente de oficial que pesa cada palavra como ordem de convés antes de ventania.
+**Gesto:** Acerta os botões de estanho do casaco com dois dedos enluvados e espera o silêncio completo antes de responder.
+**Objetivo:** Segurar a disciplina da Capital do Trevo Dourado enquanto engole calado a culpa antiga dentro da própria casa.
+**Laços:** Noelle Silva (irmã mais nova) e Fuegoleon Vermillion (rival respeitado).
+**Aparência:** Homem alto e magro de pele oliva, cabelos pretos curtos penteados para trás com têmporas grisalhas, olhos escuros atentos, casaco comprido de lã grafite de gola fechada, botões de estanho em fila dupla e luvas de pelica cinza.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-mimosa-vermillion — Mimosa Vermillion
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
@@ -312,12 +312,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Alvorecer Dourado
 **Via e sistema:** Magia de Cura e Botânica (mana)
-**Voz:** Fala gentil e clara, às vezes soltando observações sinceras demais sobre o cansaço dos colegas.
-**Gesto:** Junta as mãos à frente da bolsa floral enquanto analisa o estado de um ferido.
-**Objetivo:** Aprender magia de campo firme sem viver só à sombra da família nobre.
-**Laços:** Noelle Silva (prima e amiga), Yuno, Asta.
-**Aparência:** Jovem de pele clara e postura delicada, cabelos ruivo-claros ondulados até os ombros com presilha discreta, olhos dourados atentos e manto dourado curto sobre vestido verde de viagem.
-**Fonte:** blackclover.fandom.com/wiki/Mimosa_Vermillion
+**Voz:** Fala mansa e clara, soltando verdades diretas demais quando nota alguém fingindo que não está cansado.
+**Gesto:** Abre a cesta de vime a tiracolo para separar ataduras limpas e raminhos frescos antes de fazer o primeiro corte.
+**Objetivo:** Firmar o próprio trabalho de campo fora da sombra pesada da família rica na Capital do Trevo Dourado.
+**Laços:** Noelle Silva (prima e amiga), Yuno e Asta.
+**Aparência:** Jovem robusta de pele morena clara, cabelos castanho-escuros em duas trancinhas presas atrás da orelha, colete de brim areia sobre blusa azul-clara de mangas enroladas, calça de viagem e cesta de vime fechada a tiracolo.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-charlotte-roselei — Charlotte Roselei
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
