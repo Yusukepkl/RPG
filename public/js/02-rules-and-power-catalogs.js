@@ -4430,7 +4430,8 @@ function islandInitialController(isl) {
   if (region === 'Ilha dos Homens-Peixe') return { fac: 'fac-peixe', seat: null };
   if (region === 'Inferno' || region === 'Portal do Inferno' || region === 'Ilhas do Céu') return { fac: 'local', seat: null };
   let fac = 'local';
-  if (/Marinha/.test(a) && !/Sem Marinha|sem Marinha/.test(a)) fac = 'fac-mar';
+  // "Forte Central da Armada" é o quartel-general da Marinha com o nome original (lotes dos Originais).
+  if (/Marinha|Forte Central da Armada/.test(a) && !/Sem Marinha|sem Marinha/.test(a)) fac = 'fac-mar';
   else if (/alquimistas do governo/i.test(a)) fac = 'fac-gov';
   else if (/^Governo ou bando hostil/.test(a)) fac = region === 'Novo Mundo' ? 'fac-yonkou' : 'fac-gov';
   else if (/Polícia de porto comprada/i.test(a)) fac = 'fac-mn';
