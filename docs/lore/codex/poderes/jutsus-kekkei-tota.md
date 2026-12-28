@@ -3,7 +3,7 @@
 ## JT-0099 — Jinton: Genkai Hakuri
 `categoria: Kekkei Tōta · rank: SS · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Combinação simultânea de Terra, Vento e Fogo.
-**Limite:** Alto gasto de chakra; absorvível por Rinnegan/Karma.
+**Limite:** Alto gasto de chakra; absorvível por Pupila dos Seis Anéis/Karma.
 **Descrição:** Forma geométrica translúcida que desintegra qualquer matéria em nível molecular.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":98,"id":"JT-0099","name":"Jinton: Genkai Hakuri","category":"Kekkei Tōta","rank":"SS","nature":"Poeira (Jinton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
