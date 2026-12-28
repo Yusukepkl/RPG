@@ -43,7 +43,7 @@ Os shinobis usam **selos de mão** para guiar o fluxo em dois eixos: **Transform
 | **Forma + Natureza** | Une forma avançada com elemento (ex.: esfera de vento feita de lâminas microscópicas). | Raríssimo; gasto pesado e risco de ferir o próprio braço se não arremessado. | S–SS |
 | **Oito Portões (`Hachimon`)** | Remove os oito limitadores internos do corpo (que travam o uso normal a um quinto do potencial). | Do 3º ao 7º portão rasga músculos e quebra ossos; o **8º Portão (Morte)** cozinha o corpo por dentro até virar cinzas. | B–SSS |
 | **Senjutsu / Modo Sábio** | Equilibra energia natural externa com energia física e espiritual, elevando força, sentidos e recuperação. | Exige imobilidade para reunir energia e reserva imensa prévia; excesso petrifica o corpo em pedra para sempre. | SS–SSS |
-| **Kekkei Genkai** | Dōjutsu (Byakugan, Sharingan, Mangekyō, Rinnegan), elementos combinados (Gelo, Madeira, Lava, Tempestade, Ímã) ou mutações de sangue. | Não se aprende por treino; olhos transplantados drenam chakra brutalmente; Mangekyō causa cegueira progressiva. | C–SSS |
+| **Kekkei Genkai** | Dōjutsu (Olho de Cal Aberto, Íris de Cinabre: Terceiro Traço, Íris de Cinabre: Giro de Sangue, Pupila dos Seis Anéis), elementos combinados (Gelo, Madeira, Lava, Tempestade, Ímã) ou mutações de sangue. | Não se aprende por treino; olhos transplantados drenam chakra brutalmente; Íris de Cinabre: Giro de Sangue causa cegueira progressiva. | C–SSS |
 
 ## Evolução — Estágios, tempo e treino
 A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md) `[adaptação]`:
@@ -59,7 +59,7 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 `[adaptação]` **Ritmo na narração:** sem salto de anos; dominar elemento, selo ou Modo Sábio exige muitos dias de prática e falhas em cena; esgotar chakra derruba em exaustão severa e Portões abertos deixam fraturas de vários dias.
 
 ## Raridade real
-- **Civis comuns:** produzem chakra mínimo para viver, mas **sem volume para ninjutsu** (olhos como o Byakugan distinguem civil de shinobi num olhar).
+- **Civis comuns:** produzem chakra mínimo para viver, mas **sem volume para ninjutsu** (olhos como o Olho de Cal Aberto distinguem civil de shinobi num olhar).
 - **Teto genético:** treino amplia a reserva até certo ponto, mas a quantidade máxima vem da constituição e do sangue (um mestre de reserva média nunca iguala uma linhagem de reserva colossal).
 - **Afinidades:** quase todo shinobi nasce com **uma afinidade** (testada no Papel de Indução: Fogo queima, Vento parte ao meio, Raio enruga, Terra esfarela, Água umedece). Veteranos dominam 2 elementos; dominar **todos os 5** por treino normal é raríssimo (apenas sete registros normais na wiki).
 - **Genjutsu e Ninjutsu Médico:** exigem controle cirúrgico e talento próprio — até sábios veteranos podem não conseguir usar genjutsu.

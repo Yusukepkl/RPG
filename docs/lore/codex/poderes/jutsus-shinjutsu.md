@@ -30,14 +30,14 @@
 
 ## JT-0005 — Sukunahikona
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto gasto ocular do Kokugan a cada ciclo de encolhimento.
+**Custo:** Alto gasto ocular do Pupila do Cofre Preto a cada ciclo de encolhimento.
 **Limite:** Não encolhe outros seres vivos diretamente além do próprio usuário.
 **Descrição:** Encolhe instantaneamente o usuário ou qualquer matéria não-viva ao alcance da visão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":4,"id":"JT-0005","name":"Sukunahikona","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0006 — Daikokuten
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige coordenação exata com o Kokugan e armazenamento prévio.
+**Custo:** Exige coordenação exata com o Pupila do Cofre Preto e armazenamento prévio.
 **Limite:** Itens vivos não sobrevivem na dimensão atemporal; apenas matéria inanimada.
 **Descrição:** Armazena objetos encolhidos numa dimensão onde o tempo não passa e os invoca em tamanho real.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":5,"id":"JT-0006","name":"Daikokuten","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
@@ -51,7 +51,7 @@
 
 ## JT-0008 — Yomotsu Hirasaka
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Portais breves podem ser interceptados por usuários de Hiraishin ou Amenotejikara.
+**Limite:** Portais breves podem ser interceptados por usuários de Hiraishin ou Troca de Lugar Num Piscar.
 **Descrição:** Rasga o tecido espacial abrindo fendas negras entre dimensões distantes.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":7,"id":"JT-0008","name":"Yomotsu Hirasaka","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"Forte desgaste dimensional e sensorial.","limit":"§Limite","desc":"§Descrição"} -->
 

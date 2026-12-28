@@ -1,0 +1,505 @@
+{
+  "lote": 17,
+  "nomes": {
+    "JT-1672": {
+      "nome": "Atalho do Cabo de Ferro",
+      "trocar": [],
+      "antigo": "Projeção de Aço — Forma 4"
+    },
+    "JT-1673": {
+      "nome": "Salto da Meia-Sombra",
+      "trocar": [],
+      "antigo": "Projeção do Eclipse — Forma 4"
+    },
+    "JT-1674": {
+      "nome": "Bainha Trocada",
+      "trocar": [],
+      "antigo": "Projeção de Aço — Forma 2"
+    },
+    "JT-1675": {
+      "nome": "Redemoinho de Borrifo",
+      "trocar": [],
+      "antigo": "Vórtice Visual da Tempestade — Forma 2"
+    },
+    "JT-1676": {
+      "nome": "Maré da Íris Afogada",
+      "trocar": [],
+      "antigo": "Visão da Maré Alta — Forma 5"
+    },
+    "JT-1677": {
+      "nome": "Nó de Víbora na Pupila",
+      "trocar": [],
+      "antigo": "Trava da Serpente — Forma 9"
+    },
+    "JT-1678": {
+      "nome": "Fio de Vidro Vulcânico",
+      "trocar": [],
+      "antigo": "Corte Astral de Obsidiana — Forma 4"
+    },
+    "JT-1679": {
+      "nome": "Dobradura da Linha D'Água",
+      "trocar": [],
+      "antigo": "Distorção do Horizonte — Forma 2"
+    },
+    "JT-1680": {
+      "nome": "Bafo de Orvalho Frio",
+      "trocar": [],
+      "antigo": "Projeção de Geada — Forma 2"
+    },
+    "JT-1681": {
+      "nome": "Risco de Sal na Pálpebra",
+      "trocar": [],
+      "antigo": "Prisma da Cicatriz — Forma 5"
+    },
+    "JT-1682": {
+      "nome": "Falsa Deriva do Cais",
+      "trocar": [],
+      "antigo": "Distorção do Horizonte — Forma 8"
+    },
+    "JT-1683": {
+      "nome": "Ciranda de Fuligem",
+      "trocar": [],
+      "antigo": "Vórtice Visual de Cinzas — Forma 10"
+    },
+    "JT-1684": {
+      "nome": "Vigília da Maré Minguante",
+      "trocar": [],
+      "antigo": "Sentinela da Lua Negra — Forma 9"
+    },
+    "JT-1685": {
+      "nome": "Ponte de Um Palmo",
+      "trocar": [],
+      "antigo": "Anel Ocular do Céu Aberto — Forma 8"
+    },
+    "JT-1686": {
+      "nome": "Faro de Cão de Trapiche",
+      "trocar": [],
+      "antigo": "Prisma do Lobo — Forma 4"
+    },
+    "JT-1687": {
+      "nome": "Respingo de Ressaca",
+      "trocar": [],
+      "antigo": "Eco Ocular da Maré Alta — Forma 8"
+    },
+    "JT-1688": {
+      "nome": "Ocaso dos Sete Espelhos",
+      "trocar": [],
+      "antigo": "Prisma do Crepúsculo — Forma 3"
+    },
+    "JT-1689": {
+      "nome": "Duplo de Fumo de Chaminé",
+      "trocar": [],
+      "antigo": "Eco Ocular de Fumaça — Forma 10"
+    },
+    "JT-1690": {
+      "nome": "Cintilo de Espuma Baixa",
+      "trocar": [],
+      "antigo": "Anel Ocular da Maré Alta — Forma 2"
+    },
+    "JT-1691": {
+      "nome": "Susto da Quilha Grande",
+      "trocar": [],
+      "antigo": "Elo do Dragão — Forma 2"
+    },
+    "JT-1692": {
+      "nome": "Estalo de Faísca na Retina",
+      "trocar": [],
+      "antigo": "Baque de Casco Partido — Forma 2"
+    },
+    "JT-1693": {
+      "nome": "Badalada de Sino de Proa",
+      "trocar": [],
+      "antigo": "Pulso de Bronze — Forma 3"
+    },
+    "JT-1694": {
+      "nome": "Lente de Garrafa Polida",
+      "trocar": [],
+      "antigo": "Anel Ocular de Cristal — Forma 8"
+    },
+    "JT-1695": {
+      "nome": "Fagulha de Moeda Falsa",
+      "trocar": [],
+      "antigo": "Projeção de Prata — Forma 3"
+    },
+    "JT-1696": {
+      "nome": "Prego de Ar Frio",
+      "trocar": [],
+      "antigo": "Trava da Lua Negra — Forma 7"
+    },
+    "JT-1697": {
+      "nome": "Estampido Seco na Têmpora",
+      "trocar": [],
+      "antigo": "Visão do Trovão — Forma 9"
+    },
+    "JT-1698": {
+      "nome": "Mormaço de Casco Quente",
+      "trocar": [],
+      "antigo": "Chama Ocular do Sul — Forma 3"
+    },
+    "JT-1699": {
+      "nome": "Pingo Fora de Hora",
+      "trocar": [],
+      "antigo": "Eco Ocular do Trovão — Forma 8"
+    },
+    "JT-1700": {
+      "nome": "Bússola de Rajada",
+      "trocar": [],
+      "antigo": "Sentinela do Vendaval — Forma 2"
+    },
+    "JT-1701": {
+      "nome": "Assobio de Asa Preta",
+      "trocar": [],
+      "antigo": "Eco Ocular do Corvo — Forma 9"
+    },
+    "JT-1702": {
+      "nome": "Deserto de Sal Fino",
+      "trocar": [],
+      "antigo": "Prisma de Areia — Forma 4"
+    },
+    "JT-1703": {
+      "nome": "Folga de Dobradiça",
+      "trocar": [],
+      "antigo": "Olhar de Aço — Forma 5"
+    },
+    "JT-1704": {
+      "nome": "Lábio de Brasa no Horizonte",
+      "trocar": [],
+      "antigo": "Chama Ocular do Falcão — Forma 6"
+    },
+    "JT-1705": {
+      "nome": "Vinco de Barlavento",
+      "trocar": [],
+      "antigo": "Corte Astral da Tempestade — Forma 7"
+    },
+    "JT-1706": {
+      "nome": "Olho de Galerna Bruta",
+      "trocar": [],
+      "antigo": "Olhar do Vendaval — Forma 7"
+    },
+    "JT-1707": {
+      "nome": "Fundo de Poça Sem Chão",
+      "trocar": [],
+      "antigo": "Âncora de Pálpebra — Forma 7"
+    },
+    "JT-1708": {
+      "nome": "Resina no Compasso",
+      "trocar": [],
+      "antigo": "Distorção de Âmbar — Forma 2"
+    },
+    "JT-1709": {
+      "nome": "Trêmulo de Vidraça",
+      "trocar": [],
+      "antigo": "Distorção de Cristal — Forma 8"
+    },
+    "JT-1710": {
+      "nome": "Miragem de Vela Solta",
+      "trocar": [],
+      "antigo": "Eco Ocular do Céu Aberto — Forma 3"
+    },
+    "JT-1711": {
+      "nome": "Vigília das Gaviotas",
+      "trocar": [],
+      "antigo": "Elo do Falcão — Forma 8"
+    },
+    "JT-1712": {
+      "nome": "Sopro de Garoa Densa",
+      "trocar": [],
+      "antigo": "Pulso da Neblina — Forma 9"
+    },
+    "JT-1713": {
+      "nome": "Fenda do Casco Partido",
+      "trocar": [],
+      "antigo": "Distorção de Aço — Forma 7"
+    },
+    "JT-1714": {
+      "nome": "Roda de Dobra Dupla",
+      "trocar": [],
+      "antigo": "Prisma do Dragão — Forma 10"
+    },
+    "JT-1715": {
+      "nome": "Baixio de Tinta Rala",
+      "trocar": [],
+      "antigo": "Pulso das Profundezas — Forma 4"
+    },
+    "JT-1716": {
+      "nome": "Desvio da Ferida Fresca",
+      "trocar": [],
+      "antigo": "Balança de Febre Rubra — Forma 7"
+    },
+    "JT-1717": {
+      "nome": "Porta da Poente Rasa",
+      "trocar": [],
+      "antigo": "Anel Ocular do Oeste — Forma 10"
+    },
+    "JT-1718": {
+      "nome": "Rosnado no Canto do Olho",
+      "trocar": [],
+      "antigo": "Elo do Leão — Forma 6"
+    },
+    "JT-1719": {
+      "nome": "Cisco de Baía Seca",
+      "trocar": [],
+      "antigo": "Olhar de Areia — Forma 8"
+    },
+    "JT-1720": {
+      "nome": "Coroa do Olho Sem Luar",
+      "trocar": [],
+      "antigo": "Anel Ocular da Lua Negra — Forma 9"
+    },
+    "JT-1721": {
+      "nome": "Rastro de Escama Fria",
+      "trocar": [],
+      "antigo": "Sentinela da Serpente — Forma 3"
+    },
+    "JT-1722": {
+      "nome": "Marca do Farol Partilhado",
+      "trocar": [],
+      "antigo": "Marca Visual do Juramento — Forma 10"
+    },
+    "JT-1723": {
+      "nome": "Clarão de Ziguezague",
+      "trocar": [],
+      "antigo": "Chiado de Fio Esticado — Forma 6"
+    },
+    "JT-1724": {
+      "nome": "Peso de Âncora na Manga",
+      "trocar": [],
+      "antigo": "Sinal de Rebite Falso — Forma 6"
+    },
+    "JT-1725": {
+      "nome": "Sombra de Abaixada",
+      "trocar": [],
+      "antigo": "Trava do Oeste — Forma 9"
+    },
+    "JT-1726": {
+      "nome": "Brilho de Concha Seca",
+      "trocar": [],
+      "antigo": "Prisma de Areia — Forma 9"
+    },
+    "JT-1727": {
+      "nome": "Brasinha no Bico",
+      "trocar": [],
+      "antigo": "Chama Ocular do Corvo — Forma 7"
+    },
+    "JT-1728": {
+      "nome": "Olhar de Carranca de Proa",
+      "trocar": [],
+      "antigo": "Elo do Dragão — Forma 9"
+    },
+    "JT-1729": {
+      "nome": "Rastro de Estopim Vivo",
+      "trocar": [],
+      "antigo": "Elo de Pólvora — Forma 7"
+    },
+    "JT-1730": {
+      "nome": "Manhã que Não Chega",
+      "trocar": [],
+      "antigo": "Elo da Alvorada — Forma 9"
+    },
+    "JT-1731": {
+      "nome": "Pino de Vidro no Ar",
+      "trocar": [],
+      "antigo": "Trava de Cristal — Forma 4"
+    },
+    "JT-1732": {
+      "nome": "Centelha de Vidraçaria",
+      "trocar": [],
+      "antigo": "Chama Ocular de Cristal — Forma 7"
+    },
+    "JT-1733": {
+      "nome": "Vaga da Vista Rasgada",
+      "trocar": [],
+      "antigo": "Corte Astral da Maré Alta — Forma 10"
+    },
+    "JT-1734": {
+      "nome": "Salto de Parafuso",
+      "trocar": [],
+      "antigo": "Foco de Aço — Forma 3"
+    },
+    "JT-1735": {
+      "nome": "Trilho do Vento Polar",
+      "trocar": [],
+      "antigo": "Corte Astral do Norte — Forma 8"
+    },
+    "JT-1736": {
+      "nome": "Cansaço de Lastro",
+      "trocar": [],
+      "antigo": "Vórtice Visual de Chumbo — Forma 2"
+    },
+    "JT-1737": {
+      "nome": "Empurrão de Costas de Ar",
+      "trocar": [],
+      "antigo": "Projeção do Vendaval — Forma 8"
+    },
+    "JT-1738": {
+      "nome": "Pisca de Fósforo Azul",
+      "trocar": [],
+      "antigo": "Chama Ocular do Relâmpago — Forma 9"
+    },
+    "JT-1739": {
+      "nome": "Fresta de Asa Quente",
+      "trocar": [],
+      "antigo": "Corte Astral da Fênix — Forma 10"
+    },
+    "JT-1740": {
+      "nome": "Chão de Caldeira Aberta",
+      "trocar": [],
+      "antigo": "Projeção de Lava — Forma 2"
+    },
+    "JT-1741": {
+      "nome": "Risco de Chuva Fina",
+      "trocar": [],
+      "antigo": "Projeção da Tempestade — Forma 7"
+    },
+    "JT-1742": {
+      "nome": "Atraso de Rebote",
+      "trocar": [],
+      "antigo": "Foco da Maré Alta — Forma 8"
+    },
+    "JT-1743": {
+      "nome": "Inverno das Pálpebras Brancas",
+      "trocar": [],
+      "antigo": "Visão de Geada — Forma 10"
+    },
+    "JT-1744": {
+      "nome": "Boca da Baía Trocada",
+      "trocar": [],
+      "antigo": "Anel Ocular do Sul — Forma 7"
+    },
+    "JT-1745": {
+      "nome": "Fagulha de Passo Curto",
+      "trocar": [],
+      "antigo": "Chama Ocular do Norte — Forma 2"
+    },
+    "JT-1746": {
+      "nome": "Eco de Meia Braça",
+      "trocar": [],
+      "antigo": "Eco Ocular do Norte — Forma 10"
+    },
+    "JT-1747": {
+      "nome": "Vulto da Matilha de Sal",
+      "trocar": [],
+      "antigo": "Distorção do Lobo — Forma 10"
+    },
+    "JT-1748": {
+      "nome": "Remoinho de Cascalho Seco",
+      "trocar": [],
+      "antigo": "Vórtice Visual de Areia — Forma 6"
+    },
+    "JT-1749": {
+      "nome": "Luscofusco na Luneta",
+      "trocar": [],
+      "antigo": "Vórtice Visual do Crepúsculo — Forma 5"
+    },
+    "JT-1750": {
+      "nome": "Correntes de Duas Amuradas",
+      "trocar": [],
+      "antigo": "Elo de Aço — Forma 2"
+    },
+    "JT-1751": {
+      "nome": "Geada dos Mil Faróis",
+      "trocar": [],
+      "antigo": "Prisma de Geada — Forma 6"
+    },
+    "JT-1752": {
+      "nome": "Mormaço de Baixamar",
+      "trocar": [],
+      "antigo": "Olhar da Maré Alta — Forma 6"
+    },
+    "JT-1753": {
+      "nome": "Sinuosa do Vão Curto",
+      "trocar": [],
+      "antigo": "Anel Ocular da Serpente — Forma 10"
+    },
+    "JT-1754": {
+      "nome": "Fagulha de Garra no Espelho",
+      "trocar": [],
+      "antigo": "Pulso do Tigre — Forma 4"
+    },
+    "JT-1755": {
+      "nome": "Aurora das Velas Quebradas",
+      "trocar": [],
+      "antigo": "Visão do Leste — Forma 10"
+    },
+    "JT-1756": {
+      "nome": "Lâmina de Escória Rubra",
+      "trocar": [],
+      "antigo": "Risco de Brasa na Retina — Forma 5"
+    },
+    "JT-1757": {
+      "nome": "Ponte de Vento Poente",
+      "trocar": [],
+      "antigo": "Elo do Oeste — Forma 10"
+    },
+    "JT-1758": {
+      "nome": "Cerca do Sol Nascente",
+      "trocar": [],
+      "antigo": "Trava do Leste — Forma 4"
+    },
+    "JT-1759": {
+      "nome": "Piscada de Dia Claro",
+      "trocar": [],
+      "antigo": "Eco Ocular da Alvorada — Forma 9"
+    },
+    "JT-1760": {
+      "nome": "Susto de Fornalha",
+      "trocar": [],
+      "antigo": "Olhar de Lava — Forma 9"
+    },
+    "JT-1761": {
+      "nome": "Salto de Gávea a Gávea",
+      "trocar": [],
+      "antigo": "Eco Ocular do Céu Aberto — Forma 5"
+    },
+    "JT-1762": {
+      "nome": "Alpendre do Ar Trocado",
+      "trocar": [],
+      "antigo": "Sentinela do Leste — Forma 10"
+    },
+    "JT-1763": {
+      "nome": "Picada de Ouriço na Vista",
+      "trocar": [],
+      "antigo": "Foco de Espinhos — Forma 2"
+    },
+    "JT-1764": {
+      "nome": "Remo de Ar Curto",
+      "trocar": [],
+      "antigo": "Foco do Vendaval — Forma 7"
+    },
+    "JT-1765": {
+      "nome": "Sextante de Olho Limpo",
+      "trocar": [],
+      "antigo": "Foco do Leste — Forma 2"
+    },
+    "JT-1766": {
+      "nome": "Bafo de Fundição",
+      "trocar": [],
+      "antigo": "Chama Ocular de Chumbo — Forma 5"
+    },
+    "JT-1767": {
+      "nome": "Pulsação de Porão",
+      "trocar": [],
+      "antigo": "Sentinela de Sangue — Forma 6"
+    },
+    "JT-1768": {
+      "nome": "Breu de Meia-Noite Curta",
+      "trocar": [],
+      "antigo": "Visão da Lua Negra — Forma 6"
+    },
+    "JT-1769": {
+      "nome": "Catedral do Sol a Pino",
+      "trocar": [],
+      "antigo": "Olhar do Sul — Forma 7"
+    },
+    "JT-1770": {
+      "nome": "Janela de Espelho Plano",
+      "trocar": [],
+      "antigo": "Olhar de Cristal — Forma 6"
+    },
+    "JT-1771": {
+      "nome": "Ruído de Queda D'Água",
+      "trocar": [],
+      "antigo": "Pulso da Cachoeira — Forma 5"
+    }
+  }
+}
