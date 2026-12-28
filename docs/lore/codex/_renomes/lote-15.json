@@ -1,0 +1,411 @@
+{
+  "lote": 15,
+  "nomes": {
+    "fruta-saru-saru-no-mi-modelo-sun-wukong-de-ouro": {
+      "nome": "Caroço do Bugio de Latão",
+      "trocar": []
+    },
+    "fruta-saru-saru-no-mi-modelo-hanuman-do-vento": {
+      "nome": "Pomo do Guariba de Ventania",
+      "trocar": []
+    },
+    "fruta-saru-saru-no-mi-modelo-oni-de-cinza": {
+      "nome": "Jambo do Mandril de Borralho",
+      "trocar": []
+    },
+    "fruta-saru-saru-no-mi-modelo-wendigo-glacial": {
+      "nome": "Pitanga do Babuíno de Geada",
+      "trocar": []
+    },
+    "fruta-kuma-kuma-no-mi-modelo-urso-do-eclipse": {
+      "nome": "Figo do Urso de Breu",
+      "trocar": []
+    },
+    "fruta-kuma-kuma-no-mi-modelo-ursa-maior": {
+      "nome": "Abacaxi do Urso de Farol",
+      "trocar": []
+    },
+    "fruta-kuma-kuma-no-mi-modelo-kodama-guardiao": {
+      "nome": "Baga do Urso de Mangue",
+      "trocar": []
+    },
+    "fruta-kame-kame-no-mi-modelo-genbu-do-norte": {
+      "nome": "Coco do Cágado de Maré",
+      "trocar": []
+    },
+    "fruta-kame-kame-no-mi-modelo-aspidochelone": {
+      "nome": "Melão do Jabuti de Baixio",
+      "trocar": []
+    },
+    "fruta-kame-kame-no-mi-modelo-tartaruga-de-basalto": {
+      "nome": "Sapucaia do Tracajá de Pedra",
+      "trocar": []
+    },
+    "fruta-kumo-kumo-no-mi-modelo-arachne-carmim": {
+      "nome": "Groselha da Aranha de Cabo",
+      "trocar": []
+    },
+    "fruta-kumo-kumo-no-mi-modelo-jorogumo-noturna": {
+      "nome": "Ameixa da Aranha de Porão",
+      "trocar": []
+    },
+    "fruta-mushi-mushi-no-mi-modelo-khepri-solar": {
+      "nome": "Caju do Besouro de Cobre",
+      "trocar": []
+    },
+    "fruta-mushi-mushi-no-mi-modelo-mantis-de-cristal": {
+      "nome": "Carambola do Louva-a-Deus de Vidro",
+      "trocar": []
+    },
+    "fruta-mushi-mushi-no-mi-modelo-escorpiao-de-rubi": {
+      "nome": "Romã do Lacrau de Brasa",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-valkiria-da-tempestade": {
+      "nome": "Cidra da Sentinela de Trovoada",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-tengu-de-ferro": {
+      "nome": "Nêspera do Bico de Bigorna",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-ashura-de-seis-punhos": {
+      "nome": "Jaca do Brigão de Seis Braços",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-gigante-de-basalto": {
+      "nome": "Tâmara do Colosso de Rocha",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-golem-de-mercurio": {
+      "nome": "Caqui do Boneco de Azougue",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-yaksha-carmesim": {
+      "nome": "Acerola do Guerreiro de Sal",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-rakshasa-de-ebano": {
+      "nome": "Jamelão do Vigia de Unha Negra",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-djinn-da-areia-quente": {
+      "nome": "Tamarindo do Torvelinho de Duna",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-ifrit-de-carvao": {
+      "nome": "Murici do Fogueiro de Coque",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-shura-do-trovao": {
+      "nome": "Umbu do Lutador de Faísca",
+      "trocar": []
+    },
+    "fruta-zou-zou-no-mi-modelo-mamute-de-rubi": {
+      "nome": "Abiu do Mastodonte de Brasa",
+      "trocar": []
+    },
+    "fruta-zou-zou-no-mi-modelo-elefante-de-bronze": {
+      "nome": "Biribá do Elefante de Latão",
+      "trocar": []
+    },
+    "fruta-wani-wani-no-mi-modelo-sobek-dourado": {
+      "nome": "Pequi do Jacaré de Ouro",
+      "trocar": []
+    },
+    "fruta-wani-wani-no-mi-modelo-dragao-caiman": {
+      "nome": "Cajá do Caimão de Escama",
+      "trocar": []
+    },
+    "fruta-batto-batto-no-mi-modelo-camazotz": {
+      "nome": "Jabuticaba do Morcego de Breu",
+      "trocar": []
+    },
+    "fruta-batto-batto-no-mi-modelo-nosferatu-de-cinza": {
+      "nome": "Amora do Morcego de Cinza",
+      "trocar": []
+    },
+    "fruta-same-same-no-mi-modelo-megalodonte-espectral": {
+      "nome": "Graviola do Tubarão de Névoa",
+      "trocar": []
+    },
+    "fruta-ryu-ryu-no-mi-modelo-wyvern-de-aco": {
+      "nome": "Pinhão do Dragão de Ferro",
+      "trocar": []
+    },
+    "fruta-ryu-ryu-no-mi-modelo-lindworm-de-fumaca": {
+      "nome": "Cupuaçu do Lagarto de Fumo",
+      "trocar": []
+    },
+    "fruta-ryu-ryu-no-mi-modelo-qilin-da-aurora": {
+      "nome": "Pitomba do Veado de Alvorada",
+      "trocar": []
+    },
+    "fruta-gomu-gomu-no-mi-hito-hito-nika": {
+      "nome": "Seriguela do Gomo Saltador",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-daibutsu": {
+      "nome": "Manga do Colosso de Cobre",
+      "trocar": []
+    },
+    "fruta-inu-inu-no-mi-modelo-kyubi-no-kitsune": {
+      "nome": "Goiaba da Raposa de Rosto",
+      "trocar": []
+    },
+    "fruta-hebi-hebi-no-mi-modelo-yamata-no-orochi": {
+      "nome": "Pinha da Serpente de Múltiplos Botes",
+      "trocar": []
+    },
+    "fruta-inu-inu-no-mi-modelo-okuchi-no-makami": {
+      "nome": "Açaí do Lobo de Escarcha",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-modelo-onyudo": {
+      "nome": "Bacaba do Ermitão de Pedra",
+      "trocar": []
+    },
+    "fruta-uma-uma-no-mi-modelo-pegaso": {
+      "nome": "Pera do Corcel de Pena",
+      "trocar": []
+    },
+    "fruta-batto-batto-no-mi-modelo-vampiro": {
+      "nome": "Uva do Morcego de Presa",
+      "trocar": []
+    },
+    "fruta-inu-inu-no-mi-modelo-tanuki": {
+      "nome": "Castanha do Guaxinim de Folha",
+      "trocar": []
+    },
+    "fruta-ushi-ushi-no-mi-modelo-bisao": {
+      "nome": "Jenipapo do Bisão de Couro",
+      "trocar": []
+    },
+    "fruta-hito-hito-no-mi-humano": {
+      "nome": "Maçã do Entendimento Claro",
+      "trocar": []
+    },
+    "fruta-tori-tori-no-mi-modelo-falcao": {
+      "nome": "Tucumã do Falcão de Rumo",
+      "trocar": []
+    },
+    "fruta-mogu-mogu-no-mi-toupeira": {
+      "nome": "Caroço da Toupeira de Vala",
+      "trocar": []
+    },
+    "fruta-inu-inu-no-mi-modelo-basse": {
+      "nome": "Baga do Cão de Faro Curto",
+      "trocar": []
+    },
+    "fruta-inu-inu-no-mi-modelo-chacal": {
+      "nome": "Tâmara do Chacal de Duna",
+      "trocar": []
+    },
+    "fruta-uma-uma-no-mi-cavalo": {
+      "nome": "Goma do Potro de Carga",
+      "trocar": []
+    },
+    "fruta-ushi-ushi-no-mi-modelo-girafa": {
+      "nome": "Butiá da Girafa de Mastro",
+      "trocar": []
+    },
+    "fruta-inu-inu-no-mi-modelo-lobo": {
+      "nome": "Grumixama do Lobo de Presa",
+      "trocar": []
+    },
+    "fruta-zou-zou-no-mi-elefante": {
+      "nome": "Marolo do Elefante de Lastro",
+      "trocar": []
+    },
+    "fruta-hebi-hebi-no-mi-modelo-anaconda": {
+      "nome": "Ingá da Sucuri de Laço",
+      "trocar": []
+    },
+    "fruta-hebi-hebi-no-mi-modelo-cobra-real": {
+      "nome": "Araçá da Naja de Capelo",
+      "trocar": []
+    },
+    "fruta-sara-sara-no-mi-modelo-axolote": {
+      "nome": "Guabiroba da Salamandra de Poça",
+      "trocar": []
+    },
+    "fruta-mushi-mushi-no-mi-modelo-besouro-rinoceronte": {
+      "nome": "Cabeludinha do Besouro de Chifre",
+      "trocar": []
+    },
+    "fruta-mushi-mushi-no-mi-modelo-vespa": {
+      "nome": "Maracujá da Vespa de Agulha",
+      "trocar": []
+    },
+    "fruta-kame-kame-no-mi-tartaruga": {
+      "nome": "Bacupari do Cágado de Chapa",
+      "trocar": []
+    },
+    "fruta-tama-tama-no-mi-ovo-tamago": {
+      "nome": "Pequiá do Galo de Gema",
+      "trocar": []
+    },
+    "JT-0011": {
+      "nome": "Íris de Cinabre: Primeiro Traço",
+      "trocar": []
+    },
+    "JT-0012": {
+      "nome": "Íris de Cinabre: Segundo Traço",
+      "trocar": []
+    },
+    "JT-0013": {
+      "nome": "Íris de Cinabre: Terceiro Traço",
+      "trocar": [
+        "Sharingan"
+      ]
+    },
+    "JT-0014": {
+      "nome": "Íris de Cinabre: Giro de Sangue",
+      "trocar": [
+        "Mangekyō"
+      ]
+    },
+    "JT-0015": {
+      "nome": "Íris de Cinabre: Chama Que Não Apaga",
+      "trocar": []
+    },
+    "JT-0016": {
+      "nome": "Pupila dos Seis Anéis",
+      "trocar": []
+    },
+    "JT-0017": {
+      "nome": "Coroa da Pupila Ancestral",
+      "trocar": []
+    },
+    "JT-0018": {
+      "nome": "Olho de Cal Aberto",
+      "trocar": []
+    },
+    "JT-0019": {
+      "nome": "Íris de Lua Salgada",
+      "trocar": []
+    },
+    "JT-0020": {
+      "nome": "Pupila da Fenda Limpa",
+      "trocar": []
+    },
+    "JT-0021": {
+      "nome": "Olho de Ferro no Pulso",
+      "trocar": []
+    },
+    "JT-0022": {
+      "nome": "Pupila do Cofre Preto",
+      "trocar": []
+    },
+    "JT-0023": {
+      "nome": "Vista de Névoa Rasa",
+      "trocar": []
+    },
+    "JT-0024": {
+      "nome": "Piche Que Não Apaga",
+      "trocar": []
+    },
+    "JT-0025": {
+      "nome": "Vigília da Hora Longa",
+      "trocar": []
+    },
+    "JT-0026": {
+      "nome": "Armadura do Colosso de Chakra",
+      "trocar": [
+        "Susanoo"
+      ]
+    },
+    "JT-0027": {
+      "nome": "Corpo Fora da Lâmina",
+      "trocar": []
+    },
+    "JT-0028": {
+      "nome": "Dobra de Vontade Muda",
+      "trocar": []
+    },
+    "JT-0029": {
+      "nome": "Empurrão de Mar Aberto",
+      "trocar": []
+    },
+    "JT-0030": {
+      "nome": "Puxão de Ancoradouro",
+      "trocar": []
+    },
+    "JT-0031": {
+      "nome": "Semente de Pedra Alta",
+      "trocar": []
+    },
+    "JT-0032": {
+      "nome": "Vultos do Outro Lado",
+      "trocar": []
+    },
+    "JT-0033": {
+      "nome": "Troca de Lugar Num Piscar",
+      "trocar": []
+    },
+    "JT-0034": {
+      "nome": "Mão de Moldar Piche",
+      "trocar": []
+    },
+    "JT-1557": {
+      "nome": "Olhar de Juba Quente",
+      "trocar": []
+    },
+    "JT-1558": {
+      "nome": "Íris de Meia-Luz",
+      "trocar": []
+    },
+    "JT-1559": {
+      "nome": "Selo de Íris de Temporal",
+      "trocar": []
+    },
+    "JT-1560": {
+      "nome": "Fogueira de Olho Cinza",
+      "trocar": []
+    },
+    "JT-1561": {
+      "nome": "Piscada de Faro Curto",
+      "trocar": []
+    },
+    "JT-1562": {
+      "nome": "Pupila da Queda D'Água",
+      "trocar": []
+    },
+    "JT-1563": {
+      "nome": "Clarão de Olho Branco",
+      "trocar": []
+    },
+    "JT-1564": {
+      "nome": "Trama de Íris de Chumbo",
+      "trocar": []
+    },
+    "JT-1565": {
+      "nome": "Rastro de Asa Distorcida",
+      "trocar": []
+    },
+    "JT-1566": {
+      "nome": "Aro do Horizonte Baixo",
+      "trocar": []
+    },
+    "JT-1567": {
+      "nome": "Gancho de Vista Firme",
+      "trocar": []
+    },
+    "JT-1568": {
+      "nome": "Agulha de Olho Polar",
+      "trocar": []
+    },
+    "JT-1569": {
+      "nome": "Vigia da Maré Alta",
+      "trocar": []
+    },
+    "JT-1570": {
+      "nome": "Poço de Pupila Muda",
+      "trocar": []
+    },
+    "JT-1571": {
+      "nome": "Fio de Vista Rija",
+      "trocar": []
+    }
+  }
+}
