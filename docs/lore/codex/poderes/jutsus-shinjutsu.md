@@ -378,177 +378,177 @@
 
 ## JT-2127 — Véu Dimensional do Corvo
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa os olhos ardendo e sem enxergar cor nenhuma por três dias; pede o selo ancestral dos monges do recife.
+**Limite:** Só cabe dentro da distância de um porto fechado e se desfaz se o sino principal tocar duas vezes.
+**Descrição:** Estende um pano de breu espesso sobre o convés ou o cais, engolindo silhuetas, bandeiras e até facho de lanterna a azeite.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2126,"id":"JT-2127","name":"Véu Dimensional do Corvo","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2128 — Lei da Alvorada
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima a palma das duas mãos e traz febre de sal até a maré seguinte; restrito a quem carrega marca cravada no pulso desde cedo.
+**Limite:** Dura apenas alguns batimentos do coração e perde metade do brilho embaixo de chuva fechada.
+**Descrição:** Derrama uma claridade branca de manhã inteira no meio da madrugada, cegando vigias no cesto da gávea e desmontando truques de luz na baía.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2127,"id":"JT-2128","name":"Lei da Alvorada","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2129 — Eco Divino do Vendaval
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arranca o ar dos pulmões e deixa o tórax roxo pelo resto da travessia; reservado a linhagens dos santuários de vento.
+**Limite:** Cada eco sai mais fraco que o anterior e exige um corredor aberto de rocha ou duas fileiras de cascos para rebater.
+**Descrição:** Repete a mesma pancada de vento três vezes no mesmo traçado, arrancando cordame solto, remos e gente desatenta de cima das amuradas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2128,"id":"JT-2129","name":"Eco Divino do Vendaval","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2130 — Marca Divina da Cachoeira
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Racha as unhas e entorta os ombros por uma semana inteira; só responde ao sangue das antigas vigias da cachoeira.
+**Limite:** Não pega em quem já estiver no ar e quebra se a madeira embaixo for mole ou podre demais.
+**Descrição:** Bate a mão aberta na tábua ou na pedra e grava ali um peso seco que esmaga como água despencando do alto de uma escarpa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2129,"id":"JT-2130","name":"Marca Divina da Cachoeira","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2131 — Eco Divino de Pólvora
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Faz sangrar pelo nariz e tira o sono por quatro noites; pede pacto antigo gravado no esterno.
+**Limite:** Só repete um estouro que ocorreu ali dentro do mesmo dia e falha em solo encharcado de salmoura.
+**Descrição:** Acorda de novo o estalo de uma explosão já apagada, derrubando barris e abrindo brecha sem gastar uma pitada de pólvora seca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2130,"id":"JT-2131","name":"Eco Divino de Pólvora","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2132 — Lei das Profundezas
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Aperta as costelas até faltar voz por meia hora; depende de herança rara dos mergulhadores de santuário.
+**Limite:** Atua num único alvo por vez e enfraquece rápido se o oponente se mantiver acima de muros altos.
+**Descrição:** Fecha uma bolsa de ar denso em volta do corpo alheio, trazendo o mesmo esmagamento de quem afunda centenas de braças sem ar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2131,"id":"JT-2132","name":"Lei das Profundezas","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2133 — Cicatriz do Abismo
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Abre veias nos antebraços e deixa a perna esquerda pesada por dias; só serve a quem recebeu a cicatriz de sal na infância.
+**Limite:** Não atravessa ferro grosso nem pedra vulcânica fresca, fechando sozinho assim que o usuário perde o foco.
+**Descrição:** Fende uma vala estreita na água ou na laje que puxa botas, correntes e barris das bordas para dentro antes de se fechar em espuma.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2132,"id":"JT-2133","name":"Cicatriz do Abismo","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2134 — Véu Dimensional de Fumaça
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Enche a garganta de gosto de cinza e cega o faro por duas jornadas; acessível só a portadores do voto de bruma.
+**Limite:** Brisa forte de mar aberto rasga a cortina pela metade em menos de dez passos.
+**Descrição:** Espalha um paredão de fumaça de turfa que apaga ruído, cheiro e direção, separando o cais inteiro de quem tenta sair da água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2133,"id":"JT-2134","name":"Véu Dimensional de Fumaça","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2135 — Marca Divina do Dragão — Forma 6
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Aquece o sangue até estalar os lábios e seca um cantil inteiro de água na hora; exige selo de forno nos ossos da mão.
+**Limite:** Dispara apenas uma vez por marca gravada e apaga se lavada com lodo frio de rio.
+**Descrição:** Chapa um brasão torto na viga ou na porta do porão que cospe baforada quente quando alguém força o trinco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2134,"id":"JT-2135","name":"Marca Divina do Dragão — Forma 6","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2136 — Eco Divino do Horizonte — Forma 6
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Embaça a vista do dia seguinte e dá enjoo de convés mesmo em terra firme; herança dos primeiros astrônomos do arquipélago.
+**Limite:** Só funciona em linha reta sobre água limpa, sem ilha ou névoa espessa no caminho.
+**Descrição:** Encurta a distância entre dois pontos do mar aberto até um navio lá longe aparecer bem diante do gurupés em uma piscada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2135,"id":"JT-2136","name":"Eco Divino do Horizonte — Forma 6","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2137 — Decreto de Âmbar — Forma 7
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Endurece as juntas dos dedos por um dia inteiro; só desperta em quem carrega mancha resinosa de nascença.
+**Limite:** Não endurece água corrente de rio bravo nem derrete óleo fervendo já em chamas.
+**Descrição:** Transforma chuvisco, respingo ou neblina no ar em contas rijas como resina velha, prendendo botas, cordas e punhos no lugar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2136,"id":"JT-2137","name":"Decreto de Âmbar — Forma 7","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2138 — Lei de Âmbar — Forma 8
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Tira a sensibilidade do braço usado até o próximo nascer do sol; exige linhagem de boticários dos recifes.
+**Limite:** Congela a ferida sem curar o osso partido e racha fácil sob golpe direto de martelo ou machado.
+**Descrição:** Sela um corte fundo ou membro inteiro numa casca lisa cor de mel, segurando sangue e travando veneno por preciosos minutos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2137,"id":"JT-2138","name":"Lei de Âmbar — Forma 8","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2139 — Eco Divino do Lobo — Forma 7
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa um zumbido fino nos dois ouvidos por duas manhãs; pede treino com os velhos tocadores de búzio das ilhas.
+**Limite:** Em campo aberto sem paredão de pedra ou velas esticadas, o som foge para cima sem machucar ninguém.
+**Descrição:** Solta um estalo curto e agudo que quica nos penhascos e derruba o equilíbrio de quem tem ouvido sensível ou vive de ler passos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2138,"id":"JT-2139","name":"Eco Divino do Lobo — Forma 7","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2140 — Decreto do Corvo — Forma 8
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa os joelhos como chumbo e custa metade do fôlego do dia; só obedece à marca dos antigos falcoeiros da ilha.
+**Limite:** Bolas de canhão e troncos arremessados passam direto; só segura ferro miúdo, setas e lanças leves.
+**Descrição:** Corta o embalo de tudo que voa leve dentro de um pátio, fazendo virotes e adagas caírem chapados como ave molhada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2139,"id":"JT-2140","name":"Decreto do Corvo — Forma 8","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2141 — Marca Divina do Redemoinho — Forma 3
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Causa tontura brava e sangramento leve nas têmporas; restrito a marcas antigas dos carpinteiros de comporta.
+**Limite:** Perde força assim que o desenho riscado no chão é quebrado a picareta ou coberto de areia grossa.
+**Descrição:** Traça um caracol estreito na tábua ou na rocha; quem pisa na borda é puxado para o miolo junto com cordas, sabres e chapéus.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2140,"id":"JT-2141","name":"Marca Divina do Redemoinho — Forma 3","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2142 — Decreto do Sul — Forma 7
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Seca a língua, racha o rosto de sede e obriga a descansar duas marés inteiras; herança dos vigias do sul.
+**Limite:** Não entra em grutas fundas nem vence vento contrário trazido por tempestade natural.
+**Descrição:** Solta uma parede de bafo quente sobre o vilarejo costeiro que seca poças em segundos, enverga mastros e quebra o ritmo de qualquer tropa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2141,"id":"JT-2142","name":"Decreto do Sul — Forma 7","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2143 — Cicatriz de Geada — Forma 10
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa os lábios azuis e o pulso lento por um dia todo; exige sangue antigo dos canais de gelo do norte.
+**Limite:** Um sol forte de meio-dia derrete a trilha pela metade e devolve o mar ao normal sem estrago maior.
+**Descrição:** Risca uma faixa comprida de água ou madeira com crosta branca e fina que estoura em lascas secas no primeiro passo pesado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2142,"id":"JT-2143","name":"Cicatriz de Geada — Forma 10","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2144 — Eco Divino de Pólvora — Forma 6
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Traz dor de cabeça de arrancar dente e deixa o olfato perdido até o jantar; pede cicatriz de pólvora de linhagem.
+**Limite:** Só desperta manchas de queimado deixadas por disparo recente e perde força em convés lavado pela chuva.
+**Descrição:** Faz marcas antigas de canhão estourarem outra vez sem carga nenhuma, jogando lascas de tábua e fumaça seca para o lado oposto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2143,"id":"JT-2144","name":"Eco Divino de Pólvora — Forma 6","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2145 — Fenda de Fumaça — Forma 5
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Tosse preta por duas horas e cansaço de quem remou contra corrente; restrito ao selo dos carvoeiros de santuário.
+**Limite:** Sem fumaça, nevoeiro ou poeira no ar, a passagem não abre nem um palmo.
+**Descrição:** Rasga um túnel estreito no meio de fumaça fechada que deixa uma única pessoa vencer cem passos num fôlego curto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2144,"id":"JT-2145","name":"Fenda de Fumaça — Forma 5","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2146 — Pacto Cósmico do Vendaval — Forma 6
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Engole metade do ar do peito e deixa a voz em fio por uma noite; exige voto antigo feito em promontório aberto.
+**Limite:** Não vira embarcação presa em banco de areia nem empurra quilha tomada por corrente de fundo.
+**Descrição:** Entrega o próprio fôlego em troca de uma lufada seca que enche velas arriadas e arrasta um brigue para fora da boca do canhão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2145,"id":"JT-2146","name":"Pacto Cósmico do Vendaval — Forma 6","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2147 — Olho Celeste de Espinhos — Forma 6
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Resseca os olhos até doer piscar e borra a leitura de perto por horas; ligado a uma linhagem costeira raríssima.
+**Limite:** Em pântano lamacento ou água funda as agulhas não acham ponto seco para brotar.
+**Descrição:** Crava a vista numa faixa do campo e faz lascas finas de calcário saltarem de qualquer pedra ou tábua ressecada naquela linha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2146,"id":"JT-2147","name":"Olho Celeste de Espinhos — Forma 6","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2148 — Eco Divino de Pólvora — Forma 3
 `categoria: Shinjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Adormece os dedos da mão direita por várias horas; só acerta quem carrega selo curto herdado dos armeiros da ilha.
+**Limite:** Alcance de um palmo: não derruba entrada de fortaleza, serve para trancas, cofres e escotilhas travadas.
+**Descrição:** Transfere na ponta da palma o sacode seco de uma carga curta de pólvora, rebentando ferragens enferrujadas sem fazer clarão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2147,"id":"JT-2148","name":"Eco Divino de Pólvora — Forma 3","category":"Shinjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2149 — Lei de Jade — Forma 5
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Enrijece o pescoço e dá cãibra nas panturrilhas até o fim do turno; pede marca mineral de herança antiga.
+**Limite:** Pancada direta de marreta pesada ainda quebra a casca vítrea; lâmina fina é que não acha aderência.
+**Descrição:** Cobre lajes de coral ou pedra com um verniz verde liso como vidro polido, fazendo sabres comuns escorregarem sem deixar risco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2148,"id":"JT-2149","name":"Lei de Jade — Forma 5","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2150 — Espiral Eterna de Âmbar — Forma 2
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa a pele dos braços pegajosa e ardida por dois dias; depende de pacto raro com os resinadores do recife.
+**Limite:** Fogo intenso com álcool amolece a espiral e faz o tronco de seiva escorrer para o porão.
+**Descrição:** Ergue uma coluna giratória de resina dura que agarra espadas soltas no ar e fecha rombos de casco por pouco tempo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2149,"id":"JT-2150","name":"Espiral Eterna de Âmbar — Forma 2","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2151 — Fenda de Geada — Forma 4
 `categoria: Shinjutsu · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.
-**Descrição:** Técnica de Shinjutsu (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arranca calor do corpo inteiro e provoca tremor nas mãos por horas; só aparece em ramos raros das ilhas frias.
+**Limite:** A trilha não acompanha curva: sai sempre em reta e se desfaz diante de fornalha acesa a menos de três passos.
+**Descrição:** Estica um sulco largo de sal congelado entre dois lados da briga, apagando óleo queimando e freando qualquer corrida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2150,"id":"JT-2151","name":"Fenda de Geada — Forma 4","category":"Shinjutsu","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2152 — Decreto da Raposa — Forma 3
