@@ -2,99 +2,99 @@
 
 ## JT-0011 — Sharingan (1 Tomoe)
 `categoria: Dōjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Dreno moderado de chakra contínuo em batalha.
-**Limite:** Cansaço ocular rápido em iniciantes sem controle refinado.
-**Descrição:** Permite prever movimentos corporais simples e ler fluxos básicos de chakra.
+**Custo:** Consome chakra aos poucos o tempo inteiro enquanto os olhos ficam abertos.
+**Limite:** Arde e embaça depressa em quem ainda não treinou o foco.
+**Descrição:** A íris fica vermelha com uma marca preta que gira devagar, permitindo ler o ombro e o pé do adversário antes do soco sair e notar o caminho básico do chakra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":10,"id":"JT-0011","name":"Sharingan (1 Tomoe)","category":"Dōjutsu","rank":"C","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0012 — Sharingan (2 Tomoes)
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Gasto constante de chakra e foco visual.
-**Limite:** Não acompanha velocidades extremas sem condicionamento físico compatível.
-**Descrição:** Copia selos de mão, Taijutsu e Ninjutsu elementares observados em combate.
+**Custo:** Puxa chakra contínuo e cobra olho cravado sem piscar por muito tempo.
+**Limite:** Não acompanha golpe rápido demais se perna e braço do usuário não derem conta.
+**Descrição:** Duas marcas pretas giram no vermelho do olho, deixando copiar gestos de mão, movimentos de corpo e truques simples de elemento vistos de frente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":11,"id":"JT-0012","name":"Sharingan (2 Tomoes)","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0013 — Sharingan (3 Tomoes)
 `categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Pressão ocular elevada em lutas prolongadas.
-**Limite:** Não copia Kekkei Genkai nem técnicas exclusivas de linhagem.
-**Descrição:** Leitura preditiva completa, hipnose ocular e cópia precisa de técnicas não-hereditárias.
+**Custo:** Causa pressão funda atrás da testa em brigas compridas.
+**Limite:** Não copia técnica presa a sangue alheio nem herança rara de outra família.
+**Descrição:** Com três marcas fechando o círculo na íris vermelha, antecipa a troca de golpes quase inteira, prende o olhar do rival em ilusão curta e repete técnicas comuns de primeira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":12,"id":"JT-0013","name":"Sharingan (3 Tomoes)","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0014 — Mangekyō Sharingan
 `categoria: Dōjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Causa sangramento ocular e cegueira progressiva com o uso.
-**Limite:** Sem transplante Eterno, a visão se degrada irreversivelmente.
-**Descrição:** Despertar supremo do Sharingan que concede técnicas únicas em cada olho e o Susanoo.
+**Custo:** Faz o olho sangrar na hora e rouba pedaços da vista a cada uso.
+**Limite:** Sem troca rara por olhos de sangue próximo, a cegueira chega sem volta.
+**Descrição:** As três marcas se fundem num desenho cortado dentro da íris vermelha, destravando um truque próprio em cada olho e a armadura espectral de chakra que cerca o corpo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":13,"id":"JT-0014","name":"Mangekyō Sharingan","category":"Dōjutsu","rank":"S","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0015 — Mangekyō Sharingan Eterno
 `categoria: Dōjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Chakra elevado para técnicas de grande escala.
-**Limite:** Exige fusão ocular rara entre parentes próximos compatíveis.
-**Descrição:** Elimina a cegueira progressiva do Mangekyō e estabiliza o Susanoo Perfeito.
+**Custo:** Gasta reserva grande de chakra pra manter técnicas de alcance largo.
+**Limite:** Só nasce com fusão rara de olhos entre parentes de mesmo sangue compatível.
+**Descrição:** Trava a cegueira do giro anterior e deixa erguer por inteiro a armadura gigante de chakra com firmeza, sem sangrar a cada piscada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":14,"id":"JT-0015","name":"Mangekyō Sharingan Eterno","category":"Dōjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0016 — Rinnegan
 `categoria: Dōjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Consumo extremo de chakra; não-nativos mal suportam ambos os olhos.
-**Limite:** Algumas habilidades como Shinra Tensei têm tempo de recarga vulnerável.
-**Descrição:** Acesso aos Seis Caminhos, domínio das cinco naturezas básicas e manipulação gravitacional.
+**Custo:** Suga chakra em volume brutal; quem não nasceu com o olho mal aguenta manter os dois abertos.
+**Limite:** Truques de empurrão forte pedem pausa curta em que o corpo fica descoberto.
+**Descrição:** Desenha anéis concêntricos cinza-roxeados na íris, abrindo seis frentes de técnica, acesso às cinco naturezas básicas e puxão ou empurrão pelo ar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":15,"id":"JT-0016","name":"Rinnegan","category":"Dōjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0017 — Rinne Sharingan
 `categoria: Dōjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Reserva colossal de chakra equivalente a uma besta divina.
-**Limite:** Só se manifesta em condições ancestrais extremas.
-**Descrição:** Olho ancestral que permite projetar o Tsukuyomi Infinito e atravessar dimensões.
+**Custo:** Consome fôlego e chakra do tamanho de uma fera inteira de mar aberto.
+**Limite:** Raro ao extremo; só desperta em linhagens muito antigas sob choque pesado.
+**Descrição:** Mistura anéis roxos com marcas vermelhas na mesma pupila, capaz de lançar ilusão larga sobre multidões e abrir fendas entre lugares distantes.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":16,"id":"JT-0017","name":"Rinne Sharingan","category":"Dōjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0018 — Byakugan
 `categoria: Dōjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Tensão ocular gradual em ativações extensas.
-**Limite:** Possui ponto cego atrás da primeira vértebra torácica.
-**Descrição:** Visão de quase 360°, raio-X de chakra e leitura exata dos tenketsu.
+**Custo:** Repuxa veias da têmpora e cansa a vista depois de muito tempo ligado.
+**Limite:** Guarda um ponto cego estreito logo atrás da primeira vértebra do pescoço.
+**Descrição:** Deixa os olhos brancos feito cal lavada, enxergando quase a volta toda, através de madeira ou fumaça, e marcando os pontos por onde o chakra corre na pele.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":17,"id":"JT-0018","name":"Byakugan","category":"Dōjutsu","rank":"B","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0019 — Tenseigan
 `categoria: Dōjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige fusão rara de linhagem Hyūga e Ōtsutsuki.
-**Limite:** Instável em transplantes recentes; sujeito a surtos de drenagem.
-**Descrição:** Concede manto de chakra verde-ciano, controle gravitacional e corte lunar.
+**Custo:** Pede mistura raríssima de duas linhagens antigas ligadas à lua e ao olho claro.
+**Limite:** Em transplante recente falha do nada e suga chakra em surtos difíceis de conter.
+**Descrição:** Acende a pupila em verde-água luminoso, vestindo o corpo com manto brilhante que empurra ou puxa peso e dispara talho fino de luz.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":18,"id":"JT-0019","name":"Tenseigan","category":"Dōjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0020 — Jōgan (Olho Puro)
 `categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Ativação ainda instável e de altíssimo custo perceptual.
-**Limite:** Não pode ser ativado livremente sem gatilho dimensional ou treinamento avançado.
-**Descrição:** Enxerga distorções dimensionais, fluxos corrompidos de chakra e o ponto mais fraco do sistema de chakra.
+**Custo:** Ativação falha aos tropeços e deixa a cabeça zonza logo depois.
+**Limite:** Não abre por vontade própria sem gatilho de rasgo espacial ou treino duro.
+**Descrição:** A íris fica escura com luz pálida no centro, entregando visão de rasgos invisíveis no ar, corrente suja de chakra e a junta mais fraca no corpo do rival.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":19,"id":"JT-0020","name":"Jōgan (Olho Puro)","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0021 — Ketsuryūgan
 `categoria: Dōjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Dreno mental ao controlar grandes volumes de ferro sanguíneo.
-**Limite:** Genjutsu pode ser quebrado por usuários de Sharingan experientes.
-**Descrição:** Manipula sangue rico em ferro e projeta genjutsus de altíssima potência.
+**Custo:** Esgota o raciocínio rápido ao segurar grande volume de ferro dissolvido no sangue.
+**Limite:** A ilusão pode ser rasgada por olhos de leitura aguçada já treinados.
+**Descrição:** Tinge o globo ocular de vermelho-ferro denso, permitindo mexer sangue carregado de metal como chicote ou agulha e travar a mente de quem encara.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":20,"id":"JT-0021","name":"Ketsuryūgan","category":"Dōjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0022 — Kokugan
 `categoria: Dōjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Combate prolongado exige precisão absoluta no tempo de invocação.
-**Descrição:** Dōjutsu de Isshiki/Kawaki que hospeda Sukunahikona e Daikokuten.
+**Limite:** Em luta longa cobra acerto exato no compasso de abrir e puxar o que foi guardado.
+**Descrição:** Acende riscos dourados em fundo preto na pupila, encolhendo coisas sem vida e travando qualquer peça num cofre fora do tempo pra soltar de surpresa em cima do alvo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":21,"id":"JT-0022","name":"Kokugan","category":"Dōjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"Desgaste ocular severo em uso contínuo.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0023 — Dōjutsu de Ranmaru
 `categoria: Dōjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Consome energia vital e força corporal do usuário.
-**Limite:** Pouco eficaz contra ataques em área que dispensam leitura visual.
-**Descrição:** Penetra barreiras físicas, cria fantasmas de chakra e anula o Byakugan.
+**Custo:** Racha o vigor do corpo inteiro e tira fôlego até de caminhada curta.
+**Limite:** Serve pouco contra chuva de golpes largos que não dependem de olho.
+**Descrição:** Atravessa paredes e fumaça grossa, planta figuras falsas de chakra para enganar patrulha e embaralha até a vista de cal aberta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":22,"id":"JT-0023","name":"Dōjutsu de Ranmaru","category":"Dōjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0024 — Amaterasu
 `categoria: Dōjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Sangramento ocular imediato e desgaste severo.
-**Limite:** Pode ser repelido por Shinra Tensei, absorvido ou selado com Fūinjutsu.
-**Descrição:** Chamas negras inextinguíveis acesas exatamente no ponto focal do olhar.
+**Custo:** Faz o olho sangrar na primeira vez e deixa dor latejando na órbita.
+**Limite:** Pode ser jogado longe por empurrão de ar pesado, engolido por absorção ou preso em selo.
+**Descrição:** Acende uma brasa preta espessa feito piche onde o olhar trava, que não morre com água comum nem chuva grossa até consumir tudo em volta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":23,"id":"JT-0024","name":"Amaterasu","category":"Dōjutsu","rank":"S","nature":"Chama (Enton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0025 — Tsukuyomi

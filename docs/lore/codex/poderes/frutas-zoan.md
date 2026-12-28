@@ -50,89 +50,89 @@
 
 ## fruta-uma-uma-no-mi-cavalo — Uma Uma no Mi (Cavalo)
 `tipo: Zoan · tier: A · preço: 1000000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Força de montaria e resistência física. (Cânone: Pierre). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Engrossa pernas e peito em forma equina firme para puxar carroça pesada, atravessar ladeira íngreme e correr horas sem perder o trote. Muito rara no East Blue, cara demais no Mercado Negro e fraca na água do mar ou pedra-do-mar.
+**História:** Caiu dentro de um cocho de palha num estábulo que atendia cargueiros vindos do alto das nuvens. O tropeiro tentou dar a peça de comida pra mula doente, mas desistiu quando viu o cheiro azedo subir.
+**Descrição (2):** Oval e comprida como batata-doce clara, mostra película castanho-baia marcada por crinas ralas perto do cabo e duas espirais nas ancas. Cheira a feno seco e suor de arreio velho.
+**traits:** Boa pra viagem de longa distância em ilha acidentada, porém rende pouco em convés escorregadio onde casco escorrega fácil. Quem mistura com carga de forragem passa por alfândega sem chamar olho.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":348,"name":"Uma Uma no Mi (Cavalo)","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Pierre","price":1000000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-ushi-ushi-no-mi-modelo-girafa — Ushi Ushi no Mi, Modelo: Girafa
 `tipo: Zoan · tier: A · preço: 1010000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Alcance longo e chutes cortantes velozes. (Cânone: Kaku). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Estica pescoço e pernas num corpo anguloso de alcance comprido, bom para descer chute cortante do alto de um mastro ou por cima da amurada. Rara no East Blue, cara no Mercado Negro e desarmada por água do mar ou Kairoseki.
+**História:** Trazida por um carpinteiro naval metido a espião que abandonou o baú num estaleiro depois de uma confusão no dique seco. Trocou de dono por duas serras afiadas e uma passagem clandestina.
+**Descrição (2):** Amarela-mostarda com manchas quadradas marrom-escuras parecidas com tacos de madeira e espirais nos cantos. Tem formato de pera comprida, pesa pouco e deixa gosto amargo de cascalho seco.
+**traits:** Aguenta maresia sem murchar, mas o formato espigado fica difícil de esconder em mochila comum. Dentro de cabine baixa o usuário mais atrapalha os próprios ombros do que bate.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":349,"name":"Ushi Ushi no Mi, Modelo: Girafa","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Kaku","price":1010000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-lobo — Inu Inu no Mi, Modelo: Lobo
 `tipo: Zoan · tier: A · preço: 1015000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Carnívora ágil com força de mordida elevada. (Cânone: Jabra). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Dá garras duras, focinho largo e mordida capaz de quebrar escudo de tábua, com agilidade seca para encurtar distância no convés. Raríssima no East Blue, custa pesado no Mercado Negro e falha inteira em água do mar ou pedra-do-mar.
+**História:** Achada num fardo de peles de inverno apreendido por fiscais de porto e revendido em lote fechado. O leiloeiro jurava ser apenas uma batata rara do norte até um cão de guarda recusar chegar perto da caixa.
+**Descrição (2):** Cinza-escura com película recoberta por penugem curta e dura, sulcada por espirais que correm do cabo à ponta em desenho pontudo. Cheira a chuva fria sobre pelo molhado e ferro velho.
+**traits:** Não estraga nem em porão úmido e aguenta solavanco de barcaça sem rachar. Quem abusa da mordida no porto cria fama de bicho bravo e chama olho de caçador pago.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":350,"name":"Inu Inu no Mi, Modelo: Lobo","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Jabra","price":1015000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-zou-zou-no-mi-elefante — Zou Zou no Mi (Elefante)
 `tipo: Zoan · tier: A · preço: 1020000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Peso imenso e tromba de impacto pesado. (Cânone: Funkfreed). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Concede couro grosso, peso de lastro e tromba pesada capaz de derrubar parede fina ou varrer dois oponentes de uma vez. Muito rara no East Blue, quase impagável no Mercado Negro e afunda na hora em água do mar ou Kairoseki.
+**História:** Veio de um carregamento militar mal despachado que passou anos mofando num depósito de armas velhas. Dizem que um ferreiro tentou fundir a fruta com uma espada e acabou fugindo com o próprio barco.
+**Descrição (2):** Cinza-chumbo e redonda como bala de morteiro, traz dois sulcos compridos e curvados no meio das espirais que lembram tromba enrolada. Pesa mais na palma do que aparenta e faz som surdo ao bater na mesa.
+**traits:** Aguenta pancada direta dentro de arca de madeira sem perder o desenho. Em lancha pequena exige cautela extrema para o próprio peso da forma cheia não abrir água pelo bordo.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":351,"name":"Zou Zou no Mi (Elefante)","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Funkfreed","price":1020000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-anaconda — Hebi Hebi no Mi, Modelo: Anaconda
 `tipo: Zoan · tier: A · preço: 1025000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Constrição poderosa e flexibilidade extrema. (Cânone: Boa Sandersonia). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Estica tronco e braços num corpo sinuoso de aperto esmagador, capaz de dobrar ferro mole e escapar de agarrão apertado. Raríssima no East Blue, caríssima no Mercado Negro e desmonta inteira sob água do mar ou pedra-do-mar.
+**História:** Encontrada no fundo de uma cesta de cordas grossas trazida de uma ilha fechada onde homem não costumava atracar. Um marinheiro escondeu a peça debaixo da camisa achando ser fruta de sumo doce.
+**Descrição (2):** Verde-oliva comprida e grossa como antebraço de criança, coberta de manchas arredondadas pretas que giram em espiral. Ao encostar na pele, fica lisa e morna feito corda engraxada ao sol.
+**traits:** Ótima para disfarçar dentro de rolo de cabo ou saco de viagem comprido. O aperto em luta funciona muito melhor em beco e porão do que em praça aberta com gente cercando.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":352,"name":"Hebi Hebi no Mi, Modelo: Anaconda","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Boa Sandersonia","price":1025000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-hebi-hebi-no-mi-modelo-cobra-real — Hebi Hebi no Mi, Modelo: Cobra-Real
 `tipo: Zoan · tier: A · preço: 1030000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Toxinas e defesa de escamas. (Cânone: Boa Marigold). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Cobre o corpo com escamas rijas que seguram corte raso e libera peçonha forte capaz de arder pele e travar respiração. Difícil demais de ver no East Blue, custa fortuna no Mercado Negro e apaga na água do mar ou Kairoseki.
+**História:** Saiu de um caixote de potes de vidro rachados que boiou até uma praia de areia preta depois de temporal. O boticário que recolheu usou a seiva pra testar remédio, queimou a luva e vendeu a fruta às pressas.
+**Descrição (2):** Preta-amarelada com capuz aberto junto do cabo formando duas abas lisas cheias de redemoinhos vermelhos. Tem cheiro azedo de amêndoa queimada e deixa o fundo do prato oleoso se ficar parada.
+**traits:** Exige pano duplo pra evitar contato direto da peçonha com alimento do bando. Quem trata ferido por veneno assim no cais reconhece o estrago antes mesmo da vítima abrir a boca.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":353,"name":"Hebi Hebi no Mi, Modelo: Cobra-Real","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Boa Marigold","price":1030000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-sara-sara-no-mi-modelo-axolote — Sara Sara no Mi, Modelo: Axolote
 `tipo: Zoan · tier: A · preço: 1035000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Regeneração anfíbia rara. (Cânone: Smiley). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Dá corpo úmido e pele elástica que fecha talho fundo e repõe pedaço ferido num tempo curto fora d'água. Rara no East Blue, muito cara no Mercado Negro e perde toda a força perto de água do mar ou pedra-do-mar.
+**História:** Apareceu no meio de um carregamento de maçãs de cais congelado, depois que um barril de gás tóxico estourou na ponte de carga. Um faxineiro apanhou a fruta do chão escorregadio sem saber por que tinha mudado de cor.
+**Descrição (2):** Rosa-clara e macia feito pêssego sem pelo, com seis pontas finas em volta do cabo lembrando brânquias abertas e espirais brancas. Mantém sempre uma película úmida com cheiro de lodo fresco.
+**traits:** Seca depressa em praia quente se ficar exposta ao sol aberto, pedindo pote fechado com pano úmido. A recuperação rápida assusta qualquer briga de taverna e chama atenção de médico mercenário.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":354,"name":"Sara Sara no Mi, Modelo: Axolote","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Smiley","price":1035000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-mushi-mushi-no-mi-modelo-besouro-rinoceronte — Mushi Mushi no Mi, Modelo: Besouro-Rinoceronte
 `tipo: Zoan · tier: A · preço: 1040000000 · coleção: FRUITS_CATALOG`
 **Nome:** Mushi Mushi no Mi, Modelo: Besouro-Rinoceronte
-**Descrição:** Carapaça blindada e voo curto. (Cânone: Kabu). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Fecha o tronco numa couraça dura contra estocada e tiro leve, com um chifre grosso na testa e voo curto de carga pesada. Muito rara no East Blue, puxa preço alto no Mercado Negro e cede em água do mar ou Kairoseki.
+**História:** Recolhida numa feira de curiosidades em ilha de mata fechada, guardada dentro de uma caixa de charuto vazia. Dois guardas tentaram confiscar como peça contrabandeada e acabaram perdendo a aposta na saída.
+**Descrição (2):** Preta-azulada de brilho duro, exibe um chifre reto saindo do topo com duas espirais na base e cheiro leve de serragem seca. Se cair em chão de pedra, quica sem fazer risco nem amassar.
+**traits:** Resiste a maresia, sol e porrada dentro do baú melhor que ferramenta de ferro. Em voo baixo o zumbido grosso entrega a chegada muito antes do usuário cruzar a janela.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":355,"name":"§Nome","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Kabu","price":1040000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-mushi-mushi-no-mi-modelo-vespa — Mushi Mushi no Mi, Modelo: Vespa
 `tipo: Zoan · tier: A · preço: 1045000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Ataques rápidos e ferrão paralisante. (Cânone: Bian). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Entrega asas curtas e velozes, troca rápida de rumo no ar e ferrão capaz de adormecer braço e perna do alvo por alguns instantes. Raríssima no East Blue, salgada no Mercado Negro e cai inteira com água do mar ou pedra-do-mar.
+**História:** Estava colada dentro de um favo vazio de mel silvestre vendido por um apiário costeiro. O comprador levou pra casa achando que era rainha seca e só notou o engano quando a fruta zumbiu na tigela.
+**Descrição (2):** Pequena em faixas amarelas e pretas lustrosas, afinada na ponta em bico curto e com espirais simétricas na barriga. Cheira a cera derretida e pimenta verde, e esquenta levemente perto de flor aberta.
+**traits:** Fácil de levar escondida até em bolsa de tabaco, mas exige rolha de cortiça na ponta para não furar pano fino. Picada em porto movimentado costuma render briga com a patrulha local.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":356,"name":"Mushi Mushi no Mi, Modelo: Vespa","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Bian","price":1045000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-kame-kame-no-mi-tartaruga — Kame Kame no Mi (Tartaruga)
 `tipo: Zoan · tier: A · preço: 1050000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Casco duro como diamante. (Cânone: Pekoms). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Erige um escudo natural de costas tão duro que aguenta corte pesado, bordoada de ferro e tiro de perto sem rachar fácil. Rara no East Blue, custa um absurdo no Mercado Negro e afunda feito chumbo em água do mar ou Kairoseki.
+**História:** Trazida num lote de especiarias apreendido em alto-mar de um barco que levava carga sem manifesto. O imediato usou o fruto pra calçar uma roda de canhão antes de alguém perceber o formato estranho.
+**Descrição (2):** Achatada e brilhante em verde-jade escuro, traz hexágonos bem marcados que parecem azulejo antigo com redemoinhos claros no meio. Fria ao toque, quase não sofre arranhão nem passando faca de cozinha.
+**traits:** Dura travessias inteiras sem mofar nem perder peso. Embora o casco segure pancada de sobra, vira estorvo se alguém conseguir virar o lutador de barriga pra cima no convés molhado.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":357,"name":"Kame Kame no Mi (Tartaruga)","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Pekoms","price":1050000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
 
 ## fruta-tama-tama-no-mi-ovo-tamago — Tama Tama no Mi (Ovo - Tamago)
 `tipo: Zoan · tier: A · preço: 1055000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Evolui de Ovo → Pinto → Galo ao ser derrotado. (Cânone: Baron Tamago). Extremamente rara no East Blue e quase incomprável no Mercado Negro.
-**História:** Forjado ou preparado em uma oficina portuária de origem incerta; carrega marcas de uso real em travessias.
-**Descrição (2):** Item de aspecto sóbrio e prático, pensado para sobreviver à umidade e ao uso prolongado no convés.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Cada vez que o usuário é derrubado e aberto no impacto, o corpo quebra e renasce mais forte — indo de ovo rijo a pinto veloz e depois a galo briguento. Raríssima no East Blue, quase impossível no Mercado Negro e para tudo na água do mar ou pedra-do-mar.
+**História:** Saiu de um carregamento de ovos salgados vindo de um arquipélago doce onde nada entrava sem imposto pesado. O cozinheiro bateu a peça na beira da panela, amassou a colher e despachou o fruto no primeiro pregão.
+**Descrição (2):** Ovoidal e branco-creme com trincas douradas finas desenhando espirais por toda a volta. Faz barulho de líquido denso se chacoalhar perto da orelha e cheira a clara cozida com sal grosso.
+**traits:** Precisa de pano acolchoado dentro de lata de mantimento pra não rolar pelo porão. Mesmo renascendo após cada queda, o susto da quebra esgota o juízo e dá janela curta pro rival terminar o serviço.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":358,"name":"Tama Tama no Mi (Ovo - Tamago)","type":"Zoan","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Baron Tamago","price":1055000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan)."}],"entityKind":"item"} -->
