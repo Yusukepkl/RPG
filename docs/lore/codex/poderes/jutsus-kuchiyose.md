@@ -38,7 +38,7 @@
 `categoria: Kuchiyose · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Qualquer invocador sem corpo e mente preparados é sugado seco pelo ídolo até virar sombra parada na amurada.
 **Descrição:** Invoca uma carranca oca de pedra salgada com olhos pregados a cravos de ferro, capaz de engolir e prender espíritos enormes ou forças seladas em seu bojo. Combina energia espiritual e vital em escala rara, mas transforma o porto inteiro em silêncio de túmulo enquanto fica de pé.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":111,"id":"JT-0112","name":"Kuchiyose: Gedō Mazō","category":"Kuchiyose","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Exige Rinnegan e força vital imensa.","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":111,"id":"JT-0112","name":"Kuchiyose: Gedō Mazō","category":"Kuchiyose","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Exige Pupila dos Seis Anéis e força vital imensa.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2982 — Invocação do Juramento (Chama)
 `categoria: Kuchiyose · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`

@@ -1697,7 +1697,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-kennen-turbilhao-cortante` — **Turbilhão Cortante (Kennen R)** (Kennen R) · fonte: `lol-ddragon/16.24.1/Kennen#R`
 - `RUN-HAB-khazix-ameaca-invisivel` — **Ameaça Invisível (Kha'Zix P)** (Kha'Zix P) · fonte: `lol-ddragon/16.24.1/Khazix#P`
 - `RUN-HAB-khazix-sabor-de-medo` — **Sabor de Medo (Kha'Zix Q)** (Kha'Zix Q) · fonte: `lol-ddragon/16.24.1/Khazix#Q`
-- `RUN-HAB-khazix-espinho-do-vazio` — **Espinho do Vazio (Kha'Zix W)** (Kha'Zix W) · fonte: `lol-ddragon/16.24.1/Khazix#W`
+- `RUN-HAB-khazix-espinho-do-vazio` — **Farpa de Olhar Torto (Kha'Zix W)** (Kha'Zix W) · fonte: `lol-ddragon/16.24.1/Khazix#W`
 - `RUN-HAB-khazix-pulo` — **Pulo (Kha'Zix E)** (Kha'Zix E) · fonte: `lol-ddragon/16.24.1/Khazix#E`
 - `RUN-HAB-khazix-massacre-do-vazio` — **Massacre do Vazio (Kha'Zix R)** (Kha'Zix R) · fonte: `lol-ddragon/16.24.1/Khazix#R`
 - `RUN-HAB-kindred-marca-familiar` — **Marca Familiar (Kindred P)** (Kindred P) · fonte: `lol-ddragon/16.24.1/Kindred#P`
