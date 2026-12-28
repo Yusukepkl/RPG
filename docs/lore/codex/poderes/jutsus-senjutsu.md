@@ -1176,188 +1176,188 @@
 ## JT-2350 — Dança dos Ventos do Relâmpago (Cristal) — Forma 10
 `categoria: Senjutsu · rank: SS · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Dança dos Ventos do Relâmpago (Cristal) — Forma 10
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Cristal (Shōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra os pulmões até cuspir sal grosso; deixa as costelas duras e a garganta rasgada por semanas, e um descuido pode afundar o cais junto.
+**Limite:** Pede o corpo quieto sob vento firme antes de puxar a força do mar e da rocha; se perder o compasso, a pele cristaliza e trinca.
+**Descrição:** Em vez de brisa, a técnica ergue agulhas de cristal do próprio sal do ar e varre a enseada em zigue-zague. No convés, mastros viram vidro e caem estilhaçando em volta. O cheiro de ozônio e pedra quebrada fica horas depois.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2349,"id":"JT-2350","name":"§Nome","category":"Senjutsu","rank":"SS","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2351 — Rugido Antigo do Céu Aberto — Forma 10
 `categoria: Senjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Rouba a voz por uma tarde inteira e deixa um zumbido fundo no ouvido até a próxima maré cheia.
+**Limite:** Só funciona de peito vazio e pés firmes no chão ou no tabuado; se engolir ar fora de hora, o tórax trava.
+**Descrição:** Puxa o peso da atmosfera sem elemento nenhum e cospe um berro seco que derruba cordame e empurra bote pequeno pra trás. Não corta, mas faz quem tá na proa perder o equilíbrio e engolir poeira. Velhas de porto juram que espanta até gaivota teimosa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2350,"id":"JT-2351","name":"Rugido Antigo do Céu Aberto — Forma 10","category":"Senjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2352 — Palma da Mata do Oeste (Tempestade) — Forma 10
 `categoria: Senjutsu · rank: E · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Palma da Mata do Oeste (Tempestade) — Forma 10
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Tempestade (Ranton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede meia dúzia de segundos de palma aberta pro vento úmido; em dia seco demais, só solta um estalinho de nada.
+**Descrição:** Truque miúdo das Ilhas Shinobi pra dia de neblina: junta água do ar e uma faísca curta num tapa que arrepia o braço e acende cachimbo molhado. Não derruba marinheiro sóbrio, mas dá um susto honesto em ladrão de rede.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2351,"id":"JT-2352","name":"§Nome","category":"Senjutsu","rank":"E","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2353 — Arte Sábia do Falcão — Forma 4
 `categoria: Senjutsu · rank: S · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Divino (Shinjutsu)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansa o corpo como três noites no leme em temporal; o usuário sangra pelo nariz e leva dias com a mão tremendo.
+**Limite:** Precisa de sangue frio e equilíbrio fino entre a respiração e a força do entorno; um segundo de raiva joga o retorno todo nos próprios ossos.
+**Descrição:** O olhar fica parado como o de ave no topo do mastro e o tempo do corpo parece esticar. Cada golpe que vem pela frente chega atrasado na visão de quem domina a prática, com um zumbido de vento fino atravessando a nuca. Gente antiga chama isso de favor caro dos céus.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2352,"id":"JT-2353","name":"Arte Sábia do Falcão — Forma 4","category":"Senjutsu","rank":"S","nature":"Divino (Shinjutsu)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2354 — Presa do Sábio do Corvo (Tempestade) — Forma 7
 `categoria: Senjutsu · rank: C · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Presa do Sábio do Corvo (Tempestade) — Forma 7
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Tempestade (Ranton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta fôlego igual a subir na gávea correndo; dá pra repetir pouco antes de a perna pesar.
+**Limite:** Exige umidade no ar ou suor fresco na pele; dentro de porão abafado perde alcance e vira só chicote fraco.
+**Descrição:** Concentra água de chuva e chispa elétrica na ponta de dois dedos e dispara um risco comprido que perfura vela molhada e queima couro. De longe parece agulha brilhando no meio do temporal. O estrondo seco entrega a posição de quem atirou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2353,"id":"JT-2354","name":"§Nome","category":"Senjutsu","rank":"C","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2355 — Eco da Rocha das Profundezas (Tempestade) — Forma 3
 `categoria: Senjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Eco da Rocha das Profundezas (Tempestade) — Forma 3
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa o fôlego fundo e obriga a sentar num barril pra recuperar a firmeza dos joelhos depois do baque.
+**Limite:** Quer contato direto com laje, rocha ou quilha molhada; no meio do lodo solto a vibração morre pela metade.
+**Descrição:** Bate o calcanhar na pedra e deixa a pancada viajar junto com o barulho de trovão abafado, sacudindo quem anda por perto feito convés em ressaca. Não quebra muralha grossa, mas arranca ferro solto e derruba guarda desatento. Cheira a ferro molhado depois do estouro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2354,"id":"JT-2355","name":"§Nome","category":"Senjutsu","rank":"B","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2356 — Presa do Sábio do Leão — Forma 6
 `categoria: Senjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pede concentração até a vista escurecer; costuma deixar febre baixa e braços dormentes até o amanhecer.
+**Limite:** Sem sossego interno a mente se enrosca na própria ilusão e o praticante erra o passo no meio da briga.
+**Descrição:** O som do porto some por três batidas de coração e o alvo sente uma mordida gelada no cangote, sem dente nem marca no couro. É golpe de pura sombra mental guiada pela força da natureza, bom pra desmontar capitão convencido antes do primeiro tiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2355,"id":"JT-2356","name":"Presa do Sábio do Leão — Forma 6","category":"Senjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2357 — Pulso Selvagem de Geada (Doton) — Forma 5
 `categoria: Senjutsu · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Pulso Selvagem de Geada (Doton) — Forma 5
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Doton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa nas juntas do ombro e deixa a mão roxa se não soltar o excesso na hora certa; pede descanso curto entre uma pancada e outra.
+**Limite:** Só rende bem perto de terra batida, pedra ou cascalho frio; em areia fofa ou convés fino desperdiça metade do tranco.
+**Descrição:** Endurece o antebraço com terra fria comprimida até parecer pedra tirada de poço fundo e entrega um soco curto que afunda porta de carvalho. Faz um barulho seco de marreta em estaleiro. Quem apanha no escudo sente o braço formigar por meia hora.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2356,"id":"JT-2357","name":"§Nome","category":"Senjutsu","rank":"B","nature":"Doton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2358 — Presa do Sábio de Bronze (Katon) — Forma 7
 `categoria: Senjutsu · rank: SS · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Presa do Sábio de Bronze (Katon) — Forma 7
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Katon) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cozinha a própria garganta e resseca a pele ao ponto de rachar o lábio; um exagero leva o praticante pro chão em cinza e febre.
+**Limite:** Exige fôlego natural em equilíbrio perfeito e espaço aberto longe de vela ou pólvora amiga; o vento contra devolve o bafo quente na cara.
+**Descrição:** Em vez de labareda solta, o usuário fecha a mão em cone e cospe um jato de fogo branco que derrete ferro de âncora e ferve a água da doca. A madeira próxima acende só com o calor que passa do lado. Quando acaba, sobra um círculo preto que ninguém pisa descalço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2357,"id":"JT-2358","name":"§Nome","category":"Senjutsu","rank":"SS","nature":"Katon","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2359 — Dança dos Ventos do Falcão (Magnetismo) — Forma 4
 `categoria: Senjutsu · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Dança dos Ventos do Falcão (Magnetismo) — Forma 4
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Magnetismo (Jiton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arranca sangue da orelha e embaralha o equilíbrio por dias; não é coisa pra tentar com mar grosso debaixo do pé.
+**Limite:** Exige calma de pescador esperando fisgada; qualquer metal preso na roupa do próprio usuário vira projétil contra o peito.
+**Descrição:** O vento gira em torno do praticante carregando pó de ferro e limalha de estaleiro, puxando agulhas de bússola e tirando adaga de dentro da bainha. Quem se mete no círculo vê prego de convés voar na altura do olho. É pesadelo pra espadachim vaidoso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2358,"id":"JT-2359","name":"§Nome","category":"Senjutsu","rank":"S","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2360 — Presa do Sábio da Lua Negra — Forma 9
 `categoria: Senjutsu · rank: B · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Divino (Shinjutsu)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o corpo gelado e o apetite morto pelo resto da noite, com a vista ardendo como se olhasse sol de meio-dia.
+**Limite:** Depende de céu limpo ou meia-luz firme; sob tocha forte demais o selo racha antes de firmar.
+**Descrição:** Traça um crescente rápido no ar com a força natural da noite e trava o movimento de quem pisa no círculo por alguns segundos preciosos. Não mata ninguém sozinho, mas dá tempo pro bando arrancar o leme e sumir na curva do canal. O silêncio depois parece vidro rachando.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2359,"id":"JT-2360","name":"Presa do Sábio da Lua Negra — Forma 9","category":"Senjutsu","rank":"B","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2361 — Eco da Rocha do Abismo (Tufão) — Forma 5
 `categoria: Senjutsu · rank: S · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Eco da Rocha do Abismo (Tufão) — Forma 5
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Tufão (Taifū)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Estoura os vasos da testa e leva a cair de joelho na areia; pode derrubar mastro de chalupa aliada junto se não mirar bem.
+**Limite:** Precisa de corredor largo de vento; beco apertado estraçalha a rajada antes de ela ganhar corpo e empurra tudo pro próprio lado.
+**Descrição:** Bate as duas mãos no chão como se espremesse o vento do arrecife e solta um funil que chupa barril, vela rasgada e maré suja numa espiral furiosa. A areia levanta até tampar o sol. Quando a poeira baixa, sobram tábuas fincadas na rocha e ninguém mais no píer.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2360,"id":"JT-2361","name":"§Nome","category":"Senjutsu","rank":"S","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2362 — Rugido Antigo do Trovão (Lava) — Forma 7
 `categoria: Senjutsu · rank: C · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Rugido Antigo do Trovão (Lava) — Forma 7
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Lava (Yōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esquenta a língua e queima a palma se segurar demais; dá pra soltar duas ou três cuspidas antes de precisar de água fresca.
+**Limite:** Pede concentração firme pra misturar terra e fogo no ritmo do ar; se apressar, vira só fumaça suja com estalo de brasa.
+**Descrição:** Cospe uma pelota grossa de pedra derretida que chiando abre buraco em remendo de casco ou derrete corda molhada no ar. Não alcança longe, mas ninguém cruza a prancha enquanto ela tá vermelha. Cheira a forja velha e enxofre de ilha vulcânica.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2361,"id":"JT-2362","name":"§Nome","category":"Senjutsu","rank":"C","nature":"Lava (Yōton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2363 — Dança dos Ventos de Jade — Forma 10
 `categoria: Senjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige pisar macio e segurar o riso ou o susto; um galho quebrando ou grito de vigia desfaz o engodo na hora.
+**Descrição:** Ajusta a respiração ao barulho das ondas e faz o próprio passo sumir na brisa, dando a impressão de que a bruma é mais grossa ali. Bom pra espiar conversa de guarda no cais sem chamar atenção de lanterna. Não engana nariz de cão nem ouvido treinado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2362,"id":"JT-2363","name":"Dança dos Ventos de Jade — Forma 10","category":"Senjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2364 — Vórtice da Terra de Lava — Forma 3
 `categoria: Senjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Yin-Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Mói a reserva inteira do corpo e deixa o usuário branco como vela usada por semanas; uma falha abre o chão errado e engole quem chamou.
+**Limite:** Exige equilíbrio milimétrico entre calma e força física do terreno; a menor hesitação racha o tronco e vira pedra fria nos músculos.
+**Descrição:** Junta fôlego frio e calor de rocha até torcer uma praia inteira em espiral, virando pedra sólida em rio grosso de fogo líquido que corre pros dois lados. Barco fundeado no raso vira fumaça antes de soltar a âncora. Os arquivos das Ilhas Shinobi registram poucos doidos que saíram inteiros de tentar isso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2363,"id":"JT-2364","name":"Vórtice da Terra de Lava — Forma 3","category":"Senjutsu","rank":"SS","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2365 — Pulso Selvagem do Relâmpago — Forma 7
 `categoria: Senjutsu · rank: A · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Yang) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esquenta o sangue até as têmporas pularem e cobra descanso de uma noite inteira; dois usos seguidos deixam o músculo travado.
+**Limite:** Só dá pra puxar esse gás com a pele úmida e o pulso calmo; exagero transforma força extra em cãibra na espinha inteira.
+**Descrição:** Enche o corpo de fôlego da natureza até cada veia brilhar fina como rastro de raio sob a camisa. O praticante pula de uma verga pra outra em meio piscar e bate com tranco de marreta, mas não aguenta conversa longa enquanto dura. O cabelo fica de pé que nem gato assustado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2364,"id":"JT-2365","name":"Pulso Selvagem do Relâmpago — Forma 7","category":"Senjutsu","rank":"A","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2366 — Fúria da Serra de Ferro (Doton) — Forma 9
 `categoria: Senjutsu · rank: SS · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Fúria da Serra de Ferro (Doton) — Forma 9
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Doton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Rasga os calos e cobra o preço direto nos rins e nos ombros; deixa o praticante sem erguer uma caneca por semanas.
+**Limite:** Quer rocha viva ou ilha firme sob a sola; no alto-mar a técnica simplesmente não acha chão pra empurrar.
+**Descrição:** Ergue do barranco uma parede de pedra escura e solta tudo em cascata sobre o vale ou a baía, soterrando canhão, trincheira e casa de madeira em um rugido só. A poeira fecha o céu por meia tarde. Dá trabalho até pra cartógrafo redesenhar a costa depois.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2365,"id":"JT-2366","name":"§Nome","category":"Senjutsu","rank":"SS","nature":"Doton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2367 — Coroa Natural do Norte (Gelo) — Forma 8
 `categoria: Senjutsu · rank: S · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Gelo (Hyōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arrebenta a ponta dos dedos no frio e rouba o calor do peito; precisa de braseiro, cobertor e sopa quente depois.
+**Limite:** Exige umidade salgada ou nevoeiro fino; em ilha de sol rachado o gelo vira lama antes de fechar o círculo.
+**Descrição:** Puxa o frio da água de fundo e levanta uma coroa fina de gelo salgado ao redor do alvo ou do próprio navio, travando leme, corrente e cano de espingarda. Não mata rápido, mas congela a corda na mão de quem tenta reagir. O ar sai branco pela boca até de quem assiste da proa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2366,"id":"JT-2367","name":"Coroa Natural do Norte (Gelo) — Forma 8","category":"Senjutsu","rank":"S","nature":"Gelo (Hyōton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2368 — Pulso Selvagem do Corvo (Explosão) — Forma 6
 `categoria: Senjutsu · rank: A · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Pulso Selvagem do Corvo (Explosão) — Forma 6
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Explosão (Bakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa a palma chamuscada e os ouvidos zumbindo; abusar no mesmo dia abre ferida funda nas pontas dos dedos.
+**Limite:** Pede controle seco da faísca natural; um pingo de chuva forte apaga o estopim no meio do gesto.
+**Descrição:** Junta energia da terra numa pitada de poeira seca e faz estourar no ar com barulho de garrafão de pólvora indo pelos ares. O tranco é curto, mas joga caixote, prancha e gente de bruços pra longe do convés. Bom pra abrir passagem em porta trancada com tranca de ferro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2367,"id":"JT-2368","name":"§Nome","category":"Senjutsu","rank":"A","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2369 — Pulso Selvagem da Neblina — Forma 2
 `categoria: Senjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Derruba a pressão do corpo e faz enxergar duas velas onde tem uma; sem amparo do bando o usuário cai dormindo no chão.
+**Limite:** Exige equilíbrio perfeito com o clima parado; rajada forte ou grito perto demais parte o golpe no nascimento.
+**Descrição:** Sem elemento visível, a técnica engrossa o ar da neblina e solta um soco surdo que varre o convés como parede invisível. Derruba quem corre na direção e joga barril amarrado pelo ar sem deixar marca de corte. Quem recebe acha que levou um costado de baleia no peito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2368,"id":"JT-2369","name":"Pulso Selvagem da Neblina — Forma 2","category":"Senjutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2370 — Fúria da Serra da Neblina (Doton) — Forma 4
 `categoria: Senjutsu · rank: SS · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Fúria da Serra da Neblina (Doton) — Forma 4
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Doton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Quebra a firmeza das pernas e pode deixar sequela nas costas; usar sem urgência séria é jogar vida fora por vaidade.
+**Limite:** Precisa de encosta, morro ou fundo rochoso raso; longe de terra firme a pedra não responde.
+**Descrição:** Convoca o peso inteiro da encosta escondida no nevoeiro e faz desabar lajes do tamanho de bote salva-vidas, barrando canal ou fechando entrada de gruta em segundos. O tremor chega até o prato de ensopado na vila vizinha. Fica fácil saber onde o usuário brigou porque a praia muda de cara.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2369,"id":"JT-2370","name":"§Nome","category":"Senjutsu","rank":"SS","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2371 — Coroa Natural de Chumbo (Suiton) — Forma 4
 `categoria: Senjutsu · rank: A · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Coroa Natural de Chumbo (Suiton) — Forma 4
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Suiton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Resseca a boca e cobra água doce em dobro depois; duas ou três vezes no mesmo dia deixam o joelho mole.
+**Limite:** Funciona melhor perto de mar aberto, poço ou chuva grossa; no meio de duna seca só junta um fio morno.
+**Descrição:** Envolve o pulso ou a entrada do cais com um aro de água pesada e escura que segura bala de mosquete e freia bote a remo no susto. Quando gira, o peso é de corrente de âncora molhada. É defesa teimosa que não gosta de ser apressada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2370,"id":"JT-2371","name":"§Nome","category":"Senjutsu","rank":"A","nature":"Suiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2372 — Sopro Natural do Falcão (Raiton) — Forma 8
 `categoria: Senjutsu · rank: S · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Sopro Natural do Falcão (Raiton) — Forma 8
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Raiton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima a pele do pescoço e solta faísca até na língua; o praticante precisa de repouso longe de ferro molhado.
+**Limite:** Precisa de céu carregado ou vento salgado; sem carga no ar o raio não estica e morre curto na mão.
+**Descrição:** Inspira fundo como quem puxa o vento antes da tempestade e assopra um fio de raio agudo que fura mastro e parte corda de ferro no meio. Faz um assobio alto que corta o barulho das ondas. Cheiro de cabelo chamuscado avisa que errou por pouco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2371,"id":"JT-2372","name":"§Nome","category":"Senjutsu","rank":"S","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2373 — Vórtice da Terra do Vazio — Forma 9
 `categoria: Senjutsu · rank: B · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Yin-Yang) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Dá enjoo de mar em quem nunca enjoou e pede parada curta pra acertar a vista depois do giro.
+**Limite:** Quer equilíbrio exato entre intenção e força física; pressa demais gira o estômago do próprio usuário.
+**Descrição:** Cria um redemoinho pequeno no ar que desvia flecha, pedra e até ofensa lançada de perto, devolvendo o impulso em curva rasa. Não segura canhão pesado, mas deixa atirador nervoso por não acertar um palmo reto. Parece maré virando dentro de um copo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2372,"id":"JT-2373","name":"Vórtice da Terra do Vazio — Forma 9","category":"Senjutsu","rank":"B","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2374 — Pulso Selvagem de Cinzas (Chama) — Forma 10
 `categoria: Senjutsu · rank: D · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Pulso Selvagem de Cinzas (Chama) — Forma 10
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Chama (Enton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede estopa, lenha ou vento seco perto da mão; no meio da chuva vira só cheiro de palito queimado.
+**Descrição:** Técnica pequena das Ilhas Shinobi pra soltar um punhado de brasas vivas guiadas pela força natural do fogo. Queima pano, sinaliza pra barco amigo na ponta do canal e faz ladrão soltar o saco de biscoito. Fácil de ensinar, difícil de apagar depois que pega na corda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2373,"id":"JT-2374","name":"§Nome","category":"Senjutsu","rank":"D","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2375 — Eco da Rocha da Fênix (Fūton) — Forma 10
