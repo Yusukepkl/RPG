@@ -260,175 +260,175 @@
 
 ## JT-2602 — Arte de Linhagem de Chumbo (Chama)
 `categoria: Kekkei Genkai · rank: C · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Chama (Enton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia mediana e deixa os dedos enfumaçados, permitindo repetir o uso poucas vezes sem perder o passo.
+**Limite:** Pede sangue afinado à chama negra; rajada pesada de areia abafa as brasas antes de espalharem.
+**Descrição:** Espalha flocos de fogo escuro sobre tábuas, cabos ou caixotes com cheiro forte de piche queimado. Não vira incêndio de galeão sozinha, mas força a tripulação adversária a largar o posto para apagar as pontas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2601,"id":"JT-2602","name":"Arte de Linhagem de Chumbo (Chama)","category":"Kekkei Genkai","rank":"C","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2603 — Vórtice de Fumaça (Poeira)
 `categoria: Kekkei Genkai · rank: C · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Poeira (Jinton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado que seca as narinas e cobra um gole d'água entre uma rodada e outra.
+**Limite:** Depende de linhagem ligada à poeira fina; dentro de chuva contínua, a nuvem vira lama antes de morder.
+**Descrição:** Faz girar um cone baixo de cal seca e cacos miúdos que lixa madeira mole, enferruja facão barato e arde nos olhos. Em corredor estreito de mercado portuário, compra tempo bom para fugir.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2602,"id":"JT-2603","name":"Vórtice de Fumaça (Poeira)","category":"Kekkei Genkai","rank":"C","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2604 — Núcleo da Serpente (Raiton)
 `categoria: Kekkei Genkai · rank: C · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Raiton) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra descarga mediana e dá um leve tranco no cotovelo, sem impedir o uso seguinte logo depois.
+**Limite:** Exige sangue afim ao relâmpago; botas grossas de borracha ou deque seco cortam metade do alcance.
+**Descrição:** Solta um pulso curto de faíscas azuladas que corre por poça de água salgada e corrente caída no piso. Faz o marujo largar a barra de ferro com um berro e ganha o segundo certo para o desarme.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2603,"id":"JT-2604","name":"Núcleo da Serpente (Raiton)","category":"Kekkei Genkai","rank":"C","nature":"Raiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2605 — Arte de Linhagem da Neblina
 `categoria: Kekkei Genkai · rank: B · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Divino (Shinjutsu)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena vigor firme e exige silêncio mental, pedindo uma pausa antes de erguer o véu de novo.
+**Limite:** Restrito a portadores de linhagem raríssima de céu e mente; pancada brusca no tórax quebra o foco.
+**Descrição:** Estende uma bruma prateada que abafa som de passo, estalo de corda e até o badalo do sino de vigia. Dentro dela a voz morre a dois palmos da boca, como se o navio inteiro navegasse embaçado em algodão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2604,"id":"JT-2605","name":"Arte de Linhagem da Neblina","category":"Kekkei Genkai","rank":"B","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2606 — Sopro do Dragão (Lava)
 `categoria: Kekkei Genkai · rank: SS · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Lava (Yōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra preço brutal na garganta e no peito, deixando o portador quase sem voz e com queimaduras fundas no colo.
+**Limite:** Só responde a linhagem dupla de fogo e terra no ápice; mar fundo resfria a frente em nuvens grossas de pedra.
+**Descrição:** Despeja uma língua comprida de rocha incandescente que avança pelo cais derretendo canhão, muralha e píer de pedra num só rugido. Quando o jato alcança a baía, levanta ilhotas pretas e ferve o peixe à tona.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2605,"id":"JT-2606","name":"Sopro do Dragão (Lava)","category":"Kekkei Genkai","rank":"SS","nature":"Lava (Yōton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2607 — Pilar do Falcão (Cristal)
 `categoria: Kekkei Genkai · rank: E · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Cristal (Shōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige veia simples ligada a cristal; uma batida firme de martelo quebra a ponta na hora.
+**Descrição:** Faz brotar um espeto fino de cristal esbranquiçado do tamanho de prego grande, útil para riscar vidro, marcar tonel ou travar dobradiça. Quebra fácil se for usado em briga pesada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2606,"id":"JT-2607","name":"Pilar do Falcão (Cristal)","category":"Kekkei Genkai","rank":"E","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2608 — Arte de Linhagem do Dragão (Katon)
 `categoria: Kekkei Genkai · rank: S · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Katon) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome quase todo o fôlego e deixa a pele do pescoço vermelha como quem dormiu perto da fornalha.
+**Limite:** Restrito a linhagem dupla afinada ao fogo alto; sem espaço aberto à frente, o calor volta contra o próprio rosto.
+**Descrição:** Abre uma arcada de chamas alaranjadas que fecha sobre o alvo como boca de alto-forno, engolindo velas, vergas e barricadas de cais. Em poucos instantes o cheiro de madeira tostada domina o vento inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2607,"id":"JT-2608","name":"Arte de Linhagem do Dragão (Katon)","category":"Kekkei Genkai","rank":"S","nature":"Katon","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2609 — Manto do Juramento (Aço)
 `categoria: Kekkei Genkai · rank: SS · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Aço (Kōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Endurece até as juntas das costelas, deixa o corpo exausto feito âncora caída e cobra repouso longo.
+**Limite:** Só quem herda sangue duplo raro de metal puro sustenta a placa sem sufocar o próprio movimento.
+**Descrição:** Reveste tronco, braços e pernas com chapas escuras mais grossas que blindagem de navio de guerra, barrando chumbo de canhão e corte largo. Cada passo racha o calçamento e vira a figura num quebra-mar ambulante.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2608,"id":"JT-2609","name":"Manto do Juramento (Aço)","category":"Kekkei Genkai","rank":"SS","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2610 — Prisão de Bronze (Chama)
 `categoria: Kekkei Genkai · rank: A · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Chama (Enton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra energia pesada e resseca os olhos, limitando a um ou dois cercos na mesma jornada.
+**Limite:** Depende de linhagem ligada à chama negra; terreno encharcado de óleo limpo ou água funda reduz a duração.
+**Descrição:** Erige varas retorcidas de fogo escuro ao redor do oponente, formando uma cerca que cospe cinza quente quando alguém tenta saltar. O calor não apaga com vento fraco e aperta o fôlego de quem fica encurralado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2609,"id":"JT-2610","name":"Prisão de Bronze (Chama)","category":"Kekkei Genkai","rank":"A","nature":"Chama (Enton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2611 — Manto da Maré Alta (Chama)
 `categoria: Kekkei Genkai · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Chama (Enton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome bastante reserva e irrita a pele por baixo da roupa, com risco de queimar o próprio capote.
+**Limite:** Exige sangue antigo de chama escura; só mantém formato enquanto a mente do portador ficar desperta.
+**Descrição:** Cobre os ombros e o dorso com labaredas negras baixas que engolem flechas, estilhaços e cordas arremessadas antes de encostarem na pele. Quem se aproxima sem pensar sai com a manga chamuscada até o cotovelo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2610,"id":"JT-2611","name":"Manto da Maré Alta (Chama)","category":"Kekkei Genkai","rank":"S","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2612 — Pilar do Sul (Tufão)
 `categoria: Kekkei Genkai · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Tufão (Taifū)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado que bagunça o próprio equilíbrio se os pés não estiverem bem firmes no assoalho.
+**Limite:** Pede herança de vento e tempestade; dentro de porão baixo perde giro e vira só lufada morna.
+**Descrição:** Ergue uma coluna rápida de ar e respingos salgados que arranca chapéu, vira mesa e empurra adversários para longe da escada. Boa para limpar convés sem quebrar as tábuas da amurada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2611,"id":"JT-2612","name":"Pilar do Sul (Tufão)","category":"Kekkei Genkai","rank":"C","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2613 — Arte de Linhagem de Jade
 `categoria: Kekkei Genkai · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Yin-Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgasta corpo e mente ao mesmo tempo, deixando tremedeira forte e vista turva depois da rodada.
+**Limite:** Exige herança raríssima que equilibra vigor físico e foco mental; susto forte ou veneno nervoso desanda a técnica.
+**Descrição:** Casa força bruta com projeção mental num único gesto: o golpe real empurra o casco enquanto uma imagem firme engana o reflexo do inimigo. Quem tenta defender só um lado acaba acertado pelo outro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2612,"id":"JT-2613","name":"Arte de Linhagem de Jade","category":"Kekkei Genkai","rank":"S","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2614 — Prisão do Oeste
 `categoria: Kekkei Genkai · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa o fôlego de forma severa e trava o peito como se o portador carregasse o peso do cerco nas costas.
+**Limite:** Depende de linhagem dupla sem afinidade elemental fixa; um golpe forte vindo por baixo racha a base.
+**Descrição:** Fecha um quadrado de ar imóvel e pesado ao redor do oponente, onde correr parece atravessar mel grosso e cada braçada custa o dobro. Serve para segurar bruto descontrolado antes que arrebente o cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2613,"id":"JT-2614","name":"Prisão do Oeste","category":"Kekkei Genkai","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2615 — Manto de Chumbo
 `categoria: Kekkei Genkai · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Requer herança dupla voltada ao corpo firme; contra lama funda vira armadilha que afunda a bota.
+**Descrição:** Acrescenta um peso curto ao próprio passo e aos ombros para não voar com onda na amurada ou empurrão de briga. Ajuda a ficar de pé no convés inclinado, mesmo que deixe a corrida bem lerda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2614,"id":"JT-2615","name":"Manto de Chumbo","category":"Kekkei Genkai","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2616 — Torrente de Fumaça (Lava)
 `categoria: Kekkei Genkai · rank: D · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Lava (Yōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede traço leve de fogo e terra; esfria em pedra opaca logo que encontra água fria ou brisa forte.
+**Descrição:** Escorre um filete fino de rocha quente e cinza escura entre os dedos, bom para derreter cera de lacre, soldar fivela torta ou queimar um canto de corda. Em luta aberta, mal assusta quem usa bota grossa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2615,"id":"JT-2616","name":"Torrente de Fumaça (Lava)","category":"Kekkei Genkai","rank":"D","nature":"Lava (Yōton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2617 — Arte de Linhagem de Fumaça (Doton)
 `categoria: Kekkei Genkai · rank: C · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Doton) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto comedido de energia e bastante sujeira nos punhos, sem impedir repetição em terreno úmido.
+**Limite:** Depende de herança afinada à terra; em convés limpo e seco perde volume até virar poeira solta.
+**Descrição:** Desmancha o barro sob os pés do rival num poço pegajoso de lama densa que segura botina e tira o impulso da corrida. Excelente em beira de mangue ou cais de terra batida após a chuva.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2616,"id":"JT-2617","name":"Arte de Linhagem de Fumaça (Doton)","category":"Kekkei Genkai","rank":"C","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2618 — Núcleo da Cachoeira (Katon)
 `categoria: Kekkei Genkai · rank: B · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Katon) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra vigor alto e faz o peito arder, exigindo intervalo curto antes de soltar nova carga quente.
+**Limite:** Exige sangue ligado ao fogo; rajada pesada de água do mar abafa a pressão antes do estouro.
+**Descrição:** Carrega uma bola densa de calor à frente do peito e a arremessa como tiro de morteiro, rachando madeira seca e torrando lonas de proteção. Em batalha naval, dá trabalho dobrado ao carpinteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2617,"id":"JT-2618","name":"Núcleo da Cachoeira (Katon)","category":"Kekkei Genkai","rank":"B","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2619 — Espinho de Areia (Chama) — Forma 10
 `categoria: Kekkei Genkai · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Chama (Enton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige foco firme para controlar a chama preta e deixa a mão ardendo depois de cada arremesso.
+**Limite:** Restrito a herdeiros de fogo escuro; perde força contra blindagem grossa de bronze maciço.
+**Descrição:** Dispara lascas escuras e afiladas que cravam em vela, barrica ou escotilha e seguem queimando em silêncio até virar carvão. Quem tenta arrancar o espinho de mão nua ganha uma lembrança feia no dedo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2618,"id":"JT-2619","name":"Espinho de Areia (Chama) — Forma 10","category":"Kekkei Genkai","rank":"B","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2620 — Sopro do Sul — Forma 2
 `categoria: Kekkei Genkai · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de fôlego que deixa o peito seco por alguns instantes, mas fácil de recuperar.
+**Limite:** Pede herança dupla sem elemento fixo; não vence paredão grosso nem aço reforçado.
+**Descrição:** Solta um sopro largo e sem cor saindo das mãos como fole de ferraria, ótimo para apagar lampião, espalhar cinza no olho alheio e empurrar bote raso longe da escada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2619,"id":"JT-2620","name":"Sopro do Sul — Forma 2","category":"Kekkei Genkai","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2621 — Pilar do Leste (Madeira) — Forma 6
 `categoria: Kekkei Genkai · rank: SS · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Madeira (Mokuton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra quase todo o sangue quente do portador, deixa os braços travados de cãibra e drena o terreno inteiro.
+**Limite:** Exige linhagem raríssima de água e terra no limite máximo; incêndio contínuo de grande porte abre clareira.
+**Descrição:** Faz subir um tronco colossal de casca escura e raízes que abraçam ilha inteira, quebrando fortaleza e suspendendo galeão fora d'água. O chão range como casco encalhado enquanto os galhos fecham o céu.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2620,"id":"JT-2621","name":"Pilar do Leste (Madeira) — Forma 6","category":"Kekkei Genkai","rank":"SS","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2622 — Arte de Linhagem de Sangue (Magnetismo) — Forma 7
 `categoria: Kekkei Genkai · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Arte de Linhagem de Sangue (Magnetismo) — Forma 7
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Magnetismo (Jiton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste violento que arranca o fôlego e faz as têmporas latejarem até a visão escurecer por instantes.
+**Limite:** Só quem traz dupla linhagem de magnetismo sustenta a força sem ser esmagado pelo próprio ferro puxado.
+**Descrição:** Reúne âncoras quebradas, canhões soltos e correntes de uma baía inteira num monte giratório acima da água e despeja tudo de volta numa chuva de ferro. Depois da descarga, não sobra bússola que aponte direito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2621,"id":"JT-2622","name":"§Nome","category":"Kekkei Genkai","rank":"SS","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2623 — Núcleo do Sol Poente — Forma 8
 `categoria: Kekkei Genkai · rank: SS · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome a reserva quase toda de uma só vez e deixa o portador de joelhos, ouvindo zumbido por horas.
+**Limite:** Exige herança raríssima de poder do céu; perde precisão se houver mais de um foco disputando a atenção.
+**Descrição:** Ergue um disco pálido alto sobre o mar que escurece a tarde e esmaga vento, som e movimento num raio amplo. Até gaivota vira o bico e foge quando o ar começa a zumbir desse jeito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2622,"id":"JT-2623","name":"Núcleo do Sol Poente — Forma 8","category":"Kekkei Genkai","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2624 — Sopro da Raposa — Forma 6
 `categoria: Kekkei Genkai · rank: D · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Yang) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Funciona só com herança corporal simples; dura poucos instantes e puxa fome depois do esforço.
+**Descrição:** Solta um puxão curto de fôlego pelo nariz que desperta o olfato e o pulso antes da disparada. Útil para sentir fumaça de longe ou reagir meio passo mais cedo quando alguém puxa a faca na mesa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2623,"id":"JT-2624","name":"Sopro da Raposa — Forma 6","category":"Kekkei Genkai","rank":"D","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2625 — Lâmina do Crepúsculo (Tempestade) — Forma 3
 `categoria: Kekkei Genkai · rank: D · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Lâmina do Crepúsculo (Tempestade) — Forma 3
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Tempestade (Ranton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige traço fino de água e raio; longe de superfície molhada, o estalo mal atravessa um passo.
+**Descrição:** Corre um filete leve de faísca úmida sobre a lâmina ou a ponta dos dedos, dando choque rápido que faz o adversário hesitar no aperto. Não abre ferida funda, mas desmonta guarda preguiçosa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2624,"id":"JT-2625","name":"§Nome","category":"Kekkei Genkai","rank":"D","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2626 — Explosão da Tempestade (Fūton) — Forma 2
 `categoria: Kekkei Genkai · rank: SS · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Explosão da Tempestade (Fūton) — Forma 2
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Fūton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra preço severo nos pulmões e rasga as mangas da roupa, exigindo semanas de repouso após a descarga.
+**Limite:** Só responde a sangue raro ligado ao vento extremo; usar dentro de baía fechada arremessa destroço de volta.
+**Descrição:** Quebra a pressão do ar numa explosão transparente que arranca velas de cem mastros e vira ondas em paredes brancas. Antes do estrondo, o ponteiro do barômetro desaba de uma só vez e o silêncio avisa tarde demais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2625,"id":"JT-2626","name":"§Nome","category":"Kekkei Genkai","rank":"SS","nature":"Fūton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2627 — Lâmina de Cinzas (Suiton) — Forma 5
