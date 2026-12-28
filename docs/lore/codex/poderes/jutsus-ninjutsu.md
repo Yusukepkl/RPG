@@ -1644,186 +1644,186 @@
 
 ## JT-0327 — Escudo de Ferro — Forma 8
 `categoria: Ninjutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa no ombro e drena reserva firme; manter a chapa erguida contra três golpes fortes seguidos deixa os braços dormentes.
+**Limite:** Não cobre as costas nem os pés; cortes concentrados de chakra elemental abrem rachadura no centro da placa.
+**Descrição:** O praticante achata chakra puro à frente do corpo até formar uma chapa rígida como tábua de carvalho maciço, boa para barrar pedrada, tiro de mosquete e cutilada reta enquanto cruza o vão da prancha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":326,"id":"JT-0327","name":"Escudo de Ferro — Forma 8","category":"Ninjutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0328 — Gelo: Anel da Cicatriz (Gelo) — Forma 9
 `categoria: Ninjutsu · rank: B · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Gelo (Hyōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gela o pulso por dentro e cobra descanso curto antes de outra rodada; o frio trava os dedos se o mar estiver ruim.
+**Limite:** Fogo aberto ou golpe pesado de martelo trinca o gelo em lascas frouxas; selos de calor desfazem o aro.
+**Descrição:** Um aro de gelo áspero e cheio de dentes se fecha em torno do próprio praticante ou do rival à sua frente, travando investida curta e cortando a perna de quem força passagem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":327,"id":"JT-0328","name":"Gelo: Anel da Cicatriz (Gelo) — Forma 9","category":"Ninjutsu","rank":"B","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0329 — Magnetismo: Falcão de Aço (Magnetismo) — Forma 5
 `categoria: Ninjutsu · rank: B · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Magnetismo: Falcão de Aço (Magnetismo) — Forma 5
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Magnetismo (Jiton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa reserva alta e exige metal solto à vista; repetir em seguida deixa o nariz ardendo e a testa pesada.
+**Limite:** Correntes de vento muito forte espalham os cacos leves, e armadura sem ferro não é puxada pelo bico metálico.
+**Descrição:** Pedaços de prego, corrente quebrada e lascas de lata se juntam no ar em silhueta de ave pesada que mergulha na amurada para arrancar espada, rasgar corda e desarmar o vigia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":328,"id":"JT-0329","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0330 — Tempestade: Nuvem do Lobo (Tempestade) — Forma 2
 `categoria: Ninjutsu · rank: C · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Tempestade: Nuvem do Lobo (Tempestade) — Forma 2
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Tempestade (Ranton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome fôlego moderado e resseca a boca; dá para sustentar por pouco tempo antes de a nuvem sumir em garoa boba.
+**Limite:** Em terra muito seca o choque mal passa do rosto; selos de aterramento desviam a descarga para fora do círculo.
+**Descrição:** Uma nuvem baixa e acinzentada do tamanho de um bote paira sobre o alvo e desce chuva fina estalando faísca, suficiente para dar choque em grupo apertado no convés encharcado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":329,"id":"JT-0330","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0331 — Fūton: Chama da Neblina (Fūton) — Forma 3
 `categoria: Ninjutsu · rank: SS · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Fūton: Chama da Neblina (Fūton) — Forma 3
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Fūton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esfola a garganta, parte as costelas se o fôlego escapar torto e exige dias de cama antes de tentar de novo.
+**Limite:** Em câmara fechada o vento volta contra o próprio lado; muros de terra muito altos e selos pesados amortecem a borda da coluna.
+**Descrição:** Uma torre branca de ventania gira tão rápido que rasga velas, entorta peças de artilharia e abre vala na espuma do mar. Navio que entra nessa roda sai sem mastro e sem leme.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":330,"id":"JT-0331","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0332 — Tempestade: Agulha da Fênix (Tempestade) — Forma 8
 `categoria: Ninjutsu · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Tempestade: Agulha da Fênix (Tempestade) — Forma 8
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Tempestade (Ranton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o peito ardendo, visão manchada de clarão e risco grave de derrubar o próprio barco se tocar na água em volta.
+**Limite:** Barreiras antigas de isolamento e paredes fundas de pedra seca absorvem parte do feixe antes de varar do outro lado.
+**Descrição:** Um feixe contínuo de água carregada de relâmpago desce como lança branca e atravessa casco blindado de lado a lado. Fica cheiro forte de ferro queimado e sal torrado no ar por meia hora.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":331,"id":"JT-0332","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0333 — Chama: Muralha de Aço (Chama) — Forma 9
 `categoria: Ninjutsu · rank: A · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Chama (Enton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arde as pálpebras e puxa muito fôlego no mesmo dia; poucas levantes seguidos já deixam o autor tonto de calor.
+**Limite:** Fica presa ao ponto onde foi acesa e não persegue ninguém; selos de contenção e barreiras grossas de pedra seguram a labareda.
+**Descrição:** Uma mureta grossa de fogo preto corre sobre as tábuas ou a pedra do cais sem ceder à água salgada nem ao vento forte. Espada comum que cruza a borda derrete o gume antes de chegar ao outro lado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":332,"id":"JT-0333","name":"Chama: Muralha de Aço (Chama) — Forma 9","category":"Ninjutsu","rank":"A","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0334 — Calor: Maré de Ferro (Calor) — Forma 2
 `categoria: Ninjutsu · rank: A · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima a mucosa do nariz, deixa suor zero na pele e obriga repouso largo até o corpo recuperar água e força.
+**Limite:** Água em grande volume ou uma baía profunda esfria a frente da vaga; quem abaixa atrás de rocha úmida escapa do pior.
+**Descrição:** Uma lufada seca de calor sobe em faixa larga pela doca, entortando ferro fino, estalando barris e tirando o fôlego de quem está com a boca aberta. Parece ter aberto o forno de um galeão inteiro de uma vez.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":333,"id":"JT-0334","name":"Calor: Maré de Ferro (Calor) — Forma 2","category":"Ninjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0335 — Divino: Nuvem do Dragão — Forma 3
 `categoria: Ninjutsu · rank: E · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Divino (Shinjutsu)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Qualquer brisa firme leva a névoa embora; não derruba ninguém nem protege contra arma física.
+**Descrição:** Um fio comprido de névoa clara com cheiro de resina velha flutua diante do rosto para despistar olhares ou assinalar um canto escuro do cais. Mais útil para ronda de doca do que para briga.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":334,"id":"JT-0335","name":"Divino: Nuvem do Dragão — Forma 3","category":"Ninjutsu","rank":"E","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0336 — Tufão: Onda de Sangue (Tufão) — Forma 8
 `categoria: Ninjutsu · rank: D · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Tufão (Taifū)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Alcance curto e força modesta; contra adversário bem fincado no convés mal arrasta as botas meio palmo.
+**Descrição:** Um sopro curto e pesado de vento úmido empurra porta destrancada, derruba pilha de baldes e quebra o equilíbrio de quem corre pela prancha molhada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":335,"id":"JT-0336","name":"Tufão: Onda de Sangue (Tufão) — Forma 8","category":"Ninjutsu","rank":"D","nature":"Tufão (Taifū)","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0337 — Aço: Dragão da Cicatriz (Aço) — Forma 7
 `categoria: Ninjutsu · rank: SS · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa tanto que cada passo afunda a tábua, deixa hematomas fundos pelo tronco e cobra dias inteiros de cama quando a liga desmonta.
+**Limite:** Reduz a velocidade de corrida e afunda na água em segundos se o praticante errar o salto; calor extremo amolece as juntas.
+**Descrição:** Uma couraça grossa de aço conjurado cobre o corpo inteiro em chapas cinzentas e permite atravessar barricada, paredão de cantaria e lateral de fragata como um aríete vivo. Quem acerta soco nessa casca quebra os próprios nós.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":336,"id":"JT-0337","name":"Aço: Dragão da Cicatriz (Aço) — Forma 7","category":"Ninjutsu","rank":"SS","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0338 — Explosão: Serpente do Trovão (Explosão) — Forma 7
 `categoria: Ninjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Explosão: Serpente do Trovão (Explosão) — Forma 7
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Explosão (Bakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Zumba nos ouvidos, gasta fôlego de sobra e arrisca estilhaçar o próprio tabuado sob os pés de quem disparou.
+**Limite:** Solo alagado ou fosso largo corta a trilha de estalos; selos de vedação impedem que o fogo acenda a faixa seguinte.
+**Descrição:** Uma fila rápida de estalos corre em zigue-zague atrás do alvo e explode cada trecho dois dedos depois do calcanhar dele. Serve para cercar corredor de armazém e levantar viga no ar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":337,"id":"JT-0338","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Explosão (Bakuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0339 — Espaço-Tempo: Sopro do Abismo — Forma 7
 `categoria: Ninjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Embaralha o estômago e puxa dor fina atrás dos olhos; duas trocas rápidas seguidas já deixam as pernas lentas.
+**Limite:** Só troca com objeto leve previamente marcado dentro do campo de vista; barreiras de selamento barram a passagem.
+**Descrição:** Num piscar de olhos o praticante deixa uma pedra, cabo ou lanterna marcada no próprio lugar e surge a poucas braças de distância. É o melhor truque de doca para sair de uma roda de facões.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":338,"id":"JT-0339","name":"Espaço-Tempo: Sopro do Abismo — Forma 7","category":"Ninjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0340 — Madeira: Falcão de Pólvora (Madeira) — Forma 10
 `categoria: Ninjutsu · rank: D · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Madeira: Falcão de Pólvora (Madeira) — Forma 10
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Madeira (Mokuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Basta um braço levantado ou jaqueta grossa para desviar as lascas; não atravessa escudo nem tábua fina.
+**Descrição:** Duas estacas curtas de madeira verde voam em arco baixo com um estalo seco de chakra. Servem para distrair guarda, rasgar bandeira ou tirar a mira de quem prepara uma flecha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":339,"id":"JT-0340","name":"§Nome","category":"Ninjutsu","rank":"D","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0341 — Madeira: Maré das Profundezas (Madeira) — Forma 2
 `categoria: Ninjutsu · rank: D · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Madeira: Maré das Profundezas (Madeira) — Forma 2
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Madeira (Mokuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede chão com barro ou frestas de madeira velha; um golpe de facão ou fagulha forte corta os ramos na hora.
+**Descrição:** Cipós úmidos e baixos brotam rente ao piso para enrolar calcanhar distraído e atrasar a corrida pela praia ou pelo trapiche. Não segura gente forte por mais de um instante.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":340,"id":"JT-0341","name":"§Nome","category":"Ninjutsu","rank":"D","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0342 — Aço: Selo do Norte (Aço) — Forma 6
 `categoria: Ninjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansa o pulso rápido por causa do peso extra e exige pausa breve antes de formar novas chapas na mesma luta.
+**Limite:** Descarga elétrica atravessa o metal sem perdão, e golpes de calor alto fazem o braço cozinhar por dentro.
+**Descrição:** Chapas cinzas de aço se fecham do cotovelo ao punho, firmes o bastante para aparar sabre de abordagem ou amortecer tiro curto de pistola. Deixa som de sino rachado quando recebe impacto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":341,"id":"JT-0342","name":"Aço: Selo do Norte (Aço) — Forma 6","category":"Ninjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0343 — Suiton: Pilar de Sangue (Suiton) — Forma 8
 `categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Suiton: Pilar de Sangue (Suiton) — Forma 8
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Suiton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esgota fôlego de um capitão inteiro, ensopa o convés amigo e pode rachar as próprias amuras se disparado perto demais.
+**Limite:** Exige mar aberto, rio fundo ou canal cheio por perto; terra seca sem cisterna reduz a coluna a um esguicho curto.
+**Descrição:** Uma coluna grossa de água erguida do fundo do porto sobe em estrondo, levanta um bergantim inteiro pela quilha e o vira de borco sobre a espuma antes de desabar em ondas pesadas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":342,"id":"JT-0343","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0344 — Vapor: Vórtice do Lobo (Vapor) — Forma 6
 `categoria: Ninjutsu · rank: S · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Vapor: Vórtice do Lobo (Vapor) — Forma 6
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Vapor (Futton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Arrisca escaldar a própria pele quando o vento gira, pesa no peito e cobra pausa longa para retomar o ritmo normal.
+**Limite:** Rajadas frias ou espaço aberto demais espalham o funil depressa; selos térmicos protegem quem fica no lado de fora.
+**Descrição:** Um redemoinho fechado de vapor ácido gira entre dois cascos, derretendo breu, empenando tábuas e cozinhando o ar lá dentro até ninguém conseguir respirar ou ver o leme.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":343,"id":"JT-0344","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0345 — Suiton: Corrente do Dragão (Suiton) — Forma 5
 `categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Suiton: Corrente do Dragão (Suiton) — Forma 5
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Suiton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa força dos dois ombros e esvazia o fôlego por inteiro; segurar navio pesado demais rasga músculos das costas.
+**Limite:** Fora da costa depende de reserva enorme de água; choque elétrico conduzido pela própria corrente castiga quem sustenta o cabo.
+**Descrição:** Uma maroma espessa de água salgada sob pressão sai do mar como mangueira viva, enlaça a verga de uma embarcação pequena e a arrasta até bater no recife ou sair do caminho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":344,"id":"JT-0345","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Suiton","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0346 — Suiton: Dragão de Areia (Suiton) — Forma 2
 `categoria: Ninjutsu · rank: D · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Suiton: Dragão de Areia (Suiton) — Forma 2
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Suiton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Alcance curto e fraco contra capa fechada; em vento contrário respinga areia nos olhos do próprio autor.
+**Descrição:** Um jorro baixo de água turva carregada de areia fina apaga lampião, suja o rosto do rival e deixa o assoalho ensaboado por alguns minutos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":345,"id":"JT-0346","name":"§Nome","category":"Ninjutsu","rank":"D","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0347 — Yang: Selo de Areia — Forma 9
 `categoria: Ninjutsu · rank: S · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena o sangue quente do autor, causa palidez e deixa tremor nas pernas que exige descanso firme até o outro dia.
+**Limite:** Pede toque direto da palma no peito do alvo; selos de bloqueio ou distância impedem que o fluxo vital acerte a conta.
+**Descrição:** O praticante encosta a mão aberta no tórax de alguém para segurar uma sangria feia ou travar os músculos de um brigão enfurecido. A marca morna segura o corpo quieto até a febre baixar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":346,"id":"JT-0347","name":"Yang: Selo de Areia — Forma 9","category":"Ninjutsu","rank":"S","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0348 — Katon: Espiral do Corvo (Katon) — Forma 7
 `categoria: Ninjutsu · rank: C · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Katon: Espiral do Corvo (Katon) — Forma 7
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Katon) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa fôlego médio e seca os lábios; soltar três em fila já cansa a boca e pede pausa.
+**Limite:** Chuva pesada ou escudo molhado mata a ponta rápido; vento cruzado empurra a espiral para fora da linha.
+**Descrição:** Um fio de fogo torcido como parafuso voa curto para furar saco de pólvora, rasgar velame ou abrir tampa de barril sem incendiar toda a praça de uma vez.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":347,"id":"JT-0348","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Katon","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0349 — Lava: Lança de Obsidiana (Lava) — Forma 8
 `categoria: Ninjutsu · rank: SS · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Lava: Lança de Obsidiana (Lava) — Forma 8
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Lava (Yōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima a palma até a carne, esgota todo o fôlego e ameaça afundar a própria embarcação se o estilhaço cair no tombadilho.
+**Limite:** Lenta para armar no ombro; um barco ágil ou selo antigo de desvio lateral escapa da mira antes da pedra sair.
+**Descrição:** Um arpão imenso de rocha derretida envolto em casca preta de vidro atravessa muro de forte e racha a fundação inteira em pedra fumegante. O mar ao redor ferve por vários minutos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":348,"id":"JT-0349","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Lava (Yōton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0350 — Onda do Crepúsculo — Forma 8
 `categoria: Ninjutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Empurra os próprios calcanhares para trás e exige fôlego firme; repetir muitas vezes seguidas deixa os ombros duros.
+**Limite:** Perde força depressa além de dez passos e não fura parede de pedra nem casco reforçado.
+**Descrição:** Um empurrão invisível de chakra puro sai das duas palmas abertas como batida de ressaca, limpando a prancha de embarque e atirando caixotes e invasores para trás sem queimar nada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":349,"id":"JT-0350","name":"Onda do Crepúsculo — Forma 8","category":"Ninjutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0351 — Poeira: Muralha do Sul (Poeira) — Forma 10
 `categoria: Ninjutsu · rank: C · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Poeira: Muralha do Sul (Poeira) — Forma 10
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Poeira (Jinton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Seca o fundo da garganta e gasta fôlego regular; precisa de pausa curta para levantar segunda faixa no mesmo pátio.
+**Limite:** Uma pancada forte no flanco desmonta o tapume, e vento forte sopra a poeira para longe antes de cumular o efeito.
+**Descrição:** Uma placa alta de pó mineral cinzento se ergue à frente do praticante, comendo pontas de flecha e desgastando lâminas comuns que tentem atravessá-la antes de cair em farelo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":350,"id":"JT-0351","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0352 — Fūton: Chama do Relâmpago (Fūton) — Forma 4
