@@ -1441,9 +1441,9 @@
 **Descrição:** Técnica de Ninjutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":298,"id":"JT-0299","name":"Seta da Alvorada — Forma 3","category":"Ninjutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0300 — Tufão: Sombra do Céu Aberto (Tufão) — Forma 5
+## JT-0300 — Tufão: Mancha de Gaivota Baixa (Tufão) — Forma 5
 `categoria: Ninjutsu · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Tufão: Sombra do Céu Aberto (Tufão) — Forma 5
+**Nome:** Tufão: Mancha de Gaivota Baixa (Tufão) — Forma 5
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Tufão (Taifū)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
@@ -1480,12 +1480,12 @@
 **Descrição:** Técnica de Ninjutsu (Vapor (Futton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":303,"id":"JT-0304","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Vapor (Futton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0305 — Yin: Sombra do Sol Poente — Forma 10
+## JT-0305 — Yin: Risco de Tarde Baixa — Forma 10
 `categoria: Ninjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":304,"id":"JT-0305","name":"Yin: Sombra do Sol Poente — Forma 10","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":304,"id":"JT-0305","name":"Yin: Risco de Tarde Baixa — Forma 10","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0306 — Katon: Agulha do Lobo (Katon) — Forma 2
 `categoria: Ninjutsu · rank: A · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
@@ -3082,9 +3082,9 @@
 **Descrição:** Técnica de Ninjutsu (Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":519,"id":"JT-0520","name":"Yang: Seta de Prata — Forma 8","category":"Ninjutsu","rank":"S","nature":"Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0521 — Raiton: Sombra do Céu Aberto (Raiton) — Forma 10
+## JT-0521 — Raiton: Mancha de Gaivota Baixa (Raiton) — Forma 10
 `categoria: Ninjutsu · rank: D · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Raiton: Sombra do Céu Aberto (Raiton) — Forma 10
+**Nome:** Raiton: Mancha de Gaivota Baixa (Raiton) — Forma 10
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Raiton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":520,"id":"JT-0521","name":"§Nome","category":"Ninjutsu","rank":"D","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->

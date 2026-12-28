@@ -3,417 +3,517 @@
   "nomes": {
     "JT-2062": {
       "nome": "Pino de Sopro Preso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rito do Sul (Fūton) — Forma 6"
     },
     "JT-2063": {
       "nome": "Câmara de Cinza Apagada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nó do Sol Poente (Poeira) — Forma 8"
     },
     "JT-2064": {
       "nome": "Sinete de Dobra Curta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca de Lava — Forma 3"
     },
     "JT-2065": {
       "nome": "Amarra de Limalha Viva",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente do Leste (Magnetismo) — Forma 4"
     },
     "JT-2066": {
       "nome": "Lacre de Basalto Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Selo da Cicatriz (Doton) — Forma 3"
     },
     "JT-2067": {
       "nome": "Cofre de Pedra Sentada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nó do Leste (Doton) — Forma 4"
     },
     "JT-2068": {
       "nome": "Redoma de Grão Partido",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Barreira do Relâmpago (Poeira) — Forma 7"
     },
     "JT-2069": {
       "nome": "Braçadeira de Raiz Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trava do Norte (Madeira) — Forma 7"
     },
     "JT-2070": {
       "nome": "Tranca de Quatro Dentes",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão da Serpente — Forma 7"
     },
     "JT-2071": {
       "nome": "Borda de Vela Murcha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Círculo do Abismo (Fūton) — Forma 6"
     },
     "JT-2072": {
       "nome": "Gaiola de Olho Fechado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão de Pólvora (Tufão) — Forma 10"
     },
     "JT-2073": {
       "nome": "Voto de Fio Azul",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Selo do Juramento (Raiton) — Forma 5"
     },
     "JT-2074": {
       "nome": "Fita de Assovio Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cadeado de Sangue (Fūton) — Forma 8"
     },
     "JT-2075": {
       "nome": "Caldeira de Bafo Lacrado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão de Sangue (Vapor) — Forma 2"
     },
     "JT-2076": {
       "nome": "Grilhão de Chapa Fina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente de Âmbar (Aço) — Forma 8"
     },
     "JT-2077": {
       "nome": "Marco de Geada Travada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estela da Serpente (Gelo) — Forma 8"
     },
     "JT-2078": {
       "nome": "Bússola de Fundo Raso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Runa do Abismo — Forma 3"
     },
     "JT-2079": {
       "nome": "Gaveta de Noite Muda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão do Vendaval — Forma 5"
     },
     "JT-2080": {
       "nome": "Tabuleta de Peso Igual",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estela de Prata — Forma 8"
     },
     "JT-2081": {
       "nome": "Cabresto de Brisa Cortada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corrente do Relâmpago (Fūton) — Forma 2"
     },
     "JT-2082": {
       "nome": "Cravo de Vidro Salgado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nó do Oeste (Cristal) — Forma 4"
     },
     "JT-0074": {
       "nome": "Maré do Sonho Comum",
       "trocar": [
         "Tsukuyomi"
-      ]
+      ],
+      "antigo": "Mugen Vigília da Hora Longa"
     },
     "JT-0075": {
       "nome": "Coro da Cisterna Muda",
       "trocar": [
         "Gama Rinshō"
-      ]
+      ],
+      "antigo": "Magen: Gama Rinshō"
     },
     "JT-0076": {
       "nome": "Espelho da Falsa Proa",
       "trocar": [
         "Kyōten Chiten"
-      ]
+      ],
+      "antigo": "Magen: Kyōten Chiten"
     },
     "JT-0077": {
       "nome": "Cortina do Pior Presságio",
       "trocar": [
         "Narakumi"
-      ]
+      ],
+      "antigo": "Magen: Narakumi no Jutsu"
     },
     "JT-0078": {
       "nome": "Tronco de Nó Falso",
       "trocar": [
         "Jubaku Satsu"
-      ]
+      ],
+      "antigo": "Magen: Jubaku Satsu"
     },
     "JT-0079": {
       "nome": "Neve de Pálpebra Pesada",
       "trocar": [
         "Nehan Shōja"
-      ]
+      ],
+      "antigo": "Nehan Shōja no Jutsu"
     },
     "JT-0080": {
       "nome": "Tinteiro de Breu Cego",
       "trocar": [
         "Kokuangyō"
-      ]
+      ],
+      "antigo": "Kokuangyō no Jutsu"
     },
     "JT-1284": {
       "nome": "Lume de Brasa Enganosa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nevoeiro da Fênix"
     },
     "JT-1285": {
       "nome": "Bate-Bate de Casco Falso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chuva do Tigre"
     },
     "JT-1286": {
       "nome": "Zumbido de Queda D'Água",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sussurro da Cachoeira"
     },
     "JT-1287": {
       "nome": "Costura de Velha Ferida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fio da Cicatriz"
     },
     "JT-1288": {
       "nome": "Duna do Meio-Dia Morto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eclipse de Areia"
     },
     "JT-1289": {
       "nome": "Boca da Maré Vermelha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pesadelo do Tigre"
     },
     "JT-1290": {
       "nome": "Manto de Fuligem Doce",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sombra de Fumaça"
     },
     "JT-1291": {
       "nome": "Moeda de Dois Brilhos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sombra de Prata"
     },
     "JT-1292": {
       "nome": "Máscara de Osso Rachado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu da Cicatriz"
     },
     "JT-1293": {
       "nome": "Prumo de Horizonte Torto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fio do Vazio"
     },
     "JT-1294": {
       "nome": "Juiz da Voz Emprestada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espelho do Juramento"
     },
     "JT-1295": {
       "nome": "Dobra de Escama Fria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espelho da Serpente"
     },
     "JT-1296": {
       "nome": "Cais que Não Chega",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pesadelo da Neblina"
     },
     "JT-1297": {
       "nome": "Vira-Vulto de Aguaceiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vulto da Tempestade"
     },
     "JT-1298": {
       "nome": "Armada de Sal Espelhado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vulto do Leste"
     },
     "JT-1299": {
       "nome": "Passo Sem Eco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vazio do Leste"
     },
     "JT-1300": {
       "nome": "Garoa de Agulha Salobra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nevoeiro de Espinhos"
     },
     "JT-1301": {
       "nome": "Catarata de Céu Roto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chuva do Dragão"
     },
     "JT-1302": {
       "nome": "Barbante de Hora Parada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fio de Cinzas"
     },
     "JT-1303": {
       "nome": "Cortina de Ilha Distante",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu do Horizonte"
     },
     "JT-1304": {
       "nome": "Poço Sem Fundo de Sal",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pesadelo do Abismo"
     },
     "JT-1305": {
       "nome": "Sinal de Olho na Moita",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espelho do Lobo"
     },
     "JT-1306": {
       "nome": "Bafo de Pelo Molhado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chuva do Lobo"
     },
     "JT-1307": {
       "nome": "Galeria de Lastro Falso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Labirinto de Chumbo"
     },
     "JT-1308": {
       "nome": "Pano de Espuma Rasa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu da Neblina"
     },
     "JT-1309": {
       "nome": "Assobio de Fenda Curta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sussurro do Oeste"
     },
     "JT-1310": {
       "nome": "Rumor de Amurada Oca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sussurro do Abismo"
     },
     "JT-1311": {
       "nome": "Uivo de Quatro Cabos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco do Lobo"
     },
     "JT-1312": {
       "nome": "Cópia de Vidro Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vulto de Cristal"
     },
     "JT-1313": {
       "nome": "Alçapão de Tábua Solta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão do Vazio"
     },
     "JT-1314": {
       "nome": "Roda de Cais Trocado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Labirinto de Areia"
     },
     "JT-1315": {
       "nome": "Noite de Lanterna Apagada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Miragem da Lua Negra"
     },
     "JT-1316": {
       "nome": "Risco de Tarde Baixa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sombra do Sol Poente"
     },
     "JT-1317": {
       "nome": "Batida de Postigo Solto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sino do Corvo"
     },
     "JT-1318": {
       "nome": "Tambor de Marola Oca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco do Abismo"
     },
     "JT-1319": {
       "nome": "Vigia de Proa Apagada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espectro da Neblina"
     },
     "JT-1320": {
       "nome": "Juba de Brasa Mentida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fio do Leão"
     },
     "JT-1321": {
       "nome": "Espiral de Rumo Perdido",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Reflexo do Redemoinho"
     },
     "JT-1322": {
       "nome": "Badalada de Nuvem Partida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sino do Relâmpago"
     },
     "JT-1323": {
       "nome": "Borda de Degrau Fundo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vulto do Abismo"
     },
     "JT-1324": {
       "nome": "Teto de Ferro Fechado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eclipse de Aço"
     },
     "JT-1325": {
       "nome": "Bica de Sal Quente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chuva da Cachoeira"
     },
     "JT-1326": {
       "nome": "Clareira de Falso Amanhecer",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Miragem da Alvorada"
     },
     "JT-1327": {
       "nome": "Pupila de Dívida Velha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olhar do Juramento"
     },
     "JT-1328": {
       "nome": "Corda de Poeira Cega",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fio de Areia"
     },
     "JT-1329": {
       "nome": "Breu de Tarde Limpa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eclipse do Céu Aberto"
     },
     "JT-1330": {
       "nome": "Canto de Hora de Voltar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco do Sol Poente"
     },
     "JT-1331": {
       "nome": "Íris da Corrente Sem Margem",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olhar da Cachoeira"
     },
     "JT-1332": {
       "nome": "Lousa de Nome Apagado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vazio de Cinzas"
     },
     "JT-1333": {
       "nome": "Mancha de Gaivota Baixa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sombra do Céu Aberto"
     },
     "JT-1334": {
       "nome": "Gotinha de Vidro Falso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Miragem de Cristal"
     },
     "JT-1335": {
       "nome": "Cerca de Louça Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prisão de Jade"
     },
     "JT-1336": {
       "nome": "Cheiro de Pavio Morto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vazio de Pólvora"
     },
     "JT-1337": {
       "nome": "Calma de Poço Parado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vazio do Redemoinho"
     },
     "JT-1338": {
       "nome": "Mortalha de Fim de Maré",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu do Crepúsculo"
     },
     "JT-1339": {
       "nome": "Chuva de Lascas Claras",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chuva de Cristal"
     },
     "JT-1340": {
       "nome": "Fumaça de Cachimbo Velho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nevoeiro de Chumbo"
     },
     "JT-1341": {
       "nome": "Gota de Palavra Quebrada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chuva do Juramento"
     },
     "JT-1342": {
       "nome": "Lua de Dente Curto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eclipse do Lobo"
     },
     "JT-1343": {
       "nome": "Pisca-Pisca de Farol Torto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olhar do Redemoinho"
     },
     "JT-1344": {
       "nome": "Coro de Cem Velas Rasgadas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco do Vendaval"
     },
     "JT-1345": {
       "nome": "Ladainha de Maré Baixa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Canção do Lobo"
     },
     "JT-1346": {
       "nome": "Casaco de Vento Vazio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vulto do Oeste"
     },
     "JT-1347": {
       "nome": "Bolha de Fundo Raso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Miragem das Profundezas"
     },
     "JT-1348": {
       "nome": "Hora de Dois Poentes",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Miragem do Crepúsculo"
     },
     "JT-1349": {
       "nome": "Apito de Prata Partida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco de Prata"
     },
     "JT-1350": {
       "nome": "Vela de Navio Morto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espectro do Leste"
     },
     "JT-1351": {
       "nome": "Tarja de Vidro Vulcânico",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sombra de Obsidiana"
     },
     "JT-1352": {
       "nome": "Chiado de Casca Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sussurro de Areia"
     },
     "JT-1353": {
       "nome": "Fita de Moeda Antiga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olhar de Bronze"
     },
     "JT-1354": {
       "nome": "Pancada de Gongo Rasgado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sino do Trovão"
     },
     "JT-1355": {
       "nome": "Ruela de Fuligem Sem Fim",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Labirinto de Cinzas"
     }
   }
 }
