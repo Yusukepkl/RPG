@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar encarando encostas vermelhas e cinzentas íngremes cortadas por pontes maciças de pedra e torres baixas fortificadas. Pequenas galerias escuras se abrem nas paredes rochosas sob céu claro ventoso e luz firme de fim de tarde, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/fortaleza-da-pedra-cinza.webp"
   },
   {
     "id": "atalaia-do-redemoinho-ruina-dos-espirais",
@@ -77,7 +77,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do litoral diante de portões altos de ferro e cerca espessa barrando o acesso a uma floresta sombria de árvores gigantes retorcidas. Raízes grossas cobrem o solo úmido em névoa baixa esverdeada sob céu encoberto silencioso, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/floresta-da-morte.webp"
   },
   {
     "id": "caverna-ryuchi-gruta-das-escamas-frias",
@@ -93,6 +93,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar encarando uma bacia rochosa negra marcada por fendas brilhantes e enormes pilares de pedra inclinados em círculo. Fumaça rala sobe da água inquieta sob céu crepuscular arroxeado e nuvens pesadas esticadas pelo vento, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cratera-das-bestas.webp"
   }
 ]

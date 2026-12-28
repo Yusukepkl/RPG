@@ -13,7 +13,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Bastão liso e longo de madeira clara com ponta metálica escura e alça discreta próxima ao punho, pousado horizontalmente sobre pedra lisa fria de cais sob luz diurna branda, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/bengala-oca-de-madeira-clara.webp"
   },
   {
     "id": "DOJ-ITM-03",
@@ -37,7 +37,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Lanterna redonda branca montada em armação fina de bambu com alça de cordão escuro e pequena vela apagada dentro, inteira sobre pedra lisa clara de porto sob luz branda diurna, sem gente. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/lanterna-de-papel-oleado-branco.webp"
   },
   {
     "id": "DOJ-ITM-06",
@@ -45,7 +45,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Bloco retangular cinza muito liso pousado dentro de pequena caixa aberta de madeira escura gasta com paninho úmido dobrado ao lado sobre tábua de carvalho, luz natural lateral limpa, sem mãos. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pedra-de-amolar-da-forja.webp"
   },
   {
     "id": "DOJ-ITM-07",
@@ -53,7 +53,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Pote pequeno de barro cozido com tampa de rolha pousada ao lado mostrando folhas verdes secas bem enroladas dentro, sobre pano cru limpo de oficina sob luz branda morna, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/cha-verde-de-folha-seca.webp"
   },
   {
     "id": "DOJ-ITM-08",
@@ -61,7 +61,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Pote baixo de cerâmica branca com tampa de pano amarrada em barbante contendo creme claro espesso e espátula pequena próxima, pousado sobre pergaminho amarelado gasto sob iluminação suave, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/unguento-da-quarta-enfermaria.webp"
   },
   {
     "id": "DOJ-ITM-09",
@@ -69,7 +69,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Par simples de sandálias baixas de palha clara com tiras brancas firmes alinhadas lado a lado sobre tábua de carvalho gasta pelo uso, luz natural lateral destacando textura da fibra seca, sem gente. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/sandalias-de-palha-trancada.webp"
   },
   {
     "id": "DOJ-ITM-10",
@@ -77,7 +77,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Sino pequeno de ferro cinzento fosco com alça curta gasta e badalo escuro liso repousando de lado sobre pedra lisa fria de cais, marcas leves de fuligem na borda e sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/sino-pequeno-de-cinza.webp"
   },
   {
     "id": "DOJ-ITM-11",
@@ -85,7 +85,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Rolo fino de papel creme parcialmente desenrolado mostrando riscos caligráficos escuros sem letras legíveis preso por fita preta, pousado sobre pergaminho amarelado gasto sob luz suave diurna, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pergaminho-de-versos-de-bakudo.webp"
   },
   {
     "id": "DOJ-ITM-12",
@@ -93,7 +93,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Metade de máscara branca lisa semelhante a osso antigo com bordas rachadas e marcas vermelhas tênues, apoiada sobre pedra lisa fria de cais sob iluminação lateral clara que destaca textura gasta, sem gente. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/mascara-quebrada-das-dunas.webp"
   },
   {
     "id": "DOJ-ITM-13",
@@ -101,7 +101,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Roda firme de leme torneada em madeira clara avermelhada com aros finos de ferro escuro bem ajustados, inteira sobre pano cru amplo de oficina sob luz natural limpa destacando veios naturais, sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/leme-de-pinho-sagrado.webp"
   },
   {
     "id": "DOJ-ITM-14",
@@ -109,7 +109,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Sino robusto de metal escuro com argola grossa de amarração e pequena cruz gravada na lateral lisa, apoiado sobre tábua de carvalho escura gasta pelo sal sob luz lateral suave, sem mãos. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/sino-de-proa-antimareia.webp"
   },
   {
     "id": "DOJ-ITM-15",
@@ -117,7 +117,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Frasco arredondado de vidro espesso escuro fechado com tampa de madeira contendo líquido vermelho-claro que solta leve névoa, pousado sobre pergaminho amarelado sob luz lateral quente, sem gente. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pocao-de-recuperacao-da-lagoa.webp"
   },
   {
     "id": "DOJ-ITM-16",
@@ -125,7 +125,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Tira comprida de tecido grosso branco enrolada em rolo firme com costuras reforçadas nas pontas e ponta solta curta sobre pano cru limpo, iluminação natural branda sem mãos nem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/faixa-branca-de-treino-pesado.webp"
   },
   {
     "id": "DOJ-ITM-17",
@@ -133,7 +133,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Faca reta de aço fosco com cabo escuro ranhurado e bainha prática de couro preto posicionada paralela ao lado sobre pedra lisa fria de cais, luz lateral limpa sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/faca-curta-de-resgate.webp"
   },
   {
     "id": "DOJ-ITM-18",
@@ -141,6 +141,6 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/dojos-lamina-espiritual.md",
     "aparencia": "Anel largo polido de madeira muito escura sem brilho exagerado mostrando risco fino interno discreto, centralizado sobre pergaminho amarelado antigo sob luz lateral fria destacando acabamento liso, sem mãos. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/anel-antigo-de-madeira-negra.webp"
   }
 ]

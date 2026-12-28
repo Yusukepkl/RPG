@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Praias longas de areia muito clara subindo em dunas secas sob lua parada clara e árvores tortas desfolhadas, pequeno ancoradouro escuro de pedra solta na margem imóvel sob céu noturno cinza. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/dunas-brancas-de-hueco.webp"
   },
   {
     "id": "DOJ-ILH-ilha-das-chamas-yamamoto",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Círculo de morros claros envolvendo lagoas termais avermelhadas com vapor quente constante, oficinas baixas de madeira e telhados curvos discretos acima de falésias altas envoltas em neblina suave sem gente. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/templo-da-lagoa-de-sangue.webp"
   },
   {
     "id": "DOJ-ZNP-las-noches-dunas",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Passagem estreita entre paredões escuros de pedra sumindo sob neblina negra muito espessa, boias gastas de madeira marcando a água parada e céu encoberto sem sol visível nem barcos em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/garganta-entre-mares.webp"
   },
   {
     "id": "DOJ-ZNP-portoes-do-inferno-almas",

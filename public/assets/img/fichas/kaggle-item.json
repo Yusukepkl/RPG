@@ -1,0 +1,3210 @@
+[
+  {
+    "id": "ITEM-001",
+    "nome": "Manopla Arcana de Energia",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manopla-arcana-de-energia.webp"
+  },
+  {
+    "id": "ITEM-003",
+    "nome": "Sino de Cinza Baixa",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sino-de-cinza-baixa.webp"
+  },
+  {
+    "id": "ITEM-005",
+    "nome": "Espelho Óptico de Talassa",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espelho-optico-de-talassa.webp"
+  },
+  {
+    "id": "ITEM-007",
+    "nome": "Lingote de Liga da Cratera Salgada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lingote-de-liga-da-cratera-salgada.webp"
+  },
+  {
+    "id": "ITEM-009",
+    "nome": "Grimório de Três Folhas",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/grimorio-de-tres-folhas.webp"
+  },
+  {
+    "id": "ITEM-011",
+    "nome": "Kit Cirúrgico de Triagem da Cruz de Sal",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-cirurgico-de-triagem-da-cruz-de-sal.webp"
+  },
+  {
+    "id": "ITEM-013",
+    "nome": "Bracelete Supressor de Vibração",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bracelete-supressor-de-vibracao.webp"
+  },
+  {
+    "id": "ITEM-015",
+    "nome": "Frasco de \"Fruta Pintada\"",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/frasco-de-fruta-pintada.webp"
+  },
+  {
+    "id": "ITEM-018",
+    "nome": "Caderno-Chave da Noite da Tinta Queimada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/caderno-chave-da-noite-da-tinta-queimada.webp"
+  },
+  {
+    "id": "IB-HAK-2",
+    "nome": "Pistola de pederneira",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pistola-de-pederneira.webp"
+  },
+  {
+    "id": "IB-HAK-5",
+    "nome": "Carne de porto defumada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/carne-de-porto-defumada.webp"
+  },
+  {
+    "id": "IB-CHK-2",
+    "nome": "Shuriken gigante dobrável",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/shuriken-gigante-dobravel.webp"
+  },
+  {
+    "id": "IB-CHK-4",
+    "nome": "Bandana com placa de clã",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bandana-com-placa-de-cla.webp"
+  },
+  {
+    "id": "IB-JJK-1",
+    "nome": "Ferramenta amaldiçoada de lâmina curta",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ferramenta-amaldicoada-de-lamina-curta.webp"
+  },
+  {
+    "id": "IB-JJK-3",
+    "nome": "Uniforme da escola de feitiçaria",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-da-escola-de-feiticaria.webp"
+  },
+  {
+    "id": "IB-JJK-5",
+    "nome": "Talismã de selamento",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/talisma-de-selamento.webp"
+  },
+  {
+    "id": "IB-MAN-2",
+    "nome": "Espada de mana condensada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-de-mana-condensada.webp"
+  },
+  {
+    "id": "IB-MAN-4",
+    "nome": "Pedra de mana lapidada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pedra-de-mana-lapidada.webp"
+  },
+  {
+    "id": "IB-REI-1",
+    "nome": "Lâmina espiritual sem nome",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-espiritual-sem-nome.webp"
+  },
+  {
+    "id": "IB-REI-3",
+    "nome": "Haori de capitão do dojô",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/haori-de-capitao-do-dojo.webp"
+  },
+  {
+    "id": "IB-REI-5",
+    "nome": "Pílula de recuperação de alma",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-recuperacao-de-alma.webp"
+  },
+  {
+    "id": "IB-NEN-2",
+    "nome": "Baralho de cartas afiadas",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/baralho-de-cartas-afiadas.webp"
+  },
+  {
+    "id": "IB-NEN-5",
+    "nome": "Ração de caçador",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-cacador.webp"
+  },
+  {
+    "id": "IB-RES-2",
+    "nome": "Chicote de aço solar",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/chicote-de-aco-solar.webp"
+  },
+  {
+    "id": "IB-RES-4",
+    "nome": "Amuleto de glicínia",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/amuleto-de-glicinia.webp"
+  },
+  {
+    "id": "IB-KI-1",
+    "nome": "Bastão extensível do templo",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-extensivel-do-templo.webp"
+  },
+  {
+    "id": "IB-KI-3",
+    "nome": "Gi com pesos de treino",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/gi-com-pesos-de-treino.webp"
+  },
+  {
+    "id": "IB-KI-5",
+    "nome": "Feijão dos eremitas",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/feijao-dos-eremitas.webp"
+  },
+  {
+    "id": "IB-FER-2",
+    "nome": "Besta de braço",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/besta-de-braco.webp"
+  },
+  {
+    "id": "IB-FER-4",
+    "nome": "Braço mecânico com canhão",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/braco-mecanico-com-canhao.webp"
+  },
+  {
+    "id": "IB-ALQ-1",
+    "nome": "Lâmina de prótese transmutada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-protese-transmutada.webp"
+  },
+  {
+    "id": "IB-ALQ-3",
+    "nome": "Casaco vermelho resistente",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-vermelho-resistente.webp"
+  },
+  {
+    "id": "IB-ALQ-5",
+    "nome": "Kit de reparo de prótese",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-de-reparo-de-protese.webp"
+  },
+  {
+    "id": "IB-MUT-2",
+    "nome": "Bastão de choque de patrulha",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-de-choque-de-patrulha.webp"
+  },
+  {
+    "id": "IB-MUT-4",
+    "nome": "Visor de foco ótico",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/visor-de-foco-otico.webp"
+  },
+  {
+    "id": "IB-VIG-1",
+    "nome": "Bumerangue de asa",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bumerangue-de-asa.webp"
+  },
+  {
+    "id": "IB-VIG-3",
+    "nome": "Capa blindada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/capa-blindada.webp"
+  },
+  {
+    "id": "IB-MAR-1",
+    "nome": "Sabre de marinheiro",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sabre-de-marinheiro.webp"
+  },
+  {
+    "id": "IB-MAR-3",
+    "nome": "Arpão de baleeiro",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arpao-de-baleeiro.webp"
+  },
+  {
+    "id": "IB-MAR-5",
+    "nome": "Colete de couro curtido",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-de-couro-curtido.webp"
+  },
+  {
+    "id": "IB-MAR-7",
+    "nome": "Luneta de latão",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luneta-de-latao.webp"
+  },
+  {
+    "id": "IB-MAR-9",
+    "nome": "Ração de bordo",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-bordo.webp"
+  },
+  {
+    "id": "IT-0010",
+    "nome": "Manopla Protótipo Arcana (ÚNICA 1/1)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manopla-prototipo-arcana.webp"
+  },
+  {
+    "id": "IT-ALQ-1-OFI",
+    "nome": "Lâmina de prótese transmutada (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-protese-transmutada-it-alq-1-ofi.webp"
+  },
+  {
+    "id": "IT-ALQ-1-LEN",
+    "nome": "Lâmina de prótese transmutada (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-protese-transmutada-it-alq-1-len.webp"
+  },
+  {
+    "id": "IT-ALQ-2-OFI",
+    "nome": "Lança transmutada do chão (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lanca-transmutada-do-chao-it-alq-2-ofi.webp"
+  },
+  {
+    "id": "IT-ALQ-2-LEN",
+    "nome": "Lança transmutada do chão (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lanca-transmutada-do-chao-it-alq-2-len.webp"
+  },
+  {
+    "id": "IT-ALQ-3-OFI",
+    "nome": "Casaco vermelho resistente (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-vermelho-resistente-it-alq-3-ofi.webp"
+  },
+  {
+    "id": "IT-ALQ-3-LEN",
+    "nome": "Casaco vermelho resistente (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-vermelho-resistente-it-alq-3-len.webp"
+  },
+  {
+    "id": "IT-ALQ-4-OFI",
+    "nome": "Luvas de círculo de transmutação (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-de-circulo-de-transmutacao-it-alq-4-ofi.webp"
+  },
+  {
+    "id": "IT-ALQ-4-LEN",
+    "nome": "Luvas de círculo de transmutação (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-de-circulo-de-transmutacao-it-alq-4-len.webp"
+  },
+  {
+    "id": "IT-ALQ-5-OFI",
+    "nome": "Kit de reparo de prótese (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-de-reparo-de-protese-it-alq-5-ofi.webp"
+  },
+  {
+    "id": "IT-ALQ-5-LEN",
+    "nome": "Kit de reparo de prótese (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-de-reparo-de-protese-it-alq-5-len.webp"
+  },
+  {
+    "id": "IT-VIG-1-OFI",
+    "nome": "Bumerangue de asa (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bumerangue-de-asa-it-vig-1-ofi.webp"
+  },
+  {
+    "id": "IT-VIG-1-LEN",
+    "nome": "Bumerangue de asa (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bumerangue-de-asa-it-vig-1-len.webp"
+  },
+  {
+    "id": "IT-VIG-2-OFI",
+    "nome": "Bastão retrátil de vigilante (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-retratil-de-vigilante-it-vig-2-ofi.webp"
+  },
+  {
+    "id": "IT-VIG-2-LEN",
+    "nome": "Bastão retrátil de vigilante (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-retratil-de-vigilante-it-vig-2-len.webp"
+  },
+  {
+    "id": "IT-VIG-3-OFI",
+    "nome": "Capa blindada (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/capa-blindada-it-vig-3-ofi.webp"
+  },
+  {
+    "id": "IT-VIG-3-LEN",
+    "nome": "Capa blindada (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/capa-blindada-it-vig-3-len.webp"
+  },
+  {
+    "id": "IT-VIG-5-OFI",
+    "nome": "Kit tático de primeiros socorros (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-tatico-de-primeiros-socorros-it-vig-5-ofi.webp"
+  },
+  {
+    "id": "IT-VIG-5-LEN",
+    "nome": "Kit tático de primeiros socorros (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-tatico-de-primeiros-socorros-it-vig-5-len.webp"
+  },
+  {
+    "id": "IT-CHK-1-OFI",
+    "nome": "Kunai de arremesso (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kunai-de-arremesso-it-chk-1-ofi.webp"
+  },
+  {
+    "id": "IT-CHK-1-LEN",
+    "nome": "Kunai de arremesso (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kunai-de-arremesso-it-chk-1-len.webp"
+  },
+  {
+    "id": "IT-CHK-2-OFI",
+    "nome": "Shuriken gigante dobrável (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/shuriken-gigante-dobravel-it-chk-2-ofi.webp"
+  },
+  {
+    "id": "IT-CHK-2-LEN",
+    "nome": "Shuriken gigante dobrável (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/shuriken-gigante-dobravel-it-chk-2-len.webp"
+  },
+  {
+    "id": "IT-CHK-3-OFI",
+    "nome": "Colete tático de clã (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-tatico-de-cla-it-chk-3-ofi.webp"
+  },
+  {
+    "id": "IT-CHK-3-LEN",
+    "nome": "Colete tático de clã (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-tatico-de-cla-it-chk-3-len.webp"
+  },
+  {
+    "id": "IT-CHK-4-OFI",
+    "nome": "Bandana com placa de clã (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bandana-com-placa-de-cla-it-chk-4-ofi.webp"
+  },
+  {
+    "id": "IT-CHK-4-LEN",
+    "nome": "Bandana com placa de clã (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bandana-com-placa-de-cla-it-chk-4-len.webp"
+  },
+  {
+    "id": "IT-CHK-5-OFI",
+    "nome": "Pílula de soldado (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-soldado-it-chk-5-ofi.webp"
+  },
+  {
+    "id": "IT-CHK-5-LEN",
+    "nome": "Pílula de soldado (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-soldado-it-chk-5-len.webp"
+  },
+  {
+    "id": "IT-JJK-1-OFI",
+    "nome": "Ferramenta amaldiçoada de lâmina curta (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ferramenta-amaldicoada-de-lamina-curta-it-jjk-1-ofi.webp"
+  },
+  {
+    "id": "IT-JJK-1-LEN",
+    "nome": "Ferramenta amaldiçoada de lâmina curta (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ferramenta-amaldicoada-de-lamina-curta-it-jjk-1-len.webp"
+  },
+  {
+    "id": "IT-JJK-2-OFI",
+    "nome": "Bastão segmentado amaldiçoado (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-segmentado-amaldicoado-it-jjk-2-ofi.webp"
+  },
+  {
+    "id": "IT-JJK-2-LEN",
+    "nome": "Bastão segmentado amaldiçoado (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-segmentado-amaldicoado-it-jjk-2-len.webp"
+  },
+  {
+    "id": "IT-JJK-3-OFI",
+    "nome": "Uniforme da escola de feitiçaria (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-da-escola-de-feiticaria-it-jjk-3-ofi.webp"
+  },
+  {
+    "id": "IT-JJK-3-LEN",
+    "nome": "Uniforme da escola de feitiçaria (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-da-escola-de-feiticaria-it-jjk-3-len.webp"
+  },
+  {
+    "id": "IT-JJK-4-OFI",
+    "nome": "Óculos de véu (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/oculos-de-veu-it-jjk-4-ofi.webp"
+  },
+  {
+    "id": "IT-JJK-4-LEN",
+    "nome": "Óculos de véu (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/oculos-de-veu-it-jjk-4-len.webp"
+  },
+  {
+    "id": "IT-JJK-5-OFI",
+    "nome": "Talismã de selamento (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/talisma-de-selamento-it-jjk-5-ofi.webp"
+  },
+  {
+    "id": "IT-JJK-5-LEN",
+    "nome": "Talismã de selamento (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/talisma-de-selamento-it-jjk-5-len.webp"
+  },
+  {
+    "id": "IT-MUT-1-APR",
+    "nome": "Garras de liga reforçada (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garras-de-liga-reforcada-it-mut-1-apr.webp"
+  },
+  {
+    "id": "IT-MUT-1-MES",
+    "nome": "Garras de liga reforçada (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garras-de-liga-reforcada-it-mut-1-mes.webp"
+  },
+  {
+    "id": "IT-MUT-2-APR",
+    "nome": "Bastão de choque de patrulha (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-de-choque-de-patrulha-it-mut-2-apr.webp"
+  },
+  {
+    "id": "IT-MUT-2-MES",
+    "nome": "Bastão de choque de patrulha (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-de-choque-de-patrulha-it-mut-2-mes.webp"
+  },
+  {
+    "id": "IT-MUT-3-APR",
+    "nome": "Traje de treino do refúgio (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/traje-de-treino-do-refugio-it-mut-3-apr.webp"
+  },
+  {
+    "id": "IT-MUT-3-MES",
+    "nome": "Traje de treino do refúgio (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/traje-de-treino-do-refugio-it-mut-3-mes.webp"
+  },
+  {
+    "id": "IT-MUT-4-APR",
+    "nome": "Visor de foco ótico (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/visor-de-foco-otico-it-mut-4-apr.webp"
+  },
+  {
+    "id": "IT-MUT-4-MES",
+    "nome": "Visor de foco ótico (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/visor-de-foco-otico-it-mut-4-mes.webp"
+  },
+  {
+    "id": "IT-MUT-5-APR",
+    "nome": "Soro estabilizador genético (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/soro-estabilizador-genetico-it-mut-5-apr.webp"
+  },
+  {
+    "id": "IT-MUT-5-MES",
+    "nome": "Soro estabilizador genético (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/soro-estabilizador-genetico-it-mut-5-mes.webp"
+  },
+  {
+    "id": "IT-FER-1-APR",
+    "nome": "Espada colossal de ferro bruto (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-colossal-de-ferro-bruto-it-fer-1-apr.webp"
+  },
+  {
+    "id": "IT-FER-1-MES",
+    "nome": "Espada colossal de ferro bruto (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-colossal-de-ferro-bruto-it-fer-1-mes.webp"
+  },
+  {
+    "id": "IT-FER-2-APR",
+    "nome": "Besta de braço (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/besta-de-braco-it-fer-2-apr.webp"
+  },
+  {
+    "id": "IT-FER-2-MES",
+    "nome": "Besta de braço (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/besta-de-braco-it-fer-2-mes.webp"
+  },
+  {
+    "id": "IT-FER-3-APR",
+    "nome": "Armadura de mercenário (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/armadura-de-mercenario-it-fer-3-apr.webp"
+  },
+  {
+    "id": "IT-FER-3-MES",
+    "nome": "Armadura de mercenário (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/armadura-de-mercenario-it-fer-3-mes.webp"
+  },
+  {
+    "id": "IT-FER-4-APR",
+    "nome": "Braço mecânico com canhão (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/braco-mecanico-com-canhao-it-fer-4-apr.webp"
+  },
+  {
+    "id": "IT-FER-4-MES",
+    "nome": "Braço mecânico com canhão (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/braco-mecanico-com-canhao-it-fer-4-mes.webp"
+  },
+  {
+    "id": "IT-FER-5-APR",
+    "nome": "Elixir de pó de fada (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/elixir-de-po-de-fada-it-fer-5-apr.webp"
+  },
+  {
+    "id": "IT-FER-5-MES",
+    "nome": "Elixir de pó de fada (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/elixir-de-po-de-fada-it-fer-5-mes.webp"
+  },
+  {
+    "id": "IT-0011",
+    "nome": "Chinelo Dourado da Justiça (MEME)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/chinelo-dourado-da-justica.webp"
+  },
+  {
+    "id": "IT-0013",
+    "nome": "Espada de Papelão Sagrado (MEME)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-de-papelao-sagrado.webp"
+  },
+  {
+    "id": "IT-MAR-1-OFI",
+    "nome": "Sabre de marinheiro (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sabre-de-marinheiro-it-mar-1-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-1-LEN",
+    "nome": "Sabre de marinheiro (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sabre-de-marinheiro-it-mar-1-len.webp"
+  },
+  {
+    "id": "IT-MAR-2-OFI",
+    "nome": "Mosquete naval (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/mosquete-naval-it-mar-2-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-2-LEN",
+    "nome": "Mosquete naval (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/mosquete-naval-it-mar-2-len.webp"
+  },
+  {
+    "id": "IT-MAR-3-OFI",
+    "nome": "Arpão de baleeiro (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arpao-de-baleeiro-it-mar-3-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-3-LEN",
+    "nome": "Arpão de baleeiro (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arpao-de-baleeiro-it-mar-3-len.webp"
+  },
+  {
+    "id": "IT-MAR-4-OFI",
+    "nome": "Machado de abordagem (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/machado-de-abordagem-it-mar-4-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-4-LEN",
+    "nome": "Machado de abordagem (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/machado-de-abordagem-it-mar-4-len.webp"
+  },
+  {
+    "id": "IT-MAR-5-OFI",
+    "nome": "Colete de couro curtido (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-de-couro-curtido-it-mar-5-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-5-LEN",
+    "nome": "Colete de couro curtido (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-de-couro-curtido-it-mar-5-len.webp"
+  },
+  {
+    "id": "IT-MAR-6-OFI",
+    "nome": "Escudo de convés (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/escudo-de-conves-it-mar-6-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-6-LEN",
+    "nome": "Escudo de convés (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/escudo-de-conves-it-mar-6-len.webp"
+  },
+  {
+    "id": "IT-MAR-7-OFI",
+    "nome": "Luneta de latão (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luneta-de-latao-it-mar-7-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-7-LEN",
+    "nome": "Luneta de latão (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luneta-de-latao-it-mar-7-len.webp"
+  },
+  {
+    "id": "IT-MAR-8-OFI",
+    "nome": "Bússola de bolso (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussola-de-bolso-it-mar-8-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-8-LEN",
+    "nome": "Bússola de bolso (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussola-de-bolso-it-mar-8-len.webp"
+  },
+  {
+    "id": "IT-MAR-9-OFI",
+    "nome": "Ração de bordo (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-bordo-it-mar-9-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-9-LEN",
+    "nome": "Ração de bordo (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-bordo-it-mar-9-len.webp"
+  },
+  {
+    "id": "IT-MAR-10-OFI",
+    "nome": "Garrafa de rum medicinal (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garrafa-de-rum-medicinal-it-mar-10-ofi.webp"
+  },
+  {
+    "id": "IT-MAR-10-LEN",
+    "nome": "Garrafa de rum medicinal (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garrafa-de-rum-medicinal-it-mar-10-len.webp"
+  },
+  {
+    "id": "IT-HAK-1-OFI",
+    "nome": "Katana de bordo (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/katana-de-bordo-it-hak-1-ofi.webp"
+  },
+  {
+    "id": "IT-HAK-1-LEN",
+    "nome": "Katana de bordo (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/katana-de-bordo-it-hak-1-len.webp"
+  },
+  {
+    "id": "IT-HAK-2-OFI",
+    "nome": "Pistola de pederneira (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pistola-de-pederneira-it-hak-2-ofi.webp"
+  },
+  {
+    "id": "IT-HAK-2-LEN",
+    "nome": "Pistola de pederneira (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pistola-de-pederneira-it-hak-2-len.webp"
+  },
+  {
+    "id": "IT-HAK-3-OFI",
+    "nome": "Casaco de capitão reforçado (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-de-capitao-reforcado-it-hak-3-ofi.webp"
+  },
+  {
+    "id": "IT-HAK-3-LEN",
+    "nome": "Casaco de capitão reforçado (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-de-capitao-reforcado-it-hak-3-len.webp"
+  },
+  {
+    "id": "IT-HAK-5-OFI",
+    "nome": "Carne de porto defumada (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/carne-de-porto-defumada-it-hak-5-ofi.webp"
+  },
+  {
+    "id": "IT-HAK-5-LEN",
+    "nome": "Carne de porto defumada (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/carne-de-porto-defumada-it-hak-5-len.webp"
+  },
+  {
+    "id": "IT-KI-1-OFI",
+    "nome": "Bastão extensível do templo (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-extensivel-do-templo-it-ki-1-ofi.webp"
+  },
+  {
+    "id": "IT-KI-1-LEN",
+    "nome": "Bastão extensível do templo (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-extensivel-do-templo-it-ki-1-len.webp"
+  },
+  {
+    "id": "IT-KI-2-OFI",
+    "nome": "Luvas pesadas de treino (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-pesadas-de-treino-it-ki-2-ofi.webp"
+  },
+  {
+    "id": "IT-KI-2-LEN",
+    "nome": "Luvas pesadas de treino (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-pesadas-de-treino-it-ki-2-len.webp"
+  },
+  {
+    "id": "IT-KI-3-OFI",
+    "nome": "Gi com pesos de treino (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/gi-com-pesos-de-treino-it-ki-3-ofi.webp"
+  },
+  {
+    "id": "IT-KI-3-LEN",
+    "nome": "Gi com pesos de treino (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/gi-com-pesos-de-treino-it-ki-3-len.webp"
+  },
+  {
+    "id": "IT-KI-4-OFI",
+    "nome": "Radar de esferas (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/radar-de-esferas-it-ki-4-ofi.webp"
+  },
+  {
+    "id": "IT-KI-4-LEN",
+    "nome": "Radar de esferas (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/radar-de-esferas-it-ki-4-len.webp"
+  },
+  {
+    "id": "IT-KI-5-OFI",
+    "nome": "Feijão dos eremitas (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/feijao-dos-eremitas-it-ki-5-ofi.webp"
+  },
+  {
+    "id": "IT-KI-5-LEN",
+    "nome": "Feijão dos eremitas (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/feijao-dos-eremitas-it-ki-5-len.webp"
+  },
+  {
+    "id": "IT-MAN-1-APR",
+    "nome": "Grimório de capa gasta (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/grimorio-de-capa-gasta-it-man-1-apr.webp"
+  },
+  {
+    "id": "IT-MAN-1-MES",
+    "nome": "Grimório de capa gasta (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/grimorio-de-capa-gasta-it-man-1-mes.webp"
+  },
+  {
+    "id": "IT-MAN-2-APR",
+    "nome": "Espada de mana condensada (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-de-mana-condensada-it-man-2-apr.webp"
+  },
+  {
+    "id": "IT-MAN-2-MES",
+    "nome": "Espada de mana condensada (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-de-mana-condensada-it-man-2-mes.webp"
+  },
+  {
+    "id": "IT-MAN-3-APR",
+    "nome": "Manto de esquadrão (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manto-de-esquadrao-it-man-3-apr.webp"
+  },
+  {
+    "id": "IT-MAN-3-MES",
+    "nome": "Manto de esquadrão (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manto-de-esquadrao-it-man-3-mes.webp"
+  },
+  {
+    "id": "IT-MAN-4-APR",
+    "nome": "Pedra de mana lapidada (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pedra-de-mana-lapidada-it-man-4-apr.webp"
+  },
+  {
+    "id": "IT-MAN-4-MES",
+    "nome": "Pedra de mana lapidada (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pedra-de-mana-lapidada-it-man-4-mes.webp"
+  },
+  {
+    "id": "IT-MAN-5-APR",
+    "nome": "Poção de mana (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pocao-de-mana-it-man-5-apr.webp"
+  },
+  {
+    "id": "IT-MAN-5-MES",
+    "nome": "Poção de mana (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pocao-de-mana-it-man-5-mes.webp"
+  },
+  {
+    "id": "IT-NEN-1-APR",
+    "nome": "Ioiôs de aço pesado (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ioios-de-aco-pesado-it-nen-1-apr.webp"
+  },
+  {
+    "id": "IT-NEN-1-MES",
+    "nome": "Ioiôs de aço pesado (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ioios-de-aco-pesado-it-nen-1-mes.webp"
+  },
+  {
+    "id": "IT-NEN-2-APR",
+    "nome": "Baralho de cartas afiadas (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/baralho-de-cartas-afiadas-it-nen-2-apr.webp"
+  },
+  {
+    "id": "IT-NEN-2-MES",
+    "nome": "Baralho de cartas afiadas (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/baralho-de-cartas-afiadas-it-nen-2-mes.webp"
+  },
+  {
+    "id": "IT-NEN-3-APR",
+    "nome": "Roupa de caçador licenciado (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/roupa-de-cacador-licenciado-it-nen-3-apr.webp"
+  },
+  {
+    "id": "IT-NEN-3-MES",
+    "nome": "Roupa de caçador licenciado (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/roupa-de-cacador-licenciado-it-nen-3-mes.webp"
+  },
+  {
+    "id": "IT-NEN-5-APR",
+    "nome": "Ração de caçador (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-cacador-it-nen-5-apr.webp"
+  },
+  {
+    "id": "IT-NEN-5-MES",
+    "nome": "Ração de caçador (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-cacador-it-nen-5-mes.webp"
+  },
+  {
+    "id": "IT-REI-1-APR",
+    "nome": "Lâmina espiritual sem nome (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-espiritual-sem-nome-it-rei-1-apr.webp"
+  },
+  {
+    "id": "IT-REI-1-MES",
+    "nome": "Lâmina espiritual sem nome (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-espiritual-sem-nome-it-rei-1-mes.webp"
+  },
+  {
+    "id": "IT-REI-2-APR",
+    "nome": "Arco de partículas espirituais (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arco-de-particulas-espirituais-it-rei-2-apr.webp"
+  },
+  {
+    "id": "IT-REI-2-MES",
+    "nome": "Arco de partículas espirituais (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arco-de-particulas-espirituais-it-rei-2-mes.webp"
+  },
+  {
+    "id": "IT-REI-3-APR",
+    "nome": "Haori de capitão do dojô (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/haori-de-capitao-do-dojo-it-rei-3-apr.webp"
+  },
+  {
+    "id": "IT-REI-3-MES",
+    "nome": "Haori de capitão do dojô (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/haori-de-capitao-do-dojo-it-rei-3-mes.webp"
+  },
+  {
+    "id": "IT-REI-4-APR",
+    "nome": "Distintivo de guarda de almas (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/distintivo-de-guarda-de-almas-it-rei-4-apr.webp"
+  },
+  {
+    "id": "IT-REI-4-MES",
+    "nome": "Distintivo de guarda de almas (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/distintivo-de-guarda-de-almas-it-rei-4-mes.webp"
+  },
+  {
+    "id": "IT-REI-5-APR",
+    "nome": "Pílula de recuperação de alma (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-recuperacao-de-alma-it-rei-5-apr.webp"
+  },
+  {
+    "id": "IT-REI-5-MES",
+    "nome": "Pílula de recuperação de alma (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-recuperacao-de-alma-it-rei-5-mes.webp"
+  },
+  {
+    "id": "IT-RES-1-APR",
+    "nome": "Lâmina de aço solar (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-aco-solar-it-res-1-apr.webp"
+  },
+  {
+    "id": "IT-RES-1-MES",
+    "nome": "Lâmina de aço solar (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-aco-solar-it-res-1-mes.webp"
+  },
+  {
+    "id": "IT-RES-2-APR",
+    "nome": "Chicote de aço solar (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/chicote-de-aco-solar-it-res-2-apr.webp"
+  },
+  {
+    "id": "IT-RES-2-MES",
+    "nome": "Chicote de aço solar (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/chicote-de-aco-solar-it-res-2-mes.webp"
+  },
+  {
+    "id": "IT-RES-3-APR",
+    "nome": "Uniforme de caçador de demônios (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-de-cacador-de-demonios-it-res-3-apr.webp"
+  },
+  {
+    "id": "IT-RES-3-MES",
+    "nome": "Uniforme de caçador de demônios (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-de-cacador-de-demonios-it-res-3-mes.webp"
+  },
+  {
+    "id": "IT-RES-4-APR",
+    "nome": "Amuleto de glicínia (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/amuleto-de-glicinia-it-res-4-apr.webp"
+  },
+  {
+    "id": "IT-RES-4-MES",
+    "nome": "Amuleto de glicínia (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/amuleto-de-glicinia-it-res-4-mes.webp"
+  },
+  {
+    "id": "IT-RES-5-APR",
+    "nome": "Chá de glicínia (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cha-de-glicinia-it-res-5-apr.webp"
+  },
+  {
+    "id": "IT-RES-5-MES",
+    "nome": "Chá de glicínia (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cha-de-glicinia-it-res-5-mes.webp"
+  },
+  {
+    "id": "rel-01",
+    "nome": "Manopla Arcana",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manopla-arcana.webp"
+  },
+  {
+    "id": "rel-03",
+    "nome": "Katana Maré-Negra",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/katana-mare-negra.webp"
+  },
+  {
+    "id": "rel-05",
+    "nome": "Grimório de Folhas Molhadas",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/grimorio-de-folhas-molhadas.webp"
+  },
+  {
+    "id": "rel-07",
+    "nome": "Capa de Lona das Vigílias",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/capa-de-lona-das-vigilias.webp"
+  },
+  {
+    "id": "rel-09",
+    "nome": "Anel de Voto Partido",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/anel-de-voto-partido.webp"
+  },
+  {
+    "id": "rel-11",
+    "nome": "Sino de Bolso do Quebra-Mar",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sino-de-bolso-do-quebra-mar.webp"
+  },
+  {
+    "id": "rel-13",
+    "nome": "Códice das Cinco Correntes",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/codice-das-cinco-correntes.webp"
+  },
+  {
+    "id": "rel-15",
+    "nome": "Tinteiro de Prata Salina",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/tinteiro-de-prata-salina.webp"
+  },
+  {
+    "id": "rel-17",
+    "nome": "Fio de Aço de Vigília",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/fio-de-aco-de-vigilia.webp"
+  },
+  {
+    "id": "rel-19",
+    "nome": "Chave de Cobre Triangular",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/chave-de-cobre-triangular.webp"
+  },
+  {
+    "id": "rel-21",
+    "nome": "Corno de Alerta Antigo",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/corno-de-alerta-antigo.webp"
+  },
+  {
+    "id": "rel-23",
+    "nome": "Punhal de Osso Branco",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/punhal-de-osso-branco.webp"
+  },
+  {
+    "id": "rel-25",
+    "nome": "Astrolábio Rachado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/astrolabio-rachado.webp"
+  },
+  {
+    "id": "rel-27",
+    "nome": "Bainha de Cedro Negro",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bainha-de-cedro-negro.webp"
+  },
+  {
+    "id": "rel-29",
+    "nome": "Mapa Costurado em Lona",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/mapa-costurado-em-lona.webp"
+  },
+  {
+    "id": "rel-31",
+    "nome": "Moeda de Ferro do Ano 100",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/moeda-de-ferro-do-ano-100.webp"
+  },
+  {
+    "id": "rel-33",
+    "nome": "Máscara de Madeira Sem Boca",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/mascara-de-madeira-sem-boca.webp"
+  },
+  {
+    "id": "rel-35",
+    "nome": "Tubo de Eco Submarino",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/tubo-de-eco-submarino.webp"
+  },
+  {
+    "id": "rel-37",
+    "nome": "Corrente de Bronze Fosco",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/corrente-de-bronze-fosco.webp"
+  },
+  {
+    "id": "rel-39",
+    "nome": "Pedra de Foco Térmico",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pedra-de-foco-termico.webp"
+  },
+  {
+    "id": "TEC-PERDIDA-1",
+    "nome": "Espelhos de Talassa (ITEM-005)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espelhos-de-talassa.webp"
+  },
+  {
+    "id": "TEC-PERDIDA-3",
+    "nome": "Bússolas de Dois Ponteiros",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussolas-de-dois-ponteiros.webp"
+  },
+  {
+    "id": "ITEM-002",
+    "nome": "Lâmina de Aço Frio Neblina-Cinza",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-aco-frio-neblina-cinza.webp"
+  },
+  {
+    "id": "ITEM-004",
+    "nome": "Fragmento de Lâmina Quebra-Eco",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/fragmento-de-lamina-quebra-eco.webp"
+  },
+  {
+    "id": "ITEM-006",
+    "nome": "Bússola de Dois Ponteiros",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussola-de-dois-ponteiros.webp"
+  },
+  {
+    "id": "ITEM-008",
+    "nome": "Cristal de Carga de Âmbar Celeste",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cristal-de-carga-de-ambar-celeste.webp"
+  },
+  {
+    "id": "ITEM-010",
+    "nome": "Rolo de Pergaminho Impermeável de Ardósia",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/rolo-de-pergaminho-impermeavel-de-ardosia.webp"
+  },
+  {
+    "id": "ITEM-012",
+    "nome": "Planador Dobrável de Fibra Celeste",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/planador-dobravel-de-fibra-celeste.webp"
+  },
+  {
+    "id": "ITEM-014",
+    "nome": "Ampola de Cal Seca Alquímica",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ampola-de-cal-seca-alquimica.webp"
+  },
+  {
+    "id": "ITEM-017",
+    "nome": "Sextante de Precisão Estrela-Dura",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sextante-de-precisao-estrela-dura.webp"
+  },
+  {
+    "id": "IB-HAK-1",
+    "nome": "Katana de bordo",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/katana-de-bordo.webp"
+  },
+  {
+    "id": "IB-HAK-3",
+    "nome": "Casaco de capitão reforçado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-de-capitao-reforcado.webp"
+  },
+  {
+    "id": "IB-CHK-1",
+    "nome": "Kunai de arremesso",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kunai-de-arremesso.webp"
+  },
+  {
+    "id": "IB-CHK-3",
+    "nome": "Colete tático de clã",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-tatico-de-cla.webp"
+  },
+  {
+    "id": "IB-CHK-5",
+    "nome": "Pílula de soldado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-soldado.webp"
+  },
+  {
+    "id": "IB-JJK-2",
+    "nome": "Bastão segmentado amaldiçoado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-segmentado-amaldicoado.webp"
+  },
+  {
+    "id": "IB-JJK-4",
+    "nome": "Óculos de véu",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/oculos-de-veu.webp"
+  },
+  {
+    "id": "IB-MAN-1",
+    "nome": "Grimório de capa gasta",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/grimorio-de-capa-gasta.webp"
+  },
+  {
+    "id": "IB-MAN-3",
+    "nome": "Manto de esquadrão",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manto-de-esquadrao.webp"
+  },
+  {
+    "id": "IB-MAN-5",
+    "nome": "Poção de mana",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pocao-de-mana.webp"
+  },
+  {
+    "id": "IB-REI-2",
+    "nome": "Arco de partículas espirituais",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arco-de-particulas-espirituais.webp"
+  },
+  {
+    "id": "IB-REI-4",
+    "nome": "Distintivo de guarda de almas",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/distintivo-de-guarda-de-almas.webp"
+  },
+  {
+    "id": "IB-NEN-1",
+    "nome": "Ioiôs de aço pesado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ioios-de-aco-pesado.webp"
+  },
+  {
+    "id": "IB-NEN-3",
+    "nome": "Roupa de caçador licenciado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/roupa-de-cacador-licenciado.webp"
+  },
+  {
+    "id": "IB-RES-1",
+    "nome": "Lâmina de aço solar",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-aco-solar.webp"
+  },
+  {
+    "id": "IB-RES-3",
+    "nome": "Uniforme de caçador de demônios",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-de-cacador-de-demonios.webp"
+  },
+  {
+    "id": "IB-RES-5",
+    "nome": "Chá de glicínia",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cha-de-glicinia.webp"
+  },
+  {
+    "id": "IB-KI-2",
+    "nome": "Luvas pesadas de treino",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-pesadas-de-treino.webp"
+  },
+  {
+    "id": "IB-KI-4",
+    "nome": "Radar de esferas",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/radar-de-esferas.webp"
+  },
+  {
+    "id": "IB-FER-1",
+    "nome": "Espada colossal de ferro bruto",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-colossal-de-ferro-bruto.webp"
+  },
+  {
+    "id": "IB-FER-3",
+    "nome": "Armadura de mercenário",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/armadura-de-mercenario.webp"
+  },
+  {
+    "id": "IB-FER-5",
+    "nome": "Elixir de pó de fada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/elixir-de-po-de-fada.webp"
+  },
+  {
+    "id": "IB-ALQ-2",
+    "nome": "Lança transmutada do chão",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lanca-transmutada-do-chao.webp"
+  },
+  {
+    "id": "IB-ALQ-4",
+    "nome": "Luvas de círculo de transmutação",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-de-circulo-de-transmutacao.webp"
+  },
+  {
+    "id": "IB-MUT-1",
+    "nome": "Garras de liga reforçada",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garras-de-liga-reforcada.webp"
+  },
+  {
+    "id": "IB-MUT-3",
+    "nome": "Traje de treino do refúgio",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/traje-de-treino-do-refugio.webp"
+  },
+  {
+    "id": "IB-MUT-5",
+    "nome": "Soro estabilizador genético",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/soro-estabilizador-genetico.webp"
+  },
+  {
+    "id": "IB-VIG-2",
+    "nome": "Bastão retrátil de vigilante",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-retratil-de-vigilante.webp"
+  },
+  {
+    "id": "IB-VIG-5",
+    "nome": "Kit tático de primeiros socorros",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-tatico-de-primeiros-socorros.webp"
+  },
+  {
+    "id": "IB-MAR-2",
+    "nome": "Mosquete naval",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/mosquete-naval.webp"
+  },
+  {
+    "id": "IB-MAR-4",
+    "nome": "Machado de abordagem",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/machado-de-abordagem.webp"
+  },
+  {
+    "id": "IB-MAR-6",
+    "nome": "Escudo de convés",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/escudo-de-conves.webp"
+  },
+  {
+    "id": "IB-MAR-8",
+    "nome": "Bússola de bolso",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussola-de-bolso.webp"
+  },
+  {
+    "id": "IB-MAR-10",
+    "nome": "Garrafa de rum medicinal",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garrafa-de-rum-medicinal.webp"
+  },
+  {
+    "id": "IT-ALQ-1-APR",
+    "nome": "Lâmina de prótese transmutada (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-protese-transmutada-it-alq-1-apr.webp"
+  },
+  {
+    "id": "IT-ALQ-1-MES",
+    "nome": "Lâmina de prótese transmutada (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-protese-transmutada-it-alq-1-mes.webp"
+  },
+  {
+    "id": "IT-ALQ-2-APR",
+    "nome": "Lança transmutada do chão (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lanca-transmutada-do-chao-it-alq-2-apr.webp"
+  },
+  {
+    "id": "IT-ALQ-2-MES",
+    "nome": "Lança transmutada do chão (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lanca-transmutada-do-chao-it-alq-2-mes.webp"
+  },
+  {
+    "id": "IT-ALQ-3-APR",
+    "nome": "Casaco vermelho resistente (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-vermelho-resistente-it-alq-3-apr.webp"
+  },
+  {
+    "id": "IT-ALQ-3-MES",
+    "nome": "Casaco vermelho resistente (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-vermelho-resistente-it-alq-3-mes.webp"
+  },
+  {
+    "id": "IT-ALQ-4-APR",
+    "nome": "Luvas de círculo de transmutação (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-de-circulo-de-transmutacao-it-alq-4-apr.webp"
+  },
+  {
+    "id": "IT-ALQ-4-MES",
+    "nome": "Luvas de círculo de transmutação (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-de-circulo-de-transmutacao-it-alq-4-mes.webp"
+  },
+  {
+    "id": "IT-ALQ-5-APR",
+    "nome": "Kit de reparo de prótese (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-de-reparo-de-protese-it-alq-5-apr.webp"
+  },
+  {
+    "id": "IT-ALQ-5-MES",
+    "nome": "Kit de reparo de prótese (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-de-reparo-de-protese-it-alq-5-mes.webp"
+  },
+  {
+    "id": "IT-VIG-1-APR",
+    "nome": "Bumerangue de asa (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bumerangue-de-asa-it-vig-1-apr.webp"
+  },
+  {
+    "id": "IT-VIG-1-MES",
+    "nome": "Bumerangue de asa (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bumerangue-de-asa-it-vig-1-mes.webp"
+  },
+  {
+    "id": "IT-VIG-2-APR",
+    "nome": "Bastão retrátil de vigilante (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-retratil-de-vigilante-it-vig-2-apr.webp"
+  },
+  {
+    "id": "IT-VIG-2-MES",
+    "nome": "Bastão retrátil de vigilante (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-retratil-de-vigilante-it-vig-2-mes.webp"
+  },
+  {
+    "id": "IT-VIG-3-APR",
+    "nome": "Capa blindada (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/capa-blindada-it-vig-3-apr.webp"
+  },
+  {
+    "id": "IT-VIG-3-MES",
+    "nome": "Capa blindada (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/capa-blindada-it-vig-3-mes.webp"
+  },
+  {
+    "id": "IT-VIG-5-APR",
+    "nome": "Kit tático de primeiros socorros (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-tatico-de-primeiros-socorros-it-vig-5-apr.webp"
+  },
+  {
+    "id": "IT-VIG-5-MES",
+    "nome": "Kit tático de primeiros socorros (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kit-tatico-de-primeiros-socorros-it-vig-5-mes.webp"
+  },
+  {
+    "id": "IT-CHK-1-APR",
+    "nome": "Kunai de arremesso (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kunai-de-arremesso-it-chk-1-apr.webp"
+  },
+  {
+    "id": "IT-CHK-1-MES",
+    "nome": "Kunai de arremesso (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/kunai-de-arremesso-it-chk-1-mes.webp"
+  },
+  {
+    "id": "IT-CHK-2-APR",
+    "nome": "Shuriken gigante dobrável (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/shuriken-gigante-dobravel-it-chk-2-apr.webp"
+  },
+  {
+    "id": "IT-CHK-2-MES",
+    "nome": "Shuriken gigante dobrável (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/shuriken-gigante-dobravel-it-chk-2-mes.webp"
+  },
+  {
+    "id": "IT-CHK-3-APR",
+    "nome": "Colete tático de clã (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-tatico-de-cla-it-chk-3-apr.webp"
+  },
+  {
+    "id": "IT-CHK-3-MES",
+    "nome": "Colete tático de clã (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-tatico-de-cla-it-chk-3-mes.webp"
+  },
+  {
+    "id": "IT-CHK-4-APR",
+    "nome": "Bandana com placa de clã (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bandana-com-placa-de-cla-it-chk-4-apr.webp"
+  },
+  {
+    "id": "IT-CHK-4-MES",
+    "nome": "Bandana com placa de clã (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bandana-com-placa-de-cla-it-chk-4-mes.webp"
+  },
+  {
+    "id": "IT-CHK-5-APR",
+    "nome": "Pílula de soldado (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-soldado-it-chk-5-apr.webp"
+  },
+  {
+    "id": "IT-CHK-5-MES",
+    "nome": "Pílula de soldado (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-soldado-it-chk-5-mes.webp"
+  },
+  {
+    "id": "IT-JJK-1-APR",
+    "nome": "Ferramenta amaldiçoada de lâmina curta (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ferramenta-amaldicoada-de-lamina-curta-it-jjk-1-apr.webp"
+  },
+  {
+    "id": "IT-JJK-1-MES",
+    "nome": "Ferramenta amaldiçoada de lâmina curta (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ferramenta-amaldicoada-de-lamina-curta-it-jjk-1-mes.webp"
+  },
+  {
+    "id": "IT-JJK-2-APR",
+    "nome": "Bastão segmentado amaldiçoado (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-segmentado-amaldicoado-it-jjk-2-apr.webp"
+  },
+  {
+    "id": "IT-JJK-2-MES",
+    "nome": "Bastão segmentado amaldiçoado (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-segmentado-amaldicoado-it-jjk-2-mes.webp"
+  },
+  {
+    "id": "IT-JJK-3-APR",
+    "nome": "Uniforme da escola de feitiçaria (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-da-escola-de-feiticaria-it-jjk-3-apr.webp"
+  },
+  {
+    "id": "IT-JJK-3-MES",
+    "nome": "Uniforme da escola de feitiçaria (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-da-escola-de-feiticaria-it-jjk-3-mes.webp"
+  },
+  {
+    "id": "IT-JJK-4-APR",
+    "nome": "Óculos de véu (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/oculos-de-veu-it-jjk-4-apr.webp"
+  },
+  {
+    "id": "IT-JJK-4-MES",
+    "nome": "Óculos de véu (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/oculos-de-veu-it-jjk-4-mes.webp"
+  },
+  {
+    "id": "IT-JJK-5-APR",
+    "nome": "Talismã de selamento (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/talisma-de-selamento-it-jjk-5-apr.webp"
+  },
+  {
+    "id": "IT-JJK-5-MES",
+    "nome": "Talismã de selamento (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/talisma-de-selamento-it-jjk-5-mes.webp"
+  },
+  {
+    "id": "IT-0009",
+    "nome": "Machado Storm-Forjado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/machado-storm-forjado.webp"
+  },
+  {
+    "id": "IT-MUT-1-OFI",
+    "nome": "Garras de liga reforçada (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garras-de-liga-reforcada-it-mut-1-ofi.webp"
+  },
+  {
+    "id": "IT-MUT-1-LEN",
+    "nome": "Garras de liga reforçada (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garras-de-liga-reforcada-it-mut-1-len.webp"
+  },
+  {
+    "id": "IT-MUT-2-OFI",
+    "nome": "Bastão de choque de patrulha (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-de-choque-de-patrulha-it-mut-2-ofi.webp"
+  },
+  {
+    "id": "IT-MUT-2-LEN",
+    "nome": "Bastão de choque de patrulha (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-de-choque-de-patrulha-it-mut-2-len.webp"
+  },
+  {
+    "id": "IT-MUT-3-OFI",
+    "nome": "Traje de treino do refúgio (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/traje-de-treino-do-refugio-it-mut-3-ofi.webp"
+  },
+  {
+    "id": "IT-MUT-3-LEN",
+    "nome": "Traje de treino do refúgio (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/traje-de-treino-do-refugio-it-mut-3-len.webp"
+  },
+  {
+    "id": "IT-MUT-4-OFI",
+    "nome": "Visor de foco ótico (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/visor-de-foco-otico-it-mut-4-ofi.webp"
+  },
+  {
+    "id": "IT-MUT-4-LEN",
+    "nome": "Visor de foco ótico (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/visor-de-foco-otico-it-mut-4-len.webp"
+  },
+  {
+    "id": "IT-MUT-5-OFI",
+    "nome": "Soro estabilizador genético (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/soro-estabilizador-genetico-it-mut-5-ofi.webp"
+  },
+  {
+    "id": "IT-MUT-5-LEN",
+    "nome": "Soro estabilizador genético (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/soro-estabilizador-genetico-it-mut-5-len.webp"
+  },
+  {
+    "id": "IT-FER-1-OFI",
+    "nome": "Espada colossal de ferro bruto (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-colossal-de-ferro-bruto-it-fer-1-ofi.webp"
+  },
+  {
+    "id": "IT-FER-1-LEN",
+    "nome": "Espada colossal de ferro bruto (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-colossal-de-ferro-bruto-it-fer-1-len.webp"
+  },
+  {
+    "id": "IT-FER-2-OFI",
+    "nome": "Besta de braço (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/besta-de-braco-it-fer-2-ofi.webp"
+  },
+  {
+    "id": "IT-FER-2-LEN",
+    "nome": "Besta de braço (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/besta-de-braco-it-fer-2-len.webp"
+  },
+  {
+    "id": "IT-FER-3-OFI",
+    "nome": "Armadura de mercenário (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/armadura-de-mercenario-it-fer-3-ofi.webp"
+  },
+  {
+    "id": "IT-FER-3-LEN",
+    "nome": "Armadura de mercenário (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/armadura-de-mercenario-it-fer-3-len.webp"
+  },
+  {
+    "id": "IT-FER-4-OFI",
+    "nome": "Braço mecânico com canhão (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/braco-mecanico-com-canhao-it-fer-4-ofi.webp"
+  },
+  {
+    "id": "IT-FER-4-LEN",
+    "nome": "Braço mecânico com canhão (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/braco-mecanico-com-canhao-it-fer-4-len.webp"
+  },
+  {
+    "id": "IT-FER-5-OFI",
+    "nome": "Elixir de pó de fada (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/elixir-de-po-de-fada-it-fer-5-ofi.webp"
+  },
+  {
+    "id": "IT-FER-5-LEN",
+    "nome": "Elixir de pó de fada (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/elixir-de-po-de-fada-it-fer-5-len.webp"
+  },
+  {
+    "id": "IT-0012",
+    "nome": "Panela de Ferro Indestrutível (MEME)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/panela-de-ferro-indestrutivel.webp"
+  },
+  {
+    "id": "IT-MAR-1-APR",
+    "nome": "Sabre de marinheiro (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sabre-de-marinheiro-it-mar-1-apr.webp"
+  },
+  {
+    "id": "IT-MAR-1-MES",
+    "nome": "Sabre de marinheiro (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sabre-de-marinheiro-it-mar-1-mes.webp"
+  },
+  {
+    "id": "IT-MAR-2-APR",
+    "nome": "Mosquete naval (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/mosquete-naval-it-mar-2-apr.webp"
+  },
+  {
+    "id": "IT-MAR-2-MES",
+    "nome": "Mosquete naval (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/mosquete-naval-it-mar-2-mes.webp"
+  },
+  {
+    "id": "IT-MAR-3-APR",
+    "nome": "Arpão de baleeiro (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arpao-de-baleeiro-it-mar-3-apr.webp"
+  },
+  {
+    "id": "IT-MAR-3-MES",
+    "nome": "Arpão de baleeiro (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arpao-de-baleeiro-it-mar-3-mes.webp"
+  },
+  {
+    "id": "IT-MAR-4-APR",
+    "nome": "Machado de abordagem (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/machado-de-abordagem-it-mar-4-apr.webp"
+  },
+  {
+    "id": "IT-MAR-4-MES",
+    "nome": "Machado de abordagem (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/machado-de-abordagem-it-mar-4-mes.webp"
+  },
+  {
+    "id": "IT-MAR-5-APR",
+    "nome": "Colete de couro curtido (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-de-couro-curtido-it-mar-5-apr.webp"
+  },
+  {
+    "id": "IT-MAR-5-MES",
+    "nome": "Colete de couro curtido (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/colete-de-couro-curtido-it-mar-5-mes.webp"
+  },
+  {
+    "id": "IT-MAR-6-APR",
+    "nome": "Escudo de convés (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/escudo-de-conves-it-mar-6-apr.webp"
+  },
+  {
+    "id": "IT-MAR-6-MES",
+    "nome": "Escudo de convés (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/escudo-de-conves-it-mar-6-mes.webp"
+  },
+  {
+    "id": "IT-MAR-7-APR",
+    "nome": "Luneta de latão (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luneta-de-latao-it-mar-7-apr.webp"
+  },
+  {
+    "id": "IT-MAR-7-MES",
+    "nome": "Luneta de latão (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luneta-de-latao-it-mar-7-mes.webp"
+  },
+  {
+    "id": "IT-MAR-8-APR",
+    "nome": "Bússola de bolso (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussola-de-bolso-it-mar-8-apr.webp"
+  },
+  {
+    "id": "IT-MAR-8-MES",
+    "nome": "Bússola de bolso (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussola-de-bolso-it-mar-8-mes.webp"
+  },
+  {
+    "id": "IT-MAR-9-APR",
+    "nome": "Ração de bordo (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-bordo-it-mar-9-apr.webp"
+  },
+  {
+    "id": "IT-MAR-9-MES",
+    "nome": "Ração de bordo (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-bordo-it-mar-9-mes.webp"
+  },
+  {
+    "id": "IT-MAR-10-APR",
+    "nome": "Garrafa de rum medicinal (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garrafa-de-rum-medicinal-it-mar-10-apr.webp"
+  },
+  {
+    "id": "IT-MAR-10-MES",
+    "nome": "Garrafa de rum medicinal (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/garrafa-de-rum-medicinal-it-mar-10-mes.webp"
+  },
+  {
+    "id": "IT-HAK-1-APR",
+    "nome": "Katana de bordo (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/katana-de-bordo-it-hak-1-apr.webp"
+  },
+  {
+    "id": "IT-HAK-1-MES",
+    "nome": "Katana de bordo (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/katana-de-bordo-it-hak-1-mes.webp"
+  },
+  {
+    "id": "IT-HAK-2-APR",
+    "nome": "Pistola de pederneira (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pistola-de-pederneira-it-hak-2-apr.webp"
+  },
+  {
+    "id": "IT-HAK-2-MES",
+    "nome": "Pistola de pederneira (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pistola-de-pederneira-it-hak-2-mes.webp"
+  },
+  {
+    "id": "IT-HAK-3-APR",
+    "nome": "Casaco de capitão reforçado (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-de-capitao-reforcado-it-hak-3-apr.webp"
+  },
+  {
+    "id": "IT-HAK-3-MES",
+    "nome": "Casaco de capitão reforçado (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/casaco-de-capitao-reforcado-it-hak-3-mes.webp"
+  },
+  {
+    "id": "IT-HAK-5-APR",
+    "nome": "Carne de porto defumada (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/carne-de-porto-defumada-it-hak-5-apr.webp"
+  },
+  {
+    "id": "IT-HAK-5-MES",
+    "nome": "Carne de porto defumada (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/carne-de-porto-defumada-it-hak-5-mes.webp"
+  },
+  {
+    "id": "IT-KI-1-APR",
+    "nome": "Bastão extensível do templo (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-extensivel-do-templo-it-ki-1-apr.webp"
+  },
+  {
+    "id": "IT-KI-1-MES",
+    "nome": "Bastão extensível do templo (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bastao-extensivel-do-templo-it-ki-1-mes.webp"
+  },
+  {
+    "id": "IT-KI-2-APR",
+    "nome": "Luvas pesadas de treino (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-pesadas-de-treino-it-ki-2-apr.webp"
+  },
+  {
+    "id": "IT-KI-2-MES",
+    "nome": "Luvas pesadas de treino (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/luvas-pesadas-de-treino-it-ki-2-mes.webp"
+  },
+  {
+    "id": "IT-KI-3-APR",
+    "nome": "Gi com pesos de treino (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/gi-com-pesos-de-treino-it-ki-3-apr.webp"
+  },
+  {
+    "id": "IT-KI-3-MES",
+    "nome": "Gi com pesos de treino (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/gi-com-pesos-de-treino-it-ki-3-mes.webp"
+  },
+  {
+    "id": "IT-KI-4-APR",
+    "nome": "Radar de esferas (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/radar-de-esferas-it-ki-4-apr.webp"
+  },
+  {
+    "id": "IT-KI-4-MES",
+    "nome": "Radar de esferas (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/radar-de-esferas-it-ki-4-mes.webp"
+  },
+  {
+    "id": "IT-KI-5-APR",
+    "nome": "Feijão dos eremitas (feitura de aprendiz)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/feijao-dos-eremitas-it-ki-5-apr.webp"
+  },
+  {
+    "id": "IT-KI-5-MES",
+    "nome": "Feijão dos eremitas (feitura de mestre)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/feijao-dos-eremitas-it-ki-5-mes.webp"
+  },
+  {
+    "id": "IT-0002",
+    "nome": "Katana das Trevas",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/katana-das-trevas.webp"
+  },
+  {
+    "id": "IT-MAN-1-OFI",
+    "nome": "Grimório de capa gasta (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/grimorio-de-capa-gasta-it-man-1-ofi.webp"
+  },
+  {
+    "id": "IT-MAN-1-LEN",
+    "nome": "Grimório de capa gasta (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/grimorio-de-capa-gasta-it-man-1-len.webp"
+  },
+  {
+    "id": "IT-MAN-2-OFI",
+    "nome": "Espada de mana condensada (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-de-mana-condensada-it-man-2-ofi.webp"
+  },
+  {
+    "id": "IT-MAN-2-LEN",
+    "nome": "Espada de mana condensada (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espada-de-mana-condensada-it-man-2-len.webp"
+  },
+  {
+    "id": "IT-MAN-3-OFI",
+    "nome": "Manto de esquadrão (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manto-de-esquadrao-it-man-3-ofi.webp"
+  },
+  {
+    "id": "IT-MAN-3-LEN",
+    "nome": "Manto de esquadrão (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/manto-de-esquadrao-it-man-3-len.webp"
+  },
+  {
+    "id": "IT-MAN-4-OFI",
+    "nome": "Pedra de mana lapidada (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pedra-de-mana-lapidada-it-man-4-ofi.webp"
+  },
+  {
+    "id": "IT-MAN-4-LEN",
+    "nome": "Pedra de mana lapidada (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pedra-de-mana-lapidada-it-man-4-len.webp"
+  },
+  {
+    "id": "IT-MAN-5-OFI",
+    "nome": "Poção de mana (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pocao-de-mana-it-man-5-ofi.webp"
+  },
+  {
+    "id": "IT-MAN-5-LEN",
+    "nome": "Poção de mana (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pocao-de-mana-it-man-5-len.webp"
+  },
+  {
+    "id": "IT-NEN-1-OFI",
+    "nome": "Ioiôs de aço pesado (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ioios-de-aco-pesado-it-nen-1-ofi.webp"
+  },
+  {
+    "id": "IT-NEN-1-LEN",
+    "nome": "Ioiôs de aço pesado (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ioios-de-aco-pesado-it-nen-1-len.webp"
+  },
+  {
+    "id": "IT-NEN-2-OFI",
+    "nome": "Baralho de cartas afiadas (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/baralho-de-cartas-afiadas-it-nen-2-ofi.webp"
+  },
+  {
+    "id": "IT-NEN-2-LEN",
+    "nome": "Baralho de cartas afiadas (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/baralho-de-cartas-afiadas-it-nen-2-len.webp"
+  },
+  {
+    "id": "IT-NEN-3-OFI",
+    "nome": "Roupa de caçador licenciado (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/roupa-de-cacador-licenciado-it-nen-3-ofi.webp"
+  },
+  {
+    "id": "IT-NEN-3-LEN",
+    "nome": "Roupa de caçador licenciado (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/roupa-de-cacador-licenciado-it-nen-3-len.webp"
+  },
+  {
+    "id": "IT-NEN-5-OFI",
+    "nome": "Ração de caçador (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-cacador-it-nen-5-ofi.webp"
+  },
+  {
+    "id": "IT-NEN-5-LEN",
+    "nome": "Ração de caçador (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/racao-de-cacador-it-nen-5-len.webp"
+  },
+  {
+    "id": "IT-REI-1-OFI",
+    "nome": "Lâmina espiritual sem nome (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-espiritual-sem-nome-it-rei-1-ofi.webp"
+  },
+  {
+    "id": "IT-REI-1-LEN",
+    "nome": "Lâmina espiritual sem nome (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-espiritual-sem-nome-it-rei-1-len.webp"
+  },
+  {
+    "id": "IT-REI-2-OFI",
+    "nome": "Arco de partículas espirituais (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arco-de-particulas-espirituais-it-rei-2-ofi.webp"
+  },
+  {
+    "id": "IT-REI-2-LEN",
+    "nome": "Arco de partículas espirituais (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/arco-de-particulas-espirituais-it-rei-2-len.webp"
+  },
+  {
+    "id": "IT-REI-3-OFI",
+    "nome": "Haori de capitão do dojô (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/haori-de-capitao-do-dojo-it-rei-3-ofi.webp"
+  },
+  {
+    "id": "IT-REI-3-LEN",
+    "nome": "Haori de capitão do dojô (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/haori-de-capitao-do-dojo-it-rei-3-len.webp"
+  },
+  {
+    "id": "IT-REI-4-OFI",
+    "nome": "Distintivo de guarda de almas (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/distintivo-de-guarda-de-almas-it-rei-4-ofi.webp"
+  },
+  {
+    "id": "IT-REI-4-LEN",
+    "nome": "Distintivo de guarda de almas (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/distintivo-de-guarda-de-almas-it-rei-4-len.webp"
+  },
+  {
+    "id": "IT-REI-5-OFI",
+    "nome": "Pílula de recuperação de alma (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-recuperacao-de-alma-it-rei-5-ofi.webp"
+  },
+  {
+    "id": "IT-REI-5-LEN",
+    "nome": "Pílula de recuperação de alma (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/pilula-de-recuperacao-de-alma-it-rei-5-len.webp"
+  },
+  {
+    "id": "IT-RES-1-OFI",
+    "nome": "Lâmina de aço solar (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-aco-solar-it-res-1-ofi.webp"
+  },
+  {
+    "id": "IT-RES-1-LEN",
+    "nome": "Lâmina de aço solar (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lamina-de-aco-solar-it-res-1-len.webp"
+  },
+  {
+    "id": "IT-RES-2-OFI",
+    "nome": "Chicote de aço solar (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/chicote-de-aco-solar-it-res-2-ofi.webp"
+  },
+  {
+    "id": "IT-RES-2-LEN",
+    "nome": "Chicote de aço solar (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/chicote-de-aco-solar-it-res-2-len.webp"
+  },
+  {
+    "id": "IT-RES-3-OFI",
+    "nome": "Uniforme de caçador de demônios (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-de-cacador-de-demonios-it-res-3-ofi.webp"
+  },
+  {
+    "id": "IT-RES-3-LEN",
+    "nome": "Uniforme de caçador de demônios (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/uniforme-de-cacador-de-demonios-it-res-3-len.webp"
+  },
+  {
+    "id": "IT-RES-4-OFI",
+    "nome": "Amuleto de glicínia (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/amuleto-de-glicinia-it-res-4-ofi.webp"
+  },
+  {
+    "id": "IT-RES-4-LEN",
+    "nome": "Amuleto de glicínia (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/amuleto-de-glicinia-it-res-4-len.webp"
+  },
+  {
+    "id": "IT-RES-5-OFI",
+    "nome": "Chá de glicínia (feitura de oficial)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cha-de-glicinia-it-res-5-ofi.webp"
+  },
+  {
+    "id": "IT-RES-5-LEN",
+    "nome": "Chá de glicínia (feitura de lenda)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cha-de-glicinia-it-res-5-len.webp"
+  },
+  {
+    "id": "rel-02",
+    "nome": "Bússola de Vidro Lunar",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bussola-de-vidro-lunar.webp"
+  },
+  {
+    "id": "rel-04",
+    "nome": "Selo de Ferro do Farol Zero",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/selo-de-ferro-do-farol-zero.webp"
+  },
+  {
+    "id": "rel-06",
+    "nome": "Lanterna de Cinza Fria",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lanterna-de-cinza-fria.webp"
+  },
+  {
+    "id": "rel-08",
+    "nome": "Ampulheta de Três Areias",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/ampulheta-de-tres-areias.webp"
+  },
+  {
+    "id": "rel-10",
+    "nome": "Lente Estelar de Bolso",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lente-estelar-de-bolso.webp"
+  },
+  {
+    "id": "rel-12",
+    "nome": "Adaga de Casco Branco",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/adaga-de-casco-branco.webp"
+  },
+  {
+    "id": "rel-14",
+    "nome": "Bracelete de Bronze Frio",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/bracelete-de-bronze-frio.webp"
+  },
+  {
+    "id": "rel-16",
+    "nome": "Medalha do Porto Calado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/medalha-do-porto-calado.webp"
+  },
+  {
+    "id": "rel-18",
+    "nome": "Flauta de Maré Baixa",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/flauta-de-mare-baixa.webp"
+  },
+  {
+    "id": "rel-20",
+    "nome": "Espelho de Névoa Dupla",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/espelho-de-nevoa-dupla.webp"
+  },
+  {
+    "id": "rel-22",
+    "nome": "Frasco de Areia Magnética",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/frasco-de-areia-magnetica.webp"
+  },
+  {
+    "id": "rel-24",
+    "nome": "Cinto de Selos de Couro",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cinto-de-selos-de-couro.webp"
+  },
+  {
+    "id": "rel-26",
+    "nome": "Selo de Cera Imperial",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/selo-de-cera-imperial.webp"
+  },
+  {
+    "id": "rel-28",
+    "nome": "Talismã de Rocha Quente",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/talisma-de-rocha-quente.webp"
+  },
+  {
+    "id": "rel-30",
+    "nome": "Cabo de Âncora Gravado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/cabo-de-ancora-gravado.webp"
+  },
+  {
+    "id": "rel-32",
+    "nome": "Faca de Cartógrafo",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/faca-de-cartografo.webp"
+  },
+  {
+    "id": "rel-34",
+    "nome": "Lâmpada de Óleo de Leviatã",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/lampada-de-oleo-de-leviata.webp"
+  },
+  {
+    "id": "rel-36",
+    "nome": "Broche da Primeira Guilda",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/broche-da-primeira-guilda.webp"
+  },
+  {
+    "id": "rel-38",
+    "nome": "Caderno de Expedição #14",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/caderno-de-expedicao-14.webp"
+  },
+  {
+    "id": "rel-40",
+    "nome": "Diário de Bordo Queimado",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/diario-de-bordo-queimado.webp"
+  },
+  {
+    "id": "TEC-PERDIDA-2",
+    "nome": "Sino de Cinza Baixa",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/sino-de-cinza-baixa-tec-perdida-2.webp"
+  }
+]

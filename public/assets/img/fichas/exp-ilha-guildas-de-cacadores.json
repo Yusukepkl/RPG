@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/west-blue.md",
     "aparencia": "Grande torre esbelta de pedra clara dominando quarteirões cheios de toldos e pequenas bandeiras ao redor de docas cheias de embarcações, sol firme quase sem nuvens sobre mar azul limpo sem pessoas em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/torre-celestial.webp"
   },
   {
     "id": "CAC-ILH-yorknew-leilao-velho",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/west-blue.md",
     "aparencia": "Cais imponente de pedra escura com edifícios altos iluminados por janelas quentes, armazéns largos e chaminés soltando fumaça leve sob chuva fina de outono e mar agitado diante das docas fechadas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/yorknew.webp"
   },
   {
     "id": "CAC-ILH-cidade-meteoro-sucata",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/west-blue.md",
     "aparencia": "Litoral áspero marcado por morros enormes de ferro velho e construções improvisadas de chapa escura sob céu cinzento seco, poeira baixa no cais deserto e ondas escuras batendo em pedras enferrujadas. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cidade-meteoro.webp"
   },
   {
     "id": "CAC-ILH-ilha-da-ganancia-anel",
@@ -77,7 +77,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Costão imenso de árvores desconhecidas e falésias escuras sumindo sob tempestade cinza e neblina pesada, ondas violentas batendo em recifes traiçoeiros sem nenhum barco próximo nem sinal de civilização. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/litoral-do-continente-proibido.webp"
   },
   {
     "id": "CAC-ZNP-palacio-das-formigas",
@@ -93,6 +93,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Ilhota pedregosa quase invisível envolta em neblina branca espessa espelhando água imóvel cinzenta, raízes retorcidas escuras emergindo da praia rasa sob silêncio pesado sem figuras humanas visíveis. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ninho-da-calamidade-da-bruma.webp"
   }
 ]

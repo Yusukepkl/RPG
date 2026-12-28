@@ -13,7 +13,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Vara longa polida em madeira clara com carretilha simples de bronze e cordão trançado firme, repousando inteira em diagonal sobre tábua de carvalho escura gasta pelo sal, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/vara-de-pesca-de-cedro-leve.webp"
   },
   {
     "id": "CAC-ITM-03",
@@ -21,7 +21,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Cachimbo comprido de madeira escura reforçada com bocal de metal fosco e haste reta limpa, pousado sobre pedra lisa fria de cais sob luz lateral morna destacando desgaste discreto, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/cachimbo-longo-de-casco-grosso.webp"
   },
   {
     "id": "CAC-ITM-04",
@@ -29,7 +29,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Conjunto curto de agulhas escuras com cabeça redonda polida alinhadas sobre pano cru dobrado limpo de oficina, luz lateral fria destacando brilho discreto do aço fino, sem mãos nem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/agulhas-finas-de-aco-temperado.webp"
   },
   {
     "id": "CAC-ITM-05",
@@ -45,7 +45,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Par de luvas curtas sem dedos em tecido cinza firme com costuras reforçadas nos nós alinhado sobre pano cru dobrado limpo, luz diurna branda destacando trama do tecido, sem mãos. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/luva-fina-de-seda-cinzenta.webp"
   },
   {
     "id": "CAC-ITM-07",
@@ -53,7 +53,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Frasco pequeno de vidro claro com líquido verde escuro espesso e rolha limpa de cortiça apoiado sobre pergaminho amarelado gasto sob luz lateral natural, sem gente nem rótulo escrito. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/antidoto-basico-de-ervas-da-mata.webp"
   },
   {
     "id": "CAC-ITM-08",
@@ -61,7 +61,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Tabletes compactos marrons embrulhados em pano oleado amarrado com barbante fino ao lado de pequena porção solta sobre tábua de carvalho gasta, luz suave diurna sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/racao-seca-de-expedicao.webp"
   },
   {
     "id": "CAC-ITM-09",
@@ -69,7 +69,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Rolo pesado de elos escuros foscos com pequenos ganchos lisos nas pontas pousado sobre pedra lisa fria de cais sob iluminação lateral clara destacando peso do ferro, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/correntes-de-treino-pesado.webp"
   },
   {
     "id": "CAC-ITM-10",
@@ -77,7 +77,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Anel largo dourado fosco com pequena pedra escura lisa incrustada sem brilho exagerado, centralizado sobre pergaminho amarelado antigo sob luz branda destacando acabamento cuidadoso do aro, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/anel-simples-de-leilao.webp"
   },
   {
     "id": "CAC-ITM-11",
@@ -85,7 +85,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Mochila compacta verde-oliva de lona grossa com alças firmes e fechos de latão oxidado simples apoiada sobre pano cru limpo de oficina sob luz lateral natural, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/saco-impermeavel-de-mochila.webp"
   },
   {
     "id": "CAC-ITM-12",
@@ -93,7 +93,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Máscara simples de camadas grossas bege com tiras curtas de pano reforçado dobradas ao lado sobre pedra lisa clara de porto, luz natural uniforme sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/mascara-de-pano-filtro-de-polen.webp"
   },
   {
     "id": "CAC-ITM-13",
@@ -101,7 +101,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Placa retangular lisa cor de marfim com borda fina dourada e símbolo geométrico central simples apoiada sobre pergaminho gasto amarelado, brilho suave lateral sem mãos nem letras. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/carta-talisma-de-pedra-branca.webp"
   },
   {
     "id": "CAC-ITM-14",
@@ -109,7 +109,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Cilindro pequeno de latão escurecido revestido de couro marrom com tampa dobrável aberta pousado inteiro sobre tábua de carvalho escura gasta pelo sal, sem mãos e sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/luneta-curta-de-caca.webp"
   },
   {
     "id": "CAC-ITM-15",
@@ -117,7 +117,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Bússola pesada em caixa redonda de cobre escuro com vidro grosso limpo e aro graduado discreto apoiada sobre pedra lisa fria de cais sob luz diurna branda, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/bussola-de-mare-baixa.webp"
   },
   {
     "id": "CAC-ITM-16",
@@ -125,7 +125,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Rolo grosso de corda escura trançada com leve brilho da cera firme aplicado apoiado sobre pano cru limpo de oficina, luz lateral destacando fibras apertadas, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/corda-encerada-de-escalada.webp"
   },
   {
     "id": "CAC-ITM-17",
@@ -133,7 +133,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Caderno médio de couro escuro gasto fechado com cordão fino e pingente metálico liso sobre pergaminho amarelado antigo, iluminação suave lateral destacando marcas reais de viagem, sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/diario-selado-de-expedicao.webp"
   },
   {
     "id": "CAC-ITM-18",
@@ -141,6 +141,6 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Caneca simples de latão fosco com alça grossa e pequenos riscos de uso na borda pousada sobre tábua de carvalho escura gasta pelo sal sob luz morna lateral. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/caneca-de-latao-da-guilda.webp"
   }
 ]

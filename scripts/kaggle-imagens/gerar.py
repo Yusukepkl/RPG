@@ -81,8 +81,8 @@ NEGATIVO_TIPO = {
     "ilhas": "people, crowd, character focus, indoors, interior, room, ship close-up, ship focus, street level, alley, map, parchment",
     "itens": "two objects, pair, multiple objects, item sheet, reference sheet, variations, collection, multiple views, hands, holding, person, character",
     "bestiario": "human, person, chibi, plush, jar, bottle, object, cart, vehicle, building",
-    "tripulacoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, multiple flags",
-    "faccoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, books, multiple flags",
+    "tripulacoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, multiple flags, many flags, flag sheet, 3d skull, skull sculpture, real skull, skull on pole, skull object, bones, mast, rope, torn",
+    "faccoes": "people, person, crowd, character, animal, ship, vehicle, multiple objects, collection, books, multiple flags, many flags, flag sheet, 3d skull, skull sculpture, skull object, mast, rope, torn",
     "poderes": "face, eyes, close-up face, multiple people, character, armor, mecha, full body, animal, food, cup, furniture",
 }
 ENQUADRAMENTO = {
@@ -90,8 +90,8 @@ ENQUADRAMENTO = {
     "ilhas": "scenery, wide shot from the sea, one main landmark, sky and weather, no humans",
     "itens": "still life, solo focus, one single item, whole object, centered, on parchment or dark wood, no humans",
     "bestiario": "solo, full body, wild animal, creature, in its natural habitat, no humans",
-    "tripulacoes": "flag, one single pirate flag on a wooden pole, waving in the wind, flat emblem printed on cloth, no humans, sky background",
-    "faccoes": "flag, one single banner hanging from a pole, flat emblem printed on cloth, no humans, plain background",
+    "tripulacoes": "flag, one single rectangular pirate flag, front view, flag fills the frame, flat cloth, emblem printed flat on the cloth like a logo, flat colors, simple graphic design, no humans, plain sky background",
+    "faccoes": "flag, one single rectangular banner, front view, banner fills the frame, flat cloth, emblem printed flat on the cloth like a logo, flat colors, simple graphic design, no humans, plain background",
     "poderes": "magic effect, energy in action, glowing aura, hands only, no face",
 }
 FOCO = {
@@ -235,7 +235,7 @@ def montar_prompt(it):
     if it["_arq"] in ("tripulacoes", "faccoes") and it.get("_tags"):
         # O emblema vai na frente, onde pesa mais no desenho.
         emblema = it["_tags"].split(",")[0].strip()
-        partes.append(f"flag with a large {emblema} emblem in the center")
+        partes.append(f"flag with a flat {emblema} logo printed in the center")
     if it["_arq"] == "personagens":
         sujeito = it.get("_sujeito") or "1boy"
         partes.append(sujeito)

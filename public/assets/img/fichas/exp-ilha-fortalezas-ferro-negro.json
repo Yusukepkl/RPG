@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
     "aparencia": "Ancoradouro austero de pedra basáltica negra com estacas altas e neblina espessa baixa sobre mar escuro frio batendo nas rochas sem embarcações em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cais-dos-apostolos.webp"
   },
   {
     "id": "FER-ZNP-eclipse-do-lago-rubro",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Grandes fendas escuras em paredão de pedra úmida soltando vapor frio e eco fundo acima de água parada cinzenta, restos de ponte velha sob nuvens carregadas sem pessoas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/abismo-da-conviccao.webp"
   },
   {
     "id": "FER-ZNP-citadela-da-mao-escura",

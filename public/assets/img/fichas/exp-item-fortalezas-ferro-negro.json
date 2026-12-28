@@ -5,7 +5,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Espada imensa e larga de aço cinza-escuro áspero com cabo grosso enrolado em pano gasto, inteira em diagonal sobre pedra lisa fria de cais sob luz lateral clara, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/espada-larga-de-ferro-negro.webp"
   },
   {
     "id": "FER-ITM-02",
@@ -13,7 +13,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Besta compacta escura de madeira reforçada com caixa pequena de virotes metálicos ao lado, apoiada sobre tábua de carvalho escura gasta pelo sal sob luz natural branda, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/besta-curta-de-repeticao.webp"
   },
   {
     "id": "FER-ITM-03",
@@ -21,7 +21,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Pequeno saco de pano cru fechado parcialmente com cordão fino deixando ver cristais grossos brancos, pousado sobre pergaminho amarelado gasto sob luz lateral suave, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/saco-de-sal-grosso-de-rito.webp"
   },
   {
     "id": "FER-ITM-04",
@@ -29,7 +29,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Manto amplo cinza-escuro com capuz largo e fecho simples de ferro fosco dobrado limpo sobre pano cru de oficina sob luz natural lateral destacando trama grossa, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/capa-de-la-cinzenta-impermeavel.webp"
   },
   {
     "id": "FER-ITM-05",
@@ -37,7 +37,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Par de lâminas curvas estreitas de aço fosco com cabos enrolados em tecido escuro alinhadas sobre pedra lisa fria de cais sob iluminação clara lateral, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/laminas-curvas-gemeas.webp"
   },
   {
     "id": "FER-ITM-06",
@@ -45,7 +45,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Lanterna robusta de ferro escuro com vidro grosso limpo e alça rígida superior apagada sobre tábua de carvalho escura gasta pelo uso sob luz morna lateral, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/lanterna-de-oleo-grosso-de-cerco.webp"
   },
   {
     "id": "FER-ITM-07",
@@ -53,7 +53,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Pote pequeno de cerâmica clara tampado com pano atado em barbante fino e espátula simples de madeira próxima sobre pergaminho amarelado gasto sob luz suave, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pote-de-unguento-de-ervas-claras.webp"
   },
   {
     "id": "FER-ITM-08",
@@ -61,7 +61,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Broa redonda escura e firme embrulhada parcialmente em pano limpo simples sobre tábua de carvalho escura gasta sob iluminação natural branda destacando crosta rústica, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pao-escuro-de-viagem.webp"
   },
   {
     "id": "FER-ITM-09",
@@ -69,7 +69,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Pacote simples de tecido amarrado aberto mostrando grãos claros secos e pedaços secos de cenoura sobre pano cru limpo de oficina sob luz natural lateral, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/sopa-seca-de-raizes-e-cevada.webp"
   },
   {
     "id": "FER-ITM-10",
@@ -77,7 +77,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Cajado esguio de madeira clara polida com curva suave no topo e laço simples de fibra natural inteiro sobre pedra lisa fria de cais sob luz diurna branda. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/cajado-de-madeira-da-floresta.webp"
   },
   {
     "id": "FER-ITM-11",
@@ -85,7 +85,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Martelo pesado de cabeça quadrada escura e cabo curto gasto de madeira dura apoiado inteiro sobre tábua de carvalho escura marcada por uso sob luz lateral clara. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/martelo-curto-de-forja.webp"
   },
   {
     "id": "FER-ITM-12",
@@ -93,7 +93,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Elmo de aço fosco com aba frontal simples e tira de couro escuro repousando sobre pano cru limpo de oficina sob luz natural destacando acabamento metálico gasto, sem gente. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/elmo-leve-de-aba-larga.webp"
   },
   {
     "id": "FER-ITM-13",
@@ -101,7 +101,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Pequenas esferas escuras embrulhadas pela metade em papel oleado cinza com cordão curto sobre pedra lisa fria de cais sob luz natural suave, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/po-de-fumaca-seca.webp"
   },
   {
     "id": "FER-ITM-14",
@@ -109,7 +109,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Medalhão pequeno prateado fosco com símbolo geométrico simples preso a corrente curta enrolada sobre pergaminho amarelado gasto sob luz lateral fria destacando brilho discreto, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/amuleto-simples-de-prata-velha.webp"
   },
   {
     "id": "FER-ITM-15",
@@ -117,7 +117,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Chapas grossas cinzentas escuras com furos alinhados e rebites pesados de cobre empilhadas sobre pedra lisa fria de cais sob iluminação diurna branda, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/pranchas-de-ferro-para-proa.webp"
   },
   {
     "id": "FER-ITM-16",
@@ -125,7 +125,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Trecho enrolado de elos largos escuros foscos com leve brilho de graxa protetora repousando sobre tábua de carvalho escura gasta pelo sal sob luz lateral suave, sem gente. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/cabo-grosso-de-corrente-nautica.webp"
   },
   {
     "id": "FER-ITM-17",
@@ -133,7 +133,7 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Caderno gasto de capa marrom escura com tira de couro fechada e páginas amareladas sobre pergaminho gasto claro sob luz branda lateral, sem texto legível nem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/diario-de-campanha-do-falcao.webp"
   },
   {
     "id": "FER-ITM-18",
@@ -141,6 +141,6 @@
     "tipo": "item",
     "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Anel grosso liso de metal cinzento fosco sem brilho exagerado nem pedra centralizado sobre pano cru dobrado limpo sob luz lateral fria destacando superfície gasta, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
-    "arquivo": null
+    "arquivo": "assets/img/itens/anel-de-cinza-do-abismo.webp"
   }
 ]

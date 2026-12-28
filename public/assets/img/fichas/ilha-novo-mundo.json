@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar em direção a paredões altos de basalto escuro que escondem colinas verdes e uma cachoeira clara caindo em vale protegido. Casas simples de madeira soltam fumaça mansa junto a lanternas baixas de pedra que acendem pequenas chamas azuladas. O entardecer tranquilo une céu azul-dourado e tons esmeralda da mata fechada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-da-fenix-azul.webp"
   },
   {
     "id": "castelo-das-sombras-partidas",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar entre três ilhas montanhosas verdes ligadas por pontes pênseis de cedro acima de canais estreitos e bruma leve. Telhados curvos escondem-se atrás de muros baixos de pedra marcados com tiras e traços escuros de tinta. A luz suave do amanhecer aquece as pontes contra o azul profundo da água entre as ilhas, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/arquipelago-da-vila-do-sol-selado.webp"
   },
   {
     "id": "porto-do-infinito-calado",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando muralhas brancas altas cercadas por cerejeiras rosadas curvadas sob o vento forte do oceano. No centro aberto desponta uma grande arena circular de ferro gasto com arquibancadas de pedra escura. Pétalas claras voam contra um céu azul-chumbo carregado e o reflexo avermelhado do sol de fim de tarde, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/fortaleza-das-mil-petalas-e-da-arena-de-ferro.webp"
   },
   {
     "id": "montanha-murada-dos-cinco-portoes",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando cedros altíssimos e cortinas densas de glicínias roxas em volta de uma escadaria longa de pedra úmida. No topo da encosta brilham braseiros laranjas alinhados diante de um templo de madeira escura. A atmosfera de crepúsculo eterno mistura céu azul-noite fechado com vapor claro descendo das grutas rochosas, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/templo-da-noite-sem-sol.webp"
   },
   {
     "id": "atol-do-ferro-vivo",
@@ -77,6 +77,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar em direção a uma ilha rochosa escarpada que se abre numa cratera vasta de arenito avermelhado e poeira suspensa. Apenas um cais curto de pedra bruta e barracas baixas presas por cordas grossas ocupam a borda seca. O sol alto de tarde ilumina os paredões ocre sob céu azul limpo e vento forte, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cratera-do-punho-do-ceu.webp"
   }
 ]
