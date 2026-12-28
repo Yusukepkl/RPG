@@ -1644,6 +1644,6 @@
 
 ## JT-2802 — Lâmina de Obsidiana — Forma 5
 `categoria: Kekkei Genkai · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Restrito a portadores de linhagem genética dupla compatível.
-**Descrição:** Técnica de Kekkei Genkai (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só funciona nas mãos de quem carrega linhagem dupla sem vínculo elemental. Contra armadura grossa ou pedra maciça, não deixa nem risco.
+**Descrição:** Endurece o canto da mão com vigor puro por um piscar de olhos, num corte raso bom para arrebentar corda fina, soltar uma ripa frouxa ou abrir pequeno rasgo em couro barato. Mais barato que puxar adaga numa briga de balcão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2801,"id":"JT-2802","name":"Lâmina de Obsidiana — Forma 5","category":"Kekkei Genkai","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
