@@ -1,0 +1,30 @@
+{
+  "lote": 23,
+  "nomes": {
+    "JT-1456": { "nome": "Bússola de Chumbo Torta", "trocar": [] },
+    "JT-1457": { "nome": "Cais de Água Parada", "trocar": [] },
+    "JT-1458": { "nome": "Gota no Vidro da Vigia", "trocar": [] },
+    "JT-1459": { "nome": "Maré de Chita Branca", "trocar": [] },
+    "JT-1460": { "nome": "Nó de Corda Frouxo", "trocar": [] },
+    "JT-1461": { "nome": "Procissão dos Faróis Apagados", "trocar": [] },
+    "JT-1462": { "nome": "Tábua de Balanço Quebrado", "trocar": [] },
+    "JT-1463": { "nome": "Três Palmos de Estopa", "trocar": [] },
+    "JT-1464": { "nome": "Tosse de Casco Velho", "trocar": [] },
+    "JT-1465": { "nome": "Alvorada de Breu Mole", "trocar": [] },
+    "JT-1466": { "nome": "Liturgia do Porto Submerso", "trocar": [] },
+    "JT-1467": { "nome": "Grão de Sal no Canto do Olho", "trocar": [] },
+    "JT-1468": { "nome": "Balança dos Nomes Trocados", "trocar": [] },
+    "JT-1469": { "nome": "Sermão da Caldeira Seca", "trocar": [] },
+    "JT-1470": { "nome": "Valsa da Ampulheta Vazia", "trocar": [] },
+    "JT-1471": { "nome": "Toldo de Tinta Fria", "trocar": [] },
+    "JT-1472": { "nome": "Gargalo de Garrafa Verde", "trocar": [] },
+    "JT-1473": { "nome": "Passo em Tábuas Trocadas", "trocar": [] },
+    "JT-1474": { "nome": "Bafo de Turfa Seca", "trocar": [] },
+    "JT-1475": { "nome": "Assobio nos Gornes", "trocar": [] },
+    "JT-1476": { "nome": "Fio de Óleo na Poça", "trocar": [] },
+    "JT-1477": { "nome": "Juramento da Língua de Ferro", "trocar": [] },
+    "JT-1478": { "nome": "Paredão de Cortina Úmida", "trocar": [] },
+    "JT-1479": { "nome": "Riso de Baixo do Alçapão", "trocar": [] },
+    "JT-1480": { "nome": "Rastro de Pegada Torta", "trocar": [] }
+  }
+}
