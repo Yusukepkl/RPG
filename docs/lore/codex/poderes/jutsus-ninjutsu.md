@@ -2,65 +2,65 @@
 
 ## JT-0045 — Rasengan
 `categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige alto controle de forma sem selos de mão.
-**Limite:** Alcance corpo a corpo; pode ser desviado antes do impacto.
-**Descrição:** Esfera de chakra giratório de alta rotação que tritura e arremessa o alvo.
+**Custo:** Exige controle fino para segurar a torção de chakra puro sem nenhum selo de mão, cansando o punho depressa.
+**Limite:** Só acerta à queima-roupa; se o alvo sair do rumo antes do toque, o golpe passa vazio e desperdiça o fôlego.
+**Descrição:** Compacta chakra puro girando em várias direções na palma da mão até virar uma pedra de moenda viva. No encosto, tritura madeira e osso igual moinho moendo grão seco e cospe o alvo para longe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":44,"id":"JT-0045","name":"Rasengan","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0046 — Ōdama Rasengan
 `categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto consumo de chakra para manter o volume.
-**Limite:** Mais lento de posicionar que o Rasengan padrão.
-**Descrição:** Versão ampliada do Rasengan com poder de demolição de rochas.
+**Custo:** Consome quase o dobro do chakra do Rasengan comum só para sustentar o bojo inchado na mão.
+**Limite:** Arranca mais devagar e pesa no avanço, dando brecha para espadachim rápido aparar ou fugir pelo lado.
+**Descrição:** Engrossa o Rasengan até o porte de um barril de água, feito para abrir comportas, rachar rochedo de recife e varrer metade de um passadiço de madeira num empurrão só.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":45,"id":"JT-0046","name":"Ōdama Rasengan","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0047 — Fūton: Rasenshuriken
 `categoria: Ninjutsu · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Gasto extremo de chakra; sem lançamento, fere o próprio braço.
-**Limite:** Atinge nível celular, sendo classificado como Kinjutsu se usado à queima-roupa.
-**Descrição:** Rasengan infundido com vento que dispara incontáveis microlâminas celulares.
+**Custo:** Esvazia a reserva em um lance; se estourar ainda colado na palma, rasga tendão e nervura do próprio braço.
+**Limite:** Por retalhar de dentro para fora sem chance de remendo, virou técnica proibida quando usada corpo a corpo sem arremesso.
+**Descrição:** Envolve o Rasengan em vento Fūton afiado até virar uma carda que gira no ar. Ao abrir no alvo, dispara milhares de farpas invisíveis que picam músculo, cordame e ferro fino de uma vez só.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":46,"id":"JT-0047","name":"Fūton: Rasenshuriken","category":"Ninjutsu","rank":"S","nature":"Fūton","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0048 — Rasengan Uzuhiko
 `categoria: Ninjutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Sintonização com a rotação planetária; vulnerável durante o carregamento.
-**Limite:** Exige pés firmes em contato com o solo para canalizar o planeta.
-**Descrição:** Injeta a rotação contínua do planeta no corpo do inimigo, desorientando-o até que o usuário cesse.
+**Custo:** Pede concentração longa para acertar o passo com o giro da própria terra; enquanto carrega, o usuário fica exposto a qualquer tiro.
+**Limite:** Só liga se as duas botas estiverem plantadas em solo firme; no balanço solto de um barco pequeno, a sintonia quebra.
+**Descrição:** Puxa o giro contínuo do mundo pelo calcanhar e empurra essa vertigem direto para dentro do adversário. Mesmo em terra seca, o alvo cambaleia feito grumete em ressaca até o usuário soltar o truque.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":47,"id":"JT-0048","name":"Rasengan Uzuhiko","category":"Ninjutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0049 — Rasengan de Desaparecimento
 `categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Controle sútil de transformação da natureza de raio.
-**Limite:** Poder bruto menor que o Rasengan completo, mas compensado pela surpresa.
-**Descrição:** Rasengan arremessável que desaparece no ar e acerta o alvo invisível.
+**Custo:** Pede mistura cuidadosa de chakra Raiton dentro do giro sem deixar a faísca vazar antes do arremesso.
+**Limite:** Bate mais fraco que o Rasengan cheio; quem sobrevive ao primeiro susto fica atento ao cheiro de ozônio no ar.
+**Descrição:** Versão arremessável do Rasengan temperada com raio que perde a cor em pleno voo e some na vista comum. O alvo só nota o erro quando a pancada invisível acerta o ombro e vira o corpo no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":48,"id":"JT-0049","name":"Rasengan de Desaparecimento","category":"Ninjutsu","rank":"A","nature":"Raiton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0050 — Rasengan de Compressão
 `categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Risco extremo de fratura ou rompimento muscular no braço.
-**Limite:** Incapaz de ser mantido por vários segundos.
-**Descrição:** Comprime todo o Rasengan em uma esfera densa capaz de perfurar armaduras pesadas.
+**Custo:** A força de dentro espreme o punho ao limite de trincar osso e estourar veia no antebraço a cada tentativa.
+**Limite:** Não aguenta aceso por muitos segundos; ou acerta logo ou estoura na cara de quem segurou.
+**Descrição:** Espreme todo o giro do Rasengan numa conta minúscula e pesada feito chumbo de rede. Perde alcance largo, mas atravessa couraça grossa, escudo de bronze e tampa de barril reforçado como se fosse manteiga.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":49,"id":"JT-0050","name":"Rasengan de Compressão","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0051 — Chidori
 `categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Dreno agudo de chakra e carga em linha reta.
-**Limite:** Efeito túnel exige Sharingan para reagir a contra-ataques.
-**Descrição:** Concentra relâmpagos ruidosos na palma da mão para perfuração em alta velocidade.
+**Custo:** Dreno agudo de chakra Raiton e uma arrancada reta que não deixa espaço para mudar de pé no meio.
+**Limite:** O chiado entrega o bote de longe e a corrida em túnel cega os flancos, exigindo visão treinada para fugir de contra-ataque.
+**Descrição:** Amontoa descargas ruidosas na ponta dos dedos até soar feito metal chiando no estaleiro. O braço vira um espeto que fura tábua, aço fino e peito de guarda numa passada só.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":50,"id":"JT-0051","name":"Chidori","category":"Ninjutsu","rank":"A","nature":"Raiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0052 — Raikiri
 `categoria: Ninjutsu · rank: S · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Controle refinado de Raiton e velocidade explosiva.
-**Limite:** Poucas cargas diárias para shinobi comuns.
-**Descrição:** Versão aprimorada do Chidori, densa o bastante para partir um raio ao meio.
+**Custo:** Exige pulso impecável de Raiton e perna explosiva; erra o passo e o próprio ombro cobra a conta.
+**Limite:** Pouquíssimas cargas no mesmo dia antes de a mão começar a tremer e perder o corte fino.
+**Descrição:** Afia e adensa o Chidori até virar fio limpo de descarga. Não só atravessa parede de pedra como racha um raio descendo do céu ao meio quando a mão sobe na hora exata.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":51,"id":"JT-0052","name":"Raikiri","category":"Ninjutsu","rank":"S","nature":"Raiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0053 — Kirin
 `categoria: Ninjutsu · rank: S · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Pouco chakra próprio, mas exige nuvens de tempestade carregadas.
-**Limite:** Demora preparo térmico do céu; pode ser bloqueado por defesas supremas.
-**Descrição:** Guia um raio natural real na forma de um dragão que desce na velocidade da luz.
+**Custo:** Gasta pouco chakra próprio na hora do lance, mas pede um bom esforço antes para esquentar o céu e puxar nuvem carregada.
+**Limite:** Leva preparo térmico visível e não serve em porão fechado; defesas muito grossas ainda conseguem amortecer a queda.
+**Descrição:** Aproveita um temporal de verdade sobre o mar e guia o raio real por um fio curto até o chão. A descarga desce num piscar de olho em forma de chicote branco, partindo mastro e ancoradouro antes que o trovão alcance o ouvido.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":52,"id":"JT-0053","name":"Kirin","category":"Ninjutsu","rank":"S","nature":"Raiton","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0054 — Raiton: Shiden (Relâmpago Roxo)
