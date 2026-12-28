@@ -25,85 +25,85 @@
 ## fruta-ryu-ryu-no-mi-modelo-dragao-das-cinzas — Ryu Ryu no Mi, Modelo: Dragão das Cinzas
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
 **Nome:** Ryu Ryu no Mi, Modelo: Dragão das Cinzas
-**Descrição:** Chamas escuras, escamas de brasa e garras de impacto direto. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Reveste o corpo com escamas mornas de borralho, garras de pancada pesada e baforadas de chama preta que chamuscam corda e aço. Pesa muito no pulmão em luta longa, pede espaço livre para não torrar o próprio barco e cede à água do mar e à pedra do mar.
+**História:** Resgatada do cofre de bronze de um brigue mercante que aportou cheio de fuligem e sem um único pano queimado fora da cabine. Passou por duas famílias de atravessadores antes de sumir dos cadernos do cais.
+**Descrição (2):** Fruta cinza-chumbo em formato de pimenta gorda, marcada por espirais cor de brasa apagada que acendem alaranjadas quando o quarto escurece. Cheira a cinza de fogueira e pimenta-do-reino.
+**traits:** Aguenta umidade pesada sem murchar; qualquer cheiro de fumaça perto da caixa faz corretores ficarem de orelha em pé.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":38,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-ryu-ryu-no-mi-modelo-leviata-de-jade — Ryu Ryu no Mi, Modelo: Leviatã de Jade
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Força colossal e ondas de pressão em combate próximo. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Concede couro verde-esmeralda de dureza fora do comum, peso imenso e golpes curtos que jogam ondas de choque pelo piso até rachar a guarda alheia. A recuperação depois da forma plena cobra exaustão severa, além da trava clássica contra água do mar e pedra do mar.
+**História:** Um velho pescador jura que a recolheu dentro da garganta seca de uma embarcação encalhada num recife verde. Trocou por uma rede nova e só mais tarde descobriu quanto dinheiro perdeu na conversa.
+**Descrição (2):** Fruta comprida de casca verde-mar brilhante, cortada por escamas em relevo com espirais branco-leitosas no centro. Parece talhada em pedra fria recém-polida.
+**traits:** Mantém-se gelada mesmo sob sol de meio-dia; ladrões experientes miram nesse brilho verde antes de qualquer outra caixa.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":39,"name":"Ryu Ryu no Mi, Modelo: Leviatã de Jade","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-fenrir-do-abismo — Inu Inu no Mi, Modelo: Fenrir do Abismo
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Mordida de geada e saltos predatórios de alta velocidade. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Encontrado em lotes clandestinos de porto sem lei; já trocou de mãos mais de uma vez antes de chegar aqui.
-**Descrição (2):** Objeto compacto de fácil transporte, com sinais de manutenção manual e detalhes gravados à mão.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Entrega passadas de lobo caçador, salto veloz e mordida que solta geada fina capaz de travar braço e tranca em segundos. Exige calma contra calor forte, cansa a musculatura rápido após cada disparada e sucumbe à água do mar e à pedra do mar.
+**História:** Chegou num lote de contrabando vindo das passagens frias onde o vento corta o lábio sem fazer barulho. O carregador que tirou a fruta da caixa saiu com os dedos dormentes de frio por meia hora.
+**Descrição (2):** Fruta arredondada em azul-aço, coberta por pelugem rala prateada e anéis em espiral bem fundos. Ao encostar na testa, parece uma pedra saída de balde de gelo.
+**traits:** Em dias quentes sua gotinhas frias que molham o papel ao redor; exige lata seca e forro de lã.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":40,"name":"Inu Inu no Mi, Modelo: Fenrir do Abismo","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-anubis-sombrio — Inu Inu no Mi, Modelo: Anúbis Sombrio
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Instinto letal, resistência a venenos e punhos de areia negra. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Aguça o faro para emboscada, segura boa parte das peçonhas comuns e fecha os punhos em areia preta pesada que rasga guarda no curto alcance. O desgaste físico é duro em pelejas demoradas, e água do mar ou pedra do mar desligam o poder por inteiro.
+**História:** Saiu da arca de um viajante que cruzava deserto e mar sem nunca deixar o nome na capitania. Foi trocada por três mulas e uma vela latina numa feira onde poucos tiveram coragem de encostar na casca.
+**Descrição (2):** Fruta fina e alta, cor de ébano fosco com linhas em espiral que lembram grãos de areia dourada prensados sob vidro. Tem aroma seco de mirra e ferro.
+**traits:** Atrai colecionador atrás de troféu raro e gente que estuda veneno; jamais deixa de gerar boato em porto grande.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":41,"name":"Inu Inu no Mi, Modelo: Anúbis Sombrio","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-kitsune-de-nove-chamas — Inu Inu no Mi, Modelo: Kitsune de Nove Chamas
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
 **Nome:** Inu Inu no Mi, Modelo: Kitsune de Nove Chamas
-**Descrição:** Evasão acrobática e golpes ígneos encadeados. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Garante saltos ágeis de esquina em esquina, mudança rápida de ritmo e chutes seguidos que riscam faísca e labareda no convés. Manter as chamas acesas cansa o fôlego depressa, o fogo ameaça cordame amigo e água do mar ou pedra do mar encerram a transformação.
+**História:** Um artista de feira comprou-a por engano junto com um saco de laranjas e descobriu que as faíscas acompanhavam cada cambalhota da trupe. Antes do inverno, a peça já tinha sumido para o porão de um veleiro rico.
+**Descrição (2):** Fruta afilada em tom alaranjado-rubro, com pequenos flocos amarelos em volta do cabo lembrando pontas de pavio. Mesmo parada, brilha mais forte no canto escuro da mesa.
+**traits:** Deve ficar longe de pólvora e palha seca; o formato elegante entrega seu valor de longe para quem negocia.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":42,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-cerbero-de-ferro — Inu Inu no Mi, Modelo: Cérbero de Ferro
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Tripla postura de guarda e mordidas que racham aço. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Compatível com melhorias artesanais em estaleiro ou oficina especializada.
+**Descrição:** Permite assumir três posturas fechadas de guarda ao mesmo tempo, somando pegada pesada e mordidas de aço capazes de mastigar lâmina e corrente. O peso excessivo limita corridas longas, cobra exaustão forte nas juntas e rende-se à água do mar e à pedra do mar.
+**História:** Apareceu no depósito de um armeiro portuário ao lado de três cadeados rebentados pela metade. Os guardas da praça nunca souberam explicar como a arca continuava fechada por dentro.
+**Descrição (2):** Fruta tripla composta por três caroços cinzentos grudados no mesmo caule grosso, cada um com uma espiral funda na testa. Pesa igual peso de balança.
+**traits:** Suporta queda e transporte ruim sem rachar a casca; mercadores cobram extra só pelo medo que ela põe em guarda novato.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":43,"name":"Inu Inu no Mi, Modelo: Cérbero de Ferro","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-raiju-relampago — Inu Inu no Mi, Modelo: Raiju Relâmpago
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Arrancadas elétricas e reflexos acima do comum. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Solta arranques fulminantes de lado a lado, afia o reflexo na esquiva curta e faz as garras estalarem faísca elétrica ao acertar ferro ou pele molhada. Esgota os nervos rápido quando usada sem pausa, perde precisão em mata fechada e trava contra água do mar e pedra do mar.
+**História:** Retirada do mastro partido de um brigue atingido por tempestade seca em pleno meio-dia. O carpinteiro que a agarrou levou um choque no cotovelo e só largou porque o cabelo inteiro ficou em pé.
+**Descrição (2):** Fruta magra e azul-clara, riscada por veios brancos em zigue-zague que estalam de leve se alguém esfrega com lã. Tem cheiro fresco de ar logo depois da trovoada.
+**traits:** Não combina com depósito cheio de latão ou fio solto; dura muito bem em caixa forrada de madeira seca e cera de abelha.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":44,"name":"Inu Inu no Mi, Modelo: Raiju Relâmpago","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-inu-inu-no-mi-modelo-okami-celeste — Inu Inu no Mi, Modelo: Okami Celeste
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Corrida sobre ar rarefeito e garras prateadas. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Alta durabilidade em clima úmido; pode ganhar valor extra conforme sua história de uso aumenta.
+**Descrição:** Dá passos leves sobre ar rarefeito, corrida veloz entre mastros altos e garras claras de corte limpo no encontro de perto. Segurar altitude por muito tempo seca o pulmão depressa, além da queda certa diante de água do mar ou pedra do mar.
+**História:** Um navegador trouxe-a de um arquipélago suspenso onde nuvens baixas cobriam os trapiches o ano todo. Trocou o fruto por duas âncoras e uma carta secreta, sumindo na mesma maré.
+**Descrição (2):** Fruta alvo-azulada, lisa feito seixo de rio gelado, com voltas prateadas muito finas que refletem a luz do céu. Quase não pesa quando posta na palma aberta.
+**traits:** Aguenta maresia e vento forte sem escurecer; desperta cobiça de capitães que vivem perseguindo ilhas altas.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":45,"name":"Inu Inu no Mi, Modelo: Okami Celeste","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-neko-neko-no-mi-modelo-bakeneko-das-sombras — Neko Neko no Mi, Modelo: Bakeneko das Sombras
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
 **Nome:** Neko Neko no Mi, Modelo: Bakeneko das Sombras
-**Descrição:** Passo silencioso, garras ocultas e esquiva em névoa. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Produzido por artesãos ligados a uma das culturas do mesmo mundo, com técnica rara fora da região de origem.
-**Descrição (2):** Peça funcional (Zoan Mítica) com acabamento gasto pelo tempo, mas estrutura preservada.
-**traits:** Propriedade tática situacional; exige cuidado contra danos físicos, água salgada ou roubo.
+**Descrição:** Amacia o passo até sumir qualquer ruído, esconde garras finas nas mãos e ajuda a escorregar pela neblina para atacar pelas costas. Não oferece carcaça grossa contra porrada aberta, cansa a vista após esquivas seguidas e cai diante de água do mar ou pedra do mar.
+**História:** Um vigia jurou que a viu em cima de uma pilha de barris toda noite em que o porto ficava sem lua, mas o embrulho amanhecia sempre duas ruas adiante. Acabou vendida num leilão de sussurro.
+**Descrição (2):** Fruta arredondada cor de tinta de lula, com espirais cinza-chumbo e duas orelhinhas miúdas junto ao cabo. Ao bater de leve, não devolve eco nenhum.
+**traits:** Não estraga com umidade de porão; contrabandistas costumam pagar caro para tirá-la do caminho de ladrões rivais.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":46,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-neko-neko-no-mi-modelo-byakko-do-oeste — Neko Neko no Mi, Modelo: Byakko do Oeste
 `tipo: Zoan Mítica · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
 **Nome:** Neko Neko no Mi, Modelo: Byakko do Oeste
-**Descrição:** Investida branca com ondas de vento cortante. Custo: exaustão física alta e limite contra água do mar/Kairoseki.
-**História:** Recuperado de uma embarcação mercante antiga e mantido em circulação fora dos registros oficiais.
-**Descrição (2):** Artefato de visual marcante, fácil de reconhecer por negociantes experientes e colecionadores.
-**traits:** Rastreável por especialistas do ramo; uso recorrente pode gerar boatos ou interesse de facções.
+**Descrição:** Entrega arrancada de tigre branco que desloca lufadas de ar afiado a cada patada, varrendo inimigo em corredor estreito. O esforço esvazia o fôlego após três investidas seguidas, vento muito torto desvia o corte e água do mar ou pedra do mar quebram o poder.
+**História:** Resgatada do quarto lacrado de um capitão de travessia longa que dizia ouvir rugidos vindo do baú sempre que o vento mudava de direção. Na venda, a fruta veio embrulhada em três camadas de veludo cinza.
+**Descrição (2):** Fruta robusta e branca-acinzentada, cortada por listras prateadas em espiral bem desenhadas ao redor da casca. Tem cheiro limpo de vento de praia e resina clara.
+**traits:** Brilha fraco sob lua cheia e chama olho de qualquer leiloeiro atento; bom manter fechada em baú sem fresta.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":47,"name":"§Nome","type":"Zoan Mítica","rarity":"Mítica","tier":"SS","origin":"Original","user":"Sem usuário","meleeFriendly":true,"price":2400000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Zoan Mítica)."}],"entityKind":"item"} -->
 
 ## fruta-neko-neko-no-mi-modelo-quimera-carmesim — Neko Neko no Mi, Modelo: Quimera Carmesim
