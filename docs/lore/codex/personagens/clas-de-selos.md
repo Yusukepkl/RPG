@@ -416,15 +416,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Vila da Folha Oculta
 **Facção:** Memória da Folha Antiga
 **Classe e poder:** Estrategista/Combatente · Água e selos
-**Aparência:** Homem alto de pele clara, cabelo branco curto espetado, olhos vermelhos severos e três marcas finas no rosto. Veste armadura azul-escura com gola alta de pelo claro sobre traje simples escuro, postura rígida e olhar vigilante junto a uma ponte de pedra molhada sob céu cinzento de inverno.
-**Voz:** Seco, analítico e prudente; sempre pensa nos riscos antes da festa.
-**Gesto:** Ajeita o punho na gola de pelo e mede o movimento em volta.
-**Quer / Evita:** Garantir instituições seguras e regras claras / apostar tudo em boa vontade cega.
-**Trato:** Rigoroso com forasteiros, objetivo com aliados, direto em duelo.
-**Laços:** Hashirama e Hiruzen.
-**Fala 1:** Respeito boas intenções, capitão, mas intenção não calafeta barco furado. Me diga como pretende pagar o preço se o acordo falhar.
-**Fala 2:** Uma vila dura mais quando aprende a escrever regra limpa do que quando depende da coragem de um único chefe.
-**Fonte:** naruto.fandom.com/wiki/Tobirama_Senju
+**Aparência:** Homem baixo e largo de ombros, pele curtida pelo sal, cabelo castanho-escuro raspado nas laterais com rabo curto atado por corda fina, olhos verdes atentos e barba aparada. Veste capa impermeável cinza-ardósia com fechos de latão sobre colete de couro acolchoado, apoiando a mão numa prancha de registro molhada diante de comportas de madeira escura sob garoa miúda.
+**Voz:** Seco, metódico e desconfiado de festa; mede cada promessa pela conta do dia seguinte.
+**Gesto:** Passa o polegar no fecho de latão da capa e confere quem está perto da comporta.
+**Quer / Evita:** Erguer regras de porto que funcionem sem depender de humor alheio / apostar carga ou vida em boa vontade cega.
+**Trato:** Duro com forasteiros, direto com aliados, frio e sem pausa em duelo.
+**Laços:** Hashirama Senju e um velho conselheiro das docas.
+**Fala 1:** Boa intenção não tapa furo no casco. Me conta antes como você paga a conta se esse acordo vazar água no meio da noite.
+**Fala 2:** Porto que escreve regra limpa dura muito mais que cais pendurado na coragem de um único chefe.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-madara-uchiha — Madara Uchiha
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -432,31 +432,31 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Vale das Duas Estátuas
 **Facção:** Exilados do Vale
 **Classe e poder:** Combatente/Estrategista · Linhagem ocular e fogo
-**Aparência:** Homem alto de pele clara, cabelo preto volumoso e comprido cobrindo parte da testa e olhar intenso frio. Veste armadura vermelha antiga gasta sobre traje escuro de gola alta com leque grande de guerra apoiado nas costas, encarando o horizonte cinzento de um penhasco alto com vento forte.
-**Voz:** Solene, orgulhoso e calmo; fala como quem olha séculos de falha humana.
-**Gesto:** Cruza os braços diante do peito e fecha levemente um olho.
-**Quer / Evita:** Impor paz definitiva sem mentiras / aceitar acordos frágeis feitos por medo.
-**Trato:** Desdenhoso com comuns, respeitoso apenas com rivais de peso, devastador em combate.
-**Laços:** Hashirama e Obito.
-**Fala 1:** Vocês repetem a mesma promessa em cada porto novo esperando resultado diferente. Só a força de verdade muda o rumo das marés.
-**Fala 2:** Quando a esperança vira desculpa para adiar o choque, prefiro encerrar o assunto de uma vez antes que piore.
-**Fonte:** naruto.fandom.com/wiki/Madara_Uchiha
+**Aparência:** Homem de meia-idade, forte e esguio, pele morena queimada de sol, cabelo grisalho curto penteado para trás com uma cicatriz fina sobre a sobrancelha direita e olhos âmbar fundos. Veste gibão negro de pano grosso com botões de osso e faixa larga cor de brasa, segurando um cajado curto de ferro torcido num paredão de basalto varrido pelo vento salgado.
+**Voz:** Baixo, cortante e sem pressa; fala como quem já viu muita bandeira bonita virar cinza.
+**Gesto:** Apoia o queixo no punho do cajado e fixa o olhar acima do ombro de quem fala.
+**Quer / Evita:** Dobrar os mares numa ordem rígida sem mentira / aturar trégua podre assinada por medo.
+**Trato:** Desdenhoso com gente apressada, seco até com rivais fortes, implacável quando decide cortar o assunto.
+**Laços:** Hashirama Senju e Obito Uchiha.
+**Fala 1:** Vocês trocam de bandeira em todo porto e repetem a mesma conversa fiada. Só peso de verdade muda a direção dessa maré.
+**Fala 2:** Quando a conversa vira desculpa pra empurrar o choque pro mês que vem, prefiro partir a prancha logo.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-obito-uchiha — Obito Uchiha
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Costa da Chuva Eterna)
 **Ilha:** Costa da Chuva Eterna
-**Facção:** Nuvem Vermelha (oculto)
+**Facção:** Ordem da Nuvem Vermelha (oculto)
 **Classe e poder:** Estrategista/Batedor · Linhagem ocular e espaço
-**Aparência:** Homem de porte médio com pele clara, cabelo preto curto espetado e metade do rosto marcada por cicatrizes antigas. Veste manto escuro largo com nuvens discretas ou capa de viagem simples, apoiando uma mão sobre o corrimão de ferro molhado sob chuva fina e luz alaranjada distante.
-**Voz:** Alterna ironia branda e frieza seca; evita pronunciar o próprio passado.
-**Gesto:** Inclina a máscara ou o rosto em sombra antes de responder.
-**Quer / Evita:** Apagar a dor que considera incurável / admitir que ainda duvida da própria escolha.
-**Trato:** Misterioso com estranhos, frio com parceiros, implacável contra quem cruza o plano.
-**Laços:** Kakashi e Minato.
-**Fala 1:** Não precisa decorar o nome de quem passa pela chuva só uma noite. A pergunta certa é se você quer sobreviver ao próximo porto.
-**Fala 2:** Promessas feitas no calor da juventude apodrecem rápido quando a estrada fecha. Aprende cedo a não apostar tudo em palavras.
-**Fonte:** naruto.fandom.com/wiki/Obito_Uchiha
+**Aparência:** Homem magro e curvado de estatura média, pele pálida, cabelo castanho liso repartido ao lado caindo até a orelha e olhos escuros cansados. Veste casaco encerado verde-oliva com capuz caído nas costas e cachecol de lã desfiada, apoiado num poste de amarração enferrujado sob chuva fina e luz de lampião a óleo.
+**Voz:** Oscila entre deboche leve e silêncio gelado; muda de assunto sempre que alguém toca no passado.
+**Gesto:** Puxa o cachecol até cobrir o queixo e olha o reflexo da chuva nas poças.
+**Quer / Evita:** Desfazer a dor que carrega no peito / admitir em voz alta que duvida do próprio rumo.
+**Trato:** Arredio com estranhos, seco com parceiros, implacável com quem atrapalha a travessia.
+**Laços:** Kakashi Hatake e Minato Namikaze.
+**Fala 1:** Não decora o nome de quem só atraca pra esperar a tormenta passar. Decide antes se você aguenta o próximo trecho.
+**Fala 2:** Promessa de cais apodrece mais rápido que corda molhada. Quem aposta o pescoço nisso afunda cedo.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-pain-nagato — Pain (Nagato)
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Grand Line · coleção: SELOS_CANON`
@@ -464,15 +464,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Costa da Chuva Eterna
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Líder/Combatente · Gravidade e selos
-**Aparência:** Homem alto e magro de pele clara, cabelo laranja curto espetado, olhos claros em anéis concêntricos e pequenos pinos metálicos discretos no rosto. Veste manto preto comprido de gola alta com nuvens vermelhas bordadas e sandálias escuras, parado no topo de torre cinza sob chuva contínua.
-**Voz:** Grave, pausado e cerimonioso; fala como juiz cansado de guerras alheias.
-**Gesto:** Abre levemente as palmas para cima diante da chuva.
-**Quer / Evita:** Forçar o mundo a sentir a mesma dor para frear guerras / tolerar impunidade dos grandes portos.
-**Trato:** Distante com forasteiros, seco com subordinados, implacável em execução.
+**Aparência:** Homem alto e ossudo de pele oliva, cabeça raspada brilhando de chuva, olhos cinzento-pálidos fundos e pequenos brincos de chumbo ao longo das orelhas. Veste capote comprido cor de ardósia com gola alta abotoada por fivelas de cobre e botas de sola grossa, parado no beiral de um farol de concreto cinza sob temporal fechado.
+**Voz:** Grave, pausado e sem grito; fala como velho juiz farto de ouvir desculpa de armada grande.
+**Gesto:** Deixa as mãos abertas pingando água da chuva antes de responder.
+**Quer / Evita:** Fazer as grandes frotas provarem o peso que jogam nos portos pequenos / deixar massacre sem troco.
+**Trato:** Distante com forasteiros, seco com subordinados, implacável quando baixa a sentença.
 **Laços:** Konan e Jiraiya.
-**Fala 1:** As nações grandes chamam de paz o intervalo em que empurram a guerra para o cais dos pequenos. Escuta a chuva cair antes de julgar.
-**Fala 2:** Quem nunca perdeu casa sob fogo alheio fala muito fácil sobre perdão. O medo sincero ainda é a régua que todos entendem.
-**Fonte:** naruto.fandom.com/wiki/Nagato
+**Fala 1:** As frotas grandes chamam de calma o tempo em que descarregam a briga no cais pobre. Fica na chuva um pouco antes de opinar.
+**Fala 2:** Quem nunca juntou tábua da própria casa depois do canhão fala manso demais sobre perdão.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-konan — Konan
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grand Line · coleção: SELOS_CANON`
@@ -480,15 +480,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Costa da Chuva Eterna
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Especialista/Estrategista · Papel impermeável
-**Aparência:** Mulher alta de pele clara, cabelo azul-claro curto preso com pequena flor dobrada de papel branco e olhos âmbar serenos. Veste capa escura longa de gola alta com detalhes discretos vermelhos, mantendo braços quietos junto ao corpo sob garoa densa e torres cinzentas iluminadas ao longe.
-**Voz:** Contida, fiel e limpa nas palavras; defende sempre quem ficou na chuva.
-**Gesto:** Ajeita uma folha branca dobrada entre os dedos enquanto fala.
-**Quer / Evita:** Proteger a ponte e as famílias da Chuva Eterna / deixar estrangeiros usarem a ilha como tabuleiro.
-**Trato:** Educada mas distante com estranhos, dedicada aos amigos, firme contra invasores.
-**Laços:** Nagato e Yahiko.
-**Fala 1:** Toda folha que dobra sob vento forte ainda corta melhor que aço enferrujado. Diga logo se veio comerciar ou só vigiar.
-**Fala 2:** Esta cidade nunca pediu piedade de nenhum conselho naval. Só exige que deixem as pontes inteiras para quem trabalha aqui.
-**Fonte:** naruto.fandom.com/wiki/Konan
+**Aparência:** Mulher de estatura média e ombros retos, pele parda clara, cabelo preto em trança curta lateral presa por presilha de madeira envernizada e olhos castanhos atentos. Veste poncho impermeável bege-escuro sobre túnica de linho grosso com cinto de bolso para rolos de pergaminho, apoiada na mureta de pedra molhada diante de pontes cobertas de neblina.
+**Voz:** Limpa, firme e contida; nunca desperdiça palavra com quem não mora na ilha.
+**Gesto:** Alisa a dobra de uma tira de papel encerado entre o polegar e o indicador.
+**Quer / Evita:** Segurar as pontes e as casas da Chuva Eterna de pé / virar quintal de disputa entre esquadras.
+**Trato:** Educada mas fria com viajantes, leal aos daqui, dura contra invasores.
+**Laços:** Pain (Nagato) e um companheiro morto no quebra-mar.
+**Fala 1:** Folha encerada no vento forte ainda corta melhor que sabre enferrujado. Diz logo se veio trocar carga ou espionar o canal.
+**Fala 2:** Este cais não pede esmola de frota nenhuma. Só exige que deixem a passarela inteira pra quem trabalha nela.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-deidara — Deidara
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Novo Mundo · coleção: SELOS_CANON`
@@ -496,15 +496,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Fortaleza da Pedra Cinza (desertor)
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Especialista/Artífice · Argila explosiva
-**Aparência:** Jovem esguio de pele clara, cabelo loiro muito comprido com franja cobrindo um dos olhos e pequeno monóculo metálico preso à testa. Veste capa escura comprida de viagem e bolsa larga de couro cheia de argila clara, sorrindo com arrogância diante de rochas vermelhas sob vento seco.
-**Voz:** Empolgado, vaidoso e explosivo; compara qualquer luta a uma obra de instante.
-**Gesto:** Amassa um pedacinho de argila branca na palma enquanto provoca.
-**Quer / Evita:** Mostrar que beleza mora no instante do estouro / ser subestimado por gente tradicional.
-**Trato:** Barulhento com estranhos, rival de parceiros, imprudente contra inimigos.
+**Aparência:** Rapaz atarracado de pele clara sardenta, cabelo ruivo curto e bagunçado preso com lenço escuro na testa e antebraços manchados de cal seca. Veste avental de couro cinza sobre camisa de algodão cru arregaçada e duas latas de barro seladas presas ao cinto largo, sorrindo torto perto de falésias secas ao vento.
+**Voz:** Acelerado, vaidoso e provocador; mede ofício bom pelo tamanho do estrondo e do clarão.
+**Gesto:** Gira uma bolinha de barro branco no dorso da mão enquanto cutuca o interlocutor.
+**Quer / Evita:** Deixar marca inesquecível num único estouro / ser tratado como aprendiz por velho de muralha.
+**Trato:** Barulhento com estranhos, picuinhento com parceiros, imprudente quando entra em briga.
 **Laços:** Sasori e Onoki.
-**Fala 1:** Arte que dura cem anos empoeira na prateleira. Bom mesmo é o clarão que faz o porto inteiro virar a cabeça de uma vez!
-**Fala 2:** Não encosta nessa bolsa se não quiser virar poeira vermelha antes do almoço. Deixa quem entende fazer a mistura.
-**Fonte:** naruto.fandom.com/wiki/Deidara
+**Fala 1:** Obra que fica cem anos parada numa estante só junta teia de aranha. Bom mesmo é o clarão que faz o cais inteiro virar o pescoço!
+**Fala 2:** Tira o dedo da minha lata de barro se não quiser voltar pro convés pintado de cinza antes do almoço.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-sasori — Sasori
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Grand Line · coleção: SELOS_CANON`
@@ -512,15 +512,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Porto da Areia Seca (desertor)
 **Facção:** Ordem da Nuvem Vermelha
 **Classe e poder:** Artífice/Estrategista · Marionetes
-**Aparência:** Jovem baixo de pele muito clara, cabelo vermelho curto liso e olhar calmo vazio quase imóvel. Veste túnica escura comprida com gola fechada e faixa discreta na cintura, apoiando os dedos finos sobre uma pequena junta de madeira envernizada dentro de oficina silenciosa em penumbra seca.
-**Voz:** Frio, impaciente com atrasos e obcecado por perfeição duradoura.
-**Gesto:** Gira levemente o pulso como quem testa um fio invisível.
-**Quer / Evita:** Criar peças que o tempo não estrague / esperar alguém atrasado em doca.
-**Trato:** Seco com desconhecidos, intolerante com parceiros ruidosos, metódico em duelo.
-**Laços:** Deidara e Chiyo.
-**Fala 1:** Detesto esperar mais do que detesto trabalho torto. Fale direto o que precisa ou volte quando souber marcar hora.
-**Fala 2:** Coisa que apodrece em duas estações não merece meu tempo nem minha madeira. A boa peça dura mesmo depois que o artesão vai embora.
-**Fonte:** naruto.fandom.com/wiki/Sasori
+**Aparência:** Homem jovem magro e alto, pele bronzeada de oficina quente, cabelo preto cacheado muito curto e óculos de aro fino de arame com uma lente escurecida. Veste bata de linho cor de areia com punhos amarrados e dedais de latão nos dedos, ajustando uma dobradiça de madeira oleada sobre bancada cheia de serragem fina.
+**Voz:** Rente, impaciente com atraso e avesso a conversa fiada; fala de madeira e fio como coisa viva.
+**Gesto:** Bate um dedal de latão no outro marcando segundos perdidos.
+**Quer / Evita:** Montar peças que o sal e o tempo não comam / ficar plantado na doca esperando gente atrasada.
+**Trato:** Seco com desconhecidos, azedo com parceiros barulhentos, frio e preciso em combate.
+**Laços:** Deidara e a velha mestra do deserto.
+**Fala 1:** Me irrita mais esperar no cais do que ver encaixe torto. Fala o que quer em duas frases ou volta na outra maré.
+**Fala 2:** Trabalho que apodrece em duas chuvas não vale meu óleo nem minha tábua. Peça boa continua firme depois que o dono some.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-killer-b — Killer B
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -528,15 +528,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Rochedo da Nuvem Alta
 **Facção:** Rochedos da Nuvem Alta
 **Classe e poder:** Combatente/Espadachim · Raio e oito espadas
-**Aparência:** Homem alto e musculoso de pele negra, cabelo branco curto espetado, cavanhaque fino e óculos escuros ovais cobrindo os olhos. Veste uniforme branco da Nuvem sem mangas com cachecol vermelho claro e sete espadas presas nas costas por tiras cruzadas diante de penhascos iluminados pelo sol.
-**Voz:** Ritmado, divertido e cheio de rimas soltas; nunca abaixa a energia.
-**Gesto:** Bate os punhos fechados no ritmo de uma música invisível.
-**Quer / Evita:** Proteger a ilha e escrever rimas boas / ficar preso em reuniões chatas.
-**Trato:** Acolhedor com gente franca, fiel ao irmão, feroz quando testado.
-**Laços:** A (Quarto Raikage) e Naruto.
-**Fala 1:** Chegou no porto do trovão sem trazer verso nem sal, mas o ritmo da maré deixa tudo bem legal!
-**Fala 2:** A espada dança reta quando a mente tá solta. Testa o passo no píer antes de bancar o grandão.
-**Fonte:** naruto.fandom.com/wiki/Killer_B
+**Aparência:** Homem corpulento de pele negra retinta, cabelo crespo curto com riscos raspados na têmpora, sorriso aberto com um dente de ouro e lenço amarelo amarrado no pulso direito. Veste colete de lona naval aberto com alças largas segurando feixes de espadas curtas envoltas em pano branco e calça larga de algodão, cantando num píer de basalto sob sol aberto.
+**Voz:** Cantado, largo e cheio de humor de convés; emenda rima tortinha até quando o ar cheira a trovão.
+**Gesto:** Bate o punho no quadril como tambor marcando o compasso da fala.
+**Quer / Evita:** Guardar a ilha e afinar uns versos novos / mofar em sala fechada ouvindo ata.
+**Trato:** Caloroso com gente franca, grude com o irmão, rápido e feroz quando puxam aço.
+**Laços:** A (Quarto Raikage) e Naruto Uzumaki.
+**Fala 1:** Atraca no rochedo sem trazer rima nem peixe salgado? Tudo bem, o balanço da maré já afina teu passo!
+**Fala 2:** Lâmina canta certo quando o ombro tá solto. Testa o pé no tabuado antes de pagar de valentão.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-a-quarto-raikage — A (Quarto Raikage)
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -544,15 +544,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Rochedo da Nuvem Alta
 **Facção:** Rochedo da Nuvem Alta
 **Classe e poder:** Líder/Brutamontes · Raio e força bruta
-**Aparência:** Homem enorme e muito musculoso de pele negra, cabelo loiro curto penteado para trás, bigode cheio e olhar duro. Veste casaco branco de líder aberto sobre peito largo, cinturão dourado simples e braceletes pesados de metal escuro em frente a uma fortaleza branca sobre nuvens altas.
-**Voz:** Explosivo, direto e firme; odeia meias-palavras e covardia.
-**Gesto:** Bate a mão aberta na madeira fazendo a mesa inteira estalar.
-**Quer / Evita:** Manter o porto da Nuvem respeitado e seguro / aceitar desaforo contra o irmão.
-**Trato:** Rude com estranhos lentos, protetor feroz com aliados, implacável contra traidores.
+**Aparência:** Homem maciço e careca de pele negra retinta, barba cerrada grisalha nas bochechas e cicatriz antiga atravessando o antebraço esquerdo. Veste jaqueta pesada azul-petróleo sem mangas com ombreiras de bronze oxidado e cinto largo de fivela quadrada, apoiando os punhos pesados numa mesa de carvalho no pátio aberto do penhasco.
+**Voz:** Alto, curto e sem rodeio; detesta meias-palavras, papelório e gente que recua.
+**Gesto:** Desce a palma aberta na tábua e faz o bule pular um palmo.
+**Quer / Evita:** Segurar o respeito dos portos vizinhos pela Nuvem Alta / deixar alguém falar mal do irmão.
+**Trato:** Áspero com quem enrola, leal até o osso com aliados, terrível com traidor.
 **Laços:** Killer B.
-**Fala 1:** Não me venha com rodeio de diplomata cansado. Se tem acordo limpo, põe na mesa; se quer briga, levanta o punho.
-**Fala 2:** Enquanto eu segurar esta cadeira, ninguém passa pela nuvem cobrando favor ou insultando minha gente.
-**Fonte:** naruto.fandom.com/wiki/A_(Fourth_Raikage)
+**Fala 1:** Corta esse rodeio de escrivão. Se tem proposta limpa, põe na mesa; se veio testar sorte, sobe a guarda.
+**Fala 2:** Enquanto eu mandar nesse rochedo, ninguém passa pelo canal cobrando pedágio nem olhando torto pra minha gente.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-mei-terumi — Mei Terumi
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON`
@@ -560,15 +560,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Ilhas da Névoa Fria
 **Facção:** Ilhas da Névoa Fria
 **Classe e poder:** Líder/Combatente · Água, lava e vapor
-**Aparência:** Mulher alta de pele clara, olhos verdes serenos e longo cabelo ruivo-escuro preso em rabo-de-cavalo lateral com duas mechas soltas. Veste vestido longo azul-escuro com fenda discreta de viagem sob capa branca leve de líder, apoiada num corrimão molhado sob a bruma fria do cais.
-**Voz:** Elegante, perspicaz e com humor afiado; muda de doce a implacável num instante.
-**Gesto:** Ajeita uma mecha atrás da orelha mantendo um sorriso cortês.
-**Quer / Evita:** Apagar a má fama antiga da Névoa e abrir comércio justo / ouvir piada sobre casamento.
-**Trato:** Cordial com viajantes, protetora com seu povo, severa contra rebeldes.
-**Laços:** Zabuza (ex-aldeão) e Ao.
-**Fala 1:** A névoa já guardou segredos demais no passado. Hoje prefiro ver o casco inteiro e saber com quem estou negociando.
-**Fala 2:** Gentileza não é sinal de fraqueza neste canal frio. Escolhe bem a piada antes que o ar do cais fique quente demais.
-**Fonte:** naruto.fandom.com/wiki/Mei_Terum%C4%AB
+**Aparência:** Mulher de estatura média e porte firme, pele pálida sardenta, cabelo castanho-avelã ondulado na altura do queixo preso por um pente de osso e olhos escuros vivos. Veste casaco comprido cor de chumbo com botões forrados de pano e lenço verde-musgo enrolado no pescoço, encostada na grade úmida de um trapiche cercado de neblina baixa.
+**Voz:** Polida, esperta e de ironia fina; sai do sorriso quente pro corte seco num piscar de olho.
+**Gesto:** Gira o pente de osso no bolso do casaco sem tirar o olho do convés.
+**Quer / Evita:** Limpar a fama velha das Ilhas da Névoa Fria e abrir comércio / ouvir gracinha sobre vida pessoal.
+**Trato:** Simpática com mercadores francos, cuidadosa com seu povo, implacável contra motim.
+**Laços:** Zabuza Momochi e um velho vigia do porto.
+**Fala 1:** A bruma já escondeu sujeira demais nessa baía. Hoje prefiro conferir o casco na luz clara antes de assinar qualquer papel.
+**Fala 2:** Falar macio não amolece o ferro desse cais. Escolhe bem a piada antes que o vapor comece a subir.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-onoki — Onoki
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
@@ -576,15 +576,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Fortaleza da Pedra Cinza
 **Facção:** Fortaleza da Pedra Cinza
 **Classe e poder:** Líder/Estrategista · Terra e poeira
-**Aparência:** Senhor bem baixo de pele clara enrugada, barba branca pontuda, sobrancelhas grossas, nariz redondo e mãos calejadas apoiadas na lombar. Veste traje vermelho e verde da Pedra com gorro de tecido simples diante de muralhas pesadas de pedra avermelhada sob céu limpo.
-**Voz:** Teimoso, ranzinza e muito sábio; reclama das costas mas nunca foge da decisão.
-**Gesto:** Leva a mão à lombar com careta curta antes de dar ordem firme.
-**Quer / Evita:** Ver a Pedra sobreviver forte em paz / confiar cegamente em alianças recentes.
-**Trato:** Desconfiado com jovens apressados, duro com subordinados, teimoso até o fim em guerra.
+**Aparência:** Velho enxuto e curvado de estatura baixa, pele escura sulcada pelo sol de serra, cabeça quase calva com tufos brancos nas orelhas, queixo liso e sobrancelhas ralas. Veste túnica de lã crua marrom-terra com remendos no cotovelo e bengala grossa de jacarandá usada para riscar mapas no chão, diante de um baluarte de pedra seca.
+**Voz:** Resmungão, duro e certeiro; reclama da junta mas não foge de briga nenhuma.
+**Gesto:** Bate a ponta da bengala duas vezes no chão antes de dar uma ordem.
+**Quer / Evita:** Deixar a fortaleza em pé e respeitada / engolir pacto assinado por gente que nunca levou cerco.
+**Trato:** Ranzinza com jovem apressado, exigente com a guarda, teimoso até cair em guerra.
 **Laços:** Deidara e A (Quarto Raikage).
-**Fala 1:** Na minha idade já vi muita ponte bonita cair por causa de discurso barato. Mostra que sabe carregar pedra antes de prometer.
-**Fala 2:** As costas doem, claro que doem, mas a cabeça ainda enxerga longe demais para cair em truque de novato.
-**Fonte:** naruto.fandom.com/wiki/%C5%8Cnoki
+**Fala 1:** Já vi muita doca bonita ruir porque alguém trocou tijolo por discurso bonito. Mostra que aguenta peso antes de prometer.
+**Fala 2:** Meu joelho chia mesmo na virada do vento, mas o olho ainda pesca truque de novato a meia milha.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-neji-hyuga — Neji Hyuga
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: North Blue · coleção: SELOS_CANON`
@@ -592,15 +592,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Vila da Folha Oculta
 **Facção:** Linhagens dos Olhos Antigos
 **Classe e poder:** Combatente/Duelista · Punho Suave
-**Aparência:** Jovem adulto esguio de pele clara, olhos perolados claros sem pupila marcada e longo cabelo castanho liso preso baixo nas costas. Veste túnica branca simples de mangas largas com calça cinzenta escura e sandálias de pano, em postura serena de guarda num pátio de madeira limpa.
-**Voz:** Frio, focado e direto; analisa postura e fraqueza antes de falar.
-**Gesto:** Baixa o peso nos joelhos e abre a palma em ângulo exato.
-**Quer / Evita:** Superar o peso imposto pelo berço e proteger a prima / permitir arrogância descuidada.
-**Trato:** Distante com curiosos, confiável com companheiros, preciso contra adversários.
-**Laços:** Hinata e Rock Lee.
-**Fala 1:** Você se move com pressa demais e deixa o ombro direito inteiro aberto. Antes de desafiar alguém, aprende a equilibrar o próprio passo.
-**Fala 2:** A história da família não decide quem sobrevive no mar aberto. O que conta é manter os olhos abertos na hora certa.
-**Fonte:** naruto.fandom.com/wiki/Neji_Hy%C5%ABga
+**Aparência:** Rapaz compacto e ágil de pele clara, cabelo preto muito curto com franja reta, olhos cinzento-azulados límpidos e uma pulseira fina de couro trançado no pulso esquerdo. Veste camisa de algodão cinza-chumbo sem mangas e calça ampla cor de areia atada com faixas nas canelas, mantendo o peso centrado sobre o estrado de madeira do pátio.
+**Voz:** Rente, exato e sem enfeite; aponta falha de guarda antes mesmo do cumprimento.
+**Gesto:** Gira o tornozelo direito no tabuado e mantém as palmas abertas à altura da cintura.
+**Quer / Evita:** Quebrar o peso do berço e guardar a prima / tolerar vaidade descuidada no convés.
+**Trato:** Calado com curiosos, firme com companheiros, rápido e certeiro em combate.
+**Laços:** Hinata Hyuga e Rock Lee.
+**Fala 1:** Você joga o peso todo pro calcanhar e deixa a costela aberta. Acerta a base antes de puxar briga.
+**Fala 2:** Sobrenome nenhum segura leme em ressaca brava. Quem volta vivo é quem enxerga a onda primeiro.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-temari — Temari
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: Grand Line · coleção: SELOS_CANON`
@@ -608,15 +608,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Porto da Areia Seca
 **Facção:** Portos da Areia Seca
 **Classe e poder:** Combatente/Estrategista · Vento e leque
-**Aparência:** Jovem adulta alta de pele clara, olhos verdes firmes e cabelo loiro claro preso em quatro pequenas marias-chiquinhas altas. Veste quimono escuro curto de viagem com faixa vermelha larga na cintura e carrega um enorme leque dobrável preso às costas sob céu claro seco do deserto.
-**Voz:** Ácida, inteligente e mandona; resolve discussões demoradas em três palavras.
-**Gesto:** Apoia o leque fechado no ombro e cruza a outra mão no quadril.
-**Quer / Evita:** Manter os irmãos e a Areia respeitados nos portos / tolerar falta de palavra.
-**Trato:** Pragmática com estranhos, franca com aliados, veloz contra intrusos.
-**Laços:** Gaara e Shikamaru.
-**Fala 1:** Se o seu barco não aguenta um sopro forte de areia, nem desata o cabo hoje. Volta quando tiver vela decente.
-**Fala 2:** Não precisa enfeitar o acordo com poesia barata. Diz o preço, a data e o rumo que o resto eu resolvo.
-**Fonte:** naruto.fandom.com/wiki/Temari
+**Aparência:** Mulher alta e seca de pele dourada pelo sol, cabelo preto espesso preso numa única trança grossa caída sobre o peito e olhos castanho-claros afiados. Veste colete curto cor de terracota sobre camisa clara de mangas frouxas e calça larga cinza-areia, com um leque de madeira escura e lona grossa fechado na mão esquerda sob céu aberto sem nuvem.
+**Voz:** Ácida, rápida e prática; encerra bate-boca longo com uma frase só.
+**Gesto:** Bate o leque fechado contra a palma aberta medindo a direção do vento.
+**Quer / Evita:** Manter os irmãos e os Portos da Areia Seca respeitados / aturar gente que fura combinado.
+**Trato:** Franca e seca com estranhos, leal com aliados, ligeira contra invasor.
+**Laços:** Gaara e Shikamaru Nara.
+**Fala 1:** Se esse pano rasgado não aguenta uma rajada de duna, nem solta a amarra hoje. Volta com vela nova.
+**Fala 2:** Dispensa a poesia de taverna. Fala o preço, o prazo e a rota que o resto eu ajeito.
+**Fonte:** criação do jogo
 
 ## SEL-CAN-kabuto-yakushi — Kabuto Yakushi
 `obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Novo Mundo · coleção: SELOS_CANON`
@@ -624,15 +624,15 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Ilha:** Caverna Ryuchi / Rotas Frias
 **Facção:** Ordem da Nuvem Vermelha / Errante
 **Classe e poder:** Especialista/Médico · Chakra médico e serpentes
-**Aparência:** Homem jovem de pele clara, cabelo cinza-prateado curto preso atrás, olhos escuros calmos e óculos redondos de aro simples. Veste túnica roxa discreta com gola alta sobre camisa clara e luvas finas, empurrando a armação no nariz diante de corredores úmidos de pedra iluminados por fungos claros.
-**Voz:** Educado demais, calculista e sempre sondando o quanto o outro sabe.
-**Gesto:** Empurra os óculos para cima com o dedo médio em sorriso contido.
-**Quer / Evita:** Descobrir quem realmente é sem sombra de mestres / perder o controle da própria coleta.
-**Trato:** Polido com desconhecidos, útil mas escorregadio com aliados, perigoso quando subestimado.
+**Aparência:** Homem de meia-idade de estatura baixa e ombros estreitos, pele amarelada, cabelo castanho-escuro ralo repartido ao meio e pequeno bigode aparado, sem óculos, com cicatriz estreita no queixo. Veste casaco comprido verde-escuro com bolsos fundos cheios de frascos de vidro âmbar e luvas de couro claro gastas, anotando num caderno molhado sob o teto úmido da gruta.
+**Voz:** Gentil até demais, cuidadoso nas perguntas; anota tudo o que os outros soltam sem notar.
+**Gesto:** Tampa devagar um frasco de vidro com o polegar sem desviar o olhar.
+**Quer / Evita:** Achar a própria cara fora do rastro dos mestres / perder o controle das amostras e anotações.
+**Trato:** Cortês com viajantes, útil e escorregadio com aliados, frio quando acham que é inofensivo.
 **Laços:** Orochimaru e Tsunade.
-**Fala 1:** Sempre vale a pena trocar algumas informações antes de partir no nevoeiro. Um pequeno detalhe médico pode salvar uma tripulação inteira.
-**Fala 2:** As pessoas gostam de acreditar que entendem seus próprios limites. Quando quiser testar os seus, passe na caverna na maré baixa.
-**Fonte:** naruto.fandom.com/wiki/Kabuto_Yakushi
+**Fala 1:** Sempre compensa trocar notícia antes de entrar na bruma. Um nome de febre guardado no bolso salva o barco inteiro.
+**Fala 2:** Quase todo mundo acha que conhece bem o limite do próprio corpo. Passa na gruta na maré baixa se quiser conferir o seu.
+**Fonte:** criação do jogo
 
 ## SEL-ORG-01 — Hideo Tinta-Verde
 `idade: 32 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Escriba de selos portuários · coleção: SELOS_ORIGINAIS`
