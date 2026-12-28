@@ -1,22 +1,22 @@
 # Jutsus: Genjutsu
 
-## JT-0074 — Mugen Tsukuyomi
+## JT-0074 — Mugen Vigília da Hora Longa
 `categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Bloqueado apenas por Susanoo de Rinnegan ou seres reanimados.
+**Limite:** Bloqueado apenas por Armadura do Colosso de Chakra de Pupila dos Seis Anéis ou seres reanimados.
 **Descrição:** Prende toda a população do planeta em um sonho eterno onde cada desejo se realiza.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":73,"id":"JT-0074","name":"Mugen Tsukuyomi","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Rinne Sharingan refletido na lua.","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":73,"id":"JT-0074","name":"Mugen Vigília da Hora Longa","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Coroa da Pupila Ancestral refletido na lua.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0075 — Magen: Gama Rinshō
 `categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige harmonização vocal de dois sábios sapos.
 **Limite:** Demora alguns segundos para o canto atingir o alvo.
-**Descrição:** Genjutsu auditivo que aprisiona até mesmo usuários de Rinnegan em uma esfera de água.
+**Descrição:** Genjutsu auditivo que aprisiona até mesmo usuários de Pupila dos Seis Anéis em uma esfera de água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":74,"id":"JT-0075","name":"Magen: Gama Rinshō","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0076 — Magen: Kyōten Chiten
 `categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige Sharingan ativo no momento da captura.
-**Limite:** Ineficaz contra genjutsus divinos superiores ao Sharingan do usuário.
+**Custo:** Exige Íris de Cinabre: Terceiro Traço ativo no momento da captura.
+**Limite:** Ineficaz contra genjutsus divinos superiores ao Íris de Cinabre: Terceiro Traço do usuário.
 **Descrição:** Inverte e devolve imediatamente o genjutsu do oponente contra ele mesmo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":75,"id":"JT-0076","name":"Magen: Kyōten Chiten","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
