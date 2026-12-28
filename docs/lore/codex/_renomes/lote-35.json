@@ -375,6 +375,131 @@
       "nome": "Avalanche de Chapa Naval",
       "trocar": [],
       "antigo": "Aço: Maré de Aço (Aço) — Forma 2"
+    },
+    "JT-0552": {
+      "nome": "Pinga de Borra Morna",
+      "trocar": [],
+      "antigo": "Lava: Falcão de Geada (Lava) — Forma 8"
+    },
+    "JT-0553": {
+      "nome": "Bujão de Rajada Alta",
+      "trocar": [],
+      "antigo": "Tufão: Bala do Trovão (Tufão) — Forma 5"
+    },
+    "JT-0554": {
+      "nome": "Bica de Piche Vivo",
+      "trocar": [],
+      "antigo": "Chama: Cascata do Trovão (Chama) — Forma 6"
+    },
+    "JT-0555": {
+      "nome": "Pena de Vento Afiada",
+      "trocar": [],
+      "antigo": "Fūton: Falcão do Abismo (Fūton) — Forma 5"
+    },
+    "JT-0556": {
+      "nome": "Globo de Marola Presa",
+      "trocar": [],
+      "antigo": "Suiton: Esfera do Vendaval (Suiton) — Forma 3"
+    },
+    "JT-0557": {
+      "nome": "Filete de Basalto Mole",
+      "trocar": [],
+      "antigo": "Lava: Serpente da Neblina (Lava) — Forma 3"
+    },
+    "JT-0558": {
+      "nome": "Pancada de Peito Limpo",
+      "trocar": [],
+      "antigo": "Sopro da Cachoeira — Forma 10"
+    },
+    "JT-0559": {
+      "nome": "Poça de Cinza Quente",
+      "trocar": [],
+      "antigo": "Lava: Maré da Cachoeira (Lava) — Forma 6"
+    },
+    "JT-0560": {
+      "nome": "Chuva de Alfinetes de Sucata",
+      "trocar": [],
+      "antigo": "Magnetismo: Cascata de Jade (Magnetismo) — Forma 5"
+    },
+    "JT-0561": {
+      "nome": "Rasgo de Barlavento Seco",
+      "trocar": [],
+      "antigo": "Fūton: Chama de Âmbar (Fūton) — Forma 2"
+    },
+    "JT-0562": {
+      "nome": "Bolinha de Alcatrão Aceso",
+      "trocar": [],
+      "antigo": "Katon: Bala do Lobo (Katon) — Forma 10"
+    },
+    "JT-0563": {
+      "nome": "Enchente de Raízes Bravas",
+      "trocar": [],
+      "antigo": "Madeira: Cascata da Cicatriz (Madeira) — Forma 3"
+    },
+    "JT-0564": {
+      "nome": "Bico de Brisa Furtiva",
+      "trocar": [],
+      "antigo": "Fūton: Sombra do Juramento (Fūton) — Forma 3"
+    },
+    "JT-0565": {
+      "nome": "Alça de Ferro Fundido",
+      "trocar": [],
+      "antigo": "Aço: Corrente do Tigre (Aço) — Forma 7"
+    },
+    "JT-0566": {
+      "nome": "Cortina de Barril Rompido",
+      "trocar": [],
+      "antigo": "Explosão: Escudo da Lua Negra (Explosão) — Forma 5"
+    },
+    "JT-0567": {
+      "nome": "Fio de Pulso Sereno",
+      "trocar": [],
+      "antigo": "Cascata de Prata — Forma 10"
+    },
+    "JT-0568": {
+      "nome": "Pérola de Água e Faísca",
+      "trocar": [],
+      "antigo": "Tempestade: Esfera da Alvorada (Tempestade) — Forma 4"
+    },
+    "JT-0569": {
+      "nome": "Paredão de Ciclone Cego",
+      "trocar": [],
+      "antigo": "Fūton: Escudo de Prata (Fūton) — Forma 9"
+    },
+    "JT-0570": {
+      "nome": "Arrancada de Dorso de Ferro",
+      "trocar": [],
+      "antigo": "Yang: Tigre do Corvo — Forma 8"
+    },
+    "JT-0571": {
+      "nome": "Bomba de Chuva e Raio",
+      "trocar": [],
+      "antigo": "Tempestade: Esfera do Abismo (Tempestade) — Forma 3"
+    },
+    "JT-0572": {
+      "nome": "Tira de Rajada Seca",
+      "trocar": [],
+      "antigo": "Fūton: Chicote de Lava (Fūton) — Forma 9"
+    },
+    "JT-0573": {
+      "nome": "Pontada de Cal Fina",
+      "trocar": [],
+      "antigo": "Poeira: Lança de Prata (Poeira) — Forma 10"
+    },
+    "JT-0574": {
+      "nome": "Morteiro de Bigorna Aberta",
+      "trocar": [],
+      "antigo": "Aço: Estrela da Maré Alta (Aço) — Forma 8"
+    },
+    "JT-0575": {
+      "nome": "Parafuso de Faísca Azul",
+      "trocar": [],
+      "antigo": "Raiton: Espiral do Céu Aberto (Raiton) — Forma 4"
+    },
+    "JT-0576": {
+      "nome": "Onda de Barro Incandescente",
+      "trocar": [],
+      "antigo": "Lava: Tigre de Lava (Lava) — Forma 9"
     }
   }
 }
