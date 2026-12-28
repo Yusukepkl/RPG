@@ -38,7 +38,7 @@ Os shinobis usam **selos de mão** para guiar o fluxo em dois eixos: **Transform
 
 | Técnica / Ramo | O que faz | Custo e limite | Rank `[adaptação]` |
 |---|---|---|---|
-| **Forma Pura (ex.: Rasengan)** | Gira e comprime chakra puro em esfera de impacto sem selos de mão. | Exige domínio altíssimo de rotação; errar dissipa o golpe na mão. | A–S |
+| **Forma Pura (ex.: Mó de Palma)** | Gira e comprime chakra puro em esfera de impacto sem selos de mão. | Exige domínio altíssimo de rotação; errar dissipa o golpe na mão. | A–S |
 | **Fūinjutsu (Selamento)** | Tranca objetos, pergaminhos, chakra, feras ou entidades em fórmulas traçadas com tinta ou marcas. | Exige preparo, escrita e contato (ou barreira); desfeito por contra-fórmula (`Kai`) ou desequilíbrio par/ímpar. | C–SS |
 | **Forma + Natureza** | Une forma avançada com elemento (ex.: esfera de vento feita de lâminas microscópicas). | Raríssimo; gasto pesado e risco de ferir o próprio braço se não arremessado. | S–SS |
 | **Oito Portões (`Hachimon`)** | Remove os oito limitadores internos do corpo (que travam o uso normal a um quinto do potencial). | Do 3º ao 7º portão rasga músculos e quebra ossos; o **8º Portão (Morte)** cozinha o corpo por dentro até virar cinzas. | B–SSS |

@@ -51,7 +51,7 @@
 
 ## JT-0008 — Yomotsu Hirasaka
 `categoria: Shinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Portais breves podem ser interceptados por usuários de Hiraishin ou Troca de Lugar Num Piscar.
+**Limite:** Portais breves podem ser interceptados por usuários de Atalho de Prego Marcado ou Troca de Lugar Num Piscar.
 **Descrição:** Rasga o tecido espacial abrindo fendas negras entre dimensões distantes.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":7,"id":"JT-0008","name":"Yomotsu Hirasaka","category":"Shinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"Forte desgaste dimensional e sensorial.","limit":"§Limite","desc":"§Descrição"} -->
 
