@@ -403,170 +403,170 @@
 
 ## JT-0152 — Doton: Dragão do Eclipse (Doton)
 `categoria: Ninjutsu · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Doton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome reserva alta de Doton para levantar tanto cascalho de uma vez; cansa os joelhos logo em seguida.
+**Limite:** Só anda sobre terra batida ou areia grossa; sobre convés ou mar aberto fica sem material para rolar.
+**Descrição:** Empurra uma onda baixa de pedra solta e barro (Doton) que varre o trapiche inteiro. Derruba barril, embrulha perna de corredor e empurra carga pesada até a borda da água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":151,"id":"JT-0152","name":"Doton: Dragão do Eclipse (Doton)","category":"Ninjutsu","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0153 — Divino: Agulha do Vazio
 `categoria: Ninjutsu · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Divino (Shinjutsu)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome fôlego moderado e exige pulso firme; qualquer distração desmancha o fio antes de sair da ponta do dedo.
+**Limite:** Alcance de um braço estendido e força curta contra couraça grossa ou barreira de selamento.
+**Descrição:** Disparo miúdo e raro (Shinjutsu) que desliza sem deslocar vento nem fazer barulho. Atravessa dobra de casaco e fura músculo antes que o alvo perceba que o ombro sangrou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":152,"id":"JT-0153","name":"Divino: Agulha do Vazio","category":"Ninjutsu","rank":"C","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0154 — Raiton: Selo do Falcão (Raiton)
 `categoria: Ninjutsu · rank: B · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Raiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobrança alta de Raiton para manter a trava fechada; pede um respiro curto quando desliga.
+**Limite:** Cede fácil diante de isolamento grosso de terra (Doton) ou talismã de contenção bem pregado.
+**Descrição:** Despeja um arco elétrico (Raiton) em formato de grampo que fecha sobre trinco, espada ou manopla de metal. Enquanto segura aceso, dá choque contínuo que impede qualquer um de mexer a mão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":153,"id":"JT-0154","name":"Raiton: Selo do Falcão (Raiton)","category":"Ninjutsu","rank":"B","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0155 — Lança do Vendaval
 `categoria: Ninjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome reserva moderada de chakra puro sem precisar misturar elemento.
+**Limite:** Não vira depois de disparada e perde força diante de escudo largo de madeira dura.
+**Descrição:** Junta chakra puro na palma até formar uma haste comprida e oca de pressão que atravessa lona, empurra escada de abordagem e joga o primeiro inimigo da fila de costas no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":154,"id":"JT-0155","name":"Lança do Vendaval","category":"Ninjutsu","rank":"C","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0156 — Madeira: Seta de Cristal (Madeira)
 `categoria: Ninjutsu · rank: E · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Madeira (Mokuton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não segura tranco pesado e morre em duas machadadas ou uma faísca teimosa.
+**Descrição:** Faz brotar uma cavilha grossa de madeira fresca (Mokuton) direto de fresta de chão ou tábua úmida. Serve para calçar porta, prender janela de vigia ou segurar tambor que começou a rolar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":155,"id":"JT-0156","name":"Madeira: Seta de Cristal (Madeira)","category":"Ninjutsu","rank":"E","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0157 — Tufão: Chicote do Eclipse (Tufão)
 `categoria: Ninjutsu · rank: D · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Tufão (Taifū)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Vira apenas desconforto em chuva fechada e não fere ninguém que feche o pano no rosto.
+**Descrição:** Varre o assoalho com uma lufada baixa de vento (Taifū) carregada de areia, serragem e sal grosso. Bom truque de beco para cegar quem vem atrás e ganhar três passos limpos até o bote.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":156,"id":"JT-0157","name":"Tufão: Chicote do Eclipse (Tufão)","category":"Ninjutsu","rank":"D","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0158 — Yin: Falcão do Céu Aberto
 `categoria: Ninjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Alcance de poucos passos e nenhum uso em briga direta; gente alerta nem pisca.
+**Descrição:** Envia um toque miúdo de energia Yin direto no ombro ou na nuca de um companheiro de vigia. Não faz ruído e serve para avisar de lanterna se aproximando sem abrir a boca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":157,"id":"JT-0158","name":"Yin: Falcão do Céu Aberto","category":"Ninjutsu","rank":"E","nature":"Yin","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0159 — Chama: Chicote da Cachoeira (Chama)
 `categoria: Ninjutsu · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Chama (Enton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige reserva alta de Enton e cuidado constante para o cabo ardente não escorrer de volta ao pulso.
+**Limite:** Cansa o ombro rápido e esbarra em selos de vedação ou anteparos grossos de pedra seca.
+**Descrição:** Desenrola um chicote longo de chamas negras e densas (Enton) que agarra na enxárcia mesmo sob garoa. Corta corda de vela à distância e deixa qualquer tábua ardendo até o osso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":158,"id":"JT-0159","name":"Chama: Chicote da Cachoeira (Chama)","category":"Ninjutsu","rank":"B","nature":"Chama (Enton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0160 — Aço: Estrela do Corvo (Aço)
 `categoria: Ninjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto alto de Kōton para endurecer várias chapas finas ao mesmo tempo sem perder o fio.
+**Limite:** Fica frágil diante de fogo pesado ou selo magnético que puxe as peças fora do rumo.
+**Descrição:** Arremessa três chapas cruzadas de metal escuro (Kōton) girando feito moeda afiada. Picam amarra, partem cabo de lança e ainda voltam raspando o casco antes de cair na água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":159,"id":"JT-0160","name":"Aço: Estrela do Corvo (Aço)","category":"Ninjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0161 — Calor: Corrente do Sol Poente (Calor)
 `categoria: Ninjutsu · rank: C · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta reserva moderada de Shakuton; repetir seguido deixa a garganta em brasa e pede gole d'água.
+**Limite:** Enfraquece sob neblina fechada ou jorro de Suiton; pouco estrago contra armadura grossa.
+**Descrição:** Solta uma faixa baixa de ar quente e seco (Shakuton) que acompanha a corrida do alvo. Racha couro de bota, seca o suor na hora e deixa qualquer perseguição pesada feito chumbo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":160,"id":"JT-0161","name":"Calor: Corrente do Sol Poente (Calor)","category":"Ninjutsu","rank":"C","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0162 — Cristal: Chama da Fênix (Cristal)
 `categoria: Ninjutsu · rank: D · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Cristal (Shōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Quebra fácil sob sola grossa de marinheiro e desaparece rápido se levar uma boa lavada de onda.
+**Descrição:** Espalha um punhado de cacos curtos de cristal (Shōton) pelo corredor ou convés escuro. Mais do que ferir, entrega na hora o pisão de quem tentou entrar sorrateiro no paiol.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":161,"id":"JT-0162","name":"Cristal: Chama da Fênix (Cristal)","category":"Ninjutsu","rank":"D","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0163 — Explosão: Sombra de Jade (Explosão)
 `categoria: Ninjutsu · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Explosão (Bakuton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra quase toda a energia de uma vez e estoura o ouvido de quem dispara; exige dias longe de qualquer faísca.
+**Limite:** Não poupa o próprio barco nem o quebra-mar onde o alvo está; selos de contenção grossos reduzem a onda.
+**Descrição:** Semeia focos invisíveis de pressão (Bakuton) em volta do cais e detona tudo num estalo único. A explosão em cadeia racha rochedo, levanta espuma acima do mastro e vira casco ancorado de barriga para cima.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":162,"id":"JT-0163","name":"Explosão: Sombra de Jade (Explosão)","category":"Ninjutsu","rank":"SS","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0164 — Calor: Dragão da Fênix (Calor)
 `categoria: Ninjutsu · rank: A · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena muita reserva de Shakuton e castiga os pulmões; duas tentativas seguidas já deixam a vista turva.
+**Limite:** Volume alto de Suiton ou selo bem traçado amortece a língua de calor antes do impacto final.
+**Descrição:** Lança uma corrente sinuosa de ar abrasivo (Shakuton) que contorna pilastras atrás de quem corre. Ferve água parada no caminho, entorta grade de ferro fino e torra velame inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":163,"id":"JT-0164","name":"Calor: Dragão da Fênix (Calor)","category":"Ninjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0165 — Yang: Anel de Prata
 `categoria: Ninjutsu · rank: E · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Yang) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não fecha ferida nem devolve fôlego gasto em corrida longa; só alivia incômodo curto.
+**Descrição:** Circula um pulso suave de vigor Yang pelos braços e dedos para soltar câimbra e firmar a pegada no remo ou na adriça. Manobra simples de convés para aguentar mais um turno.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":164,"id":"JT-0165","name":"Yang: Anel de Prata","category":"Ninjutsu","rank":"E","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0166 — Aço: Pilar do Trovão (Aço)
 `categoria: Ninjutsu · rank: S · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige fôlego severo de Kōton para erguer tanto peso no ar; costuma rachar as solas de quem segura o impacto.
+**Limite:** Cai sempre na vertical e dá tempo de fuga para barcos rápidos que cortem a amarra antes do tombo.
+**Descrição:** Moldado acima do porto, despenca um bloco maciço de ferro (Kōton) com o tamanho de uma casinha de vigia. No choque, esmaga passadiço, afunda lancha atracada e faz o cais inteiro pular.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":165,"id":"JT-0166","name":"Aço: Pilar do Trovão (Aço)","category":"Ninjutsu","rank":"S","nature":"Aço (Kōton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0167 — Madeira: Selo de Areia (Madeira)
 `categoria: Ninjutsu · rank: SS · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Madeira (Mokuton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esvazia o usuário até o risco real de desmaio; raízes vivas chegam a sangrar nos nós dos dedos.
+**Limite:** Requer solo firme ou madeira farta por perto e não atravessa grandes barreiras de selamento antigas.
+**Descrição:** Faz subir das profundezas arcos colossais de troncos (Mokuton) que fecham em gaiola sobre forte ou embarcação inteira. Aperta devagar até ranger ferragem, partir mastro e imobilizar o casco por completo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":166,"id":"JT-0167","name":"Madeira: Selo de Areia (Madeira)","category":"Ninjutsu","rank":"SS","nature":"Madeira (Mokuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0168 — Aço: Tempestade do Sul (Aço)
 `categoria: Ninjutsu · rank: S · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço severo de Kōton que deixa o peito dolorido e as palmas cheias de corte fino após encerrar.
+**Limite:** Desvia um pouco em vendaval lateral forte e perde impacto contra pedra grossa ou selo de proteção.
+**Descrição:** Varre uma faixa larga do mar com centenas de lascas metálicas (Kōton) disparadas em leque. Despedaça vela, perfura amurada de tábua dupla e obriga toda a tripulação a se jogar no chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":167,"id":"JT-0168","name":"Aço: Tempestade do Sul (Aço)","category":"Ninjutsu","rank":"S","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0169 — Poeira: Chama das Profundezas (Poeira)
 `categoria: Ninjutsu · rank: SS · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Poeira (Jinton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima quase toda a reserva vital em um único lance; deixa febre dura e tremedeira por dias.
+**Limite:** Exige preparo breve de postura visível; se o alvo escapar antes de a moldura fechar, sobra só cansaço.
+**Descrição:** Fecha um espaço amplo numa caixa branca de poeira desintegradora (Jinton) que reduz viga, ferro, canhão e água salgada a pó seco. Quando a claridade apaga, não resta nem cinza.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":168,"id":"JT-0169","name":"Poeira: Chama das Profundezas (Poeira)","category":"Ninjutsu","rank":"SS","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0170 — Gelo: Sopro de Espinhos (Gelo)
 `categoria: Ninjutsu · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Gelo (Hyōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Congela o próprio fôlego até ferir lábios e gengiva; cobra repouso longo perto de braseiro quente.
+**Limite:** Fogo Katon maciço e vento seco de deserto cortam parte da frente antes de ela tomar a baía.
+**Descrição:** Despeja uma frente fechada de ar polar e espinhos salgados (Hyōton) que cobre o mar inteiro até a linha do horizonte. Cola casco em placa branca e transforma cada cabo solto em lança dura.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":169,"id":"JT-0170","name":"Gelo: Sopro de Espinhos (Gelo)","category":"Ninjutsu","rank":"SS","nature":"Gelo (Hyōton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0171 — Calor: Pilar de Cristal (Calor)
 `categoria: Ninjutsu · rank: B · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome fôlego alto de Shakuton e exige pausa curta para esfriar as mãos e molhar os olhos.
+**Limite:** Vira vapor inofensivo se cair direto sob chuva grossa ou tromba pesada de Suiton.
+**Descrição:** Ergue do piso uma coluna fina de ar escaldante (Shakuton) que dispara direto para o alto. Bom para chamuscar lona na enxárcia, cegar quem vigia a gávea e partir corda tensionada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":170,"id":"JT-0171","name":"Calor: Pilar de Cristal (Calor)","category":"Ninjutsu","rank":"B","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0172 — Doton: Pilar de Aço (Doton)
 `categoria: Ninjutsu · rank: C · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Doton) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de Doton conforme o porte e a dureza da estaca erguida.
+**Limite:** Depende de terra firme ou laje embaixo; não nasce no meio da água sem recife raso.
+**Descrição:** Sobe do chão uma baliza atarracada de rocha comprimida (Doton) que serve para travar corrente, escorar rampa ou quebrar o embalo de quem tenta pular da prancha para o cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":171,"id":"JT-0172","name":"Doton: Pilar de Aço (Doton)","category":"Ninjutsu","rank":"C","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0173 — Tufão: Escudo do Relâmpago (Tufão)
 `categoria: Ninjutsu · rank: E · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Tufão (Taifū)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não segura flecha nem soco; mal aguenta fumaça grossa ou vento de tempestade verdadeira.
+**Descrição:** Puxa uma brisa calma em leque (Taifū) na altura do rosto para espantar fumaça de pólvora, afastar cheiro forte de peixe no cais e manter a vista limpa em briga de convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":172,"id":"JT-0173","name":"Tufão: Escudo do Relâmpago (Tufão)","category":"Ninjutsu","rank":"E","nature":"Tufão (Taifū)","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0174 — Fūton: Selo do Tigre (Fūton)
 `categoria: Ninjutsu · rank: A · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Fūton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra bastante chakra Fūton para apertar o laço invisível sem deixar a pressão escapar pelos lados.
+**Limite:** Só pega um alvo por vez e se desfaz diante de selo de anulação ou lâmina bem posta no fluxo.
+**Descrição:** Fecha uma cinta invisível de ar comprimido (Fūton) ao redor de mastro, viga ou braço erguido. Ao puxar os dedos, a faixa espreme até a madeira estalar e quebrar em lasca seca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":173,"id":"JT-0174","name":"Fūton: Selo do Tigre (Fūton)","category":"Ninjutsu","rank":"A","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0175 — Calor: Pilar do Sul (Calor)
 `categoria: Ninjutsu · rank: D · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Alcance curto e sem perigo contra armadura ou madeira grossa; morre sob balde d'água.
+**Descrição:** Dispara um sopro morno e constante (Shakuton) capaz de secar vela molhada, esquentar caneca de caldo e abrir passagem num nevoeiro miúdo de manhã cedo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":174,"id":"JT-0175","name":"Calor: Pilar do Sul (Calor)","category":"Ninjutsu","rank":"D","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0176 — Cristal: Corrente do Vendaval (Cristal)
 `categoria: Ninjutsu · rank: B · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Cristal (Shōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa reserva alta de Shōton para estender elos duros sem trincar o desenho no meio do lance.
+**Limite:** Uma martelada certeira de Doton ou baforada quente de Katon estilhaça a corrente antes da hora.
+**Descrição:** Arremessa uma corrente transparente de elos de cristal (Shōton) que se fecha no tornozelo ou em roda de leme. Cada puxão arranha forte e trava o movimento inteiro sem precisar de nó.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":175,"id":"JT-0176","name":"Cristal: Corrente do Vendaval (Cristal)","category":"Ninjutsu","rank":"B","nature":"Cristal (Shōton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0177 — Doton: Redemoinho de Obsidiana (Doton)
