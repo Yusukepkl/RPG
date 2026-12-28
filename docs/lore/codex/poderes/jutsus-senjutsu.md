@@ -2,93 +2,93 @@
 
 ## JT-0081 — Modo Sábio dos Sapos
 `categoria: Senjutsu · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Equilíbrio exato de energia natural; excesso petrifica em sapo.
-**Limite:** Dura poucos minutos sem clones de apoio ou parceiros nos ombros.
-**Descrição:** Amplifica força, resistência, velocidade e percepção sensorial em escala massiva.
+**Custo:** O segredo é repartir a energia da maré e o próprio chakra em medida igual; errar a mão para mais endurece pele, junta e rosto até virar estátua de pedra calcária.
+**Limite:** Segura por poucos minutos quando o usuário se mexe sozinho; sem tempo parado ou alguém de apoio puxando a carga atrás, a postura desfaz.
+**Descrição:** Postura antiga dos monges de recife das Ilhas Shinobi que mistura o pulsar do mundo com o fôlego do corpo. Multiplica força, casco, velocidade e escuta do entorno, deixando sentir passos mesmo de olhos vendados.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":80,"id":"JT-0081","name":"Modo Sábio dos Sapos","category":"Senjutsu","rank":"S","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0082 — Modo Sábio das Cobras
 `categoria: Senjutsu · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Adaptação física severa na Caverna Ryūchi.
-**Limite:** Excesso corrompe a mente ou transforma o corpo permanentemente.
-**Descrição:** Concede regeneração, visão térmica e capacidade de animar matéria inorgânica.
+**Custo:** Cobra adaptação brutal em fendas termais onde a água ferve sobre rocha vulcânica; quem não aguenta o calor sai marcado ou nem volta.
+**Limite:** Puxar demais turva a razão e deixa crosta de calcário ou olho de fenda no corpo para o resto da vida.
+**Descrição:** Em vez de domar a energia natural com calma, o praticante a puxa à força para dentro da pele como corrente de maré quente. Fecha corte rápido, lê o calor de gente escondida no escuro e prepara o toque para acordar pedra fria.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":81,"id":"JT-0082","name":"Modo Sábio das Cobras","category":"Senjutsu","rank":"S","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0083 — Modo Sábio de Noboru Morikawa
 `categoria: Senjutsu · rank: SS · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Controle imediato da energia natural em pleno combate.
-**Descrição:** Eleva o Mokuton ao ápice divino e permite criar o colosso Shinsūsenju.
+**Custo:** Exige beber a força da mata e do riacho sem parar de correr ou aparar golpes, sem um segundo de silêncio para sentar.
+**Descrição:** Abertura máxima da escola de raiz e tábuas vivas praticada por Noboru Morikawa nas cataratas de cedro. Engrossa tronco, acelera crescimento de tábuas e sustenta a armação de madeira gigantesca que fecha o vale inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":82,"id":"JT-0083","name":"Modo Sábio de Noboru Morikawa","category":"Senjutsu","rank":"SS","nature":"Madeira (Mokuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"Raridade absoluta na história shinobi.","desc":"§Descrição"} -->
 
 ## JT-0084 — Senpō: Mokuton — Shinsūsenju
 `categoria: Senjutsu · rank: SS · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Descrição:** Estátua colossal de madeira com mil braços que esmaga até Armadura do Colosso de Chakra com Kurama.
+**Descrição:** Faz brotar do solo uma estátua de madeira colossal com dezenas de fileiras de braços e remos maciços que caem feito avalancha sobre qualquer muralha. Dizem que seu peso dá conta até de rachar a Armadura do Colosso de Chakra em campo aberto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":83,"id":"JT-0084","name":"Senpō: Mokuton — Shinsūsenju","category":"Senjutsu","rank":"SS","nature":"Madeira (Mokuton)","origin":"Canônico (Shippūden)","cost":"Chakra e energia natural descomunais.","limit":"Exige terreno amplo e preparo de selos.","desc":"§Descrição"} -->
 
 ## JT-0085 — Senpō: Kawazu Kumite
 `categoria: Senjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Desfeito se a energia natural se esgotar.
-**Descrição:** Golpes que projetam energia natural invisível, acertando o inimigo mesmo se ele desviar do punho.
+**Limite:** Acaba junto com a reserva de energia natural do momento e perde clareza se o inimigo usar barreira que absorve força ao redor.
+**Descrição:** Estende uma casca invisível de força do ambiente em volta do punho e do cotovelo, empurrando o impacto um palmo além da pele. Mesmo que o adversário desvie por um fio de cabelo, o baque de ar acerta em cheio e vira o rosto para o lado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":84,"id":"JT-0085","name":"Senpō: Kawazu Kumite","category":"Senjutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"Exige Modo Sábio ativo.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0086 — Senpō: Muki Tensei
 `categoria: Senjutsu · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Limitado ao ambiente sólido/orgânico ao redor.
-**Descrição:** Concede vida a pedras, solo e teto, transformando o campo de batalha em armadilha viva.
+**Limite:** Só manda no que é chão, pedra, teto ou viga de perto; em campo vazio longe de estrutura firme não tem o que mover.
+**Descrição:** Soprando chakra sábio nas paredes ao redor, o praticante faz laje, estalactite e coluna de cais esticarem e fecharem como dentes vivos. Transforma qualquer beco estreito ou gruta de contrabando em armadilha sem saída.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":85,"id":"JT-0086","name":"Senpō: Muki Tensei","category":"Senjutsu","rank":"S","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Alto gasto de energia natural local.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0087 — Senpō: Ranton Kōga
 `categoria: Senjutsu · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Dura um instante mas pode ser desviado por predição divina.
-**Descrição:** Feixe fino de energia e água cortante na velocidade da luz.
+**Limite:** Dura apenas um estalo curto e segue linha reta absoluta; quem lê a intenção antes da saída consegue rolar para longe do traço.
+**Descrição:** Cospe um risco fino como barbante claro que junta água sob pressão e relâmpago comprimido, varando barra de ferro e corda de amarração antes do som chegar. Em um único movimento de cabeça, corta o que cruza o convés inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":86,"id":"JT-0087","name":"Senpō: Ranton Kōga","category":"Senjutsu","rank":"SS","nature":"Tempestade (Ranton)","origin":"Canônico (Shippūden)","cost":"Chakra dos Seis Caminhos.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2193 — Aura da Nascente de Fumaça (Doton)
 `categoria: Senjutsu · rank: S · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Doton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra tanto do corpo quanto de uma vigília inteira de remo; as mãos ficam rijas feito argila seca depois de soltar o selo.
+**Limite:** Pede equilíbrio fino com o peso da terra ao redor; puxar além da conta entorpece os pés e deixa o corpo lento para escapar.
+**Descrição:** Puxa o fôlego mineral do solo para envolver a base com uma película grossa que firma o passo contra vendaval e devolve cada pisão como pancada surda. Em terra firme segura até empurrão de aríete antes de ceder.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2192,"id":"JT-2193","name":"Aura da Nascente de Fumaça (Doton)","category":"Senjutsu","rank":"S","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2194 — Aura da Nascente da Cachoeira (Explosão)
 `categoria: Senjutsu · rank: D · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Aura da Nascente da Cachoeira (Explosão)
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Explosão (Bakuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Se passar do ponto na mistura de ar e energia natural, o estalo sai perto demais do pulso e queima a própria manga.
+**Descrição:** Carrega pedrinhas de rio com um resto leve de energia ambiente até soltarem estourinhos secos ao bater em tábua ou lata. Truque de baixo estrago para assustar guarda noturno ou quebrar cadeado velho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2193,"id":"JT-2194","name":"§Nome","category":"Senjutsu","rank":"D","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2195 — Vórtice da Terra de Obsidiana (Raiton)
 `categoria: Senjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Raiton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pesa forte na reserva do dia e deixa cheiro de queimado nas palmas; tentar repetir sem descanso torra a paciência e o ombro.
+**Limite:** Exige leitura constante da energia úmida no ar; exagerar na puxada faz a descarga correr de volta pela espinha.
+**Descrição:** Gira ar úmido carregado de energia do céu até abrir uma coluna estreita que dá choques rápidos em quem tenta cruzar a passagem. Em praia de chuva fina vira cerca eficiente para segurar abordagem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2194,"id":"JT-2195","name":"Vórtice da Terra de Obsidiana (Raiton)","category":"Senjutsu","rank":"A","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2196 — Dança dos Ventos do Crepúsculo (Aço)
 `categoria: Senjutsu · rank: C · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Aço (Kōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome fôlego mediano e exige punhos atentos para manter a pele dura durante o giro.
+**Limite:** Desequilíbrio na energia da terra endurece o joelho na hora errada e tira velocidade de curva.
+**Descrição:** Acompanha o embalo do próprio corpo com chakra natural endurecido, transformando cada giro de calcanhar em pancada de cabo de ferro. Útil em convés apertado onde não sobra espaço para puxar espada longa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2195,"id":"JT-2196","name":"Dança dos Ventos do Crepúsculo (Aço)","category":"Senjutsu","rank":"C","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2197 — Sopro Natural de Obsidiana (Tufão)
 `categoria: Senjutsu · rank: D · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Tufão (Taifū)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Se puxar vento demais de uma só vez, perde o fôlego no meio da manobra e cambaleia para frente.
+**Descrição:** Reúne o ar salgado da costa em uma rajada circular curta que balança lona frouxa, apaga lampião e derruba pilha de baldes. Não parte madeira, mas atrapalha muito quem atira de cima de muro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2196,"id":"JT-2197","name":"Sopro Natural de Obsidiana (Tufão)","category":"Senjutsu","rank":"D","nature":"Tufão (Taifū)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2198 — Presa do Sábio da Tempestade (Calor)
 `categoria: Senjutsu · rank: B · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Calor (Shakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige pausa curta depois de usar para recuperar suor e fôlego; a palma fica quente como tampa de panela.
+**Limite:** Misturar calor natural em excesso resseca a boca e embaralha a noção de distância até o corpo esfriar.
+**Descrição:** Aproveita o mormaço parado do meio-dia para socar ou tocar o alvo com uma onda seca que suga a umidade na superfície da pele. Deixa tontura e sede imediata em quem leva o tranco sem capa molhada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2197,"id":"JT-2198","name":"Presa do Sábio da Tempestade (Calor)","category":"Senjutsu","rank":"B","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2199 — Eco da Rocha do Abismo (Tempestade)
 `categoria: Senjutsu · rank: A · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige equilíbrio de energia natural; excesso desestabiliza o corpo.
-**Descrição:** Técnica de Senjutsu (Tempestade (Ranton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto alto que cobra descanso antes do próximo giro grande; as articulações rangem como madeira inchada.
+**Limite:** Precisa manter a energia do céu em conta certa; sobrecarga trava o braço no meio do aguaceiro.
+**Descrição:** Descarrega na rocha ou no convés um pulso de água e eletricidade que reverbera por todo o redor e derruba quem não está calçado em borracha ou tábua seca. Corta o ritmo de formação inteira em poucos segundos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2198,"id":"JT-2199","name":"Eco da Rocha do Abismo (Tempestade)","category":"Senjutsu","rank":"A","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2200 — Dança dos Ventos do Relâmpago (Aço)

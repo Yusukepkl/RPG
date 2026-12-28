@@ -5911,81 +5911,81 @@
 
 ## JT-0902 — Calor: Seta do Oeste (Calor) — Forma 2
 `categoria: Ninjutsu · rank: S · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Resseca a pele do pulso até rachar e cobra quase todo o fôlego disponível; disparar duas vezes no mesmo combate derruba a visão.
+**Limite:** Só viaja em linha reta limpa; barragem dupla de barro molhado ou selo de contenção desviam a ponta quente antes de atravessar.
+**Descrição:** Arremessa um risco comprido de ar superaquecido que assobia feito panela de pressão antes de rachar madeira e secar toda a água por onde passa. Um único disparo abre buraco largo em vela molhada e deixa cheiro de folha torrada no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":901,"id":"JT-0902","name":"Calor: Seta do Oeste (Calor) — Forma 2","category":"Ninjutsu","rank":"S","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0903 — Fūton: Cascata de Areia (Fūton) — Forma 5
 `categoria: Ninjutsu · rank: E · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Fūton: Cascata de Areia (Fūton) — Forma 5
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Fūton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só move cisco leve, folha seca ou cortina solta; chuva grossa mata o jato e qualquer parede de pano grosso segura.
+**Descrição:** Solta uma brisa inclinada para baixo que empurra poeira e farelo de convés para a borda como vassoura larga. Bom truque de aprendiz para treinar direção de sopro ou cegar um cachorro de guarda no cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":902,"id":"JT-0903","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0904 — Tempestade: Sombra de Ferro (Tempestade) — Forma 2
 `categoria: Ninjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Tempestade: Sombra de Ferro (Tempestade) — Forma 2
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige ritmo constante nas mãos e deixa os dedos formigando após o fim; não se mantém bem em corrida aberta.
+**Limite:** Perde força se o vento espalhar as gotas ou se o alvo se esconder atrás de chão seco protegido por selo de barro.
+**Descrição:** Puxa uma nuvem baixa carregada de garoa cinza e faíscas curtas que espeta quem entra nela e dificulta o uso de cordas ou armas longas. Ideal para cobrir uma travessia de prancha durante abordagem noturna.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":903,"id":"JT-0904","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0905 — Yang: Vórtice da Alvorada — Forma 4
 `categoria: Ninjutsu · rank: A · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Yang) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa o fôlego do peito até arder e deixa as pernas pesadas feito saco de areia quando o efeito cede; difícil repetir no mesmo dia.
+**Limite:** Não protege contra corte de lâmina nem ilusão direta; selos que travam chakra físico interrompem o movimento no ato.
+**Descrição:** Acelera o vigor do corpo em espiral, deixando braços e tronco mais firmes e elásticos para devolver pancada em movimento contínuo. Quem vê o golpe de perto sente o ar vibrar como polia rodando no limite.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":904,"id":"JT-0905","name":"Yang: Vórtice da Alvorada — Forma 4","category":"Ninjutsu","rank":"A","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0906 — Chicote do Horizonte — Forma 6
 `categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra bastante controle para não deixar a ponta se desfazer; repetir seguidamente torce o pulso e gasta fôlego de reserva.
+**Limite:** Fica fácil de ler se o espaço estiver cheio de mastros ou cabos, e qualquer barreira de selamento corta a extensão limpa.
+**Descrição:** Estica uma tira fina e flexível de chakra puro até o alcance de duas lanças, chicoteando caixote, arma ou perna com estalo seco. Em briga de cais serve para arrancar espada, pistola ou chapéu da mão de longe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":905,"id":"JT-0906","name":"Chicote do Horizonte — Forma 6","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0907 — Aço: Arco da Cicatriz (Aço) — Forma 3
 `categoria: Ninjutsu · rank: E · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Aguenta pancada leve de porrete ou facão cego, mas dobra feito papel diante de golpe mais forte ou selo de quebra.
+**Descrição:** Enrijece uma faixa estreita no dorso da mão ou no antebraço até imitar tira de metal batido. Recurso básico de vigia e estivador treinado para aparar garrafada sem abrir corte fundo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":906,"id":"JT-0907","name":"Aço: Arco da Cicatriz (Aço) — Forma 3","category":"Ninjutsu","rank":"E","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0908 — Tempestade: Sombra do Relâmpago (Tempestade) — Forma 3
 `categoria: Ninjutsu · rank: C · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Tempestade: Sombra do Relâmpago (Tempestade) — Forma 3
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Tempestade (Ranton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste normal de luta curta; exige apenas manter o ritmo da respiração para não tomar choque de volta.
+**Limite:** Dura poucos passos e se desfaz assim que encontra parede grossa de madeira seca ou vento frontal forte.
+**Descrição:** Deixa uma faixa úmida cheia de faíscas miúdas no caminho de quem corre, borrando o contorno e pregando susto em quem persegue de perto. Bom truque de fuga pelos telhados de trapiche.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":907,"id":"JT-0908","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0909 — Vapor: Corrente de Cristal (Vapor) — Forma 8
 `categoria: Ninjutsu · rank: E · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Vapor: Corrente de Cristal (Vapor) — Forma 8
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Vapor (Futton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pouco calor e curta distância; qualquer corrente de vento frio ou pano molhado desfaz o fio antes de encostar.
+**Descrição:** Solta um risco fino e translúcido de vapor morno que dá uma ardida passageira e embaralha a vista por meio instante. Mais comum em treino de fogão e casa de máquinas do que em combate aberto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":908,"id":"JT-0909","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0910 — Explosão: Corrente do Céu Aberto (Explosão) — Forma 10
 `categoria: Ninjutsu · rank: A · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Explosão: Corrente do Céu Aberto (Explosão) — Forma 10
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Explosão (Bakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Sacode os ossos do braço a cada estouro e obriga descanso longo antes de armar outro; repetir no mesmo dia risca lesão no ombro.
+**Limite:** Precisa de céu livre ou espaço alto para não virar desabamento na cabeça do próprio grupo; água pesada mata a última carga.
+**Descrição:** Lança uma fileira de bolotas carregadas de chakra que sobem em arco e arrebentam uma atrás da outra lá no alto. A pancada derruba vigia de gávea, sacode vela mestra e ilumina toda a enseada com clarão seco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":909,"id":"JT-0910","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0911 — Espaço-Tempo: Selo da Serpente — Forma 3
 `categoria: Ninjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Espaço-Tempo: Selo da Serpente — Forma 3
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa bastante concentração e deixa o estômago embrulhado por uns segundos depois da troca; ruim tentar de barriga cheia ou em navio balançando.
+**Limite:** Só pula para um ponto que já recebeu marca feita a pincel ou sangue, e não atravessa cela revestida de selos de trava.
+**Descrição:** Desenha uma marca discreta numa viga ou corda e, fechando os dedos, troca de lugar com uma ferramenta leve ou encurta dois passos de distância num piscar. Ótimo para driblar cerco no cais sem passar pela lâmina.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":910,"id":"JT-0911","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0912 — Aço: Estrela do Juramento (Aço) — Forma 5
 `categoria: Ninjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Aço: Estrela do Juramento (Aço) — Forma 5
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
-**Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta reserva firme para moldar as arestas e cansa a ponta dos dedos; disparar várias seguidas derruba o foco.
+**Limite:** Perde alcance rápido no vento lateral e trava se o alvo usar escudo inclinado de barro seco ou selo repelente.
+**Descrição:** Cunha no ar uma peça estrelada de aço escuro que sai girando baixo e pesado, com ruído de serrote cortando tora. Serve para travar leme, furar porta fina de cabine ou manter atirador atrás da murada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":911,"id":"JT-0912","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
