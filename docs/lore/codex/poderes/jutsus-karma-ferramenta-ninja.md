@@ -134,12 +134,12 @@
 **Descrição:** Técnica de Karma / Ferramenta Ninja (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2890,"id":"JT-2891","name":"Manopla de Bronze","category":"Karma / Ferramenta Ninja","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2892 — Pulso de Sangue (Magnetismo)
+## JT-2892 — Sino de Veia Aberta (Magnetismo)
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Depende de carga, cartuchos ou estabilidade do selo.
 **Descrição:** Técnica de Karma / Ferramenta Ninja (Magnetismo (Jiton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2891,"id":"JT-2892","name":"Pulso de Sangue (Magnetismo)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2891,"id":"JT-2892","name":"Sino de Veia Aberta (Magnetismo)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2893 — Disparo de Cinzas
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
@@ -609,12 +609,12 @@
 **Descrição:** Técnica de Karma / Ferramenta Ninja (Divino (Shinjutsu)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2959,"id":"JT-2960","name":"Cartucho do Leste — Forma 4","category":"Karma / Ferramenta Ninja","rank":"SS","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-2961 — Pulso do Horizonte (Lava) — Forma 4
+## JT-2961 — Tranco de Linha D'Água (Lava) — Forma 4
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Depende de carga, cartuchos ou estabilidade do selo.
 **Descrição:** Técnica de Karma / Ferramenta Ninja (Lava (Yōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2960,"id":"JT-2961","name":"Pulso do Horizonte (Lava) — Forma 4","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2960,"id":"JT-2961","name":"Tranco de Linha D'Água (Lava) — Forma 4","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2962 — Pulso de Lava (Tufão) — Forma 8
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
