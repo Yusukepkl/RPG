@@ -2594,7 +2594,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Oficial respeitada da Vanguarda Destemida sob as ordens de Garen e Jarvan IV na Grande Cidade de Demacia; inspira recrutas da guarda e encara de frente investidas de Noxus e a sombra rígida de Tianna Stemmaguarda.
 **Voz:** Clara, calorosa e sem arrogância, lembra o nome de cada recruta do pelotão e divide o peso da marcha. Bate o punho no peitoral e sorri para a fileira.
 **Fonte:** lor/set1/01DE051
 - "Eu também tremi na minha primeira ronda, pessoal. Respira fundo, fecha o passo comigo e ninguém fica pra trás."
@@ -2606,7 +2606,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Pelotão fechado da infantaria pesada de Demacia treinado ao lado da Protetora Aciária e sob comando de Garen; barra avanços da Legião de Noxus e tumultos liderados por seguidores de Sylas.
 **Voz:** Curta e sincronizada em coro de marcha, responde só com confirmações secas ao comando do cabo. Batem os escudos juntos no chão num único estrondo.
 **Fonte:** lor/set1/01DE052
 - "Escudo no ombro, passo curto! Ninguém quebra a linha nem pra ajudar quem caiu fora do alinhamento."
@@ -2618,7 +2618,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Escolta montado a serviço da Casa Laurent sob a autoridade de Fiora em Demacia; protege carruagens nobres entre Alta Prata e a capital e afugenta salteadores e agentes noxianos de estrada.
 **Voz:** Polida e um pouco empinada, trata qualquer briga de estrada como questão de boas maneiras mal aprendidas. Inclina o elmo de leve antes de puxar a luva.
 **Fonte:** lor/set1/01DE053
 - "Se os senhores pretendem cobrar pedágio nesta ponte, sugiro ao menos escolher uma lâmina limpa pro duelo."
@@ -2630,7 +2630,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Veterana da Vanguarda Destemida que atua perto de Cithria e da Defensora da Vanguarda em Demacia; puxa soldados caídos da linha de fogo nas batalhas de fronteira contra a Legião de Darius.
 **Voz:** Firme e sem drama, dá ordens curtas para estancar sangue e botar quem ainda anda de volta no muro. Amarrou um pano limpo no antebraço e já aponta a brecha.
 **Fonte:** lor/set1/01DE054
 - "Quem ainda segura espada levanta agora; quem tá sangrando senta atrás da carroça que eu amarro o curativo já."
@@ -2642,7 +2642,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Esgrimista veterana dos salões da Casa Laurent ligada a Fiora e ao Espadeiro dos Laurent em Demacia; testa a técnica do Protegido dos Laurent e mede forças com oficiais vaidosos da capital.
 **Voz:** Irônica e competitiva, observa os pés do adversário enquanto faz aposta baixa sobre em quantos segundos acaba a luta. Risca um círculo pequeno na terra com a ponta da lâmina.
 **Fonte:** lor/set1/01DE055
 - "Cinquenta moedas dizem que eu arranco esse teu sabre pesado antes do relógio da torre bater a próxima hora."
@@ -2654,7 +2654,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Laços:** Mestre de armas da Vanguarda Destemida em Demacia e braço de treino de Garen e do Sargento da Vanguarda; conduz o primeiro choque de escudos contra tropas de Noxus.
 **Voz:** Grave, paciente e direta, dispensa discurso bonito e cobra só postura firme e olho aberto. Apoia o cabo da espada no chão e aponta o queixo para a arena.
 **Fonte:** lor/set1/01DE056
 - "Primeiro você aprende a não tropeçar no próprio pé; depois a gente conversa sobre glória e medalha."
@@ -2666,7 +2666,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Batedor da Tribo Avarosana subordinado a Ashe e Tryndamere em Freljord; vigia passos nevados contra incursões da Garra do Inverno de Sejuani e contra espiões da Guarda Gélida de Lissandra.
 **Voz:** Curta e baixa para não chamar eco na neve, fala sempre conferindo a direção do vento. Esfrega as mãos enluvadas perto da boca antes de apontar o vale.
 **Fonte:** lor/set1/01FR003
 - "Tem fumaça de acampamento novo atrás da segunda crista. Acorda o chefe que hoje a noite não vai ser quieta."
@@ -2678,7 +2678,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Velho contador de causos das tavernas de Freljord amigo do Taverneiro Gentil; avisa pescadores avarosianos sobre o despertar de Aqueles que Perduram, de Aquela que Vaga e dos horrores soterrados por Lissandra.
 **Voz:** Agitada, ofegante e cheia de exageros que às vezes acertam bem perto da verdade. Puxa a manga de quem passa perto da lareira com dedos trêmulos de frio.
 **Fonte:** lor/set1/01FR007
 - "Pode rir, marujo! Mas quando o gelo rachar e uma perna do tamanho de um mastro passar lá fora, lembra do velho Bjerg!"
@@ -2690,7 +2690,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Caçador de arcos da Tribo Avarosana fiel a Ashe nos vales gelados de Freljord; segura feras das neves e saqueadores da Garra do Inverno antes que alcancem as cabanas costeiras.
 **Voz:** Calma e econômica, fala devagar como quem prende a respiração antes de soltar a corda. Testa a pena da flecha contra a bochecha medindo a brisa.
 **Fonte:** lor/set1/01FR011
 - "Fica parado atrás da pedra. Uma flecha fria no joelho daquele bruto já compra tempo pro resto da vila correr."
@@ -2702,7 +2702,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Líder veterana do Clã das Cicatrizes aliado à Garra do Inverno de Sejuani em Freljord; orienta Steffen e a Rapinadora Cicatrizela e despreza a busca por paz de Ashe e dos Avarosanos.
 **Voz:** Grossa, orgulhosa e cheia de risada seca, elogia ferida bem curada como outros elogiam colar de ouro. Bate no próprio braço marcado exibindo o corte mais fundo.
 **Fonte:** lor/set1/01FR013
 - "Cicatriz bonita é prova de que o golpe não te derrubou. Traz teu melhor lutador pra roda e deixa o frio julgar."
@@ -2714,7 +2714,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Guerreiro banido dos clãs do norte que vaga entre acampamentos de Freljord desafiando membros do Clã das Cicatrizes e mercenários de Noxus no cais sem responder a Ashe nem a Sejuani.
 **Voz:** Raspada e mal-humorada, responde em resmungos curtos até o sangue esquentar na briga. Cospe na neve e aperta o cabo da clava com as duas mãos.
 **Fonte:** lor/set1/01FR021
 - "Não preciso de clã nem de fogueira compartilhada. Paga em carne seca que eu seguro essa ponte até amanhecer."
@@ -2726,7 +2726,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Criador pacato das colinas da Tribo Avarosana em Freljord, muito amigo de Braum e seguido de perto pelo bando do Rei Poro; troca lã quente com aldeias costeiras e foge dos saqueadores da Garra do Inverno.
 **Voz:** Mansa, alegre e paciente, fala com marinheiros do mesmo jeito doce com que chama os bichinhos na neve. Joga um farelo de biscoito no chão e assobia baixo.
 **Fonte:** lor/set1/01FR025
 - "Devagar com essa bota perto dos pequenos! Quem dá um pedacinho de pão pra eles ganha lã seca pro inverno inteiro."
@@ -2738,7 +2738,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Sábio nômade das estepes de Freljord escutado pelos navegadores de Ashe e pelos andarilhos da tribo de Nunu; lê estrelas e ventos de Anivia mantendo distância das mentiras da Guarda Gélida.
 **Voz:** Pausada e tranquila, fala de nuvem, maré e estrela sem mistério exagerado, como ofício antigo de guia. Ergue o cajado alinhando os aros de osso com o céu limpo.
 **Fonte:** lor/set1/01FR032
 - "A estrela do norte baixou atrás da nuvem cinza. Se largarem o cais hoje, levam nevasca de frente antes da meia-noite."
@@ -2750,7 +2750,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Círculo de guardiões antigos das trilhas nevadas de Freljord ligados às lendas de Ornn e Anivia; orienta caravanas avarosianas na nevasca e resiste ao avanço de Volibear e de Lissandra.
 **Voz:** Grave e econômica, falam só o necessário para indicar o caminho seguro antes do vento fechar a visibilidade. Limpam a neve de uma pedra alta com a luva.
 **Fonte:** lor/set1/01FR033
 - "Segue os marcos de pedra até o pinheiro torto. Se perder o segundo marco na bruma, acende fogo e espera o sol."
@@ -2762,7 +2762,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Colossos ancestrais do norte gelado de Freljord temidos nos relatos de Bjerg Balbuciador; sua marcha antiga perturba tanto os acampamentos de Ashe e Sejuani quanto os vigias de Lissandra.
 **Voz:** Profunda e arrastada como vento uivando em caverna gelada, falam devagar como quem não mede o tempo em dias. Apoiam a mão enorme numa rocha fazendo o gelo estalar.
 **Fonte:** lor/set1/01FR034
 - "Muitos barcos passam na costa e somem no primeiro temporal. Só fica aqui quem aguenta o frio sem reclamar."
@@ -2774,7 +2774,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Guerreira de frente da Garra do Inverno sob o estandarte de Sejuani e Olaf em Freljord; abre caminho contra barreiras da Tribo Avarosana e contra guarnições noxianas nas costas geladas.
 **Voz:** Áspera e debochada, ri quando alguém acerta um golpe fraco no seu ombro. Bate o punho no peitoral amassado e cospe de lado.
 **Fonte:** lor/set1/01FR035
 - "Só isso que teu imediato tem no braço? Na minha vila criança bate mais forte pra quebrar lenha congelada."
@@ -2786,7 +2786,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Vigia de arco da Tribo Avarosana que serve nas escoltas marítimas de Ashe e Braum em Freljord; protege barcos pesqueiros contra saqueadores da Garra do Inverno e corsários do norte.
 **Voz:** Calma e seca, mede distância e vento antes de responder qualquer pergunta. Puxa a corda dois dedos só para testar a tensão no frio.
 **Fonte:** lor/set1/01FR036
 - "Não preciso acertar teu timoneiro pra parar o barco — uma flecha bem posta na corda da vela já resolve."
@@ -2798,7 +2798,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Patrulha jovem da Tribo Avarosana ligada ao Vigilante Avarosiano e a Ashe em Freljord; abre trilhas seguras para comboios de inverno e denuncia emboscadas da Guarda Gélida e de Trundle.
 **Voz:** Animada e meio ofegante, um completa a frase do outro enquanto apontam o rastro no chão. Sacodem a neve das botas batendo os pés na tábua do cais.
 **Fonte:** lor/set1/01FR037
 - "O canal leste tá limpo até a curva das pedras, chefe! Só não encosta na margem esquerda que o gelo tá fino."
@@ -2810,7 +2810,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Curandeira xamânica dos clãs das geleiras em Freljord próxima aos seguidores de Sejuani e aos espíritos de Udyr; escuta alcateias de lobos brancos e trata feridos longe da influência de Lissandra.
 **Voz:** Baixa e firme, fala de bichos e remédios como quem trata de vizinhos velhos. Esfrega folhas secas na palma soltando cheiro forte de hortelã do gelo.
 **Fonte:** lor/set1/01FR040
 - "Toma esse chá quente de uma vez e para de fazer careta. Sem esquentar o sangue, teus dedos não seguram remo amanhã."
@@ -2822,7 +2822,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Comandante de fortaleza da Tribo Avarosana sob a bandeira de Ashe e Tryndamere em Freljord; protege estoques de lenha e abrigo de inverno contra ataques da Garra do Inverno e dos trolls de Trundle.
 **Voz:** Firme e acolhedora sem perder o rigor de chefe de posto, sempre pergunta se a tropa já comeu. Joga uma tora grossa na fogueira e ajeita o cinturão.
 **Fonte:** lor/set1/01FR041
 - "Porta aberta pra quem traz comércio honesto e lenha seca. Quem vier arrumar confusão dorme do lado de fora na neve."
@@ -2834,7 +2834,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Braço direito de Vrynna no Clã das Cicatrizes em Freljord; testa a resistência de recrutas como a Rapinadora Cicatrizela e marcha junto à Garra do Inverno de Sejuani contra os Avarosanos.
 **Voz:** Rouca e direta, respeita pouco conversa bonita e muito quem aguenta o frio sem tremer o queixo. Cruza os braços largos e encara quem chega no salão.
 **Fonte:** lor/set1/01FR045
 - "Aqui ninguém ganha respeito falando alto. Aguenta cinco minutos na roda de treino e a gente conversa sobre aliança."
@@ -2846,7 +2846,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Eremita das florestas nevadas de Freljord que respeita os sinais de Anivia, Udyr e Aurora; negocia previsões de degelo com aldeões avarosianos e evita os rituais frios de Lissandra.
 **Voz:** Solta e meio desconexa, mistura aviso sério de tempestade com comentários sobre o humor dos bichos do mato. Aponta um corvo no mastro e solta uma risadinha curta.
 **Fonte:** lor/set1/01FR047
 - "Os alces já desceram pro vale hoje cedo. Se você for esperto, amarra esse casco com corda dupla antes do sol cair."
@@ -2858,7 +2858,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Caçador habilidoso das fronteiras da Tribo Avarosana em Freljord; colabora com Batedores Avarosianos para manter yetis selvagens, lobos e saqueadores da Garra do Inverno longe das vilas de Ashe.
 **Voz:** Prática e desconfiada, odeia quando marinheiro desavisado pisa onde ele acabou de marcar aviso. Enfia uma vara com pano vermelho na neve ao lado do caminho.
 **Fonte:** lor/set1/01FR048
 - "Tá vendo esse pano vermelho? Significa que tem armadilha embaixo. Pisa fora da trilha e eu não pago tua bota nova."
@@ -2870,7 +2870,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Estalajadeiro querido nos portos da Tribo Avarosana em Freljord; serve caldo quente para Braum, Gragas e o falante Bjerg Balbuciador, apartando brigas antes que a Garra do Inverno estrague a noite.
 **Voz:** Calorosa, alta e bem-humorada, trata todo viajante cansado como freguês antigo assim que deixa as armas na porta. Limpa o balcão com um pano e empurra uma caneca quente.
 **Fonte:** lor/set1/01FR050
 - "Pendura esse casaco molhado perto do fogo e senta aí! Caldo de carne sai em dois minutos e briga aqui dentro custa o dobro."
@@ -2882,7 +2882,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Titã solitária de pedra e gelo ligada aos relatos de Bjerg Balbuciador e a Aqueles que Perduram em Freljord; cruza geleiras sem jurar lealdade a Ashe, Sejuani ou Lissandra.
 **Voz:** Lenta e funda como gelo partindo no meio do lago, quase um suspiro comprido que faz as árvores balançarem. Inclina a cabeça enorme olhando o pequeno barco no canal.
 **Fonte:** lor/set1/01FR052
 - "Caminhos de gente pequena mudam todo verão. A neve continua igual depois que as velas somem."
@@ -2894,7 +2894,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Laços:** Jovem guerreira do Clã das Cicatrizes moldada pelo rigor de Vrynna e Steffen em Freljord; busca provar valor nas incursões da Garra do Inverno de Sejuani contra fortins avarosianos.
 **Voz:** Rápida, teimosa e cheia de desafio, não aceita ficar na retaguarda tomando conta das carroças. Gira uma machadinha na mão e sorri de canto.
 **Fonte:** lor/set1/01FR054
 - "Quem disse que eu vou ficar cuidando dos cavalos? Abre a fila que eu derrubo a primeira barricada sozinha."
@@ -2906,7 +2906,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Guardiões florestais de Ionia que respondem ao Ancião da Clareira Verdejante e vigiam trilhas próximas às matas de Ivern e Lillia; expulsam lenhadores noxianos e caçadores gananciosos.
 **Voz:** Baixa e afinada, um começa o aviso no lado esquerdo da trilha e o outro termina atrás da árvore. Trocando um olhar rápido, deslizam para a sombra das folhas.
 **Fonte:** lor/set1/01IO006
 - "Você passou da pedra de aviso sem pedir licença — dá meia-volta agora enquanto ainda lembramos onde deixaste teu bote."
@@ -2918,7 +2918,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Artesão e instrutor veterano ligado a Zed e à Ordem das Sombras em Ionia; forja máscaras para batedores como a Assassina das Sombras e mantém rivalidade fechada com Shen e a Ordem Kinkou.
 **Voz:** Calma e sussurrada, fala como quem prefere ensinar pelo exemplo do que repetir lição duas vezes. Ajeita a máscara no rosto devagar antes de dar um passo para o escuro.
 **Fonte:** lor/set1/01IO007
 - "Sombra não serve pra assustar criança; serve pra vigiar o cais sem deixar o invasor saber quantos olhos existem aqui."
@@ -2930,7 +2930,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Yordle brincalhona das clareiras de Ionia que circula entre o mundo de Bandópolis e as matas de Lulu e Pix; encanta facas de aldeões ionianos e prega peças em soldados de Noxus.
 **Voz:** Leve, cantada e curiosa, ri de marinheiros sérios demais enquanto rodeia suas espadas. Bate as asas rápido jogando pó brilhante sobre o cabo da lâmina.
 **Fonte:** lor/set1/01IO008
 - "Essa tua espada tá com cara de sono! Deixa eu soprar um pouquinho de brilho nela antes da tua próxima briga?"
@@ -2942,7 +2942,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Patriarca das matas antigas de Ionia respeitado pela Dupla, pela Defensora e pelo Vigia da Clareira Verdejante; divide cuidado pelas árvores com Ivern e barra a exploração de Noxus.
 **Voz:** Mansa e firme, fala devagar como quem já viu três gerações de construtores de barcos passarem pelo mesmo bosque. Bate o cajado uma vez na raiz exposta.
 **Fonte:** lor/set1/01IO014
 - "Árvore caída no temporal pode virar mastro bom. Mas quem levantar machado contra tronco vivo sai desta clareira de mão vazia."
@@ -2954,7 +2954,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Mensageiro yordle a serviço da Irmandade Navori em Ionia; passa avisos rápidos para o Conspirador Navori e para os combatentes de Irelia sempre que navios de Noxus encostam na baía.
 **Voz:** Rápida, esperta e cheia de gíria de cais, entrega a notícia quase sem parar de correr. Dá um salto curto sobre um barril e aponta a barra.
 **Fonte:** lor/set1/01IO017
 - "Escuta rápido que eu já tô atrasado: dois barcos noxianos encostaram na enseada sul e ninguém lá tá descarregando peixe!"
@@ -2966,7 +2966,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Patrulheira das matas de Ionia ligada ao Ancião da Clareira Verdejante e às aldeias de Navori; escolta viajantes contra o Salteador Navori e contra bandos desgarrados de Noxus.
 **Voz:** Clara e atenta, confere cada curva da estrada antes de deixar o grupo avançar. Apoia a lança na transversal bloqueando a passagem até reconhecer o rosto.
 **Fonte:** lor/set1/01IO019
 - "Calma aí, viajante. Diz pra qual aldeia tá levando essas caixas e deixa eu ver o que tem debaixo da lona."
@@ -2978,7 +2978,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Entalhadora reverenciada nos santuários de Ionia; seus trabalhos rituais respeitam as tradições acompanhadas por Shen, Karma e Yone, mantendo distância dos usos profanos da Ordem das Sombras.
 **Voz:** Serena e observadora, diz que o rosto de madeira revela mais do dono do que a cara limpa. Passa uma lixa fina na borda de uma máscara nova.
 **Fonte:** lor/set1/01IO020
 - "Cada máscara guarda uma calma diferente. Escolhe a que combina com o teu passo, não a mais cara da prateleira."
@@ -2990,7 +2990,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Aprendiz jovem da escola do vento de Ionia que honra os ensinamentos do falecido mestre Souma; observa de longe a fama dividida de Yasuo e Yone e ajuda pescadores nas costas de Navori.
 **Voz:** Leve e empolgada, fala de corrente de ar como marinheiro velho fala de maré. Segura um graveto no alto observando para que lado as folhas viram.
 **Fonte:** lor/set1/01IO021
 - "O vento acabou de girar pro oeste — se vocês soltarem a vela agora, dobram o cabo antes da chuva cair."
@@ -3002,7 +3002,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Guardiã cerimonial dos degraus do Placidium de Navori em Ionia; protege os ritos conduzidos por Karma e Irelia e impede a entrada de provocadores da Irmandade Navori ou de espiões noxianos.
 **Voz:** Cortês mas inabalável, nunca perde a compostura mesmo diante de capitão barulhento. Inclina a cabeça numa saudação breve e estende o bastão diante do portão.
 **Fonte:** lor/set1/01IO023
 - "O pátio está aberto pra quem busca descanso e água limpa. Armas ficam no suporte da entrada até a hora de partir."
@@ -3014,7 +3014,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Mestre veterano dos pátios de treino em Navori que instrui recrutas como o Aluno em Treinamento; troca respeito com Lee Sin, Master Yi e Irelia na defesa serena de Ionia.
 **Voz:** Pausada e gentil, corrige o aluno com humor manso sem nunca humilhar ninguém na frente da turma. Bate palmas duas vezes marcando o ritmo do exercício.
 **Fonte:** lor/set1/01IO026
 - "Não tenta cortar a pedra no primeiro dia, rapaz. Aprende a ficar de pé sem balançar que o resto vem no tempo certo."
@@ -3026,7 +3026,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Sábia silenciosa das pontes de Navori em Ionia que observa conflitos junto aos seguidores de Karma e da Ordem Kinkou; antevê emboscadas da Ordem das Sombras e mentiras de agentes noxianos.
 **Voz:** Quase um sussurro seco, solta uma frase curta e certeira depois de minutos inteiros sem dizer nada. Inclina a aba do chapéu revelando apenas o canto da boca.
 **Fonte:** lor/set1/01IO027
 - "O mercador que sorriu mais largo pra vocês na entrada é o mesmo que já vendeu teu rumo pro vizinho."
@@ -3038,7 +3038,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Monge andarilho das serras de Shojin e Hirana em Ionia; compartilha práticas de respiração com Lee Sin e Yunara e abastece boticas costeiras de Navori com ervas de altitude.
 **Voz:** Funda e pausada, fala devagar soltando fumaça branca de vapor no ar frio da serra. Puxa o ar fundo pelo nariz antes de responder.
 **Fonte:** lor/set1/01IO031
 - "Lá em cima o ar é fino e a cabeça fica limpa. Desci hoje só pra trocar raiz seca por sal de cozinha."
@@ -3050,7 +3050,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Lutadora experiente das estradas de Ionia admirada por monges de Shojin e guardas de aldeia; limpa rotas comerciais de salteadores da Irmandade Navori e provocações de soldados noxianos.
 **Voz:** Direta, ágil e cheia de humor seco, avisa exatamente onde vai acertar se o valentão não recuar. Dá dois saltinhos curtos aquecendo os pés na pedra.
 **Fonte:** lor/set1/01IO033
 - "Dá um passo pra trás enquanto ainda tá de pé. Meu chute esquerdo sempre chega antes da tua desculpa."
@@ -3062,7 +3062,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Sentinela yordle das copas de Ionia que trabalha sob a orientação do Ancião da Clareira Verdejante; avisa a Dupla e a Defensora da Clareira quando tropas de Noxus ou fogo ameaçam a mata.
 **Voz:** Fininha e alerta, fala olhando para todos os lados ao mesmo tempo como esquilo desconfiado. Bate duas vezes no galho avisando que já viu quem chegou.
 **Fonte:** lor/set1/01IO036
 - "Ei, aí embaixo! Apaga esse cachimbo perto do mato seco ou eu toco o apito e chamo a clareira inteira!"
@@ -3074,7 +3074,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Discípula errante formada nas tradições de Shojin em Ionia, próxima em disciplina a Lee Sin e Yunara; evita intrigas da Irmandade Navori e vigia pontes afastadas contra espíritos agitados.
 **Voz:** Baixa, polida e distante, responde com educação mas deixa claro que prefere seguir caminho sem companhia. Junta as mãos num cumprimento breve e desvia o passo.
 **Fonte:** lor/set1/01IO038
 - "Agradeço a oferta de carona no barco, mas prefiro caminhar pela trilha — convés cheio demais cansa a cabeça."
@@ -3086,7 +3086,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Patrulheira dedicada da Ordem Kinkou sob a liderança de Shen e Kennen em Ionia; atua ao lado da Desbravadora Kinkou para conter excessos da Ordem das Sombras de Zed e Kayn.
 **Voz:** Calma e precisa, explica o risco de entrar em território fechado como quem lê um aviso simples de estrada. Ajeita a máscara cobrindo o nariz antes de saltar pro muro.
 **Fonte:** lor/set1/01IO040
 - "Não precisa sacar espada no meio da vila. Deixa o assunto comigo que eu resolvo sem acordar ninguém."
@@ -3098,7 +3098,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Garoto dedicado do pátio guiado pelo Mentor Inspirador em Ionia; sonha em alcançar o rigor de disciplina de Lee Sin e Master Yi enquanto protege a vila contra saqueadores.
 **Voz:** Empolgada e sincera, fala tropeçando nas palavras quando vê um capitão ou lutador famoso chegando no porto. Limpa a palma suada na calça antes de perguntar.
 **Fonte:** lor/set1/01IO042
 - "O mestre mandou eu varrer o pátio três vezes hoje, mas juro que já sei defender um golpe lateral — quer ver?"
@@ -3110,7 +3110,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Mestre fluvial das aldeias ribeirinhas de Ionia que segue o equilíbrio ensinado por Karma; abre canais para pescadores e barcas locais e repele sabotagens de tropas noxianas.
 **Voz:** Mansa e paciente, fala de água como se fosse um bicho teimoso que só obedece quem não grita. Desliza a palma aberta sobre a superfície do canal.
 **Fonte:** lor/set1/01IO043
 - "Empurrar o barco na força bruta só afunda o casco na lama. Espera a onda pequena subir que eu guio vocês pro canal fundo."
@@ -3122,7 +3122,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Articulador radical da Irmandade Navori nas tavernas de Ionia; coordena o Batedor Navori e o Salteador Navori pelas costas de Karma e Irelia, comprando armas contra Noxus a qualquer preço.
 **Voz:** Baixa, rápida e cheia de subtexto, nunca diz o nome de ninguém em voz alta perto de mesa cheia. Empurra uma xícara de chá pela mesa para puxar conversa.
 **Fonte:** lor/set1/01IO044
 - "Fala baixo que o taverneiro ouve bem demais. Se teu barco tiver espaço seco no porão, tenho carga que paga o triplo do frete."
@@ -3134,7 +3134,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Mensageira das aldeias costeiras de Navori em Ionia ligada aos ciclos da floresta protegidos por Ivern e Karma; leva sementes e cartas entre vilas que se refazem após a invasão de Noxus.
 **Voz:** Alegre e tagarela, sempre chega trazendo fofoca boa da ilha vizinha antes mesmo de entregar a carta. Tira uma flor pequena da cesta e ajeita a alça no ombro.
 **Fonte:** lor/set1/01IO045
 - "Trouxe carta da tua irmã em Weh'le e um saco de semente boa! O inverno acabou cedo lá pro norte esse ano."
@@ -3146,7 +3146,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Duelista das noites de Ionia alinhado aos métodos duros de Zed e da Ordem das Sombras; mede lâminas nos cais vazios de Weh'le e evita patrulhas de Shen e Akali.
 **Voz:** Fria e sucinta, mede o alcance do braço do adversário antes de aceitar qualquer conversa. Passa o polegar no punho da espada mantendo o passo lateral leve.
 **Fonte:** lor/set1/01IO048
 - "Se quiser atravessar a ponte depois da meia-noite, paga o pedágio ou mostra se tua guarda aguenta um passo rápido."
@@ -3158,7 +3158,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Exploradora da Ordem Kinkou comandada por Shen e Kennen em Ionia; abre rotas seguras com a Lâmina Vital Kinkou e rastreia esconderijos de agentes de Zed e de Jhin.
 **Voz:** Prática e confiante, sempre sabe qual trilha encurta duas horas de viagem na chuva. Desenrola um canto do mapa sobre um caixote e aponta com o dedo.
 **Fonte:** lor/set1/01IO050
 - "A estrada principal desabou ontem perto do riacho. Me segue pelo atalho das pedras que a gente chega no cais antes do escuro."
@@ -3170,7 +3170,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Bandoleiro da ala dura da Irmandade Navori que responde ao Conspirador Navori em Ionia; ataca comboios de Noxus e extorque viajantes, atraindo a reprovação direta de Irelia e Karma.
 **Voz:** Provocadora e apressada, negocia como ladrão de estrada que prefere levar metade sem briga. Bate a lâmina curta na bota esperando a resposta.
 **Fonte:** lor/set1/01IO052
 - "Ninguém aqui precisa sair machucado hoje. Deixa duas caixas de mantimento na curva e teu grupo passa sem arranhão."
@@ -3182,7 +3182,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Curandeiro dos jardins de Navori em Ionia alinhado aos ensinamentos pacíficos de Karma e de monges de Hirana; socorre feridos de guerra sem cobrar ouro e recusa alianças com a Ordem das Sombras.
 **Voz:** Calma e reconfortante, fala baixo enquanto limpa cortes com água morna. Fecha os dedos sobre uma folha verde soltando aroma fresco de mato molhado.
 **Fonte:** lor/set1/01IO053
 - "Senta direito e respira devagar. Esse corte parece feio por causa do sal, mas em dois dias já fecha direito."
@@ -3194,7 +3194,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Irmão mais velho de Yasuo e discípulo leal da escola do vento do mestre Souma em Ionia; perseguiu Yasuo por dever antes da tragédia que o levou ao mundo dos azakana.
 **Voz:** Severa, cansada e cheia de dor contida, responde curto quando alguém menciona rumores sobre seu irmão. Mantém a mão firme no cabo sem puxar a lâmina.
 **Fonte:** lor/set1/01IO056
 - "Se viu um espadachim de flauta passando por essa taverna, me diz pra qual porto ele embarcou e não se mete no assunto."
@@ -3206,7 +3206,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem das Sombras (`chakra`)
-**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Laços:** Infiltradora da Ordem das Sombras treinada sob Zed, Kayn e o artesão Ren em Ionia; corta suprimentos de Noxus e escapa da caçada constante de Shen, Kennen e Akali.
 **Voz:** Quase inaudível e sem emoção, fala de missões noturnas como quem confere a fechadura antes de sair de casa. Recua meio passo para a sombra da coluna.
 **Fonte:** lor/set1/01IO057
 - "Os vigias do telhado oeste já dormiram cedo hoje. Se o teu bando for entrar no depósito, vai agora."
@@ -3218,7 +3218,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Yordle oportunista das arquibancadas da Arena dos Desafiantes em Noxus; lucra sobre lutas de Draven, Shiraza e Kato ao lado do Apresentador da Arena e foge de cobradores da Legião.
 **Voz:** Acelerada e malandra de cambista de arena, fala mais rápido que o sino do combate. Molha a ponta do lápis na língua e já abre o caderno na sua frente.
 **Fonte:** lor/set1/01NX003
 - "Três pra um no grandalhão de machado! Bota a moeda na mesa logo que o portão de ferro já tá abrindo!"
@@ -3230,7 +3230,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Nobre ocioso do Círculo Carmesim de Vladimir no Bastião Imortal em Noxus; frequenta salões com o Curador Carmesim e a Discípula Carmesim, servindo aos interesses ocultos da Rosa Negra de LeBlanc.
 **Voz:** Afetada, lenta e esnobe, faz pausas dramáticas para olhar as roupas gastas dos marinheiros. Gira o vinho na taça sem nem erguer os olhos direito.
 **Fonte:** lor/set1/01NX005
 - "Que botas horríveis pra entrar num salão desses. Fala rápido o que quer vender antes que o cheiro de peixe pegue nas cortinas."
@@ -3242,7 +3242,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Locutor inseparável da Arena dos Desafiantes em Noxus sob o brilho de Draven; eleva a fama do Favorito do Público, de Kato e de Shiraza enquanto lida com apostas do Agente de Apostas da Arena.
 **Voz:** Altíssima, teatral e animada, fala até em mesa de taverna como se houvesse mil pessoas ouvindo na arquibancada. Ergue o megafone de latão e aponta o dedo pro alto.
 **Fonte:** lor/set1/01NX007
 - "Senhoras e senhores do cais! Puxem os bancos que esse capitão chegou com cara de quem não foge de briga boa!"
@@ -3254,7 +3254,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Cavaleiro de patrulha da Legião de Noxus sob as diretrizes do Trifarix de Swain e Darius; escolta comboios no interior noxiano e esmaga emboscadas de rebeldes ou batedores de Demacia.
 **Voz:** Áspera e impaciente, grita por cima do barulho das escamas raspando no chão. Dá um puxão firme na rédea grossa segurando a montaria inquieta.
 **Fonte:** lor/set1/01NX008
 - "Afasta os cavalos da estrada! Meu bicho ainda não comeu hoje e não gosta de dividir espaço com burro assustado."
@@ -3266,7 +3266,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Gladiador veterano da Arena dos Desafiantes em Noxus que disputa aplausos à sombra de Draven; troca provocações com o Desafiador Minotauro e depende dos anúncios do Apresentador da Arena.
 **Voz:** Alta, vaidosa e bem-humorada, fala metade pro adversário e metade pra quem tá assistindo no bar. Abre os braços pedindo aplauso antes de fechar o punho.
 **Fonte:** lor/set1/01NX009
 - "A plateia pagou pra ver madeira quebrando, não dança bonita! Vem logo que eu tenho outra luta depois do almoço."
@@ -3278,7 +3278,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Comandante de guarnição subordinado ao Trifarix de Jericho Swain e Darius em Noxus; dirige o Veterano da Legião, a Retaguarda e o Saqueador em campanhas contra Demacia e Ionia.
 **Voz:** Reta, cansada e prática, trata invasão e manutenção de cais com o mesmo rigor burocrático. Bate a luva de couro sobre o mapa dobrado na mesa.
 **Fonte:** lor/set1/01NX010
 - "Quero os barris de água embarcados até o meio-dia. Quem atrasar a saída da fragata limpa o convés a viagem inteira."
@@ -3290,7 +3290,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Soldado de apoio da Legião de Noxus que serve sob o General da Legião e escuta conselhos do Veterano da Legião; sustenta linhas de cerco contra forças de Demacia e da Tribo Avarosana.
 **Voz:** Prática e meio reclamona de praça cansado de marcha longa, fala de bota furada e soldo atrasado. Ajeita a alça da mochila pesada soltando um suspiro curto.
 **Fonte:** lor/set1/01NX012
 - "A frente leva a glória e a gente carrega os sacos de farinha — mas se alguém tentar roubar a carroça, leva ferro igual."
@@ -3302,7 +3302,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Duelista das arenas de Noxus e parceira inseparável de Kato, o Braço, sob o espetáculo de Draven; brilha diante do Apresentador da Arena e mede lâminas contra veteranos da Legião.
 **Voz:** Confiante, rápida e bem-humorada com o parceiro, provoca adversários lentos antes do primeiro corte. Cruza as duas lâminas no peito num clique limpo.
 **Fonte:** lor/set1/01NX014
 - "O Kato segura o bruto e eu corto as cordas. Se piscar durante o giro, acorda olhando pro teto da arena."
@@ -3314,7 +3314,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Recruta obstinado nos quartéis do Bastião Imortal que busca aprovação da Avaliadora Trifariana para marchar sob o comando de Darius; treina ao lado da Trifariana Ambiciosa e do Veterano da Legião.
 **Voz:** Tensa e esforçada, fala firme demais tentando esconder que ainda tá sem fôlego da última corrida. Limpa o sangue do lábio com as costas da mão.
 **Fonte:** lor/set1/01NX016
 - "Ainda aguento mais uma volta no pátio, instrutor! Não vim da fronteira pra desistir antes da primeira prova."
@@ -3326,7 +3326,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Tamboreiro das marchas da Legião de Noxus sob o General da Legião e o Capitão Farron; marca o passo do Aríete e da infantaria de Darius nos avanços sobre portos de Demacia e Ionia.
 **Voz:** Forte e cadenciada, fala quase no compasso das batidas de marcha. Dá dois toques secos no couro do tambor testando a afinação no ar úmido.
 **Fonte:** lor/set1/01NX017
 - "Enquanto o couro bater firme, o passo não cai! Acerta a remada no ritmo ou vai ficar pra trás na maré."
@@ -3338,7 +3338,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Incursor costeiro da Legião de Noxus enviado pelo comando de Swain e Darius; atua antes do General da Legião em ataques contra cais de Demacia, Ionia e Águas de Sentina.
 **Voz:** Bruta e apressada, avalia o preço de qualquer mercadoria num olhar só. Bate o gancho de ferro na palma aberta olhando pros caixotes.
 **Fonte:** lor/set1/01NX021
 - "Seda boa, óleo seco e barril de rum — carrega pro bote antes que a guarda local ache a chave do portão!"
@@ -3350,7 +3350,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Colosso da Arena dos Desafiantes em Noxus e parceiro fiel de Shiraza, a Lâmina; protege a companheira nos combates promovidos por Draven e impõe respeito ao Favorito do Público e ao Desafiador Minotauro.
 **Voz:** Grossa, calma e companheira, fala pouco e deixa o tamanho dos ombros convencer quem tenta furar a fila. Bate um antebraço blindado no outro com barulho surdo.
 **Fonte:** lor/set1/01NX024
 - "Relaxa, Shiraza — eu empurro os três maiores pra parede e você escolhe qual deles cai primeiro."
@@ -3362,7 +3362,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Soldado de choque da Legião Trifariana comandada por Darius em Noxus; abre brechas ao lado do Quebra-escudos Trifariano e do Capitão Farron contra escudos da Vanguarda Destemida de Demacia.
 **Voz:** Exaltada e bruta, ri de quem sugere flanquear em vez de arrombar a porta da frente. Bate a ponta da lança na madeira do trapiche.
 **Fonte:** lor/set1/01NX026
 - "Escudo só serve pra quem planeja recuar! Abre espaço que eu entro pela porta principal mesmo trancada."
@@ -3374,7 +3374,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Cabo calejado da Legião de Noxus que já marchou com Darius em campanhas de Freljord e Ionia; orienta a Retaguarda da Legião e novatos como o Aspirante a Trifariano para sobreviverem ao cerco.
 **Voz:** Rouca, seca e prática, corta bravata de recruta com conselho simples de sobrevivência. Ajeita o capacete velho e aponta a curva escura do cais.
 **Fonte:** lor/set1/01NX029
 - "Abaixa a cabeça quando passar na ponte, garoto. Herói morto não recebe soldo nem bebe cerveja no fim do mês."
@@ -3386,7 +3386,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Aprendiz ambiciosa do Círculo Carmesim conduzido por Vladimir em Noxus; estuda ritos de sangue sob o Evocador Carmesim e o Curador Carmesim nos porões ligados à Rosa Negra.
 **Voz:** Animada de um jeito inquieto, ri baixo quando sente dor pequena como se fosse elogio. Passa o dedo num arranhão recente na palma sem desviar o olhar.
 **Fonte:** lor/set1/01NX030
 - "Um corte pequeno abre portas grandes em Noxus. Se você tem medo de manchar a camisa, escolheu a festa errada."
@@ -3398,7 +3398,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Oficial jovem da Legião Trifariana de Darius avaliada de perto pela Avaliadora Trifariana em Noxus; busca feitos diante de Swain e disputa espaço contra oficiais experientes como o Capitão Farron.
 **Voz:** Seca, ambiciosa e impaciente, escolhe logo o alvo mais perigoso da sala ignorando capangas menores. Gira o cabo do machado e aponta o queixo pro capitão.
 **Fonte:** lor/set1/01NX031
 - "Não vou perder tempo com teus marinheiros de convés. Chama quem manda nesse barco pra ver se aguenta três golpes."
@@ -3410,7 +3410,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Estudioso de magia de sangue fiel a Vladimir no Círculo Carmesim do Bastião Imortal; instrui a Discípula Carmesim e negocia segredos proibidos nas sombras da Rosa Negra de LeBlanc.
 **Voz:** Baixa, polida e um pouco teatral, trata qualquer pacto arriscado como simples negócio entre adultos. Segura o frasco contra a luz da vela conferindo a cor.
 **Fonte:** lor/set1/01NX032
 - "Tudo que vale a pena custa algumas gotas de esforço real. Me diz o que precisa e eu anoto o preço na conta."
@@ -3422,7 +3422,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Recrutadora severa da Legião Trifariana que responde diretamente aos padrões de Darius e Swain em Noxus; julga a aptidão do Aspirante a Trifariano e da Trifariana Ambiciosa.
 **Voz:** Fria, direta e sem elogio fácil, mede cada golpe como quem confere peso de mercadoria. Faz uma marca curta no papel com carvão sem sorrir.
 **Fonte:** lor/set1/01NX033
 - "Boa base, mas ainda abre o ombro esquerdo quando cansa. Se corrigir isso até sexta, talvez sirva pra nossa guarda."
@@ -3434,7 +3434,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Torcedor obcecado das arquibancadas da Arena dos Desafiantes em Noxus que venera Draven acima de qualquer general; irrita o Agente de Apostas da Arena e vibra com o Apresentador da Arena.
 **Voz:** Esganiçada, entusiasmada e sem freio, consegue encaixar o nome do ídolo até numa conversa sobre peixe salgado. Agita duas bandeirinhas pequenas quase acertando quem passa.
 **Fonte:** lor/set1/01NX035
 - "Ei, você viu o giro de machado ontem?! Compra uma flâmula aí — é sorte garantida até pra barco furado!"
@@ -3446,7 +3446,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Gladiador minotauro contratado na Arena dos Desafiantes em Noxus; conhece a fama libertária de Alistar entre os seus, mas aceita lutas pagas contra o Favorito do Público e Kato sob os olhos de Draven.
 **Voz:** Grave e bufada, fala curto e desafia quem olha torto para uma queda de braço valendo a rodada da mesa. Abaixa a cabeça mostrando os chifres largos.
 **Fonte:** lor/set1/01NX036
 - "Aposta o barril inteiro ou sai da frente! Eu já derrubei dois vigias desse cais só com o ombro hoje."
@@ -3458,7 +3458,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Artífice de pólvora da Legião de Noxus que trabalha em dupla tática com a Sabotadora da Legião; prepara explosivos para as cargas do Capitão Farron contra fortificações de Demacia.
 **Voz:** Agitada e meio surda de tanto estouro perto do ouvido, pede sempre para os outros falarem mais alto. Sacode uma esfera de pólvora perto da orelha checando a carga.
 **Fonte:** lor/set1/01NX037
 - "Fala mais alto que o ouvido esquerdo ainda tá apitando! Só afasta o barril de óleo que eu abro essa tranca já."
@@ -3470,7 +3470,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Agente de infiltração da Legião de Noxus coordenada com o Granadeiro da Legião e espiões de Swain; paralisa guindastes e barcos de Demacia e Ionia antes da chegada da frota de Darius.
 **Voz:** Rápida, baixa e bem-humorada de um jeito seco, adora estragar o plano de guardas confiantes demais. Acende um pavio curto entre os dedos e já olha a escada de fuga.
 **Fonte:** lor/set1/01NX040
 - "Não precisa afundar o navio inteiro pra vencer o cerco — basta quebrar o leme certo na hora da maré cheia."
@@ -3482,7 +3482,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Infantaria pesada da Legião Trifariana sob Darius em Noxus; marcha lado a lado com o Trifariano Imprudente para estilhaçar a parede de escudos da Vanguarda Destemida de Garen.
 **Voz:** Seca e pesada, fala pouco e mede a espessura da madeira alheia antes de dar o primeiro passo. Gira o cabo da marreta testando o peso nas mãos.
 **Fonte:** lor/set1/01NX041
 - "Escudo bonito esse teu de Demacia. Pena que carvalho seco racha igual quando a marreta pega no meio."
@@ -3494,7 +3494,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Equipe pesada de cerco da Legião de Noxus comandada em campanha pelo Capitão Farron e escoltada pelo Percussionista da Legião; derruba portões de cidades resistentes de Demacia e Shurima.
 **Voz:** Gritada em coro curto de esforço físico, só param para tomar água quando o portão finalmente cede. Firmam os pés na lama puxando as cordas laterais juntos.
 **Fonte:** lor/set1/01NX044
 - "Um, dois e empurra! Mais duas pancadas nessa dobradiça e a gente entra no armazém sem precisar de chave!"
@@ -3506,7 +3506,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Combatente das fronteiras anexadas por Noxus que ignora ordens calmas do General da Legião; respeita a ferocidade de Darius e Kled e provoca duelistas de Demacia e Freljord.
 **Voz:** Rouca e impaciente com ordens de fila, prefere resolver qualquer impasse num duelo curto no meio da rua. Crava o machado num caixote vazio e aponta o dedo.
 **Fonte:** lor/set1/01NX045
 - "Deixa os sargentos gritarem fila lá atrás. Eu vim pra ver se esse teu grandalhão aguenta segurar meu machado."
@@ -3518,7 +3518,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Informante da Casa Kythera e do culto de Vilemaw sob as ordens diretas de Elise em Noxus; alimenta dossiês secretos da Rosa Negra de LeBlanc espionando casas rivais e espiões de Swain.
 **Voz:** Sussurrada e calma, relata tudo que descobriu sem demonstrar pressa nem simpatia. Estende o pulso deixando uma aranha descer por um fio fino até a mesa.
 **Fonte:** lor/set1/01NX046
 - "Minhas pequenas já contaram quantas armas vocês esconderam no porão. Fica quieto e escuta o recado da minha senhora."
@@ -3530,7 +3530,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Guardião das relíquias e convites do Círculo Carmesim de Vladimir no Bastião Imortal; filtra o acesso do Aristocrata Carmesim e da Discípula Carmesim longe dos olhares do Trifarix.
 **Voz:** Baixa e afetada, fala de quadros caros e visitas indesejadas com a mesma calma entediada. Passa um lenço seco numa moldura sem olhar para a porta.
 **Fonte:** lor/set1/01NX048
 - "Se não trouxe convite lacrado, admira o salão pelo lado de fora antes que eu chame os porteiros."
@@ -3542,7 +3542,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Laços:** Comandante temido de cercos da Legião Trifariana sob Darius e Swain em Noxus; lidera o Aríete, o Granadeiro e o Quebra-escudos contra muralhas de Demacia sem paciência para tréguas.
 **Voz:** Grossa e impaciente, ri curto quando alguém propõe cercar um porto sem derrubar o muro primeiro. Gira a corrente pesada do mangual uma volta curta no pulso.
 **Fonte:** lor/set1/01NX051
 - "Conversa de rendição cansa a garganta. Me dá cinco minutos na porta principal que o prefeito sai andando sozinho."
@@ -3554,7 +3554,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Dono de taverna discreta na divisa entre Piltover e Zaun; ouve rumores dos Capangas de Midenstokke e de fugitivos dos Fogolumes de Ekko mantendo a boca fechada diante dos Guardiões de Caitlyn.
 **Voz:** Raspada e malandra, responde metade do que sabe e guarda o resto pra quem paga a segunda rodada. Empurra um copo cheio pelo balcão sem fazer barulho.
 **Fonte:** lor/set1/01PZ002
 - "Aqui ninguém pergunta teu nome nem o que tem no saco. Paga adiantado e não quebra minha porta de trás."
@@ -3566,7 +3566,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Patrulheiro das pontes altas sob a jurisdição da xerife Caitlyn e de Vi em Piltover; vigia o Indivíduo Suspeito, aplica multas a inventores afoitos e teme emboscadas de Jinx.
 **Voz:** Educada mas cansada de repetir as mesmas regras de trânsito o dia inteiro. Bate duas vezes com a ponta dos dedos na aba do quepe.
 **Fonte:** lor/set1/01PZ006
 - "Carroça de peixe só sobe a ponte depois das seis, cidadão. Desencosta da faixa antes que eu lavre multa."
@@ -3578,7 +3578,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Trupe festiva e inventores de feira que animam o Platô do Progresso e a Ponte do Sol em Piltover; compartilham entusiasmo musical com Seraphine e irritam a seriedade do Clã Ferros.
 **Voz:** Animada e ruidosa, falam gritando por cima da própria corneta mecânica enquanto distribuem folhetos. Puxam a alavanca do apito espalhando confete pelo cais.
 **Fonte:** lor/set1/01PZ007
 - "Abre alas na calçada! Hoje tem mostra de invenção na praça alta e bebida pela metade do preço pro primeiro que chegar!"
@@ -3590,7 +3590,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Inventor sonhador das oficinas de Piltover inspirado pelas façanhas de Corki e pelos projetos de Heimerdinger; irrita o Guardião da Praça sempre que testa asas improvisadas perto das pontes.
 **Voz:** Empolgada e otimista até depois de cair no telhado vizinho, fala de vento ascendente o tempo todo. Solta uma pena ao ar conferindo a direção da rajada.
 **Fonte:** lor/set1/01PZ009
 - "Dessa vez o parafuso da asa esquerda tá firme! Só afasta o mastro desse barco uns dois metros pro lado!"
@@ -3602,7 +3602,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Armadilhas explosivas montadas por Jinx nas oficinas clandestinas de Zaun com toque caótico parecido ao de Ziggs; espalham pânico nos turnos de Caitlyn, Vi e dos Guardiões de Piltover.
 **Voz:** Não têm voz humana; só estalam a mandíbula de metal em compasso rápido antes de disparar. Saltitam duas vezes na tábua do trapiche procurando uma bota.
 **Fonte:** lor/set1/01PZ012
 - "(Clac-clac-clac! A mandíbula de lata fecha no ar soltando faísca rosa bem na frente da porta do armazém.)"
@@ -3614,7 +3614,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Cientista imprudente da Academia de Piltover influenciado pelas ideias de evolução de Viktor; ignora alertas de Heimerdinger e de Jayce e negocia peças raras com contrabandistas de Zaun.
 **Voz:** Acelerada e nervosa, anota medições em voz alta enquanto o próprio equipamento solta cheiro de ozônio. Ajusta um botão no pulso com um clique seco.
 **Fonte:** lor/set1/01PZ013
 - "Não encosta na bateria ainda — a última carga fritou minhas duas botas, mas quase dobrou a luz da lanterna!"
@@ -3626,7 +3626,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Mercador malandro das docas baixas entre Piltover e Zaun; compra restos do Catador do Sumidouro e da Draga do Sumidouro para revender aos Barões da Química e a oficinas clandestinas.
 **Voz:** Malandra e apressada, baixa o preço antes mesmo de você reclamar do vazamento. Dá um tapa sonoro na tampa de um barril que responde com eco mole.
 **Fonte:** lor/set1/01PZ017
 - "Olha que lata firme, capitão! Só não sacode muito nem chega com vela acesa perto que ele aguenta até o próximo porto."
@@ -3638,7 +3638,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Estudante brilhante da Academia de Piltover moldada sob a influência de Heimerdinger e Jayce; trabalha lado a lado com o Aprendiz Dedicado e evita negócios escusos do Clã Ferros.
 **Voz:** Rápida, entusiasmada e meio exibida, fala sem vírgula quando encontra alguém interessado em engrenagem. Bate o lápis na capa do caderno apontando um erro.
 **Fonte:** lor/set1/01PZ018
 - "Esse guindaste tá perdendo força na roldana errada — me empresta uma chave inglesa que eu conserto antes da aula!"
@@ -3650,7 +3650,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Auxiliar esforçado das oficinas de Piltover que admira Jayce, Heimerdinger e o Prodígio da Academia; sonha em conseguir financiamento do Benfeitor Ilustre sem perder a própria patente.
 **Voz:** Educada e apressada, pede desculpa quando esbarra em alguém carregando caixa pesada. Ajeita os óculos com o ombro porque as mãos estão ocupadas.
 **Fonte:** lor/set1/01PZ019
 - "Com licença, tô levando cristal pro segundo andar! Se deixar cair essa caixa eu passo o resto do ano pagando."
@@ -3662,7 +3662,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Gangue de rua das galerias entre Piltover e Zaun ligada a cobranças locais dos Barões da Química e de Renata Glasc; troca pancada frequente com Vi, Ekko e o Ladrão Quimiopunk.
 **Voz:** Seca e provocadora, um faz a cobrança enquanto os outros dois já fecham a saída do beco. Batem os canos na palma da mão em ritmo lento.
 **Fonte:** lor/set1/01PZ021
 - "Rua errada pra andar de bolsa cheia, forasteiro. Deixa dez moedas pela escolta ou volta pro cais descalço."
@@ -3674,7 +3674,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Gato cientista brilhante dos laboratórios secretos de Piltover que trocou de lugar com o próprio dono; troca rivalidade intelectual distante com Heimerdinger e Viktor sem revelar sua identidade ao Conselho.
 **Voz:** Esganiçada, orgulhosa e cheia de desprezo gentil pela lentidão dos humanos da academia. Lambe a pata dianteira e empurra um papel errado da mesa.
 **Fonte:** lor/set1/01PZ023
 - "Humanos demoram três dias pra montar o que eu calculo antes da soneca da tarde. Traz peixe fresco e anota a fórmula!"
@@ -3686,7 +3686,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Técnico de bobinas das pontes altas de Piltover que fornece reparos apressados para projetos ligados a Jayce e Heimerdinger; desperta cautela nos Guardiões de Caitlyn e curiosidade em Zeri.
 **Voz:** Acelerada e meio trêmula, solta estalinhos curtos quando gesticula empolgado. Bate duas hastes de cobre juntas fazendo pular uma faísca azul.
 **Fonte:** lor/set1/01PZ024
 - "Não me cumprimenta de mão molhada! O transformador do cais tá quase pronto, só precisa parar de piscar desse jeito."
@@ -3698,7 +3698,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Vendedor clandestino das galerias úmidas entre Zaun e Piltover que negocia fungos ligados às trilhas de Bandópolis e aos venenos de Teemo; foge de batidas dos Guardiões de Caitlyn.
 **Voz:** Baixa, amigável e cheia de risadinha, sempre oferece amostra grátis antes de dizer o preço. Levanta um canto do pano da cesta deixando subir cheiro forte de terra.
 **Fonte:** lor/set1/01PZ025
 - "O marrom vai bem no ensopado do navio; o roxo só compra se quiser deixar o fiscal do porto rindo sozinho até amanhã."
@@ -3710,7 +3710,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Patrocinador rico das casas mercantes de Piltover próximo aos interesses do Clã Medarda e do Clã Ferros; banca projetos do Aprendiz Dedicado e de inventores de Jayce visando retorno imediato.
 **Voz:** Calorosa na aparência e fria nos números, elogia o talento do inventor enquanto reduz a parte dele no contrato. Bate a ponta da bengala de leve no tapete.
 **Fonte:** lor/set1/01PZ029
 - "Adoro gente ousada com boas ideias! Assina aqui que eu pago teu casco novo — e fico com metade de tudo que achar."
@@ -3722,7 +3722,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Yordle trambiqueiro vindo das rotas de Bandópolis para as docas de Piltover; vende mapas falsos a exploradores como Ezreal e foge das rondas do Guardião da Praça e de Caitlyn.
 **Voz:** Sussurrada e apressada, olha pros dois lados da rua antes de abrir o casaco. Abre a aba do sobretudo mostrando três bússolas tortas penduradas.
 **Fonte:** lor/set1/01PZ030
 - "Psst, capitão! Tá precisando de licença de porto carimbada hoje mesmo? Faço precinho de amigo se pagar sem recibo."
@@ -3734,7 +3734,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Garimpeiro dos canais baixos de Zaun que abastece o Vendedor de Barris Usados e oficinas pequenas; já foi salvo de vazamentos por Blitzcrank e evita cobradores dos Capangas de Midenstokke.
 **Voz:** Rápida e esperta, conhece o valor exato de cada pedaço de cobre que o pessoal lá de cima joga fora. Balança o saco pesado nas costas checando o barulho das peças.
 **Fonte:** lor/set1/01PZ034
 - "O pessoal de Piltover joga fora engrenagem inteira só porque arranhou. Melhor pra mim — hoje já garanti o jantar da semana."
@@ -3746,7 +3746,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Aventureiro excêntrico do Clã Medarda em Piltover e parente distante de Mel e Ambessa; prefere caçar relíquias em Shurima e competir com Ezreal a obedecer à política rígida da família.
 **Voz:** Descontraída, charmosa e cheia de histórias de porto, fala de perigo como se fosse leilão animado. Tira uma moeda antiga do bolso e gira sobre os dedos.
 **Fonte:** lor/set1/01PZ035
 - "Minha família prefere mandar sentado em cadeira alta; eu prefiro achar a relíquia primeiro e discutir o preço depois."
@@ -3758,7 +3758,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Operador de máquinas pesadas nos canais tóxicos de Zaun que trabalha perto das rotas vigiadas por Blitzcrank; desentope galerias sob pressão dos Barões da Química e vende ferro ao Catador do Sumidouro.
 **Voz:** Abafada pelo filtro e direta, reclama que todo mundo joga ferro velho no canal e depois cobra passagem limpa. Aciona a garra num chiado alto de pistão.
 **Fonte:** lor/set1/01PZ038
 - "Afasta da beira do cais que vou puxar um casco velho lá de baixo — e não me pede pra catar chapéu caído!"
@@ -3770,7 +3770,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Capitã de carga rápida das rotas marítimas entre Piltover e Águas de Sentina; negocia fretes com o Benfeitor Ilustre e fura bloqueios piratas perto das docas de Miss Fortune e Gangplank.
 **Voz:** Franca e animada, ri do medo de marinheiro de água calma e fala sempre olhando para as nuvens. Dá um nó rápido na corda da amurada sem tirar o olho do horizonte.
 **Fonte:** lor/set1/01PZ042
 - "Vento atravessado e mar picado? Melhor assim — menos barco lento atrapalhando a entrada do canal hoje."
@@ -3782,7 +3782,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Laços:** Gateiro veloz das galerias de Zaun que rouba cargas dos depósitos de Piltover e dos Capangas de Midenstokke; admira a ousadia de Ekko e Jinx enquanto escapa de Vi e Caitlyn.
 **Voz:** Zombeteira e ligeira, fala andando de costas já mirando o próximo cano para escalar. Joga uma chave roubada pro alto e guarda no bolso num piscar.
 **Fonte:** lor/set1/01PZ043
 - "Relaxa, chefe — só levei o que você não tava vigiando direito. Da próxima vez compra um cadeado mais caro!"
