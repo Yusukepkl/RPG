@@ -300,6 +300,106 @@
     "JT-1012": {
       "nome": "Espera de Atracação",
       "trocar": []
+    },
+    "JT-1013": {
+      "nome": "Desvio de Cabo Frouxo",
+      "trocar": []
+    },
+    "JT-1014": {
+      "nome": "Alavanca de Calafeto",
+      "trocar": []
+    },
+    "JT-1015": {
+      "nome": "Corrida de Tolda Molhada",
+      "trocar": []
+    },
+    "JT-1016": {
+      "nome": "Soca-Seixo",
+      "trocar": []
+    },
+    "JT-1017": {
+      "nome": "Desabamento de Guindaste",
+      "trocar": []
+    },
+    "JT-1018": {
+      "nome": "Empuxo de Roldana",
+      "trocar": []
+    },
+    "JT-1019": {
+      "nome": "Trave de Alcatrão",
+      "trocar": []
+    },
+    "JT-1020": {
+      "nome": "Cunha de Enxó",
+      "trocar": []
+    },
+    "JT-1021": {
+      "nome": "Sentinela de Borda",
+      "trocar": []
+    },
+    "JT-1022": {
+      "nome": "Gingado de Rampa",
+      "trocar": []
+    },
+    "JT-1023": {
+      "nome": "Pulinho de Craca",
+      "trocar": []
+    },
+    "JT-1024": {
+      "nome": "Vaivém de Pêndulo",
+      "trocar": []
+    },
+    "JT-1025": {
+      "nome": "Batucada de Falange",
+      "trocar": []
+    },
+    "JT-1026": {
+      "nome": "Sumiço de Bússola",
+      "trocar": []
+    },
+    "JT-1027": {
+      "nome": "Rasgo de Esporão",
+      "trocar": []
+    },
+    "JT-1028": {
+      "nome": "Arrasto de Lama Rasa",
+      "trocar": []
+    },
+    "JT-1029": {
+      "nome": "Bate-Balde de Ferro",
+      "trocar": []
+    },
+    "JT-1030": {
+      "nome": "Trote de Lancha",
+      "trocar": []
+    },
+    "JT-1031": {
+      "nome": "Faina de Dez Mãos",
+      "trocar": []
+    },
+    "JT-1032": {
+      "nome": "Abanico de Cordame",
+      "trocar": []
+    },
+    "JT-1033": {
+      "nome": "Parapeito de Granito",
+      "trocar": []
+    },
+    "JT-1034": {
+      "nome": "Rebojo de Estropo",
+      "trocar": []
+    },
+    "JT-1035": {
+      "nome": "Torniquete de Pontal",
+      "trocar": []
+    },
+    "JT-1036": {
+      "nome": "Compasso de Balancim",
+      "trocar": []
+    },
+    "JT-1037": {
+      "nome": "Cratera de Quebra-Mar",
+      "trocar": []
     }
   }
 }
