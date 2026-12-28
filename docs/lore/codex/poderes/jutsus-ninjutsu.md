@@ -569,708 +569,708 @@
 **Descrição:** Arremessa uma corrente transparente de elos de cristal (Shōton) que se fecha no tornozelo ou em roda de leme. Cada puxão arranha forte e trava o movimento inteiro sem precisar de nó.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":175,"id":"JT-0176","name":"Amarração de Lâmina Clara","category":"Ninjutsu","rank":"B","nature":"Cristal (Shōton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0177 — Doton: Redemoinho de Obsidiana (Doton)
-`categoria: Ninjutsu · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+## JT-0177 — Funil de Basalto
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa os antebraços duros e com câimbra forte; repetir sem descansar derruba o ritmo da respiração.
 **Limite:** Pede contato direto com solo firme, pedra ou areia compacta; sobre deck molhado de barco perde quase todo o giro.
 **Descrição:** Bate o calcanhar no chão e abre um funil de cascalho preto que gira ao redor dos pés do alvo até engolir tornozelos e joelhos. Funciona bem para travar carga ou segurar gente apressada no meio do cais, e fecha a poeira em quem demora a pular fora.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":176,"id":"JT-0177","name":"Doton: Redemoinho de Obsidiana (Doton)","category":"Ninjutsu","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":176,"id":"JT-0177","name":"Funil de Basalto","category":"Ninjutsu","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0178 — Espaço-Tempo: Nuvem das Profundezas
-`categoria: Ninjutsu · rank: D · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-0178 — Salto de Maresia
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Só cobre a distância que os olhos alcançam sem fumaça nem obstáculo maciço; errar o ponto põe a canela direto numa corda ou barril.
 **Descrição:** Troca o corpo de lugar com uma nuvem rala de vapor salino que se dissolve meio segundo depois, bom para escapar de rede ou gancho baixo. Cobra fôlego curto e uma tontura passageira na nuca, coisa que um gole d'água resolve.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":177,"id":"JT-0178","name":"Espaço-Tempo: Nuvem das Profundezas","category":"Ninjutsu","rank":"D","nature":"Espaço-Tempo","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":177,"id":"JT-0178","name":"Salto de Maresia","category":"Ninjutsu","rank":"D","nature":"Espaço-Tempo","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0179 — Madeira: Sombra de Lava (Madeira)
-`categoria: Ninjutsu · rank: B · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0179 — Cipó de Resina Preta
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Puxa bastante calor das mãos e deixa a boca seca com gosto de casca verde; abusar na mesma briga rende tontura e tremor nos dedos.
 **Limite:** Brota mal sobre salmoura pura ou chapa de ferro quente, e o fogo comum pega fácil na madeira fina recém-saída.
 **Descrição:** Solta raízes grossas e nodosas que se enrolam em volta de mastros ou pernas, pingando uma resina escura e grudenta que cheira a piche de estaleiro. Em vez de quebrar tudo na pancada, aperta devagar e vira cobertura rústica contra tiro baixo.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":178,"id":"JT-0179","name":"Madeira: Sombra de Lava (Madeira)","category":"Ninjutsu","rank":"B","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":178,"id":"JT-0179","name":"Cipó de Resina Preta","category":"Ninjutsu","rank":"B","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0180 — Gelo: Redemoinho de Fumaça (Gelo)
-`categoria: Ninjutsu · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0180 — Tromba de Geada Bruta
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Congela as pontas dos dedos em ferida branca e rouba o calor do peito; quem dispara sai cambaleando, tossindo vapor e precisando de fogueira e cobertor por dias.
 **Limite:** Derrete em pedaços diante de labareda viva, metal em brasa ou sol a pino em praia rasa, e o vento aberto desvia parte da nuvem fria contra o próprio bando.
 **Descrição:** Erre o cálculo e o porto inteiro vira cemitério branco: um funil alto de gelo seco e névoa cortante desce sobre a baía, trava leme, vela e corrente de âncora e trinca madeira grossa no estalo. Não poupa quem fica de fora da linha de abrigo nem os galpões do trapiche.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":179,"id":"JT-0180","name":"Gelo: Redemoinho de Fumaça (Gelo)","category":"Ninjutsu","rank":"SS","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":179,"id":"JT-0180","name":"Tromba de Geada Bruta","category":"Ninjutsu","rank":"SS","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0181 — Magnetismo: Estrela de Lava (Magnetismo)
-`categoria: Ninjutsu · rank: C · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Estrela de Lava (Magnetismo)
+## JT-0181 — Disco de Sucata
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Disco de Sucata
 **Custo:** Torce os pulsos e dá dor surda nos ombros depois de duas puxadas; puxar ferro pesado demais rasga a palma da luva.
 **Limite:** Inútil contra madeira, osso, pedra comum e corda; placas de cerâmica e selos de isolamento cortam a atração na hora.
 **Descrição:** Magnetiza um punhado de pregos, rebites e limalha de estaleiro e gira tudo num disco baixo que voa rente ao convés. Corta enxárcia e espanta quem avança sem escudo grosso, mas exige recolher sucata antes da troca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":180,"id":"JT-0181","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0182 — Poeira: Escudo da Neblina (Poeira)
-`categoria: Ninjutsu · rank: D · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0182 — Leque de Cal
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Chuva fina ou borrifo de onda transforma o pó em lama inofensiva, e uma rajada de proa joga a cortina de volta no rosto de quem soprou.
 **Descrição:** Ergue um leque curto de pó calcário na altura do peito que amortece pedra solta, farpa de madeira e dardo leve antes que chegue ao queixo. Cansa os pulmões se a pessoa tentar sustentar por tempo demais e suja a gola toda.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":181,"id":"JT-0182","name":"Poeira: Escudo da Neblina (Poeira)","category":"Ninjutsu","rank":"D","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":181,"id":"JT-0182","name":"Leque de Cal","category":"Ninjutsu","rank":"D","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0183 — Yin-Yang: Lança de Âmbar
-`categoria: Ninjutsu · rank: E · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0183 — Ponta de Foco
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Só dura enquanto a mão segura o cabo e some ao primeiro choque forte ou em contato com amuleto de trava.
 **Descrição:** Junta foco mental e fôlego numa ponta fina e translúcida no cabo de um alfinete ou adaga sem corte, capaz de furar pano grosso e marcar madeira seca. Quase não cansa, e serve mais para treino de mira e susto de taverna do que para briga feia.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":182,"id":"JT-0183","name":"Yin-Yang: Lança de Âmbar","category":"Ninjutsu","rank":"E","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":182,"id":"JT-0183","name":"Ponta de Foco","category":"Ninjutsu","rank":"E","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0184 — Explosão: Falcão do Sul (Explosão)
-`categoria: Ninjutsu · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0184 — Garça de Paiol
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Estoura tímpano, queima o antebraço inteiro e deixa a visão branca por horas; se o corpo não estiver inteiro antes da soltura, o coice racha as próprias costelas.
 **Limite:** Exige espaço aberto e distância segura dos próprios aliados; umidade pesada ou água jogada em cima abate o estopim antes do estouro principal.
 **Descrição:** A ave de cinza compactada cruza a enseada em linha reta e detona como paiol de pólvora inteira, arrancando telhado de armazém e levantando coluna de fumaça preta que se vê do horizonte. Não deixa pedra inteira no cais nem deixa ninguém passar despercebido pela patrulha.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":183,"id":"JT-0184","name":"Explosão: Falcão do Sul (Explosão)","category":"Ninjutsu","rank":"SS","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":183,"id":"JT-0184","name":"Garça de Paiol","category":"Ninjutsu","rank":"SS","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0185 — Gelo: Corrente da Raposa (Gelo)
-`categoria: Ninjutsu · rank: D · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0185 — Elo de Orvalho Frio
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Quebra com golpe seco de porrete e perde a liga depressa em convés ensolarado ou perto de caldeira acesa.
 **Descrição:** Junta umidade do ar em elos finos de geada que correm pelo chão e prendem o pé ou travam um batente de porta por alguns instantes. É barato no fôlego, ótimo para ganhar dois passos numa corrida pelos becos do porto.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":184,"id":"JT-0185","name":"Gelo: Corrente da Raposa (Gelo)","category":"Ninjutsu","rank":"D","nature":"Gelo (Hyōton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":184,"id":"JT-0185","name":"Elo de Orvalho Frio","category":"Ninjutsu","rank":"D","nature":"Gelo (Hyōton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0186 — Lava: Falcão da Alvorada (Lava)
-`categoria: Ninjutsu · rank: E · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0186 — Trinca de Escória
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Esfria em casca preta assim que encosta na água do mar e não atravessa chapa de ferro ou barranco molhado.
 **Descrição:** Cospe três pedrinhas vermelhas de escória quente que estalam sobre corda, lona e tarraxas de barril, boas para começar fumaceiro ou soltar nó travado. Quase não exige esforço, só cuidado para não queimar a própria língua.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":185,"id":"JT-0186","name":"Lava: Falcão da Alvorada (Lava)","category":"Ninjutsu","rank":"E","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":185,"id":"JT-0186","name":"Trinca de Escória","category":"Ninjutsu","rank":"E","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0187 — Yang: Chama do Vazio
-`categoria: Ninjutsu · rank: A · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0187 — Braço de Calafate
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa as veias saltadas, febre alta à noite e dor nos rins que dura até o dia seguinte; repetir duas vezes seguidas derruba o sujeito no chão.
 **Limite:** Não segura golpe cortante em linha limpa nem atravessa área travada por selo de anulação; contra gente fria e paciente, o gasto vira buraco na guarda.
 **Descrição:** Queima a própria vitalidade num halo claro que engrossa músculos, endireita osso trincado por minutos e faz o braço bater como maço de calafate. Quando o efeito apaga, o corpo cobra cada centímetro com fadiga que não aceita valentia.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":186,"id":"JT-0187","name":"Yang: Chama do Vazio","category":"Ninjutsu","rank":"A","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":186,"id":"JT-0187","name":"Braço de Calafate","category":"Ninjutsu","rank":"A","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0188 — Madeira: Seta de Geada (Madeira)
-`categoria: Ninjutsu · rank: D · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0188 — Lascas de Remo Verde
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Fácil de desviar à distância e seco demais para perfurar couro reforçado ou placa de metal.
 **Descrição:** Brota um ramo reto direto do chão ou da tábua do convés e dispara três estacas finas e pontudas como lascas de remo. Gasta pouco ar e é manha comum de vigia para espantar intruso sem precisar sair do posto.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":187,"id":"JT-0188","name":"Madeira: Seta de Geada (Madeira)","category":"Ninjutsu","rank":"D","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":187,"id":"JT-0188","name":"Lascas de Remo Verde","category":"Ninjutsu","rank":"D","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0189 — Divino: Espiral da Lua Negra
-`categoria: Ninjutsu · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
+## JT-0189 — Curva de Gesso Limpo
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Puxa bastante clareza da cabeça e deixa um zumbido constante atrás das orelhas por meia hora depois de fechar.
 **Limite:** Falha diante de amuleto antigo de contenção e desanda se a respiração sair do compasso no meio da curva.
 **Descrição:** Traça com dois dedos uma fita fina de luz pálida que enrosca o punho ou a ponta da arma adversária e desvia a pancada para o vazio em curva limpa. Não machuca o casco em volta, mas quem não conhece a escola tropeça na própria força.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":188,"id":"JT-0189","name":"Divino: Espiral da Lua Negra","category":"Ninjutsu","rank":"C","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":188,"id":"JT-0189","name":"Curva de Gesso Limpo","category":"Ninjutsu","rank":"C","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0190 — Calor: Seta do Crepúsculo (Calor)
-`categoria: Ninjutsu · rank: S · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0190 — Agulha de Ar Seco
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Resseca garganta e lábios até rachar, abaixa o suor a zero e provoca cãibra no diafragma com risco real de desmaio em clima abafado.
 **Limite:** Paredes de água fria, nevoeiro fechado ou corrente gelada absorvem o calor no trajeto e derrubam o alcance para menos da metade.
 **Descrição:** Dispara uma seta fina de ar fervendo que não faz chama alta, mas suga toda a umidade de quem passa perto: vela encolhe, barril trinca e carne resseca no instante do roço. É golpe cruel para usar com cuidado perto de madeira seca ou depósito de mantimento.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":189,"id":"JT-0190","name":"Calor: Seta do Crepúsculo (Calor)","category":"Ninjutsu","rank":"S","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":189,"id":"JT-0190","name":"Agulha de Ar Seco","category":"Ninjutsu","rank":"S","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0191 — Yang: Bala do Trovão
-`categoria: Ninjutsu · rank: S · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0191 — Socão de Bombarda
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Sacode os ossos do braço de apoio e deixa os ouvidos apitando por dias; estourar duas vezes na mesma briga pode rasgar tendão e apagar a mão.
 **Limite:** O estrondo abre a própria guarda durante um piscar longo, e gente protegida atrás de muralha grossa ou em solo isolado só leva o vento.
 **Descrição:** Compacta fôlego e sangue num único impacto seco do tamanho de uma bala de canhão, arremessado pela palma aberta com estalo que sacode água da baía. Derruba portão de doca e arremessa marujo inteiro por cima da amurada.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":190,"id":"JT-0191","name":"Yang: Bala do Trovão","category":"Ninjutsu","rank":"S","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":190,"id":"JT-0191","name":"Socão de Bombarda","category":"Ninjutsu","rank":"S","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0192 — Doton: Falcão do Trovão (Doton)
-`categoria: Ninjutsu · rank: C · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+## JT-0192 — Abutre de Barro
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Pesa nos ombros e enche o nariz de pó; aguenta poucas rodadas seguidas antes do joelho pedir trégua.
 **Limite:** Enfraquece rápido em solo encharcado e se desfaz diante de picareta ou lâmina reforçada com vento cortante.
 **Descrição:** Molda barro seco e cascalho em um pássaro maciço de asa curta que mergulha do alto com peso de bigorna. Não persegue curvas apertadas, mas acerta bonito quem fica parado achando que telhado fino aguenta.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":191,"id":"JT-0192","name":"Doton: Falcão do Trovão (Doton)","category":"Ninjutsu","rank":"C","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":191,"id":"JT-0192","name":"Abutre de Barro","category":"Ninjutsu","rank":"C","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0193 — Yin-Yang: Estrela do Vendaval
-`categoria: Ninjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0193 — Olho de Ventania Pura
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Apaga metade do corpo por horas, arranca sangue pelo nariz e deixa o dono sem conseguir amarrar um nó até o fim da semana.
 **Limite:** Qualquer selo bem plantado que parta o compasso entre mente e corpo vira a pressão para dentro e derruba o usuário primeiro.
 **Descrição:** Uma esfera clara nasce do choque exato entre vontade e carne, alarga como olho de ciclone e varre convés, trapiche e metade do telhado do porto em rajada limpa. Depois que fecha, o ar fica com cheiro de ferro lavado e silêncio que incomoda até as gaivotas.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":192,"id":"JT-0193","name":"Yin-Yang: Estrela do Vendaval","category":"Ninjutsu","rank":"SS","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":192,"id":"JT-0193","name":"Olho de Ventania Pura","category":"Ninjutsu","rank":"SS","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0194 — Magnetismo: Serpente do Sol Poente (Magnetismo)
-`categoria: Ninjutsu · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Serpente do Sol Poente (Magnetismo)
+## JT-0194 — Chicote de Ferro Velho
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Chicote de Ferro Velho
 **Custo:** Entorta o ombro inteiro, corta a circulação do braço e arrisca quebrar os próprios dedos se a sucata puxada passar do peso esperado.
 **Limite:** Sem ferro, chumbo ou corrente por perto a técnica não levanta nada além de pó; selos de anulação travam o campo inteiro na hora.
 **Descrição:** Arranca correntes de âncora, pregos de galpão e chapas de casco para montar um chicote sinuoso que chicoteia o cais em fogo cruzado de metal. Rasga vela, parte verga e empurra tripulação inteira para a borda com uma puxada seca do pulso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":193,"id":"JT-0194","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0195 — Calor: Espiral do Falcão (Calor)
-`categoria: Ninjutsu · rank: A · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0195 — Serragem Tórrida
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Esquenta o sangue até deixar as vistas turvas e a língua inchada; depois do uso, ninguém repete sem descansar o dia inteiro na sombra.
 **Limite:** Perde vigor sob chuva torrencial, mergulho ou jato direto de água gelada, e não atravessa pedra úmida bem grossa.
 **Descrição:** Gira ar tórrido em espiral apertada na palma e solta um dardo ardente que seca corda, empena ferro fino e estala madeira antes do impacto. O cheiro de serragem torrada denuncia o truque de longe para qualquer vigia esperto.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":194,"id":"JT-0195","name":"Calor: Espiral do Falcão (Calor)","category":"Ninjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":194,"id":"JT-0195","name":"Serragem Tórrida","category":"Ninjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0196 — Lâmina do Leste
-`categoria: Ninjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0196 — Risco de Viga
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige fôlego firme e antebraço treinado; soltar em sequência cansa o pulso mais rápido do que parece.
 **Limite:** Curto alcance e totalmente sujeito a bloqueio de ferro grosso ou escudo firme; selo de trava corta a condução na mão.
 **Descrição:** Alinha respiração e giro de quadril para lançar um corte seco de ar puro que rasga roupa e parte corda grossa a poucos passos. Sem brilho nem truque de elemento, vale justamente porque quase ninguém espera que um empurrão limpo machuque tanto.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":195,"id":"JT-0196","name":"Lâmina do Leste","category":"Ninjutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":195,"id":"JT-0196","name":"Risco de Viga","category":"Ninjutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0197 — Estrela de Cinzas
-`categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0197 — Clarão de Forja Apagada
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Gasta um bocado de fôlego, queima a palma com bolhas finas e cobra uma tarde inteira de água e sombra antes da próxima tentativa.
 **Limite:** Vento cruzado ou chuva forte espalha o pó antes de fechar, e armadura vedada segura o pior do ardor.
 **Descrição:** Esfrega as mãos com precisão cirúrgica e solta uma roda compacta de cinza fina misturada ao próprio suor quente que abre um flash seco no rosto da turma toda. Cega por alguns instantes e deixa tudo com cheiro de forja apagada.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":196,"id":"JT-0197","name":"Estrela de Cinzas","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":196,"id":"JT-0197","name":"Clarão de Forja Apagada","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0198 — Tempestade: Lâmina do Vendaval (Tempestade)
-`categoria: Ninjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Tempestade: Lâmina do Vendaval (Tempestade)
+## JT-0198 — Fita de Faísca Salgada
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Fita de Faísca Salgada
 **Custo:** Arrepia o corpo inteiro, dói na nuca e deixa formigamento nos dedos por minutos após o disparo.
 **Limite:** Isolantes grossos de borracha, madeira bem seca e tempo abafado demais atrapalham a curva; selos de trava apagam a faísca na raiz.
 **Descrição:** Mistura gota de borrifo salgado e choque curto para atirar uma tira fina de luz azulada que faz zig-zag entre barris e cabos. O corte queima a ponta da madeira e é chato de esquivar porque não segue linha reta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":197,"id":"JT-0198","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Tempestade (Ranton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0199 — Tempestade: Espiral do Leão (Tempestade)
-`categoria: Ninjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Tempestade: Espiral do Leão (Tempestade)
+## JT-0199 — Cone de Garoa Viva
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Cone de Garoa Viva
 **Custo:** Aperta o peito e deixa o pulso tremendo; duas solturas seguidas já cobram descanso e água fresca.
 **Limite:** Perde alcance dentro de porão seco e pode pular para corrimão de ferro ou poça no pé de quem lançou se não olhar onde pisa.
 **Descrição:** Enrola faísca elétrica dentro de um redemoinho de garoa e empurra tudo para a frente em cone curto, dando choque seco e empurrão suficiente para derrubar homem armado no piso liso. O cheiro de ar torrado fica grudado na vela por horas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":198,"id":"JT-0199","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Tempestade (Ranton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0200 — Explosão: Nuvem da Raposa (Explosão)
-`categoria: Ninjutsu · rank: B · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0200 — Estouro de Escotilha
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa zumbido agudo no ouvido e queima as pontas das unhas; errar o tempo da soltura chamusca a própria sobrancelha.
 **Limite:** Chuva fechada ou balde d'água bem jogado apaga o estalo antes da hora, e selos de contenção calam a reação.
 **Descrição:** Espalha uma névoa espessa de pó detonante em volta da escotilha e acende o estopim com um estalo de dedos. O estouro não derruba muralha de pedra, mas estoura tranca, embaralha a guarda e abre caminho na fumaça.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":199,"id":"JT-0200","name":"Explosão: Nuvem da Raposa (Explosão)","category":"Ninjutsu","rank":"B","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":199,"id":"JT-0200","name":"Estouro de Escotilha","category":"Ninjutsu","rank":"B","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0201 — Yin-Yang: Esfera da Tempestade
-`categoria: Ninjutsu · rank: B · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0201 — Bola de Contrapeso
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige cabeça fria e fôlego alinhado; sair do ritmo dá dor aguda atrás dos olhos e deixa as pernas pesadas.
 **Limite:** Desmancha com facilidade em choque direto contra barreira de selamento ou distração súbita que quebre a concentração.
 **Descrição:** Equilibra corpo e intenção numa bola compacta de ar vibrando que gira na palma e amortece impacto quando jogada no meio da roda. Não derruba mastro, mas vira o jogo em corredor estreito onde não dá para abrir os braços.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":200,"id":"JT-0201","name":"Yin-Yang: Esfera da Tempestade","category":"Ninjutsu","rank":"B","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":200,"id":"JT-0201","name":"Bola de Contrapeso","category":"Ninjutsu","rank":"B","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0202 — Poeira: Selo do Lobo (Poeira)
-`categoria: Ninjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0202 — Lacre de Cal Moída
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Racha os lábios, irrita as córneas em sangue vivo e tira o fôlego por minutos; errar a cadência queima a pele das palmas como cal virgem.
 **Limite:** Maresia pesada ou jato de água doce derruba a nuvem no chão em grude mole, e amuleto de vedação corta o aperto na mesma hora.
 **Descrição:** Crava no ar um laço geométrico de pó branco moído que corrói tudo dentro do contorno até virar farinha de pedra. Serve para abrir brecha em casco reforçado ou trancar passagem de fortaleza sem precisar de aríete.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":201,"id":"JT-0202","name":"Poeira: Selo do Lobo (Poeira)","category":"Ninjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":201,"id":"JT-0202","name":"Lacre de Cal Moída","category":"Ninjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0203 — Poeira: Escudo do Lobo (Poeira)
-`categoria: Ninjutsu · rank: SS · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0203 — Redoma de Pedreira
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Cobra caro no pulmão e nos ossos: deixa tosse seca por semanas, vista turva e pele cinzenta nos braços; se estourar perto demais, apaga junto quem montou.
 **Limite:** Qualquer tempestade forte que lave o ar reduz a densidade da barreira, e barreiras antigas de selamento podem reverter o esfarelamento para dentro.
 **Descrição:** Fecha metade da praça do cais numa redoma cinzenta de pó triturador que transforma ferro fundido, tábua e cordame em poeira fina ao simples toque. Quem bate por fora só entrega a própria arma ao redemoinho até o porto inteiro parecer pedreira.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":202,"id":"JT-0203","name":"Poeira: Escudo do Lobo (Poeira)","category":"Ninjutsu","rank":"SS","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":202,"id":"JT-0203","name":"Redoma de Pedreira","category":"Ninjutsu","rank":"SS","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0204 — Falcão da Alvorada
-`categoria: Ninjutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0204 — Bote de Cotovelo
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige fôlego puxado fundo e deixa os músculos da panturrilha queimando; duas arrancadas seguidas reduzem bastante a velocidade.
 **Limite:** Piso escorregadio de óleo ou maré alta no convés mata o embalo, e golpe de vento lateral entorta o salto.
 **Descrição:** Emenda uma corrida baixa com um salto em ângulo fechado que engana vigia e cai atrás do ombro do adversário com o cotovelo na frente. Não usa fogo nem gelo, só tempo bem medido e pé firme na madeira.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":203,"id":"JT-0204","name":"Falcão da Alvorada","category":"Ninjutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":203,"id":"JT-0204","name":"Bote de Cotovelo","category":"Ninjutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0205 — Cristal: Muralha da Cachoeira (Cristal)
-`categoria: Ninjutsu · rank: D · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0205 — Vidraça de Quartzo Salino
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Martelo pesado, som agudo de sino ou pancada firme no pé trinca a lâmina inteira antes que segure um segundo golpe.
 **Descrição:** Condensa sal e areia clara numa placa fina de quartzo opaco da altura da cintura, suficiente para aparar estilingue, garrafa ou faca jogada sem força. Custa pouco esforço e derrete em cacos cegos logo que perde a forma.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":204,"id":"JT-0205","name":"Cristal: Muralha da Cachoeira (Cristal)","category":"Ninjutsu","rank":"D","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":204,"id":"JT-0205","name":"Vidraça de Quartzo Salino","category":"Ninjutsu","rank":"D","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0206 — Poeira: Muralha do Redemoinho (Poeira)
-`categoria: Ninjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0206 — Cinta de Lixa Bruta
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Drena quase todo o ar do peito e deixa o nariz sangrando ralo; manter a parede de pé por mais que poucos segundos provoca desmaio.
 **Limite:** Chuva fechada e onda varrendo o convés empapam o mineral no ar; selo de contenção desliga a rotação sem esforço.
 **Descrição:** Levanta uma cinta giratória de poeira áspera que circula o perímetro feito lixa de estaleiro, comendo ponta de lança e desgastando escudo de madeira em segundos. Cobre também a visão de quem fica por dentro, o que pede ouvido atento.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":205,"id":"JT-0206","name":"Poeira: Muralha do Redemoinho (Poeira)","category":"Ninjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":205,"id":"JT-0206","name":"Cinta de Lixa Bruta","category":"Ninjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0207 — Chama: Selo de Cinzas (Chama)
-`categoria: Ninjutsu · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0207 — Carimbo de Brasa Teimosa
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa ardor persistente nos olhos e cheiro de cabelo chamuscado nos braços; repetir sem pausa inflama as veias do pulso.
 **Limite:** Precisa de madeira, pano ou piche para morder direito e falha se a maré lavar o alvo por completo; água comum só atrasa a brasa mais grossa.
 **Descrição:** Estampa um traço escuro de brasa pegajosa na tábua, no escudo ou no mastro, e ele segue ardendo devagar mesmo sob ventania de popa. A turma chama de carimbo de incômodo: não explode, mas obriga o rival a cortar a própria peça fora.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":206,"id":"JT-0207","name":"Chama: Selo de Cinzas (Chama)","category":"Ninjutsu","rank":"B","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":206,"id":"JT-0207","name":"Carimbo de Brasa Teimosa","category":"Ninjutsu","rank":"B","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0208 — Aço: Lâmina do Trovão (Aço)
-`categoria: Ninjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0208 — Chapa de Antebraço
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Enrijece articulações e dá sensação de peso de chumbo nos ombros; esticar demais a duração trava o movimento dos dedos.
 **Limite:** Calor intenso amolece o metal e corrente elétrica atravessa sem pedir licença; selos de trava desfazem o endurecimento na pele.
 **Descrição:** Engrossa a pele ao longo do antebraço até soar como chapa cinzenta batida no martelo, virando cutelo rústico para aparar sabre e partir trava de baú. Perde agilidade de pulso, mas compensa quando a briga encosta no corrimão.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":207,"id":"JT-0208","name":"Aço: Lâmina do Trovão (Aço)","category":"Ninjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":207,"id":"JT-0208","name":"Chapa de Antebraço","category":"Ninjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0209 — Calor: Tigre da Serpente (Calor)
-`categoria: Ninjutsu · rank: S · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0209 — Baforada de Estufa
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Ferve o sangue sob a pele e deixa a cabeça rodando em febre seca; quem exagera na dose vomita água salgada e perde o tato nas mãos por dias.
 **Limite:** Fica fraca sob aguaceiro fechado ou neblina fria de alto-mar, e exige linha limpa sem aliado entre o disparador e o alvo.
 **Descrição:** Molda uma baforada estreita de calor abrasador que rasteja rente às tábuas e torra tudo que respira ou seca rápido no caminho. O bote faz um assobio fino antes de bater, único aviso para quem ainda tem perna de pular na água.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":208,"id":"JT-0209","name":"Calor: Tigre da Serpente (Calor)","category":"Ninjutsu","rank":"S","nature":"Calor (Shakuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":208,"id":"JT-0209","name":"Baforada de Estufa","category":"Ninjutsu","rank":"S","nature":"Calor (Shakuton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0210 — Poeira: Tigre do Juramento (Poeira)
-`categoria: Ninjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0210 — Garra de Farinha Seca
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Corrói as pontas das unhas, entope a garganta de farinha seca e deixa o joelho mole por horas; um erro de respiração manda o pó direto para os próprios olhos.
 **Limite:** Vento contrário joga metade da rajada para trás e borrifo de mar transforma o disparo em lama inofensiva.
 **Descrição:** Projeta uma massa compacta de pó esbranquiçado em forma de garra larga que morde o casco inimigo e transforma ferro enferrujado e pedra mole em cascalho solto. Faz menos barulho que canhão e causa um estrago teimoso onde encosta.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":209,"id":"JT-0210","name":"Poeira: Tigre do Juramento (Poeira)","category":"Ninjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":209,"id":"JT-0210","name":"Garra de Farinha Seca","category":"Ninjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0211 — Magnetismo: Muralha de Chumbo (Magnetismo)
-`categoria: Ninjutsu · rank: B · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Muralha de Chumbo (Magnetismo)
+## JT-0211 — Anteparo de Grampos
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Anteparo de Grampos
 **Custo:** Repuxa tendão do antebraço e faz a palma pulsar forte depois de manter a chapa no ar; forçar demais causa câimbra súbita.
 **Limite:** Sem sucata de ferro por perto vira só poeira inútil; madeira pura e pedra passam direto pelos vãos, e selo de anulação solta tudo no pé.
 **Descrição:** Reúne placas velhas, grampos de doca e lascas de corrente em uma parede chata que flutua à frente da proa ou da porta. Não dura eternamente, mas segura rajada de pregos e bala leve enquanto o bando muda de posição.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":210,"id":"JT-0211","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0212 — Tufão: Seta da Fênix (Tufão)
-`categoria: Ninjutsu · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+## JT-0212 — Virote de Lufada Alta
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Puxa o fôlego fundo e dá fisgada na lateral da costela se soltado sem apoio firme nos pés.
 **Limite:** Perde força dentro de porão baixo ou rua muito estreita; corrente de terra firme ou peso grosso no chão segura o arraste.
 **Descrição:** Junta ar úmido num giro apertado e atira uma flecha larga de ventania que torce vela solta, apaga lanterna e empurra adversário para fora da prancha. Chega antes do assobio alto, ótimo para abrir espaço no embarque.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":211,"id":"JT-0212","name":"Tufão: Seta da Fênix (Tufão)","category":"Ninjutsu","rank":"C","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":211,"id":"JT-0212","name":"Virote de Lufada Alta","category":"Ninjutsu","rank":"C","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0213 — Poeira: Escudo do Abismo (Poeira)
-`categoria: Ninjutsu · rank: D · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0213 — Broquel de Farelo
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Desmorona no primeiro balde de água jogado em cima e não resiste a pancada direta de ferro pesado.
 **Descrição:** Levanta uma nuvem curta de farelo de pedra entre o braço e a ameaça, suficiente para quebrar o impulso de estilhaço e atrapalhar a mira de quem observa. É mais cortina barata do que muro, e gasta pouco ar.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":212,"id":"JT-0213","name":"Poeira: Escudo do Abismo (Poeira)","category":"Ninjutsu","rank":"D","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":212,"id":"JT-0213","name":"Broquel de Farelo","category":"Ninjutsu","rank":"D","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0214 — Raiton: Tempestade do Céu Aberto (Raiton)
-`categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Raiton: Tempestade do Céu Aberto (Raiton)
+## JT-0214 — Chuva de Estalos Azuis
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Chuva de Estalos Azuis
 **Custo:** Eletriza os cabelos, dá gosto metálico na boca e deixa o ombro dormente até a noite; repetir no mesmo dia arrisca arritmia feia no peito.
 **Limite:** Precisa de céu carregado ou umidade grossa para render tudo, e qualquer mastro alto com corrente presa na água desvia o pior da descarga.
 **Descrição:** Puxa eletricidade do ar abafado e despeja uma chuvarada curta de relâmpagos tortos sobre o pátio ou a cobertura do navio. Prega o susto em bando inteiro, estoura lâmpada e transforma poça de água em armadilha para botina molhada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":213,"id":"JT-0214","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0215 — Poeira: Muralha da Lua Negra (Poeira)
-`categoria: Ninjutsu · rank: B · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0215 — Biombo de Pó Áspero
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Seca a mucosa do nariz e exige concentração alta para não engolir o próprio pó; cansa mais rápido do que um bloqueio de terra comum.
 **Limite:** Fica frágil contra vento cruzado ou jato forte de mangueira, e selos de vedação apagam a suspensão mineral.
 **Descrição:** Despeja uma cortina cinza e espessa que paira como nevoeiro pesado na largura de uma rua de porto, desmanchando madeira podre que toca a borda e escondendo o recuo da turma. Quem tenta atravessar de olho aberto sai cuspindo areia.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":214,"id":"JT-0215","name":"Poeira: Muralha da Lua Negra (Poeira)","category":"Ninjutsu","rank":"B","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":214,"id":"JT-0215","name":"Biombo de Pó Áspero","category":"Ninjutsu","rank":"B","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0216 — Espiral do Oeste
-`categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0216 — Peão de Estiva
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Torce a coluna e castiga joelho e tornozelo; se não houver apoio bom na queda, deixa o pé inchado por dois dias.
 **Limite:** Dura pouco e não atravessa guarda de metal espesso; quem lê o giro do ombro cedo consegue aparar pelo cabo.
 **Descrição:** Gira o corpo rente ao piso como peão de carga pesada, varrendo pernas e armas em meia-lua com toda a alavanca do quadril. É golpe de rua portuária levado ao extremo: feio, seco e capaz de derrubar três marujos de uma vez.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":215,"id":"JT-0216","name":"Espiral do Oeste","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":215,"id":"JT-0216","name":"Peão de Estiva","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0217 — Espaço-Tempo: Muralha do Lobo
-`categoria: Ninjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-0217 — Dobra de Desvio Curto
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa a vista embaçada com pontos brilhantes e uma náusea parecida com enjoo de maremoto; usar mais de duas vezes vira tontura que não passa em pé.
 **Limite:** Segura apenas projéteis pequenos ou golpes retos; se o ataque chegar em área larga ou por dois lados, a dobra deixa furo aberto.
 **Descrição:** Estala uma lâmina fina de ar ondulado diante do rosto que engole uma faca, dardo ou bola de ferro e cospe o objeto um braço atrás, perdendo rumo. Assusta na primeira vez, mas todo mundo percebe o tremor antes da curva.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":216,"id":"JT-0217","name":"Espaço-Tempo: Muralha do Lobo","category":"Ninjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":216,"id":"JT-0217","name":"Dobra de Desvio Curto","category":"Ninjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0218 — Tufão: Bala de Chumbo (Tufão)
-`categoria: Ninjutsu · rank: D · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+## JT-0218 — Pelota de Ar Denso
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Não fura casco nem couro grosso e desvia fácil se houver rajada natural forte batendo de lado.
 **Descrição:** Comprime um sopro curto entre os dentes e as palmas para atirar uma pelota de ar denso capaz de quebrar vidro de lanterna ou derrubar um balde de longe. Truque de pouco custo, bom para cortar a atenção do sentinela.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":217,"id":"JT-0218","name":"Tufão: Bala de Chumbo (Tufão)","category":"Ninjutsu","rank":"D","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":217,"id":"JT-0218","name":"Pelota de Ar Denso","category":"Ninjutsu","rank":"D","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0219 — Vapor: Arco da Serpente (Vapor)
-`categoria: Ninjutsu · rank: S · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0219 — Leque de Caldeira
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Escalda o fundo da própria garganta e deixa bolhas nas mãos; respirar dentro do próprio bafo pode fechar o pulmão e mandar o sujeito para o colchão por dias.
 **Limite:** Ventania aberta espalha o jato rápido demais e frio severo condensa tudo em água morna antes de tocar o alvo.
 **Descrição:** Abre um leque curvado de vapor fervente que azeda o cheiro de ferrugem, arde a pele exposta e corroi corda molhada e couro em segundos. Dentro de porão ou beco murado vira armadilha cruel porque o ar quente não tem por onde fugir.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":218,"id":"JT-0219","name":"Vapor: Arco da Serpente (Vapor)","category":"Ninjutsu","rank":"S","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":218,"id":"JT-0219","name":"Leque de Caldeira","category":"Ninjutsu","rank":"S","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0220 — Gelo: Onda de Ferro (Gelo)
-`categoria: Ninjutsu · rank: C · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0220 — Crista de Escorregão
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Esfria os pulsos e encurta o ritmo da respiração; repetir em clima seco puxa dor nos dentes e nos joelhos.
 **Limite:** Depende de poça, chuva ou beira d'água para render altura; derrete depressa perto de caldeira ou tocha firme.
 **Descrição:** Congela a superfície de uma vaga baixa e empurra uma lâmina de gelo grosso rente ao chão, varrendo caixote e pé descalço. A crista não é alta, mas o piso que fica para trás transforma qualquer retirada em escorregão.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":219,"id":"JT-0220","name":"Gelo: Onda de Ferro (Gelo)","category":"Ninjutsu","rank":"C","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":219,"id":"JT-0220","name":"Crista de Escorregão","category":"Ninjutsu","rank":"C","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0221 — Suiton: Anel de Ferro (Suiton)
-`categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+## JT-0221 — Mói-Maré de Arrecife
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Puxa o ar do estômago e esgota os ombros em poucos segundos; errar o pulso faz a água voltar no rosto e derruba o próprio dono de joelhos.
 **Limite:** Precisa de volume generoso de água por perto — mar, canal ou cisterna cheia; em ilha seca ou sob calor abrasador perde quase toda a massa.
 **Descrição:** Ergue um aro vertical de água salgada comprimida que gira em alta velocidade ao redor da área, cortando amarras, afogando tochas e segurando quem tenta sair do círculo. Quando fecha o giro, bate como rebentação de recife.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":220,"id":"JT-0221","name":"Suiton: Anel de Ferro (Suiton)","category":"Ninjutsu","rank":"S","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":220,"id":"JT-0221","name":"Mói-Maré de Arrecife","category":"Ninjutsu","rank":"S","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0222 — Gelo: Sombra de Lava (Gelo)
-`categoria: Ninjutsu · rank: S · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0222 — Espinho de Geada Baixa
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa o peito rígido de frio, os dedos arroxeados e risco sério de queimar a pele por congelamento; usar sem cobertor e fogueira perto cobra caro no dia seguinte.
 **Limite:** Enfraquece rápido em fogo aberto, baforada de lava ou sol forte em costa árida; barreiras de contenção racham a casca ao meio.
 **Descrição:** Cobre uma faixa inteira do cais com uma película de gelo opaco quase invisível sob a neblina e faz subir estacas tortas na sombra do passo adversário. Quem pisa em falso perde a sola, o equilíbrio e metade da saída antes de enxergar o desenho.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":221,"id":"JT-0222","name":"Gelo: Sombra de Lava (Gelo)","category":"Ninjutsu","rank":"S","nature":"Gelo (Hyōton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":221,"id":"JT-0222","name":"Espinho de Geada Baixa","category":"Ninjutsu","rank":"S","nature":"Gelo (Hyōton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0223 — Chama: Tigre do Oeste (Chama)
-`categoria: Ninjutsu · rank: D · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0223 — Risco de Pavio Preto
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Apaga com chuva grossa ou areia jogada direto, e quase não fura ferro fino nem tábua úmida.
 **Descrição:** Risca o ar com a ponta dos dedos e solta três fagulhas escuras que grudam em lona seca ou pavio solto. É modesto no alcance, feito mais para acender sinal, estragar carga de corda ou distrair um vigia no escuro.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":222,"id":"JT-0223","name":"Chama: Tigre do Oeste (Chama)","category":"Ninjutsu","rank":"D","nature":"Chama (Enton)","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":222,"id":"JT-0223","name":"Risco de Pavio Preto","category":"Ninjutsu","rank":"D","nature":"Chama (Enton)","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0224 — Aço: Corrente das Profundezas (Aço)
-`categoria: Ninjutsu · rank: A · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0224 — Reboque de Placas
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa os ossos do braço doendo feito trabalho de estiva dobrado e limita a mobilidade pelo resto da tarde.
 **Limite:** Cansa rápido em água salgada funda pelo peso da própria arma, e descarga elétrica usa o laço como fio direto para quem segura.
 **Descrição:** Projeta uma corrente de placas cinzentas soldadas por fôlego firme que brota dos pulsos e amarra mastro, portão ou ombro inimigo em tranco seco. Segura até cabo de reboque, mas quem erra o tempo fica preso junto ao peso morto.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":223,"id":"JT-0224","name":"Aço: Corrente das Profundezas (Aço)","category":"Ninjutsu","rank":"A","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":223,"id":"JT-0224","name":"Reboque de Placas","category":"Ninjutsu","rank":"A","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0225 — Anel do Falcão
-`categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0225 — Soco de Círculo Aberto
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Cobra caro no fôlego, solta dor de cabeça atrás da testa e deixa os dedos trêmulos até a manhã seguinte.
 **Limite:** Qualquer obstáculo denso ou amuleto de trava parte o círculo; exige postura reta e olhos fixos no ponto central.
 **Descrição:** Bate as palmas e expande um anel fino de ar prensado na altura da cintura, empurrando tudo que não esteja bem chumbado para longe em um único tranco. Limpa convés lotado de gente sem derrubar o mastro principal.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":224,"id":"JT-0225","name":"Anel do Falcão","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":224,"id":"JT-0225","name":"Soco de Círculo Aberto","category":"Ninjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0226 — Gelo: Bala do Leste (Gelo)
-`categoria: Ninjutsu · rank: B · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0226 — Pelouro de Granizo
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Dói na ponta do nariz e gela os nós dos dedos; duas sequências seguidas deixam o braço lento e rígido.
 **Limite:** Perde corte contra fogo forte, metal quente ou distância longa onde o vento desvia a massa.
 **Descrição:** Compacta granizo miúdo numa bola dura do tamanho de um punho e atira sem ruído até estourar em lascas geladas no peito ou no escudo. Bom para rachar janela de cabine ou atrasar quem sobe pela escada de corda.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":225,"id":"JT-0226","name":"Gelo: Bala do Leste (Gelo)","category":"Ninjutsu","rank":"B","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":225,"id":"JT-0226","name":"Pelouro de Granizo","category":"Ninjutsu","rank":"B","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0227 — Explosão: Tigre de Chumbo (Explosão)
-`categoria: Ninjutsu · rank: C · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0227 — Soco de Estopim Curto
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa o antebraço dormente e cheiro de enxofre agarrado na manga; repetir demais irrita os olhos e dá dor de cabeça curta.
 **Limite:** Precisa de alvo firme para colar o estopim; água do mar derruba o estouro pela metade e selos de vedação travam a faísca.
 **Descrição:** Bate uma carga curta de pólvora compactada sob o peso do punho que detona no impacto em soco abafado. Boa para abrir porta trancada ou derrubar barricada de caixote sem derrubar o galpão inteiro em cima da turma.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":226,"id":"JT-0227","name":"Explosão: Tigre de Chumbo (Explosão)","category":"Ninjutsu","rank":"C","nature":"Explosão (Bakuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":226,"id":"JT-0227","name":"Soco de Estopim Curto","category":"Ninjutsu","rank":"C","nature":"Explosão (Bakuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0228 — Cascata do Dragão
-`categoria: Ninjutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0228 — Tropeço de Corrimão
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Serve só em chão seco ou convés limpo; qualquer obstáculo na frente corta a sequência antes do fim.
 **Descrição:** Sequência rápida de passos curtos e empurrões de ombro em cascata que desequilibra quem tenta fechar a passagem na porta. Quase não cansa, boa manha de convés para ganhar espaço em briga de bar.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":227,"id":"JT-0228","name":"Cascata do Dragão","category":"Ninjutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":227,"id":"JT-0228","name":"Tropeço de Corrimão","category":"Ninjutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0229 — Magnetismo: Serpente do Leão (Magnetismo)
-`categoria: Ninjutsu · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Serpente do Leão (Magnetismo)
+## JT-0229 — Sucuri de Âncora
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sucuri de Âncora
 **Custo:** Arranca o fôlego, racha as articulações do ombro e deixa marcas roxas no peito pelo peso da tração; quem usa sai com os braços trêmulos e febre baixa por dias.
 **Limite:** Falha por completo em praia de pedra lisa sem metal por perto, e selos bem pregados desligam o campo inteiro no pior segundo.
 **Descrição:** Reúne toneladas de âncora partida, pregos de estaleiro, barras e chapas soltas em uma serpente de ferro que varre o porto inteiro de ponta a ponta. Amassa casco de guerra, parte cais de pedra e arrasta consigo qualquer infeliz de armadura ou cinto de fivela.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":228,"id":"JT-0229","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0230 — Yin: Tempestade de Prata
-`categoria: Ninjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-0230 — Vertigem de Prata Fria
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Cansa a cabeça até dar pontada atrás da nuca e faz sangrar a gengiva; repetir no mesmo dia confunde até a própria memória do lugar.
 **Limite:** Gente muito disciplinada, dor física forte ou amuleto de clareza quebra o engano antes do segundo piscar.
 **Descrição:** Espalha uma rajada fria de sugestões e vultos prateados pela mente de quem olha na mesma direção, fazendo o marujo jurar que o convés sumiu sob as botinas. Dura poucos batimentos, tempo de sobra para o pânico fazer o trabalho sujo.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":229,"id":"JT-0230","name":"Yin: Tempestade de Prata","category":"Ninjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":229,"id":"JT-0230","name":"Vertigem de Prata Fria","category":"Ninjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0231 — Yin: Maré de Bronze
-`categoria: Ninjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-0231 — Enjoo de Tablado
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Perturba o equilíbrio interno e deixa o olho ardendo seco; duas puxadas em sequência trazem enjoo rápido.
 **Limite:** Não alcança quem está de costas ou protegido por barreira de contenção mental, e barulho extremo de canhão estraçalha a trama.
 **Descrição:** Faz a sensação de chão firme virar balanço pesado de mar revolto na cabeça de dois ou três adversários de uma vez. Ninguém se molha de verdade, mas os sujeitos tropeçam nos próprios pés tentando segurar um mastro que não se mexe.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":230,"id":"JT-0231","name":"Yin: Maré de Bronze","category":"Ninjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":230,"id":"JT-0231","name":"Enjoo de Tablado","category":"Ninjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0232 — Espiral do Redemoinho
-`categoria: Ninjutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0232 — Tranco de Enseada Oca
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Rompe vasos no nariz, torce o tronco até estalar costela e deixa o dono sem andar direito por uma semana; não dá para interromper no meio sem quebrar o próprio ombro.
 **Limite:** Exige espaço aberto e apoio sólido debaixo dos pés; quem interrompe o giro cedo derruba o lançador antes da pressão fechar.
 **Descrição:** Sem fogo, sem raio, só corpo e fôlego levados ao limite absurdo: um giro brutal que suga o ar da enseada e cospe um redemoinho oco capaz de tombar navio médio e arrancar o telhado do trapiche. O som grave bate no peito a léguas de distância.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":231,"id":"JT-0232","name":"Espiral do Redemoinho","category":"Ninjutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":231,"id":"JT-0232","name":"Tranco de Enseada Oca","category":"Ninjutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0233 — Fūton: Dragão de Espinhos (Fūton) — Forma 5
-`categoria: Ninjutsu · rank: E · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Fūton: Dragão de Espinhos (Fūton) — Forma 5
+## JT-0233 — Assobio de Fresta
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Assobio de Fresta
 **Limite:** Desmancha na primeira rajada lateral forte e nem arranha couro curado ou tábua úmida.
 **Descrição:** Sopra uma espiral comprida de brisa que assobia entre tábuas e levanta poeira e lasca fina na cara do alvo. Gasta quase nada de ar e presta mais para atrapalhar tiro de besta ou testar de onde vem a corrente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":232,"id":"JT-0233","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0234 — Yin: Sopro da Neblina — Forma 5
-`categoria: Ninjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-0234 — Fiapo de Neblina
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Desaparece diante de lanterna acesa de perto ou de um beliscão firme que acorde a atenção do alvo.
 **Descrição:** Embaça de leve o contorno do próprio passo e a noção de distância de quem vigia distraído, como se o ar tivesse um fiapo de neblina. É truque bobo de cais, útil para atravessar um corredor sem virar manchete.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":233,"id":"JT-0234","name":"Yin: Sopro da Neblina — Forma 5","category":"Ninjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":233,"id":"JT-0234","name":"Fiapo de Neblina","category":"Ninjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0235 — Doton: Lâmina do Relâmpago (Doton) — Forma 8
-`categoria: Ninjutsu · rank: SS · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Doton: Lâmina do Relâmpago (Doton) — Forma 8
+## JT-0235 — Talho de Granito Preto
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Talho de Granito Preto
 **Custo:** Racha a pele das mãos, estoura os vasos dos olhos e obriga o corpo a ceder depois do golpe; quem abre a fenda cai exausto sobre o próprio pó e não levanta mais no dia.
 **Limite:** Precisa de rocha viva ou terra funda sob os pés; sobre mar aberto ou ilha de recife fino perde quase toda a força, e um selo pesado pode travar o avanço da lâmina.
 **Descrição:** Crava os dedos no chão e levanta uma lâmina colossal de granito e barro preto que corre pela ilha partindo muralha, encosta e fortaleza como se fossem biscoito seco. A poeira que sobe esconde o céu até o vento do fim da tarde limpar a baía.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":234,"id":"JT-0235","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0236 — Espaço-Tempo: Cascata da Alvorada — Forma 2
-`categoria: Ninjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Espaço-Tempo: Cascata da Alvorada — Forma 2
+## JT-0236 — Desvio de Palmo
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Desvio de Palmo
 **Limite:** Apenas um palmo ou dois de deslocamento e só funciona em linha limpa; obstáculo maciço trava o passo no meio.
 **Descrição:** Esquiva miúda que salta um piscar de olhos para o lado sem deixar pegada no pó molhado, ideal para fugir de um balde despejado ou mão apressada. Quase não puxa ar, mas depende de olho vivo para não cair na vala.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":235,"id":"JT-0236","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0237 — Poeira: Arco do Vendaval (Poeira) — Forma 4
-`categoria: Ninjutsu · rank: E · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Poeira: Arco do Vendaval (Poeira) — Forma 4
+## JT-0237 — Pó de Tijolo Velho
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pó de Tijolo Velho
 **Limite:** Chuva leve mata a nuvem inteira no ar e não atravessa pano grosso esticado.
 **Descrição:** Atira uma lufada curva de pó de tijolo moído que dá ardência rápida nos olhos e obriga o outro a largar a mira por um segundo. Cansa menos que correr dois quarteirões no morro e cabe numa bolsinha de pano.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":236,"id":"JT-0237","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0238 — Yin: Tempestade do Abismo — Forma 6
-`categoria: Ninjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-0238 — Mordaça do Porto Mudo
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa a mente em carne viva, com febre, tremedeira e lapsos de fala que podem durar semanas; arriscar duas vezes seguidas empurra o usuário para o coma.
 **Limite:** Desaba inteiro diante de uma única trava mental bem erguida ou de um golpe físico surpresa que rompa a concentração antes do fechamento.
 **Descrição:** Estica um silêncio frio sobre o porto inteiro e tranca todos os sentidos de quem encara o horizonte: não se ouve gaivota, não se vê vela, não se sente o sal na boca, só o aperto de quem se afoga sem uma gota d'água. Navio inteiro fica à deriva sem mão no leme até a maré devolver o juízo.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":237,"id":"JT-0238","name":"Yin: Tempestade do Abismo — Forma 6","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":237,"id":"JT-0238","name":"Mordaça do Porto Mudo","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0239 — Yin-Yang: Seta do Trovão — Forma 9
-`categoria: Ninjutsu · rank: B · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0239 — Estalo de Indicador
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Puxa bastante clareza mental e exige postura estável; se o pulso tremer na soltura, o zumbido volta para o próprio crânio.
 **Limite:** Falha diante de selos bem ancorados e não fura parede de ferro espessa sem perder quase toda a força.
 **Descrição:** Alinha vontade e sopro num risco fino e luminoso que dispara direto do indicador para derrubar arma leve ou quebrar concentração inimiga. Faz um estalo curto de chicote e quase não deixa rastro na fumaça.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":238,"id":"JT-0239","name":"Yin-Yang: Seta do Trovão — Forma 9","category":"Ninjutsu","rank":"B","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":238,"id":"JT-0239","name":"Estalo de Indicador","category":"Ninjutsu","rank":"B","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0240 — Calor: Falcão de Chumbo (Calor) — Forma 7
-`categoria: Ninjutsu · rank: E · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Calor: Falcão de Chumbo (Calor) — Forma 7
+## JT-0240 — Sopro de Enxugar Bota
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sopro de Enxugar Bota
 **Limite:** Perde tudo em garoa ou brisa molhada e mal serve além de poucos passos de distância.
 **Descrição:** Envia uma baforada fina de ar quente que embaça óculos, seca suor na testa e desmancha o nó de uma corda ressecada. Mais confortável para enxugar bota no inverno do que para encarar espadachim.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":239,"id":"JT-0240","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0241 — Suiton: Corrente do Juramento (Suiton) — Forma 2
-`categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Suiton: Corrente do Juramento (Suiton) — Forma 2
+## JT-0241 — Amarra de Rebento
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Amarra de Rebento
 **Custo:** Drena os pulmões até doer as costas e rasga a força dos braços; se o círculo quebrar antes do fim, a pressão de água devolve o tranco direto no peito.
 **Limite:** Inviável em deserto ou topo de morro seco sem cisterna; descarga elétrica solta dentro da corrente vira contra o usuário em um instante.
 **Descrição:** Puxa uma massa pesada de maré e a entrelaça em grossas correntes d'água sob pressão capaz de arrastar chalupa, quebrar amurada e esmagar casco contra os arrecifes. Enquanto segura, o peso lembra âncora de nau em tempestade.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":240,"id":"JT-0241","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0242 — Suiton: Chicote do Sol Poente (Suiton) — Forma 7
-`categoria: Ninjutsu · rank: A · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Suiton: Chicote do Sol Poente (Suiton) — Forma 7
+## JT-0242 — Língua de Salmoura
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Língua de Salmoura
 **Custo:** Cansa rápido o ombro e o pulso, deixando os dedos dormentes e a roupa encharcada de suor frio até o fim da tarde.
 **Limite:** Depende de fonte de água aberta; calor seco ou parede de terra bem dura absorve o pior da chicotada.
 **Descrição:** Alonga uma língua fina e comprida de água salgada que estala como chicote de boieiro, cortando cabo de vela e rasgando lona a distância respeitável. Quem subestima o chiado só percebe o corte quando a tábua já rachou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":241,"id":"JT-0242","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0243 — Lava: Corrente do Leste (Lava) — Forma 4
-`categoria: Ninjutsu · rank: S · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Lava: Corrente do Leste (Lava) — Forma 4
+## JT-0243 — Corrente de Escória Viva
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Corrente de Escória Viva
 **Custo:** Abre rachaduras queimadas nos polegares e deixa a garganta em brasa por dias; manter a corrente acesa por mais que alguns segundos cozinha a própria manga e o braço junto.
 **Limite:** Esfria e vira pedra pesada sob enchente de água do mar ou nevasca fechada, e selos de travamento cortam a liga quente.
 **Descrição:** Solta do solo uma corrente grossa de rocha derretida que serpenteia entre barracos e trapiches, derretendo corrente de ferro comum e acendendo o porto num rastro alaranjado. O fedor de enxofre e madeira queimada dura dias no cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":242,"id":"JT-0243","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0244 — Yang: Chicote de Aço — Forma 10
-`categoria: Ninjutsu · rank: S · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0244 — Faixa de Vigor Bruto
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Estica tendões além da conta, deixa o corpo coberto de hematomas internos e cobra dois dias inteiros de cama e caldo quente.
 **Limite:** Não alcança longe nem vence defesa de selo bem armada; quem segura o tranco com frieza vê o usuário definhar rápido.
 **Descrição:** Projeta o próprio vigor em uma faixa viva e dura que sai do antebraço como corda viva, batendo com peso de viga em tudo que cruza o alcance. Dobra mastro seco e empurra briga de porto para longe da escada.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":243,"id":"JT-0244","name":"Yang: Chicote de Aço — Forma 10","category":"Ninjutsu","rank":"S","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":243,"id":"JT-0244","name":"Faixa de Vigor Bruto","category":"Ninjutsu","rank":"S","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0245 — Chama: Nuvem de Jade (Chama) — Forma 7
-`categoria: Ninjutsu · rank: D · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0245 — Fuligem de Piche
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Basta pano molhado no rosto ou vento aberto de proa para desfazer a fumaça quente antes que grude em alguém.
 **Descrição:** Lança uma nuvem baixa de fuligem verde-escura que cheira a piche queimado e belisca a vista de quem avança depressa. Cansa pouco e serve tanto para acobertar fuga quanto para arruinar lanterna de vigia.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":244,"id":"JT-0245","name":"Chama: Nuvem de Jade (Chama) — Forma 7","category":"Ninjutsu","rank":"D","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":244,"id":"JT-0245","name":"Fuligem de Piche","category":"Ninjutsu","rank":"D","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0246 — Falcão de Aço — Forma 10
-`categoria: Ninjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0246 — Queda de Gávea
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Puxa bastante fôlego das coxas e dos ombros; emendar três mergulhos seguidos já deixa a língua fora.
 **Limite:** Sem elemento nenhum, depende por inteiro de ângulo, peso e terreno; escudo firme e chão liso reduzem bastante o efeito.
 **Descrição:** Dobra o corpo em queda veloz e bate com ombro e punho fechados como bigorna caindo de gávea, sem luz nem fumaça. Golpe honesto de marujo teimoso: entra limpo ou custa a cara no convés.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":245,"id":"JT-0246","name":"Falcão de Aço — Forma 10","category":"Ninjutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":245,"id":"JT-0246","name":"Queda de Gávea","category":"Ninjutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0247 — Yin-Yang: Seta de Aço — Forma 2
-`categoria: Ninjutsu · rank: D · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+## JT-0247 — Fio de Barbante Claro
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Desaparece ao menor abalo no foco ou em contato direto com água salgada jogada sobre o selo.
 **Descrição:** Endurece a intenção num fio curto e claro que dá um toque seco capaz de cortar barbante ou derrubar uma ficha de longe. Prática comum de principiante para aprender a equilibrar cabeça e respiração.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":246,"id":"JT-0247","name":"Yin-Yang: Seta de Aço — Forma 2","category":"Ninjutsu","rank":"D","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":246,"id":"JT-0247","name":"Fio de Barbante Claro","category":"Ninjutsu","rank":"D","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0248 — Chama: Pilar de Aço (Chama) — Forma 10
-`categoria: Ninjutsu · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0248 — Torre de Brasa Preta
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Chamusca o corpo inteiro de quem dispara, deixa os olhos cegos por uma noite e seca o sangue nas narinas; errar a distância incendeia a própria bandeira e metade da tripulação.
 **Limite:** Demanda combustível seco, casco ou madeira para alastrar e perde parte da fúria dentro de baía fechada sob aguaceiro grosso; ainda assim, quase nenhuma água comum apaga depressa.
 **Descrição:** Ergue uma torre grossa de brasa escura que engole telhado, grua e torreão do porto num único assopro que gira para cima até iluminar nuvem baixa. O calor dobra ferro de canhão e obriga todo navio ancorado a cortar cabo e fugir para fora.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":247,"id":"JT-0248","name":"Chama: Pilar de Aço (Chama) — Forma 10","category":"Ninjutsu","rank":"SS","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":247,"id":"JT-0248","name":"Torre de Brasa Preta","category":"Ninjutsu","rank":"SS","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0249 — Magnetismo: Dragão do Céu Aberto (Magnetismo) — Forma 10
-`categoria: Ninjutsu · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Dragão do Céu Aberto (Magnetismo) — Forma 10
+## JT-0249 — Enguia de Cabrestante
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Enguia de Cabrestante
 **Custo:** Toma quase todo o vigor dos braços, aperta o coração e deixa os dedos roxos pelo esforço bruto de segurar tanto metal; soltar fora de tempo esmaga o próprio pé.
 **Limite:** Depende de sucata pesada, corrente ou armamento de ferro na área; em praia sem metal só sacode areia seca.
 **Descrição:** Levanta no ar uma besta comprida feita de chapas de casco, cabrestantes e correntes velhas que mergulha em curva sobre a linha de defesa e racha fortificação inteira no impacto. O estrondo de ferro raspando no ferro arrepia até os ossos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":248,"id":"JT-0249","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Magnetismo (Jiton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0250 — Lava: Dragão da Tempestade (Lava) — Forma 5
-`categoria: Ninjutsu · rank: B · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Lava: Dragão da Tempestade (Lava) — Forma 5
+## JT-0250 — Rastro de Magma Mole
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rastro de Magma Mole
 **Custo:** Deixa a pele das mãos vermelha e sensível ao toque; mais de duas puxadas exigem balde de água fria e descanso curto.
 **Limite:** Perde forma em poça funda ou sob chuva forte, e a crosta preta que sobra pesa demais se grudar no próprio sapato.
 **Descrição:** Vomita uma cobra larga de magma pastoso que rasteja devagar pelas tábuas ou pelo cascalho, lambendo pernas de mesa, cordas e escudos de madeira até soltar fumaceiro preto. Não corre rápido, mas força todo mundo a recuar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":249,"id":"JT-0250","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Lava (Yōton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0251 — Raiton: Pilar do Sol Poente (Raiton) — Forma 2
-`categoria: Ninjutsu · rank: S · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Raiton: Pilar do Sol Poente (Raiton) — Forma 2
+## JT-0251 — Haste de Trovoada Seca
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Haste de Trovoada Seca
 **Custo:** Queima os cabelos, deixa a espinha dolorida feito paulada e arrisca parar o pulso do próprio braço por um dia inteiro; repetir cedo demais pode apagar o coração.
 **Limite:** Exige ar carregado ou umidade suficiente e qualquer para-raios improvisado com corrente no mar desvia boa parte do estrondo.
 **Descrição:** Faz descer uma coluna branca e seca de eletricidade pura que parte mastro principal de cima a baixo e estoura caldeira, barril e armadura de lata no mesmo piscar. O clarão cega a praça inteira e deixa gosto de cobre na língua de quem olhou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":250,"id":"JT-0251","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0252 — Magnetismo: Cascata da Tempestade (Magnetismo) — Forma 10
-`categoria: Ninjutsu · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Cascata da Tempestade (Magnetismo) — Forma 10
+## JT-0252 — Despejo de Ferro Afundado
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Despejo de Ferro Afundado
 **Custo:** Quebra a firmeza das pernas, rasga pele das palmas e pode provocar sangramento no nariz e ouvido até o sol nascer seguinte; quem comanda cai duro logo após descer o metal.
 **Limite:** Precisa de grande quantidade de ferro por perto — estaleiro, doca, sucata ou convés ferrado; sobre recife limpo ou duna sem metal vira só vento fraco.
 **Descrição:** Levanta do fundo da enseada âncoras perdidas, correntes velhas e canhões afundados e despeja tudo numa cachoeira de sucata que esmaga cais, armazém e metade da frota atracada. O barro do fundo sobe preto junto da água e fica dias fedendo a ferro podre.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":251,"id":"JT-0252","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0253 — Suiton: Lâmina do Oeste (Suiton) — Forma 9
-`categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Suiton: Lâmina do Oeste (Suiton) — Forma 9
+## JT-0253 — Cutelo de Maré Alta
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Cutelo de Maré Alta
 **Custo:** Deixa os músculos das costas em nó e os pulmões ardendo; se o sujeito perder o fôlego no meio do corte, a pressão volta para a própria garganta.
 **Limite:** Em terra árida sem fonte próxima não sai mais que um jato fino, e frio extremo transforma o fio em lasca de gelo quebradiço.
 **Descrição:** Concentra uma folha de água salgada sob pressão absurda e dispara na horizontal na altura de um ombro, partindo mastro de pinho, vela dobrada e escudo reforçado sem derrubar o barulho da onda. O chão em volta vira sabão em segundos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":252,"id":"JT-0253","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0254 — Explosão: Corrente da Cachoeira (Explosão) — Forma 7
-`categoria: Ninjutsu · rank: A · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Explosão: Corrente da Cachoeira (Explosão) — Forma 7
+## JT-0254 — Fila de Rojões Curtos
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Fila de Rojões Curtos
 **Custo:** Queima a pele do pulso e sacode o ombro até deixar a mão boba; duas sequências seguidas no mesmo dia pedem atadura e descanso em local quieto.
 **Limite:** Chuva fechada ou mergulho apaga o rastro antes da última estourada, e selos de trava abafam o estopim no primeiro elo.
 **Descrição:** Arremessa uma corrente curta de cargas pequenas em fila que explodem uma depois da outra na direção da barricada, feito foguete de festa virado contra a guarita. O barulho espanta o porto inteiro e abre buraco para invadir na fumaça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":253,"id":"JT-0254","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0255 — Magnetismo: Tempestade de Espinhos (Magnetismo) — Forma 2
-`categoria: Ninjutsu · rank: E · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Tempestade de Espinhos (Magnetismo) — Forma 2
+## JT-0255 — Beliscão de Tachas
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Beliscão de Tachas
 **Limite:** Só mexe com metal leve solto num raio de poucos passos; se o cais estiver varrido não puxa nada.
 **Descrição:** Atrai agulhas velhas, tachas de sapato e farpas de ferro para as pontas dos dedos e arremessa em rajadinha curta capaz de rasgar rede ou assustar vigia. Truque miúdo de bolso, gasta quase nada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":254,"id":"JT-0255","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Magnetismo (Jiton)","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0256 — Yin: Bala do Eclipse — Forma 2
-`categoria: Ninjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-0256 — Breu de Convés Inteiro
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Consome a lucidez inteira por dias, apaga metade das lembranças recentes e deixa o usuário pálido, vomitando fel; repetir cedo demais quebra o juízo para sempre.
 **Limite:** Desaba em segundos caso um selo mental de boa qualidade corte a ligação ou se alguém acertar o dono antes do estalo fechar.
 **Descrição:** Dispara um único pulso invisível da testa que apaga o céu, o mar e o chão da cabeça de todo o convés ao mesmo tempo, jogando cada marujo num breu absoluto onde nem o próprio braço existe. Barco à vela inteira bate nas pedras sem ninguém ouvir o grito do vigia.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":255,"id":"JT-0256","name":"Yin: Bala do Eclipse — Forma 2","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":255,"id":"JT-0256","name":"Breu de Convés Inteiro","category":"Ninjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0257 — Explosão: Selo de Sangue (Explosão) — Forma 4
-`categoria: Ninjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Explosão: Selo de Sangue (Explosão) — Forma 4
+## JT-0257 — Racha-Quilha de Papel
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Racha-Quilha de Papel
 **Custo:** Exige um corte real na palma para molhar o papel detonador, queima o antebraço e faz os ouvidos sangrarem no estouro; o sujeito sai cambaleando da própria fumaça.
 **Limite:** Se a água lavar o traço antes da hora o papel vira lixo mole, e espaço curto demais cobra o preço direto no próprio rosto de quem colou.
 **Descrição:** Pinta um selo rápido com sangue na madeira ou na pedra e solta uma detonação seca que não faz fumaça larga, mas racha por dentro viga grossa, quilha de casco e portão chapeado. É arma covarde para abrir rombo onde ninguém espera.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":256,"id":"JT-0257","name":"§Nome","category":"Ninjutsu","rank":"S","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0258 — Aço: Bala da Neblina (Aço) — Forma 2
-`categoria: Ninjutsu · rank: D · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0258 — Caroço de Chumbo Vivo
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Curto alcance e perde peso contra martelo pesado ou descarga elétrica; não atravessa rocha compacta.
 **Descrição:** Solta do nó do dedo uma esferinha cinza de densidade metálica que amassa caneca de lata, tranca de gaiola ou ponta de remo. Barata no esforço e silenciosa no escuro do porão.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":257,"id":"JT-0258","name":"Aço: Bala da Neblina (Aço) — Forma 2","category":"Ninjutsu","rank":"D","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":257,"id":"JT-0258","name":"Caroço de Chumbo Vivo","category":"Ninjutsu","rank":"D","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0259 — Katon: Arco da Serpente (Katon) — Forma 6
-`categoria: Ninjutsu · rank: B · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Katon: Arco da Serpente (Katon) — Forma 6
+## JT-0259 — Labareda de Contorno
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Labareda de Contorno
 **Custo:** Esquenta o rosto, seca a saliva e deixa a garganta arranhando como lixa; disparar seguido demais corta o fôlego e queima o lábio.
 **Limite:** Aguaceiro forte ou balde de maré abate o jato depressa, e vento de frente empurra a fumaça preta no nariz de quem cuspiu.
 **Descrição:** Cospe uma faixa curva de fogo laranja que faz curva fechada em volta da barricada e alcança quem achava que estava protegido atrás do barril. Boa para incendiar lona empilhada ou forçar atirador a descer da gávea.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":258,"id":"JT-0259","name":"§Nome","category":"Ninjutsu","rank":"B","nature":"Katon","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0260 — Lava: Serpente de Espinhos (Lava) — Forma 2
-`categoria: Ninjutsu · rank: SS · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Lava: Serpente de Espinhos (Lava) — Forma 2
+## JT-0260 — Trincheira de Rocha Líquida
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Trincheira de Rocha Líquida
 **Custo:** Cozinha os próprios tornozelos e enche o pulmão de gás sulfuroso; quem mantém o jorro sai com bolhas até nos ombros e precisa de curativo frio por uma semana inteira.
 **Limite:** Esfria devagar em contato direto com água funda do oceano e forma pedra áspera que trava o próprio caminho se o usuário não souber recuar.
 **Descrição:** Faz irromper do chão fendas serrilhadas cheias de rocha líquida que espirram lascas incandescentes em curva fechada por todo o trecho do porto. Engole guindaste, derrete corrente de ferro e transforma a rampa de desembarque em estrada de brasa por horas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":259,"id":"JT-0260","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0261 — Fūton: Muralha da Cicatriz (Fūton) — Forma 8
-`categoria: Ninjutsu · rank: E · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Fūton: Muralha da Cicatriz (Fūton) — Forma 8
+## JT-0261 — Aparo de Poeira Fina
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Aparo de Poeira Fina
 **Limite:** Não para nada mais pesado que cascalho ou folha seca, e vento forte de lado desmonta a cortina antes que firme.
 **Descrição:** Levanta uma lâmina fininha de ar parado entre a cara e a poeira da rua, boa para desviar farpa de madeira ou cinza de fogueira. Quase não cansa e serve como quebra-galho em estrada de terra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":260,"id":"JT-0261","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0262 — Gelo: Bala do Norte (Gelo) — Forma 10
-`categoria: Ninjutsu · rank: B · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0262 — Trio de Placas Frias
+`original: sim · categoria: Ninjutsu · rank: B · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Esfria o pulso e endurece os tendões da mão; repetir demais dá tremor fino que atrapalha até segurar copo.
 **Limite:** Derrete em contato com fogo aberto e desvia fácil se a ventania estiver cortando de través.
 **Descrição:** Dispara três esferas chatas de gelo áspero que correm rente à água sem perder firmeza, abrindo trincas no casco leve ou derrubando quem se equilibra na borda. Não derruba fortaleza, mas estraga a manobra de qualquer bote rápido.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":261,"id":"JT-0262","name":"Gelo: Bala do Norte (Gelo) — Forma 10","category":"Ninjutsu","rank":"B","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":261,"id":"JT-0262","name":"Trio de Placas Frias","category":"Ninjutsu","rank":"B","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0263 — Chama: Arco de Jade (Chama) — Forma 9
-`categoria: Ninjutsu · rank: D · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0263 — Faísca de Pavio Curto
+`original: sim · categoria: Ninjutsu · rank: D · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Apaga com terra úmida ou balde bem acertado e quase não penetra couro espesso ou metal.
 **Descrição:** Risca um traço curto de faísca escura que acende palha molhada de orvalho e deixa marca chamuscada na tábua. Gasta quase nada de ar, útil para sinalização noturna ou estrago pequeno em rede.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":262,"id":"JT-0263","name":"Chama: Arco de Jade (Chama) — Forma 9","category":"Ninjutsu","rank":"D","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":262,"id":"JT-0263","name":"Faísca de Pavio Curto","category":"Ninjutsu","rank":"D","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0264 — Chama: Cascata da Tempestade (Chama) — Forma 4
-`categoria: Ninjutsu · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Chama: Cascata da Tempestade (Chama) — Forma 4
+## JT-0264 — Bica de Brasa Negra
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Bica de Brasa Negra
 **Custo:** Resseca a carne ao redor dos olhos, torra o cabelo até a nuca e deixa a pessoa sem voz nem força nos dedos por dias; um palmo de erro e a própria vela vira tocha.
 **Limite:** Pede ar seco e madeira ou óleo na baía para virar inferno contínuo; chuva grossa mal segura as bordas e só terra jogada em tonelada sufoca o núcleo.
 **Descrição:** Despeja do alto uma queda d'água de brasa preta que escorre pelos telhados do porto, gruda no costado dos barcos e continua acesa até em cima da espuma do mar. A noite vira meio-dia sujo e a fumaça fecha o horizonte para quem ainda tenta chegar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":263,"id":"JT-0264","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0265 — Gelo: Tempestade do Vendaval (Gelo) — Forma 8
-`categoria: Ninjutsu · rank: C · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Gelo: Tempestade do Vendaval (Gelo) — Forma 8
+## JT-0265 — Roda de Agulhas Brancas
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Roda de Agulhas Brancas
 **Custo:** Consome fôlego firme e gela a ponta das orelhas; segurar além de poucos segundos tira o jeito das mãos.
 **Limite:** Enfraquece rápido perto de forja acesa ou sob sol quente de meio-dia; selos de trava desfazem o redemoinho.
 **Descrição:** Reúne agulhas de gelo numa ventania curta que gira em torno de uma porta ou esquina do cais, retalhando lona e empurrando gente sem capa para trás. Mais incômodo duradouro do que golpe definitivo, bom para segurar o beco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":264,"id":"JT-0265","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0266 — Sopro de Sangue — Forma 2
-`categoria: Ninjutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+## JT-0266 — Bafo de Valentão
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Fácil de ler e sem efeito nenhum em distância maior que um braço estendido.
 **Descrição:** Cospe um sopro tenso misturado a gosto metálico de mordida na boca, truque velho de valentão de porto para assustar novato e ganhar meio segundo antes do empurrão. Não cansa nada, mas também não engana veterano duas vezes.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":265,"id":"JT-0266","name":"Sopro de Sangue — Forma 2","category":"Ninjutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":265,"id":"JT-0266","name":"Bafo de Valentão","category":"Ninjutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0267 — Doton: Bala do Lobo (Doton) — Forma 2
-`categoria: Ninjutsu · rank: SS · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+## JT-0267 — Matacão de Encosta
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Estala os ombros, esmaga o próprio peito com o recuo e deixa os antebraços dormentes até o fim da semana; disparar sem firmeza nos dois pés quebra as costelas.
 **Limite:** Pede chão rochoso ou encosta sólida para arrancar o projétil; sobre o convés no meio do mar não acha pedra para moldar.
 **Descrição:** Compacta uma pedreira inteira num único matacão preto do tamanho de uma casa de barco e cospe em linha reta com ronco de desmoronamento. Atravessa paredão de forte, enterra metade do trapiche e faz a maré recuar do impacto na praia.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":266,"id":"JT-0267","name":"Doton: Bala do Lobo (Doton) — Forma 2","category":"Ninjutsu","rank":"SS","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":266,"id":"JT-0267","name":"Matacão de Encosta","category":"Ninjutsu","rank":"SS","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0268 — Espaço-Tempo: Pilar do Falcão — Forma 3
-`categoria: Ninjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+## JT-0268 — Fresta de Mar Aberto
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Suga sangue do nariz, entorta a visão de profundidade por horas e provoca enjoo brutal que derruba o corpo de lado; repetir na mesma semana arrisca perder noção de distância para sempre.
 **Limite:** Qualquer selo firme de contenção trava o rasgo, e não carrega nada mais largo que o diâmetro do próprio marco.
 **Descrição:** Ergue no ar um portal estreito em forma de coluna torcida que engole uma bala inteira, um bote ou um invasor e cospe léguas adiante em mar aberto ou atrás da própria proa. Quem cai na borda enquanto fecha sai com a bota deixada no outro lado.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":267,"id":"JT-0268","name":"Espaço-Tempo: Pilar do Falcão — Forma 3","category":"Ninjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":267,"id":"JT-0268","name":"Fresta de Mar Aberto","category":"Ninjutsu","rank":"S","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0269 — Yin: Redemoinho do Sol Poente — Forma 9
-`categoria: Ninjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+## JT-0269 — Troca de Distância
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Falha quando o alvo tá olhando para outro lado ou desperto por dor aguda; não tem efeito físico nenhum.
 **Descrição:** Gira o olhar e a respiração em cadência lenta para deixar a luz de lampião parecendo mais longe do que está por alguns segundos. Brincadeira barata de batedor para passar por uma ponte mal vigiada.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":268,"id":"JT-0269","name":"Yin: Redemoinho do Sol Poente — Forma 9","category":"Ninjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":268,"id":"JT-0269","name":"Troca de Distância","category":"Ninjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0270 — Chama: Bala de Jade (Chama) — Forma 2
-`categoria: Ninjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0270 — Baga de Piche Ardente
+`original: sim · categoria: Ninjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Arde o fundo das órbitas até vazar lágrima seca e deixa o punho coberto de queimadura branca; usar mais de uma vez sem cuidar vira cegueira passageira.
 **Limite:** Pouca área de cobertura — se errar a mira, desperdiça tudo na água; barreiras de isolamento cortam a brasa antes da explosão.
 **Descrição:** Aperta fogo negro numa pelota densa que voa direto feito tiro de bacamarte e gruda onde bate, abrindo buraco fumegante em lona, velame ou placa de ferro fina. Mesmo depois de jogar areia em cima, o núcleo continua estalando.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":269,"id":"JT-0270","name":"Chama: Bala de Jade (Chama) — Forma 2","category":"Ninjutsu","rank":"S","nature":"Chama (Enton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":269,"id":"JT-0270","name":"Baga de Piche Ardente","category":"Ninjutsu","rank":"S","nature":"Chama (Enton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0271 — Gelo: Chama de Cinzas (Gelo) — Forma 5
-`categoria: Ninjutsu · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0271 — Nevoeiro de Vidro Morto
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Congela a saliva na boca e queima a pele por frio em placas roxas; sair vivo da soltura exige caldo fervendo, agasalho e descanso longo em lugar seco.
 **Limite:** Calor de vulcão, labareda persistente ou sol direto sobre água rasa rouba o corte da fumaça branca; selo de proteção segura boa parte do frio.
 **Descrição:** Um manto de bruma gelada que parece cinza de fogueira apagada desce sobre o porto e congela tudo que toca — corda, vela, leme e até a crista das ondas viram lâminas quebradiças. O silêncio depois parece vidro rachando devagar no escuro.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":270,"id":"JT-0271","name":"Gelo: Chama de Cinzas (Gelo) — Forma 5","category":"Ninjutsu","rank":"SS","nature":"Gelo (Hyōton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":270,"id":"JT-0271","name":"Nevoeiro de Vidro Morto","category":"Ninjutsu","rank":"SS","nature":"Gelo (Hyōton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0272 — Explosão: Cascata da Neblina (Explosão) — Forma 5
-`categoria: Ninjutsu · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Explosão: Cascata da Neblina (Explosão) — Forma 5
+## JT-0272 — Saca-Baía de Pelouros
+`original: sim · categoria: Ninjutsu · rank: SS · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Saca-Baía de Pelouros
 **Custo:** Racha os tímpanos, torra as sobrancelhas e atira o próprio dono de costas com dor brutal no peito; perto de depósito de pólvora ninguém sobra para contar o estrago.
 **Limite:** Água em volume grande ou chuva pesada derruba parte da cadeia de estouros, e o preparo pede calma para não explodir na mão errada.
 **Descrição:** Enfileira uma chuva grossa de pelouros detonantes que caem feito cachoeira cinzenta sobre toda a baía, cada estouro acendendo o seguinte em onda seca que desmonta armazém, paredão e casco. Depois que abaixa a poeira, sobra só tábua boiando.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":271,"id":"JT-0272","name":"§Nome","category":"Ninjutsu","rank":"SS","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0273 — Suiton: Vórtice do Falcão (Suiton) — Forma 9
-`categoria: Ninjutsu · rank: C · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Suiton: Vórtice do Falcão (Suiton) — Forma 9
+## JT-0273 — Rodo de Vala Cheia
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rodo de Vala Cheia
 **Custo:** Puxa bastante ar do diafragma e molha o dono até a cintura; duas puxadas seguidas pedem pausa para não perder o passo.
 **Limite:** Rende bem perto do mar, rio ou poço fundo, mas em terra seca quase não passa de borrifo grosso.
 **Descrição:** Torce água de vala ou de beira de cais num redemoinho curto que puxa a perna de quem atravessa a poça e cospe de volta para trás com peso de balde cheio. Bom para quebrar avanço de bando descalço no piso molhado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":272,"id":"JT-0273","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Suiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0274 — Magnetismo: Onda da Alvorada (Magnetismo) — Forma 5
-`categoria: Ninjutsu · rank: E · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Magnetismo: Onda da Alvorada (Magnetismo) — Forma 5
+## JT-0274 — Arrasto de Parafusos
+`original: sim · categoria: Ninjutsu · rank: E · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Arrasto de Parafusos
 **Limite:** Alcance de um passo largo e totalmente inútil onde não haja limalha, prego ou pó de ferro no chão.
 **Descrição:** Sacode uma ondulação curta de poeira escura de ferro sobre a bancada ou o cais, fazendo pregos e parafusos rolarem numa direção só. Manha prática de carpinteiro ou ladrão miúdo para achar peça solta no escuro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":273,"id":"JT-0274","name":"§Nome","category":"Ninjutsu","rank":"E","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0275 — Lava: Tigre do Leste (Lava) — Forma 3
-`categoria: Ninjutsu · rank: C · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+## JT-0275 — Tijolo de Escória Mole
+`original: sim · categoria: Ninjutsu · rank: C · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Deixa o peito quente demais e as palmas ásperas como carvão; abusar em tarde abafada puxa tontura rápida.
 **Limite:** Esfria no contato com maré alta ou jato de mangueira e deixa rastro de crosta dura que revela o caminho feito.
 **Descrição:** Cospe uma bola pastosa de lava espessa que estoura no chão como soco pesado de barro ardente, queimando bota e abrindo fenda rasa no cascalho. Serve tanto para barrar passagem estreita quanto para derreter cadeado de portão.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":274,"id":"JT-0275","name":"Lava: Tigre do Leste (Lava) — Forma 3","category":"Ninjutsu","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":274,"id":"JT-0275","name":"Tijolo de Escória Mole","category":"Ninjutsu","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0276 — Fūton: Sombra de Espinhos (Fūton) — Forma 5
-`categoria: Ninjutsu · rank: A · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Fūton: Sombra de Espinhos (Fūton) — Forma 5
+## JT-0276 — Tesoura de Vento Frio
+`original: sim · categoria: Ninjutsu · rank: A · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Tesoura de Vento Frio
 **Custo:** Cobra caro no fôlego, corta a ponta dos lábios com o ar seco e deixa o pescoço travado pelo resto da noite.
 **Limite:** Em corredor sem saída ou contra peso maciço de pedra perde parte do empurrão, e vento natural forte desvia o fio.
 **Descrição:** Fatia o ar com uma lâmina invisível de rajada fria que acompanha o movimento do braço e corta cabo grosso, vela içada e espinha de madeira fina a boa distância. O vento só assobia quando a lasca já está caindo no chão.
@@ -1841,9 +1841,9 @@
 **Descrição:** Técnica de Ninjutsu (Poeira (Jinton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":352,"id":"JT-0353","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Poeira (Jinton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0354 — Lava: Falcão da Alvorada (Lava) — Forma 5
+## JT-0354 — Trinca de Escória — Forma 5
 `categoria: Ninjutsu · rank: B · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Lava: Falcão da Alvorada (Lava) — Forma 5
+**Nome:** Trinca de Escória — Forma 5
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Lava (Yōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
@@ -2614,9 +2614,9 @@
 **Descrição:** Técnica de Ninjutsu (Yin-Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":457,"id":"JT-0458","name":"Yin-Yang: Agulha do Vendaval — Forma 4","category":"Ninjutsu","rank":"SS","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0459 — Madeira: Anel do Falcão (Madeira) — Forma 2
+## JT-0459 — Madeira: Soco de Círculo Aberto (Madeira) — Forma 2
 `categoria: Ninjutsu · rank: S · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Madeira: Anel do Falcão (Madeira) — Forma 2
+**Nome:** Madeira: Soco de Círculo Aberto (Madeira) — Forma 2
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Madeira (Mokuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
@@ -2766,11 +2766,11 @@
 **Descrição:** Técnica de Ninjutsu (Cristal (Shōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":477,"id":"JT-0478","name":"§Nome","category":"Ninjutsu","rank":"D","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0479 — Aço: Lâmina do Trovão (Aço) — Forma 8
+## JT-0479 — Chapa de Antebraço — Forma 8
 `categoria: Ninjutsu · rank: D · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":478,"id":"JT-0479","name":"Aço: Lâmina do Trovão (Aço) — Forma 8","category":"Ninjutsu","rank":"D","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":478,"id":"JT-0479","name":"Chapa de Antebraço — Forma 8","category":"Ninjutsu","rank":"D","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0480 — Fūton: Falcão de Aço (Fūton) — Forma 10
 `categoria: Ninjutsu · rank: C · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
@@ -4690,17 +4690,17 @@
 **Descrição:** Técnica de Ninjutsu (Katon) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":737,"id":"JT-0738","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0739 — Espaço-Tempo: Cascata do Dragão — Forma 10
+## JT-0739 — Espaço-Tempo: Tropeço de Corrimão — Forma 10
 `categoria: Ninjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Espaço-Tempo: Cascata do Dragão — Forma 10
+**Nome:** Espaço-Tempo: Tropeço de Corrimão — Forma 10
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Espaço-Tempo) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":738,"id":"JT-0739","name":"§Nome","category":"Ninjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0740 — Tempestade: Espiral do Redemoinho (Tempestade) — Forma 3
+## JT-0740 — Tempestade: Tranco de Enseada Oca (Tempestade) — Forma 3
 `categoria: Ninjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Nome:** Tempestade: Espiral do Redemoinho (Tempestade) — Forma 3
+**Nome:** Tempestade: Tranco de Enseada Oca (Tempestade) — Forma 3
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
