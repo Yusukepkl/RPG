@@ -441,190 +441,190 @@
 
 ## JJ-061 — Âncora Espectral (Inata Original)
 `categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Fixa o peso de um navio no corpo do inimigo por 5 segundos.
+**Custo:** Puxa o fôlego como carregar corrente de ferro e exige manter o olho travado no alvo.
+**Limite:** Cai na hora se o inimigo cobrir o braço com domínio vazio ou cortar o fio de energia amaldiçoada.
+**Descrição:** Joga nos ombros do alvo o peso de uma âncora de fragata por 5 segundos inteiros. As tábuas rangem embaixo das botas e até levantar o punho vira um parto.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":60,"id":"JJ-061","name":"Âncora Espectral (Inata Original)","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-062 — Maré de Cinzas (Inata Original)
 `categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Transforma fumaça de canhão em ondas densas de energia negativa.
+**Custo:** Precisa de fumaça de pólvora já solta no ar e seca a garganta quando a onda passa de dez passos.
+**Limite:** Vento forte limpa o combustível antes da hora; domínio vazio ou lâmina de corte limpo abrem caminho.
+**Descrição:** Puxa a fumaça cinza das bocas de canhão e engrossa tudo num vagalhão de energia negativa que arde nos olhos e empurra o convés.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":61,"id":"JJ-062","name":"Maré de Cinzas (Inata Original)","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-063 — Bússola da Alma (Inata Original)
 `categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Aponta a direção do rancor mais forte em um raio de 500m.
+**Custo:** Gasto baixo enquanto só aponta direção, mas esquenta o pulso quando a maldição está muito perto.
+**Limite:** Raio curto de 500m; apaga diante de manto anti-domínio ou quando o fluxo de energia é cortado.
+**Descrição:** O ponteiro de osso treme na palma e gira pro lado de onde vem o rancor mais carregado. Em porto cheio de intriga, às vezes briga entre três tavernas ao mesmo tempo.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":62,"id":"JJ-063","name":"Bússola da Alma (Inata Original)","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-064 — Lâmina de Coral Negro (Inata Original)
 `categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Condensa energia em uma serra de coral que dificulta coagulação.
+**Custo:** Sangra um fio de energia amaldiçoada a cada raspão pra manter os dentes do coral firmes.
+**Limite:** Quebra contra domínio vazio bem firmado ou pancada seca de ferro que parta o molde de energia.
+**Descrição:** Endurece a carga na palma em forma de serra cheia de farpas de recife escuro. O corte sai sujo, arde com sal e demora pra parar de verter sangue.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":63,"id":"JJ-064","name":"Lâmina de Coral Negro (Inata Original)","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-065 — Ecos da Vigia (Inata Original)
 `categoria: Técnica Inata · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Reproduz o último som ouvido em um cômodo até 24 horas antes.
+**Custo:** Exige silêncio no quarto e encostar o ouvido na madeira por alguns segundos.
+**Limite:** Só alcança o último barulho deixado em até 24 horas e corta se houver campo anti-domínio no cômodo.
+**Descrição:** Acorda na madeira da cabine o último som forte que bateu ali, seja briga de mesa, senha sussurrada ou trinco forçado. A voz volta fanha, como vinda de trás de uma parede.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":64,"id":"JJ-065","name":"Ecos da Vigia (Inata Original)","category":"Técnica Inata","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-066 — Pêndulo da Tempestade (Inata Original)
 `categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Converte balanço do mar em impulso cinético acumulado nos punhos.
+**Custo:** O pulso precisa acompanhar cada inclinação do casco sem perder a base nos joelhos.
+**Limite:** Em terra firme rende bem menos; revestimento vazio no adversário ou corte de fluxo zera a carga guardada.
+**Descrição:** Guarda nos cotovelos e nos nós dos dedos o embalo da embarcação sob onda alta. Quando solta o soco, o golpe leva junto o tranco inteiro da borrasca.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":65,"id":"JJ-066","name":"Pêndulo da Tempestade (Inata Original)","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-067 — Coroa de Sal (Inata Original)
 `categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Cria cristais salinos que queimam maldições aquáticas ao contato.
+**Custo:** Resseca a boca e a ponta dos dedos enquanto a crosta branca engrossa no antebraço.
+**Limite:** Luvinha ou manto de domínio vazio dissipa os grãos; chuva grossa dissolve a ponta mais fraca.
+**Descrição:** Faz brotar cacos de salmoura grossa e brilhante no dorso da mão. Contra maldição nascida d'água, cada arranhão chiando deixa cheiro de peixe queimado.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":66,"id":"JJ-067","name":"Coroa de Sal (Inata Original)","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-068 — Fio de Velame (Inata Original)
 `categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Tece fios invisíveis de energia que cortam e prendem em corredores.
+**Custo:** Consome foco fino pra esticar mais de três fios sem embaraçar o próprio ombro.
+**Limite:** Brilha mais fraco em campo aberto e cede se alguém passar um revestimento vazio ou cortar a energia na raiz.
+**Descrição:** Prende de uma parede à outra fiapos de velame quase invisíveis que rasgam manga e seguram tornozelo em corredor estreito. Quem corre de cabeça baixa só sente depois do talho.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":67,"id":"JJ-068","name":"Fio de Velame (Inata Original)","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-069 — Sino do Naufrágio (Inata Original)
 `categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Toca uma frequência baixa que desestabiliza barreiras simples.
+**Custo:** Deixa um zumbido chato no próprio ouvido e cansa o peito se tocar mais de três vezes seguidas.
+**Limite:** Não segura pancada de domínio fechado bem feito e desarma quando o fluxo é cortado direto.
+**Descrição:** Bate uma badalada grave que corre pelo assoalho de madeira e sacode copo em prateleira. Barreiras finas e círculos de iniciante trincam no segundo eco.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":68,"id":"JJ-069","name":"Sino do Naufrágio (Inata Original)","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-070 — Espelho de Piche (Inata Original)
 `categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Reflete ilusões rasas de profundidade em superfícies escuras.
+**Custo:** Depende de superfície escura — breu no piso, água parada ou casco alcatroado — e suja o punho.
+**Limite:** Sol forte quebra a enganação na hora; quem usa domínio vazio atravessa o chão falso sem pisar em falso.
+**Descrição:** Vira uma poça fina de calafeto numa falsa boca de abismo que engana a mira e o equilíbrio por um piscar. Não abre buraco de verdade, mas faz muito valentão frear no susto.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":69,"id":"JJ-070","name":"Espelho de Piche (Inata Original)","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-071 — Garganta do Vórtice (Inata Original)
 `categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Cria uma mini-correnteza espacial que desvia projéteis e lâminas.
+**Custo:** Puxa uma fatia pesada da reserva cada vez que dobra o espaço em torno do corpo.
+**Limite:** Disparo de área larga atravessa o giro; domínio vazio colado na pele fecha a garganta na hora.
+**Descrição:** Abre um redemoinho miúdo ao lado do ombro que engole bala de chumbo, virote e ponta de sabre e cospe tudo pro lado errado. Quem atira no reflexo costuma acertar a própria trave.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":70,"id":"JJ-071","name":"Garganta do Vórtice (Inata Original)","category":"Técnica Inata","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-072 — Selo de Ferro-Mar (Inata Original)
 `categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
-**Custo:** Consumo proporcional à escala e tempo de manutenção.
-**Limite:** Neutralizável por Amplificação de Domínio ou corte direto de energia.
-**Descrição:** Tranca portas e escotilhas com energia amaldiçoada temporária.
+**Custo:** Cada tranca custa energia amaldiçoada contínua até o selo vencer ou o conjurador soltar.
+**Limite:** Aguenta bem braço comum, mas estoura sob machado pesado, domínio vazio ou corte limpo no fluxo.
+**Descrição:** Fecha porta de estalagem, alçapão ou tampa de escotilha com uma barra de ferro invisível. A fechadura esfria até suar gelo e não gira nem com chave mestra.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":71,"id":"JJ-072","name":"Selo de Ferro-Mar (Inata Original)","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-073 — Convés das Águas Caladas (Domínio Original)
 `categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Convés das Águas Caladas (Domínio Original)
-**sureHit:** Sim — Desequilíbrio gravitacional lateral
-**Custo:** Reserva massiva de energia e risco de esgotamento da técnica após queda da barreira.
-**Limite:** Vulnerável a Domínio Simples, Cesta de Vime Oca ou invasão externa.
-**Descrição:** Salão inundado que força o inimigo a lutar sem apoio estável.
+**sureHit:** Sim — O piso vira e puxa o corpo sempre pro lado mais fraco
+**Custo:** Esgota uma reserva enorme de uma sentada e deixa a técnica inata muda depois que o salão desmonta.
+**Limite:** Fura com círculo anti-domínio firme, rede de selos com as duas mãos ou golpe pesado vindo de fora.
+**Descrição:** Um convés alagado até o tornozelo que balança sem parar, mesmo com mar de espelho lá fora. O alvo nunca firma os dois pés antes de escorregar na água fria.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":72,"id":"JJ-073","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-074 — Farol de Ossos Brancos (Domínio Original)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Farol de Ossos Brancos (Domínio Original)
-**sureHit:** Sim — Feixe de luz que cega e drena foco
-**Custo:** Reserva massiva de energia e risco de esgotamento da técnica após queda da barreira.
-**Limite:** Vulnerável a Domínio Simples, Cesta de Vime Oca ou invasão externa.
-**Descrição:** Torre costeira infinita cujo foco revela pontos fracos de energia.
+**sureHit:** Sim — Facho cru que queima a vista e rasga a concentração
+**Custo:** Consome quase toda a bateria do conjurador e deixa o braço trêmulo quando a torre desaba.
+**Limite:** Círculo anti-domínio bem plantado, trama de mãos atadas ou invasão pela casca externa derrubam a vantagem.
+**Descrição:** Ergue uma torre branca de pedra úmida com lanterna girando lá no alto sem descanso. Toda vez que o feixe varre o rosto do inimigo, entrega onde a guarda de energia está rala.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":73,"id":"JJ-074","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-075 — Masmorra da Chave Enferrujada (Domínio Original)
 `categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Masmorra da Chave Enferrujada (Domínio Original)
-**Custo:** Reserva massiva de energia e risco de esgotamento da técnica após queda da barreira.
-**Limite:** Vulnerável a Domínio Simples, Cesta de Vime Oca ou invasão externa.
-**Descrição:** Corredor de celas que pesa sobre quem carrega culpa ou votos quebrados.
+**Custo:** Pesa duro no pulmão e trava a técnica inata por uns instantes depois que as grades caem.
+**Limite:** Defesas anti-domínio de pé, mãos trançadas em selo ou ataque pelo lado de fora partem o corredor.
+**Descrição:** Fecha um corredor comprido de celas com ferrolho comido pela ferrugem. Quem carrega traição fresca ou voto quebrado anda de ombro caído, como se o ar dentro das grades virasse sal puro.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":74,"id":"JJ-075","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Sim — Acorrentamento progressivo","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-076 — Santuário do Recifrário (Domínio Original)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Santuário do Recifrário (Domínio Original)
-**Custo:** Reserva massiva de energia e risco de esgotamento da técnica após queda da barreira.
-**Limite:** Vulnerável a Domínio Simples, Cesta de Vime Oca ou invasão externa.
-**Descrição:** Mar seco cravejado de corais cortantes que emergem sem aviso.
+**Custo:** Suga fôlego sem dó e exige descanso longo quando o recife se recolhe.
+**Limite:** Aguenta mal contra círculo anti-domínio resistente, rede de duas mãos ou rombo na barreira por fora.
+**Descrição:** Seca um pedaço de mar até sobrar só o leito duro coalhado de corais de borda afiada. Cada passo em falso acorda uma lâmina nova brotando rente à sola.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":75,"id":"JJ-076","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Sim — Lâminas de coral ascendentes","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-077 — Teatro de Nevoeiro de Bronze (Domínio Original)
 `categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Teatro de Nevoeiro de Bronze (Domínio Original)
-**Custo:** Reserva massiva de energia e risco de esgotamento da técnica após queda da barreira.
-**Limite:** Vulnerável a Domínio Simples, Cesta de Vime Oca ou invasão externa.
-**Descrição:** Palco circular que repete cada ataque físico 1 segundo depois.
+**Custo:** Mantém o palco inteiro às custas de um gasto enorme e seca a técnica quando a cortina fecha.
+**Limite:** Postura anti-domínio bem presa, selo manual fechado ou pancada externa desmontam a repetição.
+**Descrição:** Cerca a luta num picadeiro redondo tomado por fumaça morna com gosto de latão velho. Toda pancada física que acerta ali volta a estalar no mesmo ponto 1 segundo depois.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":76,"id":"JJ-077","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Sim — Eco retardado de golpes","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-078 — Abismo da Âncora Eterna (Domínio Original)
 `categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Nome:** Abismo da Âncora Eterna (Domínio Original)
-**Custo:** Reserva massiva de energia e risco de esgotamento da técnica após queda da barreira.
-**Limite:** Vulnerável a Domínio Simples, Cesta de Vime Oca ou invasão externa.
-**Descrição:** Fundo do mar seco onde a pressão esmaga quem não sustentar anti-domínio.
+**Custo:** Drena a reserva até o talo e deixa o conjurador de joelhos se o domínio cair antes da hora.
+**Limite:** Quem ergue círculo anti-domínio, segura a trama de mãos ou quebra a casca por fora escapa do aperto.
+**Descrição:** Põe os dois num fundo seco de oceano com parede de água escura segurada lá no alto. A pressão aperta costela e ouvido sem parar até o alvo arrear.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":77,"id":"JJ-078","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Sim — Pressão abissal contínua","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-079 — Domínio Simples: Passo do Timoneiro (Original)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Nome:** Domínio Simples: Passo do Timoneiro (Original)
-**Custo:** Dreno constante de foco e postura disciplinada.
-**Limite:** Quebra rapidamente se pressionado por Grau Especial.
-**Descrição:** Pequena esfera de 2m que protege contra impactos de som e pressão.
+**Custo:** Puxa concentração firme o tempo inteiro e exige calcanhar calmo.
+**Limite:** Abre fenda depressa quando um domínio de Grau Especial empurra com peso cheio.
+**Descrição:** Ergue uma redoma apertada de 2m em volta do timoneiro ou do lutador. Buzina de nevoeiro, badalada e onda seca de pressão morrem batendo no risco.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":78,"id":"JJ-079","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-080 — Domínio Simples: Vigília da Popa (Original)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Nome:** Domínio Simples: Vigília da Popa (Original)
-**Custo:** Dreno constante de foco e postura disciplinada.
-**Limite:** Quebra rapidamente se pressionado por Grau Especial.
-**Descrição:** Permite manter o anti-domínio andando lentamente em linha reta.
+**Custo:** Cansa as panturrilhas e pede respiração curta pra não quebrar o desenho do aro.
+**Limite:** Não segura pressão pesada de Grau Especial nem curva brusca em corrida.
+**Descrição:** Deixa o usuário carregar o próprio círculo anti-domínio andando devagar em linha reta, sem travar no mesmo prego. Serve bem pra atravessar convés hostil até a escada.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":79,"id":"JJ-080","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-081 — Domínio Simples: Nó de Contenção (Original)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Domínio Simples: Nó de Contenção (Original)
-**Custo:** Dreno constante de foco e postura disciplinada.
-**Limite:** Quebra rapidamente se pressionado por Grau Especial.
-**Descrição:** Reduz pela metade o alcance de cortes garantidos por 8 segundos.
+**Custo:** Queima energia contínua nos pulsos e aperta o antebraço como corda molhada.
+**Limite:** Cede rápido se pressionado sem pausa por um domínio de Grau Especial.
+**Descrição:** Trança o aro anti-domínio num laço curto que encurta pela metade o alcance de cortes garantidos por 8 segundos. Tempo curto, mas suficiente pra sair da linha.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":80,"id":"JJ-081","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-082 — Anti-Domínio: Casco Espelhado (Original)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Nome:** Anti-Domínio: Casco Espelhado (Original)
-**Custo:** Dreno constante de foco e postura disciplinada.
-**Limite:** Quebra rapidamente se pressionado por Grau Especial.
-**Descrição:** Coating fino de energia no peito que absorve um único golpe garantido.
+**Custo:** Exige atenção presa no esterno até o tranco bater e cansa o peito ao manter ligado.
+**Limite:** Quebra na primeira pancada cheia de um domínio de Grau Especial.
+**Descrição:** Estende um forro fino e duro sobre as costelas que engole um único impacto garantido antes de estilhaçar. Dá uma chance limpa, nunca duas.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":81,"id":"JJ-082","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-083 — Anti-Domínio: Pétala de Salmoura (Original)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Nome:** Anti-Domínio: Pétala de Salmoura (Original)
-**Custo:** Dreno constante de foco e postura disciplinada.
-**Limite:** Quebra rapidamente se pressionado por Grau Especial.
-**Descrição:** Dispara contra-choque imediato quando tocado por energia de domínio hostil.
+**Custo:** Bebe fôlego depressa pra ficar armado esperando o toque inimigo.
+**Limite:** Desmorona rápido quando o adversário insiste com domínio de Grau Especial.
+**Descrição:** Arma uma camada arisca pelos braços e costas que devolve um estalo salgado no primeiro segundo em que a energia de domínio alheio encosta na pele.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":82,"id":"JJ-083","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-084 — Cesta Dupla do Almirante (Original)
 `categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
-**Custo:** Dreno constante de foco e postura disciplinada.
-**Limite:** Quebra rapidamente se pressionado por Grau Especial.
-**Descrição:** Versão reforçada da Cesta de Vime Oca para defesa em dupla.
+**Custo:** Os dois lutadores precisam manter o selo de mão firme e acertar o passo sem brigar.
+**Limite:** Se um escorrega ou solta o dedo, o lado exposto racha rápido sob Grau Especial.
+**Descrição:** Versão dobrada da antiga trama de mãos atadas, pensada pra dupla que luta costas com costas. Uma mão fecha o círculo da outra e amplia a defesa sobre o vão estreito.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":83,"id":"JJ-084","name":"Cesta Dupla do Almirante (Original)","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-085 — Técnica Amaldiçoada #1: Expansão do Mar
 `categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
-**Custo:** Gasto moderado a alto de energia amaldiçoada.
-**Limite:** Requer treino, foco e contrapeso narrativo.
-**Descrição:** Técnica catalogada no arquivo de Expansão de Domínio (Grau 3) com custo e limitação rígidos.
+**Custo:** Puxa um terço do fôlego pra levantar a névoa e desliga o truque se o conjurador sair do cais.
+**Limite:** Domínio rústico e incompleto, sem acerto garantido; qualquer vento de porto ou golpe forte rasga a barra.
+**Descrição:** Estende um trapiche velho sobre vinte passos de madeira úmida coberto por vapor baixo. Lamparina e mecha de pólvora apagam sozinhas ali dentro, deixando só o som dos passos.
 <!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":84,"id":"JJ-085","name":"Técnica Amaldiçoada #1: Expansão do Mar","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-086 — Técnica Amaldiçoada #2: Domínio do Mar
