@@ -1,0 +1,405 @@
+{
+  "lote": 32,
+  "nomes": {
+    "JT-0177": {
+      "nome": "Funil de Basalto",
+      "trocar": []
+    },
+    "JT-0178": {
+      "nome": "Salto de Maresia",
+      "trocar": []
+    },
+    "JT-0179": {
+      "nome": "Cipó de Resina Preta",
+      "trocar": []
+    },
+    "JT-0180": {
+      "nome": "Tromba de Geada Bruta",
+      "trocar": []
+    },
+    "JT-0181": {
+      "nome": "Disco de Sucata",
+      "trocar": []
+    },
+    "JT-0182": {
+      "nome": "Leque de Cal",
+      "trocar": []
+    },
+    "JT-0183": {
+      "nome": "Ponta de Foco",
+      "trocar": []
+    },
+    "JT-0184": {
+      "nome": "Garça de Paiol",
+      "trocar": []
+    },
+    "JT-0185": {
+      "nome": "Elo de Orvalho Frio",
+      "trocar": []
+    },
+    "JT-0186": {
+      "nome": "Trinca de Escória",
+      "trocar": []
+    },
+    "JT-0187": {
+      "nome": "Braço de Calafate",
+      "trocar": []
+    },
+    "JT-0188": {
+      "nome": "Lascas de Remo Verde",
+      "trocar": []
+    },
+    "JT-0189": {
+      "nome": "Curva de Gesso Limpo",
+      "trocar": []
+    },
+    "JT-0190": {
+      "nome": "Agulha de Ar Seco",
+      "trocar": []
+    },
+    "JT-0191": {
+      "nome": "Socão de Bombarda",
+      "trocar": []
+    },
+    "JT-0192": {
+      "nome": "Abutre de Barro",
+      "trocar": []
+    },
+    "JT-0193": {
+      "nome": "Olho de Ventania Pura",
+      "trocar": []
+    },
+    "JT-0194": {
+      "nome": "Chicote de Ferro Velho",
+      "trocar": []
+    },
+    "JT-0195": {
+      "nome": "Serragem Tórrida",
+      "trocar": []
+    },
+    "JT-0196": {
+      "nome": "Risco de Viga",
+      "trocar": []
+    },
+    "JT-0197": {
+      "nome": "Clarão de Forja Apagada",
+      "trocar": []
+    },
+    "JT-0198": {
+      "nome": "Fita de Faísca Salgada",
+      "trocar": []
+    },
+    "JT-0199": {
+      "nome": "Cone de Garoa Viva",
+      "trocar": []
+    },
+    "JT-0200": {
+      "nome": "Estouro de Escotilha",
+      "trocar": []
+    },
+    "JT-0201": {
+      "nome": "Bola de Contrapeso",
+      "trocar": []
+    },
+    "JT-0202": {
+      "nome": "Lacre de Cal Moída",
+      "trocar": []
+    },
+    "JT-0203": {
+      "nome": "Redoma de Pedreira",
+      "trocar": []
+    },
+    "JT-0204": {
+      "nome": "Bote de Cotovelo",
+      "trocar": []
+    },
+    "JT-0205": {
+      "nome": "Vidraça de Quartzo Salino",
+      "trocar": []
+    },
+    "JT-0206": {
+      "nome": "Cinta de Lixa Bruta",
+      "trocar": []
+    },
+    "JT-0207": {
+      "nome": "Carimbo de Brasa Teimosa",
+      "trocar": []
+    },
+    "JT-0208": {
+      "nome": "Chapa de Antebraço",
+      "trocar": []
+    },
+    "JT-0209": {
+      "nome": "Baforada de Estufa",
+      "trocar": []
+    },
+    "JT-0210": {
+      "nome": "Garra de Farinha Seca",
+      "trocar": []
+    },
+    "JT-0211": {
+      "nome": "Anteparo de Grampos",
+      "trocar": []
+    },
+    "JT-0212": {
+      "nome": "Virote de Lufada Alta",
+      "trocar": []
+    },
+    "JT-0213": {
+      "nome": "Broquel de Farelo",
+      "trocar": []
+    },
+    "JT-0214": {
+      "nome": "Chuva de Estalos Azuis",
+      "trocar": []
+    },
+    "JT-0215": {
+      "nome": "Biombo de Pó Áspero",
+      "trocar": []
+    },
+    "JT-0216": {
+      "nome": "Peão de Estiva",
+      "trocar": []
+    },
+    "JT-0217": {
+      "nome": "Dobra de Desvio Curto",
+      "trocar": []
+    },
+    "JT-0218": {
+      "nome": "Pelota de Ar Denso",
+      "trocar": []
+    },
+    "JT-0219": {
+      "nome": "Leque de Caldeira",
+      "trocar": []
+    },
+    "JT-0220": {
+      "nome": "Crista de Escorregão",
+      "trocar": []
+    },
+    "JT-0221": {
+      "nome": "Mói-Maré de Arrecife",
+      "trocar": []
+    },
+    "JT-0222": {
+      "nome": "Espinho de Geada Baixa",
+      "trocar": []
+    },
+    "JT-0223": {
+      "nome": "Risco de Pavio Preto",
+      "trocar": []
+    },
+    "JT-0224": {
+      "nome": "Reboque de Placas",
+      "trocar": []
+    },
+    "JT-0225": {
+      "nome": "Soco de Círculo Aberto",
+      "trocar": []
+    },
+    "JT-0226": {
+      "nome": "Pelouro de Granizo",
+      "trocar": []
+    },
+    "JT-0227": {
+      "nome": "Soco de Estopim Curto",
+      "trocar": []
+    },
+    "JT-0228": {
+      "nome": "Tropeço de Corrimão",
+      "trocar": []
+    },
+    "JT-0229": {
+      "nome": "Sucuri de Âncora",
+      "trocar": []
+    },
+    "JT-0230": {
+      "nome": "Vertigem de Prata Fria",
+      "trocar": []
+    },
+    "JT-0231": {
+      "nome": "Enjoo de Tablado",
+      "trocar": []
+    },
+    "JT-0232": {
+      "nome": "Tranco de Enseada Oca",
+      "trocar": []
+    },
+    "JT-0233": {
+      "nome": "Assobio de Fresta",
+      "trocar": []
+    },
+    "JT-0234": {
+      "nome": "Fiapo de Neblina",
+      "trocar": []
+    },
+    "JT-0235": {
+      "nome": "Talho de Granito Preto",
+      "trocar": []
+    },
+    "JT-0236": {
+      "nome": "Desvio de Palmo",
+      "trocar": []
+    },
+    "JT-0237": {
+      "nome": "Pó de Tijolo Velho",
+      "trocar": []
+    },
+    "JT-0238": {
+      "nome": "Mordaça do Porto Mudo",
+      "trocar": []
+    },
+    "JT-0239": {
+      "nome": "Estalo de Indicador",
+      "trocar": []
+    },
+    "JT-0240": {
+      "nome": "Sopro de Enxugar Bota",
+      "trocar": []
+    },
+    "JT-0241": {
+      "nome": "Amarra de Rebento",
+      "trocar": []
+    },
+    "JT-0242": {
+      "nome": "Língua de Salmoura",
+      "trocar": []
+    },
+    "JT-0243": {
+      "nome": "Corrente de Escória Viva",
+      "trocar": []
+    },
+    "JT-0244": {
+      "nome": "Faixa de Vigor Bruto",
+      "trocar": []
+    },
+    "JT-0245": {
+      "nome": "Fuligem de Piche",
+      "trocar": []
+    },
+    "JT-0246": {
+      "nome": "Queda de Gávea",
+      "trocar": []
+    },
+    "JT-0247": {
+      "nome": "Fio de Barbante Claro",
+      "trocar": []
+    },
+    "JT-0248": {
+      "nome": "Torre de Brasa Preta",
+      "trocar": []
+    },
+    "JT-0249": {
+      "nome": "Enguia de Cabrestante",
+      "trocar": []
+    },
+    "JT-0250": {
+      "nome": "Rastro de Magma Mole",
+      "trocar": []
+    },
+    "JT-0251": {
+      "nome": "Haste de Trovoada Seca",
+      "trocar": []
+    },
+    "JT-0252": {
+      "nome": "Despejo de Ferro Afundado",
+      "trocar": []
+    },
+    "JT-0253": {
+      "nome": "Cutelo de Maré Alta",
+      "trocar": []
+    },
+    "JT-0254": {
+      "nome": "Fila de Rojões Curtos",
+      "trocar": []
+    },
+    "JT-0255": {
+      "nome": "Beliscão de Tachas",
+      "trocar": []
+    },
+    "JT-0256": {
+      "nome": "Breu de Convés Inteiro",
+      "trocar": []
+    },
+    "JT-0257": {
+      "nome": "Racha-Quilha de Papel",
+      "trocar": []
+    },
+    "JT-0258": {
+      "nome": "Caroço de Chumbo Vivo",
+      "trocar": []
+    },
+    "JT-0259": {
+      "nome": "Labareda de Contorno",
+      "trocar": []
+    },
+    "JT-0260": {
+      "nome": "Trincheira de Rocha Líquida",
+      "trocar": []
+    },
+    "JT-0261": {
+      "nome": "Aparo de Poeira Fina",
+      "trocar": []
+    },
+    "JT-0262": {
+      "nome": "Trio de Placas Frias",
+      "trocar": []
+    },
+    "JT-0263": {
+      "nome": "Faísca de Pavio Curto",
+      "trocar": []
+    },
+    "JT-0264": {
+      "nome": "Bica de Brasa Negra",
+      "trocar": []
+    },
+    "JT-0265": {
+      "nome": "Roda de Agulhas Brancas",
+      "trocar": []
+    },
+    "JT-0266": {
+      "nome": "Bafo de Valentão",
+      "trocar": []
+    },
+    "JT-0267": {
+      "nome": "Matacão de Encosta",
+      "trocar": []
+    },
+    "JT-0268": {
+      "nome": "Fresta de Mar Aberto",
+      "trocar": []
+    },
+    "JT-0269": {
+      "nome": "Troca de Distância",
+      "trocar": []
+    },
+    "JT-0270": {
+      "nome": "Baga de Piche Ardente",
+      "trocar": []
+    },
+    "JT-0271": {
+      "nome": "Nevoeiro de Vidro Morto",
+      "trocar": []
+    },
+    "JT-0272": {
+      "nome": "Saca-Baía de Pelouros",
+      "trocar": []
+    },
+    "JT-0273": {
+      "nome": "Rodo de Vala Cheia",
+      "trocar": []
+    },
+    "JT-0274": {
+      "nome": "Arrasto de Parafusos",
+      "trocar": []
+    },
+    "JT-0275": {
+      "nome": "Tijolo de Escória Mole",
+      "trocar": []
+    },
+    "JT-0276": {
+      "nome": "Tesoura de Vento Frio",
+      "trocar": []
+    }
+  }
+}
