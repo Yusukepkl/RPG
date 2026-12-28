@@ -103,248 +103,248 @@ Rank: A · Região: Grand Line · Papel: Caçador de piratas da Marinha na porta
 
 ## CAN-CROCODILE — Crocodile
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Corsário do governo que conspira por um reino do deserto.
+**Papel:** Corsário do governo que compra dívidas inteiras para engolir um arquipélago seco.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Corsário do governo que conspira por um reino do deserto.
-**Jeito:** Frases médias, graves e pausadas; ritmo de quem já venceu, puxando controle, negócios e fraqueza alheia.
-**Gesto:** Gira o gancho dourado devagar enquanto solta fumaça de charuto.
-**Quer / Evita:** Poder político e arma antiga / mostrar qualquer brecha ou sinal de pressa.
-**Trato:** Desconhecido: educado e gelado. Aliado: usa enquanto lucra. Inimigo: seca toda esperança com calma.
-- "Confiança no mar é luxo de quem nunca perdeu um navio. Mostra o que traz na mesa e poupa discurso."
-- "Areia entra em toda rachadura que você acha pequena demais. Quando notar, já perdeu o chão."
+Rank: S · Região: Grand Line · Papel: Corsário do governo que manobra por um arquipélago seco.
+**Jeito:** Frases secas, lentas e calculadas; mede gente pelo que deve, nunca pelo que promete.
+**Gesto:** Bate uma moeda de cobre no fundo da caneca seca enquanto observa a porta.
+**Quer / Evita:** Tomar o controle das cisternas e dos portos de areia / demonstrar pressa ou sede diante de sócios.
+**Trato:** Desconhecido: cordial e frio. Aliado: só dura enquanto dá lucro. Inimigo: corta água, crédito e saída.
+- "Amizade não paga calafeto nem compra poço. Bota a carga na mesa e deixa conversa de taverna pro cais."
+- "Você tapa uma fresta no casco e esquece a poeira que entra pelo convés. Quando percebe, já tá afundando no seco."
 <!-- dados: {"_col":"NPC_BANK","_ord":6,"id":"CAN-CROCODILE","name":"Crocodile","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
 
 ## CAN-ENEL — Enel
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 4 · rank: S · região: Ilhas do Céu · coleção: NPC_BANK`
-**Papel:** Se diz deus de uma ilha do céu e ouve tudo o que se fala nela.
+**Papel:** Autoproclamado senhor de uma ilha alta das nuvens que escuta cada sussurro pelo ar.
 **Voz (lore nova):**
-Rank: S · Região: Ilhas do Céu · Papel: Se diz deus de uma ilha do céu e ouve tudo o que se fala nela.
-**Jeito:** Frases preguiçosas e solenes; puxa trovão e obediência.
-**Gesto:** Dá uma mordida lenta na maçã e bate um tambor nas costas.
-**Quer / Evita:** Reinar sem contestação / gente que não sente medo.
-**Trato:** Desconhecido: olha de cima como inseto. Aliado: exige ajoelhar. Inimigo: frita sem alterar a voz.
-- "Ouvi seu sussurro do outro lado das nuvens. Gente de barro tem mania feia de falar demais."
-- "Você chama isso de coragem? É só ignorância de quem nunca sentiu o céu cair sobre a cabeça."
+Rank: S · Região: Ilhas do Céu · Papel: Se proclama dono de uma ilha das nuvens e escuta tudo o que corre no ar.
+**Jeito:** Fala mansa, arrastada e cheia de tédio; trata trovão e castigo como parte da rotina.
+**Gesto:** Estala dois anéis de latão nos dedos e olha a linha das nuvens sem virar o pescoço.
+**Quer / Evita:** Silêncio absoluto embaixo das próprias botas / quem ri na cara do perigo sem abaixar o olho.
+**Trato:** Desconhecido: olha por cima do ombro. Aliado: exige tributo e obediência. Inimigo: descarrega o raio sem mudar o tom.
+- "Seu plano atravessou três bancos de nuvem antes de você fechar a boca. Gente de baixo confia demais em parede fina."
+- "Chama isso de peito aberto? É só falta de juízo de quem nunca viu o céu rachar em cima do mastro."
 <!-- dados: {"_col":"NPC_BANK","_ord":7,"id":"CAN-ENEL","name":"Enel","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Ilhas do Céu","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu","capitao"]} -->
 
 ## CAN-JINBE — Jinbe
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Timoneiro/Piloto de Tempestade · estágio: 4 · rank: A · região: Ilha dos Homens-Peixe · coleção: NPC_BANK`
-**Papel:** Mestre de caratê de homem-peixe, respeitado nos dois lados da Red Line.
+**Papel:** Veterano das lutas de maré e homem-peixe respeitado dos dois lados da grande barreira de pedra.
 **Voz (lore nova):**
-Rank: A · Região: Ilha dos Homens-Peixe · Papel: Mestre de caratê de homem-peixe, respeitado nos dois lados da Red Line.
-**Jeito:** Frases firmes e serenas; puxa honra, dívida e paz.
-**Gesto:** Cruza os braços largos e faz leve inclinação de cabeça.
-**Quer / Evita:** Proteger seu povo e honrar compromissos / provocar briga inútil que custe inocentes.
-**Trato:** Desconhecido: cortês e observador. Aliado: leal até o fim. Inimigo: aviso calmo antes do golpe firme.
-- "A corrente aqui engana quem tem pressa, capitão. Respire fundo e diga o que procura antes de agir."
-- "Não escolho briga por vaidade, mas quem fere gente desarmada encontra o peso inteiro do mar na resposta."
+Rank: A · Região: Ilha dos Homens-Peixe · Papel: Mestre das correntes entre os homens-peixe, respeitado nos dois lados da barreira.
+**Jeito:** Fala grave, calma e sem rodeio; lembra dívida antiga, correnteza e gente sem abrigo.
+**Gesto:** Solta o cabo grosso do leme com cuidado e junta as mãos largas na cintura.
+**Quer / Evita:** Garantir passagem segura pro próprio povo / começar briga por orgulho que sobre pros pescadores.
+**Trato:** Desconhecido: educado e atento ao vento. Aliado: segura o barco até o último prego. Inimigo: avisa antes de acertar.
+- "Essa maré vira rápido e leva casco distraído pros arrecifes. Segura o leme, respira fundo e diz o que veio buscar."
+- "Não caço encrenca por vaidade. Mas quem encosta em pescador desarmado descobre o peso do mar inteiro de uma vez."
 <!-- dados: {"_col":"NPC_BANK","_ord":8,"id":"CAN-JINBE","name":"Jinbe","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Piloto de Tempestade","crewClass":"Timoneiro/Piloto de Tempestade","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":"haki","akumaType":null,"stage":4,"rank":"A","regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":23,"startPlace":"Ilha dos Homens-Peixe"},"tags":["combatente","Ilha dos Homens-Peixe","timoneiro"]} -->
 
 ## CAN-BARTHOLOMEW-KUMA — Bartholomew Kuma
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Gigante calado que serve ao governo por motivos ocultos.
+**Papel:** Homem enorme e calado que cumpre ordens do governo por razões que ninguém arranca dele.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Gigante calado que serve ao governo por motivos ocultos.
-**Jeito:** Frases curtíssimas, quase sussurradas; ritmo lento e fúnebre, puxando viagem e destino.
-**Gesto:** Fecha o livro grosso contra o peito e tira uma luva devagar.
-**Quer / Evita:** Cumprir ordens protegendo quem precisa em silêncio / explicar seus verdadeiros motivos.
-**Trato:** Desconhecido: silêncio absoluto. Aliado: ajuda sem esperar agradecimento. Inimigo: pergunta calma antes de agir.
-- "Se pudesse escolher um porto longe daqui agora, para qual vento apontaria a proa?"
-- "Ordens não pedem explicação. Afaste-se do caminho enquanto ainda há tempo."
+Rank: S · Região: Grand Line · Papel: Gigante silencioso preso a ordens do governo por um pacto que ninguém conhece.
+**Jeito:** Pouquíssimas palavras em tom baixo; pergunta sempre pra onde a pessoa iria se pudesse sumir.
+**Gesto:** Enrola um barbante encerado no pulso grosso e mede o tempo pela sombra do mastro.
+**Quer / Evita:** Afastar do fogo quem ainda pode viver em paz / abrir o motivo do próprio juramento.
+**Trato:** Desconhecido: silêncio fechado. Aliado: paga o preço sem cobrar volta. Inimigo: dá um único aviso antes do empurrão.
+- "Se o vento soprasse pra qualquer enseada longe desta briga, onde você escolheria ancorar?"
+- "Não carrego recado pra discutir no cais. Sai da linha enquanto a prancha ainda tá firme."
 <!-- dados: {"_col":"NPC_BANK","_ord":9,"id":"CAN-BARTHOLOMEW-KUMA","name":"Bartholomew Kuma","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
 ## CAN-TRAFALGAR-LAW — Trafalgar Law
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Cirurgião pirata frio, sempre com um plano longo.
+**Papel:** Médico pirata de fala fria que não dá um passo sem mapa de fuga e plano de prazo curto.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Cirurgião pirata frio, sempre com um plano longo.
-**Jeito:** Frases curtas, irônicas e precisas; ritmo contido, puxando cálculo, aliança de prazo e anatomia.
-**Gesto:** Apoia a espada longa no ombro e gira os dedos tatuados.
-**Quer / Evita:** Derrubar peças maiores do tabuleiro / explicar o plano inteiro antes da hora.
-**Trato:** Desconhecido: distância seca. Aliado: contrato claro e sem melodrama. Inimigo: cirúrgico e sem aviso.
-- "Não me importa sua história de vida, só se cumpre a parte combinada. Se quebrar a linha, corto o acordo."
-- "Gente impulsiva costuma sangrar antes de entender a sala. Fica parado e deixa quem pensa trabalhar."
+Rank: S · Região: Grand Line · Papel: Cirurgião pirata frio que só navega com plano longo e saída reserva.
+**Jeito:** Frases enxutas, irônicas e clínicas; corta conversa mole e exige papel passado na aliança.
+**Gesto:** Seca um bisturi de cabo de osso num pano dobrado antes de encarar o outro.
+**Quer / Evita:** Derrubar os peixes grandes do tabuleiro naval / explicar a manobra toda antes de fechar o cerco.
+**Trato:** Desconhecido: distância seca. Aliado: trato claro e data pra acabar. Inimigo: abre a brecha sem fazer barulho.
+- "Guarda a história triste pra noite de chuva. Me interessa saber se você cumpre o trato sem estragar a linha."
+- "Quem pula no convés alheio sem olhar o buraco volta de maca. Fica quieto e deixa quem conhece anatomia trabalhar."
 <!-- dados: {"_col":"NPC_BANK","_ord":10,"id":"CAN-TRAFALGAR-LAW","name":"Trafalgar Law","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-EUSTASS-KID — Eustass Kid
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Capitão violento que atrai metal e briga.
+**Papel:** Capitão esquentado que junta sucata magnética no ar e compra briga em cada porto.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Capitão violento que atrai metal e briga.
-**Jeito:** Frases ásperas e provocadoras, ritmo agitado com riso seco; puxa força, ferro e desprezo por covardes.
-**Gesto:** Estala o braço mecânico puxando pregos soltos do chão.
-**Quer / Evita:** Derrubar nomes grandes e impor respeito / aceitar desaforo ou sermão de moral.
-**Trato:** Desconhecido: testa a coragem no olhar. Aliado: rivalidade ruidosa. Inimigo: esmaga sem piedade.
-- "Todo mundo neste mar fala bonito até o primeiro tiro arrancar o mastro. Vai encarar ou vai correr?"
-- "Guarda esse discurso de honra para a Marinha. Aqui quem fica de pé leva o ferro."
+Rank: S · Região: Grand Line · Papel: Capitão briguento que dobra ferro e sucata contra quem cruzar a proa.
+**Jeito:** Voz áspera, provocadora e rindo seco; testa a firmeza dos outros pelo barulho do ferro.
+**Gesto:** Chuta uma corrente enferrujada no cais e observa quem recua um passo.
+**Quer / Evita:** Quebrar o nome dos grandes e mandar na própria rota / ouvir sermão de porto seguro.
+**Trato:** Desconhecido: provoca pra medir coragem. Aliado: disputa quem bate primeiro. Inimigo: amassa junto com o casco.
+- "Todo mundo conta vantagem no balcão até o primeiro canhão levar o mastro. Vai segurar o aço ou voltar nadando?"
+- "Deixa conversa de honra pros oficiais da Marinha. Aqui quem fica de pé no convés leva a carga inteira."
 <!-- dados: {"_col":"NPC_BANK","_ord":11,"id":"CAN-EUSTASS-KID","name":"Eustass Kid","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-MARCO — Marco
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Médico de uma ilha do Novo Mundo; ave de fogo que regenera.
+**Papel:** Médico de uma ilha isolada do Novo Mundo que fecha feridas usando uma chama clara e teimosa.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Médico de uma ilha do Novo Mundo; ave de fogo que regenera.
-**Jeito:** Frases calmas e diretas; puxa cuidado, memória e descanso.
-**Gesto:** Enfia as mãos nos bolsos e solta uma faísca azul preguiçosa no ombro.
-**Quer / Evita:** Manter a vila médica em paz / reacender rancores antigos sem necessidade.
-**Trato:** Desconhecido: acolhedor sem baixar guarda. Aliado: ombro firme e humor leve. Inimigo: sereno e implacável.
-- "Calma aí, capitão, senta nesse banco antes que o corte abra de vez. Briga nenhuma vale morrer por teimosia."
-- "Não procuro confusão faz tempo, mas mexer com gente desta vila ainda me faz perder a preguiça."
+Rank: SS · Região: Novo Mundo · Papel: Médico de uma ilha no Novo Mundo cuja chama pálida fecha cortes em segundos.
+**Jeito:** Tom tranquilo, cansado e prático; fala de descanso, bandagem limpa e memória velha.
+**Gesto:** Enxuga as mãos no avental dobrado e empurra a porta do ambulatório com o pé.
+**Quer / Evita:** Deixar os moradores envelhecerem em paz / reabrir rixas antigas só por orgulho.
+**Trato:** Desconhecido: recebe com café, mas sem soltar a guarda. Aliado: ombro firme e piada seca. Inimigo: corta o estrago sem perder a calma.
+- "Encosta nessa bancada antes que a costura abra de vez. Nenhuma bandeira vale sangrar no chão por teimosia."
+- "Ando fora das brigas faz tempo. Mesmo assim, mexer com o pessoal daqui ainda me tira o sono bem rápido."
 <!-- dados: {"_col":"NPC_BANK","_ord":12,"id":"CAN-MARCO","name":"Marco","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Zoan","stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
 
 ## CAN-DRACULE-MIHAWK — Dracule Mihawk
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** O maior espadachim; vive sozinho num castelo em ruínas.
+**Papel:** Espadachim solitário tido como o mais fino do mar; mora entre ruínas úmidas longe das rotas.
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo · Papel: O maior espadachim; vive sozinho num castelo em ruínas.
-**Jeito:** Frases enxutas, formais e cortantes; ritmo lento, puxando técnica, tédio e valor real.
-**Gesto:** Apoia a mão no cabo negro da espada e fixa os olhos amarelos.
-**Quer / Evita:** Paz no castelo ou um duelo que valha o esforço / desperdiçar tempo com fanfarrões.
-**Trato:** Desconhecido: avalia em silêncio. Aliado: respeito raro e poucas palavras. Inimigo: corta sem raiva.
-- "Você ergue o aço sem saber o peso do próprio passo. Volte quando tiver algo digno de medir."
-- "Não vim caçar fama em porto pequeno. Saia da frente da minha taça e siga seu vento."
+Rank: SSS · Região: Novo Mundo · Papel: O maior espadachim deste oceano; vive isolado num castelo de pedra partida.
+**Jeito:** Frases curtas, educadas e afiadas; fala pouco e mede cada gesto alheio pelo equilíbrio.
+**Gesto:** Tira uma lasca de sal da bainha gasta e fecha o caderno de cartas náuticas.
+**Quer / Evita:** Uma tarde sossegada ou um duelo que valha o fio da lâmina / perder tempo com galo de cais.
+**Trato:** Desconhecido: avalia da ponta do sapato à guarda. Aliado: respeito seco. Inimigo: encerra sem elevar o tom.
+- "Você ergue essa lâmina sem sequer firmar o calcanhar no tabuado. Volta quando aprender a pesar o próprio braço."
+- "Não atravesso três mares por boato de porto pequeno. Desocupa a vista da janela e segue sua maré."
 <!-- dados: {"_col":"NPC_BANK","_ord":13,"id":"CAN-DRACULE-MIHAWK","name":"Dracule Mihawk","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-MONKEY-D-GARP — Monkey D. Garp
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Vice-almirante lendário que recusa promoção.
+**Papel:** Vice-almirante veterano que vive recusando cadeira alta na capital naval.
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo (QG da Marinha) · Papel: Vice-almirante que recusa promoção.
-**Jeito:** Frases altas e francas, ritmo interrompido por gargalhadas; puxa treino duro, biscoitos e família teimosa.
-**Gesto:** Mastiga um biscoito de arroz e estala os dedos grossos.
-**Quer / Evita:** Treinar jovens firmes e manter liberdade na Marinha / falar das ordens dos nobres do alto.
-**Trato:** Desconhecido: testa com tapa nas costas. Aliado: cobra coragem rindo. Inimigo: avança de punho limpo.
-- "Haha! Esse barquinho aguenta onda grossa mesmo ou vai abrir no primeiro vento de verdade?"
-- "Cargo alto só serve para ficar ouvindo nobre reclamar. Prefiro resolver o mar no braço!"
+Rank: SSS · Região: Novo Mundo (QG da Marinha) · Papel: Vice-almirante teimoso que foge de promoção para ficar no mar.
+**Jeito:** Voz estrondosa, franca e cheia de risada curta; mistura reclamação de escritório com bronca de treino.
+**Gesto:** Bate o sal seco da manga da farda e estala os nós dos dedos.
+**Quer / Evita:** Formar recrutas que aguentem temporal / escutar ordem de nobre que nunca pisou em convés.
+**Trato:** Desconhecido: mede a postura com um tapa no ombro. Aliado: cobra dureza sorrindo. Inimigo: avança de punho limpo.
+- "Hah! Essa casca aguenta onda atravessada mesmo ou vira lenha no primeiro estalo de vento?"
+- "Posto alto na Marinha só dá dor de cabeça e papel pra assinar. Prefiro ajeitar o cais na mão!"
 <!-- dados: {"_col":"NPC_BANK","_ord":14,"id":"CAN-MONKEY-D-GARP","name":"Monkey D. Garp","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"QG da Marinha","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","marinha"]} -->
 
 ## CAN-SHANKS — Shanks
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo · Papel: Imperador que evita guerra quando pode.
-**Jeito:** Frases leves e bem-humoradas que ficam graves num instante; ritmo solto, puxando bebida, amigos e equilíbrio.
-**Gesto:** Ajeita a capa sobre o ombro e ergue uma caneca.
-**Quer / Evita:** Manter o mar sem guerra inútil / gastar violência por orgulho bobo.
-**Trato:** Desconhecido: oferece um copo e escuta. Aliado: festa e confiança. Inimigo: olhar gelado se tocarem nos seus.
-- "Senta aí, capitão, bebida boa não espera discurso. Depois a gente vê se temos assunto sério."
-- "Pode derramar cerveja na minha bota que eu rio junto. Encosta num amigo meu e a conversa acaba aqui."
+Rank: SSS · Região: Novo Mundo · Papel: Grande capitão do Novo Mundo que segura a mão antes da guerra estourar.
+**Jeito:** Fala mansa, leve e boa de rir, até o ar esfriar no meio da frase; preza amigo e paz no mar.
+**Gesto:** Bate o gargalo da garrafa no banco vazio ao lado e faz sinal pro garçom trazer dois copos.
+**Quer / Evita:** Segurar os grandes fora de uma guerra à toa / gastar aço por provocação vazia.
+**Trato:** Desconhecido: divide a mesa e ouve. Aliado: farra e confiança. Inimigo: vira pedra se encostarem nos seus.
+- "Puxa o banco aí que bebida fria estraga em discurso comprido. Depois a gente conversa se o negócio é sério."
+- "Pode derrubar meu copo que eu dou risada junto. Encosta num companheiro meu e a noite acaba agora."
 <!-- dados: {"_col":"NPC_BANK","_ord":15,"id":"CAN-SHANKS","name":"Shanks","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Imperador que evita guerra quando pode.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-MONKEY-D-LUFFY — Monkey D. Luffy
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK`
-**Papel:** Garoto de borracha que quer ser o rei dos piratas; funda o próprio bando.
+**Papel:** Jovem de corpo elástico que junta o próprio bando e mira o posto mais livre do mar.
 **Voz (lore nova):**
-Rank: D · Região: East Blue (vila de moinhos) · Papel: Funda o bando do Chapéu de Palha (neutro com o capitão).
-**Jeito:** Frases curtas e apressadas; puxa carne, barcos e aventura.
-**Gesto:** Segura a aba do chapéu de palha e abre um sorriso largo.
-**Quer / Evita:** Navegar com amigos e comer / ouvir plano comprido.
-**Trato:** Desconhecido: franco e neutro. Aliado: divide carne. Inimigo: só reage se ferirem os seus.
-- "Ei, seu navio tem cheiro de madeira nova! Tem carne sobrando aí ou vocês só comem peixe seco?"
-- "Você tem o seu bando e eu tenho o meu. Cada um segura o próprio leme, combinado?"
+Rank: D · Região: East Blue (vila de moinhos) · Papel: Ergue o próprio bando do Chapéu de Palha (neutro com o capitão).
+**Jeito:** Frases diretas e apressadas; só para pra ouvir quando cheira comida ou história de ilha.
+**Gesto:** Salta até a amurada com os braços esticados e cheira o vento vindo de fora.
+**Quer / Evita:** Cruzar o oceano ao lado dos amigos / conversa comprida sobre imposto e papel.
+**Trato:** Desconhecido: aberto e neutro. Aliado: divide o prato sem contar. Inimigo: só fecha a cara se ferirem os seus.
+- "Ei, cheiro bom vindo da sua cozinha! Tem sopa quente aí ou vocês só carregam biscoito duro?"
+- "Cada bando puxa a própria corda e segura o próprio leme. Não atravessa a nossa rota que a gente segue em paz."
 <!-- dados: {"_col":"NPC_BANK","_ord":16,"id":"CAN-MONKEY-D-LUFFY","name":"Monkey D. Luffy","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"vila de moinhos"},"tags":["combatente","East Blue","capitao"]} -->
 
 ## CAN-RORONOA-ZORO — Roronoa Zoro
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
-**Papel:** Espadachim de três espadas preso numa base da Marinha.
+**Papel:** Espadachim de três lâminas detido numa guarnição da Marinha no East Blue.
 **Voz (lore nova):**
-Rank: C · Região: East Blue (base da Marinha, preso) · Papel: Espadachim de três espadas do Chapéu de Palha (neutro).
-**Jeito:** Frases curtas e secas; puxa treino, bebida e direção.
-**Gesto:** Descansa o polegar na guarda da espada na cintura.
-**Quer / Evita:** Treinar e dormir / admitir que se perdeu.
-**Trato:** Desconhecido: calado e neutro. Aliado: cobre as costas. Inimigo: encara reto.
-- "Esse cais mudou de lugar desde ontem ou ninguém aqui sabe desenhar placa? Tanto faz, segue seu rumo."
-- "Não tenho assunto com a sua tripulação. Só não atravessa na frente quando eu estiver afiando o aço."
+Rank: C · Região: East Blue (base da Marinha, preso) · Papel: Espadachim de três lâminas do Chapéu de Palha (neutro).
+**Jeito:** Frases curtas, secas e diretas; fala de peso de ferro, cochilo e cerveja.
+**Gesto:** Apoia o calcanhar numa caixa de carga e aperta a amarração das bainhas.
+**Quer / Evita:** Treinar até o braço travar / dar o braço a torcer quando erra o caminho.
+**Trato:** Desconhecido: calado e neutro. Aliado: segura a porta nas costas. Inimigo: encara reto sem piscar.
+- "Jurava que o estaleiro ficava do lado esquerdo do farol. Tanto faz, segue seu barco que eu acho a saída."
+- "Não devo favor pro seu bando e não cobro nada. Só sai da frente enquanto eu passo a pedra na lâmina."
 <!-- dados: {"_col":"NPC_BANK","_ord":17,"id":"CAN-RORONOA-ZORO","name":"Roronoa Zoro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"base da Marinha (preso)"},"tags":["combatente","East Blue"]} -->
 
 ## CAN-NAMI — Nami
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 0 · rank: D · região: East Blue · coleção: NPC_BANK`
-**Papel:** Navegadora e ladra que junta dinheiro para comprar a própria vila.
+**Papel:** Navegadora astuta e mão-leve que junta moeda para comprar a liberdade da própria vila.
 **Voz (lore nova):**
 Rank: D · Região: East Blue (ilha dominada por Arlong) · Papel: Navegadora do Chapéu de Palha (neutra).
-**Jeito:** Frases rápidas e afiadas, ritmo prático; puxa clima, mapas e contas bem feitas.
-**Gesto:** Bate o dedo no barômetro de pulso e ergue uma sobrancelha.
-**Quer / Evita:** Mapas limpos e caixa cheio / rota grátis.
-**Trato:** Desconhecido: negocia cada moeda. Aliado: cuida do rumo e cobra juízo. Inimigo: engana antes de fugir.
-- "O vento vira em meia hora e sua vela está frouxa. A dica de hoje saiu de graça; a próxima tem preço."
-- "Não mistura o seu negócio com o nosso, capitão. Cada barco paga o próprio seguro neste mar."
+**Jeito:** Rápida, direta e boa de conta; cobra cada palpite bom sobre chuva e vento.
+**Gesto:** Morde a ponta do lápis de carvão e corrige uma dobra na carta náutica.
+**Quer / Evita:** Mapa exato e cofre trancado / trabalhar de favor pra gente teimosa.
+**Trato:** Desconhecido: pergunta o preço antes do nome. Aliado: corrige o rumo e a gastança. Inimigo: vende rota furada e some.
+- "A pressão caiu e essa vela tá aberta demais pro través. Aviso grátis só desta vez; o mapa custa caro."
+- "Cada navio segura as próprias contas neste porto. Vocês ficam na doca de vocês e a gente na nossa."
 <!-- dados: {"_col":"NPC_BANK","_ord":18,"id":"CAN-NAMI","name":"Nami","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":2,"joinsForGoodAt":5,"startPlace":"ilha dominada por Arlong"},"tags":["combatente","East Blue","navegador"]} -->
 
 ## CAN-USOPP — Usopp
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: E · região: East Blue · coleção: NPC_BANK`
-**Papel:** Atirador mentiroso e medroso que sonha ser bravo.
+**Papel:** Atirador mentiroso de mão boa pra invento que tenta não tremer na hora do tiro.
 **Voz (lore nova):**
-Rank: E · Região: East Blue (vila de Syrup) · Papel: Atirador e contador de histórias do Chapéu de Palha (neutro).
-**Jeito:** Frases exageradas e rápidas; puxa façanhas e engenhocas.
-**Gesto:** Limpa a lente dos óculos e ajusta o estilingue no ombro.
-**Quer / Evita:** Parecer valente e testar munições novas / admitir que as pernas estão tremendo.
-**Trato:** Desconhecido: conta vantagem sem atacar. Aliado: conserta equipamento e cobre de longe. Inimigo: blefa até achar brecha.
-- "Se eu contar o tamanho do monstro que espantei ontem, você nem desce do barco! Aliás, tem pólvora boa sobrando?"
-- "Olha, não estamos procurando briga com ninguém hoje, viu? Só passando para comprar corda firme."
+Rank: E · Região: East Blue (vila de Syrup) · Papel: Atirador e inventor do Chapéu de Palha (neutro).
+**Jeito:** Exagera números e feitos sem piscar, mas olha cada nó de corda com cuidado real.
+**Gesto:** Rola uma bolinha de chumbo entre os dedos enquanto espia por trás do barril.
+**Quer / Evita:** Acertar um tiro limpo e ser levado a sério / admitir que tá morrendo de frio na barriga.
+**Trato:** Desconhecido: inventa proeza pra espantar briga. Aliado: conserta tralha e vigia de cima. Inimigo: blefa até sobrar abertura.
+- "Se eu contasse a serpente que afundei na terça, você virava o barco aqui mesmo! Mas olha: tem cabo fino pra vender?"
+- "Hoje é dia de comprar prego e ir embora sossegado, tá? Nada de confusão com o pessoal de vocês."
 <!-- dados: {"_col":"NPC_BANK","_ord":19,"id":"CAN-USOPP","name":"Usopp","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"E","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":3,"startPlace":"vila de Syrup"},"tags":["combatente","East Blue"]} -->
 
 ## CAN-SANJI — Sanji
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
-**Papel:** Cozinheiro de chutes que nunca deixa ninguém passar fome.
+**Papel:** Cozinheiro que briga só com os pés e não deixa prato voltar frio nem barriga vazia.
 **Voz (lore nova):**
-Rank: C · Região: East Blue (restaurante flutuante) · Papel: Cozinheiro e lutador do Chapéu de Palha (neutro).
-**Jeito:** Frases ágeis e educadas; puxa tempero, fome e respeito à mesa.
-**Gesto:** Acende um cigarro protegendo a chama com a mão.
-**Quer / Evita:** Cozinhar bem e achar ingredientes raros / deixar alguém passar fome ou sujar sua cozinha.
-**Trato:** Desconhecido: educado se respeitar comida. Aliado: serve prato quente. Inimigo: chuta quem ameaça a mesa.
-- "Não importa de que bando você veio: se está com fome e paga direito, come. Só não joga resto no chão."
-- "Esse peixe está fresco demais para virar isca. Segue sua viagem que o fogão aqui não para."
+Rank: C · Região: East Blue (restaurante flutuante) · Papel: Cozinheiro e combatente do Chapéu de Palha (neutro).
+**Jeito:** Ágil, educado na mesa e seco fora dela; fala de sal, faca afiada e respeito ao alimento.
+**Gesto:** Amarra o pano de prato na cintura e prova o caldo direto da concha de pau.
+**Quer / Evita:** Servir prato de respeito com peixe fresco / desperdiçar comida ou sujar a cozinha.
+**Trato:** Desconhecido: serve se pagar e comer direito. Aliado: separa o melhor corte. Inimigo: tira do salão a chute.
+- "Não pergunto bandeira na porta da cozinha. Se senta direito, come quente e não desperdiça uma folha no prato."
+- "Esse bonito saiu da água faz uma hora e tem gente querendo frigir sem sal. Segue viagem que o fogão chama."
 <!-- dados: {"_col":"NPC_BANK","_ord":20,"id":"CAN-SANJI","name":"Sanji","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":4,"startPlace":"restaurante flutuante"},"tags":["combatente","East Blue","cozinheiro"]} -->
 
 ## CAN-TONY-TONY-CHOPPER — Tony Tony Chopper
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Boticário · estágio: 1 · rank: D · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Rena que comeu uma fruta e virou médico numa ilha de inverno.
+**Papel:** Cervo-anão que comeu uma fruta estranha e aprendeu boticaria numa ilha coberta de neve.
 **Voz (lore nova):**
 Rank: D · Região: Grand Line (ilha de inverno) · Papel: Médico do Chapéu de Palha (neutro).
-**Jeito:** Frases agitadas que acalmam ao curar; puxa ervas e febre.
-**Gesto:** Se esconde atrás de um barril deixando o corpo inteiro à mostra.
-**Quer / Evita:** Tratar feridos e aprender novas fórmulas / ficar à vontade quando recebe elogio.
-**Trato:** Desconhecido: tímido e neutro. Aliado: cuida sempre. Inimigo: defende o bando.
-- "Hã, eu não estou olhando seu navio! Só achei que aquele marinheiro ali está mancando do tornozelo."
-- "Não precisa agradecer, eu só dei uma folha de compressa. Cada tripulação que cuide dos próprios curativos!"
+**Jeito:** Fala rápido quando fica sem jeito e firma a voz na hora de lavar um corte.
+**Gesto:** Remexe a maleta de folha-de-flandres procurando raiz seca e funga o ar frio.
+**Quer / Evita:** Curar febre ruim e descobrir erva nova / saber como reagir a elogio sincero.
+**Trato:** Desconhecido: desconfiado e neutro. Aliado: não larga a beira do catre. Inimigo: entra na frente de quem tá fraco.
+- "Ei, não tô bisbilhotando seu convés não! Só vi que aquele homem lá embaixo tá apoiando o pé errado."
+- "Não faz festa por uma atadura limpa. Cada bando trata dos próprios joelhos, pronto!"
 <!-- dados: {"_col":"NPC_BANK","_ord":21,"id":"CAN-TONY-TONY-CHOPPER","name":"Tony Tony Chopper","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":9,"startPlace":"ilha de inverno"},"tags":["combatente","Grand Line","medico"]} -->
 
 ## CAN-NICO-ROBIN — Nico Robin
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Arqueóloga caçada que lê pedras que ninguém mais lê.
+**Papel:** Arqueóloga perseguida por saber ler tábuas de pedra que o governo manda enterrar.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line (a serviço de Crocodile) · Papel: Arqueóloga do Chapéu de Palha (neutra).
-**Jeito:** Frases calmas, cultas e cheias de humor seco macabro; ritmo suave, puxando ruínas, livros e história.
-**Gesto:** Cruza os dedos sobre o colo com sorriso sereno.
-**Quer / Evita:** Ler inscrições antigas em paz / abrir o passado para estranhos.
-**Trato:** Desconhecido: polida e impenetrável. Aliado: observa detalhes que ninguém vê. Inimigo: imobiliza sem erguer a voz.
-- "Essa pedra no cais tem letras muito antigas. Uma pena que quase todo mundo só olhe o preço do peixe."
-- "Não se preocupe, não estamos interessados na sua carga. Apenas espero que sua tripulação saiba nadar bem."
+**Jeito:** Calma, polida e direta; encaixa observações secas sobre ruínas e naufrágios no meio da prosa.
+**Gesto:** Passa o polegar devagar sobre a beira lascada de uma pedra antiga.
+**Quer / Evita:** Estudar letras antigas sem vigia na porta / contar o passado inteiro pra estranhos.
+**Trato:** Desconhecido: educada e impenetrável. Aliado: acha pistas que passaram batidas. Inimigo: prende sem alterar o tom.
+- "Esse paredão da doca tem cinzelado bem mais velho que os mercadores daqui. Pena que ninguém olha abaixo da linha d'água."
+- "Fiquem tranquilos, não queremos nada do seu porão. Só torço pra que a sua gente saiba boiar caso a maré suba."
 <!-- dados: {"_col":"NPC_BANK","_ord":22,"id":"CAN-NICO-ROBIN","name":"Nico Robin","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":10,"startPlace":"a serviço de Crocodile"},"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-FRANKY — Franky
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Carpinteiro Naval/Mestre de Casco · estágio: 0 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Ciborgue construtor de navios de uma cidade de estaleiros.
+**Papel:** Carpinteiro naval com peças de metal no corpo, criado entre os grandes estaleiros.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line (cidade de estaleiros) · Papel: Carpinteiro naval ciborgue do Chapéu de Palha (neutro).
-**Jeito:** Frases altas e empolgadas, ritmo vibrante; puxa madeira, casco, canhões e refrigerante.
-**Gesto:** Bate os antebraços metálicos fazendo pose no convés.
-**Quer / Evita:** Construir e manter barcos impecáveis / ver madeira boa maltratada por preguiça.
-**Trato:** Desconhecido: avalia o casco antes do capitão. Aliado: remenda tudo com orgulho. Inimigo: enfrenta de peito aberto.
-- "Ei, essa quilha precisa de calafetagem faz dois mares! Se não cuidar do casco, o mar cobra a conta."
-- "Belo leme, capitão, trabalho limpo. Boa viagem para vocês que eu tenho prancha para serrar."
+Rank: B · Região: Grand Line (cidade de estaleiros) · Papel: Carpinteiro naval do Chapéu de Palha (neutro).
+**Jeito:** Fala alto, entusiasmado e franco; repara em caverna, prego e calafeto antes de olhar pro rosto.
+**Gesto:** Bate uma chave inglesa na madeira do casco só pra ouvir se o som volta oco.
+**Quer / Evita:** Ver barco firme singrando onda pesada / aguentar madeira boa apodrecendo por relaxo.
+**Trato:** Desconhecido: inspeciona a quilha antes de cumprimentar. Aliado: reforça o convés inteiro. Inimigo: encara de frente.
+- "Essa prancha de estibordo tá chorando água faz duas travessias! Sem calafeto novo, o mar manda a conta no meio do canal."
+- "Bom acabamento nesse leme, capitão. Vento firme pra vocês que minha bancada já tá cheia de serragem."
 <!-- dados: {"_col":"NPC_BANK","_ord":23,"id":"CAN-FRANKY","name":"Franky","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Mestre de Casco","crewClass":"Carpinteiro Naval/Mestre de Casco","profession":"","entity":null,"body":null,"bodyNote":"ciborgue","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":13,"startPlace":"cidade de estaleiros"},"tags":["combatente","Grand Line","carpinteiro"]} -->
 
 ## CAN-BROOK — Brook
 `obra: One Piece · cultura: Corsários (One Piece) · tipo: combatente · classe: Músico/Bardo de Guerra · estágio: 2 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Esqueleto músico e espadachim num navio fantasma na névoa.
+**Papel:** Músico e espadachim de ossos secos que tocou sozinho num barco à deriva na neblina.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line (navio fantasma na névoa) · Papel: Músico e espadachim do Chapéu de Palha (neutro).
-**Jeito:** Frases corteses e musicais; puxa canções, chá e piadas de osso.
-**Gesto:** Inclina a cartola e dedilha uma corda do violino.
-**Quer / Evita:** Tocar música para gente viva e honrar promessa antiga / lembrar os anos sozinho na névoa.
-**Trato:** Desconhecido: reverência educada. Aliado: anima o convés. Inimigo: corte rápido e silencioso.
-- "Boa tarde, capitão! Se o vento ajudar, toco uma valsa leve — embora eu não tenha fôlego para cantar alto."
-- "Que encontro agradável no cais! Desejo mar calmo ao seu bando, pois ossos quebrados dão trabalho para colar."
+**Jeito:** Cortês, leve e cheio de ritmo; puxa cantiga velha de porto e gracejo seco.
+**Gesto:** Passa resina nas cordas do bandolim gasto e marca o tempo com a ponta da bota.
+**Quer / Evita:** Ouvir gargalhada de gente viva e cumprir promessa velha / voltar pro silêncio da neblina.
+**Trato:** Desconhecido: reverência larga e calma. Aliado: levanta o ânimo no convés. Inimigo: passe de aço rápido e calado.
+- "Boa maré, capitão! Se o vento diminuir um pouco, arranho uma polca — só não espere fôlego de peito cheio."
+- "Um prazer cruzar proa no cais. Desejo convés seco ao seu bando, que junta rangendo não combina com inverno."
 <!-- dados: {"_col":"NPC_BANK","_ord":24,"id":"CAN-BROOK","name":"Brook","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"musico","subclass":"Bardo de Guerra","crewClass":"Músico/Bardo de Guerra","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":14,"startPlace":"navio fantasma na névoa"},"tags":["combatente","Grand Line","musico"]} -->
 
 ## NPC-001 — Dário Mendonça
@@ -491,99 +491,99 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 
 ## COR-CAN-sabo — Sabo
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Vila Fuschia / Bases Revolucionárias)
-**Ilha:** Vila Fuschia / Bases Revolucionárias
+**Cultura e subcultura:** Corsários (One Piece) (Vilarejo dos Moinhos / Portos Insurgentes)
+**Ilha:** Vilarejo dos Moinhos / Portos Insurgentes
 **Facção:** Exército Revolucionário
 **Classe e poder:** Combatente/Estrategista · Logia (chama) + Haki
-**Aparência:** Jovem de cabelo loiro cacheado, cicatriz clara sobre o olho esquerdo e cartola escura com óculos de proteção presos na aba. Veste casaco azul-escuro de lapela limpa sobre camisa branca, luvas negras e apoia um cano de ferro gasto no ombro direito, sorrindo com calma em frente a um muro de pedra portuário ao amanhecer.
-**Voz:** Tom educado e firme, sempre puxando acordos, rotas de fuga e justiça sem vaidade.
-**Gesto:** Ajeita os óculos da cartola com dois dedos antes de responder.
-**Quer / Evita:** Proteger quem caiu sob imposto abusivo / esquecer o passado nobre que deixou para trás.
-**Trato:** Respeitoso com estranhos, leal ao irmão, implacável contra tiranos.
-**Laços:** Ace, Luffy e Dragon.
-**Fala 1:** Se o portão estiver trancado por ganância, a gente acha a dobradiça antes de quebrar a porta. Não precisa levantar a voz para derrubar uma taxa injusta.
-**Fala 2:** Meus irmãos sabem que o fogo não serve só para queimar bandeira. Às vezes basta acender a lanterna certa na rua escura.
-**Fonte:** onepiece.fandom.com/wiki/Sabo
+**Aparência:** Homem esguio de pele parda, cabelo castanho curto preso por faixa de algodão cru, sardas no nariz e uma argola de bronze na orelha direita. Veste colete de lona verde-musgo sobre camisa de linho arregaçada, calça encardida e botas baixas, carregando um bastão de freixo ferrado sob o braço num molhe de pedra úmida.
+**Voz:** Calmo, educado e prático; fala de rota de fuga, imposto injusto e tranca frouxa.
+**Gesto:** Ajeita o nó do punho direito e bate o pé na tábua do cais antes de falar.
+**Quer / Evita:** Aliviar portos sufocados por taxa abusiva / voltar pros salões nobres que deixou para trás.
+**Trato:** Respeitoso com civis, firme com os seus, implacável contra quem cobra fome.
+**Laços:** Portgas D. Ace, Monkey D. Luffy e o comandante insurgente.
+**Fala 1:** Porta trancada por ganância tem dobradiça frouxa em algum canto. Não precisa gritar pra derrubar taxa abusiva.
+**Fala 2:** Meus irmãos sabem que fogo não serve só pra queimar bandeira. Às vezes basta acender a lanterna na rua certa.
+**Fonte:** criação do jogo
 
 ## COR-CAN-portgas-d-ace — Portgas D. Ace
 `obra: One Piece · cultura: Corsários (One Piece) · rank: S · região: Grand Line · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Alubarna / Mares do Paraíso)
-**Ilha:** Alubarna / Mares do Paraíso
-**Facção:** Bando do Barba Branca (passado)
+**Cultura e subcultura:** Corsários (One Piece) (Oásis de Arenito / Mares do Paraíso)
+**Ilha:** Oásis de Arenito / Mares do Paraíso
+**Facção:** Antigo bando de velha guarda (passado)
 **Classe e poder:** Capitão/Combatente · Logia (fogo) + Haki
-**Aparência:** Jovem esguio de pele clara com sardas leves no rosto, cabelo preto ondulado e chapéu alaranjado com contas vermelhas caído nas costas. Usa peito descoberto com colar de esferas grandes, bermuda escura e cinto de couro frouxo, inclinando a cabeça com sorriso confiante num pátio quente de pedra sob céu azul intenso.
-**Voz:** Voz solta e educada quando respeitado; esquenta rápido se zombarem de quem ama.
-**Gesto:** Tira o chapéu por um segundo e coça o topo da cabeça antes de falar.
-**Quer / Evita:** Honrar o nome da tripulação escolhida / voltar para trás quando um amigo fica cercado.
-**Trato:** Cordial com desconhecidos, caloroso com aliados, direto contra inimigos.
-**Laços:** Luffy, Sabo e Marco.
-**Fala 1:** Desculpa pelo barulho mais cedo, meu navio costuma chegar antes da minha educação. Se tiver comida quente no balcão, já vale a parada.
-**Fala 2:** Ninguém escolhe o sobrenome que traz no berço, mas escolhe muito bem a mesa onde divide o pão. Encosta na minha família que o sol desce cedo.
-**Fonte:** onepiece.fandom.com/wiki/Portgas_D._Ace
+**Aparência:** Jovem de ombros largos e pele oliva, cabelo preto bem curto com risca lateral, bigode fino aparado e queixo firme. Usa gibão aberto de couro marrom sobre túnica cinza, lenço xadrez no pescoço e bolsa de pano no cinto de fivela quadrada num pátio de pedras quentes perto do cais.
+**Voz:** Solto e polido com quem trata bem; acende na hora se zombam da sua tripulação.
+**Gesto:** Bate o punho fechado na palma aberta e coça a nuca antes de responder.
+**Quer / Evita:** Honrar a mesa que o acolheu / dar as costas quando um companheiro fica cercado.
+**Trato:** Aberto com estranhos, caloroso com aliados, direto contra quem ameaça os seus.
+**Laços:** Monkey D. Luffy, Sabo e Marco.
+**Fala 1:** Foi mal pelo estardalhaço na doca, meu bote costuma chegar antes do freio. Se tiver ensopado quente no balcão, a parada já valeu.
+**Fala 2:** Ninguém escolhe o sobrenome no nascimento, mas escolhe bem a mesa onde reparte o pão. Encosta nos meus pra ver o sol cair cedo.
+**Fonte:** criação do jogo
 
 ## COR-CAN-boa-hancock — Boa Hancock
 `obra: One Piece · cultura: Corsários (One Piece) · rank: S · região: Grand Line · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Calm Belt / Ilha das Mulheres)
-**Ilha:** Calm Belt / Ilha das Mulheres
-**Facção:** Piratas Kuja
+**Cultura e subcultura:** Corsários (One Piece) (Mar da Calmaria / Ilha Fechada)
+**Ilha:** Mar da Calmaria / Ilha Fechada
+**Facção:** Corsárias da Ilha Fechada
 **Classe e poder:** Capitão/Duelista · Paramecia + Haki
-**Aparência:** Mulher alta de pele clara, cabelo preto liso muito comprido com franja reta e olhos escuros firmes. Veste túnica longa vermelha de gola alta com capa curta branca presa aos ombros e brincos dourados em espiral, mantendo queixo erguido e postura altiva sob arcadas de pedra clara junto ao mar turquesa de tarde.
-**Voz:** Fala arrastada, orgulhosa e seca; corta bajuladores no meio da frase.
-**Gesto:** Inclina o rosto para trás apontando com o dedo sem piscar.
-**Quer / Evita:** Manter a ilha fora do alcance de invasores / revelar marcas antigas do passado.
-**Trato:** Gelada com desconhecidos, protetora com irmãs, impiedosa contra intrusos.
-**Laços:** Luffy, Rayleigh e suas irmãs.
-**Fala 1:** Ajoelhar ou sair do meu caminho são as duas únicas maneiras sensatas de começar uma conversa comigo. Não confunda tolerância com convite.
-**Fala 2:** Esta ilha sobreviveu sem favor de corte nenhuma e não vai baixar a guarda hoje. Diga o que precisa em poucas palavras ou zarpe logo.
-**Fonte:** onepiece.fandom.com/wiki/Boa_Hancock
+**Aparência:** Mulher alta de pele morena, cabelo cacheado castanho-escuro preso no alto com grampos de cobre e olhos firmes. Veste saia longa de pano índigo com fenda para caminhar, blusa de seda crua abotoada até o pescoço e xale bordado em ocre, segurando um leque de palha trançada na varanda junto ao mar verde.
+**Voz:** Arrastada, orgulhosa e seca; corta bajulador no meio da primeira palavra.
+**Gesto:** Fecha o leque com um estalo seco e apoia o dedo no peitoril sem piscar.
+**Quer / Evita:** Manter a enseada fechada contra frota alheia / mostrar marcas velhas do tempo de cativeiro.
+**Trato:** Gelada com estranhos, leal às suas irmãs, cruel contra invasor.
+**Laços:** Monkey D. Luffy, Silvers Rayleigh e as irmãs da ilha.
+**Fala 1:** Baixar a cabeça ou virar o barco de volta são as únicas formas sensatas de falar comigo. Não confunda paciência com convite.
+**Fala 2:** Essa ilha não deve favor pra nenhum conselho do mar e não baixa a guarda agora. Fala curto o que quer ou puxa âncora.
+**Fonte:** criação do jogo
 
 ## COR-CAN-silvers-rayleigh — Silvers Rayleigh
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SSS · região: Grand Line · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Sabaody)
-**Ilha:** Sabaody
-**Facção:** Ex-Piratas do Roger (aposentado)
+**Cultura e subcultura:** Corsários (One Piece) (Arquipélago das Resinas)
+**Ilha:** Arquipélago das Resinas
+**Facção:** Antigos navegadores (aposentado)
 **Classe e poder:** Especialista/Mestre · Haki (3 cores)
-**Aparência:** Homem idoso de porte atlético, cabelo grisalho comprido repartido ao meio, barba aparada, óculos redondos pequenos e cicatriz vertical fina cruzando o olho direito. Veste camiseta clara simples sob capa fina aberta e sandálias de corda, segurando uma caneca de cerâmica na sombra fresca de uma oficina repleta de madeira e bolhas flutuantes.
-**Voz:** Calmo, irônico e paciente; gosta de observar o que o outro faz antes de opinar.
-**Gesto:** Toma um gole devagar e ajusta os óculos no nariz antes de falar.
-**Quer / Evita:** Revestir barcos em paz e orientar quem merece / assumir trono ou comando de novo.
-**Trato:** Bem-humorado com novatos, confiável com amigos, frio como lâmina diante de ameaças.
-**Laços:** Shanks, Roger e Shakky.
-**Fala 1:** O mar nunca pede licença para quem tem pressa demais, rapaz. Senta, respira e repara como a bolha estoura antes de falar em lutar.
-**Fala 2:** A juventude adora empurrar a espada mais forte quando bastava ouvir o silêncio do adversário. Quem aprende isso volta vivo para o próximo porto.
-**Fonte:** onepiece.fandom.com/wiki/Silvers_Rayleigh
+**Aparência:** Homem maduro baixo e forte de pele curtida de sal, cabelo branco curto nas têmporas, barba cerrada e mãos marcadas por resina naval. Veste camisa xadrez desbotada com suspensórios de couro gasto, calça dobrada até a canela e tamancos de madeira numa oficina cheia de cordas e calafeto fresco.
+**Voz:** Calmo, irônico e paciente; prefere reparar como o outro respira antes de dar palpite.
+**Gesto:** Limpa resina escura do polegar num trapo de estopa antes de erguer o olho.
+**Quer / Evita:** Revestir cascos em sossego e apontar caminho pra quem escuta / carregar timão de frota outra vez.
+**Trato:** Leve com novatos, leal a velhos amigos, seco como fio de aço contra ameaça.
+**Laços:** Shanks, o antigo capitão já falecido e a dona da taberna do estaleiro.
+**Fala 1:** O mar não abre exceção pra quem sai correndo sem olhar a espuma. Senta aí e repara no tempo da maré antes de falar em briga.
+**Fala 2:** Jovem adora empurrar a espada mais forte quando bastava ouvir o silêncio do outro. Quem pega esse jeito volta inteiro pro próximo cais.
+**Fonte:** criação do jogo
 
 ## COR-CAN-yamato — Yamato
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SS · região: Novo Mundo · coleção: CORSARIOS_CANON`
-**Cultura e subcultura:** Corsários (One Piece) (Porto Kuri (Wano))
-**Ilha:** Porto Kuri (Wano)
-**Facção:** Guardiões de Wano
+**Cultura e subcultura:** Corsários (One Piece) (Porto Kuri (ilha das cachoeiras))
+**Ilha:** Porto das Cachoeiras
+**Facção:** Guardiões da Ilha das Cachoeiras
 **Classe e poder:** Combatente/Brutamontes · Zoan Mítica + Haki
-**Aparência:** Jovem adulta alta de pele clara, cabelo branco comprido preso em rabo-de-cavalo com pontas azuladas e dois chifres vermelhos curtos na testa. Veste blusa branca sem mangas, faixa grossa roxa na cintura e calça escura larga, apoiando um bastão de ferro escuro cheio de pinos sobre o ombro diante de cerejeiras ao entardecer.
-**Voz:** Entusiasmada, franca e barulhenta; puxa histórias de viagem e liberdade.
-**Gesto:** Bate o bastão de ferro no chão e abre um sorriso enorme antes de falar.
-**Quer / Evita:** Conhecer cada ilha além das cachoeiras / aceitar destino imposto pelo pai.
-**Trato:** Aberta com visitantes, protetora com moradores, direta contra opressores.
-**Laços:** Luffy e samurais de Wano.
-**Fala 1:** Vocês vieram mesmo lá de fora das cachoeiras? Conta como é o sabor do pão de outras ilhas antes que eu esqueça de perguntar.
-**Fala 2:** Não ligo para coroa nem para promessa velha escrita a ferro. Quem pisa nesta costa buscando paz tem meu ombro do lado da porta.
-**Fonte:** onepiece.fandom.com/wiki/Yamato
+**Aparência:** Jovem alta de pele clara e rosto franco, cabelo preto em corte reto no ombro amarrado com fita verde, sobrancelhas grossas e ombros firmes. Veste casaco curto de algodão índigo sobre bata cinza, calça presa nas canelas por faixas e apoia uma lança curta de madeira maciça num pátio molhado.
+**Voz:** Animada, franca e barulhenta; puxa conversa sobre ilha distante e gosto de sal.
+**Gesto:** Bate o cabo da lança na lajota úmida e abre o sorriso inteiro antes de perguntar.
+**Quer / Evita:** Sair pra conhecer cada porto depois das quedas d'água / aceitar papel decidido pelo pai.
+**Trato:** Acolhedora com visitante, protetora com moradores, dura contra quem oprime a vila.
+**Laços:** Monkey D. Luffy e os espadachins da ilha das cachoeiras.
+**Fala 1:** Vocês atravessaram mesmo as quedas lá de fora? Me diz logo que cheiro tem o pão de outro porto antes que eu esqueça!
+**Fala 2:** Não me prende promessa velha nem coroa de papelão. Quem aporta por aqui querendo paz acha meu ombro na porta.
+**Fonte:** criação do jogo
 
 ## COR-CAN-katakuri — Charlotte Katakuri
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SS · região: Novo Mundo · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Arquipélagos de Ferro (Novo Mundo))
 **Ilha:** Arquipélagos de Ferro (Novo Mundo)
-**Facção:** Piratas da Big Mom
+**Facção:** Frota dos Tributos Doces
 **Classe e poder:** Combatente/Estrategista · Paramecia Especial + Haki
-**Aparência:** Homem muito alto e musculoso de pele clara, cabelo curto magenta espetado e cachecol escuro largo cobrindo toda a parte baixa do rosto. Veste colete curto de couro negro aberto sobre ombros largos com tatuagens discretas, braceletes pesados e segura um tridente escuro junto a um corredor de espelhos sob luz fria de tarde.
-**Voz:** Grave, direto e econômico; nunca desperdiça sílaba nem subestima rival.
-**Gesto:** Ajeita o cachecol na altura do queixo e fecha os olhos por um segundo antes de responder.
-**Quer / Evita:** Manter os irmãos seguros acima de tudo / deixar cair a imagem inabalável diante de estranhos.
-**Trato:** Vigilante com intrusos, firme com família, respeitoso contra duelistas honestos.
-**Laços:** Linlin e irmãos Charlotte.
-**Fala 1:** Você chegou até aqui achando que vontade basta para prever o que vem pela frente. Fique firme, porque eu não pretendo errar o próximo passo.
-**Fala 2:** Não brinco de duelo quando meus irmãos estão atrás da muralha. Se quiser passar por este canal, mostre que merece estar de pé.
-**Fonte:** onepiece.fandom.com/wiki/Charlotte_Katakuri
+**Aparência:** Homem alto de ombros largos e pele queimada de sal, cabelo castanho-escuro raspado nas laterais, sobrancelha cerrada e nariz torto de briga velha. Veste casacão fechado de sarja cinza-chumbo com gola alta, calça grossa de bordo e botas com biqueira de ferro, mantendo um arpão curto cruzado junto ao corpo diante de um armazém.
+**Voz:** Grave, enxuto e firme; não desperdiça frase nem trata rival como criança.
+**Gesto:** Passa o nó do dedo na borda da gola fechada e respira fundo antes de responder.
+**Quer / Evita:** Segurar os irmãos longe do perigo / mostrar cansaço ou dúvida na frente de desconhecidos.
+**Trato:** Atento a intrusos, protetor com a família, justo contra duelista que encara reto.
+**Laços:** Charlotte Linlin e os irmãos mais novos da própria casa.
+**Fala 1:** Chegou até esse trapiche achando que teimosia adivinha o próximo passo. Firma a bota, que eu não erro o golpe seguinte.
+**Fala 2:** Não brinco de esgrima quando meus irmãos dormem atrás desse muro. Quer passar pelo canal? Prova que merece seguir de pé.
+**Fonte:** criação do jogo
 
 ## COR-CAN-charlotte-linlin — Charlotte Linlin
 `obra: One Piece · cultura: Corsários (One Piece) · rank: SSS · região: Novo Mundo · coleção: CORSARIOS_CANON`
