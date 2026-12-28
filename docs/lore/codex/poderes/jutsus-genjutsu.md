@@ -1897,6 +1897,6 @@
 
 ## JT-1556 — Vulto do Lobo — Forma 6
 `categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
-**Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Cai por terra com um beliscão firme, um Kai bem dado ou o toque de chakra de um companheiro atento.
+**Descrição:** Truque curto de Yin que faz o alvo enxergar o próximo degrau ou prancha um palmo fora do lugar. Bom para derrubar vigia distraído no cais sem levantar barulho nem gastar pólvora.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1555,"id":"JT-1556","name":"Vulto do Lobo — Forma 6","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->

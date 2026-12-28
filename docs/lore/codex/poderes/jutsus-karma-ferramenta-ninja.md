@@ -2,164 +2,164 @@
 
 ## JT-0102 — Karma (Fase 1 — Marca Ativa)
 `categoria: Karma / Ferramenta Ninja · rank: S · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Acelera a extração genética do Ōtsutsuki hospedeiro.
-**Limite:** Risco contínuo de tomada de consciência.
-**Descrição:** Eleva drasticamente força física, velocidade e resistência do portador.
+**Custo:** A cada ativação a marca avança pela pele e morde mais fundo na vontade de quem carrega o pacto.
+**Limite:** Quem abusa arrisca perder o volante do próprio corpo por minutos inteiros no meio da briga.
+**Descrição:** Gravação antiga que desperta no pulso ou na clavícula e enche músculo, reflexo e couro com força bruta de Espaço-Tempo. O sujeito atravessa um convés num piscar de olhos, mas paga o preço depois.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":101,"id":"JT-0102","name":"Karma (Fase 1 — Marca Ativa)","category":"Karma / Ferramenta Ninja","rank":"S","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0103 — Karma: Absorção de Ninjutsu
 `categoria: Karma / Ferramenta Ninja · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Não absorve matéria real (água real, pedras arremessadas, chamas naturais).
-**Descrição:** Absorve qualquer jutsu feito de chakra e recarrega o vigor do portador.
+**Limite:** Engole técnica feita de chakra, mas água de balde, pedra atirada no braço e fogo de lenha passam direto.
+**Descrição:** A palma marcada vira ralo aberto e bebe qualquer jutsu que encosta nela, devolvendo fôlego quente para o peito do portador. Contra aço cru e chuva de verdade, a mão segue sangrando como qualquer outra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":102,"id":"JT-0103","name":"Karma: Absorção de Ninjutsu","category":"Karma / Ferramenta Ninja","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Concentração com a palma exposta.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0104 — Karma: Fenda Espaço-Temporal
 `categoria: Karma / Ferramenta Ninja · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Pode exigir dois Karmas em ressonância para destinos complexos.
-**Descrição:** Abre portais entre planetas ou dimensões ocultas.
+**Limite:** Para rasgar passagem até enseada longe demais, costuma pedir duas marcas iguais vibrando em conjunto.
+**Descrição:** Abre uma costura estreita no ar que liga dois ancoradouros separados por semanas de vela. A brecha fecha em poucos suspiros e quem hesitar na beira perde metade do casaco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":103,"id":"JT-0104","name":"Karma: Fenda Espaço-Temporal","category":"Karma / Ferramenta Ninja","rank":"SS","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"Alto desgaste físico do selo.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0105 — Kote (Lançador de Pergaminhos)
 `categoria: Karma / Ferramenta Ninja · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Sem recarga física ou se molhado/danificado, trava.
-**Descrição:** Ferramenta científica ninja de pulso que dispara jutsus selados sem gastar chakra do usuário.
+**Limite:** Trava fácil quando pega água salgada no tambor, areia nas molas ou quando acabam os rolos carregados.
+**Descrição:** Tubo de latão preso ao antebraço com mola dupla que cospe rolos pré-selados sem pedir chakra do atirador. Virou febre nas oficinas do porto porque até marujo sem fôlego consegue soltar faísca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":104,"id":"JT-0105","name":"Kote (Lançador de Pergaminhos)","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Depende de cartuchos pré-selados.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0106 — Sabre de Chakra (Protótipo Scientific)
 `categoria: Karma / Ferramenta Ninja · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Drena rapidamente o chakra do empunhador.
-**Limite:** Inútil em mãos sem reserva de chakra estável.
-**Descrição:** Lâmina energética experimental capaz de cortar armaduras reforçadas.
+**Custo:** Chupa a reserva de chakra pelo cabo em poucos golpes e deixa o braço trêmulo até a noite cair.
+**Limite:** Na mão de quem tem fluxo fraco ou instável, a lâmina nem acende — vira só um cabo caro.
+**Descrição:** Empunhadura oca saída das bancadas de porto que ergue um fio claro de chakra capaz de rasgar couraça reforçada e tranca de ferro. Corta limpo demais para quem não treina pulso firme.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":105,"id":"JT-0106","name":"Sabre de Chakra (Protótipo Scientific)","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2877 — Sonda de Prata (Magnetismo)
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Magnetismo (Jiton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa uma fatia média de chakra para manter a agulha vibrando sem errar o norte.
+**Limite:** Perde leitura perto de casco repleto de sucata ou quando o cartucho de pó de ferro úmida entope.
+**Descrição:** Anel de cobre acoplado a uma agulha fina de Magnetismo (Jiton) que fareja metal escondido em fundo falso de baú ou cinta de inimigo. Boa companhia para revista no trapiche antes da zarpada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2876,"id":"JT-2877","name":"Sonda de Prata (Magnetismo)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Magnetismo (Jiton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2878 — Lâmina da Alvorada (Tempestade)
 `categoria: Karma / Ferramenta Ninja · rank: D · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Tempestade (Ranton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede carga seca na empunhadura; depois de três cortes curtos, o fio apaga até esfriar.
+**Descrição:** Estilete retrátil alimentado por uma linha branda de Tempestade (Ranton). Não derruba navio, mas dá um choque azedo no pulso do adversário e abre caminho para desarmar facão sem matar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2877,"id":"JT-2878","name":"Lâmina da Alvorada (Tempestade)","category":"Karma / Ferramenta Ninja","rank":"D","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2879 — Vetor da Alvorada
 `categoria: Karma / Ferramenta Ninja · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Yin-Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra caro do fôlego e racha a ponta dos dedos quando o selo fecha mal.
+**Limite:** Só dispara com o antebraço inteiro descoberto e o carimbo ainda firme sem crosta de ferida.
+**Descrição:** Selo de Yin-Yang marcado no osso do pulso que comprime uma rajada seca para quebrar guarda fechada e amolecer postura inimiga. Um estalo certo tira até contramestre veterano do prumo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2878,"id":"JT-2879","name":"Vetor da Alvorada","category":"Karma / Ferramenta Ninja","rank":"S","nature":"Yin-Yang","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2880 — Disparo de Areia
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome reserva média de chakra e deixa a garganta com gosto de ferrugem por uma hora.
+**Limite:** Vento de través forte espalha o pó antes da hora e tira metade do alcance útil.
+**Descrição:** Tubo curto de sopro carregado com cera e chakra de Yin. O estouro não fere pele, mas borra o ponto de mira de quem olha e faz o passo do rival escorregar um palmo para o lado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2879,"id":"JT-2880","name":"Disparo de Areia","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2881 — Vetor de Prata
 `categoria: Karma / Ferramenta Ninja · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige fôlego alto no ombro e uns instantes de braço solto depois de disparar.
+**Limite:** Funciona só com munição leve e depende da catraca bem engraxada contra o salitre.
+**Descrição:** Trava articulada presa ao cotovelo que dá um último empurrão na trajetória de agulha, faca ou dardo curto. Corrigir o desvio no meio do voo salva disparo em convés balançando.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2880,"id":"JT-2881","name":"Vetor de Prata","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2882 — Cartucho de Fumaça (Aço)
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Aço (Kōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de chakra para selar a cápsula antes do estouro.
+**Limite:** Se a vedação de cera rachar no bolso, a limalha empedra e o cartucho vira peso morto.
+**Descrição:** Bambu tampado com pó de Aço (Kōton) que explode numa nuvem cinza espessa. Cobre fuga rápida, arranha olho aberto e ainda trava roldana descoberta no meio do convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2881,"id":"JT-2882","name":"Cartucho de Fumaça (Aço)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2883 — Manopla do Dragão (Raiton)
 `categoria: Karma / Ferramenta Ninja · rank: A · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Raiton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansa o braço inteiro e limita a poucos murros cheios antes do couro da luva queimar.
+**Limite:** Em chuva pesada a corrente volta para o cotovelo se o forro de borracha não estiver inteiro.
+**Descrição:** Manopla pesada trançada em cobre que concentra Raiton nos nós dos dedos. Quando pega em escudo de carvalho ou ombreira de ferro, o estalo joga o sujeito contra o batente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2882,"id":"JT-2883","name":"Manopla do Dragão (Raiton)","category":"Karma / Ferramenta Ninja","rank":"A","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2884 — Pulso do Abismo (Cristal)
 `categoria: Karma / Ferramenta Ninja · rank: S · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Cristal (Shōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste severo: deixa os ouvidos zumbindo e o peito arfando depois de um único toque.
+**Limite:** Pede recarga com lasca inteira de Cristal (Shōton) e trinca se bater direto em pedra maciça.
+**Descrição:** Disco selado que canta fino ao tocar o chão e espalha estilhaços de Cristal (Shōton) pelo convés inteiro. Trava bota, corta cordame e obriga o inimigo a lutar sem sair do lugar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2883,"id":"JT-2884","name":"Pulso do Abismo (Cristal)","category":"Karma / Ferramenta Ninja","rank":"S","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2885 — Manopla de Cristal (Calor)
 `categoria: Karma / Ferramenta Ninja · rank: B · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Calor (Shakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa bastante chakra e aquece o antebraço a ponto de pedir descanso breve.
+**Limite:** O revestimento de barro racha se mergulhado frio na água logo depois do disparo.
+**Descrição:** Braçadeira cerâmica forrada de selo de Calor (Shakuton) que transforma soco fechado em abraço de brasa. Seca pano molhado, estala madeira pintada e deixa queimadura larga no primeiro encontro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2884,"id":"JT-2885","name":"Manopla de Cristal (Calor)","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2886 — Bobina do Norte (Aço)
 `categoria: Karma / Ferramenta Ninja · rank: D · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Aço (Kōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Comporta poucos metros de fio antes do tambor travar e precisa de óleo leve na engrenagem.
+**Descrição:** Carretel de cintura que cospe arame fino temperado com Aço (Kōton). Serve mais para passar tranca de portão, prender lanterna solta ou enroscar tornozelo apressado do que para rasgar armadura.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2885,"id":"JT-2886","name":"Bobina do Norte (Aço)","category":"Karma / Ferramenta Ninja","rank":"D","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2887 — Escudo de Areia (Tempestade)
 `categoria: Karma / Ferramenta Ninja · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo alto de chakra para manter a cortina acesa enquanto o oponente empurra.
+**Limite:** Dura poucos suspiros por carga e pode dar coice no ombro se acertarem direto o centro do aro.
+**Descrição:** Aro dobrável de braço que levanta uma tela de água zumbindo em Tempestade (Ranton). Desvia dardo, abafa cusparada quente e ainda dá um beliscão elétrico em quem tenta furar de perto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2886,"id":"JT-2887","name":"Escudo de Areia (Tempestade)","category":"Karma / Ferramenta Ninja","rank":"B","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2888 — Disparo de Aço (Suiton)
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Suiton) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado, fácil de sustentar se a mangueira estiver bem vedada.
+**Limite:** Alcança pouco mais de um mastro de distância e pede ampola de Suiton já cheia.
+**Descrição:** Bico fino ajustado ao dorso da mão que cospe um risco apertado de Suiton. Ótimo para derrubar atirador da gávea, apagar estopim aceso ou limpar lama de convés numa pressa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2887,"id":"JT-2888","name":"Disparo de Aço (Suiton)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2889 — Pulso de Prata
 `categoria: Karma / Ferramenta Ninja · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Yin-Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Peso severo no peito: pode deixar o usuário cuspindo poeira e sem força nos joelhos.
+**Limite:** Se o selo no esterno perder alinhamento com a respiração, o pulso volta torto e machuca as costelas.
+**Descrição:** Batida de Yin-Yang que nasce no centro do peito e corre em anel pelo chão inteiro. Varre truque de ilusão rasa ao mesmo tempo em que empurra para longe quem se aproxima demais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2888,"id":"JT-2889","name":"Pulso de Prata","category":"Karma / Ferramenta Ninja","rank":"S","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2890 — Lâmina do Leão (Raiton)
 `categoria: Karma / Ferramenta Ninja · rank: SS · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Raiton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige quase tudo do corpo e frita a empunhadura se repetido sem respiro longo.
+**Limite:** Pede selo estável e espaço aberto; em porão baixo o arco de raio rebate na madeira e cega todo mundo.
+**Descrição:** Cabo de metal cinzento que estende um arco imenso de Raiton à frente. Parte mastro grosso num único golpe e cala uma bateria de canhão inteira antes do pavio acender.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2889,"id":"JT-2890","name":"Lâmina do Leão (Raiton)","category":"Karma / Ferramenta Ninja","rank":"SS","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2891 — Manopla de Bronze
 `categoria: Karma / Ferramenta Ninja · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Aguenta pancadas curtas, mas entorta o pino central se bater direto em bigorna ou chapa grossa.
+**Descrição:** Soqueira de bronze com chaveta de mola que firma os ossos do punho no instante do murro. Sem frescura elemental: feita para briga de taverna e abordagem suja onde a faca não cabe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2890,"id":"JT-2891","name":"Manopla de Bronze","category":"Karma / Ferramenta Ninja","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2892 — Pulso de Sangue (Magnetismo)
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Magnetismo (Jiton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Reserva média de chakra para disparar o puxão sem perder o equilíbrio.
+**Limite:** Só mexe com metal leve à mão livre; âncora ou baú cheio nem saem do lugar.
+**Descrição:** Pulseira escura de Magnetismo (Jiton) que solta um tranco curto de atração ou repulsa. Basta para arrancar adaga frouxa, puxar fivela de cinto ou jogar moeda de ferro na testa do rival.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2891,"id":"JT-2892","name":"Pulso de Sangue (Magnetismo)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2893 — Disparo de Cinzas
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Divino (Shinjutsu)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado, mas deixa o punho dormente até passar o efeito.
+**Limite:** Cada cápsula traz pó só para um único disparo reto; errar a mira significa perder a peça.
+**Descrição:** Recarga rara raspada em pedra de altar que libera um risco pálido e firme para a frente. Não faz estrondo de canhão, mas entorta a trajetória de flecha ou talismã que cruze seu caminho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2892,"id":"JT-2893","name":"Disparo de Cinzas","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2894 — Drone da Raposa (Raiton)
 `categoria: Karma / Ferramenta Ninja · rank: SS · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Raiton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Custo extremo: esvazia o operador até o limite e derrete o cobre interno se não pousar a tempo.
+**Limite:** Depende de céu limpo de obstáculo e perde o comando se o cordão de sinal arrebentar.
+**Descrição:** Autômato alado de bronze carregado com núcleo de Raiton que sobrevoa o combate inteiro. Marca quem ergue aço em campo aberto e despenca pilares de raio que racham doca e casco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2893,"id":"JT-2894","name":"Drone da Raposa (Raiton)","category":"Karma / Ferramenta Ninja","rank":"SS","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2895 — Lâmina de Chumbo (Tufão)
 `categoria: Karma / Ferramenta Ninja · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Depende de carga, cartuchos ou estabilidade do selo.
-**Descrição:** Técnica de Karma / Ferramenta Ninja (Tufão (Taifū)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de fôlego para empurrar o ar comprimido pela fenda.
+**Limite:** Corta melhor de perto; em campo largo a rajada abre rápido e perde o gume.
+**Descrição:** Facão curto com rasgo na folha que solta um leque de Tufão (Taifū) rente ao assoalho. Varre poeira, estilhaça caixote e obriga quem avança de peito aberto a cobrir o rosto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2894,"id":"JT-2895","name":"Lâmina de Chumbo (Tufão)","category":"Karma / Ferramenta Ninja","rank":"C","nature":"Tufão (Taifū)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2896 — Pulso de Lava (Fūton)

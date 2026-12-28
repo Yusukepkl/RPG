@@ -1,0 +1,130 @@
+{
+  "lote": 24,
+  "nomes": {
+    "JT-1556": {
+      "nome": "Degrau Falso na Prancha",
+      "trocar": [],
+      "antigo": "Vulto do Lobo — Forma 6"
+    },
+    "JT-0102": {
+      "nome": "Carimbo da Vigília Quente",
+      "trocar": [],
+      "antigo": "Karma (Fase 1 — Marca Ativa)"
+    },
+    "JT-0103": {
+      "nome": "Garganta de Palma Seca",
+      "trocar": [],
+      "antigo": "Karma: Absorção de Ninjutsu"
+    },
+    "JT-0104": {
+      "nome": "Rasgo entre Dois Cais",
+      "trocar": [],
+      "antigo": "Karma: Fenda Espaço-Temporal"
+    },
+    "JT-0105": {
+      "nome": "Cano de Pulso da Oficina",
+      "trocar": [],
+      "antigo": "Kote (Lançador de Pergaminhos)"
+    },
+    "JT-0106": {
+      "nome": "Terçado de Fio Claro",
+      "trocar": [],
+      "antigo": "Sabre de Chakra (Protótipo Scientific)"
+    },
+    "JT-2877": {
+      "nome": "Pêndulo de Limalha Fina",
+      "trocar": [],
+      "antigo": "Sonda de Prata (Magnetismo)"
+    },
+    "JT-2878": {
+      "nome": "Navalha de Chuva Azulada",
+      "trocar": [],
+      "antigo": "Lâmina da Alvorada (Tempestade)"
+    },
+    "JT-2879": {
+      "nome": "Prumo de Osso Branco",
+      "trocar": [],
+      "antigo": "Vetor da Alvorada"
+    },
+    "JT-2880": {
+      "nome": "Estalo de Cera Turva",
+      "trocar": [],
+      "antigo": "Disparo de Areia"
+    },
+    "JT-2881": {
+      "nome": "Bússola de Trava Curta",
+      "trocar": [],
+      "antigo": "Vetor de Prata"
+    },
+    "JT-2882": {
+      "nome": "Ampola de Limalha Cinzenta",
+      "trocar": [],
+      "antigo": "Cartucho de Fumaça (Aço)"
+    },
+    "JT-2883": {
+      "nome": "Luva de Estalo Grosso",
+      "trocar": [],
+      "antigo": "Manopla do Dragão (Raiton)"
+    },
+    "JT-2884": {
+      "nome": "Sino de Quartzo Partido",
+      "trocar": [],
+      "antigo": "Pulso do Abismo (Cristal)"
+    },
+    "JT-2885": {
+      "nome": "Punho de Fornalha Baixa",
+      "trocar": [],
+      "antigo": "Manopla de Cristal (Calor)"
+    },
+    "JT-2886": {
+      "nome": "Carretel de Arame Teso",
+      "trocar": [],
+      "antigo": "Bobina do Norte (Aço)"
+    },
+    "JT-2887": {
+      "nome": "Broquel de Garoa Alta",
+      "trocar": [],
+      "antigo": "Escudo de Areia (Tempestade)"
+    },
+    "JT-2888": {
+      "nome": "Bico de Mangueira Fria",
+      "trocar": [],
+      "antigo": "Disparo de Aço (Suiton)"
+    },
+    "JT-2889": {
+      "nome": "Martelo de Cal e Ferro",
+      "trocar": [],
+      "antigo": "Pulso de Prata"
+    },
+    "JT-2890": {
+      "nome": "Alfanje de Tempestade Seca",
+      "trocar": [],
+      "antigo": "Lâmina do Leão (Raiton)"
+    },
+    "JT-2891": {
+      "nome": "Soqueira de Chaveta",
+      "trocar": [],
+      "antigo": "Manopla de Bronze"
+    },
+    "JT-2892": {
+      "nome": "Anel de Puxão Curto",
+      "trocar": [],
+      "antigo": "Pulso de Sangue (Magnetismo)"
+    },
+    "JT-2893": {
+      "nome": "Sopro de Pó Sagrado",
+      "trocar": [],
+      "antigo": "Disparo de Cinzas"
+    },
+    "JT-2894": {
+      "nome": "Gavião de Lata Trovejante",
+      "trocar": [],
+      "antigo": "Drone da Raposa (Raiton)"
+    },
+    "JT-2895": {
+      "nome": "Facão de Vento Cortante",
+      "trocar": [],
+      "antigo": "Lâmina de Chumbo (Tufão)"
+    }
+  }
+}
