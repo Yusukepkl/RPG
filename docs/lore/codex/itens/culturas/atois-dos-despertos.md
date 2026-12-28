@@ -79,13 +79,13 @@
 ## ATO-ITM-01 — Visor de Quartzo Rubi
 `tipo: arma · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
 **Origem:** Mansão do Refúgio Alto
-**Artesão:** Forge e oficinas da escola
-**Efeito:** Contém e regula rajada óptica permitindo mira reta precisa sem risco constante.
-**Custo e limite:** Sem manutenção na trava pode soltar feixe aberto.
-**Falsificação:** Vidro vermelho comum derrete ou trinca na hora.
-**Quem quer:** Ciclope.
-**Descrição curta:** Visor metálico escuro fino com lente única rubra estreita e hastes ajustáveis laterais.
-**Fonte:** x-men.fandom.com/wiki/Cyclops%27_Visor
+**Artesão:** Forge e a bancada de solda da casa
+**Efeito:** Fecha e dosa o disparo óptico em uma fenda curta, deixando o tiro reto sem torrar o próprio convés.
+**Custo e limite:** Se o pino da tranca enche de sal ou folga na mola, o feixe escapa inteiro de uma vez.
+**Falsificação:** Lente de vidro tingido racha ou vira pó no primeiro sopro quente.
+**Quem quer:** O atirador de rajada nos olhos que não pode andar sem trava.
+**Descrição curta:** Armação pesada de latão escuro tipo óculos de soldador, com obturador de cobre e correia grossa de couro.
+**Fonte:** criação do jogo
 
 ## ATO-ITM-02 — Capacete de Liga Isolante
 `tipo: reliquia · rank: S · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Asteroide Flutuante de Ferro · coleção: DESPERTOS_ITENS`
@@ -134,13 +134,13 @@
 ## ATO-ITM-06 — Seiva Medicinal de Krakoa
 `tipo: consumivel · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Krakoa (Atol Vivo) · coleção: DESPERTOS_ITENS`
 **Origem:** Krakoa (Atol Vivo)
-**Artesão:** Curadores botânicos
-**Efeito:** Acalma febre alta e ajuda recuperação após viagens longas e cortes leves.
-**Custo e limite:** Perde eficácia se fervida ou exposta a sal puro.
-**Falsificação:** Seiva comum escurece e cheira azedo fora do frasco.
+**Artesão:** Ervanários e cuidadores da raiz alta
+**Efeito:** Baixa febre braba, estanca corte limpo e devolve cor a quem chegou moído de travessia longa.
+**Custo e limite:** Perde a força se ferver na chaleira ou levar salmoura pura.
+**Falsificação:** Seiva de árvore comum escurece logo, endurece na borda e fede a casca azeda.
 **Quem quer:** Conselho de Krakoa.
-**Descrição curta:** Frasco pequeno de vidro claro cheio de líquido verde luminoso selado com cera natural.
-**Fonte:** x-men.fandom.com/wiki/Krakoa
+**Descrição curta:** Pote baixo de barro vidrado com rolha de cortiça e lacre de breu guardando resina espessa cor de musgo.
+**Fonte:** criação do jogo
 
 ## ATO-ITM-07 — Chá Verde de Folha Alta
 `tipo: consumivel · rank: E · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`

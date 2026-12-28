@@ -3,7 +3,7 @@
 ## IT-0001 — Katana Kusanagi (Lâmina Shinobi)
 `tipo: Espada · tier: SS · preço: 2000000 · sistema: chakra · slot: arma · eixo: PD · poder: 19 · coleção: ITEMS_CATALOG`
 **Propriedades:** Espada de rank SS: +19 de dano físico (corpo a corpo); pede estágio 5.
-**História:** Lâmina fina e extremamente resistente, capaz de canalizar relâmpago sem perder o fio; acompanha seu portador original desde a juventude.
+**História:** Sabre estreito de punho encapado em pele de arraia cinza e aço escuro que não perde o fio ao conduzir faísca seca. Saiu de uma forja pequena entre morros de neblina e passou por três donos que cobravam silêncio no corte.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":0,"id":"IT-0001","name":"Katana Kusanagi (Lâmina Shinobi)","kind":"Espada","tier":"SS","price":2000000,"origin":"Anime (Shinobi)","method":"Com dono / personagem","owner":"Sasuke Uchiha","system":"chakra","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":19,"armor":0,"steps":0,"maxDurability":100,"minStage":5,"islandCode":"NM-082","islandName":"Planalto da Bruma Profundo"} -->
 
 ## IT-CHK-1-APR — Kunai de arremesso (feitura de aprendiz)
