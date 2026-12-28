@@ -1,0 +1,436 @@
+{
+  "lote": 9,
+  "nomes": {
+    "ITEM-016": {
+      "nome": "Algema de Ardósia do Fundo",
+      "trocar": []
+    },
+    "IB-HAK-4": {
+      "nome": "Agulha de Maré",
+      "trocar": []
+    },
+    "IB-NEN-4": {
+      "nome": "Salvo-Conduto de Guilda",
+      "trocar": []
+    },
+    "IB-VIG-4": {
+      "nome": "Talabarte de Bolsos",
+      "trocar": []
+    },
+    "IT-0005": {
+      "nome": "Meias-Luas de Arremesso (Lote)",
+      "trocar": [
+        "Batarangue"
+      ]
+    },
+    "IT-0006": {
+      "nome": "Cabresto de Latão Fiel",
+      "trocar": []
+    },
+    "IT-VIG-4-APR": {
+      "nome": "Talabarte de Bolsos (feitura de aprendiz)",
+      "trocar": []
+    },
+    "IT-VIG-4-OFI": {
+      "nome": "Talabarte de Bolsos (feitura de oficial)",
+      "trocar": []
+    },
+    "IT-VIG-4-MES": {
+      "nome": "Talabarte de Bolsos (feitura de mestre)",
+      "trocar": []
+    },
+    "IT-VIG-4-LEN": {
+      "nome": "Talabarte de Bolsos (feitura de lenda)",
+      "trocar": []
+    },
+    "IT-0001": {
+      "nome": "Sabre Garça-de-Cobre",
+      "trocar": [
+        "Kusanagi"
+      ]
+    },
+    "IT-0003": {
+      "nome": "Marreta de Casco-Frio",
+      "trocar": [
+        "Mjölnir",
+        "Mjolnir"
+      ]
+    },
+    "IT-0004": {
+      "nome": "Broquel de Casco-Mudo",
+      "trocar": [
+        "Vibranium"
+      ]
+    },
+    "IT-0007": {
+      "nome": "Cutelo de Vigia de Quilhas",
+      "trocar": [
+        "Guts"
+      ]
+    },
+    "IT-0008": {
+      "nome": "Katana Boca-de-Fornalha",
+      "trocar": [
+        "Enma"
+      ]
+    },
+    "IT-HAK-4-APR": {
+      "nome": "Agulha de Maré (feitura de aprendiz)",
+      "trocar": []
+    },
+    "IT-HAK-4-OFI": {
+      "nome": "Agulha de Maré (feitura de oficial)",
+      "trocar": []
+    },
+    "IT-HAK-4-MES": {
+      "nome": "Agulha de Maré (feitura de mestre)",
+      "trocar": []
+    },
+    "IT-HAK-4-LEN": {
+      "nome": "Agulha de Maré (feitura de lenda)",
+      "trocar": []
+    },
+    "IT-NEN-4-APR": {
+      "nome": "Salvo-Conduto de Guilda (feitura de aprendiz)",
+      "trocar": []
+    },
+    "IT-NEN-4-OFI": {
+      "nome": "Salvo-Conduto de Guilda (feitura de oficial)",
+      "trocar": []
+    },
+    "IT-NEN-4-MES": {
+      "nome": "Salvo-Conduto de Guilda (feitura de mestre)",
+      "trocar": []
+    },
+    "IT-NEN-4-LEN": {
+      "nome": "Salvo-Conduto de Guilda (feitura de lenda)",
+      "trocar": []
+    },
+    "ATO-ITM-01": {
+      "nome": "Monóculo de Brasa Contida",
+      "trocar": []
+    },
+    "ATO-ITM-06": {
+      "nome": "Resina Verde de Raiz-Alta",
+      "trocar": []
+    },
+    "SEL-ITM-04": {
+      "nome": "Fita de Estanho de Porto",
+      "trocar": []
+    },
+    "COR-ITM-03": {
+      "nome": "Grilhões de Ardósia da Armada",
+      "trocar": []
+    },
+    "COR-ITM-04": {
+      "nome": "Ampola Celeste de Sopro",
+      "trocar": []
+    },
+    "COR-ITM-05": {
+      "nome": "Fole de Recuo das Nuvens",
+      "trocar": []
+    },
+    "COR-ITM-06": {
+      "nome": "Bússola de Maré Simples",
+      "trocar": []
+    },
+    "COR-ITM-07": {
+      "nome": "Triângulo de Maré Brava",
+      "trocar": []
+    },
+    "DOJ-ITM-01": {
+      "nome": "Lâmina Branca de Novato",
+      "trocar": [
+        "Asauchi"
+      ]
+    },
+    "DOJ-ITM-03": {
+      "nome": "Tabardo de Cal do Comando",
+      "trocar": []
+    },
+    "DOJ-ITM-04": {
+      "nome": "Broche de Cinco Espigões",
+      "trocar": []
+    },
+    "CAC-ITM-01": {
+      "nome": "Selo de Ofício da Guilda",
+      "trocar": []
+    },
+    "CAC-ITM-05": {
+      "nome": "Roteiro dos Pregões do Oeste",
+      "trocar": []
+    },
+    "TKI-ITM-01": {
+      "nome": "Vara de Jacarandá Vivo",
+      "trocar": []
+    },
+    "TKI-ITM-02": {
+      "nome": "Castanha de Alento do Pilar",
+      "trocar": []
+    },
+    "TKI-ITM-03": {
+      "nome": "Marmita de Travas de Cais",
+      "trocar": []
+    },
+    "TKI-ITM-04": {
+      "nome": "Sonda de Chifre de Boia",
+      "trocar": []
+    },
+    "TKI-ITM-05": {
+      "nome": "Jaleco de Algodão Cru de Treino",
+      "trocar": []
+    },
+    "OFI-ITM-01": {
+      "nome": "Medalha de Balança Oficial",
+      "trocar": []
+    },
+    "OFI-ITM-02": {
+      "nome": "Dedeiras de Pederneira Seca",
+      "trocar": []
+    },
+    "OFI-ITM-04": {
+      "nome": "Prótese de Catraca e Latão",
+      "trocar": [
+        "Automail"
+      ]
+    },
+    "DET-ITM-01": {
+      "nome": "Arreio de Ronda em Couro",
+      "trocar": []
+    },
+    "DET-ITM-06": {
+      "nome": "Pote de Breu Fumegante",
+      "trocar": []
+    },
+    "GRI-ITM-04": {
+      "nome": "Fivela de Companhia do Porto",
+      "trocar": []
+    },
+    "SER-ITM-01": {
+      "nome": "Lâmina de Areia de Meio-Dia",
+      "trocar": []
+    },
+    "SER-ITM-07": {
+      "nome": "Tônico Amargo da Estufa Alta",
+      "trocar": []
+    },
+    "icone-katana-kusanagi-lamina-shinobi": {
+      "nome": "Garça-de-Cobre, Exemplar de Nevoeiro",
+      "trocar": []
+    },
+    "icone-katana-das-trevas": {
+      "nome": "Foice-Reta de Piche Vivo",
+      "trocar": []
+    },
+    "icone-martelo-do-trovao-mjolnir-inspirado": {
+      "nome": "Malho de Ventania Bruta",
+      "trocar": []
+    },
+    "icone-escudo-redondo-de-vibranium": {
+      "nome": "Rodela de Ferro Surdo",
+      "trocar": []
+    },
+    "icone-batarangue-de-aco-negro-lote": {
+      "nome": "Foice-Disco do Cais Fechado",
+      "trocar": []
+    },
+    "icone-laco-dourado-da-verdade": {
+      "nome": "Corda de Sino da Palavra Dura",
+      "trocar": []
+    },
+    "icone-espada-grande-de-ferro-guts-inspirada": {
+      "nome": "Lâmina de Quilha Quebra-Casco",
+      "trocar": []
+    },
+    "icone-katana-enma-tributo": {
+      "nome": "Lâmina Suga-Braço de Cedro",
+      "trocar": []
+    },
+    "icone-machado-storm-forjado": {
+      "nome": "Machadinha Corta-Aguaceiro",
+      "trocar": []
+    },
+    "icone-manopla-prototipo-arcana-unica-1-1": {
+      "nome": "Luva de Caldeira da Inventora (ÚNICA 1/1)",
+      "trocar": []
+    },
+    "icone-chinelo-dourado-da-justica-meme": {
+      "manter": true
+    },
+    "icone-panela-de-ferro-indestrutivel-meme": {
+      "manter": true
+    },
+    "icone-espada-de-papelao-sagrado-meme": {
+      "manter": true
+    },
+    "ATO-BST-sentinela-caca-ferro": {
+      "nome": "Autômato Rastreador de Recife",
+      "trocar": []
+    },
+    "ATO-BST-arvore-viva-krakoa": {
+      "nome": "Mangue-Guarda do Atol",
+      "trocar": []
+    },
+    "bst-43": {
+      "manter": true
+    },
+    "bst-50": {
+      "manter": true
+    },
+    "DOJ-BST-hollow-pescador-cais": {
+      "nome": "Vulto de Isca do Trapiche",
+      "trocar": []
+    },
+    "DOJ-BST-menos-grande-neblina": {
+      "nome": "Colosso de Velório da Barra",
+      "trocar": [
+        "Menos Grande",
+        "Gillian"
+      ]
+    },
+    "DOJ-BST-adjuchas-pantera": {
+      "nome": "Gato-de-Sal das Dunas",
+      "trocar": [
+        "Adjuchas"
+      ]
+    },
+    "DOJ-BST-vasto-lorde-espirito": {
+      "nome": "Rei-Seco do Vento Morto",
+      "trocar": [
+        "Vasto Lorde"
+      ]
+    },
+    "CAC-BST-kiriko-metamorfose": {
+      "nome": "Trocador de Rosto das Grotas",
+      "trocar": [
+        "Kiriko"
+      ]
+    },
+    "TKI-BST-dinossauro-paozu": {
+      "nome": "Lagartão de Grota do Riacho",
+      "trocar": []
+    },
+    "TKI-BST-saibaiman-verde": {
+      "nome": "Broto-Garrão das Fendas",
+      "trocar": [
+        "Saibaiman",
+        "Saibaman"
+      ]
+    },
+    "TKI-BST-dragao-shenlong-lenda": {
+      "nome": "Serpe de Chuva das Sete Pedras",
+      "trocar": [
+        "Shenlong",
+        "Shenron"
+      ]
+    },
+    "TKI-BST-macaco-gigante-lua": {
+      "nome": "Babuíno de Maré Cheia",
+      "trocar": [
+        "Oozaru"
+      ]
+    },
+    "OFI-BST-quimera-urso-briggs": {
+      "nome": "Plantígrado de Gelo dos Túneis",
+      "trocar": []
+    },
+    "DET-BST-morcego-gigante-caverna": {
+      "nome": "Asa-de-Couro das Grutas",
+      "trocar": []
+    },
+    "SER-BST-corvo-kasugai": {
+      "nome": "Gralha de Recado da Serra",
+      "trocar": []
+    },
+    "SER-BST-oni-do-pantano": {
+      "nome": "Rastejador das Poças Frias",
+      "trocar": []
+    },
+    "SER-BST-oni-do-tambor": {
+      "nome": "Tocador de Caixa das Galerias",
+      "trocar": []
+    },
+    "ATO-FAC-escola-de-xavier": {
+      "nome": "Colégio do Refúgio Alto",
+      "trocar": []
+    },
+    "ATO-FAC-irmandade-de-magneto": {
+      "nome": "Liga do Ferro Livre",
+      "trocar": []
+    },
+    "ATO-FAC-conselho-de-krakoa": {
+      "nome": "Junta das Raízes Vivas",
+      "trocar": []
+    },
+    "ATO-FAC-clube-do-inferno-salao": {
+      "nome": "Salão dos Anéis de Cera",
+      "trocar": []
+    },
+    "ATO-FAC-comunidade-morlock": {
+      "nome": "Povo das Galerias Baixas",
+      "trocar": []
+    },
+    "ATO-FAC-programa-sentinelas": {
+      "nome": "Ofício das Caças de Bronze",
+      "trocar": []
+    },
+    "SEL-FAC-conselho-dos-cinco-portos": {
+      "nome": "Mesa dos Cinco Cais",
+      "trocar": []
+    },
+    "SEL-FAC-esquadrao-anbu": {
+      "nome": "Ronda Sem Nome do Conselho",
+      "trocar": []
+    },
+    "SEL-FAC-nuvem-vermelha": {
+      "nome": "Irmandade do Saco de Cinzas",
+      "trocar": [
+        "Akatsuki"
+      ]
+    },
+    "SEL-FAC-sete-espadachins-nevoa": {
+      "nome": "Bando dos Sete Ferros do Canal",
+      "trocar": []
+    },
+    "SEL-FAC-cla-uzumaki-disperso": {
+      "nome": "Casa das Tintas Costuradas",
+      "trocar": []
+    },
+    "SEL-FAC-oficina-cientifica-ninja": {
+      "nome": "Cooperativa de Papel e Cola do Norte",
+      "trocar": []
+    },
+    "CON-FAC-alto-conselho-de-jujutsu": {
+      "nome": "Cúria das Correntes Velhas",
+      "trocar": []
+    },
+    "CON-FAC-faccao-de-geto": {
+      "nome": "Procissão da Fumaça Branca",
+      "trocar": []
+    },
+    "CON-FAC-cla-zenin-maritimo": {
+      "nome": "Casa da Encosta Seca",
+      "trocar": []
+    },
+    "CON-FAC-cla-kamo-sangue": {
+      "nome": "Casa do Lacre Vermelho",
+      "trocar": []
+    },
+    "CON-FAC-escola-irma-quioto": {
+      "nome": "Colégio do Sino Calado",
+      "trocar": []
+    },
+    "CON-FAC-corretores-de-reliquias": {
+      "nome": "Leiloeiros do Pano Rasgado",
+      "trocar": []
+    },
+    "COR-FAC-frota-revolucionaria": {
+      "nome": "Armada dos Sem-Coroa",
+      "trocar": []
+    },
+    "COR-FAC-marinha-qg-central": {
+      "nome": "Forte Central da Armada",
+      "trocar": []
+    }
+  }
+}
