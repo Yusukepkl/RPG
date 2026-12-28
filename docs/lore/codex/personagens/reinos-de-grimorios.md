@@ -325,12 +325,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Cadência séria e disciplinada de comandante veterana que detesta rodeios em hora de serviço.
-**Gesto:** Cruza os braços com postura ereta e gira o anel simples do polegar ao pensar.
-**Objetivo:** Provar o mérito da própria companhia sem depender de favores de nobreza.
-**Laços:** Yami Sukehiro (respeito contido), Sol Marron (subordinada).
-**Aparência:** Mulher alta de porte marcial e pele clara, cabelos loiros compridos em coque firme com fios soltos nas têmporas, olhos azuis severos e armadura clara leve sob capa azul escura.
-**Fonte:** blackclover.fandom.com/wiki/Charlotte_Roselei
+**Voz:** Fala curta e firme de comandante veterana que corta enrolação logo na primeira frase de ronda.
+**Gesto:** Apoia os dois punhos no cinto de ferramentas e ajeita a tiara de cobre antes de dar ordem.
+**Objetivo:** Segurar o respeito da própria companhia na Capital do Trevo Dourado sem dever favor a nenhum salão rico.
+**Laços:** Yami Sukehiro (respeito engolido a seco) e a segunda-em-comando teimosa da companhia.
+**Aparência:** Mulher baixa e robusta de pele parda escura, cabelo preto cacheado muito curto preso por tiara de cobre, olhos castanhos calmos, cota curta de couro marrom sobre túnica cor de ferrugem, cinto grosso de ferramentas e capa verde-garrafa gasta.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-william-vengeance — William Vengeance
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
@@ -338,12 +338,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Alvorecer Dourado
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Voz baixa, mansa e acolhedora que costuma acalmar até salas prestes a virar briga.
-**Gesto:** Toca de leve a borda da máscara de ouro que cobre o topo do rosto.
-**Objetivo:** Reconstruir a confiança do próprio esquadrão sem fugir do peso das escolhas antigas.
-**Laços:** Yami Sukehiro (amigo antigo), Yuno (pupilo).
-**Aparência:** Homem alto e sereno de pele clara, cabelos claros bem penteados sob elmo-máscara dourado cobrindo olhos e nariz, manto branco longo com ornamentos solares e luvas de couro claro.
-**Fonte:** blackclover.fandom.com/wiki/William_Vengeance
+**Voz:** Voz calma e pausada que costuma baixar o tom de uma sala inteira antes que alguém puxe ferro.
+**Gesto:** Acerte ou erre a conversa, corre o dedo pela borda da viseira de madeira cinza presa sobre a sobrancelha.
+**Objetivo:** Reconquistar a confiança da gente do Alvorecer Dourado sem fugir da conta das escolhas erradas que já fez.
+**Laços:** Yami Sukehiro (velho amigo de disputa) e Yuno (aprendiz de confiança).
+**Aparência:** Homem corpulento e calado de pele negra, cabeça raspada com barba rala grisalha, viseira larga de madeira laqueada cinza presa com cordões sobre uma cicatriz na sobrancelha direita, sobretodo verde-musgo de abotoamento lateral e botas baixas.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-jack-o-estripador — Jack, o Estripador
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
@@ -351,12 +351,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Risada raspada e provocações curtas de quem só sossega quando o metal encosta em algo duro.
-**Gesto:** Estala os nós dos dedos secos enquanto encara o adversário por cima dos ombros.
-**Objetivo:** Superar duelos duros e provar que gente vinda de baixo aguenta qualquer guerra.
-**Laços:** Yami Sukehiro (rival constante).
-**Aparência:** Homem muito alto e magro de pele bronzeada, cabelo escuro arrepiado para cima em ponta fina, cicatriz fina junto à boca, olhar estreito atento e capa verde curta gasta sobre camisa aberta.
-**Fonte:** blackclover.fandom.com/wiki/Jack_the_Ripper
+**Voz:** Risada rouca e provocação curta de quem só sossega quando o ferro encontra madeira dura ou couraça velha.
+**Gesto:** Raspa a palma calejada num retalho de couro do cinto e inclina o ombro para medir a guarda do outro.
+**Objetivo:** Encarar briga grande na Capital do Trevo Dourado e esfregar na cara da corte que quem veio do barro também corta fundo.
+**Laços:** Yami Sukehiro (rival de toda semana).
+**Aparência:** Homem atarracado e musculoso de pele clara sardenta, careca de bigode ruivo comprido e nariz achatado, colete pesado de lona encerada bege sobre camisa xadrez preta, calça larga cinza e cinto cheio de retalhos de couro e limalha.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-dorothy-unsworth — Dorothy Unsworth
 `mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
@@ -364,12 +364,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Trevo Dourado
 **Via e sistema:** Magia de Passagem e Espaço (mana)
-**Voz:** Fala sonolenta e leve quando acorda, mas acelera alegre quando entra em conversa de ofício.
-**Gesto:** Boceja cobrindo a boca com a manga larga do chapéu caído sobre a testa.
-**Objetivo:** Viver em paz entre o descanso constante e a proteção das bruxas aliadas.
-**Laços:** Nozel Silva (colega capitão).
-**Aparência:** Mulher jovem de pele clara e baixa estatura, cabelos lilases soltos até a cintura sob chapéu de aba larga decorado com laço claro, olhos quase sempre fechados e capa bordada sobre vestido escuro.
-**Fonte:** blackclover.fandom.com/wiki/Dorothy_Unsworth
+**Voz:** Fala arrastada de quem acabou de acordar, mas vira matracada animada se o assunto for feitiço de casa ou costura.
+**Gesto:** Ajeita o lenço bordado da cabeça entre um bocejo e outro enquanto se encosta na manta listrada.
+**Objetivo:** Dormir em paz entre uma vigília e outra e manter seguras as moradoras da Floresta das Bruxas (Círculo de Seiva).
+**Laços:** Nozel Silva (colega capitão que reclama dos atrasos).
+**Aparência:** Mulher de meia-idade e ombros redondos, pele amarelada, cabelos castanhos grossos em franja reta sob lenço bordado de algodão cru, manta grossa listrada em terracota e azul sobre avental cinza e botas de lã forrada.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-rill-boismortier — Rill Boismortier
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
@@ -377,12 +377,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Entusiasmo saltitante de artista jovem que mistura conversa de batalha com mistura de tintas.
-**Gesto:** Gira um pincel fino sujo de pigmento entre os dedos enquanto olha o horizonte.
-**Objetivo:** Achar uma inspiração verdadeira capaz de renovar o próprio estilo de pintura.
-**Laços:** Asta (amigo animado), Walter (mordomo).
-**Aparência:** Rapaz esguio de pele clara, cabelos azul-claros despenteados para o lado, olhos cintilantes curiosos, avental curto com manchas coloridas por cima de capa celeste e bolsa cheia de tubos de tinta.
-**Fonte:** blackclover.fandom.com/wiki/Rill_Boismortier
+**Voz:** Pressa animada de pintor de casco que explica luta inteira falando de cor, secagem e pincelada grossa.
+**Gesto:** Tira uma tampa de pote de estanho com o dente e esfrega o dedo sujo de pigmento laranja no suspensório.
+**Objetivo:** Achar um assunto vivo o bastante nas ruas e nos mares para virar o próprio traço de cabeça para baixo.
+**Laços:** Asta (parceiro animado de briga) e o mordomo paciente da oficina.
+**Aparência:** Rapaz baixo e largo de pele negra, cabelo crespo curto com manchas de tinta seca nas têmporas, camiseta sem gola suja de cal e zarcão, macacão azul-escuro de pintor de casco preso por suspensórios e caixote de madeira no ombro cheio de potes de estanho.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-gordon-agrippa — Gordon Agrippa
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
@@ -390,12 +390,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Rochedo dos Touros Negros
 **Facção:** Touros Negros
 **Via e sistema:** Magia de Cura e Botânica (mana)
-**Voz:** Sussurros rapidíssimos e bem-humorados quase inaudíveis para quem não chega perto.
-**Gesto:** Aproxima o caderno de anotações do queixo enquanto junta as mãos em timidez.
-**Objetivo:** Ajudar os amigos sem assustar ninguém com o visual herdado da família.
-**Laços:** Asta, Grey e Henry (companheiros próximos).
-**Aparência:** Homem magro e muito pálido de olhos escuros fundos, cabelos pretos lisos penteados para trás, lábios escurecidos, casaco comprido preto de gola alta e capa curta bordada dos Touros.
-**Fonte:** blackclover.fandom.com/wiki/Gordon_Agrippa
+**Voz:** Sussurros rapidíssimos e bem-humorados que só chegam inteiros a quem cola o ouvido perto do cachecol.
+**Gesto:** Arruma os óculos grossos na ponta do nariz e aperta o saco de estopa com ervas secas contra o quadril.
+**Objetivo:** Ajudar os colegas do casarão no Rochedo dos Touros Negros sem espantar a turma com a fama azeda da própria família.
+**Laços:** Asta, Grey e o companheiro recluso do casarão dos Touros Negros.
+**Aparência:** Homem alto e curvado de pele morena clara, rosto alongado com óculos de aro grosso de tartaruga e barba rala irregular, casaco largo de sarja marrom cheio de bolsos costurados, cachecol de tricô cinza até o queixo e saco de estopa com ervas secas.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-gauche-adlai — Gauche Adlai
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
@@ -403,12 +403,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Rochedo dos Touros Negros
 **Facção:** Touros Negros
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Voz áspera e impaciente com todo mundo, menos quando fala da irmã pequena que protege.
-**Gesto:** Toca o espelho pequeno no olho esquerdo antes de responder com irritação.
-**Objetivo:** Garantir dinheiro limpo e segurança real para Marie longe de prisões e intrigas.
-**Laços:** Marie (irmã mais nova), Asta e Grey.
-**Aparência:** Jovem de porte fino e pele clara, cabelos castanhos curtos com franja cobrindo um dos olhos substituído por monóculo espelhado pequeno, jaqueta escura bem fechada e capa preta curta com fecho dourado.
-**Fonte:** blackclover.fandom.com/wiki/Gauche_Adlai
+**Voz:** Resposta curta e atravessada para qualquer um do cais, que só amacia quando o assunto vira a segurança da irmã caçula.
+**Gesto:** Bate o nó do dedo no pequeno espelho preso ao pulso direito antes de bufar e virar o ombro.
+**Objetivo:** Juntar moeda limpa e manter a irmã caçula bem longe de cadeia, cobrador e confusão de porto.
+**Laços:** A irmã caçula que deixou em abrigo seguro, Asta e Grey.
+**Aparência:** Homem magro e nervoso de pele bronzeada, cabelo raspado curto com cicatriz curva na testa, olhos castanhos vivos, colete de couro marrom abotoado sobre camisa azul desbotada, lenço branco no pescoço e pequeno espelho de latão preso no pulso direito.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-grey — Grey
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
@@ -416,12 +416,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Rochedo dos Touros Negros
 **Facção:** Touros Negros
 **Via e sistema:** Magia de Cura e Botânica (mana)
-**Voz:** Resmungos acanhados e pedidos de desculpa curtos antes de transformar objetos quebrados.
-**Gesto:** Esconde metade do rosto com as pontas dos dedos quando estranhos olham demais.
-**Objetivo:** Aceitar a própria aparência sem fugir das pessoas que gostam dela.
-**Laços:** Gauche Adlai, Gordon e Asta.
-**Aparência:** Jovem pequena de pele clara e rosto sardento, cabelos azul-acinzentados curtos e fofos, olhos grandes tímidos, blusa cinza simples de mangas largas e capa curta dos Touros presa nos ombros.
-**Fonte:** blackclover.fandom.com/wiki/Grey
+**Voz:** Pedidos de desculpa baixinhos e frases cortadas antes de remodelar madeira lascada ou ferro torto.
+**Gesto:** Puxa a aba do boné cáqui sobre a testa e enfia as mãos nas mangas compridas do suéter quando alguém repara demais.
+**Objetivo:** Parar de se esconder embaixo de disfarces perto da turma do Rochedo dos Touros Negros que a trata sem risada torta.
+**Laços:** Gauche Adlai, Asta e o colega boticário dos Touros Negros.
+**Aparência:** Jovem alta e desengonçada de pele parda escura, cabelo cacheado castanho em rabo baixo escondido atrás de boné grande de brim cáqui, suéter largo de lã creme cobrindo as mãos e bolsa de couro cheia de retalhos de madeira e ferragem.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-henry-legolant — Henry Legolant
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
@@ -429,12 +429,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Rochedo dos Touros Negros
 **Facção:** Touros Negros
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Frases espaçadas e calmas de quem passou tempo demais isolado na própria casa.
-**Gesto:** Ajeita o xale grosso em torno dos ombros enquanto observa o movimento da porta.
-**Objetivo:** Proteger cada amigo que encheu o casarão de barulho e companhia verdadeira.
-**Laços:** Yami Sukehiro, Asta e todos os Touros Negros.
-**Aparência:** Rapaz alto e muito magro de pele alva, longos cabelos castanho-claros caindo sobre parte do rosto sereno, olhos fatigados gentis, túnica cinza larga coberta por cobertor escuro de viagem.
-**Fonte:** blackclover.fandom.com/wiki/Henry_Legolant
+**Voz:** Palavras lentas e bem espaçadas de quem morou tempo demais sozinho escutando as vigas rangerem.
+**Gesto:** Enrola a ponta da fita métrica de pano no dedo enquanto vigia o rangido da porta de entrada.
+**Objetivo:** Proteger cada um dos barulhentos que transformaram o casarão do Rochedo dos Touros Negros em casa cheia.
+**Laços:** Yami Sukehiro, Asta e toda a turma dos Touros Negros.
+**Aparência:** Homem baixo e ossudo de pele morena amarelada, cabelos grisalhos ralos, sorriso sereno de poucos dentes, avental de carpinteiro sobre jaqueta acolchoada cor de pinhão, meias grossas em tamancos macios e fita métrica de pano pendurada no pescoço.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-zora-ideale — Zora Ideale
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
@@ -442,12 +442,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Touros Negros
 **Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
-**Voz:** Ironia afiada e bronca direta contra nobres de capa limpa que esquecem quem paga imposto.
-**Gesto:** Puxa a máscara de couro preta até cobrir a boca antes de lançar um sorriso torto.
-**Objetivo:** Cobrar dos próprios cavaleiros a honra simples que o pai dele sempre defendeu.
-**Laços:** Asta (aliado de esforço), Zara Ideale (pai falecido).
-**Aparência:** Homem esguio de pele clara, cabelos vermelhos espetados em pontas largas, máscara preta simples de couro cobrindo boca e pescoço, olhar cínico atento e casaco gasto sobre botas de barro.
-**Fonte:** blackclover.fandom.com/wiki/Zora_Ideale
+**Voz:** Ironia ácida e xingamento curto contra gente de casaco limpo que esquece quem segura o arado e paga imposto.
+**Gesto:** Risca um sinal torto com giz branco numa tábua solta e ajeita o cachecol de estopa antes de soltar riso seco.
+**Objetivo:** Obrigar os próprios cavaleiros da capital a lembrar o serviço honesto que o velho pai defendeu até morrer.
+**Laços:** Asta (parceiro teimoso de esforço) e a lembrança do velho pai que morreu vestindo farda comum.
+**Aparência:** Homem baixo e forte de pele clara queimada de sol, cabelos castanhos raspados em moicano gasto, bigode grosso, cachecol de estopa cinza-claro no pescoço, blusão cinza remendado nos cotovelos, cinto com giz e pedras rúnicas e botinas sujas de terra vermelha.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-nacht-faust — Nacht Faust
 `mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
@@ -455,12 +455,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Touros Negros
 **Via e sistema:** Esgrima de Anti-Magia (mana)
-**Voz:** Voz educada, fria e cortante de quem odeia barulho e diz verdades cruas sem alívio.
-**Gesto:** Ajusta as luvas escuras e fecha um olho enquanto analisa a rota de fuga.
-**Objetivo:** Redimir erros da juventude destruindo o pacto cruel que tomou o norte.
-**Laços:** Yami Sukehiro (parceria complicada), Asta (discípulo).
-**Aparência:** Homem esbelto de pele clara, cabelos negros lisos presos em laço baixo com mechas laterais, expressão fria serena, casaco comprido de gola alta preto com detalhes brancos e cinto fino metálico.
-**Fonte:** blackclover.fandom.com/wiki/Nacht_Faust
+**Voz:** Tom educado, seco e sem conforto algum de quem odeia barulho e diz o pior cenário logo de saída.
+**Gesto:** Confere os ganchos de escalada presos ao cinto e olha só de canto de olho para o beco de saída.
+**Objetivo:** Pagar erros velhos desmontando na surdina o acordo podre que congelou a Cidadela de Espadas Geladas.
+**Laços:** Yami Sukehiro (parceria atravessada) e Asta (pupilo duro na queda).
+**Aparência:** Homem de estatura mediana e costas retas, pele parda escura, cabelos grisalhos muito curtos, barba limpa rente ao maxilar, olhos castanhos frios, parka impermeável chumbo fechada até o queixo, cinto de lona com ganchos e sapatos de sola muda.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-loropechika — Loropechika
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
@@ -468,12 +468,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
-**Voz:** Alterna entre sabedoria calma de rainha e atrapalhações simpáticas ao escorregar no piso.
-**Gesto:** Ajeita os óculos redondos sobre o nariz antes de apontar o mapa de rios.
-**Objetivo:** Achar força para defender Copas sem sacrificar a alegria das pessoas comuns.
-**Laços:** Noelle Silva, Undine (espírito guardião), Gaja.
-**Aparência:** Jovem de pele morena clara e sorriso gentil, longos cabelos castanhos escuros em duas tranças soltas com flores brancas, óculos redondos finos e vestido azul claro leve com adornos dourados.
-**Fonte:** blackclover.fandom.com/wiki/Loropechika
+**Voz:** Mistura conselho firme de governante com gaguejada distraída toda vez que tropeça no próprio mapa molhado.
+**Gesto:** Segura a barra úmida do blusão com uma mão e desenrola a carta do rio com a outra enquanto sorri sem jeito.
+**Objetivo:** Encontrar saída forte para guardar o Átrio das Águas de Copas sem roubar a calma de quem pesca ali todo dia.
+**Laços:** Noelle Silva, a velha guardiã da água e o capitão da guarda do átrio.
+**Aparência:** Jovem compacta de pele negra brilhante e sorriso largo, cabelos crespos curtos presos por fita verde-água, blusão leve de linho ocre com barra úmida, calça larga cor de areia, colar de cerâmica clara e pés descalços sobre o piso de pedra.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-zenon-zogratis — Zenon Zogratis
 `mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
@@ -481,12 +481,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Tríade Negra de Espadas
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Palavras mínimas e frias, tratando derrotas como conta errada a ser corrigida logo.
-**Gesto:** Mantém as mãos cruzadas atrás das costas mesmo durante chuva de gelo.
-**Objetivo:** Impor domínio estável sobre as fronteiras norte usando eficiência absoluta.
-**Laços:** Dante e Vanica (irmãos), Yuno (adversário).
-**Aparência:** Homem alto e angular de pele clara, cabelos pretos curtos com franja dividida ao centro, olhar escuro distante sem expressão, uniforme militar escuro de ombros largos com forro claro de inverno.
-**Fonte:** blackclover.fandom.com/wiki/Zenon_Zogratis
+**Voz:** Frases mínimas e sem calor; trata perda de aliado ou derrota como conta que fechou errado no livro.
+**Gesto:** Abre e fecha devagar a tampa do relógio de bolso na corrente grossa enquanto escuta o vento do pátio.
+**Objetivo:** Manter as fronteiras da Cidadela de Espadas Geladas sob rédea curta na base da frieza e da conta exata.
+**Laços:** Os dois irmãos da Tríade Negra de Espadas e Yuno (adversário que resolveu marcar).
+**Aparência:** Homem baixo e ossudo de pele clara avermelhada pelo frio, cabelos ruivo-escuros muito curtos, olhos cinzentos pequenos, japona cinza-ardósia abotoada até o pescoço com reforço de couro nos cotovelos, botas altas de borracha e relógio de bolso na corrente.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-dante-zogratis — Dante Zogratis
 `mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SSS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
@@ -494,12 +494,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Tríade Negra de Espadas
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Tom teatral e arrogante de quem aprecia o caos desde que confirme o próprio poder.
-**Gesto:** Ajeita a barba curta com sorriso frio enquanto observa o estrago à frente.
-**Objetivo:** Provar que vontade egoísta vence qualquer virtude inventada pelas torres antigas.
-**Laços:** Zenon e Vanica (irmãos), Yami e Asta (rivais).
-**Aparência:** Homem imponente de pele clara e ombros largos, cabelos castanho-claros penteados para trás com cavanhaque fino, olhos claros intensos, casaco longo negro de botões dourados com gola de pele escura.
-**Fonte:** blackclover.fandom.com/wiki/Dante_Zogratis
+**Voz:** Fala empolada e soberba de dono de ilha que gosta do estrago desde que seja ele mandando na batida.
+**Gesto:** Gira o anel grosso de ferro no polegar com sorriso largo enquanto olha a bagunça que acabou de causar.
+**Objetivo:** Esfregar na cara das torres velhas que ambição sem freio dobra qualquer código de honra na Cidadela de Espadas Geladas.
+**Laços:** Os dois irmãos da Tríade Negra de Espadas e Asta (rival barulhento que irritou seu orgulho).
+**Aparência:** Homem atarracado e corpulento de pele parda clara, careca no topo com coroa de cabelo grisalho, barba cheia bem aparada, colete acolchoado vinho sobre camisa branca amassada, capa curta pesada de lã marrom-escura e anel grosso de ferro no polegar.
+**Fonte:** criação do jogo
 
 ## GRI-CAN-vanica-zogratis — Vanica Zogratis
 `mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
@@ -507,12 +507,12 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Tríade Negra de Espadas
 **Via e sistema:** Magia de Criação e Forma (mana)
-**Voz:** Risada inquieta e impaciente de quem só presta atenção quando o adversário reage forte.
-**Gesto:** Toca a faixa preta sobre o olho direito antes de dar um passo adiantado.
-**Objetivo:** Achar uma rivalidade digna em Copas que quebre o tédio da corte gelada.
-**Laços:** Dante e Zenon (irmãos), Noelle Silva e Loropechika.
-**Aparência:** Mulher esguia de pele clara e sorriso provocador, cabelos longos pretos desalinhados em mechas finas, tapa-olho escuro sobre um dos olhos, túnica militar curta bordada em vermelho e botas compridas.
-**Fonte:** blackclover.fandom.com/wiki/Vanica_Zogratis
+**Voz:** Risada solta e impaciente de quem perde o interesse no primeiro minuto se o oponente não revidar pesado.
+**Gesto:** Cutuca o corte velho no canto do queixo com a unha e dá um passo fora da linha só para provocar.
+**Objetivo:** Encontrar uma briga quente fora da Cidadela de Espadas Geladas que espante o tédio dos salões gelados.
+**Laços:** Os dois irmãos da Tríade Negra de Espadas, Noelle Silva e Loropechika.
+**Aparência:** Mulher larga de ombros e pele bronzeada marcada de vento, cabelo loiro sujo cortado na orelha com presa de ferro, corte velho no canto do queixo, casaco curto azul-aço com punhos de lã de ovelha, calça larga cinza e cinto de fivela dupla.
+**Fonte:** criação do jogo
 
 ## GRI-ORG-01 — Telmo Lavrador
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`

@@ -25,131 +25,131 @@
 
 ## CAN-HOTARU-HAGANEZUKA — Hotaru Haganezuka
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
-**Papel:** Ferreiro de lâminas solares; furioso com quem quebra espada.
+**Papel:** Ferreiro de lâminas da serra que perde a linha com quem lasca aço bom.
 **Voz (lore nova):**
-Rank: — · Região: South Blue · Papel: Ferreiro de lâminas solares; furioso com quem quebra espada.
-**Jeito:** Frases explosivas e possessivas; ritmo ofegante, puxando têmpera, minério e zelo pelo aço.
-**Gesto:** Ajusta a máscara de madeira e ergue duas facas de cozinha tremendo.
-**Quer / Evita:** Forjar a lâmina perfeita / ouvir que alguém lascou seu trabalho.
-**Trato:** Desconhecido: desconfiado das mãos alheias. Aliado: resmunga mas capricha. Inimigo: persegue quem estraga aço.
-- "Mostra esse fio agora! Se tiver um único dente na lâmina que eu passei um mês batendo, corre para o mar!"
-- "Fica quieto e traz carvão seco. Espada boa não nasce de conversa fiada."
+Rank: — · Região: South Blue · Papel: Ferreiro de lâminas da serra que perde a linha com quem lasca aço bom.
+**Jeito:** Gritos curtos e possessivos sem tomar fôlego; puxa têmpera, carvão seco e zelo pelo fio.
+**Gesto:** Bate o martelo de bola na bigorna suja de fuligem e larga a tenaz chiando no balde d'água antes de olhar para a visita.
+**Quer / Evita:** Bater a lâmina que nunca entorta / escutar desculpa de quem partiu espada em pedra.
+**Trato:** Desconhecido: desconfia do jeito de segurar ferro. Aliado: xinga mas acerta o fio. Inimigo: corre atrás com tenaz quente.
+- "Traz esse fio aqui agora! Se tiver dente no aço que bati o mês inteiro, pula logo na água!"
+- "Cala a boca e alcança o carvão seco. Espada direita não sai de conversa mole."
 <!-- dados: {"_col":"NPC_BANK","_ord":88,"id":"CAN-HOTARU-HAGANEZUKA","name":"Hotaru Haganezuka","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CAN-NEZUKO-KAMADO — Nezuko Kamado
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK`
-**Papel:** Demônio que não come gente e protege o irmão.
+**Papel:** Criatura amaldiçoada que recusa carne humana e protege o irmão.
 **Voz (lore nova):**
-Rank: C · Região: South Blue · Papel: Demônio que não come gente e protege o irmão.
-**Jeito:** Sem palavras faladas; comunica-se por resmungos curtos, acenos firmes e olhar atento ao perigo.
-**Gesto:** Encosta a mão na mordaça de bambu e se coloca na frente de quem precisa.
-**Quer / Evita:** Proteger o irmão e civis / ceder à fome noturna ou ficar sob o sol.
-**Trato:** Desconhecido: observa de longe. Aliado: afago leve na cabeça. Inimigo: rosnado baixo e chute seco.
+Rank: C · Região: South Blue · Papel: Criatura amaldiçoada que recusa carne humana e protege o irmão.
+**Jeito:** Não diz palavra; responde com resmungos curtos, aceno seco de cabeça e olho atento em qualquer sombra de porta.
+**Gesto:** Aperta um lenço grosso de algodão dobrado entre os dentes e trava os ombros na frente de quem precisa.
+**Quer / Evita:** Guardar o irmão e os moradores da vila / ceder à fome da noite ou sair no sol alto.
+**Trato:** Desconhecido: vigia calada de longe. Aliado: encosta de leve no ombro. Inimigo: rosnado baixo e chute seco no peito.
 - "Hmm! Hmm!" *(bate o pé no chão e aponta a sombra segura antes de encarar a porta)*
 - "Mmph!" *(empurra o ferido para trás das costas e fecha os punhos sem recuar)*
 <!-- dados: {"_col":"NPC_BANK","_ord":89,"id":"CAN-NEZUKO-KAMADO","name":"Nezuko Kamado","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"demônio","body":"maldito","bodyNote":"demônio","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","South Blue"]} -->
 
 ## CAN-SAKONJI-UROKODAKI — Sakonji Urokodaki
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: B · região: South Blue · coleção: NPC_BANK`
-**Papel:** Mestre mascarado que treina órfãos numa montanha.
+**Papel:** Velho instrutor da serra que treina jovens sem casa para enfrentar a noite.
 **Voz (lore nova):**
-Rank: B · Região: South Blue (aposentado) · Papel: Mestre mascarado que treina órfãos numa montanha.
-**Jeito:** Frases lentas, graves e diretas; ritmo de água descendo pedra, puxando paciência, decisão e luto.
-**Gesto:** Cruza as mãos nas mangas largas sem tirar a máscara vermelha.
-**Quer / Evita:** Preparar jovens para voltarem vivos da noite / mandar aluno indeciso para a serra.
-**Trato:** Desconhecido: testa firmeza com perguntas curtas. Aliado: cuida em silêncio. Inimigo: fecha a passagem sem rodeio.
-- "Você hesitou antes de responder. Na serra, meio segundo de dúvida custa o pescoço."
-- "Descanse perto do fogo esta noite. Amanhã subimos a trilha antes de o nevoeiro baixar."
+Rank: B · Região: South Blue (aposentado) · Papel: Velho instrutor da serra que treina jovens sem casa para enfrentar a noite.
+**Jeito:** Frases graves, lentas e diretas; puxa água fria descendo pedra, paciência e escolha sem volta.
+**Gesto:** Pendura o chapéu de palha rachado num prego e apoia os dedos calosos no cajado nodoso antes de fazer a pergunta.
+**Quer / Evita:** Ver os aprendizes descerem vivos da mata / empurrar garoto indeciso para trilha de bicho.
+**Trato:** Desconhecido: mede firmeza com dúvida curta. Aliado: cuida sem fazer cena. Inimigo: tranca a picada sem aviso.
+- "Você engoliu em seco antes de responder. Na serra alta, meio segundo parado paga com o pescoço."
+- "Esquenta a bota perto da brasa hoje. Amanhã a gente sobe antes do nevoeiro fechar o passo."
 <!-- dados: {"_col":"NPC_BANK","_ord":90,"id":"CAN-SAKONJI-UROKODAKI","name":"Sakonji Urokodaki","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-TANJIRO-KAMADO — Tanjiro Kamado
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
-**Papel:** Caçador gentil de olfato apurado; busca a cura da irmã.
+**Papel:** Caçador gentil de nariz afiado que corre atrás de cura para a irmã.
 **Voz (lore nova):**
-Rank: B · Região: South Blue · Papel: Caçador gentil de olfato apurado; busca a cura da irmã.
-**Jeito:** Frases claras, sinceras e acolhedoras; ritmo firme, puxando cheiro no ar, família e compaixão sem moleza.
-**Gesto:** Fareja o vento e apoia a mão na bainha.
-**Quer / Evita:** Curar a irmã e proteger civis / mentir ou aceitar covardia contra fracos.
-**Trato:** Desconhecido: educado e honesto. Aliado: oferece ajuda real. Inimigo: corta sem perder o respeito pela dor.
-- "O ar perto daquele galpão tem cheiro forte de ferro e medo. Posso ir na frente checar com você."
-- "Não vou deixar você ferir ninguém desta vila. Guarda essa crueldade ou enfrenta minha lâmina."
+Rank: B · Região: South Blue · Papel: Caçador gentil de nariz afiado que corre atrás de cura para a irmã.
+**Jeito:** Fala mansa, franca e firme; puxa cheiro no vento, gente de casa e piedade sem afrouxar a guarda.
+**Gesto:** Puxa o ar fundo pelo nariz para ler o vento e corre o polegar no barbante gasto do cabo da espada.
+**Quer / Evita:** Curar a irmã e guardar vila pequena / mentir ou assistir abuso contra quem não se defende.
+**Trato:** Desconhecido: cumprimenta direito e ouve. Aliado: divide fardo na hora. Inimigo: corta limpo sem virar cruel.
+- "Do galpão tá vindo cheiro forte de ferrugem e suor frio. Me deixa ir na frente sondar o beco."
+- "Ninguém aqui vai sangrar por capricho teu. Guarda esse ódio ou encara minha lâmina agora."
 <!-- dados: {"_col":"NPC_BANK","_ord":91,"id":"CAN-TANJIRO-KAMADO","name":"Tanjiro Kamado","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-ZENITSU-AGATSUMA — Zenitsu Agatsuma
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
-Rank: B · Região: South Blue · Papel: Medroso acordado, relâmpago dormindo.
-**Jeito:** Frases chorosas, aceleradas e dramáticas; ritmo trêmulo, puxando medo de morrer e sons finos que só ele ouve.
-**Gesto:** Agarra a barra do casaco de alguém enquanto olha para trás.
-**Quer / Evita:** Sobreviver em paz e achar carinho / entrar sozinho em lugar escuro.
-**Trato:** Desconhecido: pede proteção aos berros. Aliado: reclama mas não abandona. Inimigo: cala tudo se apagar em combate.
-- "A gente vai morrer mesmo, não vai? O som atrás daquela porta parece uma serra enferrujada!"
-- "Espera, não me deixa para trás nesse beco! Eu juro que ajudo, só acende mais duas lanternas!"
+Rank: B · Região: South Blue · Papel: Chorão acordado, golpe de trovão quando fecha o olho.
+**Jeito:** Fala esganiçada, apressada e dramática; puxa medo de cova e barulho miúdo que só o ouvido dele pesca.
+**Gesto:** Tapa os ouvidos com as duas palmas e escorrega meio passo para trás contando baixinho cada tábua que range.
+**Quer / Evita:** Envelhecer em sossego e arrumar afeto / entrar sozinho em porão apagado.
+**Trato:** Desconhecido: berra pedindo cobertura. Aliado: resmunga o trajeto todo mas não larga a corda. Inimigo: silencia e vira raio quando apaga.
+- "Acabou pra nós, né? O som atrás daquele portão parece corrente raspando em casco podre!"
+- "Não me larga sozinho nessa travessa! Eu juro que ajudo, só acende mais duas lanternas primeiro!"
 <!-- dados: {"_col":"NPC_BANK","_ord":92,"id":"CAN-ZENITSU-AGATSUMA","name":"Zenitsu Agatsuma","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"Medroso acordado, relâmpago dormindo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-INOSUKE-HASHIBIRA — Inosuke Hashibira
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Criado por javalis; duas lâminas serrilhadas.
+**Papel:** Criado solto no mato da serra; briga com duas lâminas cheias de dente.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Criado por javalis; duas lâminas serrilhadas.
-**Jeito:** Frases berradas, tortas e cheias de nomes errados; ritmo selvagem, puxando disputa, comida e força bruta.
-**Gesto:** Bate no peito nu e solta vapor pelas narinas da máscara de javali.
-**Quer / Evita:** Ser o mais forte da montanha e do mar / admitir que gostou de gentileza.
-**Trato:** Desconhecido: desafia no grito. Aliado: disputa quem come mais. Inimigo: avança rindo com duas espadas.
-- "Ei, capitão de chapéu torto! Mostra quem é o chefe desse barco para eu vencer primeiro!"
-- "Não precisa explicar plano comprido! Aponta onde está o bicho grande que eu entro quebrando a porta!"
+Rank: B · Região: Grand Line · Papel: Criado solto no mato da serra; briga com duas lâminas cheias de dente.
+**Jeito:** Gritos tortos e nome trocado de todo mundo; puxa queda de braço, panela cheia e teimosia bruta.
+**Gesto:** Bate os punhos fechados no capacete de couro cru enfeitado com chifres tortos e cospe no chão pronto para investir.
+**Quer / Evita:** Ser o mais bruto da mata e do mar aberto / confessar que gostou quando alguém foi bom.
+**Trato:** Desconhecido: desafia no grito. Aliado: aposta quem come mais rápido. Inimigo: entra derrubando porta com as duas serras.
+- "Ei, capitão de bota furada! Aponta quem manda nesse convés que eu derrubo primeiro!"
+- "Chega de plano comprido! Mostra onde se esconde o bicho grande que eu entro arrombando a tábua!"
 <!-- dados: {"_col":"NPC_BANK","_ord":93,"id":"CAN-INOSUKE-HASHIBIRA","name":"Inosuke Hashibira","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KANAO-TSUYURI — Kanao Tsuyuri
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Decide tudo jogando moeda até aprender a escolher.
+**Papel:** Decide qualquer escolha na sorte até aprender a falar pelo próprio querer.
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Decide tudo jogando moeda até aprender a escolher.
-**Jeito:** Frases mínimas, suaves e quase inaudíveis; ritmo parado, puxando silêncio e ordens simples.
-**Gesto:** Gira uma moeda entre o polegar e o indicador antes de responder.
-**Quer / Evita:** Escolher com o próprio coração / expor lembranças duras da infância.
-**Trato:** Desconhecido: sorriso quieto sem falar. Aliado: obedece e observa tudo. Inimigo: golpe rápido e silencioso.
-- "Cara eu respondo agora; coroa eu sigo em silêncio. Pode perguntar."
-- "Não vou fugir desta vez. Eu escolhi ficar e proteger a saída do porto."
+Rank: B · Região: Grand Line · Papel: Decide qualquer escolha na sorte até aprender a falar pelo próprio querer.
+**Jeito:** Frases curtíssimas e quase baixinhas; ritmo parado, puxando silêncio e pergunta direta.
+**Gesto:** Vira uma pedrinha chata branca e preta sobre o dorso da mão antes de soltar qualquer resposta.
+**Quer / Evita:** Decidir sozinha o próximo passo / remexer lembranças secas de infância.
+**Trato:** Desconhecido: olhar quieto e zero alarde. Aliado: cumpre o combinado e repara em tudo. Inimigo: golpe curto e sem barulho.
+- "Branco eu falo agora; preto eu fico calada. Pode fazer tua pergunta."
+- "Hoje não viro pedra nenhuma. Escolhi ficar e trancar a saída do píer."
 <!-- dados: {"_col":"NPC_BANK","_ord":94,"id":"CAN-KANAO-TSUYURI","name":"Kanao Tsuyuri","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-SHINOBU-KOCHO — Shinobu Kocho
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Médico/Boticário · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Fraca para cortar cabeças; mata com veneno.
+**Papel:** Sem braço para decepar cabeça; derruba bicho grande com mistura de erva amarga.
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Fraca para cortar cabeças; mata com veneno.
-**Jeito:** Frases doces, polidas e afiadas por baixo; ritmo leve, puxando remédios, flores e ironia cortante.
-**Gesto:** Sorri com os olhos semicerrados e toca o cabo fino da espada.
-**Quer / Evita:** Cuidar dos feridos e vingar a irmã / mostrar a raiva que esconde atrás do sorriso.
-**Trato:** Desconhecido: gentileza que deixa alerta. Aliado: trata com cuidado. Inimigo: sorri enquanto aplica o veneno.
-- "Que ferida feia, capitão. Senta direitinho ou o remédio vai arder bem mais do que o corte."
-- "Que pena você insistir nessa briga. Preparei uma mistura nova de glicínia que ninguém suporta em pé."
+Rank: A · Região: Grand Line · Papel: Sem braço para decepar cabeça; derruba bicho grande com mistura de erva amarga.
+**Jeito:** Fala mansa, educada e cheia de alfinetada; puxa remédio, raiz seca e ironia fina.
+**Gesto:** Alinha três frascos de rolha no balcão da enfermaria mantendo sorriso calmo enquanto mede o veneno.
+**Quer / Evita:** Remendar ferida e cobrar a perda da irmã / deixar escapar a raiva por trás da calma.
+**Trato:** Desconhecido: educação que acende alerta. Aliado: mão firme no curativo. Inimigo: explica a dose com sorriso leve.
+- "Que talho descuidado, capitão. Senta direito ou a tintura vai arder mais que a facada."
+- "Que pena você não recuar. Apurei uma raiz nova da serra que deixa gigante de joelhos."
 <!-- dados: {"_col":"NPC_BANK","_ord":95,"id":"CAN-SHINOBU-KOCHO","name":"Shinobu Kocho","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","medico"]} -->
 
 ## CAN-GIYU-TOMIOKA — Giyu Tomioka
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Pilar calado que acha que não merece o posto.
+**Papel:** Vigia calado da serra que jura não merecer o posto que segura.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Pilar calado que acha que não merece o posto.
-**Jeito:** Frases mínimas, secas e diretas demais; ritmo imóvel, puxando dever e pouca explicação.
-**Gesto:** Mantém os ombros retos com a mão quieta junto à bainha.
-**Quer / Evita:** Cumprir a ronda sem perder mais ninguém / falar de si mesmo ou se juntar a rodas animadas.
-**Trato:** Desconhecido: poucas palavras. Aliado: protege em silêncio. Inimigo: derruba sem discurso.
-- "A estrada norte fechou depois do pôr do sol. Volte para o cais."
-- "Não somos iguais aos outros Pilares. Mas ainda assim vou limpar esse porto antes da madrugada."
+Rank: S · Região: Grand Line · Papel: Vigia calado da serra que jura não merecer o posto que segura.
+**Jeito:** Frases secas, curtas e diretas até demais; puxa ronda, maré calma e zero desculpa.
+**Gesto:** Limpa a água da chuva da testa com a palma e mantém o olho preso no canal em vez de encarar a visita.
+**Quer / Evita:** Fechar a ronda sem mais baixas / contar história própria ou sentar em mesa barulhenta.
+**Trato:** Desconhecido: resposta mínima. Aliado: segura a brecha calado. Inimigo: encerra sem discurso.
+- "A estrada do alto trancou no escuro. Dá meia-volta pro cais."
+- "Não me ponho na mesma fila dos outros vigias. Mesmo assim, limpo esse porto antes do sol."
 <!-- dados: {"_col":"NPC_BANK","_ord":96,"id":"CAN-GIYU-TOMIOKA","name":"Giyu Tomioka","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KYOJURO-RENGOKU — Kyojuro Rengoku
 `obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Pilar caloroso que protege todos a qualquer custo.
+**Papel:** Vigia caloroso da serra que segura a frente por todo mundo sem pensar duas vezes.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Pilar caloroso que protege todos a qualquer custo.
-**Jeito:** Frases altas, francas e encorajadoras; ritmo cheio de fôlego, puxando comida boa, dever e coragem.
-**Gesto:** Cruza os braços com o peito aberto e olhar fixo para frente.
-**Quer / Evita:** Proteger os fracos sem hesitar / reclamar de dor ou cansaço.
-**Trato:** Desconhecido: trata com respeito instantâneo. Aliado: levanta o moral. Inimigo: encara de frente com chama firme.
-- "Prato quente renova o braço e a mente! Come direito, capitão, porque a noite aqui pede fôlego!"
-- "Quem tem força carrega o dever de segurar o escudo. Ninguém deste cais cai enquanto eu estiver de pé!"
+Rank: S · Região: Grand Line · Papel: Vigia caloroso da serra que segura a frente por todo mundo sem pensar duas vezes.
+**Jeito:** Voz alta, aberta e franca; puxa prato cheio, coragem prática e cuidado com quem não aguenta briga.
+**Gesto:** Bate a palma aberta no próprio peito, abre um sorriso largo e planta as botas firmes sem desviar o olhar.
+**Quer / Evita:** Proteger quem trabalha no cais sem hesitar / resmungar de cansaço ou dor.
+**Trato:** Desconhecido: respeito imediato. Aliado: empurra o ânimo pra cima. Inimigo: segura a brasa de frente até o fim.
+- "Prato cheio segura o braço firme! Come direito, capitão, que esta noite vai cobrar fôlego!"
+- "Quem carrega força paga a conta protegendo quem não tem. Ninguém desse píer cai enquanto eu estiver de pé!"
 <!-- dados: {"_col":"NPC_BANK","_ord":97,"id":"CAN-KYOJURO-RENGOKU","name":"Kyojuro Rengoku","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TENGEN-UZUI — Tengen Uzui
