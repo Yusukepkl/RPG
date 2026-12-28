@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando casas claras de telhado curvo escondidas entre altos cedros verdes sobre uma encosta tranquila. Um pequeno cais de madeira se protege atrás de rochas cinzentas enquanto fumaça leve de chaminé sobe no ar fresco da manhã limpa, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vila-da-folha-oculta.webp"
   },
   {
     "id": "porto-da-areia-seca-canal-das-dunas",
@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta da costa em direção a muralhas claras de barro cozido subindo entre dunas douradas largas sob sol intenso. Torres baixas vigiam um canal estreito de abastecimento cercado por panos claros protegendo barracas contra poeira seca e céu azul pálido, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/porto-da-areia-seca.webp"
   },
   {
     "id": "ilhas-da-nevoa-fria-baia-do-silencio",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar entrando entre paredões cinzentos muito altos ligados por passarelas de madeira sumindo dentro de bruma espessa. Pequenos barcos escuros descansam quietos perto de trapiches úmidos e lanternas fracas acesas na luz difusa e gelada da manhã, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilhas-da-nevoa-fria.webp"
   },
   {
     "id": "rochedo-da-nuvem-alta-penhasco-do-trovao",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar olhando para picos altos claros recortados entre nuvens densas brancas com uma cidadela fortificada no topo. Hastes escuras de bronze se erguem sobre muralhas limpas contra vento forte e céu azul profundo com nuvens elétricas ao longe, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/rochedo-da-nuvem-alta.webp"
   },
   {
     "id": "fortaleza-da-pedra-cinza-cumes-de-basalto",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando arcos partidos de pedra clara e antigas colunas emergindo de fortes redemoinhos turquesa girando em volta da ilhota. Gaivotas voam acima das pedras molhadas sob céu limpo azul e brisa salgada forte, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/atalaia-do-redemoinho.webp"
   },
   {
     "id": "vale-das-duas-estatuas-catarata-do-fim",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta da enseada apontando para uma grande cachoeira vertical emoldurada por duas estátuas monumentais esculpidas nos paredões escuros. Névoa clara sobe da água agitada onde pinheiros verdes cobrem o alto das falésias sob luz fresca cinza-azulada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vale-das-duas-estatuas.webp"
   },
   {
     "id": "costa-da-chuva-eterna-torres-de-chumbo",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de torres metálicas escuras ligadas por tubulações altas e pontes estreitas sob chuva ininterrupta pesada. Luzes âmbar fracas refletem na água cinza escura entre cais baixos de ferro sob céu totalmente fechado, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/costa-da-chuva-eterna.webp"
   },
   {
     "id": "bosque-do-sapo-antigo-encosta-do-orvalho",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando terraços verdes úmidos cobertos por musgo espesso, pequenas quedas d'água mornas e antigas estátuas de pedra cercadas de bambu alto. Névoa suave branca envolve o vale calmo sob manhã nublada clara, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/bosque-do-sapo-antigo.webp"
   },
   {
     "id": "floresta-da-morte-bosque-dos-selos-rotos",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta da entrada costeira de uma gruta larga de pedra negra escavada em falésias úmidas cercadas por água fria. Pequenos brilhos verdes de fungos iluminam as bordas de pedra escorregadia dentro da boca escura sob nuvens baixas, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/caverna-ryuchi.webp"
   },
   {
     "id": "cratera-das-bestas-bacia-da-mare-roxa",

@@ -149,7 +149,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem de meia-idade pele clara bronzeada, cabelos castanhos curtos, camisa bege simples aberta no colarinho e calça enrolada até a canela segurando remo de madeira gasta. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/aldo-barqueiro.webp"
   },
   {
     "id": "ATO-ORG-02",
@@ -157,7 +157,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher serena pele morena clara, cabelos pretos cacheados presos com grampo simples, óculos leves e blusa azul-marinho sob casaco de tricô creme no pátio. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/nivia-professora.webp"
   },
   {
     "id": "ATO-ORG-03",
@@ -165,7 +165,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Idoso baixo pele parda, chapéu de palha gasto, bigode branco cheio, avental de pano escuro com bolsos e tesoura pequena de poda junto ao cinto. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/otavio-jardineiro.webp"
   },
   {
     "id": "ATO-ORG-04",
@@ -173,7 +173,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher forte pele negra retinta, lenço estampado claro no cabelo, avental branco engomado sobre vestido azul simples e sorriso aberto diante de bandeja limpa. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ligia-cozinheira.webp"
   },
   {
     "id": "ATO-ORG-05",
@@ -181,7 +181,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Rapaz adolescente pele clara sardenta, cabelos ruivos bagunçados, moletom azul-escuro simples com bolso frontal e mochila leve de lona nos ombros. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/cassio-aprendiz.webp"
   },
   {
     "id": "ATO-ORG-06",
@@ -189,7 +189,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem alto pele morena, cabelos castanhos curtos com barba rasa, capa leve escura sobre camisa cinza e lanterna pequena apagada na cintura. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/dionisio-vigia.webp"
   },
   {
     "id": "ATO-ORG-07",
@@ -197,7 +197,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher alta pele parda clara, cabelos negros compridos em trança única grossa, túnica verde clara solta de fibra vegetal e pequena bolsa de frascos. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/erica-curadora.webp"
   },
   {
     "id": "ATO-ORG-08",
@@ -205,7 +205,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem maduro pele clara, cabelos grisalhos alinhados para trás, capa fina verde-musgo sobre colete dourado discreto e caderno limpo dobrado no braço. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/breno-diplomata.webp"
   },
   {
     "id": "ATO-ORG-09",
@@ -213,7 +213,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Jovem pele negra escura, cabelos crespos em dois coques altos, avental claro de lona sobre túnica verde e pequenos ramos guardados no cesto. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/suelen-botanica.webp"
   },
   {
     "id": "ATO-ORG-10",
@@ -221,7 +221,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem robusto pele morena, barba fechada escura, faixa larga verde no peito descoberto parcialmente por túnica leve de fibra e bastão liso de madeira. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/vasco-guardiao.webp"
   },
   {
     "id": "ATO-ORG-11",
@@ -229,7 +229,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher forte pele parda escura, lenço azul claro amarrado na testa, camiseta cinza suada com avental de couro e luvas grossas de obra. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/tassia-pedreira.webp"
   },
   {
     "id": "ATO-ORG-12",
@@ -237,7 +237,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem maduro pele bronzeada pelo sal, bigode grosso grisalho, camisa de linho gasto com calça arregaçada e rede leve dobrada sobre o ombro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/gerson-pescador.webp"
   },
   {
     "id": "ATO-ORG-13",
@@ -245,7 +245,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Menina jovem pele clara morena, cabelos castanhos curtos com presilha simples, blusa amarela larga e saia escura modesta segurando pequena lanterna vazia. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/mirela-menina.webp"
   },
   {
     "id": "ATO-ORG-14",
@@ -253,7 +253,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem largo pele branca queimada de sol, cabelos escuros curtos, avental escuro longo sobre camisa preta e martelo simples de cabo liso. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/italo-ferreiro.webp"
   },
   {
     "id": "ATO-ORG-15",
@@ -261,7 +261,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher ereta pele negra clara, cabelos pretos curtos lisos, casaco longo cinza-escuro de ombro reto e botas altas limpas sem metal solto. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/cintia-vigia.webp"
   },
   {
     "id": "ATO-ORG-16",
@@ -269,7 +269,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem maduro pele clara robusta, barba cheia castanha, jaqueta grossa vinho fechada com cinto simples de couro escuro e luvas reforçadas. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/heitor-ferreiro.webp"
   },
   {
     "id": "ATO-ORG-17",
@@ -277,7 +277,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher jovem pele parda, cabelos pretos presos sob capuz de lona cinza, capa remendada seca e vara longa de madeira para empurrar barca. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/joana-barqueira.webp"
   },
   {
     "id": "ATO-ORG-18",
@@ -285,7 +285,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Idoso magro pele clara pálida, óculos de aro fino, casaco grosso marrom gasto com fita de medir no pescoço e agulha simples. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/raimundo-costureiro.webp"
   },
   {
     "id": "ATO-ORG-19",
@@ -293,7 +293,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher esguia pele negra escura, cabelos trançados curtos, capa preta impermeável fechada sobre blusa cinza e pequena corda enrolada na mão. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/katia-sentinela.webp"
   },
   {
     "id": "ATO-ORG-20",
@@ -301,7 +301,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem jovem pele clara, cabelos castanhos curtos bem penteados, suéter cinza sob jaleco branco limpo com pequeno caderno azul no bolso. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/fabio-medico.webp"
   },
   {
     "id": "ATO-ORG-21",
@@ -309,7 +309,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher atlética pele clara corada pelo frio, cabelos loiros em trança curta, parka vermelha e branca forrada de lã e luvas escuras. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/silvia-rastreio.webp"
   },
   {
     "id": "ATO-ORG-22",
@@ -317,7 +317,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem idoso pele clara enrugada, gorro escuro de lã, casaco grosso azul-escuro abotoado e lata de óleo claro segurada firme. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/nelson-faroleiro.webp"
   },
   {
     "id": "ATO-ORG-23",
@@ -325,7 +325,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Jovem pele morena clara, cabelos escuros curtos sob toca de lã vermelha, casaco acolchoado branco com detalhes escuros e botas altas. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/alana-piloto.webp"
   },
   {
     "id": "ATO-ORG-24",
@@ -333,7 +333,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem largo pele branca, cabelos escuros lisos curtos, terno preto bem cortado com camisa branca fechada e postura imóvel junto à porta. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/damiao-porteiro.webp"
   },
   {
     "id": "ATO-ORG-25",
@@ -341,7 +341,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher elegante pele morena, cabelos pretos longos em coque alto, vestido comprido cinza-prateado sob xale branco leve e leque simples fechado. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/celeste-leiloeira.webp"
   },
   {
     "id": "ATO-ORG-26",
@@ -349,7 +349,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem de meia-idade pele clara, bigode fino aparado, colete escuro bordado sobre camisa branca e chapéu baixo apoiado no braço. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/valter-mercador.webp"
   },
   {
     "id": "ATO-ORG-27",
@@ -357,7 +357,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher ágil pele parda, cabelos castanhos curtos, capa curta azul-petróleo sobre blusa clara e bolsa fina de couro presa ao ombro. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/patricia-mensageira.webp"
   },
   {
     "id": "ATO-ORG-28",
@@ -365,7 +365,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem maduro pele clara, cabelos cinzentos curtos, uniforme naval cinza-aço com quepe baixo e pasta metálica simples sob o braço. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/tadeu-oficial.webp"
   },
   {
     "id": "ATO-ORG-29",
@@ -373,7 +373,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher musculosa pele parda avermelhada, cabelos negros compridos presos em faixa de couro, túnica leve marrom e cajado liso de madeira. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/yara-rastreadora.webp"
   },
   {
     "id": "ATO-ORG-30",
@@ -381,6 +381,6 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Jovem robusto pele negra escura, cabelos curtos crespos, colete simples de fibra bege sobre calça escura reforçada e bolsa de água. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/gilmar-recruta.webp"
   }
 ]

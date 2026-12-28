@@ -149,7 +149,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem robusto de pele queimada pelo sol, barba rala grisalha, chapéu largo de palha desfiado e camisa remendada com suspensórios gastos, segurando saco de batata diante de muro de pedra clara e horta verde aberta. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/telmo-lavrador.webp"
   },
   {
     "id": "GRI-ORG-02",
@@ -157,7 +157,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher de meia-idade de pele morena clara, cabelos castanhos presos com alfinetes, óculos de aro fino e avental escuro cheio de linhas coloridas, apoiada junto a mesa de tecido e prateleiras cheias de retalhos. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/nidia-costureira.webp"
   },
   {
     "id": "GRI-ORG-03",
@@ -165,7 +165,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Senhor magro de pele clara, careca no topo com fios brancos nas têmporas, colete azul escuro e braçadeiras de couro, segurando volume encadernado diante de estantes altas de pedra clara iluminadas por janela estreita. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/eloi-arquivista.webp"
   },
   {
     "id": "GRI-ORG-04",
@@ -173,7 +173,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem alegre de pele parda, cabelos cacheados amarrados com lenço amarelo, avental branco polvilhado de farinha e sorriso largo, equilibrando bandeja de madeira morna com tortas diante de forno aceso e toldo simples. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/bia-doceira.webp"
   },
   {
     "id": "GRI-ORG-05",
@@ -181,7 +181,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem largo de pele retinta, braços fortes marcados por fagulhas antigas, cabelo curto trançado junto ao crânio e avental pesado de couro escuro, apoiando tenaz metálica em frente a bigorna e braseiro de tijolo. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/cassio-ferreiro.webp"
   },
   {
     "id": "GRI-ORG-06",
@@ -189,7 +189,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher serena de pele clara sardenta, cabelos castanho-avermelhados em trança longa, vestido verde simples de mangas dobradas e bolsa lateral de cestaria leve, separando ervas úmidas sob varanda de madeira cercada por folhagem densa. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/marta-herborista.webp"
   },
   {
     "id": "GRI-ORG-07",
@@ -197,7 +197,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Rapaz esguio de pele clara, cabelos loiro-escuros despenteados pelo vento, jaqueta azul curta e bolsa de couro marrom encerado cruzada no peito, parado sobre ponte de pedra clara com torres distantes e nuvens leves. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/julio-mensageiro.webp"
   },
   {
     "id": "GRI-ORG-08",
@@ -205,7 +205,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem grisalho de pele curtida pelo sol, bigode grosso bem aparado, camisa de linho arregaçada e boné de pano azul gasto, segurando remo liso junto a margem gramada e barco baixo de madeira. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/otavio-barqueiro.webp"
   },
   {
     "id": "GRI-ORG-09",
@@ -213,7 +213,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher firme de pele oliva, cabelos escuros curtos presos por faixa cinza, casaco pesado de mina cheio de bolsos com giz e martelinho no cinto, examinando pedra clara em entrada escura de galeria. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/sonia-geologa.webp"
   },
   {
     "id": "GRI-ORG-10",
@@ -221,7 +221,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem atarracado de pele parda suja de pó mineral, ombros largos, capacete metálico fosco com lanterna apagada e luvas grossas de lona, encostado junto a vagonete de ferro sobre trilhos estreitos e rocha cinza. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ramon-mineiro.webp"
   },
   {
     "id": "GRI-ORG-11",
@@ -229,7 +229,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher jovem de pele clara, cabelos castanhos curtos com pena fina atrás da orelha, casaco creme ajustado e tubo de mapas preso às costas, desenrolando carta náutica em mesa de porto ao ar livre. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/olivia-cartografa.webp"
   },
   {
     "id": "GRI-ORG-12",
@@ -237,7 +237,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Rapaz alto e curvado de pele morena clara, óculos quadrados escuros, cabelo ondulado curto e túnica cinza coberta de riscos claros de giz, segurando bastão branco diante de escadaria antiga de pedra cinza. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/breno-escriba.webp"
   },
   {
     "id": "GRI-ORG-13",
@@ -245,7 +245,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher de pele clara, cabelos pretos presos em coque solto com flor azul pequena, blusa clara de mangas curtas e avental cinza simples, acomodando cesta larga de botões frescos sob toldo claro de praça. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/heloisa-florista.webp"
   },
   {
     "id": "GRI-ORG-14",
@@ -253,7 +253,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem forte de pele morena escura, cabelos raspados, barba curta alinhada, túnica azul marinho com bordas prateadas e lança curta sem enfeite, em postura ereta diante de arco úmido de pedra azulada clara. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/valter-vigia.webp"
   },
   {
     "id": "GRI-ORG-15",
@@ -261,7 +261,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher elegante de pele clara, cabelos dourado-escuros em coque baixo liso, túnica verde-água longa com faixa branca e caderno fino seguro à frente do peito, parada junto a parapeito florido e canal claro. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ligia-diplomata.webp"
   },
   {
     "id": "GRI-ORG-16",
@@ -269,7 +269,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem maduro de pele queimada pelo vento, cicatriz pequena na bochecha, cabelo castanho crespo grisalho e casaco impermeável verde-escuro fechado até o queixo, segurando corda grossa diante de céu cinzento e mar agitado. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/afonso-piloto.webp"
   },
   {
     "id": "GRI-ORG-17",
@@ -277,7 +277,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Rapaz largo de pele parda, sorriso cansado simpático, cabelos castanhos curtos com serragem, camisa cinza aberta e cinto pesado de ferramentas, apoiando martelo no ombro diante de tábuas tortas e parede de madeira escura. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/icaro-carpinteiro.webp"
   },
   {
     "id": "GRI-ORG-18",
@@ -285,7 +285,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Senhora baixa de pele clara rosada, cabelos brancos presos em lenço xadrez, braços fortes polvilhados de farinha e avental longo escuro, segurando pão redondo quente diante de porta simples de madeira e prateleira rústica. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/selma-padeira.webp"
   },
   {
     "id": "GRI-ORG-19",
@@ -293,7 +293,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem magro de pele bronzeada, cabelo escuro comprido preso em rabo curto, regata suja de breu e mãos grossas com espátula de ferro, encostado junto a costela de barco seco e balde de piche. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/pietro-calafate.webp"
   },
   {
     "id": "GRI-ORG-20",
@@ -301,7 +301,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher alta de pele clara pálida, cabelos ruivo-escuros soltos, capa verde-musgo com capuz baixo e cinturão cheio de frascos âmbar, parada serena entre raízes enormes sob névoa verde suave de bosque fechado. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/raissa-herbalista.webp"
   },
   {
     "id": "GRI-ORG-21",
@@ -309,7 +309,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem robusto de pele rosada pelo frio, barba ruiva fechada, casaco grosso cinza forrado de pele e gorro escuro cobrindo as orelhas, vigiando trilha de pinheiros brancos com lanterna apagada junto à cintura. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/boris-sentinela.webp"
   },
   {
     "id": "GRI-ORG-22",
@@ -317,7 +317,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher ágil de pele clara, cabelos pretos curtos sob capuz de lã escura, cachecol cinzento cobrindo o queixo e adaga fria embainhada na cintura, parada atenta junto a muro baixo coberto de neve fina. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/natalia-rebelde.webp"
   },
   {
     "id": "GRI-ORG-23",
@@ -325,7 +325,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem magro de pele clara, cabelos loiros bem cortados, olhos verdes claros, capa dourada alinhada sobre túnica branca e luneta de latão no cinto, observando o pátio alto sob céu limpo de primavera. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/tiago-batedor.webp"
   },
   {
     "id": "GRI-ORG-24",
@@ -333,7 +333,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher forte de pele retinta, cabelos crespos curtos, rosto marcado pelo frio, armadura escura leve sobre manto grosso e luvas pesadas gastas, segurando estaca de ferro diante de rochas negras e vento branco. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/dalia-escudeira.webp"
   },
   {
     "id": "GRI-ORG-25",
@@ -341,7 +341,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem idoso alto e curvado de pele curtida, barba branca espessa, casaco escuro remendado com cinto de corda e machado simples apoiado no ombro, em frente a pilha de lenha nevada e cabana baixa. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/gerson-lenhador.webp"
   },
   {
     "id": "GRI-ORG-26",
@@ -349,7 +349,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher jovem de pele morena clara, cabelos negros cacheados sob chapéu pontudo discreto, avental escuro manchado e colar de sementes secas, segurando colher de madeira perto de mesa com vidros altos e ervas. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/camille-boticaria.webp"
   },
   {
     "id": "GRI-ORG-27",
@@ -357,7 +357,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem esguio de pele clara, bigode fino aparado, paletó marrom bem passado com relógio de bolso e lupa pequena pendurada no pescoço, apoiado em balcão claro de madeira com pequenas pedras brilhantes. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/elias-corretor.webp"
   },
   {
     "id": "GRI-ORG-28",
@@ -365,7 +365,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher atlética de pele parda, cabelos castanhos curtos com faixa vermelha, capa alva de borda rubra e botas reforçadas de marcha, braços apoiados na cintura diante de pátio murado de pedra clara ao amanhecer. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/priscila-vigia.webp"
   },
   {
     "id": "GRI-ORG-29",
@@ -373,7 +373,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem maduro de pele queimada pelo sal, cabelo grisalho curto, camisa desbotada azul e rede fina de pesca enrolada nos braços fortes, parado junto a amurada baixa de cais com ondas claras atrás. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/arnaldo-pescador.webp"
   },
   {
     "id": "GRI-ORG-30",
@@ -381,6 +381,6 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher serena de pele retinta, tranças compridas com miçangas discretas, capa cinzenta de gola alta e caderno encapado em couro preto, segurando pincel seco junto a arco de pedra antiga coberto de neblina. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/samia-escriba.webp"
   }
 ]

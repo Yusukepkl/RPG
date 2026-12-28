@@ -1,0 +1,370 @@
+[
+  {
+    "id": "ANT-01~2",
+    "nome": "Comodoro Artur Vilela",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/comodoro-artur-vilela.webp"
+  },
+  {
+    "id": "ANT-03~2",
+    "nome": "Renata \"Agulha\" Mendes",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/renata-agulha-mendes.webp"
+  },
+  {
+    "id": "ANT-05~2",
+    "nome": "Irmão Caelo",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/irmao-caelo.webp"
+  },
+  {
+    "id": "NPC-013",
+    "nome": "Davi Cardoso",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/davi-cardoso.webp"
+  },
+  {
+    "id": "base-NPC-002",
+    "nome": "Verena Lacerda",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/verena-lacerda.webp"
+  },
+  {
+    "id": "base-NPC-004",
+    "nome": "Tenente Marisa Corrêa",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/tenente-marisa-correa.webp"
+  },
+  {
+    "id": "base-NPC-006",
+    "nome": "Kiko Ferraz",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/kiko-ferraz.webp"
+  },
+  {
+    "id": "base-NPC-008",
+    "nome": "Renji Sato",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/renji-sato.webp"
+  },
+  {
+    "id": "base-NPC-010",
+    "nome": "Tomás Nogueira",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/tomas-nogueira.webp"
+  },
+  {
+    "id": "base-NPC-012",
+    "nome": "Comandante-Vigia Íris Monteiro",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/comandante-vigia-iris-monteiro.webp"
+  },
+  {
+    "id": "base-NPC-014",
+    "nome": "Mestra-Navegadora Clarice Ventura",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/mestra-navegadora-clarice-ventura.webp"
+  },
+  {
+    "id": "base-CHAR-002",
+    "nome": "Helena Mourão",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/helena-mourao.webp"
+  },
+  {
+    "id": "NPC-009",
+    "nome": "Haruki Nishi",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/haruki-nishi.webp"
+  },
+  {
+    "id": "NPC-001",
+    "nome": "Dário Mendonça",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/dario-mendonca-npc-001.webp"
+  },
+  {
+    "id": "NPC-010",
+    "nome": "Tomás Nogueira",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/tomas-nogueira-npc-010.webp"
+  },
+  {
+    "id": "ANT-01",
+    "nome": "Comodoro Artur Vilela",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/comodoro-artur-vilela-ant-01.webp"
+  },
+  {
+    "id": "ANT-04",
+    "nome": "Kuroda Takeshi",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/kuroda-takeshi-ant-04.webp"
+  },
+  {
+    "id": "NPC-006",
+    "nome": "Kiko Ferraz",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/kiko-ferraz-npc-006.webp"
+  },
+  {
+    "id": "NPC-014",
+    "nome": "Clarice Ventura",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/clarice-ventura.webp"
+  },
+  {
+    "id": "NPC-011",
+    "nome": "Sílvia Rocha",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/silvia-rocha.webp"
+  },
+  {
+    "id": "ORIG-KAIRO",
+    "nome": "Kairo da Forja Negra",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/kairo-da-forja-negra.webp"
+  },
+  {
+    "id": "ANT-06",
+    "nome": "Sombra do Cais",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/sombra-do-cais-ant-06.webp"
+  },
+  {
+    "id": "NPC-005",
+    "nome": "Heitor Viana",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/heitor-viana.webp"
+  },
+  {
+    "id": "ANT-02~2",
+    "nome": "Marechal de Doca Vítor Andrade",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/marechal-de-doca-vitor-andrade.webp"
+  },
+  {
+    "id": "ANT-04~2",
+    "nome": "Kuroda Takeshi",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/kuroda-takeshi.webp"
+  },
+  {
+    "id": "ANT-06~2",
+    "nome": "Sombra do Cais",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/sombra-do-cais.webp"
+  },
+  {
+    "id": "base-NPC-001",
+    "nome": "Dário Mendonça",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/dario-mendonca.webp"
+  },
+  {
+    "id": "base-NPC-003",
+    "nome": "Anciã Kaori Takeda",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/ancia-kaori-takeda.webp"
+  },
+  {
+    "id": "base-NPC-005",
+    "nome": "Mestre-Diretor Heitor Viana",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/mestre-diretor-heitor-viana.webp"
+  },
+  {
+    "id": "base-NPC-007",
+    "nome": "Reitora Beatriz Alencar",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/reitora-beatriz-alencar.webp"
+  },
+  {
+    "id": "base-NPC-009",
+    "nome": "Abade Haruki Nishi",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/abade-haruki-nishi.webp"
+  },
+  {
+    "id": "base-NPC-011",
+    "nome": "Dra. Sílvia Rocha",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/dra-silvia-rocha.webp"
+  },
+  {
+    "id": "base-NPC-013",
+    "nome": "Davi Cardoso",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/davi-cardoso-base-npc-013.webp"
+  },
+  {
+    "id": "base-CHAR-001",
+    "nome": "Caio Valença",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/caio-valenca.webp"
+  },
+  {
+    "id": "NPC-003",
+    "nome": "Kaori Takeda",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/kaori-takeda.webp"
+  },
+  {
+    "id": "ANT-05",
+    "nome": "Irmão Caelo",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/irmao-caelo-ant-05.webp"
+  },
+  {
+    "id": "NPC-004",
+    "nome": "Marisa Corrêa",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/marisa-correa.webp"
+  },
+  {
+    "id": "CHAR-001",
+    "nome": "Caio Valença",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/caio-valenca-char-001.webp"
+  },
+  {
+    "id": "ORIG-VESPERA",
+    "nome": "Capitã Vespera",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/capita-vespera.webp"
+  },
+  {
+    "id": "NPC-008",
+    "nome": "Renji Sato",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/renji-sato-npc-008.webp"
+  },
+  {
+    "id": "NPC-012",
+    "nome": "Íris Monteiro",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/iris-monteiro.webp"
+  },
+  {
+    "id": "ANT-03",
+    "nome": "Renata \"Agulha\" Mendes",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/renata-agulha-mendes-ant-03.webp"
+  },
+  {
+    "id": "ANT-02",
+    "nome": "Marechal de Doca Vítor Andrade",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/marechal-de-doca-vitor-andrade-ant-02.webp"
+  },
+  {
+    "id": "CHAR-002",
+    "nome": "Helena Mourão",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/helena-mourao-char-002.webp"
+  },
+  {
+    "id": "NPC-002",
+    "nome": "Verena Lacerda",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/verena-lacerda-npc-002.webp"
+  },
+  {
+    "id": "NPC-007",
+    "nome": "Beatriz Alencar",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/beatriz-alencar.webp"
+  }
+]

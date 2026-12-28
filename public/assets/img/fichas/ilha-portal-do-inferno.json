@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar escuro mostrando muralhas pesadas de basalto negro erguidas ao redor de um redemoinho vertical aberto no meio da água. Brilho alaranjado e vermelho sobe do fundo do abismo sob guindastes altos de ferro que sustentam gaiolas fechadas de aço. Vapor espesso cruza o céu azul-preto de tempestade sem sol, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cidadela-da-fenda-rubra.webp"
   },
   {
     "id": "forte-das-correntes-frias",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar ácido aproximando-se de um escolho estreito onde sete pilares altos de pedra pálida sustentam cordas trançadas de papel esticadas ao vento. Um cais minúsculo de pedra molhada encosta na base onde só cabe um barco por vez. Nuvens baixas esverdeadas e azul-chumbo pesam sobre a espuma escura ao entardecer, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/escolho-dos-sete-selos.webp"
   },
   {
     "id": "ilhota-da-fornalha-solar",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar cinzento avistando um monólito alto partido ao meio que abriga um templo sem teto sobre degraus cobertos de cinza fina. No vão aberto pende um grande sino rachado de ferro escuro parado sob a brisa fria. Um céu baixo cinza-azulado reflete pouca luz metálica sobre a água lisa do cais, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/rocha-do-sino-de-cinza.webp"
   },
   {
     "id": "plataforma-do-ferro-consagrado",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar em direção a um cais escorregadio dominado por um farol alto revestido de crostas brancas de sal grosso e cera escorrida. O topo lança um feixe de luz âmbar turva sobre barracas baixas e arquivos úmidos junto à encosta. A noite úmida de mar fechado tinge o céu de azul-carvão e ocre sujo, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-do-farol-de-sal-e-cera.webp"
   },
   {
     "id": "recife-da-troca-proibida",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar aproximando-se de uma torre estreita de pedra clara levemente inclinada sobre a água escura, com bandeiras negras gastas batendo no topo. Ao pé da encosta abre-se um campo de treino cercado por troncos limpos partidos ao meio. A névoa clara ao entardecer contrasta com o céu azul-chumbo da fenda distante, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/torre-do-trevo-rachado.webp"
   },
   {
     "id": "cais-do-retorno-sem-nome",

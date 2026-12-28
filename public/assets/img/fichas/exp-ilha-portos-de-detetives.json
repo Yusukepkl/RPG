@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Trapiches compridos úmidos cercados por guindastes enferrujados e armazéns baixos de madeira escura sob brisa salgada noturna com luzes quentes distantes. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/bludhaven.webp"
   },
   {
     "id": "DET-ILH-star-city-porto-verde",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Docas limpas de madeira clara cercadas por árvores altas verdes que sobem por colinas suaves de pinheiros sob céu limpo temperado. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/star-city.webp"
   },
   {
     "id": "DET-ILH-docas-de-metropolis-alta",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Pontes largas modernas de aço claro e torres altas brilhantes erguidas junto ao porto limpo sob céu azul ventilado e mar tranquilo. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/docas-de-metropolis-alta.webp"
   },
   {
     "id": "DET-ILH-nanda-parbat-mosteiro",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Catedral alta gótica silenciosa de pedra cinza com arcos estreitos escuros e vitrais altos foscos erguida em penhasco chuvoso sem movimento. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/catedral-das-corujas.webp"
   },
   {
     "id": "DET-ZNP-pocos-de-lazaro-caverna",

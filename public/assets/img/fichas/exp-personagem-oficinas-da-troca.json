@@ -149,7 +149,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher de meia-idade de pele clara, cabelos castanhos presos em lenço branco, avental florido limpo sobre vestido simples e bandeja de pão quente diante de forno rústico. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/renee-padeira.webp"
   },
   {
     "id": "OFI-ORG-02",
@@ -157,7 +157,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Rapaz robusto de pele parda, cabelos escuros curtos com bandana azul na testa, macacão manchado de graxa e chave inglesa brilhante junto a bancada metálica. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/gilberto-mecanico.webp"
   },
   {
     "id": "OFI-ORG-03",
@@ -165,7 +165,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher serena de pele clara sardenta, cabelos ruivo-claros em coque baixo, avental branco sobre blusa azul e bacia limpa com panos macios no consultório. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/dalila-enfermeira.webp"
   },
   {
     "id": "OFI-ORG-04",
@@ -173,7 +173,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem largo de pele queimada pelo sol, barba grisalha curta, chapéu de palha gasto e jardineira de lona sobre camisa clara diante de campo verde. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/orlando-fazendeiro.webp"
   },
   {
     "id": "OFI-ORG-05",
@@ -181,7 +181,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Jovem esperta de pele retinta, tranças curtas presas por fita laranja, óculos de solda apoiados na testa e cronômetro simples em mãos sobre mesa cheia de peças. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/cassia-inventora.webp"
   },
   {
     "id": "OFI-ORG-06",
@@ -189,7 +189,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem maduro de pele oliva, cabelo preto com fios prateados, avental grosso marrom sobre camiseta cinza e martelinho leve junto a bigorna clara. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/valerio-ferreiro.webp"
   },
   {
     "id": "OFI-ORG-07",
@@ -197,7 +197,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher séria de pele clara, óculos finos dourados, cabelos castanhos em coque alinhado e blazer azul simples diante de pilhas organizadas de papéis. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/marta-escriva.webp"
   },
   {
     "id": "OFI-ORG-08",
@@ -205,7 +205,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem robusto de pele bronzeada, bigode grosso escuro, boné azul gasto e camisa grossa listrada junto a alavanca limpa da plataforma de ferro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/tadeu-maquinista.webp"
   },
   {
     "id": "OFI-ORG-09",
@@ -213,7 +213,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher calma de pele parda, cabelos pretos lisos na altura do queixo, casaco bege sobre blusa escura e caderno fechado diante de estantes altas. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/samia-arquivista.webp"
   },
   {
     "id": "OFI-ORG-10",
@@ -221,7 +221,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem largo de pele morena, gorro escuro de lã, capa impermeável cinza gasta e luvas grossas segurando gancho pesado sob céu nublado. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/nilo-carregador.webp"
   },
   {
     "id": "OFI-ORG-11",
@@ -229,7 +229,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Senhora gentil de pele clara enrugada, cabelos brancos presos por grampo simples, avental escuro sobre vestido claro e linha firme na mão. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/hilda-costureira.webp"
   },
   {
     "id": "OFI-ORG-12",
@@ -237,7 +237,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem magro de pele curtida, barba rala castanha, jaqueta verde simples com bolsos e pedras lisas de riacho junto a fogueira baixa. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/caetano-tecnico.webp"
   },
   {
     "id": "OFI-ORG-13",
@@ -245,7 +245,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher serena de pele morena clara, cabelos escuros sob pano ocre claro, avental simples empoeirado e jarro fresco apoiado em muro restaurado. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/joice-oleira.webp"
   },
   {
     "id": "OFI-ORG-14",
@@ -253,7 +253,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem alto de pele bronzeada, cabelo grisalho curto, túnica clara larga contra pó seco e colher de pedreiro junto a poço antigo de pedra. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ramiro-construtor.webp"
   },
   {
     "id": "OFI-ORG-15",
@@ -261,7 +261,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Idosa calma de pele parda, lenço claro bordado nos ombros, vestido ocre simples e tecido dobrado colorido no colo sob sombra calma. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/zaira-tecela.webp"
   },
   {
     "id": "OFI-ORG-16",
@@ -269,7 +269,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem robusto de pele queimada, cabelo preto curto coberto de pó cinza, camisa clara aberta e saco pequeno de estopa diante de muro claro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/vasco-carvoeiro.webp"
   },
   {
     "id": "OFI-ORG-17",
@@ -277,7 +277,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Rapaz forte de pele parda, bandana clara amarrada na testa, regata cinza simples e martelo apoiado junto a pedreira ensolarada. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/noel-pedreiro.webp"
   },
   {
     "id": "OFI-ORG-18",
@@ -285,7 +285,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher graciosa de pele clara, cabelos pretos presos em coque com fita dourada, túnica leve azul clara e pequeno estojo de papel dobrado. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/mei-li-curandeira.webp"
   },
   {
     "id": "OFI-ORG-19",
@@ -293,7 +293,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem maduro de pele oliva clara, bigode fino aparado, túnica longa escura bordada discretamente e leque de madeira fechado junto a caixas. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/tenzin-mercador.webp"
   },
   {
     "id": "OFI-ORG-20",
@@ -301,7 +301,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem largo de pele rosada pelo frio, barba castanha fechada, casaco cinza grosso com luvas pesadas e chave metálica junto a tubo quente. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/igor-supervisor.webp"
   },
   {
     "id": "OFI-ORG-21",
@@ -309,7 +309,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher firme de pele clara, cabelos castanhos curtos sob gorro escuro, jaqueta grossa acolchoada e lanterna firme em galeria úmida. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/katia-engenheira.webp"
   },
   {
     "id": "OFI-ORG-22",
@@ -317,7 +317,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem robusto de pele clara, bigode grisalho curto, sobretudo pesado cinza com gola de pele e fuzil apoiado junto a muralha nevada. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/otto-sentinela.webp"
   },
   {
     "id": "OFI-ORG-23",
@@ -325,7 +325,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher jovem de pele clara sardenta, cabelos loiro-escuros em trança, avental escuro sobre suéter grosso e latas metálicas pequenas em bancada. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/alina-boticaria.webp"
   },
   {
     "id": "OFI-ORG-24",
@@ -333,7 +333,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Senhor magro de pele clara, cabelos brancos ralos, lupa fina presa ao olho direito, colete marrom escuro e pincelinho em mesa clara. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/bras-relojoeiro.webp"
   },
   {
     "id": "OFI-ORG-25",
@@ -341,7 +341,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher ágil de pele retinta, cabelos crespos curtos, uniforme azul escuro reforçado com botas altas e lanterna baixa diante de porta metálica. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/fabia-batedora.webp"
   },
   {
     "id": "OFI-ORG-26",
@@ -349,7 +349,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem alto de pele clara, cabelos escuros curtos bem alinhados, sobretudo azul sobre uniforme formal e luvas claras em corredor frio. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/emanuel-inspetor.webp"
   },
   {
     "id": "OFI-ORG-27",
@@ -357,7 +357,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher experiente de pele parda, cabelos castanhos curtos com lenço escuro, capa impermeável cinza e remo firme diante de névoa salgada. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/vania-guia.webp"
   },
   {
     "id": "OFI-ORG-28",
@@ -365,7 +365,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Rapaz esguio de pele clara, óculos redondos de proteção, jaleco bege gasto com bolsos fundos e frasco vazio junto a arco partido. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/denis-quimico.webp"
   },
   {
     "id": "OFI-ORG-29",
@@ -373,7 +373,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher serena de pele clara, cabelos pretos longos presos atrás, túnica branca longa de viagem com faixa dourada diante de entrada clara. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/beatriz-guardia.webp"
   },
   {
     "id": "OFI-ORG-30",
@@ -381,6 +381,6 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem forte de pele bronzeada, cabelo castanho curto, camisa azul arregaçada e boné gasto apoiando caixa metálica no cais claro. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/julio-barqueiro.webp"
   }
 ]

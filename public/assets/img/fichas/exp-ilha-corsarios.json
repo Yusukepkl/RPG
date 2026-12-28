@@ -5,7 +5,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando uma enseada mansa cercada por morros verdes baixos com moinho de madeira antigo girando devagar. Barcos pequenos balançam diante de casas claras de telhado simples e uma taverna acolhedora de varanda larga perto do cais. Céu limpo de manhã azul e água calma, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vila-fuschia.webp"
   },
   {
     "id": "vila-cocoyasi-pomares-da-costa",
@@ -13,7 +13,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando encostas verdes cobertas por extensos pomares carregados de frutas alaranjadas que descem até um pequeno cais de madeira. Casas claras com cercas baixas se agrupam ao longo de estradas de terra vermelha entre árvores baixas. Brisa luminosa de fim de tarde e nuvens suaves, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/vila-cocoyasi.webp"
   },
   {
     "id": "loguetown-praca-do-primeiro-rumo",
@@ -21,7 +21,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar apontando para uma cidade portuária limpa de casas de pedra clara e telhados escuros ao redor de uma grande praça central. Torres altas de aviso e armazéns de suprimento cercam cais largos cheios de mastros distantes. Céu variável com nuvens rápidas antes de chuva leve, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/loguetown.webp"
   },
   {
     "id": "alubarna-cidadela-das-dunas-de-alabasta",
@@ -29,7 +29,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta da costa em direção a grandes dunas douradas de onde sobem escadarias largas de pedra clara até cúpulas ocre e tamareiras altas. Muralhas antigas cercam terraços secos refletindo o calor intenso do meio-dia sob céu azul desbotado e poeira fina no horizonte distante, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/alubarna.webp"
   },
   {
     "id": "water-seven-arquipelago-dos-sete-canais",
@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando uma cidade erguida em degraus de pedra clara cortada por canais largos de água azulada e pontes curvas. Grandes estaleiros de madeira escura e docas movimentadas cercam um jato alto de água clara ao centro sob céu úmido de manhã, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/water-seven.webp"
   },
   {
     "id": "sabaody-bosque-das-raizes-de-bolha",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando raízes monumentais de árvores gigantes formando pequenas ilhas sobre a água enquanto centenas de bolhas translúcidas sobem devagar no ar úmido. Casas simples de madeira e pequenas oficinas ficam abrigadas sob copas imensas filtrando sol morno dourado, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/sabaody.webp"
   },
   {
     "id": "ilha-dos-tambores-cumes-de-neve-branca",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de montanhas altas e cilíndricas completamente cobertas de neve branca sob céu cinzento claro. No pico mais alto destaca-se a silhueta escura de um castelo solitário acima de cabanas baixas junto ao pequeno cais de pedra gelada, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-dos-tambores.webp"
   },
   {
     "id": "porto-kuri-costas-fechadas-de-wano",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar encarando paredões rochosos íngremes e cachoeiras fortes cercadas por pinheiros retorcidos. Acima da encosta despontam telhados curvados tradicionais, uma ponte arqueada vermelha e cerejeiras claras sobre canais tranquilos sob luz limpa de entardecer alaranjado, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/porto-kuri.webp"
   },
   {
     "id": "elbaf-porto-do-carvalho-gigante",
@@ -77,7 +77,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar entrando numa parede espessa de névoa cinzenta que esconde o horizonte e abafa o contorno de dois mastros partidos à deriva. Boias enferrujadas balançam na água escura e imóvel sob nuvens muito baixas e claridade opaca fria, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/triangulo-florian.webp"
   },
   {
     "id": "impel-down-fossa-submersa-das-correntes",
@@ -93,6 +93,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de rochedos negros e baixos castigados por uma cortina contínua de raios brancos caindo sobre a costa. Pequenos abrigos baixos de pedra e hastes escuras de metal se destacam contra o céu violeta tempestuoso e o mar agitado, sem pessoas em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/ilha-dos-raios-eternos.webp"
   }
 ]

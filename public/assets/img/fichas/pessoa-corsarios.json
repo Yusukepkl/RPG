@@ -5,7 +5,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Idoso magro e curvado nos ombros, pele morena marcada de rugas, cabelos brancos ralos e barba curta desgrenhada. Olhos apertados e expressão calma de quem conhece madeira. Veste camiseta gasta suja de serragem, avental grosso de couro escuro e cinto de ferramentas, segurando um malho estreito e pincel de breu. Fundo de oficina rústica com botes em conserto sob sol suave da manhã.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ademar-pacheco.webp"
   },
   {
     "id": "dora-barreto",
@@ -21,7 +21,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Menino de dez anos, baixo e ágil, pele clara cheia de sardas, cabelo castanho espetado e sorriso largo com falta de um dente. Veste camisa simples de algodão azul, bermuda remendada e chapéu de palha grande demais na nuca. Segura dois barquinhos feitos de casca de laranja nas mãos, em pose alegre e cotidiana. Fundo ensolarado de pomar de laranjeiras perto de um canal.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/nestor-motta.webp"
   },
   {
     "id": "ligia-rezende",
@@ -29,7 +29,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Mulher de trinta e poucos anos, corpo forte e esguio, pele negra retinta, tranças curtas presas com tiras claras e expressão concentrada. Veste macacão de lona impermeável arregaçado nos joelhos, luvas longas de borracha e óculos de aro grosso na testa. Encosta o dorso da mão numa bolha translúcida de resina brilhante. Fundo de oficina úmida com tanques âmbar e iluminação amarela acolhedora.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ligia-rezende.webp"
   },
   {
     "id": "plinio-peixoto",
@@ -37,7 +37,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Senhor idoso de baixa estatura, barriga redonda, pele dourada e sobrancelhas brancas muito espessas. Usa cabelos grisalhos longos presos num coque baixo e olhar curioso atrás de meia-luneta de latão. Veste colete acolchoado creme, camisa solta e cinto cheio de conchas pequenas, encostando uma concha espiralada perto do ouvido. Fundo de varanda aberta sobre nuvens brancas iluminadas por sol da tarde.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/plinio-peixoto.webp"
   },
   {
     "id": "cassia-coutinho",
@@ -45,7 +45,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Adolescente de quinze anos, magra e alta, pele parda, cabelo crespo preso em dois coques altos com alfinetes presos num pano no pulso. Expressão atenta e travessa, segurando uma tira de linha encerada junto ao rosto. Veste blusa clara simples, calça larga dobrada no tornozelo e avental com bolsos de agulhas, apoiando um rolo de lona grossa. Fundo de telheiro ventilado com velas estendidas.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/cassia-coutinho.webp"
   },
   {
     "id": "dirceu-salgado",
@@ -53,7 +53,7 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Homem jovem de vinte e nove anos, ombros largos e postura alerta, pele clara queimada de vento, cabelo loiro-escuro curto e cicatriz fina na sobrancelha. Veste casaco azul-petróleo de vigia com gola erguida, cachecol leve e botas altas. Segura uma caneca de estanho e apoia a outra mão na amurada de pedra, ouvindo o ambiente. Fundo de canal com pontes de pedra sob garoa leve.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/dirceu-salgado.webp"
   },
   {
     "id": "ivete-borges",
@@ -61,6 +61,6 @@
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/corsarios.md",
     "aparencia": "Mulher robusta de cinquenta e poucos anos, pele morena-escura, sorriso firme e cabelo preto com mechas grisalhas enrolado num lenço vermelho. Veste camisa clara arregaçada, avental largo manchado de farinha e saia longa escura. Segura uma concha de ferro e uma cesta com pães secos rústicos diante de si, em pose franca. Fundo de cozinha apertada de bordo com panelas penduradas e vapor quente.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/ivete-borges.webp"
   }
 ]

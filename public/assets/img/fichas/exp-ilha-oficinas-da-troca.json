@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/north-blue.md",
     "aparencia": "Muralha colossal de pedra cinzenta cravada em pico coberto de neve branca espessa acima de doca protegida contra gelo flutuante sob céu frio cinza. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/fortaleza-de-briggs.webp"
   },
   {
     "id": "OFI-ILH-ishval-ruinas-secas",
@@ -69,7 +69,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Docas amplas enfeitadas com arcos vermelhos limpos, jardins altos verdes e pavilhões de papel sobre canal manso banhado por luz suave da tarde. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/cais-de-xing.webp"
   },
   {
     "id": "OFI-ZNP-laboratorio-cinco-subsolo",
@@ -85,7 +85,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Grande arco branco liso esculpido no centro de vasta fenda de pedra clara envolta em silêncio e névoa fina imóvel acima de mar parado. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/portao-da-verdade-do-abismo.webp"
   },
   {
     "id": "OFI-ZNP-tuneis-do-circulo-nacional",

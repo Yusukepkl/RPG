@@ -37,7 +37,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Serra fechada de árvores retorcidas cobertas por fios prateados tênues sob nuvens baixas paradas, encosta sombria úmida descendo para praia vazia sem embarcações próximas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/monte-natagumo.webp"
   },
   {
     "id": "SER-ILH-distrito-das-lanternas-sul",
@@ -45,7 +45,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Bairro costeiro de telhados curvos vermelhos e canais estreitos cheios de lanternas brilhantes refletidas na água mansa ao entardecer, pontes de madeira curva e nenhuma pessoa em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/distrito-das-lanternas-do-sul.webp"
   },
   {
     "id": "SER-ILH-mansao-borboleta-ervas",
@@ -53,7 +53,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Casarão amplo claro de madeira rodeado por jardins floridos bem cuidados, pequenas estufas baixas e píer sereno sobre enseada calma sob sol brando de manhã. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/mansao-borboleta-das-ervas.webp"
   },
   {
     "id": "SER-ILH-estacao-do-trem-de-ferro",
@@ -61,7 +61,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/grand-line.md",
     "aparencia": "Cais industrial de tijolo e ferro com ponte alta de trilhos cruzando a baía sob leve fumaça cinza, água escura mansa batendo nos pilares sem passageiros em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/estacao-do-trem-de-ferro.webp"
   },
   {
     "id": "SER-ILH-capela-da-lua-seca",
@@ -77,7 +77,7 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Grande fenda em encosta montanhosa revelando passarelas e salões de madeira escura em ângulos inclinados impossíveis sobre poço fundo iluminado por lanternas fracas sem pessoas visíveis. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/castelo-infinito-das-dobras.webp"
   },
   {
     "id": "SER-ZNP-pantano-das-luas-altas",
@@ -93,6 +93,6 @@
     "tipo": "ilha",
     "fonte": "docs/lore/codex/ilhas/outros-mares.md",
     "aparencia": "Entrada rochosa úmida na falésia costeira cercada por ramos pendentes escuros de flores quase negras e névoa fina arroxeada, mar agitado quebrando nas pedras abaixo sob nuvens baixas escuras e nenhuma embarcação próxima. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
-    "arquivo": null
+    "arquivo": "assets/img/ilhas/caverna-da-glicinia-negra.webp"
   }
 ]

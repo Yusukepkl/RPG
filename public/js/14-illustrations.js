@@ -210,7 +210,11 @@
     if (!acervoReady) {
       acervoReady = fetch('/assets/img/indice.json')
         .then(r => (r.ok && /json/.test(r.headers.get('content-type') || '') ? r.json() : []))
-        .then(list => list.forEach(e => acervo.set(e.kind + ':' + normal(e.name), e)))
+        .then(list => list.forEach(e => {
+          // Nome repetido: fica a ficha que já tem imagem.
+          const key = e.kind + ':' + normal(e.name);
+          if (e.src || !acervo.has(key)) acervo.set(key, e);
+        }))
         .catch(err => window.UVP.diag.log('imagens:acervo', err));
     }
     return acervoReady;
