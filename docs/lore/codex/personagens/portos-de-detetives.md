@@ -380,12 +380,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Cartel Falcone
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
-**Voz:** Tagarelice vaidosa cheia de trocadilhos que perde a calma quando alguém não aplaude.
-**Gesto:** Empurra os óculos retangulares para cima segurando bengala simples de topo curvo.
-**Objetivo:** Demonstrar inteligência superior enganando detetives e cartéis na mesma semana.
-**Laços:** Rivais das docas de Gotham.
-**Aparência:** Homem magro de pele clara e sorriso confiante, cabelos ruivo-castanhos curtos bem arrumados, terno verde escuro ajustado com gravata roxa simples, chapéu-coco verde e bengala dourada fosca.
-**Fonte:** dc.fandom.com/wiki/Riddler
+**Voz:** Tagarelice vaidosa de contador de cais, cheia de ironia azeda, que azeda de vez quando ninguém entende o truque no livro de caixa.
+**Gesto:** Dá dois toques no fecho do caderno preso na cintura e gira um lápis de carpinteiro entre os dedos manchados de grafite.
+**Objetivo:** Passar a perna nos fiscais e nos donos de trapiche na mesma maré, deixando recados cifrados para provar quem faz a conta melhor.
+**Laços:** Atravessadores rivais das docas de Gotham (Porto Nevoeiro) e escrivães comprados pelo Cartel Falcone.
+**Aparência:** Homem corpulento de pele parda clara e bigode aparado, cabelos castanhos raspados nas laterais, jaleco cinza de guarda-livros com botões de latão, caderno de capa dura preso por corrente na cintura e lápis de carpinteiro atrás da orelha.
+**Fonte:** criação do jogo
 
 ## DET-CAN-espantalho-jonathan — Espantalho (Jonathan Crane)
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
@@ -393,12 +393,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Arkham (Ilha Asilo)
 **Facção:** Cartel Falcone
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
-**Voz:** Voz arrastada e seca de professor severo sempre perguntando do que o outro tem medo.
-**Gesto:** Fecha com calma um pequeno frasco âmbar sob a capa remendada de tecido grosso.
-**Objetivo:** Estudar o medo humano nas ruas molhadas espalhando gás discreto pelos becos.
-**Laços:** Pavilhões antigos de Arkham.
-**Aparência:** Homem muito magro e curvado de pele pálida, chapéu largo gasto de abas moles, máscara simples de pano cru amarrada com barbante sobre sobretudo escuro rasgado e cinto de frascos.
-**Fonte:** dc.fandom.com/wiki/Scarecrow
+**Voz:** Tom manso e seco de boticário impaciente que pergunta, sem piscar, que barulho de casco tira o sono de quem está na frente dele.
+**Gesto:** Tira uma luva de borracha com o dente e confere a altura do óleo âmbar numa ampola fosca.
+**Objetivo:** Testar vapores de raiz fermentada e salitre nos becos chuvosos para medir até onde a cabeça de um marinheiro aguenta antes de quebrar.
+**Laços:** Enfermarias desativadas de Arkham (Ilha Asilo) e contrabandistas químicos do Cartel Falcone.
+**Aparência:** Homem baixo e atarracado de pele escura, careca com óculos de lupa dobrável presos na testa, avental de lona encerada bege-azulado manchado de tintura, luvas grossas de borracha preta e maleta de latão com alça de couro.
+**Fonte:** criação do jogo
 
 ## DET-CAN-bane — Bane
 `mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
@@ -406,12 +406,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Arkham (Ilha Asilo)
 **Facção:** Cartel Falcone
 **Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
-**Voz:** Tom calmo, articulado e firme contrastando forte com o porte gigantesco e brutal.
-**Gesto:** Ajusta a válvula discreta presa ao punho observando em silêncio todas as saídas.
-**Objetivo:** Quebrar os vigilantes que acreditam mandar nos cais apenas pela sombra e fama.
-**Laços:** Cartéis e veteranos de prisão.
-**Aparência:** Homem colossal e extremamente musculoso usando máscara fechada preta e branca de luta, colete tático cinza escuro sem braços cobertos, botas pesadas e tubo fino verde lateral discreto.
-**Fonte:** dc.fandom.com/wiki/Bane
+**Voz:** Fala baixa, pausada e polida de ex-contramestre de prisão, que parece dar aula de marinharia enquanto fecha o cerco.
+**Gesto:** Aperta a tarraxa da pulseira de ferro no antebraço e conta em silêncio as saídas de madeira do trapiche.
+**Objetivo:** Derrubar no cansaço e no cálculo os justiceiros que acham que mandam nos cais só por saber sumir no nevoeiro.
+**Laços:** Veteranos de prisão de Arkham (Ilha Asilo) e capitães mercenários pagos pelo Cartel Falcone.
+**Aparência:** Homem largo de ombros quadrados e meia-idade, pele morena curtida de sal, barba cerrada grisalha, cabeça raspada com tatuagem de âncora partida no ombro direito, casaco aberto de lã azul-petróleo sobre camisa listrada e pulseira pesada de ferro com ampolas de óleo escuro.
+**Fonte:** criação do jogo
 
 ## DET-CAN-hera-venenosa-pamela — Hera Venenosa (Pamela Isley)
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
@@ -419,12 +419,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Rede de Soho
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
-**Voz:** Fala mansa que fica cortante num instante se alguém pisa em folha verde ou derrama óleo.
-**Gesto:** Acaricia devagar um broto fresco crescido entre pedras úmidas do cais.
-**Objetivo:** Proteger jardins costeiros e estufas contra ganância química das docas.
-**Laços:** Harley Quinn e botânicos de Soho.
-**Aparência:** Mulher alta de pele clara esverdeada sutil, cabelos ruivos compridos ondulados soltos, vestido longo simples composto por folhas escuras sobrepostas e pequenas vinhas nos pulsos em estufa clara.
-**Fonte:** dc.fandom.com/wiki/Poison_Ivy
+**Voz:** Voz macia de cuidadora de horta que vira lâmina no instante em que alguém derrama piche perto de um canteiro ou arranca folha nova.
+**Gesto:** Sacode a terra seca das unhas e aperta um grampo de cobre no coque antes de abrir o vidro de sementes.
+**Objetivo:** Guardar as estufas costeiras e os mangues das docas contra o despejo de óleo barato e a ganância das fábricas.
+**Laços:** Harley Quinn e botânicos de galpão ligados à Rede de Soho.
+**Aparência:** Mulher compacta e firme de pele negra brilhante, cabelos pretos em tranças grossas presas num coque baixo com grampo de cobre, camisa de algodão cru de mangas dobradas, jardineira de sarja terracota cheia de bolsos de sementes e botas sujas de barro da maré.
+**Fonte:** criação do jogo
 
 ## DET-CAN-senhor-frio-victor — Senhor Frio (Victor Fries)
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
@@ -432,12 +432,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Ilha do Gasômetro
 **Facção:** Cartel Falcone
 **Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
-**Voz:** Voz fria e pausada carregando luto profundo atrás de uma couraça pesada de vidro e aço.
-**Gesto:** Confere o medidor lateral azulado da braçadeira antes de soltar sopro curto gelado.
-**Objetivo:** Conseguir recursos e calma para pesquisar cura rara sem ser atrapalhado pela polícia.
-**Laços:** Oficinas antigas de Gotham.
-**Aparência:** Homem alto e pálido dentro de traje cinza robusto blindado com capacete transparente redondo em cúpula, óculos vermelhos pequenos escuros e reservatório metálico azulado nas costas.
-**Fonte:** dc.fandom.com/wiki/Mister_Freeze
+**Voz:** Fala curta, cansada e sem pressa de quem carrega luto antigo atrás da ferragem e só quer pagar o remédio antes do inverno virar.
+**Gesto:** Abaixa a válvula de cobre no pulso até sair um fiapo branco de vapor e checa o mostrador embaçado de latão.
+**Objetivo:** Juntar moeda e tranquilidade nas oficinas da Ilha do Gasômetro para bancar uma cura rara sem a ronda do porto meter o nariz.
+**Laços:** Caldeireiros endividados da Ilha do Gasômetro e atravessadores do Cartel Falcone.
+**Aparência:** Homem baixo e ossudo de pele oliva pálida, bigode fino e cabelos ralos acinzentados, casacão acolchoado de camurça ocre com forro de estanho batido, gola alta de lã branca e luvas articuladas de latão ligadas por mangueiras a um cilindro de zinco na cintura.
+**Fonte:** criação do jogo
 
 ## DET-CAN-zatanna-zatara — Zatanna Zatara
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
@@ -445,12 +445,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Becos de Soho na Neblina
 **Facção:** Rede de Soho
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
-**Voz:** Charme leve e firme de artista de palco que fala curto ao contrário quando a coisa aperta.
-**Gesto:** Toca a aba da cartola preta sorrindo enquanto gira pequeno lenço branco limpo.
-**Objetivo:** Ajudar vítimas de maldição sem deixar John empurrar dívidas sujas para inocentes.
-**Laços:** John Constantine e Bruce Wayne.
-**Aparência:** Mulher elegante de pele clara e postura segura, cabelos pretos longos soltos, cartola preta clássica, casaco escuro curto de lapela limpa sobre camisa branca e luvas brancas finas.
-**Fonte:** dc.fandom.com/wiki/Zatanna_Zatara
+**Voz:** Humor leve e ritmo de palco de cabaré portuário, mas solta palavras truncadas ao contrário quando o truque deixa de ser brincadeira.
+**Gesto:** Abre e fecha um leque de madeira pintada com um estalo seco enquanto observa quem está mentindo na mesa.
+**Objetivo:** Tirar o nó de maldições baratas de cima de gente comum antes que John Constantine empurre a conta para quem não deve nada.
+**Laços:** John Constantine e artistas de rua dos Becos de Soho na Neblina.
+**Aparência:** Mulher de estatura média e ombros retos, pele parda clara, cabelos castanho-claros curtos acima do queixo com franja de lado, jaqueta de veludo bordô sobre colete xadrez bege, calça de montaria cinza, botas de fivela e leque dobrável preso no cinto.
+**Fonte:** criação do jogo
 
 ## DET-CAN-etrigan-jasao — Etrigan (Jasão Blood)
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
@@ -458,12 +458,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Ilha do Farol de Sal e Cera
 **Facção:** Rede de Soho
 **Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
-**Voz:** Jasão fala fatigado e sério; ao invocar o verso antigo, solta rimas graves cortantes.
-**Gesto:** Fecha o pergaminho gasto com carimbo escuro respirando fundo sob a chuva.
-**Objetivo:** Vigiar ameaças vindas perto do Portal do Inferno mantendo o pacto sob rédea curta.
-**Laços:** John Constantine e Zatanna.
-**Aparência:** Homem maduro austero de pele clara, cabelos escuros curtos com mechas prateadas laterais, manto medieval vermelho escuro gasto sobre camisa simples preta segurando pequeno rolo selado.
-**Fonte:** dc.fandom.com/wiki/Jason_Blood
+**Voz:** Voz rouca e cansada no trato diário; quando chama o espírito pactuado, sai em quadras rimadas e grossas que vibram no peito.
+**Gesto:** Passa o polegar pela cicatriz na mão esquerda e trava o arame de bronze da caixa de cedro antes de responder.
+**Objetivo:** Segurar as coisas ruins que escapam das águas perto do Portal enquanto mantém na rédea curta o pacto que ferve no próprio peito.
+**Laços:** John Constantine e os guardiões discretos da Rede de Soho na Ilha do Farol de Sal e Cera.
+**Aparência:** Homem corpulento de meia-idade com pele muito bronzeada e sobrancelhas espessas, cabeça raspada, cicatriz fina no dorso da mão esquerda, capa impermeável de lona verde-oliva sobre túnica cor de areia e caixa quadrada de cedro trancada por arame de bronze.
+**Fonte:** criação do jogo
 
 ## DET-CAN-questao-vic-sage — Questão (Vic Sage)
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
@@ -471,12 +471,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Ilha dos Tribunais
 **Facção:** Guarda Honesta do Porto
 **Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
-**Voz:** Voz rouca desconfiada que enxerga esquema escondido até na lista de compra da padaria.
-**Gesto:** Puxa a aba do chapéu claro para baixo enquanto dobra um jornal amarelado.
-**Objetivo:** Arrancar máscaras de corruptos e revelar ao porto quem paga os juízes.
-**Laços:** Jim Gordon e repórteres.
-**Aparência:** Homem esguio usando sobretudo azul-escuro comprido, gravata simples escura, chapéu fedora claro e máscara lisa bege cobrindo totalmente as feições do rosto sob luz de beco.
-**Fonte:** dc.fandom.com/wiki/Question_(Vic_Sage)
+**Voz:** Resmungo desconfiado de tipógrafo sem sono que enxerga maracutaia até no peso do pão vendido no cais.
+**Gesto:** Puxa o lenço xadrez até a ponta do queixo e bate com o nó do dedo numa pilha de recibos amarelados.
+**Objetivo:** Publicar o nome de cada juiz e comerciante comprado da Ilha dos Tribunais antes que o dinheiro feche a boca da próxima testemunha.
+**Laços:** Jim Gordon e escreventes teimosos da Guarda Honesta do Porto.
+**Aparência:** Homem baixo e encorpado de pele amarelada, cabelos grisalhos em corte reto, nariz torto de briga antiga, avental comprido de tipógrafo sobre camisa de flanela listrada azul e cinza, lenço xadrez no pescoço e bolsa transversal de couro marrom cheia de recibos.
+**Fonte:** criação do jogo
 
 ## DET-CAN-canario-negro-dinah — Canário Negro (Dinah Lance)
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
@@ -484,12 +484,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Star City (Porto Verde)
 **Facção:** Vigias da Família Morcego
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
-**Voz:** Voz franca e calorosa de lutadora leal que nunca recua quando um bairro pede socorro.
-**Gesto:** Estala os dedos enluvados soltando os ombros antes de firmar base no cais.
-**Objetivo:** Proteger trabalhadores comuns e ajudar jovens vigilantes a manter equilíbrio fora da raiva.
-**Laços:** Arqueiro Verde e Barbara Gordon.
-**Aparência:** Mulher atlética de pele clara, cabelos loiros compridos ondulados, jaqueta preta curta de couro sobre blusa escura ajustada, cinto simples e botas altas práticas de combate.
-**Fonte:** dc.fandom.com/wiki/Black_Canary
+**Voz:** Jeito franco e caloroso de quem treina estivador no soco e não foge de beco feio quando um bairro pede socorro.
+**Gesto:** Gira os punhos enfaixados em silêncio e firma o calcanhar nas tábuas molhadas antes de testar a distância do rival.
+**Objetivo:** Garantir que o trabalhador comum de Star City (Porto Verde) volte vivo para casa e ensinar os novatos a lutar sem virar bicho pela raiva.
+**Laços:** Barbara Gordon e patrulheiros veteranos dos Vigias da Família Morcego.
+**Aparência:** Mulher compacta e forte de pele retinta, cabelo crespo curto com raspado lateral, macacão de estiva verde-musgo com mangas cortadas até o ombro, cinto largo de lona com fivelas de cobre e sapatilhas de sola grossa próprias para corda e telhado molhado.
+**Fonte:** criação do jogo
 
 ## DET-CAN-cacadora-helena — Caçadora (Helena Bertinelli)
 `mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
@@ -497,12 +497,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Blüdhaven (Cais Sujo)
 **Facção:** Vigias da Família Morcego
 **Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
-**Voz:** Tom direto e impaciente de quem não confia em conversa bonita de mafioso.
-**Gesto:** Confere a corda tensa da besta pequena enquanto encosta na esquina molhada.
-**Objetivo:** Encerrar abusos antigos de famílias criminosas sem deixar civis no meio do fogo.
-**Laços:** Barbara Gordon e Canário Negro.
-**Aparência:** Mulher forte de pele clara bronzeada, cabelos pretos longos presos em rabo alto, capa roxa escura sobre traje preto reforçado com faixa branca na cintura e pequena besta leve.
-**Fonte:** dc.fandom.com/wiki/Huntress_(Helena_Bertinelli)
+**Voz:** Fala seca e sem rodeio de quem perde a paciência na primeira promessa bonita de chefe de doca.
+**Gesto:** Testa a corda encerada da besta com o polegar e encosta o ombro no batente úmido para vigiar a travessa.
+**Objetivo:** Cobrar no osso as dívidas velhas das famílias que mandam em Blüdhaven (Cais Sujo) sem arrastar inocente para o tiroteio.
+**Laços:** Barbara Gordon e a parceira de cordas dos Vigias da Família Morcego em Star City.
+**Aparência:** Mulher de estatura mediana e ombros largos, pele clara com sardas fundas, cabelo castanho-avermelhado curto e bagunçado, colete acolchoado mostarda sobre camisa xadrez chumbo, calça cinza reforçada nos joelhos e besta dobrável de madeira escura a tiracolo.
+**Fonte:** criação do jogo
 
 ## DET-CAN-mulher-gaviao-shayera — Mulher-Gavião (Shayera)
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
@@ -510,12 +510,12 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Ilha:** Ilha do Farol de Sal e Cera
 **Facção:** Rede de Soho
 **Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
-**Voz:** Fala firme e direta de guerreira vinda das Ilhas do Céu acostumada a encarar tempestade.
-**Gesto:** Dobra as grandes asas acastanhadas apoiando a maça dourada fosca no chão de pedra.
-**Objetivo:** Patrulhar o encontro frio entre as rotas altas do céu e a névoa perto do Portal.
-**Laços:** Exorcistas de Soho e sentinelas costeiras.
-**Aparência:** Mulher atlética de pele bronzeada, cabelos ruivos médios soltos, grandes asas marrons emplumadas dobradas atrás, capacete dourado aberto em ponta leve e maça metálica apoiada firme no ombro.
-**Fonte:** dc.fandom.com/wiki/Hawkgirl
+**Voz:** Tom firme e objetivo de guerreira vinda das Ilhas do Céu que mede o tempo pela virada do vento, não pelo relógio do porto.
+**Gesto:** Recolhe as asas de penas cinza com um estalo seco e apoia a cabeça do martelo de bronze no degrau de pedra.
+**Objetivo:** Vigiar a faixa fria onde as correntes do céu encostam na névoa da Ilha do Farol de Sal e Cera perto do Portal.
+**Laços:** Exorcistas da Rede de Soho e sentinelas das rotas altas.
+**Aparência:** Mulher alta e esguia de pele clara sardenta, cabelos pretos muito curtos e crespos, grandes asas de penas cinza-ardósia com pontas brancas dobradas nas costas, couraça de couro azul-marinho com correias cruzadas e martelo de guerra curto de bronze oxidado.
+**Fonte:** criação do jogo
 
 ## DET-ORG-01 — Arnaldo Escrivão
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
