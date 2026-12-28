@@ -1,105 +1,505 @@
 {
   "lote": 27,
   "nomes": {
-    "JT-2752": { "nome": "Faísca de Salmoura", "trocar": [] },
-    "JT-2753": { "nome": "Pálpebra de Calma", "trocar": [] },
-    "JT-2754": { "nome": "Estouro de Caldeira", "trocar": [] },
-    "JT-2755": { "nome": "Anel de Fuligem", "trocar": [] },
-    "JT-2756": { "nome": "Casca de Alísio", "trocar": [] },
-    "JT-2757": { "nome": "Maré de Quartzo", "trocar": [] },
-    "JT-2758": { "nome": "Estaca de Quilhas", "trocar": [] },
-    "JT-2759": { "nome": "Tiro de Estopim", "trocar": [] },
-    "JT-2760": { "nome": "Chicote de Piche", "trocar": [] },
-    "JT-2761": { "nome": "Couraça do Silêncio", "trocar": [] },
-    "JT-2762": { "nome": "Laço de Entrelinhas", "trocar": [] },
-    "JT-2763": { "nome": "Fornalha do Canal", "trocar": [] },
-    "JT-2764": { "nome": "Estouro de Mangue", "trocar": [] },
-    "JT-2765": { "nome": "Coração de Balsa", "trocar": [] },
-    "JT-2766": { "nome": "Sifão de Vidro", "trocar": [] },
-    "JT-2767": { "nome": "Mastro de Ressaca", "trocar": [] },
-    "JT-2768": { "nome": "Enxurrada de Rebite", "trocar": [] },
-    "JT-2769": { "nome": "Broca de Polvorim", "trocar": [] },
-    "JT-2770": { "nome": "Foice de Imbuia", "trocar": [] },
-    "JT-2771": { "nome": "Redemoinho de Braseiro", "trocar": [] },
-    "JT-2772": { "nome": "Avalanche de Borda", "trocar": [] },
-    "JT-2773": { "nome": "Trança de Cipó", "trocar": [] },
-    "JT-2774": { "nome": "Bafo de Pederneira", "trocar": [] },
-    "JT-2775": { "nome": "Baforada de Mica", "trocar": [] },
-    "JT-2776": { "nome": "Estalo de Geada", "trocar": [] },
-    "JT-2777": { "nome": "Agulha de Galena", "trocar": [] },
-    "JT-2778": { "nome": "Talho de Pororoca", "trocar": [] },
-    "JT-2779": { "nome": "Câmara do Descompasso", "trocar": [] },
-    "JT-2780": { "nome": "Enchente de Limo Ferroso", "trocar": [] },
-    "JT-2781": { "nome": "Arpão de Espuma", "trocar": [] },
-    "JT-2782": { "nome": "Muralha de Calafeto", "trocar": [] },
-    "JT-2783": { "nome": "Balde de Espadarte", "trocar": [] },
-    "JT-2784": { "nome": "Remo de Basalto", "trocar": [] },
-    "JT-2785": { "nome": "Rajada de Peneira", "trocar": [] },
-    "JT-2786": { "nome": "Forno de Salina", "trocar": [] },
-    "JT-2787": { "nome": "Gaiola de Caldeirada", "trocar": [] },
-    "JT-2788": { "nome": "Claustro de Estiagem", "trocar": [] },
-    "JT-2789": { "nome": "Pulso de Carpinteiro", "trocar": [] },
-    "JT-2790": { "nome": "Broto de Sarilho", "trocar": [] },
-    "JT-2791": { "nome": "Pio de Borrasca", "trocar": [] },
-    "JT-2792": { "nome": "Pele de Chumbo Quente", "trocar": [] },
-    "JT-2793": { "nome": "Cravo de Limadura", "trocar": [] },
-    "JT-2794": { "nome": "Gibão de Contrapeso", "trocar": [] },
-    "JT-2795": { "nome": "Véu da Maré Baixa", "trocar": [] },
-    "JT-2796": { "nome": "Pavio de Alcatrão", "trocar": [] },
-    "JT-2797": { "nome": "Dente de Berilo", "trocar": [] },
-    "JT-2798": { "nome": "Dobra de Travessia", "trocar": [] },
-    "JT-2799": { "nome": "Zunido de Cobre", "trocar": [] },
-    "JT-2800": { "nome": "Peso de Consciência", "trocar": [] },
-    "JT-2801": { "nome": "Haste de Galhardete", "trocar": [] },
-    "JT-2802": { "nome": "Raspão de Bruma", "trocar": [] },
-    "JT-0099": { "nome": "Ampulheta de Cal", "trocar": [] },
-    "JT-2803": { "nome": "Chaminé de Betume", "trocar": [] },
-    "JT-2804": { "nome": "Moenda de Pedra-Pomes", "trocar": [] },
-    "JT-2805": { "nome": "Sextante de Vendaval", "trocar": [] },
-    "JT-2806": { "nome": "Rede de Centelhas", "trocar": [] },
-    "JT-2807": { "nome": "Bate-Estaca de Vigor", "trocar": [] },
-    "JT-2808": { "nome": "Sino de Chumbo", "trocar": [] },
-    "JT-2809": { "nome": "Crisol da Serra", "trocar": [] },
-    "JT-2810": { "nome": "Tesoura de Monção", "trocar": [] },
-    "JT-2811": { "nome": "Bigorna de Recife", "trocar": [] },
-    "JT-2812": { "nome": "Fogueira de Argila", "trocar": [] },
-    "JT-2813": { "nome": "Catarata de Bisturi", "trocar": [] },
-    "JT-2814": { "nome": "Astrolábio de Sílica", "trocar": [] },
-    "JT-2815": { "nome": "Grade de Escarcha", "trocar": [] },
-    "JT-2816": { "nome": "Coroa de Escaldadura", "trocar": [] },
-    "JT-2817": { "nome": "Coluna de Barlavento", "trocar": [] },
-    "JT-2818": { "nome": "Compasso de Trovoada", "trocar": [] },
-    "JT-2819": { "nome": "Calha de Ciclone", "trocar": [] },
-    "JT-2820": { "nome": "Balança de Desvio", "trocar": [] },
-    "JT-2821": { "nome": "Buzina de Relâmpago", "trocar": [] },
-    "JT-2822": { "nome": "Mina de Magnetita", "trocar": [] },
-    "JT-2823": { "nome": "Prumo de Ardósia", "trocar": [] },
-    "JT-2824": { "nome": "Trébede de Choque", "trocar": [] },
-    "JT-2825": { "nome": "Fissura de Rumo", "trocar": [] },
-    "JT-2826": { "nome": "Farol de Tensão", "trocar": [] },
-    "JT-2827": { "nome": "Funil de Brasa", "trocar": [] },
-    "JT-2828": { "nome": "Olho de Travessão", "trocar": [] },
-    "JT-2829": { "nome": "Cúpula de Escória", "trocar": [] },
-    "JT-2830": { "nome": "Braseiro de Breu", "trocar": [] },
-    "JT-2831": { "nome": "Pente de Faísca", "trocar": [] },
-    "JT-2832": { "nome": "Armadilha de Bússola", "trocar": [] },
-    "JT-2833": { "nome": "Prensa de Peso Morto", "trocar": [] },
-    "JT-2834": { "nome": "Espigão de Estaleiro", "trocar": [] },
-    "JT-2835": { "nome": "Marola de Trovão", "trocar": [] },
-    "JT-2836": { "nome": "Serra de Minuano", "trocar": [] },
-    "JT-2837": { "nome": "Argola de Feldspato", "trocar": [] },
-    "JT-2838": { "nome": "Boca de Fundição", "trocar": [] },
-    "JT-2839": { "nome": "Poste de Raio Frio", "trocar": [] },
-    "JT-2840": { "nome": "Sol de Cais Seco", "trocar": [] },
-    "JT-2841": { "nome": "Aríete de Ferrita", "trocar": [] },
-    "JT-2842": { "nome": "Laje do Nada", "trocar": [] },
-    "JT-2843": { "nome": "Cerca de Ímã Bruto", "trocar": [] },
-    "JT-2844": { "nome": "Jorro de Aguaceiro", "trocar": [] },
-    "JT-2845": { "nome": "Salão de Névoa Muda", "trocar": [] },
-    "JT-2846": { "nome": "Cintura de Furacão", "trocar": [] },
-    "JT-2847": { "nome": "Xadrez de Estalo", "trocar": [] },
-    "JT-2848": { "nome": "Forja de Quebra-Mar", "trocar": [] },
-    "JT-2849": { "nome": "Aro de Sudoeste", "trocar": [] },
-    "JT-2850": { "nome": "Alambique de Bafo", "trocar": [] }
+    "JT-2752": {
+      "nome": "Faísca de Salmoura",
+      "trocar": [],
+      "antigo": "Sopro do Eclipse (Tempestade) — Forma 2"
+    },
+    "JT-2753": {
+      "nome": "Pálpebra de Calma",
+      "trocar": [],
+      "antigo": "Manto do Tigre — Forma 10"
+    },
+    "JT-2754": {
+      "nome": "Estouro de Caldeira",
+      "trocar": [],
+      "antigo": "Vórtice do Vendaval (Explosão) — Forma 3"
+    },
+    "JT-2755": {
+      "nome": "Anel de Fuligem",
+      "trocar": [],
+      "antigo": "Prisão do Leão (Katon) — Forma 3"
+    },
+    "JT-2756": {
+      "nome": "Casca de Alísio",
+      "trocar": [],
+      "antigo": "Armadura de Areia (Tufão) — Forma 10"
+    },
+    "JT-2757": {
+      "nome": "Maré de Quartzo",
+      "trocar": [],
+      "antigo": "Torrente da Alvorada (Cristal) — Forma 3"
+    },
+    "JT-2758": {
+      "nome": "Estaca de Quilhas",
+      "trocar": [],
+      "antigo": "Espinho de Jade (Aço) — Forma 8"
+    },
+    "JT-2759": {
+      "nome": "Tiro de Estopim",
+      "trocar": [],
+      "antigo": "Pilar do Vendaval (Explosão) — Forma 2"
+    },
+    "JT-2760": {
+      "nome": "Chicote de Piche",
+      "trocar": [],
+      "antigo": "Torrente do Sol Poente (Explosão) — Forma 3"
+    },
+    "JT-2761": {
+      "nome": "Couraça do Silêncio",
+      "trocar": [],
+      "antigo": "Manto do Oeste — Forma 3"
+    },
+    "JT-2762": {
+      "nome": "Laço de Entrelinhas",
+      "trocar": [],
+      "antigo": "Arte de Linhagem do Sul — Forma 9"
+    },
+    "JT-2763": {
+      "nome": "Fornalha do Canal",
+      "trocar": [],
+      "antigo": "Sopro do Horizonte (Katon) — Forma 5"
+    },
+    "JT-2764": {
+      "nome": "Estouro de Mangue",
+      "trocar": [],
+      "antigo": "Explosão da Raposa (Madeira) — Forma 4"
+    },
+    "JT-2765": {
+      "nome": "Coração de Balsa",
+      "trocar": [],
+      "antigo": "Núcleo de Lava (Madeira) — Forma 5"
+    },
+    "JT-2766": {
+      "nome": "Sifão de Vidro",
+      "trocar": [],
+      "antigo": "Vórtice da Cicatriz (Cristal) — Forma 6"
+    },
+    "JT-2767": {
+      "nome": "Mastro de Ressaca",
+      "trocar": [],
+      "antigo": "Pilar do Dragão (Suiton) — Forma 7"
+    },
+    "JT-2768": {
+      "nome": "Enxurrada de Rebite",
+      "trocar": [],
+      "antigo": "Torrente da Neblina (Aço) — Forma 3"
+    },
+    "JT-2769": {
+      "nome": "Broca de Polvorim",
+      "trocar": [],
+      "antigo": "Espinho de Sangue (Explosão) — Forma 5"
+    },
+    "JT-2770": {
+      "nome": "Foice de Imbuia",
+      "trocar": [],
+      "antigo": "Lâmina do Sul (Madeira) — Forma 3"
+    },
+    "JT-2771": {
+      "nome": "Redemoinho de Braseiro",
+      "trocar": [],
+      "antigo": "Vórtice do Juramento (Katon) — Forma 5"
+    },
+    "JT-2772": {
+      "nome": "Avalanche de Borda",
+      "trocar": [],
+      "antigo": "Torrente do Juramento (Gelo) — Forma 2"
+    },
+    "JT-2773": {
+      "nome": "Trança de Cipó",
+      "trocar": [],
+      "antigo": "Vórtice do Sul (Madeira) — Forma 2"
+    },
+    "JT-2774": {
+      "nome": "Bafo de Pederneira",
+      "trocar": [],
+      "antigo": "Sopro do Sul (Explosão) — Forma 8"
+    },
+    "JT-2775": {
+      "nome": "Baforada de Mica",
+      "trocar": [],
+      "antigo": "Sopro da Cicatriz (Cristal) — Forma 4"
+    },
+    "JT-2776": {
+      "nome": "Estalo de Geada",
+      "trocar": [],
+      "antigo": "Explosão do Trovão (Gelo) — Forma 4"
+    },
+    "JT-2777": {
+      "nome": "Agulha de Galena",
+      "trocar": [],
+      "antigo": "Explosão de Geada (Raiton) — Forma 4"
+    },
+    "JT-2778": {
+      "nome": "Talho de Pororoca",
+      "trocar": [],
+      "antigo": "Lâmina do Relâmpago (Suiton) — Forma 10"
+    },
+    "JT-2779": {
+      "nome": "Câmara do Descompasso",
+      "trocar": [],
+      "antigo": "Prisão de Areia — Forma 2"
+    },
+    "JT-2780": {
+      "nome": "Enchente de Limo Ferroso",
+      "trocar": [],
+      "antigo": "Torrente do Falcão (Magnetismo) — Forma 2"
+    },
+    "JT-2781": {
+      "nome": "Arpão de Espuma",
+      "trocar": [],
+      "antigo": "Espinho da Alvorada (Suiton) — Forma 7"
+    },
+    "JT-2782": {
+      "nome": "Muralha de Calafeto",
+      "trocar": [],
+      "antigo": "Manto de Ferro (Aço) — Forma 4"
+    },
+    "JT-2783": {
+      "nome": "Balde de Espadarte",
+      "trocar": [],
+      "antigo": "Torrente da Cachoeira (Suiton) — Forma 9"
+    },
+    "JT-2784": {
+      "nome": "Remo de Basalto",
+      "trocar": [],
+      "antigo": "Lâmina do Redemoinho (Lava) — Forma 6"
+    },
+    "JT-2785": {
+      "nome": "Rajada de Peneira",
+      "trocar": [],
+      "antigo": "Torrente do Eclipse (Fūton) — Forma 7"
+    },
+    "JT-2786": {
+      "nome": "Forno de Salina",
+      "trocar": [],
+      "antigo": "Explosão de Cristal (Calor) — Forma 10"
+    },
+    "JT-2787": {
+      "nome": "Gaiola de Caldeirada",
+      "trocar": [],
+      "antigo": "Prisão de Espinhos (Vapor) — Forma 6"
+    },
+    "JT-2788": {
+      "nome": "Claustro de Estiagem",
+      "trocar": [],
+      "antigo": "Prisão da Cicatriz (Calor) — Forma 3"
+    },
+    "JT-2789": {
+      "nome": "Pulso de Carpinteiro",
+      "trocar": [],
+      "antigo": "Núcleo da Cicatriz — Forma 10"
+    },
+    "JT-2790": {
+      "nome": "Broto de Sarilho",
+      "trocar": [],
+      "antigo": "Torrente de Jade (Madeira) — Forma 7"
+    },
+    "JT-2791": {
+      "nome": "Pio de Borrasca",
+      "trocar": [],
+      "antigo": "Vórtice do Corvo (Tempestade) — Forma 3"
+    },
+    "JT-2792": {
+      "nome": "Pele de Chumbo Quente",
+      "trocar": [],
+      "antigo": "Manto do Vazio (Explosão) — Forma 4"
+    },
+    "JT-2793": {
+      "nome": "Cravo de Limadura",
+      "trocar": [],
+      "antigo": "Espinho de Cinzas (Magnetismo) — Forma 7"
+    },
+    "JT-2794": {
+      "nome": "Gibão de Contrapeso",
+      "trocar": [],
+      "antigo": "Armadura do Corvo — Forma 7"
+    },
+    "JT-2795": {
+      "nome": "Véu da Maré Baixa",
+      "trocar": [],
+      "antigo": "Armadura do Sul — Forma 3"
+    },
+    "JT-2796": {
+      "nome": "Pavio de Alcatrão",
+      "trocar": [],
+      "antigo": "Arte de Linhagem do Leste (Katon) — Forma 2"
+    },
+    "JT-2797": {
+      "nome": "Dente de Berilo",
+      "trocar": [],
+      "antigo": "Espinho da Tempestade (Cristal) — Forma 2"
+    },
+    "JT-2798": {
+      "nome": "Dobra de Travessia",
+      "trocar": [],
+      "antigo": "Vórtice do Norte — Forma 2"
+    },
+    "JT-2799": {
+      "nome": "Zunido de Cobre",
+      "trocar": [],
+      "antigo": "Sopro da Cachoeira (Raiton) — Forma 9"
+    },
+    "JT-2800": {
+      "nome": "Peso de Consciência",
+      "trocar": [],
+      "antigo": "Sinete de Céu Partido — Forma 8"
+    },
+    "JT-2801": {
+      "nome": "Haste de Galhardete",
+      "trocar": [],
+      "antigo": "Pilar do Trovão (Raiton) — Forma 7"
+    },
+    "JT-2802": {
+      "nome": "Raspão de Bruma",
+      "trocar": [],
+      "antigo": "Lâmina de Obsidiana — Forma 5"
+    },
+    "JT-0099": {
+      "nome": "Ampulheta de Cal",
+      "trocar": [],
+      "antigo": "Jinton: Genkai Hakuri"
+    },
+    "JT-2803": {
+      "nome": "Chaminé de Betume",
+      "trocar": [],
+      "antigo": "Torre de Âmbar (Chama)"
+    },
+    "JT-2804": {
+      "nome": "Moenda de Pedra-Pomes",
+      "trocar": [],
+      "antigo": "Prisma do Corvo (Doton)"
+    },
+    "JT-2805": {
+      "nome": "Sextante de Vendaval",
+      "trocar": [],
+      "antigo": "Prisma de Geada (Tufão)"
+    },
+    "JT-2806": {
+      "nome": "Rede de Centelhas",
+      "trocar": [],
+      "antigo": "Cubo de Espinhos (Raiton)"
+    },
+    "JT-2807": {
+      "nome": "Bate-Estaca de Vigor",
+      "trocar": [],
+      "antigo": "Esfera de Lava"
+    },
+    "JT-2808": {
+      "nome": "Sino de Chumbo",
+      "trocar": [],
+      "antigo": "Torre de Ferro"
+    },
+    "JT-2809": {
+      "nome": "Crisol da Serra",
+      "trocar": [],
+      "antigo": "Matriz do Tigre (Lava)"
+    },
+    "JT-2810": {
+      "nome": "Tesoura de Monção",
+      "trocar": [],
+      "antigo": "Prisma de Aço (Fūton)"
+    },
+    "JT-2811": {
+      "nome": "Bigorna de Recife",
+      "trocar": [],
+      "antigo": "Cubo de Ferro (Doton)"
+    },
+    "JT-2812": {
+      "nome": "Fogueira de Argila",
+      "trocar": [],
+      "antigo": "Prisma de Obsidiana (Katon)"
+    },
+    "JT-2813": {
+      "nome": "Catarata de Bisturi",
+      "trocar": [],
+      "antigo": "Feixe de Cristal (Suiton)"
+    },
+    "JT-2814": {
+      "nome": "Astrolábio de Sílica",
+      "trocar": [],
+      "antigo": "Anel do Corvo (Cristal)"
+    },
+    "JT-2815": {
+      "nome": "Grade de Escarcha",
+      "trocar": [],
+      "antigo": "Matriz do Vendaval (Gelo)"
+    },
+    "JT-2816": {
+      "nome": "Coroa de Escaldadura",
+      "trocar": [],
+      "antigo": "Anel do Dragão (Vapor)"
+    },
+    "JT-2817": {
+      "nome": "Coluna de Barlavento",
+      "trocar": [],
+      "antigo": "Torre da Tempestade (Fūton)"
+    },
+    "JT-2818": {
+      "nome": "Compasso de Trovoada",
+      "trocar": [],
+      "antigo": "Triângulo de Pólvora (Tempestade)"
+    },
+    "JT-2819": {
+      "nome": "Calha de Ciclone",
+      "trocar": [],
+      "antigo": "Câmara de Lava (Tufão)"
+    },
+    "JT-2820": {
+      "nome": "Balança de Desvio",
+      "trocar": [],
+      "antigo": "Torre da Alvorada"
+    },
+    "JT-2821": {
+      "nome": "Buzina de Relâmpago",
+      "trocar": [],
+      "antigo": "Cone de Aço (Tempestade)"
+    },
+    "JT-2822": {
+      "nome": "Mina de Magnetita",
+      "trocar": [],
+      "antigo": "Esfera de Âmbar (Magnetismo)"
+    },
+    "JT-2823": {
+      "nome": "Prumo de Ardósia",
+      "trocar": [],
+      "antigo": "Esfera de Chumbo (Doton)"
+    },
+    "JT-2824": {
+      "nome": "Trébede de Choque",
+      "trocar": [],
+      "antigo": "Triângulo da Cicatriz (Tempestade)"
+    },
+    "JT-2825": {
+      "nome": "Fissura de Rumo",
+      "trocar": [],
+      "antigo": "Triângulo das Profundezas"
+    },
+    "JT-2826": {
+      "nome": "Farol de Tensão",
+      "trocar": [],
+      "antigo": "Matriz do Falcão (Raiton)"
+    },
+    "JT-2827": {
+      "nome": "Funil de Brasa",
+      "trocar": [],
+      "antigo": "Cone da Alvorada (Katon)"
+    },
+    "JT-2828": {
+      "nome": "Olho de Travessão",
+      "trocar": [],
+      "antigo": "Esfera do Redemoinho (Tufão)"
+    },
+    "JT-2829": {
+      "nome": "Cúpula de Escória",
+      "trocar": [],
+      "antigo": "Prisma de Areia (Katon)"
+    },
+    "JT-2830": {
+      "nome": "Braseiro de Breu",
+      "trocar": [],
+      "antigo": "Matriz da Lua Negra (Katon)"
+    },
+    "JT-2831": {
+      "nome": "Pente de Faísca",
+      "trocar": [],
+      "antigo": "Matriz do Sol Poente (Raiton)"
+    },
+    "JT-2832": {
+      "nome": "Armadilha de Bússola",
+      "trocar": [],
+      "antigo": "Triângulo da Tempestade (Magnetismo)"
+    },
+    "JT-2833": {
+      "nome": "Prensa de Peso Morto",
+      "trocar": [],
+      "antigo": "Cubo do Leste"
+    },
+    "JT-2834": {
+      "nome": "Espigão de Estaleiro",
+      "trocar": [],
+      "antigo": "Feixe da Serpente (Aço)"
+    },
+    "JT-2835": {
+      "nome": "Marola de Trovão",
+      "trocar": [],
+      "antigo": "Matriz de Pólvora (Tempestade)"
+    },
+    "JT-2836": {
+      "nome": "Serra de Minuano",
+      "trocar": [],
+      "antigo": "Prisma de Espinhos (Fūton)"
+    },
+    "JT-2837": {
+      "nome": "Argola de Feldspato",
+      "trocar": [],
+      "antigo": "Anel das Profundezas (Cristal)"
+    },
+    "JT-2838": {
+      "nome": "Boca de Fundição",
+      "trocar": [],
+      "antigo": "Cone do Sul (Lava)"
+    },
+    "JT-2839": {
+      "nome": "Poste de Raio Frio",
+      "trocar": [],
+      "antigo": "Torre de Espinhos (Raiton)"
+    },
+    "JT-2840": {
+      "nome": "Sol de Cais Seco",
+      "trocar": [],
+      "antigo": "Esfera do Leste (Calor)"
+    },
+    "JT-2841": {
+      "nome": "Aríete de Ferrita",
+      "trocar": [],
+      "antigo": "Feixe da Cachoeira (Magnetismo)"
+    },
+    "JT-2842": {
+      "nome": "Laje do Nada",
+      "trocar": [],
+      "antigo": "Matriz do Oeste"
+    },
+    "JT-2843": {
+      "nome": "Cerca de Ímã Bruto",
+      "trocar": [],
+      "antigo": "Matriz do Vazio (Magnetismo) — Forma 10"
+    },
+    "JT-2844": {
+      "nome": "Jorro de Aguaceiro",
+      "trocar": [],
+      "antigo": "Feixe da Serpente (Tempestade) — Forma 5"
+    },
+    "JT-2845": {
+      "nome": "Salão de Névoa Muda",
+      "trocar": [],
+      "antigo": "Câmara do Céu Aberto — Forma 10"
+    },
+    "JT-2846": {
+      "nome": "Cintura de Furacão",
+      "trocar": [],
+      "antigo": "Anel do Horizonte (Tufão) — Forma 8"
+    },
+    "JT-2847": {
+      "nome": "Xadrez de Estalo",
+      "trocar": [],
+      "antigo": "Matriz do Relâmpago (Explosão) — Forma 6"
+    },
+    "JT-2848": {
+      "nome": "Forja de Quebra-Mar",
+      "trocar": [],
+      "antigo": "Matriz de Areia (Katon) — Forma 4"
+    },
+    "JT-2849": {
+      "nome": "Aro de Sudoeste",
+      "trocar": [],
+      "antigo": "Anel do Trovão (Fūton) — Forma 10"
+    },
+    "JT-2850": {
+      "nome": "Alambique de Bafo",
+      "trocar": [],
+      "antigo": "Prisma do Abismo (Vapor) — Forma 3"
+    }
   }
 }

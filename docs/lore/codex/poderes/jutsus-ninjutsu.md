@@ -3605,11 +3605,11 @@
 **Descrição:** Técnica de Ninjutsu (Calor (Shakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":590,"id":"JT-0591","name":"§Nome","category":"Ninjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-0592 — Aço: Esfera de Lava (Aço) — Forma 4
+## JT-0592 — Aço: Bate-Estaca de Vigor (Aço) — Forma 4
 `categoria: Ninjutsu · rank: D · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Sujeito a vantagem elemental oposta e barreiras de selamento.
 **Descrição:** Técnica de Ninjutsu (Aço (Kōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":591,"id":"JT-0592","name":"Aço: Esfera de Lava (Aço) — Forma 4","category":"Ninjutsu","rank":"D","nature":"Aço (Kōton)","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":591,"id":"JT-0592","name":"Aço: Bate-Estaca de Vigor (Aço) — Forma 4","category":"Ninjutsu","rank":"D","nature":"Aço (Kōton)","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0593 — Yin-Yang: Estrela do Relâmpago — Forma 5
 `categoria: Ninjutsu · rank: E · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
