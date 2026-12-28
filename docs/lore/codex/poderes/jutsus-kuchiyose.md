@@ -132,173 +132,173 @@
 
 ## JT-2995 — Sentinela do Norte
 `categoria: Kuchiyose · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de chakra espiritual, suficiente para manter o vigia ativo durante uma ronda ou troca de tiros curta.
+**Limite:** Pede pacto ativo, sangue recente no chão e silêncio razoável; gritaria e tambor de guerra confundem a escuta da ave.
+**Descrição:** Invoca uma coruja pálida nascida de energia espiritual que pousa na verga mais alta para enxergar armadilha e gente escondida atrás de neblina. Ajuda a evitar emboscada de cais sem despertar quem está espreitando.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2994,"id":"JT-2995","name":"Sentinela do Norte","category":"Kuchiyose","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2996 — Selo de Sangue do Norte (Fūton)
 `categoria: Kuchiyose · rank: D · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Fūton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Requer pacto leve, gota de sangue e céu aberto; em porão baixo ela bate a asa na viga e perde o impulso.
+**Descrição:** Chama um andorinhão miúdo que corta o ar com vento rápido em linha reta para derrubar corda frouxa, apagar lanterna de vigia ou desviar faca arremessada. Truque simples de marinheiro que quer vantagem barata.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2995,"id":"JT-2996","name":"Selo de Sangue do Norte (Fūton)","category":"Kuchiyose","rank":"D","nature":"Fūton","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2997 — Sentinela do Dragão (Chama)
 `categoria: Kuchiyose · rank: A · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Chama (Enton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome reserva alta de chakra e resseca os olhos do invocador, limitando repetições no mesmo turno.
+**Limite:** Exige pacto ativo, sangue e atenção à própria vela: se a chama pegajosa cair no convés molhado, continua ardendo sem dó.
+**Descrição:** Traz uma salamandra escura coberta de escamas oleosas que cospe língua de chama espessa difícil de apagar com balde comum. Serve para cercar rampa de abordagem ou consumir barricada de madeira pesada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2996,"id":"JT-2997","name":"Sentinela do Dragão (Chama)","category":"Kuchiyose","rank":"A","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2998 — Fera da Raposa (Katon)
 `categoria: Kuchiyose · rank: S · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Katon) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena fôlego severo e deixa o corpo em brasa interna, exigindo sombra, água doce e repouso firme após o combate.
+**Limite:** Requer pacto jurado e compatibilidade quente com o fogo; invocador exausto perde o laço e o animal some queimando a areia em volta.
+**Descrição:** Convoca um chacal grande de pelagem de brasa e boca cheia de cinza incandescente, capaz de correr entre fileiras espalhando chamas altas. Resolve cerco contra muitos inimigos em campo aberto, mas cobra caro do pulmão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2997,"id":"JT-2998","name":"Fera da Raposa (Katon)","category":"Kuchiyose","rank":"S","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2999 — Invocação do Juramento
 `categoria: Kuchiyose · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede pacto modesto, sangue no polegar e cheiro fresco do alvo para seguir a trilha sem se perder na chuva.
+**Descrição:** Invoca um cão atarracado e farejador, sem afinidade elemental, que percorre cais e trapiches atrás de contrabando ou espião fugitivo. Não aguenta briga séria contra gente armada, mas raramente perde um rastro seco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2998,"id":"JT-2999","name":"Invocação do Juramento","category":"Kuchiyose","rank":"D","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3000 — Chamado do Céu Aberto (Suiton)
 `categoria: Kuchiyose · rank: C · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Suiton) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado, fácil de manter em combate de costa ou de amurada sem derrubar a reserva inteira.
+**Limite:** Requer pacto ativo e água próxima — em deserto ou salão seco, o bicho dura pouco e perde força no tranco.
+**Descrição:** Chama uma lontra robusta que desliza na rebentação erguendo jatos curtos de água pressurizada para empurrar inimigo fora da prancha. Excelente para defender bote em desembarque rápido ou apagar princípio de incêndio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2999,"id":"JT-3000","name":"Chamado do Céu Aberto (Suiton)","category":"Kuchiyose","rank":"C","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3001 — Invocação de Fumaça (Katon)
 `categoria: Kuchiyose · rank: SS · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Katon) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra preço extremo: quase esvazia a reserva inteira e queima o céu da boca com gosto de fuligem por dias.
+**Limite:** Exige pacto antigo, sangue firme e praia ou mar aberto — chamá-lo dentro de porto de madeira destrói metade dos trapiches.
+**Descrição:** Despeja uma criatura imensa parecida com caimão de couraça vermelha, capaz de vomitar nuvens de fumaça sufocante e labaredas grossas sobre uma frota inteira. Recurso derradeiro quando o combate já saiu do controle.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3000,"id":"JT-3001","name":"Invocação de Fumaça (Katon)","category":"Kuchiyose","rank":"SS","nature":"Katon","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3002 — Pacto de Areia
 `categoria: Kuchiyose · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa reserva alta de foco e chakra espiritual; piscar fora de hora desfaz o disfarce da criatura.
+**Limite:** Requer pacto ativo, sangue e calma mental; sob pânico ou dor súbita o elo rompe na hora.
+**Descrição:** Invoca um camaleão feito de areia espiritual que imita cor de pedra, caixa ou vela para espiar reunião alheia sem soltar um ruído. Ferramenta fina para batedores que preferem sair com a informação inteira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3001,"id":"JT-3002","name":"Pacto de Areia","category":"Kuchiyose","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3003 — Avatar do Dragão (Tempestade)
 `categoria: Kuchiyose · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige gasto alto e repouso breve depois do uso para tirar o formigamento dos ombros.
+**Limite:** Requer pacto ativo, sangue e céu com ar úmido; em sol seco de meio-dia a corrente elétrica perde alcance.
+**Descrição:** Traz uma enguia alada feita de água e raio que serpenteia entre os mastros soltando estalos secos em quem tenta escalar o cordame. Boa para varrer vigia alto e travar abordagem aérea.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3002,"id":"JT-3003","name":"Avatar do Dragão (Tempestade)","category":"Kuchiyose","rank":"B","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3004 — Pacto do Juramento (Chama)
 `categoria: Kuchiyose · rank: C · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Chama (Enton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado, encaixa bem em escaramuça curta sem atrapalhar a guarda principal.
+**Limite:** Requer pacto ativo, sangue e longe de barril de pólvora — a cauda em brasa nunca apaga sozinha.
+**Descrição:** Invoca um lagarto magro com crista de chama escura que agarra corrente, corda ou escudo de madeira para queimá-lo devagar até rachar. Não assusta pelo tamanho, mas dá uma dor de cabeça enorme em cerco fechado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3003,"id":"JT-3004","name":"Pacto do Juramento (Chama)","category":"Kuchiyose","rank":"C","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3005 — Pacto da Cachoeira (Tempestade)
 `categoria: Kuchiyose · rank: A · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Tempestade (Ranton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Reserva elevada que impede repetir o chamado na mesma tarde sem pagar com exaustão pesada.
+**Limite:** Exige pacto ativo, sangue e espaço largo de água; fora da maré, o bicho cai desajeitado e dura apenas instantes.
+**Descrição:** Chama um tubarão rodeado por cortina de nuvem pesada e descargas rápidas, capaz de saltar sobre convés molhado abalando todo mundo no caminho. Perfeito para quebrar formação fechada durante batalha em alto-mar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3004,"id":"JT-3005","name":"Pacto da Cachoeira (Tempestade)","category":"Kuchiyose","rank":"A","nature":"Tempestade (Ranton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3006 — Guardião da Fênix (Tempestade)
 `categoria: Kuchiyose · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Tempestade (Ranton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Custo severo que drena os braços e deixa o peito arfando como depois de remar contra a maré inteira.
+**Limite:** Exige pacto rigoroso e compatibilidade com vento e raio; perto de mastro metálico sem proteção, o relâmpago volta para o invocador.
+**Descrição:** Convoca uma fragata negra enorme que mergulha trazendo rajada de chuva cortante e arcos de raio em sequência. Desorganiza convés de barcos menores e obriga qualquer atirador a largar o parapeito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3005,"id":"JT-3006","name":"Guardião da Fênix (Tempestade)","category":"Kuchiyose","rank":"S","nature":"Tempestade (Ranton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3007 — Avatar do Corvo
 `categoria: Kuchiyose · rank: D · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Espaço-Tempo) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede pacto pequeno e um objeto leve já amarrado; não carrega gente nem nada maior que uma bolsa de moedas.
+**Descrição:** Traz um pássaro-correio de asas rápidas que corta um trecho curto pelo espaço-tempo para entregar bilhete, chave ou pó de sinal antes da briga acabar. Mais útil para tramar plano do que para machucar alguém.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3006,"id":"JT-3007","name":"Avatar do Corvo","category":"Kuchiyose","rank":"D","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3008 — Guardião de Areia (Suiton)
 `categoria: Kuchiyose · rank: SS · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Suiton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena quase toda a energia de uma vez e deixa o invocador incapaz de lutar até descansar em terra firme.
+**Limite:** Requer pacto antigo, sangue abundante e mar profundo por perto; não cabe em rio raso nem baía estreita.
+**Descrição:** Arrasta do fundo um cachalote colossal de pele salgada cuja simples respiração ergue parede de água suficiente para varrer esquadra inteira contra os arrecifes. Arma de guerra naval que nenhum porto vê sem empalidecer.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3007,"id":"JT-3008","name":"Guardião de Areia (Suiton)","category":"Kuchiyose","rank":"SS","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3009 — Portal da Lua Negra
 `categoria: Kuchiyose · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto elevado de chakra e nervos firmes para manter o animal obediente dentro do cerco.
+**Limite:** Exige pacto ativo, sangue e piso firme; na lama funda ou mar agitado o bicho perde velocidade.
+**Descrição:** Abre passagem para um lince esguio, sem elemento próprio, que some em frestas de pedra e reaparece no flanco de quem está distraído. Excelente para desarmar oficial protegido por linha de escudos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3008,"id":"JT-3009","name":"Portal da Lua Negra","category":"Kuchiyose","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3010 — Invocação do Oeste
 `categoria: Kuchiyose · rank: SS · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia vital em escala brutal e deixa os joelhos bambos até o dia seguinte.
+**Limite:** Requer pacto jurado e corpo robusto capaz de sustentar o fluxo vital; invocador frágil cai sentado antes do bicho erguer a tromba.
+**Descrição:** Traz um mamute de couro grosso e calor vital imenso que avança esmagando paliçada, canhão e barricada sem recuar um passo. Um colosso feito para segurar frente inteira numa praia tomada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3009,"id":"JT-3010","name":"Invocação do Oeste","category":"Kuchiyose","rank":"SS","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3011 — Selo de Sangue do Abismo (Suiton)
 `categoria: Kuchiyose · rank: S · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Suiton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena reserva pesada e provoca dor latejante nas têmporas enquanto os tentáculos seguram o alvo.
+**Limite:** Requer pacto ativo e água abaixo do casco; sobre terra seca a criatura arrasta metade do vigor.
+**Descrição:** Invoca um polvo gigante de braços cheios de ventosas ásperas que agarra leme, quilha e remo para puxar embarcação inteira para o fundo. Ideal para parar perseguidor mais rápido em passagem estreita.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3010,"id":"JT-3011","name":"Selo de Sangue do Abismo (Suiton)","category":"Kuchiyose","rank":"S","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3012 — Guardião de Aço (Poeira)
 `categoria: Kuchiyose · rank: A · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Poeira (Jinton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia elevada e resseca a pele das mãos, restringindo novas invocações no mesmo dia.
+**Limite:** Exige pacto ativo, sangue e cuidado com o vento: poeira abrasiva voltando contra a própria proa cega o timoneiro.
+**Descrição:** Chama um besouro cascudo grande que bate as asas espalhando nuvem fina de poeira seca capaz de corroer pedra, ferro fino e corda em segundos. Bom para abrir brecha em muralha ou travar mecanismo de comporta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3011,"id":"JT-3012","name":"Guardião de Aço (Poeira)","category":"Kuchiyose","rank":"A","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3013 — Fera de Ferro (Madeira)
 `categoria: Kuchiyose · rank: C · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Madeira (Mokuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado, deixa espaço para continuar lutando logo depois de firmar a barreira.
+**Limite:** Requer pacto ativo e um pedaço de madeira ou solo vivo por perto para o bicho puxar raiz.
+**Descrição:** Invoca um castor parrudo de cauda larga que faz brotar estacas e tábuas grossas num piscar de olhos para tapar rombo, segurar escada ou fechar corredor. Salvador barato quando falta carpinteiro no meio do tiroteio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3012,"id":"JT-3013","name":"Fera de Ferro (Madeira)","category":"Kuchiyose","rank":"C","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3014 — Invocação do Vendaval (Magnetismo)
 `categoria: Kuchiyose · rank: SS · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Magnetismo (Jiton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Custo extremo que suga quase toda a reserva e deixa o sabor metálico no sangue por dias seguidos.
+**Limite:** Requer pacto antigo e afinidade magnética firme; dentro de nau armada até os dentes, arranca até as próprias espadas da tripulação.
+**Descrição:** Convoca um pangolim colossal coberto de placas imantadas capazes de puxar balas de canhão, correntes e elmos para o próprio dorso ou arremessá-los de volta. Vira o campo de batalha inteiro de cabeça para baixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3013,"id":"JT-3014","name":"Invocação do Vendaval (Magnetismo)","category":"Kuchiyose","rank":"SS","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3015 — Selo de Sangue de Jade (Cristal)
 `categoria: Kuchiyose · rank: E · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Cristal (Shōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede pacto leve e um pouco de sal ou areia grossa no convés; sem mineral perto, as farpas não se formam.
+**Descrição:** Traz um camarão pequeno de casca translúcida que cospe estilhaços miúdos de cristal para picotar mão de arqueiro e cortar corda fina. Truque singelo de aprendiz, útil para abrir brecha em troca rápida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3014,"id":"JT-3015","name":"Selo de Sangue de Jade (Cristal)","category":"Kuchiyose","rank":"E","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3016 — Guardião do Sul (Explosão)
 `categoria: Kuchiyose · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Explosão (Bakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Reserva severa que arranca o fôlego e faz as mãos tremerem com o coice da detonação.
+**Limite:** Exige pacto ativo, sangue e área desimpedida longe de barril de óleo; perto demais do próprio bordo o estrago volta.
+**Descrição:** Invoca um escorpião encouraçado cujo ferrão injeta carga explosiva em portão, casco reforçado ou muralha de cais antes de recuar. Feito para demolir fortificação sem gastar a pólvora do porão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3015,"id":"JT-3016","name":"Guardião do Sul (Explosão)","category":"Kuchiyose","rank":"S","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3017 — Avatar do Vendaval (Chama)
 `categoria: Kuchiyose · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Chama (Enton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Drena energia extrema e deixa o corpo em febre alta até receber cuidado e descanso longo.
+**Limite:** Requer pacto antigo, sangue abundante e céu livre; em mata fechada o fogo pega em tudo ao redor sem distinção.
+**Descrição:** Despeja um condor imenso cujas penas pingam piche ardente de chama pegajosa que atravessa chuva forte sem apagar. Basta uma passada rasa sobre esquadra inimiga para transformar velame inteiro em tocha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3016,"id":"JT-3017","name":"Avatar do Vendaval (Chama)","category":"Kuchiyose","rank":"SS","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3018 — Avatar do Relâmpago (Explosão)
 `categoria: Kuchiyose · rank: A · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Explosão (Bakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome reserva elevada e cansa os braços com o esforço de manter o enxame reunido.
+**Limite:** Requer pacto ativo e controle fino; rajada de vento muito forte espalha as vespas e corta a precisão.
+**Descrição:** Libera uma vespeira de insetos grandes que vibram como faísca seca e estouram um a um ao encostar no alvo. Ótimos para quebrar concentração de atiradores e limpar gávea alta rapidamente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3017,"id":"JT-3018","name":"Avatar do Relâmpago (Explosão)","category":"Kuchiyose","rank":"A","nature":"Explosão (Bakuton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3019 — Sentinela do Falcão
 `categoria: Kuchiyose · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Requer pacto ativo, sangue e compatibilidade com a criatura.
-**Descrição:** Técnica de Kuchiyose (Divino (Shinjutsu)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado, mas exige cabeça fria para interpretar o sinal sem se distrair na luta.
+**Limite:** Requer pacto raro e compatibilidade com artes sagradas antigas; em lugar manchado por violência recente o pássaro emudece.
+**Descrição:** Chama um íbis de penas douradas guiado por preceito antigo capaz de apontar golpe traiçoeiro e desviar uma única ameaça curta antes de sumir. Pequeno em força bruta, valioso em mar de armadilha.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":3018,"id":"JT-3019","name":"Sentinela do Falcão","category":"Kuchiyose","rank":"C","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-3020 — Invocação do Vendaval (Suiton)
