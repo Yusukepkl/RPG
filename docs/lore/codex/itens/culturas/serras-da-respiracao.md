@@ -12,7 +12,7 @@
 - Nenhum artefato das serras solares desliga poderes de outras tradições fora da lista oficial.
 - Blocos concisos de até 150 palavras, sem números de dano, preço ou bônus.
 
-## Facão de Serra com Fio de Areia Solar
+## Facão de Serra com Corda de Poeira Cega Solar
 **Ficha:** Arma · Rank C · Vila dos Ferreiros do Sol (South Blue)
 **Histórico:** Feito com sobras de liga solar por um ferreiro novato para carvoeiros que precisavam abrir trilha e se defender até o pôr do sol.
 **Uso/Custo/Limite/Contra:** Corta mato denso e fere criaturas sensíveis ao sol com mais eficiência que ferro comum; pesa na ponta e cansa o punho rápido; perde o brilho se ficar semanas sem sol; contramedida é manter distância ou desarmar o cabo grosso.

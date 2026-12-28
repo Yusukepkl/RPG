@@ -9,7 +9,7 @@
 
 ## JT-0108 — Kuchiyose: Katsuyu
 `categoria: Kuchiyose · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Depende do selo de controle Yin/Byakugō.
+**Custo:** Depende do selo de controle Yin/Lacra-Veia do Fundo.
 **Limite:** Seu poder de cura acompanha diretamente o chakra compartilhado.
 **Descrição:** Invoca a grande lesma curandeira capaz de se dividir para proteger um exército.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":107,"id":"JT-0108","name":"Kuchiyose: Katsuyu","category":"Kuchiyose","rank":"S","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
@@ -38,7 +38,7 @@
 `categoria: Kuchiyose · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Consome energia de invocadores não preparados.
 **Descrição:** Helena Padilha vazia do Dez-Caudas usada para selar e armazenar Bestas com Cauda.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":111,"id":"JT-0112","name":"Kuchiyose: Gedō Mazō","category":"Kuchiyose","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Exige Rinnegan e força vital imensa.","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":111,"id":"JT-0112","name":"Kuchiyose: Gedō Mazō","category":"Kuchiyose","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Exige Pupila dos Seis Anéis e força vital imensa.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-2982 — Invocação do Juramento (Chama)
 `categoria: Kuchiyose · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
