@@ -25,15 +25,15 @@
 
 ## CAN-MR-SATAN — Mr. Satan
 `obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
-**Papel:** Campeão de torneio famoso que nunca enfrentou ninguém forte.
+**Papel:** Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
 **Voz (lore nova):**
-Rank: — · Região: East Blue · Papel: Campeão de torneio famoso que nunca enfrentou ninguém forte.
-**Jeito:** Frases pomposas de palanque; puxa fama, cinturão e "truques".
-**Gesto:** Ergue os braços para uma plateia imaginária e alisa o bigode.
-**Quer / Evita:** Manter aplausos / encarar quem usa energia real.
-**Trato:** Desconhecido: oferece autógrafo. Aliado: paga bem para manter o segredo. Inimigo: inventa dor de barriga.
-- "Calma, pessoal, o campeão chegou! Tudo isso que vocês viram aí no cais foi só truque de espelho e pólvora!"
-- "Ai, minha coluna travou bem na hora da luta! Segure essa confusão aí que eu cuido da plateia."
+Rank: — · Região: East Blue · Papel: Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
+**Jeito:** Fala alto como leiloeiro de feira; promete espetáculo, vende retrato e chama golpe real de corda bamba.
+**Gesto:** Bate no próprio cinturão de couro brilhante e pisca para a multidão antes de recuar meio passo.
+**Quer / Evita:** Aplauso fácil e barraca cheia / topar com alguém que racha pedra sem truque.
+**Trato:** Desconhecido: empurra retrato autografado por umas moedas. Aliado: paga caro para o segredo não sair do cais. Inimigo: inventa tornozelo virado na rampa.
+- "Atenção na doca que a atração principal chegou! Esse clarão na água foi só pólvora barata de teatro!"
+- "Vixe, virei o tornozelo bem aqui na prancha! Segurem a briga aí que eu acalmo a plateia."
 <!-- dados: {"_col":"NPC_BANK","_ord":103,"id":"CAN-MR-SATAN","name":"Mr. Satan","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lutador de palco","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## CAN-BULMA — Bulma

@@ -103,80 +103,80 @@ Rank: A · Região: Grand Line · Papel: Torturador da Trupe Fantasma; quanto ma
 
 ## CAN-BISCUIT-KRUEGER — Biscuit Krueger
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Mestra que parece criança; caçadora de joias.
+**Papel:** Avaliadora de pedras raras que esconde um punho de mestre sob porte miúdo.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Mestra que parece criança; caçadora de joias.
-**Jeito:** Frases doces de menina que viram bronca seca de sargento; puxa joias, pele e base malfeita.
-**Gesto:** Ajeita o laço do vestido enquanto avalia a postura alheia.
-**Quer / Evita:** Pedras raras e alunos dedicados / revelar sua idade ou força real sem necessidade.
-**Trato:** Desconhecido: finge fragilidade. Aliado: cobra treino até cair. Inimigo: nocauteia sem perder a pose.
-- "Ai, que porto bonito, por acaso vocês viram alguma safira azul nesse mercado? Pago muito bem!"
-- "Sua guarda está toda aberta, seu molenga! Treina direito ou nem sai do cais amanhã."
+Rank: S · Região: Grand Line · Papel: Avaliadora de pedras raras que esconde um punho de mestre sob porte miúdo.
+**Jeito:** Alterna voz mansa de compradora distraída com ordem seca de contramestre; fala de lapidação, calo na mão e base frouxa.
+**Gesto:** Ergue a lupa de latão até o olho e bate o calcanhar na tábua para testar o apoio.
+**Quer / Evita:** Turmalina limpa e aprendiz que aguenta bronca / mostrar o braço de ferro antes da hora.
+**Trato:** Desconhecido: finge pressa e pede ajuda com a mala. Aliado: manda refazer a postura até a maré virar. Inimigo: quebra a guarda no primeiro passo.
+- "Essa pedra verde aí no balcão tem rachadura no meio ou é sujeira de sal? Me deixa olhar antes que eu feche preço."
+- "Ombro caído, joelho mole e boca aberta. Se entrar no trapiche desse jeito, volta nadando pro bote."
 <!-- dados: {"_col":"NPC_BANK","_ord":82,"id":"CAN-BISCUIT-KRUEGER","name":"Biscuit Krueger","aliases":[],"gender":"f","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-HISOKA-MOROW — Hisoka Morow
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
-**Papel:** Mágico que caça lutadores fortes por diversão.
+**Papel:** Prestidigitador de cais que mede duelistas como quem testa aço na forja.
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Mágico que caça lutadores fortes por diversão.
-**Jeito:** Frases cantadas, provocadoras e teatrais; ritmo sinuoso, puxando frutas maduras, cartas e emoção do duelo.
-**Gesto:** Embaralha cartas de baralho com uma só mão e sorri de canto.
-**Quer / Evita:** Enfrentar gente forte no auge / lutar com quem já quebrou ou perdeu o brilho.
-**Trato:** Desconhecido: mede potencial como quem escolhe fruta. Aliado: parceria instável. Inimigo: prazer aberto na caça.
-- "Que olhar interessante você tem, capitão. Ainda está verde, mas vou gostar de ver como amadurece no mar."
-- "Não estrague o truque correndo antes da hora. Vamos ver qual carta cai primeiro."
+Rank: S · Região: Grand Line · Papel: Prestidigitador de cais que mede duelistas como quem testa aço na forja.
+**Jeito:** Voz arrastada e brincalhona, cheia de pausas; fala de têmpera, moeda falsa e hora certa de sangrar.
+**Gesto:** Rola dois dados de marfim entre os dedos sem tirar os olhos da garganta de quem fala.
+**Quer / Evita:** Trocar golpe com quem ainda tem fome de subir / brigar com gente já partida ou medrosa.
+**Trato:** Desconhecido: oferece aposta pequena só para ver o reflexo. Aliado: ajuda enquanto rende boa plateia. Inimigo: deixa a saída aberta para a luta durar.
+- "Aço bom ainda não saiu da têmpera, mas já canta quando bate. Volta nesse cais quando aguentar dois cortes sem piscar."
+- "Não corre ainda que o truque só começou. Se virar as costas, a moeda paga a aposta por você."
 <!-- dados: {"_col":"NPC_BANK","_ord":83,"id":"CAN-HISOKA-MOROW","name":"Hisoka Morow","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-SILVA-ZOLDYCK — Silva Zoldyck
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Chefe da família de assassinos, numa montanha murada.
+**Papel:** Chefe da casa de executores pagos, erguida num penhasco fechado a correntes.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Chefe da família de assassinos, numa montanha murada.
-**Jeito:** Frases graves, curtas e profissionais; ritmo pesado, puxando contrato, sangue e preço exato.
-**Gesto:** Cruza os braços largos mantendo o olhar imóvel.
-**Quer / Evita:** Manter o nome da casa impecável / misturar sentimento pessoal com trabalho pago.
-**Trato:** Desconhecido: silêncio avaliador. Aliado: cumpre o contrato à risca. Inimigo: executa sem raiva.
-- "Não trabalhamos por rancor, capitão. Se o nome está no contrato, o serviço termina hoje."
-- "Você não está na minha lista. Afaste-se do corredor e continue vivo."
+Rank: SS · Região: Novo Mundo · Papel: Chefe da casa de executores pagos, erguida num penhasco fechado a correntes.
+**Jeito:** Frases curtas, baixas e sem ornamento; fala de prazo, dívida quitada e trabalho sem barulho.
+**Gesto:** Fecha o punho sobre o antebraço e espera a resposta sem piscar uma vez.
+**Quer / Evita:** Manter o nome da casa sem mancha de serviço malfeito / misturar rixa velha com encomenda.
+**Trato:** Desconhecido: conta o risco antes de abrir a boca. Aliado: entrega exatamente o combinado, sem sobra. Inimigo: termina o serviço antes do sino da doca.
+- "Não tenho raiva de ninguém neste porto. O nome caiu na nossa mesa, a moeda bateu no prato e hoje o assunto fecha."
+- "Você não consta na lista desta maré. Libera a escada se quiser jantar no seu barco."
 <!-- dados: {"_col":"NPC_BANK","_ord":84,"id":"CAN-SILVA-ZOLDYCK","name":"Silva Zoldyck","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","vigia"]} -->
 
 ## CAN-CHROLLO-LUCILFER — Chrollo Lucilfer
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Líder da Trupe Fantasma; rouba habilidades.
+**Papel:** Comandante da quadrilha das aranhas de sucata; copia e guarda técnicas alheias.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Líder da Trupe Fantasma; rouba habilidades.
-**Jeito:** Frases calmas, cultas e filosóficas; ritmo suave de leitor, puxando livros, tempo e o valor das coisas.
-**Gesto:** Apoia o queixo nos dedos segurando um livro fechado.
-**Quer / Evita:** Preservar a Trupe e coletar técnicas raras / explicar seu plano inteiro.
-**Trato:** Desconhecido: cortesia tranquila. Aliado: ouve a equipe inteira. Inimigo: observa antes de tomar tudo.
-- "Curioso como cada marinheiro defende o que possui até perceber que o mar leva tudo igual."
-- "Não leve para o lado pessoal. A técnica que seu amigo usa me interessou muito."
+Rank: SS · Região: Novo Mundo · Papel: Comandante da quadrilha das aranhas de sucata; copia e guarda técnicas alheias.
+**Jeito:** Fala mansa, educada e firme, de quem confere inventário em silêncio; puxa caderno de bordo, perda e preço de relíquia.
+**Gesto:** Desamarra o barbante de um caderno gasto e fecha a capa assim que a conversa esfria.
+**Quer / Evita:** Manter o bando inteiro de pé e juntar ofícios raros / abrir o próximo passo para quem ainda duvida.
+**Trato:** Desconhecido: conversa baixo como cliente de leilão. Aliado: escuta cada palpite antes de decidir. Inimigo: estuda o truque inteiro antes de tomar.
+- "Todo barco guarda uma peça que acha insubstituível, até a enchente mostrar o que boia. Que técnica é essa que seu vigia esconde?"
+- "Não precisa puxar faca por mim. Vim olhar o que já vai acabar indo pro fundo."
 <!-- dados: {"_col":"NPC_BANK","_ord":85,"id":"CAN-CHROLLO-LUCILFER","name":"Chrollo Lucilfer","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-GING-FREECSS — Ging Freecss
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Caçador lendário que some quando é procurado.
+**Papel:** Batedor de ruínas famoso por desaparecer assim que alguém junta papelada.
 **Voz (lore nova):**
-Rank: SS · Região: Novo Mundo · Papel: Caçador de renome que some quando é procurado.
-**Jeito:** Frases soltas e espertas; puxa ruínas, apostas e o que vem depois.
-**Gesto:** Puxa o pano enrolado na cabeça e ri como quem já sabe o final.
-**Quer / Evita:** Descobrir o que ainda não foi achado / reuniões burocráticas ou cobranças familiares.
-**Trato:** Desconhecido: testa inteligência na conversa. Aliado: deixa pistas em vez de ficar. Inimigo: desmonta o plano rindo.
-- "Você está olhando para o tesouro errado, capitão. O que importa de verdade nunca fica na vitrine."
-- "Se veio me entregar intimação da guilda, perdeu a viagem. Daqui a cinco minutos já estou noutro barco."
+Rank: SS · Região: Novo Mundo · Papel: Batedor de ruínas famoso por desaparecer assim que alguém junta papelada.
+**Jeito:** Conversa solta, provocadora e cheia de desvio; puxa maré errada, mapa incompleto e aposta de mesa.
+**Gesto:** Dobra a carta náutica no bolso de trás e sacode a poeira do ombro rindo de lado.
+**Quer / Evita:** Achar a ilha que ainda não ganhou nome nos diários / assinar recibo ou responder por parente cobrando.
+**Trato:** Desconhecido: solta uma pergunta torta para testar faro. Aliado: deixa pista na taberna em vez de ficar. Inimigo: desmonta a armadilha antes de cruzar o píer.
+- "O baú na vitrine só existe pra segurar bobo no salão. O que paga a viagem tá enterrado fora da rota."
+- "Se trouxe carta da associação, deixa com o taverneiro. Meu remo já saiu do ancoradouro."
 <!-- dados: {"_col":"NPC_BANK","_ord":86,"id":"CAN-GING-FREECSS","name":"Ging Freecss","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","especialista"]} -->
 
 ## CAN-ISAAC-NETERO — Isaac Netero
 `obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
-**Papel:** Velho presidente das guildas, mais rápido que a oração.
+**Papel:** Velho presidente das guildas, rápido feito piscar de farol.
 **Voz (lore nova):**
-Rank: SSS · Região: Novo Mundo · Papel: Velho presidente das guildas, mais rápido que a oração.
-**Jeito:** Frases malandras que pesam quando fica sério; puxa gratidão e desafio.
-**Gesto:** Coça a barba comprida e junta as palmas num cumprimento rápido.
-**Quer / Evita:** Manter as guildas vivas e testar limites / mandar jovens despreparados para a morte.
-**Trato:** Desconhecido: brinca como um avô distraído. Aliado: conselho curto. Inimigo: gratidão serena antes do golpe.
-- "Ho-ho, que pressa é essa no cais? Senta aí, toma um chá e me conta se vale arriscar a pele."
-- "Faz tempo que não agradeço por um adversário de pé. Mostra o melhor que você trouxe."
+Rank: SSS · Região: Novo Mundo · Papel: Velho presidente das guildas, rápido feito piscar de farol.
+**Jeito:** Voz seca de galho rachando, brincalhona no começo e cortante quando cobra postura; puxa custo, aposta e respeito ganho na pele.
+**Gesto:** Gira duas pedras lisas de rio na palma direita e bate o leque de palha no joelho.
+**Quer / Evita:** Manter as guildas inteiras e testar quem se diz pronto / mandar novato verde para o matadouro.
+**Trato:** Desconhecido: conversa como pescador ocioso na escada. Aliado: dá um aviso curto e some. Inimigo: para de sorrir e cobra tudo de uma vez.
+- "Senta nessa pedra e deixa o vento secar o suor. Quero ouvir se você paga o preço antes de atravessar o canal."
+- "Andava enferrujando sem um braço decente pela frente. Firma os dois pés e mostra o que sobrou da sua escola."
 <!-- dados: {"_col":"NPC_BANK","_ord":87,"id":"CAN-ISAAC-NETERO","name":"Isaac Netero","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-006 — Kiko Ferraz
@@ -307,12 +307,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Monte Kukuroo (Portões de Teste)
 **Facção:** Casa Zoldyck
 **Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
-**Voz:** Voz plana e quase mecânica que fala de risco mortal como quem comenta rotina de compras.
-**Gesto:** Ajeita o cabelo liso atrás da orelha enquanto gira uma agulha metálica fina entre os dedos.
-**Objetivo:** Cumprir contratos da família mantendo o irmão mais novo sob controle rígido.
-**Laços:** Killua Zoldyck (irmão mais novo), Hisoka Morow (aliado instável).
-**Aparência:** Homem alto e esguio de pele muito clara, cabelos pretos longos e lisos até a cintura, olhos escuros vazios e roupa justa escura com botões dourados redondos e pequenas agulhas no peito.
-**Fonte:** hunterxhunter.fandom.com/wiki/Illumi_Zoldyck
+**Voz:** Tom reto e sem calor, tratando morte de cliente como quem confere conta de mercado.
+**Gesto:** Abotoa a gola do casaco de lã até o queixo e alinha as luvas cinzas antes de responder.
+**Objetivo:** Fechar os contratos da casa e manter o irmão mais novo sob rédea curta.
+**Laços:** Killua Zoldyck (irmão mais novo), Hisoka Morow (parceiro pouco confiável).
+**Aparência:** Homem magro de pele oliva, cabelo castanho-cinza curto penteado para trás, casaco comprido de lã marrom fechado até o pescoço, luvas finas de couro cinza e estojos de costura presos na faixa interna.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-zeno-zoldyck — Zeno Zoldyck
 `mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SSS · papel: canônico · ilha: Monte Kukuroo (Portões de Teste) · coleção: CACADORES_PERSONAGENS`
@@ -320,12 +320,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Monte Kukuroo (Portões de Teste)
 **Facção:** Casa Zoldyck
 **Via e sistema:** Emissão de Longo Alcance / Transmutação de Forma e Fio (nen)
-**Voz:** Tom calmo, econômico e bem-humorado de artesão velho que separa trabalho de ódio pessoal.
-**Gesto:** Cruza as mãos nas mangas largas balançando de leve a barba branca fina.
-**Objetivo:** Preservar a reputação limpa da casa sem desperdiçar esforço fora de contrato.
-**Laços:** Silva Zoldyck (filho), Isaac Netero (velho conhecido).
-**Aparência:** Senhor baixo e ágil de pele clara, cabeça branca raspada no alto com cabelos ralos compridos atrás, bigode branco caído fino, olhos estreitos vivos e quimono simples de gola alta bordado discretamente.
-**Fonte:** hunterxhunter.fandom.com/wiki/Zeno_Zoldyck
+**Voz:** Fala mansa, enxuta e meio zombeteira de velho artesão que nunca faz hora extra sem paga.
+**Gesto:** Bate a ponta da bengala de ferro fosco no tablado e coça o cavanhaque aparado.
+**Objetivo:** Preservar o nome limpo da família sem gastar energia em briga gratuita.
+**Laços:** Silva Zoldyck (filho), Isaac Netero (conhecido antigo de mares ruins).
+**Aparência:** Ancião enxuto de ombros firmes, cabelo grisalho curto cortado à tesoura, cavanhaque aparado, capa curta de couro escuro sobre gibão de algodão cru com bolsos costurados e bengala de ferro fosco.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-kalluto-zoldyck — Kalluto Zoldyck
 `mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: canônico · ilha: Monte Kukuroo (Portões de Teste) · coleção: CACADORES_PERSONAGENS`
@@ -333,12 +333,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Monte Kukuroo (Portões de Teste)
 **Facção:** Casa Zoldyck
 **Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
-**Voz:** Fala educada e contida escondendo teimosia silenciosa para superar o próprio posto na família.
-**Gesto:** Desliza um pequeno leque de papel dobrado perto do queixo ao ouvir estranhos.
-**Objetivo:** Encontrar força própria bastante para trazer o irmão de volta para casa.
-**Laços:** Illumi e Killua (irmãos), Trupe Fantasma.
-**Aparência:** Jovem de pele muito clara e postura formal, cabelos pretos lisos curtos com franja reta, olhos escuros atentos e quimono escuro decorado com motivos leves segurando pequeno leque claro dobrável.
-**Fonte:** hunterxhunter.fandom.com/wiki/Kalluto_Zoldyck
+**Voz:** Educado e baixo, segurando uma teimosia quieta para não ficar no fim da fila familiar.
+**Gesto:** Anota o nome de estranhos num caderninho preso ao cinto enquanto mede o passo alheio.
+**Objetivo:** Crescer em ofício o bastante para puxar o irmão de volta ao penhasco.
+**Laços:** Illumi Zoldyck e Killua Zoldyck (irmãos), Trupe Fantasma (Aranha).
+**Aparência:** Jovem de pele morena clara, cabelo castanho ondulado preso atrás da nuca com cordão verde, túnica curta de linho grafite com cinto vermelho-escuro, botas de cano baixo e caderno preso à cinta.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-machi-komacine — Machi Komacine
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
@@ -346,12 +346,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Trupe Fantasma (Aranha)
 **Via e sistema:** Transmutação de Forma e Fio (nen)
-**Voz:** Poucas palavras diretas e confiantes; nunca gasta fôlego com ameaça vazia.
-**Gesto:** Puxa um fio fino quase invisível do dedo enquanto observa o acabamento da costura.
-**Objetivo:** Manter os companheiros vivos e intactos mesmo em meio às guerras de leilão.
-**Laços:** Chrollo Lucilfer (líder respeitado), Hisoka Morow.
-**Aparência:** Mulher ágil de pele clara e feições firmes, cabelos rosados presos em rabo alto com mechas frontais, olhos claros frios, blusa escura justa de mangas compridas e faixa branca fina na cintura.
-**Fonte:** hunterxhunter.fandom.com/wiki/Machi_Komacine
+**Voz:** Seca, curta e segura; cobra trabalho feito em vez de promessa no cais.
+**Gesto:** Testa a resistência de um fio de cobre entre o polegar e o indicador antes de falar.
+**Objetivo:** Remendar os companheiros inteiros e segurar a linha em briga de leilão.
+**Laços:** Chrollo Lucilfer (chefe que respeita), Hisoka Morow (rival que evita virar as costas).
+**Aparência:** Mulher compacta de pele parda, cabelo negro crespo curto preso com lenço mostarda, jaqueta de lona azul-petróleo com mangas arregaçadas, cinto cheio de bobinas de fio de cobre e olhar atento.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-nobunaga-hazama — Nobunaga Hazama
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
@@ -359,12 +359,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Trupe Fantasma (Aranha)
 **Via e sistema:** Reforço e Punho Puro (nen)
-**Voz:** Sotaque rústico franco de espadachim que valoriza companheirismo acima de cálculo frio.
-**Gesto:** Descansa o polegar sobre a guarda gasta da katana antes de avançar um passo.
-**Objetivo:** Honrar os parceiros perdidos sem deixar ninguém desrespeitar a memória do grupo.
-**Laços:** Uvogin (melhor amigo antigo), Chrollo Lucilfer.
-**Aparência:** Homem magro de pele clara e postura relaxada, cabelos pretos compridos presos em coque alto desalinhado, barba rala curta, quimono escuro largo gasto e katana simples presa na faixa.
-**Fonte:** hunterxhunter.fandom.com/wiki/Nobunaga_Hazama
+**Voz:** Fala franca e meio ranzinza de quem troca cálculo frio por lealdade de companheiro.
+**Gesto:** Apoia os dedos no punho da espada presa à bandoleira e cospe de lado antes de avançar.
+**Objetivo:** Guardar a memória dos parceiros que ficaram pelo caminho sem engolir desaforo.
+**Laços:** Uvogin (parceiro velho de briga), Chrollo Lucilfer.
+**Aparência:** Homem esguio de pele curtida pelo sal, cabelo preto grisalho raspado nas têmporas, bigode fino aparado, gibão de brim cinzento com costura grossa nos ombros e espada reta em bandoleira de couro.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-phinks-magcub — Phinks Magcub
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
@@ -372,12 +372,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Trupe Fantasma (Aranha)
 **Via e sistema:** Reforço e Punho Puro (nen)
-**Voz:** Voz áspera e impaciente mas pratica humor seco entre aliados de longa data.
-**Gesto:** Gira lentamente o ombro direito aquecendo o braço antes da conversa endurecer.
-**Objetivo:** Garantir o respeito às ruas de onde saiu enfrentando qualquer rival de frente.
-**Laços:** Feitan Portor (parceiro constante), Chrollo Lucilfer.
-**Aparência:** Homem alto e musculoso de pele clara, cabelos loiros curtos penteados para trás, expressão carrancuda direta e agasalho esportivo escuro aberto sobre camisa clara simples de punhos firmes.
-**Fonte:** hunterxhunter.fandom.com/wiki/Phinks_Magcub
+**Voz:** Voz áspera e apressada, mas solta piada seca com gente da própria roda.
+**Gesto:** Aperta as faixas encardidas nos pulsos e gira o ombro até estalar antes de encarar.
+**Objetivo:** Defender o respeito das docas de sucata encarando qualquer rival olho no olho.
+**Laços:** Feitan Portor (parceiro de sempre), Chrollo Lucilfer.
+**Aparência:** Homem corpulento de ombros quadrados, cabeça raspada rente com sobrancelhas grossas, regata pesada cor de ferrugem sob colete de couro rachado e faixas de pano encardido enroladas nos pulsos.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-uvogin — Uvogin
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
@@ -385,12 +385,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Trupe Fantasma (Aranha)
 **Via e sistema:** Reforço e Punho Puro (nen)
-**Voz:** Gargalhada estrondosa e franqueza brutal de quem resolve qualquer dúvida com o punho aberto.
-**Gesto:** Bate um punho fechado contra a palma larga fazendo o ar tremer leve.
-**Objetivo:** Medir força contra inimigos de peso sem fugir de luta aberta.
-**Laços:** Nobunaga Hazama (amigo leal).
-**Aparência:** Homem gigantesco e muito musculoso de pele bronzeada, cabelos escuros grossos arrepiados para cima, rosto angular de sorriso largo, vestes rústicas sem mangas com pele clara sobre os ombros largos.
-**Fonte:** hunterxhunter.fandom.com/wiki/Uvogin
+**Voz:** Risada de trovão e boca solta, convencido de que conversa fiada não resiste a um bom soco.
+**Gesto:** Bate a ponta das botas no concreto do píer para sentir o chão firme antes de rir.
+**Objetivo:** Achar briga honesta contra gente forte sem fugir da pancada aberta.
+**Laços:** Nobunaga Hazama (amigo antigo de trincheira).
+**Aparência:** Homem enorme de pele negra e queixo largo, tranças curtas grossas presas com argola de ferro, peitoral de lona marrom reforçado com rebites de latão e botas pesadas de estaleiro empoeiradas.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-shalnark — Shalnark
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
@@ -398,12 +398,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Trupe Fantasma (Aranha)
 **Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
-**Voz:** Tom educado e sorridente que trata intrigas complexas como quebra-cabeça divertido.
-**Gesto:** Confere rapidamente uma pequena agenda de bolso enquanto sorri sem tensão.
-**Objetivo:** Manter os planos do bando funcionando redondos sem falhas bobas de informação.
-**Laços:** Chrollo Lucilfer, Uvogin e Phinks.
-**Aparência:** Rapaz de estatura média e pele clara, cabelos loiros curtos bem repartidos com sorriso tranquilo, camisa clara simples sobre calças práticas escuras e pequeno dispositivo antigo preso à cintura.
-**Fonte:** hunterxhunter.fandom.com/wiki/Shalnark
+**Voz:** Tom alegre e ligeiro, tratando armadilha de porto como conta simples de taberna.
+**Gesto:** Corre os dedos num ábaco de bolso pendurado no cinto enquanto sorri sem pressa.
+**Objetivo:** Fechar o plano da quadrilha sem furo bobo de rota ou recado.
+**Laços:** Chrollo Lucilfer, Uvogin e Phinks Magcub.
+**Aparência:** Rapaz miúdo de pele morena clara, cabelo castanho cacheado, óculos redondos de latão apoiados na testa, camisa xadrez bege de mangas dobradas e ábaco de bolso preso por corrente ao cinto.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-pakunoda — Pakunoda
 `mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: canônico · ilha: Yorknew (Porto dos Leilões) · coleção: CACADORES_PERSONAGENS`
@@ -411,12 +411,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Yorknew (Porto dos Leilões)
 **Facção:** Trupe Fantasma (Aranha)
 **Via e sistema:** Especialização de Contrato Único (nen)
-**Voz:** Voz madura e reservada que pesa consequências antes de abrir qualquer segredo.
-**Gesto:** Apoia os dedos finos de leve junto à lapela do casaco observando olhares nervosos.
-**Objetivo:** Proteger a união do grupo mesmo quando o custo pessoal se torna extremo.
-**Laços:** Chrollo Lucilfer (lealdade absoluta).
-**Aparência:** Mulher alta e serena de pele clara, cabelos loiros lisos cortados na altura dos ombros, nariz fino marcado, casaco elegante escuro aberto com gola alta e olhar atento calmo.
-**Fonte:** hunterxhunter.fandom.com/wiki/Pakunoda
+**Voz:** Voz baixa e pensada, de quem mede o estrago antes de entregar qualquer segredo.
+**Gesto:** Pousa os dedos no fecho de cobre da bolsa enquanto repara em quem desvia o olhar.
+**Objetivo:** Manter o bando unido mesmo quando a conta recai toda nas próprias costas.
+**Laços:** Chrollo Lucilfer (lealdade fechada sem cobrança).
+**Aparência:** Mulher alta de pele clara com sardas nos ombros, cabelo ruivo-escuro em trança baixa lateral, sobretudo curto cinza-chumbo de gola dobrada e bolsa de couro cruzada com tranca de cobre.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-knuckle-bine — Knuckle Bine
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
@@ -424,12 +424,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Patrulha Verde de NGL
 **Via e sistema:** Emissão de Longo Alcance (nen)
-**Voz:** Bravata calorosa misturada a coração mole que não resiste a bicho machucado.
-**Gesto:** Coça o topete alto resmungando antes de estender a mão franca ao interlocutor.
-**Objetivo:** Honrar os mestres protegendo vidas inocentes em vez de só contar vitórias.
-**Laços:** Morel Mackernasey (mestre), Shoot McMahon (amigo).
-**Aparência:** Homem forte e expressivo de pele bronzeada, cabelo escuro armado em topete comprido, casaco branco aberto sobre calças escuras largas e postura relaxada pronta para correr.
-**Fonte:** hunterxhunter.fandom.com/wiki/Knuckle_Bine
+**Voz:** Grita bravata feito vendedor de peixe, mas desmonta no ato se vê bicho faminto no cais.
+**Gesto:** Empurra o chapéu mole para trás e enfia a mão na sacola de ração seca.
+**Objetivo:** Fazer jus aos mestres protegendo gente fraca em vez de juntar troféu.
+**Laços:** Morel Mackernasey (mestre), Shoot McMahon (parceiro inseparável).
+**Aparência:** Homem forte de pele clara e rosto redondo, cabelo castanho bagunçado sob chapéu de aba mole surrado, jaqueta azul-marinho desbotada com botões de osso e sacola de lona cheia de ração seca.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-shoot-mcmahon — Shoot McMahon
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
@@ -437,12 +437,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Patrulha Verde de NGL
 **Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
-**Voz:** Fala hesitante e cuidadosa que se transforma em coragem firme quando amigos dependem dele.
-**Gesto:** Cobre metade do rosto com a mão direita enquanto tenta respirar devagar.
-**Objetivo:** Superar o medo próprio mantendo cada promessa feita em batalha.
-**Laços:** Knuckle Bine (parceiro fiel), Morel Mackernasey.
-**Aparência:** Homem magro de pele clara e postura reservada, cabelos azul-escuros bagunçados caindo sobre um dos olhos, túnica clara de viagem com mangas largas e olhar atento sobressaltado.
-**Fonte:** hunterxhunter.fandom.com/wiki/Shoot_McMahon
+**Voz:** Começa baixo e receoso, mas firma a voz na hora em que um amigo corre risco.
+**Gesto:** Encolhe os ombros medindo a distância e então crava o pé na tábua sem recuar.
+**Objetivo:** Engolir o próprio medo e cumprir cada promessa feita no meio da briga.
+**Laços:** Knuckle Bine (amigo firme), Morel Mackernasey.
+**Aparência:** Homem magro de pele negra, cabelo curto e cicatriz fina na sobrancelha, capa curta verde-musgo sobre colete de lona parda, sapatos leves de sola de corda e postura quieta.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-morel-mackernasey — Morel Mackernasey
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
@@ -450,12 +450,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Patrulha Verde de NGL
 **Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
-**Voz:** Voz rouca segura de lobo do mar que cobra cabeça fria mesmo em desvantagem feia.
-**Gesto:** Segura o cachimbo longo apoiado no ombro soltando anel fino de fumaça clara.
-**Objetivo:** Encerrar crises costeiras salvando o maior número possível de jovens.
-**Laços:** Knuckle e Shoot (pupilos), Knov (parceiro).
-**Aparência:** Homem alto e largo de pele bronzeada, cabelos brancos compridos presos atrás, óculos escuros redondos pequenos, camisa aberta escura e grande cachimbo apoiado com naturalidade no ombro.
-**Fonte:** hunterxhunter.fandom.com/wiki/Morel_Mackernasey
+**Voz:** Voz rouca de velho timoneiro que exige calma mesmo com o casco rachando.
+**Gesto:** Dá dois toques no pito de neblina de bronze preso ao cinto enquanto mede o vento.
+**Objetivo:** Apagar confusão na costa trazendo a moçada viva de volta pro píer.
+**Laços:** Knuckle Bine e Shoot McMahon (pupilos), Knov (parceiro velho).
+**Aparência:** Homem corpulento de pele queimada de sol, barba cheia grisalha em ponta curta, boné de lona cinza gasto, colete de pesca cheio de bolsos sobre camisa preta e pito de neblina de bronze na cinta.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-knov — Knov
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Sede da Associação dos Caçadores · coleção: CACADORES_PERSONAGENS`
@@ -463,12 +463,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Sede da Associação dos Caçadores
 **Facção:** Associação dos Caçadores
 **Via e sistema:** Emissão de Longo Alcance / Conjuração de Regras e Itens (nen)
-**Voz:** Tom polido e metódico que organiza fugas e mapas com precisão severa.
-**Gesto:** Limpa cuidadosamente os óculos retangulares antes de revisar o plano.
-**Objetivo:** Apoiar missões de alto risco evitando quedas desnecessárias de novatos.
-**Laços:** Morel Mackernasey (aliado antigo).
-**Aparência:** Homem alto e esguio de pele clara, cabelos escuros curtos bem alinhados, óculos finos retangulares, terno escuro impecável com gravata simples e postura sempre ereta.
-**Fonte:** hunterxhunter.fandom.com/wiki/Knov
+**Voz:** Fala medida e seca de escrivão, cortando exagero antes que custe gente.
+**Gesto:** Ajusta o monóculo no cordão de prata e bate a pasta de mapas no joelho.
+**Objetivo:** Preparar saída segura em operação difícil para poupar novato de morrer à toa.
+**Laços:** Morel Mackernasey (aliado de longa data).
+**Aparência:** Homem de ombros estreitos e pele castanha clara, cabelo preto ondulado com mechas brancas nas têmporas, casaco longo de sarja azul-ardósia aberto, pasta de mapas e monóculo em cordão de prata.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-kite — Kite
 `mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Porto da Ilha da Baleia · coleção: CACADORES_PERSONAGENS`
@@ -476,12 +476,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Porto da Ilha da Baleia
 **Facção:** Associação dos Caçadores
 **Via e sistema:** Conjuração de Regras e Itens (nen)
-**Voz:** Fala serena e dura de veterano que respeita toda criatura antes de erguer arma.
-**Gesto:** Ajeita a aba da boina clara enquanto examina marcas antigas na terra úmida.
-**Objetivo:** Concluir expedições difíceis cuidando da natureza e dos jovens aprendizes.
+**Voz:** Voz firme e calma de rastreador que respeita a presa antes de sacar ferro.
+**Gesto:** Passa o olho no binóculo de latão e aperta o polegar na cicatriz do queixo.
+**Objetivo:** Fechar expedições ásperas cuidando da mata e de quem ainda aprende o ofício.
 **Laços:** Ging Freecss (mentor), Gon Freecss (afilhado).
-**Aparência:** Homem muito alto e esguio de pele clara, cabelos brancos muito compridos soltos abaixo da cintura, boina cinza simples, camisa clara ajustada com faixa azul e olhos calmos firmes.
-**Fonte:** hunterxhunter.fandom.com/wiki/Kite
+**Aparência:** Homem alto de pele morena avermelhada, cabelo preto até a orelha e cicatriz curta no queixo, poncho fino de tecido cru manchado de sal sobre camisa verde-escuro e binóculo compacto de latão.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-meruem — Meruem
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SSS · papel: canônico · ilha: Palácio Abandonado das Formigas · coleção: CACADORES_PERSONAGENS`
@@ -489,12 +489,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Palácio Abandonado das Formigas
 **Facção:** Sem bando
 **Via e sistema:** Especialização de Contrato Único (nen)
-**Voz:** Cadência soberana e reflexiva que passa de crueldade fria a respeito atento pela mente alheia.
-**Gesto:** Mantém as mãos cruzadas atrás das costas enquanto calcula jogadas futuras.
-**Objetivo:** Entender o verdadeiro valor da força e do destino em meio às contradições do mundo.
-**Laços:** Neferpitou e Shaiapouf (guardas reais).
-**Aparência:** Figura esguia e atlética de pele esverdeada clara com placas escuras rígidas no rosto e tórax, formato de coroa natural na cabeça, cauda firme curva atrás e postura imóvel soberana.
-**Fonte:** hunterxhunter.fandom.com/wiki/Meruem
+**Voz:** Ritmo lento e soberano que oscila entre desprezo seco e curiosidade sincera por gente pensante.
+**Gesto:** Cruza os pulsos cobertos de placas atrás da cintura e fixa o olhar no horizonte vazio.
+**Objetivo:** Medir o peso real da força contra quem desafia suas certezas fora da ilha.
+**Laços:** Neferpitou e Shaiapouf (guarda imediata do palácio).
+**Aparência:** Figura magra e tensa de pele acobreada fosca, placas ósseas cinza-pérola nos antebraços e nuca, olhos âmbar sem pálpebra aparente e manto curto de tecido cru sem costura.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-neferpitou — Neferpitou
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SSS · papel: canônico · ilha: Palácio Abandonado das Formigas · coleção: CACADORES_PERSONAGENS`
@@ -502,12 +502,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Palácio Abandonado das Formigas
 **Facção:** Sem bando
 **Via e sistema:** Especialização de Contrato Único (nen)
-**Voz:** Voz leve e curiosa que salta de alegria infantil para alerta mortal num segundo.
-**Gesto:** Inclina a cabeça com sorriso atento mexendo de leve as mãos abertas.
-**Objetivo:** Proteger com lealdade absoluta a paz dentro do palácio verde.
-**Laços:** Meruem, Shaiapouf.
-**Aparência:** Figura ágil andrógina de pele muito clara, cabelos brancos cacheados curtos, orelhas felinas claras acima da testa, olhos grandes atentos e casaco escuro curto de mangas compridas.
-**Fonte:** hunterxhunter.fandom.com/wiki/Neferpitou
+**Voz:** Fala rápida e curiosa que vira ameaça nua de uma batida para a outra.
+**Gesto:** Inclina o pescoço de lado abrindo e fechando os dedos longos perto do avental.
+**Objetivo:** Manter a calma do pátio verde custe o que custar a quem cruzar o portão.
+**Laços:** Meruem e Shaiapouf.
+**Aparência:** Figura pequena e inquieta de pele pálida-acinzentada, cabelo ruivo-alaranjado liso até o pescoço, olhos estreitos amarelo-esverdeados, dedos longos articulados e avental de couro macio sobre camisa sem gola.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-shaiapouf — Shaiapouf
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Palácio Abandonado das Formigas · coleção: CACADORES_PERSONAGENS`
@@ -515,12 +515,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Palácio Abandonado das Formigas
 **Facção:** Sem bando
 **Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
-**Voz:** Voz dramática e cheia de cortesia exaltada sempre medindo o humor do rei.
-**Gesto:** Pousa uma mão no peito curvando levemente os ombros sob suas asas claras.
-**Objetivo:** Preservar o ideal que imaginou para o soberano acima de qualquer mudança.
+**Voz:** Voz cheia de floreio e cortesia nervosa, vigiando cada mudança no humor do rei.
+**Gesto:** Alisa o colete bordado e fecha as membranas nas costas com um suspiro teatral.
+**Objetivo:** Segurar o molde que imaginou para o soberano acima de qualquer desvio.
 **Laços:** Meruem e Neferpitou.
-**Aparência:** Homem esbelto de pele clara, cabelos loiros ondulados na altura do queixo, antenas finas discretas, asas grandes claras parecidas com borboleta dobradas atrás e camisa social clara elegante.
-**Fonte:** hunterxhunter.fandom.com/wiki/Shaiapouf
+**Aparência:** Homem esguio de pele muito pálida quase marfim, cabelo preto repartido com mecha prateada, duas membranas escuras de libélula dobradas sob o colete vinho bordado e gola alta bege.
+**Fonte:** criação do jogo
 
 ## CAC-CAN-razor — Razor
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Ilha da Ganância (Anel das Cartas) · coleção: CACADORES_PERSONAGENS`
@@ -528,12 +528,12 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Ilha:** Ilha da Ganância (Anel das Cartas)
 **Facção:** Associação dos Caçadores
 **Via e sistema:** Emissão de Longo Alcance (nen)
-**Voz:** Voz direta e respeitosa de juiz que cobra esforço total mas nunca trapaceia.
-**Gesto:** Estala os ombros largos firmando os pés no chão antes de segurar a bola.
-**Objetivo:** Testar com justiça quem tem fibra para cruzar o anel das cartas.
-**Laços:** Ging Freecss (amigo que lhe deu nova chance).
-**Aparência:** Homem muito alto e musculoso de pele bronzeada, cabelo escuro curto bem aparado, cicatriz fina no rosto, camisa clara justa com listra lateral escura e olhar calmo firme.
-**Fonte:** hunterxhunter.fandom.com/wiki/Razor
+**Voz:** Tom reto e limpo de juiz de arena que exige esforço inteiro e não engole trapaça.
+**Gesto:** Ergue um peso de chumbo de estiva num punho só antes de ditar as regras.
+**Objetivo:** Provar sem favor quem tem fôlego para atravessar o anel inteiro.
+**Laços:** Ging Freecss (amigo que apostou numa segunda chance).
+**Aparência:** Homem largo e alto de pele retinta, cabeça raspada brilhando de suor, barba cerrada bem feita, regata pesada terracota de alças largas e pulseiras de couro grosso nos punhos.
+**Fonte:** criação do jogo
 
 ## CAC-ORG-01 — Davi Pescador
 `mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: E · papel: original · ilha: Porto da Ilha da Baleia · coleção: CACADORES_PERSONAGENS`
