@@ -1,0 +1,505 @@
+{
+  "lote": 14,
+  "nomes": {
+    "fruta-hira-hira-no-mi-bandeira": {
+      "nome": "Pera de Pano e Chapa",
+      "trocar": [],
+      "antigo": "Hira Hira no Mi (Bandeira)"
+    },
+    "fruta-ishi-ishi-no-mi-pedra": {
+      "nome": "Figo de Cantaria Solta",
+      "trocar": [],
+      "antigo": "Ishi Ishi no Mi (Pedra)"
+    },
+    "fruta-beta-beta-no-mi-muco": {
+      "nome": "Jaca de Breu Mole",
+      "trocar": [],
+      "antigo": "Beta Beta no Mi (Muco)"
+    },
+    "fruta-ton-ton-no-mi-tonelada": {
+      "nome": "Coco de Lastro Bruto",
+      "trocar": [],
+      "antigo": "Ton Ton no Mi (Tonelada)"
+    },
+    "fruta-chiyu-chiyu-no-mi-cura": {
+      "nome": "Romã de Gota Doce",
+      "trocar": [],
+      "antigo": "Chiyu Chiyu no Mi (Cura)"
+    },
+    "fruta-ito-ito-no-mi-fio": {
+      "nome": "Amora de Meada Fina",
+      "trocar": [],
+      "antigo": "Ito Ito no Mi (Fio)"
+    },
+    "fruta-zushi-zushi-no-mi-gravidade": {
+      "nome": "Jamelão de Chumbo Alto",
+      "trocar": [],
+      "antigo": "Zushi Zushi no Mi (Gravidade)"
+    },
+    "fruta-soru-soru-no-mi-alma": {
+      "nome": "Sapoti de Sopro Curto",
+      "trocar": [],
+      "antigo": "Soru Soru no Mi (Alma)"
+    },
+    "fruta-mochi-mochi-no-mi-mochi": {
+      "nome": "Biribá de Massa Elástica",
+      "trocar": [],
+      "antigo": "Polpa da Massa Pesada (Mochi)"
+    },
+    "fruta-pero-pero-no-mi-doce": {
+      "nome": "Tâmara de Melaço Rijo",
+      "trocar": [],
+      "antigo": "Pero Pero no Mi (Doce)"
+    },
+    "fruta-bisu-bisu-no-mi-biscoito": {
+      "nome": "Bolota de Casca Torrada",
+      "trocar": [],
+      "antigo": "Bisu Bisu no Mi (Biscoito)"
+    },
+    "fruta-netsu-netsu-no-mi-calor": {
+      "nome": "Murici de Caldeira Acesa",
+      "trocar": [],
+      "antigo": "Netsu Netsu no Mi (Calor)"
+    },
+    "fruta-buku-buku-no-mi-livro": {
+      "nome": "Lichia de Folha Presa",
+      "trocar": [],
+      "antigo": "Buku Buku no Mi (Livro)"
+    },
+    "fruta-kuri-kuri-no-mi-creme": {
+      "nome": "Abiu de Nata Ardente",
+      "trocar": [],
+      "antigo": "Kuri Kuri no Mi (Creme)"
+    },
+    "fruta-mira-mira-no-mi-espelho": {
+      "nome": "Carambola de Vidro Cego",
+      "trocar": [],
+      "antigo": "Mira Mira no Mi (Espelho)"
+    },
+    "fruta-shibo-shibo-no-mi-espremer": {
+      "nome": "Tangerina de Pano Torcido",
+      "trocar": [],
+      "antigo": "Shibo Shibo no Mi (Espremer)"
+    },
+    "fruta-memo-memo-no-mi-memoria": {
+      "nome": "Ameixa de Fita Cortada",
+      "trocar": [],
+      "antigo": "Memo Memo no Mi (Memória)"
+    },
+    "fruta-gocha-gocha-no-mi-mistura": {
+      "nome": "Bacuri de Costura Gorda",
+      "trocar": [],
+      "antigo": "Gocha Gocha no Mi (Mistura)"
+    },
+    "fruta-oshi-oshi-no-mi-empurrao": {
+      "nome": "Jenipapo de Vala Aberta",
+      "trocar": [],
+      "antigo": "Oshi Oshi no Mi (Empurrão)"
+    },
+    "fruta-kobu-kobu-no-mi-incentivo": {
+      "nome": "Seriguela de Brado Alto",
+      "trocar": [],
+      "antigo": "Kobu Kobu no Mi (Incentivo)"
+    },
+    "fruta-juku-juku-no-mi-maturacao": {
+      "nome": "Nêspera de Polpa Passada",
+      "trocar": [],
+      "antigo": "Juku Juku no Mi (Maturação)"
+    },
+    "fruta-kibi-kibi-no-mi-bolinho": {
+      "nome": "Pupunha de Miolo Manso",
+      "trocar": [],
+      "antigo": "Kibi Kibi no Mi (Bolinho)"
+    },
+    "fruta-toki-toki-no-mi-tempo": {
+      "nome": "Grumixama do Dia Pulado",
+      "trocar": [],
+      "antigo": "Toki Toki no Mi (Tempo)"
+    },
+    "fruta-fude-fude-no-mi-pincel": {
+      "nome": "Uvaia de Tinta Solta",
+      "trocar": [],
+      "antigo": "Fude Fude no Mi (Pincel)"
+    },
+    "fruta-mane-mane-no-mi-barreira-semelhante": {
+      "nome": "Cambuci de Risco Parado",
+      "trocar": [],
+      "antigo": "Mane Mane no Mi (Barreira - Semelhante)"
+    },
+    "fruta-kuku-kuku-no-mi-cozinha": {
+      "nome": "Araçá de Mesa Fria",
+      "trocar": [],
+      "antigo": "Kuku Kuku no Mi (Cozinha)"
+    },
+    "fruta-shiro-shiro-no-mi-castelo": {
+      "nome": "Pequi de Paiol Fechado",
+      "trocar": [],
+      "antigo": "Shiro Shiro no Mi (Castelo)"
+    },
+    "fruta-riki-riki-no-mi-forca": {
+      "nome": "Jatobá de Braço de Molhe",
+      "trocar": [],
+      "antigo": "Riki Riki no Mi (Força)"
+    },
+    "fruta-wapu-wapu-no-mi-teleporte": {
+      "nome": "Guabiroba de Passo Saltado",
+      "trocar": [],
+      "antigo": "Wapu Wapu no Mi (Teleporte)"
+    },
+    "fruta-shiku-shiku-no-mi-doenca": {
+      "nome": "Umbu de Febre Torta",
+      "trocar": [],
+      "antigo": "Shiku Shiku no Mi (Doença)"
+    },
+    "fruta-nomi-nomi-no-mi-cerebro": {
+      "nome": "Butiá de Cabeça Cheia",
+      "trocar": [],
+      "antigo": "Nomi Nomi no Mi (Cérebro)"
+    },
+    "fruta-toshi-toshi-no-mi-idade": {
+      "nome": "Caju de Conta Trocada",
+      "trocar": [],
+      "antigo": "Toshi Toshi no Mi (Idade)"
+    },
+    "fruta-sera-sera-no-mi-soro": {
+      "nome": "Camu-Camu de Sangue Novo",
+      "trocar": [],
+      "antigo": "Sera Sera no Mi (Soro)"
+    },
+    "fruta-maki-maki-no-mi-pergaminho": {
+      "nome": "Ingá de Rolo Solto",
+      "trocar": [],
+      "antigo": "Maki Maki no Mi (Pergaminho)"
+    },
+    "fruta-jara-jara-no-mi-corrente": {
+      "nome": "Baru de Elo Pesado",
+      "trocar": [],
+      "antigo": "Jara Jara no Mi (Corrente)"
+    },
+    "fruta-goru-goru-no-mi-ouro": {
+      "nome": "Tucumã de Folha Amarela",
+      "trocar": [],
+      "antigo": "Goru Goru no Mi (Ouro)"
+    },
+    "fruta-kachi-kachi-no-mi-rocha-dura": {
+      "nome": "Avelã de Casca em Brasa",
+      "trocar": [],
+      "antigo": "Kachi Kachi no Mi (Rocha Dura)"
+    },
+    "fruta-nemu-nemu-no-mi-sono": {
+      "nome": "Groselha de Pálpebra Baixa",
+      "trocar": [],
+      "antigo": "Nemu Nemu no Mi (Sono)"
+    },
+    "fruta-oto-oto-no-mi-som": {
+      "nome": "Rambutã de Lata Batida",
+      "trocar": [],
+      "antigo": "Oto Oto no Mi (Som)"
+    },
+    "fruta-buki-buki-no-mi-arma": {
+      "nome": "Alfarroba de Coldre Pronto",
+      "trocar": [],
+      "antigo": "Buki Buki no Mi (Arma)"
+    },
+    "fruta-guru-guru-no-mi-helice": {
+      "nome": "Pistache de Pá Girante",
+      "trocar": [],
+      "antigo": "Guru Guru no Mi (Hélice)"
+    },
+    "fruta-kuro-kumo-no-mi-gas-sombrio": {
+      "nome": "Jabuticaba de Fumaça Grossa",
+      "trocar": [],
+      "antigo": "Kuro Kumo no Mi (Gás Sombrio)"
+    },
+    "fruta-nagi-nagi-no-mi-silencio": {
+      "nome": "Pêssego de Boca Muda",
+      "trocar": [],
+      "antigo": "Nagi Nagi no Mi (Silêncio)"
+    },
+    "fruta-aro-aro-no-mi-flecha": {
+      "nome": "Amêndoa de Rumo Trocado",
+      "trocar": [],
+      "antigo": "Aro Aro no Mi (Flecha)"
+    },
+    "fruta-shima-shima-no-mi-ilha": {
+      "nome": "Fruta-Pão de Morro Cheio",
+      "trocar": [],
+      "antigo": "Shima Shima no Mi (Ilha)"
+    },
+    "fruta-muchi-muchi-no-mi-chicote": {
+      "nome": "Tamarindo de Estalo Curto",
+      "trocar": [],
+      "antigo": "Muchi Muchi no Mi (Chicote)"
+    },
+    "fruta-nori-nori-no-mi-veiculo": {
+      "nome": "Bergamota de Rédea Firme",
+      "trocar": [],
+      "antigo": "Nori Nori no Mi (Veículo)"
+    },
+    "fruta-gabu-gabu-no-mi-licor": {
+      "nome": "Mangostão de Gole Brabo",
+      "trocar": [],
+      "antigo": "Gabu Gabu no Mi (Licor)"
+    },
+    "fruta-pamu-riki-no-mi-pressao": {
+      "nome": "Atemoia de Soco Seco",
+      "trocar": [],
+      "antigo": "Pamu-Riki no Mi (Pressão)"
+    },
+    "fruta-jiki-ryu-no-mi-escama-magnetica": {
+      "nome": "Damasco do Lagarto Imantado",
+      "trocar": [],
+      "antigo": "Jiki-Ryu no Mi (Escama Magnética)"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-alossauro": {
+      "nome": "Pinhão do Lagarto de Serra",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Alossauro"
+    },
+    "fruta-zou-zou-no-mi-modelo-mamute": {
+      "nome": "Noz do Paquiderme de Neve",
+      "trocar": [],
+      "antigo": "Zou Zou no Mi, Modelo: Mamute"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-espinossauro": {
+      "nome": "Graviola do Réptil de Crista",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Espinossauro"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-paquicefalossauro": {
+      "nome": "Goiaba da Testa de Osso",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Paquicefalossauro"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-braquiossauro": {
+      "nome": "Melão do Pescoço de Mastro",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Braquiossauro"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-pteranodonte": {
+      "nome": "Cidra da Asa de Couro",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Pteranodonte"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-triceratops": {
+      "nome": "Limão de Três Pontas",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Tricerátops"
+    },
+    "fruta-kumo-kumo-no-mi-modelo-rosamygale-grauvogeli": {
+      "nome": "Amora da Tecelã de Breu",
+      "trocar": [],
+      "antigo": "Kumo Kumo no Mi, Modelo: Rosamygale Grauvogeli"
+    },
+    "fruta-neko-neko-no-mi-modelo-tigre-dentes-de-sabre": {
+      "nome": "Pitanga da Presa Curva",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Tigre-Dentes-de-Sabre"
+    },
+    "fruta-neko-neko-no-mi-modelo-leopardo": {
+      "nome": "Manga da Pintada de Salto",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Leopardo"
+    },
+    "fruta-hito-hito-no-mi-modelo-nika-gomu-gomu": {
+      "nome": "Fruta do Pulso Sem Corda",
+      "trocar": [],
+      "antigo": "Hito Hito no Mi, Modelo: Nika (Gomu Gomu)"
+    },
+    "fruta-tori-tori-no-mi-modelo-fenix": {
+      "nome": "Cabaça da Ave de Brasa Azul",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Fênix"
+    },
+    "fruta-uo-uo-no-mi-modelo-seiryu": {
+      "nome": "Pomelo da Carpa das Nuvens",
+      "trocar": [],
+      "antigo": "Uo Uo no Mi, Modelo: Seiryu"
+    },
+    "fruta-tatsu-tatsu-no-mi-modelo-quimera-abissal": {
+      "nome": "Caqui da Serpe de Fundo",
+      "trocar": [],
+      "antigo": "Tatsu Tatsu no Mi, Modelo: Quimera Abissal"
+    },
+    "fruta-inu-inu-no-mi-modelo-fenrir": {
+      "nome": "Cajá do Cão de Inverno",
+      "trocar": [],
+      "antigo": "Inu Inu no Mi, Modelo: Fenrir"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-dragao-das-cinzas": {
+      "nome": "Abricó do Lagartão de Cinza",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Dragão das Cinzas"
+    },
+    "fruta-ryu-ryu-no-mi-modelo-leviata-de-jade": {
+      "nome": "Melancia da Enguia de Recife Verde",
+      "trocar": [],
+      "antigo": "Ryu Ryu no Mi, Modelo: Leviatã de Jade"
+    },
+    "fruta-inu-inu-no-mi-modelo-fenrir-do-abismo": {
+      "nome": "Mirtilo do Guará de Geada",
+      "trocar": [],
+      "antigo": "Inu Inu no Mi, Modelo: Fenrir do Abismo"
+    },
+    "fruta-inu-inu-no-mi-modelo-anubis-sombrio": {
+      "nome": "Framboesa do Chacal de Duna",
+      "trocar": [],
+      "antigo": "Inu Inu no Mi, Modelo: Anúbis Sombrio"
+    },
+    "fruta-inu-inu-no-mi-modelo-kitsune-de-nove-chamas": {
+      "nome": "Pitomba da Raposa de Pavio",
+      "trocar": [],
+      "antigo": "Inu Inu no Mi, Modelo: Kitsune de Nove Chamas"
+    },
+    "fruta-inu-inu-no-mi-modelo-cerbero-de-ferro": {
+      "nome": "Maçã do Mastim de Três Goelas",
+      "trocar": [],
+      "antigo": "Inu Inu no Mi, Modelo: Cérbero de Ferro"
+    },
+    "fruta-inu-inu-no-mi-modelo-raiju-relampago": {
+      "nome": "Mexerica do Galgo de Faísca",
+      "trocar": [],
+      "antigo": "Inu Inu no Mi, Modelo: Raiju Relâmpago"
+    },
+    "fruta-inu-inu-no-mi-modelo-okami-celeste": {
+      "nome": "Fisalis do Lobo de Altitude",
+      "trocar": [],
+      "antigo": "Inu Inu no Mi, Modelo: Okami Celeste"
+    },
+    "fruta-neko-neko-no-mi-modelo-bakeneko-das-sombras": {
+      "nome": "Açaí do Gato de Fumaça",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Bakeneko das Sombras"
+    },
+    "fruta-neko-neko-no-mi-modelo-byakko-do-oeste": {
+      "nome": "Maracujá do Tigre de Vento Branco",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Byakko do Oeste"
+    },
+    "fruta-neko-neko-no-mi-modelo-quimera-carmesim": {
+      "nome": "Cupuaçu do Felino de Açoite Rubro",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Quimera Carmesim"
+    },
+    "fruta-neko-neko-no-mi-modelo-esfinge-dourada": {
+      "nome": "Tâmara do Leão de Cantaria",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Esfinge Dourada"
+    },
+    "fruta-neko-neko-no-mi-modelo-pantera-astral": {
+      "nome": "Cereja da Suçuarana de Brilho",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Pantera Astral"
+    },
+    "fruta-neko-neko-no-mi-modelo-leao-nemeano": {
+      "nome": "Ginja da Juba de Chapa",
+      "trocar": [],
+      "antigo": "Neko Neko no Mi, Modelo: Leão Nemeano"
+    },
+    "fruta-tori-tori-no-mi-modelo-garuda-tempestade": {
+      "nome": "Ameixa do Gavião de Borrasca",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Garuda Tempestade"
+    },
+    "fruta-tori-tori-no-mi-modelo-roc-da-aurora": {
+      "nome": "Cacau da Ave de Alva",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Roc da Aurora"
+    },
+    "fruta-tori-tori-no-mi-modelo-yatagarasu-solar": {
+      "nome": "Buriti do Corvo de Três Pés",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Yatagarasu Solar"
+    },
+    "fruta-tori-tori-no-mi-modelo-simurgh-de-obsidiana": {
+      "nome": "Jaracatiá do Gralho de Vidro Preto",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Simurgh de Obsidiana"
+    },
+    "fruta-tori-tori-no-mi-modelo-thunderbird-azul": {
+      "nome": "Juçara da Águia de Estalo Azul",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Thunderbird Azul"
+    },
+    "fruta-tori-tori-no-mi-modelo-fenix-de-brasas-verdes": {
+      "nome": "Bacaba da Garça de Brasa Verde",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Fênix de Brasas Verdes"
+    },
+    "fruta-tori-tori-no-mi-modelo-hraesvelgr-artico": {
+      "nome": "Patauá do Albatroz de Escarcha",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Hraesvelgr Ártico"
+    },
+    "fruta-tori-tori-no-mi-modelo-vermilion-suzaku": {
+      "nome": "Guaraná da Arara de Chama",
+      "trocar": [],
+      "antigo": "Tori Tori no Mi, Modelo: Vermilion Suzaku"
+    },
+    "fruta-hebi-hebi-no-mi-modelo-jormungandr": {
+      "nome": "Pinha da Sucuri de Alto-Mar",
+      "trocar": [],
+      "antigo": "Hebi Hebi no Mi, Modelo: Jormungandr"
+    },
+    "fruta-hebi-hebi-no-mi-modelo-quetzalcoatl": {
+      "nome": "Ata da Jararaca de Penas",
+      "trocar": [],
+      "antigo": "Hebi Hebi no Mi, Modelo: Quetzalcoatl"
+    },
+    "fruta-hebi-hebi-no-mi-modelo-hidra-de-ambar": {
+      "nome": "Baga da Cobra de Resina",
+      "trocar": [],
+      "antigo": "Hebi Hebi no Mi, Modelo: Hidra de Âmbar"
+    },
+    "fruta-hebi-hebi-no-mi-modelo-basilisco-de-bronze": {
+      "nome": "Caroço da Víbora de Latão",
+      "trocar": [],
+      "antigo": "Hebi Hebi no Mi, Modelo: Basilisco de Bronze"
+    },
+    "fruta-hebi-hebi-no-mi-modelo-orochi-da-nevoa": {
+      "nome": "Vagem da Serpente de Oito Goelas",
+      "trocar": [],
+      "antigo": "Hebi Hebi no Mi, Modelo: Orochi da Névoa"
+    },
+    "fruta-hebi-hebi-no-mi-modelo-naga-das-mares": {
+      "nome": "Semente da Cascavel de Vazante",
+      "trocar": [],
+      "antigo": "Hebi Hebi no Mi, Modelo: Naga das Marés"
+    },
+    "fruta-uma-uma-no-mi-modelo-sleipnir": {
+      "nome": "Favo do Corcel de Oito Cascos",
+      "trocar": [],
+      "antigo": "Uma Uma no Mi, Modelo: Sleipnir"
+    },
+    "fruta-uma-uma-no-mi-modelo-pegaso-de-prata": {
+      "nome": "Pomo do Potro de Asa Clara",
+      "trocar": [],
+      "antigo": "Uma Uma no Mi, Modelo: Pégaso de Prata"
+    },
+    "fruta-uma-uma-no-mi-modelo-kirin-de-trovao": {
+      "nome": "Mangaba do Ginete de Estalo",
+      "trocar": [],
+      "antigo": "Uma Uma no Mi, Modelo: Kirin de Trovão"
+    },
+    "fruta-uma-uma-no-mi-modelo-kelpie-do-breu": {
+      "nome": "Marmelo do Cavalo de Pântano",
+      "trocar": [],
+      "antigo": "Uma Uma no Mi, Modelo: Kelpie do Breu"
+    },
+    "fruta-ushi-ushi-no-mi-modelo-minotauro-de-magma": {
+      "nome": "Figo do Touro de Fornalha",
+      "trocar": [],
+      "antigo": "Ushi Ushi no Mi, Modelo: Minotauro de Magma"
+    },
+    "fruta-ushi-ushi-no-mi-modelo-behemoth-da-serra": {
+      "nome": "Jambo do Boi de Pedreira",
+      "trocar": [],
+      "antigo": "Ushi Ushi no Mi, Modelo: Behemoth da Serra"
+    },
+    "fruta-ushi-ushi-no-mi-modelo-touro-celestial": {
+      "nome": "Sorva do Búfalo de Vento",
+      "trocar": [],
+      "antigo": "Ushi Ushi no Mi, Modelo: Touro Celestial"
+    }
+  }
+}
