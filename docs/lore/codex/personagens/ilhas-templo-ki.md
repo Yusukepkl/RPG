@@ -487,12 +487,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Poucas palavras rudes e corajosas de soldado veterano cansado de obedecer tiranos.
-**Gesto:** Amarra a faixa vermelha gasta na testa antes de encarar o vento seco de frente.
-**Objetivo:** Salvar o próprio povo de ser apagado pela ganância da frota imperial.
-**Laços:** Goku e Raditz (filhos).
-**Aparência:** Homem atlético de pele curtida pelo sol, cabelos pretos espetados para os lados, cicatriz fina em cruz na bochecha, faixa vermelha gasta na testa e armadura leve escura.
-**Fonte:** dragonball.fandom.com/wiki/Bardock
+**Voz:** Frases curtas e grossas de quem carregou pedra demais e cansou de engolir ordem de capitão covarde.
+**Gesto:** Dobra o bracelete de corda no pulso esquerdo até estalar antes de cuspir no cascalho e olhar o horizonte.
+**Objetivo:** Arrancar o próprio bando das encostas do alcance da frota antes que não sobre pedra sobre pedra.
+**Laços:** Goku e Raditz (filhos, um cresceu longe e o outro vive de briga).
+**Aparência:** Homem largo de pele morena queimada de sol, cabelo curto ondulado com fios brancos nas têmporas, jaqueta de lona azul-marinho gasta e bracelete de corda trançada no pulso esquerdo.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-goten — Goten
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS`
@@ -500,12 +500,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Escola da Tartaruga
 **Via e sistema:** Escola Kame de Ondas (ki)
-**Voz:** Tom animado e ingênuo de menino curioso que gosta tanto de voar quanto de brincar no rio.
-**Gesto:** Sorri grande coçando a nuca bagunçada antes de correr atrás de uma borboleta.
-**Objetivo:** Treinar com os amigos e acompanhar o irmão mais velho em aventuras alegres.
-**Laços:** Gohan (irmão), Goku (pai), Chi-Chi (mãe), Trunks.
-**Aparência:** Menino alegre de pele clara e olhos escuros vivos, cabelos pretos espetados bagunçados, quimono laranja simples bem coberto com faixa azul escura e botas baixas de pano em pátio verde.
-**Fonte:** dragonball.fandom.com/wiki/Goten
+**Voz:** Fala ligeira e risonha de menino que troca treino sério por corrida de bote no riacho sem pensar duas vezes.
+**Gesto:** Ajeita o suspensório de couro caído no ombro e balança os pés no cais antes de sair correndo.
+**Objetivo:** Acompanhar o irmão pelas ilhas vizinhas e aprender a segurar o fôlego no ar sem cair na copa das árvores.
+**Laços:** Gohan (irmão), Goku (pai), Chi-Chi (mãe), Trunks do Norte (companheiro de travessura).
+**Aparência:** Menino magro de pele clara e sardas no nariz, cabelo castanho liso cortado em tigela, camisa de algodão cru bem coberta com suspensórios de couro e botinas de sola de borracha no pátio.
+**Fonte:** criação do jogo
 
 ## TKI-CAN-broly — Broly
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Cratera do Punho do Céu · coleção: KI_PERSONAGENS`
@@ -513,12 +513,12 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Ilha:** Cratera do Punho do Céu
 **Facção:** Sem bando
 **Via e sistema:** Treino de Carga e Gravidade (ki)
-**Voz:** Voz baixa e tímida no silêncio que só vira rugido se sente traição ou ameaça grave.
-**Gesto:** Baixa os ombros largos cobrindo a cicatriz do rosto ao ouvir gente gritando.
-**Objetivo:** Viver em paz longe de manipulações mantendo controle calmo sobre a própria força.
-**Laços:** Goku e Vegeta (rivais de treino).
-**Aparência:** Homem imenso e muito musculoso de pele clara, cabelos pretos espetados desalinhados, cicatriz fina na bochecha, faixa verde-escura presa na cintura sobre calças escuras simples em encosta árida.
-**Fonte:** dragonball.fandom.com/wiki/Broly_(DBS)
+**Voz:** Fala mansa e devagar quando a praia tá quieta; só vira berro de tempestade quando sente cheiro de emboscada.
+**Gesto:** Enrola os dedos enormes na barra do colete de lã e desvia o olho para o barranco quando alguém sobe a voz.
+**Objetivo:** Achar um canto de pedra e vento onde ninguém venha puxar corda nem cobrar briga de graça.
+**Laços:** Goku e Vegeta (únicos que aguentam dividir o mesmo chão na hora do treino).
+**Aparência:** Homem enorme de ombros caídos e pele pálida sardenta, barba castanha curta mal aparada, cabelo raspado baixo dos lados, colete de lã grossa cinza sem mangas e calça de linho cru amarrada com corda de cânhamo.
+**Fonte:** criação do jogo
 
 ## TKI-ORG-01 — Zeca Pescador
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS`
