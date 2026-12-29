@@ -250,6 +250,131 @@
       "nome": "Estalo de Corda no Piso",
       "trocar": [],
       "antigo": "Comando: Dissonância (Orianna W)"
+    },
+    "RUN-HAB-orianna-comando-proteger": {
+      "nome": "Volta do Escudo de Latão",
+      "trocar": [],
+      "antigo": "Comando: Proteger (Orianna E)"
+    },
+    "RUN-HAB-orianna-comando-onda-de-choque": {
+      "nome": "Tranco do Ímã de Corda",
+      "trocar": [],
+      "antigo": "Comando: Onda de Choque (Orianna R)"
+    },
+    "RUN-HAB-ornn-forja-viva": {
+      "nome": "Bigorna de Punho Quente",
+      "trocar": [],
+      "antigo": "Forja Viva (Ornn P)"
+    },
+    "RUN-HAB-ornn-ruptura-vulcanica": {
+      "nome": "Sulco de Pedra em Brasa",
+      "trocar": [],
+      "antigo": "Ruptura Vulcânica (Ornn Q)"
+    },
+    "RUN-HAB-ornn-folego-do-fole": {
+      "nome": "Sopro de Fole Bruto",
+      "trocar": [],
+      "antigo": "Duas Bufadas de Carvão (Ornn W)"
+    },
+    "RUN-HAB-ornn-investida-calcinante": {
+      "nome": "Cabeçada de Quebra-Casco",
+      "trocar": [],
+      "antigo": "Investida Calcinante (Ornn E)"
+    },
+    "RUN-HAB-ornn-chamado-do-deus-da-forja": {
+      "nome": "Trompa da Fera de Brasa",
+      "trocar": [],
+      "antigo": "Chamado do Deus da Forja (Ornn R)"
+    },
+    "RUN-HAB-pantheon-determinacao-mortal": {
+      "nome": "Quinta Faísca de Peito",
+      "trocar": [],
+      "antigo": "Determinação Mortal (Pantheon P)"
+    },
+    "RUN-HAB-pantheon-lanca-meteorica": {
+      "nome": "Arpão de Rastro Ardente",
+      "trocar": [],
+      "antigo": "Lança Meteórica (Pantheon Q)"
+    },
+    "RUN-HAB-pantheon-escudo-cometa": {
+      "nome": "Salto de Borda no Queixo",
+      "trocar": [],
+      "antigo": "Escudo-Cometa (Pantheon W)"
+    },
+    "RUN-HAB-pantheon-egide-impetuosa": {
+      "nome": "Broquel de Frente Fechada",
+      "trocar": [],
+      "antigo": "Égide Impetuosa (Pantheon E)"
+    },
+    "RUN-HAB-pantheon-constelacao-cadente": {
+      "nome": "Queda de Brasa do Céu",
+      "trocar": [],
+      "antigo": "Constelação Cadente (Pantheon R)"
+    },
+    "RUN-HAB-poppy-embaixadora-de-ferro": {
+      "nome": "Quique do Broquel de Ferro",
+      "trocar": [],
+      "antigo": "Embaixadora de Ferro (Poppy P)"
+    },
+    "RUN-HAB-poppy-choque-do-martelo": {
+      "nome": "Trinca de Duplo Coice",
+      "trocar": [],
+      "antigo": "Choque do Martelo (Poppy Q)"
+    },
+    "RUN-HAB-poppy-presenca-inabalavel": {
+      "nome": "Aro de Segura-Salto",
+      "trocar": [],
+      "antigo": "Presença Inabalável (Poppy W)"
+    },
+    "RUN-HAB-poppy-investida-heroica": {
+      "nome": "Trombada de Quebra-Mastro",
+      "trocar": [],
+      "antigo": "Ombrada de Proa Seca (Poppy E)"
+    },
+    "RUN-HAB-poppy-veredito-da-guardia": {
+      "nome": "Pancada de Manda-Pra-Longe",
+      "trocar": [],
+      "antigo": "Marretada de Meia-Légua (Poppy R)"
+    },
+    "RUN-HAB-pyke-dadiva-dos-afogados": {
+      "nome": "Remendo de Névoa Fora de Vista",
+      "trocar": [],
+      "antigo": "Dádiva dos Afogados (Pyke P)"
+    },
+    "RUN-HAB-pyke-espeto-de-osso": {
+      "nome": "Arpão de Dente e Corda",
+      "trocar": [],
+      "antigo": "Estaca de Mandíbula (Pyke Q)"
+    },
+    "RUN-HAB-pyke-mergulho-fantasma": {
+      "nome": "Nado de Espuma Rasante",
+      "trocar": [],
+      "antigo": "Mergulho Fantasma (Pyke W)"
+    },
+    "RUN-HAB-pyke-ressaca-espectral": {
+      "nome": "Rastro de Vulto Volteador",
+      "trocar": [],
+      "antigo": "Ressaca Espectral (Pyke E)"
+    },
+    "RUN-HAB-pyke-morte-das-profundezas": {
+      "nome": "Xis de Conta Fechada",
+      "trocar": [],
+      "antigo": "Morte das Profundezas (Pyke R)"
+    },
+    "RUN-HAB-qiyana-privilegio-da-realeza": {
+      "nome": "Fio de Estreia Trocada",
+      "trocar": [],
+      "antigo": "Privilégio da Realeza (Qiyana P)"
+    },
+    "RUN-HAB-qiyana-colera-elemental-lamina-de-ixtal": {
+      "nome": "Giro do Aro de Três Pátios",
+      "trocar": [],
+      "antigo": "Cólera Elemental / Lâmina de Ixtal (Qiyana Q)"
+    },
+    "RUN-HAB-qiyana-terraforme": {
+      "nome": "Saque de Chão Emprestado",
+      "trocar": [],
+      "antigo": "Terraforme (Qiyana W)"
     }
   }
 }

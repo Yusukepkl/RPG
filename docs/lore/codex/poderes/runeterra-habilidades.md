@@ -3458,178 +3458,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-orianna-comando-proteger — Comando: Proteger (Orianna E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Orianna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A esfera retorna em linha reta até um aliado ou à própria Orianna, revestindo quem a acolhe num escudo metálico firme e reforçando sua resistência enquanto fustiga qualquer adversário no caminho de volta. Serve tanto para salvar um companheiro em apuros quanto para levar a bomba junto ao vanguarda.
-**Custo e limite:** Enquanto o objeto está preso no ombro do protegido, fica mais previsível onde a próxima dissonância ou pulso vai nascer. Um companheiro que recua fora de alcance rompe a ligação e devolve a esfera abruptamente.
+**Efeito narrativo:** A esfera volta em linha reta até um aliado ou ao próprio operador, vestindo quem a segura num escudo de metal firme e reforçando a casca enquanto arranha qualquer rival no trajeto. Tanto salva companheiro em apuro quanto carrega a armadilha junto a quem abre a fila.
+**Custo e limite:** Com o engenho preso no ombro do protegido, fica bem óbvio onde vai estourar a próxima sacudida elétrica. Se o aliado disparar para longe além do cabo invisível, a ligação rompe e a bola volta num tranco seco.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Orianna#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-orianna-comando-onda-de-choque — Comando: Onda de Choque (Orianna R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: B · campeão: Orianna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A esfera suspira para dentro por um breve silêncio antes de soltar um puxão magnético brutal que arranca todos os rivais próximos do chão e os joga embolados em direção ao núcleo de latão. Quebra formações fechadas e entrega o grupo inteiro pronto para o resto do bando.
-**Custo e limite:** O breve giro antes do estouro dá margem para quem traz reflexo limpo saltar fora do aro. Errar a distância do disparo deixa a bailarina sem sua maior resposta coletiva e custa longo descanso das molas.
+**Efeito narrativo:** A esfera puxa o ar para dentro num silêncio curto antes de soltar um tranco magnético pesado que arranca todos os inimigos em volta do chão e os embolha no núcleo de latão. Desmancha roda fechada e entrega o bando inteiro mastigado para o resto da tripulação.
+**Custo e limite:** O giro antes do estouro dá margem para quem tem reflexo limpo escapar pela borda do aro. Errar o ponto da bola deixa o operador sem sua maior resposta coletiva e cobra descanso longo das molas.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Orianna#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ornn-forja-viva — Forja Viva (Ornn P)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: A · campeão: Ornn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Longe de qualquer porto ou bigorna de cais, o deus-carneiro bate ferro no próprio calor do punho e ergue equipamentos inteiros sempre que pode parar um instante. Com o ofício amadurecido, ainda melhora a própria armadura e refina as peças dos aliados em obras de mestre.
-**Custo e limite:** O martelo precisa de paz absoluta para trabalhar; qualquer flecha ou raspão interrompe a forja na hora. Cada companheiro só recebe uma única peça refinada, exigindo escolha cuidadosa sobre quem vai carregar o melhor aço.
+**Efeito narrativo:** Longe de porto, tenda ou bigorna de cais, o ferreiro bate aço no calor do próprio punho e monta equipamento inteiro toda vez que acha um minuto de sossego. Com o ofício mais afiado, também engrossa a própria armadura e refina uma peça de cada aliado em trabalho de primeira.
+**Custo e limite:** O martelo pede calma absoluta para render; qualquer flecha, pedra ou esbarrão corta a batida na hora. Cada companheiro leva apenas uma peça melhorada, forçando escolha pensada sobre quem carrega o melhor ferro.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ornn#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ornn-ruptura-vulcanica — Ruptura Vulcânica (Ornn Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Ornn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A pancada do martelo abre uma trinca incandescente pelo solo que rasga carne e atrasa os pés de quem a cruza, brotando ao fim do sulco um pilar curto de rocha vulcânica esfriada. A coluna serve tanto para fechar passagens estreitas quanto para preparar o estrondo seguinte.
-**Custo e limite:** O pilar demora um instante para subir da terra e derrete depois de poucos fôlegos, pedindo ritmo rápido para aproveitá-lo. Quem conhece o truque recua lateralmente para longe da coluna antes que o carneiro abaixe os chifres.
+**Efeito narrativo:** A pancada do martelo abre um sulco aceso pelo chão que rasga carne e gruda peso nas solas de quem cruza, erguendo na ponta uma coluna curta de rocha resfriada. Serve tanto para tapar passagem estreita quanto para armar a batida seguinte.
+**Custo e limite:** A coluna demora um instante para subir da terra e derrete depois de poucos fôlegos, cobrando ritmo ligeiro para aproveitar o obstáculo. Quem já viu o truque foge de lado antes que o ferreiro baixe os chifres.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ornn#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ornn-folego-do-fole — Duas Bufadas de Carvão (Ornn W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Ornn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ornn avança inabalável a qualquer empurrão ou amarra enquanto sopra um manto grosso de labareda da fornalha, deixando os inimigos atingidos marcados pela fragilidade. A próxima martelada pesada do gigante — ou qualquer empurrão aliado — estilhaça essa crosta e lança o alvo longe com força extra.
-**Custo e limite:** O passo firme durante o sopro é lento demais para perseguir quem corre lateralmente para fora do cone quente. Terminada a baforada, o ferreiro perde a proteção contra travas e fica vulnerável a ser cercado.
+**Efeito narrativo:** O usuário marcha firme sem ceder a empurrão nem amarra enquanto sopra um cone grosso de chama de fornalha, deixando os atingidos rachados pela fragilidade. A próxima martelada pesada — ou um empurrão aliado — estilhaça a crosta e joga o alvo longe com baque dobrado.
+**Custo e limite:** A marcha durante o sopro é lerda demais para acompanhar quem escorrega pela lateral do cone quente. Acabada a baforada, some a firmeza contra travas e o ferreiro volta a sofrer com cerco.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ornn#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ornn-investida-calcinante — Investida Calcinante (Ornn E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Ornn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abaixando os chifres em brasa, o semideus arranca em disparada e estraçalha quem está na linha. Se acertar uma parede sólida, costado de navio ou o próprio pilar de magma, o choque rebenta o terreno e arremessa todos ao redor para o alto.
-**Custo e limite:** Em descampado aberto sem obstáculo nem coluna erguida, a investida vira um empurrão simples que não derruba ninguém. Bater em falso no meio da tropa inimiga cobra caro porque ele leva tempo para retomar o fôlego.
+**Efeito narrativo:** Baixando os chifres acesos, o lutador dispara reto atropelando quem cruza a linha. Se acertar muro firme, costado de navio ou a própria coluna de pedra erguida antes, o choque racha o piso e joga todo mundo em volta para o alto.
+**Custo e limite:** Em pátio aberto sem parede nem coluna perto, a arrancada vira só um empurrão cru que não derruba ninguém. Bater em falso no meio da escolta inimiga custa caro porque o fôlego demora para voltar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ornn#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ornn-chamado-do-deus-da-forja — Chamado do Deus da Forja (Ornn R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Ornn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma trompa de forja ecoa longe trazendo um carneiro gigantesco de magma correndo na direção do semideus, queimando e marcando com fragilidade todos que atropela. Ao encontrar a criatura, Ornn salta e dá uma cabeçada que devolve o colosso em linha reta, jogando cada rival no alto e rachando a fragilidade outra vez.
-**Custo e limite:** Atordoamentos, raízes ou silêncios aplicados justo quando o carneiro chega impedem Ornn de cabeceá-lo de volta, desperdiçando a parte mais devastadora da investida. A corrida inicial também avisa o campo inteiro muito antes do choque.
+**Efeito narrativo:** Uma trompa grave chama de longe uma fera enorme de pedra em brasa correndo na direção do usuário, assando e deixando quebradiços todos que atropela. Ao encontrar o bicho, o ferreiro salta e acerta uma cabeçada que devolve o colosso em linha reta, jogando cada rival no alto e rachando a casca deles outra vez.
+**Custo e limite:** Empurrão, raiz ou atordoamento justo na hora que o bicho chega impede a cabeçada de retorno e joga fora a metade pior da manobra. A corrida do colosso também avisa o pátio inteiro bem antes do choque.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ornn#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pantheon-determinacao-mortal — Determinação Mortal (Pantheon P)
 `sistema: ferro_negro · escola: Ordem Solari · estágio: 1 · rank: A · campeão: Pantheon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada estocada firme ou golpe bem encaixado acende mais uma runa da vontade de Pantheon. Quando a quinta faísca brilha na armadura, o próximo ataque básico avança em ritmo acelerado ou a técnica seguinte desce carregada com fúria dobrada.
-**Custo e limite:** A chama some assim que a sequência reforçada sai, obrigando a retomar o corpo a corpo para acender tudo de novo. Quem obriga Pantheon a correr atrás de alvos distantes trava o acúmulo antes da hora.
+**Efeito narrativo:** Cada estocada firme ou golpe bem encaixado acende mais uma centelha no peito do lanceiro. Quando a quinta faísca fecha a conta, o próximo ataque comum sai num ritmo dobrado ou a técnica seguinte desce carregada com o dobro da fúria.
+**Custo e limite:** A brasa apaga assim que a sequência reforçada sai, obrigando a voltar para o corpo a corpo para acender tudo de novo. Rival que força perseguição de longe trava o acúmulo antes da conta fechar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Pantheon#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pantheon-lanca-meteorica — Lança Meteórica (Pantheon Q)
 `sistema: ferro_negro · escola: Ordem Solari · estágio: 2 · rank: S · campeão: Pantheon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pantheon estoca curto com a lança dourada para varrer quem está colado ou segura o braço atrás e arremessa a haste como um cometa rasante. A ponta atravessa fileiras e morde ainda mais fundo em quem já anda ferido e cambaleante.
-**Custo e limite:** Estocar curto recupera rápido o fôlego, mas o arremesso carregado abre o peito durante a mira e perde força depois do primeiro corpo. Desviar da linha reta reduz bastante o estrago.
+**Efeito narrativo:** O guerreiro pode dar uma estocada curta e seca para varrer quem está colado ou puxar o braço atrás e arremessar a haste como fogo rasante. A ponta vara fileira inteira e morde bem mais fundo em quem já anda ferido e cambaleante.
+**Custo e limite:** O golpe curto devolve o fôlego depressa, mas o arremesso carregado abre o peito na mira e perde peso depois do primeiro corpo. Um passo firme para o lado corta a maior parte do estrago.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Pantheon#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pantheon-escudo-cometa — Escudo-Cometa (Pantheon W)
 `sistema: ferro_negro · escola: Ordem Solari · estágio: 2 · rank: S · campeão: Pantheon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pantheon salta sobre o adversário e crava a borda do escudo direto no queixo, atordoando o alvo por um instante seco. Com a vontade cheia, o pouso emenda uma chuva rápida de três pancadas consecutivas que desarmam a postura.
-**Custo e limite:** O salto é curto e direto, sem margem para recuar depois de tirar os pés do chão. Se o rival empurrar Pantheon no meio do voo, a queda falha sem quebrar a guarda.
+**Efeito narrativo:** O combatente salta sobre o adversário e finca a borda do escudo direto no queixo, deixando a vítima atordoada por um instante seco. Com a conta de faíscas cheia, o pouso já emenda três pancadas curtas em sequência que desmancham a guarda.
+**Custo e limite:** O pulo é curto e reto, sem volta depois de tirar a bota do assoalho. Se o rival empurrar o lanceiro no meio do voo, a queda falha inteira sem quebrar postura nenhuma.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Pantheon#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pantheon-egide-impetuosa — Égide Impetuosa (Pantheon E)
 `sistema: ferro_negro · escola: Ordem Solari · estágio: 3 · rank: S · campeão: Pantheon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Erguendo o broquel dourado à frente, Pantheon repele golpes frontais vindos da direção escolhida enquanto varre a área dianteira com estocadas rápidas de lança. Ao recolher o escudo, bate com força em arco e, se estiver com a vontade acesa, ganha embalo e casca mais firme para recuar.
-**Custo e limite:** A proteção vale apenas contra o que bate pela frente; flechas, cortes ou explosões pelas costas atravessam inteiros. Durante a varredura, a marcha desacelera e facilita cercos.
+**Efeito narrativo:** Erguendo o broquel à frente, o guerreiro apara pancadas vindas da direção escolhida enquanto cutuca a faixa dianteira com estocadas seguidas de haste. Ao recolher o escudo, solta um arco seco e, com as faíscas cheias, ganha embalo e casca mais grossa para recuar.
+**Custo e limite:** A parede só segura o que bate pela frente; tiro, corte ou estouro pelas costas entra inteiro. Enquanto empurra as estocadas, o passo pesa e facilita ser flanqueado.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Pantheon#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pantheon-constelacao-cadente — Constelação Cadente (Pantheon R)
 `sistema: ferro_negro · escola: Ordem Solari · estágio: 5 · rank: SS · campeão: Pantheon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pantheon toma impulso e rasga o céu até despencar como estrela em queda livre, abrindo um sulco ardente antes de cravar a lança no chão. A onda de choque derruba quem está na linha de pouso e reacende a determinação máxima no instante em que ele se levanta.
-**Custo e limite:** A trajetória brilha lá embaixo bem antes do impacto, dando chance de qualquer grupo espalhar e fugir do centro. Errar a queda deixa o guerreiro isolado no meio da tropa inimiga.
+**Efeito narrativo:** O lanceiro pega impulso e rasga o alto até despencar em queda livre, abrindo um sulco aceso antes de fincar a ponta no chão. O tremor derruba quem fica na linha do pouso e reacende as cinco faíscas no instante em que o sujeito fica de pé.
+**Custo e limite:** O risco da queda brilha no assoalho muito antes da batida, dando folga para o grupo abrir roda e sair do miolo. Errar o ponto deixa o usuário sozinho no meio do bando armado.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Pantheon#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-poppy-embaixadora-de-ferro — Embaixadora de Ferro (Poppy P)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Poppy · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos, Poppy arremessa o broquel de ferro num tiro comprido que acerta o alvo e quica no chão ali perto. Se ela pisar sobre o escudo caído, ganha uma carapaça provisória que segura pancadas; se o disparo derrubar o alvo, a peça volta direto ao braço.
-**Custo e limite:** O adversário pode esmagar o broquel com a bota antes que Poppy alcance o ponto de quique, negando a proteção. Sem o escudo à mão, ela fica presa ao alcance curto do martelo.
+**Efeito narrativo:** De tempo em tempo o combatente joga o broquel de ferro num tiro comprido que acerta o alvo e quica perto no piso. Pisar sobre o escudo caído rende carapaça provisória para segurar pancada; se o disparo já derrubar o rival, a peça volta direto ao braço.
+**Custo e limite:** Qualquer inimigo pode pisar no broquel caído e quebrar o metal antes que o dono alcance o ponto de quique. Sem o escudo à mão, sobra só o alcance curto do martelo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Poppy#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-poppy-choque-do-martelo — Choque do Martelo (Poppy Q)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Poppy · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Poppy afunda o martelo de Orlon no piso, abrindo uma trinca reta que sacode quem pisa ali e deixa o chão pesado para correr. Um instante depois, a rachadura explode de novo de baixo para cima, castigando quem não saiu da fenda.
-**Custo e limite:** A pancada alcança apenas a faixa estreita diante da yordle e denuncia bem o lugar do segundo estalo. Oponentes ágeis escorregam para o lado e escapam da parte pior.
+**Efeito narrativo:** A martelada afunda no tablado e abre uma fenda reta que sacode quem pisa ali e deixa a madeira pesada para correr. Um fôlego depois, a rachadura estoura outra vez de baixo para cima punindo quem não saiu da linha.
+**Custo e limite:** O estrago cobre apenas uma faixa curta diante dos pés e avisa claro onde vem o segundo coice. Rival ágil dá meio passo de lado e escapa da pancada pior.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Poppy#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-poppy-presenca-inabalavel — Presença Inabalável (Poppy W)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Poppy · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Poppy acelera a passada e levanta em volta de si uma redoma metálica de alerta que trava qualquer investida ou salto inimigo que tente cruzá-la. Quem esbarra no limite é arremessado para cima, perde o embalo e mal consegue correr logo depois.
-**Custo e limite:** A barreira segura só deslocamentos bruscos de quem cruza a borda, sem deter teletransportes nem tiros de longe. Uma vez acesa, a guarda demora até voltar a ficar pronta para outra tentativa.
+**Efeito narrativo:** O usuário apressa o passo e abre em volta uma redoma metálica que barra qualquer salto ou investida inimiga tentando cruzar a borda. Quem bate no limite sobe jogado para o alto, perde o embalo e fica arrastando as botas logo depois.
+**Custo e limite:** O aro só segura arrancadas bruscas pela borda, sem barrar feitiço de troca de lugar nem tiro disparado de fora. Depois de acesa, a guarda pede bom descanso antes de abrir de novo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Poppy#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-poppy-investida-heroica — Ombrada de Proa Seca (Poppy E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Poppy · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Poppy dispara em trombada frontal, agarra o alvo com o ombro e arrasta o sujeito para longe no caminho escolhido. Se o choque empurrar o infeliz contra parede, mastro ou rocha, a batida seca atordoa na hora e deixa a guarda escancarada.
-**Custo e limite:** Em campo aberto, sem obstáculo próximo, o empurrão só desloca o rival sem imobilizar ninguém. Avançar errado também joga Poppy no meio do bando adversário.
+**Efeito narrativo:** Numa trombada seca de ombro, o lutador agarra o alvo e o arrasta pelo caminho escolhido. Se prensar o infeliz contra parede, mastro ou rochedo, a batida seca deixa o rival tonto na hora e com a guarda toda aberta.
+**Custo e limite:** Em descampado sem nada sólido para bater atrás, o tranco só empurra o inimigo sem travar ninguém. Trombar no ângulo errado larga o próprio usuário dentro da roda inimiga.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Poppy#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-poppy-veredito-da-guardia — Marretada de Meia-Légua (Poppy R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Poppy · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Poppy gira o martelo junto ao solo carregando o golpe: num toque rápido, arremessa inimigos para o alto logo ali na frente; segurando o giro, solta uma onda gigante que manda o bando inteiro voando longe na direção da base deles.
-**Custo e limite:** Enquanto carrega o giro, a yordle anda devagar e fica vulnerável a interrupções que anulam o disparo. Um empurrão mal calculado salva o adversário ferido e tira o alvo do alcance dos aliados.
+**Efeito narrativo:** O martelo gira rente às tábuas acumulando força: num toque rápido, joga inimigos para cima logo à frente; segurando o giro até o fim, solta uma onda enorme que despacha o bando inteiro voando longe na direção de onde vieram.
+**Custo e limite:** Enquanto carrega o giro, o usuário anda arrastado e fica à mercê de corte ou empurrão que zera o preparo. Marretada torta salva o alvo ferido e arranca a presa do alcance dos próprios aliados.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Poppy#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pyke-dadiva-dos-afogados — Dádiva dos Afogados (Pyke P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: C · campeão: Pyke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que some da vista dos rivais, Pyke deixa a névoa salgada costurar parte das feridas recentes guardadas sob a pele pálida. Além disso, todo vigor bruto que ele tentaria acumular em armadura ou fôlego extra se converte em lâmina mais cortante.
-**Custo e limite:** A recuperação exige sair de alcance visual; enquanto alguém estiver olhando, o sangue não fecha. Por nunca engordar a própria carcaça, Pyke cai depressa quando fica preso sob foco pesado.
+**Efeito narrativo:** Toda vez que sai da vista dos inimigos, a névoa salgada costura parte dos cortes recentes guardados na pele do caçador. Além disso, qualquer tentativa de juntar gordura em fôlego extra ou couraça bruta vira fio mais fino e cruel na lâmina.
+**Custo e limite:** A costura exige sumir dos olhos alheios; se alguém mantiver vigia, o sangue não fecha. Como o corpo nunca engrossa defesa de verdade, um foco pesado derruba o usuário em dois tempos.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Pyke#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pyke-espeto-de-osso — Estaca de Mandíbula (Pyke Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: B · campeão: Pyke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com uma estocada seca, Pyke perfura quem está colado à frente e corta a passada do sujeito; se girar a corda e carregar o braço, arremessa o arpão de osso para fisgar o primeiro corpo e puxá-lo na direção do estripador.
-**Custo e limite:** Segurar o arpão desacelera os pés e entrega o ângulo do disparo, permitindo que o alvo recue atrás de cobertura. O gancho também morre no primeiro obstáculo sólido ou servo no meio da linha.
+**Efeito narrativo:** Uma estocada seca fura quem está colado e freia o passo da vítima; já girar a corda e carregar o braço dispara o arpão de osso para fisgar o primeiro corpo e puxar de volta até o alcance da faca.
+**Custo e limite:** Carregar o arpão pesa nas pernas e entrega o ângulo do lance, deixando a presa correr para trás de cobertura. O gancho também morre no primeiro barril, parede ou servo que entrar na reta.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Pyke#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pyke-mergulho-fantasma — Mergulho Fantasma (Pyke W)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: B · campeão: Pyke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pyke afunda numa camada de espuma fantasma, desaparece da vista comum e desliza em disparada pelos cantos do convés ou do beco. Tubarões translúcidos rondam o rastro invisível para lembrar aos alvos por perto que o predador está chegando.
-**Custo e limite:** O alerta na água denuncia sua presença aproximada, e colar demais num adversário revela o vulto na hora. Atacar ou lançar outra técnica desfaz o mergulho imediatamente.
+**Efeito narrativo:** O caçador afunda numa espuma fina, some da vista comum e desliza veloz pelos cantos do convés ou do beco. Barbatanas pálidas rondam a borda da água para avisar quem está perto que o predador já entrou no quarto.
+**Custo e limite:** O alerta denuncia a distância aproximada, e encostar demais em qualquer rival entrega o vulto na hora. Golpear ou usar outra técnica desfaz o mergulho sem esperar nada.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Pyke#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pyke-ressaca-espectral — Ressaca Espectral (Pyke E)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 3 · rank: B · campeão: Pyke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pyke dispara para a frente deixando um espectro afogado parado no ponto de partida; logo depois, a silhueta desliza de volta até ele atravessando tudo no trajeto. Quem é atingido pelo fantasma engole água fria e fica paralisado no lugar.
-**Custo e limite:** Como o espectro segue sempre a linha até a posição atual do estripador, o adversário só precisa desviar da reta entre os dois. Gasta a única fuga ágil quando usada de forma imprudente no ataque.
+**Efeito narrativo:** O lutador dispara para a frente deixando um vulto encharcado parado no começo da corrida; logo depois a figura volta deslizando até ele e vara todo mundo no meio do caminho. Quem cruza o vulto engole frio e trava no lugar.
+**Custo e limite:** Como o fantasma sempre segue a reta até o ponto atual do dono, basta sair dessa linha para escapar liso. Usada no ataque sem cuidado, queima a única arrancada capaz de salvar a saída.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Pyke#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-pyke-morte-das-profundezas — Morte das Profundezas (Pyke R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: A · campeão: Pyke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pyke risca um grande xis carmesim sobre o piso e surge ali após um piscar, afundando a lâmina em quem estiver com o corpo no limite para abater de vez. Cada execução limpa divide ouro justo com quem ajudou e reacende o salto para outra marca.
-**Custo e limite:** Contra adversários ainda inteiros, o golpe perde o corte mortal e vira um talho comum que expõe Pyke à retaliação. Curas súbitas ou saltos laterais fazem o xis morder só pedra e ar.
+**Efeito narrativo:** Um grande xis vermelho risca o assoalho e o caçador brota ali num piscar, afundando o ferro em quem já está por um fio para fechar a conta de vez. Cada abate limpo reparte ouro com quem ajudou e reacende outro salto igual.
+**Custo e limite:** Contra rival ainda inteiro, o xis perde o corte fatal e vira só um talho comum que larga o usuário exposto ao troco. Cura de última hora ou salto lateral faz a faca morder pedra e vento.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Pyke#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-qiyana-privilegio-da-realeza — Privilégio da Realeza (Qiyana P)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 1 · rank: C · campeão: Qiyana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O primeiro corte ou técnica que Qiyana encaixa em cada oponente rasga com malícia extra, como sentença de soberana testando a guarda alheia. Ao puxar outro elemento do terreno para o arco, ela zera a espera e pode punir o mesmo rival outra vez.
-**Custo e limite:** Ficar presa a um único elemento seca a vantagem contra o mesmo inimigo após a abertura inicial. O estilo exige dançar o mapa atrás de mato, água ou parede.
+**Efeito narrativo:** O primeiro corte ou truque encaixado em cada oponente morde com malícia dobrada, abrindo vantagem logo no cumprimento. Puxar outro elemento do terreno para o aro zera a espera e deixa punir o mesmo rival outra vez.
+**Custo e limite:** Ficar preso a um tipo só seca o truque extra depois do primeiro acerto naquela vítima. O estilo obriga a rodar o terreno inteiro atrás de água, parede ou mato novo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Qiyana#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-qiyana-colera-elemental-lamina-de-ixtal — Cólera Elemental / Lâmina de Ixtal (Qiyana Q)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: B · campeão: Qiyana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sem elemento, Qiyana gira o ohmlatl num talho curto à frente; encantado, o aro dispara uma lâmina comprida com efeito do terreno. Com água, gela e trava os pés do alvo; com parede, explode com violência contra feridos; com mato, abre uma trilha de camuflagem e velocidade.
-**Custo e limite:** O disparo gasta o elemento guardado e devolve o arco ao estado cru, forçando novo saque logo em seguida. Errar a faixa estreita desperdiça a principal ferramenta de emboscada ou abate.
+**Efeito narrativo:** Sem carga guardada, o aro gira num corte curto à frente; carregado, dispara uma lâmina comprida conforme o terreno sugado. Água gela e trava os pés, parede explode forte contra feridos e mato estende uma trilha para sumir e correr.
+**Custo e limite:** Cada disparo consome o elemento guardado e devolve o aro ao ferro cru, pedindo novo saque logo atrás. Errar a faixa fina desperdiça o melhor truque de emboscada ou abate.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Qiyana#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-qiyana-terraforme — Terraforme (Qiyana W)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: B · campeão: Qiyana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Qiyana dá um pulo lateral na direção de rio, moita ou rocha próxima e puxa a força daquele trecho para a lâmina circular. Enquanto carrega o elemento, desliza mais leve ao lado do terreno correspondente e desce ataques com energia extra.
-**Custo e limite:** Em descampados sem água nem parede nem vegetação ao alcance, o truque murcha pela metade e não renova o arco. Interromper o salto de recolha deixa a princesa sem alcance e sem truque de fuga.
+**Efeito narrativo:** Um pulo lateral na direção de poça, arbusto ou rocha puxa a força daquele trecho direto para a lâmina circular. Enquanto carrega o elemento, o usuário desliza mais leve perto do terreno parecido e desce cada golpe com força a mais.
+**Custo e limite:** Em pátio limpo sem água, muro nem folhagem no alcance, a técnica murcha pela metade e não renova o aro. Ser cortado no meio do salto de recolha deixa quem usa sem alcance e sem fuga.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Qiyana#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-qiyana-audacia — Audácia (Qiyana E)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 3 · rank: B · campeão: Qiyana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
