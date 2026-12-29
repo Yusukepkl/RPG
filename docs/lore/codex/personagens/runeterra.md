@@ -6789,303 +6789,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-guerreira-do-tornado — Guerreira do Tornado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulheira ágil que usa ventos curtos para saltar entre copas e afugentar predadores das rotas de comércio.
-**Aparência:** Yordle esguia de capa curta azulada, lança leve de madeira clara e cabelo preso num rabo alto sempre bagunçado.
+**Papel:** Vigia ágil das passarelas suspensas que levanta lufadas curtas para saltar entre galhos e espantar bichos saqueadores das caravanas do cais.
+**Aparência:** Moça miúda de calça de lona bege dobrada na canela, jaqueta de oleado verde-musgo, trança lateral amarrada com barbante de pesca e um varejão de bambu curvo apoiado no ombro.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Patrulheira veloz das rotas entre Bandópolis e Ionia que treina sob conselhos da Monja dos Ventos e admira Kennen; escolta mercadores yordles longe de bandidos de estrada.
-**Voz:** Viva e decidida, fala depressa e já está olhando o próximo galho antes de terminar a frase. Gira a lança no ar.
-**Fonte:** lor/set5/05BC063
-- "Se o caminho de baixo alagou, a gente corta por cima das árvores! Segura o chapéu que lá vem rajada."
+**Laços:** Escolteira ligeira nas trilhas de vento que ligam Bandópolis a Ionia; escuta os palpites da Monja dos Ventos, admira a pontaria de Kennen e limpa a rota de mercadores antes de qualquer embargo.
+**Voz:** Acelerada e direta, solta duas ideias por fôlego enquanto mede a direção da brisa com o polegar molhado. Apoia o bambu na nuca.
+**Fonte:** criação do jogo
+- "A ponte baixa cedeu com a chuva de ontem, então o atalho agora é pelo alto. Segura o chapéu que eu abro a corrente."
 
 ## RUN-CRT-yordle-palestrinha — Yordle Palestrinha
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sabe-tudo das praças de Bandópolis que interrompe qualquer conversa para corrigir mapas, receitas e nomes de peixes.
-**Aparência:** Yordle de colete xadrez, óculos grandes escorregando pelo nariz e pilha de livrinhos gastos equilibrada no braço.
+**Papel:** Palpiteiro de praça que para qualquer serviço do trapiche para corrigir bússolas, receita de caldeirada e amarração de cabo alheia.
+**Aparência:** Sujeito baixinho de suspensório bordô sobre camisa xadrez desbotada, monóculo preso numa correntinha de lata e pasta de couro entupida de cartas dobradas torto.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Sabe-tudo falastrão das praças de Bandópolis que interrompe discursos do Prefeito de Bandópolis, corrige notas do Yordle Explorador e testa a paciência do Feiticeiro Fastidioso.
-**Voz:** Pedante e acelerada, adora começar a frase corrigindo um detalhe mínimo que ninguém perguntou. Ergue o dedo indicador.
-**Fonte:** lor/set5/05BC069
-- "Na verdade, esse nó que você deu aí é de barraca, não de âncora! Me dá a corda que eu explico direito."
+**Laços:** Interrompe os comunicados do Prefeito de Bandópolis no meio da praça, rabisca anotações nas costas dos mapas do Yordle Explorador e faz o Feiticeiro Fastidioso bater a porta do arquivo.
+**Voz:** Prosaico e incansável, nunca perde a chance de apontar um erro de três milímetros no trabalho de quem está com pressa. Bate a ponta do lápis no queixo.
+**Fonte:** criação do jogo
+- "Esse laço aí é nó de varal, não segura escaler nem em marola de tanque. Me passa a corda antes que o barco vá passear sozinho."
 
 ## RUN-CRT-ava-dedicada — Ava Dedicada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Escoteira esforçada que acorda antes do sol para checar armadilhas de cogumelo, limpar trilhas e ajudar novatos perdidos.
-**Aparência:** Yordle jovem de chapéu verde cheio de distintivos, mochila organizada até o último bolso e lanterninha presa no cinto.
+**Papel:** Mateira madrugadora que confere sinalizadores de trilha, recolhe gravetos secos e desentope valas antes do primeiro sino da manhã.
+**Aparência:** Garota compacta de capa impermeável mostarda, boné de pano surrado costurado com botõezinhos de osso, bornal de sarja cheio de giz e apito de bambu no pescoço.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Escoteira aplicada dos Batedores de Bandópolis sob a liderança direta de Teemo e ao lado do Escoteiro Bombado; vigia cogumelos e trilhas com orgulho perto da Árvore-Mãe.
-**Voz:** Animada e confiável, anota cada recado com cuidado e nunca deixa um colega para trás na mata. Abre o caderno de trilha.
-**Fonte:** lor/set5/05BC070
-- "Eu já marquei as árvores com fita amarela até a ponte! Se alguém ficar cansado, pode dividir o peso comigo."
+**Laços:** Segue as rondas de Teemo pela mata alta de Bandópolis e divide a planilha de trilhas com o Escoteiro Bombado; nunca deixa passagem molhada perto da Árvore-Mãe sem marcação.
+**Voz:** Firme e prestativa, confere cada detalhe duas vezes e mantém bom humor mesmo com lama até o joelho. Marca um risco no caderno encapado.
+**Fonte:** criação do jogo
+- "Já pintei três setas brancas até o riacho fundo e sequei as tábuas da passarela. Se o fardo pesar, divide metade aqui comigo."
 
 ## RUN-CRT-quimica-criativa — Química Criativa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Boticária curiosa que mistura pólen, seiva e sais coloridos para fabricar tintas brilhantes e colas de secagem rápida.
-**Aparência:** Yordle de avental respingado de roxo, óculos tortos na ponta do focinho e três frascos borbulhando no cinto.
+**Papel:** Misturadeira curiosa que ferve resina, pó de concha e erva amarga para inventar verniz que repele craca e cola de secagem rápida.
+**Aparência:** Artesã miúda de macacão cinza queimado de sal, luvas grossas de couro de arraia, turbante de pano enrolado na testa e três cabacinhas tampadas com rolha no cinto.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Boticária curiosa de Bandópolis que fornece tintas vivas para a Pintora de Bandópolis e poções leves para a Tropa; troca ideias à distância com inventores de Piltover e Zaun.
-**Voz:** Empolgada e rápida, avisa sobre cheiros fortes só depois que já destampou o vidro. Balança um frasco contra a luz.
-**Fonte:** lor/set5/05BC073
-- "Se ficar verde-limão, serve para colar casco de barco! Se ficar roxo, melhor abrir a janela depressa."
+**Laços:** Abastece os baldes da Pintora de Bandópolis com pigmentos firmes e entrega unguento contra bolha para a Tropa; troca cartas cheias de fórmulas com bancadas de Piltover e Zaun.
+**Voz:** Tagarela e apressada, só lembra de avisar para prender a respiração depois que o vapor já subiu até o teto. Balança uma cabaça perto do ouvido.
+**Fonte:** criação do jogo
+- "Verde-musgo veda buraco de casco sem precisar de prego. Se ficar laranja e começar a chiar, joga no balde de areia e sai de perto."
 
 ## RUN-CRT-chio — Chio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bichinho peludo de estimação das clareiras que fareja frutas maduras e segue viajantes atrás de carinho atrás das orelhas.
-**Aparência:** Criaturinha fofa de pelo macio claro, orelhas caídas compridas e focinho úmido sempre mexendo.
+**Papel:** Mascote atarracado das clareiras úmidas que fareja goiaba caída, acompanha carregadores do cais e cochila atrás de qualquer saco quente.
+**Aparência:** Bichinho peludo cor de canela com patas curtas sujas de barro, orelhas pontudas meio dobradas, rabo enrolado e uma coleirinha de corda trançada.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Mascote peludo das clareiras da Árvore-Mãe em Bandópolis mimado por Lulu, Ava Dedicada e Yuumi; fareja frutas maduras e foge do barulho dos Gêmeos Bombardeiros.
-**Voz:** Não fala; solta pequenos ganidos alegres e rola na grama quando alguém abre uma sacola de lanche. Abana o rabinho curto.
-**Fonte:** lor/set5/05BC084
-- "(Fareja a barra da mochila, dá dois pulinhos animados na trilha e deita de barriga para cima esperando biscoito.)"
+**Laços:** Mima-se no colo de Lulu, ganha sobras de pão de Ava Dedicada e disputa o melhor tapete de sol com Yuumi perto da Árvore-Mãe; some no mato no primeiro estouro dos Gêmeos Bombardeiros.
+**Voz:** Não fala; solta latidinhos baixos parecidos com chocalho de semente e bate a cauda no assoalho quando sente cheiro de comida. Cheira o ar com o focinho em pé.
+**Fonte:** criação do jogo
+- "(Cutuca a tampa da marmita com o focinho úmido, dá um giro curto na tábua e senta firme esperando o pedaço de peixe assado.)"
 
 ## RUN-CRT-sentinato-arruaceiro — Sentinato Arruaceiro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Briguento de taverna baixinho que adora puxar confusão com marinheiros maiores só para testar o próprio capacete.
-**Aparência:** Yordle atarracado de elmo amassado, tapa-olho torto e caneca de estanho quase sempre vazia na mão esquerda.
+**Papel:** Encrenqueiro de palmo e meio que procura mesa cheia de estivadores altos para apostar queda de braço e testar a grossura do próprio boné.
+**Aparência:** Baixote largo de ombros, colete de brim sem mangas, barba curta cor de cobre cheia de sal, lenço no pescoço e tigela de barro lascada sempre perto do cotovelo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Briguento baixinho que circula entre Bandópolis e as docas de Águas de Sentina; provoca duelos nas arenas da Mandante da Arena e troca empurrões com marujos de Gangplank.
-**Voz:** Rouca e provocadora, ri alto quando derruba uma cadeira e oferece a próxima rodada depois da briga. Bate a caneca na mesa.
-**Fonte:** lor/set5/05BC085
-- "Quem falou que eu sou baixo demais para essa mesa? Levanta aí para a gente medir na altura do queixo!"
+**Laços:** Pula de barco entre Bandópolis e os trapiches de Águas de Sentina; leva advertência da Mandante da Arena semana sim, semana não, e vive trombando ombro com gente de Gangplank.
+**Voz:** Áspera e gozadora, ri primeiro do próprio tombo e cobra rodada dupla de quem recuar para trás da cadeira. Empurra a tigela na tábua.
+**Fonte:** criação do jogo
+- "Tão achando que o banco é alto demais pra mim? Sobe logo a guarda que eu abaixo esse queixo na primeira rodada."
 
 ## RUN-CRT-promoter-da-arena — Promoter da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Anunciante barulhento que organiza torneios amistosos de queda de braço e corridas de obstáculos nos pátios da Árvore-Mãe.
-**Aparência:** Yordle de cartola colorida, colete listrado bem apertado e megafone de latão pendurado no ombro.
+**Papel:** Vendedor de rifa e apresentador de desafio que transforma qualquer briga boba de oficina em espetáculo cobrado por cabeça na praça.
+**Aparência:** Compadre baixinho de jaleco de listra azul e branca, chapéu de palha com fita vermelha torta e uma corneta de casco de búzio encastoado em latão a tiracolo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Anunciante barulhento dos torneios mecha de Bandópolis alinhado a Rumble, à Mandante da Arena e ao Mechapresentador da Arena; adora transformar qualquer disputa de oficina em espetáculo.
-**Voz:** Estrondosa e vendedora, transforma qualquer aposta boba em espetáculo de praça cheia. Bate no megafone para testar o som.
-**Fonte:** lor/set5/05BC091
-- "Cheguem mais perto, pessoal! Dois desafiantes novos no círculo, e o vencedor leva um barril inteiro de sidra doce!"
+**Laços:** Organiza as lutas de armação de ferro junto com Rumble, fecha a folha de apostas com a Mandante da Arena e divide o microfone de lata com o Mechapresentador da Arena em Bandópolis.
+**Voz:** Gritada e ligeira, estica as notícias pequenas até parecer que metade do porto comprou ingresso. Dá dois tapas na boca da corneta.
+**Fonte:** criação do jogo
+- "Encosta na corda que o combate já vai abrir! Quem derrubar o balde de água primeiro sai com meio tonel de melaço e duas moedas."
 
 ## RUN-CRT-acolito-bulboscuro — Acólito Bulboscuro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Zelador silencioso dos jardins noturnos que cultiva flores luminosas sob sombra densa e detesta barulho de festa.
-**Aparência:** Yordle magro de capuz roxo-escuro, regador pequeno de cobre e dedos manchados de terra úmida.
+**Papel:** Jardineiro do turno da noite que rega bulbos fosforescentes em canteiros úmidos e fecha a cara quando passa batucada na viela.
+**Aparência:** Velho miúdo de capa de estopa tingida de ameixa, tamancos de madeira para não sujar a terra, lanterna apagada no cinto e mãos curtas marcadas de húmus.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Zelador calado dos jardins noturnos de Bandópolis dedicado à escola teatral de Veigar e vizinho de mau humor de Vex; detesta as festas barulhentas dos Bardos Barulhentos.
-**Voz:** Sussurrada e melancólica, suspira longo toda vez que alguém pisa no canteiro ou acende uma lanterna forte. Cobre um broto com a mão.
-**Fonte:** lor/set5/05BC094
-- "Abaixa essa luz e fala mais devagar. Essas pétalas só abrem quando o quintal inteiro decide calar a boca."
+**Laços:** Cuida dos vasos de estufa nos quintais de Bandópolis frequentados por Veigar; fecha as janelas sempre que os Bardos Barulhentos viram a esquina cantando fora do horário.
+**Voz:** Rente ao chão e cansada, solta um suspiro comprido antes de responder qualquer pergunta feita em voz alta. Protege uma muda com a palma.
+**Fonte:** criação do jogo
+- "Apaga esse lampião e anda na ponta do tamanco. Essas raízes fecham a flor por três dias só de ouvir um berro no portão."
 
 ## RUN-CRT-tenor-do-terror — Tenor do Terror
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cantor dramático das vielas úmidas que treina notas graves tão altas que assustam corvos e acordam vizinhos de madrugada.
-**Aparência:** Yordle de capa preta exagerada, gola alta engomada e partitura amassada segurada contra o peito.
+**Papel:** Cantador dramático de escadaria que ensaia notas arrastadas na madrugada, acordando cães do cais e tirando gaivotas do beiral.
+**Aparência:** Figura baixinha de sobrecasaca verde-escuro com botões de latão desalinhados, cachecol grosso de lã cinza e caderno de letras pingado de vela dobrado na cintura.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Cantor operístico dramático de Bandópolis que segue os planos exagerados de Veigar ao lado do Acólito Bulboscuro; acorda vizinhos e arranca suspiros irritados do Prefeito de Bandópolis.
-**Voz:** Teatral e vibrante, estica as vogais até no pedido de pão na padaria. Limpa a garganta com exagero.
-**Fonte:** lor/set5/05BC096
-- "Ouçam o lamento da noite fria! Não joguem sapatos da janela, eu ainda nem cheguei no refrão!"
+**Laços:** Acompanha as encenações pomposas de Veigar em Bandópolis e usa o quintal silencioso do Acólito Bulboscuro como palco; ganha olhares cansados do Prefeito de Bandópolis todas as manhãs.
+**Voz:** Pomposa e vibrada demais até para pedir um copo de água fria na bodega. Enche o peito e inclina o queixo para o telhado.
+**Fonte:** criação do jogo
+- "Escutem o lamento da maré seca! Abaixa essa vassoura da janela que eu nem entrei na parte em que o farol apaga!"
 
 ## RUN-CRT-catalisador-desequilibrado — Catalisador Desequilibrado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Inventora elétrica de oficina pequena que sobrecarrega lanternas e bússolas para ver até onde a faísca aguenta.
-**Aparência:** Yordle de cabelo espetado pela estática, luvas grossas de borracha e bobina pequena zumbindo nas costas.
+**Papel:** Engenheira de fio desencapado que entope lampiões de oficina com carga extra só para ver se o vidro aguenta sem estourar.
+**Aparência:** Jovem baixinha de cabelo liso cortado desigual pela faísca, calça de algodão marrom presa com barbante, braçadeiras de sola grossa e um tambor de cobre zumbindo amarrado ao quadril.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Inventora elétrica de Bandópolis recrutada para os planos grandiosos de Veigar e fascinada por faíscas como Ziggs; tira o sossego do Inspetor de Segurança nas oficinas locais.
-**Voz:** Acelerada e risonha, fala dando pequenos choques em tudo o que toca sem nem perceber. Esfrega as luvas uma na outra.
-**Fonte:** lor/set5/05BC098
-- "Relaxa, o cabelo volta ao normal depois do banho! Segura esse cabo só um segundo enquanto eu viro a chave."
+**Laços:** Monta bobinas improvisadas para as geringonças de Veigar, troca ideias barulhentas com Ziggs em Bandópolis e obriga o Inspetor de Segurança a andar com balde de areia no braço.
+**Voz:** Risonha e elétrica, responde mexendo num parafuso solto que continua soltando estalo azulado no bolso. Limpa o nariz com o antebraço.
+**Fonte:** criação do jogo
+- "Esse formigamento no dedo passa depois do almoço! Segura o grampo de cobre só até eu fechar o arco nessa mola."
 
 ## RUN-CRT-escoteiro-bombado — Escoteiro Bombado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Instrutor entusiasmado que carrega mochilas com o triplo do peso só para provar que qualquer trilha fica fácil com treino.
-**Aparência:** Yordle compacto e forte de camisa sem mangas, chapéu de escoteiro bem preso e dois troncos equilibrados nos ombros.
+**Papel:** Instrutor de marcha que dobra o peso das próprias mochilas para provar aos novatos que subir barranco com saco cheio vira hábito.
+**Aparência:** Homem miúdo e quadrado de regata branca listrada de sal, boina verde costurada sob o queixo, cinto largo de lona e um rolo grosso de amarra apoiado em cada ombro.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Instrutor entusiasmado dos Batedores de Bandópolis que treina novatos ao lado de Teemo e de Ava Dedicada; inspira o Yordle Novato a nunca largar a mochila na subida.
-**Voz:** Forte e animada, incentiva quem fica para trás contando passos em voz alta. Bate no peito cheio de disposição.
-**Fonte:** lor/set5/05BC099
-- "Mais vinte flexões antes do almoço, turma! Quem aguenta a mochila cheia na subida não reclama de remo no mar."
+**Laços:** Dá treino de ladeira na mata de Bandópolis sob a coordenação de Teemo e junto com Ava Dedicada; empurra o Yordle Novato para terminar a volta sem largar o cantil.
+**Voz:** Alto e animado, marca cada passo como remada de escaler sem perder o fôlego na subida. Bate duas vezes na sola da bota.
+**Fonte:** criação do jogo
+- "Mais quinze voltas na rampa antes de abrir a panela! Quem aguenta fardo seco na subida não chora no turno de remo."
 
 ## RUN-CRT-feiticeiro-fastidioso — Feiticeiro Fastidioso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bibliotecário minucioso que passa o dia revisando fórmulas antigas e reclamando de aprendizes que dobram a ponta das páginas.
-**Aparência:** Yordle de barbas brancas aparadas, manto azul sem um vinco e pena fina atrás da orelha direita.
+**Papel:** Arquivista chato das prateleiras altas que passa o dia revisando receitas de portal e perseguindo quem dobra canto de folha velha.
+**Aparência:** Velhinho encurvado de avental azul-acinzentado com bolsos numerados, cavanhaque ralo amarelado, óculos de aro quadrado e uma régua de ébano fina atravessada na gola.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Bibliotecário rigoroso de Bandópolis que guarda tomos antigos de portais estudados por Norra e consultados por Yuumi; briga com o Yordle Palestrinha sempre que alguém amassa um pergaminho.
-**Voz:** Seca e impaciente, suspira antes de corrigir qualquer pronúncia errada de feitiço. Fecha o livro com um estalo seco.
-**Fonte:** lor/set5/05BC102
-- "Você pulou uma vírgula e quase transformou o bule em sapo de novo. Leia a linha inteira antes de mexer a varinha."
+**Laços:** Guarda os cadernos de travessia de Norra consultados por Yuumi em Bandópolis; perde o sono toda vez que o Yordle Palestrinha encosta a mão suja numa página.
+**Voz:** Seca e cortante, pausa no meio da frase só para encarar a orelha dobrada de um pergaminho. Bate a régua na mesa.
+**Fonte:** criação do jogo
+- "Trocou o acento da segunda linha e o bule já está coaxando no balcão. Copia direito antes de tentar abrir outro portal."
 
 ## RUN-CRT-fuzinusculos — Fuzinúsculos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pelotão mirim de atiradores de estilingue e espoleta que guarda os pomares contra corvos ladrões e bichos curiosos.
-**Aparência:** Cinco yordles pequenos de capacetes grandes demais, bandoleiras de bolinhas de barro e capas verdes remendadas.
+**Papel:** Quinteto mirim de atiradores de estilingue e baga seca que patrulha pomares da vila contra graúnas ladras e invasores de cerca.
+**Aparência:** Cinco pequenos com blusões de sarja ferrugem, chapéus de aba curta marcados com galhinhos, sacolas de seixo liso a tiracolo e botas amarradas com tiras de couro cru.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Pelotão mirim dos Batedores de Bandópolis formado sob o exemplo barulhento de Tristana e Teemo; vigia os pomares da Árvore-Mãe contra invasores curiosos e bichos ladrões.
-**Voz:** Em coro desencontrado e cheio de orgulho, gritam ordens militares para espantar passarinhos. Alinham os estilingues.
-**Fonte:** lor/set5/05BC105
-- "Formação em linha perto da cerca! Nenhum corvo sai daqui levando pera madura enquanto a gente estiver de turno."
+**Laços:** Ouvem as histórias barulhentas de Tristana e copiam os sinais de assobio de Teemo para montar guarda nos pomares da Árvore-Mãe de Bandópolis.
+**Voz:** Um atropela a ordem do outro falando sério demais para quem só vigia pé de pera. Puxam o elástico em linha.
+**Fonte:** criação do jogo
+- "Três na cerca do fundo e dois perto do poço! Nenhum passarinho sai daqui levando fruta enquanto o nosso turno não bater."
 
 ## RUN-CRT-resmunguesma — Resmunguesma
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lesma gigante e mal-humorada dos bosques úmidos que atravessa trilhas no próprio ritmo e bloqueia quem tem pressa.
-**Aparência:** Criatura gorda de corpo esverdeado brilhante, antenas caídas e concha manchada de musgo nas costas.
+**Papel:** Lesma enorme e teimosa das valas sombreadas que atravessa trilhas no passo que bem entende e fecha o caminho para carroça apressada.
+**Aparência:** Bicho pançudo de pele cor de azeite com pintas castanhas, casca espiralada coberta de líquen mole e bigodes úmidos balançando perto da terra.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Lesma gigante e teimosa dos bosques úmidos entre Bandópolis e as trilhas de Ionia; ignora pressas do Desbravador Yordle e é tratada com carinho apenas por Lulu e Ivern.
-**Voz:** Não fala; solta um resmungo grave e úmido e solta uma trilha escorregadia quando alguém tenta empurrá-la. Encolhe as antenas.
-**Fonte:** lor/set5/05BC106
-- "(Solta um ronco abafado no meio da estrada de terra, ignora os gritos do carroceiro e segue se arrastando devagar.)"
+**Laços:** Rasteja pelos bosques entre Bandópolis e Ionia atravancando as picadas do Desbravador Yordle; só aceita folha tenra vinda da mão calma de Lulu ou de Ivern.
+**Voz:** Não fala; solta um grunhido molhado pelo respiradouro e deixa um rastro liso que derruba bota nova. Recolhe um lado da casca.
+**Fonte:** criação do jogo
+- "(Deita a pança verde bem no meio da valeta, ignora as palmas apressadas do carroceiro e segue comendo musgo sem virar a cabeça.)"
 
 ## RUN-CRT-yordle-explorador — Yordle Explorador
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cartógrafo entusiasmado que atravessa portais levando bússola, panela e caderno para desenhar costas ainda sem nome.
-**Aparência:** Yordle de chapéu de aba larga, botas enlameadas até o joelho e luneta de cobre pendurada no pescoço.
+**Papel:** Desenhista de carta marítima que atravessa atalhos levando panela furada, compasso de latão e tinteiro para rabiscar enseada sem nome.
+**Aparência:** Baixote magro de poncho xadrez esfarrapado na barra, sandália de couro reforçada, chapéu de palha preso com cordão de vela e um tubo de mapa tampado com cortiça nas costas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Cartógrafo incansável da Árvore-Mãe amigo de Tristana, Norra e do Capitão Yordle; atravessa portais até Piltover e Shurima anotando rotas que o Prefeito de Bandópolis nem imagina.
-**Voz:** Alegre e apressada, trata todo desvio de rota como descoberta importante. Abre um mapa cheio de rabiscos.
-**Fonte:** lor/set5/05BC108
-- "A gente não se perdeu, só achou uma enseada que ninguém desenhou ainda! Anota essa pedra aí que ela vira referência."
+**Laços:** Troca anotações com Norra, embarca nos desvios de Tristana e do Capitão Yordle, e costuma voltar de Piltover ou Shurima com rabiscos novos que o Prefeito de Bandópolis não autorizou.
+**Voz:** Simpática e sem freio, jura que cada rua errada na verdade é um atalho melhor. Estica um pergaminho borrado sobre o caixote.
+**Fonte:** criação do jogo
+- "Ninguém aqui se perdeu, a gente só achou uma baía que o mapa velho esqueceu de desenhar! Marca aquele morro que ele vira baliza."
 
 ## RUN-CRT-alpinista-erudito — Alpinista Erudito
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudioso de rochas e alturas que sobe paredões carregando livros pesados para conferir na prática o que leu na biblioteca.
-**Aparência:** Yordle de óculos presos por cordinha, picareta pequena no cinto e bolsa estufada de cadernos de campo.
+**Papel:** Estudioso de pedra e encosta que escala paredão liso levando livro grosso na sacola só para conferir se o autor nunca pisou lá.
+**Aparência:** Ancião miúdo de suéter de lã ocre, cinto cheio de ganchos de ferro fosco, óculos redondos presos atrás da nuca e martelinho de geólogo amarrado no pulso.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Estudioso de rochas de Bandópolis que consulta o Feiticeiro Fastidioso antes de escalar paredões ligados a Monte Targon e ao Mentor das Pedras; adora testar teorias em campo.
-**Voz:** Calma e professoral, explica o tipo de pedra mesmo pendurado a dez metros do chão. Bate o martelinho na rocha.
-**Fonte:** lor/set5/05BC110
-- "Veja esse veio claro aqui na fenda! O manual jurava que só existia no norte, mas a pedra não mente."
+**Laços:** Tira livros emprestados do Feiticeiro Fastidioso em Bandópolis antes de escalar os contrafortes de Monte Targon; compara lascas de granito com as anotações do Mentor das Pedras.
+**Voz:** Mansa e detalhista, explica camadas de rocha mesmo pendurado numa corda balançando no vento. Bate o martelinho na fenda.
+**Fonte:** criação do jogo
+- "Olha esse risco cinza correndo de lado! O livro velho jurava que só nascia no frio do norte, mas a pedra não costuma mentir."
 
 ## RUN-CRT-prefeito-de-bandopolis — Prefeito de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Administrador incansável que tenta manter pontes, feiras, portais e festas funcionando sem deixar nenhum morador sem resposta.
-**Aparência:** Yordle rechonchudo de faixa oficial atravessada no peito, chapéu elegante e braços cheios de papéis carimbados.
+**Papel:** Gestor paciente que tenta manter feira, balsa, ponte e passagem funcionando sem deixar nenhum reclamante sair sem protocolo carimbado.
+**Aparência:** Homem miúdo e corado de colete verde-oliva com botões de madrepérola, quepe simples de feltro, mangas arregaçadas e bolsa de carteiro pesada de ofícios.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Administrador incansável do Conselho dos Yordles na Árvore-Mãe; tenta conciliar a disciplina de Tristana e Teemo com as confusões de Lulu, Rumble, Ziggs e dos Viajantes Aborrecidos.
-**Voz:** Cordial e ligeiramente sobrecarregada, resolve três pedidos na mesma caminhada sem perder a simpatia. Carimba uma folha no ar.
-**Fonte:** lor/set5/05BC116
-- "Bom dia, bom dia! Seu pedido de barraca está aprovado, só não monte na frente da passagem dos entregadores."
+**Laços:** Tenta equilibrar a rigidez de Tristana e Teemo na Árvore-Mãe de Bandópolis com as trapalhadas de Lulu, Rumble, Ziggs e a reclamação diária dos Viajantes Aborrecidos.
+**Voz:** Educada mas cansada, resolve três brigas de vizinho andando sem largar a almofada de tinta. Carimba o papel encostado no joelho.
+**Fonte:** criação do jogo
+- "Alvará da barraca assinado! Só não amarra o toldo na corda da balsa que ontem o vento levou duas caixas de tomate pro rio."
 
 ## RUN-CRT-tropa — Tropa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bando unido de aventureiros yordles que aceita qualquer serviço de escolta, resgate ou limpeza de trilha trabalhando em equipe.
-**Aparência:** Quatro yordles com roupas combinando em verde e amarelo, mochilas iguais e ferramentas variadas penduradas na cintura.
+**Papel:** Equipe fechada de quatro carregadores e escoltas que topa faxina de trilha, resgate de barco encalhado e vigia noturna sempre em conjunto.
+**Aparência:** Quatro baixinhos com camisolas cinza e faixa laranja no braço esquerdo, mocó de viagem igual nas costas e rolos de sisal e pá curta divididos entre eles.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Bando animado de aventureiros de Bandópolis chefiado no espírito de Tristana e do Capitão Yordle; aceita serviços de escolta com o Yordle Novato e divide canecas com os Bardos Barulhentos.
-**Voz:** Animada e entrosada, completam o plano uns dos outros enquanto checam cordas e cantis. Batem as mãos juntos no centro.
-**Fonte:** lor/set5/05BC119
-- "Cada um pega uma ponta da corda e ninguém solta antes do sinal! Com a equipe junta, essa travessia vira passeio."
+**Laços:** Seguem a cadência prática de Tristana e do Capitão Yordle em Bandópolis; puxam o Yordle Novato para não sobrar atrás e abrem roda de cantoria com os Bardos Barulhentos.
+**Voz:** Ritmo certo de quatro pessoas acostumadas a dividir peso na subida. Estalam os dedos na fivela do cinto antes de andar.
+**Fonte:** criação do jogo
+- "Dois puxam na frente e dois seguram a popa seca! Solta só depois do apito que ninguém aqui volta pro porto com tornozelo torcido."
 
 ## RUN-CRT-capitao-yordle — Capitão Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Navegadora experiente de barcos pequenos que conhece marés escondidas e atraca em cais onde navios grandes nem chegam perto.
-**Aparência:** Yordle de chapéu de aba dobrada, casaco azul gasto pelo sal e mapa dobrado no bolso do peito.
+**Papel:** Mestra de chalupa que lê banco de areia pelo cheiro da espuma e encosta bote em mangue onde fragata alta encalha sem saída.
+**Aparência:** Mulher miúda de capa de encerado azul-marinho gasta nos ombros, calça arregaçada com canela manchada de sal, boina de lã presa por broche e cachimbo vazio no canto da boca.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Navegadora experiente que conecta portais de Bandópolis às enseadas de Águas de Sentina; trabalha em sintonia com o Yordle Explorador e evita bloqueios piratas de Gangplank.
-**Voz:** Firme e bem-humorada, dá ordens curtas no leme e ri de quem subestima o tamanho do convés. Bate a mão na amurada.
-**Fonte:** lor/set5/05BC120
-- "Casco pequeno passa por cima do banco de areia sem raspar! Sobe logo que a maré não espera discurso."
+**Laços:** Leva cartas e carga pequena dos portais de Bandópolis até as enseadas rasas de Águas de Sentina; divide roteiro com o Yordle Explorador e desvia das patrulhas de Gangplank.
+**Voz:** Rápida e zombeteira, corta conversa comprida no leme e acha graça de quem mede marinheiro pela altura da bota. Bate a palma no leme.
+**Fonte:** criação do jogo
+- "Quilha rasa pula por cima do banco de areia sem nem raspar a tinta! Pula logo pra bordo que a maré não espera despedida."
 
 ## RUN-CRT-yordle-novato — Yordle Novato
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Recruta animado no primeiro dia de patrulha que carrega equipamento demais e pergunta tudo duas vezes para não errar.
-**Aparência:** Yordle jovem de capacete um pouco folgado, lança de madeira nova e sorriso nervoso de quem acabou de receber uniforme.
+**Papel:** Calouro ansioso na primeira ronda que amarra panela demais na mochila e repete cada ordem em voz alta para ter certeza que ouviu.
+**Aparência:** Rapaz miúdo de blusão novo de sarja bege com dobra demais na manga, chapéu duro apertando a orelha, remo curto usado de bastão e bolsa de pano estufada.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Recruta animado dos Batedores de Bandópolis orientado por Teemo, Tristana e pelo Escoteiro Bombado; admira veteranos da Tropa e tenta não tropeçar na frente da Soldada de Bandópolis.
-**Voz:** Esforçada e ligeiramente ofegante, faz continência até para o padeiro quando passa apressado. Segura o elmo para não cair.
-**Fonte:** lor/set5/05BC122
-- "Pronto para o serviço, senhor! Eu trouxe corda reserva, apito e dois sanduíches caso a ronda atrase."
+**Laços:** Tenta acompanhar os treinos de Teemo, Tristana e do Escoteiro Bombado em Bandópolis; olha para a Tropa cheio de respeito e engole seco quando passa pela Soldada de Bandópolis.
+**Voz:** Afobada e cheia de vontade, bate continência até para o barqueiro que vem trazer peixe fresco. Puxa a alça da mochila que escorrega.
+**Fonte:** criação do jogo
+- "Tô pronto pro serviço! Trouxe barbante grosso, duas pederneiras e quatro pães sovados caso a gente perca a hora da janta."
 
 ## RUN-CRT-rissu-a-tempestade-silenciosa — Rissu, a Tempestade Silenciosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente discreta que protege trilhas isoladas afastando invasores com golpes rápidos antes que o alarme toque na vila.
-**Aparência:** Yordle esguia de manto azul-escuro, faixa fina na testa e par de lâminas curtas guardadas nas mangas largas.
+**Papel:** Guardiã calada dos atalhos isolados que despacha batedor curioso sem tocar sino e sem acordar quem dorme nas casas de cima.
+**Aparência:** Mulher esguia e baixa de túnica cor de chumbo amarrada por faixa cinza, calçados de pano macio sem barulho, cabelo curto preso atrás e um bastão de duas pontas desmontável.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Combatente discreta ligada aos yordles que protegem passagens entre Bandópolis e Ionia ao lado de Kennen e da Ordem Kinkou; barra invasores noxianos antes que alcancem as aldeias.
-**Voz:** Quieta e objetiva, fala quase em murmúrio e prefere encerrar a conversa assim que o perigo passa. Ajeita a manga do manto.
-**Fonte:** lor/set5/05BC127
-- "Não precisa acordar a aldeia por causa de dois batedores. Eles já entenderam o recado e pegaram o caminho de volta."
+**Laços:** Fecha as trilhas remotas entre Bandópolis e Ionia em parceria silenciosa com Kennen e a Ordem Kinkou; barra invasores teimosos antes que o alarme precise subir na vila.
+**Voz:** Baixa e enxuta, diz só o necessário para fechar o assunto e já desaparece atrás da curva da cerca. Alisa o punho do bastão.
+**Fonte:** criação do jogo
+- "Não gasta vela acordando a praça por dois intrometidos. Eles já levaram o recado e estão remando pro outro lado do canal."
 
 ## RUN-CRT-mandante-da-arena — Mandante da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Juíza veterana dos combates de exibição que controla apostas, separa brigões teimosos e cobra respeito às regras do círculo.
-**Aparência:** Yordle de postura severa, braçadeiras de cobre, sineta de latão na mão e olhar atento que não deixa trapaça passar.
+**Papel:** Árbitra casca-grossa das lutas de feira que confere fivela, separa brigão metido a malandro e não libera bolsa sem luta limpa.
+**Aparência:** Senhora baixa de ombro reto, colete de couro curtido escuro, braçadeiras de latão riscado, lenço branco no bolso e um gongo de mão com batedor de madeira dura.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Juíza veterana dos torneios mecha de Bandópolis parceira de organização do Promoter da Arena e respeitada por Rumble; mantém lutadores como o Sentinato Arruaceiro dentro das regras.
-**Voz:** Seca e impositiva no volume certo, silencia a plateia inteira com uma batida só do sino. Aponta o centro da arena.
-**Fonte:** lor/set5/05BC129
-- "Sem golpe baixo e sem jogar areia no olho! Quem quebrar a regra perde a bolsa e ainda varre o pátio."
+**Laços:** Aplica as regras nas disputas de engenhoca de ferro organizadas em Bandópolis ao lado do Promoter da Arena e com aval de Rumble; segura o pavio curto do Sentinato Arruaceiro no risco.
+**Voz:** Firme e sem gritaria, faz metade do pátio prender o ar com uma batida curta no metal. Aponta a linha de giz no chão.
+**Fonte:** criação do jogo
+- "Nada de dedada no olho nem areia na bota! Quem furar a regra perde o prêmio e ainda esfrega o tablado antes de ir embora."
 
 ## RUN-CRT-chapa-quente — Chapa Quente
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ferreiro impaciente de forja pequena que aquece peças na brasa em tempo recorde e xinga quando alguém deixa a porta aberta.
-**Aparência:** Yordle robusto de avental chamuscado, bigode curto sujo de carvão e tenaz pesada sempre na mão direita.
+**Papel:** Ferreiro azedo de oficina apertada que deixa barra em brasa num piscar de olhos e fecha a cara se entrar vento pela fresta.
+**Aparência:** Homem baixinho de tronco largo, avental de lona pesada furado de centelha, cabelo cinzento raspado curto, lenço úmido no pescoço e um par de tenazes longas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Ferreiro temperamental das oficinas mecha de Bandópolis que bate placas de ferro para os projetos de Rumble e dos Gambiarreiros; perde a calma sempre que o Inspetor de Segurança aparece.
-**Voz:** Estourada e calorosa no fundo, reclama gritando mas conserta ferramenta de vizinho sem cobrar um tostão. Mergulha o ferro na água.
-**Fonte:** lor/set5/05BC130
-- "Fecha essa porta que o vento esfria a brasa! Deixa o machado no banco que em dez minutos eu devolvo novo."
+**Laços:** Desamassa chapas de caldeira para Rumble e os consertos tortos dos Gambiarreiros em Bandópolis; entra em curto com o apito chato do Inspetor de Segurança.
+**Voz:** Esquentada na boca mas mão boa no serviço, reclama enquanto conserta prego de vizinho de graça. Afunda o aço no cocho chiando.
+**Fonte:** criação do jogo
+- "Bate essa porta antes que o vento mate a brasa! Larga o machado aí no cepo que antes do café esfriar eu entrego o fio pronto."
 
 ## RUN-CRT-gambiarreiros — Gambiarreiros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de sucateiros criativos que conserta carroças, barcos e telhados usando o que sobrou nas oficinas vizinhas.
-**Aparência:** Dois yordles cobertos de graxa carregando caixas de pregos tortos, arame, tábuas curtas e chaves de boca.
+**Papel:** Dupla de sucateiros sem frescura que remenda telhado, eixo de carroça e leme rachado só com lata velha e prego entortado.
+**Aparência:** Dois baixinhos de camisa rasgada nas mangas e cara riscada de graxa, um arrastando balde de rebite gasto e o outro equilibrando tábua curta e serrote banguela.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Dupla criativa de sucateiros de Bandópolis próxima a Rumble e a Chapa Quente; remenda barcos do Capitão Yordle e engenhocas quebradas que Heimerdinger mandaria para o ferro-velho.
-**Voz:** Risonha e apressada, garantem que o remendo aguenta viagem longa antes mesmo de apertar o último parafuso. Batem na tábua.
-**Fonte:** lor/set5/05BC138
-- "Ficou feio, a gente admite, mas não solta nem em tempestade! Só não bate muito forte no lado direito."
+**Laços:** Trocam sucata quente com Chapa Quente e Rumble em Bandópolis; quebram galho nas balsas do Capitão Yordle com restos que Heimerdinger já mandou descartar.
+**Voz:** Animada e meio enrolada, prometem garantia até o próximo porto antes de apertar a última porca. Testam a emenda com um chute leve.
+**Fonte:** criação do jogo
+- "Beleza não paga frete, mas isso aí aguenta três temporais! Só evita encostar o ombro nessa tábua do canto esquerdo."
 
 ## RUN-CRT-escudeira-yordle — Escudeira Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ajudante dedicada de patrulha que lustra armaduras, cuida das montarias e pratica golpes de espada atrás do estábulo.
-**Aparência:** Yordle jovem de túnica clara remendada, escudo redondo de madeira nos braços e cabelo preso com fita simples.
+**Papel:** Escolta jovem e certinha que engraxa correias, apara ponteira de lança e treina parada de escudo atrás do galpão de carga.
+**Aparência:** Moça baixa de túnica verde-claro bem passada, braçadeira simples de couro, escudo redondo de carvalho reforçado com ferro e cabelo curto preso por tira de algodão.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Ajudante dedicada de patrulha em Bandópolis inspirada pela coragem de Poppy em Demacia; cuida do aço forjado pelo Ferreiro Yordle e acompanha a Soldada de Bandópolis nas rondas.
-**Voz:** Polida e determinada, responde com firmeza mesmo quando os veteranos acham que ela ainda é pequena para o posto. Firma o escudo.
-**Fonte:** lor/set5/05BC145
-- "Eu já escovei as selas e revisei todas as fivelas. Se faltar alguém na escolta de hoje, pode me chamar."
+**Laços:** Espelha-se nas histórias de firmeza de Poppy em Demacia; zela pelas peças batidas pelo Ferreiro Yordle e fecha a retaguarda da Soldada de Bandópolis nas pontes.
+**Voz:** Educada e teimosa, responde sem gaguejar mesmo quando veterano duvida do tamanho do seu passo. Firma o punho no escudo.
+**Fonte:** criação do jogo
+- "Já limpei as selas, conferi as fivelas e afiei duas lanças. Se sobrar vaga na escolta da balsa hoje, meu nome já tá na lista."
 
 ## RUN-CRT-pintora-de-bandopolis — Pintora de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
