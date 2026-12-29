@@ -1,0 +1,205 @@
+{
+  "lote": 52,
+  "nomes": {
+    "RUN-CRT-cithria-a-audaciosa": {
+      "nome": "Branca do Mastro Alto",
+      "trocar": []
+    },
+    "RUN-CRT-formacao-aciaria": {
+      "nome": "Muralha de Alabardas",
+      "trocar": []
+    },
+    "RUN-CRT-cavaleiro-dos-laurent": {
+      "nome": "Escolta da Casa Pederneira",
+      "trocar": []
+    },
+    "RUN-CRT-redentora-da-vanguarda": {
+      "nome": "Costureira de Fileira",
+      "trocar": []
+    },
+    "RUN-CRT-duelista-dos-laurent": {
+      "nome": "Florete da Doca Alta",
+      "trocar": []
+    },
+    "RUN-CRT-primeira-espada-da-vanguarda": {
+      "nome": "Mestre-de-Pátio Balteu",
+      "trocar": []
+    },
+    "RUN-CRT-vigilante-avarosiano": {
+      "nome": "Espia de Passo Branco",
+      "trocar": []
+    },
+    "RUN-CRT-bjerg-balbuciador": {
+      "nome": "Haldor do Gelo Rachado",
+      "trocar": ["Bjerg"]
+    },
+    "RUN-CRT-arqueiro-do-vale-de-gelo": {
+      "nome": "Besteiro da Baía Ruiva",
+      "trocar": []
+    },
+    "RUN-CRT-vrynna-mae-das-cicatrizes": {
+      "nome": "Astrid Quebra-Casco",
+      "trocar": ["Vrynna"]
+    },
+    "RUN-CRT-tarkaz-o-desgarrado": {
+      "nome": "Grimur Sem-Estandarte",
+      "trocar": []
+    },
+    "RUN-CRT-pastor-de-poros": {
+      "nome": "Tosa-Fina das Colinas",
+      "trocar": []
+    },
+    "RUN-CRT-vidente-constelado": {
+      "nome": "Ledor de Sextante Frio",
+      "trocar": []
+    },
+    "RUN-CRT-pedras-destinadas": {
+      "nome": "Ergue-Marcos da Encosta",
+      "trocar": []
+    },
+    "RUN-CRT-aqueles-que-perduram": {
+      "nome": "Andarilhos de Basalto",
+      "trocar": []
+    },
+    "RUN-CRT-rapinadora-incolume": {
+      "nome": "Bate-Ferro do Fiorde",
+      "trocar": []
+    },
+    "RUN-CRT-atirador-avarosiano": {
+      "nome": "Corta-Driça do Norte",
+      "trocar": []
+    },
+    "RUN-CRT-batedores-avarosianos": {
+      "nome": "Rastreadores da Maré Rasa",
+      "trocar": []
+    },
+    "RUN-CRT-xama-das-glacipresas": {
+      "nome": "Erveira do Dente-Alvo",
+      "trocar": []
+    },
+    "RUN-CRT-guarda-termestre-avarosiano": {
+      "nome": "Cabo de Fornalha e Portão",
+      "trocar": []
+    },
+    "RUN-CRT-steffen-tano-das-cicatrizes": {
+      "nome": "Torvald dos Oito Nós",
+      "trocar": ["Steffen"]
+    },
+    "RUN-CRT-mistico-selvagem": {
+      "nome": "Ermitão da Turfa Úmida",
+      "trocar": []
+    },
+    "RUN-CRT-armadilheiro-avarosiano": {
+      "nome": "Esticador de Cabo Morto",
+      "trocar": []
+    },
+    "RUN-CRT-taverneiro-gentil": {
+      "nome": "Bodegueiro do Caldeirão",
+      "trocar": []
+    },
+    "RUN-CRT-aquela-que-vaga": {
+      "nome": "A Serra Que Caminha",
+      "trocar": []
+    },
+    "RUN-CRT-rapinadora-cicatrizela": {
+      "nome": "Signe Ponta-de-Gelo",
+      "trocar": ["Cicatrizela"]
+    },
+    "RUN-CRT-dupla-da-clareira-verdejante": {
+      "nome": "Gêmeos do Bambual Seco",
+      "trocar": []
+    },
+    "RUN-CRT-ren-lamina-sombria": {
+      "nome": "Laqueador de Tinta Preta",
+      "trocar": []
+    },
+    "RUN-CRT-fada-das-laminas": {
+      "nome": "Mariposa de Verniz Claro",
+      "trocar": []
+    },
+    "RUN-CRT-anciao-da-clareira-verdejante": {
+      "nome": "Guardião do Cedro Torto",
+      "trocar": []
+    },
+    "RUN-CRT-batedor-navori": {
+      "nome": "Recadeiro do Telhado Baixo",
+      "trocar": []
+    },
+    "RUN-CRT-defensora-da-clareira-verdejante": {
+      "nome": "Vigília da Picada Verde",
+      "trocar": []
+    },
+    "RUN-CRT-guardia-das-mascaras": {
+      "nome": "Talhadora de Rostos Ocos",
+      "trocar": []
+    },
+    "RUN-CRT-cria-do-vento": {
+      "nome": "Aprendiz de Biruta Fina",
+      "trocar": []
+    },
+    "RUN-CRT-protetora-adornada": {
+      "nome": "Porteira dos Degraus Altos",
+      "trocar": []
+    },
+    "RUN-CRT-mentor-inspirador": {
+      "nome": "Tio da Vassoura Curta",
+      "trocar": []
+    },
+    "RUN-CRT-vidente-taciturna": {
+      "nome": "Calada da Ponte de Cedro",
+      "trocar": []
+    },
+    "RUN-CRT-sorvedor-de-nuvens": {
+      "nome": "Carregador de Raiz de Névoa",
+      "trocar": []
+    },
+    "RUN-CRT-minah-pes-ligeiros": {
+      "nome": "Soraia Salto-de-Cais",
+      "trocar": []
+    },
+    "RUN-CRT-vigia-da-clareira-verdejante": {
+      "nome": "Apitador de Copa Alta",
+      "trocar": []
+    },
+    "RUN-CRT-monja-solitaria": {
+      "nome": "Andarilha de Sandália Crua",
+      "trocar": []
+    },
+    "RUN-CRT-lamina-vital-kinkou": {
+      "nome": "Ponta-Fina de Seda Escura",
+      "trocar": []
+    },
+    "RUN-CRT-aluno-em-treinamento": {
+      "nome": "Vassoureiro do Pátio Sul",
+      "trocar": []
+    },
+    "RUN-CRT-moldador-de-rios": {
+      "nome": "Prático de Eclusa Mansa",
+      "trocar": []
+    },
+    "RUN-CRT-conspirador-navori": {
+      "nome": "Corretor de Porão Seco",
+      "trocar": []
+    },
+    "RUN-CRT-arauto-da-primavera": {
+      "nome": "Estafeta das Sementes",
+      "trocar": []
+    },
+    "RUN-CRT-yusari": {
+      "nome": "Kensho da Maré Vazia",
+      "trocar": []
+    },
+    "RUN-CRT-desbravadora-kinkou": {
+      "nome": "Mateira do Junco Fundo",
+      "trocar": []
+    },
+    "RUN-CRT-salteador-navori": {
+      "nome": "Fura-Saco da Curva Seca",
+      "trocar": []
+    },
+    "RUN-CRT-evocador-esmeralda": {
+      "nome": "Boticário de Folha Verde",
+      "trocar": []
+    }
+  }
+}

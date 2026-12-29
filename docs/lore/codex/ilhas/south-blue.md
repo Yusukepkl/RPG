@@ -3253,80 +3253,80 @@ Códex: `sn-07`
 
 ## RUN-ILH-ixaocan-cidadela-de-ixtal — Ixaocan (Cidadela de Ixtal)
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O Conselho dos Yun Tal dita as leis, fecha as estradas de pedra e julga quem desrespeita os axiomas elementais.
-**Economia:** Cantaria em jade duro, ervas tratadas com energia da mata, vidro esmeralda soprado e mapas de corrente de rio.
-**Conflito atual:** Aprendizes mais novos questionam as versões oficiais sobre os mares além da selva e buscam provas nas fronteiras.
-**História:** Erguida no alto de terraços alagados no coração do South Blue, a cidadela preservou os ritos antigos de Ixtal longe dos canhões externos. Seus aquedutos ainda repartem água fria por bairros inteiros sem vazar uma gota.
-**Aparência:** Pirâmides escalonadas de pedra verde abraçadas por árvores gigantes e calhas brilhantes despejando água límpida.
-**Fonte:** universe/ixtal
+**Autoridade:** O conselho de mestres da mata baixa as ordens, tranca estrada de pedra e pune quem quebra as regras da água e do vento.
+**Economia:** Pedra verde talhada em bloco, folha curativa tratada no barro, vidro esverdeado e mapa de correnteza de rio.
+**Conflito atual:** Os aprendizes mais novos já não engolem a conversa oficial sobre o mar lá fora e fogem até a cerca para conferir.
+**História:** Empoleirada em terraços alagados no miolo do South Blue, a cidadela guardou os ofícios de Ixtal longe de canhão forasteiro. Seus canais ainda levam água gelada para todo bairro sem vazar pingo na ladeira.
+**Aparência:** Pirâmides em degrau de pedra verde abraçadas por árvores gigantescas e calhas limpas despejando água clara.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-selvas-elementais-de-ixtal — Selvas Elementais de Ixtal
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Batedores de fronteira e aldeias espalhadas entre raízes controlam os trilhos que levam às nascentes.
-**Economia:** Frutos raros de casca dura, resina luminescente usada em lanterna e toras densas de madeira-ferro.
-**Conflito atual:** Criaturas capazes de mudar de forma espreitam as fontes mornas e confundem patrulhas que viajam sozinhas.
-**História:** As encostas fechadas que cercam o território de Ixtal no South Blue nunca obedeceram a estrada reta nem a mapa estrangeiro. O solo guarda correntes elementais vivas que alteram o formato de rios e ravinas depois de grandes chuvas.
-**Aparência:** Dossel fechado de folhas enormes onde o chão vibra de leve e poças fumegantes refletem o verde escuro da copa.
-**Fonte:** universe/ixtal
+**Autoridade:** Batedores de beirada e grupos que moram nas raízes controlam quem pisa nas trilhas rumo às minas de água.
+**Economia:** Fruto de casca rija, goma que brilha fraco dentro de vidro e toras de madeira que afundam feito chumbo.
+**Conflito atual:** Bichos que trocam de pele rondam as poças mornas e pregam peça feia em ronda solitária.
+**História:** O mato fechado que abraça as fronteiras de Ixtal no South Blue nunca aceitou estrada reta nem carta de fora. Depois de chuva grossa, a terra mexe e muda curva de rio e barranco de lugar.
+**Aparência:** Teto fechado de folhas enormes onde o barro estala de leve e poças mornas refletem o verde da copa.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-muralha-de-jade — Muralha de Jade
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sentinelas de copa enviados pelos Yun Tal vigiam cada fresta e recusam suborno de mercador estranho.
-**Economia:** Guarda de passo estreito, coleta de mel silvestre e pedágio proibido que rende apenas confisco de carga.
-**Conflito atual:** Contrabandistas do litoral aproveitam o nevoeiro antes do amanhecer para escalar raízes e furar o bloqueio verde.
-**História:** Construída para separar as cidades interiores de Ixtal das velas errantes do South Blue, a barreira se mistura à própria floresta. Poucos navegantes sabem onde termina o bloco talhado e onde começa o tronco vivo.
-**Aparência:** Paredão alto de pedra esverdeada costurado por cipós grossos que fecha o vale inteiro como uma comporta natural.
-**Fonte:** universe/ixtal
+**Autoridade:** Sentinelas escondidos na folhagem vigiam cada rachadura e cospem no chão quando mercador oferece moeda.
+**Economia:** Ronda de passagem apertada, corte de favo silvestre e taxa proibida que quase sempre acaba em carga apreendida.
+**Conflito atual:** Contrabandistas da praia sobem pelas raízes no escuro da madrugada para driblar o bloqueio verde.
+**História:** Levantada para afastar as vilas interiores de Ixtal das velas soltas do South Blue, a muralha virou parte da própria mata. Forasteiro nenhum distingue onde acaba a pedra lavrada e começa o tronco vivo.
+**Aparência:** Paredão comprido de rocha esverdeada costurado por cipó grosso que fecha o vale inteiro feito comporta.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-aldeia-de-kumungu — Aldeia de Kumungu
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: D-C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Anciões das palafitas decidem a partilha de caça e combinam sinos de bambu contra incursão de barco estranho.
-**Economia:** Caça ligeira de mangue, raízes amargas para febre, farinha de castanha e cestos trançados à prova de chuva.
-**Conflito atual:** Saqueadores de relíquias vindos de escunas sem nome sobem o rio atrás de estátuas quebradas na lama.
-**História:** Plantada fora das muralhas de Ixtal, a vila cresceu como ponte quieta entre as matas densas e os canais do South Blue. Suas famílias conhecem cada remanso traçoeiro e sabem sumir entre os troncos quando ouvem remo estranho.
-**Aparência:** Palafitas de palha amarrada entre raízes nodosas, canoas estreitas e neblina espessa correndo rente ao rio calmo.
-**Fonte:** universe/ixtal
+**Autoridade:** Os velhos das palafitas dividem a carne da caça e combinam batida de bambu para avisar barco de fora.
+**Economia:** Caça rápida de lamaçal, raiz amarga contra febre, farinha de castanha e cesto trançado que não encharca.
+**Conflito atual:** Ladrões de bugiganga vindos em escuna sem bandeira sobem o rio caçando pedaço de estátua no lodo.
+**História:** Acomodada para fora das cercas de Ixtal, a vila virou travessia discreta entre o mato fechado e os canais do South Blue. Gente dali conhece cada poço traçoeiro e some no meio dos troncos ao ouvir remo estranho.
+**Aparência:** Casas em palafita de palha sobre raízes tortas, canoas estreitas e neblina grossa deitada no rio parado.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-belzhun — Bel'Zhun
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Comerciantes ricos da praia repartem a guarda do molhe com uma guarnição local cada vez mais dividida.
-**Economia:** Especiarias aromáticas, vidro delgado de cor âmbar, panos de seda leve e pilhas de sal grosso secando no sol.
-**Conflito atual:** Facções do porto brigam entre jurar retorno ao velho império de Shurima ou defender o comércio livre.
-**História:** Voltado para as rotas mornas do South Blue, este porto ligou os comboios de areia de Shurima ao tráfico marítimo de longe. Cada geração deixou um pedaço de muro diferente, misturando pedra dourada e telhado pintado.
-**Aparência:** Porto claro de terraços planos, toldos esticados contra a claridade e cais de pedra morna banhado pelo vento sul.
-**Fonte:** universe/shurima
+**Autoridade:** Mercadores gordos da beira repartem a vigia do molhe com uma tropa local que já não fala a mesma língua.
+**Economia:** Saco de tempero cheiroso, garrafa fina de vidro âmbar, pano leve de seda e monte de sal branco secando no vento.
+**Conflito atual:** A turma do cais briga entre jurar lealdade ao velho trono de Shurima ou deixar o frete correr solto.
+**História:** Virado para as águas mornas do South Blue, este porto ligou as caravanas de areia de Shurima aos cargueiros de longe. Cada geração colou um muro de um jeito, misturando pedra dourada e telhado pintado.
+**Aparência:** Cais claro em degraus largos, toldo esticado contra o sol forte e pedras mornas batidas pelo vento sul.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-nashramae — Nashramae
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Um conselho mercante dos poços regula a fila dos cântaros, os horários de barcaça e o tributo da feira.
-**Economia:** Água fresca em ânfora selada, tapetes geométricos, tâmaras em cesta e fretes de barco chato pelos canais.
-**Conflito atual:** Salteadores do deserto montam barricadas fora da muralha e elevam o preço de cada comboio de água.
-**História:** No ponto onde rios calmos encontram a brisa seca de Shurima no South Blue, a cidade prosperou guardando sombra e sede alheia. Viajantes chegam exaustos da travessia e acabam deixando mais prata na feira do que pretendiam.
-**Aparência:** Cúpulas ocre cintilando ao sol, toldos brancos sobre ruas largas e canais retilíneos cortando blocos de pedra clara.
-**Fonte:** universe/shurima
+**Autoridade:** Donos de poço formam conselho para ditar hora da fila de água, saída de barcaça chata e taxa de barraca.
+**Economia:** Ânfora lacrada de água limpa, tapete listrado, cesta de tâmara doce e frete curto em barco de fundo reto.
+**Conflito atual:** Salteadores da duna fecham o caminho de fora e empurram o preço de cada comboio de água lá para cima.
+**História:** Onde rio manso encontra a poeira quente de Shurima no South Blue, a vila enriqueceu vendendo sombra e gole frio. Viajante cansado aporta só para beber e acaba deixando metade da bolsa nas bancas.
+**Aparência:** Cúpulas cor de barro cozido brilhando no sol, panos brancos cobrindo ruas largas e valas retas entre blocos claros.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-portos-do-deserto-exterior — Portos do Deserto Exterior
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D-C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Donos de armazém e capitães de cabotagem combinam turnos curtos para impedir incêndio e saque de poço.
-**Economia:** Calafeto rústico, baldes de água salobra, troca ligeira de sal por couro e estalagem de rede sob telheiro.
-**Conflito atual:** A estiagem prolongada secou os tanques de reserva enquanto mercenários sem insígnia chegam atrás de água grátis.
-**História:** Espalhados pelas praias áridas onde Shurima toca o mar aberto do South Blue, esses ancoradouros não têm praça nobre nem sinos. Existem apenas para remendar casco rachado e despachar caravana antes que o sol rache a madeira.
-**Aparência:** Trapiches baixos fincados em areia dura, velas bege cheias de costura e galpões abertos sob luz branca e seca.
-**Fonte:** universe/shurima
+**Autoridade:** Dono de galpão e mestre de cabotagem combinam ronda curta para evitar fogo e roubo de cisterna.
+**Economia:** Calafeto simples, balde de água salobra, troca direta de sal por couro e rede armada debaixo de telha furada.
+**Conflito atual:** Seca comprida esvaziou os tanques de reserva justo quando mercenários sem nome encostam pedindo água na marra.
+**História:** Espalhados pela costa dura onde Shurima encosta no South Blue, esses atracadouros não têm praça bonita nem sino de bronze. Servem para tapar furo de casco e mandar comboio embora antes que o sol rache a tábua.
+**Aparência:** Trapiches baixos em areia compacta, velas creme cheias de remendo e barracões abertos sob luz branca e seca.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-oasis-de-kalduga — Oásis de Kalduga
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Clãs antigos guardiões das cisternas decidem cada balde servido e barram quem desrespeita a cerca.
-**Economia:** Ervas desidratadas para chá, pão achatado assado na pedra quente e guias confiáveis de trilha costeira.
-**Conflito atual:** A água das cisternas desceu depressa após duas estações secas e cresce o temor de disputa armada pela água.
-**História:** Nascido em volta de uma bacia natural protegida do vento salgado de Shurima, o oásis virou parada de fôlego para comboios do South Blue. Suas famílias tratam o barro cozido das paredes com tanto zelo quanto uma fortaleza de ferro.
-**Aparência:** Depressão funda contornada por palmeiras magras, muro baixo de tijolo queimado e sombra verde sobre água quieta.
-**Fonte:** universe/shurima
+**Autoridade:** Famílias antigas que cuidam das cisternas medem cada balde servido e barram quem encosta na cerca sem pedir.
+**Economia:** Erva seca para infusão, pão fino assado em pedra quente e guia bom de trilha costeira.
+**Conflito atual:** Duas estiagens seguidas baixaram a lâmina d'água e todo mundo já dorme com porrete perto do tanque.
+**História:** Nascido em volta de uma bacia escondida do vento salgado de Shurima, o lugar virou parada de respiro nas rotas do South Blue. Quem mora ali cuida do barro cozido do muro como se fosse placa de navio blindado.
+**Aparência:** Covão fundo contornado por palmeira magra, parede baixa de tijolo seco e sombra verde em cima de poça calma.
+**Fonte:** criação do jogo
 
 **Subcultura:** Shurima — Postos e Cisternas do Litoral Seco
-**Clima:** Calor seco ao meio-dia, noites rápidas e frias sobre areia clara e céu sem nuvem durante quase toda a estação
-**Vizinhos e rotas:** Serve de descanso entre os Portos do Deserto Exterior e os canais internos que seguem para Nashramae
-**Rivalidades:** Guardiões das cisternas desconfiam de mercadores vindos do sul que tentam comprar o direito de abertura dos poços
+**Clima:** Calor seco de rachar beiço ao meio-dia, noite fria depressa sobre areia clara e quase nenhuma nuvem no ano inteiro
+**Vizinhos e rotas:** Funciona como respiro entre Portos do Deserto Exterior e os canais internos que seguem para Nashramae
+**Rivalidades:** Os zeladores dos poços torcem o nariz para mercador do sul tentando arrendar a boca das cisternas
 
 
 ## SER-ILH-monte-fujikasane-florido — Monte Fujikasane Florido
