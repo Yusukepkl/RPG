@@ -147,7 +147,7 @@ t('PC-07: a virada segura o domínio até o feito; treino teimoso sempre abre', 
     H.campaign('virada'); H.sheet('haki', 2);
     const need = POWER_STAGES[2].xp; H.ps().mastery.haki = need - 1;
     const text = H.pe.getPowerSheet().systems[0].gate; const steps = [];
-    for (let i = 0; i < 6 && H.pe.getPowerSheet().systems[0].stage === 2; i++) steps.push(H.pe.trainSystem('haki', 'teste').stageUp);
+    for (let i = 0; i < 9 && H.pe.getPowerSheet().systems[0].stage === 2; i++) { steps.push(H.pe.trainSystem('haki', 'teste').stageUp); UVP_WORLD_SIM.advanceDays(1); }
     return { held: text.held, text: text.text, steps, stage: H.pe.getPowerSheet().systems[0].stage, solo: POWER_GATES[3].solo, feats: H.ps().feats };`);
   assert.ok(r.held && r.text);
   assert.equal(r.stage, 3);
@@ -326,14 +326,16 @@ t('PC-18: a cena oferece e executa técnica, guarda aberta, água, cura, segunda
   assert.ok(r.seen.tecnica && r.seen.guarda && r.seen.agua && r.seen.forcar && r.seen.second_path === 1 && r.seen.seal_pact === 1, JSON.stringify(r.seen));
   // Sem briga nem fadiga, sobra tempo para treinar; a virada fechada diz o que falta e a cena conta quando abre.
   const calm = run(boot(), `
-    H.campaign('treino', 'haki'); H.sheet('haki', 2); H.ps().mastery.haki = POWER_STAGES[2].xp - 1; H.ps().potential = 'prodigio'; const text = powerGateText('haki', 3); let offered = 0, gate = 0; const prose = [];
-    for (let i = 0; i < 40 && H.pe.getPowerSheet().systems[0].stage === 2; i++) {
+    H.campaign('treino', 'haki'); H.sheet('haki', 2); H.ps().mastery.haki = POWER_STAGES[2].xp - 1; H.ps().potential = 'prodigio'; const solo = POWER_GATES[3].solo; const text = powerGateText('haki', 3); let offered = 0, gate = 0; const prose = [];
+    for (let i = 0; i < 90 && H.pe.getPowerSheet().systems[0].stage === 2; i++) {
       state.meta.supplies = 100; const o = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === 'train_power');
       if (o) { offered++; if (o.prioridade === text) gate++; }
-      H.play(o || { label: 'Olhar em volta', outcome: 'O capitão olha em volta.' }); if (o) prose.push(state.currentScene.premise + ' ' + state.currentScene.paragraphs.map(p => p.text).join(' '));
+      // Um treino por dia: no resto do tempo o capitão descansa quando a cena pede respiro.
+      const rest = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === 'rest_respiro');
+      H.play(o || rest || { label: 'Olhar em volta', outcome: 'O capitão olha em volta.' }); if (o) prose.push(state.currentScene.premise + ' ' + state.currentScene.paragraphs.map(p => p.text).join(' '));
     }
-    return { offered, gate, stage: H.pe.getPowerSheet().systems[0].stage, sign: prose.filter(x => x.includes(POWER_POTENTIAL.prodigio.sign)).length, rise: /vira costume|passou de um ponto/.test(prose.at(-1)), prose };`);
-  assert.deepEqual([calm.offered, calm.gate, calm.stage, calm.rise], [3, 3, 3, true], JSON.stringify(calm));
+    return { solo, offered, gate, stage: H.pe.getPowerSheet().systems[0].stage, sign: prose.filter(x => x.includes(POWER_POTENTIAL.prodigio.sign)).length, rise: /vira costume|passou de um ponto/.test(prose.at(-1)), prose };`);
+  assert.deepEqual([calm.offered, calm.gate, calm.stage, calm.rise], [calm.solo, calm.solo, 3, true], JSON.stringify(calm));
   assert.ok(calm.sign >= 1, 'o sinal de talento aparece');
   const dirty = r.prose.filter(x => /undefined|null|\bestágio\b|\brank\b|(?:HAK|VIA|PACTO)-/i.test(x));
   assert.deepEqual(dirty.slice(0, 5), []);
