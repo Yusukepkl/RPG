@@ -465,55 +465,82 @@
       "antigo": "Técnica Amaldiçoada #36: Expansão do Mar"
     },
     "fruta-hoshi-hoshi-no-mi-poeira-estelar-mitica-original": {
-      "nome": "Kuzu-Boshi no Mi (Pó de Cometa)",
+      "nome": "Fruta da Poeira Estelar",
       "trocar": [],
-      "antigo": "Hoshi Hoshi no Mi (Poeira Estelar) (Mítica Original)"
+      "antigo": "Kuzu-Boshi no Mi (Pó de Cometa)",
+      "genero": "f"
     },
     "fruta-kuroi-kuroi-no-mi-sombra-primordial": {
-      "manter": true
+      "nome": "Fruta da Sombra Primordial",
+      "genero": "f",
+      "antigo": "Kuroi Kuroi no Mi (Sombra Primordial)"
     },
     "fruta-suigin-suigin-no-mi-mercurio-vivo": {
-      "manter": true
+      "nome": "Fruta do Mercúrio Vivo",
+      "genero": "f",
+      "antigo": "Suigin Suigin no Mi (Mercúrio Vivo)"
     },
     "fruta-hakkin-hakkin-no-mi-ouro-derretido": {
-      "manter": true
+      "nome": "Fruta do Ouro Derretido",
+      "genero": "f",
+      "antigo": "Hakkin Hakkin no Mi (Ouro Derretido)"
     },
     "fruta-bishou-bishou-no-mi-aurora-boreal": {
-      "manter": true
+      "nome": "Fruta da Aurora Boreal",
+      "genero": "f",
+      "antigo": "Bishou Bishou no Mi (Aurora Boreal)"
     },
     "fruta-enji-enji-no-mi-chama-carmesim": {
-      "manter": true
+      "nome": "Fruta da Chama Carmesim",
+      "genero": "f",
+      "antigo": "Enji Enji no Mi (Chama Carmesim)"
     },
     "fruta-aoi-aoi-no-mi-fogo-azul-fantasma": {
-      "manter": true
+      "nome": "Fruta do Fogo Azul Fantasma",
+      "genero": "f",
+      "antigo": "Aoi Aoi no Mi (Fogo Azul Fantasma)"
     },
     "fruta-shiro-shiro-no-mi-cinza-vulcanica": {
-      "nome": "Hai-Kazan no Mi (Cinza de Cratera)",
+      "nome": "Fruta da Cinza Vulcânica",
       "trocar": [],
-      "antigo": "Shiro Shiro no Mi (Cinza Vulcânica)"
+      "antigo": "Hai-Kazan no Mi (Cinza de Cratera)",
+      "genero": "f"
     },
     "fruta-kaminari-kuro-no-mi-raio-negro": {
-      "nome": "Kuro-Inazuma no Mi (Relâmpago de Piche)",
+      "nome": "Fruta do Raio Negro",
       "trocar": [],
-      "antigo": "Kaminari-Kuro no Mi (Raio Negro)"
+      "antigo": "Kuro-Inazuma no Mi (Relâmpago de Piche)",
+      "genero": "f"
     },
     "fruta-kiri-hi-no-mi-nevoa-fervente": {
-      "manter": true
+      "nome": "Fruta da Névoa Fervente",
+      "genero": "f",
+      "antigo": "Kiri-Hi no Mi (Névoa Fervente)"
     },
     "fruta-suna-kin-no-mi-areia-dourada": {
-      "manter": true
+      "nome": "Fruta da Areia Dourada",
+      "genero": "f",
+      "antigo": "Suna-Kin no Mi (Areia Dourada)"
     },
     "fruta-garasu-garasu-no-mi-vidro-liquido": {
-      "manter": true
+      "nome": "Fruta do Vidro Líquido",
+      "genero": "f",
+      "antigo": "Garasu Garasu no Mi (Vidro Líquido)"
     },
     "fruta-arashi-arashi-no-mi-vendaval-primordial": {
-      "manter": true
+      "nome": "Fruta do Vendaval Primordial",
+      "genero": "f",
+      "antigo": "Arashi Arashi no Mi (Vendaval Primordial)"
     },
     "fruta-tetsu-kiri-no-mi-po-de-ferro": {
-      "manter": true
+      "nome": "Fruta do Pó de Ferro",
+      "genero": "f",
+      "antigo": "Tetsu-Kiri no Mi (Pó de Ferro)"
     },
     "fruta-koori-ao-no-mi-geada-eterna": {
-      "manter": true
+      "nome": "Fruta da Geada Eterna",
+      "genero": "f",
+      "antigo": "Koori-Ao no Mi (Geada Eterna)"
     }
   }
 }

@@ -123,7 +123,7 @@
 **Resumo:** Ambição humana refinada em três manifestações (Observação, Armamento, Rei), conforme UNIVERSAL_POWERS_4.
 <!-- dados: {"_col":"DB.powerSystems","_ord":0,"id":"SYS-001","name":"Haki","tag":"Vontade Manifestada","fields":{"Origem / Natureza":"§Origem / Natureza","Aquisição & Treino":"§Aquisição & Treino","Limites & Custos":"§Limites & Custos","Interação Especial":"§Interação Especial","O que NÃO faz":"§O que NÃO faz"},"summary":"§Resumo"} -->
 
-## SYS-002 — Akuma no Mi
+## SYS-002 — Fruta do Diabo
 `coleção: DB.powerSystems`
 **Origem / Natureza:** Anomalia botânica/oceânica que altera a fisiologia do usuário em uma das 3 classes (Paramecia, Zoan, Logia).
 **Aquisição:** Raríssima em circulação, ainda mais rara em eventos e quase incomprável no Mercado Negro (260M a 5B B$). Uma fruta por pessoa.

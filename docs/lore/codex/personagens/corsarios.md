@@ -493,7 +493,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Vilarejo dos Moinhos / Portos Insurgentes)
 **Ilha:** Vilarejo dos Moinhos / Portos Insurgentes
-**Facção:** Levante da Corda Solta
+**Facção:** Exército Revolucionário
 **Classe e poder:** Combatente/Estrategista · Logia (chama) + Haki
 **Aparência:** Homem esguio de pele parda, cabelo castanho curto preso por faixa de algodão cru, sardas no nariz e uma argola de bronze na orelha direita. Veste colete de lona verde-musgo sobre camisa de linho arregaçada, calça encardida e botas baixas, carregando um bastão de freixo ferrado sob o braço num molhe de pedra úmida.
 **Voz:** Calmo, educado e prático; fala de rota de fuga, imposto injusto e tranca frouxa.
@@ -622,7 +622,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Cultura e subcultura:** Corsários (One Piece) (Ilha dos Becos / Novo Mundo)
 **Ilha:** Ilha dos Becos / Novo Mundo
 **Facção:** Piratas do Barba Negra
-**Classe e poder:** Capitão/Estrategista · Duas Akuma no Mi + Haki
+**Classe e poder:** Capitão/Estrategista · Duas Fruta do Diabo + Haki
 **Aparência:** Homem troncudo e baixo de pele queimada, cabelo castanho ralo penteado pra trás, bigode espesso em ferradura e olhos miúdos atentos. Veste gibão abotoado de lã verde-escura sobre colete cinza, calça larga e botas manchadas de óleo, apoiando os cotovelos sobre uma pipa de bebida num trapiche cheio de barracas.
 **Voz:** Risada rouca e falsa camaradagem enquanto mede cada bolso do salão.
 **Gesto:** Esfrega as mãos gordas devagar e inclina a orelha pro lado pra não perder fofoca.
@@ -653,7 +653,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (QG da Marinha / Arquipélago das Resinas)
 **Ilha:** QG da Marinha / Arquipélago das Resinas
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Classe e poder:** Especialista/Duelista · Logia (luz) + Haki
 **Aparência:** Homem alto de pele morena clara, rosto comprido bem barbeado, cabelo preto liso bem repartido e olhar sonolento. Usa farda naval cinza-azulada abotoada até o pescoço com quepe torto e luvas de algodão branco, apoiando o queixo na mão fechada diante de muros caiados sob sol forte.
 **Voz:** Polido, pausado e irônico; elogia o adversário com o mesmo tom que assina ordem de prisão.
@@ -669,7 +669,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Grand Line · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (QG da Marinha)
 **Ilha:** QG da Marinha
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Classe e poder:** Capitão/Brutamontes · Logia (magma) + Haki
 **Aparência:** Homem maciço de pele parda e ombros duros, cabelo grisalho cortado rente, bigode quadrado e maxilar travado. Usa casaco naval azul-escuro de abotoamento duplo com dragonas discretas de latão e botas engraxadas, mantendo as mãos travadas atrás das costas no pátio de pedra sob céu cinza.
 **Voz:** Ríspido, seco e sem riso; trata hesitação como buraco no casco.
@@ -685,7 +685,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: SS · região: Novo Mundo · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Rotas do Novo Mundo)
 **Ilha:** Rotas do Novo Mundo
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Classe e poder:** Combatente/Espadachim · Paramecia + Haki
 **Aparência:** Homem corpulento de meia-idade e pele bronzeada, barba cheia grisalha, cabeça meio calva e faixa de linho cru amarrada sobre os olhos fechados. Usa túnica simples azul-acinzentada sob capa curta naval e sandálias trançadas, apoiando a mão numa lâmina embainhada em madeira escura sob chuva fina.
 **Voz:** Brando, modesto e justo; fala usando comparação de dado jogado no balcão e gente comum.
@@ -701,8 +701,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: A · região: East Blue · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Porto da Última Parada / Bases do East Blue)
 **Ilha:** Porto da Última Parada / Bases do East Blue
-**Facção:** Forte Central da Armada (destacamento livre)
-**Classe e poder:** Combatente/Estrategista · Haki + Doutrina do Fôlego Naval
+**Facção:** Quartel-General da Marinha (destacamento livre)
+**Classe e poder:** Combatente/Estrategista · Haki + Seis Artes da Marinha
 **Aparência:** Jovem de porte médio e pele negra, cabelo crespo aparado bem baixo, rosto aberto e sobrancelhas atentas. Veste camisa branca de trabalho naval de manga dobrada, calça escura e boné simples de lona azul enfiado no cinto, segurando um caderno de ronda num píer ensolarado logo cedo.
 **Voz:** Franco, apressado e valente; pergunta sempre pelos moradores antes do resto.
 **Gesto:** Fecha o caderno contra o peito e endireita os ombros antes de responder.

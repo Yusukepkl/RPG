@@ -9,7 +9,7 @@
 - Traz sinais físicos concretos para desmascarar falsificações vendidas em cais desonestos.
 - Aponta quem ainda procura cada peça e pode pagar ou brigar para recuperá-la.
 - Fecha cada bloco com descrição de duas frases pronta para mostrar ao visitante, sem mencionar rank.
-- Segue a regra de anulação: apenas peças com Kairouseki desligam Akuma no Mi em contato direto.
+- Segue a regra de anulação: apenas peças com Kairouseki desligam Fruta do Diabo em contato direto.
 - Blocos de até 150 palavras sem números de jogo, dano ou preço, deixando os valores para o código.
 
 ## Arpão de Ponta Salgada
@@ -71,7 +71,7 @@
 ## Corrente de Âncora com Eixo de Kairouseki
 **Ficha:** Relíquia · Rank S · Cidade das Águas e dos Estaleiros (Grand Line)
 **Histórico:** Fundida por antigos armeiros da Marinha para segurar prisioneiros em navios-prisão, perdida numa tempestade e pescada por sucateiros.
-**Uso/Custo/Limite/Contra:** Desliga o poder de usuários de Akuma no Mi enquanto há contato direto com o pino central; peso extremo que exige duas pessoas para manejar; não afeta Haki, chakra, mana nem outras afinidades; contramedida é quebrar os elos comuns de ferro longe do núcleo.
+**Uso/Custo/Limite/Contra:** Desliga o poder de usuários de Fruta do Diabo enquanto há contato direto com o pino central; peso extremo que exige duas pessoas para manejar; não afeta Haki, chakra, mana nem outras afinidades; contramedida é quebrar os elos comuns de ferro longe do núcleo.
 **Falsificação:** Cópias pintam ferro comum de cinza fosco, mas ficam quentes no sol e não pesam como pedra do mar.
 **Quem procura:** A Marinha da Grand Line e dois traficantes de armas do Novo Mundo.
 **Descrição:** "Uma corrente grossa de ferro escurecido ligada a um pino cinza-azulado frio ao toque. Mesmo sob sol forte, o metal central nunca esquenta."
@@ -102,14 +102,14 @@
 **Aparência:** Bastão longo de madeira clara marcada por uso diário, ponteiras de ferro escurecido e tiras finas de couro na pega.
 **Fonte:** adaptacao/corsarios
 
-## COR-ITM-03 — Grilhões de Ardósia da Armada
+## COR-ITM-03 — Algemas de Pedra do Mar da Marinha
 `original: sim · tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** haki
-**Origem:** Carceragem submersa da Mesa Alta dos Sete Portos
+**Origem:** Carceragem submersa do Governo Mundial
 **Quem usa:** Escoltadores da Marinha e carcereiros de navio-prisão.
-**Feito por:** Fundições da Mesa Alta dos Sete Portos
-**Efeito:** Encostada na pele, corta os efeitos de Akuma no Mi e derruba o fôlego de quem carrega a fruta.
+**Feito por:** Fundições do Governo Mundial
+**Efeito:** Encostada na pele, corta os efeitos de Fruta do Diabo e derruba o fôlego de quem carrega a fruta.
 **Custo e limite:** Não pesa contra quem luta só com Haki puro ou sem fruta; cada par anda contado em livro de chave.
 **Falsificação:** Cópia de chumbo engana no peso, mas aquece rápido no sol em vez de gelar a palma.
 **Aparência:** Argolas quadradas de cinza morto ligadas por três elos grossos, pino embutido e tranca sem desenho.

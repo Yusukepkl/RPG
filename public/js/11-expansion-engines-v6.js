@@ -6984,7 +6984,7 @@
     return sh ? sh.nome : String(id);
   }
 
-  /** "a Marinha", "os Capitães de Carta Corrida", "o bando X", "a autoridade local". */
+  /** "a Marinha", "os Corsários do Governo", "o bando X", "a autoridade local". */
   function theActor(id, seat) {
     if (id === 'local') return 'a autoridade local';
     if (id === 'livre') return 'o povo da ilha';
@@ -6994,7 +6994,7 @@
     if (!sh) return String(id);
     return sh.art ? sh.art + ' ' + sh.nome : sh.nome.charAt(0).toLowerCase() + sh.nome.slice(1);
   }
-  /** "da Marinha", "dos Capitães de Carta Corrida", "do bando X". */
+  /** "da Marinha", "dos Corsários do Governo", "do bando X". */
   function ofActor(id, seat) {
     const t = theActor(id, seat);
     const m = /^(o|a|os|as) (.*)$/.exec(t);
@@ -7764,7 +7764,7 @@
     const island = s.island || (isl ? isl.name : null);
     const fonte = JOURNAL_MODELS.fontes[s.fonte] ? s.fonte : (tipo.fontePreferida || reg.fonte || 'Jornal do Morgans');
     const vies = JOURNAL_MODELS.vieses.includes(s.vies) ? s.vies : JOURNAL_MODELS.fontes[fonte].viesPadrao;
-    const gov = fonte === 'Mesa Alta dos Sete Portos' || fonte === 'QG da Marinha';
+    const gov = fonte === 'Governo Mundial' || fonte === 'QG da Marinha';
     const fields = Object.assign({ ilha: island || region, mar: region }, s.fields || {});
     const id = 'NEWS-D' + String(L.newsSeq + 1).padStart(4, '0');
     const tpl = s.headline || pickTemplate(tipo.manchetes, fields, id + '|h');
@@ -8060,7 +8060,7 @@
         // A mesma derrota da Marinha sai de dois jeitos: o Morgans exagera, o Governo encobre (seção 6).
         const m = publishNews(Object.assign({}, base, { fonte: 'Jornal do Morgans' }));
         const govTpl = pickTemplate(DEED_TUNING.governmentLines[deed.kind] || DEED_TUNING.governmentLines[def.tipo], fields, deed.id + '|gov');
-        const g = govTpl ? publishNews(Object.assign({}, base, { fonte: 'Mesa Alta dos Sete Portos', headline: govTpl, subtitulo: 'O Governo pede que civis denunciem qualquer navio sem bandeira registrada.' })) : null;
+        const g = govTpl ? publishNews(Object.assign({}, base, { fonte: 'Governo Mundial', headline: govTpl, subtitulo: 'O Governo pede que civis denunciem qualquer navio sem bandeira registrada.' })) : null;
         deed.news = [m, g].filter(Boolean).map(n => n.id);
       } else {
         const n = publishNews(base);
@@ -8389,7 +8389,7 @@
     });
   }
 
-  // ---- Assentos: convite dos Capitães de Carta Corrida e o trono de um Imperador ----
+  // ---- Assentos: convite dos Corsários do Governo e o trono de um Imperador ----
 
   function warlordSlice() {
     return ensureLiving().warlord;
@@ -8520,7 +8520,7 @@
         if (state.crewMorale) state.crewMorale.loyalty = clamp((Number(state.crewMorale.loyalty) || 0) - WARLORD_RULES.loyaltyCost, 0, 100);
         recordDeedBody({ kind: 'aceitar-pacto', key: 'pacto', rank: 'S' }, tx);
         publishNews({ tipo: 'shichibukai', region, code: state.islandCode, rank: 'S', aboutPlayer: true, envolvidos: ['crew:capitao'], fields: playerNewsFields(region, newsNameOf(state.islandCode) || region, { faccao: name }) });
-        seatChanged('shichibukai', s.seat, name, name + ' vira Capitão de Carta Corrida', tx);
+        seatChanged('shichibukai', s.seat, name, name + ' vira Corsário do Governo', tx);
         return { ok: true, choice, prose: def.after, note: 'Assento ' + s.seat + ' dos Corsários. Cartazes suspensos. A lealdade do bando caiu.' };
       }
       if (choice === 'recusar') {
@@ -8645,7 +8645,7 @@
     }
     const seats = seatsView(day);
     if (seats.emperorSeat) lines.push('O capitão é um dos quatro Imperadores do Novo Mundo.');
-    else if (seats.status === 'pacto') lines.push('O capitão é Capitão de Carta Corrida: não é caçado, mas recebe ordens' + (seats.order ? '; agora mandaram caçar ' + seats.order.name : '') + '.');
+    else if (seats.status === 'pacto') lines.push('O capitão é Corsário do Governo: não é caçado, mas recebe ordens' + (seats.order ? '; agora mandaram caçar ' + seats.order.name : '') + '.');
     const bl = blockadeOn(region, day);
     if (bl) lines.push('Há bloqueio em ' + region + ' (' + (sheetOf(bl.fac) ? sheetOf(bl.fac).nome : 'uma facção') + ').');
     const alone = window.UVP_CREW_ENGINE.actsOfScene(Number(state.meta.sceneNumber) || 1).filter(a => a.actId !== 'descansar')[0];
@@ -9363,7 +9363,7 @@
     if (a.prep.length) locals.filter(n => n !== fallen).slice(0, 3).forEach(n => { a.savedIds.push(n.id); adjustNpcRelation(n.id, 2, 'O bando avisou antes da tragédia de ' + st.name + '.'); });
 
     // C2: a manchete já estava pronta. As provas são fatos reais, lidos ao contrário.
-    const news = publishNews({ tipo: 'catastrofe-culpa', code: st.code, fonte: 'Mesa Alta dos Sete Portos', headline: arcText(t.official, f), subtitulo: a.proofs.length ? a.proofs[0].proof : 'O Governo diz que tem provas.', fields: playerNewsFields(st.region, st.name), rank: 'SS', fama: 4, aboutPlayer: true, envolvidos: ['crew:capitao', c.npcId], verdade: 'A versão oficial sobre ' + st.name + ' tem buracos.' });
+    const news = publishNews({ tipo: 'catastrofe-culpa', code: st.code, fonte: 'Governo Mundial', headline: arcText(t.official, f), subtitulo: a.proofs.length ? a.proofs[0].proof : 'O Governo diz que tem provas.', fields: playerNewsFields(st.region, st.name), rank: 'SS', fama: 4, aboutPlayer: true, envolvidos: ['crew:capitao', c.npcId], verdade: 'A versão oficial sobre ' + st.name + ' tem buracos.' });
     // A notícia do lugar em si é do mundo, não do bando.
     publishNews({ tipo: 'clima-desastre', code: st.code, fonte: 'Folha do porto', headline: st.name + ' amanhece em ruínas', subtitulo: 'Barcos vizinhos levam água e pano: ' + t.debris + '.', severity: 8, fama: 3, verdade: t.label + ' em ' + st.name + '.' });
     a.culpaNewsId = news ? news.id : null;
@@ -9428,7 +9428,7 @@
       a.holds = (Number(a.holds) || 0) + 1;
       if (a.holds < ARC_TUNING.holdsToAct) return { ok: true, acted: false, prose: 'O capitão vira as costas para o oficial e vai ver quem do bando está machucado. O oficial manda chamar mais gente.', note: 'O bando não respondeu ao Governo.' };
       const prose = arcsDoAct(a, 'silencio', tx);
-      return { ok: true, acted: true, prose: prose + (a.pendingThird ? '' : ' ' + arcsDeclaredLine(a)), note: 'Ato contra a Mesa Alta dos Sete Portos: desobedeceu à ordem de rendição.' };
+      return { ok: true, acted: true, prose: prose + (a.pendingThird ? '' : ' ' + arcsDeclaredLine(a)), note: 'Ato contra o Governo Mundial: desobedeceu à ordem de rendição.' };
     });
   }
 
@@ -9443,7 +9443,7 @@
         if (!fight || !fight.ok) return { ok: false, msg: (fight && fight.msg) || 'O capitão não alcança ' + a.conspirator.name + '.' };
       }
       const prose = arcsDoAct(a, actId, tx);
-      return { ok: true, prose: prose + (a.pendingThird ? ' No cais, os fotógrafos do Governo ainda não sabem quem pôr no terceiro cartaz.' : ' ' + arcsDeclaredLine(a)), note: fight ? 'Choque com ' + a.conspirator.name + ': fadiga ' + fight.result.playerFatigueAfter + '%.' : 'Ato contra a Mesa Alta dos Sete Portos.', nickname: a.nickname };
+      return { ok: true, prose: prose + (a.pendingThird ? ' No cais, os fotógrafos do Governo ainda não sabem quem pôr no terceiro cartaz.' : ' ' + arcsDeclaredLine(a)), note: fight ? 'Choque com ' + a.conspirator.name + ': fadiga ' + fight.result.playerFatigueAfter + '%.' : 'Ato contra o Governo Mundial.', nickname: a.nickname };
     });
   }
   function arcsDeclaredLine(a) { return a.nickname ? 'Os cartazes saem na mesma noite: o Governo agora chama o capitão de ' + a.nickname + '.' : ''; }

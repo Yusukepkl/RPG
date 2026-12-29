@@ -891,7 +891,7 @@
         // headline: false quando quem chamou já publicou a notícia (arco 5).
         if (window.UVP_WORLD_SIM && p.headline !== false) {
           const where = window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.newsNameOf(locId) : locId;
-          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Mesa Alta dos Sete Portos', 'Tragédia em ' + where + ': ilha devastada, sobreviventes evacuados', { tipo: 'catastrofe-culpa', island: where, verdade: where + ' devastada (' + causeText + ').', severity: 8 });
+          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Governo Mundial', 'Tragédia em ' + where + ': ilha devastada, sobreviventes evacuados', { tipo: 'catastrofe-culpa', island: where, verdade: where + ' devastada (' + causeText + ').', severity: 8 });
         }
         if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('respiro', 24);
         const root = recordCause({ type: 'ISLAND_DESTROYED', label: 'Destruição de ' + locId, worldDay: day, entities: [locId], engines: ['UVP_WORLD_SIM', 'UVP_ECON_ENGINE', 'UVP_NPC_BRAIN', 'UVP_VOYAGE_ENGINE'], changes: { relocated, closed: true } });

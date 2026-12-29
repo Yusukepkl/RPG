@@ -72,7 +72,7 @@ racha interno aparece, sai curto e quase sempre baixo.
 | Capitão de base | C–B | Bate o carimbo na prancheta sem erguer a vista. | "Pirata sem bandeira conhecida só dá trabalho de papelada. Some deste porto antes da maré alta." |
 | Oficial da Grand Line | B–A | Para a três passos, com a mão solta perto do punho da espada. | "O relatório de vocês chegou antes do navio. Escolham se descem andando ou carregados." |
 | Alquimista do Estado | C–A | Ajeita a luva marcada e checa um caderno fino. | "Todo praticante da troca assina o registro do quartel. Recusa não é crime — é motivo pra escolta." |
-| Agente discreto (sem dizer Agentes do Selo Sem Letra) | B–S | Não usa farda; fecha o paletó como quem sente frio. | "Essa folha que vocês tiraram do arquivo não pertence a pirata. Devolvam agora e o porto esquece o nome de vocês." |
+| Agente discreto (sem dizer Polícia Secreta do Governo) | B–S | Não usa farda; fecha o paletó como quem sente frio. | "Essa folha que vocês tiraram do arquivo não pertence a pirata. Devolvam agora e o porto esquece o nome de vocês." |
 
 ---
 

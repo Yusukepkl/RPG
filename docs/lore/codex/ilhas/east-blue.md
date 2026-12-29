@@ -14,7 +14,7 @@
 
 ## EB-001 — Enseada da Bruma Serena
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: qg_marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** Forte Central da Armada (alta patente e defesa pesada)
+**Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
 **Conflito atual:** Faltou madeira tratada no estaleiro do quartel, e o preço do reparo nas docas subiu para todo capitão que atraca.
 **História:** A enseada se esconde atrás de anéis de recife que obrigam cada navio a entrar por um canal estreito, vigiado da torre do quartel. A vila cresceu dividida entre famílias mercantes rivais, e até hoje cada bairro tem seu próprio cais. Na taverna da praça, quem paga a rodada ou vence a queda de braço ganha a palavra.
 **Boato:** Um velho estivador jura que o quartel guarda pranchas de madeira tratada num depósito lacrado e só solta para quem tem amigo de farda.
@@ -24,7 +24,7 @@ Códex: `ANT-01`, `MYS-005`
 
 **Aparência.** O quebra-mar de pedra cinzenta segura o vento da tarde enquanto barcos de pesca batem madeira contra madeira na maré baixa. Cheira a peixe grelhado, piche quente e pano molhado secando nas varandas estreitas do cais.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — aço comum, navegação e raros despertares de Haki). É um porto de passagem do East Blue onde ninguém viu Akuma no Mi de perto e a lei ainda se resolve no remo, no sabre e no selo da Marinha.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — aço comum, navegação e raros despertares de Haki). É um porto de passagem do East Blue onde ninguém viu Fruta do Diabo de perto e a lei ainda se resolve no remo, no sabre e no selo da Marinha.
 
 **Quem manda.** O Posto Costeiro da Marinha divide a palavra com a Guilda dos Estivadores; a farda cobra imposto de dia e o cais decide quem descarrega de noite.
 
@@ -1774,7 +1774,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** Comerciantes influentes fecham os olhos para pequenas infrações enquanto enchem bolsos gananciosos com subornos amigáveis.
 **Economia:** Ninjas vendem rolos de papiro inscritos, shurikens forjadas e segurança particular para mercadores covardes.
 **Conflito atual:** Patrulhas de caçadores reviram docas em busca do renegado que fugiu levando documentos proibidos da biblioteca.
-**História:** O Cabo da Calmaria Sereno repousa sobre rochedos imensos cercados por brumas que confundem bússolas comuns. Sobreviventes de guerras distantes fundaram refúgios ocultos para treinar habilidades secretas sem interferência da Mesa Alta dos Sete Portos. Visitantes são tolerados apenas na periferia do porto, sob olhares atentos de sentinelas escondidos nas árvores.
+**História:** O Cabo da Calmaria Sereno repousa sobre rochedos imensos cercados por brumas que confundem bússolas comuns. Sobreviventes de guerras distantes fundaram refúgios ocultos para treinar habilidades secretas sem interferência do Governo Mundial. Visitantes são tolerados apenas na periferia do porto, sob olhares atentos de sentinelas escondidos nas árvores.
 **Boato:** Há conversas de que desertores deixaram pergaminhos enterrados na areia molhada que ativam ilusões na mente de curiosos.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":211,"id":212,"code":"EB-212","name":"Cabo da Calmaria Sereno","sea":"East Blue","culture":"Clãs de Selos (Naruto)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -1820,7 +1820,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-218 — Farol das Estrelas Selvagem
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** A ausência completa da Mesa Alta dos Sete Portos deixa ancoradouros escuros sob domínio brutal de quadrilhas rivais.
+**Autoridade:** A ausência completa do Governo Mundial deixa ancoradouros escuros sob domínio brutal de quadrilhas rivais.
 **Conflito atual:** Rebeldes do cais atacam agentes fardados que tentam impor impostos sobre bens não registrados.
 **História:** O Farol das Estrelas Selvagem projeta feixes de luz cruzados através de lentes multifacetadas construídas em cristal bruto. Saqueadores dominaram essa maravilha da engenharia para extorquir rotas noturnas das frotas ricas. Ninguém confia no vizinho e as traições correm soltas nas noites mais escuras.
 **Boato:** Espiões garantem que reflexos das lentes revelam mapas astrais indicando cavernas cheias de tesouros pilhados.
@@ -3066,7 +3066,7 @@ Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Félix Palheta man
 
 **Aparência.** Casas de telhado vermelho sobem o morro atrás de pomares de laranja, mas metade das fachadas tá marcada de fuligem e tábua pregada às pressas. As ruas perto da praça ficam vazias quando o sino da tarde bate e uma bandeira de nariz pintado sobe no mastro central.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Akuma no Mi raríssima). O porto virou base temporária de um pirata barulhento que assusta civis com truques de corpo partido e canhão de pólvora pesada.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Fruta do Diabo raríssima). O porto virou base temporária de um pirata barulhento que assusta civis com truques de corpo partido e canhão de pólvora pesada.
 
 **Quem manda.** Félix Palheta e seu bando cobram comida, bebida e silêncio da praça enquanto o prefeito tenta manter os moradores vivos longe do cais.
 
@@ -3076,7 +3076,7 @@ Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Félix Palheta man
 2. **Dona Clara**, padeira. Quer achar o cachorro da rua que sumiu quando o canhão disparou na doca. Segredo: entrega pão duro pro bando de propósito e guarda a massa boa pros feridos escondidos no porão.
 3. **Tiago**, aprendiz de tanoeiro. Quer roubar um bote e avisar o posto da Marinha mais próximo. Segredo: já soltou as amarras de dois barris de pólvora do bando pra molharem na maré alta.
 
-**Com poder.** **Félix Palheta (obra: One Piece)** · Capitão/Carismático · Akuma no Mi Paramecia (estágio 2) · rank C. Divide o corpo no ar e faz espetáculo pra esconder o medo de quem bate sem cair no blefe.
+**Com poder.** **Félix Palheta (obra: One Piece)** · Capitão/Carismático · Fruta do Diabo Paramecia (estágio 2) · rank C. Divide o corpo no ar e faz espetáculo pra esconder o medo de quem bate sem cair no blefe.
 
 **Conflito.** O bando exige imposto de guerra em ouro até o pôr do sol ou promete derrubar a fileira de casas da praça com uma bala especial. Enfrentar na praça coloca civis na linha de fogo; negociar custa suprimento e dá tempo pro cerco fechar.
 
