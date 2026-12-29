@@ -1276,7 +1276,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const mat = window.UVP_CRAFT_ENGINE.materialHere();
     if (mat) add('material', mat.label, 'Oficina', mat.name, mat.risco, 'Meio dia de trabalho pesado', `${cap} arregaça as mangas e segue quem conhece o caminho.`, { type: 'collect_material', matId: mat.id });
     const sheet = window.UVP_POWER_ENGINE.getPowerSheet();
-    if (sheet && sheet.systems.length && !ctxNow.needsRespiro && sceneNumber % 2 === 0) {
+    if (sheet && sheet.systems.length && !sheet.trainedToday && !ctxNow.needsRespiro && sceneNumber % 2 === 0) {
       const sys = sheet.systems[(sceneNumber / 2) % sheet.systems.length];
       const master = sys.id === sheet.affinityId ? window.UVP_POWER_ENGINE.masterHere() : null;
       const what = sys.id === 'akuma_no_mi' ? 'o poder da fruta, longe da água' : sys.label + (master ? (master.name ? ' com ' + master.name : ' com um mestre da ilha') : ', longe dos olhos do cais');
@@ -1344,6 +1344,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       : null;
     const voyageActive = Boolean(liveCtx && liveCtx.voyage && liveCtx.voyage.active);
     const activeInjuries = (liveCtx && liveCtx.injuries) || [];
+    // A ferida de uma derrota dura dias, mas só os primeiros prendem ao descanso: depois a briga volta, com o corpo ruim.
+    const oldAche = (state.injuries || []).some(i => i && i.cause === 'COMBAT_DEFEAT' && Number(state.worldDay) - Number(i.startedDay) >= COMBAT_FLOW.defeat.bedDays);
+    const bedridden = activeInjuries.length > (oldAche ? 1 : 0);
     const localRep = (liveCtx && liveCtx.reputation) ? liveCtx.reputation.local : 0;
 
     // Arcos 2 a 5: na crise e na fuga a cena inteira é aquilo; fora delas, o diretor só acrescenta convites.
@@ -1563,7 +1566,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         ]).map((text, i) => ({ key: (passenger ? 'passagem-' : 'rumo-') + i, text })), { always: true }),
         engineAction: { type: 'voyage_day' }
       });
-    } else if (fightNpc && (directorBeat === 'combate' || activeInjuries.length === 0)) {
+    } else if (fightNpc && (directorBeat === 'combate' || !bedridden)) {
       const power = buildPowerFightOptions(fightNpc, 'a', { cap, sceneNumber });
       options.push({
         id: `opt-${sceneNumber}-a`,
@@ -1592,7 +1595,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
 
     // Opção B: Marinharia, reparo sincronizado de casco ou respiro tático (respeita ferimentos/fadiga)
-    const needsRespiro = directorBeat === 'respiro' || (liveCtx && liveCtx.combatFatigue >= 35) || activeInjuries.length > 0;
+    const needsRespiro = directorBeat === 'respiro' || (liveCtx && liveCtx.combatFatigue >= 35) || bedridden;
     // Sem ferida nem casco furado, cuidar do bando é uma ideia de vez em quando, não a mesma linha em toda cena.
     const hull = Number(state.meta.hull);
     const ownShip = place.ship;
@@ -2229,7 +2232,7 @@ function tellFight(res, ea, scene) {
       : say([`${foe} procura apoio no ar, não acha e cai. Dessa vez não levanta.`, `O último golpe resolve a conversa. ${foe} fica no chão, e o cais solta o ar que prendia.`, `${foe} cai de joelhos, depois de lado. ${cap} continua de pé, e isso basta.`], { key: 'luta-vitoria|' }));
     if (boss && !ea.lethal && String(boss.npcId).toUpperCase() === String(ea.defenderId).toUpperCase()) bits.push(`Antes da noite, um bote leva ${foe} para longe. O cofre ficou.`);
     notes.push(`Vitória sobre ${foe}.`);
-    if (r.gear && r.gear.loot && r.gear.loot.name) notes.push(`Tomado de ${foe}: ${r.gear.loot.name}.`);
+    if (r.gear && r.gear.loot && r.gear.loot.name) notes.push(`${r.gear.loot.returned ? 'De volta das mãos de' : 'Tomado de'} ${foe}: ${r.gear.loot.name}.`);
   }
   if (back) {
     notes.push(`Revide de ${foe}: ${back.totalDamage} de impacto; vida de ${cap} ${res.fallen ? 0 : me.hp}/${me.maxHp}.`);
@@ -2240,9 +2243,19 @@ function tellFight(res, ea, scene) {
     bits.push(`${foe} fica para trás, gritando alguma coisa que o vento não entrega.`);
   }
   if (res.fallen) {
-    notes.push(`Derrota: ${res.fallen.berriesLost ? '-' + res.fallen.berriesLost.toLocaleString('pt-BR') + ' B$, ' : ''}lesão de poucos dias, ${res.fallen.hours} horas desacordado; vida ${res.fallen.hpAfter}/${res.fallen.maxHp}.`);
+    const f = res.fallen;
+    notes.push(`Derrota: ${f.berriesLost ? '-' + f.berriesLost.toLocaleString('pt-BR') + ' B$, ' : ''}${f.wound.label.toLowerCase()} por ${f.wound.days} dias, ${f.hours} horas desacordado; vida ${f.hpAfter}/${f.maxHp}.`);
+    if (f.gearLost) notes.push(`${foe} levou: ${f.gearLost.name}. Volta para o baú se ${cap} vencer essa pessoa.`);
+    if (f.taken) notes.push(`Preso: ${f.taken.name}, levado para ${f.taken.place}. Dá para resgatar.`);
+    if (f.fame) notes.push(`Cartaz de ${cap}: de ${f.fame.from.toLocaleString('pt-BR')} para ${f.fame.to.toLocaleString('pt-BR')} B$.`);
     bits.push(say([`As pernas de ${cap} param de obedecer, e a última coisa que dá para ver é ${foe} de pé.`, `O chão chega antes da mão. ${foe} olha de cima e vai embora sem pressa.`], { key: 'luta-queda|' }));
-    bits.push(`Horas depois, ${cap} abre um olho só, atrás de uma pilha de redes, com o corpo inteiro reclamando${res.fallen.berriesLost ? ' e a bolsa mais leve' : ''}.`);
+    bits.push(`Horas depois, ${cap} abre um olho só, atrás de uma pilha de redes, com o corpo inteiro reclamando${f.berriesLost ? ' e a bolsa mais leve' : ''}.`);
+    bits.push(f.wound.part === 'braço'
+      ? say([`O braço não obedece. Alguém arranja uma tala e um pano, e ${cap} aprende a fazer tudo com a outra mão.`, `${cap} tenta fechar a mão e não consegue. Isso não passa com uma noite de sono.`], { key: 'queda-braco|' })
+      : say([`Respirar fundo dói. Rir dói mais. Quem enfaixa ${cap} avisa que isso leva tempo.`, `Uma costela saiu do lugar, e ${cap} descobre que até amarrar a bota virou serviço.`], { key: 'queda-costela|' }));
+    if (f.gearLost) bits.push(say([`No lugar de ${f.gearLost.name}, só ficou a marca da correia. ${foe} levou.`, `${cap} procura ${f.gearLost.name} no escuro e não acha. ${foe} saiu daqui com o que não era de lá.`], { key: 'queda-peca|' }));
+    if (f.taken) bits.push(say([`Falta gente na conta. ${f.taken.name} ficou para segurar a rua e saiu dela de algemas, a caminho de ${f.taken.place}.`, `Ninguém quer ser o primeiro a contar: levaram ${f.taken.name} para ${f.taken.place}.`], { key: 'queda-preso|' }));
+    if (f.fame) bits.push(say([`No mural do porto, alguém já riscou o preço de ${cap} e escreveu outro, menor.`, `O cais inteiro viu, e o nome de ${cap} pesa menos na boca dos outros.`], { key: 'queda-fama|' }));
   } else if (result === 'luta' && me.hp < me.maxHp * 0.35) {
     bits.push(say([`${cap} já respira pela boca e pisa torto.`, `O sangue entra no olho de ${cap}, e o cais fica meio vermelho.`, `As mãos de ${cap} tremem. ${foe} reparou.`], { key: 'luta-mal|' }));
   } else if (result === 'luta' && other.hp < other.maxHp * 0.35) {

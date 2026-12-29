@@ -192,7 +192,9 @@ t('RNK-08: fruta de rank alto se domina mais devagar', () => {
       const start = window.UVP_CHARACTER_CREATION.startCampaign({ name: 'Teste', age: 20, description: '', classId: 'combatente', subclass: 'Lutador', mode: 'fruta_e_afinidade', affinityId: 'haki', fruit: 'Paramecia — ' + target.name }, { Paramecia: [{ name: target.name, value: 'Paramecia — ' + target.name, type: 'Paramecia' }], Logia: [], Zoan: [] });
       // A fruta escolhida só é comida no fim do arco 1; aqui o teste a come direto.
       const eat = window.UVP_POWER_ENGINE.eatPendingFruit('teste de maestria');
-      const tr = window.UVP_POWER_ENGINE.trainSystem('akuma_no_mi', 'teste');
+      // Um treino por dia: a diferença de ritmo aparece ao longo de uma semana.
+      let tr = window.UVP_POWER_ENGINE.trainSystem('akuma_no_mi', 'teste');
+      for (let i = 0; i < 6 && tr.ok; i++) { window.UVP_WORLD_SIM.advanceDays(1); tr = window.UVP_POWER_ENGINE.trainSystem('akuma_no_mi', 'teste'); }
       return { ok: start.ok && eat.ok && tr.ok, xp: tr.xp, rank: window.UVP_POWER_ENGINE.getPowerSheet().fruit.rank };
     })()`);
   };
