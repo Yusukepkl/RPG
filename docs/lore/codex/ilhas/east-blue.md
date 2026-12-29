@@ -3289,134 +3289,134 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 
 ## RUN-ILH-arquipelago-das-ilhas-da-serpente — Arquipélago das Ilhas da Serpente
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Uma junta instável de capitães baleeiros e sacerdotes Buhru divide a voz sobre o porto principal.
-**Economia:** Retalhos de monstro marinho, salga em barrica, calafeto de casco e casas de aposta vivas de madrugada.
-**Conflito atual:** Depois da queda do antigo senhor das docas, três frotas brigam pelo direito de cobrar ancoradouro e lastro.
-**História:** Nascido onde bancos de coral rasos prendem grandes serpentes pelágicas, o arquipélago virou parada certa de Águas de Sentina no East Blue. Trapiches erguidos sobre cascos virados crescem uns sobre os outros até tapar o sol do canal.
-**Aparência:** Ilhotas retalhadas por canais escuros, balizas esculpidas em osso de baleia e névoa morna presa entre telhados de piche.
-**Fonte:** universe/bilgewater
+**Autoridade:** Uma junta nervosa de três capitães baleeiros e duas rezadeiras da maré alta decide quem ancora no canal fundo e quem espera na barra.
+**Economia:** Lombo seco de bicho do fundo, barril de gordura para lampião, conserto de quilha no estaleiro de lama e mesa de aposta até o galo cantar.
+**Conflito atual:** Depois que o velho chefe das amarrações desapareceu no mar bravo, duas flotilhas travam o canal cobrando pedágio duplo pelo mesmo poço.
+**História:** Esse punhado de rochas virou parada obrigatória de Águas de Sentina no East Blue porque os bancos de areia seguram bicho grande vivo na vazante. Trapiches feitos de casco emborcado cresceram uns por cima dos outros até tapar o sol do estreito.
+**Aparência:** Ilhotas cortadas por valas de água oleosa, estacas esculpidas em costela de baleia e neblina morna agarrada aos telhados de lona alcatroada.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-porto-de-aguas-de-sentina — Porto de Águas de Sentina
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O conselho solto de grandes capitães e donos de armazém divide as docas por bairro, cobrando proteção própria.
-**Economia:** Comércio de carga sem pergunta, reparo rápido de mastros, tavernas cheias e leilão de arpão usado.
-**Conflito atual:** Navios corsários e contrabandistas disputam quem fica com os berços de água funda após a última tempestade.
-**História:** Coração barulhento da presença de Águas de Sentina no East Blue, o porto cresceu pendurado nas encostas de um canal estreito. Ali ninguém cobra linhagem nem bandeira limpa, desde que o ouro soe verdadeiro no balcão.
-**Aparência:** Casas empilhadas de madeira escura, pontes de corda entre telhados e fumaça doce de peixe grelhado sobre a água verde.
-**Fonte:** universe/bilgewater
+**Autoridade:** Dono de trapiche manda no próprio beco: um conselho frouxo de capitães divide os berços do cais e cobra taxa de proteção direto na prancha.
+**Economia:** Carga desembarcada sem pergunta indiscreta, troca de mastro em um dia, taverna cheia o dia inteiro e leilão de arpão já usado.
+**Conflito atual:** Escunas corsárias e barqueiros de contrabando discutem a faca quem fica com as boias fundas depois da última ressaca que arrancou meio píer.
+**História:** Este cais barulhento concentra boa parte do movimento de Águas de Sentina no East Blue, empilhado no barranco de uma goela estreita. Aqui ninguém cobra sobrenome nem bandeira passada a ferro, desde que a moeda bata seca no balcão.
+**Aparência:** Casebres de tábua escura pendurados no penhasco, passarelas de corda balançando entre telhados e fumaça salgada de peixe na brasa.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-baia-da-matanca — Baía da Matança
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Os mestres arpoadores das barcaças de corte mandam na praia e expulsam quem atrapalha o içamento.
-**Economia:** Esquartejo de feras gigantes, derretimento de óleo para lampião, comércio de dente serrilhado e couro curtido no sal.
-**Conflito atual:** Duas turmas de caça cobram uma da outra a dívida de um peixe-jaula arrebentado antes de chegar ao guindaste.
-**História:** As correntes frias do East Blue arrastam carcaças de serpentes para esta enseada funda, que Águas de Sentina transformou em pátio de desossa. O sangue atraiu tubarões e mercadores com o mesmo apetite, erguendo tavernas sobre estacas grossas.
-**Aparência:** Água avermelhada de ferrugem, guindastes de ferro pingando graxa e fileiras de arpões enormes secando ao vento quente.
-**Fonte:** universe/bilgewater
+**Autoridade:** Os arpoadores das balsas de corte governam a praia inteira e tocam a paulada qualquer curioso que atrapalhe o guincho.
+**Economia:** Desossa de fera marinha, tachos de azeite de bicho, colar de dente serrilhado e couro esticado no sal grosso até ficar duro.
+**Conflito atual:** Duas turmas de içamento brigam pela conta de um gaiolão arrombado que devolveu meio peixe vivo direto no meio do mercado.
+**História:** A corrente fria do East Blue despeja carcaças grandes nesta curva funda, e o pessoal de Águas de Sentina montou aqui um pátio de corte ao ar livre. O cheiro trouxe tubarão para o raso e mercador com o mesmo apetite para a areia.
+**Aparência:** Água turva tingida de ferrugem, guindastes manchados de graxa preta e varais de arpão pesado pingando salmoura ao sol.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-docas-do-matadouro — Docas do Matadouro
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Capatazes das mesas de desossa controlam os turnos, o peso da balança e a fila de desmanche.
-**Economia:** Desmonte de casco velho, venda de carne salgada em tina, trança de cabo grosso e sebo para engrenagem.
-**Conflito atual:** Trabalhadores reclamam do sal racionado e caro enquanto os donos de mesa discutem quem manda na praça central.
-**História:** Cresceu como extensão suja da Baía da Matança, onde ninguém desperdiça osso, prego ou prancha podre. Hoje concentra os ferreiros mais rápidos de Águas de Sentina fora da capital, ainda que o cheiro afaste capitão fino.
-**Aparência:** Passarelas escorregadias entre galpões de tábua enegrecida, fumaça grossa de caldeirão e barris empilhados até a beira da água.
-**Fonte:** universe/bilgewater
+**Autoridade:** Capatazes de avental de couro cuidam das mesas de corte, conferem o peso na balança torta e ditam a fila das barcaças.
+**Economia:** Desmanche de embarcação condenada, barrica de carne curada, cabo grosso trançado na mão e lata de sebo para roldana rangendo.
+**Conflito atual:** A estiva cruzou os braços por causa do preço do sal racionado enquanto os donos de barraca trocam empurrão pelo pátio do meio.
+**História:** O bairro nasceu como quintal encardido da Baía da Matança, onde ninguém joga fora osso, cavilha ou tábua podre. Virou o ponto de reparo mais ligeiro de Águas de Sentina fora dos grandes cais, mesmo que o cheiro espante capitão de casaca limpa.
+**Aparência:** Tábuas lisas de gordura entre galpões defumados, fumaça densa saindo de panelões de ferro e barris amontoados até a beirada da maré.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-ilha-da-chama-azul-buhru — Ilha da Chama Azul (Buhru)
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Sacerdotes de Nagakabouros conduzem o cais, recusam moeda suja e julgam quem pisa no pátio sagrado.
-**Economia:** Oferendas rituais, unguentos de alga escura, cordões de concha talhada e bênçãos antes de travessia longa.
-**Conflito atual:** Forasteiros zombam do teste de coragem no templo e saem expulsos sem água doce nem guia de recife.
-**História:** O povo Buhru fincou suas espirais nesta rocha vulcânica antes mesmo do primeiro navio de Águas de Sentina ancorar ali. A ilha ignora rivalidades de capitães do East Blue e cobra apenas respeito pelo movimento do mar.
-**Aparência:** Santuário de pedra verde-escura cortado por espirais profundas e braseiros azuis que não apagam nem na chuvarada.
-**Fonte:** universe/bilgewater
+**Autoridade:** Anciãs e guardiões do rito da Maré Viva comandam a escadaria de pedra, recusam moeda de pilhagem e mandam marujo arrogante embora.
+**Economia:** Benzedura de proa antes de travessia longa, pasta de alga preta para corte fundo, pulseira de concha furada e água doce do morro.
+**Conflito atual:** Tripulantes de fora zombam do juramento exigido na porta do pátio e acabam empurrados de volta ao bote sem guia para o recife.
+**História:** Os moradores antigos cavaram espirais nesta pedra de vulcão muito antes da primeira vela de Águas de Sentina encostar na praia. A ilha ignora briga de cais do East Blue e só cobra respeito a quem vive de remar contra a onda.
+**Aparência:** Terraço de laje verde-escura cortado por sulcos redondos e bacias de sal em brasa azulada que não apagam na chuvarada.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-baia-do-sussurro — Baía do Sussurro
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: E-D · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Pescadores antigos e donos de hospedaria pequena combinam sinais de lanterna para controlar a entrada.
-**Economia:** Peixe defumado em vara, óleo de fígado para candeeiro e boatos frescos de corrente para pilotos apressados.
-**Conflito atual:** Na maré baixa da lua nova, velas rasgadas aparecem paradas no raso e somem antes de qualquer remo encostar.
-**História:** Longe do berreiro da Matança, esta enseada rasa sempre serviu de esconderijo para jangadas e contrabandistas cansados de Águas de Sentina. O nome vem do chiado da água furando o cascalho oco sob os trapiches velhos.
-**Aparência:** Curva de mar calmo cheia de botes amarrados em cais baixos de cedro cinzento, iluminados por vidros opacos.
-**Fonte:** lor/bilgewater
+**Autoridade:** Três pescadores idosos e a dona da estalagem combinam batidas de lanterna para liberar ou barrar a entrada no banco de areia.
+**Economia:** Sardinha defumada no varal, frasco de óleo claro para candeia e conversa paga de piloto velho sobre corrente traiçoeira.
+**Conflito atual:** Em noite sem lua, botes de pano rasgado aparecem parados no raso e somem antes que um remo consiga chegar perto.
+**História:** Longe do berreiro da Baía da Matança, esta angra rasa virou refúgio de jangada cansada e contrabando miúdo de Águas de Sentina. Ganhou fama pelo assobio da água quando entra no cascalho oco por baixo das tábuas.
+**Aparência:** Enseada baixa coalhada de canoas presas em estaca cinzenta, com vidros embaçados clareando a água parada.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-taverna-do-peixe-podre — Taverna do Peixe Podre
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O taverneiro paga capangas do cais para separar briga de faca antes que o assoalho ceda.
-**Economia:** Rumo barato em caneca torta, jogo de dado viciado, cartas raspadas e correio discreto entre barcos.
-**Conflito atual:** Dois capitães apostaram metade da carga na mesma mão e agora rondam a porta procurando testemunha falsa.
-**História:** Construída sobre a quilha de um galeão emborcado na ressaca, a casa virou parada obrigatória para marujo sem crédito em Águas de Sentina. Quem procura recado anônimo no East Blue deixa moeda presa sob o balcão engordurado.
-**Aparência:** Casebre inclinado em cima de um casco preto, vidros verdes embaciados e música rouca vazando pelas frestas.
-**Fonte:** universe/bilgewater
+**Autoridade:** O dono da casa paga dois carregadores de cais para separar briga de faca antes que o assoalho podre abra no meio.
+**Economia:** Rum áspero em caneca lascada, dado raspado no canto, baralho marcado e recado sigiloso passado de marujo para marujo.
+**Conflito atual:** Dois patrões de escuna apostaram a mesma carga na última rodada e agora vigiam a porta atrás de quem sirva de testemunha.
+**História:** Ergueu-se sobre a quilha de uma nau virada na ressaca e virou endereço fixo de quem perdeu crédito em Águas de Sentina. No East Blue inteiro, quem precisa largar bilhete sem assinar deixa prata presa atrás do barril do balcão.
+**Aparência:** Casebre torto equilibrado em cima de casco preto, janelas verdes gordurosas e viola rouca escapando pelas frestas.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-cais-de-bandopolis-portal-oriental — Cais de Bandópolis (Portal Oriental)
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: D · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Batedores yordles discretos e um barqueiro de barba comprida decidem quem atravessa o arco úmido.
-**Economia:** Miudezas encantadas, tortas de amora ainda quentes e mapas rabiscados com atalhos que mudam de vento.
-**Conflito atual:** Pescadores curiosos remam atrás da corrente brilhante depois que a neblina fecha e voltam perdidos ao ponto inicial.
-**História:** Ninguém sabe quando o povo de Bandópolis pintou as estacas azuis neste canto quieto do East Blue. O cais funciona como porta lateral entre os portos humanos e trilhas feéricas que recusam bússola comum.
-**Aparência:** Três mourões azul-claros junto a um arco de musgo vivo que só desperta quando o nevoeiro toca a maré.
-**Fonte:** adaptação marítima
+**Autoridade:** Vigia de baixa estatura vindo de Bandópolis e um barqueiro calado liberam quem atravessa o arco úmido na ponta do trapiche.
+**Economia:** Miudezas de latão que brilham no nevoeiro, torta quente de fruta silvestre e rabisco de atalho que muda quando o vento vira.
+**Conflito atual:** Pescadores curiosos remam atrás da faixa brilhante na água quando a cerração fecha e acabam voltando exatamente para o mesmo poste.
+**História:** Ninguém lembra em que verão o pessoal de Bandópolis pintou os mourões claros neste canto quieto do East Blue. O cais serve de porta de serviço entre portos comuns e veredas escondidas que fazem qualquer bússola girar à toa.
+**Aparência:** Três estacas azul-claras ao lado de um arco forrado de musgo vivo que só fica brilhoso quando a neblina lambe a maré.
+**Fonte:** criação do jogo
 
 ## RUN-MON-docas-da-matanca — Docas da Matança
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Contramestres ligados às barcaças de arpão controlam cada guincho e cada metro de prancha molhada.
-**Economia:** Descarga de presa fresca, arremate de carniça nobre, venda de gancho forjado e apostas sobre peso de carcaça.
-**Conflito atual:** Equipes de corte bloqueiam o píer sul acusando cobradores de descontar taxa dobrada no barril de óleo.
-**História:** Este trecho avançado das docas concentra os maiores ganchos de ferro de Águas de Sentina no East Blue. Marujos novos aprendem depressa a ler os apitos de içamento antes que uma corrente estoure sobre o convés.
-**Aparência:** Vigamentos escuros cobertos de craca, cabos de sisal pingando salmoura e barracas de lona remendada sobre tábuas tortas.
-**Fonte:** lor/set3/03BW001
+**Autoridade:** Contramestres de apito no pescoço mandam em cada roldana e em cada palmo de tábua ensopada junto às barcaças.
+**Economia:** Descarga de presa fresca, arremate rápido de peixe grosso, venda de croque forjado e aposta de palpite no peso da caça.
+**Conflito atual:** Uma turma de corte fechou a ponta sul do cais acusando os cobradores de medir o barril de óleo com fundo falso.
+**História:** Esse braço mais largo dos trapiches guarda os maiores ganchos de ferro de Águas de Sentina no East Blue. Grumete novo aprende no susto a entender o silvo das roldanas antes que uma corrente estale acima do convés.
+**Aparência:** Estacas escuras grossas de craca, cabos de sisal pingando salmoura e barracas de lona remendada sobre prancha empenada.
+**Fonte:** criação do jogo
 
 ## RUN-MON-baia-do-estripador — Baía do Estripador
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Pilotos veteranos de chalupa cobram a vigia da boca estreita e escolhem quem ancora sem raspar o casco.
-**Economia:** Comércio de mandíbula de serpente, remendo apressado de velame, venda de breu quente e contratos de escolta curta.
-**Conflito atual:** Batedores noturnos riscaram uma lista de nomes nos postes do píer e a patrulha finge não notar o aviso.
-**História:** A fama dura da enseada vem dos naufrágios rasos que enchiam a praia de madeira solta e dívida velha em Águas de Sentina. Hoje, barqueiros do East Blue cruzam o canal em fila apertada e sem lanterna acesa na proa.
-**Aparência:** Costão dentado sob espuma cinza, ancoradouros baixos feitos de mastro reciclado e cordame balançando no vento frio.
-**Fonte:** lor/set4/04BW009
+**Autoridade:** Pilotos calejados de chalupa vigiam a garganta estreita e dizem quem entra sem ralar a quilha nos dentes de pedra.
+**Economia:** Troca de osso serrilhado, remendo apressado em pano rasgado, lata de breu quente e escolta barata até a ilha vizinha.
+**Conflito atual:** Alguém rabiscou uma lista de dívidas antigas nos postes do píer durante a madrugada e a ronda finge que não enxergou.
+**História:** A fama ruim desta enseada nasceu dos naufrágios rasos que enchiam a faixa de areia de madeira solta e rancor velho em Águas de Sentina. Hoje o barco do East Blue passa em fila curta e com o lampião de proa apagado.
+**Aparência:** Costão denteado batido por espuma cinzenta, ancoradouro baixo feito de verga velha e cordame estalando no vento frio.
+**Fonte:** criação do jogo
 
 ## RUN-MON-angra-do-ladrao — Angra do Ladrão
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Vigias de lanterna e velhos leitores de maré guardam a gruta onde os votos de travessia são cobrados.
-**Economia:** Oferendas de sal negro, cópia clandestina de cartas de baixio e guarda silenciosa de baús trancados.
-**Conflito atual:** A próxima lua sem vento atrasou o sinal da gruta, deixando contrabandistas impacientes e guardas em alerta.
-**História:** Cravada sob um paredão oco na borda de Águas de Sentina, a angra guarda nichos antigos de contagem de maré usados antes de virar abrigo de ladrão. Quem espera a hora certa na água quieta evita tanto recife quanto fiscal.
-**Aparência:** Arco de pedra úmida marcado por entalhes de ondas, nichos cheios de cera derretida e relógios de cobre azinhavrado.
-**Fonte:** lor/set4/04BW013
+**Autoridade:** Velhos leitores de maré e guardas de lampião vigiam a gruta onde cada tripulação paga seu voto antes de cortar o canal.
+**Economia:** Saquinho de sal escuro, cópia clandestina de mapa de baixio e guarda silenciosa de baú trancado até a vazante seguinte.
+**Conflito atual:** Uma noite de calmaria atrasou o aviso de lanterna da caverna, deixando barco carregado impaciente e fiscal de orelha em pé.
+**História:** Cavada sob um paredão oco na ponta de Águas de Sentina, a angra guarda nichos de pedra usados há gerações para marcar virada de maré. Quem espera ali em silêncio foge do recife e da fiscalização com a mesma manobra.
+**Aparência:** Arco de rocha escorrendo água, buracos cheios de sebo derretido e mostradores de cobre verdejados pelo sal.
+**Fonte:** criação do jogo
 
 ## RUN-MON-o-covil-do-vigarista — O Covil do Vigarista
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Uma roda de corretores de dívida dita as regras da sala e expulsa quem puxa ferro antes da aposta acabar.
-**Economia:** Empréstimo a juro curto, leilão de relíquia roubada, falsificação de selo de carga e recados pagos em moeda de prata.
-**Conflito atual:** Dois mercadores descobriram que o mesmo mapa de baixio foi vendido três vezes na mesma noite.
-**História:** Escondido atrás de trapiches de depósito em Águas de Sentina, o covil recebe todo capitão do East Blue que precisa de crédito sem recibo. Um acordo feito nas mesas de pinho costuma durar menos que o pavio da lamparina.
-**Aparência:** Galpão sobre estacas desalinhadas, toldos escarlates desbotados e correntes enferrujadas segurando escadas estreitas sobre a maré.
-**Fonte:** lor/set7b/07BW035
+**Autoridade:** Quatro corretores de letra promissória ditam a ordem do salão e botam para fora quem saca faca antes da rodada terminar.
+**Economia:** Empréstimo de prazo curto, pregão de relíquia de origem torta, carimbo falso de carga e recado pago em prata viva.
+**Conflito atual:** Dois mascates acabaram de descobrir que o mesmo croqui de recife foi vendido três vezes entre o jantar e a meia-noite.
+**História:** Entocado atrás dos armazéns velhos de Águas de Sentina, o sobrado atende todo capitão do East Blue que precisa de moeda sem recibo. Promessa feita nessas mesas de pinho costuma durar menos que o pavio de uma vela curta.
+**Aparência:** Galpão sobre pilares tortos, toldos vermelhos desbotados pelo sol e correntes enferrujadas prendendo a escada acima da água.
+**Fonte:** criação do jogo
 
 ## RUN-MON-pinaculo-coralino-marai — Pináculo Coralino Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Batedores anfíbios e moradores da encosta zelam pela passagem submersa e proíbem pesca com rede pesada.
-**Economia:** Coleta cautelosa de coral luminoso, orientação para barcas pequenas e troca de conchas sonoras com viajantes.
-**Conflito atual:** Mergulhadores sem licença tentam quebrar pontas da colônia viva para vender pó colorido nos bazares.
-**História:** O paredão calcário cresceu além do espelho d'água e virou baliza natural entre o East Blue e as rotas de Águas de Sentina. Barqueiros respeitam a sombra da torre de coral porque ela anuncia bancos de pedra invisíveis na preamar.
-**Aparência:** Agulha de recife rosado e verde-claro perfurando a superfície mansa, cheia de poças turquesa e cipós salgados.
-**Fonte:** lor/set8/08BW036
+**Autoridade:** Mergulhadores anfíbios e famílias da encosta protegem a passagem debaixo d'água e proíbem rede de arrasto perto da rocha.
+**Economia:** Apanha controlada de coral que brilha no escuro, guia para bote pequeno e troca de concha sonora com viajantes curiosos.
+**Conflito atual:** Coletores sem licença andam lascando pontas vivas da colônia para vender pó colorido nas bancas da capital.
+**História:** O paredão calcário cresceu acima da maré e virou sinal natural entre o East Blue e os braços de Águas de Sentina. Mestre de leme respeita a ponta clara da rocha porque ela avisa onde dormem lajes escondidas na cheia.
+**Aparência:** Agulha de recife rosado e esverdeado rasgando a água calma, cercada de poças turquesa e cipós curtidos de sal.
+**Fonte:** criação do jogo
 
 ## RUN-MON-a-campea-da-arena — A Campeã da Arena
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Cronistas do porto e ex-lutadores cuidam do mural de nomes e cobram calma nas rodas de desafio.
-**Economia:** Apostas em queda de braço, venda de canções rimadas, mapas rabiscados no balcão e conserto de luva de couro.
-**Conflito atual:** Cada estalagem conta um desfecho diferente para o duelo gravado no pilar, atiçando brigas de mesa.
-**História:** O pátio de pedra guarda as marcas de uma lutadora de Águas de Sentina lembrada nos cais do East Blue como quem dobrou marujos maiores sem recuar um passo. Antes de largar âncora, novatos ainda tocam a pedra rachada por sorte.
-**Aparência:** Coluna de arenito entalhada com faixas vermelhas desfiadas, arquibancada de tábuas velhas e poeira dourada sobre o círculo batido.
-**Fonte:** lor/set9/09BW022
+**Autoridade:** Anotadores do cais e antigos lutadores de punho limpo cuidam da tábua de nomes e seguram a plateia quando a aposta esquenta.
+**Economia:** Palpite em queda de braço, venda de verso cantado, mapa desenhado a carvão no balcão e costura de luva rachada.
+**Conflito atual:** Cada taberna defende um final diferente para a briga lembrada no pilar, o que sempre termina em cadeira quebrada.
+**História:** O círculo de terra batida lembra uma brigadora de Águas de Sentina falada no East Blue por derrubar marujo bem maior sem recuar um palmo. Antes de soltar amarra, recruta novo ainda encosta a palma na pedra rachada para dar sorte.
+**Aparência:** Coluna de arenito amarrada com fitas vermelhas puídas, bancadas de prancha velha e poeira clara sobre o chão socado.
+**Fonte:** criação do jogo
 
 **Subcultura:** Águas de Sentina — Pátios de Desafio do Cais
-**Clima:** Sol claro abafado com rajadas úmidas vindas da baía e nuvens altas mudando de cor no entardecer
-**Vizinhos e rotas:** Liga as docas de apostas da Baía da Matança aos barcos de passagem que costeiam o East Blue
-**Rivalidades:** Cronistas de estalagem discutem a versão verdadeira do duelo contra capitães que juram ter vencido ali
+**Clima:** Sol quente abafado com lufadas úmidas da baía e nuvens altas mudando de tom quando o dia cai
+**Vizinhos e rotas:** Amarra os pátios de aposta vizinhos da Baía da Matança aos barcos de rota curta que costeiam o East Blue
+**Rivalidades:** Anotadores de estalagem discutem qual é a versão certa do duelo contra capitães que juram ter vencido ali
 
 ## COR-ILH-fuschia-cais-baixo — Vila Fuschia (Cais Baixo)
 `mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: E–D · tipo: ilha · coleção: CORSARIOS_ILHAS`

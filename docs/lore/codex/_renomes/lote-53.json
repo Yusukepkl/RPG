@@ -1,0 +1,255 @@
+{
+  "lote": 53,
+  "nomes": {
+    "RUN-CRT-yone-o-perseguidor-de-ventos": {
+      "nome": "Tadao da Encosta Seca",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-assassina-das-sombras": {
+      "nome": "Agulha de Breu",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-agente-de-apostas-da-arena": {
+      "nome": "Tico do Juro Curto",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-aristocrata-carmesim": {
+      "nome": "Gaspar do Broche Frio",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-apresentador-da-arena": {
+      "nome": "Garganta de Latão",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-basilisqueiro": {
+      "nome": "Tropeira de Couraça",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-favorito-do-publico": {
+      "nome": "Rufino do Fosso",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-general-da-legiao": {
+      "nome": "Brigadeiro de Caserna",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-retaguarda-da-legiao": {
+      "nome": "Praça da Carreta",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-shiraza-a-lamina": {
+      "nome": "Naiara, a Navalha",
+      "trocar": ["Shiraza"],
+      "genero": "f"
+    },
+    "RUN-CRT-aspirante-a-trifariano": {
+      "nome": "Recruta do Alvo Quebrado",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-percussionista-da-legiao": {
+      "nome": "Marcador de Remada",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-saqueador-da-legiao": {
+      "nome": "Arrombador de Armazém",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-kato-o-braco": {
+      "nome": "Bento, o Quebra-Mar",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-trifariano-imprudente": {
+      "nome": "Cabeça-Dura da Muralha",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-veterano-da-legiao": {
+      "nome": "Cabo de Três Cercos",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-discipula-carmesim": {
+      "nome": "Aprendiz do Fio Rubro",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-trifariana-ambiciosa": {
+      "nome": "Desafiante de Divisa",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-evocador-carmesim": {
+      "nome": "Escrivão da Cera Rubra",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-avaliadora-trifariana": {
+      "nome": "Aferidora do Pátio",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-fa-numero-1-do-draven": {
+      "nome": "Grude da Arquibancada",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-desafiador-minotauro": {
+      "nome": "Chifre-de-Bigorna",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-granadeiro-da-legiao": {
+      "nome": "Estoura-Tranca",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-sabotadora-da-legiao": {
+      "nome": "Fura-Barris da Maré",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-quebra-escudos-trifariano": {
+      "nome": "Racha-Tábua da Frente",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-ariete": {
+      "nome": "Turma da Viga-Mestra",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-desafiador-selvagem": {
+      "nome": "Tira-Teima da Fronteira",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-vigia-aracnidea": {
+      "nome": "Escuta-de-Teia",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-curador-carmesim": {
+      "nome": "Zeladora das Taças",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-capitao-farron": {
+      "nome": "Capitão Torquato",
+      "trocar": ["Farron"],
+      "genero": "m"
+    },
+    "RUN-CRT-barman-do-beco": {
+      "nome": "Balconista da Brecha",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-guardiao-da-praca": {
+      "nome": "Rondante das Pontes",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-carro-alegorico": {
+      "nome": "Charanga de Rodas",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-aeronauta-amador": {
+      "nome": "Saltadora de Penhasco",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-mordidinha-flamejante": {
+      "nome": "Caranguejos de Faísca!",
+      "trocar": [],
+      "genero": "mp"
+    },
+    "RUN-CRT-experimentador-aprimorado": {
+      "nome": "Cobaia de Si Mesmo",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-vendedor-de-barris-usados": {
+      "nome": "Mascate de Tambores",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-prodigio-da-academia": {
+      "nome": "Bolsista de Oficina",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-aprendiz-dedicado": {
+      "nome": "Ajudante de Bancada",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-capangas-de-midenstokke": {
+      "nome": "Trio da Catraca",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-professor-von-yipp": {
+      "nome": "Doutor Bigode-Branco",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-volticista-instavel": {
+      "nome": "Eletricista do Estalo",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-comerciante-de-cogumelos": {
+      "nome": "Feirante de Esporos",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-benfeitor-ilustre": {
+      "nome": "Sócia das Placas",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-individuo-suspeito": {
+      "nome": "Vendedor de Casaco Largo",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-catador-do-sumidouro": {
+      "nome": "Catadora da Vala Funda",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-jae-medarda": {
+      "nome": "Breno Passa-Porto",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-draga-do-sumidouro": {
+      "nome": "Operadora de Garra-Funda",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-marinheira-intrepida": {
+      "nome": "Fura-Neblina do Canal",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-ladrao-quimiopunk": {
+      "nome": "Sobe-Cano das Galerias",
+      "trocar": [],
+      "genero": "f"
+    }
+  }
+}
