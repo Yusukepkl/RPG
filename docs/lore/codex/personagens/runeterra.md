@@ -9189,303 +9189,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-inferna — Inferna
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artista de fogo e briguenta dos palcos portuários que engole álcool de barril, cospe labaredas e afasta cobradores teimosos.
-**Aparência:** Mulher alta de cabelos avermelhados presos alto, jaqueta curta chamuscada e duas tochas apagadas presas no cinto.
+**Papel:** Saltimbanca brava dos trapiches que bebe cachaça de casco e cospe baforadas de querosene para espantar cobrador e animar botequim cheio.
+**Aparência:** Mulher atarracada de ombros marcados pelo sol, cachos pretos curtos sob um lenço cru de vela, avental verde-musgo sujo de breu e garrafão de vidro empalhado nas costas.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Artista de fogo e briguenta dos palcos portuários próxima à turma de Jack e de Babs Delirante em Águas de Sentina; espanta cobradores de Tahm Kench a jatos de labareda.
-**Voz:** Rouca e provocadora, fala como quem gosta de ver o salão esquentar antes da meia-noite. Risca um fósforo na bota.
-**Fonte:** lor/set7/07BW025
-- "Se quiser ver fogo de verdade, chega dois passos para trás e paga a entrada. Quem mexer na minha mesa sai chamuscado."
+**Laços:** Divide palco molhado com a turma de Jack e troca gracejos atravessados com Babs Delirante em Águas de Sentina; quando capangas de Tahm Kench cobram fiado, fecha o beco com clarão de querosene.
+**Voz:** Áspera e debochada, mede a distância do freguês antes de abrir o bico do garrafão. Balança o casco e cheira a rolha.
+**Fonte:** criação do jogo
+- "Quer ver a fogueira de perto? Paga a rodada antes e afasta a camisa de algodão, porque meu sopro não tem devolução."
 
 ## RUN-CRT-pai-furia — Pai Fúria
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estivador veterano e lutador de cais que sustenta a família carregando fardos de dia e defendendo o bairro de extorsão à noite.
-**Aparência:** Homem corpulento de ombros largos, barba cerrada grisalha e gancho de carga pendurado no cinto gasto.
+**Papel:** Carregador antigo do trapiche que puxa fardo de bacalhau de manhã e fecha a entrada do beco contra extorsão quando cai a neblina.
+**Aparência:** Homem alto de ombros meio caídos do peso, bigode fino cor de sal, camisa xadrez desbotada com cotovelo remendado e cabo grosso de sisal servindo de cinto.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Estivador veterano e lutador respeitado nos bairros baixos de Águas de Sentina; mede forças nos ringues de Jack apenas para sustentar os filhos e protege vizinhos das gangues de Gangplank.
-**Voz:** Grave e paciente até mexerem com gente da rua dele, quando corta qualquer conversa seca. Arregaça as mangas devagar.
-**Fonte:** lor/set7/07BW027
-- "Cobrador nenhum entra nessa vila levando o pão dos meus filhos. Pega seu caderno e volta para o outro lado do cais."
+**Laços:** Vizinho respeitado das palafitas de Águas de Sentina; sobe de vez em quando no tablado de Jack só para pagar o leite e a farinha dos filhos, sem aceitar recado das turmas de Gangplank.
+**Voz:** Pausada e mansa com a vizinhança, vira seco quando alguém puxa livro de dívida na porta de casa. Enrola o sisal no punho.
+**Fonte:** criação do jogo
+- "Meu pessoal paga imposto no preço do peixe todo santo dia. Volta com essa prancheta antes que o mar encha a rampa."
 
 ## RUN-CRT-nukkle — Nukkle
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Briguento baixinho e teimoso dos ringues clandestinos que apanha sem cair e desgasta oponentes maiores no puro fôlego.
-**Aparência:** Homem entroncado de orelhas amassadas, luvas de ferro velho ajustadas com tiras de couro e expressão dura sem recuo.
+**Papel:** Trocador de soco miúdo dos tablados clandestinos que aguenta castigo sem baixar o queixo até o adversário perder o fôlego e pedir água.
+**Aparência:** Homem magricela de queixo torto, nariz largo e achatado, colete de lona listrado sem manga e mãos enroladas em tiras de pano de vela curtidas em salmoura.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Pugilista baixinho e teimoso da tripulação de Jack no navio O Vencedor em Águas de Sentina; faz dupla de briga com Pablo Cinco-Socos e Anjinho enfrentando qualquer desafiante que suba no convés.
-**Voz:** Raspada e curta, cospe no chão entre frases e nunca admite que um golpe doeu. Bate as luvas pesadas uma na outra.
-**Fonte:** lor/set7/07BW040
-- "Bateu forte, parabéns. Agora é minha vez, e eu não canso fácil que nem esses galos de porto."
+**Laços:** Bate ponto no convés-ringue da escuna de Jack em Águas de Sentina; vive disputando aposta e prato de ensopado ao lado de Pablo Cinco-Socos e Anjinho depois de cada rodada.
+**Voz:** Curta e ofegante, ri pelo canto do lábio inchado e provoca quem se cansa na terceira investida. Estala os dedos dentro do pano.
+**Fonte:** criação do jogo
+- "Já parou para respirar? Eu ainda nem esquentei o ombro, e o prêmio não vai sozinho para o seu bolso."
 
 ## RUN-CRT-bastiao-de-servos — Bastião de Servos
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Companhia de escudeiros e carregadores de gelo que forma parede de tábuas e ferro para segurar a linha quando a nevasca fecha o campo.
-**Aparência:** Quatro guerreiros parrudos de capas brancas grossas, escudos largos amarrados com couro e rostos vermelhos do vento cortante.
+**Papel:** Quarteto de remadores de cais gelado que fecha corredor com tábuas pesadas de casco para segurar ventania, flecha e empurrão na margem pedregosa.
+**Aparência:** Quatro sujeitos atarracados de casaco de pele de foca parda, gorro de lã azul-petróleo cobrindo a orelha e pranchas grossas de carvalho reforçadas com aros de barril presas nos braços.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Companhia de escudeiros e carregadores de Freljord alinhada à defesa das aldeias de Ashe e Braum; segura linhas sob nevasca contra investidas da Garra do Inverno e de trolls de Trundle.
-**Voz:** Baixa e sincronizada, gritam comandos curtos de ombro a ombro sem dar um passo atrás na neve funda. Batem os escudos juntos.
-**Fonte:** lor/set7/07FR005
-- "Firma a bota na pedra e fecha o vão da esquerda! Ninguém derruba essa parede antes do reforço descer o morro."
+**Laços:** Fazem escolta de suprimentos nas trilhas de Freljord sob o estandarte de Ashe e Braum; encaixam as pranchas na rocha para travar as investidas da Garra do Inverno e dos brutos de Trundle.
+**Voz:** Cadenciada e seca, falam em coro curto enquanto ajustam os calcanhares no cascalho molhado. Batem as tábuas uma na outra.
+**Fonte:** criação do jogo
+- "Fecha a fresta junto ao barranco e segura a respiração! Quem deixar a tábua escorregar paga o caldo quente da noite."
 
 ## RUN-CRT-ferreira-inovadora — Ferreira Inovadora
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Metalúrgica criativa do norte que testa ligas novas misturando carvão de turfa e minério frio para fazer armas mais leves.
-**Aparência:** Mulher jovem de óculos de proteção erguidos na testa, trança grossa chamuscada e caderno de medidas preso ao avental.
+**Papel:** Mestra de forja inventiva do norte que mistura escória de fogão a turfa com ferro frio para fundir arpões leves que não racham no vento.
+**Aparência:** Mulher madura de cabelo castanho raspado na lateral, camisa de linho cinza cheia de bolsos com pedaços de minério e luva só na mão esquerda feita de couro de raia seca.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Metalúrgica inventiva das aldeias de Freljord que troca ligas frias com a Artesã Aprimorada e o Ferreiro Perito sob a inspiração remota de Ornn; abastece patrulhas avarosianas.
-**Voz:** Empolgada e prática, fala rápido mostrando o peso das peças novas enquanto o metal ainda chia na água. Ergue uma ponta de lança.
-**Fonte:** lor/set7/07FR009
-- "Olha como essa liga segura o corte sem pesar no pulso! Os velhos da forja torcem o nariz, mas todo batedor quer uma."
+**Laços:** Troca ligas experimentais nas Terras Avarosanas de Freljord com a Artesã Aprimorada e o Ferreiro Perito, seguindo histórias da oficina antiga de Ornn sem aceitar patrão de fora.
+**Voz:** Rápida e direta, mede qualidade pelo barulho do metal no tanque de água salgada. Bate um arpão contra o cepo.
+**Fonte:** criação do jogo
+- "Testa o equilíbrio antes de reclamar do cabo fino. Corta igual, enferruja menos e não congela seu dedo na proa."
 
 ## RUN-CRT-contadora-cuidadosa — Contadora Cuidadosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tesoureira meticulosa das arenas de Navori que confere entradas, prêmios e contas de bebida sem deixar escapar uma moeda sequer.
-**Aparência:** Mulher alinhada de óculos finos, ábaco pequeno de madeira sobre o braço e vestes limpas contrastando com o pó da arena.
+**Papel:** Guarda-livros afiada das casas de luta do arquipélago que confere ficha de entrada, bilhete de aposta e rolha de barril antes de liberar um cobre.
+**Aparência:** Mulher miúda de coque preso por dois grampos de osso, capa leve de linho verde-sálvia, dedos manchados de nanquim e livro-caixa amarrado na cintura com barbante alcatroado.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Tesoureira meticulosa das arenas clandestinas controladas por Sett em Ionia; vigia o caixa de Mestre Bingwen e impede que apostadores noxianos saiam sem pagar.
-**Voz:** Calma e cortante, corta qualquer tentativa de fiado com uma olhada rápida sobre a armação dos óculos. Move duas contas no ábaco.
-**Fonte:** lor/set7/07IO009
-- "O prêmio do vencedor sai depois que eu conferir o livro do bar. Aqui ninguém sai devendo nem uma caneca quebrada."
+**Laços:** Mantém as contas em ordem nos galpões mantidos por Sett em Ionia; confere o fechamento noturno junto de Mestre Bingwen, o Analista e barra forasteiro vindo de Noxus que tenta sair fiado.
+**Voz:** Serena e pontuda, resolve confusão citando número exato de copos quebrados. Passa o dedo molhado numa página do caderno.
+**Fonte:** criação do jogo
+- "Sua bolsa sai quando o troco das duas jarras fechar no livro. Reclamar no balcão só atrasa a barca da madrugada."
 
 ## RUN-CRT-seguranca-temporario — Segurança Temporário
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Trabalhador avulso contratado por noite para segurar a porta da arena, torcendo para o turno acabar sem nenhuma cadeira voando.
-**Aparência:** Rapaz alto de colete emprestado um pouco apertado, olhar atento na multidão e bastão de madeira segurado com força demais.
+**Papel:** Vigia de diária que cobre folga na cancela do pátio de lutas, sonhando com uma noite mansa sem garrafa voando nem cadeira partida.
+**Aparência:** Rapaz magro de pescoço comprido, camisa branca engomada emprestada do primo, faixa amarela frouxa no ombro e remo quebrado usado como porrete de aviso.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Trabalhador avulso contratado nas noites cheias das arenas de Sett em Weh'le e Navori; torce para que o Profissional da Arena e o Veterano contenham brigas antes que a mesa voe.
-**Voz:** Educada mas tensa, tenta resolver empurrão na conversa antes que vire briga grande na entrada. Engole seco e ajeita o colete.
-**Fonte:** lor/set7/07IO012
-- "Por favor, pessoal, faz fila de um em um que tem lugar para todo mundo. Eu só preciso terminar esse plantão inteiro."
+**Laços:** Pega bico de fim de semana nos pátios que Sett controla em Ionia; torce para o Profissional da Arena e o Veterano acalmarem os cabeças quentes antes que a porta saia dos gonzos.
+**Voz:** Educada mas miúda, escolhe palavra macia para não azedar freguês já emborcado. Aperta o cabo do remo contra o peito.
+**Fonte:** criação do jogo
+- "Entra devagar que o pátio ainda tem banco vazio. Se começar briga na fila, eu perco a diária e o chapéu."
 
 ## RUN-CRT-profissional-da-arena — Profissional da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lutador experiente das casas de combate de Navori que conhece o tempo certo de cada golpe e sabe animar a plateia sem se expor.
-**Aparência:** Homem atlético de faixas limpas nos antebraços, cicatriz pequena na sobrancelha e sorriso tranquilo ao subir no tablado.
+**Papel:** Duelista de feira portuária que domina o passo de tábuas molhadas, entrega combate limpo para a plateia e evita cair em briga boba fora do tablado.
+**Aparência:** Homem corpulento de cabeça raspada, brinco pequeno de lata na orelha esquerda, calça larga amarrotada de pescador e toalha listrada jogada no ombro.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Lutador experiente das casas de combate chefiadas por Sett em Ionia; escuta análises técnicas de Mestre Bingwen e mede forças com gladiadores vindos de Noxus.
-**Voz:** Segura e bem-humorada, provoca o adversário sem perder a compostura e cumprimenta os juízes antes do gongo. Salta leve nas pontas dos pés.
-**Fonte:** lor/set7/07IO013
-- "Público cheio hoje, hein? Vamos fazer uma luta limpa e rápida para todo mundo sair feliz antes da chuva."
+**Laços:** Faz o nome nos tablados mantidos por Sett em Ionia; escuta as leituras de Mestre Bingwen, o Analista e costuma trocar soco com desafiantes que aportam vindos de Noxus.
+**Voz:** Solta e bem-disposta, brinca com a plateia sem esquecer o alcance do oponente. Torce a toalha e salpica o chão.
+**Fonte:** criação do jogo
+- "Quem pagou pra ver finta enrolada pode pedir troco agora. Subi aqui pra resolver rápido antes que a chuva escorregue o deck."
 
 ## RUN-CRT-mestre-bingwen-o-analista — Mestre Bingwen, o Analista
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Treinador veterano e comentarista de lutas que identifica falhas de base no primeiro passo e aposta apenas quando tem certeza.
-**Aparência:** Senhor esguio de barba bem cuidada, leque dobrado na mão direita e caderneta cheia de anotações sobre cada lutador local.
+**Papel:** Velho instrutor de beira de tablado que repara no apoio de calcanhar antes do primeiro gongo e só arrisca moeda quando já viu o erro inteiro.
+**Aparência:** Senhor calvo de pele queimada de sal, túnica cinzenta sem manga com nó no quadril, cachimbo de barro apagado no canto da boca e tira de bambu marcada a canivete.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Treinador veterano e comentarista respeitado nas arenas de Sett em Ionia; conversa com o Mixologista Cativante e a Contadora Cuidadosa avaliando o estilo de cada desafiante.
-**Voz:** Pausada e didática, explica o desfecho da luta com calma antes mesmo de o primeiro golpe conectar. Aponta o tablado com o leque.
-**Fonte:** lor/set7/07IO014
-- "Repare no calcanhar esquerdo dele: está levantando cedo demais. Em três movimentos o adversário derruba essa guarda."
+**Laços:** Frequenta a arquibancada baixa das casas de Sett em Ionia; troca palpite seco com a Contadora Cuidadosa e o Mixologista Cativante sobre cada forasteiro que cruza o cais.
+**Voz:** Lenta e precisa, anuncia o golpe vencedor enquanto os dois lutadores ainda ajustam a base. Aponta a borda do tablado com o bambu.
+**Fonte:** criação do jogo
+- "Olha o ombro direito dele subindo a cada respiro. Aposta contra agora que a cota ainda tá pagando janta boa."
 
 ## RUN-CRT-mixologista-cativante — Mixologista Cativante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Barman habilidoso dos salões de Navori que prepara drinques com frutas locais, ouve confidências e sabe o humor de cada mesa.
-**Aparência:** Rapaz sorridente de avental escuro bem passado, mangas dobradas até o cotovelo e coqueteleira de cobre girando na mão.
+**Papel:** Botequeiro habilidoso dos galpões costeiros que mistura chá gelado com casca de cidra, segura segredo de apostador e lê o humor da mesa pelo gole.
+**Aparência:** Rapaz de ombros estreitos, bigode curto bem aparado, camisa arregaçada estampada com peixes pequenos e caneca de estanho polida girando entre os dedos.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Barman hábil dos salões das arenas de Sett em Ionia; serve bebidas aos apostadores enquanto repassa informações discretas a Mestre Bingwen e à Contadora Cuidadosa.
-**Voz:** Calorosa e leve, conversa com todo cliente como se fossem velhos amigos e acalma ânimos quentes com um copo gelado. Serve a taça deslizando no balcão.
-**Fonte:** lor/set7/07IO019
-- "Dia comprido no porto? Prova esse chá gelado com gengibre e limão que tira o peso dos ombros na hora."
+**Laços:** Cuida do balcão comprido nos salões de Sett em Ionia; serve copo cheio para a plateia enquanto sopra recado discreto à Contadora Cuidadosa e a Mestre Bingwen, o Analista.
+**Voz:** Alegre e macia, desvia briga antes do primeiro empurrão oferecendo tira-gosto na conta da casa. Desliza a caneca pela madeira úmida.
+**Fonte:** criação do jogo
+- "Se o caldo esquentou lá dentro, encosta aqui e bebe esse chá de gengibre. A conversa custa menos que conserto de dente."
 
 ## RUN-CRT-veterano — Veterano
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ex-lutador de cabelos brancos que hoje varre o tablado, enfaixa mãos de novatos e dá conselhos secos para quem entra achando que sabe tudo.
-**Aparência:** Idoso enxuto de ombros firmes, mãos grossas cheias de calos antigos e túnica simples aberta no colarinho.
+**Papel:** Antigo peso-pesado do cais que agora varre serragem, aperta faixa de pulso de garoto afoito e corta bazófia com duas frases secas.
+**Aparência:** Velho baixo de peito largo, costeletas ralas acinzentadas, avental de brim encardido de cera e bolso sempre entupido de rolo de gaze fervida.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Antigo lutador de cabelos brancos acolhido nas arenas de Sett em Ionia; enfaixa mãos do Profissional da Arena e repreende novatos arrogantes que chegam achando que são imbatíveis.
-**Voz:** Rouca e serena, fala sem pressa enquanto enrola a atadura firme ao redor dos dedos do aprendiz. Dá um nó curto na faixa.
-**Fonte:** lor/set7/07IO023
-- "Abaixa o ombro e protege o queixo. Quem entra no círculo querendo aparecer sai carregado antes do intervalo."
+**Laços:** Ganha canto seco nos galpões de Sett em Ionia; ajusta o pano na mão do Profissional da Arena e põe freio em novato que desembarca achando que é dono do porto.
+**Voz:** Cansada e cortante, fala sem erguer o tom enquanto puxa a atadura até ficar firme. Dá dois tapas secos no punho do aprendiz.
+**Fonte:** criação do jogo
+- "Fecha o cotovelo e para de olhar para a torcida. Quem luta para o camarote almoça água de sal pelo canudo."
 
 ## RUN-CRT-filhote-cosmico — Filhote Cósmico
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Criaturinha luminosa das cristas altas de Targon que acompanha escaladores solitários à noite saltando de pedra em pedra.
-**Aparência:** Filhote peludo azulado com pontos claros brilhando nas orelhas, patas fofas e cauda curta que deixa rastro tênue de luz.
+**Papel:** Bichinho de crista alta que brilha fraco sob neblina e guia escalador perdido pelos degraus de pedra menos escorregadios quando o lampião apaga.
+**Aparência:** Animalzinho ágil de corpo esguio e lombo coberto de penugem verde-clara salpicada de pintas douradas, focinho comprido sem pelo e patinhas com garras moles.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Criatura celeste jovem nascida sob o rastro estelar de Aurelion Sol nas cristas de Monte Targon; acompanha escaladores gentis e foge do barulho de armas dos Solari.
-**Voz:** Não fala; solta pequenos chiados alegres quando encontra uma pedra morna e encosta a cabeça na bota do viajante. Pula numa laje.
-**Fonte:** lor/set7/07MT003
-- "(Dá dois saltos curtos à frente da lanterna, sacode as orelhas brilhantes e mostra a curva segura da trilha.)"
+**Laços:** Vagueia pelos paredões de Monte Targon onde correm histórias antigas sobre Aurelion Sol; segue caminhante calado e some em fresta estreita quando ouve armadura da Ordem Solari.
+**Voz:** Não articula fala; solta estalos finos parecidos com vidro tilintando quando acha laje morna ao abrigo do vento. Fareja a bota do guia.
+**Fonte:** criação do jogo
+- "(Pisca a penugem dourada duas vezes na fresta da rocha e arranha o degrau seco, esperando o lampião acompanhar.)"
 
 ## RUN-CRT-estudioso-imolado — Estudioso Imolado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pesquisador teimoso das encostas solares que chegou perto demais dos altares ardentes e carrega queimaduras antigas com orgulho.
-**Aparência:** Homem magro de manto chamuscado nas mangas, luvas de pano enroladas nas mãos e caderno de anotações preso sob o braço.
+**Papel:** Copista teimoso das encostas secas que chegou perto demais dos espelhos de cobre acesos ao sol e exibe as marcas nos braços como medalha de ofício.
+**Aparência:** Homem corcunda de pele ressecada, chapéu largo de palha queimado numa aba, túnica ocre cheia de bolsos de lápis e mãos envoltas em tiras grossas de feltro branco.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Pesquisador fervoroso dos altares solares de Monte Targon ligado ao círculo dos Solari de Leona e Rahvun; suporta queimaduras antigas em devoção ao sol e rejeita os Lunari.
-**Voz:** Seca e obsessiva, fala do calor das pedras altas como quem descreve uma descoberta rara que valeu cada bolha. Abre o caderno queimado.
-**Fonte:** lor/set7/07MT007
-- "Não encoste na laje dourada ao meio-dia sem proteção. Eu já paguei essa lição na pele, mas consegui copiar o texto inteiro."
+**Laços:** Serve de escrevente nos santuários altos de Monte Targon ligados à Ordem Solari de Leona; registra marcas de calor em laje antiga e torce o nariz para quem segue rito noturno.
+**Voz:** Seca e obcecada, descreve queimadura de pedra como quem gaba receita rara de tinta. Passa o feltro pela borda de uma tabuleta.
+**Fonte:** criação do jogo
+- "Encosta nessa chapa ao meio-dia só se trouxer pinça e coragem. Já deixei pele aí em troca de três linhas copiadas."
 
 ## RUN-CRT-demolidora-destemida — Demolidora Destemida
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Especialista em explosivos de campo que abre brechas em muros antigos rindo do barulho e conferindo o pavio no olho.
-**Aparência:** Mulher forte de cabelo preso com lenço vermelho, cinto lotado de cargas de pólvora e fuligem seca nas bochechas.
+**Papel:** Fogueteira sem freio das companhias de cerco que abre brecha em muralha de porto medindo o pavio no dente e rindo antes da poeira subir.
+**Aparência:** Mulher robusta de trança curta tingida de ferrugem, camisa sem gola cheia de poeira cinza, botas enormes de bico de ferro e molho de mechas secas pendurado na mochila.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Especialista em explosivos recrutada pela Capitã Indari no esquadrão mercenário de Samira em Noxus; abre brechas rindo do perigo ao lado da Artífice Astuta.
-**Voz:** Alta e risonha, faz contagem regressiva depressa demais para o gosto de quem trabalha ao lado dela. Acende o pavio curto.
-**Fonte:** lor/set7/07NX001
-- "Pavio aceso, pessoal, corre para trás da pedra! Esse muro vai virar cascalho bonito agora!"
+**Laços:** Entrou no bando de contratos difíceis chefiado pela Capitã Indari ao lado de Samira em Noxus; abre passagem para a equipe enquanto discute tamanho de carga com a Artífice Astuta.
+**Voz:** Alta e afobada, conta até três pulando o dois sempre que o estopim começa a chiar. Bate na própria mochila estufada.
+**Fonte:** criação do jogo
+- "Tapa o ouvido e sai de perto da viga rachada! Essa porta de ferro vai abrir mais largo que boca de baleia."
 
 ## RUN-CRT-artifice-astuta — Artífice Astuta
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Armeira esperta das oficinas noxianas que modifica pistolas e lâminas dobráveis para agentes que precisam de equipamento discreto.
-**Aparência:** Mulher magra de avental cheio de molas e parafusos, lupa presa na testa e sorriso satisfeito ao testar um gatilho.
+**Papel:** Oficineira fina das docas de ferro que lima gatilho, encurta cano e adapta lâmina dobrável para quem quer trabalhar sem barulho nem brilho.
+**Aparência:** Mulher baixa de cabelo preso num pano azul-marinho, avental de lona encerada repleto de limas chatas e um par de óculos de armação grossa pendurado no pescoço.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Armeira engenhosa ligada ao grupo da Capitã Indari em Noxus que ajusta as pistolas e lâminas de Samira; fornece equipamento discreto para agentes do Cavalheiro Cortês.
-**Voz:** Ágil e prática, negocia preço sem enrolação e entrega cada arma com instrução curta de limpeza. Encaixa o tambor com um clique.
-**Fonte:** lor/set7/07NX004
-- "Deixei o gatilho mais leve e tirei o brilho do cano para não refletir lanterna. Cuida bem do óleo que ela nunca trava."
+**Laços:** Mantém o arsenal do esquadrão da Capitã Indari em Noxus e afina as pistolas de Samira; prepara peça discreta sob encomenda para as viagens do Cavalheiro Cortês.
+**Voz:** Enxuta e prática, cobra adiantado pelo óleo fino e avisa exatamente em que parafuso não mexer. Encaixa o pino com um estalo limpo.
+**Fonte:** criação do jogo
+- "Tirei o reflexo do aço e deixei a trava mais firme. Se enferrujar na maresia, não volta pedindo garantia."
 
 ## RUN-CRT-capita-indari — Capitã Indari
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comandante rigorosa de um esquadrão de operações difíceis que coordena contratos noxianos e segura o temperamento dos seus mercenários.
-**Aparência:** Mulher madura de casaco militar escuro bem cortado, cicatriz discreta no pescoço e postura reta acostumada a dar ordens.
+**Papel:** Chefe de esquadrão duro-na-queda que fecha contratos arriscados em nome de Noxus e segura a rédea curta quando mercenário começa a fazer graça.
+**Aparência:** Mulher alta de cabelos grisalhos aparados rente, capa cinza-chumbo de gola rígida presa com fivela de chumbo e prancheta metálica sob o braço esquerdo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Comandante veterana e mentora de Samira nos contratos especiais de Noxus; coordena a Demolidora Destemida, a Artífice Astuta e o Cavalheiro Cortês atendendo ordens sigilosas do império.
-**Voz:** Firme e seca, corta piadas fora de hora com um olhar e só libera pagamento quando o trabalho termina inteiro. Dobra o contrato.
-**Fonte:** lor/set7/07NX005
-- "Não quero espetáculo nem prédio queimado sem necessidade. Entrem, peguem o alvo e voltem antes da troca de turno."
+**Laços:** Treinou Samira e coordena contratos de risco em Noxus com a Demolidora Destemida, a Artífice Astuta e o Cavalheiro Cortês; responde direto aos gabinetes do Bastião Imortal (Noxus).
+**Voz:** Reta e sem enfeite, corta risadinha fora de hora com o dedo batendo no papel do contrato. Fecha a fivela da prancheta.
+**Fonte:** criação do jogo
+- "Quero a carga no cais antes da troca do sino e nenhum incêndio sobrando na rua. Quem improvisa demais paga o prejuízo."
 
 ## RUN-CRT-cavalheiro-cortes — Cavalheiro Cortês
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espião e duelista bem-vestido que frequenta salões estrangeiros trocando elogios educados enquanto mede a guarda dos oficiais locais.
-**Aparência:** Homem alto de capa escura impecável, florete fino na cintura e luvas limpas sempre ajustadas antes de cumprimentar alguém.
+**Papel:** Observador bem-vestido que entra em festa de porto estrangeiro sorrindo com educação enquanto conta quantos vigias guardam a porta dos fundos.
+**Aparência:** Homem esguio de bigode aparado em ponta, fraque de pano verde-escuro com botões de osso, lenço dobrado no bolso e bengala fina de madeira escura com ponteira reforçada.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Espião elegante sob a direção da Capitã Indari e parceiro de campo de Samira em Noxus; infiltra-se em salões estrangeiros de Demacia e Piltover ao lado de Elegância Afiada.
-**Voz:** Polida e irônica, transforma qualquer ameaça numa observação gentil sobre etiqueta ou clima. Faz uma mesura breve.
-**Fonte:** lor/set7/07NX006
-- "Que sala agradável vocês montaram aqui. Pena que a fechadura da porta dos fundos esteja tão mal cuidada."
+**Laços:** Faz serviço de reconhecimento sob a Capitã Indari e cobre a retaguarda de Samira em Noxus; circula pelos salões de Demacia e Piltover junto de Elegância Afiada.
+**Voz:** Aveludada e irônica, transforma aviso de risco em comentário ameno sobre o tempero da sopa. Ajeita o punho do fraque.
+**Fonte:** criação do jogo
+- "Que convite primoroso, capitão. Só achei curioso vocês deixarem o almoxarifado trancado com um cadeado tão enferrujado."
 
 ## RUN-CRT-elegancia-afiada — Elegância Afiada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Duelista ágil das casas de aposta do Bastião que vence combates rápidos sem amassar a gola do casaco.
-**Aparência:** Mulher esguia de jaqueta bordada em vermelho e preto, duas adagas finas cruzadas atrás da cintura e olhar tranquilo.
+**Papel:** Esgrimista vaidosa dos salões de aposta que encerra duelo antes do primeiro gole esfriar e detesta quem derruba poeira na barra do casaco.
+**Aparência:** Mulher magra de cabelo preto liso preso em fita dourada, camisa de seda branca sob colete justo cor de vinho e um par de estiletes curtos guardados na bota alta.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Duelista estilosa dos círculos de Samira e da Capitã Indari no Bastião Imortal em Noxus; vence desafios rápidos nas casas de aposta desprezando a brutalidade barulhenta de Draven.
-**Voz:** Seca e confiante, corrige o estilo desajeitado do rival enquanto desvia do golpe sem esforço. Limpa uma mancha mínima da manga.
-**Fonte:** lor/set7/07NX008
-- "Você balança o braço como quem derruba cerca. Se não acertar o ritmo, essa luta acaba antes do seu fôlego."
+**Laços:** Luta pelas mesas do Bastião Imortal (Noxus) perto da turma de Samira e da Capitã Indari; torce o nariz para a barulheira sangrenta que Draven incentiva nas arquibancadas.
+**Voz:** Fria e segura, avalia o rival pelo modo como pisa na tábua antes mesmo de sacar lâmina. Sacode um fio solto do colete.
+**Fonte:** criação do jogo
+- "Dá pra ouvir seu pé arrastando daqui do balcão. Se entrar assim no círculo, eu encerro sem nem sujar a manga."
 
 ## RUN-CRT-a-dama-saqueadora — A Dama Saqueadora
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Corsária e contrabandista audaciosa que intercepta carregamentos no mar aberto e vende o que sobra nos portos livres.
-**Aparência:** Mulher alta de chapéu largo preso com fita vermelha, botas riscadas de sal e pistola dupla bem cuidada no cinturão.
+**Papel:** Corsária ligeira que aborda barcaças em mar aberto, leva só o que cabe no bote leve e vende o resto nos portos onde ninguém pergunta procedência.
+**Aparência:** Mulher de rosto sardento e cabelo ruivo cortado na altura do queixo, capa curta encerada cor de mostarda, cinto de couro cru com garrucha dupla e sandálias de corda.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Corsária audaciosa que negocia contrabando e rotas navais com oficiais noxianos como a Capitã Indari e o Capitão Kalrix; evita choques diretos com a frota de Miss Fortune.
-**Voz:** Descontraída e provocadora, negocia resgate de carga como quem conversa sobre o preço do peixe na feira. Gira uma moeda no polegar.
-**Fonte:** lor/set7/07NX015
-- "Não precisa fazer cara feia, capitão. Deixei água, vela e bússola sobrando — só levei o que estava pesado demais no porão."
+**Laços:** Fecha frete e desvio de carga com oficiais de Noxus como a Capitã Indari e o Capitão Kalrix; dá meia-volta de longe quando avista as velas de Miss Fortune.
+**Voz:** Leve e gozadora, negocia passagem livre como quem regateia meio quilo de camarão no mercado. Gira a fivela do cinto.
+**Fonte:** criação do jogo
+- "Relaxa, mestre do leme: deixei água doce e biscoito seco pra viagem toda. Só aliviei o peso das caixas de prata."
 
 ## RUN-CRT-relologi-aprimorado — Relologi Aprimorado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Coruja mecânica de relojoaria usada em oficinas de Piltover para avisar troca de turnos, medir tempos de cozimento e acordar inventores.
-**Aparência:** Autômato pequeno de latão polido com olhos de vidro amarelo, asas articuladas curtas e mostrador redondo encaixado no peito.
+**Papel:** Ave mecânica de bancada usada nas oficinas do porto alto para marcar troca de turno, avisar quando a caldeira passa do ponto e acordar aprendiz dorminhoco.
+**Aparência:** Autômato roliço de cobre batido em forma de araponga, bico curto com fenda de apito, dois discos de vidro verde no lugar dos olhos e corda lateral de aço.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Coruja mecânica construída nas oficinas de relojoaria de Piltover ligadas à tradição de Corin Reveck, pai de Orianna, e de Heimerdinger; regula turnos de inventores distraídos.
-**Voz:** Não fala; bate as asas metálicas com tique-taque rápido e solta um toque de sino agudo na hora exata programada. Gira a cabeça.
-**Fonte:** lor/set7/07PZ009
-- "(Dá três voltas na chave lateral, pisca os olhos de vidro âmbar e toca o alarme estridente bem perto do ouvido do aprendiz.)"
+**Laços:** Montada nas bancadas de Piltover ligadas aos alunos de Heimerdinger e ao velho relojoeiro que construiu Orianna; mantém o horário certo em galpões cheios de fumaça.
+**Voz:** Não fala; estala o bico três vezes em compasso certo e solta um guincho fino de apito quando a engrenagem chega ao fim. Inclina o pescoço de cobre.
+**Fonte:** criação do jogo
+- "(Estala a asa curta, gira a chave do flanco e solta um grito agudo de metal bem no instante em que a água ferve.)"
 
 ## RUN-CRT-comerciante-de-bombas-de-clarao — Comerciante de Bombas de Clarão
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vendedor ambulante dos becos comerciais que negocia sinalizadores de luz forte para marinheiros, vigias e fugitivos com pressa.
-**Aparência:** Homem magro de sobretudo forrado de bolsos, óculos escuros sempre baixados e sorriso esperto sob o chapéu gasto.
+**Papel:** Mascatinho esguio das travessas íngremes que vende tubos de clarão branco tanto para vigia de cais quanto para fugitivo querendo sumir na curva.
+**Aparência:** Homem corado de barba ruiva aparada, avental cinzento com seis laços para tubos de latão, viseira de couro verde puxada na testa e sacola de lona surrada a tiracolo.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Vendedor ambulante dos becos entre Piltover e Zaun que abastece tanto patrulheiros de Caitlyn quanto fugitivos dos Fogolumes de Ekko com sinalizadores cegantes.
-**Voz:** Baixa e ligeira, demonstra o produto sem acender nada e sempre avisa para virar o rosto antes de puxar o pino. Bate numa cápsula.
-**Fonte:** lor/set7/07PZ017
-- "Serve para pedir socorro no mar ou encerrar uma conversa chata num beco. Só lembra de fechar o olho antes de jogar."
+**Laços:** Vende sem fazer pergunta nas ladeiras entre Piltover e Zaun; fornece tubo de sinalização para patrulha de Caitlyn e também para os garotos ligeiros que correm com Ekko.
+**Voz:** Ligeira e cochichada, explica o pavio com a mão sempre longe da mecha e lembra o freguês de virar o rosto. Dá dois toquinhos num tubo.
+**Fonte:** criação do jogo
+- "Dois tubos salvam barco perdido ou encerram perseguição num beco estreito. Só lembra de apertar o olho antes do estalo."
 
 ## RUN-CRT-guardiao-do-segredo — Guardião do Segredo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vigia solitário das câmaras fechadas de Shurima que protege registros antigos de caravanas e não responde perguntas de curiosos.
-**Aparência:** Homem maduro de manto azul poeirento, chave grande de bronze pendurada no pescoço e postura imóvel junto ao arco de pedra.
+**Papel:** Porteiro silencioso dos arquivos subterrâneos que vigia mapas de poço e recibos antigos de caravana sem ceder conversa a curioso de fora.
+**Aparência:** Homem seco de barba branca comprida presa com elástico de pano, túnica bege sem adorno, sandálias grossas gastas e tranca de ferro pendurada no pulso por corrente curta.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Vigia calado das câmaras fechadas de Shurima ligado à linhagem erudita de Nasus e da Guardiã do Sacrário; protege registros antigos longe de saqueadores como Sivir e Cassiopeia.
-**Voz:** Grave e econômica, fala apenas para confirmar se o visitante tem permissão escrita ou mandar dar meia-volta. Encosta a mão na porta.
-**Fonte:** lor/set7/07SH018
-- "O que está guardado atrás dessa pedra não entra em conversa de mercado. Mostre o selo oficial ou siga pela praça."
+**Laços:** Responde aos arquivos guardados pela linhagem erudita de Nasus e pela Guardiã do Sacrário em Shurima; barra a porta sempre que fareja curiosidade de Sivir ou Cassiopeia.
+**Voz:** Baixa e seca, só abre a boca para conferir selo de cera ou mandar o visitante voltar ao sol da praça. Apoia o ombro no batente.
+**Fonte:** criação do jogo
+- "Sem papel assinado pelos velhos da casa, essa tranca não gira nem pra prefeito. Procura outra sombra na rua."
 
 ## RUN-CRT-general-das-areias-caidas — General das Areias Caídas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comandante veterano das ruínas de fronteira que organiza milícias de oásis para conter saqueadores e bichos das fendas secas.
-**Aparência:** Homem curtido pelo sol com peitoral de bronze gasto, capa bege presa por broche simples e mapa dobrado na mão esquerda.
+**Papel:** Veterano das fronteiras secas que treina morador de poço e carreteiro para fechar muro baixo contra saqueador e bicho faminto de fenda.
+**Aparência:** Homem baixo de cicatriz reta no queixo, turbante azul-desbotado cobrindo a nuca, cota de couro reforçada com chapas de lata e cantil duplo batendo na coxa.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Comandante veterano das ruínas de fronteira de Shurima que protege oásis independentes; respeita a luta de Taliyah e K'Sante enquanto mantém distância da guerra entre Azir e Xerath.
-**Voz:** Firme e prática, trata cada morador armado com respeito e distribui postos sem desperdiçar um único vigia. Aponta a muralha baixa.
-**Fonte:** lor/set7/07SH023
-- "Não precisamos de exército grande para segurar um poço. Só de gente atenta no muro e água limpa atrás da linha."
+**Laços:** Protege aldeias livres nos limites de Shurima; respeita a disposição de Taliyah e K'Sante, mas evita tomar partido na disputa armada entre Azir e Xerath.
+**Voz:** Direta e tranquila, distribui turno de vigia sem prometer milagre nem desperdiçar um copo d'água. Risca a terra com a ponta do cantil.
+**Fonte:** criação do jogo
+- "Poço seguro não precisa de discurso nem trombeta. Basta gente descansada no muro e saco de areia firme no portão."
 
 ## RUN-CRT-senhor-catatreco — Senhor Catatreco
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Colecionador yordle simpático que percorre praias e becos recolhendo peças tortas, botões e latas para montar consertos engenhosos.
-**Aparência:** Yordle baixinho carregando uma mochila quase do dobro do próprio tamanho, cheia de panelinhas, molas e chaves tilintando.
+**Papel:** Catador baixinho e elétrico da vila das árvores que junta dobradiça velha, lata amassada e parafuso torto da praia para remontar peça nova de barco.
+**Aparência:** Criatura miúda de orelhas compridas cobertas de serragem, macacão remendado com saco de farinha, óculos de aro torto e cesto de vime maior que o próprio corpo amarrado nas costas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Colecionador yordle engenhoso da Árvore-Mãe amigo dos Gambiarreiros e admirador de Rumble em Bandópolis; reaproveita sucata descartada para consertar barcos e oficinas da vila.
-**Voz:** Animada e tagarela, encontra utilidade imediata para qualquer sucata que outra pessoa jogou fora. Tira uma engrenagem do bolso.
-**Fonte:** lor/set7b/07BC020
-- "Não joga essa dobradiça quebrada no lixo! Com um prego torto e duas voltas de arame ela vira trava nova de baú."
+**Laços:** Anda pelos trapiches da Árvore-Mãe de Bandópolis trocando sucata com os Gambiarreiros e seguindo de longe as invenções barulhentas de Rumble.
+**Voz:** Acelerada e simpática, trata lata enferrujada como achado raro que ninguém teve paciência de olhar direito. Balança um pino de latão no ar.
+**Fonte:** criação do jogo
+- "Ei, não joga esse gancho torto fora não! Duas voltas de arame cozido e ele segura a tampa da sua caixa d'água."
 
 ## RUN-CRT-grinzo-o-principe-dragao — Grinzo, o Príncipe Dragão
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pirata falastrão e colorido dos cais que comanda um bote espalhafatoso e se apresenta como nobre exilado para impressionar marujos.
-**Aparência:** Homem magro de casaco vistoso cheio de remendos dourados, chapéu com pena enorme e sorriso largo que nunca desmancha.
+**Papel:** Baqueador espalhafatoso de bote pintado que jura ser nobre fugido de palácio distante só para ganhar desconto no cais e impressionar grumete novato.
+**Aparência:** Homem gorducho de casaco roxo desbotado com botões desiguais, chapéu de aba mole enfeitado com pena de garça e anéis de latão amarelo em quase todos os dedos.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Pirata falastrão das docas de Águas de Sentina que inventa títulos nobres para impressionar marujos; evita cruzar o caminho real de Miss Fortune, Gangplank e da Xerife Lariette Rose.
-**Voz:** Exagerada e divertida, aumenta toda história de viagem em três vezes mas paga a rodada quando o negócio fecha. Faz uma mesura teatral.
-**Fonte:** lor/set7b/07BW039
-- "Podem chamar de capitão ou de alteza, eu não faço cerimônia! Só não pisem na pintura nova do meu convés."
+**Laços:** Se gaba de títulos inventados nas mesas de Águas de Sentina, mas muda de calçada na hora se cruza com gente de Miss Fortune, Gangplank ou a Xerife Lariette Rose.
+**Voz:** Empolada e divertida, dobra o tamanho de cada história de tempestade mas acerta a conta quando a piada acaba. Inclina o chapéu até o joelho.
+**Fonte:** criação do jogo
+- "Pode chamar de vossa graça ou só de capitão, tanto faz. Apenas limpa a bota antes de pisar no verniz da minha chalupa."
 
 ## RUN-CRT-cacador-do-conves — Caçador do Convés
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
