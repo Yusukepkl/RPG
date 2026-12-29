@@ -1,0 +1,134 @@
+{
+  "lote": 67,
+  "nomes": {
+    "RUN-ILH-ruinas-de-camavor": {
+      "nome": "Porto da Coroa Rachada",
+      "trocar": [],
+      "antigo": "Ruínas de Camavor"
+    },
+    "RUN-ILH-ilhas-de-kathkan": {
+      "nome": "Ilhas de Cravo e Tambor",
+      "trocar": [
+        "Kathkan"
+      ],
+      "antigo": "Ilhas de Kathkan"
+    },
+    "RUN-ILH-santuarios-das-runas-globais": {
+      "nome": "Anel dos Pinos Selados",
+      "trocar": [],
+      "antigo": "Santuários das Runas Globais"
+    },
+    "RUN-ILH-campos-de-batalha-darkin": {
+      "nome": "Praia das Espadas Fincadas",
+      "trocar": [],
+      "antigo": "Campos de Batalha Darkin"
+    },
+    "RUN-ILH-borda-de-icathia-mar-de-lavanda": {
+      "nome": "Restinga da Espuma Púrpura",
+      "trocar": [],
+      "antigo": "Borda de Icathia (Mar de Lavanda)"
+    },
+    "RUN-ILH-cidadela-de-ferro-de-mordekaiser": {
+      "nome": "Fortim da Bigorna Muda",
+      "trocar": [],
+      "antigo": "Cidadela de Ferro de Mordekaiser"
+    },
+    "RUN-ILH-vale-das-arvores-palidas-arena-de-aatrox": {
+      "nome": "Garganta dos Troncos Calcinados",
+      "trocar": [],
+      "antigo": "Vale das Árvores Pálidas (Arena de Aatrox)"
+    },
+    "RUN-ILH-aldeias-rakkor-encosta-de-targon": {
+      "nome": "Terraços da Cabra Alta",
+      "trocar": [
+        "Rakkor"
+      ],
+      "antigo": "Aldeias Rakkor (Encosta de Targon)"
+    },
+    "RUN-ILH-templo-solari": {
+      "nome": "Pátio do Espelho Ardente",
+      "trocar": [],
+      "antigo": "Templo Solari"
+    },
+    "RUN-ILH-santuarios-lunari": {
+      "nome": "Grutas da Prata Calada",
+      "trocar": [],
+      "antigo": "Santuários Lunari"
+    },
+    "RUN-ILH-escadaria-da-escalada": {
+      "nome": "Subida do Fôlego Curto",
+      "trocar": [],
+      "antigo": "Escadaria da Escalada"
+    },
+    "RUN-ILH-cume-dos-aspectos": {
+      "nome": "Mesa dos Quatro Ventos",
+      "trocar": [],
+      "antigo": "Cume dos Aspectos"
+    },
+    "RUN-ILH-recife-dos-marai-abismo-da-pedra-da-lua": {
+      "nome": "Baixio das Cúpulas de Nácar",
+      "trocar": [],
+      "antigo": "Recife dos Marai (Abismo da Pedra da Lua)"
+    },
+    "RUN-VZ-001": {
+      "nome": "Boca do Caldo Violeta",
+      "trocar": [],
+      "antigo": "Fenda de Icathia (Portal do Vazio)"
+    },
+    "RUN-VZ-002": {
+      "nome": "Farol do Pavio Velho",
+      "trocar": [],
+      "antigo": "Bastião de Jax (Contenção Leste)"
+    },
+    "RUN-VZ-003": {
+      "nome": "Dique dos Filtros Secos",
+      "trocar": [],
+      "antigo": "Muralha de Kassadin (Contenção Norte)"
+    },
+    "RUN-VZ-004": {
+      "nome": "Girau das Lanternas Baixas",
+      "trocar": [],
+      "antigo": "Posto de Kai'Sa (Contenção Subterrânea)"
+    },
+    "RUN-VZ-005": {
+      "nome": "Campanário do Pêndulo Parado",
+      "trocar": [],
+      "antigo": "Torre do Eco de Zilean (Vigia Temporal)"
+    },
+    "RUN-VZ-006": {
+      "nome": "Bacia das Docas de Salmoura",
+      "trocar": [],
+      "antigo": "Mar de Lavanda de Bel'Veth"
+    },
+    "RUN-VZ-007": {
+      "nome": "Ravina dos Panfletos Rasgados",
+      "trocar": [],
+      "antigo": "Desfiladeiro de Malzahar (Culto do Vazio)"
+    },
+    "RUN-VZ-008": {
+      "nome": "Cais das Três Cordas",
+      "trocar": [],
+      "antigo": "Vigília do Limiar (Quarentena Conjunta)"
+    },
+    "RUN-VZ-009": {
+      "nome": "Lagoa Sem Horizonte",
+      "trocar": [],
+      "antigo": "O Abismo do Vazio"
+    },
+    "RUN-MON-nascente-estelar": {
+      "nome": "Bica do Musgo Branco",
+      "trocar": [],
+      "antigo": "Nascente Estelar"
+    },
+    "RUN-MON-topo-do-targon": {
+      "nome": "Crista das Estacas Gastas",
+      "trocar": [],
+      "antigo": "Topo do Targon"
+    },
+    "RUN-MON-o-templo-velado": {
+      "nome": "Arcos do Pano Esfiapado",
+      "trocar": [],
+      "antigo": "O Templo Velado"
+    }
+  }
+}
