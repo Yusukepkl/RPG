@@ -4,7 +4,7 @@
 - Seis grandes marcos em ordem que conduzem a disputa entre o Refúgio, a Irmandade e os caçadores de despertos pelo mar.
 - Inspiram-se nas grandes viradas dos mutantes adaptadas a atóis tropicais, navios-caça de ferro e ilhas soberanas.
 - Evoluem do registro obrigatório no East Blue até o cerco ao Refúgio e a fundação de um atol livre no Novo Mundo.
-- Cruzam diretamente com a **Marinha**, a **Agentes do Selo Sem Letra**, a **Rede do Abrigo Verde** (`ORG-006`) e as **Oficinas da Troca**.
+- Cruzam diretamente com a **Marinha**, a **Polícia Secreta do Governo**, a **Rede do Abrigo Verde** (`ORG-006`) e as **Oficinas da Troca**.
 - Todo marco traz sinais prévios (boato, manchete e detalhe de porto) para o capitão decidir se entra ou segue viagem.
 - Sem trilho: sem a tripulação, o desfecho padrão roda e altera leis portuárias, rotas de refúgio e prestígio das facções.
 - Cada marco oferece quatro entradas (ajudar, atrapalhar, lucrar ou assistir) com preço concreto e dois desfechos alternativos.
@@ -22,13 +22,13 @@
 **O que muda depois:** O fluxo de jovens rumo ao Refúgio cresce; caçadores de despertos viram presença constante nos cais.
 
 ## Marco 2 — Os navios-sentinelas de ferro
-**Região:** Grand Line — Paraíso (rotas ao redor do Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Ciclope** (A), **Tempestade** (S), **Catarina Prado** (B), **Olegário Bicalho** (A), **Davi Cardoso** (`NPC-013`, Abrigo Verde `ORG-006`) e engenheiros ligados à **Agentes do Selo Sem Letra** usando projetos roubados das **Oficinas da Troca**.
+**Região:** Grand Line — Paraíso (rotas ao redor do Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Ciclope** (A), **Tempestade** (S), **Catarina Prado** (B), **Olegário Bicalho** (A), **Davi Cardoso** (`NPC-013`, Abrigo Verde `ORG-006`) e engenheiros ligados à **Polícia Secreta do Governo** usando projetos roubados das **Oficinas da Troca**.
 **Antes no mundo:** Marco 1 concluído; o Governo lança três navios blindados equipados com arpões e redes de contenção voltados a capturar despertos no mar.
 **Sinais antes:** *Boato:* cascos altos sem bandeira comum andam interceptando barcos de pesca procurando jovens. *Manchete:* "FROTA DE CONTENÇÃO PATRULHA ATÓIS DA GRAND LINE". *No porto:* oficinas recebem encomendas urgentes de correntes não-magnéticas.
 **Sem o capitão:** Catarina Prado atravessa o casco principal para soltar os presos enquanto Ciclope e Tempestade afundam dois navios-sentinelas; o terceiro recua ferido e o Refúgio ganha fôlego.
 **Outros 2 desfechos:** (1) A frota bloqueia Raiz-Dura por semanas, cortando suprimentos do Abrigo Verde; (2) os três navios são capturados intactos e desmontados, atrasando o programa do Governo.
-**Entradas e preços:** *Ajudar:* cortar os cabos dos arpões e receber resgatados a bordo, pagando casco furado. *Atrapalhar:* guiar um navio-sentinela até o atol, virando inimigo jurado de Ciclope. *Lucrar:* resgatar peças metálicas dos cascos afundados, atraindo os Agentes do Selo Sem Letra. *Assistir:* evitar o setor até a fumaça baixar.
-**O que muda depois:** O Abrigo Verde reforça defesas marítimas; os Agentes do Selo Sem Letra passa a vigiar inventores independentes.
+**Entradas e preços:** *Ajudar:* cortar os cabos dos arpões e receber resgatados a bordo, pagando casco furado. *Atrapalhar:* guiar um navio-sentinela até o atol, virando inimigo jurado de Ciclope. *Lucrar:* resgatar peças metálicas dos cascos afundados, atraindo a Polícia Secreta do Governo. *Assistir:* evitar o setor até a fumaça baixar.
+**O que muda depois:** O Abrigo Verde reforça defesas marítimas; a Polícia Secreta do Governo passa a vigiar inventores independentes.
 
 ## Marco 3 — O cerco do Refúgio de Raiz-Dura
 **Região:** Grand Line — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Bento Arruda** (S), **Vampira** (A), **Noturno** (A), **Homem de Gelo** (B), **Caetano Duarte** (A), **Mística** (A) e **Gerson Valadares** (A).
@@ -49,13 +49,13 @@
 **O que muda depois:** A Irmandade passa a ter território fixo no mapa; a Marinha cria barcos de madeira reforçada para o setor.
 
 ## Marco 5 — O despertar da chama mental
-**Região:** Novo Mundo (arquipélago entre o Refúgio e o Atol do Ferro Vivo) · **Faixa de rank:** A–SSS · **Envolvidos:** **Verônica Paes** (SS), **Afonso Medeiros** (SS), **Ciclope** (A), **Logan** (S) e forças da **Agentes do Selo Sem Letra** tentando explorar o descontrole.
-**Antes no mundo:** Marco 4 resolvido; um ataque covarde dos Agentes do Selo Sem Letra contra um barco de crianças despertas faz Verônica Paes perder o freio da própria força mental.
+**Região:** Novo Mundo (arquipélago entre o Refúgio e o Atol do Ferro Vivo) · **Faixa de rank:** A–SSS · **Envolvidos:** **Verônica Paes** (SS), **Afonso Medeiros** (SS), **Ciclope** (A), **Logan** (S) e forças da **Polícia Secreta do Governo** tentando explorar o descontrole.
+**Antes no mundo:** Marco 4 resolvido; um ataque covarde da Polícia Secreta do Governo contra um barco de crianças despertas faz Verônica Paes perder o freio da própria força mental.
 **Sinais antes:** *Boato:* marinheiros em cinco ilhas sonharam com o mesmo pássaro de fogo na mesma noite. *Manchete:* "ONDA MENTAL PARALISA PORTOS DO NOVO MUNDO". *No porto:* vidros de lanternas racham juntos sem vento nem estrondo.
 **Sem o capitão:** Xavier, Ciclope e Logan alcançam Jean na ilha deserta onde ela se isolou; ela retoma o controle antes de afundar o arquipélago, mas some em retiro longo para se estabilizar.
-**Outros 2 desfechos:** (1) A onda destrói a base avançada dos Agentes do Selo Sem Letra no setor, enfraquecendo a caçada do Governo; (2) o descontrole fere aliados próximos e faz reinos endurecerem ainda mais as leis.
-**Entradas e preços:** *Ajudar:* evacuar civis atordoados dos cais vizinhos, pagando dor de cabeça severa e cansaço. *Atrapalhar:* guiar agentes dos Agentes do Selo Sem Letra até Jean, correndo risco mortal. *Lucrar:* cobrar alto por escolta fora da zona de tremor, perdendo aliados. *Assistir:* ancorar longe até o mar acalmar.
-**O que muda depois:** O nome de Verônica Paes vira símbolo de respeito e medo; os Agentes do Selo Sem Letra recua temporariamente das ilhas despertas.
+**Outros 2 desfechos:** (1) A onda destrói a base avançada da Polícia Secreta do Governo no setor, enfraquecendo a caçada do Governo; (2) o descontrole fere aliados próximos e faz reinos endurecerem ainda mais as leis.
+**Entradas e preços:** *Ajudar:* evacuar civis atordoados dos cais vizinhos, pagando dor de cabeça severa e cansaço. *Atrapalhar:* guiar agentes da Polícia Secreta do Governo até Jean, correndo risco mortal. *Lucrar:* cobrar alto por escolta fora da zona de tremor, perdendo aliados. *Assistir:* ancorar longe até o mar acalmar.
+**O que muda depois:** O nome de Verônica Paes vira símbolo de respeito e medo; a Polícia Secreta do Governo recua temporariamente das ilhas despertas.
 
 ## Marco 6 — O pacto dos dois atóis
 **Região:** Novo Mundo (Atol do Ferro Vivo e rotas do Refúgio) · **Faixa de rank:** A–SSS · **Envolvidos:** **Afonso Medeiros** (SS), **Salomão Peixoto** (SSS), **Tempestade** (S), **Ciclope** (A) e representantes de portos livres e da **Marinha**.

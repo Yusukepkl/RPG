@@ -31,6 +31,8 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 **Entrou**
 - As 288 técnicas das 12 culturas: cada caminho ensina as suas, uma por vez, com treino. Elas aparecem na criação, na luta,
   na ficha do capitão e na narração (PR 267).
+- Luta em rodadas: capitão, bando e inimigo agem na mesma rodada, contada como uma cena só. O bando decide sozinho, dá para
+  provocar, pedir rendição, negociar, dar ordem e inventar uma ação, e fugir custa alguma coisa (PR 278).
 
 ---
 

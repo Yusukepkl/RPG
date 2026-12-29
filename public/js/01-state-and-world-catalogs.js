@@ -428,7 +428,7 @@ function createEmptyState() {
       mutantFactor: { name: 'Fator Mutante & Preconceito (X-Men)', group: 'Culturas & Poderes', status: 'ativo', detail: 'Linhagens incomuns sofrem risco social real.' },
       fightingStyles: { name: 'Estilos de Luta (Haki travado)', group: 'Culturas & Poderes', status: 'ativo', detail: 'Boxe naval, esgrima de vento, tiro técnico e Impacto.' },
       // 8-14: Política, Economia & Mundo Vivo
-      cipherPol: { name: 'Mesa Alta dos Sete Portos & Agentes do Selo Sem Letra', group: 'Política & Economia', status: 'vigilante', heat: 1, detail: 'Investiga tecnologias proibidas e emite ordens vivas.' },
+      cipherPol: { name: 'Governo Mundial & Polícia Secreta do Governo', group: 'Política & Economia', status: 'vigilante', heat: 1, detail: 'Investiga tecnologias proibidas e emite ordens vivas.' },
       impelDown: { name: 'Impel Down / Prisões & Fugas', group: 'Política & Economia', status: 'ativo', inmates: 0, detail: 'Captura real em derrota sem game over fácil.' },
       blackMarket: { name: 'Leilões Clandestinos & Mercado Negro', group: 'Política & Economia', status: 'aberto', lots: 2, detail: 'Disputa de frutas, mapas e lâminas entre facções.' },
       tradeBlockades: { name: 'Rotas Comerciais & Bloqueios', group: 'Política & Economia', status: 'estável', blocked: 0, detail: 'Guerras fecham estreitos e sobem preços.' },
@@ -490,7 +490,7 @@ function createEmptyState() {
       { id: 'fr-1', name: 'Gomu Gomu / Fruta Elástica (rumor)', type: 'Paramecia', tier: 'A', status: 'em circulação', owner: 'Desconhecido', sea: 'East Blue', cost: 'Perda de nado; fraqueza ao mar e Kairouseki', rumorNote: 'Boatos vagos em portos antigos.' },
       { id: 'fr-2', name: 'Mera Mera / Fruta das Chamas (rumor)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Grand Line', cost: 'Perda de nado; exposição extrema se descoberta', rumorNote: 'Caçadores comentam rastro de fogo em rotas fechadas.' },
       { id: 'fr-3', name: 'Ope Ope / Fruta Cirúrgica (rumor)', type: 'Paramecia', tier: 'SSS', status: 'rumor', owner: 'Desconhecido', sea: 'North Blue', cost: 'Consumo brutal de estamina e perda de nado', rumorNote: 'Procurada por facções e mercado clandestino.' },
-      { id: 'fr-4', name: 'Hie Hie / Fruta do Gelo (rumor)', type: 'Logia', tier: 'SS', status: 'rumor', owner: 'Desconhecido', sea: 'Grand Line', cost: 'Perda de nado; alto interesse da Mesa Alta dos Sete Portos', rumorNote: 'Sem confirmação recente nos Blues.' },
+      { id: 'fr-4', name: 'Hie Hie / Fruta do Gelo (rumor)', type: 'Logia', tier: 'SS', status: 'rumor', owner: 'Desconhecido', sea: 'Grand Line', cost: 'Perda de nado; alto interesse do Governo Mundial', rumorNote: 'Sem confirmação recente nos Blues.' },
       { id: 'fr-5', name: 'Zoan do Lobo das Cinzas (original)', type: 'Zoan', tier: 'B', status: 'em circulação', owner: 'Desconhecido', sea: 'West Blue', cost: 'Instinto agressivo sob cansaço e perda de nado', rumorNote: 'Mencionada em leilão discreto fora do alcance da Marinha.' },
       { id: 'fr-6', name: 'Selo / Fruta da Tranca (original)', type: 'Paramecia', tier: 'C', status: 'rumor', owner: 'Desconhecido', sea: 'South Blue', cost: 'Exige contato físico e perda de nado', rumorNote: 'Ligada a rumores de ilhas com cultura de selos.' },
       { id: 'fr-7', name: 'Fruta da Névoa Sombria (original)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Novo Mundo', cost: 'Perda de nado; vulnerabilidade a vento forte e Kairouseki', rumorNote: 'Lenda distante de navegadores.' },
@@ -1972,7 +1972,7 @@ function ensureLongCampaignSystems() {
   if (!state.locks || typeof state.locks !== 'object') state.locks = {};
   Object.entries(LONG_CAMPAIGN_LOCKS).forEach(([k, v]) => { if (!(k in state.locks)) state.locks[k] = v; });
   if (!Array.isArray(state.revealedIslands)) state.revealedIslands = [];
-  if (!Array.isArray(state.revealedFactions)) state.revealedFactions = ['Marinha', 'Mesa Alta dos Sete Portos'];
+  if (!Array.isArray(state.revealedFactions)) state.revealedFactions = ['Marinha', 'Governo Mundial'];
   if (!Array.isArray(state.injuries)) state.injuries = [];
   if (!Array.isArray(state.delayedConsequences)) state.delayedConsequences = [];
   if (!state.crewRelations || typeof state.crewRelations !== 'object') state.crewRelations = {};

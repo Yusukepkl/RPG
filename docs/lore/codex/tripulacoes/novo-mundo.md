@@ -86,7 +86,7 @@
 
 ## TR-077 — Corsários de Ferro #77
 `capitão: Vespera Hect. · mar: Novo Mundo · cultura: Corsários (One Piece) · tier: SS · poder: 89 · membros: 8 · recompensa: 222500000 · coleção: LIVING_CREWS_600`
-**História:** Originalmente forças de segurança portuária, içaram a caveira pirata quando mercadores influentes tentaram escravizá-los. Munidos de habilidades adquiridas por frutas misteriosas, desbravam tempestades em busca de fortunas incalculáveis. Querem reunir riquezas suficientes para comprar ilhas soberanas longe da Mesa Alta dos Sete Portos.
+**História:** Originalmente forças de segurança portuária, içaram a caveira pirata quando mercadores influentes tentaram escravizá-los. Munidos de habilidades adquiridas por frutas misteriosas, desbravam tempestades em busca de fortunas incalculáveis. Querem reunir riquezas suficientes para comprar ilhas soberanas longe do Governo Mundial.
 **memberHistory 1 › detail:** Talia salvou camponeses de naufrágios desastrosos e treinou arduamente todos para cuidarem da vigília noturna.
 **memberHistory 2 › detail:** Yuri saqueou armazéns da Marinha para obter tábuas de pinho robustas e consertar avarias críticas no navio.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":76,"id":"cr-077","code":"TR-077","name":"Corsários de Ferro #77","origin":"Original","captain":"Vespera Hect.","sea":"Novo Mundo","culture":"Corsários (One Piece)","tier":"SS","power":89,"members":8,"bounty":222500000,"clock":2,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 89 (SS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->

@@ -1,0 +1,505 @@
+{
+  "lote": 82,
+  "nomes": {
+    "RUN-HAB-kogmaw-gosma-do-vazio": {
+      "nome": "Trilha de Lodo Violeta",
+      "trocar": [],
+      "antigo": "Gosma do Vazio (Papo-Ácido E)"
+    },
+    "RUN-HAB-kogmaw-artilharia-viva": {
+      "nome": "Chuva de Vesícula",
+      "trocar": [],
+      "antigo": "Artilharia Viva (Papo-Ácido R)"
+    },
+    "RUN-HAB-leblanc-imagem-espelho": {
+      "nome": "Truque do Dobro-de-Vela",
+      "trocar": [],
+      "antigo": "Imagem-Espelho (LeBlanc P)"
+    },
+    "RUN-HAB-leblanc-sigilo-de-malicia": {
+      "nome": "Selo do Lacre Quente",
+      "trocar": [],
+      "antigo": "Ferro de Espinho Ardente (LeBlanc Q)"
+    },
+    "RUN-HAB-leblanc-distorcao": {
+      "nome": "Pulo de Corda Falsa",
+      "trocar": [],
+      "antigo": "Distorção (LeBlanc W)"
+    },
+    "RUN-HAB-leblanc-correntes-etereas": {
+      "nome": "Grilhão de Linha Tensa",
+      "trocar": [],
+      "antigo": "Correntes Etéreas (LeBlanc E)"
+    },
+    "RUN-HAB-leblanc-mimica": {
+      "nome": "Eco de Carta Virada",
+      "trocar": [],
+      "antigo": "Mímica (LeBlanc R)"
+    },
+    "RUN-HAB-lee-sin-agitacao": {
+      "nome": "Cadência de Pulso Quente",
+      "trocar": [],
+      "antigo": "Agitação (Kazuo Morita P)"
+    },
+    "RUN-HAB-lee-sin-onda-sonica-ataque-ressonante": {
+      "nome": "Assobio de Mira / Bote de Corda Curta",
+      "trocar": [],
+      "antigo": "Anel de Assobio / Ataque Ressonante (Kazuo Morita Q)"
+    },
+    "RUN-HAB-lee-sin-proteger-vontade-de-ferro": {
+      "nome": "Salto de Escora / Pele de Casco",
+      "trocar": [],
+      "antigo": "Proteger / Vontade de Ferro (Kazuo Morita W)"
+    },
+    "RUN-HAB-lee-sin-tempestade-mutilar": {
+      "nome": "Batida de Calcanhar / Giro de Chumbo",
+      "trocar": [],
+      "antigo": "Tempestade / Mutilar (Kazuo Morita E)"
+    },
+    "RUN-HAB-lee-sin-furia-do-dragao": {
+      "nome": "Coice de Aríete",
+      "trocar": [],
+      "antigo": "Roda de Calcanhar Quente (Kazuo Morita R)"
+    },
+    "RUN-HAB-leona-luz-do-sol": {
+      "nome": "Fagulha de Farol",
+      "trocar": [],
+      "antigo": "Luz do Sol (Leona P)"
+    },
+    "RUN-HAB-leona-protecao-da-aurora": {
+      "nome": "Cacetada de Borda Clara",
+      "trocar": [],
+      "antigo": "Proteção da Aurora (Leona Q)"
+    },
+    "RUN-HAB-leona-eclipse": {
+      "nome": "Manto de Caldeira Solar",
+      "trocar": [],
+      "antigo": "Eclipse (Leona W)"
+    },
+    "RUN-HAB-leona-lamina-zenite": {
+      "nome": "Fisga de Raio Dourado",
+      "trocar": [],
+      "antigo": "Pique de Sol Alto (Leona E)"
+    },
+    "RUN-HAB-leona-labareda-solar": {
+      "nome": "Queda de Sol a Pino",
+      "trocar": [],
+      "antigo": "Labareda Solar (Leona R)"
+    },
+    "RUN-HAB-lillia-ramo-onirico": {
+      "nome": "Pólen de Cochilo",
+      "trocar": [],
+      "antigo": "Ramo Onírico (Lillia P)"
+    },
+    "RUN-HAB-lillia-golpes-florescentes": {
+      "nome": "Vassourada de Ponta Viva",
+      "trocar": [],
+      "antigo": "Golpes Florescentes (Lillia Q)"
+    },
+    "RUN-HAB-lillia-cuidado-iiip": {
+      "nome": "Queda de Marreta Tímida",
+      "trocar": [],
+      "antigo": "Cuidado! Iiip! (Lillia W)"
+    },
+    "RUN-HAB-lillia-semente-espiral": {
+      "nome": "Noz de Rolamento",
+      "trocar": [],
+      "antigo": "Semente Espiral (Lillia E)"
+    },
+    "RUN-HAB-lillia-cadencia-de-ninar": {
+      "nome": "Cantiga de Rede",
+      "trocar": [],
+      "antigo": "Cadência de Ninar (Lillia R)"
+    },
+    "RUN-HAB-lissandra-submissao-glacinata": {
+      "nome": "Boneco de Geada Morta",
+      "trocar": [],
+      "antigo": "Submissão Glacinata (Lissandra P)"
+    },
+    "RUN-HAB-lissandra-estilhaco-de-gelo": {
+      "nome": "Virote de Geada Seca",
+      "trocar": [],
+      "antigo": "Saraivada de Vidro Branco (Lissandra Q)"
+    },
+    "RUN-HAB-lissandra-circulo-artico": {
+      "nome": "Roda de Cravos Gelados",
+      "trocar": [],
+      "antigo": "Círculo Ártico (Lissandra W)"
+    },
+    "RUN-HAB-lissandra-caminho-glacial": {
+      "nome": "Mão de Gelo Rasteiro",
+      "trocar": [],
+      "antigo": "Caminho Glacial (Lissandra E)"
+    },
+    "RUN-HAB-lissandra-tumulo-congelado": {
+      "nome": "Caixão de Sal Gelado",
+      "trocar": [],
+      "antigo": "Túmulo Congelado (Lissandra R)"
+    },
+    "RUN-HAB-locke-estaca-de-prata": {
+      "nome": "Farpa de Chumbo Bento",
+      "trocar": [],
+      "antigo": "Estaca de Prata (Locke P)"
+    },
+    "RUN-HAB-locke-pregos-ritualisticos": {
+      "nome": "Cravos de Três Tiros",
+      "trocar": [],
+      "antigo": "Pregos Ritualísticos (Locke Q)"
+    },
+    "RUN-HAB-locke-ignicao-da-alma": {
+      "nome": "Estouro de Pavio Curto",
+      "trocar": [],
+      "antigo": "Ignição da Alma (Locke W)"
+    },
+    "RUN-HAB-locke-perseguicao-das-cinzas": {
+      "nome": "Salto de Cinza Quente",
+      "trocar": [],
+      "antigo": "Perseguição das Cinzas (Locke E)"
+    },
+    "RUN-HAB-locke-purgatorio": {
+      "nome": "Alçapão de Ferro Bento",
+      "trocar": [],
+      "antigo": "Purgatório (Locke R)"
+    },
+    "RUN-HAB-lucian-disparo-iluminado": {
+      "nome": "Dobra de Gatilho Claro",
+      "trocar": [],
+      "antigo": "Disparo Iluminado (Lucian P)"
+    },
+    "RUN-HAB-lucian-luz-perfurante": {
+      "nome": "Agulha de Clarão Reto",
+      "trocar": [],
+      "antigo": "Luz Perfurante (Lucian Q)"
+    },
+    "RUN-HAB-lucian-chama-ardente": {
+      "nome": "Sinal de Cruz Branca",
+      "trocar": [],
+      "antigo": "Chama Ardente (Lucian W)"
+    },
+    "RUN-HAB-lucian-perseguicao-implacavel": {
+      "nome": "Deslize de Tábua Molhada",
+      "trocar": [],
+      "antigo": "Batida-de-Encalço (Lucian E)"
+    },
+    "RUN-HAB-lucian-o-expurgo": {
+      "nome": "Descarrego de Bordo",
+      "trocar": [],
+      "antigo": "O Expurgo (Lucian R)"
+    },
+    "RUN-HAB-lulu-pix-o-silfo-companheiro": {
+      "nome": "Mosca-de-Lume de Ombro",
+      "trocar": [],
+      "antigo": "Pix, o Silfo Companheiro (Lulu P)"
+    },
+    "RUN-HAB-lulu-lanca-purpurina": {
+      "nome": "Tesoura de Poeira Clara",
+      "trocar": [],
+      "antigo": "Lança-Purpurina (Lulu Q)"
+    },
+    "RUN-HAB-lulu-caprichos": {
+      "nome": "Vira-Bicho de Convés",
+      "trocar": [],
+      "antigo": "Caprichos (Lulu W)"
+    },
+    "RUN-HAB-lulu-socorro-pix": {
+      "nome": "Escolta de Lume Alado",
+      "trocar": [],
+      "antigo": "Socorro, Pirilampo-de-Pirueta (Lulu E)"
+    },
+    "RUN-HAB-lulu-crescimento-virente": {
+      "nome": "Sopro de Estatura Cheia",
+      "trocar": [],
+      "antigo": "Crescimento Virente (Lulu R)"
+    },
+    "RUN-HAB-lux-iluminacao": {
+      "nome": "Pavio de Claridade",
+      "trocar": [],
+      "antigo": "Iluminação (Lux P)"
+    },
+    "RUN-HAB-lux-ligacao-da-luz": {
+      "nome": "Laço de Dois Brilhos",
+      "trocar": [],
+      "antigo": "Ligação da Luz (Lux Q)"
+    },
+    "RUN-HAB-lux-barreira-prismatica": {
+      "nome": "Bastão de Ida e Volta",
+      "trocar": [],
+      "antigo": "Escotilha de Sol Firme (Lux W)"
+    },
+    "RUN-HAB-lux-singularidade-lucente": {
+      "nome": "Bola de Alvorada Presa",
+      "trocar": [],
+      "antigo": "Singularidade Lucente (Lux E)"
+    },
+    "RUN-HAB-lux-centelha-final": {
+      "nome": "Facho de Romper Névoa",
+      "trocar": [],
+      "antigo": "Centelha Final (Lux R)"
+    },
+    "RUN-HAB-malphite-escudo-de-granito": {
+      "nome": "Casca de Pedreira",
+      "trocar": [],
+      "antigo": "Escudo de Granito (Malphite P)"
+    },
+    "RUN-HAB-malphite-fragmento-sismico": {
+      "nome": "Rolo de Laje Rouba-Passo",
+      "trocar": [],
+      "antigo": "Desabamento de Laje Crua (Malphite Q)"
+    },
+    "RUN-HAB-malphite-trovoada": {
+      "nome": "Soco de Quebra-Cais",
+      "trocar": [],
+      "antigo": "Trovoada (Malphite W)"
+    },
+    "RUN-HAB-malphite-estrondar-terreno": {
+      "nome": "Rachão de Quebra-Braço",
+      "trocar": [],
+      "antigo": "Coice de Escarpa (Malphite E)"
+    },
+    "RUN-HAB-malphite-forca-incontrolavel": {
+      "nome": "Queda de Morrote",
+      "trocar": [],
+      "antigo": "Força Incontrolável (Malphite R)"
+    },
+    "RUN-HAB-malzahar-oscilacao-do-vazio": {
+      "nome": "Película de Fumaça Roxa",
+      "trocar": [],
+      "antigo": "Oscilação do Vazio (Malzahar P)"
+    },
+    "RUN-HAB-malzahar-chamado-do-vazio": {
+      "nome": "Pinça de Calafrio",
+      "trocar": [],
+      "antigo": "Chamado do Vazio (Malzahar Q)"
+    },
+    "RUN-HAB-malzahar-enxame-do-vazio": {
+      "nome": "Ninhada de Carapaça Mole",
+      "trocar": [],
+      "antigo": "Enxame do Vazio (Malzahar W)"
+    },
+    "RUN-HAB-malzahar-visoes-maleficas": {
+      "nome": "Zumbido de Praga Saltante",
+      "trocar": [],
+      "antigo": "Visões Maléficas (Malzahar E)"
+    },
+    "RUN-HAB-malzahar-aperto-infero": {
+      "nome": "Cabo de Suga-Fôlego",
+      "trocar": [],
+      "antigo": "Aperto Ínfero (Malzahar R)"
+    },
+    "RUN-HAB-maokai-seiva-magica": {
+      "nome": "Punho de Resina Verde",
+      "trocar": [],
+      "antigo": "Gota de Casca Viva (Maokai P)"
+    },
+    "RUN-HAB-maokai-esmagamento-espinhoso": {
+      "nome": "Pancada de Tora Farpada",
+      "trocar": [],
+      "antigo": "Esmagamento Espinhoso (Maokai Q)"
+    },
+    "RUN-HAB-maokai-avanco-retorcido": {
+      "nome": "Novelo de Raiz Rasteira",
+      "trocar": [],
+      "antigo": "Avanço Retorcido (Maokai W)"
+    },
+    "RUN-HAB-maokai-atirar-mudas": {
+      "nome": "Broto de Tocaia",
+      "trocar": [],
+      "antigo": "Semente de Briga (Maokai E)"
+    },
+    "RUN-HAB-maokai-garras-da-natureza": {
+      "nome": "Cerca de Raiz Andante",
+      "trocar": [],
+      "antigo": "Garras da Natureza (Maokai R)"
+    },
+    "RUN-HAB-master-yi-ataque-duplo": {
+      "nome": "Corte de Dois Tempos",
+      "trocar": [],
+      "antigo": "Ataque duplo (Tetsuro Kanda P)"
+    },
+    "RUN-HAB-master-yi-ataque-alpha": {
+      "nome": "Salto de Costura Rápida",
+      "trocar": [],
+      "antigo": "Ataque Alpha (Tetsuro Kanda Q)"
+    },
+    "RUN-HAB-master-yi-meditar": {
+      "nome": "Respiro de Convés Parado",
+      "trocar": [],
+      "antigo": "Meditar (Tetsuro Kanda W)"
+    },
+    "RUN-HAB-master-yi-estilo-wuju": {
+      "nome": "Fio de Abrir Chapa",
+      "trocar": [],
+      "antigo": "Respiro de Aço Liso (Tetsuro Kanda E)"
+    },
+    "RUN-HAB-master-yi-highlander": {
+      "nome": "Trote de Aço Solto",
+      "trocar": [],
+      "antigo": "Highlander (Tetsuro Kanda R)"
+    },
+    "RUN-HAB-mel-esplendor-calcinante": {
+      "nome": "Farpa de Ouro Quente",
+      "trocar": [],
+      "antigo": "Esplendor Calcinante (Mel P)"
+    },
+    "RUN-HAB-mel-barragem-radiante": {
+      "nome": "Chuva de Setas Áureas",
+      "trocar": [],
+      "antigo": "Barragem Radiante (Mel Q)"
+    },
+    "RUN-HAB-mel-refutacao": {
+      "nome": "Aro de Engolir Chumbo",
+      "trocar": [],
+      "antigo": "Refutação (Mel W)"
+    },
+    "RUN-HAB-mel-armadilha-solar": {
+      "nome": "Globo de Prender Botas",
+      "trocar": [],
+      "antigo": "Armadilha Solar (Mel E)"
+    },
+    "RUN-HAB-mel-eclipse-dourado": {
+      "nome": "Estouro de Marcas Cheias",
+      "trocar": [],
+      "antigo": "Eclipse Dourado (Mel R)"
+    },
+    "RUN-HAB-milio-a-todo-vapor": {
+      "nome": "Brasa de Emprestar Fogo",
+      "trocar": [],
+      "antigo": "A Todo Vapor! (Milio P)"
+    },
+    "RUN-HAB-milio-ultramega-chute-flamejante": {
+      "nome": "Pelota de Chute Morno",
+      "trocar": [],
+      "antigo": "Ultramega Chute Flamejante (Milio Q)"
+    },
+    "RUN-HAB-milio-fogueira-aconchegante": {
+      "nome": "Roda de Brasa Mansa",
+      "trocar": [],
+      "antigo": "Fogueira Aconchegante (Milio W)"
+    },
+    "RUN-HAB-milio-abracos-quentinhos": {
+      "nome": "Cobertor de Fogo Manso",
+      "trocar": [],
+      "antigo": "Abraços Quentinhos (Milio E)"
+    },
+    "RUN-HAB-milio-sopro-de-vida": {
+      "nome": "Ventada de Limpar Trava",
+      "trocar": [],
+      "antigo": "Sopro de Vida (Milio R)"
+    },
+    "RUN-HAB-miss-fortune-batida-do-amor": {
+      "nome": "Primeiro Chumbo Dobrado",
+      "trocar": [],
+      "antigo": "Batida do Amor (Brígida Ferraz P)"
+    },
+    "RUN-HAB-miss-fortune-dois-por-um": {
+      "nome": "Tabela de Dois Peitos",
+      "trocar": [],
+      "antigo": "Chumbo em Fila (Brígida Ferraz Q)"
+    },
+    "RUN-HAB-miss-fortune-desfilando": {
+      "nome": "Passo de Cais Ligeiro",
+      "trocar": [],
+      "antigo": "Desfilando (Brígida Ferraz W)"
+    },
+    "RUN-HAB-miss-fortune-chuva-de-disparos": {
+      "nome": "Peneira de Chumbo Alto",
+      "trocar": [],
+      "antigo": "Vassourada de Metralha (Brígida Ferraz E)"
+    },
+    "RUN-HAB-miss-fortune-metendo-bala": {
+      "nome": "Varredura de Leque Grosso",
+      "trocar": [],
+      "antigo": "Metendo Bala (Brígida Ferraz R)"
+    },
+    "RUN-HAB-wukong-pele-de-pedra": {
+      "nome": "Couro de Rocha Molhada",
+      "trocar": [],
+      "antigo": "Pele de Pedra (Wukong P)"
+    },
+    "RUN-HAB-wukong-golpe-destruidor": {
+      "nome": "Esticada de Vara Dura",
+      "trocar": [],
+      "antigo": "Golpe Destruidor (Wukong Q)"
+    },
+    "RUN-HAB-wukong-guerreiro-trapaceiro": {
+      "nome": "Boneco de Isca Curta",
+      "trocar": [],
+      "antigo": "Guerreiro Trapaceiro (Wukong W)"
+    },
+    "RUN-HAB-wukong-resplendor-das-nuvens": {
+      "nome": "Bote de Três Vultos",
+      "trocar": [],
+      "antigo": "Resplendor das Nuvens (Wukong E)"
+    },
+    "RUN-HAB-wukong-ciclone": {
+      "nome": "Moinho de Vara Solta",
+      "trocar": [],
+      "antigo": "Ciclone (Wukong R)"
+    },
+    "RUN-HAB-mordekaiser-ascensao-das-trevas": {
+      "nome": "Roda de Limalha Fria",
+      "trocar": [],
+      "antigo": "Ascensão das Trevas (Mordekaiser P)"
+    },
+    "RUN-HAB-mordekaiser-obliterar": {
+      "nome": "Marretada de Bigorna",
+      "trocar": [],
+      "antigo": "Obliterar (Mordekaiser Q)"
+    },
+    "RUN-HAB-mordekaiser-indestrutivel": {
+      "nome": "Caldeira de Peito Oco",
+      "trocar": [],
+      "antigo": "Indestrutível (Mordekaiser W)"
+    },
+    "RUN-HAB-mordekaiser-aperto-mortal": {
+      "nome": "Puxão de Ancinho Preto",
+      "trocar": [],
+      "antigo": "Garra de Troca Seca (Mordekaiser E)"
+    },
+    "RUN-HAB-mordekaiser-reino-da-morte": {
+      "nome": "Cercado de Ferrugem",
+      "trocar": [],
+      "antigo": "Roda de Cinza e Ferro (Mordekaiser R)"
+    },
+    "RUN-HAB-morgana-sifao-da-alma": {
+      "nome": "Ralo de Vigor Roxo",
+      "trocar": [],
+      "antigo": "Sifão da Alma (Morgana P)"
+    },
+    "RUN-HAB-morgana-ligacao-das-trevas": {
+      "nome": "Chumbo de Pés Pregados",
+      "trocar": [],
+      "antigo": "Cadeado de Vidro Roxo (Morgana Q)"
+    },
+    "RUN-HAB-morgana-sombra-atormentada": {
+      "nome": "Poça de Calcanhar Ardido",
+      "trocar": [],
+      "antigo": "Sombra Atormentada (Morgana W)"
+    },
+    "RUN-HAB-morgana-escudo-negro": {
+      "nome": "Campânula de Barrar Feitiço",
+      "trocar": [],
+      "antigo": "Redoma de Chumbo Violeta (Morgana E)"
+    },
+    "RUN-HAB-morgana-grilhoes-da-alma": {
+      "nome": "Amarras de Giro Fechado",
+      "trocar": [],
+      "antigo": "Grilhões da Alma (Morgana R)"
+    },
+    "RUN-HAB-naafiri-em-maior-numero": {
+      "nome": "Reforço de Bando Miúdo",
+      "trocar": [],
+      "antigo": "Em Maior Número (Naafiri P)"
+    },
+    "RUN-HAB-naafiri-adagas-darkin": {
+      "nome": "Dupla de Faca Serrilhada",
+      "trocar": [],
+      "antigo": "Adagas Darkin (Naafiri Q)"
+    },
+    "RUN-HAB-naafiri-chamado-da-matilha": {
+      "nome": "Uivo de Volta Completa",
+      "trocar": [],
+      "antigo": "Chamado da Matilha (Naafiri W)"
+    }
+  }
+}

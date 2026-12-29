@@ -6,7 +6,7 @@ Complemento de [`doze-universos-e-tripulacao.md`](/docs/lore/codex/mundo/doze-un
 [`arcos-2-a-5-e-a-catastrofe.md`](/docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md) e
 [`narrador-tom-e-falas.md`](/docs/lore/codex/guias/narrador-tom-e-falas.md).
 
-Lore das forças que mexem no mundo sem esperar o capitão: a Mesa Alta dos Sete Portos, a
+Lore das forças que mexem no mundo sem esperar o capitão: o Governo Mundial, a
 Marinha, os caçadores de recompensa, o mercado negro, os revolucionários, os
 Imperadores, as ordens das 12 tradições, as guildas de porto e as tripulações
 rivais. Cada facção tem **agenda, região e rank**, no formato que o futuro motor
@@ -24,7 +24,7 @@ aplicação, vale o código, e o documento deve ser corrigido.
 | Organizações com líder e segredo (`ORG-001` a `ORG-010`) | `DB` em `09-hubs-and-architecture.js` |
 | Antagonistas (`ANT-01` a `ANT-06`) e mistérios (`MYS-005`, `MYS-006`) | `DB` em `09-hubs-and-architecture.js` |
 | Os 10 bandos jovens (`sn-01` a `sn-10`) | `buildDefaultSupernovaCrews` em `02-rules-and-power-catalogs.js` |
-| Outras tripulações (`oc-1` a `oc-6`), Capitães de Carta Corrida, Imperadores, Almirantes | `state.otherCrews`, `state.shichibukai`, `state.yonkou`, `state.admirals` em `01` |
+| Outras tripulações (`oc-1` a `oc-6`), Corsários do Governo, Imperadores, Almirantes | `state.otherCrews`, `state.shichibukai`, `state.yonkou`, `state.admirals` em `01` |
 | Relações entre facções | `FACTION_RELATIONS` em `03-rules-authority.js` (`alianca`, `tregua`, `rivalidade`, `guerra_fria`, `guerra_aberta`) |
 | Reputação do jogador | `setFactionReputation` em `03` (hoje só 5 chaves: `marinha`, `revolucionarios`, `piratas_locais`, `mercadores`, `guildas`) |
 | Nível de caça pela recompensa | `pro50BountyResponseTier` em `02` |
@@ -116,16 +116,16 @@ Visão geral. Os detalhes estão nas seções seguintes.
 
 | id proposto | Facção | Tipo | Sede | Age em | Faixa local | Topo | Postura inicial com o jogador |
 |---|---|---|---|---|---|---|---|
-| `fac-gov` | Mesa Alta dos Sete Portos | governo | Terra Santa, sobre a Red Line | Todo o mundo | por região | inalcançável | Neutra (o jogador é ninguém) |
-| `fac-gov-cp` | Agentes do Selo Sem Letra | espionagem | Terra Santa | Todo o mundo | B a S | SS | Desconhecida |
+| `fac-gov` | Governo Mundial | governo | Terra Santa, sobre a Red Line | Todo o mundo | por região | inalcançável | Neutra (o jogador é ninguém) |
+| `fac-gov-cp` | Polícia Secreta do Governo | espionagem | Terra Santa | Todo o mundo | B a S | SS | Desconhecida |
 | `fac-gov-alq` | Divisão de Alquimistas do Estado | militar | Quartel central, Grand Line | South Blue, Grand Line, Novo Mundo | C a S | SS | Neutra |
-| `fac-gov-cors` | Capitães de Carta Corrida | pacto | Nenhuma | Grand Line, Novo Mundo | S a SSS | SSS | Desconhecida |
+| `fac-gov-cors` | Corsários do Governo | pacto | Nenhuma | Grand Line, Novo Mundo | S a SSS | SSS | Desconhecida |
 | `fac-mar` | Marinha | militar | QG, Grand Line | Todo o mundo | por região | SSS | Vigilante |
 | `fac-hun` | Guildas de Caçadores | guilda | Bastilha de Escória (LOC-010), Novo Mundo | Todo o mundo | por região | SSS | Neutra |
 | `fac-mn` | Rede do Lacre de Chumbo (mercado negro) | crime | Sem sede | Todos os mares | D a A | SS (corretor do Novo Mundo) | Desconhecida |
-| `fac-rev` | Levante da Corda Solta | rebelde | Escondida, Grand Line | Todo o mundo | C a S | SSS | Desconhecida |
-| `fac-yonkou` | Os Quatro Cascos do Fundo | frotas piratas | Novo Mundo | Novo Mundo | A a SS | SSS | Desconhecida |
-| `fac-peixe` | Corte do Recife Fundo | reino | Ilha dos Homens-Peixe | Ilha dos Homens-Peixe | B a A | S | Neutra |
+| `fac-rev` | Exército Revolucionário | rebelde | Escondida, Grand Line | Todo o mundo | C a S | SSS | Desconhecida |
+| `fac-yonkou` | Os Quatro Imperadores | frotas piratas | Novo Mundo | Novo Mundo | A a SS | SSS | Desconhecida |
+| `fac-peixe` | Reino dos Homens-Peixe | reino | Ilha dos Homens-Peixe | Ilha dos Homens-Peixe | B a A | S | Neutra |
 | `fac-ceu` | Povos do Céu | povos | Ilhas do Céu | Ilhas do Céu | B a S | SS | Neutra |
 | 12 ordens | Ordens das tradições (seção 9) | ordem, clã, culto | Terra natal de cada tradição | Ver `mapa-e-ilhas.md`, seção 2 | por região | por ordem | Neutra ou rumor |
 | `ORG-001` a `ORG-010` | Guildas e ordens de porto (seção 10) | guilda, ordem, companhia | Ilhas prontas | A ilha e arredores | D a A | A | Neutra |
@@ -133,7 +133,7 @@ Visão geral. Os detalhes estão nas seções seguintes.
 
 ---
 
-## 3. Mesa Alta dos Sete Portos
+## 3. Governo Mundial
 
 **O que é.** A aliança de reis que manda no mundo de cima da Red Line. Escreve a
 lei, paga a Marinha, emite recompensas, controla a história que pode ser contada
@@ -163,7 +163,7 @@ pedir mais verba (`MYS-005`).
   uma luta. A humilhação que ele causa é o conflito. Agredir um é ato contra o
   Governo e conta para a alcunha do arco 5 (`arcos-2-a-5`, seção 6.5).
 
-### 3.2 Agentes do Selo Sem Letra
+### 3.2 Polícia Secreta do Governo
 
 Agentes secretos do Governo, divididos em unidades numeradas. A mais conhecida
 serve na ilha judicial (marco 13 do Chapéu de Palha) e a mais alta serve aos
@@ -178,7 +178,7 @@ Nobres.
 | Rostos | Procedurais. Proposta: incluir os agentes da ilha judicial no catálogo de personagens (seção 15.3). |
 | Agenda | Rastrear quem lê a história apagada, quem carrega tecnologia proibida e quem ameaça o pacto dos reis. |
 
-Os Agentes do Selo Sem Letra é quem **monta as provas forjadas** do arco 5 quando o conspirador é
+A Polícia Secreta do Governo é quem **monta as provas forjadas** do arco 5 quando o conspirador é
 do Governo (`arcos-2-a-5`, seção 6.6). O `advancedSystems.cipherPol` de hoje vira o
 painel desta facção.
 
@@ -198,7 +198,7 @@ verba, oficina e licença para pesquisar.
 | Racha | Mustang quer mudar o Governo por dentro. Hughes investiga e chega perto demais da verdade. |
 | Segredo | O comando é ligado aos homúnculos. Rocco Cordeiro é um deles e fugiu. Verdade só no códex, depois de descoberta. |
 
-### 3.4 Capitães de Carta Corrida
+### 3.4 Corsários do Governo
 
 Sete piratas com licença do Governo. Em troca de servir quando chamados, não são
 caçados. O povo odeia; a Marinha tolera; o Governo usa.
@@ -416,7 +416,7 @@ falsificação alquímica.
 | West Blue | Rede do Lacre; cartéis do Pinguim (seção 9.12); Anel Zero | Mapas, frutas falsas, armas, informação | Traição; dívida que vira contrato |
 | North Blue | Desertores dos clãs e das fortalezas | Pergaminhos roubados, armas de guerra | Clã que vem buscar o que é dele |
 | South Blue | Mineradores e alquimistas sem registro | Minério raro, próteses, alquimia proibida | Divisão do Estado batendo na porta |
-| Grand Line | Rede do Lacre; corretores dos portos neutros | Frutas, Kairouseki, relíquias amaldiçoadas, dials do céu | Caçadores e Agentes do Selo Sem Letra de olho |
+| Grand Line | Rede do Lacre; corretores dos portos neutros | Frutas, Kairouseki, relíquias amaldiçoadas, dials do céu | Caçadores e Polícia Secreta do Governo de olho |
 | Novo Mundo | O corretor do Novo Mundo (Doflamingo, até o marco 22) | Frutas artificiais, armas em grande lote, gente | Irritar um Imperador que compra do mesmo corretor |
 
 **Relíquias amaldiçoadas** (como um dedo do rei das maldições) circulam aqui e são
@@ -433,9 +433,9 @@ Mundo, nunca um vizinho de cais.
 
 ---
 
-## 7. Levante da Corda Solta
+## 7. Exército Revolucionário
 
-**O que é.** Gente que decidiu que a Mesa Alta dos Sete Portos tem de cair. Ajudam
+**O que é.** Gente que decidiu que o Governo Mundial tem de cair. Ajudam
 levantes, tiram povos da miséria imposta por reis, escondem quem foge do
 Governo. Para o Governo, são o pior crime do mundo. Para muita ilha pobre, são a
 única ajuda que já chegou.
@@ -461,7 +461,7 @@ cada um pelo motivo dele.
 
 ---
 
-## 8. Os Quatro Cascos do Fundo e o Novo Mundo
+## 8. Os Quatro Imperadores e o Novo Mundo
 
 O Novo Mundo não tem um dono só. Quatro Imperadores dividem territórios, e a
 Marinha só entra onde eles deixam.
@@ -510,7 +510,7 @@ primeiras linhas desta tabela.
 
 ### 9.1 Corsários: Homens-Peixe e Povos do Céu
 
-- **Corte do Recife Fundo (`fac-peixe`).** Reino sob a Red Line, dentro de uma
+- **Reino dos Homens-Peixe (`fac-peixe`).** Reino sob a Red Line, dentro de uma
   bolha de ar. Guarda a passagem entre as duas metades da Grand Line. O rei quer
   paz com a superfície; radicais querem vingança por séculos de preconceito e
   escravidão (marco 20). Damião Sarmento (A) é o rosto respeitado dos dois lados. Ramiro Salema
@@ -708,7 +708,7 @@ vêm da tabela 7.2 de `doze-universos-e-tripulacao.md`. Esta seção dá a cada 
 | Corsários da Lâmina Cinza (`sn-01`) | East Blue | Riven Kael, `Capitão/Duelista`, Reiatsu (C) | Duelistas de honra. Não atacam quem não sacou a arma. | Juntar contratos de escolta para pagar a travessia da Grand Line. Riven quer um dia enfrentar o maior espadachim do mundo. | Aceita qualquer desafio de duelo, mesmo em desvantagem. | O jogador honra um duelo ou um contrato junto com eles. | O jogador ataca pelas costas ou quebra um duelo. |
 | Bando do Selo Carmesim (`sn-02`) | West Blue | Renzo Kuro, `Capitão/Selador`, Chakra (C) | Frios e pontuais. Palavra dada é selo. | Recuperar um pergaminho que um desertor roubou do clã deles. Vivem de escolta e contrato enquanto isso. | Cumprem o pacto mesmo quando perdem com ele. | Um pacto com o jogador é cumprido dos dois lados. | O jogador quebra um pacto ou vende um pergaminho no mercado negro. |
 | Matilha de Bronze (`sn-03`) | North Blue | Bram Orlov, `Capitão/Lutador`, Ki (C) | Ex-operários de estaleiro. Ódio a nobre, carinho por pescador. | Atacar comboios de nobres e nunca barco de pesca. | A fragata roubada tem um defeito de projeto que só a Marinha conhece. | O jogador enfrenta um nobre junto ou ajuda a consertar a fragata. | O jogador serve um nobre ou entrega um deles à Marinha. |
-| Filhos do Eclipse (`sn-04`) | South Blue | Nyxia Sol, `Capitão/Exorcista`, Energia Amaldiçoada + Paramecia (C) | Quietos, noturnos, supersticiosos. | Achar relíquias submersas da história apagada. Isso atrai o Convento e os Agentes do Selo Sem Letra. | Uma relíquia amaldiçoada que carregam cobra um preço a cada lua. | O jogador divide um achado ou ajuda com a maldição. | O jogador rouba uma relíquia deles. |
+| Filhos do Eclipse (`sn-04`) | South Blue | Nyxia Sol, `Capitão/Exorcista`, Energia Amaldiçoada + Paramecia (C) | Quietos, noturnos, supersticiosos. | Achar relíquias submersas da história apagada. Isso atrai o Convento e a Polícia Secreta do Governo. | Uma relíquia amaldiçoada que carregam cobra um preço a cada lua. | O jogador divide um achado ou ajuda com a maldição. | O jogador rouba uma relíquia deles. |
 | Galeão dos Sete Nós (`sn-05`) | East Blue | Ciro Valen, `Capitão/Estrategista`, Haki (C) | Disciplina de navio de guerra. Pouca graça, muita ordem. | Resgatar presos por dinheiro e, um dia, expor o oficial que o fez desertar. | A Marinha quer Ciro de volta para a corte marcial. | O jogador ajuda num resgate ou esconde Ciro de uma patrulha. | O jogador entrega Ciro ou a rota do Galeão à Marinha. |
 | Bruma de Esmeralda (`sn-06`) | West Blue | Lira Maren, `Capitão/Espadachim`, Nen (C) | Espiões. Vendem informação a quem pagar. | Pagar uma dívida com a Rede do Lacre de Chumbo, feita num porto neutro. | A dívida. Por ela, vendem até amigo. | O jogador ajuda a quitar ou limpar a dívida. | O jogador os entrega à Rede. Antes disso, eles mesmos podem vender a rota do jogador. |
 | Fornalha do Sul (`sn-07`) | South Blue | Krag Ferreiro, `Capitão/Brutamontes`, Vontade de Ferro (C) | Brutos e generosos. Respeitam quem trabalha com as mãos. | Roubar minério raro para forjar armas que valham mais que fruta. Rixa com a Divisão do Estado. | Navio pesado e lento; dependem de minério. | O jogador troca armas ou serviço de forja com eles. | O jogador humilha a forja deles ou rouba o minério. |
@@ -818,8 +818,8 @@ RUPTURA, seção 14) e por marco.
 |---|---|---|---|---|---|---|---|---|---|
 | **Governo** | — | aliança | aliança | trégua | trégua | guerra fria | guerra aberta | guerra fria | trégua |
 | **Marinha** | aliança | — | aliança | guerra fria | trégua | guerra fria | guerra aberta | guerra fria | trégua |
-| **Agentes do Selo Sem Letra** | aliança | aliança | — | guerra fria | rivalidade | guerra fria | guerra aberta | guerra fria | trégua |
-| **Capitães de Carta Corrida** | trégua | guerra fria | guerra fria | — | rivalidade | trégua | rivalidade | rivalidade | rivalidade |
+| **Polícia Secreta do Governo** | aliança | aliança | — | guerra fria | rivalidade | guerra fria | guerra aberta | guerra fria | trégua |
+| **Corsários do Governo** | trégua | guerra fria | guerra fria | — | rivalidade | trégua | rivalidade | rivalidade | rivalidade |
 | **Caçadores** | trégua | trégua | rivalidade | rivalidade | — | trégua | rivalidade | guerra fria | trégua |
 | **Mercado negro** | guerra fria | guerra fria | guerra fria | trégua | trégua | — | trégua | trégua | rivalidade |
 | **Revolucionários** | guerra aberta | guerra aberta | guerra aberta | rivalidade | rivalidade | trégua | — | guerra fria | trégua |
@@ -987,11 +987,11 @@ dias ou vai para a ilha vizinha, como já diz a regra do arco 5 com o marco 15.
 | 5 | Ramiro Salema cai; a ilha da Nami sai do controle dele; primeira recompensa do Luffy. |
 | 6 | Álvaro Trindade passa a caçar o bando do Luffy. |
 | 10 | Severino Maltez preso; Baroque Works desfeita; assento 2 dos Corsários vago. |
-| 13 | Ilha judicial cai; Governo declara guerra ao bando; unidade dos Agentes do Selo Sem Letra derrotada. |
+| 13 | Ilha judicial cai; Governo declara guerra ao bando; unidade da Polícia Secreta do Governo derrotada. |
 | 14 | Assento 6 dos Corsários vago. |
 | 17 | Presos perigosos soltos: mercado negro e piratas ganham força; Marinha em alerta. |
 | 18 | Barba Branca morre; território dele em disputa; o QG da Marinha muda para o Novo Mundo; Marinha recruta em massa. |
-| 20 | Radicais homens-peixe derrotados; o Corte do Recife Fundo se aproxima da superfície. |
+| 20 | Radicais homens-peixe derrotados; o Reino dos Homens-Peixe se aproxima da superfície. |
 | 22 | Doflamingo cai; assento 3 vago; o corretor do mercado negro do Novo Mundo some e o mercado se reorganiza. |
 | 23 | Big Mom hostil ao bando do Luffy. |
 | 24 | Kaido cai; Luffy vira Imperador. |
@@ -1001,7 +1001,7 @@ dias ou vai para a ilha vizinha, como já diz a regra do arco 5 com o marco 15.
 Liga com `arcos-2-a-5-e-a-catastrofe.md`, seção 5.5:
 
 - **Governo:** PROPAGANDA com a versão oficial; CARTAZ para os três Supernovas.
-- **Agentes do Selo Sem Letra:** já agiu antes (provas forjadas); depois, CACADA discreta das
+- **Polícia Secreta do Governo:** já agiu antes (provas forjadas); depois, CACADA discreta das
   testemunhas que contradizem a manchete.
 - **Marinha:** resposta pula para Vice-Almirante ou acima; BLOQUEIO da região.
 - **Caçadores:** CACADA do bando.
@@ -1073,7 +1073,7 @@ região-base, papel):
 | Barba Branca, Big Mom, Kaido | Imperadores em `state.yonkou` | Novo Mundo |
 | Tiago Neves | Irmão do Luffy; marcos 17 e 18 | Grand Line |
 | Monkey D. Dragon | Líder revolucionário (só rumor) | Escondido |
-| Agentes da ilha judicial (Rob Lucci e outros) | Agentes do Selo Sem Letra; marco 13 | Grand Line |
+| Agentes da ilha judicial (Rob Lucci e outros) | Polícia Secreta do Governo; marco 13 | Grand Line |
 
 Também: o catálogo põe Aníbal Fagundes em "Novo Mundo (QG da Marinha)", mas o QG fica na
 Grand Line até o marco 18 (seção 4.2). Proposta: Aníbal Fagundes na Grand Line (QG) e
@@ -1105,4 +1105,4 @@ organizações das obras, as mesmas wikis listadas em
 [`doze-universos-e-tripulacao.md`](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#9-fontes-consultadas),
 mais:
 
-- One Piece Wiki: [Mesa Alta dos Sete Portos](https://onepiece.fandom.com/wiki/World_Government), [Marinha](https://onepiece.fandom.com/wiki/Marines), [Agentes do Selo Sem Letra](https://onepiece.fandom.com/wiki/Cipher_Pol), [Sete Corsários](https://onepiece.fandom.com/wiki/Seven_Warlords_of_the_Sea), [Quatro Imperadores](https://onepiece.fandom.com/wiki/Four_Emperors), [Levante da Corda Solta](https://onepiece.fandom.com/wiki/Revolutionary_Army)
+- One Piece Wiki: [Governo Mundial](https://onepiece.fandom.com/wiki/World_Government), [Marinha](https://onepiece.fandom.com/wiki/Marines), [Polícia Secreta do Governo](https://onepiece.fandom.com/wiki/Cipher_Pol), [Sete Corsários](https://onepiece.fandom.com/wiki/Seven_Warlords_of_the_Sea), [Quatro Imperadores](https://onepiece.fandom.com/wiki/Four_Emperors), [Exército Revolucionário](https://onepiece.fandom.com/wiki/Revolutionary_Army)

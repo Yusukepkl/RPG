@@ -131,7 +131,7 @@ a usa.
 | Sistema (tradição) | Assinatura na prosa |
 |---|---|
 | Haki | Pressão no ar, joelhos que cedem, golpe que acerta antes de chegar |
-| Akuma no Mi | O corpo faz o que corpo não faz; o mar puxa quando chega perto |
+| Fruta do Diabo | O corpo faz o que corpo não faz; o mar puxa quando chega perto |
 | Chakra e Ninjutsu | Mãos rápidas, ar frio na nuca, fumaça que some sem vento |
 | Energia Amaldiçoada | Cheiro de ferro, sombra no lugar errado, cansaço que pesa na alma |
 | Mana e Grimório | Páginas que viram sozinhas, luz com cor de sentimento |

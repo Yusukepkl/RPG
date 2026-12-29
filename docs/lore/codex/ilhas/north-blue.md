@@ -2986,7 +2986,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Atividades ilegais:** Venda de identidades falsas e transporte clandestino de fugitivos políticos.
 **Problemas sociais:** Queda demográfica entre os jovens que fogem do isolamento rígido dos clãs.
 **Conflitos internos:** Dois clãs disputam o direito de explorar uma gruta onde existem restos da Dinastia Koryo do Gelo.
-**Ameaças externas:** Tentativas da Mesa Alta dos Sete Portos de catalogar e taxar os selos impermeáveis.
+**Ameaças externas:** Tentativas do Governo Mundial de catalogar e taxar os selos impermeáveis.
 **História da região:** Sobreviveu intacta à queda da Dinastia Koryo (outrora), mas perdeu parte de sua memória na Noite da Tinta Queimada (outrora).
 **Personagens relevantes:** NPC-003 (Kaori Takeda) e NPC-008 (Renji Sato, ferreiro de lâminas frias).
 [mestre] **Segredos locais:** Um dos 7 canais esconde uma câmera seca onde cópias carbonizadas da biblioteca de outrora foram seladas (MYS-004).
