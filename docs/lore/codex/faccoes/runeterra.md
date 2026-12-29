@@ -6,216 +6,216 @@ Todas as grandes ordens políticas, religiosas, militares, mercantes e hostis de
 
 ## RUN-FAC-vanguarda-destemida-de-demacia — Vanguarda Destemida de Demacia
 `mar: West Blue · cultura: Runeterra (League of Legends) · poder econômico: A · poder militar: S · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Dever, escudo fechado e defesa do reino acima de ganância.
+**Ideologia:** Fileira cerrada, escudo na altura do queixo e defesa do porto acima de bolsa cheia.
 **Líder:** Garen / Jarvan IV
 **Territórios:** Grande Cidade de Demacia e Porto de Prata
-**Inimigos:** Legiões de Noxus e rebeldes magos.
-**Fonte:** universe/demacia
-[mestre] **Segredos:** Parte dos oficiais duvida em silêncio da perseguição aos magos comuns.
+**Inimigos:** Tropas de Noxus e conjuradores rebeldes.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Parte dos capitães já murmura pelos corredores contra a caça cega a gente simples que nasce com dom.
 
 ## RUN-FAC-ordem-dos-cacadores-de-magos — Ordem dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Manter a magia trancada longe do povo antes que outra ruína chegue.
-**Líder:** Conselho dos Caçadores
+**Ideologia:** Fechar qualquer faísca sob sete chaves antes que outra desgraça acabe com a praça.
+**Líder:** Colegiado dos Fiscais
 **Territórios:** Grande Cidade de Demacia e Fossbarrow
-**Inimigos:** Sylas e qualquer mago sem registro.
-**Fonte:** universe/demacia
-[mestre] **Segredos:** Líderes da ordem usam objetos de petricita saturada para interrogar suspeitos.
+**Inimigos:** Sylas e todo conjurador sem selo na caderneta.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** A chefia guarda algemas e pontas de pedra branca carregada para arrancar confissão nos porões.
 
 ## RUN-FAC-trifarix-de-noxus — Trifarix de Noxus
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: S · poder militar: SS · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Expansão pelo mérito: quem prova força, visão ou astúcia governa.
-**Líder:** Swain, Darius e um assento velado
-**Territórios:** Bastião Imortal, Rokrund e Basilich
-**Inimigos:** Demacia, Ionia livre e intrigas internas.
-**Fonte:** universe/noxus
-[mestre] **Segredos:** Swain espiona cada almirante usando corvos ligados a pacto antigo.
+**Ideologia:** Conquista pelo resultado: quem entrega músculo, cabeça ou manha ganha assento na mesa.
+**Líder:** Swain, Darius e uma cadeira coberta
+**Territórios:** Fortaleza central de Noxus, Rokrund e Basilich
+**Inimigos:** Demacia, Ionia livre e facções de corredor.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Swain vigia cada almirante por meio de aves ligadas a um acordo antigo que ele não divide com ninguém.
 
 ## RUN-FAC-rosa-negra — Rosa Negra
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: S · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Moldar impérios pela sombra, guardando segredos que sobrevivem a reis.
+**Ideologia:** Costurar tronos nos fundos da taverna e manter acordos vivos depois que os reis viram poeira.
 **Líder:** LeBlanc e Vladimir
-**Territórios:** Bastião Imortal (salões subterrâneos)
+**Territórios:** Salões subterrâneos da fortaleza central de Noxus
 **Inimigos:** Swain, Rell e Mordekaiser.
-**Fonte:** universe/noxus
-[mestre] **Segredos:** A ordem financia experimentos proibidos para conter o retorno do Senhor do Ferro.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** A confraria paga por experimentos feios em porão úmido tentando segurar a volta de Mordekaiser.
 
 ## RUN-FAC-ordem-kinkou — Ordem Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: C · poder militar: S · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Preservar o equilíbrio entre o mundo vivo e os espíritos sem escolher lado por raiva.
+**Ideologia:** Manter gente viva e espíritos do mato no mesmo prato sem pesar a mão por raiva.
 **Líder:** Shen (com Kennen e Akali)
 **Territórios:** Templo Kinkou (Ionia)
-**Inimigos:** Ordem das Sombras e invasores de fora.
-**Fonte:** universe/ionia
-[mestre] **Segredos:** Os arquivos do templo escondem nomes de espíritos perigosos que ainda dormem.
+**Inimigos:** Ordem das Sombras e frotas de fora.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Nas caixas trancadas do mosteiro constam nomes de espíritos bravos que ainda não acordaram.
 
 ## RUN-FAC-ordem-das-sombras — Ordem das Sombras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: S · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Defender Ionia sem hesitar, mesmo sujando as mãos com tinta proibida.
+**Ideologia:** Segurar o litoral de Ionia na força, mesmo que seja preciso molhar as mãos em tinta proibida.
 **Líder:** Zed (com Kayn)
 **Territórios:** Fortaleza da Ordem das Sombras
-**Inimigos:** Noxus, Khada Jhin e conservadores Kinkou.
-**Fonte:** universe/ionia
-[mestre] **Segredos:** Parte dos aprendizes escuta murmúrios dentro de armas seladas.
+**Inimigos:** Noxus, Jhin e os monges apegados ao velho código.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Alguns aprendizes já dizem ouvir cochicho saindo de armas guardadas sob cadeado.
 
 ## RUN-FAC-irmandade-navori — Irmandade Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Ionia não deve mais baixar a cabeça para invasor nenhum.
-**Líder:** Irelia / anciões locais
+**Ideologia:** Ionia não abaixa a cabeça nem paga imposto para bandeira estrangeira.
+**Líder:** Irelia e chefes de cais
 **Territórios:** Placidium de Navori
-**Inimigos:** Frotas de Noxus.
-**Fonte:** universe/ionia
-[mestre] **Segredos:** Nem todo chefe local aceita a paz quando a temporada de safras piora.
+**Inimigos:** Esquadras de Noxus.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Quando a colheita mingua, parte dos anciões prefere voltar a saquear comboio do que manter a trégua.
 
 ## RUN-FAC-ordem-wuju — Ordem Wuju
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: D · poder militar: S · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Aperfeiçoar a lâmina e a calma para proteger a ilha com um só golpe.
+**Ideologia:** Afiar o aço e o fôlego até um corte limpo bastar para proteger o vale inteiro.
 **Líder:** Master Yi (com Wukong)
 **Territórios:** Vila de Wuju
-**Inimigos:** Mercenários químicos e saqueadores.
-**Fonte:** universe/ionia
-[mestre] **Segredos:** Poucos rolos antigos da escola sobreviveram ao ataque passado.
+**Inimigos:** Mercenários de caldo tóxico e saqueadores de estrada.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Quase todos os cadernos antigos da escola viraram cinza no último ataque.
 
 ## RUN-FAC-tribo-avarosana — Tribo Avarosana
 `mar: North Blue · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Unir os clãs do norte em volta do pão dividido e da paz possível.
+**Ideologia:** Juntar os clãs do norte ao redor de pão partido e porto onde ninguém passe fome.
 **Líder:** Ashe e Tryndamere
 **Territórios:** Terras Avarosanas e Rakelstake
 **Inimigos:** Garra do Inverno e Noxus.
-**Fonte:** universe/freljord
-[mestre] **Segredos:** Nem todo chefe do conselho confia no arco de gelo sem perguntar sua origem.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Nem todo líder sentado ao fogo acredita na origem do arco gelado sem fazer pergunta atravessada.
 
 ## RUN-FAC-garra-do-inverno — Garra do Inverno
 `mar: North Blue · cultura: Runeterra (League of Legends) · poder econômico: C · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** O inverno não perdoa gente fraca; só os fortes sobrevivem à fome.
+**Ideologia:** Geada não faz favor para mole; só quem aguenta pancada atravessa o inverno.
 **Líder:** Sejuani (com Olaf)
 **Territórios:** Território da Garra do Inverno
-**Inimigos:** Tribo Avarosana e postos de Noxus.
-**Fonte:** North Blue
-[mestre] **Segredos:** Uma facção jovem quer negociar ferro em segredo para atravessar a geada.
+**Inimigos:** Tribo Avarosana e guarnições de Noxus.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Um bando de jovens do grupo tenta comprar ferro escondido antes que a baía congele.
 
 ## RUN-FAC-guarda-gelida — Guarda Gélida
 `mar: North Blue · cultura: Runeterra (League of Legends) · poder econômico: A · poder militar: SS · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Vigiar o abismo e silenciar qualquer dúvida sobre o passado do norte.
+**Ideologia:** Trancar o fundo do penhasco e calar qualquer boca que pergunte como o gelo nasceu.
 **Líder:** Lissandra
 **Territórios:** Cidadela da Guarda Gélida e Abismo dos Lamentos
-**Inimigos:** Curiosos, Avarosanos e ameaças sob o gelo.
-**Fonte:** universe/freljord
-[mestre] **Segredos:** O gelo negro do abismo segura entidades antigas que começam a acordar.
+**Inimigos:** Curiosos, povos do pão partido e coisas que mexem lá embaixo.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** As placas escuras do abismo seguram bichos velhos que já começaram a estalar por baixo.
 
 ## RUN-FAC-clas-de-piltover-e-guardioes — Clãs de Piltover e Guardiões
 `mar: West Blue · cultura: Runeterra (League of Legends) · poder econômico: SS · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Progresso, lei escrita e segurança sobre a Ponte do Sol.
+**Ideologia:** Contrato assinado, balança aferida e trânsito limpo em cima da Ponte do Sol.
 **Líder:** Camille, Jayce e Caitlyn
-**Territórios:** Platô do Progresso e Ponte do Sol
-**Inimigos:** Gangues de Zaun e sabotadores.
-**Fonte:** universe/piltover
-[mestre] **Segredos:** Os cristais mais raros escondem origem viva que quase ninguém comenta.
+**Territórios:** Alto das oficinas e Ponte do Sol
+**Inimigos:** Quadrilhas de Zaun e sabotadores de doca.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** As pedras de carga mais caras vêm de origem viva que os ricos fingem desconhecer.
 
 ## RUN-FAC-quimibaroes-de-zaun — Quimibarões de Zaun
 `mar: West Blue · cultura: Runeterra (League of Legends) · poder econômico: S · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Controle das galerias, do vapor verde e dos contratos de rua.
-**Líder:** Renata Glasc e rivais
+**Ideologia:** Dono do cano, do vapor verde e da folha de dívida em cada viela baixa.
+**Líder:** Renata Glasc e concorrentes de porão
 **Territórios:** Galerias Quimtec e Calçadão do Sumidouro
-**Inimigos:** Guardiões de Piltover e Fogolumes.
-**Fonte:** universe/zaun
-[mestre] **Segredos:** Os barões mantêm reservas de antídoto apenas para os próprios capangas.
+**Inimigos:** Guarda de Piltover e a garotada da claraboia.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Os patrões guardam remédio bom só para os próprios capangas e vendem água rala para o resto.
 
 ## RUN-FAC-fogolumes-de-zaun — Fogolumes de Zaun
 `mar: West Blue · cultura: Runeterra (League of Legends) · poder econômico: C · poder militar: B · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Dar abrigo, ar limpo e saída para quem ficou embaixo.
+**Ideologia:** Garantir teto seco, ar que não arda e saída limpa para quem ficou no fundo.
 **Líder:** Ekko (com Zeri)
 **Territórios:** Fendas Baixas de Zaun
-**Inimigos:** Quimibarões e patrulhas violentas.
-**Fonte:** universe/zaun
-[mestre] **Segredos:** Escondem uma árvore jovem respirando em um pátio fechado sob as pedras.
+**Inimigos:** Patrões das caldeiras e patrulha truculenta.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** No meio de um pátio vedado embaixo das lajes eles regam uma árvore nova que ainda dá folha verde.
 
 ## RUN-FAC-ordem-solar-de-shurima — Ordem Solar de Shurima
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: S · poder militar: SS · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Erguer novamente o império do Disco Solar com disciplina antiga.
+**Ideologia:** Levantar outra vez o trono do sol alto na ponta da lança e da lei seca.
 **Líder:** Azir (com Nasus)
-**Territórios:** Capital do Disco Solar
-**Inimigos:** Xerath e cidades que recusam submissão.
-**Fonte:** universe/shurima
-[mestre] **Segredos:** O retorno do disco despertou também velhos rancores entre antigos irmãos.
+**Territórios:** Cidadela do disco de areia e ouro
+**Inimigos:** Xerath e portos que recusam pagar tributo.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Quando o disco subiu de novo, trouxe junto rancor velho entre antigos irmãos.
 
 ## RUN-FAC-povo-livre-de-nazumah — Povo Livre de Nazumah
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Nenhum imperador nem fera manda dentro dos muros da cidade.
-**Líder:** K'Sante e conselho local
+**Ideologia:** Imperador e bicho bravo ficam do lado de fora da muralha do poço.
+**Líder:** K'Sante e roda de moradores
 **Territórios:** Nazumah (Shurima)
-**Inimigos:** Conquistadores e predadores das dunas.
-**Fonte:** universe/ksante
-[mestre] **Segredos:** Os caçadores guardam partes de monstros para reforçar suas lâminas em silêncio.
+**Inimigos:** Expedições de conquista e feras das dunas.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Os caçadores locais derretem placa de monstro para endurecer lâmina sem avisar mercador de fora.
 
 ## RUN-FAC-sacerdocios-solari — Sacerdócios Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: S · coleção: RUNETERRA_FACCOES`
-**Ideologia:** O sol é a única guia reta do monte; sombras devem ser apagadas.
-**Líder:** Leona e sacerdotes
+**Ideologia:** Só o sol manda na crista da serra; luz fria é desvio que precisa apagar.
+**Líder:** Leona e clero alto
 **Territórios:** Templo Solari (Ilhas do Céu)
 **Inimigos:** Resistência Lunari.
-**Fonte:** universe/mount-targon
-[mestre] **Segredos:** Velhos registros do templo falam de tempos em que sol e lua andavam juntos.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Pergaminhos velhos no cofre do altar lembram uma época em que as duas lanternas ardiam lado a lado.
 
 ## RUN-FAC-resistencia-lunari — Resistência Lunari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · poder econômico: C · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Preservar a fé silenciosa da noite contra o cerco solar.
+**Ideologia:** Segurar o culto calado da noite mesmo apertado pelo cerco do alto.
 **Líder:** Diana e Aphelios
 **Territórios:** Santuários Lunari (Ilhas do Céu)
 **Inimigos:** Sacerdócios Solari.
-**Fonte:** universe/mount-targon
-[mestre] **Segredos:** Passagens secretas sob as nuvens ligam as grutas até o mar de baixo.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Túneis antigos embaixo das nuvens ligam as grutas direto ao cais do mar de baixo.
 
 ## RUN-FAC-sentinelas-da-luz — Sentinelas da Luz
 `mar: West Blue · cultura: Runeterra (League of Legends) · poder econômico: A · poder militar: S · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Caçar a Névoa Negra em todo porto antes que os vivos virem sombra.
+**Ideologia:** Varredura de bruma ruim em todo trapiche antes que a tripulação inteira vire cinza.
 **Líder:** Lucian e Senna (com Gwen e Vayne)
-**Territórios:** Jardim da Lembrança e Costa da Névoa Negra
-**Inimigos:** Armada da Névoa Negra.
-**Fonte:** universe/sentinelsoflight
-[mestre] **Segredos:** A ordem perdeu antigos cofres cheios de armas claras em naufrágios.
+**Territórios:** Pátio do farol apagado e Costa da Névoa Negra
+**Inimigos:** Esquadra fantasma da cerração.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** A ronda já perdeu cofres inteiros de lanternas antigas em naufrágios que ninguém quer mergulhar.
 
 ## RUN-FAC-sacerdotes-de-nagakabouros-buhru — Sacerdotes de Nagakabouros (Buhru)
 `mar: East Blue · cultura: Runeterra (League of Legends) · poder econômico: C · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** A vida é movimento e coragem; quem foge da prova já morreu.
+**Ideologia:** Vida é remo no mar bravo; quem empaca na beira da tábua já afundou.
 **Líder:** Illaoi
 **Territórios:** Ilha da Chama Azul (Buhru)
-**Inimigos:** Névoa Negra e capitães preguiçosos.
-**Fonte:** universe/bilgewater
-[mestre] **Segredos:** Os ritos mais antigos testam até os próprios capitães de Sentina.
+**Inimigos:** Cerração podre e capitão mole.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** As provas mais duras da ilha julgam até os maiorais dos cais vizinhos.
 
 ## RUN-FAC-yun-tal-de-ixtal — Yun Tal de Ixtal
 `mar: South Blue · cultura: Runeterra (League of Legends) · poder econômico: A · poder militar: S · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Manter a selva fechada e proteger os axiomas elementais do mundo de fora.
-**Líder:** Conselho dos Yun Tal
-**Territórios:** Ixaocan e Muralha de Jade
-**Inimigos:** Invasores e jovens que questionam a mentira.
-**Fonte:** universe/ixtal
-[mestre] **Segredos:** A história oficial esconde que o mar lá fora ainda está vivo e cheio de navios.
+**Ideologia:** Trancar a mata por dentro e guardar as regras elementais longe de curioso.
+**Líder:** Conselho dos Sete Ramos
+**Territórios:** Cidadela fechada da mata e Muralha de Jade
+**Inimigos:** Bandeiras de fora e jovens que desconfiam da história oficial.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Os registros escondem que o oceano além da muralha segue cheio de porto e navio vivo.
 
 ## RUN-FAC-conselho-dos-yordles-de-bandopolis — Conselho dos Yordles de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: A · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Manter os portais alegres, seguros e fora de mãos ambiciosas.
-**Líder:** Norra, Heimerdinger e anciões
-**Territórios:** Árvore-Mãe e Clareira dos Portais
-**Inimigos:** Espíritos da névoa e ladrões de bugiganga.
-**Fonte:** universe/bandle-city
-[mestre] **Segredos:** Alguns portais antigos levam diretamente para beiras de ruína no Novo Mundo.
+**Ideologia:** Deixar as frestas de viagem alegres, fechadas e longe de mão gananciosa.
+**Líder:** Norra, Heimerdinger e velhos de aldeia
+**Territórios:** Troncos de passagem e clareiras fechadas
+**Inimigos:** Vultos de cerração e ladrão de quinquilharia.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** Algumas passagens antigas desembocam bem perto de enseada perigosa no Novo Mundo.
 
 ## RUN-FAC-culto-de-malzahar-e-horda-do-vazio — Culto de Malzahar e Horda do Vazio
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · poder econômico: D · poder militar: SSS · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Entregar o mar ao silêncio roxo e acelerar a chegada da fome.
+**Ideologia:** Abrir os portões da água para a boca roxa e empurrar todo barco vivo para dentro da fome.
 **Líder:** Malzahar e Bel'Veth
-**Territórios:** Fenda de Icathia e Desfiladeiro de Malzahar
-**Inimigos:** Todo povo vivo do oceano.
-**Fonte:** universe/void
-[mestre] **Segredos:** O culto usa mapas falsos de atalho para empurrar peregrinos para a fenda.
+**Territórios:** Gargantas rasgadas do abismo e cânions de sal roxo
+**Inimigos:** Qualquer tripulação que ainda respire ar limpo.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** A seita distribui cartas náuticas falsas prometendo atalho calmo só para despachar romeiro direto à boca da fenda.
 
 ## RUN-FAC-vigilia-da-fenda-de-icathia — Vigília da Fenda de Icathia
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: SS · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Impedir que o Portal do Vazio engula os mares vizinhos a qualquer custo.
-**Líder:** Jax, Kassadin, Kai'Sa e Sargento Veridiana
-**Territórios:** Vigília do Limiar e ilhas de contenção
-**Inimigos:** Culto de Malzahar e feras do Vazio.
-**Fonte:** adaptação marítima
-[mestre] **Segredos:** As frotas aliadas mal escondem desconfiança umas das outras no quebra-mar.
+**Ideologia:** Segurar o vazamento do Portal do Vazio no dique para que a mancha não ganhe os mares ao lado.
+**Líder:** Jax, Kassadin, Kai'Sa e sargentos de dique
+**Territórios:** Paredões da contenção e ilhotas de guarita
+**Inimigos:** Seguidores de Malzahar e bicharada das fendas.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** As esquadras juntas no quebra-mar mal disfarçam o pé atrás entre si e vigiam o arsenal do vizinho o tempo todo.

@@ -708,7 +708,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   combat_turn: { label: 'Lutar' },
   combat_retreat: { label: 'Recuar de uma luta' },
   rest: { label: 'Descansar' },
-  train_power: { label: 'Treinar poder' },
+  train_power: { label: 'Treinar poder', once: 'dia' },
   eat_fruit: { label: 'Comer a Akuma no Mi' },
   learn_second_path: { label: 'Aprender uma segunda via' },
   seal_pact: { label: 'Selar um pacto' },
@@ -2423,7 +2423,12 @@ const COMBAT_RECOVERY_TUNING = Object.freeze({
  * replyPerFatigue por ponto de fadiga do capitão. retreatMult: o golpe em quem já está saindo pega pior.
  * restHpPct: vida que um respiro devolve.
  * beatenDays: dias que quem perdeu para o capitão passa longe da rua.
+ * hurtTaken: quanto a resistência ferida aumenta o golpe que entra (0,5 = metade da penalidade).
  * defeat: o preço de cair. Nunca encerra a campanha.
+ *   wounds: a ferida sorteada (uma só; cair de novo reabre a mesma). bedDays: dias em que ela prende o
+ *   capitão ao descanso; depois disso ele volta a brigar, ferido. stealPct: chance de quem venceu levar uma
+ *   peça equipada (volta ao vencer essa pessoa). capturePct: chance de Marinha ou caçador levar um tripulante
+ *   livre (há resgate); só com minFreeCrew livres. fameLossPct: quanto o cartaz cai se alguém viu.
  */
 const COMBAT_FLOW = Object.freeze({
   replyByRank: Object.freeze({ E: 5, D: 7, C: 10, B: 14, A: 20, S: 28, SS: 38, SSS: 50 }),
@@ -2432,12 +2437,20 @@ const COMBAT_FLOW = Object.freeze({
   retreatMult: 0.6,
   restHpPct: 25,
   beatenDays: 3,
+  hurtTaken: 0.5,
   defeat: Object.freeze({
     wakeHpPct: 30,
     hours: 8,
-    berriesLossPct: 30,
-    berriesLossMax: 50000,
-    injury: Object.freeze({ label: 'Surra mal curada', part: 'tronco', severity: 'moderada', days: 2 })
+    berriesLossPct: 40,
+    wounds: Object.freeze([
+      Object.freeze({ label: 'Braço quebrado', part: 'braço', severity: 'grave', days: 10 }),
+      Object.freeze({ label: 'Costela quebrada', part: 'costelas', severity: 'grave', days: 10 })
+    ]),
+    bedDays: 2,
+    stealPct: 35,
+    capturePct: 35,
+    minFreeCrew: 2,
+    fameLossPct: 10
   })
 });
 
@@ -2706,9 +2719,10 @@ function applyRankScaleToCatalogs(extraFruitLists) {
   return out;
 }
 
+/** Domínio lento de propósito: um treino por dia (ACTION_RULES.train_power), poucos pontos por uso. */
 const POWER_TUNING = Object.freeze({
-  xpPerTechniqueUse: 6,
-  xpPerTrainingScene: 20,
+  xpPerTechniqueUse: 2,
+  xpPerTrainingScene: 5,
   energyRegenPerDay: 35,
   energyRegenOnRest: 20,
   axisStepScore: 8,
@@ -2790,9 +2804,9 @@ const POWER_BIRTHRIGHT = Object.freeze({ chance: 0.004, awakensAt: 3 });
  * energia; mestre = treinar com quem sabe; solo = treinos já no limite (sempre abre, só que devagar).
  */
 const POWER_GATES = Object.freeze({
-  3: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'C', solo: 3 }),
-  4: Object.freeze({ feats: Object.freeze(['limite', 'mestre']), minRank: 'B', solo: 5 }),
-  5: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'A', solo: 8 })
+  3: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'C', solo: 6 }),
+  4: Object.freeze({ feats: Object.freeze(['limite', 'mestre']), minRank: 'B', solo: 10 }),
+  5: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'A', solo: 16 })
 });
 
 /** Treino com mestre: quem conta e quanto rende. */
@@ -4524,6 +4538,27 @@ function bountyAfterPoster(current, rank, r) {
   return roundBounty(Math.max(cur + 100000, Math.min(Math.max(band[1], cur), floor + step)));
 }
 
+/**
+ * Ritmo do cartaz do bando do jogador, mais lento que o do mundo: stepPct = passo dentro da faixa;
+ * gapPct = quanto da distância até a faixa do feito ele anda, em vez de saltar para o piso dela.
+ */
+const PLAYER_POSTER_PACE = freezeDeep({ stepPct: [2, 5], gapPct: [10, 20] });
+/**
+ * Novo valor do cartaz do bando do jogador depois de um feito público. O primeiro cartaz segue a regra do mundo.
+ * @param {number} current valor atual
+ * @param {string} rank rank do feito
+ * @param {number} r 0..1 (semente)
+ */
+function playerBountyAfterFeat(current, rank, r) {
+  const cur = Math.max(0, Number(current) || 0);
+  if (!cur) return bountyAfterPoster(0, rank, r);
+  const band = BOUNTY_BANDS[String(rank || 'E').toUpperCase()] || BOUNTY_BANDS.E;
+  const [lo, hi] = cur < band[0] ? PLAYER_POSTER_PACE.gapPct : PLAYER_POSTER_PACE.stepPct;
+  const pct = (lo + (hi - lo) * (Number(r) || 0)) / 100;
+  const next = cur < band[0] ? cur + (band[0] - cur) * pct : Math.min(Math.max(band[1], cur), cur + (band[1] - band[0]) * pct);
+  return roundBounty(Math.max(cur + 100000, next));
+}
+
 /** Atraso de notícia entre regiões (seção 14.4): mesma região 1 dia, Blues entre si 3, senão estimateNewsDelayDays. */
 function newsDelayBetweenRegions(from, to) {
   if (from === to) return 1;
@@ -4864,7 +4899,7 @@ const DEED_TUNING = freezeDeep({
   enemyShare: 0.25,
   /** Reputação do mar (memória social) com o boato: parte do povo da ilha. */
   seaShare: 0.45,
-  /** Passos de cartaz por feito público, dentro da faixa do rank do evento (bountyAfterPoster). */
+  /** Passos de cartaz por feito público, dentro da faixa do rank do evento (playerBountyAfterFeat). */
   stepsPerFeat: 1,
   /** Chance (pela semente) do primeiro cartaz sair com erro da Marinha (7.4). */
   posterErrorPct: 25,
@@ -5515,6 +5550,68 @@ function encounterPressurePick(ctx, roll) {
   let x = ((r * 100 - base) / (pct * (100 - base) / 100)) * total;
   for (const k of ids) { x -= Number(heat[k]); if (x < 0) return { facId: k, kind: 'patrulha' }; }
   return { facId: ids[ids.length - 1], kind: 'patrulha' };
+}
+
+/**
+ * Quem vem atrás do cartaz do capitão (ADR 0016, parte 2). Cada faixa do valor do bando diz a chance por
+ * cena, os dias de sossego entre duas chegadas, a parte de caçadores (o resto é Marinha) e o rank de quem
+ * vem. Calor da facção na região e caçada declarada somam na chance e pesam no lado.
+ */
+const PURSUIT = freezeDeep({
+  bands: [
+    { min: 1, scenePct: 2, gapDays: 10, hunterPct: 70, ranks: ['E', 'D'] },
+    { min: 10000000, scenePct: 3, gapDays: 8, hunterPct: 65, ranks: ['D', 'C'] },
+    { min: 30000000, scenePct: 5, gapDays: 6, hunterPct: 55, ranks: ['C', 'B'] },
+    { min: 100000000, scenePct: 8, gapDays: 5, hunterPct: 45, ranks: ['B', 'A'] },
+    { min: 500000000, scenePct: 12, gapDays: 4, hunterPct: 35, ranks: ['A', 'S'] },
+    { min: 1500000000, scenePct: 16, gapDays: 3, hunterPct: 30, ranks: ['S', 'SS'] }
+  ],
+  heatPct: 1,
+  huntPct: 6,
+  /** Quanto cada ponto de calor, e uma caçada, puxam o sorteio para o lado daquela facção. */
+  heatWeight: 10,
+  huntWeight: 60,
+  marineRoles: {
+    E: { m: 'Soldado da Marinha', f: 'Soldado da Marinha' }, D: { m: 'Sargento da Marinha', f: 'Sargento da Marinha' },
+    C: { m: 'Tenente da Marinha', f: 'Tenente da Marinha' }, B: { m: 'Capitão da Marinha', f: 'Capitã da Marinha' },
+    A: { m: 'Comodoro da Marinha', f: 'Comodoro da Marinha' }, S: { m: 'Vice-almirante da Marinha', f: 'Vice-almirante da Marinha' }
+  },
+  hunterRole: { m: 'Caçador de recompensa', f: 'Caçadora de recompensa' }
+});
+
+/** Faixa de perseguição do valor somado dos cartazes do bando (null = ninguém procura). */
+function pursuitBandFor(total) {
+  const b = Number(total) || 0;
+  return PURSUIT.bands.filter(x => b >= x.min).pop() || null;
+}
+
+/**
+ * Alguém chega atrás do cartaz nesta cena? (função pura)
+ * @param {{total: number, heat?: Object<string, number>, hunt?: (null|{fac: string}), present: string[]}} ctx
+ *   present: ids das facções que têm gente na região (fac-mar, fac-hun)
+ * @param {number} roll 0–1, a chance de alguém chegar
+ * @param {number} sideRoll 0–1, quem é
+ * @returns {null|{facId: string, band: object, pct: number}}
+ */
+function pursuitPick(ctx, roll, sideRoll) {
+  const c = ctx || {};
+  const band = pursuitBandFor(c.total);
+  const sides = ['fac-hun', 'fac-mar'].filter(id => (c.present || []).includes(id));
+  if (!band || !sides.length) return null;
+  const heatOf = (id) => Math.max(0, Number((c.heat || {})[id]) || 0);
+  const hunted = (id) => Boolean(c.hunt && c.hunt.fac === id);
+  const pct = band.scenePct + sides.reduce((s, id) => s + heatOf(id) * PURSUIT.heatPct + (hunted(id) ? PURSUIT.huntPct : 0), 0);
+  if (Number(roll) * 100 >= pct) return null;
+  const weights = sides.map(id => (id === 'fac-hun' ? band.hunterPct : 100 - band.hunterPct) + heatOf(id) * PURSUIT.heatWeight + (hunted(id) ? PURSUIT.huntWeight : 0));
+  const x = Number(sideRoll) * weights.reduce((s, w) => s + w, 0);
+  return { facId: sides.length > 1 && x >= weights[0] ? sides[1] : sides[0], band, pct };
+}
+
+/** Posto ou ofício de quem veio, pelo lado, rank e gênero. */
+function pursuerRole(facId, rank, gender) {
+  const g = gender === 'f' ? 'f' : 'm';
+  if (facId === 'fac-hun') return PURSUIT.hunterRole[g];
+  return (PURSUIT.marineRoles[rank] || PURSUIT.marineRoles[rankIndex(rank) > rankIndex('S') ? 'S' : 'E'])[g];
 }
 
 /**

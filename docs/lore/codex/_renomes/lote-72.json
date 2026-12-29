@@ -1,0 +1,476 @@
+{
+  "lote": 72,
+  "nomes": {
+    "RUN-BST-felpudinhos-ferozes": {
+      "nome": "Texugos-de-Pua",
+      "trocar": [
+        "Felpudinhos"
+      ]
+    },
+    "RUN-BST-estudioso-do-portal": {
+      "nome": "Tico-de-Bússola",
+      "trocar": []
+    },
+    "RUN-BST-falcoleao-cristado": {
+      "nome": "Carcará-de-Crina",
+      "trocar": [
+        "Falcoleão"
+      ]
+    },
+    "RUN-BST-garrafiada-gelida": {
+      "nome": "Roncador-da-Tundra",
+      "trocar": [
+        "Garrafiada"
+      ]
+    },
+    "RUN-BST-sauriano-glacial": {
+      "nome": "Teiú-de-Fenda",
+      "trocar": []
+    },
+    "RUN-BST-trovoado-cristalino": {
+      "nome": "Carneiro-de-Bobina",
+      "trocar": []
+    },
+    "RUN-BST-courosseo-de-tres-caudas": {
+      "nome": "Chicote-de-Laje",
+      "trocar": [
+        "Courósseo"
+      ]
+    },
+    "RUN-BST-anura-e-froop": {
+      "nome": "Bochecha e Parafuso",
+      "trocar": [
+        "Anura",
+        "Froop"
+      ]
+    },
+    "RUN-BST-filhote-pakaa": {
+      "nome": "Pinta-de-Oásis",
+      "trocar": [
+        "Pakaa"
+      ]
+    },
+    "RUN-BST-aurora-alucinati": {
+      "nome": "Mariposa-de-Vitral",
+      "trocar": [
+        "Alucinati"
+      ]
+    },
+    "RUN-BST-aracnideo-necrotico": {
+      "nome": "Aranha-de-Fossa",
+      "trocar": []
+    },
+    "RUN-BST-caranguejeira-fiandeira": {
+      "nome": "Aranha-de-Caniço",
+      "trocar": []
+    },
+    "RUN-BST-portia-a-peculiar": {
+      "nome": "Zabelê, a Revirada",
+      "trocar": [
+        "Portia"
+      ]
+    },
+    "RUN-BST-sefirsa-flagelo-das-profundezas": {
+      "nome": "Murçala, Espinho-da-Quilha",
+      "trocar": [
+        "Sefirsa"
+      ]
+    },
+    "RUN-BST-dragao-das-nuvens": {
+      "nome": "Dragão-de-Barlavento",
+      "trocar": []
+    },
+    "RUN-BST-alatis-o-imponente": {
+      "nome": "Garbo, o Peito-de-Latão",
+      "trocar": [
+        "Alatis"
+      ]
+    },
+    "RUN-BST-rhond-a-serpente-de-magma": {
+      "nome": "Sifão, a Víbora-de-Forno",
+      "trocar": [
+        "Rhond"
+      ]
+    },
+    "RUN-BST-cao-das-neves-yadulskiano": {
+      "nome": "Perdigueiro-de-Geleira",
+      "trocar": [
+        "Yadulskiano",
+        "Yadulski"
+      ]
+    },
+    "RUN-BST-boadir-do-gelo-preto": {
+      "nome": "Cobalto, o Bico-de-Vidro",
+      "trocar": [
+        "Boadir"
+      ]
+    },
+    "RUN-BST-dragao-do-oceano": {
+      "nome": "Dragão-de-Ressaca",
+      "trocar": []
+    },
+    "RUN-BST-heisho-concha-do-mundo": {
+      "nome": "Tucum, a Ilha-de-Casco",
+      "trocar": [
+        "Heisho"
+      ]
+    },
+    "RUN-BST-arauto-da-convergencia-celestial": {
+      "nome": "Faroleiro-das-Alturas",
+      "trocar": []
+    },
+    "RUN-BST-dragao-das-gemas-docil": {
+      "nome": "Serpe-de-Drusa",
+      "trocar": []
+    },
+    "RUN-BST-cospe-fogo-enfurecido": {
+      "nome": "Papo-de-Fornalha",
+      "trocar": []
+    },
+    "RUN-BST-reptilio-farpado": {
+      "nome": "Lagarto-de-Anzol",
+      "trocar": []
+    },
+    "RUN-BST-prototipo-de-porobot": {
+      "nome": "Bolinha-de-Corda",
+      "trocar": [
+        "Porobot"
+      ]
+    },
+    "RUN-BST-dragao-quimtec": {
+      "nome": "Dragão-do-Destilado",
+      "trocar": []
+    },
+    "RUN-BST-hordamante-cornifero": {
+      "nome": "Dragão-de-Tumba-Seca",
+      "trocar": [
+        "Hordamante"
+      ]
+    },
+    "RUN-BST-erastin-o-desonrado": {
+      "nome": "Casmurro, o Asa-Rota",
+      "trocar": [
+        "Erastin"
+      ]
+    },
+    "RUN-BST-poro-ultrafofuxo": {
+      "nome": "Tonel-de-Lã",
+      "trocar": [
+        "Ultrafofuxo"
+      ]
+    },
+    "RUN-BST-barao-nashor": {
+      "nome": "Zambujal, a Torre-da-Fossa",
+      "trocar": [
+        "Na'Shor"
+      ]
+    },
+    "RUN-BST-arauto-do-vale": {
+      "nome": "Aríete-de-Carapaça",
+      "trocar": []
+    },
+    "RUN-BST-vastilarvas": {
+      "nome": "Brocas-de-Cais",
+      "trocar": [
+        "Vastilarvas"
+      ]
+    },
+    "RUN-BST-atakhan": {
+      "nome": "Carcavelos, o Feitor-da-Chacina",
+      "trocar": [
+        "Atakhan"
+      ]
+    },
+    "RUN-BST-dragao-infernal": {
+      "nome": "Dragão-de-Carvão-Vivo",
+      "trocar": []
+    },
+    "RUN-BST-dragao-hextec": {
+      "nome": "Dragão-de-Dínamo",
+      "trocar": []
+    },
+    "RUN-BST-rubrivira-buff-vermelho": {
+      "nome": "Tronco-de-Brasa",
+      "trocar": [
+        "Rubrivira"
+      ]
+    },
+    "RUN-BST-azupora-buff-azul": {
+      "nome": "Bate-Pedra-de-Nascente",
+      "trocar": [
+        "Azuporã"
+      ]
+    },
+    "RUN-BST-aronguejo": {
+      "nome": "Siri-de-Bonança",
+      "trocar": [
+        "Aronguejo"
+      ]
+    },
+    "RUN-BST-grompe": {
+      "nome": "Cururu-de-Bolha",
+      "trocar": [
+        "Grompe"
+      ]
+    },
+    "RUN-BST-lobos-trevosos": {
+      "nome": "Alcateia-de-Duas-Guelas",
+      "trocar": []
+    },
+    "RUN-BST-acuaminas": {
+      "nome": "Emas-de-Serrilha",
+      "trocar": [
+        "Acuâminas"
+      ]
+    },
+    "RUN-BST-krugues": {
+      "nome": "Cascudos-de-Cascalho",
+      "trocar": [
+        "Krugues"
+      ]
+    },
+    "RUN-BST-jaull-peixe-tubarao-de-sentina": {
+      "nome": "Tubarão-de-Bile-Verde",
+      "trocar": [
+        "Jaull-Peixe",
+        "Jaull"
+      ]
+    },
+    "RUN-BST-serpente-navalha": {
+      "nome": "Enguia-de-Serra-Fina",
+      "trocar": []
+    },
+    "RUN-BST-basilisco-de-noxus": {
+      "nome": "Trotador-de-Cascalho",
+      "trocar": []
+    },
+    "RUN-BST-baleia-da-morte-de-freljord": {
+      "nome": "Racha-Banquisa",
+      "trocar": []
+    },
+    "RUN-BST-xersai-subterraneo": {
+      "nome": "Serrão-de-Túnel",
+      "trocar": [
+        "Xer'Sai"
+      ]
+    },
+    "RUN-BST-voidling-cria-do-vazio": {
+      "nome": "Traça-de-Fenda",
+      "trocar": [
+        "Voidling"
+      ]
+    },
+    "RUN-BST-baleia-bufalo-de-ixtal": {
+      "nome": "Manatim-de-Chifre",
+      "trocar": []
+    },
+    "RUN-BST-gargolita-de-petricita": {
+      "nome": "Carranca-de-Cal",
+      "trocar": [
+        "Gargolita"
+      ]
+    },
+    "RUN-BST-dragao-boi-de-camavor": {
+      "nome": "Dragão-Canga-do-Mar",
+      "trocar": []
+    },
+    "RUN-BST-poro-rei-errante-das-neves": {
+      "nome": "Pachorra, o Bigode-de-Seda",
+      "trocar": [
+        "Poro-Rei"
+      ]
+    },
+    "RUN-FAC-vanguarda-destemida-de-demacia": {
+      "nome": "Escolta-de-Alabarda",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-dos-cacadores-de-magos": {
+      "nome": "Ronda-do-Ferrolho",
+      "trocar": []
+    },
+    "RUN-FAC-trifarix-de-noxus": {
+      "nome": "Mesa-dos-Três-Ferros",
+      "trocar": []
+    },
+    "RUN-FAC-rosa-negra": {
+      "nome": "Loja-do-Cravo-Seco",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-kinkou": {
+      "nome": "Mosteiro-do-Prumo",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-das-sombras": {
+      "nome": "Pacto-do-Breu",
+      "trocar": []
+    },
+    "RUN-FAC-irmandade-navori": {
+      "nome": "Liga-da-Maré-Livre",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-wuju": {
+      "nome": "Mosteiro-do-Corte-Único",
+      "trocar": []
+    },
+    "RUN-FAC-tribo-avarosana": {
+      "nome": "Clã-da-Lareira-Aberta",
+      "trocar": []
+    },
+    "RUN-FAC-garra-do-inverno": {
+      "nome": "Tropa-do-Cutelo-Frio",
+      "trocar": []
+    },
+    "RUN-FAC-guarda-gelida": {
+      "nome": "Guarnição-da-Laje-Cega",
+      "trocar": []
+    },
+    "RUN-FAC-clas-de-piltover-e-guardioes": {
+      "nome": "Casas-da-Ponte-Alta",
+      "trocar": []
+    },
+    "RUN-FAC-quimibaroes-de-zaun": {
+      "nome": "Cartel-da-Caldeira",
+      "trocar": [
+        "Quimibarões"
+      ]
+    },
+    "RUN-FAC-fogolumes-de-zaun": {
+      "nome": "Turma-da-Claraboia",
+      "trocar": [
+        "Fogolumes"
+      ]
+    },
+    "RUN-FAC-ordem-solar-de-shurima": {
+      "nome": "Corte-do-Meio-Dia",
+      "trocar": []
+    },
+    "RUN-FAC-povo-livre-de-nazumah": {
+      "nome": "Liga-da-Cisterna-Livre",
+      "trocar": []
+    },
+    "RUN-FAC-sacerdocios-solari": {
+      "nome": "Congregação-do-Facho",
+      "trocar": []
+    },
+    "RUN-FAC-resistencia-lunari": {
+      "nome": "Seguidores-da-Lâmpada-Fria",
+      "trocar": []
+    },
+    "RUN-FAC-sentinelas-da-luz": {
+      "nome": "Patrulha-da-Lanterna-Branca",
+      "trocar": []
+    },
+    "RUN-FAC-sacerdotes-de-nagakabouros-buhru": {
+      "nome": "Culto-da-Corrente-Forte",
+      "trocar": []
+    },
+    "RUN-FAC-yun-tal-de-ixtal": {
+      "nome": "Junta-do-Muro-Verde",
+      "trocar": []
+    },
+    "RUN-FAC-conselho-dos-yordles-de-bandopolis": {
+      "nome": "Concílio-das-Fechaduras",
+      "trocar": []
+    },
+    "RUN-FAC-culto-de-malzahar-e-horda-do-vazio": {
+      "nome": "Ordem-da-Goela-Aberta",
+      "trocar": []
+    },
+    "RUN-FAC-vigilia-da-fenda-de-icathia": {
+      "nome": "Guarda-do-Quebra-Mar",
+      "trocar": []
+    },
+    "RUN-TRP-bando-de-miss-fortune-o-sereia": {
+      "nome": "Bando da Maré-de-Chumbo",
+      "trocar": []
+    },
+    "RUN-TRP-frota-de-gangplank-o-mortifero": {
+      "nome": "Armada do Tonel-de-Estopim",
+      "trocar": []
+    },
+    "RUN-TRP-tripulacao-de-jack-o-rei-das-aguas": {
+      "nome": "Turma do Tablado-Salgado",
+      "trocar": []
+    },
+    "RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate": {
+      "nome": "Sócios do Baralho-de-Chumbo",
+      "trocar": []
+    },
+    "RUN-TRP-armada-do-bastiao-frota-de-noxus": {
+      "nome": "Esquadra do Casco-de-Bigorna",
+      "trocar": []
+    },
+    "RUN-TRP-esquadra-de-prata-armada-de-demacia": {
+      "nome": "Flotilha da Lança-de-Cal",
+      "trocar": []
+    },
+    "RUN-TRP-corsarios-de-prata-frota-de-ionia": {
+      "nome": "Barqueiros da Garça-de-Vela",
+      "trocar": []
+    },
+    "RUN-TRP-guarda-costa-hextec-frota-de-piltover": {
+      "nome": "Patrulha do Bico-de-Mercúrio",
+      "trocar": []
+    },
+    "RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc": {
+      "nome": "Gôndolas da Válvula-Cega",
+      "trocar": []
+    },
+    "RUN-TRP-dracares-avarosanos-frota-de-freljord": {
+      "nome": "Dracares do Remo-de-Freixo",
+      "trocar": []
+    },
+    "RUN-TRP-invasores-da-garra-do-inverno": {
+      "nome": "Corsários da Proa-de-Cutelo",
+      "trocar": []
+    },
+    "RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna": {
+      "nome": "Tripulação do Lampião-de-Alva",
+      "trocar": []
+    },
+    "RUN-TRP-armada-da-nevoa-negra-frota-de-viego": {
+      "nome": "Esquadra da Quilha-de-Salitre",
+      "trocar": []
+    },
+    "RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke": {
+      "nome": "Cobradores do Caderno-de-Arpão",
+      "trocar": []
+    },
+    "RUN-FEI-julgamento": {
+      "nome": "Varredura-de-Aro",
+      "trocar": []
+    },
+    "RUN-FEI-cota-de-malha": {
+      "nome": "Trança-de-Aro",
+      "trocar": []
+    },
+    "RUN-FEI-reforcos": {
+      "nome": "Toque-de-Ronda",
+      "trocar": []
+    },
+    "RUN-FEI-guerreiro-solitario": {
+      "nome": "Último-na-Prancha",
+      "trocar": []
+    },
+    "RUN-FEI-golpe-radiante": {
+      "nome": "Espelho-de-Ponta",
+      "trocar": []
+    },
+    "RUN-FEI-mobilizando": {
+      "nome": "Prontidão-de-Porão",
+      "trocar": []
+    },
+    "RUN-FEI-perseguicao-implacavel": {
+      "nome": "Batida-de-Encalço",
+      "trocar": []
+    },
+    "RUN-FEI-deter": {
+      "nome": "Ferro-de-Porão",
+      "trocar": []
+    },
+    "RUN-FEI-combate-individual": {
+      "nome": "Tira-Teima-de-Convés",
+      "trocar": []
+    }
+  }
+}
