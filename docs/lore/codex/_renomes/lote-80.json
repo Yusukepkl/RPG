@@ -100,6 +100,106 @@
     "RUN-HAB-fiddlesticks-colheita-farta": {
       "nome": "Fio de Ferrugem Sedenta",
       "trocar": []
+    },
+    "RUN-HAB-fiddlesticks-ceifar": {
+      "nome": "Gadanha de Calar Voz",
+      "trocar": []
+    },
+    "RUN-HAB-fiddlesticks-tempestade-de-corvos": {
+      "nome": "Nuvem de Bico e Lata",
+      "trocar": []
+    },
+    "RUN-HAB-fiora-danca-da-duelista": {
+      "nome": "Olho de Fresta Aberta",
+      "trocar": []
+    },
+    "RUN-HAB-fiora-estocada": {
+      "nome": "Agulhada de Passo Longo",
+      "trocar": []
+    },
+    "RUN-HAB-fiora-ripostar": {
+      "nome": "Trava de Ferro Seco",
+      "trocar": []
+    },
+    "RUN-HAB-fiora-esgrima": {
+      "nome": "Dobradinha de Punho",
+      "trocar": []
+    },
+    "RUN-HAB-fiora-desafio-grandioso": {
+      "nome": "Roda dos Quatro Cantos",
+      "trocar": []
+    },
+    "RUN-HAB-fizz-lutador-ligeiro": {
+      "nome": "Corpo de Enguia Lisa",
+      "trocar": []
+    },
+    "RUN-HAB-fizz-ataque-do-ourico": {
+      "nome": "Arpão de Passagem",
+      "trocar": []
+    },
+    "RUN-HAB-fizz-tridente-da-pedra-do-mar": {
+      "nome": "Salmoura nas Farpas",
+      "trocar": []
+    },
+    "RUN-HAB-fizz-brincalhao-trapaceiro": {
+      "nome": "Pirueta de Vareta",
+      "trocar": []
+    },
+    "RUN-HAB-fizz-lancar-isca": {
+      "nome": "Chamariz de Tubarão",
+      "trocar": []
+    },
+    "RUN-HAB-galio-esmagada-colossal": {
+      "nome": "Soco de Pedra Branca",
+      "trocar": []
+    },
+    "RUN-HAB-galio-ventos-de-guerra": {
+      "nome": "Tromba de Asa Batida",
+      "trocar": []
+    },
+    "RUN-HAB-galio-escudo-de-durand": {
+      "nome": "Muralha de Chamar Briga",
+      "trocar": []
+    },
+    "RUN-HAB-galio-soco-justiceiro": {
+      "nome": "Recuo de Aríete",
+      "trocar": []
+    },
+    "RUN-HAB-galio-entrada-heroica": {
+      "nome": "Queda de Âncora Viva",
+      "trocar": []
+    },
+    "RUN-HAB-gangplank-julgamento-de-fogo": {
+      "nome": "Sabre de Breu Aceso",
+      "trocar": []
+    },
+    "RUN-HAB-gangplank-negociarrr": {
+      "nome": "Tiro de Pedir Troco",
+      "trocar": []
+    },
+    "RUN-HAB-gangplank-remover-escorbuto": {
+      "nome": "Lima de Quebra-Trava",
+      "trocar": []
+    },
+    "RUN-HAB-gangplank-barril-de-polvora": {
+      "nome": "Barrica de Pavio Curto",
+      "trocar": []
+    },
+    "RUN-HAB-gangplank-barragem-de-canhao": {
+      "nome": "Sinalizador de Salva",
+      "trocar": []
+    },
+    "RUN-HAB-garen-perseveranca": {
+      "nome": "Respiro de Couraça",
+      "trocar": []
+    },
+    "RUN-HAB-garen-acerto-decisivo": {
+      "nome": "Cutelada de Calar Boca",
+      "trocar": []
+    },
+    "RUN-HAB-garen-coragem": {
+      "nome": "Casca de Veterano",
+      "trocar": []
     }
   }
 }
