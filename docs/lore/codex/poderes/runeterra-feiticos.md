@@ -420,178 +420,178 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-laco-fraterno — Laço Fraterno
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Braceletes de ferro batem um contra o outro em sinal de arena e firmam um pacto silencioso entre dois parceiros de batalha. Ambos passam a cravar cortes mais fundos lado a lado com precisão brutal de quem divide cada cicatriz.
-**Custo e limite:** Voto súbito que só rende vigor extra ao ataque quando há exatamente uma dupla disponível para selar a promessa. Não fecha feridas nem amortece golpes pesados se um dos dois cair primeiro.
+**Efeito narrativo:** Dois braceletes de ferro batem seco num sinal de rinha e fecham compromisso mudo entre dois parceiros. Ambos passam a empurrar o corte mais fundo, acertando no ritmo de quem já dividiu muita cicatriz.
+**Custo e limite:** Só liga peso extra no ataque quando existe exatamente uma dupla pronta para selar o acordo. Não tapa ferimento nem segura paulada grossa se um dos dois cair antes do choque.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-elixir-da-ira — Elixir da Ira
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma gota rubra e ardida escorre sob a língua, disparando calor imediato até as juntas dos dedos e engrossando o punho para uma única pancada selvagem. Os dentes rangem e o olhar estreita na direção do próximo alvo.
-**Custo e limite:** Mistura súbita cujo efeito evapora rápido junto com o fôlego do golpe principal. O trago amargo queima o estômago e deixa a boca seca pelo resto da travessia.
+**Efeito narrativo:** Uma gota rubra e ardida cai debaixo da língua, sobe o calor direto às juntas e engorda o punho para uma pancada só de puro tranco. O dente range e o olho afina na direção da próxima queixada.
+**Custo e limite:** Passa tão rápido quanto o fôlego do próprio soco. Deixa azia na garganta e boca seca feito bucha de pólvora até o fim da travessia.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-visao — Visão
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O estandarte vermelho estala erguido acima das cabeças — ou mesmo rasgado e arremessado na correria — acendendo fogo nas costas de todos os guerreiros aliados ao redor. Cada lâmina ganha firmeza extra para rasgar a fileira adversária.
-**Custo e limite:** Chama súbita de curta duração que só alcança companheiros atentos dentro do campo imediato. Quando a fumaça fecha demais a vista ou os ânimos já esfriaram após o choque, o trapo voltado para o chão nada resolve.
+**Efeito narrativo:** O pano vermelho estala erguido acima dos elmos — ou mesmo arremessado rasgado na correria — e bota brasa nas costas de todo aliado por perto. Cada lâmina ganha empurrão extra para abrir a linha inimiga.
+**Custo e limite:** Fogo curto que só alcança quem consegue enxergar o sinal na própria área de briga. Quando a fumaça tapa tudo ou o ânimo já esfriou, sacudir trapo molhado não vira nada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fio-da-lamina — Fio da Lâmina
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma adaga miúda e serrilhada salta direto do punho da manga para riscar bochecha exposta, cortar tendão ou marcar tábua seca com uma beliscada certeira. Pequena, barata e irritante o suficiente para quebrar concentração ou acabar com um ferido.
-**Custo e limite:** Arremesso rápido incapaz de penetrar placa grossa ou derrubar sozinho um bruto sadio. Errar o alvo deixa a faca perdida no convés e reduz o arsenal escondido na roupa.
+**Efeito narrativo:** Uma faquinha serrilhada pula da manga para riscar rosto descoberto, beliscar tendão ou cortar o embalo de um conjurador descuidado. Miúda, barata e irritante na medida para liquidar quem já balança.
+**Custo e limite:** Não vara couro grosso nem para um bruto inteiro sozinha. Se errar, a lâmina some no vão das tábuas e encolhe o arsenal escondido no casaco.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-transfusao — Transfusão
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma agulha fina de vidro pica o braço de um aliado robusto, desviando um gole de vitalidade vermelha para aquecer as veias de outro lutador e transformá-lo num ariete feroz. O doador franze a testa enquanto o parceiro sorri com os ombros largos.
-**Custo e limite:** Troca súbita que sempre cobra sangue real de quem cede o vigor, podendo derrubar o aliado já machucado se o corte sair descuidado. A força recebida desaparece assim que o confronto esfria.
+**Efeito narrativo:** Uma agulha de vidro espeta o braço de um aliado parrudo e puxa um gole de vigor quente para acender as veias do vizinho, transformando o sujeito num aríete de ombro largo. O doador resmunga enquanto o parceiro sorri.
+**Custo e limite:** Cobra sangue de verdade de quem doa, podendo derrubar um companheiro já machucado se o serviço sair torto. O vigor emprestado evapora assim que a troca esfria.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-astucia — Astúcia
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma pedrinha jogada no calcanhar e uma finta curta de ombro tiram um guarda desatento do prumo antes que o restante do ataque chegue. O rival tropeça de lado olhando para o ruído errado enquanto perde a postura de defesa.
-**Custo e limite:** Truque lento que só cola quando há margem para encenar o engano antes do corpo a corpo apertar. Veteranos cascudos ignoram barulho besta e cobram caro pela aproximação atrevida.
+**Efeito narrativo:** Um seixo jogado no calcanhar e uma balançada falsa de ombro arrancam um vigia distraído do lugar antes de o resto do ataque chegar. Ele gira para o lado errado e deixa a guarda inteira torta.
+**Custo e limite:** Pede folga para armar o engano antes de o corpo a corpo fechar de vez. Lobo velho de porto ignora barulho bobo e cobra no lombo quem tenta gracinha de perto.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lotus-da-morte — Lótus da Morte
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num salto giratório, um leque de facas finas voa rasante em todas as direções e risca a pele de cada lutador travado no meio da peleja, seja amigo ou inimigo. O tinido metálico parece chuva curta sobre armaduras.
-**Custo e limite:** Disparo rápido indiscriminado que não poupa os próprios companheiros agarrados na mesma briga. Pouco adianta contra quem espera de longe atrás da amurada ou contra guerreiros de cota reforçada.
+**Efeito narrativo:** Num salto giratório, um punhado de navalhas finas sai rasante para todo lado e corta quem estiver agarrado no bolo, sem poupar amigo nem rival. O zumbido parece chuva curta batendo em latão.
+**Custo e limite:** Não escolhe bandeira e risca os próprios companheiros embolados na mesma disputa. Quase não faz cócegas em quem espera de longe atrás da amurada ou veste cota reforçada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sangue-por-sangue — Sangue por Sangue
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O soldado limpa o filete vermelho do lábio nas costas da manga e faz sinal curto para a retaguarda, convocando imediatamente um companheiro de armas com igual preparo e função para entrar na reserva. O sacrifício local vira reforço pronto.
-**Custo e limite:** Chamado súbito que exige ferir de verdade um aliado firme na disputa antes de trazer o substituto. Se a marca doer demais ou faltar quem aguente o corte, o esforço apenas enfraquece a própria linha.
+**Efeito narrativo:** O marujo passa as costas da manga no lábio cortado e apita para trás, trazendo na hora outro companheiro de mesmo ofício e porte para entrar na reserva. O talho pago no cais vira reforço fresco.
+**Custo e limite:** Exige ferir de verdade um aliado firme antes de puxar a cópia pronta. Se o corte sair fundo demais ou faltar braço que aguente o tranco, o truque só desfalca a linha.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX052
+**Fonte:** criação do jogo
 
 ## RUN-FEI-desafio — Desafio
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A bota de ferro bate contra as tábuas com peso de sentença e esmaga todos os combatentes de braço miúdo em ambos os lados do convés. Ficam de pé apenas os pesados e calejados capazes de encarar o baque sem dobrar os joelhos.
-**Custo e limite:** Execução lenta que exige ao menos um guerreiro muito forte já de pé no próprio lado para sustentar a imposição. Derruba recrutas e ajudantes amigos junto com os inimigos se ninguém os afastar antes.
+**Efeito narrativo:** A bota de ferro bate na madeira feito martelo de leilão e amassa todo combatente miúdo dos dois lados do convés. Só fica de pé quem tem peso nas costas e calo para aguentar o tranco.
+**Custo e limite:** Precisa de pelo menos um parrudo firme no próprio bando para sustentar o peso da chamada. Varre recruta e ajudante amigo junto com os rivais se ninguém os tirar dali antes.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX053
+**Fonte:** criação do jogo
 
 ## RUN-FEI-rugido-intimidante — Rugido Intimidante
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um brado rouco escapa por trás da máscara de ferro e congela na hora todos os inimigos mais fracos espalhados pelo campo oposto. Joelho treme, lança aponta para o chão e o olhar desvia incapaz de sustentar a postura.
-**Custo e limite:** Voz lenta que pede fôlego fundo e eco limpo no pátio para assustar a tropa inimiga inteira. O berro nada faz contra veteranos endurecidos nem cala atiradores que já espreitam de bem longe.
+**Efeito narrativo:** Um berro rouco sai por trás da máscara de ferro e trava no lugar todos os adversários mais fracos da banda oposta. Perna treme, chuço baixa e ninguém sustenta o olho por dois segundos.
+**Custo e limite:** Pede fôlego fundo e pátio aberto para o eco correr pela linha inteira. Não move um fio de barba em veterano cascudo nem alcança atirador abrigado na distância.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX054
+**Fonte:** criação do jogo
 
 ## RUN-FEI-shunpo — Shunpo
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um passo apressado some num rastro de poeira enferrujada, surge ao lado do oponente para cravar um talho seco e puxa a fila inteira de companheiros de volta ao ataque imediato. A névoa avermelhada mal desce antes de o segundo choque começar.
-**Custo e limite:** Manobra lenta na preparação do salto que cobra distância livre entre as fileiras para não esbarrar em cordame nem escada. Errar o alvo escolhido deixa os tornozelos doloridos e a tropa presa em má formação.
+**Efeito narrativo:** O corpo some numa nuvem curta de pó ruivo, reaparece ao lado do alvo para soltar um corte seco e puxa a fila inteira de volta ao ataque imediato. A poeira nem desce e o segundo encontro já começou.
+**Custo e limite:** Cobra preparação demorada no salto e pista livre entre os dois bandos para não esbarrar em escada ou cabo. Errou o pouso, o tornozelo reclama e a tropa fica quebrada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX056
+**Fonte:** criação do jogo
 
 ## RUN-FEI-remexida — Remexida
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As mãos encaixadas em luvas de couro varrem a bancada entulhada, jogam fora peças tortas ou papéis vencidos e pescam logo abaixo um par de projetos frescos prontos para uso. O tinido de parafusos vira solução limpa em questão de instantes.
-**Custo e limite:** Arrumação súbita que sempre obriga a descartar recursos reais já separados no bolso para alcançar algo novo. Se a mochila estiver quase vazia ou cheia de peças essenciais, o preço de escolher o que vai ao lixo aperta.
+**Efeito narrativo:** As luvas sujas de graxa varrem a bancada cheia, jogam fora parafuso torto e rascunho vencido e tiram logo de baixo duas peças frescas prontas para o turno. A bagunça vira saída limpa num piscar.
+**Custo e limite:** Obriga sempre a descartar tralha útil que já estava separada no bolso para alcançar algo novo. Quando a sacola só guarda coisa essencial, escolher o que vai ao mar dói no bolso.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-barragem-incendiaria — Barragem Incendiária
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A manopla de latão assovia em tonalidade cada vez mais aguda até soltar uma rajada tripla de energia quente em força decrescente: um jato forte para o mais duro, outro mais leve para o flanco e um último beliscão para quem restar perto.
-**Custo e limite:** Disparo lento que acende a manopla inteira e avisa ao campo todo onde a mira está travada antes de partir. O calor exige luva isolante e deixa fumaça branca subindo pelo cano enquanto os três alvos precisam estar visíveis.
+**Efeito narrativo:** A manopla de latão assobia fino até soltar três jatos quentes em queda: o maior para o alvo mais duro, o médio para o flanco e o último peteleco em quem sobrou de pé perto dali.
+**Custo e limite:** O clarão acende o cano inteiro e entrega a mira antes de disparar. Pede luva isolante e os três alvos bem à vista, deixando fumaça branca chiando no pulso depois.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-transmogulador-hextec — Transmogulador Hextec
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O bico de cobre cospe faíscas azuis que entortam ossos, roupas e porte de um combatente comum até copiarem exatamente o formato e o vigor de outro lutador presente. O cheiro de ozônio persiste enquanto os olhos piscam confusos com a nova silhueta.
-**Custo e limite:** Ajuste rápido inútil sobre figuras de liderança blindadas contra distorção de corpo e dependente de um modelo real parado bem à vista. Uma interferência brusca deixa o transformado meio cambaleante por um bom trecho.
+**Efeito narrativo:** O bico de cobre cospe faíscas azuis que entortam altura, roupa e porte de um lutador comum até copiar inteiro outro combatente presente. Sobra cheiro de cobre queimado enquanto os dois lados piscam confusos.
+**Custo e limite:** Não mexe em chefe blindado contra troca de corpo e exige um modelo real parado bem diante do olho. Qualquer esbarrão no jato deixa o copiado bambo por um bom pedaço.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-nuvem-de-cogumelos — Nuvem de Cogumelos
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um bulbo de vidro destampado sopra vapor esverdeado que semeia chapéus miúdos e tóxicos escondidos no meio dos mantimentos e cordames do adversário. Quem remexer na própria reserva mais tarde leva nuvem ácida direto no nariz.
-**Custo e limite:** Espalhamento súbito que não machuca ninguém na mesma hora nem impede o próximo soco frontal. Ventania salgada demais leva os esporos para o mar aberto antes que grudem na madeira seca.
+**Efeito narrativo:** Um vidro destampado sopra poeira esverdeada que esconde fungo amargo nos barris de comida e nas cordas do rival. Quando o sujeito for mexer no próprio estoque depois, leva baforada ardida na cara.
+**Custo e limite:** Não derruba ninguém no momento nem barra o soco que vem pela frente. Ventania salgada demais carrega o pó para a água antes de grudar nas tábuas secas.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-inovacao-nao-licenciada — Inovação Não Licenciada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chave inglesa clandestina aperta canos enferrujados e cristais turvos até erguer um tanque-aranha de bronze que avança rangendo sob fumaça espessa de óleo queimado. As patas pesadas amassam caixotes e engolem pancadas comuns sem parar.
-**Custo e limite:** Montagem lenta que exala cheiro forte de lubrificante e atrai qualquer fiscal ou patrulha num raio comprido. Como foi montada fora de padrão, uma pancada certeira nas juntas expostas solta molas para todo lado.
+**Efeito narrativo:** Uma chave clandestina aperta cano enferrujado e cristal turvo até erguer uma aranha de bronze fumacenta que anda rangendo sobre óleo queimado. As patas largas esmagam caixote e seguram pancada comum sem parar.
+**Custo e limite:** Montagem lenta que fede a graxa e chama fiscal de cais a léguas dali. Feita de remendo, uma bordoada certa nas juntas expostas espalha mola pelo piso inteiro.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-faisca-de-genialidade — Faísca de Genialidade
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo azulado salta sobre os óculos de latão enquanto a mente pesca na parede uma ideia brilhante de truque ou engenho novo. Ao mesmo tempo, as válvulas do cinturão giram sozinhas e reabastecem bobinas já gastas.
-**Custo e limite:** Estalo súbito que entrega um projeto improvisado sem garantir que ele sirva para a encrenca exata da frente. A empolgação faz suar as têmporas sob o couro quente e pode deixar notas rabiscadas voarem para o chão.
+**Efeito narrativo:** Um estalo azulado cruza os óculos de latão e traz à cabeça um engenho improvisado enquanto as válvulas do cinto giram sozinhas para recarregar as bobinas gastas. O sorriso sujo de fuligem sai antes da peça.
+**Custo e limite:** Entrega solução de improviso sem prometer que ela sirva para o aperto da frente. O calor nas têmporas faz suar grosso e folha rabiscada costuma escorregar direto na poça.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mapa-do-sumidouro — Mapa do Sumidouro
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma planta encardida de óleo e fuligem escorrega para o casaco do aliado, apontando grades soltas, tubos de esgoto e dutos secos que passam por baixo da vigia. O combatente escorrega pelas brechas e aparece onde nenhum guarda olha.
-**Custo e limite:** Orientação súbita imprestável em campo aberto sem bueiro, viga alta ou porão por onde sumir. O cheiro ácido das galerias gruda na roupa e atrai cães de faro ou vigias de lanterna curiosos.
+**Efeito narrativo:** Um papel ensebado escorrega para o bolso do aliado com desenho de grade solta, cano seco e galeria baixa que passa por debaixo da vigia. Ele desaparece na fresta e surge onde guarda nenhum estava olhando.
+**Custo e limite:** Não presta em campo aberto sem bueiro, viga ou porão por onde cortar caminho. O cheiro ácido dos dutos gruda na camisa e entrega o sujeito ao faro de cão de porto.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-raio-termogenico — Raio Termogênico
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A bobina de vidro apoiada no ombro bebe toda a pressão disponível no reservatório e cospe um feixe branco escaldante diretamente sobre um único alvo. Quanto mais combustível havia no tanque, mais fundo o clarão derrete armadura e osso.
-**Custo e limite:** Disparo lento que zera de uma vez o depósito inteiro e deixa o tubo chiando vapor sem condição de repetir a dose tão cedo. Qualquer obstáculo de chumbo ou desvio brusco desperdiça o tanque cheio numa parede vazia.
+**Efeito narrativo:** O tubo de vidro no ombro bebe toda a pressão do reservatório de uma vez e cospe um risco branco fervente em cima de um único alvo. Quanto mais ar havia no tanque, mais fundo derrete ferro e madeira.
+**Custo e limite:** Zera a reserva inteira em um tiro só e deixa o cano chiando vapor sem poder repetir tão cedo. Escudo de chumbo ou passo para o lado joga o tanque cheio direto na parede.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-gambiarra — Gambiarra
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fios de cobre, latas amassadas e molas pulam do saco rasgado quando o lote é atirado no chão, se encaixando em trancos rápidos num robô catador que corre chacoalhando. A sucata segura passagem curta e irrita qualquer patrulha distraída.
-**Custo e limite:** Remendo súbito que só funciona quando o lançador joga fora o monte de peças ou abre mão de algo guardado na bolsa. A carcaça frágil desmonta ao primeiro chute bem dado e só serve para ganhar fôlego breve.
+**Efeito narrativo:** Resto de cobre, lata amassada e mola saltam da bolsa quando o pacote é jogado no chão e se prendem num catador de lata que corre chacoalhando. A sucata segura o beco por pouco tempo e irrita a patrulha.
+**Custo e limite:** Só sai se o lançador jogar fora um punhado de peças ou algo guardado no saco. Desmonta no primeiro bicudo bem dado e serve apenas para comprar um respiro curto.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ028
+**Fonte:** criação do jogo
 
 ## RUN-FEI-choque-de-statikk — Choque de Statikk
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma faísca ciano ramificada salta de um alvo ao outro com estalo seco de ozônio, queimando pontas de dedos e erguendo cabelo na nuca. O mesmo pulso alimenta o visor de latão e entrega leitura clara do próximo recurso disponível.
-**Custo e limite:** Descarga rápida de impacto raso que mal arranha gigantes couraçados de couro grosso. Em conveses encharcados de salmoura, o fio elétrico gosta de pular nos próprios pregos e dar beliscão nos pés da tripulação.
+**Efeito narrativo:** Uma centelha azulada pula de ombro em ombro com estalo seco e cheiro de chuva parada, queimando ponta de dedo e arrepiando a nuca. O mesmo pulso alimenta o visor de latão e aponta o próximo recurso útil.
+**Custo e limite:** Bate raso e quase não marca pele grossa ou casaco de couro grosso. Em tábua molhada de salmoura, o raio adora saltar no prego do piso e dar beliscão no pé da própria turma.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ031
+**Fonte:** criação do jogo
 
 ## RUN-FEI-buscando-a-purrrfeicao — Buscando a Purrrfeição
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Após enfileirar experimentos malucos bem diferentes sem repetir um único molde, o inventor puxa a alavanca central e liberta um colosso felino de latão dourado rugindo vapor. As patas blindadas esmagam caixotes e atravessam escudos como papel.
-**Custo e limite:** Obra lenta que exige um passado inteiro de protótipos variados já testados na mesma disputa para enfim ligar o núcleo. Se faltar repertório prévio ou a pressão cair no meio da alavanca, a máquina nem sequer sai do chão.
+**Efeito narrativo:** Depois de enfileirar engenhocas bem distintas sem repetir molde, o inventor puxa a alavanca grande e solta um gato gigante de bronze a vapor. As patas pesadas moem caixote e varam escudo feito papel molhado.
+**Custo e limite:** Exige um rastro inteiro de protótipos diferentes já testados na mesma disputa para enfim acender a caldeira. Faltou repertório ou caiu a pressão, o trambolho não sai nem do estrado.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-anime-se — Anime-se!
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sorriso largo atravessa a fuligem enquanto um trambolho qualquer é jogado pela amurada para alimentar o lançador em forma de boca de tubarão. O foguete risca a fumaça em ziguezague e estoura com estilhaço rubro no alvo ou na madeira da proa.
-**Custo e limite:** Disparo rápido que cobra sacrificar um item útil do próprio bolso para acender o pavio. Sem sobra para descartar na pressa, o gatilho clica seco enquanto o adversário aproveita a risada fora de hora.
+**Efeito narrativo:** Entre a fuligem e a risada, qualquer tralha solta vai direto pela boca do cano em formato de cação. O rojão risca a fumaça torta e explode com clarão encarnado no alvo ou no tabuado da proa.
+**Custo e limite:** Cobra queimar um item útil da própria sacola para acender o pavio. Sem sobra à mão na correria, o gatilho clica seco bem na cara do inimigo.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-copias-falsificadas — Cópias Falsificadas
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A prensa manual entintada bate firme e tira duplicatas idênticas de qualquer bilhete, elixir ou peça curta apoiada na mesa, escondendo as réplicas discretamente no meio da reserva. Mais tarde, o mesmo truque surge de novo quando ninguém esperava.
-**Custo e limite:** Truque súbito que só engorda o que vem pela frente sem trazer ajuda imediata para o aperto de agora. Folhas falsificadas demais embaralham a própria busca dentro do baú na hora em que falta calma.
+**Efeito narrativo:** A prensa de mão bate forte e tira cópia idêntica de bilhete, frasco ou peça miúda encostada na mesa, escondendo os duplos no fundo da reserva. Mais tarde, o mesmo truque volta a aparecer quando ninguém espera.
+**Custo e limite:** Só engorda o estoque futuro sem resolver a pancada que vem agora. Entulhar o baú de folha repetida atrasa a busca quando a mão está suada no meio do aperto.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dia-do-progresso — Dia do Progresso!
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fogos dourados explodem sobre as torres do relógio e derramam uma caixa cheia de plantas novas na mão da equipe, todas engraxadas e leves de montar. As engrenagens lubrificadas encurtam o esforço de pôr cada invento para girar.
-**Custo e limite:** Celebração súbita que consome fôlego largo e ilumina o cais inteiro, denunciando onde a tripulação está ancorada. Se os braços já estiverem cheios de planos inacabados, parte da remessa nova cai perdida na água.
+**Efeito narrativo:** Sinalizadores dourados estouram sobre as docas e chove um caixote cheio de planos novos, todos engraxados e leves de montar. As peças bem azeitadas cortam o esforço de botar qualquer invento para rodar.
+**Custo e limite:** Toma fôlego grande e acende o porto inteiro, entregando onde o barco encostou. Se o bando já estiver com os braços lotados de projeto aberto, parte da remessa cai direto na água.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-feitico-do-poder-crescente — Feitiço do Poder Crescente
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
