@@ -266,6 +266,133 @@
         "Fossbarrow"
       ],
       "antigo": "Fossbarrow"
+    },
+    "RUN-ILH-bosques-de-petricita": {
+      "nome": "Mata das Árvores de Cal",
+      "trocar": [],
+      "antigo": "Bosques de Petricita"
+    },
+    "RUN-ILH-jardim-da-lembranca-santuario-da-luz": {
+      "nome": "Pátio das Flores Brancas",
+      "trocar": [],
+      "antigo": "Jardim da Lembrança (Santuário da Luz)"
+    },
+    "RUN-MON-a-grande-praca": {
+      "nome": "Esplanada dos Editais",
+      "trocar": [],
+      "antigo": "A Grande Praça"
+    },
+    "RUN-MON-a-universidade-de-piltover": {
+      "nome": "Casa dos Relógios de Vidro",
+      "trocar": [],
+      "antigo": "A Universidade de Piltover"
+    },
+    "RUN-MON-fundicao-de-nucleos-hex": {
+      "nome": "Fundição do Óleo Azul",
+      "trocar": [],
+      "antigo": "Fundição de Núcleos Hex"
+    },
+    "RUN-MON-a-forja-do-amanha": {
+      "nome": "Bigornas de Cobre Escovado",
+      "trocar": [],
+      "antigo": "A Forja do Amanhã"
+    },
+    "RUN-MON-pilar-de-petricita": {
+      "nome": "Marco da Pedra Surda",
+      "trocar": [],
+      "antigo": "Pilar de Petricita"
+    },
+    "RUN-MON-bar-do-beco": {
+      "nome": "Balcão da Chave Tortinha",
+      "trocar": [],
+      "antigo": "Bar do Beco"
+    },
+    "RUN-MON-altar-a-uniao": {
+      "nome": "Mesa da Escolta Mútua",
+      "trocar": [],
+      "antigo": "Altar à União"
+    },
+    "RUN-MON-monumento-do-sumidouro": {
+      "nome": "Boca do Fosso Morno",
+      "trocar": [],
+      "antigo": "Monumento do Sumidouro"
+    },
+    "RUN-MON-templo-afundado": {
+      "nome": "Colunas do Limo Verde",
+      "trocar": [],
+      "antigo": "Templo Afundado"
+    },
+    "RUN-MON-a-luz-de-demacia": {
+      "nome": "Braseiro do Desfiladeiro",
+      "trocar": [],
+      "antigo": "A Luz de Demacia"
+    },
+    "RUN-MON-o-salao-de-petricita": {
+      "nome": "Tribunal da Cal Fria",
+      "trocar": [],
+      "antigo": "O Salão de Petricita"
+    },
+    "RUN-MON-a-prece-da-luz-de-velas": {
+      "nome": "Muro dos Pavios Baixos",
+      "trocar": [],
+      "antigo": "A Prece da Luz de Velas"
+    },
+    "RUN-REL-runas-globais": {
+      "nome": "Lascas de Chumbo Vivo",
+      "trocar": [],
+      "antigo": "Runas Globais"
+    },
+    "RUN-REL-pedra-da-lua-dos-marai": {
+      "nome": "Seixo da Maré Clara",
+      "trocar": [],
+      "antigo": "Pedra da Lua dos Marai"
+    },
+    "RUN-REL-calice-da-eternidade-helia": {
+      "nome": "Taça da Cinza Molhada",
+      "trocar": [],
+      "antigo": "Cálice da Eternidade (Helia)"
+    },
+    "RUN-REL-armadura-de-petricita-real": {
+      "nome": "Couraça de Cal Polida",
+      "trocar": [],
+      "antigo": "Armadura de Petricita Real"
+    },
+    "RUN-REL-coracao-de-gelo-verdadeiro": {
+      "nome": "Miolo de Geada Dura",
+      "trocar": [],
+      "antigo": "Coração de Gelo Verdadeiro"
+    },
+    "RUN-REL-disco-solar-de-shurima": {
+      "nome": "Roda do Sol Seco",
+      "trocar": [],
+      "antigo": "Disco Solar de Shurima"
+    },
+    "RUN-REL-cristal-brackern-hextec-bruto": {
+      "nome": "Quartzo que Zune",
+      "trocar": [
+        "Brackern"
+      ],
+      "antigo": "Cristal Brackern (Hextec Bruto)"
+    },
+    "RUN-REL-lampada-de-icathia-fogo-eterno": {
+      "nome": "Lanterna do Fogo Teimoso",
+      "trocar": [],
+      "antigo": "Lâmpada de Icathia (Fogo Eterno)"
+    },
+    "RUN-REL-lanterna-das-almas-de-thresh": {
+      "nome": "Gaiola de Ferro Verde",
+      "trocar": [],
+      "antigo": "Lanterna das Almas de Thresh"
+    },
+    "RUN-REL-manto-do-andarilho-bardo": {
+      "nome": "Capa da Corrente Muda",
+      "trocar": [],
+      "antigo": "Manto do Andarilho (Bardo)"
+    },
+    "RUN-REL-sino-de-nagakabouros": {
+      "nome": "Badalo do Mar Aberto",
+      "trocar": [],
+      "antigo": "Sino de Nagakabouros"
     }
   }
 }

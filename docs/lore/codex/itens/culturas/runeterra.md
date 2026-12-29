@@ -9,111 +9,111 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 `mar: Novo Mundo · sistema: mana · rank: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Santuários das Runas Globais
 **Quem usa ou procura:** Ryze / Brand
-**Efeito:** Lascas antigas que moldam clima, terra e mar quando reunidas.
-**Custo e limite:** Cada toque acelera a cobiça e o risco de romper o oceano.
-**Contramedida:** Selar longe de qualquer reino em expansão.
-**Descrição:** Relíquia antiga ligada a Santuários das Runas Globais, disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/ryze
+**Efeito:** Pedaços de pedra antiga que torcem vento, chão e onda quando alguém junta mais de um.
+**Custo e limite:** Cada manuseio puxa ganância no osso e arrisca rachar o leito do mar ao redor.
+**Contramedida:** Esconder longe de qualquer bandeira faminta por terra nova.
+**Descrição:** Relíquia saída de Santuários das Runas Globais, cobiçada por ladrão de mapa, erudito e guarda teimoso.
+**Fonte:** criação do jogo
 
 ## RUN-REL-pedra-da-lua-dos-marai — Pedra da Lua dos Marai
 `mar: Ilha dos Homens-Peixe · sistema: mana · rank: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Recife dos Marai (Abismo da Pedra da Lua)
-**Quem usa ou procura:** Nami / Povo Marai
-**Efeito:** Pedra clara que segura a escuridão abissal longe das aldeias submersas.
-**Custo e limite:** Sua luz esfria com o tempo e exige renovação perigosa.
-**Contramedida:** Evitar choques pesados e manter longe da Névoa Negra.
-**Descrição:** Relíquia antiga ligada a Recife dos Marai (Abismo da Pedra da Lua), disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/nami
+**Quem usa ou procura:** Nami e o conselho das casas submersas
+**Efeito:** Calhau claro que segura o breu da vala bem longe dos telhados alagados.
+**Custo e limite:** A claridade murcha com o tempo e obriga viagem perigosa para trocar a peça.
+**Contramedida:** Evitar pancada seca e manter afastado da névoa podre das ilhas frias.
+**Descrição:** Peça guardada em Recife dos Marai (Abismo da Pedra da Lua), que vale mais que barca inteira para quem respira embaixo d'água.
+**Fonte:** criação do jogo
 
 ## RUN-REL-calice-da-eternidade-helia — Cálice da Eternidade (Helia)
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Helia Arruinada (Ilhas das Sombras)
 **Quem usa ou procura:** Viego / Yorick
-**Efeito:** Recipiente antigo capaz de curar ferida mortal, hoje cercado por cinza.
-**Custo e limite:** Quem bebe por ganância acorda a fúria da Névoa Negra.
-**Contramedida:** Água limpa e rito dos Sentinelas.
-**Descrição:** Relíquia antiga ligada a Helia Arruinada (Ilhas das Sombras), disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/shadow-isles
+**Efeito:** Taça gasta que já fechou talho mortal antes de virar isca de cinza e neblina.
+**Custo e limite:** Quem bebe de olho grande desperta a raiva fria de Ilhas das Sombras.
+**Contramedida:** Lavar em água doce limpa e quebrar o vínculo com rito de lanterna.
+**Descrição:** Cálice antigo preso à fama ruim de Helia Arruinada (Ilhas das Sombras), capaz de comprar briga em qualquer porto.
+**Fonte:** criação do jogo
 
 ## RUN-REL-armadura-de-petricita-real — Armadura de Petricita Real
 `mar: West Blue · sistema: ferro_negro · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Grande Cidade de Demacia
 **Quem usa ou procura:** Garen / Jarvan IV
-**Efeito:** Placas brancas polidas que absorvem magia jogada de frente.
-**Custo e limite:** Pesada na água; satura sob ataques contínuos de mana.
-**Contramedida:** Golpe físico pesado ou pólvora de perto.
-**Descrição:** Relíquia antiga ligada a Grande Cidade de Demacia, disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/demacia
+**Efeito:** Peitoral de placas brancas lustradas que engole encanto jogado direto na frente.
+**Custo e limite:** Afunda feito âncora se cair no mar e enche depressa sob rajada seguida de mana.
+**Contramedida:** Porrete pesado no peito ou tiro de garrucha à queima-roupa.
+**Descrição:** Armadura guardada em Grande Cidade de Demacia, temida por feiticeiro apressado e detestada por quem precisa nadar.
+**Fonte:** criação do jogo
 
 ## RUN-REL-coracao-de-gelo-verdadeiro — Coração de Gelo Verdadeiro
 `mar: North Blue · sistema: mana · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Cidadela da Guarda Gélida
 **Quem usa ou procura:** Lissandra / Ashe
-**Efeito:** Núcleo frio que não derrete sob fornalha nenhuma.
-**Custo e limite:** Queima a pele de quem não nasceu resistente ao frio do norte.
-**Contramedida:** Fogo de forja antiga ou distância.
-**Descrição:** Relíquia antiga ligada a Cidadela da Guarda Gélida, disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/freljord
+**Efeito:** Pedra congelada que atravessa brasa de forno sem pingar uma gota sequer.
+**Custo e limite:** Racha os dedos de quem não cresceu no vento cortante do norte.
+**Contramedida:** Calor de bigorna antiga ou ficar bem longe do alcance.
+**Descrição:** Núcleo frio saído de Cidadela da Guarda Gélida, cobiçado por quem manda nas rotas congeladas e quer travar navio no porto.
+**Fonte:** criação do jogo
 
 ## RUN-REL-disco-solar-de-shurima — Disco Solar de Shurima
 `mar: Grand Line · sistema: mana · rank: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Capital do Disco Solar (Shurima)
 **Quem usa ou procura:** Azir / Nasus / Renekton
-**Efeito:** Grande disco de ouro que canaliza o sol para erguer ou abater impérios.
-**Custo e limite:** Só responde em plenitude sob céu limpo e seco.
-**Contramedida:** Noite fechada, sabotagem da base ou corrupção externa.
-**Descrição:** Relíquia antiga ligada a Capital do Disco Solar (Shurima), disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/shurima
+**Efeito:** Prato pesado de ouro que junta luz do sol para levantar ou rachar muro inteiro.
+**Custo e limite:** Perde fôlego se nuvem grossa fechar o céu ou se cair neblina salgada.
+**Contramedida:** Atacar na lua nova, minar a base ou sujar a superfície com alcatrão.
+**Descrição:** Relíquia de ouro vinda de Capital do Disco Solar (Shurima), capaz de virar moeda de guerra entre três armadas.
+**Fonte:** criação do jogo
 
 ## RUN-REL-cristal-brackern-hextec-bruto — Cristal Brackern (Hextec Bruto)
 `mar: West Blue · sistema: alquimia · rank: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Platô do Progresso (Piltover)
 **Quem usa ou procura:** Jayce / Viktor / Camille
-**Efeito:** Cristal vibrante que alimenta motores e armas sem carvão.
-**Custo e limite:** Guarda ecos sensíveis e explode quando trincado no calor.
-**Contramedida:** Isolamento de borracha e resfriamento rápido.
-**Descrição:** Relíquia antiga ligada a Platô do Progresso (Piltover), disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/piltover
+**Efeito:** Quartzo cantador que toca caldeira, motor e canhão sem uma pá de carvão.
+**Custo e limite:** Guarda vibração sensível e estoura se rachar perto de fogo.
+**Contramedida:** Envolver em borracha grossa e jogar água fria sem pena.
+**Descrição:** Pedra rara negociada em Platô do Progresso (Piltover), que vale um navio novo e já mandou oficina inteira pelos ares.
+**Fonte:** criação do jogo
 
 ## RUN-REL-lampada-de-icathia-fogo-eterno — Lâmpada de Icathia (Fogo Eterno)
 `mar: Portal do Vazio · sistema: ferro_negro · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Bastião de Jax (Contenção Leste)
-**Quem usa ou procura:** Jax
-**Efeito:** Cajado simples cuja chama amarela não apaga nem na maré roxa.
-**Custo e limite:** Exige firmeza constante contra o medo do Vazio.
-**Contramedida:** Não cede a vento nem chuva comum.
-**Descrição:** Relíquia antiga ligada a Bastião de Jax (Contenção Leste), disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/jax
+**Quem usa ou procura:** O vigia mais teimoso do flanco leste
+**Efeito:** Haste sem enfeite cuja chama amarela continua acesa até na garoa arroxeada.
+**Custo e limite:** Pede cabeça fria constante para não ceder ao pavor do vazio.
+**Contramedida:** Não apaga com rajada de vento nem chuva forte.
+**Descrição:** Peça gasta de tanto turno em Bastião de Jax (Contenção Leste), onde o fogo vale mais que saco de moeda.
+**Fonte:** criação do jogo
 
 ## RUN-REL-lanterna-das-almas-de-thresh — Lanterna das Almas de Thresh
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Criptas do Guardião das Correntes
 **Quem usa ou procura:** Thresh
-**Efeito:** Lanterna de ferro verde onde vozes presas batem no vidro.
-**Custo e limite:** Pesa na consciência e chama atenção da Névoa Negra.
-**Contramedida:** Armas de pedra alva dos Sentinelas.
-**Descrição:** Relíquia antiga ligada a Criptas do Guardião das Correntes, disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/thresh
+**Efeito:** Gaiolinha de ferro verde cheia de suspiro preso batendo contra o vidro grosso.
+**Custo e limite:** Arrasta culpa nas costas de quem carrega e atrai bruma ruim para o convés.
+**Contramedida:** Golpe de pedra branca que abafa encanto.
+**Descrição:** Objeto de má fama vindo de Criptas do Guardião das Correntes, que nenhum marujo sensato aceita guardar no baú.
+**Fonte:** criação do jogo
 
 ## RUN-REL-manto-do-andarilho-bardo — Manto do Andarilho (Bardo)
 `mar: Ilhas do Céu · sistema: mana · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Cume dos Aspectos
 **Quem usa ou procura:** Bardo
-**Efeito:** Tecido antigo que abre passagem silenciosa entre correntes de vento.
-**Custo e limite:** Não aceita peso de saque nem intenção egoísta.
-**Contramedida:** Fica inerte nas mãos de quem quer roubá-lo.
-**Descrição:** Relíquia antiga ligada a Cume dos Aspectos, disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/bard
+**Efeito:** Pano surrado que acha brecha quieta entre rajadas de vento e encurta travessia.
+**Custo e limite:** Não aguenta peso de tesouro roubado nem sujeito com intenção torta.
+**Contramedida:** Vira trapo morto se cair na mão de ladrão de cais.
+**Descrição:** Manto ligado aos caminhos altos de Cume dos Aspectos, disputado em boato por viajante sem âncora fixa.
+**Fonte:** criação do jogo
 
 ## RUN-REL-sino-de-nagakabouros — Sino de Nagakabouros
 `mar: East Blue · sistema: haki · rank: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Ilha da Chama Azul (Buhru)
 **Quem usa ou procura:** Illaoi
-**Efeito:** Peça pesada de bronze usada para chamar o povo à prova de coragem.
-**Custo e limite:** Quem toca sem propósito sai atordoado pela vibração.
-**Contramedida:** Disciplina firme e movimento contínuo.
-**Descrição:** Relíquia antiga ligada a Ilha da Chama Azul (Buhru), disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/illaoi
+**Efeito:** Sino grosso de bronze usado para chamar gente à prova de pulmão e coragem.
+**Custo e limite:** Quem puxa a corda sem motivo certo sai zonzo e com o ouvido apitando.
+**Contramedida:** Ficar firme na perna e não travar o passo no susto.
+**Descrição:** Bronze pesado trazido de Ilha da Chama Azul (Buhru), que não toca para enfeite nem para festa de bêbado.
+**Fonte:** criação do jogo
 
 ## RUN-REL-yuntal-de-ixaocan — Yuntal de Ixaocan
 `mar: South Blue · sistema: mana · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
