@@ -5733,178 +5733,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-yunara-passos-de-kanmei-sombra-intocavel — Passos de Kanmei | Sombra Intocável (Yunara E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A sacerdotisa escorrega leve entre obstáculos ganhando fôlego veloz, sobretudo ao avançar contra um adversário; em transe, troca a corrida por uma arrancada curta e firme em qualquer direção.
-**Custo e limite:** O impulso normal perde força depressa depois do arranque e deixa pouca saída caso seja cortado por armadilhas no solo.
+**Efeito narrativo:** A combatente desliza leve por entre obstáculos com um arranco de fôlego, sobretudo quando avança contra um rival; em transe, troca a corrida por um salto curto e seco em qualquer rumo.
+**Custo e limite:** O embalo comum esfria rápido depois da saída e entrega poucas escapatórias caso seja cortado por armadilhas ou cordas no piso.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yunara#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-transcendencia-do-eu — Transcendência do Eu (Yunara R)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: A · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yunara entra num estado elevado de devoção em que a aura espiritual já acende inteira sem precisar de preparo, trocando a conta lenta pelo feixe da ruína e os passos leves pela arrancada veloz.
-**Custo e limite:** O transe dura pouco e, quando a luz arrefece, a sacerdotisa volta à cadência paciente sob pena de cair sem fôlego.
+**Efeito narrativo:** O espírito da lutadora entra em transe fundo em que a carga já acende cheia sem precisar de preparo, trocando a conta lenta pelo feixe reto veloz e os passos leves pela arrancada seca.
+**Custo e limite:** O estado elevado passa depressa e, quando a luz apaga, a usuária volta ao compasso paciente sob risco de sobrar sem fôlego.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yunara#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yuumi-amizade-felina — Amizade Felina (Yuumi P)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando Yuumi espeta um rival com o livro ou um ataque breve, um fio macio de luz fecha arranhões próprios e guarda cura para o próximo companheiro em que ela se pendurar; quem mais viaja com ela vira parceiro favorito e amplifica suas magias.
-**Custo e limite:** Obriga a gata a sair do colo aliado para acionar a bênção de cura, correndo risco alto de ficar presa no chão.
+**Efeito narrativo:** Sempre que o bicho de livro acerta um rival com um peteleco mágico, um fio macio de luz fecha arranhões próprios e guarda cura para o próximo aliado em que se pendurar; quem mais carrega a criatura vira parceiro de ombro e engrossa seus truques.
+**Custo e limite:** Para ligar a cura extra é preciso descer do colo seguro, correndo o risco de virar alvo fácil no chão.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Yuumi#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yuumi-projetil-errante — Ricochete de Tampinha (Yuumi Q)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: D · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma centelha redonda salta das páginas e pode ser guiada no ar enquanto Yuumi vai no ombro do parceiro; após ganhar fôlego em voo, estoura com peso que freia a corrida do alvo e entrega força extra nos golpes do parceiro favorito.
-**Custo e limite:** Bate em qualquer guarda ou obstáculo no trajeto e perde o impacto reforçado se acertar rápido demais sem fazer curva.
+**Efeito narrativo:** Uma centelha redonda salta das páginas e pode ser guiada no ar enquanto o conjurador pega carona no ombro aliado; depois de ganhar embalo no voo, estoura travando o passo da vítima e temperando os golpes do parceiro de ombro.
+**Custo e limite:** Qualquer obstáculo ou sentinela na linha engole o disparo, e um acerto curto demais sai sem o peso reforçado.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Yuumi#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yuumi-voce-e-eu — Você e Eu! (Yuumi W)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: D · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yuumi salta com o livro dourado para se agarrar a um aliado, ficando difícil de acertar enquanto acompanha cada passo dele e divide cura leve ao acertar golpes em dupla.
-**Custo e limite:** Qualquer golpe que trave a gata no meio do pulo interrompe a carona e a deixa indefesa no meio da briga sem velocidade para escapar.
+**Efeito narrativo:** O pequeno suporte pula com o caderno aberto para se agarrar ao ombro de um companheiro, saindo da mira fácil enquanto acompanha cada curva dele e divide alento leve nos golpes em dupla.
+**Custo e limite:** Qualquer trava no meio do salto derruba a carona e larga o usuário no meio da briga sem perna para fugir.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Yuumi#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yuumi-frenetica — Frenética (Yuumi E)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: D · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A gata envolve a si mesma ou o aliado carregado numa bolha clara que amortece pancadas e injeta pressa nas pernas e nos braços até o escudo durar.
-**Custo e limite:** Consome boa parte do fôlego arcano de uma só vez e some depressa se o companheiro receber foco pesado em sequência.
+**Efeito narrativo:** Uma bolha clara envolve o próprio usuário ou o companheiro carregado, segurando pancadas e dando pressa às pernas e aos braços enquanto a casca não racha.
+**Custo e limite:** Come uma boa fatia de fôlego mágico de uma vez só e desfaz depressa se o alvo receber porrada pesada em sequência.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Yuumi#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yuumi-capitulo-final — Capítulo Final (Yuumi R)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 5 · rank: C · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O livro se escancara em leque despejando ondas douradas que curam quem luta ao lado, viram proteção quando sobram e pesam o passo dos adversários atingidos; ao lado do parceiro favorito, o fluxo sustenta ainda melhor.
-**Custo e limite:** Se o aliado recuar ou virar de lado na hora errada, as ondas atravessam ar vazio e desperdiçam a página inteira.
+**Efeito narrativo:** O caderno abre em leque despejando ondas douradas que fecham feridas nos aliados, viram couraça quando sobra alento e pesam o passo de quem apanha pela frente; ao lado do parceiro de ombro, o fluxo rende ainda mais.
+**Custo e limite:** Se o companheiro der as costas ou recuar fora de hora, as ondas varrem ar vazio e jogam a página fora.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Yuumi#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zaahen-cultivacao-da-guerra — Cultivação da Guerra (Zaahen P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada troca dura contra um oponente alimenta as veias rubras da glaive com determinação crescente; quando a fúria enche o aço, o guerreiro bate mais pesado e consegue se erguer de pé uma vez diante de uma queda fatal.
-**Custo e limite:** A determinação esfria rápido longe da peleja e o reerguimento deixa o corpo esgotado caso os rivais cerquem o ponto da queda.
+**Efeito narrativo:** Cada troca dura contra um oponente enche os veios rubros da lança curva com fúria crescente; quando o ferro aquece por inteiro, o guerreiro bate mais pesado e consegue se reerguer uma vez diante de uma queda fatal.
+**Custo e limite:** A febre do aço esfria rápido longe da briga, e levantar do chão deixa o corpo exausto se os inimigos cercarem o ponto da queda.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Zaahen#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zaahen-a-glaive-darkin — A Glaive Darkin (Zaahen Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zaahen encadeia dois talhos rápidos que rasgam fundo e fecham cortes do próprio corpo com vigor roubado; num segundo gesto, crava a haste por baixo para atirar o adversário ao alto.
-**Custo e limite:** O segundo golpe só se arma dentro de uma janela curta e obriga o guerreiro a lutar colado ao ferro inimigo.
+**Efeito narrativo:** O lutador emenda dois talhos secos que rasgam fundo e puxam vigor de volta para fechar os próprios cortes; num segundo giro, crava a haste por baixo e arremessa o rival para o alto.
+**Custo e limite:** O segundo tempo só arma numa janela estreita e obriga a permanecer colado ao ferro adversário.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Zaahen#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zaahen-temivel-retorno — Temível Retorno (Zaahen W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma estocada comprida avança em linha reta atravessando quem bloqueia o caminho e puxa os atingidos de volta para perto da couraça fendida de Zaahen.
-**Custo e limite:** O trajeto estreito pode ser cortado por um passo lateral atento e expõe o flanco se a ponta errar a fila.
+**Efeito narrativo:** Uma estocada comprida fura em linha reta quem tenta fechar passagem e puxa todos os alcançados de volta para perto da couraça rachada do atacante.
+**Custo e limite:** O corredor fino pode ser evitado com um passo lateral esperto, deixando o flanco descoberto se a ponta passar no vazio.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Zaahen#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zaahen-impeto-aureo — Ímpeto Áureo (Zaahen E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zaahen dispara numa investida veloz e gira a glaive em arco completo ao redor do tronco, mordendo com muito mais força quem fica na beirada externa da lâmina.
-**Custo e limite:** Quem fecha a distância e cola na haste evita a parte mais afiada do giro e pode travar a saída.
+**Efeito narrativo:** O combatente dispara em arrancada veloz e roda a lança curva em círculo fechado ao redor do tronco, mordendo bem mais fundo quem fica preso na beirada externa do fio.
+**Custo e limite:** Quem fecha espaço e cola no cabo escapa do corte mais cruel e pode trancar a retirada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Zaahen#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zaahen-desfecho-fatidico — Desfecho Fatídico (Zaahen R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Zaahen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O darkin ergue o corpo no ar endurecendo a armadura contra pancadas e desce cravando a glaive no solo em impacto brutal que suga vigor de todos os cercados na cratera.
-**Custo e limite:** O salto anuncia claramente o lugar da queda, deixando Zaahen vulnerável se os inimigos escaparem do raio antes do choque.
+**Efeito narrativo:** O guerreiro salta alto endurecendo a carapaça contra pancadas e desaba cravando a lâmina no piso com força bruta, drenando fôlego de todo rival cercado na cratera.
+**Custo e limite:** O pulo anuncia de longe onde vai cair, deixando quem atacou exposto se os alvos saírem da roda antes do estrondo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Zaahen#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zac-divisao-celular — Divisão Celular (Zac P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: D · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Golpes que acertam o alvo soltam pedaços da gosma verde pelo chão que Zac absorve de volta para se refazer; se o corpo desabar por inteiro, se reparte em quatro bolhas rastejando para tentar se recompor.
-**Custo e limite:** Os pedaços menores ficam indefesos enquanto se arrastam e podem ser esmagados antes de voltar ao centro.
+**Efeito narrativo:** Pancadas que atingem a criatura soltam nacos de gosma verde pelo chão que ela engole de volta para fechar rombos; se o corpo inteiro desmoronar, se parte em quatro bolhas rastejando para tentar se juntar de novo.
+**Custo e limite:** Os pedaços menores ficam indefesos enquanto arrastam e podem ser pisados ou retalhados antes de se encontrarem no meio.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zac#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zac-esticada — Esticada (Zac Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: C · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um braço elástico dispara e gruda no primeiro inimigo alcançado; o tapa seguinte agarra outro rival ou obstáculo e puxa os dois juntos até baterem cabeça no meio.
-**Custo e limite:** O braço esticado se prende em caixas, tropas ou qualquer coisa que cruzar a linha antes do alvo pretendido.
+**Efeito narrativo:** Um braço de borracha dispara e gruda no primeiro inimigo alcançado; o tapa seguinte laça outro alvo ou trambolho e puxa os dois juntos até chocarem as testas no centro.
+**Custo e limite:** A mão esticada cola em caixote, tropa ou qualquer coisa que cruzar a linha antes do sujeito pretendido.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zac#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zac-materia-instavel — Matéria Instável (Zac W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: C · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A gelatina química borbulha e estoura em volta da barriga de Zac, respingando ácido elástico contra quem fica encostado demais no gigante verde.
-**Custo e limite:** O alcance não passa de poucos palmos e obriga Zac a recolher pedaços soltos para repetir o estouro sem demora.
+**Efeito narrativo:** A massa química borbulha e explode em torno da barriga, espirrando calda ácida e pegajosa contra quem fica encostado demais no grandalhão verde.
+**Custo e limite:** O espirro mal passa de uns poucos palmos e obriga a catar pedaços caídos para repetir o estouro sem demora.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zac#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zac-estilingue-elastico — Estilingue Elástico (Zac E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: C · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zac firma os calcanhares, puxa o corpo para trás feito funda de borracha e se atira em arco longo, caindo de barriga para lançar todo o grupo atingido para o alto.
-**Custo e limite:** Quanto mais longe o pulo, mais tempo Zac fica parado esticando e sujeito a golpes que cortam o impulso.
+**Efeito narrativo:** O gigante firma os calcanhares, puxa o tronco para trás feito funda esticada e se dispara num arco comprido, caindo de barriga para lançar toda a roda atingida para o alto.
+**Custo e limite:** Quanto mais longe o salto, mais tempo a criatura fica parada esticando e sujeita a golpes que cortam o impulso.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zac#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zac-vamos-pular — Vamos pular! (Zac R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: B · campeão: Zac · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A massa verde se encolhe numa bola firme e quica repetidamente pelo piso, atropelando e jogando para os lados quem estiver por perto enquanto escapa fácil de agarrões.
-**Custo e limite:** A bola perde controle preciso em corredores estreitos e pode arremessar o inimigo justamente para fora do alcance dos aliados.
+**Efeito narrativo:** A gelatina vira uma bola compacta e quica repetidas vezes pelas tábuas, atropelando e jogando de lado quem estiver no caminho enquanto escorrega fácil de agarrões.
+**Custo e limite:** A bola perde precisão em vielas estreitas e corre o risco de empurrar o alvo justamente para longe do alcance dos companheiros.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zac#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zed-desprezo-pelos-fracos — Desprezo pelos Fracos (Zed P)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 1 · rank: B · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Diante de um adversário já exausto e machucado, as lâminas de pulso de Zed afundam ainda mais fundo no primeiro golpe direto.
-**Custo e limite:** O corte extra precisa de fôlego entre uma investida e outra sobre o mesmo oponente e não surte efeito em quem está inteiro.
+**Efeito narrativo:** Contra um rival já cansado e sangrando, as lâminas de pulso cravam ainda mais fundo na primeira pancada limpa.
+**Custo e limite:** O golpe reforçado pede fôlego entre uma entrada e outra no mesmo alvo e não entrega vantagem contra quem ainda está inteiro.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Zed#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zed-shuriken-laminado — Shuriken Laminado (Zed Q)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zed atira uma estrela giratória que atravessa a linha inteira perdendo fio após o primeiro alvo; cada cópia de sombra erguida por perto dispara uma segunda estrela no mesmo compasso.
-**Custo e limite:** Acerto preciso cobra mira limpa, pois uma tropa ou pilastra na frente amortece o corte destinado ao rival de trás.
+**Efeito narrativo:** Um disco giratório de quatro pontas atravessa a fila perdendo força depois do primeiro corpo; cada cópia de piche armada por perto lança um segundo disco no mesmo compasso.
+**Custo e limite:** Furar quem está atrás exige mira fina, pois qualquer vigia ou pilastra na frente come o corte principal.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Zed#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zed-sombra-viva — Sombra Viva (Zed W)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma silhueta escura desliza à frente copiando fielmente cada arremesso e giro de Zed, permitindo ainda que o ninja troque de lugar com ela num piscar de olhos.
-**Custo e limite:** A cópia se desfaz depressa e, uma vez gasta na fuga ou na troca, deixa Zed sem saída rápida se o cerco fechar.
+**Efeito narrativo:** Uma silhueta de breu desliza à frente copiando cada giro e arremesso do usuário, deixando ainda trocar de lugar com ela num estalo de dedo.
+**Custo e limite:** A cópia desmancha depressa e, uma vez gasta para entrar ou escapar, deixa o assassino sem fuga rápida caso o cerco aperte.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Zed#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zed-corte-sombrio — Corte Sombrio (Zed E)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 3 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As lâminas dos punhos descrevem um giro curto e raso ao redor da cintura; quando repetido por uma sombra viva, o corte também pesa as pernas de quem tenta fugir.
-**Custo e limite:** Sozinho o giro mal alcança um passo à frente e quase não atrapalha o passo do rival sem uma sombra bem posta.
+**Efeito narrativo:** As lâminas dos punhos descrevem um corte curto e raso em volta da cintura; quando repetido por uma cópia de breu, o talho também pesa os joelhos de quem tenta correr.
+**Custo e limite:** Sozinho o giro mal alcança um passo à frente e quase não atrasa ninguém sem uma cópia bem plantada perto.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Zed#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zed-marca-fatal — Carimbo de Pena Trocada (Zed R)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 5 · rank: S · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zed desaparece por um instante, surge atrás do alvo deixando uma sombra para trás e crava um selo mortal no peito; logo depois, a marca detona ampliando cada corte desferido nesse intervalo.
-**Custo e limite:** Se o oponente se trancar em proteção ou interromper a sequência logo após o salto, a detonação final fecha com bem menos estrago.
+**Efeito narrativo:** O atacante some num piscar, brota atrás da presa deixando uma cópia parada no ponto de partida e crava um selo no peito; logo depois, o carimbo detona somando parte de cada corte feito nesse intervalo.
+**Custo e limite:** Se a vítima se fechar em proteção ou cortar a sequência logo após o pulo, o estouro final fecha bem mais magro.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Zed#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zeri-bateria-viva — Bateria Viva (Zeri P)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: D · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada corrida e cada disparo acumulam eletricidade na mochila de Zeri; descargas fracas finalizam quem já cambaleia ferido, enquanto a bateria cheia descarrega um estalo verde pesado de uma só vez.
-**Custo e limite:** A carga esvazia por inteiro após o choque forte e rende pouco caso a jovem fique encurralada sem espaço para correr.
+**Efeito narrativo:** Cada disparada e cada tiro juntam carga elétrica na mochila; estalos curtos derrubam quem já cambaleia ferido, enquanto o tanque cheio despeja um choque verde grosso de uma vez só.
+**Custo e limite:** O tanque esvazia inteiro após o estalo forte e rende quase nada se a atiradora ficar presa num canto sem espaço para correr.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Zeri#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zeri-rajada-reluzente — Rajada Reluzente (Zeri Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A carabina caseira solta sete faíscas rápidas em linha reta que atingem o primeiro obstáculo à frente, transformando velocidade demais em impacto mais seco.
-**Custo e limite:** Os disparos não escolhem o alvo por conta própria e param em qualquer caixa, muro ou guarda que cruzar a mira.
+**Efeito narrativo:** A carabina artesanal cospe sete faíscas rápidas em reta que batem no primeiro obstáculo pela frente, convertendo pressa em impacto mais seco.
+**Custo e limite:** Os tiros não buscam alvo sozinhos e ficam todos cravados na primeira caixa, parede ou guarda que cruzar a mira.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Zeri#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zeri-laser-de-ultrachoque — Laser de Ultrachoque (Zeri W)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um pulso elétrico reto freia o primeiro adversário acertado; se raspar em uma parede ou rocha, vira um feixe longo e cortante que ilumina a área inteira do outro lado.
-**Custo e limite:** O disparo comum para no primeiro obstáculo móvel e o feixe de parede avisa com um clarão fino antes de estourar.
+**Efeito narrativo:** Um pulso elétrico reto freia o primeiro inimigo atingido; se raspar em muro ou rocha, vira um feixe comprido e cortante que ilumina e queima tudo do outro lado.
+**Custo e limite:** O tiro simples trava no primeiro obstáculo móvel, e o feixe que rasga a parede avisa com um clarão fino antes de estourar.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Zeri#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zeri-faisca-acelerada — Faísca Acelerada (Zeri E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
