@@ -204,18 +204,18 @@ Todas as grandes ordens políticas, religiosas, militares, mercantes e hostis de
 
 ## RUN-FAC-culto-de-malzahar-e-horda-do-vazio — Culto de Malzahar e Horda do Vazio
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · poder econômico: D · poder militar: SSS · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Entregar o mar ao silêncio roxo e acelerar a chegada da fome.
+**Ideologia:** Abrir os portões da água para a boca roxa e empurrar todo barco vivo para dentro da fome.
 **Líder:** Malzahar e Bel'Veth
-**Territórios:** Fenda de Icathia e Desfiladeiro de Malzahar
-**Inimigos:** Todo povo vivo do oceano.
-**Fonte:** universe/void
-[mestre] **Segredos:** O culto usa mapas falsos de atalho para empurrar peregrinos para a fenda.
+**Territórios:** Gargantas rasgadas do abismo e cânions de sal roxo
+**Inimigos:** Qualquer tripulação que ainda respire ar limpo.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** A seita distribui cartas náuticas falsas prometendo atalho calmo só para despachar romeiro direto à boca da fenda.
 
 ## RUN-FAC-vigilia-da-fenda-de-icathia — Vigília da Fenda de Icathia
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · poder econômico: B · poder militar: SS · coleção: RUNETERRA_FACCOES`
-**Ideologia:** Impedir que o Portal do Vazio engula os mares vizinhos a qualquer custo.
-**Líder:** Jax, Kassadin, Kai'Sa e Sargento Veridiana
-**Territórios:** Vigília do Limiar e ilhas de contenção
-**Inimigos:** Culto de Malzahar e feras do Vazio.
-**Fonte:** adaptação marítima
-[mestre] **Segredos:** As frotas aliadas mal escondem desconfiança umas das outras no quebra-mar.
+**Ideologia:** Segurar o vazamento do Portal do Vazio no dique para que a mancha não ganhe os mares ao lado.
+**Líder:** Jax, Kassadin, Kai'Sa e sargentos de dique
+**Territórios:** Paredões da contenção e ilhotas de guarita
+**Inimigos:** Seguidores de Malzahar e bicharada das fendas.
+**Fonte:** criação do jogo
+[mestre] **Segredos:** As esquadras juntas no quebra-mar mal disfarçam o pé atrás entre si e vigiam o arsenal do vizinho o tempo todo.

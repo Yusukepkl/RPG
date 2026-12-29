@@ -371,6 +371,106 @@
     "RUN-FAC-conselho-dos-yordles-de-bandopolis": {
       "nome": "Concílio-das-Fechaduras",
       "trocar": []
+    },
+    "RUN-FAC-culto-de-malzahar-e-horda-do-vazio": {
+      "nome": "Ordem-da-Goela-Aberta",
+      "trocar": []
+    },
+    "RUN-FAC-vigilia-da-fenda-de-icathia": {
+      "nome": "Guarda-do-Quebra-Mar",
+      "trocar": []
+    },
+    "RUN-TRP-bando-de-miss-fortune-o-sereia": {
+      "nome": "Bando da Maré-de-Chumbo",
+      "trocar": []
+    },
+    "RUN-TRP-frota-de-gangplank-o-mortifero": {
+      "nome": "Armada do Tonel-de-Estopim",
+      "trocar": []
+    },
+    "RUN-TRP-tripulacao-de-jack-o-rei-das-aguas": {
+      "nome": "Turma do Tablado-Salgado",
+      "trocar": []
+    },
+    "RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate": {
+      "nome": "Sócios do Baralho-de-Chumbo",
+      "trocar": []
+    },
+    "RUN-TRP-armada-do-bastiao-frota-de-noxus": {
+      "nome": "Esquadra do Casco-de-Bigorna",
+      "trocar": []
+    },
+    "RUN-TRP-esquadra-de-prata-armada-de-demacia": {
+      "nome": "Flotilha da Lança-de-Cal",
+      "trocar": []
+    },
+    "RUN-TRP-corsarios-de-prata-frota-de-ionia": {
+      "nome": "Barqueiros da Garça-de-Vela",
+      "trocar": []
+    },
+    "RUN-TRP-guarda-costa-hextec-frota-de-piltover": {
+      "nome": "Patrulha do Bico-de-Mercúrio",
+      "trocar": []
+    },
+    "RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc": {
+      "nome": "Gôndolas da Válvula-Cega",
+      "trocar": []
+    },
+    "RUN-TRP-dracares-avarosanos-frota-de-freljord": {
+      "nome": "Dracares do Remo-de-Freixo",
+      "trocar": []
+    },
+    "RUN-TRP-invasores-da-garra-do-inverno": {
+      "nome": "Corsários da Proa-de-Cutelo",
+      "trocar": []
+    },
+    "RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna": {
+      "nome": "Tripulação do Lampião-de-Alva",
+      "trocar": []
+    },
+    "RUN-TRP-armada-da-nevoa-negra-frota-de-viego": {
+      "nome": "Esquadra da Quilha-de-Salitre",
+      "trocar": []
+    },
+    "RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke": {
+      "nome": "Cobradores do Caderno-de-Arpão",
+      "trocar": []
+    },
+    "RUN-FEI-julgamento": {
+      "nome": "Varredura-de-Aro",
+      "trocar": []
+    },
+    "RUN-FEI-cota-de-malha": {
+      "nome": "Trança-de-Aro",
+      "trocar": []
+    },
+    "RUN-FEI-reforcos": {
+      "nome": "Toque-de-Ronda",
+      "trocar": []
+    },
+    "RUN-FEI-guerreiro-solitario": {
+      "nome": "Último-na-Prancha",
+      "trocar": []
+    },
+    "RUN-FEI-golpe-radiante": {
+      "nome": "Espelho-de-Ponta",
+      "trocar": []
+    },
+    "RUN-FEI-mobilizando": {
+      "nome": "Prontidão-de-Porão",
+      "trocar": []
+    },
+    "RUN-FEI-perseguicao-implacavel": {
+      "nome": "Batida-de-Encalço",
+      "trocar": []
+    },
+    "RUN-FEI-deter": {
+      "nome": "Ferro-de-Porão",
+      "trocar": []
+    },
+    "RUN-FEI-combate-individual": {
+      "nome": "Tira-Teima-de-Convés",
+      "trocar": []
     }
   }
 }

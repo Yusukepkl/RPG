@@ -7,66 +7,66 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-julgamento — Julgamento
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 4 · rank: A · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um espadachim gira o montante pesado num único arco dourado e varre todos os adversários engajados na disputa ao mesmo tempo. Faíscas brancas saltam de escudos rachados, e o vento do corte obriga quem sobrevive a recuar meio passo sobre a poeira.
-**Custo e limite:** Exige resposta rápida com espaço livre para girar o corpo inteiro sem acertar a amurada ou um colega próximo. O esforço rasga o ar nos pulmões e deixa o punho dormente até a troca seguinte, além de não atingir quem ficou fora do alcance direto.
+**Efeito narrativo:** O guerreiro dá um passo plantado e roda o montante pesado num giro amplo que raspa tudo o que entrou na briga ao redor. Faíscas saltam de escudo lascado e a ventania do arco empurra quem aguenta ficar de pé meio passo para trás.
+**Custo e limite:** Pede ação rápida e espaço limpo para rodar o ferro sem acertar mastro nem amigo. O tranco seca o ar do peito e deixa o pulso dormindo por alguns segundos, sem alcançar quem recuou para fora do círculo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cota-de-malha — Cota de Malha
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Anéis de aço escovado fecham-se de súbito sobre o gibão de um aliado, tilintando baixo enquanto engrossam o peito e os ombros contra arranhões e cortes rasos. Pequenas lascas de flecha batem e caem no convés sem marcar o couro por baixo.
-**Custo e limite:** Entra num gesto súbito, mas só protege de verdade quem veste peça ajustada ao tronco antes do choque. Golpes esmagadores ainda amassam o metal contra as costelas, e o peso extra cobra fôlego em corridas compridas sobre pranchas molhadas.
+**Efeito narrativo:** Elo por elo, um tecido fino de metal corre sobre a jaqueta de um colega e endurece peito e ombro contra corte raso e estilhaço. Lascas de madeira e ponta fraca batem e escorregam para as tábuas sem ferir o couro.
+**Custo e limite:** Fecha de súbito, mas só rende proteção boa em quem já ajeitou o gibão antes da pancada. Paulada de marreta ainda afunda o aço contra a costela e o peso extra cobra suor dobrado em corrida no convés molhado.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-reforcos — Reforços
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O berrante de bronze ecoa longo e atrai um par de soldados de elmo fechado para dentro da formação, marchando com lanças niveladas e estandarte firme. O som desperta os demais combatentes da mesma guarda, que aprumam o queixo e empurram o escudo com mais força.
-**Custo e limite:** Movimento lento que depende de estrada, cais ou passarela larga para a dupla se alinhar sem atropelar o restante do bando. Convocar tanta gente esvazia a retaguarda imediata e chama a atenção de vigias atentos bem antes do primeiro choque.
+**Efeito narrativo:** Um toque comprido de buzina de latão chama dois soldados de elmo baixo para dentro da linha, passo acertado, lança firme e flâmula em pé. O som levanta o moral de quem já segura a fila e faz todo mundo empurrar o escudo junto.
+**Custo e limite:** Exige fôlego e calma em terreno aberto — cais estreito ou corredor aperta a dupla e embaralha a formação. Puxar reforço esvazia a vigília lá atrás e denuncia a posição bem antes do encontro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-guerreiro-solitario — Guerreiro Solitário
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Quando apenas um defensor permanece firme à frente sem ninguém ao ombro, o aço na mão parece dobrar de peso e a postura enraíza no chão. O olhar frio seca a hesitação e transforma cada aparo solitário numa pancada capaz de empurrar um pelotão inteiro.
-**Custo e limite:** Súbito no calor do aperto, porém exige solidão absoluta na linha de frente para despertar essa firmeza seca. Basta um aliado dar um passo para dentro do mesmo palmo de chão e o vigor extra se dissipa no instante seguinte.
+**Efeito narrativo:** Quando sobra só um lutador de pé na dianteira sem ombro vizinho, o peso da arma firma na mão e os calcanhares grudam nas tábuas. A calma seca tira qualquer medo da cara e vira cada aparo numa resposta capaz de segurar uma fila inteira.
+**Custo e limite:** Desperta num aperto súbito, mas cobra isolamento limpo na ponta do combate. Basta um colega encostar no mesmo palmo de chão para o vigor extra sumir no ato.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-radiante — Golpe Radiante
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um clarão branco corre pela folha da espada como sol batendo em espelho e endurece o punho por um breve instante. A finta pega o oponente semicerrando os olhos enquanto a lâmina entra firme na guarda e rebate a resposta com segurança.
-**Custo e limite:** Ação súbita de curta duração que só acompanha um único embate antes de o brilho se apagar na fumaça. Contra quem luta de olhos baixos ou atrás de madeira grossa, o lampejo perde quase toda a surpresa.
+**Efeito narrativo:** Um lampejo claro escorre pelo fio da lâmina feito reflexo de sol em lata polida e endurece a pegada por um piscar. O adversário aperta os olhos na finta enquanto a espada entra firme na guarda alheia.
+**Custo e limite:** Truque rápido e curto que dura apenas uma troca antes de o brilho se perder na fumaça. Contra gente que luta atrás de escudo grosso ou com aba baixa no chapéu, quase não rende vantagem.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mobilizando — Mobilizando
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tambores secos batem em cadência curta e flâmulas azuis mudam de mastro para organizar mochilas, aljavas e cinturões no banco de reserva. A tropa inteira veste o equipamento com metade do atrapalho e pisa mais leve quando chega a hora de entrar em campo.
-**Custo e limite:** Disparo súbito que alivia o apresto apenas de quem já estava em prontidão na reserva. Não reforça o braço de quem já sangra na linha dianteira e exige voz clara que não seja engolida pelo estrondo de tempestade ou canhão.
+**Efeito narrativo:** Duas batidas secas de caixa e um gesto de bandeira colocam sacolas, cordas e fivelas em ordem para quem espera na reserva. Todo mundo se arma na metade do tempo e entra na linha sem tropeçar em peça solta.
+**Custo e limite:** Arrumação súbita que só vale para quem está de pronto atrás do choque principal. Não alivia braço de ferido na frente e precisa de voz clara para não se perder no berro da maré.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-perseguicao-implacavel — Perseguição Implacável
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O grito de caçada corta a poeira depois da primeira investida, erguendo o queixo dos exaustos e mandando toda a fila retomar o galope sobre os calcanhares do inimigo. Botas batem de novo no assoalho antes que o adversário consiga recompor a respiração.
-**Custo e limite:** Ritmo lento, pois obriga a reagrupar a fila inteira depois do recuo inicial para não atropelar os próprios flancos. Se a perseguição esbarrar numa barricada inteira, o cansaço acumulado cobra pernas trêmulas e escudo baixo pelo resto da refrega.
+**Efeito narrativo:** Um assovio agudo corta a poeira logo depois da primeira carga, levantando o moral da turma cansada e botando a fila inteira para correr atrás do fugitivo outra vez. Os solados batem no convés antes que o rival recupere o fôlego.
+**Custo e limite:** Puxada lenta porque exige alinhar a tropa toda depois do recuo inicial para não atropelar os lados. Se o inimigo firmar atrás de barricada, o cansaço cobra perna pesada até o fim da briga.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE021
+**Fonte:** criação do jogo
 
 ## RUN-FEI-deter — Deter
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Correntes de petricita e algemas douradas saltam da luva de um guarda escolhido e prendem o alvo sob custódia fechada, sumindo com ele do tumulto. Do lado de fora resta apenas o tilintar abafado de elos brancos sempre que o preso força o fecho.
-**Custo e limite:** Execução rápida que amarra a liberdade do cativo à resistência física do próprio carcereiro designado. Se o guarda cair ferido ou se afastar do conflito, o cadeado abre na hora e devolve o oponente furioso ao combate.
+**Efeito narrativo:** Elos brancos de ferro pesado saltam da manopla de um guarda escolhido e trancam o alvo num cadeado fechado fora da roda principal. Só sobra o barulho seco das correntes esticando toda vez que o detido empurra a tranca.
+**Custo e limite:** Manobra rápida que prende o destino do cativo à firmeza do próprio carcereiro. Se o guarda cair no chão ou recuar demais, a argola destrava na hora e solta o preso com raiva dobrada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-combate-individual — Combate Individual
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois punhos erguem as lâminas num aceno seco e obrigam a briga ao redor a abrir roda por um instante. Aliado e adversário cruzam ferro ao mesmo tempo frente a frente, sem escudo alheio para aparar nem seta de fora para interferir.
-**Custo e limite:** Troca rápida que não poupa quem desafiou alguém de braço mais pesado ou lâmina mais comprida. O impacto entra nos dois sentidos sem favor, podendo derrubar o próprio aliado se o corte não vier medido.
+**Efeito narrativo:** Dois punhos sobem as armas num sinal seco e forçam o resto da briga a abrir espaço em volta. Colega e oponente cruzam aço cara a cara, sem escudo emprestado para segurar nem flecha de fora atrapalhando.
+**Custo e limite:** Troca rápida e limpa que não dá moleza para quem escolheu alvo mais forte ou mais comprido. O aço morde os dois lados igual e pode estender o próprio parceiro no assoalho se a conta for mal feita.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-en-garde — En Garde
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
