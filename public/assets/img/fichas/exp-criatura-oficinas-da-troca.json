@@ -5,7 +5,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Cão grande peludo cinzento claro de olhar melancólico parado quieto perto de galpão úmido de tijolo, ao lado de barril gasto de madeira para referência de porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/cao-rastreador-de-sintese.webp"
   },
   {
     "id": "OFI-BST-quimera-urso-briggs",
@@ -21,7 +21,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Felino robusto cinzento escuro com juba curta parado atento em corredor de tijolo escuro, junto a lanterna pequena pousada no chão para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/leao-de-nevoa-do-tunel.webp"
   },
   {
     "id": "OFI-BST-quimera-sapo-pantano",
@@ -29,7 +29,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Sapo grande verde-acinzentado agachado sobre laje molhada perto de canal escuro, ao lado de chave inglesa caída próxima para indicar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/sapo-de-fenda-umida.webp"
   },
   {
     "id": "OFI-BST-automato-de-ferro",
@@ -37,7 +37,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Armadura cinzenta pesada articulada de pé imóvel diante de porta de aço velha, com caixa pequena de madeira ao lado para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/automato-guardiao-de-ferro.webp"
   },
   {
     "id": "OFI-BST-lobo-de-briggs",
@@ -45,7 +45,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Lobo alto de pelagem branca espessa parado calmo sobre neve limpa entre pinheiros frios, ao lado de saco de lona para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/lobo-branco-das-encostas-ofi-bst-lobo-de-briggs.webp"
   },
   {
     "id": "OFI-BST-serpente-de-mina",
@@ -53,7 +53,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Serpente média escura avermelhada enrolada sobre tubulação metálica quente soltando vapor ralo, ao lado de martelo pequeno pousado próximo para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/serpente-de-mina-de-vapor.webp"
   },
   {
     "id": "OFI-BST-cavalo-de-carga-resemble",
@@ -61,7 +61,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Cavalo castanho robusto de crina escura parado tranquilo em pasto verde cercado de madeira clara, perto de balde de madeira para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/cavalo-de-carga-de-resemble.webp"
   },
   {
     "id": "OFI-BST-falcao-de-ishval",
@@ -69,7 +69,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Falcão claro de asas longas pousado atento sobre muro ocre restaurado sob sol forte, ao lado de cantil simples para referência de porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/falcao-das-ruinas-secas.webp"
   },
   {
     "id": "OFI-BST-homunculo-sombra-pequeno",
@@ -77,7 +77,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Silhueta baixa escura quase lisa saindo de fenda em piso branco liso, junto a relógio de bolso caído ao lado para mostrar escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/sombra-rasteira-do-circulo.webp"
   },
   {
     "id": "OFI-BST-urso-das-neves-norte",
@@ -85,7 +85,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Urso branco robusto caminhando lento em rocha nevada junto a praia gelada, diante de barril simples de madeira para referência de porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/urso-claro-de-fronteira.webp"
   },
   {
     "id": "OFI-BST-escorpiao-de-lioren",
@@ -93,6 +93,6 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
     "aparencia": "Escorpião ocre claro apoiado sobre pedra seca ensolarada de pedreira antiga, ao lado de caneca pequena de lata para mostrar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/escorpiao-ocre-de-lioren.webp"
   }
 ]
