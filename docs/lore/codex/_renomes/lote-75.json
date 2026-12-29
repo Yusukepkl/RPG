@@ -125,6 +125,131 @@
       "nome": "Cerca de Calcanhar",
       "trocar": [],
       "antigo": "Cataclisma"
+    },
+    "RUN-FEI-destreza-em-campo": {
+      "nome": "Aperto de Correia",
+      "trocar": [],
+      "antigo": "Destreza em Campo"
+    },
+    "RUN-FEI-ascensao-de-campanha": {
+      "nome": "Divisa de Lama Fresca",
+      "trocar": [],
+      "antigo": "Ascensão de Campanha"
+    },
+    "RUN-FEI-sepultamento": {
+      "nome": "Sarcófago de Geada Dura",
+      "trocar": [],
+      "antigo": "Sepultamento"
+    },
+    "RUN-FEI-estilhaco-de-gelo": {
+      "nome": "Saraivada de Vidro Branco",
+      "trocar": [],
+      "antigo": "Estilhaço de Gelo"
+    },
+    "RUN-FEI-tres-irmas": {
+      "nome": "Três Marcas da Tundra",
+      "trocar": [],
+      "antigo": "Três Irmãs"
+    },
+    "RUN-FEI-sucumba-ao-frio": {
+      "nome": "Crosta que Trava o Punho",
+      "trocar": [],
+      "antigo": "Sucumba ao Frio"
+    },
+    "RUN-FEI-clausura-gelida": {
+      "nome": "Inverno de Caixões Azuis",
+      "trocar": [],
+      "antigo": "Clausura Gélida"
+    },
+    "RUN-FEI-resistencia-ao-frio": {
+      "nome": "Couro de Vento Norte",
+      "trocar": [],
+      "antigo": "Resistência ao Frio"
+    },
+    "RUN-FEI-despojos-de-guerra": {
+      "nome": "Brinde no Chifre Rachado",
+      "trocar": [],
+      "antigo": "Despojos de Guerra"
+    },
+    "RUN-FEI-dadiva-ancestral": {
+      "nome": "Bafo dos Velhos de Osso",
+      "trocar": [],
+      "antigo": "Dádiva Ancestral"
+    },
+    "RUN-FEI-lamina-da-vanguarda": {
+      "nome": "Revoada de Andorinhas de Aço",
+      "trocar": [],
+      "antigo": "Lâmina da Vanguarda"
+    },
+    "RUN-FEI-sincopacao": {
+      "nome": "Troca de Sapatos no Ar",
+      "trocar": [],
+      "antigo": "Sincopação"
+    },
+    "RUN-FEI-danca-desafiadora": {
+      "nome": "Giro da Recusa Cortante",
+      "trocar": [],
+      "antigo": "Dança Desafiadora"
+    },
+    "RUN-FEI-conduzir-e-seguir": {
+      "nome": "Passo de Bambu Quebrado",
+      "trocar": [],
+      "antigo": "Conduzir e Seguir"
+    },
+    "RUN-FEI-sombras-do-passado": {
+      "nome": "Tropa de Fumaça em Pé",
+      "trocar": [],
+      "antigo": "Sombras do Passado"
+    },
+    "RUN-FEI-epifania-constelada": {
+      "nome": "Vigília do Céu Aberto",
+      "trocar": [],
+      "antigo": "Epifania Constelada"
+    },
+    "RUN-FEI-estrondar-terreno": {
+      "nome": "Coice de Escarpa",
+      "trocar": [],
+      "antigo": "Estrondar Terreno"
+    },
+    "RUN-FEI-convocacao-do-destino": {
+      "nome": "Coluna de Meio-Dia",
+      "trocar": [],
+      "antigo": "Convocação do Destino"
+    },
+    "RUN-FEI-alinhamento-celeste": {
+      "nome": "Roda de Alvorada e Luar",
+      "trocar": [],
+      "antigo": "Alinhamento Celeste"
+    },
+    "RUN-FEI-mimica": {
+      "nome": "Espelho de Cera Vermelha",
+      "trocar": [],
+      "antigo": "Mímica"
+    },
+    "RUN-FEI-palavras-sussurradas": {
+      "nome": "Recado de Muro Baixo",
+      "trocar": [],
+      "antigo": "Palavras Sussurradas"
+    },
+    "RUN-FEI-sigilo-de-malicia": {
+      "nome": "Ferro de Espinho Ardente",
+      "trocar": [],
+      "antigo": "Sigilo de Malícia"
+    },
+    "RUN-FEI-lamina-espinhosa": {
+      "nome": "Serra de Ferrugem Quente",
+      "trocar": [],
+      "antigo": "Lâmina Espinhosa"
+    },
+    "RUN-FEI-negocios-sangrentos": {
+      "nome": "Quitação de Cera Carmesim",
+      "trocar": [],
+      "antigo": "Negócios Sangrentos"
+    },
+    "RUN-FEI-a-uniao-faz-a-forca": {
+      "nome": "Marcha dos Dois Machados",
+      "trocar": [],
+      "antigo": "A União Faz a Força"
     }
   }
 }
