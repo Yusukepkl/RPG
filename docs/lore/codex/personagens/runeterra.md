@@ -2671,7 +2671,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Fonte:** criação do jogo
 - "O vento virou pro sul e trouxe cheiro de turfa queimada atrás do segundo morro. Apaga o candeeiro e chama o vigia da barra."
 
-## RUN-CRT-bjerg-balbuciador — Haldor do Trinca de Poça Gelada
+## RUN-CRT-bjerg-balbuciador — Haldor do Gelo Rachado
 `original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
 **Papel:** Velho pescador de bacalhau de Freljord que passou um inverno preso no pack de gelo e agora jura de pé junto que existem pernas de pedra caminhando sob a neblina.
 **Aparência:** Ancião ossudo e curvado de bigodes ralos amarelos de fumo, gorro de pele de raposa cinzenta com uma aba rasgada, sobretudo verde-garrafa remendado com lona de vela e cachimbo apagado preso entre os dentes.
@@ -2762,7 +2762,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Colossos antigos das Campos das Tendas Azuis que aparecem nos sustos de Haldor do Trinca de Poça Gelada; sua travessia lenta preocupa acampamentos de Ashe e Sejuani e incomoda os vigias de Lissandra.
+**Laços:** Colossos antigos das Campos das Tendas Azuis que aparecem nos sustos de Haldor do Gelo Rachado; sua travessia lenta preocupa acampamentos de Ashe e Sejuani e incomoda os vigias de Lissandra.
 **Voz:** Grave e arrastada como corda de âncora raspando na pedra, medem o tempo por desgelos e não por semanas. Uma mão larga encosta na encosta fazendo o cascalho rolar.
 **Fonte:** criação do jogo
 - "Veleiro novo passa todo verão gritando nome de capitão. Quando a borrasca fecha a barra, só fica pedra e silêncio."
@@ -2870,7 +2870,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Estalajadeiro querido nos trapiches da Clã-da-Lareira-Aberta em Freljord; recebe Braum, Gragas e o falante Haldor do Trinca de Poça Gelada, apartando confusão antes que gente da Tropa-do-Cutelo-Frio vire a mesa.
+**Laços:** Estalajadeiro querido nos trapiches da Clã-da-Lareira-Aberta em Freljord; recebe Braum, Gragas e o falante Haldor do Gelo Rachado, apartando confusão antes que gente da Tropa-do-Cutelo-Frio vire a mesa.
 **Voz:** Firme, alta e bem-humorada, trata marujo cansado como freguês da casa assim que deixa o machado no barril da porta. Passa o pano no balcão e empurra uma tigela funda.
 **Fonte:** criação do jogo
 - "Machado no barril da entrada e casaco no gancho do fogão. O ensopado sai já — e banco quebrado custa dois dias de frete."
@@ -2882,7 +2882,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Entidade errante citada nos sustos de Haldor do Trinca de Poça Gelada e aparente prima de Andarilhos de Basalto em Freljord; atravessa geleiras sem prestar conta a Ashe, Sejuani ou Lissandra.
+**Laços:** Entidade errante citada nos sustos de Haldor do Gelo Rachado e aparente prima de Andarilhos de Basalto em Freljord; atravessa geleiras sem prestar conta a Ashe, Sejuani ou Lissandra.
 **Voz:** Funda e lenta como casco raspando em banco de gelo, cada pausa dura o tempo de uma onda longa na baía. Inclina a massa de pedra observando uma chalupa lá embaixo.
 **Fonte:** criação do jogo
 - "Bandeira de pano muda de dono em todo degelo. Quando a madeira apodrece, a costa continua do mesmo jeito."
@@ -5006,7 +5006,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Parente da mesma linhagem gelada de Andarilhos de Basalto, vive fincada nos passos altos de Campos das Tendas Azuis e vira tema dos avisos desencontrados de Haldor do Trinca de Poça Gelada. Onde abre a fenda, patrulhas de Ashe, Sejuani e Lissandra dão meia-volta.
+**Laços:** Parente da mesma linhagem gelada de Andarilhos de Basalto, vive fincada nos passos altos de Campos das Tendas Azuis e vira tema dos avisos desencontrados de Haldor do Gelo Rachado. Onde abre a fenda, patrulhas de Ashe, Sejuani e Lissandra dão meia-volta.
 **Voz:** Silêncio absoluto cortado só pelo estalo fino da água congelando dentro dos cantis. Inclina o tronco meio palmo para acompanhar a fila de mulas que tenta passar sem levantar o rosto.
 **Fonte:** criação do jogo
 - "(O chiado do vento cessa na hora, o suor vira crosta branca na barba e a fenda pálida no alto segue cada bota.)"

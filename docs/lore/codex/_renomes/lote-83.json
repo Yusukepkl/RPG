@@ -1,0 +1,505 @@
+{
+  "lote": 83,
+  "nomes": {
+    "RUN-HAB-naafiri-eviscerar": {
+      "nome": "Salto de Varre-Convés",
+      "trocar": [],
+      "antigo": "Eviscerar (Naafiri E)"
+    },
+    "RUN-HAB-naafiri-caca-dos-caes": {
+      "nome": "Arrancada de Faro Frio",
+      "trocar": [],
+      "antigo": "Caça dos Cães (Naafiri R)"
+    },
+    "RUN-HAB-nami-mare-oscilante": {
+      "nome": "Empurrão de Salsugem",
+      "trocar": [],
+      "antigo": "Maré Oscilante (Nami P)"
+    },
+    "RUN-HAB-nami-prisao-aquatica": {
+      "nome": "Sino de Salmoura Suspensa",
+      "trocar": [],
+      "antigo": "Prisão Aquática (Nami Q)"
+    },
+    "RUN-HAB-nami-vazante-e-fluxo": {
+      "nome": "Bate-Volta de Espuma",
+      "trocar": [],
+      "antigo": "Vazante e Fluxo (Nami W)"
+    },
+    "RUN-HAB-nami-bencao-da-conjuradora": {
+      "nome": "Três Gotas de Lastro",
+      "trocar": [],
+      "antigo": "Bênção da Conjuradora (Nami E)"
+    },
+    "RUN-HAB-nami-mare-violenta": {
+      "nome": "Parede de Ressaca Grossa",
+      "trocar": [],
+      "antigo": "Rebento de Água Suja (Nami R)"
+    },
+    "RUN-HAB-nasus-devorador-de-almas": {
+      "nome": "Puxo de Fôlego no Ferro",
+      "trocar": [],
+      "antigo": "Devorador de Almas (Nasus P)"
+    },
+    "RUN-HAB-nasus-ataque-sifao": {
+      "nome": "Cobradora de Peso Morto",
+      "trocar": [],
+      "antigo": "Lança do Sopro Recolhido (Nasus Q)"
+    },
+    "RUN-HAB-nasus-murchar": {
+      "nome": "Chumbo nas Juntas",
+      "trocar": [],
+      "antigo": "Murchar (Nasus W)"
+    },
+    "RUN-HAB-nasus-fogo-espiritual": {
+      "nome": "Roda de Areia Ardida",
+      "trocar": [],
+      "antigo": "Brasa de Sal Azul (Nasus E)"
+    },
+    "RUN-HAB-nasus-furia-das-areias": {
+      "nome": "Redemoinho de Casca Grossa",
+      "trocar": [],
+      "antigo": "Fúria das Areias (Nasus R)"
+    },
+    "RUN-HAB-nautilus-ancora-impactante": {
+      "nome": "Cravo de Bota no Tablado",
+      "trocar": [],
+      "antigo": "Âncora Impactante (Nautilus P)"
+    },
+    "RUN-HAB-nautilus-lancar-ancora": {
+      "nome": "Fisgada de Corrente Curta",
+      "trocar": [],
+      "antigo": "Lançar Âncora (Nautilus Q)"
+    },
+    "RUN-HAB-nautilus-ira-do-tita": {
+      "nome": "Crosta de Limo e Ferrugem",
+      "trocar": [],
+      "antigo": "Ira do Titã (Nautilus W)"
+    },
+    "RUN-HAB-nautilus-correnteza": {
+      "nome": "Três Anéis de Caldeirão",
+      "trocar": [],
+      "antigo": "Correnteza (Nautilus E)"
+    },
+    "RUN-HAB-nautilus-carga-de-profundidade": {
+      "nome": "Rastro de Porão Estourado",
+      "trocar": [],
+      "antigo": "Carga de Profundidade (Nautilus R)"
+    },
+    "RUN-HAB-neeko-encanto-inerente": {
+      "nome": "Casca de Engana-Olho",
+      "trocar": [],
+      "antigo": "Encanto Inerente (Neeko P)"
+    },
+    "RUN-HAB-neeko-explosao-florescente": {
+      "nome": "Semente de Três Estalos",
+      "trocar": [],
+      "antigo": "Explosão Florescente (Neeko Q)"
+    },
+    "RUN-HAB-neeko-metamorfa": {
+      "nome": "Isca de Passo Trocado",
+      "trocar": [],
+      "antigo": "Metamorfa (Neeko W)"
+    },
+    "RUN-HAB-neeko-farpas-emaranhadas": {
+      "nome": "Cipó de Laço Largo",
+      "trocar": [],
+      "antigo": "Farpas Emaranhadas (Neeko E)"
+    },
+    "RUN-HAB-neeko-florescer-repentino": {
+      "nome": "Estouro de Néctar no Salto",
+      "trocar": [],
+      "antigo": "Florescer Repentino (Neeko R)"
+    },
+    "RUN-HAB-nidalee-espreitar": {
+      "nome": "Passo de Capim Fechado",
+      "trocar": [],
+      "antigo": "Espreitar (Nidalee P)"
+    },
+    "RUN-HAB-nidalee-arremessar-lanca-bote": {
+      "nome": "Dardo Longo e Dentada Curta",
+      "trocar": [],
+      "antigo": "Arremessar Lança / Bote (Nidalee Q)"
+    },
+    "RUN-HAB-nidalee-arapuca-investida": {
+      "nome": "Garra de Ratoeira e Salto",
+      "trocar": [],
+      "antigo": "Arapuca / Investida (Nidalee W)"
+    },
+    "RUN-HAB-nidalee-impeto-selvagem-patada": {
+      "nome": "Seiva de Cura e Unhada",
+      "trocar": [],
+      "antigo": "Ímpeto Selvagem / Patada (Nidalee E)"
+    },
+    "RUN-HAB-nidalee-aspecto-do-puma": {
+      "nome": "Troca de Couro e Garra",
+      "trocar": [],
+      "antigo": "Aspecto do Puma (Nidalee R)"
+    },
+    "RUN-HAB-nilah-alegria-eterna": {
+      "nome": "Riso que Dobra o Socorro",
+      "trocar": [],
+      "antigo": "Gargalhada de Salmoura (Nilah P)"
+    },
+    "RUN-HAB-nilah-lamina-sem-forma": {
+      "nome": "Açoite de Espuma Fina",
+      "trocar": [],
+      "antigo": "Chicotada de Meia-Quilha (Nilah Q)"
+    },
+    "RUN-HAB-nilah-veu-jubiloso": {
+      "nome": "Manto de Garoa Escorregadia",
+      "trocar": [],
+      "antigo": "Véu Jubiloso (Nilah W)"
+    },
+    "RUN-HAB-nilah-turbilhao": {
+      "nome": "Risca de Quilha Dupla",
+      "trocar": [],
+      "antigo": "Turbilhão (Nilah E)"
+    },
+    "RUN-HAB-nilah-apoteose": {
+      "nome": "Giro do Laço de Água",
+      "trocar": [],
+      "antigo": "Apoteose (Nilah R)"
+    },
+    "RUN-HAB-nocturne-laminas-sombrias": {
+      "nome": "Ceifa de Roda Curta",
+      "trocar": [],
+      "antigo": "Lâminas Sombrias (Nocturne P)"
+    },
+    "RUN-HAB-nocturne-portador-do-anoitecer": {
+      "nome": "Sulco de Piche Vivo",
+      "trocar": [],
+      "antigo": "Portador do Anoitecer (Nocturne Q)"
+    },
+    "RUN-HAB-nocturne-protecao-das-trevas": {
+      "nome": "Película de Engole-Feitiço",
+      "trocar": [],
+      "antigo": "Capote de Bruma Salgada (Nocturne W)"
+    },
+    "RUN-HAB-nocturne-horror-indescritivel": {
+      "nome": "Cabresto de Calafrio",
+      "trocar": [],
+      "antigo": "Mão de Maré Fria (Nocturne E)"
+    },
+    "RUN-HAB-nocturne-paranoia": {
+      "nome": "Apagão de Lampião e Bote",
+      "trocar": [],
+      "antigo": "Paranoia (Nocturne R)"
+    },
+    "RUN-HAB-nunu-e-willump-chamado-de-freljord": {
+      "nome": "Urro de Convés Gelado",
+      "trocar": [],
+      "antigo": "Chamado de Freljord (Bino e Gurgel P)"
+    },
+    "RUN-HAB-nunu-e-willump-consumir": {
+      "nome": "Dentada de Encher Bucho",
+      "trocar": [],
+      "antigo": "Consumir (Bino e Gurgel Q)"
+    },
+    "RUN-HAB-nunu-e-willump-a-maior-bola-de-neve-de-todas": {
+      "nome": "Barril de Neve Rolante",
+      "trocar": [],
+      "antigo": "A Maior Bola de Neve de Todas! (Bino e Gurgel W)"
+    },
+    "RUN-HAB-nunu-e-willump-rajada-de-bolas-de-neve": {
+      "nome": "Saraivada de Pedra de Gelo",
+      "trocar": [],
+      "antigo": "Rajada de Bolas de Neve (Bino e Gurgel E)"
+    },
+    "RUN-HAB-nunu-e-willump-zero-absoluto": {
+      "nome": "Caldeira de Geada Parada",
+      "trocar": [],
+      "antigo": "Zero Absoluto (Bino e Gurgel R)"
+    },
+    "RUN-HAB-olaf-furia-berserker": {
+      "nome": "Sangue Quente na Beira",
+      "trocar": [],
+      "antigo": "Fúria Berserker (Olaf P)"
+    },
+    "RUN-HAB-olaf-ressaca": {
+      "nome": "Machadada de Vai-e-Busca",
+      "trocar": [],
+      "antigo": "Ressaca (Olaf Q)"
+    },
+    "RUN-HAB-olaf-duro-na-queda": {
+      "nome": "Peito de Casca Teimosa",
+      "trocar": [],
+      "antigo": "Duro na Queda (Olaf W)"
+    },
+    "RUN-HAB-olaf-balanco-temerario": {
+      "nome": "Talho de Sangue Cobrado",
+      "trocar": [],
+      "antigo": "Balanço Temerário (Olaf E)"
+    },
+    "RUN-HAB-olaf-ragnarok": {
+      "nome": "Frenesi de Quebra-Corrente",
+      "trocar": [],
+      "antigo": "Ragnarok (Olaf R)"
+    },
+    "RUN-HAB-orianna-dando-corda": {
+      "nome": "Mola de Batida Certa",
+      "trocar": [],
+      "antigo": "Dando Corda (Orianna P)"
+    },
+    "RUN-HAB-orianna-comando-atacar": {
+      "nome": "Despacho de Esfera de Latão",
+      "trocar": [],
+      "antigo": "Comando: Atacar (Orianna Q)"
+    },
+    "RUN-HAB-orianna-comando-dissonancia": {
+      "nome": "Estalo de Corda no Piso",
+      "trocar": [],
+      "antigo": "Comando: Dissonância (Orianna W)"
+    },
+    "RUN-HAB-orianna-comando-proteger": {
+      "nome": "Volta do Escudo de Latão",
+      "trocar": [],
+      "antigo": "Comando: Proteger (Orianna E)"
+    },
+    "RUN-HAB-orianna-comando-onda-de-choque": {
+      "nome": "Tranco do Ímã de Corda",
+      "trocar": [],
+      "antigo": "Comando: Onda de Choque (Orianna R)"
+    },
+    "RUN-HAB-ornn-forja-viva": {
+      "nome": "Bigorna de Punho Quente",
+      "trocar": [],
+      "antigo": "Forja Viva (Ornn P)"
+    },
+    "RUN-HAB-ornn-ruptura-vulcanica": {
+      "nome": "Sulco de Pedra em Brasa",
+      "trocar": [],
+      "antigo": "Ruptura Vulcânica (Ornn Q)"
+    },
+    "RUN-HAB-ornn-folego-do-fole": {
+      "nome": "Sopro de Fole Bruto",
+      "trocar": [],
+      "antigo": "Duas Bufadas de Carvão (Ornn W)"
+    },
+    "RUN-HAB-ornn-investida-calcinante": {
+      "nome": "Cabeçada de Quebra-Casco",
+      "trocar": [],
+      "antigo": "Investida Calcinante (Ornn E)"
+    },
+    "RUN-HAB-ornn-chamado-do-deus-da-forja": {
+      "nome": "Trompa da Fera de Brasa",
+      "trocar": [],
+      "antigo": "Chamado do Deus da Forja (Ornn R)"
+    },
+    "RUN-HAB-pantheon-determinacao-mortal": {
+      "nome": "Quinta Faísca de Peito",
+      "trocar": [],
+      "antigo": "Determinação Mortal (Pantheon P)"
+    },
+    "RUN-HAB-pantheon-lanca-meteorica": {
+      "nome": "Arpão de Rastro Ardente",
+      "trocar": [],
+      "antigo": "Lança Meteórica (Pantheon Q)"
+    },
+    "RUN-HAB-pantheon-escudo-cometa": {
+      "nome": "Salto de Borda no Queixo",
+      "trocar": [],
+      "antigo": "Escudo-Cometa (Pantheon W)"
+    },
+    "RUN-HAB-pantheon-egide-impetuosa": {
+      "nome": "Broquel de Frente Fechada",
+      "trocar": [],
+      "antigo": "Égide Impetuosa (Pantheon E)"
+    },
+    "RUN-HAB-pantheon-constelacao-cadente": {
+      "nome": "Queda de Brasa do Céu",
+      "trocar": [],
+      "antigo": "Constelação Cadente (Pantheon R)"
+    },
+    "RUN-HAB-poppy-embaixadora-de-ferro": {
+      "nome": "Quique do Broquel de Ferro",
+      "trocar": [],
+      "antigo": "Embaixadora de Ferro (Poppy P)"
+    },
+    "RUN-HAB-poppy-choque-do-martelo": {
+      "nome": "Trinca de Duplo Coice",
+      "trocar": [],
+      "antigo": "Choque do Martelo (Poppy Q)"
+    },
+    "RUN-HAB-poppy-presenca-inabalavel": {
+      "nome": "Aro de Segura-Salto",
+      "trocar": [],
+      "antigo": "Presença Inabalável (Poppy W)"
+    },
+    "RUN-HAB-poppy-investida-heroica": {
+      "nome": "Trombada de Quebra-Mastro",
+      "trocar": [],
+      "antigo": "Ombrada de Proa Seca (Poppy E)"
+    },
+    "RUN-HAB-poppy-veredito-da-guardia": {
+      "nome": "Pancada de Manda-Pra-Longe",
+      "trocar": [],
+      "antigo": "Marretada de Meia-Légua (Poppy R)"
+    },
+    "RUN-HAB-pyke-dadiva-dos-afogados": {
+      "nome": "Remendo de Névoa Fora de Vista",
+      "trocar": [],
+      "antigo": "Dádiva dos Afogados (Pyke P)"
+    },
+    "RUN-HAB-pyke-espeto-de-osso": {
+      "nome": "Arpão de Dente e Corda",
+      "trocar": [],
+      "antigo": "Estaca de Mandíbula (Pyke Q)"
+    },
+    "RUN-HAB-pyke-mergulho-fantasma": {
+      "nome": "Nado de Espuma Rasante",
+      "trocar": [],
+      "antigo": "Mergulho Fantasma (Pyke W)"
+    },
+    "RUN-HAB-pyke-ressaca-espectral": {
+      "nome": "Rastro de Vulto Volteador",
+      "trocar": [],
+      "antigo": "Ressaca Espectral (Pyke E)"
+    },
+    "RUN-HAB-pyke-morte-das-profundezas": {
+      "nome": "Xis de Conta Fechada",
+      "trocar": [],
+      "antigo": "Morte das Profundezas (Pyke R)"
+    },
+    "RUN-HAB-qiyana-privilegio-da-realeza": {
+      "nome": "Fio de Estreia Trocada",
+      "trocar": [],
+      "antigo": "Privilégio da Realeza (Qiyana P)"
+    },
+    "RUN-HAB-qiyana-colera-elemental-lamina-de-ixtal": {
+      "nome": "Giro do Aro de Três Pátios",
+      "trocar": [],
+      "antigo": "Cólera Elemental / Lâmina de Ixtal (Qiyana Q)"
+    },
+    "RUN-HAB-qiyana-terraforme": {
+      "nome": "Saque de Chão Emprestado",
+      "trocar": [],
+      "antigo": "Terraforme (Qiyana W)"
+    },
+    "RUN-HAB-qiyana-audacia": {
+      "nome": "Trespassa de Aro Cheio",
+      "trocar": [],
+      "antigo": "Audácia (Qiyana E)"
+    },
+    "RUN-HAB-qiyana-suprema-demonstracao-de-talento": {
+      "nome": "Racha-Borda de Três Fronteiras",
+      "trocar": [],
+      "antigo": "Suprema Demonstração de Talento (Qiyana R)"
+    },
+    "RUN-HAB-quinn-rapina": {
+      "nome": "Grito de Mira no Ombro",
+      "trocar": [],
+      "antigo": "Rapina (Quinn P)"
+    },
+    "RUN-HAB-quinn-investida-anuviante": {
+      "nome": "Voo de Pena no Olho",
+      "trocar": [],
+      "antigo": "Rasante ao Sol (Quinn Q)"
+    },
+    "RUN-HAB-quinn-sentidos-apurados": {
+      "nome": "Olho Alto de Vigia",
+      "trocar": [],
+      "antigo": "Sentidos Apurados (Quinn W)"
+    },
+    "RUN-HAB-quinn-salto": {
+      "nome": "Chute de Recuo na Besta",
+      "trocar": [],
+      "antigo": "Salto (Quinn E)"
+    },
+    "RUN-HAB-quinn-retaguarda-do-inimigo": {
+      "nome": "Carona de Garra e Saraiva",
+      "trocar": [],
+      "antigo": "Retaguarda do Inimigo (Quinn R)"
+    },
+    "RUN-HAB-rakan-plumas-magicas": {
+      "nome": "Manto de Pluma Fechada",
+      "trocar": [],
+      "antigo": "Plumas Mágicas (Rakan P)"
+    },
+    "RUN-HAB-rakan-pena-reluzente": {
+      "nome": "Dardo de Pena que Cura",
+      "trocar": [],
+      "antigo": "Pena Reluzente (Rakan Q)"
+    },
+    "RUN-HAB-rakan-entrada-triunfal": {
+      "nome": "Giro de Voo em Roda",
+      "trocar": [],
+      "antigo": "Entrada Triunfal (Rakan W)"
+    },
+    "RUN-HAB-rakan-danca-da-batalha": {
+      "nome": "Bate-Asa de Resgate Duplo",
+      "trocar": [],
+      "antigo": "Dança da Batalha (Rakan E)"
+    },
+    "RUN-HAB-rakan-rapidez": {
+      "nome": "Cortejo de Brilho Tonto",
+      "trocar": [],
+      "antigo": "Rapidez (Rakan R)"
+    },
+    "RUN-HAB-rammus-casco-espetado": {
+      "nome": "Soco de Placa e Espinho",
+      "trocar": [],
+      "antigo": "Casco Espetado (Rammus P)"
+    },
+    "RUN-HAB-rammus-bola-do-poder": {
+      "nome": "Roda de Casco Baixado",
+      "trocar": [],
+      "antigo": "Bola do Poder (Rammus Q)"
+    },
+    "RUN-HAB-rammus-bola-curva-defensiva": {
+      "nome": "Postura de Ouriço Travado",
+      "trocar": [],
+      "antigo": "Bola Curva Defensiva (Rammus W)"
+    },
+    "RUN-HAB-rammus-provocacao-enlouquecedora": {
+      "nome": "Afronta de Casco Rijo",
+      "trocar": [],
+      "antigo": "Provocação Enlouquecedora (Rammus E)"
+    },
+    "RUN-HAB-rammus-colisao-ascendente": {
+      "nome": "Tombo de Abalo em Roda",
+      "trocar": [],
+      "antigo": "Colisão Ascendente (Rammus R)"
+    },
+    "RUN-HAB-reksai-furia-dos-xersai": {
+      "nome": "Remendo de Toca Funda",
+      "trocar": [],
+      "antigo": "Fúria dos Serrão-de-Túnel (Serrilha-do-Baixio P)"
+    },
+    "RUN-HAB-reksai-ira-da-rainha-sondar-presas": {
+      "nome": "Trio de Garra e Sonda Seca",
+      "trocar": [],
+      "antigo": "Ira da Rainha / Sondar Presas (Serrilha-do-Baixio Q)"
+    },
+    "RUN-HAB-reksai-escavar-emergir": {
+      "nome": "Remo de Areia e Solavanco",
+      "trocar": [],
+      "antigo": "Escavar / Emergir (Serrilha-do-Baixio W)"
+    },
+    "RUN-HAB-reksai-mordida-feroz-tunel": {
+      "nome": "Mordida e Galeria Dupla",
+      "trocar": [],
+      "antigo": "Mordida Feroz / Túnel (Serrilha-do-Baixio E)"
+    },
+    "RUN-HAB-reksai-investida-do-vazio": {
+      "nome": "Uivo do Bote Subterrâneo",
+      "trocar": [],
+      "antigo": "Investida do Vazio (Serrilha-do-Baixio R)"
+    },
+    "RUN-HAB-rell-a-ferro-e-fogo": {
+      "nome": "Furto de Placa no Contato",
+      "trocar": [],
+      "antigo": "A Ferro e Fogo (Rell P)"
+    },
+    "RUN-HAB-rell-golpe-estilhacador": {
+      "nome": "Estocada de Rasga-Escudo",
+      "trocar": [],
+      "antigo": "Golpe Estilhaçador (Rell Q)"
+    },
+    "RUN-HAB-rell-ferromante-queda-esmagadora": {
+      "nome": "Desmonte de Ferro e Retomada",
+      "trocar": [],
+      "antigo": "Ferromante: Queda Esmagadora (Rell W)"
+    }
+  }
+}

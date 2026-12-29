@@ -188,6 +188,8 @@
     CREW_ACTED_ALONE: ev('UVP_CREW_ENGINE', ['memberId', 'actId', 'scene', 'defies'], [], 'Tripulante agiu por conta própria (custo e efeito reais).'),
     CREW_ACTIVITY_DONE: ev('UVP_SYSTEMIC_ENGINES', ['memberId', 'activityId'], [], 'Tripulante fez uma atividade de bordo.'),
     COMBAT_TURN_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['turn', 'attackerId', 'defenderId', 'physicalDamageApplied', 'defenderHpAfter', 'defenderDefeated', 'sourceCancelled'], [], 'Um turno de combate foi resolvido.'),
+    COMBAT_ROUND_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'act', 'round', 'ended'], [], 'Uma rodada de luta acabou: capitão, bando e inimigo agiram juntos.'),
+    CAPTAIN_FLED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'kind', 'berriesLost', 'memberTaken', 'gearLost', 'bounty'], [], 'O capitão fugiu de uma luta e deixou algo para trás.'),
     CAPTAIN_DEFEATED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'berriesLost', 'hpAfter', 'gearLost', 'memberTaken', 'bounty'], [], 'O capitão caiu numa luta e pagou o preço.'),
     SHIP_GAINED: ev('UVP_VOYAGE_ENGINE', ['name', 'how', 'hull'], [], 'O capitão passou a ter navio próprio.'),
     PLAYER_RESTED: ev('UVP_COMBAT_RESOLVER', ['fatigue', 'stamina'], ['UVP_POWER_ENGINE'], 'O capitão descansou.'),
@@ -891,7 +893,7 @@
         // headline: false quando quem chamou já publicou a notícia (arco 5).
         if (window.UVP_WORLD_SIM && p.headline !== false) {
           const where = window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.newsNameOf(locId) : locId;
-          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Mesa Alta dos Sete Portos', 'Tragédia em ' + where + ': ilha devastada, sobreviventes evacuados', { tipo: 'catastrofe-culpa', island: where, verdade: where + ' devastada (' + causeText + ').', severity: 8 });
+          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Governo Mundial', 'Tragédia em ' + where + ': ilha devastada, sobreviventes evacuados', { tipo: 'catastrofe-culpa', island: where, verdade: where + ' devastada (' + causeText + ').', severity: 8 });
         }
         if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('respiro', 24);
         const root = recordCause({ type: 'ISLAND_DESTROYED', label: 'Destruição de ' + locId, worldDay: day, entities: [locId], engines: ['UVP_WORLD_SIM', 'UVP_ECON_ENGINE', 'UVP_NPC_BRAIN', 'UVP_VOYAGE_ENGINE'], changes: { relocated, closed: true } });

@@ -17,7 +17,7 @@
 ## Regras aplicadas nesta revisão
 
 1. **Mundo único, era única.** Saiu tudo que falava em outro planeta, espaço, Soul Society, "outro universo" ou "Dia 1". O Inferno é um lugar físico sob o Portal (`GL-013`), na Grand Line.
-2. **Tradições pelo nome do jogo.** Cada ilha usa o nome completo da tradição, com a obra entre parênteses: Corsários dos Mares Indomáveis (Haki), Clãs de Selos & Névoa Costeira (Chakra), Conventos de Barreiras & Votos (Energia Amaldiçoada), Reinos de Grimórios & Torres (Mana), Dojôs da Lâmina Espiritual (Reiatsu), Guildas de Caçadores & Contratos (Nen), Serras da Respiração & Forja Solar (Respiração), Ilhas-Templo de Disciplina & Ki (Ki), Fortalezas do Ferro Negro & Sobrevivência (Vontade de Ferro), Oficinas da Troca Equivalente (Alquimia), Atóis dos Despertos & Linhagem Rara (Fator Mutante) e Portos de Detetives & Cartéis Sombrios (Arsenal do Vigilante). Akuma no Mi é à parte e combina com qualquer afinidade.
+2. **Tradições pelo nome do jogo.** Cada ilha usa o nome completo da tradição, com a obra entre parênteses: Corsários dos Mares Indomáveis (Haki), Clãs de Selos & Névoa Costeira (Chakra), Conventos de Barreiras & Votos (Energia Amaldiçoada), Reinos de Grimórios & Torres (Mana), Dojôs da Lâmina Espiritual (Reiatsu), Guildas de Caçadores & Contratos (Nen), Serras da Respiração & Forja Solar (Respiração), Ilhas-Templo de Disciplina & Ki (Ki), Fortalezas do Ferro Negro & Sobrevivência (Vontade de Ferro), Oficinas da Troca Equivalente (Alquimia), Atóis dos Despertos & Linhagem Rara (Fator Mutante) e Portos de Detetives & Cartéis Sombrios (Arsenal do Vigilante). Fruta do Diabo é à parte e combina com qualquer afinidade.
 3. **Rank dentro da faixa da região** (`REGION_DIFFICULTY`): East Blue E–C; West Blue E–B; North e South Blue D–B; Grand Line B–S; Ilha dos Homens-Peixe B–A; Ilhas do Céu B–SS; Novo Mundo A–SSS; Portal S–SS; Inferno SS–SSS. As exceções que vêm do códex estão em "Pendências".
 4. **Classe/Subclasse.** Toda pessoa com poder tem classe no formato do jogo. A classe Capitão fica só para capitães NPC. Demônios, maldições, apóstolos e homúnculos são entidades, escritos como "— (demônio)" e semelhantes. Pugilato de Maré Funda e Dials são técnica ou equipamento, não afinidade.
 5. **Personagens das obras na região de casa** (seção 2 de `personagens-das-obras.md`). Fora dela, só aparecem como boato, lenda ou evento raro com motivo.
@@ -132,7 +132,7 @@
 
 ---
 ## 1. East Blue (faixa E–C)
-Mar de entrada, o mais calmo do oceano único. O perigo aqui é gente, não o mar. Maioria esmagadora de civis sem poder. Akuma no Mi é raríssima; Haki quase não aparece; poderes de outras tradições surgem como exceção discreta ou exílio.
+Mar de entrada, o mais calmo do oceano único. O perigo aqui é gente, não o mar. Maioria esmagadora de civis sem poder. Fruta do Diabo é raríssima; Haki quase não aparece; poderes de outras tradições surgem como exceção discreta ou exílio.
 ## 2. West Blue (faixa E–B)
 Mar calmo nas rotas abertas, mas traiçoeiro em cada cais. Aqui mandam selos de cera, leilões de porão, cartéis de neblina, guildas de caçadores e conventos que contêm maldições nascidas da cobiça portuária.
 ## 3. North Blue (faixa D–B)
@@ -146,7 +146,7 @@ Dez mil metros abaixo da superfície, sob a Red Line, dentro de bolhas duplas de
 ## 7. Ilhas do Céu (faixa B–SS)
 Acima do Mar Branco, onde o ar é fino e a terra real vale mais que ouro. Só chega quem sobrevive ao jato de água que explode do mar e sobe ao céu, às rotas de vento vertical ou a balões de nuvem-fósforo. Dominam Dials celestes, Haki da Observação (que o povo do céu chama de Mantra) e mestres de Ki que vivem acima das nuvens. Qualquer chama descontrolada ou tiro de pólvora pode perfurar o piso de nuvem densa.
 ## 8. Novo Mundo (faixa A–SSS)
-A segunda metade da Grand Line: clima impossível, três agulhas de Log Pose brigando ao mesmo tempo e ilhas onde o poder de um único nome substitui leis, marés e bandeiras. Aqui vivem os grandes mestres das doze tradições, Akuma no Mi despertas, Haki avançado e facções que derrubam frotas inteiras. Quem entra sem preparo vira história curta de taverna.
+A segunda metade da Grand Line: clima impossível, três agulhas de Log Pose brigando ao mesmo tempo e ilhas onde o poder de um único nome substitui leis, marés e bandeiras. Aqui vivem os grandes mestres das doze tradições, Fruta do Diabo despertas, Haki avançado e facções que derrubam frotas inteiras. Quem entra sem preparo vira história curta de taverna.
 ## 9. Portal do Inferno (setor GL-013) (faixa S–SS)
 Zona de quarentena militar e mística na Grand Line, no limite mais hostil do oceano único. O mar escurece, o céu carrega cinza fina e todas as bússolas apontam pra uma única fissura geológica e espiritual no mar: GL-013 (LOC-007 — Cidadela da Fenda Rubra), o ÚNICO acesso físico ao Inferno. As ilhas 82 a 90 formam o anel de contenção, forja consagrada e apoio ao redor do setor — nenhuma delas abre outro portal. Aqui ninguém sobrevive sem aço consagrado, disciplina espiritual ou fôlego de veterano.
 ## 10. Inferno (faixa SS–SSS)

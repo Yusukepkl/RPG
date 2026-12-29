@@ -174,7 +174,7 @@
 **Descrição:** Antecipa em meio segundo o primeiro movimento de um atacante próximo.
 **Limitação:** Inútil contra ataques aleatórios sem intenção consciente ou emoção em pânico.
 **Contramedida:** Finta dupla sem alvo fixo ou explosão em área.
-**Evolução:** Visão do Futuro (raríssima, nível SSS/Yonkou).
+**Evolução:** Visão do Futuro (raríssima, nível SSS/Imperador).
 **Risco:** Dor de cabeça aguda após 5 minutos intensos.
 **Descrição (2):** Antecipa em meio segundo o primeiro movimento de um atacante próximo.
 <!-- dados: {"_col":"DB.techniques","_ord":14,"id":"TEC-015","name":"Leitura de Intenção Curta","tag":"SYS-001 · Observação — Avançado","systemRef":"SYS-001","fields":{"Descrição":"§Descrição","Requisitos":"SKL-008 + Haki de Observação Estágio 2.","Alcance":"15m.","Duração":"Contínua sob calma.","Custo":"Fadiga mental rápida.","Limitação":"§Limitação","Contramedida":"§Contramedida","Evolução":"§Evolução","Risco":"§Risco"},"description":"§Descrição (2)"} -->

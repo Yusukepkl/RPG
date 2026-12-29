@@ -1,44 +1,44 @@
-# Akuma no Mi: Logia
+# Fruta do Diabo: Logia
 
-## fruta-mera-mera-no-mi — Fruta da Labareda Alta
+## fruta-mera-mera-no-mi — Fruta da Chama
 `original: sim · tipo: Logia · tier: SS · preço: 2400000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":1,"name":"Fruta da Labareda Alta","type":"Logia","tier":"SS","origin":"Canônica","owner":"Sem usuário (evento/arco)","status":"Disponível em arco raro","bmPrice":2400000000,"rarity":"Extremamente rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":1,"name":"Fruta da Chama","type":"Logia","tier":"SS","origin":"Canônica","owner":"Sem usuário (evento/arco)","status":"Disponível em arco raro","bmPrice":2400000000,"rarity":"Extremamente rara"} -->
 
-## fruta-yami-yami-no-mi — Figo do Poço Cego
+## fruta-yami-yami-no-mi — Fruta da Escuridão
 `original: sim · tipo: Logia · tier: SSS · preço: 4200000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":4,"name":"Figo do Poço Cego","type":"Logia","tier":"SSS","origin":"Canônica","owner":"Hélio Barroso (usuário original)","status":"Com usuário","bmPrice":4200000000,"rarity":"Quase única"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":4,"name":"Fruta da Escuridão","type":"Logia","tier":"SSS","origin":"Canônica","owner":"Hélio Barroso (usuário original)","status":"Com usuário","bmPrice":4200000000,"rarity":"Quase única"} -->
 
-## fruta-pika-pika-no-mi — Cidra do Raio Claro
+## fruta-pika-pika-no-mi — Fruta da Luz
 `original: sim · tipo: Logia · tier: SSS · preço: 4000000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":5,"name":"Cidra do Raio Claro","type":"Logia","tier":"SSS","origin":"Canônica","owner":"Kizaru (Almirante)","status":"Com usuário","bmPrice":4000000000,"rarity":"Quase única"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":5,"name":"Fruta da Luz","type":"Logia","tier":"SSS","origin":"Canônica","owner":"Kizaru (Almirante)","status":"Com usuário","bmPrice":4000000000,"rarity":"Quase única"} -->
 
-## fruta-magu-magu-no-mi — Marmelo da Cratera Viva
+## fruta-magu-magu-no-mi — Fruta do Magma
 `original: sim · tipo: Logia · tier: SSS · preço: 4000000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":6,"name":"Marmelo da Cratera Viva","type":"Logia","tier":"SSS","origin":"Canônica","owner":"Akainu (Almirante)","status":"Com usuário","bmPrice":4000000000,"rarity":"Quase única"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":6,"name":"Fruta do Magma","type":"Logia","tier":"SSS","origin":"Canônica","owner":"Akainu (Almirante)","status":"Com usuário","bmPrice":4000000000,"rarity":"Quase única"} -->
 
-## fruta-hie-hie-no-mi — Pomo da Geada Dura
+## fruta-hie-hie-no-mi — Fruta do Gelo
 `original: sim · tipo: Logia · tier: SS · preço: 3400000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":7,"name":"Pomo da Geada Dura","type":"Logia","tier":"SS","origin":"Canônica","owner":"Ernesto Coelho / Aokiji","status":"Com usuário","bmPrice":3400000000,"rarity":"Extremamente rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":7,"name":"Fruta do Gelo","type":"Logia","tier":"SS","origin":"Canônica","owner":"Ernesto Coelho / Aokiji","status":"Com usuário","bmPrice":3400000000,"rarity":"Extremamente rara"} -->
 
-## fruta-goro-goro-no-mi — Ameixa do Estouro Azul
+## fruta-goro-goro-no-mi — Fruta do Trovão
 `original: sim · tipo: Logia · tier: SS · preço: 3500000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":8,"name":"Ameixa do Estouro Azul","type":"Logia","tier":"SS","origin":"Canônica","owner":"Teobaldo Cordeiro (usuário original)","status":"Com usuário","bmPrice":3500000000,"rarity":"Extremamente rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":8,"name":"Fruta do Trovão","type":"Logia","tier":"SS","origin":"Canônica","owner":"Teobaldo Cordeiro (usuário original)","status":"Com usuário","bmPrice":3500000000,"rarity":"Extremamente rara"} -->
 
-## fruta-suna-suna-no-mi — Tâmara da Duna Seca
+## fruta-suna-suna-no-mi — Fruta da Areia
 `original: sim · tipo: Logia · tier: S · preço: 1600000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":14,"name":"Tâmara da Duna Seca","type":"Logia","tier":"S","origin":"Canônica","owner":"Severino Maltez (usuário original)","status":"Com usuário","bmPrice":1600000000,"rarity":"Muito rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":14,"name":"Fruta da Areia","type":"Logia","tier":"S","origin":"Canônica","owner":"Severino Maltez (usuário original)","status":"Com usuário","bmPrice":1600000000,"rarity":"Muito rara"} -->
 
-## fruta-moku-moku-no-mi — Baga do Rolo de Névoa
+## fruta-moku-moku-no-mi — Fruta da Fumaça
 `original: sim · tipo: Logia · tier: A · preço: 900000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":15,"name":"Baga do Rolo de Névoa","type":"Logia","tier":"A","origin":"Canônica","owner":"Álvaro Trindade (Marinha)","status":"Com usuário","bmPrice":900000000,"rarity":"Muito rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":15,"name":"Fruta da Fumaça","type":"Logia","tier":"A","origin":"Canônica","owner":"Álvaro Trindade (Marinha)","status":"Com usuário","bmPrice":900000000,"rarity":"Muito rara"} -->
 
-## fruta-gasu-gasu-no-mi — Cabaça do Ar Azougue
+## fruta-gasu-gasu-no-mi — Fruta do Gás
 `original: sim · tipo: Logia · tier: S · preço: 1900000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":21,"name":"Cabaça do Ar Azougue","type":"Logia","tier":"S","origin":"Canônica","owner":"Sem usuário (evento/arco)","status":"Disponível em arco raro","bmPrice":1900000000,"rarity":"Extremamente rara"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":21,"name":"Fruta do Gás","type":"Logia","tier":"S","origin":"Canônica","owner":"Sem usuário (evento/arco)","status":"Disponível em arco raro","bmPrice":1900000000,"rarity":"Extremamente rara"} -->
 
-## fruta-kaze-kaze-no-mi-brisa-cortante — Vagem da Ventania Fina
+## fruta-kaze-kaze-no-mi-brisa-cortante — Fruta da Brisa Cortante
 `original: sim · tipo: Logia · tier: SS · preço: 2800000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":28,"name":"Vagem da Ventania Fina","type":"Logia","tier":"SS","origin":"Original","owner":"Sem usuário (arco futuro)","status":"Sem usuário","bmPrice":2800000000,"rarity":"Quase única"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":28,"name":"Fruta da Brisa Cortante","type":"Logia","tier":"SS","origin":"Original","owner":"Sem usuário (arco futuro)","status":"Sem usuário","bmPrice":2800000000,"rarity":"Quase única"} -->
 
 ## fruta-hoshi-hoshi-no-mi-poeira-estelar — Semente do Pó Branco
 `original: sim · tipo: Logia · tier: SS · preço: 3900000000 · coleção: FRUITS_CATALOG`
@@ -68,13 +68,13 @@
 **traits:** Chuva grossa ou balde d'água bem jogado travam a areia inteira e abrem guarda na hora. Em cais seco, dá pra amoldar truques com estaleiro amigo.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":331,"name":"Noz de Grão Seco","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Severino Maltez","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
 
-## fruta-goro-goro-no-mi-relampago — Jambo de Faísca Alta
+## fruta-goro-goro-no-mi-relampago — Fruta do Relâmpago
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Descrição:** A pele vira descarga pura: pula de um canto a outro num piscar de olho e despeja choque pesado o bastante pra apagar tripulação inteira. Quase fábula no East Blue e preço de frota inteira no Mercado Negro.
 **História:** Contam que caiu no alto de um campanário de porto durante um temporal seco que rachou o sino. O primeiro vendedor jurou nunca mais dormir debaixo do mesmo telhado que a fruta.
 **Descrição (2):** Helena Padilha azul-clara e fina, coberta por veios brancos quebrados que fazem os cabelos da nuca levantar perto da cesta. Não molha nem com garoa.
 **traits:** Aguenta maresia sem perder brilho e só ganha fama conforme o dono deixa mastro queimado pelo caminho. Contra borracha grossa ou couro isolante, perde metade da graça.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":332,"name":"Jambo de Faísca Alta","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Teobaldo Cordeiro","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":332,"name":"Fruta do Relâmpago","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Teobaldo Cordeiro","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
 
 ## fruta-hie-hie-no-mi-gelo — Sorva de Banco Frio
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
@@ -86,7 +86,7 @@
 
 ## fruta-yami-yami-no-mi-escuridao — Ginja do Breu Faminto
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Espalha uma maré preta e pesada que puxa gente pra perto e corta na mão o efeito de qualquer Akuma no Mi enquanto dura o aperto. Rara demais no East Blue e vendida só de ouvido no Mercado Negro.
+**Descrição:** Espalha uma maré preta e pesada que puxa gente pra perto e corta na mão o efeito de qualquer Fruta do Diabo enquanto dura o aperto. Rara demais no East Blue e vendida só de ouvido no Mercado Negro.
 **História:** Correu por três portos sem lei dentro de um baú de ferro lacrado com chumbo. Todo comprador anterior sumiu deixando só dívida e a marca escura na mesa de aposta.
 **Descrição (2):** Helena Padilha roxo-escura quase preta, torcida em espirais fundas que parecem engolir o brilho da lanterna. Fica estranhamente pesada quando se tenta levantar rápido.
 **traits:** Não desvia pancada comum — pelo contrário, o corpo sente cada dor em dobro. Sobrevive sem estragar em qualquer clima úmido e rende preço alto com boatos de porto.
@@ -108,13 +108,13 @@
 **traits:** Vira alvo certo de boatos e perseguição assim que o primeiro casco afunda derretido. Em barco de madeira, um passo distraído abre rombo até a quilha.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":336,"name":"Pinhão de Escória Rubra","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Heitor Drumond","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
 
-## fruta-numa-numa-no-mi-pantano — Goma de Atola-Bota
+## fruta-numa-numa-no-mi-pantano — Fruta do Pântano
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Descrição:** O corpo cede em lama preta e funda capaz de engolir barril, espada e até marujo distraído sem fazer barulho. Difícil de cruzar no East Blue e cara mesmo nos cantos tortos do Mercado Negro.
 **História:** Brotou num mangue salgado onde naufragava todo bote de arrecadação que entrava à noite. Dois pescadores encontraram a fruta afundada na raiz e venderam antes de dar a maré cheia.
 **Descrição (2):** Helena Padilha cor de barro podre com gotas turvas paradas nos sulcos. Mole de apertar, escorrega fácil na mão e solta cheiro de charco mexido.
 **traits:** Ótima pra esconder carga proibida longe da vista de fiscal de porto. Não aguenta lugar muito seco e vira barro duro se o dono perder o passo na água salgada.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":337,"name":"Goma de Atola-Bota","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Caribou","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":337,"name":"Fruta do Pântano","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Caribou","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
 
 ## fruta-gasu-gasu-no-mi-gas — Nêspera de Bafo Vivo
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
@@ -124,26 +124,26 @@
 **traits:** Não apodrece no salitre nem perde cheiro ácido se for bem vedada. Um fósforo mal riscado no porão mata aliado e inimigo antes da porta abrir.
 <!-- dados: {"_col":"FRUITS_CATALOG","_ord":338,"name":"Nêspera de Bafo Vivo","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Caesar Clown","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
 
-## fruta-yuki-yuki-no-mi-neve — Pera de Floco Frio
+## fruta-yuki-yuki-no-mi-neve — Fruta da Neve
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Descrição:** Levanta neve fina que rasga pele em corte miúdo e fecha cabine ou porão inteiro numa nevasca curta. Raríssima no East Blue e guardada pra leilão fechado no Mercado Negro.
 **História:** Veio de uma rota polar trocada por tecido grosso num ancoradouro sem fiscalização. Os marujos diziam que nunca precisavam salgar o peixe enquanto a fruta ia no porão.
 **Descrição (2):** Helena Padilha branco-azulada cheia de pontas secas que lembram crista de onda gelada. Derrete nada na mão, mas deixa a ponta do nariz fria de perto.
 **traits:** Ganha força em sala fechada e perde quase tudo sob sol alto ou perto de fornalha. Quem carrega precisa evitar água salgada e olho comprido de ladrão.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":339,"name":"Pera de Floco Frio","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Monet","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":339,"name":"Fruta da Neve","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Monet","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
 
-## fruta-mori-mori-no-mi-floresta — Caroço de Cipó Bravo
+## fruta-mori-mori-no-mi-floresta — Fruta da Floresta
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Descrição:** O corpo brota galhos, troncos e raízes grossas que atravessam tábua e puxam água e vigor de quem fica preso neles. Quase conversa de boteco no East Blue e joia de mesa fechada no Mercado Negro.
 **História:** Foi encontrada no meio do casco rachado de um velho navio-prisão onde uma árvore inteira cresceu em uma semana só. Dois carpinteiros fugiram com a fruta antes de o forte mandar queimar o barco.
 **Descrição (2):** Helena Padilha verde-escura cheia de nervuras tortas parecendo cipó trançado. Cheira forte a mato molhado depois de trovoada e pesa bem na palma.
 **traits:** Fogo aberto ou veneno forte secam a madeira em poucos minutos. Em ilha fértil vira problema sem tamanho pra qualquer patrulha que encoste perto.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":340,"name":"Caroço de Cipó Bravo","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Aramaki (Ryokugyu)","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":340,"name":"Fruta da Floresta","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Aramaki (Ryokugyu)","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
 
-## fruta-susu-susu-no-mi-fuligem — Cacau de Picumã Preto
+## fruta-susu-susu-no-mi-fuligem — Fruta da Fuligem
 `original: sim · tipo: Logia · tier: S · preço: 2399999999 · coleção: FRUITS_CATALOG`
 **Descrição:** A carne se parte em fuligem seca e leve que forma vultos escuros pelo ar pra despistar guarda ou cobrir retirada. Quase ninguém viu no East Blue e sai caro no Mercado Negro.
 **História:** Saiu do fundo de uma chaminé de forno de porto que não soltava fogo havia anos. Os garotos que limpavam a cinza acharam a fruta quente e venderam pro primeiro barco de passagem.
 **Descrição (2):** Helena Padilha preta e aveludada, cheia de sulcos que largam pó cinza fino nos dedos. Parece fruta assada demais, mas não seca nunca por dentro.
 **traits:** Deixa mancha preta em vela, camisa e mapa — pista fácil pra investigador paciente. Em chuva grossa, a fuligem pesa e cai antes de ganhar altura.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":341,"name":"Cacau de Picumã Preto","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Karasu","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":341,"name":"Fruta da Fuligem","type":"Logia","rarity":"Lendária","tier":"S","origin":"Canônica (One Piece)","user":"Karasu","price":2399999999,"desc":"§Descrição","levelLabel":"S+","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Logia)."}],"entityKind":"item"} -->

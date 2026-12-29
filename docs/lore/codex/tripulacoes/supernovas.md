@@ -3,7 +3,7 @@
 ## sn-01 — Corsários da Lâmina Cinza
 `mar: East Blue → Grand Line · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Formada por ex-duelistas de um arquipélago fronteiriço, evitam chamar atenção da Marinha enquanto acumulam contratos de escolta e batalhas rápidas.
-**historyLog 1 › text:** Estabelecida no banco separado de Supernovas (sem Akuma no Mi confirmada).
+**historyLog 1 › text:** Estabelecida no banco separado de Supernovas (sem Fruta do Diabo confirmada).
 <!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":0,"id":"sn-01","name":"Corsários da Lâmina Cinza","sea":"East Blue → Grand Line","ship":"Corte de Prata","motto":"Quem hesita afunda antes do vento.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Rota de Log Pose Inicial","background":"§História","supernovas":[{"name":"Riven Kael","age":21,"role":"Capitão / Duelista","bounty":115000000,"style":"Esgrima dupla de contra-ataque","hasFruit":false},{"name":"Dante Vesper","age":20,"role":"Imediato / Estrategista","bounty":98000000,"style":"Armas de fio e leitura tática","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-02 — Bando do Selo Carmesim
@@ -27,7 +27,7 @@
 ## sn-05 — Galeão dos Sete Nós
 `mar: East Blue → Grand Line · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Conhecidos pela disciplina incomum para piratas jovens, preferem abordagens organizadas e resgate de prisioneiros por dinheiro.
-**historyLog 1 › text:** Sem usuários de Akuma no Mi; destaque em tática.
+**historyLog 1 › text:** Sem usuários de Fruta do Diabo; destaque em tática.
 <!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":4,"id":"sn-05","name":"Galeão dos Sete Nós","sea":"East Blue → Grand Line","ship":"Nó de Aço","motto":"Amarre o caos antes que ele escape.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Recrutamento de Carpinteiro","background":"§História","supernovas":[{"name":"Ciro Valen","age":23,"role":"Capitão / Oficial Desertor","bounty":118000000,"style":"Lança naval e comando tático","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-06 — Bruma de Esmeralda
@@ -58,7 +58,7 @@
 
 ## sn-10 — Rouxinóis de Pólvora
 `mar: East Blue · coleção: SUPERNOVA_CREWS_BASE`
-**História:** Bando barulhento e audacioso que conquistou reputação enfrentando tripulações maiores sem recuar nem usar Akuma no Mi.
+**História:** Bando barulhento e audacioso que conquistou reputação enfrentando tripulações maiores sem recuar nem usar Fruta do Diabo.
 **historyLog 1 › text:** Crescem no mesmo ritmo dos demais Supernovas da Pior Geração.
 <!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":9,"id":"sn-10","name":"Rouxinóis de Pólvora","sea":"East Blue","ship":"Faisca Livre","motto":"Rir alto enquanto a tempestade fecha.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Desafio Contra Pirata Veterano","background":"§História","supernovas":[{"name":"Juno Faísca","age":18,"role":"Capitã / Lutadora Acrobática","bounty":112000000,"style":"Chutes acrobáticos e pólvora tática","hasFruit":false},{"name":"Bento Mirante","age":20,"role":"Atirador / Sabotador","bounty":99000000,"style":"Tiros de ricochete e granadas de fumaça","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 

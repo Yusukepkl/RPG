@@ -31,12 +31,12 @@
 **O que muda depois:** Cadu Rebite e Murilo Alísio viram manchete em toda a Grand Line; a Pena Cinza amplia seu acervo público.
 
 ## Marco 3 — O julgamento na Escarpa das Três Bibliotecas
-**Região:** Grand Line — Paraíso (Escarpa das Três Bibliotecas, `LOC-005`) · **Faixa de rank:** B–S · **Envolvidos:** **Ernesto Ponteiro** (SS), **Gerson Betume** (SS), **Cadu Rebite** (S), **Sônia Carretel** (B) e censores nobres apoiados por enviados da **Agentes do Selo Sem Letra**.
+**Região:** Grand Line — Paraíso (Escarpa das Três Bibliotecas, `LOC-005`) · **Faixa de rank:** B–S · **Envolvidos:** **Ernesto Ponteiro** (SS), **Gerson Betume** (SS), **Cadu Rebite** (S), **Sônia Carretel** (B) e censores nobres apoiados por enviados da **Polícia Secreta do Governo**.
 **Antes no mundo:** Marco 2 resolvido; casas nobres acusam a Anti-Magia de heresia e tentam fechar as bibliotecas públicas.
 **Sinais antes:** *Boato:* dizem que vão prender o garoto da espada negra em praça pública. *Manchete:* "NOBREZA EXIGE PROIBIÇÃO DA ANTI-MAGIA NA GRAND LINE". *No porto:* escribas escondem livros velhos dentro de barris de peixe.
 **Sem o capitão:** Gerson Betume e a Esquadra do Casco Torto entram no tribunal sem pedir licença; Ernesto Ponteiro suspende o confisco exigindo provas reais, e os censores recuam humilhados.
 **Outros 2 desfechos:** (1) Cadu Rebite é banido das torres oficiais e passa a operar em portos livres com apoio popular; (2) os censores queimam uma ala inteira da biblioteca, acendendo rebelião nas ilhas.
-**Entradas e preços:** *Ajudar:* entregar provas de campo em favor da Pena Cinza, atraindo olhar dos Agentes do Selo Sem Letra. *Atrapalhar:* testemunhar contra os plebeus por ouro nobre, fechando portas nos esquadrões. *Lucrar:* evacuar livros raros por frete pago, arriscando revista armada. *Assistir:* acompanhar o julgamento da ponte suspensa.
+**Entradas e preços:** *Ajudar:* entregar provas de campo em favor da Pena Cinza, atraindo olhar da Polícia Secreta do Governo. *Atrapalhar:* testemunhar contra os plebeus por ouro nobre, fechando portas nos esquadrões. *Lucrar:* evacuar livros raros por frete pago, arriscando revista armada. *Assistir:* acompanhar o julgamento da ponte suspensa.
 **O que muda depois:** Ernesto Ponteiro reafirma abertura contra o preconceito; a tensão entre nobres e esquadrões vira racha aberto.
 
 ## Marco 4 — O cerco dos vulcões de mana
