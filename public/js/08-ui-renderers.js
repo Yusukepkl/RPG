@@ -48,6 +48,22 @@ function newCreationDraft() {
 }
 let uvpCreationDraft = newCreationDraft();
 
+/** O que um caminho da criação ensina: as primeiras técnicas e, no escolhido, a primeira lição. Vazio até o pacote da cultura chegar. */
+function pathTeachesHtml(pathId, picked) {
+  const list = pathCultureTechniques(powerPathById(pathId));
+  if (!list.length) return '';
+  const first = list.slice(0, 4);
+  const more = list.length - first.length;
+  return `<strong>Ensina:</strong> ${esc(first.map(t => t.name).join(', '))}${more ? ` e mais ${more}` : ''}.${picked ? `<span class="block text-sky-200"><strong>Primeira lição:</strong> ${esc(list[0].name)}. ${esc(list[0].note)}</span>` : ''}`;
+}
+
+/** Baixa as técnicas da cultura que a criação está mostrando e completa os cartões dos caminhos, sem redesenhar a tela. */
+function showPathTechniques() {
+  UVP_PACOTES.pedir(cultureTechniquePack(uvpCreationDraft.affinityId)).then(ok => {
+    if (ok) document.querySelectorAll('[data-path-teaches]').forEach(el => { el.innerHTML = pathTeachesHtml(el.dataset.pathTeaches, el.dataset.pathTeaches === uvpCreationDraft.path); });
+  });
+}
+
 /**
  * Cartão do arco 1 na aba Jogar: os marcos (resultado fixo), quem é o antagonista, como está a
  * relação com o bando rival, a hora e a maré. Só leitura (UVP_ARC1.status).
@@ -369,6 +385,7 @@ function renderJogar() {
                   <strong class="text-slate-100">${esc(p.name)}</strong> <span class="text-[10px] ${p.rarity === 'comum' ? 'text-slate-400' : 'text-amber-300'}">${esc(pathRarity[p.rarity])}</span>
                   <div class="text-[10px] text-slate-300 leading-snug">${esc(p.summary)}</div>
                   <div class="text-[10px] text-slate-400 leading-snug"><strong>Limite:</strong> ${esc(p.limit)}</div>
+                  <div class="text-[10px] text-slate-300 leading-snug" data-path-teaches="${esc(p.id)}">${pathTeachesHtml(p.id, draft.path === p.id)}</div>
                 </div>
               </label>`).join('')}
           </div>`)}
@@ -398,6 +415,11 @@ function renderJogar() {
         if (sub) draft.subclass = sub.value;
       }
     };
+    // As técnicas da cultura só são baixadas quando a pessoa olha a afinidade ou o caminho.
+    el.querySelectorAll('details[data-fold="afinidade"], details[data-fold="caminho"]').forEach(d => {
+      if (d.open) showPathTechniques();
+      else d.addEventListener('toggle', () => { if (d.open) showPathTechniques(); }, { once: true });
+    });
     el.querySelectorAll('input[name="init-power-mode"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
     // O caminho depende da afinidade: a lista muda, e o foco volta para a opção tocada.
     ['init-class', 'init-affinity', 'init-path'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
@@ -430,6 +452,7 @@ function renderJogar() {
         return showToast(res.msg, 'err');
       }
       if (res.duplicate) return;
+      UVP_PACOTES.pedir(cultureTechniquePack(draft.affinityId));
       uvpCreationDraft = newCreationDraft();
       updateHeader(); renderAll();
       scrollToCurrentScene();
@@ -2563,6 +2586,20 @@ function sheetRowsHtml(rows) {
   return rows.filter(r => r[1]).map(([k, v]) => `<div class="text-slate-400"><strong class="text-slate-200">${esc(k)}:</strong> ${esc(v)}</div>`).join('');
 }
 
+/** Técnicas da cultura que o capitão já sabe, cada uma fechada até ser tocada. */
+function renderLessonsHtml(lessons) {
+  if (!lessons.length) return '';
+  return `
+    <div class="space-y-1 pt-1">
+      <strong class="text-slate-200">Técnicas da cultura (${lessons.length})</strong>
+      ${lessons.map(t => `
+        <details class="uvp-fold" data-lesson>
+          <summary><span><strong class="text-slate-100">${esc(t.name)}</strong> <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(t.rank)}">Rank ${esc(t.rank)}</span></span></summary>
+          <div class="space-y-1 pt-1">${sheetRowsHtml([['Efeito', t.effect], ['O que se vê', t.sign], ['Custo e limite', t.limit], ['Contramedida', t.counter]])}</div>
+        </details>`).join('')}
+    </div>`;
+}
+
 function renderLongCampaignSystemsCard() {
   const curSea = (state.currentIsland && state.currentIsland.sea) || 'East Blue';
   const mult = getSeaEconomyMultiplier(curSea);
@@ -3216,6 +3253,7 @@ function renderCrewFullSheetHtml(member) {
                 <div class="flex justify-between gap-1"><strong class="text-slate-100">${esc(sk.name)}</strong><span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(sk.status || 'Em formação')}</span></div>
                 ${sheetRowsHtml([['Origem', sk.origin], ['Domínio', sk.domain], ['Custo', sk.cost], ['Limite', sk.limit], ['Contramedida', sk.counter]])}
                 <div class="text-emerald-300/90"><strong>Falta evoluir:</strong> ${esc(sk.toEvolve || '—')}</div>
+                ${renderLessonsHtml(sk.lessons || [])}
               </div>
             `).join('') : '<div class="text-[11px] text-slate-400">As habilidades evoluem em cena com origem, custo e limite.</div>'}
           </div>

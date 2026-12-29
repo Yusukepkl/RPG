@@ -2966,12 +2966,23 @@
     const path = powerPathById(ps.path);
     add(coreTechniquesFor(sysId, path));
     add(pathTechniques(path));
-    if (ps.birthrightAwake) add(pathTechniques(powerPathById(ps.birthright)));
+    add(pathCultureTechniques(path));
+    if (ps.birthrightAwake) {
+      add(pathTechniques(powerPathById(ps.birthright)));
+      add(pathCultureTechniques(powerPathById(ps.birthright), { fromStage: POWER_BIRTHRIGHT.awakensAt }));
+    }
     if (ps.pact) add(pathTechniques(powerPactOf(sysId)));
     const second = POWER_PATH_RULES.second;
     add(pathTechniques(powerPathById(ps.secondPath)), t => ({ stage: t.stage + second.stageDelay, cost: Math.round(t.cost * second.costMult), secondPath: true }));
+    add(pathCultureTechniques(powerPathById(ps.secondPath), second), () => ({ secondPath: true }));
     add(allSystemTechniques(sysId).filter(t => ps.learnedExtra.includes(t.id)));
     return Array.from(out.values()).sort((a, b) => a.stage - b.stage);
+  }
+
+  /** O capitão já sabe fazer a técnica? Pelo estágio e, nas da cultura, pelo domínio em que ela se abre. */
+  function knowsTechnique(ps, sysId, t) {
+    if (ps.learnedExtra.includes(t.id)) return true;
+    return t.stage <= stageForXp(ps.mastery[sysId]).stage && !(Number(t.opensAt) > Number(ps.mastery[sysId]));
   }
 
   /** Reserva máxima de energia do sistema: a do estágio, menos o que o pacto levou. */
@@ -3127,7 +3138,7 @@
     const id = String(techId || '').toUpperCase();
     const d = powerData();
     for (const sys of d.systems) {
-      const t = allSystemTechniques(sys.id).find(x => x.id === id);
+      const t = allSystemTechniques(sys.id).find(x => x.id === id) || systemCultureTechniques(sys.id).find(x => x.id === id);
       if (t) return { tech: t, systemId: sys.id };
     }
     if (d.akuma) {
@@ -3162,7 +3173,7 @@
         energy: ps.energy[sysId],
         maxEnergy: maxEnergyFor(ps, sysId),
         weakness: sys ? sys.weakness : '',
-        techniques: sheetTechniques(ps, sysId).map(t => Object.assign({ unlocked: t.stage <= st.stage || ps.learnedExtra.includes(t.id), rank: techniqueRank(t) }, t))
+        techniques: sheetTechniques(ps, sysId).map(t => Object.assign({ unlocked: knowsTechnique(ps, sysId, t), rank: techniqueRank(t) }, t))
       };
     });
     const fruit = ps.fruit ? Object.assign({}, ps.fruit, { rank: ps.fruit.rank || fruitRankByName(ps.fruit.name) }) : null;
@@ -3376,6 +3387,7 @@
     if (found.tech.stage > st.stage && !ps.learnedExtra.includes(found.tech.id)) {
       return { ok: false, msg: found.tech.name + ' exige estágio ' + found.tech.stage + '; o capitão está no estágio ' + st.stage + ' (' + st.label + ').', blockedByRule: 'POWER-STAGE' };
     }
+    if (!knowsTechnique(ps, found.systemId, found.tech)) return { ok: false, msg: found.tech.name + ' ainda não sai: falta treino.', blockedByRule: 'POWER-LEARNING' };
     const energy = Number(ps.energy[found.systemId] || 0);
     const overexert = energy < found.tech.cost;
     if (overexert && !o.overexert) {
@@ -3605,31 +3617,42 @@
   /**
    * O que o capitão tem contra este alvo agora: a técnica que mais fere, uma que abre a guarda, se o
    * aço comum encontra o corpo e se a água parada resolve. Só leitura; a cena monta as opções.
+   * Com a cena, reveza entre as técnicas que ferem quase igual (POWER_SCENE_RULES.nearBest) e entre as que abrem a guarda.
    * @param {string} defenderId
+   * @param {number} [scene]
    */
-  function fightChoices(defenderId) {
+  function fightChoices(defenderId, scene) {
     const prof = defenderProfile(defenderId) || { systems: [], nature: 'FISICO', body: null, element: null, fruitType: null, nullifier: null };
     const v = ensureState();
     const ps = ensurePowerSheet();
     const blade = weaponPowerTraits();
     const nature = (t) => t.natureOverride || systemNature(t.systemId, ps.fruit);
     const reach = (t) => resolveInteraction({
-      attackerNature: nature(t), attackerSystem: t.systemId, solarForge: blade.solar, nullifier: blade.seaStone ? 'kairouseki' : null,
+      attackerNature: nature(t), attackerSystem: t.systemId, solarForge: blade.solar, nullifier: (t.selfOnly ? null : t.nullifier) || (blade.seaStone ? 'kairouseki' : null),
       element: t.element || (t.systemId === 'akuma_no_mi' && ps.fruit ? ps.fruit.element : null),
       defenderSystem: prof.systems[0], defenderSystems: prof.systems, defenderNature: prof.nature, defenderBody: prof.body, defenderElement: prof.element,
       defenderFruit: prof.fruitType ? { type: prof.fruitType } : null
-    }).multiplier;
-    const best = (list) => list.map(t => ({ t, worth: t.power * reach(t) })).filter(x => x.worth > 0).sort((a, b) => b.worth - a.worth)[0] || null;
+    });
+    const turn = Math.max(0, Math.floor(Number(scene) || 0));
+    const best = (list) => {
+      const sorted = list.map(t => ({ t, worth: t.power * reach(t).multiplier })).filter(x => x.worth > 0).sort((a, b) => b.worth - a.worth);
+      const near = sorted.filter(x => x.worth >= sorted[0].worth * POWER_SCENE_RULES.nearBest);
+      return near.length ? near[turn % near.length] : null;
+    };
     const hits = (opts) => combatTechniques(opts).filter(t => t.kind === 'ataque');
     const ready = best(hits());
     const forced = ready ? null : best(hits({ overexert: true }));
     const pick = ready || forced;
     const opened = v && v.combat.opening && v.combat.opening.targetId === String(defenderId).toUpperCase();
-    const setup = opened ? null : combatTechniques().filter(t => ['controle', 'percepcao', 'mobilidade'].includes(t.kind) && !t.selfOnly && (t.kind !== 'controle' || reach(t) > 0)).pop() || null;
+    const opens = (t) => (t.kind === 'controle' ? reach(t).touches : t.kind === 'anulacao' ? reach(t).cancelsDefenderPower : true);
+    const setups = opened ? [] : combatTechniques().filter(t => (POWER_KIND_EFFECTS[t.kind] || {}).opening && !t.selfOnly && opens(t)).reverse();
+    // As opções de guarda só aparecem em cena par: o revezamento anda de duas em duas.
+    const latest = setups.filter(t => t.stage >= setups[0].stage - 1);
+    const setup = latest.length ? latest[Math.floor(turn / 2) % latest.length] : null;
     const steel = resolveInteraction({ attackerNature: blade.blessed ? 'VITAL' : 'FISICO', solarForge: blade.solar, nullifier: blade.seaStone ? 'kairouseki' : null, defenderSystem: prof.systems[0], defenderSystems: prof.systems, defenderNature: prof.nature, defenderBody: prof.body });
     return {
       technique: pick ? { id: pick.t.id, name: pick.t.name, note: pick.t.note, overexert: !ready } : null,
-      setup: setup ? { id: setup.id, name: setup.name, note: setup.note } : null,
+      setup: setup ? { id: setup.id, name: setup.name, note: setup.note, kind: setup.kind } : null,
       steelTouches: !['intangivel', 'maldito'].includes(prof.body) || steel.touches,
       water: prof.body === 'intangivel',
       ownFruit: Boolean(ps && ps.fruit)
@@ -3668,6 +3691,16 @@
       lastTechnique: sheet.lastTechnique ? sheet.lastTechnique.name : null,
       weaknesses: sheet.systems.map(s => s.weakness).filter(Boolean)
     };
+  }
+
+  /**
+   * O que o códex conta de uma técnica da cultura, para a cena e para o pedido à IA. null nas outras técnicas.
+   * @param {string} techId
+   * @returns {{name: string, sign: string, effect: string, limit: string}|null}
+   */
+  function techniqueLore(techId) {
+    const found = findTechnique(techId);
+    return found && found.tech.culture ? { name: found.tech.name, sign: found.tech.sign, effect: found.tech.effect, limit: found.tech.limit } : null;
   }
 
   /** Texto legível da regra de interação, para telas e Códex. */
@@ -3747,6 +3780,7 @@
     regenEnergy,
     checkTechnique: (techId, opts) => { const r = checkTechnique(techId, opts); return r.ok ? { ok: true, techniqueId: r.found.tech.id, systemId: r.found.systemId } : r; },
     getNarrativeSummary,
+    techniqueLore,
     describeInteractionRules,
   });
 

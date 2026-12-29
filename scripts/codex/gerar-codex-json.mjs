@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Gera os dados que o jogo lê a partir do códex único (docs/lore/codex).
 // Uso (na raiz do repositório): node scripts/codex/gerar-codex-json.mjs [--check]   (ou: npm run codex)
-// Saída, em cinco arquivos:
+// Saída:
 // - public/js/00-codex-dados.js (window.UVP_CODEX_DADOS): só o que a primeira tela precisa para abrir.
 // - public/js/codex/mundo.js, jutsus.js e lore.js: os pacotes de PACOTES, que o jogo baixa depois (UVP_PACOTES, em 01).
+// - public/js/codex/tecnicas_<sistema>.js: as técnicas de uma cultura. O jogo só baixa a do capitão.
 // - public/js/codex/textos.js (window.UVP_CODEX_TEXTOS): a leitura da enciclopédia (Runeterra, as 12 culturas e o
 //   índice de tudo). O jogo só baixa este quando alguém abre a enciclopédia ou pede a prosa da IA.
 // Com --check, só confere se as saídas estão em dia com docs/lore/codex (sai com 1 se não estiver).
@@ -17,11 +18,13 @@
 // - Linha que começa com [mestre] é só do mestre. Arquivos com "_" na frente, README.md e guias/
 //   são referência: ficam fora dos dados do jogo.
 // - As ilhas do Atlas e das culturas (sem "dados") viram a coleção ATLAS_NOVAS: ver ilhas-do-mapa.mjs.
+// - As técnicas das culturas (sem "dados") viram as coleções TECNICAS_<sistema>: ver tecnicas-regras.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
 import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilhas-do-mapa.mjs';
+import { montarTecnicas, VIAS } from './tecnicas-regras.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -36,7 +39,8 @@ const TEXTO_DE_ILHA = ['economy', 'currentConflict', 'background', 'rumorHook'];
 export const PACOTES = {
   mundo: { janela: 'UVP_CODEX_MUNDO', campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'] } },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
-  lore: { janela: 'UVP_CODEX_LORE', lore: true }
+  lore: { janela: 'UVP_CODEX_LORE', lore: true },
+  ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
 };
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/];
@@ -148,8 +152,8 @@ export function lerCodex() {
         const e = { id, nome, cat, arq: rel, cultura: ctx.cultura, mar: ctx.mar, texto: textoLivre };
         if (textoMestre) e.mestre = textoMestre;
         if (b.nota) e.nota = true;
-        // A linha de leitura (mar, cultura, rank) só serve para montar o mapa: não vai para o jogo.
-        if (ehIlhaDoMapa(id)) Object.defineProperty(e, 'cab', { value: cab });
+        // A linha de leitura (mar, cultura, rank) só serve para montar o mapa e as técnicas: não vai para o jogo.
+        Object.defineProperty(e, 'cab', { value: cab });
         textos.push(e);
       }
     }
@@ -198,6 +202,9 @@ export function gerar({ darCodigos = false } = {}) {
   d.problemas.push(...mapa.problemas);
   if (mapa.novas.length && !darCodigos) d.problemas.push(`ilhas novas sem código no mapa (rode npm run codex): ${mapa.novas.join(', ')}`);
   d.colecoes.ATLAS_NOVAS = mapa.ilhas;
+  const tecnicas = montarTecnicas(d, new Set(d.colecoes.POWER_PATHS.map(p => p.id)));
+  d.problemas.push(...tecnicas.problemas);
+  Object.assign(d.colecoes, tecnicas.colecoes);
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
   // O hash é do códex inteiro e vai em todos os arquivos: o jogo recusa pacote de outra versão.

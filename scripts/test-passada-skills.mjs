@@ -137,7 +137,8 @@ if (!ONLY.length || ONLY.some(id => BROWSER_IDS.some(b => id.startsWith(b) || b.
     await page.eval(`(async () => { localStorage.clear(); for (const d of await indexedDB.databases()) await new Promise(ok => { const q = indexedDB.deleteDatabase(d.name); q.onsuccess = q.onerror = q.onblocked = ok; }); })()`);
     await page.openGame();
   };
-  const campaign = () => page.eval(`${start('skills')}; renderAll()`);
+  // As técnicas da cultura do capitão chegam antes do primeiro toque: até lá o jogo guarda o toque.
+  const campaign = async () => { await page.eval(`${start('skills')}; renderAll()`); await page.eval(`UVP_PACOTES.pedir(cultureTechniquePack(state.captainCanon.powerSheet.affinityId))`); };
   const pick = () => page.eval(`document.querySelector('.opt-btn').click()`);
   /** Enche o localStorage até não caber mais uma campanha; sobra menos de 5 mil letras. */
   const fill = () => page.eval(`(() => { let n = 0; for (const size of [200000, 5000]) { const s = 'x'.repeat(size); try { for (;;) localStorage.setItem('cheio' + n++, s); } catch { /* cheio neste tamanho */ } } return n; })()`);
