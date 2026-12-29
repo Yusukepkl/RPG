@@ -6747,6 +6747,7 @@
     if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
     if (!Array.isArray(L.strawHat.log)) L.strawHat.log = [];
     if (!L.warlord || typeof L.warlord !== 'object') L.warlord = { status: 'nenhum', seat: null, untilDay: 0, nextOfferDay: 0, sinceDay: null, order: null, nextOrderDay: 0, orderSeq: 0, burned: false };
+    if (!L.pursuit || typeof L.pursuit !== 'object') L.pursuit = { lastDay: 0, count: 0, facId: null, npcId: null };
     ensurePressSlice(L);
     if (oldLog) backfillIslandLog(L);
     return L;
@@ -8266,6 +8267,52 @@
     return { region, heat, hunt: h ? { fac: h.fac, untilDay: h.untilDay } : null };
   }
 
+  /** Por que ninguém alcança o capitão agora (texto curto) ou null se a rua está livre para quem procura. */
+  function pursuitBlock(L, day) {
+    const v = ensureState();
+    if (!v.arc1 || v.arc1.status !== 'concluido') return 'arco 1';
+    if (v.arcs && v.arcs.phase) return 'arco em cena';
+    if (v.voyage && v.voyage.active) return 'no mar';
+    const poster = captainPoster(L);
+    if (!poster || poster.estado !== 'ativo') return 'sem cartaz';
+    // De cama depois de uma derrota: quem escondeu o capitão ainda esconde.
+    if ((state.injuries || []).some(i => i && i.cause === 'COMBAT_DEFEAT' && day - Number(i.startedDay) < COMBAT_FLOW.defeat.bedDays)) return 'de cama';
+    const band = pursuitBandFor(playerTotalBounty());
+    // O sossego conta da última chegada ou do primeiro dia do cartaz: a notícia leva tempo para virar gente.
+    const since = Math.max(Number(L.pursuit.lastDay) || 0, Number(poster.diaEmissao) || 0);
+    return !band || day - since < band.gapDays ? 'sossego' : null;
+  }
+
+  /**
+   * Caçador de recompensa ou Marinha que alcança o capitão nesta cena (ADR 0016, parte 2). A chance, o lado
+   * e o rank vêm do valor dos cartazes; o calor e a caçada da região somam. A pessoa nasce no gerador de NPCs.
+   * @param {number} sceneNumber entra na semente do sorteio
+   * @returns {null|{npc: object, facId: string, total: number, vitals: object}}
+   */
+  function pursuitArrival(sceneNumber) {
+    return runTx('Quem vem atrás do cartaz', ['UVP_LIVING_WORLD', 'UVP_PROCEDURAL_ENGINE'], (tx) => {
+      ensureLivingWorld();
+      const L = ensureLiving();
+      const day = livingDay();
+      if (pursuitBlock(L, day)) return { ok: true, arrival: null };
+      const total = playerTotalBounty();
+      const here = encounterPressureHere();
+      const rnd = npcRng(npcHash32(livingSeed() + '|perseguicao|' + day + '|' + sceneNumber));
+      const pick = pursuitPick({ total, heat: here.heat, hunt: here.hunt, present: presenceIn(here.region).map(p => p.id) }, rnd(), rnd());
+      if (!pick) return { ok: true, arrival: null };
+      const made = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'cartaz-' + sceneNumber, forceKind: 'combatente', classId: 'combatente', rankMin: pick.band.ranks[0], rankMax: pick.band.ranks[1] });
+      // Lugar sem porto para chegar: hoje ninguém alcança.
+      if (!made || !made.ok || !made.npc) return { ok: true, arrival: null };
+      const npc = made.npc;
+      npc.role = pursuerRole(pick.facId, npc.rank, npc.gender);
+      npcHistory(npc, day, 'Chegou atrás do cartaz do capitão.');
+      L.pursuit = { lastDay: day, count: L.pursuit.count + 1, facId: pick.facId, npcId: npc.id };
+      tx.queueEvent('BOUNTY_PURSUIT_ARRIVED', { npcId: npc.id, facId: pick.facId, rank: npc.rank, total, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      const vit = window.UVP_COMBAT_RESOLVER.getActorVitals(npc.id);
+      return { ok: true, arrival: { npc, facId: pick.facId, total, vitals: { hp: vit.hp, maxHp: vit.maxHp } } };
+    }).arrival || null;
+  }
+
   /**
    * Entrega um preso à Marinha (13.2, ato entregar-procurado): só com o navio no porto e a Marinha
    * presente na região. Paga o cartaz do preso e ele sai da lista. Recusa sem mexer em nada.
@@ -8652,6 +8699,7 @@
     newsNameOf,
     interveneInStep,
     encounterPressureHere,
+    pursuitArrival,
     islandHistory,
     noteIsland: (code, entry) => runTx('Histórico da ilha ' + code, ['UVP_LIVING_WORLD'], () => ({ ok: true, added: Boolean(islandByCode(code)) && writeIslandNote(ensureLiving(), code, Object.assign({ day: livingDay() }, entry)) }), { persist: false }),
     deliverPrisoner,

@@ -194,5 +194,97 @@ t('RIT-11 antes dos arcos ninguém é preso, e quem não é Marinha nem caçador
   assert.deepEqual(r, [0, 0]);
 });
 
+/** Atalhos da perseguição: chegada direta no motor e cena inteira. */
+const PURSUE = `
+  const LW = UVP_LIVING_WORLD; LW.ensure();
+  const quiet = () => T.tx(() => { state.enginesV6.living.pursuit = { lastDay: -99, count: 0, facId: null, npcId: null }; T0(); });
+  const T0 = () => { const p = T.captain(); if (p) p.diaEmissao = -99; };
+  const tries = (n) => { let c = 0; for (let i = 0; i < n; i++) { quiet(); if (LW.pursuitArrival(5000 + i)) c++; } return c; };`;
+
+t('RIT-12 quanto maior o cartaz, mais gente vem, mais forte e mais vezes a Marinha', () => {
+  const r = run(`
+    const at = (total, extra) => { const ctx = Object.assign({ total, present: ['fac-mar', 'fac-hun'] }, extra); let n = 0, mar = 0;
+      for (let i = 0; i < 100; i++) for (let j = 0; j < 100; j++) { const p = pursuitPick(ctx, (i + 0.5) / 100, (j + 0.5) / 100); if (p) { n++; if (p.facId === 'fac-mar') mar++; } }
+      return [n / 100, n ? Math.round(100 * mar / n) : 0]; };
+    const vals = [0, 5e6, 20e6, 50e6, 200e6, 800e6, 2e9];
+    return { curve: vals.map(v => at(v)), bands: PURSUIT.bands.map(b => [b.gapDays, rankIndex(b.ranks[0]), rankIndex(b.ranks[1])]),
+      hot: at(50e6, { heat: { 'fac-mar': 5 } }), hunt: at(50e6, { hunt: { fac: 'fac-hun' } }), alone: at(50e6, { present: ['fac-hun'] }), nobody: at(2e9, { present: [] }),
+      roles: [pursuerRole('fac-hun', 'C', 'f'), pursuerRole('fac-mar', 'B', 'f'), pursuerRole('fac-mar', 'SS', 'm')] };`);
+  assert.deepEqual(r.curve, [[0, 0], [2, 30], [3, 35], [5, 45], [8, 55], [12, 65], [16, 70]]);
+  for (let i = 1; i < r.bands.length; i++) assert.ok(r.bands[i][0] < r.bands[i - 1][0] && r.bands[i][1] > r.bands[i - 1][1] && r.bands[i][2] > r.bands[i - 1][2]);
+  assert.ok(r.hot[0] === 10 && r.hot[1] > 60, JSON.stringify(r.hot));
+  assert.ok(r.hunt[0] === 11 && r.hunt[1] < 35, JSON.stringify(r.hunt));
+  assert.deepEqual([r.alone[1], r.nobody[0]], [0, 0]);
+  assert.deepEqual(r.roles, ['Caçadora de recompensa', 'Capitã da Marinha', 'Vice-almirante da Marinha']);
+});
+
+t('RIT-13 quem chega tem o rank da faixa, até acima do teto da região, e o motor de luta aceita', () => {
+  const r = runArcs(`${PURSUE}
+    const seen = (valor) => { T.poster(valor); const out = []; for (let i = 0; i < 400 && out.length < 6; i++) { quiet(); const a = LW.pursuitArrival(100 + i); if (a) out.push([a.npc.rank, a.npc.role, a.facId, UVP_COMBAT_RESOLVER.canFace(a.npc.id), a.vitals.hp > 0]); } return out; };
+    return { low: seen(5e6), high: seen(800e6), region: LW.weatherHere().region, max: REGION_DIFFICULTY.regions[LW.weatherHere().region].max };`);
+  assert.ok(r.low.length === 6 && r.low.every(x => 'ED'.includes(x[0]) && x[3] && x[4]), JSON.stringify(r.low));
+  assert.ok(r.high.length === 6 && r.high.every(x => 'AS'.includes(x[0]) && x[3]), JSON.stringify(r));
+  assert.ok([...r.low, ...r.high].every(x => x[2] === 'fac-mar' ? /Marinha/.test(x[1]) : /^Caçadora? de recompensa$/.test(x[1])), JSON.stringify(r));
+  assert.equal(r.max, 'C');
+});
+
+t('RIT-14 ninguém chega sem cartaz valendo, no mar, de cama, no clímax de um arco, no arco 1 nem no sossego', () => {
+  const r = runArcs(`${PURSUE}
+    const none = tries(150); T.poster(2e9); const open = tries(150); const v = state.enginesV6;
+    const w = (set, undo) => { T.tx(set); const n = tries(150); T.tx(undo); return n; };
+    const out = {
+      suspensa: w(() => { T.captain().estado = 'suspensa'; }, () => { T.captain().estado = 'ativo'; }),
+      mar: w(() => { v.voyage.active = { toLocId: 'x', toName: 'x', etaDays: 2 }; }, () => { v.voyage.active = null; }),
+      cama: w(() => { state.injuries.push({ target: 'Capitão', label: 'Costela', part: 'tronco', severity: 'grave', cause: 'COMBAT_DEFEAT', daysRemaining: 10, startedDay: state.worldDay }); }, () => { state.injuries = []; }),
+      crise: w(() => { v.arcs.phase = 'crise'; }, () => { v.arcs.phase = null; }),
+      arco1: w(() => { v.arc1.status = 'ativo'; }, () => { v.arc1.status = 'concluido'; }) };
+    quiet(); let first = null; for (let i = 0; i < 400 && !first; i++) first = LW.pursuitArrival(9000 + i);
+    let again = 0; for (let i = 0; i < 150; i++) if (LW.pursuitArrival(20000 + i)) again++;
+    T.poster(2e9); T.tx(() => { v.living.pursuit.lastDay = -99; T.captain().diaEmissao = state.worldDay; }); let fresh = 0; for (let i = 0; i < 150; i++) if (LW.pursuitArrival(30000 + i)) fresh++;
+    return { none, open, out, first: Boolean(first), again, fresh };`);
+  assert.equal(r.none, 0);
+  assert.ok(r.open >= 10, 'com cartaz alto e rua livre alguém chega: ' + r.open);
+  assert.deepEqual(r.out, { suspensa: 0, mar: 0, cama: 0, crise: 0, arco1: 0 });
+  assert.deepEqual([r.first, r.again, r.fresh], [true, 0, 0]);
+});
+
+t('RIT-15 a cena abre a luta com quem veio: prosa sem número, preço na nota, e a rodada um é a primeira troca', () => {
+  const r = runArcs(`${PURSUE}
+    T.poster(60e6); let s = null;
+    for (let i = 0; i < 300 && !s; i++) { quiet(); advanceScene('Andar pelo cais', 'Rui Maré anda pelo cais.', { label: 'Andar pelo cais', silentRender: true }); if (state.currentScene.combatState.active) s = JSON.parse(JSON.stringify(state.currentScene)); }
+    if (!s) return null;
+    const live = state.enginesV6.living.pursuit; const o = s.options[0]; advanceScene(o.label, o.outcome, Object.assign({ silentRender: true }, o)); const n = state.currentScene.combatState;
+    return { cs: s.combatState, prose: s.paragraphs[0].text, title: s.title, note: s.mechanicalNotes[0], kinds: s.options.map(x => x.engineAction.type), live, next: [n.round, n.defenderId] };`);
+  assert.ok(r, 'alguém chegou numa cena');
+  assert.deepEqual([r.cs.round, r.cs.result, r.cs.defenderId], [0, 'luta', r.live.npcId]);
+  assert.ok(!/\d/.test(r.prose) && r.prose.includes(r.cs.enemy), r.prose);
+  assert.ok(/60\.000\.000 B\$/.test(r.note) && /rank [CB]\./.test(r.note), r.note);
+  assert.ok(r.kinds.includes('combat') && r.kinds.includes('combat_retreat'), JSON.stringify(r.kinds));
+  assert.deepEqual(r.next, [1, r.cs.defenderId]);
+});
+
+t('RIT-16 a mesma cena sorteia igual, e save antigo sem a memória da perseguição abre e funciona', () => {
+  const r = runArcs(`${PURSUE}
+    T.poster(2e9); let hit = 0; for (let i = 1; i < 400 && !hit; i++) { quiet(); if (LW.pursuitArrival(i)) hit = i; }
+    const same = []; for (let i = 0; i < 3; i++) { quiet(); same.push(Boolean(LW.pursuitArrival(hit))); }
+    T.tx(() => { delete state.enginesV6.living.pursuit; }); state = JSON.parse(JSON.stringify(state)); hydrateGameState(); T.tx(() => { LW.ensure(); T0(); });
+    return { hit, same, slice: JSON.parse(JSON.stringify(state.enginesV6.living.pursuit)), after: (() => { quiet(); return Boolean(LW.pursuitArrival(hit)); })(), poster: T.captain().valor };`);
+  assert.ok(r.hit > 0);
+  assert.deepEqual(r.same, [true, true, true]);
+  assert.deepEqual(r.slice, { lastDay: 0, count: 0, facId: null, npcId: null });
+  assert.deepEqual([r.after, r.poster], [true, 2e9]);
+});
+
+t('RIT-17 num mês de cenas, cartaz grande traz mais gente que cartaz pequeno', () => {
+  const month = (valor) => runArcs(`${PURSUE}
+    T.poster(${valor}); T.tx(T0); let n = 0;
+    for (let d = 0; d < 60; d++) { for (let i = 0; i < 6; i++) if (LW.pursuitArrival(d * 6 + i)) n++; UVP_WORLD_SIM.advanceDays(1); T.tx(() => { state.enginesV6.arcs.phase = null; state.enginesV6.living.hunts = []; }); }
+    return n;`);
+  const [small, mid, big] = [month(5e6), month(50e6), month(2e9)];
+  console.log(`  chegadas em 60 dias de seis cenas: ${small} (5 milhões), ${mid} (50 milhões), ${big} (2 bilhões)`);
+  assert.ok(small >= 1 && small < mid && mid < big, [small, mid, big].join(' '));
+  assert.ok(small <= 5 && big <= 20, [small, mid, big].join(' '));
+});
+
 console.log(`\n${passed}/${total} testes de ritmo e consequência passaram.`);
 if (passed !== total) process.exit(1);

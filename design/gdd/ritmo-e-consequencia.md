@@ -30,3 +30,23 @@ Idades não mudam na partida.
 - Braço quebrado tira força. Costela quebrada faz o golpe do outro doer mais. Médico e técnica de cura encurtam o prazo.
 - Civil não leva peça.
 - A prosa conta tudo sem número; os números ficam no Diário de bordo da cena.
+
+## Quem vem atrás do cartaz
+
+Antes, caçador e Marinha só apareciam por um botão; nenhuma cena trazia alguém. Agora cada cena em terra sorteia uma chegada
+pelo valor somado dos cartazes do bando.
+
+| Valor do bando | Chance por cena | Sossego entre chegadas | Rank de quem vem | Caçador / Marinha |
+|---|---|---|---|---|
+| até 10 milhões | 2% | 10 dias | E ou D | 70 / 30 |
+| 10 a 30 milhões | 3% | 8 dias | D ou C | 65 / 35 |
+| 30 a 100 milhões | 5% | 6 dias | C ou B | 55 / 45 |
+| 100 a 500 milhões | 8% | 5 dias | B ou A | 45 / 55 |
+| 500 milhões a 1,5 bilhão | 12% | 4 dias | A ou S | 35 / 65 |
+| acima de 1,5 bilhão | 16% | 3 dias | S ou SS | 30 / 70 |
+
+- Cada ponto de calor da Marinha ou dos caçadores na região soma 1 ponto na chance. Uma caçada declarada soma 6. Os dois puxam o lado.
+- Numa simulação de 60 dias com seis cenas por dia, sem caçada: 3 chegadas com 5 milhões, 7 com 50 milhões e 17 com 2 bilhões.
+- Quem chega abre a luta. O capitão escolhe entre bater, usar o que sabe ou recuar.
+- O mar mais calmo não protege: cartaz alto traz gente acima do teto da região.
+- A prosa conta quem é sem número. O valor e o rank ficam no Diário de bordo da cena.
