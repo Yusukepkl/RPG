@@ -224,7 +224,7 @@ function playAndShowScene(label, outcome, meta) {
   if (title) title.focus({ preventScroll: true });
 }
 
-/** Escolhas à vista de uma vez; o resto abre em "Mais escolhas". Na luta aparecem todas. */
+/** Escolhas à vista de uma vez; o resto abre em "Mais escolhas". Na luta quem decide é a própria escolha (fold). */
 const OPTIONS_AT_ONCE = 5;
 
 /** O servidor do jogo tem o narrador por IA? Sem resposta, o botão de reescrever não aparece. */
@@ -241,14 +241,37 @@ async function checkAiNarrator() {
   return aiNarratorOnline;
 }
 
-/** Placar da luta: a vida dos dois lados e o que a última troca tirou de cada um. */
+/**
+ * O que pesa na luta além da vida: fôlego e guarda, objetivo, lugar e tempo, leitura do inimigo e a ordem das vezes.
+ * Placar de save antigo não tem estes campos e fica só com a vida.
+ */
+function fightDetailsHtml(f) {
+  const ground = BATTLE_GROUNDS[f.ground];
+  if (!ground) return '';
+  const low = f.breath < COMBAT_ROUND.breath.shortAt;
+  const cracked = f.captainOpen || f.guard <= COMBAT_ROUND.guard.onCaptain.golpe;
+  const chip = (label, value, bad) => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${label} <strong class="${bad ? 'text-rose-200' : 'text-emerald-200'}">${value}</strong></li>`;
+  const live = f.active ? `<ul id="cena-luta-corpo" aria-label="Fôlego e guarda do capitão" class="flex flex-wrap gap-1.5 text-xs">${chip('Fôlego', `${Number(f.breath)}%`, low)}${chip('Guarda', f.captainOpen ? 'aberta' : `${Number(f.guard)}%`, cracked)}</ul>` : '';
+  const g = f.goal;
+  const goal = g ? `<p id="cena-luta-objetivo" class="text-xs text-amber-200"><strong>Objetivo:</strong> ${esc(g.title)}${f.active ? ` (${Number(g.step)} de ${Number(g.need)})${g.left ? `. <span class="text-slate-300">${g.left === 1 ? 'Falta 1 rodada' : `Faltam ${Number(g.left)} rodadas`}; o risco é ${esc(g.lose)}.</span>` : ''}` : g.done ? ': cumprido' : ''}</p>` : '';
+  const sight = f.sight || {};
+  const seen = f.active ? [`Ânimo de ${f.enemy}: ${sight.mood || 'firme'}`,
+    sight.helped ? 'com reforço ao lado' : sight.call ? `reforço em ${sight.call === 1 ? '1 rodada' : sight.call + ' rodadas'}` : '',
+    sight.next ? 'na próxima rodada, ' + FOE_TURN_TEXT[sight.next] : '', sight.weak ? `${sight.weak} (${sight.gain})` : ''].filter(Boolean).join('; ') + '.' : '';
+  const skies = (f.skies || []).map(id => BATTLE_SKIES[id]).filter(Boolean);
+  const place = `<details class="uvp-fold text-xs"><summary><span id="cena-luta-lugar" class="text-slate-300">Lugar: <strong class="text-slate-100">${esc([ground.label].concat(skies.map(x => x.label.toLowerCase())).join(', '))}</strong></span></summary><ul class="space-y-0.5 pt-1 text-slate-300">${[ground].concat(skies).map(x => `<li><strong class="text-slate-100">${esc(x.label)}.</strong> ${esc(x.hint.charAt(0).toUpperCase() + x.hint.slice(1))}.</li>`).join('')}</ul></details>`;
+  const order = Array.isArray(f.order) && f.order.length ? `<div class="text-xs text-slate-300">Ordem desta rodada, pela velocidade:<ol id="cena-luta-ordem" class="flex flex-wrap gap-1.5">${f.order.map((t, i) => `<li class="${t.acted ? 'text-slate-200' : 'text-slate-400'}">${i + 1}. ${esc(t.who)} <strong class="tabular-nums">${t.first ? 'na frente' : Number(t.speed)}</strong>${t.acted ? '' : ' (não agiu)'}${i < f.order.length - 1 ? ',' : ''}</li>`).join('')}</ol></div>` : '';
+  return `${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${order}${place}`;
+}
+
+/** Placar da luta: a vida dos dois lados, o que a última troca tirou de cada um e o que pesa na próxima (fightDetailsHtml). */
 function fightCardHtml(f) {
   const bar = (name, hp, max, lost, color) => {
     const pct = Math.max(0, Math.min(100, Math.round((Number(hp) / Math.max(1, Number(max))) * 100)));
     return `<div><div class="flex justify-between gap-2 text-xs"><strong class="text-slate-100">${esc(name)}</strong><span class="tabular-nums text-slate-300">${Number(hp)}/${Number(max)}${lost > 0 ? ` <span class="text-rose-300">−${Number(lost)}</span>` : ''}</span></div>
       <div class="h-2 rounded-full bg-slate-800 overflow-hidden" role="meter" aria-label="Vida de ${esc(name)}" aria-valuemin="0" aria-valuemax="${Number(max)}" aria-valuenow="${Number(hp)}"><div class="h-full ${color}" style="width:${pct}%"></div></div></div>`;
   };
-  const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga' };
+  const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga', fuga_inimigo: 'O inimigo fugiu', objetivo: 'Objetivo cumprido' };
   const HOW = { luta: ['na luta', 'text-emerald-200'], longe: ['longe', 'text-slate-300'], medo: ['com medo', 'text-amber-200'], ferido: ['com ferida', 'text-amber-200'], caido: ['no chão', 'text-rose-200'], fugiu: ['fugiu', 'text-rose-200'], preso: ['preso', 'text-rose-200'] };
   const crew = Array.isArray(f.crew) ? f.crew : [];
   return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
@@ -256,6 +279,7 @@ function fightCardHtml(f) {
     ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
     ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
     ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
+    ${fightDetailsHtml(f)}
   </div>`;
 }
 
@@ -518,8 +542,14 @@ function renderJogar() {
     .concat(state.meta.totalBounty > 0 ? [['Cartaz', fmtBerries(state.meta.totalBounty)]] : []);
   const notes = Array.isArray(s.mechanicalNotes) ? s.mechanicalNotes : [];
   const fight = s.combatState && (s.combatState.round || s.combatState.active) ? s.combatState : null;
-  const shownOptions = fight && fight.active ? s.options : s.options.slice(0, OPTIONS_AT_ONCE);
-  const moreOptions = s.options.slice(shownOptions.length);
+  // Fora da luta, o que ela deixou no corpo continua à vista: fôlego curto e feridas do capitão.
+  if (!fight || !fight.active) {
+    const breath = Number(((state.enginesV6 || {}).combat || {}).playerStamina);
+    if (Number.isFinite(breath) && breath < COMBAT_ROUND.breath.shortAt * 2) statusChips.push(['Fôlego', `${Math.round(breath)}%`]);
+    (state.injuries || []).filter(i => i && i.target === 'Capitão').slice(0, 3).forEach(i => statusChips.push([i.label || i.name, i.permanent || !(i.daysRemaining > 0) ? 'para sempre' : i.daysRemaining === 1 ? '1 dia' : `${i.daysRemaining} dias`]));
+  }
+  const shownOptions = fight && fight.active ? s.options.filter(o => !o.fold) : s.options.slice(0, OPTIONS_AT_ONCE);
+  const moreOptions = s.options.filter(o => !shownOptions.includes(o));
   const optionHtml = (o) => `
             <button data-opt="${esc(o.id)}" class="opt-btn w-full text-left p-3 rounded-xl bg-slate-900/90 border border-slate-700 hover:border-amber-400/70 transition">
               <div class="text-sm font-bold text-amber-100">${esc(o.label)}</div>
@@ -539,7 +569,7 @@ function renderJogar() {
           <p class="${premiseInNarration ? 'hidden md:block ' : ''}text-xs text-slate-300 mt-1 max-w-2xl">${esc(s.premise)}</p>
         </div>
         <div class="flex flex-wrap items-center gap-1.5 shrink-0">
-          ${statusChips.map(([k, v]) => `<span class="pill bg-slate-950/80 border-slate-700 text-slate-300">${k} <strong class="text-amber-200">${esc(v)}</strong></span>`).join('')}
+          ${statusChips.map(([k, v]) => `<span class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(k)} <strong class="text-amber-200">${esc(v)}</strong></span>`).join('')}
           ${sceneCall}
         </div>
       </div>

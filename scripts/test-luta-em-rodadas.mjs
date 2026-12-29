@@ -8,38 +8,11 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
 import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
+import { FIGHT_SETUP as SETUP } from './lib/fight-driver.mjs';
 import { openRealBrowser } from './lib/real-browser.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 const ONLY = (process.env.LR_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
-
-/** Campanha com o arco 1 fechado, três tripulantes (combatente, navegador, médico) e dois inimigos de rua. */
-const SETUP = (crew = "['combatente', 'navegador', 'medico']") => `(() => {
-  H.start('rodadas', { crew: ${crew} }); H.scene(); H.scene(); H.scene();
-  const engine = UVP_TRANSACTION_ENGINE;
-  const tx = (fn) => engine.run({ name: 'Preparo do teste', engines: ['TESTE'], persist: false, throwOnResultFalse: false, execute: () => { fn(); return { ok: true }; } });
-  const F = UVP_COMBAT_RESOLVER;
-  window.T = {
-    tx,
-    foe: { id: 'NPC-MAR-T', name: 'Sargento Fole' },
-    hp: (id) => F.getActorVitals(id).hp,
-    set: (id, hp) => { F.getActorVitals(id); tx(() => { state.enginesV6.combat.actorVitals[id].hp = hp; }); },
-    /** Joga a rodada e desfaz tudo: serve para achar um sorteio com o resultado procurado. */
-    probe: (k, input) => { let out = null; engine.run({ name: 'Sonda', engines: ['TESTE'], persist: false, throwOnResultFalse: true, execute: () => { state.enginesV6.combat.turnCount = 1000 + k; out = JSON.parse(JSON.stringify(F.exchange(Object.assign({ defenderId: T.foe.id }, input)))); return { ok: false, msg: 'sonda' }; } }); return out; },
-    /** A primeira rodada de verdade em que o resultado serve. */
-    until: (input, good) => { for (let k = 0; k < 120; k++) { const o = T.probe(k, input); if (o && o.ok && good(o)) { tx(() => { state.enginesV6.combat.turnCount = 1000 + k; }); return F.exchange(Object.assign({ defenderId: T.foe.id }, input)); } } throw new Error('nenhum sorteio serviu'); },
-    many: (input, n) => Array.from({ length: n || 60 }, (_, k) => T.probe(k, input)),
-    scene: (engineAction) => { const r = advanceScene('Teste', 'Rui Maré age.', { engineAction: Object.assign({ defenderId: T.foe.id, defenderName: T.foe.name }, engineAction), silentRender: true }); if (!r.ok) throw new Error(JSON.stringify(r)); return state.currentScene; },
-    poster: (valor) => tx(() => { UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'East Blue', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; })
-  };
-  tx(() => {
-    state.meta.berries = 10000;
-    const base = { kind: 'combatente', origin: 'Original', relationScore: -2, alive: true, islandCode: state.islandCode };
-    state.npcs.push(Object.assign({ id: 'NPC-MAR-T', name: 'Sargento Fole', role: 'Sargento da Marinha', rank: 'C' }, base));
-    state.npcs.push(Object.assign({ id: 'NPC-CAC-T', name: 'Dona Fisga', role: 'Caçadora de recompensas', rank: 'D' }, base));
-  });
-  F.getActorVitals('PLAYER');
-})()`;
 
 function boot(crew) {
   const r = bootGameInIsolatedVm(html);
@@ -99,10 +72,10 @@ await t('LR-04 um tripulante pode dar o último golpe, e a vitória é cobrada u
   const r = run(`const deeds = () => state.enginesV6.living.deeds.length; UVP_LIVING_WORLD.ensure(); const d0 = deeds();
     T.set('PLAYER', 100); let x = null; for (let hp = 8; hp < 60 && !x; hp += 2) { T.set(T.foe.id, hp); const k = T.many({}, 30).findIndex(o => o.finisher); if (k >= 0) { T.tx(() => { state.enginesV6.combat.turnCount = 1000 + k; }); x = UVP_COMBAT_RESOLVER.exchange({ defenderId: T.foe.id }); } }
     const deed = state.enginesV6.living.deeds[0];
-    return { by: x.finisher, ended: x.ended, reply: x.reply, hp: T.hp(T.foe.id), beaten: UVP_COMBAT_RESOLVER.isBeaten(T.foe.id), n: deeds() - d0, member: deed.memberName, fight: state.enginesV6.combat.fight };`);
+    return { by: x.finisher, ended: x.ended, reply: x.reply, late: x.order.findIndex(t => t.kind === 'inimigo' && t.acted) > x.order.findIndex(t => t.who === x.finisher), hp: T.hp(T.foe.id), beaten: UVP_COMBAT_RESOLVER.isBeaten(T.foe.id), n: deeds() - d0, member: deed.memberName, fight: state.enginesV6.combat.fight };`);
   assert.ok(r.by);
   assert.equal(r.ended, 'vitoria');
-  assert.equal(r.reply, null, 'quem caiu não responde');
+  assert.equal(r.late, false, 'quem caiu não responde: só respondeu quem agiu antes do último golpe');
   assert.equal(r.hp, 0);
   assert.equal(r.beaten, true);
   assert.equal(r.n, 1);
@@ -139,10 +112,10 @@ await t('LR-07 bando que protege corta o golpe no capitão', () => {
 });
 
 await t('LR-08 provocar põe o golpe no capitão e abre a guarda para a rodada seguinte', () => {
-  const r = run(`const all = T.many({ act: 'falar', talk: 'provocar' }, 60); const yes = all.filter(o => o.talk.ok);
-    T.until({ act: 'falar', talk: 'provocar' }, o => o.talk.ok); const next = UVP_COMBAT_RESOLVER.exchange({ defenderId: T.foe.id });
-    return { yes: yes.length, no: all.length - yes.length, aim: yes.every(o => o.reply), opening: next.result.opening };`);
-  assert.ok(r.yes > 5 && r.no > 5, JSON.stringify(r));
+  const r = run(`const ask = { act: 'falar', talk: 'provocar' }; const all = T.many(ask, 60);
+    T.until(ask, o => o.talk.ok && o.opened); const next = UVP_COMBAT_RESOLVER.exchange({ defenderId: T.foe.id }); UVP_COMBAT_RESOLVER.exchange(Object.assign({ defenderId: T.foe.id }, ask)); UVP_COMBAT_RESOLVER.exchange(Object.assign({ defenderId: T.foe.id }, ask));
+    return { yes: all.filter(o => o.talk.ok).length, tired: T.many(ask, 60).filter(o => o.talk.ok).length, aim: all.every(o => o.reply), opening: next.result.opening };`);
+  assert.deepEqual([r.yes, r.tired], [60, 0], 'sem sorteio: vale até a piada cansar');
   assert.ok(r.aim);
   assert.equal(r.opening, 1.25);
 });
@@ -175,14 +148,16 @@ await t('LR-11 sem dinheiro ou sem bando, o jogo diz o que falta, e a cena não 
   assert.equal(r.moved, 0);
 });
 
-await t('LR-12 tentativa livre dá certo ou não pelo motor: tira o golpe do inimigo ou paga por inteiro', () => {
-  const r = run(`const go = (tryKind, strike) => T.many({ act: 'tentar', tryKind, strike }, 80); const a = go('ambiente', false), s = go('engano', true), d = go('esquiva', false);
-    const mean = (l) => l.reduce((x, n) => x + n, 0) / l.length; const dmg = (l, ok) => mean(l.filter(o => o.attempt.ok === ok && o.reply).map(o => o.reply.totalDamage));
-    return { yes: a.filter(o => o.attempt.ok).length, no: a.filter(o => !o.attempt.ok).length, safe: a.filter(o => o.attempt.ok).every(o => !o.reply && !o.wounded && o.opened), hit: s.every(o => Boolean(o.result) === o.attempt.ok), dodge: dmg(d, true), late: dmg(d, false),
-      tired: tryChance('engano', { EI: 50, IP: 50 }, { EI: 50, IP: 50 }, 100, 0) < tryChance('engano', { EI: 50, IP: 50 }, { EI: 50, IP: 50 }, 0, 0), again: tryChance('engano', { EI: 50, IP: 50 }, { EI: 50, IP: 50 }, 0, 2) < tryChance('engano', { EI: 50, IP: 50 }, { EI: 50, IP: 50 }, 0, 0) };`);
-  assert.ok(r.yes > 5 && r.no > 5, JSON.stringify(r));
+await t('LR-12 tentativa livre dá certo ou não pelos fatos, sem sorteio: tira o golpe do inimigo ou paga por inteiro', () => {
+  const r = run(`const go = (tryKind, strike) => T.many({ act: 'tentar', tryKind, strike }, 40); const rank = (x) => T.tx(() => { state.npcs.find(n => n.id === T.foe.id).rank = x; });
+    const mean = (l) => l.reduce((x, n) => x + n, 0) / l.length; const dmg = (l) => mean(l.filter(o => o.reply).map(o => o.reply.totalDamage)); const oks = (l) => l.filter(o => o.attempt.ok).length;
+    const eq = { EI: 50, IP: 50 }; rank('E'); const a = go('ambiente', false), s = go('engano', true), d = go('esquiva', false); rank('SSS'); const a2 = go('ambiente', false), s2 = go('engano', true);
+    return { yes: [oks(a), oks(s), oks(d)], no: [oks(a2), oks(s2)], safe: a.every(o => (!o.reply && !o.wounded) || o.order.findIndex(t => t.kind === 'inimigo') < o.order.findIndex(t => t.kind === 'capitao')), hit: s.every(o => o.result) && s2.every(o => !o.result), dodge: dmg(d), plain: dmg(T.many({}, 40)),
+      tired: tryForce('engano', eq, eq, 100, 0) < tryForce('engano', eq, eq, 0, 0), again: tryForce('engano', eq, eq, 0, 2) < tryForce('engano', eq, eq, 0, 0) };`);
+  assert.deepEqual(r.yes, [40, 40, 40], 'contra gente fraca, dá certo sempre');
+  assert.deepEqual(r.no, [0, 0], 'contra gente forte demais, não dá nunca');
   assert.ok(r.safe && r.hit && r.tired && r.again, JSON.stringify(r));
-  assert.ok(r.dodge < r.late * 0.6, JSON.stringify(r));
+  assert.ok(r.dodge < r.plain * 0.6, JSON.stringify(r));
 });
 
 await t('LR-13 usar item gasta a vez: o efeito vem, a peça some e o inimigo age', () => {
