@@ -1398,7 +1398,7 @@ function visitNextPlaceOnIsland(m) {
 const ISLAND_PART_KINDS = Object.freeze({
   ruina: Object.freeze({
     label: 'Ruína', days: 2, suppliesPerDay: 4, finds: 'peca', berries: Object.freeze([3000, 9000]), hint: 'Dá para achar peça antiga e moeda velha.',
-    names: Object.freeze(['Torre sem Telhado', 'Muralha Engolida', 'Templo Afundado', 'Forte dos Degraus Partidos', 'Aqueduto Quebrado', 'Salão das Colunas Caídas']),
+    names: Object.freeze(['Torre sem Telhado', 'Muralha Engolida', 'Colunas do Limo Verde', 'Forte dos Degraus Partidos', 'Aqueduto Quebrado', 'Salão das Colunas Caídas']),
     go: 'O mato fecha atrás de quem passa, e as pedras começam a ter canto reto.',
     after: 'No segundo dia, uma laje cede e mostra o que ninguém vinha buscar há muito tempo.'
   }),
@@ -2315,7 +2315,7 @@ function speakPlaceBackground(placeObj) {
 const POWER_NATURES = Object.freeze({
   ESPIRITO: Object.freeze({ label: 'Espírito / Vontade', note: 'Força da alma e da vontade. Toca o que é imaterial: maldições, intangibilidade e entidades de energia.' }),
   VITAL: Object.freeze({ label: 'Energia Vital', note: 'Energia do próprio corpo (aura, ki, fôlego). Reforça golpes; alcança o imaterial só em parte.' }),
-  NATUREZA: Object.freeze({ label: 'Força da Natureza', note: 'Elementos do mundo moldados por técnica (fogo, vento, raio, terra, água). Segue o ciclo elemental.' }),
+  NATUREZA: Object.freeze({ label: 'Couraça de Mangue-Pedra', note: 'Elementos do mundo moldados por técnica (fogo, vento, raio, terra, água). Segue o ciclo elemental.' }),
   MALDICAO: Object.freeze({ label: 'Maldição', note: 'Energia de emoções negativas. Invisível e intocável para quem não tem espírito ou maldição.' }),
   ARCANO: Object.freeze({ label: 'Arcano / Mana', note: 'Magia de mana e grimórios. Vulnerável à Anti-Magia.' }),
   MATERIA: Object.freeze({ label: 'Matéria', note: 'Transforma ou molda a matéria. Não cria vida e não toca a alma.' }),

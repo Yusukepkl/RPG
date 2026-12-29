@@ -303,7 +303,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Chamas de Yamamoto
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Fala curta e pesada que cala o pátio inteiro; cobra postura antes de ouvir desculpa.
 **Gesto:** Apoia os nós dos dedos num bastão de aço escuro gasto diante do peito.
 **Objetivo:** Segurar as muralhas de pé mesmo quando o tempo cobra jeitos novos de lutar.
@@ -316,7 +316,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta / Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Versos de Barreira e Estalo (reiatsu)
 **Voz:** Voz mansa e boa de brincadeira que foge de papelada, mas endurece na hora se encostam nos mais novos.
 **Gesto:** Ajeita o punho da túnica e estende uma tigela rasa de chá antes de começar.
 **Objetivo:** Manter as divisões inteiras sem repetir a dureza fria dos tempos antigos.
@@ -329,7 +329,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Fala mansa, firme e sem pressa; elogia o pé firme no convés antes de cobrar o corte certo.
 **Gesto:** Bate devagar com dois dedos no osso do ombro esquerdo, solta o ar devagar pelo nariz e ajusta os óculos de latão.
 **Objetivo:** Ensinar oficiais novatos a segurar o fôlego e o remo no temporal sem deixar um pulmão gasto travar o serviço.
@@ -342,7 +342,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Kidō de Hadō e Bakudō / Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo / Esgrima de Fio Acordado (reiatsu)
 **Voz:** Educada até doer; fala baixo e devagar o suficiente para fazer marujo bêbado sentar direito e calar a boca na hora.
 **Gesto:** Enxuga os dedos manchados de tintura de erva num pano cru e sustenta o olhar parado sem levantar o tom.
 **Objetivo:** Manter a enfermaria abastecida e de pé mesmo sob temporal pesado, guardando em silêncio o tempo em que resolvia briga de doca na lâmina.
@@ -355,7 +355,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
 **Voz:** Rápida, ácida e cheia de curiosidade ruim; trata naufrágio, febre e ferida aberta como ótimo material de bancada.
 **Gesto:** Gira o monóculo de cobre até estalar e esfrega o polegar sujo de carvão no canto do queixo.
 **Objetivo:** Testar ligas, venenos e truques de lâmina novos em qualquer porão livre, sem perder sono com etiqueta de porto.
@@ -368,7 +368,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Remadores da Cara Partida
-**Via e sistema:** Zanjutsu da Lâmina Desperta / Resurrección das Máscaras (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Quebra da Carranca Branca (reiatsu)
 **Voz:** Arrastada e zombeteira de estivador velho; ri de promessa de chefe e lê mentira de longe antes do aperto de mão.
 **Gesto:** Morde a ponta de um cachimbo apagado, inclina o corpo no poste do cais e ergue uma sobrancelha.
 **Objetivo:** Segurar o bando de exilados com comida na panela enquanto fareja quem tenta repetir velha traição de muralha.
@@ -381,7 +381,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Guarda das Borboletas
-**Via e sistema:** Hohō e Passo Relâmpago (reiatsu)
+**Via e sistema:** Trote de Salto Curto (reiatsu)
 **Voz:** Curta, seca e cortante; corta conversa fiada no meio quando o vento vira em serviço de vigia.
 **Gesto:** Confere o nó das botas macias com a ponta do pé e mantém o queixo reto mirando a linha d'água.
 **Objetivo:** Manter a patrulha silenciosa afiada e pontual, sem deixar admiração antiga atrapalhar a ordem do cais.
@@ -394,7 +394,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Solta, barulhenta e bem-humorada; foge de caderno de ponto o dia inteiro e aparece primeiro quando alguém precisa segurar cabo.
 **Gesto:** Puxa o lenço terracota da testa com uma mão, abana o rosto e solta uma risada curta antes de agir.
 **Objetivo:** Impedir que o capitão rígido que acompanha se esgote sozinho e carregar em silêncio a falta de um velho amigo.
@@ -407,7 +407,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bandeira
-**Via e sistema:** Zanjutsu da Lâmina Desperta / Hohō e Passo Relâmpago (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Trote de Salto Curto (reiatsu)
 **Voz:** Mansa, lenta e carregada de ditado de pescador; ninguém sabe se está contando piada ou avisando que vai chover faca.
 **Gesto:** Coça a barba por fazer enquanto encara o interlocutor com olhos arregalados e sorriso torto.
 **Objetivo:** Executar um plano demorado e sem testemunha para acertar uma conta velha aberta em nome de quem ficou para trás.
@@ -420,7 +420,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Sem bandeira
-**Via e sistema:** Zanjutsu da Lâmina Desperta / Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Versos de Barreira e Estalo (reiatsu)
 **Voz:** Baixa, medida e paciente; fala como quem pesa cada palavra para não desperdiçar sal nem sangue.
 **Gesto:** Pára no meio do passo virando o ouvido para o lado do vento e acerta a faixa de pano sobre os olhos.
 **Objetivo:** Cobrar uma justiça dura contra quem manda matar sem sujar as mãos, mesmo aceitando um caminho torto para isso.
@@ -433,7 +433,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (reiatsu)
 **Voz:** Reta, seca e sem volume; cobra explicação prática para cada afeto, raiva ou teimosia que os outros chamam de normal.
 **Gesto:** Bate o calcanhar na areia branca para tirar o pó e permanece de braços soltos, sem piscar.
 **Objetivo:** Entender por que tripulantes frágeis continuam subindo a bordo uns pelos outros mesmo vendo o estrago de perto.
@@ -446,7 +446,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corsários da Máscara Quebrada
-**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (reiatsu)
 **Voz:** Estourada e direta; corta explicação comprida no meio e cobra acerto no cais antes da maré virar.
 **Gesto:** Estala os nós dos dedos, cospe de lado na areia e dá um passo encurtando a distância.
 **Objetivo:** Derrubar qualquer um que tente se achar dono das dunas e acertar o duelo que ficou pela metade.
@@ -459,7 +459,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (reiatsu)
 **Voz:** Mole, sonolenta e simpática; empurra qualquer chefia para quem estiver com mais pressa e prefere soneca à briga.
 **Gesto:** Boceja por cima do punho fechado e ajeita o poncho nos ombros antes de responder pela metade.
 **Objetivo:** Achar gente que aguente ficar na mesma mesa sem tremer nem fugir por causa da pressão que carrega.
@@ -472,7 +472,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (reiatsu)
 **Voz:** Limpa, firme e sem rodeio; despreza covardia contra ilha pobre e põe o corpo na frente quando o assunto é amigo.
 **Gesto:** Apoia a lança de freixo nas duas mãos e passa o polegar na cicatriz fina do queixo antes de falar.
 **Objetivo:** Segurar as matilhas das dunas longe dos portos pequenos que só querem vender sal e peixe seco em paz.
@@ -485,7 +485,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
 **Voz:** Pesada, pausada e definitiva; conversa como quem já leu a conta inteira e espera só o silêncio do outro.
 **Gesto:** Apoia os dois polegares na gola de pelo do sobretudo e olha a maré sem mexer o pescoço.
 **Objetivo:** Concentrar força bastante para derrubar a velha ordem entre muralhas e dunas e impor o próprio estatuto.
@@ -498,7 +498,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
-**Via e sistema:** Fullbring de Objeto Afetivo (reiatsu)
+**Via e sistema:** Vínculo de Talismã Caseiro (reiatsu)
 **Voz:** Quase não abre a boca; solta frase curta e segura, mais pesada pelo silêncio que pelo volume.
 **Gesto:** Empurra os óculos quadrados para o topo do nariz e coloca a mão calejada na frente do amigo menor.
 **Objetivo:** Segurar o tranco pelos companheiros de cais sem jamais puxar briga contra quem não consegue se defender.
@@ -511,7 +511,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta / Hohō e Passo Relâmpago (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Trote de Salto Curto (reiatsu)
 **Voz:** Equilibrada e cuidadosa de quem confere duas vezes a notícia; não enfeita derrota nem vende bravata de graça.
 **Gesto:** Lambe a ponta do lápis de chumbo, firma o caderno no joelho e só então levanta o rosto.
 **Objetivo:** Deixar anotado quem ficou de pé e quem caiu nas patrulhas sem maquiagem de boletim oficial.
@@ -524,7 +524,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
 **Voz:** Suave e hesitante no convés seco, mas firme e rápida no segundo em que alguém chega sangrando.
 **Gesto:** Confere o nó do coque com uma mão e já vai separando agulha e fio limpo com a outra.
 **Objetivo:** Atender cada ferido com cabeça fria e mão firme, mesmo quando o turno passa da conta.
@@ -577,7 +577,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
-**Via e sistema:** Fullbring de Objeto Afetivo (reiatsu)
+**Via e sistema:** Vínculo de Talismã Caseiro (reiatsu)
 **Voz:** Conserta motores velhos e guardou o relógio do pai como maior tesouro.
 **Aparência:** Homem robusto de pele parda clara, cabelo preto curto despenteado, camisa cinza aberta com manchas de óleo e relógio antigo preso no bolso diante de bancada de ferramentas de porto.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -597,7 +597,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
-**Via e sistema:** Fullbring de Objeto Afetivo (reiatsu)
+**Via e sistema:** Vínculo de Talismã Caseiro (reiatsu)
 **Voz:** Usa as botas gastas de corredor para saltar cercas atrás de espírito perdido.
 **Aparência:** Rapaz ágil de pele clara, cabelos castanhos espetados, jaqueta escura simples com cachecol cinzento e botas gastas bem amarradas, em pé num beco calmo de tábuas e muros baixos.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -617,7 +617,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Mede o ângulo de cada saque no pátio antes mesmo do sol aquecer o chão.
 **Aparência:** Homem esguio de pele clara, cabelos pretos amarrados em rabo alto, quimono preto limpo bem alinhado e espada selada presa à faixa branca, diante de muralha clara e pátio de areia.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -627,7 +627,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
 **Voz:** Troca bandagens limpas rápido sem perder a paciência nem com soldado teimoso.
 **Aparência:** Mulher jovem de pele clara, cabelos castanhos lisos em coque firme com fita branca, quimono preto com avental claro e cesto de rolos limpos junto à varanda de enfermaria.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -637,7 +637,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Mosteiro da Geada de Verão
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
 **Voz:** Serve chá morno devagar e corrige respiração de novato sem levantar o tom.
 **Aparência:** Monge maduro de pele oliva clara, cabeça raspada limpa, quimono cinza escuro com faixa simples branca e pequena bandeja de bule de barro diante de pinheiros com geada leve.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -647,7 +647,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha da Forja Silenciosa
 **Facção:** Sem bando
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Trabalha aço sem fazer alarde e detesta corretor querendo pressa na têmpera.
 **Aparência:** Homem forte de pele queimada pelo calor, cabelo grisalho curto preso por pano escuro, avental grosso de couro preto e martelo apoiado junto a bigorna limpa sob luz fria.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -667,7 +667,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cais dos Afogados Brancos
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
 **Voz:** Dobra lonas brancas na tempestade mantendo a cruz de prata sempre limpa.
 **Aparência:** Homem alto e magro de pele muito clara, cabelos loiros curtos bem aparados, uniforme branco frio com capa longa e luvas cinzentas, parado junto a mourão branco coberto de sal.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -677,7 +677,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
 **Voz:** Fala frases curtas e frias enquanto afina o brilho da medalha no peito.
 **Aparência:** Mulher séria de pele pálida, cabelos ruivo-escuros presos em coque alto rígido, capa branca pesada de gola alta e cruz de prata fina sobre peito, diante de escadaria nevada.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -697,7 +697,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Guarda das Borboletas
-**Via e sistema:** Hohō e Passo Relâmpago (reiatsu)
+**Via e sistema:** Trote de Salto Curto (reiatsu)
 **Voz:** Desce do telhado sem barulho só para entregar um recado lacrado e sumir.
 **Aparência:** Mulher atlética de pele clara, cabelos escuros curtos bem alinhados, roupa justa preta com faixa clara na cintura e tubo lacrado preso nas costas, em corredor aberto de madeira.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -707,7 +707,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cemitério de Sokkyoku
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Vigia as escadarias antigas sob vento constante sem largar o cabo da arma.
 **Aparência:** Homem maduro de pele bronzeada, cicatriz curta no queixo, cabelo preto amarrado atrás, quimono preto ajustado e braços cruzados junto a mastro antigo de pedra cinza.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -717,7 +717,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Garganta Entre Mares (Corredor Negro)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Hohō e Passo Relâmpago (reiatsu)
+**Via e sistema:** Trote de Salto Curto (reiatsu)
 **Voz:** Sabe ouvir o casco antes da arraia chegar e nunca permite tocha alta.
 **Aparência:** Homem magro de pele curtida pelo sal, olhos atentos estreitos, bandana escura sobre cabelo grisalho curto e capa impermeável preta sobre quimono simples, junto a amurada de navio.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -727,7 +727,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
 **Voz:** Prepara caldos medicinais cedo reclamando dos capitães que somem antes do curativo.
 **Aparência:** Mulher madura de pele clara, cabelos castanhos curtos com presa simples de pano, avental claro sobre quimono escuro e colher de madeira junto a ervas secas penduradas.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -737,7 +737,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Mosteiro da Geada de Verão
 **Facção:** Sem bando
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Varre folhas molhadas ao amanhecer achando que silêncio ensina mais que grito.
 **Aparência:** Jovem alto de pele clara, cabelos pretos rasos bem cortados, quimono azul escuro amarrado simples e vassoura de bambu apoiada no ombro diante de jardim com névoa.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -747,7 +747,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Fortaleza das Mil Pétalas e da Arena de Ferro
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Defende etiqueta clara mas elogia qualquer soldado que respeita o companheiro.
 **Aparência:** Mulher elegante de pele clara, cabelos escuros presos com lenço branco fino, quimono preto impecável com bordado discreto de pétala clara diante de pátio murado calmo.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -757,7 +757,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corsários da Máscara Quebrada
-**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (reiatsu)
 **Voz:** Divide água de cisterna sem sorriso mas cumpre sempre a palavra que dá.
 **Aparência:** Homem forte de pele morena clara, cabelos pretos despenteados pelo vento, faixa escura no pulso e resto pequeno de osso branco na têmpora, vestindo túnica alva gasta sobre areia clara.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -767,7 +767,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Palácio Branco de Las Noches
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (reiatsu)
 **Voz:** Amarra lenço no rosto ao primeiro sinal de vento e nunca perde o norte.
 **Aparência:** Mulher ágil de pele bronzeada, olhos claros severos, cabelos curtos escuros parcialmente cobertos por lenço branco, túnica leve rasgada na barra e cantil de couro diante de colunas claras.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -777,7 +777,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Rocha do Sino de Cinza
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
 **Voz:** Anota cada toque estranho no sino mesmo quando ninguém acredita no caderno.
 **Aparência:** Homem idoso firme de pele cinzenta pelo pó, barba branca rala, casaco escuro grosso com pequeno sino de ferro no cinto e caderno gasto aberto junto a laje negra.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -787,7 +787,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Chamas de Yamamoto
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Aguenta calor seco o dia inteiro forjando pregos e lâminas sem reclamar.
 **Aparência:** Homem largo de pele queimada, cabeça raspada brilhando de suor, faixa branca na testa e quimono sem mangas preto diante de pavilhão vermelho escuro e rocha vulcânica.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -797,7 +797,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Templo da Lagoa de Sangue
 **Facção:** Zeladores da Forja de Cima
-**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
 **Voz:** Testa ervas quentes nas fontes e expulsa visitante sem selo com humor seco.
 **Aparência:** Mulher alta de pele clara, cabelos pretos compridos em trança alta, manto claro largo com símbolos geométricos escuros e cesto de raízes junto a vapor leve de lagoa.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -807,7 +807,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Rocha do Sino de Cinza
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
 **Voz:** Checa correntes de vigília sem piscar e dorme pouco quando a maré muda.
 **Aparência:** Homem maduro de pele oliva, cicatriz fina sobre o nariz, cabelos grisalhos presos atrás e capa escura sobre uniforme preto, segurando corrente grossa perto de pedra cinza.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -817,7 +817,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
 **Voz:** Guarda registros antigos escondendo cartas de parentes que ainda vivem no sul.
 **Aparência:** Mulher jovem de pele clara, cabelos castanhos em rabo baixo, capa branca fechada e caderno fino junto ao peito, parada sob arco claro de pedra batido pela neve.
 **Fonte:** adaptacao/dojos-lamina-espiritual

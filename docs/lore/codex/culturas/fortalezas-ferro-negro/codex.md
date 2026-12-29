@@ -12,7 +12,7 @@
 - Cada uso da armadura da fúria deteriora sentidos (visão, paladar, tremor nas mãos) e cobra dias de ferimento grave `[adaptação]`.
 - Sobreviventes dessas fortalezas viram os tripulantes mais resistentes do mar — e os mais desconfiados de qualquer poder sobrenatural.
 
-## Visão geral — Aço Pesado, Dor e Engenhos
+## Visão geral — Chapa de Viga, Dor e Engenhos
 Nas fortalezas do ferro negro, não existe mana, chakra ou aura salvadora. O guerreiro vive de carne calejada, armaduras grossas, espadas largas demais para um braço comum e engenhos mecânicos de sobrevivência: braço protético com canhão oculto, besta de repetição acoplada ao pulso, facas de arremesso e bombas curtas. A **Vontade de Ferro** é levantar de joelhos quebrados e continuar cortando até o inimigo cair.
 
 A cura aqui é sutura, ferro em brasa e tempo. Não existe magia de reparo nem milagre — quem erra a guarda paga com cicatriz para o resto da vida.

@@ -34,8 +34,8 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 1:** Manter o leme firme na corrente externa observando até onde a espuma cinza alcança
 [mestre] **Assistir 2:** De fora da linha de bruma, a tripulação anota o horário em que a luz clara corta a tarde inteira.
 
-## RUN-MAR-a-queda-de-icathia-e-a-abertura-do-vazio — A Queda de Icathia e a Abertura do Vazio
-`cultura: Runeterra (League of Legends) · região: Portal do Vazio · figuras: RUN-CAM-jax, RUN-CAM-kassadin · coleção: RUNETERRA_MARCOS`
+## RUN-MAR-a-queda-de-icathia-e-a-abertura-do-vazio — A Queda de Urro das Dunas Partidas e a Abertura do Vazio
+`cultura: Runeterra (League of Legends) · região: Cratera da Areia Roxa · figuras: RUN-CAM-jax, RUN-CAM-kassadin · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Barcos de pesca voltaram calados da fenda perto de {ilha}, com redes secas que se desfazem em pó ao toque.
 [mestre] **Sinal:** A linha de boias de contenção de {ilha} apaga em sequência; {1} finca o lampião de latão na pedra enquanto {2} escuta o subsolo pulsar pela máscara metálica.
 [mestre] **Fim padrão 1:** O cerco segura a enxurrada principal em {ilha}, deixando uma fresta pequena vigiada por turnos contínuos toda noite.
@@ -146,7 +146,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 1:** Encostar na margem seca acompanhando os sinais de apito entre o topo e o subsolo
 [mestre] **Assistir 2:** Dá para ver qual junta vaza primeiro quando as luzes do canal piscam em sequência.
 
-## RUN-MAR-a-alianca-das-tres-irmas-do-gelo — A Aliança das Três Irmãs do Gelo
+## RUN-MAR-a-alianca-das-tres-irmas-do-gelo — A Aliança das Três Marcas da Tundra do Gelo
 `cultura: Runeterra (League of Legends) · região: North Blue · figuras: RUN-CAM-ashe, RUN-CAM-sejuani · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Pilotos do norte juram que três bandeiras diferentes negociam trégua em {ilha} antes que o gelo feche a boca da baía.
 [mestre] **Sinal:** Vento cortante agita estandartes rivais na encosta de {ilha}; {1} reparte pão quente sobre uma caixa enquanto {2} segura o mangual ao lado do javali gigante.
@@ -178,7 +178,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 1:** Aguardar na plataforma do guincho reparando onde luz quente e prata se encontram
 [mestre] **Assistir 2:** De fora da fila dá para medir qual trilha continua segura quando a cerração cobre os degraus.
 
-## RUN-MAR-a-muralha-de-jade-em-alerta — A Muralha de Jade em Alerta
+## RUN-MAR-a-muralha-de-jade-em-alerta — A Comporta de Cipó e Pedra em Alerta
 `cultura: Runeterra (League of Legends) · região: South Blue · figuras: RUN-CAM-qiyana, RUN-CAM-neeko · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Mateiros de {ilha} dizem que a cerca verde apareceu com galhos podados pelo lado de dentro sem nenhuma pegada no barro.
 [mestre] **Sinal:** Patrulhas trancam as passagens de pedra verde em {ilha}; {1} gira o grande aro laminado no pátio enquanto {2} espreita entre samambaias mudando de rosto.
@@ -211,7 +211,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** Com calma dá para notar o estalo curto que avisa sempre antes de o arco abrir de novo.
 
 ## RUN-MAR-o-avanco-do-mar-de-lavanda — O Avanço do Mar de Lavanda
-`cultura: Runeterra (League of Legends) · região: Portal do Vazio · figuras: RUN-CAM-belveth, RUN-CAM-kaisa · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Cratera da Areia Roxa · figuras: RUN-CAM-belveth, RUN-CAM-kaisa · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Vigias contam que uma faixa de água parada cor de lavanda lambe os pilares baixos de {ilha} sem levantar uma bolha.
 [mestre] **Sinal:** Os sinos da muralha tocam juntos em {ilha}; {1} desliza sob a superfície lisa prometendo ordem suave enquanto {2} aponta a saída segura com os propulsores acesos.
 [mestre] **Fim padrão 1:** Os defensores queimam os trapiches molhados para manter {ilha} de pé até a chegada do próximo reforço.

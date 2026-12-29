@@ -63,7 +63,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 ## Raridade real
 - **Linhagem rara:** o Gene-X nasce em uma parcela minúscula da população, concentrada em atóis específicos ou mutações espontâneas.
 - **Um dom só:** ninguém escolhe o dom que desperta — muitos recebem traços frágeis, dolorosos ou socialmente isolantes (como toque que fere).
-- **Classe Ômega:** raridade absoluta por geração; dois ou três nomes bastam para mudar o equilíbrio de um mar inteiro.
+- **Pulso Sem Margem:** raridade absoluta por geração; dois ou três nomes bastam para mudar o equilíbrio de um mar inteiro.
 - **Perseguição constante:** parte do peso real do poder não está no cansaço, mas em esconder o dom ou defender um refúgio contra caçadores.
 
 ## Quem afeta quem — Biológico

@@ -102,7 +102,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `arsenal_vigila
 **Quem usa:** Sandro Vianna e Caçadora
 **Fonte:** dc.fandom.com/wiki/DC_Comics
 
-## DET-TEC-12 — Tiro Duplo no Escuro
+## DET-TEC-12 — Repique de Dois Ares no Escuro
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · escola: Arqueria Tática e Cabos · estágio: 4 · rank: S · coleção: DETETIVES_TECNICAS`
 **Efeito:** Apoiando duas flechas juntas no mesmo puxo, o arqueiro veterano dispara no breu absoluto de um armazém ou entre dois cascos afastados sob chuva fina, guiado apenas pelo som da respiração, pelo estalar das tábuas e pelo reflexo de gotas. Os projéteis acertam dois alvos em movimento quase juntos, neutralizando vigias ou cortando lanternas e adriças antes do primeiro alerta. Numa emboscada noturna de grande porte, desmonta o comando inteiro do barco rival sem acender uma única vela.
 **Custo e limite:** Pede linha desimpedida, postura firme e silêncio razoável ao redor; vento rugindo ou gritaria de abordagem bagunçam a mira guiada pelo ouvido. Preparar a puxada dupla castiga dedos e ombros, cobrando pausa pra recarregar com precisão.

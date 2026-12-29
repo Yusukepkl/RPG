@@ -31,9 +31,9 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 **Fonte:** bleach.fandom.com/wiki/Royal_Guard
 [mestre] **Verdade do autor:** Eles renovam suas posições apenas quando uma criação marca toda a era.
 
-## DOJ-MYS-05 — Um Fullbring pode sobreviver à perda do objeto?
+## DOJ-MYS-05 — Um Vínculo de Talismã Caseiro pode sobreviver à perda do objeto?
 `mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_MISTERIOS`
-**Pergunta:** Um Fullbring pode sobreviver à perda do objeto?
+**Pergunta:** Um Vínculo de Talismã Caseiro pode sobreviver à perda do objeto?
 **O que o público sabe:** Correm boatos opostos entre oficinas independentes do porto.
-**Fonte:** bleach.fandom.com/wiki/Fullbring
+**Fonte:** bleach.fandom.com/wiki/Vínculo de Talismã Caseiro
 [mestre] **Verdade do autor:** Se a memória continua viva, é raro mas possível reatar parte do dom em nova peça.

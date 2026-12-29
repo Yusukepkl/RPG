@@ -21,7 +21,7 @@
 **Gancho opcional:** Um vendaval ameaça rasgar o varal alto de Hideo; ajudar a recolher garante um maço de papel resistente, ou a tripulação segue comprando.
 
 ## Festa 2: Noite das Pontes Iluminadas
-**Onde/Quando/Organização:** Ponte da Geada Cinzenta (North Blue), na lua cheia mais fria do inverno; puxada pelos barqueiros civis como Mikael Fujimoto e pelas cozinheiras de rua como Yoko Hayashi.
+**Onde/Quando/Organização:** Ponte da Geada Cinzenta (North Blue), na lua cheia mais fria do inverno; puxada pelos barqueiros civis como Badalada de Cais Limpo Fujimoto e pelas cozinheiras de rua como Yoko Hayashi.
 **Cena:** Lanternas de papel oleado descem presas a cordas sob os arcos da ponte; ouve-se o estalar do gelo fino e cantoria baixa; come-se caldo fumegante de nabo com massa grossa.
 **Origem:** Nasceu para guiar balsas civis perdidas no nevoeiro congelante depois que um inverno antigo fechou o canal por semanas.
 **Erro de forasteiro:** Apagar uma lanterna da ponte por brincadeira ou jogar moeda na água gelada perto das cordas; custa multa imediata dos barqueiros e perda de vaga na balsa.

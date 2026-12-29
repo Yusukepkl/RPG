@@ -17,8 +17,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Rivais orgulhosos provocando alunos jovens a perder calma fora da arena.
 **Fonte:** dragonball.fandom.com/wiki/Turtle_School
 
-## TKI-SUB-escola-da-garca — Escola da Garça e Cumes Secos
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Escola da Garça e Cumes Secos · tier: D–S · coleção: KI_SUBCULTURAS`
+## TKI-SUB-escola-da-garca — Mira Seca e Cumes Secos
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Mira Seca e Cumes Secos · tier: D–S · coleção: KI_SUBCULTURAS`
 **Governo:** Escolas rígidas de montanha voltadas à disciplina aérea e golpes precisos.
 **Costumes:** Treinar equilíbrio sobre estacas altas, saudar o mestre em silêncio e nunca deixar o olhar cair em duelo.
 **Crenças:** Antiga crença competitiva de que vencer com precisão cala qualquer zombaria.

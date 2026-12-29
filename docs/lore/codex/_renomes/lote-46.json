@@ -1,0 +1,491 @@
+{
+  "lote": 46,
+  "nomes": {
+    "JT-1238": {
+      "nome": "Ginga de Piche",
+      "trocar": [],
+      "antigo": "Dança de Âmbar — Forma 2"
+    },
+    "JT-1239": {
+      "nome": "Voo da Arraia",
+      "trocar": [],
+      "antigo": "Salto da Lua Negra — Forma 6"
+    },
+    "JT-1240": {
+      "nome": "Bica de Calcanhar",
+      "trocar": [],
+      "antigo": "Chute da Lua Negra — Forma 8"
+    },
+    "JT-1241": {
+      "nome": "Queda da Gávea",
+      "trocar": [],
+      "antigo": "Salto do Vazio — Forma 3"
+    },
+    "JT-1242": {
+      "nome": "Parafuso de Maré Alta",
+      "trocar": [],
+      "antigo": "Salto do Redemoinho — Forma 4"
+    },
+    "JT-1243": {
+      "nome": "Rasteira de Salmoura",
+      "trocar": [],
+      "antigo": "Chute da Neblina — Forma 9"
+    },
+    "JT-1244": {
+      "nome": "Marreta de Antebraço",
+      "trocar": [],
+      "antigo": "Martelo de Ferro — Forma 6"
+    },
+    "JT-1245": {
+      "nome": "Aríete de Quebra-Casco",
+      "trocar": [],
+      "antigo": "Investida de Cristal — Forma 4"
+    },
+    "JT-1246": {
+      "nome": "Pilão da Ancoragem",
+      "trocar": [],
+      "antigo": "Golpe de Chumbo — Forma 8"
+    },
+    "JT-1247": {
+      "nome": "Tesoura de Escota",
+      "trocar": [],
+      "antigo": "Varredura de Areia Frouxa — Forma 7"
+    },
+    "JT-1248": {
+      "nome": "Troca de Prumo",
+      "trocar": [],
+      "antigo": "Troca de Tábua — Forma 8"
+    },
+    "JT-1249": {
+      "nome": "Cotovelo de Porão",
+      "trocar": [],
+      "antigo": "Impacto do Tigre — Forma 3"
+    },
+    "JT-1250": {
+      "nome": "Tranco de Ventre",
+      "trocar": [],
+      "antigo": "Punho do Dragão — Forma 9"
+    },
+    "JT-1251": {
+      "nome": "Arranco de Bote",
+      "trocar": [],
+      "antigo": "Impulso de Cristal — Forma 7"
+    },
+    "JT-1252": {
+      "nome": "Bote de Prancha",
+      "trocar": [],
+      "antigo": "Impulso de Prata — Forma 5"
+    },
+    "JT-1253": {
+      "nome": "Rompe-Mastro",
+      "trocar": [],
+      "antigo": "Investida do Vendaval — Forma 7"
+    },
+    "JT-1254": {
+      "nome": "Tapa de Escápula",
+      "trocar": [],
+      "antigo": "Golpe do Leste — Forma 2"
+    },
+    "JT-1255": {
+      "nome": "Engodo de Ombro",
+      "trocar": [],
+      "antigo": "Finta do Leão — Forma 2"
+    },
+    "JT-1256": {
+      "nome": "Pinça de Pescoço",
+      "trocar": [],
+      "antigo": "Presa do Lobo — Forma 10"
+    },
+    "JT-1257": {
+      "nome": "Ricochete de Amurada",
+      "trocar": [],
+      "antigo": "Salto da Raposa — Forma 4"
+    },
+    "JT-1258": {
+      "nome": "Racha-Escudo",
+      "trocar": [],
+      "antigo": "Punho do Lobo — Forma 3"
+    },
+    "JT-1259": {
+      "nome": "Chicote de Calcanhar",
+      "trocar": [],
+      "antigo": "Chute do Sul — Forma 7"
+    },
+    "JT-1260": {
+      "nome": "Giro de Roda",
+      "trocar": [],
+      "antigo": "Furacão da Fênix — Forma 4"
+    },
+    "JT-1261": {
+      "nome": "Pivô de Tormenta",
+      "trocar": [],
+      "antigo": "Turbilhão do Leste — Forma 4"
+    },
+    "JT-1262": {
+      "nome": "Dobra do Fantasma",
+      "trocar": [],
+      "antigo": "Finta da Alvorada — Forma 3"
+    },
+    "JT-1263": {
+      "nome": "Trança de Salto Curto",
+      "trocar": [],
+      "antigo": "Dança da Cicatriz — Forma 9"
+    },
+    "JT-1264": {
+      "nome": "Avalanche de Dez Punhos",
+      "trocar": [],
+      "antigo": "Dança da Cachoeira — Forma 8"
+    },
+    "JT-1265": {
+      "nome": "Joelhada de Caldeira",
+      "trocar": [],
+      "antigo": "Queda de Lava — Forma 6"
+    },
+    "JT-1266": {
+      "nome": "Ventania de Convés",
+      "trocar": [],
+      "antigo": "Furacão do Leste — Forma 9"
+    },
+    "JT-1267": {
+      "nome": "Testada de Proa",
+      "trocar": [],
+      "antigo": "Impacto do Leão — Forma 5"
+    },
+    "JT-1268": {
+      "nome": "Sino de Ferro",
+      "trocar": [],
+      "antigo": "Impacto do Eclipse — Forma 2"
+    },
+    "JT-1269": {
+      "nome": "Punho do Fole",
+      "trocar": [],
+      "antigo": "Golpe do Vazio — Forma 10"
+    },
+    "JT-1270": {
+      "nome": "Alavanca de Escápula",
+      "trocar": [],
+      "antigo": "Cotovelada de Aço — Forma 3"
+    },
+    "JT-1271": {
+      "nome": "Pulo de Trapiche",
+      "trocar": [],
+      "antigo": "Salto do Horizonte — Forma 5"
+    },
+    "JT-1272": {
+      "nome": "Deslize de Brisa",
+      "trocar": [],
+      "antigo": "Passo de Jade — Forma 10"
+    },
+    "JT-1273": {
+      "nome": "Baque de Calcanhar",
+      "trocar": [],
+      "antigo": "Martelo da Cachoeira — Forma 7"
+    },
+    "JT-1274": {
+      "nome": "Base de Lastro",
+      "trocar": [],
+      "antigo": "Postura de Cinzas — Forma 5"
+    },
+    "JT-1275": {
+      "nome": "Rasante de Cascalho",
+      "trocar": [],
+      "antigo": "Impulso de Areia — Forma 10"
+    },
+    "JT-1276": {
+      "nome": "Queda de Arpão",
+      "trocar": [],
+      "antigo": "Salto do Leste — Forma 6"
+    },
+    "JT-1277": {
+      "nome": "Tombamento de Quilha",
+      "trocar": [],
+      "antigo": "Queda de Cinzas — Forma 9"
+    },
+    "JT-1278": {
+      "nome": "Queixada de Nó",
+      "trocar": [],
+      "antigo": "Punho de Cristal — Forma 7"
+    },
+    "JT-1279": {
+      "nome": "Batedor de Barril",
+      "trocar": [],
+      "antigo": "Martelo da Cachoeira — Forma 6"
+    },
+    "JT-1280": {
+      "nome": "Valsa do Espigão",
+      "trocar": [],
+      "antigo": "Dança do Sul — Forma 7"
+    },
+    "JT-1281": {
+      "nome": "Direto de Bigorna",
+      "trocar": [],
+      "antigo": "Punho da Lua Negra — Forma 3"
+    },
+    "JT-1282": {
+      "nome": "Desvio de Enguia",
+      "trocar": [],
+      "antigo": "Passo da Raposa — Forma 9"
+    },
+    "JT-1283": {
+      "nome": "Tromba de Rebote",
+      "trocar": [],
+      "antigo": "Investida de Geada — Forma 5"
+    },
+    "VIA-HAK-OBSERVACAO": {
+      "manter": true
+    },
+    "VIA-HAK-ARMAMENTO": {
+      "manter": true
+    },
+    "VIA-HAK-DUAS-CORES": {
+      "nome": "Escuta Blindada",
+      "trocar": [],
+      "antigo": "Duas Cores"
+    },
+    "VIA-HAK-CONQUISTADOR": {
+      "nome": "Pulso de Comando",
+      "trocar": [],
+      "antigo": "Vontade de Rei"
+    },
+    "VIA-CHK-FOGO": {
+      "manter": true
+    },
+    "VIA-CHK-VENTO": {
+      "manter": true
+    },
+    "VIA-CHK-RAIO": {
+      "manter": true
+    },
+    "VIA-CHK-TERRA": {
+      "manter": true
+    },
+    "VIA-CHK-AGUA": {
+      "manter": true
+    },
+    "VIA-CHK-CURA-E-ILUSAO": {
+      "nome": "Agulha e Engodo",
+      "trocar": [],
+      "antigo": "Mão Fina"
+    },
+    "VIA-CHK-PORTOES": {
+      "nome": "Travas do Músculo",
+      "trocar": [],
+      "antigo": "Portões do Corpo"
+    },
+    "VIA-CHK-LINHAGEM": {
+      "nome": "Veia Cruzada",
+      "trocar": [],
+      "antigo": "Sangue de Clã"
+    },
+    "VIA-JJK-PUNHO": {
+      "nome": "Punho de Lastro",
+      "trocar": [],
+      "antigo": "Punho Amaldiçoado"
+    },
+    "VIA-JJK-BARREIRA": {
+      "nome": "Cerca de Giz",
+      "trocar": [],
+      "antigo": "Mestre de Barreiras"
+    },
+    "VIA-JJK-FERRAMENTA": {
+      "nome": "Ferro de Rescaldo",
+      "trocar": [],
+      "antigo": "Ferramenta Maldita"
+    },
+    "VIA-JJK-SOMBRAS": {
+      "nome": "Matilha do Chão",
+      "trocar": [],
+      "antigo": "Sombras Servas"
+    },
+    "VIA-JJK-INATA": {
+      "nome": "Sinal de Berço",
+      "trocar": [],
+      "antigo": "Técnica Herdada"
+    },
+    "VIA-JJK-ENERGIA-ASPERA": {
+      "nome": "Rebarba Viva",
+      "trocar": [],
+      "antigo": "Energia Áspera"
+    },
+    "VIA-MAN-FOGO": {
+      "nome": "Tomo de Fogareiro",
+      "trocar": [],
+      "antigo": "Grimório de Fogo"
+    },
+    "VIA-MAN-AGUA": {
+      "nome": "Tomo de Aguaceiro",
+      "trocar": [],
+      "antigo": "Grimório de Água"
+    },
+    "VIA-MAN-VENTO": {
+      "nome": "Tomo de Barlavento",
+      "trocar": [],
+      "antigo": "Grimório de Vento"
+    },
+    "VIA-MAN-TERRA": {
+      "nome": "Tomo de Cantaria",
+      "trocar": [],
+      "antigo": "Grimório de Terra"
+    },
+    "VIA-MAN-RAIO": {
+      "nome": "Tomo de Centelha",
+      "trocar": [],
+      "antigo": "Grimório de Raio"
+    },
+    "VIA-MAN-ATRIBUTO-RARO": {
+      "nome": "Ofício Avulso",
+      "trocar": [],
+      "antigo": "Página Rara"
+    },
+    "VIA-MAN-CINCO-FOLHAS": {
+      "nome": "Capa de Chumbo",
+      "trocar": [],
+      "antigo": "Cinco Folhas"
+    },
+    "VIA-REI-CORPO-A-CORPO": {
+      "nome": "Aço de Bordo",
+      "trocar": [],
+      "antigo": "Lâmina de Combate"
+    },
+    "VIA-REI-KIDO": {
+      "nome": "Canto de Estrofe",
+      "trocar": [],
+      "antigo": "Caminho do Kidō"
+    },
+    "VIA-REI-ELEMENTAL": {
+      "nome": "Fio de Estação",
+      "trocar": [],
+      "antigo": "Lâmina Elemental"
+    },
+    "VIA-REI-ARQUEIRO": {
+      "nome": "Arco de Sopro",
+      "trocar": [],
+      "antigo": "Arco de Espírito"
+    },
+    "VIA-REI-RESERVA": {
+      "nome": "Caldeira Cheia",
+      "trocar": [],
+      "antigo": "Reserva sem Fundo"
+    },
+    "VIA-NEN-REFORCO": {
+      "nome": "Fibra Dura",
+      "trocar": [],
+      "antigo": "Reforço"
+    },
+    "VIA-NEN-TRANSMUTACAO": {
+      "nome": "Aura de Imitação",
+      "trocar": [],
+      "antigo": "Transmutação"
+    },
+    "VIA-NEN-EMISSAO": {
+      "nome": "Sopro Solto",
+      "trocar": [],
+      "antigo": "Emissão"
+    },
+    "VIA-NEN-CONJURACAO": {
+      "nome": "Moldagem Sólida",
+      "trocar": [],
+      "antigo": "Materialização"
+    },
+    "VIA-NEN-MANIPULACAO": {
+      "nome": "Rédea de Aura",
+      "trocar": [],
+      "antigo": "Manipulação"
+    },
+    "VIA-NEN-ESPECIALIZACAO": {
+      "nome": "Cláusula Torta",
+      "trocar": [],
+      "antigo": "Especialização"
+    },
+    "VIA-RES-AGUA": {
+      "nome": "Corte de Corrente",
+      "trocar": [],
+      "antigo": "Estilo da Água"
+    },
+    "VIA-RES-TROVAO": {
+      "nome": "Saque de Estalo",
+      "trocar": [],
+      "antigo": "Estilo do Trovão"
+    },
+    "VIA-RES-CHAMA": {
+      "nome": "Fôlego de Fornalha",
+      "trocar": [],
+      "antigo": "Estilo da Chama"
+    },
+    "VIA-RES-VENTO": {
+      "nome": "Risco de Rajada",
+      "trocar": [],
+      "antigo": "Estilo do Vento"
+    },
+    "VIA-RES-PEDRA": {
+      "nome": "Finca de Alvenaria",
+      "trocar": [],
+      "antigo": "Estilo da Pedra"
+    },
+    "VIA-RES-DERIVADO": {
+      "nome": "Ramo de Oficina",
+      "trocar": [],
+      "antigo": "Estilo Derivado"
+    },
+    "VIA-RES-SOL": {
+      "nome": "Roda da Manhã",
+      "trocar": [],
+      "antigo": "Dança do Sol"
+    },
+    "VIA-KIX-CASCO": {
+      "nome": "Ofício do Lombo",
+      "trocar": [],
+      "antigo": "Escola do Casco"
+    },
+    "VIA-KIX-GARCA": {
+      "nome": "Mira Seca",
+      "trocar": [],
+      "antigo": "Escola da Garça"
+    },
+    "VIA-KIX-EREMITA": {
+      "nome": "Fôlego de Gruta",
+      "trocar": [],
+      "antigo": "Ki de Eremita"
+    },
+    "VIA-KIX-GUERREIRO": {
+      "nome": "Corpo de Rebote",
+      "trocar": [],
+      "antigo": "Sangue de Guerreiro"
+    },
+    "VIA-FER-LAMINA-MASSIVA": {
+      "nome": "Chapa de Viga",
+      "trocar": [],
+      "antigo": "Aço Pesado"
+    },
+    "VIA-FER-CACADOR": {
+      "nome": "Trilho de Armadilha",
+      "trocar": [],
+      "antigo": "Caçador de Estrada"
+    },
+    "VIA-FER-DUELISTA": {
+      "nome": "Esgrima de Soldo",
+      "trocar": [],
+      "antigo": "Lâmina de Ofício"
+    },
+    "VIA-FER-MARCADO": {
+      "nome": "Cicatriz de Vigília",
+      "trocar": [],
+      "antigo": "Marcado"
+    },
+    "VIA-ALQ-ACO-E-PEDRA": {
+      "nome": "Obra de Estiva",
+      "trocar": [],
+      "antigo": "Aço e Pedra"
+    },
+    "VIA-ALQ-CHAMA": {
+      "nome": "Sopro de Estopa",
+      "trocar": [],
+      "antigo": "Alquimia da Chama"
+    },
+    "VIA-ALQ-CORPO-E-ERVAS": {
+      "nome": "Costura de Cal",
+      "trocar": [],
+      "antigo": "Alquimia de Cura"
+    }
+  }
+}

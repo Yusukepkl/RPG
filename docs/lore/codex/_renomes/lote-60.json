@@ -1,0 +1,311 @@
+{
+  "lote": 60,
+  "nomes": {
+    "RUN-CRT-xama-trevoguari": {
+      "nome": "Ragni Turfa-Mansa",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Xamã Trevoguari"
+    },
+    "RUN-CRT-xama-mamute": {
+      "nome": "Torben Pata-Larga",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Xamã Mamute"
+    },
+    "RUN-CRT-errante-vulpina": {
+      "nome": "Kelda Passo-Rente",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Errante Vulpina"
+    },
+    "RUN-CRT-ossividente": {
+      "nome": "Velho Uffe Talo-Seco",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Ossividente"
+    },
+    "RUN-CRT-orador-das-presas": {
+      "nome": "Arne Conta-Rastro",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Orador das Presas"
+    },
+    "RUN-CRT-vidente-hyara": {
+      "nome": "Maren Lua-Turva",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Vidente Hyara"
+    },
+    "RUN-CRT-ira-de-freljord": {
+      "nome": "Kjell Quebra-Estaca",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Ira de Freljord"
+    },
+    "RUN-CRT-guardia-do-arvoredo": {
+      "nome": "Kiyomi Guarda-Cedro",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Guardiã do Arvoredo"
+    },
+    "RUN-CRT-ancestral-sem-rumo": {
+      "nome": "Tadao Sem Pouso",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Ancestral Sem Rumo"
+    },
+    "RUN-CRT-cantaventos": {
+      "nome": "Haruka Sopra-Brisa",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Cantaventos"
+    },
+    "RUN-CRT-matriarca-caudamanto": {
+      "nome": "Avó Tomoe, Guarda-Rio",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Matriarca Caudamanto"
+    },
+    "RUN-CRT-os-lamentados": {
+      "nome": "Retirantes da Serra Baixa",
+      "trocar": [],
+      "genero": "mp",
+      "antigo": "Os Lamentados"
+    },
+    "RUN-CRT-camphor-a-duvida": {
+      "nome": "Calisto, o Engana-Trilha",
+      "trocar": [
+        "Camphor"
+      ],
+      "genero": "m",
+      "antigo": "Camphor, a Dúvida"
+    },
+    "RUN-CRT-idealizador-de-sagas": {
+      "nome": "Nicanor Verso-Torto",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Idealizador de Sagas"
+    },
+    "RUN-CRT-mistica-cega": {
+      "nome": "Sabina Escuta-Vento",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Mística Cega"
+    },
+    "RUN-CRT-colosso-liberto": {
+      "nome": "Dalmácio Elo-Partido",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Colosso Liberto"
+    },
+    "RUN-CRT-iula": {
+      "nome": "Zulmira Grão-Duro",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Iula"
+    },
+    "RUN-CRT-nobre-rebelde": {
+      "nome": "Otávio Lacre-Quebrado",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Nobre Rebelde"
+    },
+    "RUN-CRT-medico-sepulcral": {
+      "nome": "Belchior Remenda-Osso",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Médico Sepulcral"
+    },
+    "RUN-CRT-belicista-ancestral": {
+      "nome": "Sargento Durval Bota-Velha",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Belicista Ancestral"
+    },
+    "RUN-CRT-granadeiro-renascido": {
+      "nome": "Tadeu Estopim-Rouco",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Granadeiro Renascido"
+    },
+    "RUN-CRT-alma-perdida": {
+      "nome": "Amália Quarta-Fila",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Alma Perdida"
+    },
+    "RUN-CRT-cavaleiro-caido": {
+      "nome": "Alferes Roque da Encosta",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Cavaleiro Caído"
+    },
+    "RUN-CRT-desafiador-caido": {
+      "nome": "Gorgônio Risca-Areia",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Desafiador Caído"
+    },
+    "RUN-CRT-a-senhora-do-sangue": {
+      "nome": "Madama Rosália Conta-Alta",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "A Senhora do Sangue"
+    },
+    "RUN-CRT-esquadrao-policial": {
+      "nome": "Ronda do Apito Seco",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Esquadrão Policial"
+    },
+    "RUN-CRT-policial-infiltrado": {
+      "nome": "Nélson Taveira",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Policial Infiltrado"
+    },
+    "RUN-CRT-arquivista-da-delegacia": {
+      "nome": "Ester Barbosa",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Arquivista da Delegacia"
+    },
+    "RUN-CRT-corina-mestra-do-crime": {
+      "nome": "Hermina Flor-de-Estufa",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Corina, Mestra do Crime"
+    },
+    "RUN-CRT-motoqueira-da-justica": {
+      "nome": "Olívia Trinca-Rampa",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Motoqueira da Justiça"
+    },
+    "RUN-CRT-financista-dos-ferros": {
+      "nome": "Horácio Varejão",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Financista dos Ferros"
+    },
+    "RUN-CRT-chefe-da-forja": {
+      "nome": "Mestre Bento Chaminé",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Chefe da Forja"
+    },
+    "RUN-CRT-cruza-ceu-dos-ferros": {
+      "nome": "Téo Fio-Tenso",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Cruza-céu dos Ferros"
+    },
+    "RUN-CRT-portador-hextec": {
+      "nome": "Anselmo Trava-Cobre",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Portador Hextec"
+    },
+    "RUN-CRT-albus-ferros": {
+      "nome": "Conselheiro Tobias Valente",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Albus Ferros"
+    },
+    "RUN-CRT-raxinim-fedorento": {
+      "nome": "Gambá-de-Bueiro Listrado",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Raxinim Fedorento"
+    },
+    "RUN-CRT-errante-das-ruinas": {
+      "nome": "Mussa Cantil-Gasto",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Errante das Ruínas"
+    },
+    "RUN-CRT-devoto-eterno": {
+      "nome": "Qasim Pavio-Firme",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Devoto Eterno"
+    },
+    "RUN-CRT-vidente-das-areias": {
+      "nome": "Salma Peneira-Fina",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Vidente das Areias"
+    },
+    "RUN-CRT-acolito-ruinoso": {
+      "nome": "Hamid Caco-Cinza",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Acólito Ruinoso"
+    },
+    "RUN-CRT-arauta-do-mago": {
+      "nome": "Farida Voz-de-Cisterna",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Arauta do Mago"
+    },
+    "RUN-CRT-vigilante-das-ilhas": {
+      "nome": "Lúcia Farol-Salgado",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Vigilante das Ilhas"
+    },
+    "RUN-CRT-sentinela-ixtalense": {
+      "nome": "Itzá Corte-Claro",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Sentinela Ixtalense"
+    },
+    "RUN-CRT-dess-e-ada": {
+      "nome": "Mira e Jussara",
+      "trocar": [],
+      "genero": "fp",
+      "antigo": "Dess e Ada"
+    },
+    "RUN-CRT-sentinela-prodigio": {
+      "nome": "Rita Salta-Telhado",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Sentinela Prodígio"
+    },
+    "RUN-CRT-sentinela-solari": {
+      "nome": "Afonso Broquel-Quente",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Sentinela Solari"
+    },
+    "RUN-CRT-guardioes-da-nevoa": {
+      "nome": "Pelotão do Cais Fechado",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Guardiões da Névoa"
+    },
+    "RUN-CRT-sentinela-buhru": {
+      "nome": "Cora Sino-de-Cais",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Sentinela Buhru"
+    },
+    "RUN-CRT-byrdo-tocante-de-sinos": {
+      "nome": "Pim Badalo-Miúdo",
+      "trocar": [
+        "Byrdo"
+      ],
+      "genero": "m",
+      "antigo": "Byrdo, Tocante de Sinos"
+    },
+    "RUN-CRT-maduli-guarda-do-portao": {
+      "nome": "Bóris Tranca-Arco",
+      "trocar": [
+        "Maduli"
+      ],
+      "genero": "m",
+      "antigo": "Maduli, Guarda do Portão"
+    }
+  }
+}

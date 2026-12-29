@@ -83,26 +83,26 @@
 **Descrição:** A respiração primordial da qual todas as outras derivam; ciclo contínuo de 12+1 formas flamejantes.
 <!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":11,"id":"RS-01","system":"Respiração","sub":"Respiração do Sol (Hinokami Kagura)","stage":"13 Formas","rank":"Suprema","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SS"} -->
 
-## RS-02 — Respiração: Respiração da Água — 11 Formas
-`sistema: Respiração · ramo: Respiração da Água · estágio: 11 Formas · rank: Clássica · tier: C · coleção: UNIVERSAL_POWERS_4`
+## RS-02 — Respiração: Cadência de Enchente Mansa — 11 Formas
+`sistema: Respiração · ramo: Cadência de Enchente Mansa · estágio: 11 Formas · rank: Clássica · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Moderado; prioriza fluidez sobre força bruta.
 **Limite:** Menor poder de explosão única frente a Chama ou Rocha.
 **Descrição:** Estilo versátil e adaptável com cortes suaves, giros defensivos e a 11ª Forma (Calmaria).
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":12,"id":"RS-02","system":"Respiração","sub":"Respiração da Água","stage":"11 Formas","rank":"Clássica","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":12,"id":"RS-02","system":"Respiração","sub":"Cadência de Enchente Mansa","stage":"11 Formas","rank":"Clássica","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
-## RS-03 — Respiração: Respiração da Chama — 9 Formas
-`sistema: Respiração · ramo: Respiração da Chama · estágio: 9 Formas · rank: Hashira · tier: S · coleção: UNIVERSAL_POWERS_4`
+## RS-03 — Respiração: Golpe de Fornalha Alta — 9 Formas
+`sistema: Respiração · ramo: Golpe de Fornalha Alta · estágio: 9 Formas · rank: Hashira · tier: S · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Gasto elevado de vigor em cortes frontais.
 **Limite:** Abertura defensiva se o ataque principal errar.
 **Descrição:** Cortes diretos e incandescentes focados em romper a guarda com potência máxima.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":13,"id":"RS-03","system":"Respiração","sub":"Respiração da Chama","stage":"9 Formas","rank":"Hashira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":13,"id":"RS-03","system":"Respiração","sub":"Golpe de Fornalha Alta","stage":"9 Formas","rank":"Hashira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
-## RS-04 — Respiração: Respiração do Trovão — 7 Formas
-`sistema: Respiração · ramo: Respiração do Trovão · estágio: 7 Formas · rank: Veloz · tier: C · coleção: UNIVERSAL_POWERS_4`
+## RS-04 — Respiração: Saque de Estouro Seco — 7 Formas
+`sistema: Respiração · ramo: Saque de Estouro Seco · estágio: 7 Formas · rank: Veloz · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Sobrecarga extrema nas pernas e tendões.
 **Limite:** Sequências seguidas podem lesionar os músculos inferiores.
 **Descrição:** Explosões instantâneas de velocidade e saque fulminante (Lampejo do Trovão).
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":14,"id":"RS-04","system":"Respiração","sub":"Respiração do Trovão","stage":"7 Formas","rank":"Veloz","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":14,"id":"RS-04","system":"Respiração","sub":"Saque de Estouro Seco","stage":"7 Formas","rank":"Veloz","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## RS-05 — Respiração: Respiração da Besta — 10+ Presas
 `sistema: Respiração · ramo: Respiração da Besta · estágio: 10+ Presas · rank: Selvagem · tier: C · coleção: UNIVERSAL_POWERS_4`
@@ -123,12 +123,12 @@
 **Descrição:** A mais robusta defensivamente e destrutivamente, usando corrente, machado e esfera.
 <!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":17,"id":"RS-07","system":"Respiração","sub":"Respiração da Rocha","stage":"5 Formas","rank":"Hashira","cost":"§Custo","limit":"Ineficiente em espaços apertados.","desc":"§Descrição","tier":"S"} -->
 
-## RS-08 — Respiração: Respiração da Névoa — 7 Formas
-`sistema: Respiração · ramo: Respiração da Névoa · estágio: 7 Formas · rank: Hashira · tier: S · coleção: UNIVERSAL_POWERS_4`
+## RS-08 — Respiração: Passo de Cerração Baixa — 7 Formas
+`sistema: Respiração · ramo: Passo de Cerração Baixa · estágio: 7 Formas · rank: Hashira · tier: S · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Exige alternância súbita de ritmo corporal.
 **Limite:** Perde impacto se o inimigo antecipar a quebra de velocidade.
 **Descrição:** Deslocamento enganoso que confunde a visão do oponente alternando lentidão e rajada.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":18,"id":"RS-08","system":"Respiração","sub":"Respiração da Névoa","stage":"7 Formas","rank":"Hashira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":18,"id":"RS-08","system":"Respiração","sub":"Passo de Cerração Baixa","stage":"7 Formas","rank":"Hashira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## RS-09 — Respiração: Respiração da Serpente — 5 Formas
 `sistema: Respiração · ramo: Respiração da Serpente · estágio: 5 Formas · rank: Hashira · tier: S · coleção: UNIVERSAL_POWERS_4`
@@ -137,12 +137,12 @@
 **Descrição:** Cortes curvos e sinuosos que contornam escudos e atingem ângulos mortos.
 <!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":19,"id":"RS-09","system":"Respiração","sub":"Respiração da Serpente","stage":"5 Formas","rank":"Hashira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
-## RS-10 — Respiração: Respiração do Inseto — 4 Formas
-`sistema: Respiração · ramo: Respiração do Inseto · estágio: 4 Formas · rank: Tática · tier: A · coleção: UNIVERSAL_POWERS_4`
+## RS-10 — Respiração: Agulhada de Seiva Amarga — 4 Formas
+`sistema: Respiração · ramo: Agulhada de Seiva Amarga · estágio: 4 Formas · rank: Tática · tier: A · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Depende de frascos de veneno de glicínia.
 **Limite:** Sem veneno compatível, não decapita inimigos resistentes.
 **Descrição:** Estocadas velozes e acrobáticas focadas em injetar venenos letais.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":20,"id":"RS-10","system":"Respiração","sub":"Respiração do Inseto","stage":"4 Formas","rank":"Tática","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":20,"id":"RS-10","system":"Respiração","sub":"Agulhada de Seiva Amarga","stage":"4 Formas","rank":"Tática","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## RS-11 — Respiração: Respiração do Som — 5 Formas
 `sistema: Respiração · ramo: Respiração do Som · estágio: 5 Formas · rank: Hashira · tier: S · coleção: UNIVERSAL_POWERS_4`

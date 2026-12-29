@@ -21,7 +21,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 **Fonte:** blackclover.fandom.com/wiki/Underwater_Temple
 [mestre] **Lore confirmada:** O templo esconde uma passagem antiga usada para desviar tempestades de mana.
 
-## GRI-LND-04 — A Lenda do Livro de Cinco Folhas
+## GRI-LND-04 — A Lenda do Livro de Capa de Chumbo
 `mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_LENDAS`
 **Rumor:** Na taverna todos juram que uma quinta folha no trevo só nasce quando o desespero vence.
 **Fonte:** blackclover.fandom.com/wiki/Anti_Magic

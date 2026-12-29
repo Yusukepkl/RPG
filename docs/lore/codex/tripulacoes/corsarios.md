@@ -47,6 +47,6 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 `capitão: Capitães do Recife · navio: Caravela Coral · mar: Ilha dos Homens-Peixe · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
 **Navio:** Caravela Coral
 **Bandeira:** Bandeira verde-água com concha dourada e tridente simples
-**Tripulação:** Lutadores de Caratê de Homem-Peixe e escoltas de bolha dupla.
+**Tripulação:** Lutadores de Pugilato de Maré Funda e escoltas de bolha dupla.
 **História:** Barcos sem vela puxados por animais marinhos que rondam os anéis de entrada do fundo.
 **Fonte:** onepiece.fandom.com/wiki/Neptune_Army

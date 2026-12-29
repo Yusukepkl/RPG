@@ -1,0 +1,505 @@
+{
+  "lote": 78,
+  "nomes": {
+    "RUN-FEI-colheita-de-almas": {
+      "nome": "Ceifa do Sopro Apagado",
+      "trocar": [],
+      "antigo": "Colheita de Almas"
+    },
+    "RUN-FEI-canto-da-sereia": {
+      "nome": "Toada da Espuma Quente",
+      "trocar": [],
+      "antigo": "Canto da Sereia"
+    },
+    "RUN-FEI-invocacao-das-mares": {
+      "nome": "Sargaço de Rebentação",
+      "trocar": [],
+      "antigo": "Invocação das Marés"
+    },
+    "RUN-FEI-brisa-rejuvenescedora": {
+      "nome": "Sopro de Chá e Orvalho",
+      "trocar": [],
+      "antigo": "Brisa Rejuvenescedora"
+    },
+    "RUN-FEI-era-dos-dragoes": {
+      "nome": "Rebate das Escamas Antigas",
+      "trocar": [],
+      "antigo": "Era dos Dragões"
+    },
+    "RUN-FEI-chamado-cosmico": {
+      "nome": "Peso Leve do Astrolábio",
+      "trocar": [],
+      "antigo": "Chamado Cósmico"
+    },
+    "RUN-FEI-bugigangacao-epica": {
+      "nome": "Geringonça de Caldeira Aberta",
+      "trocar": [],
+      "antigo": "Bugigangação Épica"
+    },
+    "RUN-FEI-corrente-divina": {
+      "nome": "Zunido de Cobre e Vento",
+      "trocar": [],
+      "antigo": "Corrente Divina"
+    },
+    "RUN-FEI-espreitar": {
+      "nome": "Agacho do Capim Baixo",
+      "trocar": [],
+      "antigo": "Espreitar"
+    },
+    "RUN-FEI-desbravando-a-selva": {
+      "nome": "Rastro de Cipó Partido",
+      "trocar": [],
+      "antigo": "Desbravando a Selva"
+    },
+    "RUN-FEI-mochila-abarrotada": {
+      "nome": "Fardo de Esporos e Latão",
+      "trocar": [],
+      "antigo": "Mochila Abarrotada"
+    },
+    "RUN-FEI-armadilha-acucarada": {
+      "nome": "Laço de Mel e Alçapão",
+      "trocar": [],
+      "antigo": "Armadilha Açucarada"
+    },
+    "RUN-FEI-lanche-matinal": {
+      "nome": "Bicada de Ladrão-de-Bordo",
+      "trocar": [],
+      "antigo": "Lanche Matinal"
+    },
+    "RUN-FEI-troca-furtiva": {
+      "nome": "Manobra da Coruja de Escora",
+      "trocar": [],
+      "antigo": "Troca Furtiva"
+    },
+    "RUN-FEI-lamina-sem-forma": {
+      "nome": "Chicotada de Meia-Quilha",
+      "trocar": [],
+      "antigo": "Lâmina Sem Forma"
+    },
+    "RUN-FEI-enxurrada": {
+      "nome": "Alagamento de Lastro",
+      "trocar": [],
+      "antigo": "Enxurrada"
+    },
+    "RUN-FEI-alegria-eterna": {
+      "nome": "Gargalhada de Salmoura",
+      "trocar": [],
+      "antigo": "Alegria Eterna"
+    },
+    "RUN-FEI-duelo-de-cavalheiros": {
+      "nome": "Acerto no Convés Limpo",
+      "trocar": [],
+      "antigo": "Duelo de Cavalheiros"
+    },
+    "RUN-FEI-aprisionamento-magico": {
+      "nome": "Grilhão de Cantaria Fria",
+      "trocar": [],
+      "antigo": "Aprisionamento Mágico"
+    },
+    "RUN-FEI-golpe-de-garra": {
+      "nome": "Rasante do Bando de Gávea",
+      "trocar": [],
+      "antigo": "Golpe de Garra"
+    },
+    "RUN-FEI-emissario-da-tempestade": {
+      "nome": "Aguaceiro de Raios Brancos",
+      "trocar": [],
+      "antigo": "Emissário da Tempestade"
+    },
+    "RUN-FEI-invocacao-do-trovao": {
+      "nome": "Oferenda da Brasa no Gelo",
+      "trocar": [],
+      "antigo": "Invocação do Trovão"
+    },
+    "RUN-FEI-confronto-de-gigantes": {
+      "nome": "Chamado dos Dois Cascos",
+      "trocar": [],
+      "antigo": "Confronto de Gigantes"
+    },
+    "RUN-FEI-divisor-de-ceus": {
+      "nome": "Manto de Estática e Nuvem",
+      "trocar": [],
+      "antigo": "Divisor de Céus"
+    },
+    "RUN-FEI-emborcar": {
+      "nome": "Rebojo de Virar Bote",
+      "trocar": [],
+      "antigo": "Emborcar"
+    },
+    "RUN-FEI-danca-empirea": {
+      "nome": "Giro das Pétalas de Aço",
+      "trocar": [],
+      "antigo": "Dança Empírea"
+    },
+    "RUN-FEI-escudo-negro": {
+      "nome": "Redoma de Chumbo Violeta",
+      "trocar": [],
+      "antigo": "Escudo Negro"
+    },
+    "RUN-FEI-ligacao-das-trevas": {
+      "nome": "Cadeado de Vidro Roxo",
+      "trocar": [],
+      "antigo": "Ligação das Trevas"
+    },
+    "RUN-FEI-fragmento-sismico": {
+      "nome": "Desabamento de Laje Crua",
+      "trocar": [],
+      "antigo": "Fragmento Sísmico"
+    },
+    "RUN-FEI-prisao-do-pecador": {
+      "nome": "Aperto de Argola Fria",
+      "trocar": [],
+      "antigo": "Prisão do Pecador"
+    },
+    "RUN-FEI-incendio": {
+      "nome": "Tição de Costado Seco",
+      "trocar": [],
+      "antigo": "Incêndio"
+    },
+    "RUN-FEI-indestrutivel": {
+      "nome": "Teimosia de Ferro Verde",
+      "trocar": [],
+      "antigo": "Indestrutível"
+    },
+    "RUN-FEI-pancada-kashuri": {
+      "nome": "Ceifa de Fronteira Dura",
+      "trocar": [],
+      "antigo": "Pancada Kashuri"
+    },
+    "RUN-FEI-ventania-uivante": {
+      "nome": "Assobio de Beco Estreito",
+      "trocar": [],
+      "antigo": "Ventania Uivante"
+    },
+    "RUN-FEI-olho-da-tempestade": {
+      "nome": "Bonança de Vão de Vela",
+      "trocar": [],
+      "antigo": "Olho da Tempestade"
+    },
+    "RUN-FEI-bando-de-andorinhas": {
+      "nome": "Revoada de Pipa Azul",
+      "trocar": [],
+      "antigo": "Bando de Andorinhas"
+    },
+    "RUN-FEI-furacao-divino": {
+      "nome": "Pião de Vento e Lastro",
+      "trocar": [],
+      "antigo": "Furacão Divino"
+    },
+    "RUN-FEI-chamado-do-vendaval": {
+      "nome": "Pio da Andorinha de Cais",
+      "trocar": [],
+      "antigo": "Chamado do Vendaval"
+    },
+    "RUN-FEI-esconjuro-ancestral": {
+      "nome": "Sopro da Lousa de Areia",
+      "trocar": [],
+      "antigo": "Esconjuro Ancestral"
+    },
+    "RUN-FEI-reino-da-morte": {
+      "nome": "Roda de Cinza e Ferro",
+      "trocar": [],
+      "antigo": "Reino da Morte"
+    },
+    "RUN-FEI-sepultura-marinha": {
+      "nome": "Trago de Quilha Perdida",
+      "trocar": [],
+      "antigo": "Sepultura Marinha"
+    },
+    "RUN-FEI-aperto-mortal": {
+      "nome": "Garra de Troca Seca",
+      "trocar": [],
+      "antigo": "Aperto Mortal"
+    },
+    "RUN-FEI-manifestacao-monstruosa": {
+      "nome": "Surto de Pelo e Fagulha",
+      "trocar": [],
+      "antigo": "Manifestação Monstruosa"
+    },
+    "RUN-FEI-olhar-de-desdem": {
+      "nome": "Bocejo de Pó Cinzento",
+      "trocar": [],
+      "antigo": "Olhar de Desdém"
+    },
+    "RUN-FEI-costumes-dos-mercenarios": {
+      "nome": "Piscadela de Soldo Curto",
+      "trocar": [],
+      "antigo": "Costumes dos Mercenários"
+    },
+    "RUN-FEI-incandescencia": {
+      "nome": "Rebote de Latão Aceso",
+      "trocar": [],
+      "antigo": "Incandescência"
+    },
+    "RUN-FEI-fulgor-ascendente": {
+      "nome": "Três Vagas de Clarão",
+      "trocar": [],
+      "antigo": "Fulgor Ascendente"
+    },
+    "RUN-FEI-sorriso-abrasador": {
+      "nome": "Ordem de Cerco Quente",
+      "trocar": [],
+      "antigo": "Sorriso Abrasador"
+    },
+    "RUN-FEI-artefato-esquecido": {
+      "nome": "Estatueta do Cofre Mudo",
+      "trocar": [],
+      "antigo": "Artefato Esquecido"
+    },
+    "RUN-FEI-ceifa-glacial": {
+      "nome": "Casca de Geada Grossa",
+      "trocar": [],
+      "antigo": "Ceifa Glacial"
+    },
+    "RUN-FEI-botao-florescente": {
+      "nome": "Casulo de Pólen Morno",
+      "trocar": [],
+      "antigo": "Botão Florescente"
+    },
+    "RUN-FEI-danca-dos-espiritinhos": {
+      "nome": "Repasse de Faísca Verde",
+      "trocar": [],
+      "antigo": "Dança dos Espiritinhos"
+    },
+    "RUN-FEI-ventania-de-aco": {
+      "nome": "Duplo Estalo de Barlavento",
+      "trocar": [],
+      "antigo": "Ventania de Aço"
+    },
+    "RUN-FEI-bencaos-veladas": {
+      "nome": "Coberta de Lã Clara",
+      "trocar": [],
+      "antigo": "Bênçãos Veladas"
+    },
+    "RUN-FEI-mutacao-anomala": {
+      "nome": "Entorno do Molde Torto",
+      "trocar": [],
+      "antigo": "Mutação Anômala"
+    },
+    "RUN-FEI-invocacao-dos-solnatas": {
+      "nome": "Reflexo do Disco de Bronze",
+      "trocar": [],
+      "antigo": "Invocação dos Solnatas"
+    },
+    "RUN-FEI-crise-existencial": {
+      "nome": "Bocejo da Tripulação Caída",
+      "trocar": [],
+      "antigo": "Crise Existencial"
+    },
+    "RUN-HAB-aatrox-postura-do-arauto-da-morte": {
+      "nome": "Gume de Sangue Bebido",
+      "trocar": [],
+      "antigo": "Postura do Arauto da Morte (Aatrox P)"
+    },
+    "RUN-HAB-aatrox-a-espada-darkin": {
+      "nome": "Três Cortes da Quilha Partida",
+      "trocar": [],
+      "antigo": "Montante da Asa Queimada (Aatrox Q)"
+    },
+    "RUN-HAB-aatrox-correntes-infernais": {
+      "nome": "Cercado de Ferrugem e Brasa",
+      "trocar": [],
+      "antigo": "Correntes Infernais (Aatrox W)"
+    },
+    "RUN-HAB-aatrox-avanco-umbral": {
+      "nome": "Arranco de Ponta Baixa",
+      "trocar": [],
+      "antigo": "Avanço Umbral (Aatrox E)"
+    },
+    "RUN-HAB-aatrox-aniquilador-de-mundos": {
+      "nome": "Bramido das Asas Rasgadas",
+      "trocar": [],
+      "antigo": "Aniquilador de Mundos (Aatrox R)"
+    },
+    "RUN-HAB-ahri-furto-de-essencia": {
+      "nome": "Coleção de Fiapos Pálidos",
+      "trocar": [],
+      "antigo": "Furto de Essência (Ahri P)"
+    },
+    "RUN-HAB-ahri-orbe-da-ilusao": {
+      "nome": "Bola de Ida e Volta",
+      "trocar": [],
+      "antigo": "Orbe da Ilusão (Ahri Q)"
+    },
+    "RUN-HAB-ahri-fogo-de-raposa": {
+      "nome": "Trio de Brasas Azuis",
+      "trocar": [],
+      "antigo": "Fogo de Raposa (Ahri W)"
+    },
+    "RUN-HAB-ahri-encanto": {
+      "nome": "Assobio do Passo Mole",
+      "trocar": [],
+      "antigo": "Encanto (Ahri E)"
+    },
+    "RUN-HAB-ahri-impeto-espiritual": {
+      "nome": "Três Pulos de Raio Claro",
+      "trocar": [],
+      "antigo": "Ímpeto Espiritual (Ahri R)"
+    },
+    "RUN-HAB-akali-marca-do-assassino": {
+      "nome": "Risco de Chão Aceso",
+      "trocar": [],
+      "antigo": "Marca do Assassino (Akali P)"
+    },
+    "RUN-HAB-akali-golpe-dos-cinco-pontos": {
+      "nome": "Leque de Cinco Ferros",
+      "trocar": [],
+      "antigo": "Golpe dos Cinco Pontos (Akali Q)"
+    },
+    "RUN-HAB-akali-protecao-do-crepusculo": {
+      "nome": "Bomba de Breu e Névoa",
+      "trocar": [],
+      "antigo": "Proteção do Crepúsculo (Akali W)"
+    },
+    "RUN-HAB-akali-investida-shuriken": {
+      "nome": "Puxada da Estrela de Ferro",
+      "trocar": [],
+      "antigo": "Investida Shuriken (Akali E)"
+    },
+    "RUN-HAB-akali-execucao-perfeita": {
+      "nome": "Salto de Dois Talhos",
+      "trocar": [],
+      "antigo": "Execução Perfeita (Akali R)"
+    },
+    "RUN-HAB-akshan-lutando-sujo": {
+      "nome": "Gatilho de Três Estalos",
+      "trocar": [],
+      "antigo": "Lutando Sujo (Akshan P)"
+    },
+    "RUN-HAB-akshan-bumerangue-vingativo": {
+      "nome": "Foice de Volta Longa",
+      "trocar": [],
+      "antigo": "Bumerangue Vingativo (Akshan Q)"
+    },
+    "RUN-HAB-akshan-rebeldia": {
+      "nome": "Farejo de Acerto Tardio",
+      "trocar": [],
+      "antigo": "Rebeldia (Akshan W)"
+    },
+    "RUN-HAB-akshan-impulso-heroico": {
+      "nome": "Balanço de Gancho e Chumbo",
+      "trocar": [],
+      "antigo": "Impulso Heroico (Akshan E)"
+    },
+    "RUN-HAB-akshan-punicao": {
+      "nome": "Mira de Tambor Cheio",
+      "trocar": [],
+      "antigo": "Punição (Akshan R)"
+    },
+    "RUN-HAB-alistar-urro-triunfante": {
+      "nome": "Mugido do Peito Aceso",
+      "trocar": [],
+      "antigo": "Urro Triunfante (Alistar P)"
+    },
+    "RUN-HAB-alistar-pulverizar": {
+      "nome": "Soco de Tábua Solta",
+      "trocar": [],
+      "antigo": "Pulverizar (Alistar Q)"
+    },
+    "RUN-HAB-alistar-cabecada": {
+      "nome": "Marretada de Chifre Baixo",
+      "trocar": [],
+      "antigo": "Cabeçada (Alistar W)"
+    },
+    "RUN-HAB-alistar-atropelar": {
+      "nome": "Pisão de Casco Pesado",
+      "trocar": [],
+      "antigo": "Atropelar (Alistar E)"
+    },
+    "RUN-HAB-alistar-vontade-indestrutivel": {
+      "nome": "Couro de Casco Chapeado",
+      "trocar": [],
+      "antigo": "Vontade Indestrutível (Alistar R)"
+    },
+    "RUN-HAB-ambessa-passo-do-cao-dragao": {
+      "nome": "Embalo de Corrente Solta",
+      "trocar": [],
+      "antigo": "Passo do Cão-dragão (Ambessa P)"
+    },
+    "RUN-HAB-ambessa-golpe-ardiloso-pancada-cortante": {
+      "nome": "Varredura e Ponta Reta",
+      "trocar": [],
+      "antigo": "Golpe Ardiloso / Pancada Cortante (Ambessa Q)"
+    },
+    "RUN-HAB-ambessa-repudio": {
+      "nome": "Tranca de Ferro e Coice",
+      "trocar": [],
+      "antigo": "Repúdio (Ambessa W)"
+    },
+    "RUN-HAB-ambessa-lacerar": {
+      "nome": "Chicote de Duas Voltas",
+      "trocar": [],
+      "antigo": "Lacerar (Ambessa E)"
+    },
+    "RUN-HAB-ambessa-execucao-publica": {
+      "nome": "Queda da Fila do Fundo",
+      "trocar": [],
+      "antigo": "Execução Pública (Ambessa R)"
+    },
+    "RUN-HAB-amumu-toque-amaldicoado": {
+      "nome": "Marca de Frio Úmido",
+      "trocar": [],
+      "antigo": "Toque Amaldiçoado (Amumu P)"
+    },
+    "RUN-HAB-amumu-lancar-bandagens": {
+      "nome": "Arremesso de Atadura Rija",
+      "trocar": [],
+      "antigo": "Lançar Bandagens (Amumu Q)"
+    },
+    "RUN-HAB-amumu-desespero": {
+      "nome": "Choro de Salmoura Ácida",
+      "trocar": [],
+      "antigo": "Desespero (Amumu W)"
+    },
+    "RUN-HAB-amumu-chilique": {
+      "nome": "Estouro de Birra Seca",
+      "trocar": [],
+      "antigo": "Chilique (Amumu E)"
+    },
+    "RUN-HAB-amumu-a-maldicao-da-mumia-triste": {
+      "nome": "Leque de Pano Travado",
+      "trocar": [],
+      "antigo": "A Maldição da Múmia Triste (Amumu R)"
+    },
+    "RUN-HAB-anivia-renascimento": {
+      "nome": "Casca de Pedra Gélida",
+      "trocar": [],
+      "antigo": "Renascimento (Anivia P)"
+    },
+    "RUN-HAB-anivia-lampejo-gelado": {
+      "nome": "Estouro de Geada Solta",
+      "trocar": [],
+      "antigo": "Lampejo Gelado (Anivia Q)"
+    },
+    "RUN-HAB-anivia-cristalizar": {
+      "nome": "Tapume de Gelo Grosso",
+      "trocar": [],
+      "antigo": "Cristalizar (Anivia W)"
+    },
+    "RUN-HAB-anivia-congelamento": {
+      "nome": "Lasca de Vento Rachador",
+      "trocar": [],
+      "antigo": "Congelamento (Anivia E)"
+    },
+    "RUN-HAB-anivia-tempestade-glacial": {
+      "nome": "Redemoinho de Saraiva Branca",
+      "trocar": [],
+      "antigo": "Tempestade Glacial (Anivia R)"
+    },
+    "RUN-HAB-annie-piromania": {
+      "nome": "Estalo de Brasa Cheia",
+      "trocar": [],
+      "antigo": "Piromania (Annie P)"
+    },
+    "RUN-HAB-annie-desintegrar": {
+      "nome": "Bola de Brasa Teimosa",
+      "trocar": [],
+      "antigo": "Desintegrar (Annie Q)"
+    },
+    "RUN-HAB-annie-incinerar": {
+      "nome": "Leque de Fogo Curto",
+      "trocar": [],
+      "antigo": "Incinerar (Annie W)"
+    }
+  }
+}

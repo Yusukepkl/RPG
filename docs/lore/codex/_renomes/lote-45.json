@@ -1,0 +1,505 @@
+{
+  "lote": 45,
+  "nomes": {
+    "JT-1138": {
+      "nome": "Quebra-Remo de Baixa Maré",
+      "trocar": [],
+      "antigo": "Joelhada do Apagão — Forma 3"
+    },
+    "JT-1139": {
+      "nome": "Soque de Cabrestante",
+      "trocar": [],
+      "antigo": "Punho do Dragão — Forma 7"
+    },
+    "JT-1140": {
+      "nome": "Coice de Quilha Partida",
+      "trocar": [],
+      "antigo": "Chute da Alvorada — Forma 6"
+    },
+    "JT-1141": {
+      "nome": "Varredura de Convés Molhado",
+      "trocar": [],
+      "antigo": "Rasteira do Trovão — Forma 2"
+    },
+    "JT-1142": {
+      "nome": "Aríete de Porão Fundo",
+      "trocar": [],
+      "antigo": "Impacto do Abismo — Forma 10"
+    },
+    "JT-1143": {
+      "nome": "Soco de Malho Curto",
+      "trocar": [],
+      "antigo": "Tromba de Rompe-Gelo — Forma 10"
+    },
+    "JT-1144": {
+      "nome": "Cadência de Lastro Solto",
+      "trocar": [],
+      "antigo": "Dança de Chumbo — Forma 8"
+    },
+    "JT-1145": {
+      "nome": "Bailado de Corda Frouxa",
+      "trocar": [],
+      "antigo": "Passada de Ar Morto — Forma 10"
+    },
+    "JT-1146": {
+      "nome": "Giro de Moinho de Cais",
+      "trocar": [],
+      "antigo": "Furacão do Redemoinho — Forma 6"
+    },
+    "JT-1147": {
+      "nome": "Palma de Fornalha Seca",
+      "trocar": [],
+      "antigo": "Palma de Lava — Forma 6"
+    },
+    "JT-1148": {
+      "nome": "Marreta de Estiva",
+      "trocar": [],
+      "antigo": "Martelo da Tempestade — Forma 4"
+    },
+    "JT-1149": {
+      "nome": "Pinça de Marisco Bravo",
+      "trocar": [],
+      "antigo": "Garra do Redemoinho — Forma 5"
+    },
+    "JT-1150": {
+      "nome": "Bote de Garça da Pedra",
+      "trocar": [],
+      "antigo": "Salto do Leão — Forma 2"
+    },
+    "JT-1151": {
+      "nome": "Roda de Sino Rachado",
+      "trocar": [],
+      "antigo": "Furacão de Bronze — Forma 5"
+    },
+    "JT-1152": {
+      "nome": "Arrancada de Vento Sul",
+      "trocar": [],
+      "antigo": "Investida de Geada — Forma 10"
+    },
+    "JT-1153": {
+      "nome": "Base de Âncora Enterrada",
+      "trocar": [],
+      "antigo": "Postura das Profundezas — Forma 7"
+    },
+    "JT-1154": {
+      "nome": "Pulo de Bordo Apagado",
+      "trocar": [],
+      "antigo": "Passo da Lua Negra — Forma 4"
+    },
+    "JT-1155": {
+      "nome": "Pontapé de Barra Dourada",
+      "trocar": [],
+      "antigo": "Chute do Sol Poente — Forma 2"
+    },
+    "JT-1156": {
+      "nome": "Rodopio de Cascalho Fino",
+      "trocar": [],
+      "antigo": "Turbilhão de Areia — Forma 4"
+    },
+    "JT-1157": {
+      "nome": "Pancada de Estai de Ferro",
+      "trocar": [],
+      "antigo": "Pancada de Tora Molhada — Forma 3"
+    },
+    "JT-1158": {
+      "nome": "Trinca de Pavio Curto",
+      "trocar": [],
+      "antigo": "Sequência de Pólvora — Forma 3"
+    },
+    "JT-1159": {
+      "nome": "Tombamento de Falésia Verde",
+      "trocar": [],
+      "antigo": "Queda de Jade — Forma 2"
+    },
+    "JT-1160": {
+      "nome": "Engano de Moreia Mansa",
+      "trocar": [],
+      "antigo": "Finta da Serpente — Forma 10"
+    },
+    "JT-1161": {
+      "nome": "Bigorna de Joelho Solto",
+      "trocar": [],
+      "antigo": "Martelo do Leão — Forma 6"
+    },
+    "JT-1162": {
+      "nome": "Tropeço de Amarra Frouxa",
+      "trocar": [],
+      "antigo": "Rasteira da Serpente — Forma 4"
+    },
+    "JT-1163": {
+      "nome": "Prumo de Vidro Quebrado",
+      "trocar": [],
+      "antigo": "Queda de Cristal — Forma 5"
+    },
+    "JT-1164": {
+      "nome": "Pontapé de Duna Solta",
+      "trocar": [],
+      "antigo": "Chute de Areia — Forma 5"
+    },
+    "JT-1165": {
+      "nome": "Cotovelo de Linha d'Água",
+      "trocar": [],
+      "antigo": "Cotovelada do Horizonte — Forma 4"
+    },
+    "JT-1166": {
+      "nome": "Açoite de Enguia Velha",
+      "trocar": [],
+      "antigo": "Golpe da Serpente — Forma 7"
+    },
+    "JT-1167": {
+      "nome": "Cotovelada de Saibro Grosso",
+      "trocar": [],
+      "antigo": "Cotovelada de Areia — Forma 10"
+    },
+    "JT-1168": {
+      "nome": "Bote de Raia-Pintada",
+      "trocar": [],
+      "antigo": "Presa do Trovão — Forma 2"
+    },
+    "JT-1169": {
+      "nome": "Tesoura de Borrasca Alta",
+      "trocar": [],
+      "antigo": "Chute do Vendaval — Forma 4"
+    },
+    "JT-1170": {
+      "nome": "Gancho de Tubarão-Lixa",
+      "trocar": [],
+      "antigo": "Garra do Leão — Forma 6"
+    },
+    "JT-1171": {
+      "nome": "Ziguezague de Gaivota Brava",
+      "trocar": [],
+      "antigo": "Passo do Corvo — Forma 8"
+    },
+    "JT-1172": {
+      "nome": "Arranhão de Coral Vivo",
+      "trocar": [],
+      "antigo": "Garra da Cicatriz — Forma 5"
+    },
+    "JT-1173": {
+      "nome": "Tranco de Proa Baixa",
+      "trocar": [],
+      "antigo": "Impacto do Oeste — Forma 9"
+    },
+    "JT-1174": {
+      "nome": "Rajada de Basalto Frio",
+      "trocar": [],
+      "antigo": "Sequência de Obsidiana — Forma 3"
+    },
+    "JT-1175": {
+      "nome": "Arranco de Ouriço-Preto",
+      "trocar": [],
+      "antigo": "Escorão de Trapiche — Forma 10"
+    },
+    "JT-1176": {
+      "nome": "Bateria de Peso de Rede",
+      "trocar": [],
+      "antigo": "Sequência de Chumbo — Forma 5"
+    },
+    "JT-1177": {
+      "nome": "Dobradura de Nó de Bordo",
+      "trocar": [],
+      "antigo": "Lótus de Sangue — Forma 5"
+    },
+    "JT-1178": {
+      "nome": "Voragem de Cabo Frio",
+      "trocar": [],
+      "antigo": "Turbilhão do Norte — Forma 3"
+    },
+    "JT-1179": {
+      "nome": "Derrubada de Promessa Paga",
+      "trocar": [],
+      "antigo": "Queda do Juramento — Forma 10"
+    },
+    "JT-1180": {
+      "nome": "Ceifa de Maré Falsa",
+      "trocar": [],
+      "antigo": "Rasteira da Raposa — Forma 9"
+    },
+    "JT-1181": {
+      "nome": "Guarda de Ressaca Cheia",
+      "trocar": [],
+      "antigo": "Postura da Maré Alta — Forma 7"
+    },
+    "JT-1182": {
+      "nome": "Pião de Aprendiz Tonto",
+      "trocar": [],
+      "antigo": "Furacão de Prata — Forma 9"
+    },
+    "JT-1183": {
+      "nome": "Molinilho de Fuligem Quente",
+      "trocar": [],
+      "antigo": "Furacão de Fumaça — Forma 6"
+    },
+    "JT-1184": {
+      "nome": "Tombo de Queda d'Água",
+      "trocar": [],
+      "antigo": "Rasteira da Cachoeira — Forma 3"
+    },
+    "JT-1185": {
+      "nome": "Voo de Talha Estourada",
+      "trocar": [],
+      "antigo": "Salto do Redemoinho — Forma 5"
+    },
+    "JT-1186": {
+      "nome": "Maço de Resina Densa",
+      "trocar": [],
+      "antigo": "Martelo de Âmbar — Forma 10"
+    },
+    "JT-1187": {
+      "nome": "Roda de Bigorna Giratória",
+      "trocar": [],
+      "antigo": "Turbilhão de Aço — Forma 9"
+    },
+    "JT-1188": {
+      "nome": "Soco de Vapor de Panela",
+      "trocar": [],
+      "antigo": "Punho de Fumaça — Forma 10"
+    },
+    "JT-1189": {
+      "nome": "Laço de Caranguejo Veloz",
+      "trocar": [],
+      "antigo": "Lótus da Raposa — Forma 7"
+    },
+    "JT-1190": {
+      "nome": "Espera de Foca em Pedra",
+      "trocar": [],
+      "antigo": "Postura do Lobo — Forma 3"
+    },
+    "JT-1191": {
+      "nome": "Chuva de Mastro Curto",
+      "trocar": [],
+      "antigo": "Queda de Jade — Forma 8"
+    },
+    "JT-1192": {
+      "nome": "Prensa de Casco Partido",
+      "trocar": [],
+      "antigo": "Lótus do Leão — Forma 3"
+    },
+    "JT-1193": {
+      "nome": "Estocada de Albatroz em Mergulho",
+      "trocar": [],
+      "antigo": "Presa do Falcão — Forma 6"
+    },
+    "JT-1194": {
+      "nome": "Empurrão de Maré de Encosta",
+      "trocar": [],
+      "antigo": "Impacto do Leste — Forma 6"
+    },
+    "JT-1195": {
+      "nome": "Meia-Lua de Tarde Brava",
+      "trocar": [],
+      "antigo": "Chute do Sol Poente — Forma 9"
+    },
+    "JT-1196": {
+      "nome": "Abanada de Pátio Limpo",
+      "trocar": [],
+      "antigo": "Finta do Céu Aberto — Forma 6"
+    },
+    "JT-1197": {
+      "nome": "Guarda de Craca Dura",
+      "trocar": [],
+      "antigo": "Postura de Espinhos — Forma 6"
+    },
+    "JT-1198": {
+      "nome": "Quebra-Quilha de Cotovelo",
+      "trocar": [],
+      "antigo": "Cotovelada do Dragão — Forma 5"
+    },
+    "JT-1199": {
+      "nome": "Redemoinho de Costura Velha",
+      "trocar": [],
+      "antigo": "Turbilhão da Cicatriz — Forma 6"
+    },
+    "JT-1200": {
+      "nome": "Cajado de Perna Aberta",
+      "trocar": [],
+      "antigo": "Arco do Vazio — Forma 10"
+    },
+    "JT-1201": {
+      "nome": "Soco de Âncora Chumbada",
+      "trocar": [],
+      "antigo": "Punho de Ferro — Forma 5"
+    },
+    "JT-1202": {
+      "nome": "Nó de Geada no Ombro",
+      "trocar": [],
+      "antigo": "Lótus do Norte — Forma 3"
+    },
+    "JT-1203": {
+      "nome": "Arremate de Recife Vivo",
+      "trocar": [],
+      "antigo": "Impacto de Jade — Forma 5"
+    },
+    "JT-1204": {
+      "nome": "Sapateado de Tábua Solta",
+      "trocar": [],
+      "antigo": "Dança do Trovão — Forma 2"
+    },
+    "JT-1205": {
+      "nome": "Giro de Balde Cheio",
+      "trocar": [],
+      "antigo": "Furacão de Obsidiana — Forma 10"
+    },
+    "JT-1206": {
+      "nome": "Corte-Cego de Ardósia",
+      "trocar": [],
+      "antigo": "Finta de Obsidiana — Forma 8"
+    },
+    "JT-1207": {
+      "nome": "Mordida de Barracuda",
+      "trocar": [],
+      "antigo": "Presa do Sul — Forma 5"
+    },
+    "JT-1208": {
+      "nome": "Afundo de Porão Escuro",
+      "trocar": [],
+      "antigo": "Mergulho de Escafandro — Forma 6"
+    },
+    "JT-1209": {
+      "nome": "Ciranda de Névoa Baixa",
+      "trocar": [],
+      "antigo": "Turbilhão de Fumaça — Forma 2"
+    },
+    "JT-1210": {
+      "nome": "Roda de Varredor Cansado",
+      "trocar": [],
+      "antigo": "Furacão de Cinzas — Forma 2"
+    },
+    "JT-1211": {
+      "nome": "Estalo de Cabo Tenso",
+      "trocar": [],
+      "antigo": "Punho do Leste — Forma 5"
+    },
+    "JT-1212": {
+      "nome": "Meio-Giro de Arpão Cego",
+      "trocar": [],
+      "antigo": "Arco de Espinhos — Forma 5"
+    },
+    "JT-1213": {
+      "nome": "Patada de Borda de Recife",
+      "trocar": [],
+      "antigo": "Chute do Sol Poente — Forma 4"
+    },
+    "JT-1214": {
+      "nome": "Embalo de Aguaceiro Bravo",
+      "trocar": [],
+      "antigo": "Investida da Tempestade — Forma 10"
+    },
+    "JT-1215": {
+      "nome": "Bate-Cotovelo de Alcatrão",
+      "trocar": [],
+      "antigo": "Pontão de Osso Seco — Forma 5"
+    },
+    "JT-1216": {
+      "nome": "Vigia de Mastro Alto",
+      "trocar": [],
+      "antigo": "Vigia de Gávea — Forma 9"
+    },
+    "JT-1217": {
+      "nome": "Atropelo de Quilha Grossa",
+      "trocar": [],
+      "antigo": "Investida de Bronze — Forma 9"
+    },
+    "JT-1218": {
+      "nome": "Beliscão de Trapiche",
+      "trocar": [],
+      "antigo": "Garra do Vazio — Forma 6"
+    },
+    "JT-1219": {
+      "nome": "Pulinho de Siri em Fuga",
+      "trocar": [],
+      "antigo": "Salto de Areia — Forma 3"
+    },
+    "JT-1220": {
+      "nome": "Mergulho de Arpoador",
+      "trocar": [],
+      "antigo": "Salto do Leste — Forma 8"
+    },
+    "JT-1221": {
+      "nome": "Ferrão de Porão Baixo",
+      "trocar": [],
+      "antigo": "Cotovelada das Profundezas — Forma 10"
+    },
+    "JT-1222": {
+      "nome": "Abraço de Cerração Fria",
+      "trocar": [],
+      "antigo": "Lótus da Neblina — Forma 7"
+    },
+    "JT-1223": {
+      "nome": "Trava de Bruma Salgada",
+      "trocar": [],
+      "antigo": "Presa da Neblina — Forma 4"
+    },
+    "JT-1224": {
+      "nome": "Passo de Vela Cheia",
+      "trocar": [],
+      "antigo": "Dança do Céu Aberto — Forma 7"
+    },
+    "JT-1225": {
+      "nome": "Explosão de Escarcéu Cheio",
+      "trocar": [],
+      "antigo": "Impulso da Maré Alta — Forma 5"
+    },
+    "JT-1226": {
+      "nome": "Trio de Agulha de Vela",
+      "trocar": [],
+      "antigo": "Sequência de Espinhos — Forma 2"
+    },
+    "JT-1227": {
+      "nome": "Engodo de Correnteza Torta",
+      "trocar": [],
+      "antigo": "Finta do Redemoinho — Forma 5"
+    },
+    "JT-1228": {
+      "nome": "Valsa de Convés Largo",
+      "trocar": [],
+      "antigo": "Dança do Céu Aberto — Forma 10"
+    },
+    "JT-1229": {
+      "nome": "Giro de Fragata em Queda",
+      "trocar": [],
+      "antigo": "Turbilhão do Corvo — Forma 4"
+    },
+    "JT-1230": {
+      "nome": "Varredura de Remo Torto",
+      "trocar": [],
+      "antigo": "Arco do Sol Poente — Forma 6"
+    },
+    "JT-1231": {
+      "nome": "Arranque de Pederneira",
+      "trocar": [],
+      "antigo": "Impulso do Trovão — Forma 2"
+    },
+    "JT-1232": {
+      "nome": "Blefe de Velho de Cais",
+      "trocar": [],
+      "antigo": "Finta da Cicatriz — Forma 5"
+    },
+    "JT-1233": {
+      "nome": "Apoio de Balde Vazio",
+      "trocar": [],
+      "antigo": "Postura da Cachoeira — Forma 8"
+    },
+    "JT-1234": {
+      "nome": "Ronda de Vigia Calado",
+      "trocar": [],
+      "antigo": "Dança da Lua Negra — Forma 7"
+    },
+    "JT-1235": {
+      "nome": "Remoinho de Piche Quente",
+      "trocar": [],
+      "antigo": "Turbilhão de Fumaça — Forma 4"
+    },
+    "JT-1236": {
+      "nome": "Aperto de Tenaz Rubra",
+      "trocar": [],
+      "antigo": "Garra de Lava — Forma 7"
+    },
+    "JT-1237": {
+      "nome": "Chapa de Linha Infinita",
+      "trocar": [],
+      "antigo": "Palma do Horizonte — Forma 5"
+    }
+  }
+}

@@ -306,7 +306,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Monte Kukuroo (Portões de Teste)
 **Facção:** Linhagem do Portão Pesado
-**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Via e sistema:** Regência de Ponta e Fumaça (nen)
 **Voz:** Tom reto e sem calor, tratando morte de cliente como quem confere conta de mercado.
 **Gesto:** Abotoa a gola do casaco de lã até o queixo e alinha as luvas cinzas antes de responder.
 **Objetivo:** Fechar os contratos da casa e manter o irmão mais novo sob rédea curta.
@@ -319,7 +319,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Monte Kukuroo (Portões de Teste)
 **Facção:** Linhagem do Portão Pesado
-**Via e sistema:** Emissão de Longo Alcance / Transmutação de Forma e Fio (nen)
+**Via e sistema:** Disparo de Sopro Destacado / Fiação de Aura Moldável (nen)
 **Voz:** Fala mansa, enxuta e meio zombeteira de velho artesão que nunca faz hora extra sem paga.
 **Gesto:** Bate a ponta da bengala de ferro fosco no tablado e coça o cavanhaque aparado.
 **Objetivo:** Preservar o nome limpo da família sem gastar energia em briga gratuita.
@@ -332,7 +332,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Monte Kukuroo (Portões de Teste)
 **Facção:** Linhagem do Portão Pesado
-**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Via e sistema:** Regência de Ponta e Fumaça (nen)
 **Voz:** Educado e baixo, segurando uma teimosia quieta para não ficar no fim da fila familiar.
 **Gesto:** Anota o nome de estranhos num caderninho preso ao cinto enquanto mede o passo alheio.
 **Objetivo:** Crescer em ofício o bastante para puxar o irmão de volta ao penhasco.
@@ -345,7 +345,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Roda dos Doze Pés Sujos
-**Via e sistema:** Transmutação de Forma e Fio (nen)
+**Via e sistema:** Fiação de Aura Moldável (nen)
 **Voz:** Seca, curta e segura; cobra trabalho feito em vez de promessa no cais.
 **Gesto:** Testa a resistência de um fio de cobre entre o polegar e o indicador antes de falar.
 **Objetivo:** Remendar os companheiros inteiros e segurar a linha em briga de leilão.
@@ -358,7 +358,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Roda dos Doze Pés Sujos
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Fala franca e meio ranzinza de quem troca cálculo frio por lealdade de companheiro.
 **Gesto:** Apoia os dedos no punho da espada presa à bandoleira e cospe de lado antes de avançar.
 **Objetivo:** Guardar a memória dos parceiros que ficaram pelo caminho sem engolir desaforo.
@@ -371,7 +371,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Roda dos Doze Pés Sujos
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Voz áspera e apressada, mas solta piada seca com gente da própria roda.
 **Gesto:** Aperta as faixas encardidas nos pulsos e gira o ombro até estalar antes de encarar.
 **Objetivo:** Defender o respeito das docas de sucata encarando qualquer rival olho no olho.
@@ -384,7 +384,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Roda dos Doze Pés Sujos
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Risada de trovão e boca solta, convencido de que conversa fiada não resiste a um bom soco.
 **Gesto:** Bate a ponta das botas no concreto do píer para sentir o chão firme antes de rir.
 **Objetivo:** Achar briga honesta contra gente forte sem fugir da pancada aberta.
@@ -397,7 +397,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Roda dos Doze Pés Sujos
-**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Via e sistema:** Regência de Ponta e Fumaça (nen)
 **Voz:** Tom alegre e ligeiro, tratando armadilha de porto como conta simples de taberna.
 **Gesto:** Corre os dedos num ábaco de bolso pendurado no cinto enquanto sorri sem pressa.
 **Objetivo:** Fechar o plano da quadrilha sem furo bobo de rota ou recado.
@@ -410,7 +410,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Yorknew (Porto dos Leilões)
 **Facção:** Roda dos Doze Pés Sujos
-**Via e sistema:** Especialização de Contrato Único (nen)
+**Via e sistema:** Exceção de Juramento Raro (nen)
 **Voz:** Voz baixa e pensada, de quem mede o estrago antes de entregar qualquer segredo.
 **Gesto:** Pousa os dedos no fecho de cobre da bolsa enquanto repara em quem desvia o olhar.
 **Objetivo:** Manter o bando unido mesmo quando a conta recai toda nas próprias costas.
@@ -423,7 +423,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Patrulha Verde de NGL
-**Via e sistema:** Emissão de Longo Alcance (nen)
+**Via e sistema:** Disparo de Sopro Destacado (nen)
 **Voz:** Grita bravata feito vendedor de peixe, mas desmonta no ato se vê bicho faminto no cais.
 **Gesto:** Empurra o chapéu mole para trás e enfia a mão na sacola de ração seca.
 **Objetivo:** Fazer jus aos mestres protegendo gente fraca em vez de juntar troféu.
@@ -436,7 +436,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Patrulha Verde de NGL
-**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Via e sistema:** Regência de Ponta e Fumaça (nen)
 **Voz:** Começa baixo e receoso, mas firma a voz na hora em que um amigo corre risco.
 **Gesto:** Encolhe os ombros medindo a distância e então crava o pé na tábua sem recuar.
 **Objetivo:** Engolir o próprio medo e cumprir cada promessa feita no meio da briga.
@@ -449,7 +449,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Patrulha Verde de NGL
-**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Via e sistema:** Regência de Ponta e Fumaça (nen)
 **Voz:** Voz rouca de velho timoneiro que exige calma mesmo com o casco rachando.
 **Gesto:** Dá dois toques no pito de neblina de bronze preso ao cinto enquanto mede o vento.
 **Objetivo:** Apagar confusão na costa trazendo a moçada viva de volta pro píer.
@@ -462,7 +462,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Sede da Banca do Selo de Caça
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Emissão de Longo Alcance / Conjuração de Regras e Itens (nen)
+**Via e sistema:** Disparo de Sopro Destacado / Ofício de Voto e Ferramenta (nen)
 **Voz:** Fala medida e seca de escrivão, cortando exagero antes que custe gente.
 **Gesto:** Ajusta o monóculo no cordão de prata e bate a pasta de mapas no joelho.
 **Objetivo:** Preparar saída segura em operação difícil para poupar novato de morrer à toa.
@@ -475,7 +475,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Porto da Ilha da Baleia
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Via e sistema:** Ofício de Voto e Ferramenta (nen)
 **Voz:** Voz firme e calma de rastreador que respeita a presa antes de sacar ferro.
 **Gesto:** Passa o olho no binóculo de latão e aperta o polegar na cicatriz do queixo.
 **Objetivo:** Fechar expedições ásperas cuidando da mata e de quem ainda aprende o ofício.
@@ -488,7 +488,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Palácio Abandonado das Formigas
 **Facção:** Sem bando
-**Via e sistema:** Especialização de Contrato Único (nen)
+**Via e sistema:** Exceção de Juramento Raro (nen)
 **Voz:** Ritmo lento e soberano que oscila entre desprezo seco e curiosidade sincera por gente pensante.
 **Gesto:** Cruza os pulsos cobertos de placas atrás da cintura e fixa o olhar no horizonte vazio.
 **Objetivo:** Medir o peso real da força contra quem desafia suas certezas fora da ilha.
@@ -501,7 +501,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Palácio Abandonado das Formigas
 **Facção:** Sem bando
-**Via e sistema:** Especialização de Contrato Único (nen)
+**Via e sistema:** Exceção de Juramento Raro (nen)
 **Voz:** Fala rápida e curiosa que vira ameaça nua de uma batida para a outra.
 **Gesto:** Inclina o pescoço de lado abrindo e fechando os dedos longos perto do avental.
 **Objetivo:** Manter a calma do pátio verde custe o que custar a quem cruzar o portão.
@@ -514,7 +514,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Palácio Abandonado das Formigas
 **Facção:** Sem bando
-**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Via e sistema:** Regência de Ponta e Fumaça (nen)
 **Voz:** Voz cheia de floreio e cortesia nervosa, vigiando cada mudança no humor do rei.
 **Gesto:** Alisa o colete bordado e fecha as membranas nas costas com um suspiro teatral.
 **Objetivo:** Segurar o molde que imaginou para o soberano acima de qualquer desvio.
@@ -527,7 +527,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Ilha da Ganância (Anel das Cartas)
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Emissão de Longo Alcance (nen)
+**Via e sistema:** Disparo de Sopro Destacado (nen)
 **Voz:** Tom reto e limpo de juiz de arena que exige esforço inteiro e não engole trapaça.
 **Gesto:** Ergue um peso de chumbo de estiva num punho só antes de ditar as regras.
 **Objetivo:** Provar sem favor quem tem fôlego para atravessar o anel inteiro.
@@ -640,7 +640,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Yorknew (Porto dos Leilões)
 **Facção:** Dez Balcões da Maré Alta
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Distingue réplica de peça antiga num olhar seco sob lupa clara.
 **Aparência:** Mulher elegante de pele clara, cabelos pretos em corte curto liso, óculos finos dourados e tailleur escuro impecável, examinando anel antigo sob luz suave de salão.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -650,7 +650,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Yorknew (Porto dos Leilões)
 **Facção:** Frota do Leilão de Yorknew
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Vigia as portas pesadas do porão sem conversar nem com o próprio primo.
 **Aparência:** Homem alto e largo de pele parda, cabeça raspada, cicatriz leve na sobrancelha, terno escuro reforçado e fone simples no ouvido diante de porta metálica fechada.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -660,7 +660,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Cidade Meteoro (Ilha de Sucata)
 **Facção:** Sem bando
-**Via e sistema:** Transmutação de Forma e Fio (nen)
+**Via e sistema:** Fiação de Aura Moldável (nen)
 **Voz:** Acha engrenagem boa no meio da montanha de ferro e troca por pão quente.
 **Aparência:** Jovem magra de pele bronzeada, cabelos castanhos curtos com lenço escuro na testa, jaqueta remendada e bolsa de lona suja diante de pilhas cinzentas de sucata.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -690,7 +690,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Ilha da Arena Branca
 **Facção:** Sem bando
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Treina soco leve todo dia esperando juntar coragem para desafiar o andar alto.
 **Aparência:** Rapaz atlético de pele morena, cabelos pretos bem curtos, faixas brancas nos punhos e regata escura úmida de suor diante de saco de areia no pátio.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -710,7 +710,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Patrulha Verde de NGL
-**Via e sistema:** Emissão de Longo Alcance (nen)
+**Via e sistema:** Disparo de Sopro Destacado (nen)
 **Voz:** Vigia as trilhas sem barulho e distribui máscaras limpas aos visitantes sérios.
 **Aparência:** Homem sereno de pele parda, cabelo preto liso preso atrás, túnica verde-oliva simples de algodão grosso e bolsa de panos de filtro junto a mata fechada.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -720,7 +720,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Palácio Abandonado das Formigas
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Via e sistema:** Ofício de Voto e Ferramenta (nen)
 **Voz:** Testa rachaduras em paredes antigas batendo cabo de madeira com cuidado.
 **Aparência:** Homem esguio de pele clara, cabelo castanho ondulado curto, jaqueta azul cheia de ferramentas e giz branco no bolso diante de corredor de pedra rachada.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -730,7 +730,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Sede da Banca do Selo de Caça
 **Facção:** Escuna dos Doze Cadeiras da Mesa Curta
-**Via e sistema:** Emissão de Longo Alcance (nen)
+**Via e sistema:** Disparo de Sopro Destacado (nen)
 **Voz:** Acompanha exames difíceis cuidando de novatos que abusam do próprio limite.
 **Aparência:** Mulher firme de pele morena clara, cabelos cacheados presos em lenço branco, jaleco curto claro sobre roupa prática e maleta pequena de primeiros socorros.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -740,7 +740,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Torre do Truque e das Correntes
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Fala pouco durante as provas mas nota na hora quem trapaceia por vaidade.
 **Aparência:** Homem maduro de pele bronzeada, barba aparada escura, casaco cáqui simples de muitos bolsos e cronômetro pequeno no pulso junto a escada estreita de pedra.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -750,7 +750,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Ilha da Ganância (Anel das Cartas)
 **Facção:** Sem bando
-**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Via e sistema:** Ofício de Voto e Ferramenta (nen)
 **Voz:** Troca cartas simples em boa fé e evita duelo tolo fora das regras.
 **Aparência:** Jovem esperta de pele clara, cabelos castanhos curtos com presilha verde, jaqueta leve bege e pequena bolsa de pano na cintura diante de praça verde aberta.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -760,7 +760,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Porto Imperial de Kakin
 **Facção:** Armada do Trono Pintado
-**Via e sistema:** Reforço e Punho Puro (nen)
+**Via e sistema:** Carga de Osso Firme (nen)
 **Voz:** Cumpre escala dura no convés sem tomar partido nas brigas dos príncipes.
 **Aparência:** Homem alto de pele clara, cabelos pretos bem cortados, uniforme azul-marinho com botões dourados simples e quepe reto sob o braço diante de doca polida.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -780,7 +780,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Arquipélago NGL (Costa Verde)
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Especialização de Contrato Único (nen)
+**Via e sistema:** Exceção de Juramento Raro (nen)
 **Voz:** Coleta folhas de antídoto com pinça cuidando para não matar a raiz da planta.
 **Aparência:** Rapaz esguio de pele oliva clara, óculos redondos, chapéu leve de tecido e bolsa com vidros claros, agachado junto a folhagens úmidas de mata verde.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -790,7 +790,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Monte Kukuroo (Portões de Teste)
 **Facção:** Linhagem do Portão Pesado
-**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Via e sistema:** Regência de Ponta e Fumaça (nen)
 **Voz:** Recebe visitas diante do portão com cortesia gélida e postura impecável.
 **Aparência:** Mulher madura de pele clara, cabelos brancos puxados em coque liso, terno preto bem cortado com luvas brancas e mãos unidas à frente junto a muro escuro.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -800,7 +800,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Litoral do Continente Proibido
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Emissão de Longo Alcance (nen)
+**Via e sistema:** Disparo de Sopro Destacado (nen)
 **Voz:** Fareja pólen estranho no ar e manda todo mundo recuar sem discutir.
 **Aparência:** Homem experiente de pele curtida pelo sal, barba grisalha fechada, capa impermeável escura com máscara de pano no pescoço e cantil grosso diante de neblina costeira.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -810,7 +810,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Litoral do Continente Proibido
 **Facção:** Sem bando
-**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Via e sistema:** Ofício de Voto e Ferramenta (nen)
 **Voz:** Registra recifes perigosos em cadernos duplos para nenhum mapa se perder.
 **Aparência:** Mulher serena de pele parda, cabelos pretos em trança presa ao ombro, jaqueta marrom com bolsos fundos e tubo metálico de mapas sob céu encoberto.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -820,7 +820,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Ninho da Calamidade da Bruma
 **Facção:** Banca do Selo de Caça
-**Via e sistema:** Transmutação de Forma e Fio (nen)
+**Via e sistema:** Fiação de Aura Moldável (nen)
 **Voz:** Bate de leve na madeira ouvindo eco diferente antes de liberar avanço.
 **Aparência:** Homem magro de pele clara, olhos atentos estreitos, gorro escuro de lã, casaco impermeável verde-musgo e lanterna apagada presa ao cinto sob névoa densa.
 **Fonte:** adaptacao/guildas-de-cacadores
@@ -830,7 +830,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Cultura:** Guildas de Caçadores (Hunter x Hunter)
 **Ilha:** Porto Imperial de Kakin
 **Facção:** Escuna dos Doze Cadeiras da Mesa Curta
-**Via e sistema:** Emissão de Longo Alcance (nen)
+**Via e sistema:** Disparo de Sopro Destacado (nen)
 **Voz:** Cruza portos rápidos levando cartas lacradas sem abrir nem o primeiro nó.
 **Aparência:** Jovem atlética de pele retinta, tranças finas presas em elástico amarelo, jaqueta azul curta e bolsa de couro cruzada no peito em cais ventoso.
 **Fonte:** adaptacao/guildas-de-cacadores
