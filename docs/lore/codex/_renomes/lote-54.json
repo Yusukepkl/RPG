@@ -1,0 +1,211 @@
+{
+  "lote": 54,
+  "nomes": {
+    "RUN-CRT-detonador-quimiopunk": {
+      "nome": "Sandro Maçarico",
+      "trocar": []
+    },
+    "RUN-CRT-pedinte-zaunita": {
+      "nome": "Tião da Escadaria",
+      "trocar": []
+    },
+    "RUN-CRT-barril-caustico": {
+      "nome": "Tambor de Soda Brava",
+      "trocar": []
+    },
+    "RUN-CRT-corina-veraza": {
+      "nome": "Nádia Alvarenga",
+      "trocar": [
+        "Veraza"
+      ]
+    },
+    "RUN-CRT-malucanica": {
+      "nome": "Dália Catraca",
+      "trocar": []
+    },
+    "RUN-CRT-bando-de-raxinins": {
+      "nome": "Turma dos Quatis da Doca",
+      "trocar": []
+    },
+    "RUN-CRT-bombardeiro-novato": {
+      "nome": "Tomé Carrega-Estopa",
+      "trocar": []
+    },
+    "RUN-CRT-academica-astuta": {
+      "nome": "Inês do Compasso",
+      "trocar": []
+    },
+    "RUN-CRT-raxinim-grandona": {
+      "nome": "Zuca do Quati de Cobre",
+      "trocar": []
+    },
+    "RUN-CRT-esmagobo-dourado": {
+      "nome": "Bate-Estaca de Latão",
+      "trocar": []
+    },
+    "RUN-CRT-perdicao-das-aguas-sombrias": {
+      "nome": "Sinal do Recife Morto",
+      "trocar": []
+    },
+    "RUN-CRT-crustageist": {
+      "nome": "Pinça-de-Lastro",
+      "trocar": []
+    },
+    "RUN-CRT-espiritos-agitados": {
+      "nome": "Vizinhos da Neblina",
+      "trocar": []
+    },
+    "RUN-CRT-acougueiro-voraz": {
+      "nome": "Rói-Ossos do Muro",
+      "trocar": []
+    },
+    "RUN-CRT-pescador-distraido": {
+      "nome": "Velho Amaro do Píer",
+      "trocar": []
+    },
+    "RUN-CRT-evocadora-de-espectros": {
+      "nome": "Sineira dos Afogados",
+      "trocar": []
+    },
+    "RUN-CRT-escriba-das-lamentacoes": {
+      "nome": "Notário da Maré Fria",
+      "trocar": []
+    },
+    "RUN-CRT-o-reacendedor": {
+      "nome": "O Forjador de Restos",
+      "trocar": []
+    },
+    "RUN-CRT-carruagem-de-tubaroes": {
+      "nome": "Parelha de Cações",
+      "trocar": []
+    },
+    "RUN-CRT-pastora-de-almas": {
+      "nome": "Faroleira dos Perdidos",
+      "trocar": []
+    },
+    "RUN-CRT-presa-do-guardiao": {
+      "nome": "Escapado da Algema",
+      "trocar": []
+    },
+    "RUN-CRT-precursor-de-ferro": {
+      "nome": "Rondante do Portão",
+      "trocar": []
+    },
+    "RUN-CRT-cronista-da-ruina": {
+      "nome": "Relator da Neblina",
+      "trocar": []
+    },
+    "RUN-CRT-comandante-ledros": {
+      "nome": "Marechal Damasceno",
+      "trocar": [
+        "Ledros"
+      ]
+    },
+    "RUN-CRT-rhasa-o-ruptor": {
+      "nome": "Carniz, o Parte-Proa",
+      "trocar": [
+        "Rhasa"
+      ]
+    },
+    "RUN-CRT-fantasma-travessa": {
+      "nome": "Moleca da Gávea",
+      "trocar": []
+    },
+    "RUN-CRT-o-imortal": {
+      "nome": "O Cabeça-Dura da Praia",
+      "trocar": []
+    },
+    "RUN-CRT-aristocrata-azarado": {
+      "nome": "Cavalheiro de Mala Vazia",
+      "trocar": []
+    },
+    "RUN-CRT-matrona-espectral": {
+      "nome": "Governanta do Salão Frio",
+      "trocar": []
+    },
+    "RUN-CRT-guardiao-amaldicoado": {
+      "nome": "Chaveiro do Portão Torto",
+      "trocar": []
+    },
+    "RUN-CRT-prodigio-atormentado": {
+      "nome": "Estudante do Terceiro Selo",
+      "trocar": []
+    },
+    "RUN-CRT-devora-almas": {
+      "nome": "Mergulhão de Bico Frio",
+      "trocar": []
+    },
+    "RUN-CRT-mensageiro-etereo": {
+      "nome": "Estafeta da Costa Fria",
+      "trocar": []
+    },
+    "RUN-CRT-o-apavorador": {
+      "nome": "O Casco-de-Fornalha",
+      "trocar": []
+    },
+    "RUN-CRT-ajudante-do-apavorador": {
+      "nome": "Carregador de Paiol",
+      "trocar": []
+    },
+    "RUN-CRT-assassina-de-aluguel": {
+      "nome": "Pistoleira da Dívida Fechada",
+      "trocar": []
+    },
+    "RUN-CRT-magico-mistificador": {
+      "nome": "Embusteiro da Boina",
+      "trocar": []
+    },
+    "RUN-CRT-apostadora-audaciosa": {
+      "nome": "Sônia Dobra-Aposta",
+      "trocar": []
+    },
+    "RUN-CRT-suboficial": {
+      "nome": "Imediato do Apito",
+      "trocar": []
+    },
+    "RUN-CRT-malandro-da-sinuca": {
+      "nome": "Zeca do Giz Azul",
+      "trocar": []
+    },
+    "RUN-CRT-yordle-vigarista": {
+      "nome": "Fininho do Mapa Falso",
+      "trocar": []
+    },
+    "RUN-CRT-degoladora-a-espreita": {
+      "nome": "Cobradora de Capa Oleada",
+      "trocar": []
+    },
+    "RUN-CRT-criaturas-coralinas": {
+      "nome": "Miúdos de Recife",
+      "trocar": []
+    },
+    "RUN-CRT-a-sereia": {
+      "nome": "A Vela-de-Coral",
+      "trocar": []
+    },
+    "RUN-CRT-cassinobo": {
+      "nome": "Engole-Soldo de Três Rolos",
+      "trocar": []
+    },
+    "RUN-CRT-caixeiro-citrico": {
+      "nome": "Sebastião da Laranja",
+      "trocar": []
+    },
+    "RUN-CRT-bolhurso": {
+      "nome": "Foca-Balão da Baía",
+      "trocar": []
+    },
+    "RUN-CRT-cacador-de-escamaminas": {
+      "nome": "Arpoador de Couro Salgado",
+      "trocar": []
+    },
+    "RUN-CRT-frota-cacadora": {
+      "nome": "Flotilha de Cerco",
+      "trocar": []
+    },
+    "RUN-CRT-rex-correnteza": {
+      "nome": "Mordedor de Seis Bocas",
+      "trocar": []
+    }
+  }
+}

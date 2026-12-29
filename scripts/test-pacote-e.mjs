@@ -66,7 +66,7 @@ async function t(name, fn) {
 /** Ações de porto, chamadas como a tela chama. */
 const PORT_ACTIONS = String.raw`({
   provisions: () => UVP_ECON_ENGINE.buyProvisions(['water'], false),
-  sys_supply: () => UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies'),
+  sys_supply: () => UVP_ECON_ENGINE.buyProvisions(['supplies'], false),
   sys_repair: () => UVP_SYSTEMIC_ENGINES.executeNavalAction('repair'),
   insurance: () => UVP_ECON_ENGINE.buyInsuranceOrg001(null, 120000),
   inspection: () => UVP_ECON_ENGINE.runNavalInspection(null, true),

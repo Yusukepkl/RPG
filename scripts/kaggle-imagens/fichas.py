@@ -3,15 +3,19 @@
 Uso: python3 scripts/kaggle-imagens/fichas.py manifesto.jsonl
 - Ficha que já existe (mesmo id, ou mesmo tipo e nome) e ainda está sem imagem ganha o arquivo.
 - O resto vira ficha nova em fichas/kaggle-<tipo>.json.
-Só personagens, ilhas e itens: o jogo ainda não lê criaturas, bandeiras e poderes.
+Criatura, poder e bandeira ficam com o código do códex na ficha: é por ele que o jogo acha a imagem, mesmo que o nome mude.
+Imagem que não está na pasta (as bandeiras antigas, com letras) é pulada.
 """
 import json, sys, unicodedata, re
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 FICHAS = RAIZ / "public/assets/img/fichas"
-TIPO = {"personagens": "personagem", "ilhas": "ilha", "itens": "item"}
-GRUPO = {"personagem": "pessoa", "pessoa": "pessoa", "ilha": "ilha", "item": "item"}
+TIPO = {"personagens": "personagem", "ilhas": "ilha", "itens": "item",
+        "bestiario": "criatura", "poderes": "poder", "tripulacoes": "bandeira", "faccoes": "bandeira"}
+GRUPO = {"personagem": "pessoa", "pessoa": "pessoa", "ilha": "ilha", "item": "item",
+         "criatura": "criatura", "poder": "poder", "bandeira": "bandeira"}
+PELO_CODIGO = {"criatura", "poder", "bandeira"}
 
 
 def normal(s):
@@ -36,9 +40,13 @@ def main(manifesto):
             continue
         alvo = por_id.get(m["id"]) or por_nome.get((GRUPO[tipo], normal(m["nome"]))) or []
         sem = [f for f in alvo if not f.get("arquivo")]
+        if tipo in PELO_CODIGO:
+            sem = sem[:1]  # dois bichos de culturas diferentes podem ter o mesmo nome: uma imagem para cada
         if alvo:
             for f in sem:
                 f["arquivo"] = caminho
+                if tipo in PELO_CODIGO:
+                    f["id"] = m["id"]
             ligadas += bool(sem)
             continue
         novas.setdefault(tipo, []).append({"id": m["id"], "nome": m["nome"], "tipo": tipo, "fonte": "kaggle",
