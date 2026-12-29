@@ -150,7 +150,10 @@ const fakeServer = (plan) => page.eval(`(() => {
 async function fresh(plan, mode = 'auto') {
   await page.openGame();
   await page.eval(`(async () => { localStorage.clear(); const dbs = await indexedDB.databases(); await Promise.all(dbs.map(d => new Promise(done => { const q = indexedDB.deleteDatabase(d.name); q.onsuccess = q.onerror = q.onblocked = done; }))); })()`);
+  // O acervo do teste vale desde o primeiro script: o jogo pode pedir o índice antes do servidor falso entrar.
+  const early = await page.send('Page.addScriptToEvaluateOnNewDocument', { source: `(() => { const real = window.fetch.bind(window); const list = ${JSON.stringify(JSON.stringify(plan.acervo || []))}; window.fetch = (u, i) => (u === '/assets/img/indice.json' ? Promise.resolve(Response.json(JSON.parse(list))) : real(u, i)); })()` });
   await page.openGame();
+  await page.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: early.identifier });
   await fakeServer(plan);
   await page.eval(`UVP_A11Y.setImageMode('${mode}'), ${START}, ${MEET}, renderAll(), window.scrollTo(0, 0), 1`);
 }
@@ -170,7 +173,11 @@ try {
     assert.equal(await page.eval(`(saveState(), /blob:|image\\/webp/.test(Object.values(localStorage).join('')))`), false);
     // Reabre: a imagem vem do aparelho, sem pedir de novo.
     await pause(400);
+    // O acervo de verdade já tem centenas de ilhas: ao reabrir, ele fica vazio desde o primeiro script,
+    // senão a ilha pode vir do acervo (sem blob) conforme quem carrega primeiro.
+    const noAcervo = await page.send('Page.addScriptToEvaluateOnNewDocument', { source: `(() => { const real = window.fetch.bind(window); window.fetch = (u, i) => (u === '/assets/img/indice.json' ? Promise.resolve(Response.json([])) : real(u, i)); })()` });
     await page.openGame();
+    await page.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: noAcervo.identifier });
     await fakeServer({});
     await page.eval(`document.getElementById('cena-imagens').scrollIntoView(), 1`);
     await until(`document.querySelector('#cena-imagens [data-ilu^="ilha:"]').src.startsWith('blob:')`, 'imagem guardada');
