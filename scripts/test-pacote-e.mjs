@@ -31,8 +31,8 @@ const HELPERS = String.raw`(() => {
     for (const d of V.suggestDestinations()) { last = V.startVoyage(null, d.code, false); if (last.ok) return last; }
     throw new Error('não zarpou: ' + JSON.stringify(last));
   };
-  /** Estado sem o que é só registro (diário de regras e contador do barramento). */
-  H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; return JSON.stringify(c); };
+  /** Estado sem o que é só registro (diário de regras, contador do barramento e hora do último save, que muda na virada do minuto). */
+  H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; delete c.meta.lastSavedAt; return JSON.stringify(c); };
   window.H = H; return true;
 })()`;
 

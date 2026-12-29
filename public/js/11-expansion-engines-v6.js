@@ -2267,7 +2267,8 @@
       const region = voyageRegionNow(vg);
       const wx = weatherSeaEffect(weatherFrontAt(region, v.worldSim.day, livingSeed()).kind, cm);
       v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)) + wx.fatigue + (vg.passage && vg.passage.work ? SHIP_RULES.workFatigue : 0), 0, 100);
-      if (wx.water && state.survivalState) state.survivalState.water = clamp(state.survivalState.water + wx.water, 0, 100);
+      // A chuva enche o barril do navio próprio; passageiro bebe do barco que o leva.
+      if (wx.water && state.survivalState && !vg.passage) state.survivalState.water = clamp(state.survivalState.water + wx.water, 0, 100);
       if (wx.spoil && state.meta && !vg.passage) state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - wx.spoil, 0, 100);
       const wearOf = (n) => Math.max(1, Math.round(n * (cm ? cm.incidentWearMult : 1)));
 

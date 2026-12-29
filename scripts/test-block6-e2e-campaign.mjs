@@ -248,11 +248,14 @@ try {
       // Concede fundos iniciais para seguro marítimo ORG-001 real
       state.meta.berries = 25000;
       const tradeRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-001', 120000);
+      // Esta viagem é no navio próprio (passageiro come e bebe do barco que o leva).
+      if (!String(state.meta.shipName || '').trim()) state.meta.shipName = 'Maré de Vesper';
       // Inicia viagem marítima real (da ilha atual) e avança 1 dia pela narrativa
       const vStart = window.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-012', false);
       const waterBefore = state.survivalState ? state.survivalState.water : 100;
       const suppliesBefore = state.meta.supplies;
       const daysBefore = window.UVP_VOYAGE_ENGINE.getState().active.daysRemaining;
+      const waterPerDay = window.UVP_VOYAGE_ENGINE.getState().active.waterPerDay;
       const adv = advanceScene('Manter rumo pela correnteza', 'Vesper ajusta as velas em mar aberto.', {
         engineAction: { type: 'voyage_day' }
       });
@@ -270,6 +273,8 @@ try {
         seaDayAdvanced: vAfter.active && vAfter.active.lastSeaDay ? vAfter.active.lastSeaDay.advanced : null,
         waterBefore,
         waterAfter: state.survivalState ? state.survivalState.water : 100,
+        waterPerDay,
+        rainWater: vAfter.active && vAfter.active.lastSeaDay ? (WEATHER_KINDS[vAfter.active.lastSeaDay.weather] || {}).water || 0 : 0,
         suppliesBefore,
         suppliesAfter: state.meta.supplies
       };
@@ -285,7 +290,10 @@ try {
     // Um dia de mar só (sem duplicação); o quanto ele rende vem da frente de tempo do trecho (Pacote V).
     assert.ok(typeof res.seaDayAdvanced === 'number' && res.seaDayAdvanced > 0, 'O dia de mar registra quanto rendeu');
     assert.equal(res.daysAfter, Number((res.daysBefore - res.seaDayAdvanced).toFixed(2)), 'Viagem deve avançar exatamente 1 dia de mar sem duplicação');
-    assert.ok(res.waterAfter < res.waterBefore, 'Viagem deve consumir água real em survivalState');
+    // O dia de mar tira a água do dia (e a cena gasta mais um pouco); chuva no trecho devolve até 6.
+    // Com chuva, o saldo pode ficar igual ou subir: o que se confere é que o consumo do dia foi descontado.
+    assert.ok(res.waterPerDay > 0, 'Viagem tem consumo de água por dia');
+    assert.ok(res.waterAfter <= Math.min(100, res.waterBefore - res.waterPerDay + res.rainWater), 'Viagem deve consumir água real em survivalState (descontada a chuva do dia)');
     assert.ok(res.suppliesAfter < res.suppliesBefore, 'Viagem deve consumir suprimentos reais em state.meta.supplies');
   });
 

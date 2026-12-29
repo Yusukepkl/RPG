@@ -119,7 +119,8 @@ await t('FIC-08 no celular o pedido vai ao servidor da etiqueta; em localhost, a
 const { page, close } = await openRealBrowser();
 const pause = ms => new Promise(res => setTimeout(res, ms));
 const until = async (expr, what) => {
-  for (let i = 0; i < 80; i++) { if (await page.eval(expr)) return; await pause(100); }
+  // Até 20 s: a máquina da automação é mais lenta que um computador comum (busca no aparelho + reduzir a imagem).
+  for (let i = 0; i < 200; i++) { if (await page.eval(expr)) return; await pause(100); }
   throw new Error('não aconteceu: ' + what);
 };
 /** Troca o servidor de imagens da página. `plan.status` é o código que a rota devolve. */
@@ -167,13 +168,13 @@ try {
     assert.equal(new Set(asked.map(a => a.key)).size, asked.length, 'um pedido por imagem');
     assert.ok(!JSON.stringify(asked.map(a => a.appearance)).includes(who.split(' ')[0]), 'sem nome no texto');
     assert.equal(await page.eval(`(saveState(), /blob:|image\\/webp/.test(Object.values(localStorage).join('')))`), false);
-    // Reabre: a imagem vem do aparelho, sem pedir de novo.
+    // Reabre: a imagem vem do aparelho, sem pedir de novo. Confere pela pessoa: a ilha do início já tem imagem no acervo de verdade.
     await pause(400);
     await page.openGame();
     await fakeServer({});
     await page.eval(`document.getElementById('cena-imagens').scrollIntoView(), 1`);
-    await until(`document.querySelector('#cena-imagens [data-ilu^="ilha:"]').src.startsWith('blob:')`, 'imagem guardada');
-    assert.deepEqual((await page.eval('window.__asked')).filter(a => a.kind === 'ilha'), []);
+    await until(`(document.querySelector('#cena-imagens [aria-label$="${who}"] img') || {src:''}).src.startsWith('blob:')`, 'imagem guardada');
+    assert.deepEqual((await page.eval('window.__asked')).filter(a => a.kind === 'pessoa'), []);
   });
 
   await t('NAV-02 o acervo vem primeiro e não gasta nada', async () => {
