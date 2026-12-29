@@ -5208,178 +5208,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-veigar-horizonte-de-eventos — Curral de Corrente-Baixa (Veigar E)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: A · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O yordle risca o ar e levanta um anel de pilares torcidos que fecham uma gaiola redonda ao redor dos rivais. Quem encosta na borda estalando ou tenta cruzar com salto apressado para travado no ato, atordoado contra o contorno.
-**Custo e limite:** Quem fica sossegado no miolo do círculo ainda pode atacar e desviar dos golpes que caem ali dentro; além disso, o anel nasce com uma breve demora que permite sair antes de fechar.
+**Efeito narrativo:** O conjurador risca o chão e levanta um anel de estacas tortas que fecham uma gaiola redonda ao redor dos rivais. Quem encosta na borda estalando faísca ou tenta cruzar com salto apressado trava no ato, tonto contra o contorno.
+**Custo e limite:** Quem fica quieto no miolo da roda ainda pode bater e esquivar do que cai ali dentro; além disso, as estacas levam um fôlego para subir, dando tempo de fugir antes que a cerca feche.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Veigar#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-veigar-explosao-primordial — Explosão Primordial (Veigar R)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 5 · rank: S · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele junta a raiva do cajado e dispara uma esfera imensa de energia púrpura que persegue a vítima escolhida sem desviar. Quanto mais ferido e sangrando estiver o alvo, maior e mais brutal fica o estouro da bola.
-**Custo e limite:** Contra quem ainda está com a saúde cheia e a guarda fechada, o feitiço custa demais para o estrago que rende; depois de soltar a esfera, o cajado precisa descansar bastante.
+**Efeito narrativo:** Quem empunha o cajado concentra raiva na ponta e solta uma esfera densa de energia arroxeada que caça o alvo marcado sem desviar. Quanto mais ferido e sangrando o inimigo já estiver, maior e mais feio vira o estouro da bola.
+**Custo e limite:** Contra alguém de saúde inteira e guarda fechada, a carga gasta fôlego demais para o estrago que entrega; depois do disparo, a haste precisa de longo repouso antes de ferver de novo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Veigar#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-velkoz-desconstrucao-organica — Desconstrução Orgânica (Prumo-Que-Mede P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: A · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O olho flutuante mede ângulos e fraquezas a cada toque de plasma ou fissura no chão, desenhando anéis geométricos sobre o corpo estudado. Na terceira marca seguida, o esquema se fecha e a carne da vítima cede sem nenhuma defesa física ou mágica aguentar.
-**Custo e limite:** Se o alvo escapar por tempo demais sem levar outro toque, os cálculos somem da superfície e o exame inteiro precisa recomeçar.
+**Efeito narrativo:** Cada toque de raio ou rasgo no convés risca anéis de esquadro sobre o corpo estudado. No terceiro traço seguido, a conta fecha e a carne da vítima cede sem que couro, chapa ou proteção mágica segure o corte.
+**Custo e limite:** Se o alvo sumir do alcance por tempo demais sem levar novo toque, os riscos se apagam da pele e a medição inteira volta à estaca zero.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Velkoz#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-velkoz-fissao-plasmatica — Fissão Plasmática (Prumo-Que-Mede Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Prumo-Que-Mede dispara um dardo roxo que avança em linha reta até o olho comandar a ruptura, partindo o projétil em dois feixes menores que saem em ângulo reto. Quem leva o choque sente as pernas endurecerem sob o frio da descarga.
-**Custo e limite:** Os raios divididos seguem retas exatas e param no primeiro corpo que esbarra neles; quem calcula bem a diagonal se esconde atrás de um obstáculo simples.
+**Efeito narrativo:** Um dardo violeta parte em linha reta até o comando de ruptura, quando se divide em dois feixes menores que disparam em ângulo reto. Quem apanha o choque sente os joelhos travarem com o frio seco da descarga.
+**Custo e limite:** Os dois raios seguem retas duras e estancam no primeiro corpo que esbarra neles; quem calcula a diagonal se esconde atrás de barril, mastro ou escudeiro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Velkoz#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-velkoz-fenda-do-vazio — Fenda do Vazio (Prumo-Que-Mede W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um rasgo fino e vibrante abre na superfície do chão em linha reta, queimando quem cruza a beirada no primeiro estalo. Um compasso depois, a cicatriz inteira detona de volta com ainda mais força ao longo do mesmo traço.
-**Custo e limite:** O segundo estouro só machuca quem continua dormindo sobre a linha já aberta; o rasgo também não segura ninguém que queira sair correndo para o lado.
+**Efeito narrativo:** Um talho estreito rasga o piso em linha reta e sapeca quem cruza a beirada no primeiro estalo. Um compasso depois, a cicatriz inteira explode de volta com ainda mais força ao longo do mesmo traço.
+**Custo e limite:** O segundo estouro só pega quem continua plantado sobre a fenda já aberta; o rasgo não prende tornozelos e deixa qualquer um saltar de lado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Velkoz#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-velkoz-ruptura-tectonica — Ruptura Tectônica (Prumo-Que-Mede E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: S · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O olho projeta um foco roxo no terreno que explode de baixo para cima logo depois, jogando os inimigos no ar com o tranco. Quem já estava colado perto demais da criatura ainda é empurrado para trás num sobressalto.
-**Custo e limite:** A área de erupção é estreita e anunciada no chão, facilitando a fuga de quem presta atenção nos pés.
+**Efeito narrativo:** Um foco arroxeado surge no terreno e irrompe de baixo para cima logo depois, jogando os inimigos para o alto com o tranco. Quem já estava colado perto demais ainda é empurrado para trás num solavanco seco.
+**Custo e limite:** A mancha de erupção é estreita e fica bem desenhada no chão, facilitando a fuga de quem olha para os próprios pés durante a briga.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Velkoz#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida — Raio Desintegrador de Formas de Vida (Prumo-Que-Mede R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SS · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Prumo-Que-Mede finca os tentáculos no ar e vomita um feixe grosso e contínuo de energia pura do centro do olho, varrendo devagar quem tenta escapar. O raio atrasa o passo dos atingidos e derrete completamente qualquer corpo que já tenha sido analisado.
-**Custo e limite:** Fica travado no mesmo lugar enquanto despeja o feixe e gira devagar; um ataque vindo pelas costas ou um empurrão firme interrompe o experimento na hora.
+**Efeito narrativo:** Quem canaliza a técnica firma o corpo no ar e despeja um feixe grosso e contínuo, varrendo devagar quem tenta escapar. O raio segura o passo dos atingidos e derrete sem piedade qualquer alvo que já tenha fechado as três marcas de medição.
+**Custo e limite:** O disparador fica cravado no mesmo ponto enquanto cospe o feixe e gira devagar; pancada pelas costas ou empurrão firme corta a descarga no ato.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Velkoz#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vex-destruicao-e-escuridao — Destruição e Escuridão (Vex P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos a raiva apática de Vex transborda para a Sombra e transforma a próxima técnica básica numa explosão de pavor que corta qualquer investida ou salto no ar. Quando um rival ousa saltar perto dela, fica marcado pelo mau humor para estourar sob o próximo tapa e apressar a volta do estado cheio.
-**Custo e limite:** Quem anda devagar e evita saltos não entrega marca extra à yordle; desperdiçar o pavor numa rajada perdida deixa Vex sem proteção contra quem resolve avançar de verdade.
+**Efeito narrativo:** De tempos em tempos, o mau humor acumula na criatura companheira e transforma a próxima técnica básica num estalo de pavor que interrompe saltos e investidas no ar. Quem pula perto leva um carimbo de apatia que estoura no golpe seguinte e apressa a recarga.
+**Custo e limite:** Adversário que anda no chão sem pular não rende carimbo extra; gastar o estalo numa rajada perdida deixa o conjurador sem trava contra quem resolve avançar de verdade.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Vex#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vex-rajada-mistral — Rajada Mistral (Vex Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Vex arremessa para a frente uma cortina larga de tristeza negra que cruza o terreno devagar até encolher e disparar como uma ponta veloz. A mudança repentina de ritmo pega distraídos no trecho final e estoura qualquer marca de apatia presa na roupa.
-**Custo e limite:** O trecho largo inicial se arrasta e facilita que um rival alerta pule para a lateral antes da onda acelerar.
+**Efeito narrativo:** Uma cortina larga de bruma negra avança devagar pelo terreno até encolher e disparar como uma agulha veloz. A virada brusca de ritmo pega distraídos no trecho final e estoura qualquer carimbo de apatia preso na roupa.
+**Custo e limite:** A primeira metade larga se arrasta bastante, dando folga para um rival atento escapar pela lateral antes da ponta acelerar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Vex#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vex-espaco-pessoal — Espaço Pessoal (Vex W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela cruza os braços bufando e estufa um escudo redondo de fumaça roxa em torno do próprio chapéu enquanto a Sombra dá um choque seco em quem encostou demais. Se o mau humor estiver cheio, o estouro ainda espanta os intrusos correndo para longe.
-**Custo e limite:** A carapaça absorve pancada por pouco tempo e o empurrão só atinge quem está colado nas botas dela.
+**Efeito narrativo:** O usuário fecha a cara e estufa uma redoma redonda de fumaça arroxeada em volta do próprio casaco enquanto um estalo seco chuta quem encostou demais. Com o mau humor cheio, o estouro ainda espanta os intrusos correndo para longe.
+**Custo e limite:** A casca segura pancada por pouquíssimo tempo e o empurrão só alcança quem está praticamente pisando nas botas.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Vex#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vex-penumbra-iminente — Penumbra Iminente (Vex E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A Sombra voa até o ponto escolhido, estica as garras sobre o chão e estoura numa poça de treva gelada que atrasa as pernas de quem pisa ali. Todos os atingidos recebem a marca da apatia para Vex detonar logo em seguida.
-**Custo e limite:** A mancha cresce enquanto cruza o caminho até pousar, denunciando o alvo para quem olha para o alto em vez de ficar parado.
+**Efeito narrativo:** O vulto companheiro voa até o ponto escolhido, abre as garras sobre o chão e estoura numa poça de breu gelado que deixa os pés pesados feito chumbo. Todos os atingidos levam o carimbo de apatia para ser detonado logo depois.
+**Custo e limite:** A mancha vai crescendo pelo ar até pousar, entregando o alvo para quem ergue o olho em vez de plantar o pé no mesmo lugar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Vex#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vex-onda-sombria — Onda Sombria (Vex R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Vex · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Vex atira a própria Sombra feito um dardo comprido e frenético que gruda no primeiro inimigo atingido. Em seguida, ela pode se puxar direto até a vítima marcada; se a presa cair logo após o abraço frio, a Sombra fica pronta para saltar em outra.
-**Custo e limite:** Um erro de mira desperdiça a corrida inteira, e puxar a si mesma para cima de um alvo bem protegido pode jogar a yordle no meio de espadas demais.
+**Efeito narrativo:** O vulto é arremessado feito arpão comprido e gruda no primeiro inimigo que atravessar a linha. Na sequência, o conjurador pode se puxar direto até a vítima marcada; se a presa cair logo após o choque, o disparo fica pronto para outro salto.
+**Custo e limite:** Errar a mira desperdiça toda a manobra, e se puxar até um alvo escoltado costuma terminar no meio de sabres demais sem saída limpa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Vex#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vi-blindagem — Blindagem (Vi P)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que acerta alguém com uma manobra de suas manoplas hextec, o núcleo dos braços mecânicos estala e ergue uma película azulada sobre o casaco de Vi. O escudo segura o coice da briga enquanto ela continua martelando.
-**Custo e limite:** O gerador precisa de um intervalo para rearmar entre um estouro e outro; golpear o ar vazio sem acertar carne ou madeira não desperta blindagem nenhuma.
+**Efeito narrativo:** Sempre que acerta alguém com uma manobra das manoplas a pressão, o núcleo nos antebraços estala e estica uma película azulada sobre o casaco. A camada aguenta o coice da trocação enquanto os punhos seguem martelando.
+**Custo e limite:** O gerador pede um intervalo para rearmar entre um pulso e outro; bater no ar vazio sem acertar carne ou madeira não acende proteção alguma.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Vi#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vi-quebra-cofres — Quebra-Cofres (Vi Q)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Vi gira os punhos pesados para trás enquanto os pistões enchem de pressão até disparar em linha reta feito um aríete. O socão atravessa obstáculos baixos, derruba todo capanga lateral no caminho e bate com estrondo no primeiro rival firme que encontrar.
-**Custo e limite:** Carregar os motores atrasa o passo e anuncia a direção exata do soco; esbarrar sem querer numa trave ou aliado menor trava o avanço antes do alvo pretendido.
+**Efeito narrativo:** A lutadora gira os punhos pesados para trás enquanto os pistões enchem de ar até disparar em linha reta feito aríete. O murro atravessa caixotes baixos, derruba capangas nas laterais e estoura no primeiro rival firme pela frente.
+**Custo e limite:** Encher a pressão atrasa a passada e entrega a direção do golpe; esbarrar sem querer numa viga ou num aliado menor freia a arrancada antes do alvo certo.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Vi#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vi-pancada-certeira — Pancada Certeira (Vi W)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada três marretadas encaixadas na mesma presa, o pistão estoura mais fundo quebrando fivelas de armadura e abrindo frestas no escudo alheio. O impacto ainda acelera os braços de Vi e apressa o retorno da blindagem mecânica.
-**Custo e limite:** O ritmo quebra se ela alternar o soco entre inimigos diferentes antes de fechar a sequência de três pancadas.
+**Efeito narrativo:** A cada três marretadas encaixadas na mesma presa, o pistão estoura mais fundo quebrando fivelas e abrindo trincas na couraça alheia. O impacto acelera os braços e encurta a espera pela película protetora.
+**Custo e limite:** Trocar de alvo no meio da sequência zera a contagem e obriga a recomeçar as três pancadas do primeiro soco.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Vi#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vi-forca-implacavel — Força Implacável (Vi E)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Os dutos nas luvas soltam vapor quente preparando o próximo murro para explodir em cone logo atrás do queixo atingido. Estilhaços de ar comprimido voam longe, raspando quem se esconde atrás do tanque da fila.
-**Custo e limite:** Só guarda um punhado curto de cargas por vez e exige distância de braço estendido para despejar o cone contra a linha traseira.
+**Efeito narrativo:** Os dutos das luvas soltam vapor quente e preparam o próximo murro para explodir em cone logo atrás do queixo atingido. O sopro de ar comprimido rasga longe e sapeca quem tenta se esconder atrás da linha da frente.
+**Custo e limite:** As luvas guardam só um punhado curto de cargas por vez e exigem alcance de braço estendido para varrer quem está atrás.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Vi#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-vi-saque-e-enterrada — Saque e Enterrada (Vi R)
 `sistema: arsenal_vigilante · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Vi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Vi fixa o olhar no alvo e arranca numa investida imparável que empurra para os lados qualquer um que tente ficar na frente. Quando alcança a vítima, agarra o colarinho com a manopla, ergue o corpo no ar e o arremessa de costas no piso rachando as tábuas.
-**Custo e limite:** Ela não consegue desviar nem parar no meio da disparada; se o alvo fugir para trás de reforços enquanto ela voa, a oficial aterrissa cercada e sem escape imediato.
+**Efeito narrativo:** A combatente crava o olhar na presa e arranca em investida imparável, jogando para os lados qualquer um no caminho. Ao alcançar o alvo, agarra o colarinho com a manopla, ergue o sujeito no ar e crava as costas dele rachando o tabuado.
+**Custo e limite:** Não dá para desviar nem frear no meio da corrida; se o alvo recuar para trás de reforços durante a disparada, quem atacou aterrissa cercada e sem fuga.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Vi#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viego-dominacao-monarquica — Ajoelhador de Duna Monárquica (Viego P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando um inimigo tomba na briga, o espírito torturado deixa um espectro parado sobre o chão que Viego pode vestir como armadura de névoa. Ele recupera vigor ao entrar na casca, ganha acesso às técnicas comuns do derrotado e conserva o próprio golpe final de espada.
-**Custo e limite:** Enquanto veste o espectro, fica preso à fragilidade ou lentidão daquele corpo e tem poucos instantes antes de a névoa dissolver; se não sair a tempo ou escolher presa ruim, cai junto.
+**Efeito narrativo:** Quando um inimigo tomba no convés, o espectro parado sobre o corpo pode ser vestido como mortalha de bruma verde-sal. Quem entra na casca recobra parte do fôlego, usa as técnicas comuns do caído e mantém o próprio golpe final de lâmina.
+**Custo e limite:** Enquanto carrega a forma alheia, herda a fragilidade ou lentidão daquele corpo e tem poucos instantes antes de a névoa esfarelar; escolher casca ruim derruba junto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Viego#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viego-espada-do-rei-destruido — Espada de Sal-e-Rancor (Viego Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O montante verde-água rasga em estocada comprida e perfurante, marcando quem é atravessado pela névoa fina da lâmina. No golpe seguinte, a mão do rei desce em dose dupla sugando fôlego da vítima mesmo quando ela carrega armadura grossa.
-**Custo e limite:** A estocada reta é estreita e exige alinhar a ponta com precisão; inimigo que permanece fora do fio não alimenta o corte duplo.
+**Efeito narrativo:** O montante esverdeado risca o ar em estocada comprida, marcando quem é atravessado pela bruma fina da lâmina. No corte seguinte, o braço desce em dose dupla e arranca fôlego da vítima mesmo por cima de armadura grossa.
+**Custo e limite:** A estocada reta é estreita e pede mira firme; adversário que foge da linha do fio não alimenta o corte duplo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Viego#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viego-posse-espectral — Posse Espectral (Viego W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Viego agacha recolhendo névoa amaldiçoada na mão livre e salta curto para a frente cuspindo uma labareda pálida que atordoa o primeiro rosto atingido. Quanto mais tempo prende a fumaça antes de soltar, mais longe voa o disparo e mais tempo o alvo fica imóvel.
-**Custo e limite:** Segurar a carga desacelera a caminhada e denuncia o ângulo da investida; um soldado colocado na frente absorve o projétil e salva o comandante atrás.
+**Efeito narrativo:** O espadachim agacha juntando névoa azeda na mão livre e salta curto lançando uma labareda pálida que atordoa o primeiro rosto atingido. Quanto mais segura a fumaça antes de soltar, mais longe vai o tiro e mais tempo a presa fica travada.
+**Custo e limite:** Prender a carga lentifica o passo e entrega o ângulo do bote; um marujo parado na frente engole o disparo e salva quem está atrás.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Viego#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viego-dominio-atormentado — Domínio Atormentado (Viego E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um rastro espesso de Névoa Negra sai da espada e escorre contornando muros, pedras e costados de navio, formando um corredor esverdeado onde o rei se camufla. Dentro do nevoeiro, os pés correm soltos e o montante corta mais depressa.
-**Custo e limite:** O avanço da bruma entrega em qual parede o rei está rondando, e encostar muito perto ou atacar alguém quebra a camuflagem no mesmo instante.
+**Efeito narrativo:** Um rastro grosso de bruma verde-sal escorre da lâmina contornando muros, pedras e costados de casco, erguendo um corredor turvo onde o portador se esconde. Lá dentro, os pés correm soltos e o aço corta mais depressa.
+**Custo e limite:** A neblina grudada denuncia em qual parede o espadachim está rondando, e encostar demais ou golpear alguém rasga o disfarce na mesma hora.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Viego#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viego-destruidor-de-coracoes — Destruidor de Corações (Viego R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O rei arruinado some em névoa e cai de ponta com a espada pesada no ponto escolhido, esmagando o inimigo mais ferido da área enquanto arremessa os demais para longe numa onda verde. O impacto ainda desacelera a vítima principal no instante da queda.
-**Custo e limite:** A aterrissagem alcança apenas quem ficou dentro do círculo pequeno; se o rival principal rolar para fora na hora certa, sobra só o buraco no chão.
+**Efeito narrativo:** O combatente desfaz o corpo em bruma e despenca de ponta com a espada pesada no ponto escolhido, esmagando e desacelerando o rival mais ferido da área enquanto arremessa os demais para longe numa onda verde.
+**Custo e limite:** O impacto só acerta quem ficou dentro do círculo pequeno; se o alvo principal rolar para fora a tempo, sobra só o buraco nas tábuas.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Viego#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viktor-gloriosa-evolucao — Forja de Corpo Unido (Viktor P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: B · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada inimigo derrubado rende fragmentos hextec luminosos que se fundem ao cajado e ao braço mecânico de Viktor. Ao juntar bastante estilhaço, ele melhora uma de suas invenções de forma definitiva até coroar a própria tempestade com energia arcana completa.
-**Custo e limite:** No início, sem fragmentos recolhidos, todas as engenhocas operam no modo básico; o inventor precisa sobreviver e abater alvos para ver cada salto de eficácia.
+**Efeito narrativo:** Cada rival derrubado solta estilhaços brilhantes de latão e carga que se fundem ao cajado e ao braço mecânico. Juntando bastante sucata viva, o artífice refina uma invenção de vez até coroar o próprio temporal com potência cheia.
+**Custo e limite:** No começo da briga, sem estilhaços recolhidos, toda engenhoca opera no modo simples; é preciso sobreviver e abater alvos para ver cada melhoria render.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Viktor#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viktor-poder-do-sifao — Poder do Sifão (Viktor Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma descarga elétrica salta do cajado até o rival, drena força de volta para erguer um escudo sobre o manto e energiza a próxima pancada do cajado em feixe direto. Quando evoluído com fragmentos, o escudo engrossa muito e acelera os passos do inventor.
-**Custo e limite:** O escudo dura pouco tempo e exige chegar a distância média para disparar; depois de gastar a carga do cajado, fica vulnerável a avanços rápidos.
+**Efeito narrativo:** Uma descarga elétrica salta do cajado até o rival, drena força de volta para erguer uma chapa de energia no manto e energiza a pancada seguinte num feixe direto. Aprimorada pelos estilhaços, a defesa engrossa e apressa a caminhada.
+**Custo e limite:** A proteção dura pouco e pede alcance médio para acertar; depois de gastar a carga do cajado, quem disparou fica exposto a avanços rápidos.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Viktor#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viktor-campo-gravitico — Campo Gravítico (Viktor W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Viktor projeta no solo uma grade octogonal pesada que puxa solas e joelhos para baixo até congelar por completo quem insistir em permanecer ali. Aprimorada pelos fragmentos, a obra faz todas as outras magias do inventor também travarem o passo dos atingidos.
-**Custo e limite:** A grade demora a travar a musculatura da presa; inimigos ágeis que saem correndo da roda antes do pulso final escapam tontos de nada.
+**Efeito narrativo:** O artífice projeta uma grade octogonal pesada no chão que puxa solas e joelhos para baixo até travar por completo quem insistir em ficar ali. Depois de aprimorada, a obra faz todas as outras engenhocas do conjunto atrasarem o passo dos atingidos.
+**Custo e limite:** A grade leva tempo para prender a musculatura; rivais ligeiros que correm da roda antes do pulso final saem ilesos.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Viktor#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-viktor-raio-hextec — Raio Hextec (Viktor E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: A · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`

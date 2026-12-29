@@ -1,0 +1,105 @@
+{
+  "lote": 86,
+  "nomes": {
+    "RUN-HAB-veigar-horizonte-de-eventos": {
+      "nome": "Cercado de Estacas-Travadas",
+      "trocar": []
+    },
+    "RUN-HAB-veigar-explosao-primordial": {
+      "nome": "Bola de Ruptura-Roxa",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-desconstrucao-organica": {
+      "nome": "Tríplice Medida de Carne",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-fissao-plasmatica": {
+      "nome": "Dardo de Esquadro-Partido",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-fenda-do-vazio": {
+      "nome": "Vala de Duplo-Estalo",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-ruptura-tectonica": {
+      "nome": "Erguimento de Laje-Falsa",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida": {
+      "nome": "Fachada de Brasa-Contínua",
+      "trocar": []
+    },
+    "RUN-HAB-vex-destruicao-e-escuridao": {
+      "nome": "Azedume de Corte-Salto",
+      "trocar": []
+    },
+    "RUN-HAB-vex-rajada-mistral": {
+      "nome": "Vela-Larga de Breu-Afiado",
+      "trocar": []
+    },
+    "RUN-HAB-vex-espaco-pessoal": {
+      "nome": "Redoma de Não-Encosta",
+      "trocar": []
+    },
+    "RUN-HAB-vex-penumbra-iminente": {
+      "nome": "Poça de Passo-Chumbo",
+      "trocar": []
+    },
+    "RUN-HAB-vex-onda-sombria": {
+      "nome": "Arpão de Vulto-Puxado",
+      "trocar": []
+    },
+    "RUN-HAB-vi-blindagem": {
+      "nome": "Película de Coice-Armado",
+      "trocar": []
+    },
+    "RUN-HAB-vi-quebra-cofres": {
+      "nome": "Aríete de Pistão-Cheio",
+      "trocar": []
+    },
+    "RUN-HAB-vi-pancada-certeira": {
+      "nome": "Trio de Quebra-Fivela",
+      "trocar": []
+    },
+    "RUN-HAB-vi-forca-implacavel": {
+      "nome": "Sopro de Vapor-Fendido",
+      "trocar": []
+    },
+    "RUN-HAB-vi-saque-e-enterrada": {
+      "nome": "Gatilho de Racha-Tabuado",
+      "trocar": []
+    },
+    "RUN-HAB-viego-dominacao-monarquica": {
+      "nome": "Mortalha de Casca-Alheia",
+      "trocar": []
+    },
+    "RUN-HAB-viego-espada-do-rei-destruido": {
+      "nome": "Estocada de Sangria-Verde",
+      "trocar": []
+    },
+    "RUN-HAB-viego-posse-espectral": {
+      "nome": "Bote de Garra-Fumaça",
+      "trocar": []
+    },
+    "RUN-HAB-viego-dominio-atormentado": {
+      "nome": "Corredor de Bruma-Muro",
+      "trocar": []
+    },
+    "RUN-HAB-viego-destruidor-de-coracoes": {
+      "nome": "Queda de Estaca-Rota",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-gloriosa-evolucao": {
+      "nome": "Têmpera de Caco-Doado",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-poder-do-sifao": {
+      "nome": "Dreno de Bobina-Curta",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-campo-gravitico": {
+      "nome": "Grade de Chumbo-Baixo",
+      "trocar": []
+    }
+  }
+}
