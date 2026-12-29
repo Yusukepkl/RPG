@@ -1172,7 +1172,7 @@
     if (!v) return;
     runTx('Descanso do capitão', ['UVP_COMBAT_RESOLVER', 'UVP_DIRECTOR_ENGINE'], (tx) => {
       const vit = v.combat.actorVitals && v.combat.actorVitals.PLAYER;
-      if (vit && vit.status !== 'morto') vit.hp = clamp(vit.hp + Math.round(vit.maxHp * COMBAT_FLOW.restHpPct / 100), 0, vit.maxHp);
+      if (vit && vit.status !== 'morto') vit.hp = clamp(vit.hp + Math.round(vit.maxHp * dayPartOf(UVP_CLOCK.getMinute()).restHpPct / 100), 0, vit.maxHp);
       v.combat.playerFatigue = clamp(v.combat.playerFatigue - 30, 0, 100);
       v.combat.playerStamina = clamp(v.combat.playerStamina + 30, 0, 100);
       v.combat.playerMental = clamp(v.combat.playerMental + 25, 0, 100);
@@ -5737,13 +5737,24 @@
   /** Quem recebeu um favor conta de alguém da região que o capitão ainda não conhece. */
   function rumorFrom(npcId) {
     const rec = findKnownNpc(npcId);
-    if (!rec || !npcDataReady()) return { ok: false, msg: 'Ninguém para contar.' };
+    if (!rec) return { ok: false, msg: 'Ninguém para contar.' };
+    return rumorBy(rec.id, rec.name);
+  }
+
+  /** Uma rodada paga na taverna: alguém de lá fala de um nome da região. */
+  function tavernRound() {
+    return rumorBy('taverna|' + (state.islandCode || ''), 'Uma mesa de taverna');
+  }
+
+  /** Um nome da região que o capitão ainda não conhece, contado por alguém (um por fonte e por dia). */
+  function rumorBy(key, who) {
+    if (!npcDataReady()) return { ok: false, msg: 'Ninguém para contar.' };
     const region = hereRegion();
     const pool = NPC_BANK.filter(e => e.regionBase === region && !e.strawHat && !e.common && !findKnownNpc(e.id) && !npcIsDead(e.id) && !cultureFigureAway(e.id));
     if (!pool.length) return { ok: false, msg: 'Nenhum nome novo nesta região.' };
-    const pick = pool[npcHash32('conta|' + livingSeed() + '|' + rec.id + '|' + livingDay()) % pool.length];
-    const r = hearRumor(pick.id, rec.name + ' contou no dia ' + livingDay() + '.');
-    return r.ok ? { ok: true, npc: r.npc, from: rec.name } : r;
+    const pick = pool[npcHash32('conta|' + livingSeed() + '|' + key + '|' + livingDay()) % pool.length];
+    const r = hearRumor(pick.id, who + ' contou no dia ' + livingDay() + '.');
+    return r.ok ? { ok: true, npc: r.npc, from: who } : r;
   }
 
   /** Quem o capitão conhece e morava numa ilha que deixou de existir passa a viver no porto de refúgio. */
@@ -6041,6 +6052,7 @@
     recordRareAppearance,
     applyDeedToRelation,
     rumorFrom,
+    tavernRound,
     evacuate: evacuateKnown,
     sceneTick: peopleSceneTick,
     rareEventHere,
@@ -8298,7 +8310,7 @@
       const total = playerTotalBounty();
       const here = encounterPressureHere();
       const rnd = npcRng(npcHash32(livingSeed() + '|perseguicao|' + day + '|' + sceneNumber));
-      const pick = pursuitPick({ total, heat: here.heat, hunt: here.hunt, present: presenceIn(here.region).map(p => p.id) }, rnd(), rnd());
+      const pick = pursuitPick({ total, heat: here.heat, hunt: here.hunt, present: presenceIn(here.region).map(p => p.id), part: dayPartOf(UVP_CLOCK.getMinute()).id }, rnd(), rnd());
       if (!pick) return { ok: true, arrival: null };
       const made = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'cartaz-' + sceneNumber, forceKind: 'combatente', classId: 'combatente', rankMin: pick.band.ranks[0], rankMax: pick.band.ranks[1] });
       // Lugar sem porto para chegar: hoje ninguém alcança.

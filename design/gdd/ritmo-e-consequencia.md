@@ -46,7 +46,23 @@ pelo valor somado dos cartazes do bando.
 | acima de 1,5 bilhão | 16% | 3 dias | S ou SS | 30 / 70 |
 
 - Cada ponto de calor da Marinha ou dos caçadores na região soma 1 ponto na chance. Uma caçada declarada soma 6. Os dois puxam o lado.
-- Numa simulação de 60 dias com seis cenas por dia, sem caçada: 3 chegadas com 5 milhões, 7 com 50 milhões e 17 com 2 bilhões.
+- Numa simulação de 60 dias com seis cenas por dia, sem caçada: 3 chegadas com 5 milhões, 8 com 50 milhões e 17 com 2 bilhões.
 - Quem chega abre a luta. O capitão escolhe entre bater, usar o que sabe ou recuar.
 - O mar mais calmo não protege: cartaz alto traz gente acima do teto da região.
 - A prosa conta quem é sem número. O valor e o rank ficam no Diário de bordo da cena.
+
+## O dia em três partes
+
+| | Manhã (6h às 12h) | Tarde (12h às 18h) | Noite (18h às 6h) |
+|---|---|---|---|
+| Trabalho que a cena oferece em terra | Descarregar navio: 2.000 B$, 4 horas | Pescar: 6% de comida, 4 horas | Pagar uma rodada: 1.500 B$, 3 horas, um nome da região |
+| Procurar tripulante e apartar briga de armazém | sim | sim | não |
+| Vida que um respiro devolve | 15% | 15% | 25% |
+| Chance de alguém vir atrás do cartaz | 0,7 vez | normal | 1,2 vez |
+| Quem costuma vir | mais Marinha | sem mudança | mais caçador |
+
+- Antes, a hora aparecia na tela e mudava só o céu, algumas frases e a rotina no Local. O respiro devolvia 25% a qualquer hora.
+- As tabelas de chance por cena da parte 2 valem para a tarde.
+- O trabalho da hora aparece de vez em quando, não em toda cena, e não aparece no mar nem de cama.
+- A virada da parte do dia ganha uma frase, uma vez, na cena em que acontece.
+- Quem está dormindo não é encontrado na rua. De madrugada o cais fica quase vazio.
