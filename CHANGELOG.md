@@ -35,7 +35,7 @@ Já está na `main`.
   34 vias de poder e 899 personagens, entre outras (PR 60). As entradas ainda não estão ligadas aos motores do jogo.
 - As 12 culturas enriquecidas no códex: 2.040 entradas novas e 90 fichas visuais por cultura (PRs 61 e 62).
 - Este histórico de atualizações.
-- Primeira tela leve: a abertura baixa menos da metade, e o resto do códex vem depois ou só quando a tela pede.
+- Primeira tela leve: a abertura baixa menos da metade, e o resto do códex vem depois ou só quando a tela pede (PR 259).
 
 **Saiu**
 - Nada.
