@@ -3789,303 +3789,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-detonador-quimiopunk — Detonador Quimiopunk
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Abre passagens em túneis bloqueados e cofres de fábrica em Zaun usando cilindros químicos baratos que sempre fazem mais barulho do que o combinado.
-**Aparência:** Jovem de cabelo raspado dos lados, máscara pendurada no pescoço, colete cheio de tubos verdes luminosos e sorriso torto de quem adora faísca.
+**Papel:** Arromba galerias entupidas e cofres de estaleiro em Zaun com ampolas de caldo ácido e pólvora barata, quase sempre arrancando mais tábuas do que o freguês pagou.
+**Aparência:** Macacão de lona alaranjada coberto de fuligem, gorro de lã virado na testa, óculos de mergulho trincado e um fole de cobre com garrafas âmbar presas no cinturão.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Demolidor contratado pelos Barões da Química e por gangues das galerias de Zaun; compete em barulho com Ziggs e Jinx enquanto dá trabalho dobrado para Vi e os Guardiões de Piltover.
-**Voz:** Agitada e irresponsável, promete explosão pequena enquanto acende pavio grande demais. Bate dois cilindros de vidro um no outro fazendo o líquido brilhar.
-**Fonte:** lor/set1/01PZ044
-- "Prometo que só derruba a fechadura e metade da parede! Tapa o ouvido e conta até três comigo."
+**Laços:** Faz serviço pesado para donos de galpão e contrabandistas do subsolo de Zaun; disputa quem faz mais barulho no cais com Ziggs e Jinx e vive fugindo de rondas portuárias.
+**Voz:** Acelerada e sem freio, promete um estalo discreto enquanto amarra três pavios juntos. Balança uma garrafa âmbar até espumar antes de riscar a pedra.
+**Fonte:** criação do jogo
+- "Falei que era só pra soltar o ferrolho, chefe, mas já que a viga rachou a gente cobra o desmonte por fora."
 
 ## RUN-CRT-pedinte-zaunita — Pedinte Zaunita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Morador pobre das escadarias baixas de Zaun que pede trocados na saída dos elevadores e vende em segredo tudo que vê passar pelos becos.
-**Aparência:** Homem magro enrolado num cobertor remendado, chapéu velho na mão, tosse curta de fumaça e olhos bem mais atentos do que finge.
+**Papel:** Passa o dia encostado no pé dos elevadores entre Piltover e Zaun pedindo miúdos, mas anota na cabeça quem desce com caixa pesada, roupa nova ou recado apressado.
+**Aparência:** Capa de saco de farinha remendada com barbante, touca de tricô cinza caída na orelha, bengala torta de bambu e um par de botas desiguais bem amarradas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Informante discreto das escadarias entre Zaun e Piltover; vende pistas valiosas sobre Corina Veraza e os Capangas de Midenstokke tanto aos Fogolumes de Ekko quanto a detetives de Caitlyn.
-**Voz:** Rouca e cansada que muda de pedinte humilde para informante esperto assim que a moeda cai na palma. Olha de relance para a esquina antes de baixar o tom.
-**Fonte:** lor/set1/01PZ045
-- "Uma moeda pro pão, capitão? Por mais duas eu te conto em qual armazém descarregaram as caixas sem carimbo hoje cedo."
+**Laços:** Vende boatos dos becos baixos de Zaun para qualquer lado que pague em prata limpa; já entregou pistas sobre Corina Veraza e os Capangas de Midenstokke tanto para Ekko quanto para agentes de Caitlyn.
+**Voz:** Mansa e arrastada até sentir o peso do troco, quando ganha firmeza de despachante de cais. Cospe pro lado e ajeita a touca antes de cochichar o galpão certo.
+**Fonte:** criação do jogo
+- "Uma prata me compra o pão seco; com três eu te digo qual barcaça descarregou barril sem selo na rampa dos fundos."
 
 ## RUN-CRT-barril-caustico — Barril Cáustico
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tambor vazando lodo químico abandonado nos trapiches de Zaun que os moradores evitam chutar porque estoura quente ao menor golpe.
-**Aparência:** Barril de ferro corroído e estufado nas costuras, escorrendo espuma verde-ácida por duas rachaduras enquanto chia baixinho.
+**Papel:** Recipiente largado nos fundos das docas de Zaun cheio de caldo corrosivo que estufa no sol e vaza ao primeiro tranco, virando armadilha barata em briga de trapiche.
+**Aparência:** Casco abaulado de ferro chumbado com aros de latão comidos de ferrugem, rolha de madeira inchada e espuma amarelada borbulhando devagar pelas frestas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Resíduo químico largado nos trapiches de Zaun pelas fábricas de Singed e dos Barões da Química; vira arma improvisada em ataques de Jinx e perigo constante para o Catador do Sumidouro.
-**Voz:** Sem fala; só o chiado contínuo do metal cedendo e o cheiro forte avisam que está prestes a abrir. A tampa estala de leve soltando uma bolha quente.
-**Fonte:** lor/set1/01PZ047
-- "(O ferro estufado chia fino no canto do cais, pingando caldo verde que fumaça assim que encosta na madeira.)"
+**Laços:** Sobra perigosa das oficinas clandestinas de Singed nos canais baixos de Zaun; costuma parar na mão de Jinx durante confusões no cais e complica a lida diária do Catador do Sumidouro.
+**Voz:** Não diz palavra nenhuma; avisa só pelo assobio fino da junta cedendo e pelo cheiro ardido de vinagre podre. Uma gota grossa pinga no assoalho e abre fumaça branca.
+**Fonte:** criação do jogo
+- "(O ferro estufa com um estalo seco e solta espuma amarela que vai comendo a tábua do trapiche em silêncio.)"
 
 ## RUN-CRT-corina-veraza — Corina Veraza
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cultiva flores tóxicas raras em estufas fechadas no topo de Zaun enquanto controla rotas de contrabando químico com luvas de seda e sorrisos frios.
-**Aparência:** Mulher elegante de cabelo branco preso em coque alto, vestido verde-escuro bordado, leque de metal fino e pétalas roxas presas à lapela.
+**Papel:** Mantém estufas de vidro fechadas no alto dos morros de Zaun cultivando raízes de veneno raro, e financia barcas discretas que escoam frascos pelos portos de Piltover.
+**Aparência:** Capa comprida de veludo bordô, trança castanha escura presa com grampo de latão, luvas de couro cinza e bengala de vidro trazendo pólen dourado dentro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Baronesa da Química de Zaun conhecida nos dossiês de Piltover como a mandante C; trava guerra de inteligência contra a xerife Caitlyn, Vi e o Investigador Veterano enquanto manipula oficinas e estufas tóxicas.
-**Voz:** Polida, pausada e ameaçadora sem jamais levantar o tom, fala de venenos como se fossem perfumes de gala. Fecha o leque devagar e inclina o queixo para o convidado.
-**Fonte:** lor/set1/01PZ048
-- "Uma flor bonita exige adubo caro e paciência. Se o teu bando atrasar a entrega de novo, vira adubo antes do verão."
+**Laços:** Chefe reservada das estufas tóxicas de Zaun, joga uma guerra de papelada e suborno contra Caitlyn e o Investigador Veterano enquanto compra silêncio de despachantes em Piltover.
+**Voz:** Calma e polida feito quem negocia especiaria cara, trata extrato mortal como se falasse de chá da tarde. Bate de leve a ponta da bengala de vidro na mesa.
+**Fonte:** criação do jogo
+- "Essa muda só vinga com água cara e boca fechada. Se a tua escuna perder a maré de novo, outra tripulação leva o frete."
 
 ## RUN-CRT-malucanica — Malucânica
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Monta engenhocas tortas e pistões barulhentos nos fundos das oficinas de Zaun, testando ideias perigosas antes mesmo de terminar de apertar os parafusos.
-**Aparência:** Moça suja de fuligem com óculos tortos de lente grossa, cabelo preso com chave de fenda, avental remendado e um aparelho fumegante debaixo do braço.
+**Papel:** Prende molas, bombas d'água e engrenagens reaproveitadas num porão de Zaun, pondo as engenhocas para rodar na marra antes mesmo de fechar a tampa.
+**Aparência:** Jardineira de brim cinza cheia de bolsos, trança ruiva presa com um clipe de cobre, luva de couro só na mão esquerda e apito de lata pendurado na boca.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Engenheira improvisadora dos fundos de Zaun que troca peças tortas com Ziggs, Jinx e o Bombardeiro Novato; ignora completamente os regulamentos da Academia de Heimerdinger e de Jayce.
-**Voz:** Rápida, risonha e cheia de entusiasmo meio inconsequente, muda o projeto no meio da frase. Dá dois tapas na lateral da caixa metálica até ela parar de apitar.
-**Fonte:** lor/set1/01PZ051
-- "Se fizer um barulho fino quer dizer que tá funcionando; se ficar tudo quieto, corre pro outro lado do cais!"
+**Laços:** Troca sucatas e válvulas tortas com Ziggs, Jinx e o Bombardeiro Novato nos becos de Zaun; ri dos manuais engomados da escola de Heimerdinger e Jayce em Piltover.
+**Voz:** Tagarela e animada, troca o nome da peça três vezes sem parar de girar a chave. Dá um peteleco no mostrador rachado até o ponteiro desencalhar.
+**Fonte:** criação do jogo
+- "Enquanto o casco tremer e cheirar a óleo quente tá beleza; se a caldeira ficar muda, pula na água e não olha pra trás."
 
 ## RUN-CRT-bando-de-raxinins — Bando de Raxinins
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Três guaxinins espertos e barulhentos que moram sob os trapiches de Piltover roubando comida quente, chaves soltas e ferramentas de bolso.
-**Aparência:** Pequeno trio de bichos peludos de máscara escura natural nos olhos, patas ágeis cheias de farelo e um chapéu velho de marinheiro dividido entre eles.
+**Papel:** Três bichos peludos de focinho afinado e rabo anelado que vivem entocados entre as estacas dos píeres de Piltover, batendo marmita quente, anilha de bronze e giz de carpinteiro.
+**Aparência:** Trio compacto de pelo caramelo e marrom-escuro, orelhas arredondadas alertas, unhas sujas de piche e um saco de pano encardido dividido na briga entre eles.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Trio de guaxinins espertos adotados de longe pela Raxinim Grandona sob os cais de Piltover; furtam ferramentas do Prodígio da Academia e enfurecem os Guardiões da Praça.
-**Voz:** Só guinchos rápidos, chiados e batidas de pata em lata vazia enquanto um distrai e o outro abre a mochila. O maior segura uma chave inglesa nos dentes e pisca.
-**Fonte:** lor/set1/01PZ053
-- "(Três guinchos agudos sobem do caixote enquanto duas patas peludas somem com o pão doce do vigia.)"
+**Laços:** Vivem sob a aba da oficina móvel da Raxinim Grandona nas docas baixas de Piltover; vivem sumindo com esquadros do Prodígio da Academia e testando a paciência dos estivadores.
+**Voz:** Só assobios curtos, arranhados em caixa vazia e tapa na madeira molhada enquanto um puxa a atenção e os outros esvaziam a sacola. O mais gordinho mastiga uma rolha e olha desconfiado.
+**Fonte:** criação do jogo
+- "(Três assobios finos estalam debaixo do cais enquanto dois focinhos caramelo carregam a cesta de pão do vigia.)"
 
 ## RUN-CRT-bombardeiro-novato — Bombardeiro Novato
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Acabou de entrar numa oficina de explosivos de Zaun e carrega cargas frescas de entrega com medo de tropeçar em cada degrau molhado.
-**Aparência:** Rapaz magro de capacete grande demais caindo nos olhos, caixa de madeira abraçada firme contra o peito e gotas de suor descendo pela testa.
+**Papel:** Garoto novato nas bancas de fogos e estopa de Zaun que leva engradados de carga explosiva para as barcaças do cais morrendo de medo de tropeçar em corda solta.
+**Aparência:** Camisola de algodão encardida, avental de couro comprido quase arrastando no barro, touca de lona cinza e um cesto forrado de palha preso bem perto do peito.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Aprendiz nervoso das oficinas de explosivos de Zaun sob a influência caótica de Ziggs e da Malucânica; entrega cargas quimtec evitando a patrulha de Vi e dos Guardiões de Piltover.
-**Voz:** Trêmula e apressada, pede passagem com educação desesperada antes de encostar em qualquer parede. Segura o fôlego e caminha na ponta dos pés pelas tábuas soltas.
-**Fonte:** lor/set1/01PZ054
-- "Com licença, abre caminho! O mestre disse que se eu derrubar essa caixa, nem o meu sapato sobra inteiro!"
+**Laços:** Recruta atrapalhado das oficinas de Zaun que obedece os pedidos apressados de Ziggs e da Malucânica; cruza os canais de Piltover desviando de barril molhado e de fiscal curioso.
+**Voz:** Fina e afobada, avisa que tá chegando muito antes de dobrar o trapiche. Anda travado com os cotovelos colados no corpo e respira baixo.
+**Fonte:** criação do jogo
+- "Abre espaço aí, por favor! Se essa tábua solta me fizer escorregar com a palha acesa, nem o cais escapa inteiro."
 
 ## RUN-CRT-academica-astuta — Acadêmica Astuta
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Resolve problemas técnicos e disputas de patente em Piltover achando atalhos simples que economizam metade do orçamento dos professores.
-**Aparência:** Jovem de blazer azul-marinho limpo, régua de cálculo enfiada no bolso, cabelo preso em rabo curto e sorriso satisfeito de quem já achou a falha.
+**Papel:** Atende oficinas e estaleiros de Piltover ajustando projetos travados com contas simples e uma roldana no lugar certo, poupando tora, ferro e paciência dos mestres.
+**Aparência:** Túnica curta de linho verde-oliva, pochete de couro com compasso e giz, cabelo castanho crespo preso com lenço mostarda e caderno amarrado no punho.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Pesquisadora prática da Academia de Piltover próxima aos projetos de Jayce e Heimerdinger; disputa patentes com o Clã Ferros e aconselha aprendizes a evitar atalhos perigosos de Viktor.
-**Voz:** Clara, ágil e um pouco impaciente com explicação comprida demais, resume tudo em duas contas. Desenha um esquema rápido no ar com a ponta da régua.
-**Fonte:** lor/set1/01PZ055
-- "Vocês gastaram três dias tentando erguer esse mastro na força quando uma roldana extra resolve em dez minutos."
+**Laços:** Consultora prática dos estaleiros de Piltover, troca ideias rápidas com Jayce e Heimerdinger, mas alerta aprendizes para ficar longe dos atalhos arriscados de Viktor.
+**Voz:** Objetiva e ligeira, corta conversa comprida com duas contas riscadas no balcão. Bate a ponta do compasso no mapa e já aponta a falha.
+**Fonte:** criação do jogo
+- "Vocês empenharam seis vigas pra erguer esse guindaste quando um contrapeso de areia faz a mesma subida na metade do tempo."
 
 ## RUN-CRT-raxinim-grandona — Raxinim Grandona
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle engenheira que anda montada num guaxinim mecânico enorme pelas ruas baixas de Piltover coletando sucata pesada e espantando valentões.
-**Aparência:** Yordle de óculos de solda sentada no topo de um grande construto peludo e metálico de garras largas e caldeira apitando nas costas.
+**Papel:** Técnica miúda e orelhuda que percorre as docas baixas de Piltover empoleirada num bicho mecânico de chapa de cobre, recolhendo ferro velho e pondo valentão pra correr.
+**Aparência:** Colete de couro acolchoado, chapéu de palha achatado com fitas azuis, chave de boca maior que o braço e um construto peludo de cobre com caldeira assoviando no lombo.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Engenheira yordle vinda das rotas de Bandópolis que ronda as docas baixas de Piltover cuidando do Bando de Raxinins; partilha o gosto por sucata com Rumble e espanta cobradores de Zaun.
-**Voz:** Animada e protetora com a própria máquina, fala dela como se fosse bicho de estimação teimoso. Dá um carinho na orelha de lata fazendo o motor ronronar.
-**Fonte:** lor/set1/01PZ058
-- "Segura a emoção, grandona! Deixa o moço devolver o saco de parafusos antes de você mastigar o barril dele."
+**Laços:** Veio pelas rotas antigas de Bandópolis para catar sucata nos píeres de Piltover ao lado do Bando de Raxinins; conversa direto com Rumble sobre ferrugem boa e espanta cobradores de Zaun.
+**Voz:** Alegre e mandona com a engenhoca, trata o bicho de lata feito cachorro mimado. Dá dois tapinhas no pescoço de cobre até a válvula soltar um ronco.
+**Fonte:** criação do jogo
+- "Quieto aí, latão! Espera o rapaz devolver a caixa de rebites antes de mastigar a roda do carrinho dele."
 
 ## RUN-CRT-esmagobo-dourado — Esmagobô Dourado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Autômato pesado de latão polido usado em feiras de Piltover para carregar cofres, levantar cascos secos e assustar invasores de galpão.
-**Aparência:** Golem largo de chapas douradas brilhantes, pistões grossos nos ombros, visor único aceso em âmbar e punhos quadrados feitos para demolir parede.
+**Papel:** Máquina pesada de chapa grossa usada nas docas e feiras de Piltover para levantar cofres, empurrar barcaça encalhada e barrar intruso que tenta forçar galpão.
+**Aparência:** Tronco largo de latão batido cheio de arranhões de carga, pernas curtas movidas a vapor, campainha de bronze na testa e dois martelos quadrados no lugar das mãos.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Autômato pesado bancado por casas mercantes de Piltover como o Clã Medarda e o Benfeitor Ilustre; protege cofres de feiras contra invasões de Jinx e ladrões das galerias de Zaun.
-**Voz:** Grave, curta e mecânica, responde só a comandos claros sem entender sarcasmo. Fecha as duas mãos pesadas num estalo alto de engrenagem travando.
-**Fonte:** lor/set1/01PZ059
-- "Carga identificada. Desocupa a rampa do cais em cinco segundos ou o obstáculo será removido junto com o caixote."
+**Laços:** Financiado por casas de frete de Piltover ligadas ao Benfeitor Ilustre; guarda depósitos valiosos contra invasões de Jinx e bandos que sobem de Zaun.
+**Voz:** Metálica, lenta e sem jogo de cintura, entende ordem curta e não ri de piada nenhuma. Bate os dois blocos quadrados soltando faísca seca.
+**Fonte:** criação do jogo
+- "Acesso proibido neste galpão. Tira a mão da tranca em cinco batidas ou o fardo desce junto contigo pro porão."
 
 ## RUN-CRT-perdicao-das-aguas-sombrias — Perdição das Águas Sombrias
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espectro de naufrágio das Ilhas das Sombras que surge na maré alta puxando barcos descuidados contra os recifes quebrados de Helia.
-**Aparência:** Corpo translúcido envolto em algas podres e trapos encharcados, lanterna quebrada presa ao pulso e água negra pingando sem parar no convés.
+**Papel:** Assombração de naufrágio ancorada na arrebentação de Helia Arruinada (Ilhas das Sombras), que pisca uma boia quebrada na maré cheia pra atrair barco desatento até as lajes.
+**Aparência:** Silhueta cinza escorrendo lodo de maré, camisola de marinheiro rasgada até o joelho, cabo de âncora enrolado no pescoço e um lampião sem vidro soltando fumaça turva.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Espectro costeiro dos recifes de Helia ligado à Névoa Negra de Viego; arrasta barcos perdidos de Águas de Sentina e Demacia para longe do alcance dos Sentinelas da Luz de Lucian e Senna.
-**Voz:** Molhada e arrastada como alguém falando de boca cheia de água fria, chama o nome de navios afundados faz tempo. Aponta o recife com dedos pálidos inchados.
-**Fonte:** lor/set1/01SI004
-- "O canal raso mudou ontem à noite, marujo. Vem mais pra perto da pedra que a água aqui tá bem quietinha."
+**Laços:** Assombra os arrecifes de Helia Arruinada (Ilhas das Sombras) sob a maldição de Viego; puxa cascos vindos de Águas de Sentina e Demacia bem longe da vista dos Sentinelas da Luz de Lucian e Senna.
+**Voz:** Borbulhada e fria como quem conversa com água parada no queixo, repete avisos de prático já morto. Balança o lampião fraco na direção do baixio.
+**Fonte:** criação do jogo
+- "O banco de areia abriu passagem nova, timoneiro. Dobra pro lado da pedra preta que a maré lá dentro nem balança."
 
 ## RUN-CRT-crustageist — Crustageist
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caranguejo gigante possuído pela Névoa Negra que arrasta restos de casco e âncoras quebradas pelas praias mortas das Ilhas das Sombras.
-**Aparência:** Helena Padilha cinzenta rachada cheia de brilho verde-pálido nas juntas, pinça direita maior que um escudo e cracas espectrais brilhando no dorso.
+**Papel:** Crustáceo descomunal tomado pela neblina morta das praias de Helia Arruinada (Ilhas das Sombras), que recolhe âncoras e costelas de navio podre para montar toca na arrebentação.
+**Aparência:** Carapaça cinza-ferrugem furada por cracas luminescentes, uma pinça desproporcional presa em correntes velhas e pedaços de leme enroscados nas pernas de trás.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Caranguejo colossal corrompido pela Ruína nas praias das Ilhas das Sombras; disputa destroços de naufrágios sob a neblina de Hecarim e ameaça exploradores que buscam relíquias antigas de Helia.
-**Voz:** Não articula palavras; apenas estala a pinça grossa fazendo eco seco na névoa parada. Enterra as patas na areia molhada bloqueando a saída da praia.
-**Fonte:** lor/set1/01SI005
-- "(A pinça gigante fecha num estalo seco que corta um remo velho ao meio sob a neblina verde.)"
+**Laços:** Ronda as praias quebradas das Ilhas das Sombras disputando ferro de naufrágio perto das passagens de Hecarim; fecha a saída de quem tenta catar relíquia antiga em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Não solta palavra nenhuma; só bate a pinça pesada num compasso oco que atravessa a cerração. Afunda as patas na lama fechando a trilha da praia.
+**Fonte:** criação do jogo
+- "(A pinça escura bate em seco duas vezes e parte um mastro podre em lascas no meio da neblina.)"
 
 ## RUN-CRT-espiritos-agitados — Espíritos Agitados
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bando de almas perdidas de antigos moradores de Helia que vagam pelas ruínas repetindo tarefas do dia em que a Névoa Negra engoliu a ilha.
-**Aparência:** Três vultos esverdeados sem peso carregando baldes vazios, chaves gastas e panos rasgados enquanto flutuam um palmo acima da calçada.
+**Papel:** Pequeno grupo de antigos vizinhos de Helia Arruinada (Ilhas das Sombras) presos ao instante em que o porto foi engolido pela cerração, repetindo gestos de socorro pelas ruas sem teto.
+**Aparência:** Quatro vultos encurvados com aventais encardidos, baldes rachados, cestas sem fundo e lenços amarrados no rosto, deslizando baixinho sobre as pedras úmidas.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Multidão de antigos habitantes de Helia presos no instante da Ruína provocada por Viego e Thresh; vagam fora do controle da Pastora de Almas e são observados em silêncio por Yorick e Maokai.
-**Voz:** Sussurrada em coro fora de compasso, misturando avisos de tempestade com pedidos simples que ninguém mais responde. Apontam para portas que já caíram faz tempo.
-**Fonte:** lor/set1/01SI009
-- "Fecha as janelas! A neblina tá entrando pela fresta da porta — alguém viu onde ficaram as crianças?"
+**Laços:** Sobras da antiga população de Helia Arruinada (Ilhas das Sombras) presas pelo desastre causado por Viego e Thresh; fogem da vista da Pastora de Almas e são seguidos de longe por Yorick e Maokai.
+**Voz:** Baixa e desconexa, junta recado de vizinho com berro de tempestade antiga que já acabou. Apontam para janelas arrancadas há muito tempo.
+**Fonte:** criação do jogo
+- "Tranca a porta da bodega que o vento esfriou demais! Alguém viu o cesto de roupa e a lamparina da varanda?"
 
 ## RUN-CRT-acougueiro-voraz — Açougueiro Voraz
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fera morta-viva de boca larga que ronda os becos arruinados das Ilhas das Sombras devorando restos de bichos e viajantes que perdem a lanterna.
-**Aparência:** Criatura corcunda de pele cinza rasgada, costelas expostas, garras sujas de lama preta e mandíbula aberta pingando fumaça fria.
+**Papel:** Bicho esquelético e esfomeado que vasculha becos alagados de Helia Arruinada (Ilhas das Sombras) atrás de resto de caça e tripulante que se separa do lampião.
+**Aparência:** Corpo curvado de couro cinzento esticado no osso, presas salientes manchadas de limo, unhas rachadas e um pedaço de avental de estiva preso na cintura.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Fera morta-viva solta pelos becos quebrados das Ilhas das Sombras sob o avanço da Névoa Negra; fareja vivos descuidados e compete por presas com os espectros de Karthus e Hecarim.
-**Voz:** Gutural e ofegante, fala em pedaços curtos sobre cheiro de carne quente no meio do frio morto. Raspa as garras na pedra molhada salivando fumaça.
-**Fonte:** lor/set1/01SI011
-- "Cheiro quente... vivo andando perto do muro! Fica parado que o frio aqui nunca enche a barriga!"
+**Laços:** Bicho solto pelos muros caídos das Ilhas das Sombras; fareja viajantes perdidos e disputa presa fácil com os mortos puxados por Karthus e Hecarim.
+**Voz:** Arfante e quebrada, solta frases curtas pensando só em carne fresca e osso quente. Arranha a quina do muro deixando lasca branca na pedra.
+**Fonte:** criação do jogo
+- "Cheiro bom de vivo perto do poço... não apaga essa vela não, que o frio aqui nunca enche a pança."
 
 ## RUN-CRT-pescador-distraido — Pescador Distraído
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Velho pescador que continua sentado no mesmo píer podre das Ilhas das Sombras jogando anzol sem isca na água negra sem notar que já morreu.
-**Aparência:** Vulto calmo de capa de chuva rasgada, chapéu molhado de abas caídas, vara de bambu rachada e balde furado cheio de fumaça verde.
+**Papel:** Pescador teimoso que ficou grudado no mesmo trapiche apodrecido de Helia Arruinada (Ilhas das Sombras) jogando anzol enferrujado em água morta sem dar fé de que o barco já afundou.
+**Aparência:** Capa de oleado amarelo desbotado, chapéu de palha torto com pena de gaivota, vara de taquara rachada e balde de zinco furado soltando vapor frio.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Alma presa de um velho pescador dos píeres de Helia que ainda ignora a queda provocada por Viego; observa de longe a passagem do Mensageiro Etéreo e foge quando Rhasa ronda a costa.
-**Voz:** Mansa e sonolenta, conversa sobre maré boa e peixe magro como se o sol fosse nascer daqui a pouco. Dá um puxão leve na linha vazia e sorri.
-**Fonte:** lor/set1/01SI012
-- "Hoje o peixe tá manhoso, rapaz. Senta aí na tábua comigo que daqui a pouco a maré traz coisa boa."
+**Laços:** Morador antigo dos píeres de Helia Arruinada (Ilhas das Sombras) que não percebeu a tragédia trazida por Viego; cumprimenta o Mensageiro Etéreo de longe e se encolhe quando Rhasa, o Ruptor aparece na praia.
+**Voz:** Preguiçosa e tranquila, puxa conversa sobre isca, maré e peixe miúdo feito domingo de manhã. Dá uma puxadinha na linha sem anzol e suspira satisfeito.
+**Fonte:** criação do jogo
+- "Hoje a correnteza tá preguiçosa demais, moço. Encosta aí na tábua comigo que na virada da maré sempre puxa um."
 
 ## RUN-CRT-evocadora-de-espectros — Evocadora de Espectros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Feiticeira da névoa que chama marinheiros afogados de volta à praia usando sinos quebrados e cordas salgadas para reforçar cercos costeiros.
-**Aparência:** Mulher pálida de capuz esfarrapado cinza-esverdeado, sino pequeno rachado preso à mão direita e fios luminosos saindo dos dedos até a água.
+**Papel:** Mulher da cerração que desperta marinheiros afogados na beira das Ilhas das Sombras tocando um sino partido, formando escolta fria para cercar barco invasor.
+**Aparência:** Xale de rede de pesca cinza-claro sobre casaco gasto, trança branca presa com anilha de chumbo, sino de latão rachado no pulso e cordões de sal brilhando nos dedos.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Feiticeira da Hoste da Névoa Negra alinhada aos coros de Karthus e às marchas de Hecarim nas Ilhas das Sombras; desperta afogados para emboscar barcos de Lucian, Senna e Miss Fortune.
-**Voz:** Baixa e cadenciada, parece cantar uma chamada de turno que só os mortos entendem direito. Balança o sino rachado soltando um som abafado sobre as ondas.
-**Fonte:** lor/set1/01SI016
-- "Acorda, marujada — o casco novo já encostou na praia e tá precisando de braço frio nos cabos."
+**Laços:** Atua junto dos cantos fúnebres de Karthus e das investidas costeiras de Hecarim nas Ilhas das Sombras; levanta corpos do raso para travar incursões de Lucian, Senna e Miss Fortune.
+**Voz:** Seca e ritmada feito chamada de turno no convés da madrugada. Sacode o sino rachado uma vez e faz o som morrer baixo na água.
+**Fonte:** criação do jogo
+- "Sobe da areia, pessoal! Chegou casco inteiro na curva da praia e tá faltando braço firme na borda."
 
 ## RUN-CRT-escriba-das-lamentacoes — Escriba das Lamentações
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Copista fantasma das antigas bibliotecas de Helia que anota em pergaminhos úmidos o último suspiro de cada tripulação perdida na costa.
-**Aparência:** Figura curvada de túnica preta roída de traça, pena comprida pingando tinta esverdeada e livro grosso flutuando aberto diante do peito.
+**Papel:** Arquivista fantasma das antigas salas de registro de Helia Arruinada (Ilhas das Sombras), que anota nome de barco, carga e último porto de quem se perde na costa.
+**Aparência:** Jaleco marrom com mangas corroídas de traça, óculos de aro torto amarrados por barbante, pena de gaivota seca e um livro encadernado em couro molhado amarrado no braço.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Copista fantasma das antigas bibliotecas de Helia destruídas na chegada de Viego; trabalha lado a lado com o Cronista da Ruína anotando nomes de marinheiros perdidos para a lanterna de Thresh.
-**Voz:** Seca e cansada de cartório antigo, pede nome e porto de origem antes mesmo de avisar do perigo. Molha a pena no ar frio preparando uma nova linha.
-**Fonte:** lor/set1/01SI018
-- "Diz logo o nome do navio e quantos estão a bordo. Odeio deixar o registro da noite incompleto."
+**Laços:** Guardava as pilhas de livro de Helia Arruinada (Ilhas das Sombras) até a chegada de Viego; repassa o rol de desaparecidos da costa diretamente para Thresh enquanto anota sem pressa.
+**Voz:** Cansada e burocrática de escrevente velho, pergunta tonelagem e porto de saída antes de avisar do recife. Bate a pena na borda do tinteiro seco.
+**Fonte:** criação do jogo
+- "Me fala logo o nome da escuna e quantos dormem no porão. Odeio fechar o livro do cais com linha em branco."
 
 ## RUN-CRT-o-reacendedor — O Reacendedor
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artífice espectral que recolhe restos de almas quebradas nas Ilhas das Sombras para trazê-las de volta à forma de combate com brasa fria.
-**Aparência:** Vulto alto de máscara metálica estreita, manto escuro furado nas bordas e um braseiro verde-pálido balançando numa corrente curta.
+**Papel:** Artesão morto-vivo que cata sobras de espírito pelas ruínas de Helia Arruinada (Ilhas das Sombras) e remenda tudo num braseiro frio para devolver força de briga às fileiras da costa.
+**Aparência:** Capote comprido de estopa queimada, máscara redonda de cobre batido com três frestas, avental de ferreiro gasto e uma panela de ferro furada acesa numa corrente curta.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Artífice espectral das ruínas de Helia que remonta espíritos quebrados para as fileiras de Viego e Karthus; desperta repulsa direta em Yorick, Maokai e nos Sentinelas da Luz.
-**Voz:** Grave e paciente, fala de morte como quem comenta uma ferramenta que só precisa voltar para a forja. Balança o braseiro espalhando faíscas frias no chão.
-**Fonte:** lor/set1/01SI020
-- "Cair uma vez não encerra serviço nenhum nesta ilha. Levanta o ferro que o teu turno ainda nem passou da metade."
+**Laços:** Recompõe fantasmas gastos em Helia Arruinada (Ilhas das Sombras) para reforçar os bandos de Viego e Karthus; desperta fúria antiga em Yorick, Maokai e nos Sentinelas da Luz.
+**Voz:** Pausada e prática, trata perda e volta feito ferramenta que precisa de têmpera nova. Balança o braseiro até cuspir centelha azulada no barro.
+**Fonte:** criação do jogo
+- "Tombar uma vez não fecha o teu ponto nesta costa. Apanha a lança que a maré mal começou a subir."
 
 ## RUN-CRT-carruagem-de-tubaroes — Carruagem de Tubarões
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Parelha de tubarões espectrais atrelados a um casco partido que rasga a neblina das praias de Helia atropelando quem tenta correr para os botes.
-**Aparência:** Dois grandes tubarões translúcidos esverdeados nadando no ar baixo presos por correntes enferrujadas a uma carruagem de madeira podre.
+**Papel:** Parelha de cações espectrais atrelada a um carro de roda quebrada que varre as praias de Helia Arruinada (Ilhas das Sombras), atropelando quem tenta correr até os botes.
+**Aparência:** Dois cações enormes de corpo meio transparente cinza-esverdeado, arreios de cabo de âncora presos em argolas enferrujadas e uma carroça de tábuas de naufrágio sem teto.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Feras espectrais das águas de Helia que acompanham as investidas costeiras de Hecarim e da Armada da Névoa Negra; atacam botes de Águas de Sentina e patrulhas dos Sentinelas da Luz.
-**Voz:** Apenas o rugido surdo da água cortada no ar seco e o rangido das rodas quebradas sobre a areia. As barbatanas brilham forte antes do avanço.
-**Fonte:** lor/set1/01SI021
-- "(O casco podre range alto enquanto dois tubarões de névoa rasgam a praia levantando areia gelada.)"
+**Laços:** Corre junto das cargas costeiras de Hecarim pelas águas de Helia Arruinada (Ilhas das Sombras); costuma emboscar botes vindos de Águas de Sentina e patrulhas dos Sentinelas da Luz.
+**Voz:** Só o estrondo de madeira arrastando na areia molhada e um assovio fundo de barbatana cortando a cerração. Os arreios estalam esticados antes da disparada.
+**Fonte:** criação do jogo
+- "(As rodas podres estalam na brita enquanto dois cações de fumaça arrancam pela beira d'água em disparada.)"
 
 ## RUN-CRT-pastora-de-almas — Pastora de Almas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guia solitária das estradas enevoadas de Helia que reúne espíritos perdidos com lanterna baixa tentando impedi-los de cair nas mãos de carcereiros cruéis.
-**Aparência:** Mulher envolta em xale escuro rasgado, cajado fino com lanterna verde mansa na ponta e pequenas luzes flutuando quietas atrás da barra do manto.
+**Papel:** Guia calada que ronda as estradas de pedra de Helia Arruinada (Ilhas das Sombras) juntando espíritos perdidos sob um facho baixo, tentando mantê-los longe dos carcereiros da ilha.
+**Aparência:** Xale de lã preta desfiado, vestido longo cinza amarrado na cintura por corda fina, vara de madeira torta e um lampião de vidro âmbar quase sem óleo na ponta.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Guia solitária das estradas enevoadas de Helia que tenta salvar Espíritos Agitados antes que caiam na lanterna de Thresh; compartilha o respeito silencioso de Yorick e Maokai pela memória das Ilhas das Bênçãos.
-**Voz:** Suave e fatigada, fala com ternura triste como quem acalma crianças assustadas no escuro. Ergue a lanterna baixa iluminando só dois passos adiante.
-**Fonte:** lor/set1/01SI023
-- "Fica perto da luz mansa e não olha pros corvos no muro. Se perder a trilha agora, ninguém te acha antes da maré subir."
+**Laços:** Protege os Espíritos Agitados das armadilhas de Thresh nos caminhos de Helia Arruinada (Ilhas das Sombras); guarda a lembrança da ilha antiga junto com Yorick e Maokai.
+**Voz:** Calma e cansada, orienta cada passo com paciência de quem sabe o risco de sair da trilha. Abaixa a vara para iluminar só o chão na frente das botas.
+**Fonte:** criação do jogo
+- "Fica dentro da roda do lampião e ignora o que chamar teu nome atrás do muro. Saiu da pedra, não acha mais o caminho."
 
 ## RUN-CRT-presa-do-guardiao — Presa do Guardião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Prisioneiro recém-escapado das criptas de Thresh que corre pelas ruínas de Helia tentando avisar viajantes antes que as correntes o puxem de volta.
-**Aparência:** Vulto magro de roupas rasgadas, algema partida balançando no pulso esquerdo e rosto tenso olhando sempre por cima do ombro.
+**Papel:** Prisioneiro que escapou por um triz das celas úmidas de Thresh e corre entre as ruínas de Helia Arruinada (Ilhas das Sombras) gritando aviso pra todo bote que encosta.
+**Aparência:** Camisa de riscado rasgada nos ombros, calça arregaçada até o joelho, meia algema de ferro solta no tornozelo e uma tira de pano apertada no pulso machucado.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Alma escapada das masmorras de Thresh nas Criptas do Guardião das Correntes; alerta viajantes em Helia sobre as armadilhas de Viego e busca abrigo perto dos caminhos vigiados por Lucian e Senna.
-**Voz:** Ofegante e desesperada, solta o aviso rápido já procurando um esconderijo atrás da parede. Segura a corrente partida com a mão para não fazer barulho.
-**Fonte:** lor/set1/01SI026
-- "Se ouvir metal arrastando na pedra, não acende lanterna! Corre pro barco e corta o cabo antes dele achar vocês!"
+**Laços:** Fugiu dos calabouços de Thresh nas Criptas do Guardião das Correntes; alerta forasteiros sobre as rondas de Viego e procura sinal dos Sentinelas da Luz de Lucian e Senna.
+**Voz:** Curta e esbaforida, larga o recado com os olhos virados pra esquina já pronta pro pulo. Enrola o resto da corrente no pano para não tilintar.
+**Fonte:** criação do jogo
+- "Apaga esse lampião se ouvir ferro raspando na laje! Corta a amarra e rema pra fora antes dele farejar tua sombra."
 
 ## RUN-CRT-precursor-de-ferro — Precursor de Ferro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cavaleiro encouraçado de uma guarda antiga de Helia que marcha sem descanso pelas estradas quebradas caçando qualquer invasor vivo que pise na costa.
-**Aparência:** Armadura pesada esverdeada pela ferrugem e pela névoa, escudo partido ao meio e maça curta arrastando faíscas frias na pedra.
+**Papel:** Soldado encouraçado da antiga guarda do porto de Helia Arruinada (Ilhas das Sombras), que patrulha sem sono a estrada da praia barrando qualquer vivo que tente pisar na pedra.
+**Aparência:** Couraça cinza-chumbo inchada de salitre, ombreira esquerda amarrada com arame grosso, broquel quadrado rachado ao meio e porrete de ferro curto coberto de musgo seco.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Cavaleiro espectral da antiga Ordem de Ferro que marchou com Hecarim e Kalista na invasão de Helia; serve cegamente à Névoa Negra de Viego contra qualquer vivo que aporte na ilha.
-**Voz:** Raspada e metálica dentro do elmo fechado, repete ordens de patrulha de um reino que já virou pó. Bate a maça uma vez no escudo quebrado.
-**Fonte:** lor/set1/01SI031
-- "Toque de recolher está em vigor nesta praça. Larga a carga no chão ou enfrenta a ronda do portão."
+**Laços:** Guarda morto-vivo que acompanhou Hecarim e Kalista no dia da tomada de Helia Arruinada (Ilhas das Sombras); cumpre cegamente as rondas deixadas por Viego contra todo desembarque vivo.
+**Voz:** Seca e metálica por dentro da viseira torta, solta ordem de quartel como se o portão ainda tivesse tranca. Bate o porrete uma vez na borda do broquel.
+**Fonte:** criação do jogo
+- "Passagem fechada até o amanhecer. Encosta a carga junto do muro ou responde pra patrulha do cais."
 
 ## RUN-CRT-cronista-da-ruina — Cronista da Ruína
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudioso obstinado que ficou nas Ilhas das Sombras depois da queda para registrar como a Névoa Negra transforma carne, pedra e memória.
-**Aparência:** Homem magro de casaco longo úmido, óculos rachados, bolsa cheia de cadernos impermeabilizados com cera e lupa presa no pescoço.
+**Papel:** Observador teimoso que escolheu ficar em Helia Arruinada (Ilhas das Sombras) depois da queda do porto para registrar em cadernos encerados o estrago que a cerração faz em pedra e gente.
+**Aparência:** Sobretudo de lona encerada azul-desbotado, chapéu impermeável amarrado sob o queixo, binóculo de aro enferrujado no peito e bornal cheio de frascos de cera e lápis grosso.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Erudito preso nas Ilhas das Sombras desde a queda de Helia que documenta os efeitos da Névoa Negra ao lado do Escriba das Lamentações; evita tanto a crueldade de Thresh quanto os saques de Elise.
-**Voz:** Curiosa e fria demais para o lugar onde está, anota cada susto como se fosse descoberta rara. Abre o caderno encerado mesmo debaixo da garoa gelada.
-**Fonte:** lor/set1/01SI032
-- "Que achado raro! Esse espectro ainda lembra o nome do próprio barco — segura a lanterna mais perto pra eu anotar o detalhe."
+**Laços:** Troca anotações secas com o Escriba das Lamentações pelas esquinas de Helia Arruinada (Ilhas das Sombras); foge das correntes de Thresh e não se mete nos negócios de Elise.
+**Voz:** Fria de puro fascínio e meio alheia ao perigo, comenta aparição medonha feito amostra de botânica. Raspa a ponta do lápis no barro e escreve debaixo da garoa.
+**Fonte:** criação do jogo
+- "Chega mais com a tocha, rápido! Aquele vulto acabou de lembrar o nome da própria mãe e eu preciso rabiscar isso antes dele sumir."
 
 ## RUN-CRT-comandante-ledros — Comandante Ledros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antigo capitão da guarda real que tenta há séculos despertar a consciência perdida de Kalista enquanto carrega o escudo pesado de um reino morto.
-**Aparência:** Guerreiro colossal espectral em armadura rachada azul-esverdeada, escudo largo marcado de batalhas antigas e espada longa brilhando frio.
+**Papel:** Antigo capitão de guarda que teima em quebrar o transe de Kalista nas praias de Helia Arruinada (Ilhas das Sombras), carregando sozinho o peso de uma derrota que nunca aceitou.
+**Aparência:** Couraça de bronze escurecido cheia de mossas, capa de estopa escura presa por fivela de âncora, escudo redondo de madeira cinza e alabarda pesada de ponta gasta.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Antigo capitão e grande amor de Kalista em Camavor que ainda tenta resgatar a humanidade dela nas Ilhas das Sombras; detesta Hecarim pela traição em Helia e lamenta a obsessão destruidora de Viego.
-**Voz:** Grave, sofrida e nobre apesar da maldição, fala com o peso de quem nunca conseguiu salvar quem jurou proteger. Apoia a testa na borda do escudo por um segundo antes de erguer o olhar.
-**Fonte:** lor/set1/01SI033
-- "Já morri tentando quebrar essa maldição mais vezes do que conto. Se não vier ajudar a encerrar a névoa, sai da costa enquanto respira."
+**Laços:** Ligado por promessa antiga a Kalista, ainda tenta arrancá-la da fúria cega nas Ilhas das Sombras; despreza Hecarim pela traição em Helia Arruinada (Ilhas das Sombras) e condena a teimosia de Viego.
+**Voz:** Firme, rouca e cansada de quem já perdeu a mesma briga centenas de vezes sem abaixar o braço. Encosta a testa na madeira do escudo antes de responder.
+**Fonte:** criação do jogo
+- "Já caí tentando desfazer essa neblina mais vezes do que conto. Se não trouxe remédio pra quebrar isso, volta pro mar."
 
 ## RUN-CRT-rhasa-o-ruptor — Rhasa, o Ruptor
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Demônio-espectro gigantesco que surge quando há massacre nas praias das Ilhas das Sombras para ceifar sobreviventes feridos com foice dupla.
-**Aparência:** Corpo enorme de pele cinzenta esticada sobre ossos largos, chifres quebrados, correntes penduradas nos braços e duas lâminas curvas pesadas.
+**Papel:** Espectro colossal que aparece no meio da carnificina nas costas de Helia Arruinada (Ilhas das Sombras) para terminar o serviço em cima de sobrevivente ferido.
+**Aparência:** Silhueta larga de ossatura torta coberta de trapos de vela rasgada, cabeça chata com argola de ferro no nariz e duas gadanhas serrilhadas presas por correias aos antebraços.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Espectro gigantesco que surge nos massacres de Helia atraído pela carnificina de Hecarim e Kalista; caça sobreviventes feridos e enfrenta qualquer frente montada pelos Sentinelas da Luz.
-**Voz:** Profunda e seca como osso rachando no gelo, ri baixo quando sente cheiro de medo no fim da luta. Arrasta as duas lâminas na pedra levantando neblina densa.
-**Fonte:** lor/set1/01SI035
-- "Quando o primeiro companheiro teu cair no convés, eu chego pra levar os dois que sobrarem tremendo."
+**Laços:** Desce do nevoeiro sempre que Hecarim ou Kalista deixam rastro de combate em Helia Arruinada (Ilhas das Sombras); fecha a retirada dos vivos e trava duelo feio com os Sentinelas da Luz.
+**Voz:** Grave e raspada feito tábua rachando no gelo, solta um riso seco ao ver mão tremendo perto do cabo da espada. Arrasta as gadanhas na pedra soltando pó frio.
+**Fonte:** criação do jogo
+- "Deixa o primeiro da tua tripulação cair na prancha. É nessa hora que eu subo a borda pra levar os dois que ficarem."
 
 ## RUN-CRT-fantasma-travessa — Fantasma Travessa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
