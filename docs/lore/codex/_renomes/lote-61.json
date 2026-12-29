@@ -1,0 +1,105 @@
+{
+  "lote": 61,
+  "nomes": {
+    "RUN-CRT-paparo-o-grande": {
+      "nome": "Bento Farnelo, o do Tacho",
+      "trocar": ["Paparo"]
+    },
+    "RUN-CRT-idolo-vigilante": {
+      "nome": "Carranca do Vigia",
+      "trocar": []
+    },
+    "RUN-CRT-lider-buhru": {
+      "nome": "Jandira das Sete Escadas",
+      "trocar": []
+    },
+    "RUN-CRT-nagacaburos": {
+      "nome": "Mão-de-Fundo, a Serpente Viva",
+      "trocar": []
+    },
+    "RUN-CRT-vigia-buhru": {
+      "nome": "Guardião de Cesto e Sal",
+      "trocar": []
+    },
+    "RUN-CRT-steem": {
+      "nome": "Nilo Seda-Molhada",
+      "trocar": []
+    },
+    "RUN-CRT-a-voz-do-mar": {
+      "nome": "Escutadeira dos Baixios",
+      "trocar": []
+    },
+    "RUN-CRT-rato-do-cais": {
+      "nome": "Pingo da Bóia",
+      "trocar": []
+    },
+    "RUN-CRT-lorde-eldred-lider-dos-cacadores-de-magos": {
+      "nome": "Intendente Breno Valadares",
+      "trocar": ["Lorde Eldred", "Eldred"]
+    },
+    "RUN-CRT-revna-a-guardia-mitologica": {
+      "nome": "Ingra das Talhas de Pinho",
+      "trocar": ["Revna"]
+    },
+    "RUN-CRT-a-contrarregra": {
+      "nome": "Encarregada da Ribalta",
+      "trocar": []
+    },
+    "RUN-CRT-a-criadora": {
+      "nome": "A Bonequeira do Verniz",
+      "trocar": []
+    },
+    "RUN-CRT-estudante-kinkou": {
+      "nome": "Novata da Esteira",
+      "trocar": []
+    },
+    "RUN-CRT-esmus-sopro-do-mundo": {
+      "nome": "Soprador dos Altos",
+      "trocar": ["Esmus"]
+    },
+    "RUN-CRT-a-luz-sinuosa": {
+      "nome": "Gamo da Neblina Clara",
+      "trocar": []
+    },
+    "RUN-CRT-estrelacornio-solari": {
+      "nome": "Potro do Braseiro",
+      "trocar": []
+    },
+    "RUN-CRT-a-monitora": {
+      "nome": "A Bedel da Campainha",
+      "trocar": []
+    },
+    "RUN-CRT-cinzento-em-cativeiro": {
+      "nome": "Pelame da Barra",
+      "trocar": []
+    },
+    "RUN-CRT-estudante-manalma": {
+      "nome": "Calouro do Pavio",
+      "trocar": []
+    },
+    "RUN-CRT-lorde-jubalarga": {
+      "nome": "Dom Ramiro do Espeto",
+      "trocar": ["Lorde Jubalarga", "Jubalarga"]
+    },
+    "RUN-CRT-desertor-da-legiao": {
+      "nome": "Fugitivo da Bota Furada",
+      "trocar": []
+    },
+    "RUN-CRT-solidao": {
+      "nome": "Assombro do Parapeito",
+      "trocar": []
+    },
+    "RUN-CRT-imperfeccionista-maligna": {
+      "nome": "Mestre da Gambiarra",
+      "trocar": []
+    },
+    "RUN-CRT-voidling": {
+      "nome": "Mordedor de Brecha",
+      "trocar": []
+    },
+    "RUN-CRT-ancia-belvethiana": {
+      "nome": "Casca-Polida",
+      "trocar": []
+    }
+  }
+}
