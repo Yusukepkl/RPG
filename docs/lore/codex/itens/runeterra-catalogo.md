@@ -7,223 +7,223 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 
 ## RUN-ITM-a-coletora — A Coletora
 `mar: East Blue · sistema: haki · rank: A · tipo: Ataque, Precisão, Perfuração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficinas de armeiros do Cais da Matança, em Águas de Sentina.
-**Aparência:** Pistola de pederneira de cano largo em aço escuro e latão dourado, com caveiras gravadas no tambor e coronha de madeira de naufrágio.
-**História:** Moldada para capitães cobradores de dívida e caçadores de recompensas das docas, ganhou fama nos duelos de convés de Águas de Sentina por transformar cada abate em moeda viva.
-**Quem usa:** Corsários de mão firme, cobradores de porto e atiradores que preferem encerrar brigas antes que o inimigo respire.
-**Uso:** Dispara chumbo pesado que atravessa proteção leve e derruba sem rodeios adversários já cambaleantes ou feridos, rendendo saque limpo ao fim do confronto.
-**Custo e limite:** O coice castiga o punho em tiros seguidos, a pólvora fina falha se a maresia umedecer a espoleta e o brilho do ouro atrai ladrões em toda taverna.
-**Fonte:** lol-ddragon/16.24.1/item/6676
+**Origem:** Oficinas de beco dos armeiros de Águas de Sentina.
+**Aparência:** Garrucha curta de boca larga em ferro fosco e latão gasto, com dente marcado no tambor e cabo de tábua de naufrágio.
+**História:** Encomendada por cobrador de dívida e caçador de cabeça do cais, ficou famosa nos conveses de Águas de Sentina porque transforma acerto de contas em moeda sonante na mesma hora.
+**Quem usa:** Corsário de pulso duro, cobrador de taverna e atirador que prefere fechar a conversa antes da segunda puxada.
+**Uso:** Cospe chumbo grosso que atravessa colete leve e derruba sem dó quem já está cambaleando, deixando a bolsa fácil de catar no fim da briga.
+**Custo e limite:** O tranco castiga o punho em disparo seguido, a espoleta falha se a maresia molhar e todo ladrão de porto repara no brilho amarelo do cano.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-abatedora — Abatedora
 `mar: West Blue · sistema: ferro_negro · rank: E · tipo: Ataque, Impacto, Rota · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas rurais das fronteiras de Noxus e povoados costeiros do West Blue.
-**Aparência:** Foice curta de lâmina curva em ferro batido, gume estreito e cabo de freixo envolvido em tira de couro cru.
-**História:** Ferramenta de lavoura adaptada por mercenários iniciantes e saqueadores de estrada para limpar patrulhas menores enquanto juntam dinheiro para aço melhor.
-**Quem usa:** Recrutas de poucos recursos, batedores de cais e tripulantes que aceitam serviços sujos por moedas miúdas.
-**Uso:** Encaixa cortes rápidos que devolvem um sopro de fôlego a cada golpe limpo e garantem espólio aproveitável depois de limpar um bando inteiro de alvos fracos.
-**Custo e limite:** A folha fina perde o corte depressa contra placas grossas e cede fácil se usada para aparar armas pesadas de frente.
-**Fonte:** lol-ddragon/16.24.1/item/1083
+**Origem:** Forjas de estrada nas beiras de Noxus e povoados pobres do West Blue.
+**Aparência:** Foicinha torta de ferro batido, fio curto e cabo de madeira branca enrolado em tira de couro cru.
+**História:** Saiu direto da roça para a mão de marujo quebrado que precisa limpar patrulha miúda até juntar prata para coisa que preste.
+**Quem usa:** Recruta de bolso vazio, vigia de armazém e tripulante que topa serviço sujo por punhado de níquel.
+**Uso:** Encaixa corte veloz que devolve um gole de fôlego a cada acerto limpo e ajuda a arrancar uns trocados a mais depois de despachar bando fraco.
+**Custo e limite:** A folha fina cega depressa contra chapa grossa e vira papel se alguém tentar aparar machado pesado.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-acerto-de-contas-de-atma — Acerto de Contas de Atma
 `mar: East Blue · sistema: arsenal_vigilante · rank: B · tipo: Vigor, Precisão, Rota · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Fundições bélicas das arenas de Noxus, levada depois aos portos piratas do East Blue.
-**Aparência:** Lança-alabarda de ponta larga em ferro enegrecido, haste espessa de metal rebitado e flâmula vermelha rasgada abaixo da lâmina.
-**História:** Forjada na linhagem do antigo empalador do mestre armeiro Atma, nasceu nas arenas de combate para gladiadores que trocam esquiva por resistência bruta.
-**Quem usa:** Veteranos parrudos, gladiadores de arena e combatentes de vanguarda que aguentam pancada antes de revidar.
-**Uso:** Converte o vigor e o peso do próprio portador em estocadas precisas e brutais, ficando mais perigosa quanto mais forte e resistente é quem a empunha.
-**Custo e limite:** A haste pesada cansa braços esguios em poucos minutos e abre a guarda inteira quando o golpe passa no vazio.
-**Fonte:** lol-ddragon/16.24.1/item/663039
+**Origem:** Forjas de pátio fechado em Noxus, levada depois aos cais de pirata do East Blue.
+**Aparência:** Alabarda larga de ferro preto, cabo grosso cheio de rebite e pano vermelho rasgado amarrado embaixo da ponta.
+**História:** Nasceu nas rinhas de areia para lutador cabeçudo que acha mais simples segurar pancada no peito do que dar um passo para o lado.
+**Quem usa:** Veterano largo de ombro, brigão de arena e gente de proa que engole golpe antes de devolver com juros.
+**Uso:** Joga o peso e a saúde do próprio dono na ponta da lâmina, ficando mais chata de segurar quanto mais parrudo for quem segura.
+**Custo e limite:** O cabo chumbado esgota braço fino em dois minutos e deixa a barriga aberta quando a estocada erra o alvo.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-adaga — Adaga
 `mar: East Blue · sistema: arsenal_vigilante · rank: E · tipo: Cadência · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Cutelarias comuns de Águas de Sentina e cais mercantes do East Blue.
-**Aparência:** Punhal curto de aço simples, gume reto de dois lados, guarda estreita de ferro e cabo enrolado em cordel encerado.
-**História:** Primeira lâmina que todo aprendiz de marinheiro compra com o soldo inicial, útil tanto para cortar cabos no convés quanto para brigar em vielas estreitas.
-**Quem usa:** Ladrões de doca, espadachins de duas mãos e marinheiros de vigia que precisam sacar rápido no aperto.
-**Uso:** Leve e ágil, acelera a sequência de golpes curtos em espaços fechados onde espadas compridas batem nas paredes ou nos mastros.
-**Custo e limite:** O alcance mínimo obriga a colar no oponente, e o aço fino entorta se bater de cheio em escudos ou couraças.
-**Fonte:** lol-ddragon/16.24.1/item/1042
+**Origem:** Cutelarias de esquina em Águas de Sentina e bancas de porto do East Blue.
+**Aparência:** Faca curta de aço comum, fio reto nos dois lados, guarda simples e cabo amarrado em barbante encerado.
+**História:** Costuma ser a primeira ferramenta que aprendiz compra com o primeiro salário: corta cabo emperrado no convés e resolve conversa atravessada no beco.
+**Quem usa:** Pivete de doca, espadachim de duas mãos e vigia noturno que precisa sacar sem enroscar no casaco.
+**Uso:** Leve e esperta, acelera golpes curtos dentro de corredor apertado onde espada comprida só serve para bater em parede e mastro.
+**Custo e limite:** O alcance curto obriga a cheirar o hálito do rival, e o ferro simples entorta fácil se topar escudo ou placa.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-adaga-oscilante-navori — Adaga Oscilante Navori
 `mar: East Blue · sistema: arsenal_vigilante · rank: B · tipo: Precisão, Cadência, Mobilidade · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas das falésias da província de Navori, em Ionia.
-**Aparência:** Par de lâminas curvas e delgadas em aço prateado com sulcos em espiral que assobiam quando cortam o vento.
-**História:** Desenhadas por mestres de lâmina de Navori para duelistas velozes durante a resistência contra invasores noxianos, acabaram circulando entre espadachins errantes.
-**Quem usa:** Duelistas ágeis, batedores ionianos e atiradores que misturam esquiva constante com rajadas de golpes.
-**Uso:** Cada corte certeiro alimenta o ritmo do portador, encurtando o intervalo entre manobras rápidas e facilitando avanços ou recuos no meio do cerco.
-**Custo e limite:** Exige pulso disciplinado e cadência sem pausa; quem perde o compasso ou luta travado sente o aço leve resvalar sem força.
-**Fonte:** lol-ddragon/16.24.1/item/6675
+**Origem:** Oficinas de falésia nas costas de Ionia.
+**Aparência:** Dupla de lâminas finas e curvas em aço claro com riscos em espiral que soltam um assovio quando varrem o ar.
+**História:** Criadas para duelistas rápidos em Ionia segurarem desembarque inimigo sem parar quietos, logo caíram na bolsa de espadachim errante.
+**Quem usa:** Duelista de pé leve, batedor da costa e atirador que vive trocando passo e rajada.
+**Uso:** Cada corte certeiro empurra o ritmo da respiração, encurtando a pausa entre manobras ágeis para sair ou entrar no cerco sem tropeçar.
+**Custo e limite:** Pede pulso firme e compasso sem buraco; quem luta travado só faz o aço fino riscar o ar sem doer.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-aljava-vespertina — Aljava Vespertina
 `mar: East Blue · sistema: arsenal_vigilante · rank: C · tipo: Ataque, Precisão · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficinas de arqueiros das costas de Ionia e mercados de caça de Águas de Sentina.
-**Aparência:** Estojo alongado de couro escuro curtido, costura reforçada com arrebite de latão e boca inclinada para saque rápido na cintura.
-**História:** Projetada por caçadores crepusculares para puxar flechas sem olhar para o quadril enquanto rastreiam presas em mata fechada ou convés instável.
-**Quem usa:** Arqueiros de gávea, rastreadores de ilha e vigias que confiam em disparos firmes sob pressão.
-**Uso:** Ordena as hastes na altura exata da mão, garantindo saque limpo, mira firme e tiros mais contundentes contra alvos rápidos ou desprotegidos.
-**Custo e limite:** O couro resseca e trava na maresia se não for ensebado com frequência, e os rebites tilintam na chuva quando o atirador tenta ficar escondido.
-**Fonte:** lol-ddragon/16.24.1/item/6670
+**Origem:** Bancadas de arqueiros em Ionia e barracas de caça em Águas de Sentina.
+**Aparência:** Estojo comprido de couro escuro, costura apertada com rebite de latão e boca torta pronta para puxar sem olhar.
+**História:** Feita por caçador de fim de tarde para tirar flecha do quadril mesmo com mato até a cintura ou convés balançando forte.
+**Quem usa:** Arqueiro de gávea, mateiro de ilha e vigia que dispara debaixo de berro e chuva.
+**Uso:** Deixa cada haste na altura do dedo, acelerando o saque e garantindo tiro limpo contra alvo solto ou ligeiro.
+**Custo e limite:** O couro endurece na maresia sem sebo, e o latão bate na chuva bem quando o atirador queria sumir na moita.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-alteracao-vidente — Alteração Vidente
 `mar: West Blue · sistema: ferro_negro · rank: D · tipo: Ativável, Amuleto, Vigília · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Ateliês ópticos de Piltover e oficinas de vigias do West Blue.
-**Aparência:** Luneta curta de latão azulado com lentes empilhadas e uma cápsula de cristal luminoso presa na ponta do cano.
-**História:** Criada por observadores piltovenses para inspecionar desfiladeiros e cais enevoados sem arriscar patrulheiros em emboscadas certas.
-**Quem usa:** Vigias de cesto da gávea, artilheiros de longo alcance e batedores cautelosos.
-**Uso:** Projeta um pequeno foco de luz flutuante à distância para iluminar matas, esquinas ou navios suspeitos sem tirar o portador da cobertura.
-**Custo e limite:** O foco luminoso brilha a olho nu e quebra ao primeiro golpe inimigo, enquanto a cápsula leva tempo considerável para recarregar.
-**Fonte:** lol-ddragon/16.24.1/item/3363
+**Origem:** Ateliês de lente em Piltover e oficinas de vigia no West Blue.
+**Aparência:** Luneta curta de latão azulado com vidros empilhados e uma ampola de cristal aceso na ponta do tubo.
+**História:** Inventada por vigias de Piltover que cansaram de mandar batedor direto para dentro de moita com gente armada esperando.
+**Quem usa:** Vigias de cesto, artilheiro de longa distância e batedor que gosta da própria pele inteira.
+**Uso:** Atira um pontinho de luz lá longe para clarear curva de rio, beco fechado ou barco suspeito sem tirar o dono do abrigo.
+**Custo e limite:** Qualquer olho enxerga a luzinha e estoura o vidro no primeiro sopapo, e a carga demora para voltar ao ponto.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-alternador-hextec — Alternador Hextec
 `mar: West Blue · sistema: alquimia · rank: D · tipo: Arcano · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficinas do Platô do Progresso, em Piltover.
-**Aparência:** Cilindro compacto de latão polido envolto em bobinas de cobre, com uma lasca de cristal azul vibrando entre anéis giratórios.
-**História:** Componente-padrão das invenções de campo da academia de Piltover, usado para transformar pulso arcano em descarga elétrica controlada.
-**Quem usa:** Artífices de combate, patrulheiros piltovenses e conjuradores que misturam engenharia com feitiçaria.
-**Uso:** Acumula carga nas bobinas e solta um estalo elétrico agudo no primeiro golpe que acerta um oponente, abalando a postura de quem tenta segurar a linha.
-**Custo e limite:** Aquece depressa na empunhadura, exala cheiro forte de ozônio e entra em curto se levar banho direto de água salgada.
-**Fonte:** lol-ddragon/16.24.1/item/3145
+**Origem:** Oficinas altas de engenho em Piltover.
+**Aparência:** Tambor pequeno de latão lixado enrolado em fio de cobre, com lasca de quartzo azul tremendo entre anéis que giram.
+**História:** Peça comum nas maletas de campo de Piltover para transformar faísca de encanto em choque curto e certeiro.
+**Quem usa:** Artífice de convés, guarda de lanterna e conjurador que mistura chave inglesa com feitiço.
+**Uso:** Junta carga no fio e larga um estalo elétrico no primeiro acerto, quebrando a base de quem tenta segurar o tranco.
+**Custo e limite:** Esquenta a mão depressa, fede a cobre queimado e faz curto na hora se levar jato direto de água salgada.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-ampulheta-de-zhonya — Ampulheta de Zhonya
 `mar: West Blue · sistema: mana · rank: A · tipo: Armadura, Arcano, Ativável · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Antigos ateliês arcanos de Shurima, preservada e estudada nas academias altas de Piltover.
-**Aparência:** Ampulheta de ouro entalhado com hastes curvas, vidro espesso e areia reluzente que escorre para cima quando o selo desperta.
-**História:** Obra célebre da arcanista Zhonya, cobiçada por mestres de feitiçaria de toda Runeterra como a última muralha contra golpes mortais inevitáveis.
-**Quem usa:** Arcanistas de linha de frente, duelistas de grimório e magos visados por assassinos.
-**Uso:** Reforça a defesa corporal e, ao ser acionada, envolve o portador numa casca sólida de luz dourada que bloqueia aço, projéteis e feitiços por um instante breve.
-**Custo e limite:** Durante a estase dourada o usuário fica completamente imóvel e mudo, correndo o risco de despertar cercado se acionar a peça na hora errada.
-**Fonte:** lol-ddragon/16.24.1/item/3157
+**Origem:** Velhos ateliês de areia em Shurima, guardada e estudada nos colégios de Piltover.
+**Aparência:** Ampulheta de ouro riscado com hastes tortas, vidro grosso e areia clara que sobe em vez de cair quando desperta.
+**História:** Peça disputada por feiticeiros de todos os mares como seguro de última hora quando já não dá mais para desviar do machado.
+**Quem usa:** Mago de linha curta, duelista de caderno e qualquer alvo marcado por assassino de telhado.
+**Uso:** Reforça o couro do portador e, na hora do aperto, fecha o corpo numa casca de ouro duro que barra ferro, bala e encanto por um instante.
+**Custo e limite:** Preso lá dentro você não anda nem grita: se acionar na hora torta, acorda com cinco inimigos esperando em volta.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-amuleto-da-fada — Amuleto da Fada
 `mar: West Blue · sistema: ferro_negro · rank: E · tipo: Reserva arcana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Mercados yordles vindos das trilhas de Bandópolis e feiras do West Blue.
-**Aparência:** Pingente miúdo de cristal translúcido preso num trançado fino de prata com pequenas folhas secas brilhantes.
-**História:** Trocado por mascates yordles em troca de frutas doces e bugigangas curiosas, é o primeiro talismã de muita gente que aprende a mexer com magia.
-**Quem usa:** Aprendizes de feitiçaria, curandeiros de bordo e marinheiros que mantêm encantos pequenos durante a vigília.
-**Uso:** Alivia o desgaste das conjurações contínuas e ajuda o corpo a recuperar o fôlego arcano mais depressa entre uma troca e outra.
-**Custo e limite:** O cristal é delicado como casca de ovo; uma pancada direta no peito o estilhaça e desfaz o encanto no ato.
-**Fonte:** lol-ddragon/16.24.1/item/1004
+**Origem:** Feirinhas saídas das trilhas de Bandópolis e bancas do West Blue.
+**Aparência:** Pingente miúdo de vidro claro pendurado em fio fino de prata com pedacinho de folha seca brilhando.
+**História:** Trocado por mascates de chapéu largo por fruta madura e botão brilhante, virou primeiro talismã de aprendiz de truque.
+**Quem usa:** Estudante de encanto, curandeiro de proa e marujo que segura luzinha acesa durante a ronda.
+**Uso:** Suaviza o cansaço de conjurar seguido e deixa o fôlego arcano voltar mais ligeiro entre uma parada e outra.
+**Custo e limite:** Frágil que nem casca de ovo: um soco no esterno racha o vidro e mata o efeito na hora.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-anel-de-doran — Anel de Doran
 `mar: West Blue · sistema: mana · rank: E · tipo: Vigor, Rota, Reserva arcana, Arcano · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forja itinerante do mestre artesão Doran, difundido nas academias de Piltover e Demacia.
-**Aparência:** Aro discreto de ouro fosco com uma pequena pedra azul engastada em quatro garras grossas e bem acabadas.
-**História:** Uma das três peças clássicas feitas por Doran para dar chance justa a viajantes inexperientes antes de encararem os mares perigosos.
-**Quem usa:** Estudantes de magia, conjuradores recém-embarcados e eruditos em primeiras expedições.
-**Uso:** Dá firmeza ao corpo e ao foco arcano, devolvendo um fio de energia a cada alvo abatido ou troca sustentada sem afobação.
-**Custo e limite:** O encanto simples não acompanha feitiçarias mais exigentes, virando apenas apoio modesto assim que o combate esquenta de verdade.
-**Fonte:** lol-ddragon/16.24.1/item/1056
+**Origem:** Banca itinerante de ferreiro velho, copiado nas escolas de Piltover e Demacia.
+**Aparência:** Aro simples de ouro sem brilho com uma pedrinha azul presa por quatro garras grossas e bem limadas.
+**História:** Uma das três peças honestas feitas para evitar que marujo novato morra na primeira praia sem saber nem empunhar bastão.
+**Quem usa:** Aprendiz de encanto, leitor de carta e estudioso em primeira saída do porto.
+**Uso:** Firma o pulso e a cabeça, devolvendo um fio de energia a cada alvo derrubado sem deixar a mão tremer.
+**Custo e limite:** Ajuda modesta que logo fica para trás quando o mar engrossa e os encantos ficam pesados.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-anjo-guardiao — Anjo Guardião
 `mar: Grand Line · sistema: ferro_negro · rank: A · tipo: Armadura, Ataque · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas devocionais inspiradas nas irmãs aladas do Monte Targon e nos templos de Demacia.
-**Aparência:** Espada alada e peitoral claro de aço polido com plumas gravadas em ouro velho e um selo branco aceso na guarda.
-**História:** Relíquia venerada por oficiais de vanguarda que acreditam merecer uma segunda chance quando caem defendendo o estandarte.
-**Quem usa:** Capitães de abordagem, duelistas de ponta e veteranos que lideram o avanço sob fogo pesado.
-**Uso:** Combina proteção firme com cortes secos; se o portador sofrer um golpe fatal, um clarão alvo o envolve em estase breve e o põe de pé de novo com metade do fôlego.
-**Custo e limite:** Depois de disparar o resgate, o metal apaga por longos dias sem repetir o efeito, e quem desperta no meio dos inimigos mal tem tempo de levantar a guarda.
-**Fonte:** lol-ddragon/16.24.1/item/3026
+**Origem:** Forjas de promessa ligadas a Monte Targon e aos pátios de Demacia.
+**Aparência:** Lâmina alada e peitoral claro de aço polido com pena desenhada em latão velho e lacre branco aceso na guarda.
+**História:** Objeto venerado por oficial de proa que gosta da ideia de voltar para o segundo tempo se cair segurando a bandeira.
+**Quem usa:** Capitão de abordagem, duelista teimoso e veterano que puxa fila debaixo de fogo.
+**Uso:** Mistura boa defesa com corte seco; se um golpe derrubar de vez, um clarão branco trava o corpo por segundos e levanta de novo com meio fôlego.
+**Custo e limite:** Depois do truque o metal vira ferro comum por dias inteiros, e levantar cercado raramente deixa tempo de erguer o braço.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-aproximacao-invernal — Aproximação Invernal
 `mar: West Blue · sistema: mana · rank: B · tipo: Vigor, Reserva arcana, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Encostas geladas de Freljord, reforjada com suportes metálicos em portos do West Blue.
-**Aparência:** Peitoral cinzento de ferro forrado com pele grossa e uma lasca angular de gelo antigo cravada no centro do esterno.
-**História:** Feita por guerreiros xamãs que levam o frio de Freljord ao mar aberto, a lasca absorve a energia do dono até amadurecer numa proteção glacial completa.
-**Quem usa:** Guardiões de vanguarda, combatentes arcanos e escudeiros que sustentam batalhas longas.
-**Uso:** Transforma parte da reserva arcana do portador em resistência física sólida e endurece o corpo a cada troca prolongada até despertar todo o vigor do gelo.
-**Custo e limite:** O frio contínuo entorpece o peito por baixo da roupa, e a peça exige muitas lutas de acumulação antes de entregar seu auge defensivo.
-**Fonte:** lol-ddragon/16.24.1/item/3119
+**Origem:** Litoral gelado de Freljord, acertada com braçadeiras de metal em estaleiro do West Blue.
+**Aparência:** Peitoral cinza forrado de pele dura com uma lasca torta de gelo velho travada bem no meio do peito.
+**História:** Usada por gente que carrega o vento frio de Freljord no convés; a pedra suga o desgaste do dono até virar couraça fechada.
+**Quem usa:** Vanguardeiro de barco, lutador arcano e escudeiro pago para segurar briga comprida.
+**Uso:** Transforma sobra de reserva arcana em casca grossa e vai endurecendo o corpo a cada embate até o gelo acordar inteiro.
+**Custo e limite:** O frio sem pausa deixa o peito dormente por baixo da camisa, e precisa de muita troca de porrada antes de render tudo.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-arco-recurvo — Arco Recurvo
 `mar: East Blue · sistema: arsenal_vigilante · rank: D · tipo: Cadência, Impacto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Tribos caçadoras de Freljord e oficinas de arqueiros de Ionia.
-**Aparência:** Arco de madeira laminada e chifre polido, com as pontas curvadas para a frente e corda esticada de tendão trançado.
-**História:** Desenho antigo aperfeiçoado tanto nas neves do norte quanto nas florestas costeiras, famoso por disparar mais depressa sem perder a pancada da flecha.
-**Quem usa:** Caçadores de ilha, arqueiros de gávea e atiradores que valorizam volume de tiros.
-**Uso:** A curvatura dupla devolve a corda com estalo seco, permitindo soltar flechas em cadência alta e perfurar couros firmes a cada impacto.
-**Custo e limite:** A madeira laminada empena se ficar armada sob chuva e maresia, e a tensão dura corta os dedos de quem atira sem dedeira de couro.
-**Fonte:** lol-ddragon/16.24.1/item/1043
+**Origem:** Grupos de caça de Freljord e mestres de madeira em Ionia.
+**Aparência:** Arco de madeira em camadas e chifre raspado, pontas viradas para frente e corda firme de tendão trançado.
+**História:** Modelo velho ajustado tanto na neve dura quanto em mata de beira-mar, conhecido por cuspir flecha rápido sem perder pancada.
+**Quem usa:** Caçador de ilha, arqueiro de gávea e atirador que confia em saraivada.
+**Uso:** A dobra dupla devolve a corda num estalo seco, disparando em ritmo alto e furando couro grosso a cada acerto.
+**Custo e limite:** A cola da madeira entorta na chuva salgada e a corda dura rasga dedo que atira sem dedeira.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-arco-de-doran — Arco de Doran
 `mar: East Blue · sistema: arsenal_vigilante · rank: E · tipo: Ataque, Cadência, Absorção, Rota · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficina do mestre ferreiro Doran, copiado em portos do East Blue.
-**Aparência:** Arco curto de freixo envernizado com empunhadura de couro costurado à mão e a marca discreta de uma bigorna perto da mira.
-**História:** Construído por Doran para jovens atiradores que precisavam de uma arma honesta, macia na puxada e confiável nas primeiras caçadas.
-**Quem usa:** Aprendizes de arqueiro, vigias novos e batedores em contratos curtos.
-**Uso:** Garante puxada estável, boa velocidade de disparo e recupera um fiapo de disposição a cada flecha que encontra carne viva.
-**Custo e limite:** Curto demais para vencer ventanias de alto-mar, perde penetração rápido contra armaduras fechadas ou escudos de metal.
-**Fonte:** lol-ddragon/16.24.1/item/1086
+**Origem:** Bancada de um velho ferreiro de estrada, imitado pelos carpinteiros do East Blue.
+**Aparência:** Arco curto de madeira clara envernizada com cabo de couro costurado à mão e uma bigorninha batida perto da mira.
+**História:** Feito para jovem atirador que precisava de ferramenta confiável, macia de puxar e barata nas primeiras saídas ao mar.
+**Quem usa:** Aprendiz de arco, vigia recém-chegado e batedor em serviço curto.
+**Uso:** Garante puxada calma, bom compasso de tiro e devolve um fiapo de ânimo toda vez que a flecha acha carne.
+**Custo e limite:** Curto demais para encarar rajada forte de alto-mar e fraco contra couraça fechada ou escudo de ferro.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-arco-do-axioma — Arco do Axioma
 `mar: West Blue · sistema: ferro_negro · rank: B · tipo: Ataque, Perfuração, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas secretas das ruínas solares de Shurima.
-**Aparência:** Lâmina dupla em arco crescente de bronze dourado, com gume vazado e uma pedra clara incrustada no centro da empunhadura.
-**História:** Arma ritual de assassinos shurimanes que cronometram o ataque pela sombra do sol e não deixam testemunhas de pé.
-**Quem usa:** Emboscadores velozes, caçadores de recompensas e espadachins que vivem de golpes decisivos.
-**Uso:** Abre cortes fundos em proteções leves e, sempre que um alvo marcado cai logo após ser atingido, devolve de imediato o ímpeto da técnica mais forte do usuário.
-**Custo e limite:** O formato em meia-lua enrosca em corredores apertados ou cordames, e a folha dourada não suporta choques diretos contra martelos pesados.
-**Fonte:** lol-ddragon/16.24.1/item/6696
+**Origem:** Forjas escondidas nos restos ensolarados de Shurima.
+**Aparência:** Lâmina dupla em meia-lua de bronze amarelo, fio vazado e pedrinha clara presa no centro do cabo.
+**História:** Ferramenta de emboscadores do deserto que medem a hora do ataque pela sombra curta e não costumam deixar ninguém contar o caso.
+**Quem usa:** Caçador de recompensa, sujeito de emboscada e espadachim de golpe único.
+**Uso:** Rasga colete leve com facilidade e, se o alvo marcado tombar logo depois do corte, devolve de imediato o gás da manobra mais pesada do dono.
+**Custo e limite:** O gancho enrosca fácil em corda e corredor apertado, e o bronze mole perde feio se bater contra marreta.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-arco-escudo-imortal — Arco-escudo Imortal
 `mar: East Blue · sistema: arsenal_vigilante · rank: A · tipo: Ataque, Precisão · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Parceria entre armeiros de Ionia e mestres de besta em Águas de Sentina.
-**Aparência:** Besta-arco reforçada em madeira rubra e aço escovado, equipada com um escudo convexo encaixado logo abaixo do trilho de disparo.
-**História:** Nasceu para atiradores que cansaram de morrer no primeiro salto de um assassino antes de conseguir recarregar o virote seguinte.
-**Quem usa:** Atiradores arrojados, duelistas de meia distância e corsários que lutam perto demais da linha de corte.
-**Uso:** Dispara flechas precisas de grande impacto e, quando o portador chega perto do colapso, projeta uma barreira rubra súbita que segura o golpe derradeiro.
-**Custo e limite:** O escudo na ponta desequilibra a mira em tiros muito distantes e a barreira leva tempo demorado para se recompor depois de ativada.
-**Fonte:** lol-ddragon/16.24.1/item/6673
+**Origem:** Mistura de ofício entre armeiros de Ionia e mestres de besta de Águas de Sentina.
+**Aparência:** Besta curta em madeira vermelha e ferro escovado, com um broquel arredondado parafusado logo embaixo do trilho.
+**História:** Nasceu para atirador farto de levar facada antes de conseguir puxar o próximo virote.
+**Quem usa:** Atirador atrevido, duelista de meia distância e pirata que briga perto demais da borda.
+**Uso:** Larga flecha firme de pancada seca e, quando o dono chega no limite, abre um tampão vermelho de energia que segura o golpe fatal.
+**Custo e limite:** O peso do broquel na ponta puxa a mira em tiro comprido e a trava leva muito tempo para carregar de novo.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-armadura-sangrenta-do-suserano — Armadura Sangrenta do Suserano
 `mar: Grand Line · sistema: ferro_negro · rank: A · tipo: Vigor, Ataque · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Fundições imperiais do Bastião Imortal, em Noxus.
-**Aparência:** Couraça pesada de ferro negro com ombreiras pontudas, correntes curtas e forro carmesim que escurece quando absorve suor e sangue.
-**História:** Reservada aos senhores da guerra noxianos que acreditam que a dor só serve para provar quem ainda merece ficar de pé no campo.
-**Quem usa:** Comandantes de assalto, lutadores brutais e veteranos que trocam golpes de peito aberto.
-**Uso:** Transforma o fôlego robusto do portador em força esmagadora nos braços e, quanto mais ferido ele fica, mais violentos descem seus ataques.
-**Custo e limite:** O peso bruto dificulta manobras em convés molhado, afunda quem cai no mar e empurra o usuário a correr riscos mortais para extrair toda a fúria da peça.
-**Fonte:** lol-ddragon/16.24.1/item/2501
+**Origem:** Fornos pesados da fortaleza central de Noxus.
+**Aparência:** Peitoral grosso de ferro preto com ombro pontudo, elo curto pendurado e forro vermelho que escurece quando pega suor e sangue.
+**História:** Reservada aos comandantes brutos de Noxus que tratam ferida só como prova de quem ainda aguenta ficar de pé.
+**Quem usa:** Chefe de assalto, brigão de borda e veterano que encara porrada de peito aberto.
+**Uso:** Vira o vigor do dono em pancada bruta nos braços: quanto mais rasgado e cansado o portador fica, mais pesado desce o golpe.
+**Custo e limite:** Pesada para piso liso molhado, vira chumbo se cair na água e empurra o dono a bancar o doido para tirar força inteira.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-armadura-de-espinhos — Armadura de Espinhos
 `mar: Grand Line · sistema: ferro_negro · rank: B · tipo: Vigor, Armadura · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas militares das legiões de Noxus.
-**Aparência:** Peitoral espesso de aço escuro cravado por fileiras cerradas de pontas curtas e serrilhadas voltadas para fora.
-**História:** Pensada para quebrar cargas de cavalaria e abordagens desesperadas, faz o atacante sangrar nas próprias mãos a cada soco ou estocada.
-**Quem usa:** Escudeiros de linha de frente, guardas de prisão e vanguardeiros que seguram multidões.
-**Uso:** Segura cortes pesados e devolve lascas de dor a quem ataca de perto, deixando feridas teimosas que custam a fechar mesmo com ajuda médica.
-**Custo e limite:** Os cravos rasgam roupas, redes e braços de aliados descuidados em espaços apertados, e o metal grosso nada faz contra rajadas arcanas.
-**Fonte:** lol-ddragon/16.24.1/item/3075
+**Origem:** Bigornas militares das tropas de Noxus.
+**Aparência:** Couraça grossa de aço escuro espetada de ponta curta e denteada virada para fora.
+**História:** Bolada para travar investida de cavalo e abordagem afoita, fazendo o agressor rasgar a própria mão no primeiro soco.
+**Quem usa:** Escudeiro de fila, guarda de porão e vanguardeiro que segura porta contra turma grande.
+**Uso:** Engole talho pesado e devolve ferro no dedo de quem ataca de perto, abrindo ferida ruim que demora a fechar.
+**Custo e limite:** Os pregos rasgam vela, rede e camisa de amigo distraído no aperto, e o aço não segura descarga arcana.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-armadura-de-warmog — Armadura de Warmog
 `mar: Grand Line · sistema: ferro_negro · rank: A · tipo: Vigor, Recuperação · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Relíquia orgânica das selvas antigas de Runeterra, disputada por senhores da guerra noxianos.
-**Aparência:** Couraça maciça de placas verde-musgo e osso calcificado que respira num ritmo lento e quente sobre o peito.
-**História:** Forjada de cascas vivas e ossadas colossais das guerras antigas, a peça recusa donos frágeis e só desperta quando sente um coração forte batendo por baixo.
-**Quem usa:** Gigantes, campeões de resistência e combatentes de vanguarda que precisam voltar à briga logo após recuar.
-**Uso:** Quando vestida por um corpo já robusto, fecha cortes e devolve o fôlego inteiro assim que o portador sai do alcance dos golpes por alguns instantes.
-**Custo e limite:** Sufocante sob o sol e inerte em corpos franzinos, interrompe a cura ao menor arranhão sofrido, forçando o usuário a se afastar da linha de frente.
-**Fonte:** lol-ddragon/16.24.1/item/3083
+**Origem:** Casca velha tirada de matas fundas dos mares antigos, disputada por comandantes de Noxus.
+**Aparência:** Couraça larga de placas cor de musgo e osso duro que sobe e desce morna em cima do peito.
+**História:** Feita de casca viva e osso enorme de bicho antigo, recusa sujeito franzino e só acorda quando sente peito largo batendo embaixo.
+**Quem usa:** Gigante de convés, brigão de fôlego longo e guarda que volta para a briga logo depois de recuar.
+**Uso:** Em corpo forte, fecha corte e repõe o fôlego inteiro assim que o portador sai do aperto por alguns segundos.
+**Custo e limite:** Esquenta demais sob sol aberto, vira peso morto em ombro magro e corta a cura no primeiro arranhão novo.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-armaguarda-despedacada — Armaguarda Despedaçada
 `mar: West Blue · sistema: ferro_negro · rank: C · tipo: Equipamento geral · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Resto de braçadeira arcana forjada entre Piltover e Demacia.
-**Aparência:** Proteção de antebraço em aço azulado e latão com a gema central estilhaçada em teia e marcas de queimadura dourada na borda.
-**História:** É o que sobra da Armaguarda da Caçadora depois que o portador queima sua única estase dourada para escapar da morte certa.
-**Quem usa:** Magos que sobreviveram a uma emboscada e ainda carregam a peça esperando oficina para reforjá-la.
-**Uso:** Ainda amortece raspões no antebraço e serve de base pronta para montar uma Ampulheta de Zhonya, mas perdeu por completo o casulo dourado.
-**Custo e limite:** Estilhaços frouxos machucam o punho se o forro de couro ceder, e o usuário fica sem proteção emergencial até gastar ouro e tempo na forja.
-**Fonte:** lol-ddragon/16.24.1/item/2421
+**Origem:** Sobra de braçadeira arcana feita entre Piltover e Demacia.
+**Aparência:** Guarda de antebraço em aço azul e latão com a pedra do meio rachada feito teia e marca de queimado dourado.
+**História:** É tudo o que sobra de Armaguarda da Caçadora depois que alguém queima a trava dourada para escapar da vala.
+**Quem usa:** Feiticeiro que saiu inteiro de emboscada e ainda segura o ferro esperando oficina para remendar.
+**Uso:** Ainda ampara raspão no braço e serve de base pronta para montar Ampulheta de Zhonya, mas perdeu por completo o casulo dourado.
+**Custo e limite:** Caco solto corta o pulso se o forro de couro rasgar, e o dono fica sem salva-vidas até torrar ouro numa forja.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-armaguarda-da-cacadora — Armaguarda da Caçadora
 `mar: West Blue · sistema: mana · rank: C · tipo: Armadura, Arcano, Ativável · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Ourivesarias arcanas de Piltover e ordens de caça de Demacia.
-**Aparência:** Braçadeira justa de aço azulado com filetes dourados e uma gema âmbar intacta encaixada sobre o dorso do pulso.
-**História:** Desenhada para escoltas e perseguidores de conjuradores que precisam segurar aço no braço sem perder a clareza dos feitiços.
-**Quem usa:** Arcanistas de campo, investigadores de magia e duelistas cautelosos.
-**Uso:** Protege o antebraço, fortalece conjurações e permite estilhaçar a gema em emergência para travar o portador numa estase dourada impenetrável por um instante.
-**Custo e limite:** O casulo dourado só funciona uma vez; depois de usado, a gema racha e a braçadeira vira uma peça despedaçada até passar por reconstrução cara.
-**Fonte:** lol-ddragon/16.24.1/item/2420
+**Origem:** Ourivesarias arcanas de Piltover e ordens de vigia de Demacia.
+**Aparência:** Braçadeira apertada de aço azulado com fio dourado e pedra âmbar inteira encaixada nas costas do pulso.
+**História:** Desenhada para escolta e perseguidor de feiticeiro que precisa travar aço no braço sem embaralhar encanto.
+**Quem usa:** Conjurador de rua, investigador de magia e duelista que gosta de plano de fuga.
+**Uso:** Defende o antebraço, dá firmeza ao encanto e deixa estourar a pedra no aperto para virar estátua dourada por um instante.
+**Custo e limite:** O casulo só dispara uma vez: usada a pedra, ela racha e vira sucata de braçadeira até passar por conserto caro.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-atlas-mundial — Atlas Mundial
 `mar: Grand Line · sistema: ferro_negro · rank: E · tipo: Vigor, Reserva arcana, Vigília, Comércio, Rota · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`

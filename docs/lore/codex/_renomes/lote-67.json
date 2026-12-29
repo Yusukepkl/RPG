@@ -393,6 +393,139 @@
       "nome": "Badalo do Mar Aberto",
       "trocar": [],
       "antigo": "Sino de Nagakabouros"
+    },
+    "RUN-REL-yuntal-de-ixaocan": {
+      "nome": "Broche de Jade das Calhas",
+      "trocar": [
+        "Yuntal"
+      ],
+      "antigo": "Yuntal de Ixaocan"
+    },
+    "RUN-REL-chave-dos-portais-de-bandopolis": {
+      "nome": "Gazua do Galho Torto",
+      "trocar": [],
+      "antigo": "Chave dos Portais de Bandópolis"
+    },
+    "RUN-REL-espada-do-rei-destruido-lamina-de-camavor": {
+      "nome": "Sabre do Rei Afogado",
+      "trocar": [],
+      "antigo": "Espada do Rei Destruído (Lâmina de Camavor)"
+    },
+    "RUN-ITM-a-coletora": {
+      "nome": "Garrucha do Último Troco",
+      "trocar": [],
+      "antigo": "A Coletora"
+    },
+    "RUN-ITM-abatedora": {
+      "nome": "Foicinha de Soldo Curto",
+      "trocar": [],
+      "antigo": "Abatedora"
+    },
+    "RUN-ITM-acerto-de-contas-de-atma": {
+      "nome": "Alabarda do Casco Duro",
+      "trocar": [
+        "Atma"
+      ],
+      "antigo": "Acerto de Contas de Atma"
+    },
+    "RUN-ITM-adaga": {
+      "nome": "Faquinha de Cabo Encerado",
+      "trocar": [],
+      "antigo": "Adaga"
+    },
+    "RUN-ITM-adaga-oscilante-navori": {
+      "nome": "Lâminas de Assobio Fino",
+      "trocar": [],
+      "antigo": "Adaga Oscilante Navori"
+    },
+    "RUN-ITM-aljava-vespertina": {
+      "nome": "Aljava de Rebite Curvo",
+      "trocar": [],
+      "antigo": "Aljava Vespertina"
+    },
+    "RUN-ITM-alteracao-vidente": {
+      "nome": "Luneta do Olho de Vidro",
+      "trocar": [],
+      "antigo": "Alteração Vidente"
+    },
+    "RUN-ITM-alternador-hextec": {
+      "nome": "Carretel de Faísca Azul",
+      "trocar": [],
+      "antigo": "Alternador Hextec"
+    },
+    "RUN-ITM-ampulheta-de-zhonya": {
+      "nome": "Ampulheta de Areia Teimosa",
+      "trocar": [
+        "Zhonya"
+      ],
+      "antigo": "Ampulheta de Zhonya"
+    },
+    "RUN-ITM-amuleto-da-fada": {
+      "nome": "Pingente de Folha Clara",
+      "trocar": [],
+      "antigo": "Amuleto da Fada"
+    },
+    "RUN-ITM-anel-de-doran": {
+      "nome": "Anel da Bigorna Simples",
+      "trocar": [],
+      "antigo": "Anel de Doran"
+    },
+    "RUN-ITM-anjo-guardiao": {
+      "nome": "Peitoral da Segunda Chance",
+      "trocar": [],
+      "antigo": "Anjo Guardião"
+    },
+    "RUN-ITM-aproximacao-invernal": {
+      "nome": "Couraça de Geada Nova",
+      "trocar": [],
+      "antigo": "Aproximação Invernal"
+    },
+    "RUN-ITM-arco-recurvo": {
+      "nome": "Arco de Chifre Dobrado",
+      "trocar": [],
+      "antigo": "Arco Recurvo"
+    },
+    "RUN-ITM-arco-de-doran": {
+      "nome": "Arco de Freixo do Aprendiz",
+      "trocar": [],
+      "antigo": "Arco de Doran"
+    },
+    "RUN-ITM-arco-do-axioma": {
+      "nome": "Meia-Lua do Corte Seco",
+      "trocar": [],
+      "antigo": "Arco do Axioma"
+    },
+    "RUN-ITM-arco-escudo-imortal": {
+      "nome": "Besta do Broquel Vermelho",
+      "trocar": [],
+      "antigo": "Arco-escudo Imortal"
+    },
+    "RUN-ITM-armadura-sangrenta-do-suserano": {
+      "nome": "Peitoral de Forro Vermelho",
+      "trocar": [],
+      "antigo": "Armadura Sangrenta do Suserano"
+    },
+    "RUN-ITM-armadura-de-espinhos": {
+      "nome": "Couraça de Prego Virado",
+      "trocar": [],
+      "antigo": "Armadura de Espinhos"
+    },
+    "RUN-ITM-armadura-de-warmog": {
+      "nome": "Casca de Musgo Quente",
+      "trocar": [
+        "Warmog"
+      ],
+      "antigo": "Armadura de Warmog"
+    },
+    "RUN-ITM-armaguarda-despedacada": {
+      "nome": "Braçadeira da Gema Rachada",
+      "trocar": [],
+      "antigo": "Armaguarda Despedaçada"
+    },
+    "RUN-ITM-armaguarda-da-cacadora": {
+      "nome": "Braçadeira de Âmbar Fechado",
+      "trocar": [],
+      "antigo": "Armaguarda da Caçadora"
     }
   }
 }

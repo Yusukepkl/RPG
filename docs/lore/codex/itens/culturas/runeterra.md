@@ -118,29 +118,29 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 ## RUN-REL-yuntal-de-ixaocan — Yuntal de Ixaocan
 `mar: South Blue · sistema: mana · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Ixaocan (Cidadela de Ixtal)
-**Quem usa ou procura:** Qiyana / Yun Tal
-**Efeito:** Insígnia de jade que concentra os axiomas elementais da selva.
-**Custo e limite:** Perde precisão fora de ambientes úmidos e verdes.
-**Contramedida:** Desmontar a formação geométrica.
-**Descrição:** Relíquia antiga ligada a Ixaocan (Cidadela de Ixtal), disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/ixtal
+**Quem usa ou procura:** Qiyana e os mestres antigos da mata verde
+**Efeito:** Broche de jade liso que junta força de folha, vento e água na mão de quem acerta a pose.
+**Custo e limite:** Empaca em convés seco ou areia quente onde não sobra umidade.
+**Contramedida:** Quebrar o risco geométrico no chão ou jogar longe do mato.
+**Descrição:** Insígnia tirada de Ixaocan (Cidadela de Ixtal), disputada por aprendizes teimosos e colecionador de pedra cara.
+**Fonte:** criação do jogo
 
 ## RUN-REL-chave-dos-portais-de-bandopolis — Chave dos Portais de Bandópolis
 `mar: Grand Line · sistema: mana · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Clareira dos Portais de Bandópolis
 **Quem usa ou procura:** Norra / Yuumi
-**Efeito:** Chave torta que desperta arcos velados entre árvores e cais.
-**Custo e limite:** Pode abrir num galho errado em hora inconveniente.
-**Contramedida:** Não funciona sem o ritmo certo da maré.
-**Descrição:** Relíquia antiga ligada a Clareira dos Portais de Bandópolis, disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/bandle-city
+**Efeito:** Chave torta que destranca fresta calada entre tronco velho e estaca de trapiche.
+**Custo e limite:** Vira e mexe cospe quem girou num galho alto bem na hora errada.
+**Contramedida:** Trava seca se a maré estiver fora do compasso.
+**Descrição:** Ferro miúdo ligado a Clareira dos Portais de Bandópolis, ótimo para fugir de cobrador e péssimo para gente com pressa.
+**Fonte:** criação do jogo
 
 ## RUN-REL-espada-do-rei-destruido-lamina-de-camavor — Espada do Rei Destruído (Lâmina de Camavor)
 `mar: Novo Mundo · sistema: energia_amaldicoada · rank: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Ruínas de Camavor
 **Quem usa ou procura:** Viego
-**Efeito:** Espada fina que arrasta sombra esverdeada e alimenta a Ruína.
-**Custo e limite:** Amaldiçoa quem empunha com obsessão e frio no peito.
-**Contramedida:** Luz dos Sentinelas e contenção de aço consagrado.
-**Descrição:** Relíquia antiga ligada a Ruínas de Camavor, disputada por estudiosos, capitães e guardiões.
-**Fonte:** universe/viego
+**Efeito:** Lâmina fina que puxa fumaceira verde no rastro e acorda a névoa fria dos afogados.
+**Custo e limite:** Enche o peito do dono de gelo e teimosia cega até sobrar só rancor.
+**Contramedida:** Facho de lanterna limpa e aço consagrado na ponta.
+**Descrição:** Espada caída nos restos de Ruínas de Camavor, daquelas que nenhum armeiro sério aceita afiar em cima da bancada.
+**Fonte:** criação do jogo
