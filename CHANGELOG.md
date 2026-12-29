@@ -26,9 +26,21 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 
 ---
 
-## Ainda sem versão (vai ser a 0.13.0)
+## Ainda sem versão (vai ser a 0.14.0)
+
+---
+
+## 0.13.0, 29 de dezembro de 2026
+
+Nomes originais, técnicas das culturas e luta em rodadas.
 
 **Entrou**
+- Os 87 lotes de nomes originais estão completos: as entradas tiradas de obras existentes ganharam nome, aparência e texto
+  próprios. Os lotes 81 a 87 entraram juntos (PR 281).
+- Nomes comuns de volta em português: Governo Mundial, Quatro Imperadores, Corsários do Governo, Exército Revolucionário,
+  Quartel-General da Marinha, Polícia Secreta do Governo, Pedra do Mar, Haki do Rei, e 354 frutas como Fruta da X
+  (PR 281). As telas do jogo também passaram a dizer Fruta do Diabo, Imperadores, Corsários do Governo e Pedra do Mar
+  (PR 285).
 - As 288 técnicas das 12 culturas: cada caminho ensina as suas, uma por vez, com treino. Elas aparecem na criação, na luta,
   na ficha do capitão e na narração (PR 267).
 - Luta em rodadas: capitão, bando e inimigo agem na mesma rodada, contada como uma cena só. O bando decide sozinho, dá para
