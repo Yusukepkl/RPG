@@ -1,0 +1,102 @@
+[
+ {
+  "id": "pessoa-clovis-chaves",
+  "tipo": "personagem",
+  "nome": "Clóvis Chaves",
+  "referencia": "design/art/referencias/referencia-personagem.jpg",
+  "saida": "public/assets/img/personagens/clovis-chaves.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Meio-corpo de uma pessoa só, olhando de frente ou quase, fundo simples do lugar onde vive. Siga a idade, o sexo, a pele, o cabelo e a roupa da descrição. O que desenhar: Idoso magro e alto de setenta e um anos, pele morena retinta marcada de sol, cabelos brancos curtíssimos e barba bem aparada. Postura serena e mãos habilidosas. Veste camisa simples de algodão azul-claro, calça arregaçada e avental de pano cru. Segura um pino grosso de madeira polida e um pequeno ímã escuro amarrado num cordão. Fundo ventilado de estaleiro de madeira sem pregos metálicos. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "ATO-CAN-moira-mactaggert",
+  "tipo": "personagem",
+  "nome": "Mônica Couto",
+  "referencia": "design/art/referencias/referencia-personagem.jpg",
+  "saida": "public/assets/img/personagens/moira-mactaggert.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Meio-corpo de uma pessoa só, olhando de frente ou quase, fundo simples do lugar onde vive. Siga a idade, o sexo, a pele, o cabelo e a roupa da descrição. O que desenhar: Mulher madura de pele clara curtida de vento, cabelo castanho-avermelhado curto preso com presilha de osso, capa encerada verde-escura sobre camisa de flanela cinza e pasta de couro amarrada ao braço na doca de pedra. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "CAN-NOTURNO-KURT-WAGNER",
+  "tipo": "personagem",
+  "nome": "Benito Salgado",
+  "referencia": "design/art/referencias/referencia-personagem.jpg",
+  "saida": "public/assets/img/personagens/noturno.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Meio-corpo de uma pessoa só, olhando de frente ou quase, fundo simples do lugar onde vive. Siga a idade, o sexo, a pele, o cabelo e a roupa da descrição. O que desenhar: Saltador de convés de pele oliva manchada; some num estouro de sal. Fala mansa, viva e meio brincalhona; solta ditado de igreja velha e piada seca até no meio da emboscada. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "EB-041",
+  "tipo": "ilha",
+  "nome": "Forte do Vento Nebuloso",
+  "referencia": "design/art/referencias/referencia-ilha.jpg",
+  "saida": "public/assets/img/ilhas/forte-do-vento-nebuloso.webp",
+  "tamanho": "1024x576",
+  "limite_kb": 120,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Uma ilha vista do mar, em formato paisagem 16:9, com um marco principal, céu e clima da região. Sem gente em destaque. O que desenhar: O Forte do Vento Nebuloso fica num alto onde a névoa passa como fumaça e o vento nunca para. Os pátios de ancoragem se partiram quando o mastro alto virou o único cabo que o vento não arrancava, e cada pátio ficou com a própria amarra. A Marinha plantou a bandeira no ponto mais ventoso, e o mastro range o dia inteiro. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "EB-062",
+  "tipo": "ilha",
+  "nome": "Cabo do Falcão Ardente",
+  "referencia": "design/art/referencias/referencia-ilha.jpg",
+  "saida": "public/assets/img/ilhas/cabo-do-falcao-ardente.webp",
+  "tamanho": "1024x576",
+  "limite_kb": 120,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Uma ilha vista do mar, em formato paisagem 16:9, com um marco principal, céu e clima da região. Sem gente em destaque. O que desenhar: O Cabo do Falcão Ardente tem pedra avermelhada e falcões que circulam o alto o dia inteiro. Um fogo antigo comeu as docas, e ninguém até hoje aponta o culpado em voz alta. O vento empurra as portas para dentro, e o mercado cheira a pena queimada e peixe. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "ITEM-016",
+  "tipo": "item",
+  "nome": "Algema Curta de Pedra do Mar",
+  "referencia": "design/art/referencias/referencia-item.jpg",
+  "saida": "public/assets/img/itens/algema-de-kairouseki-curto.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Um objeto só, inteiro, sobre pergaminho ou madeira escura. O que desenhar: Algema Curta de Pedra do Mar: Par curto de algemas cinza-chumbo sem brilho, com pinos rebatidos e chave redonda de três dentes. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "ATO-BST-sentinela-caca-ferro",
+  "tipo": "criatura",
+  "nome": "Autômato Rastreador de Recife",
+  "referencia": "design/art/referencias/referencia-criatura.jpg",
+  "saida": "public/assets/img/criaturas/sentinela-caca-ferro.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Uma criatura só, de corpo inteiro, no ambiente onde vive. O que desenhar: Autômato Rastreador de Recife: Carcaça achatada de bronze oxidado sobre pernas de guindaste, com sinaleiro esverdeado girando no topo. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "JJ-001",
+  "tipo": "poder",
+  "nome": "Vão que Não Encosta",
+  "referencia": "design/art/referencias/referencia-poder.jpg",
+  "saida": "public/assets/img/poderes/ilimitado-infinito.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Uma cena do poder em ação: o efeito visível, com no máximo uma figura. O que desenhar: Vão que Não Encosta: Cria um vão invisível entre quem usa e qualquer golpe de fora, travando punho e bala a um dedo da pele. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "JJ-002",
+  "tipo": "poder",
+  "nome": "Puxão do Redemoinho Seco",
+  "referencia": "design/art/referencias/referencia-poder.jpg",
+  "saida": "public/assets/img/poderes/lapso-da-tecnica-azul.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Uma cena do poder em ação: o efeito visível, com no máximo uma figura. O que desenhar: Puxão do Redemoinho Seco: Abre um buraco de sucção no ar que arrasta gente, tábua e ferro para um único centro apertado. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ },
+ {
+  "id": "ATO-FAC-escola-de-xavier",
+  "tipo": "bandeira",
+  "nome": "Colégio do Refúgio Alto",
+  "referencia": "design/art/referencias/referencia-bandeira.jpg",
+  "saida": "public/assets/img/bandeiras/escola-de-xavier.webp",
+  "tamanho": "512x512",
+  "limite_kb": 60,
+  "pedido": "Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva. Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem marca-d'água. Use a imagem anexa só como referência do traço: a mesma linha, as mesmas cores, sombras e acabamento. Não copie pessoa, objeto, cenário nem composição dela. Uma única bandeira retangular lisa, vista de frente, ocupando o quadro, pano plano. Um emblema simples inventado a partir da descrição, impresso chapado no centro como um logotipo. Sem pessoas, sem mastro, sem navio, sem caveira em 3D. O que desenhar: Colégio do Refúgio Alto: Ensinar jovens despertos a segurar o próprio dom sem causar estrago e proteger gente comum fora de guerra aberta. Sem nudez e sem sangue explícito. Criança só com roupa comum e pose do dia a dia."
+ }
+]
