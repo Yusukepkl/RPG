@@ -167,13 +167,13 @@ try {
     assert.equal(new Set(asked.map(a => a.key)).size, asked.length, 'um pedido por imagem');
     assert.ok(!JSON.stringify(asked.map(a => a.appearance)).includes(who.split(' ')[0]), 'sem nome no texto');
     assert.equal(await page.eval(`(saveState(), /blob:|image\\/webp/.test(Object.values(localStorage).join('')))`), false);
-    // Reabre: a imagem vem do aparelho, sem pedir de novo.
+    // Reabre: a imagem vem do aparelho, sem pedir de novo. Confere pela pessoa: a ilha do início já tem imagem no acervo de verdade.
     await pause(400);
     await page.openGame();
     await fakeServer({});
     await page.eval(`document.getElementById('cena-imagens').scrollIntoView(), 1`);
-    await until(`document.querySelector('#cena-imagens [data-ilu^="ilha:"]').src.startsWith('blob:')`, 'imagem guardada');
-    assert.deepEqual((await page.eval('window.__asked')).filter(a => a.kind === 'ilha'), []);
+    await until(`(document.querySelector('#cena-imagens [aria-label$="${who}"] img') || {src:''}).src.startsWith('blob:')`, 'imagem guardada');
+    assert.deepEqual((await page.eval('window.__asked')).filter(a => a.kind === 'pessoa'), []);
   });
 
   await t('NAV-02 o acervo vem primeiro e não gasta nada', async () => {

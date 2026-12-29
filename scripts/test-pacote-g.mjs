@@ -29,7 +29,7 @@ const HELPERS = String.raw`(() => {
     for (const d of UVP_VOYAGE_ENGINE.suggestDestinations()) { last = UVP_VOYAGE_ENGINE.startVoyage(null, d.code, false); if (last.ok) return last; }
     throw new Error('não zarpou: ' + JSON.stringify(last));
   };
-  H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; return JSON.stringify(c); };
+  H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; delete c.meta.lastSavedAt; return JSON.stringify(c); };
   H.reload = () => { const j = JSON.stringify(state); const r = UVP_PERSISTENCE.applyStateTransactional(j, { causeType: 'SAVE_IMPORTED', eventType: 'SAVE_IMPORTED', label: 't', entity: 'SAVE_IMPORT', source: 't', resource: 'save:import' }); if (!r.ok) throw new Error(JSON.stringify(r)); };
   H.place = (code) => { state.islandCode = code; };
   /** Uma pessoa conhecida nesta ilha que já gosta do capitão. */
