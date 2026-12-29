@@ -103,7 +103,7 @@
 **Sinal do dom:** Antes mesmo da tempestade, o sal não segura no cabelo dele e o nó de corda fecha sozinho.
 **Fonte:** adaptação/runeterra
 
-## RUN-EST-ionia-kinkou — Kinkou e Ordem das Sombras (Passo Quieto a Olho da Ordem)
+## RUN-EST-ionia-kinkou — Kinkou e Pacto-do-Breu (Passo Quieto a Olho da Ordem)
 `cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
 **Estágios:** Passo Quieto → Selo de Vigia → Corpo de Névoa → Lâmina do Equilíbrio → Olho da Ordem
 **Virada do terceiro estágio:** O primeiro voto só vale quando o discípulo segura a raiva diante de um insulto que doeu de verdade.
@@ -139,7 +139,7 @@
 **Sinal do dom:** Faíscas alheias apagam um pouco mais rápido sempre que ele cruza o batente da porta.
 **Fonte:** adaptação/runeterra
 
-## RUN-EST-noxus — Noxus: Legião e Rosa Negra (Recruta de Ferro a Voz do Trifarix)
+## RUN-EST-noxus — Noxus: Legião e Loja-do-Cravo-Seco (Recruta de Ferro a Voz do Trifarix)
 `cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
 **Estágios:** Recruta de Ferro → Punho da Legião → Marca da Arena → Nome do Bastião → Voz do Trifarix
 **Virada do terceiro estágio:** Na arena, só passa de etapa quem derruba alguém maior sem pedir pausa para a torcida.
@@ -267,7 +267,7 @@
 
 ## GRI-EST-trevo-de-cinco-folhas — Caminho da Folha Escura
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ESTAGIOS`
-**Estágios:** Capa Rasgada → Peso do Aço → Corte Sem Mana → União Silenciosa → Marca de Cinco Folhas
+**Estágios:** Capa Rasgada → Peso do Aço → Corte Sem Mana → União Silenciosa → Marca de Capa de Chumbo
 **Virada do terceiro estágio:** Quem segue aqui descobre a força só depois de falhar e levantar mais uma vez sem magia.
 **Virada do quarto estágio:** Falta equilibrar teimosia e confiança no companheiro sem se partir por dentro.
 **Virada do quinto estágio:** O topo desafia até grandes magos negando o conforto de depender de reserva.
@@ -357,7 +357,7 @@
 
 ## FER-EST-cacador-de-apostolos — Trilha do Caçador de Sombras
 `sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ESTAGIOS`
-**Estágios:** Ferro Comum → Noite em Vigília → Lâmina Marcada → Vontade de Aço → Caçador de Apóstolos
+**Estágios:** Ferro Comum → Noite em Vigília → Lâmina Marcada → Teimosia de Casco Negro → Caçador de Apóstolos
 **Virada do terceiro estágio:** Descobrir que o medo nunca some mas deixa de mandar nas pernas marca a virada real.
 **Virada do quarto estágio:** Falta segurar a própria raiva para não esquecer quem está sendo protegido.
 **Virada do quinto estágio:** O topo desafia até horrores antigos usando teimosia, preparo e confiança mútua.
@@ -402,7 +402,7 @@
 
 ## DET-EST-detetive-da-noite — Ofício do Detetive da Noite
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_ESTAGIOS`
-**Estágios:** Observador de Rua → Patrulheiro de Cinto → Investigador Veterano → Estrategista da Neblina → Mestre da Contingência
+**Estágios:** Observador de Rua → Patrulheiro de Cinto → Bento Caieiras → Estrategista da Neblina → Mestre da Contingência
 **Virada do terceiro estágio:** O terceiro passo constrói mapa próprio de informantes e planos contra rivais fortes.
 **Virada do quarto estágio:** Falta segurar calma fria quando o plano quebra em meio a chuva e tiros.
 **Virada do quinto estágio:** O auge contém adversários acima da força humana apenas com preparo e precisão.

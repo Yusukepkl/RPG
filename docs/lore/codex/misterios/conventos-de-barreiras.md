@@ -31,9 +31,9 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Culling_Game
 [mestre] **Verdade do autor:** Pactos de saída antigos permitem resgatar civis sem cumprir desafios violentos.
 
-## CON-MYS-05 — Por que o Alto Conselho teme tanto a Restrição Celeste?
+## CON-MYS-05 — Por que o Alto Conselho teme tanto a Troca de Carne e Vigor?
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_MISTERIOS`
-**Pergunta:** Por que o Alto Conselho teme tanto a Restrição Celeste?
+**Pergunta:** Por que o Alto Conselho teme tanto a Troca de Carne e Vigor?
 **O que o público sabe:** Comentam que se trata apenas de preconceito contra quem não usa energia.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Heavenly_Restriction
 [mestre] **Verdade do autor:** Pessoas sem energia passam através das barreiras e rompem planos que dependem de detecção.

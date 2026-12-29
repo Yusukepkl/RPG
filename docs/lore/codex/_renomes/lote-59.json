@@ -1,55 +1,257 @@
 {
   "lote": 59,
   "nomes": {
-    "RUN-CRT-guerreira-do-tornado": { "nome": "Bela Brisalta", "trocar": [] },
-    "RUN-CRT-yordle-palestrinha": { "nome": "Amadeu Palpite", "trocar": [] },
-    "RUN-CRT-ava-dedicada": { "nome": "Tainá Fita-Verde", "trocar": [] },
-    "RUN-CRT-quimica-criativa": { "nome": "Bia Resina", "trocar": [] },
-    "RUN-CRT-chio": { "nome": "Paçoca", "trocar": [] },
-    "RUN-CRT-sentinato-arruaceiro": { "nome": "Tonico Caneca-Torta", "trocar": [] },
-    "RUN-CRT-promoter-da-arena": { "nome": "Gervásio Pregão", "trocar": [] },
-    "RUN-CRT-acolito-bulboscuro": { "nome": "Justino Orvalho", "trocar": [] },
-    "RUN-CRT-tenor-do-terror": { "nome": "Serafim Goela-Alta", "trocar": [] },
-    "RUN-CRT-catalisador-desequilibrado": { "nome": "Mirela Curto-Fio", "trocar": [] },
-    "RUN-CRT-escoteiro-bombado": { "nome": "Valdemar Fardo-Duro", "trocar": [] },
-    "RUN-CRT-feiticeiro-fastidioso": { "nome": "Isidoro Mata-Borrão", "trocar": [] },
-    "RUN-CRT-fuzinusculos": { "nome": "Bateria de Caroço", "trocar": [] },
-    "RUN-CRT-resmunguesma": { "nome": "Caramuja Ranzinza", "trocar": [] },
-    "RUN-CRT-yordle-explorador": { "nome": "Gaspar Enseada", "trocar": [] },
-    "RUN-CRT-alpinista-erudito": { "nome": "Juvenal Cascalho", "trocar": [] },
-    "RUN-CRT-prefeito-de-bandopolis": { "nome": "Aureliano Carimbo", "trocar": [] },
-    "RUN-CRT-tropa": { "nome": "Os Quatro de Amarra", "trocar": [] },
-    "RUN-CRT-capitao-yordle": { "nome": "Silvana Baixio", "trocar": [] },
-    "RUN-CRT-yordle-novato": { "nome": "Lino Balde-Novo", "trocar": [] },
-    "RUN-CRT-rissu-a-tempestade-silenciosa": { "nome": "Meire Passo-Mudo", "trocar": [] },
-    "RUN-CRT-mandante-da-arena": { "nome": "Iracema do Gongo", "trocar": [] },
-    "RUN-CRT-chapa-quente": { "nome": "Nicanor do Fole", "trocar": [] },
-    "RUN-CRT-gambiarreiros": { "nome": "Arame e Cunha", "trocar": [] },
-    "RUN-CRT-escudeira-yordle": { "nome": "Soraia Broquel", "trocar": [] },
-    "RUN-CRT-pintora-de-bandopolis": { "nome": "Zuleica Ocre", "trocar": [] },
-    "RUN-CRT-maga-dos-espelhos": { "nome": "Lavínia do Azougue", "trocar": [] },
-    "RUN-CRT-viajantes-aborrecidos": { "nome": "Orestes e Mafalda", "trocar": [] },
-    "RUN-CRT-monge-da-brasa": { "nome": "Tibúrcio Borralho", "trocar": [] },
-    "RUN-CRT-lider-nakotak": { "nome": "Aldo da Geada", "trocar": [] },
-    "RUN-CRT-soldada-de-bandopolis": { "nome": "Heloísa Passarela", "trocar": [] },
-    "RUN-CRT-desbravador-yordle": { "nome": "Jairo do Cipó", "trocar": [] },
-    "RUN-CRT-bardos-barulhentos": { "nome": "Trio Fole-Solto", "trocar": [] },
-    "RUN-CRT-conchianos-curiosos": { "nome": "Os Dois de Búzio", "trocar": [] },
-    "RUN-CRT-mechapresentador-da-arena": { "nome": "Corneta-Três", "trocar": [] },
-    "RUN-CRT-gemeos-bombardeiros": { "nome": "Nico e Nando Estopim", "trocar": [] },
-    "RUN-CRT-inspetor-de-seguranca": { "nome": "Prudêncio Prancheta", "trocar": [] },
-    "RUN-CRT-ferreiro-yordle": { "nome": "Eulálio Marreta", "trocar": [] },
-    "RUN-CRT-vigia-marai": { "nome": "Maitê Quebra-Onda", "trocar": [] },
-    "RUN-CRT-aventureiro-saltareias": { "nome": "Dário Praia-Seca", "trocar": [] },
-    "RUN-CRT-avatar-das-mares": { "nome": "Miriam da Bonança", "trocar": [] },
-    "RUN-CRT-guarda-abissal": { "nome": "Válter Carapaça", "trocar": [] },
-    "RUN-CRT-grande-mae-marai": { "nome": "Jurema do Coral", "trocar": [] },
-    "RUN-CRT-almirante-shelly": { "nome": "Patrão Casco-Largo", "trocar": [] },
-    "RUN-CRT-cantora-marai": { "nome": "Noemi do Rochedo", "trocar": [] },
-    "RUN-CRT-gorlith-o-inescalavel": { "nome": "Muralhão de Cal", "trocar": ["Gorlith"] },
-    "RUN-CRT-escultora-de-durand": { "nome": "Alzira da Cantaria", "trocar": [] },
-    "RUN-CRT-asalonga-de-petricita": { "nome": "Gralha de Cornija", "trocar": [] },
-    "RUN-CRT-pupila-de-durand": { "nome": "Rebeca Esquadro", "trocar": [] },
-    "RUN-CRT-arquiteto-de-durand": { "nome": "Sizenando do Prumo", "trocar": [] }
+    "RUN-CRT-guerreira-do-tornado": {
+      "nome": "Bela Brisalta",
+      "trocar": [],
+      "antigo": "Guerreira do Tornado"
+    },
+    "RUN-CRT-yordle-palestrinha": {
+      "nome": "Amadeu Palpite",
+      "trocar": [],
+      "antigo": "Yordle Palestrinha"
+    },
+    "RUN-CRT-ava-dedicada": {
+      "nome": "Tainá Fita-Verde",
+      "trocar": [],
+      "antigo": "Ava Dedicada"
+    },
+    "RUN-CRT-quimica-criativa": {
+      "nome": "Bia Resina",
+      "trocar": [],
+      "antigo": "Química Criativa"
+    },
+    "RUN-CRT-chio": {
+      "nome": "Paçoca",
+      "trocar": [],
+      "antigo": "Chio"
+    },
+    "RUN-CRT-sentinato-arruaceiro": {
+      "nome": "Tonico Caneca-Torta",
+      "trocar": [],
+      "antigo": "Sentinato Arruaceiro"
+    },
+    "RUN-CRT-promoter-da-arena": {
+      "nome": "Gervásio Pregão",
+      "trocar": [],
+      "antigo": "Promoter da Arena"
+    },
+    "RUN-CRT-acolito-bulboscuro": {
+      "nome": "Justino Orvalho",
+      "trocar": [],
+      "antigo": "Acólito Bulboscuro"
+    },
+    "RUN-CRT-tenor-do-terror": {
+      "nome": "Serafim Goela-Alta",
+      "trocar": [],
+      "antigo": "Tenor do Terror"
+    },
+    "RUN-CRT-catalisador-desequilibrado": {
+      "nome": "Mirela Curto-Fio",
+      "trocar": [],
+      "antigo": "Catalisador Desequilibrado"
+    },
+    "RUN-CRT-escoteiro-bombado": {
+      "nome": "Valdemar Fardo-Duro",
+      "trocar": [],
+      "antigo": "Escoteiro Bombado"
+    },
+    "RUN-CRT-feiticeiro-fastidioso": {
+      "nome": "Isidoro Mata-Borrão",
+      "trocar": [],
+      "antigo": "Feiticeiro Fastidioso"
+    },
+    "RUN-CRT-fuzinusculos": {
+      "nome": "Bateria de Caroço",
+      "trocar": [],
+      "antigo": "Fuzinúsculos"
+    },
+    "RUN-CRT-resmunguesma": {
+      "nome": "Caramuja Ranzinza",
+      "trocar": [],
+      "antigo": "Resmunguesma"
+    },
+    "RUN-CRT-yordle-explorador": {
+      "nome": "Gaspar Enseada",
+      "trocar": [],
+      "antigo": "Yordle Explorador"
+    },
+    "RUN-CRT-alpinista-erudito": {
+      "nome": "Juvenal Cascalho",
+      "trocar": [],
+      "antigo": "Alpinista Erudito"
+    },
+    "RUN-CRT-prefeito-de-bandopolis": {
+      "nome": "Aureliano Carimbo",
+      "trocar": [],
+      "antigo": "Prefeito de Bandópolis"
+    },
+    "RUN-CRT-tropa": {
+      "nome": "Os Quatro de Amarra",
+      "trocar": [],
+      "antigo": "Tropa"
+    },
+    "RUN-CRT-capitao-yordle": {
+      "nome": "Silvana Baixio",
+      "trocar": [],
+      "antigo": "Capitão Yordle"
+    },
+    "RUN-CRT-yordle-novato": {
+      "nome": "Lino Balde-Novo",
+      "trocar": [],
+      "antigo": "Yordle Novato"
+    },
+    "RUN-CRT-rissu-a-tempestade-silenciosa": {
+      "nome": "Meire Passo-Mudo",
+      "trocar": [],
+      "antigo": "Rissu, a Tempestade Silenciosa"
+    },
+    "RUN-CRT-mandante-da-arena": {
+      "nome": "Iracema do Gongo",
+      "trocar": [],
+      "antigo": "Mandante da Arena"
+    },
+    "RUN-CRT-chapa-quente": {
+      "nome": "Nicanor do Fole",
+      "trocar": [],
+      "antigo": "Chapa Quente"
+    },
+    "RUN-CRT-gambiarreiros": {
+      "nome": "Arame e Cunha",
+      "trocar": [],
+      "antigo": "Gambiarreiros"
+    },
+    "RUN-CRT-escudeira-yordle": {
+      "nome": "Soraia Broquel",
+      "trocar": [],
+      "antigo": "Escudeira Yordle"
+    },
+    "RUN-CRT-pintora-de-bandopolis": {
+      "nome": "Zuleica Ocre",
+      "trocar": [],
+      "antigo": "Pintora de Bandópolis"
+    },
+    "RUN-CRT-maga-dos-espelhos": {
+      "nome": "Lavínia do Azougue",
+      "trocar": [],
+      "antigo": "Maga dos Espelhos"
+    },
+    "RUN-CRT-viajantes-aborrecidos": {
+      "nome": "Orestes e Mafalda",
+      "trocar": [],
+      "antigo": "Viajantes Aborrecidos"
+    },
+    "RUN-CRT-monge-da-brasa": {
+      "nome": "Tibúrcio Borralho",
+      "trocar": [],
+      "antigo": "Monge da Brasa"
+    },
+    "RUN-CRT-lider-nakotak": {
+      "nome": "Aldo da Geada",
+      "trocar": [],
+      "antigo": "Líder Nakotak"
+    },
+    "RUN-CRT-soldada-de-bandopolis": {
+      "nome": "Heloísa Passarela",
+      "trocar": [],
+      "antigo": "Soldada de Bandópolis"
+    },
+    "RUN-CRT-desbravador-yordle": {
+      "nome": "Jairo do Cipó",
+      "trocar": [],
+      "antigo": "Desbravador Yordle"
+    },
+    "RUN-CRT-bardos-barulhentos": {
+      "nome": "Trio Fole-Solto",
+      "trocar": [],
+      "antigo": "Bardos Barulhentos"
+    },
+    "RUN-CRT-conchianos-curiosos": {
+      "nome": "Os Dois de Búzio",
+      "trocar": [],
+      "antigo": "Conchianos Curiosos"
+    },
+    "RUN-CRT-mechapresentador-da-arena": {
+      "nome": "Corneta-Três",
+      "trocar": [],
+      "antigo": "Mechapresentador da Arena"
+    },
+    "RUN-CRT-gemeos-bombardeiros": {
+      "nome": "Nico e Nando Estopim",
+      "trocar": [],
+      "antigo": "Gêmeos Bombardeiros"
+    },
+    "RUN-CRT-inspetor-de-seguranca": {
+      "nome": "Prudêncio Prancheta",
+      "trocar": [],
+      "antigo": "Inspetor de Segurança"
+    },
+    "RUN-CRT-ferreiro-yordle": {
+      "nome": "Eulálio Marreta",
+      "trocar": [],
+      "antigo": "Ferreiro Yordle"
+    },
+    "RUN-CRT-vigia-marai": {
+      "nome": "Maitê Quebra-Onda",
+      "trocar": [],
+      "antigo": "Vigia Marai"
+    },
+    "RUN-CRT-aventureiro-saltareias": {
+      "nome": "Dário Praia-Seca",
+      "trocar": [],
+      "antigo": "Aventureiro Saltareias"
+    },
+    "RUN-CRT-avatar-das-mares": {
+      "nome": "Miriam da Bonança",
+      "trocar": [],
+      "antigo": "Avatar das Marés"
+    },
+    "RUN-CRT-guarda-abissal": {
+      "nome": "Válter Carapaça",
+      "trocar": [],
+      "antigo": "Guarda Abissal"
+    },
+    "RUN-CRT-grande-mae-marai": {
+      "nome": "Jurema do Coral",
+      "trocar": [],
+      "antigo": "Grande Mãe Marai"
+    },
+    "RUN-CRT-almirante-shelly": {
+      "nome": "Patrão Casco-Largo",
+      "trocar": [],
+      "antigo": "Almirante Shelly"
+    },
+    "RUN-CRT-cantora-marai": {
+      "nome": "Noemi do Rochedo",
+      "trocar": [],
+      "antigo": "Cantora Marai"
+    },
+    "RUN-CRT-gorlith-o-inescalavel": {
+      "nome": "Muralhão de Cal",
+      "trocar": [
+        "Gorlith"
+      ],
+      "antigo": "Gorlith, o Inescalável"
+    },
+    "RUN-CRT-escultora-de-durand": {
+      "nome": "Alzira da Cantaria",
+      "trocar": [],
+      "antigo": "Escultora de Durand"
+    },
+    "RUN-CRT-asalonga-de-petricita": {
+      "nome": "Gralha de Cornija",
+      "trocar": [],
+      "antigo": "Asalonga de Petricita"
+    },
+    "RUN-CRT-pupila-de-durand": {
+      "nome": "Rebeca Esquadro",
+      "trocar": [],
+      "antigo": "Pupila de Durand"
+    },
+    "RUN-CRT-arquiteto-de-durand": {
+      "nome": "Sizenando do Prumo",
+      "trocar": [],
+      "antigo": "Arquiteto de Durand"
+    }
   }
 }

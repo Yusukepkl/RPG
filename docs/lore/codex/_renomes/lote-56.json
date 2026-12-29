@@ -3,217 +3,267 @@
   "nomes": {
     "RUN-CRT-supressor-petreo": {
       "nome": "Toco de Basalto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Supressor Pétreo"
     },
     "RUN-CRT-aquele-que-encara": {
       "nome": "Pupila da Ravina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Aquele que Encara"
     },
     "RUN-CRT-troll-devastadora": {
       "nome": "Ragna Racha-Tora",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Troll Devastadora"
     },
     "RUN-CRT-troll-catador": {
       "nome": "Olav Cata-Fivela",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Troll Catador"
     },
     "RUN-CRT-rostos-dos-ancestrais": {
       "nome": "Carrancas da Serra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rostos dos Ancestrais"
     },
     "RUN-CRT-uzgar-o-anciao": {
       "nome": "Bramar, o Osso-Largo",
       "trocar": [
         "Uzgar"
-      ]
+      ],
+      "antigo": "Uzgar, o Ancião"
     },
     "RUN-CRT-pressagio-dos-ancestrais": {
       "nome": "Ouvinte da Geada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Presságio dos Ancestrais"
     },
     "RUN-CRT-guia-feerico": {
       "nome": "Lica da Lanterna Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guia Feérico"
     },
     "RUN-CRT-trevor-dorminhao": {
       "nome": "Chico da Rede Torta",
       "trocar": [
         "Trevor"
-      ]
+      ],
+      "antigo": "Trevor Dorminhão"
     },
     "RUN-CRT-jovem-bruxa": {
       "nome": "Malu da Garrafada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jovem Bruxa"
     },
     "RUN-CRT-cuidador-felpudo": {
       "nome": "Tio Noz-Moscada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cuidador Felpudo"
     },
     "RUN-CRT-furins-furtivos": {
       "nome": "Os Quatro de Fivela",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Furins Furtivos"
     },
     "RUN-CRT-estrelacornio-inexperiente": {
       "nome": "Potro de Faísca Clara",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estrelacórnio Inexperiente"
     },
     "RUN-CRT-arbitro-do-pico": {
       "nome": "Pesador do Cume",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Árbitro do Pico"
     },
     "RUN-CRT-arauta-dos-dragoes": {
       "nome": "Mirela do Fogareiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Arauta dos Dragões"
     },
     "RUN-CRT-esmagador-assustado": {
       "nome": "Penedo Encolhido",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Esmagador Assustado"
     },
     "RUN-CRT-estrelacornio-resplandecente": {
       "nome": "Alazão de Farol",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Estrelacórnio Resplandecente"
     },
     "RUN-CRT-rahvun-a-lanca-da-alvorada": {
       "nome": "Belmiro, o Arpão de Sol",
       "trocar": [
         "Rahvun"
-      ]
+      ],
+      "antigo": "Rahvun, a Lança da Alvorada"
     },
     "RUN-CRT-escudeira-solari": {
       "nome": "Sônia do Broquel",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Escudeira Solari"
     },
     "RUN-CRT-pastora-de-estrelas": {
       "nome": "Zilda do Rebanho Claro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pastora de Estrelas"
     },
     "RUN-CRT-contempladora-de-estrelas": {
       "nome": "Eulália da Balestilha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Contempladora de Estrelas"
     },
     "RUN-CRT-vovo-rumul": {
       "nome": "Seu Firmino do Braseiro",
       "trocar": [
         "Rumul"
-      ]
+      ],
+      "antigo": "Vovô Rumul"
     },
     "RUN-CRT-brilhoboleta": {
       "nome": "Falena de Lamparina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Brilhoboleta"
     },
     "RUN-CRT-mentor-das-pedras": {
       "nome": "Mestre Aprumo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mentor das Pedras"
     },
     "RUN-CRT-guardiao-do-sol": {
       "nome": "Alferes da Arcada Sul",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guardião do Sol"
     },
     "RUN-CRT-cygnus-o-cacador-da-lua": {
       "nome": "Nicanor, o Guia do Escuro",
       "trocar": [
         "Cygnus"
-      ]
+      ],
+      "antigo": "Cygnus, o Caçador da Lua"
     },
     "RUN-CRT-doadora-de-dadivas": {
       "nome": "Celina do Cantil",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Doadora de Dádivas"
     },
     "RUN-CRT-forjassol-solari": {
       "nome": "Anselmo da Bigorna Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Forjassol Solari"
     },
     "RUN-CRT-protetor-vigoroso": {
       "nome": "Arnaldo Costas-Largas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Protetor Vigoroso"
     },
     "RUN-CRT-faiscologa-avoada": {
       "nome": "Tânia do Caco Claro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Faiscóloga Avoada"
     },
     "RUN-CRT-sonhaluna": {
       "nome": "Mirna do Luar Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sonhaluna"
     },
     "RUN-CRT-ibex-de-cristal": {
       "nome": "Carneiro de Sal-Gema",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Íbex de Cristal"
     },
     "RUN-CRT-viajante-tyari": {
       "nome": "Ramiro das Cartas",
       "trocar": [
         "Tyari"
-      ]
+      ],
+      "antigo": "Viajante Tyari"
     },
     "RUN-CRT-lunari-portadora-do-anoitecer": {
       "nome": "Tereza do Breu Raso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lunari Portadora do Anoitecer"
     },
     "RUN-CRT-sacerdotisa-lunari": {
       "nome": "Noemi do Orvalho Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sacerdotisa Lunari"
     },
     "RUN-CRT-vidente-da-montanha": {
       "nome": "Seu Romão do Granizo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vidente da Montanha"
     },
     "RUN-CRT-pestinha-estelar": {
       "nome": "Fuinha de Botão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pestinha Estelar"
     },
     "RUN-CRT-guardiao-da-nascente": {
       "nome": "Nélio da Bica Quente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guardião da Nascente"
     },
     "RUN-CRT-peregrinos-da-montanha": {
       "nome": "Fila do Bordão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Peregrinos da Montanha"
     },
     "RUN-CRT-artista-sonhadora": {
       "nome": "Rina da Brocha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Artista Sonhadora"
     },
     "RUN-CRT-soldado-solari": {
       "nome": "Rondante da Guarita Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Soldado Solari"
     },
     "RUN-CRT-guardia-crescente": {
       "nome": "Célia da Hora Ruiva",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guardiã Crescente"
     },
     "RUN-CRT-cabra-da-montanha": {
       "nome": "Chifruda do Sal Grosso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cabra da Montanha"
     },
     "RUN-CRT-lunari-espreitadora": {
       "nome": "Sílvia do Cesto de Figo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lunari Espreitadora"
     },
     "RUN-CRT-sacerdotisa-solari": {
       "nome": "Beata do Turíbulo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sacerdotisa Solari"
     },
     "RUN-CRT-sombras-celestes": {
       "nome": "Dupla da Fresta Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sombras Celestes"
     },
     "RUN-CRT-a-encruzilhada": {
       "nome": "Vulto da Bifurcação",
-      "trocar": []
+      "trocar": [],
+      "antigo": "A Encruzilhada"
     },
     "RUN-CRT-as-presas": {
       "nome": "Mastim da Neblina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "As Presas"
     },
     "RUN-CRT-tecela-de-runas": {
       "nome": "Marlene do Cinzel",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tecelã de Runas"
     },
     "RUN-CRT-arrel-a-rastreadora": {
       "nome": "Cármen, a Fareja-Lama",
       "trocar": [
         "Arrel"
-      ]
+      ],
+      "antigo": "Arrel, a Rastreadora"
     }
   }
 }

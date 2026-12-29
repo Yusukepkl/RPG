@@ -57,8 +57,8 @@
 **Entradas e preços:** *Ajudar:* reforçar a muralha com armas físicas que não dependem de mana, pagando risco extremo. *Atrapalhar:* sabotar suprimentos do posto, virando inimigo dos esquadrões e do Convento. *Lucrar:* cobrar frete de emergência para peças e feridos, ganhando fama fria. *Assistir:* acompanhar pelo jornal e ajustar a rota.
 **O que muda depois:** A Anti-Magia prova seu valor insubstituível no mar; nobres perdem força para perseguir plebeus sem mana.
 
-## Marco 6 — O cerco às Cinco Folhas Negras
-**Região:** Inferno (Torre do Grimório de Cinco Folhas Negras) · **Faixa de rank:** SS–SSS · **Envolvidos:** **Ernesto Ponteiro** (SS), **Gerson Betume** (SS), **Cadu Rebite** (S), **Dora Basalto** (S) e o **Demônio-Mago Malphas das Folhas Negras** (SS, do atlas).
+## Marco 6 — O cerco às Capa de Chumbo Negras
+**Região:** Inferno (Torre do Grimório de Capa de Chumbo Negras) · **Faixa de rank:** SS–SSS · **Envolvidos:** **Ernesto Ponteiro** (SS), **Gerson Betume** (SS), **Cadu Rebite** (S), **Dora Basalto** (S) e o **Demônio-Mago Malphas das Folhas Negras** (SS, do atlas).
 **Antes no mundo:** Marco 5 resolvido; Malphas tenta usar grimórios roubados para alargar a boca de GL-013 de baixo para cima.
 **Sinais antes:** *Boato:* folhas pretas queimadas sobem nas correntes quentes da Fenda Rubra. *Manchete:* "REIS-MAGOS DESCEM AO ABISMO CONTRA TORRE CORROMPIDA". *No porto:* todos os grimórios de três folhas nos barcos próximos abrem na última página sozinhos.
 **Sem o capitão:** Gerson Betume e Cadu Rebite rompem a escada espacial enquanto Ernesto Ponteiro contém o colapso do tempo local; Malphas é repelido para o fundo da torre e a fenda volta ao tamanho normal.

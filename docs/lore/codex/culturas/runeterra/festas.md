@@ -8,17 +8,17 @@
 - Não entrega segredo nem prende o capitão: se ele zarpar, a festa continua sem ele.
 
 ## Festa 1 — Feira da Faca e do Sal (Águas de Sentina)
-**Onde e quando:** Docas do Matadouro, na primeira lua nova depois da pesca grande.
+**Onde e quando:** Docas da Graxa Negra, na primeira lua nova depois da pesca grande.
 **Cena:** Varais de carne de monstro marinho pingando sal, apostas em queda de braço sobre barril e acordeões batendo forte até a madrugada.
 **Erro de forasteiro:** Negar o dízimo de moeda furada no quebra-mar ou elogiar o antigo senhor do porto. Custa o dobro na taverna e um empurrão até a maré rasa.
 
 ## Festa 2 — Dia do Progresso e Corrida das Correntes (Piltover e Zaun)
-**Onde e quando:** Ponte do Sol e Fendas Baixas, na virada da estação seca.
+**Onde e quando:** Ponte dos Arcos Rebitados e Fendas Baixas, na virada da estação seca.
 **Cena:** Em cima, vitrines cheias de relógios de cobre e fogos azuis; embaixo, barcaças velozes disputando a corrente verde entre lanternas de vidro reciclado.
 **Erro de forasteiro:** Atravessar a faixa de carga sem apito ou jogar óleo na água da prova. Custa multa em cobre e confisco do bote até o fim do dia.
 
 ## Despedida — Vigília das Flores Flutuantes (Ionia)
-**Onde e quando:** Porto de Weh'le e canais do Placidium, no fim da cheia de outono.
+**Onde e quando:** Porto das Barcas Pintadas e canais do Pátio das Pontes Rubras, no fim da cheia de outono.
 **Cena:** Barcos silenciosos soltam tigelas de papel com pétalas rosadas e vela curta para guiar mortos em paz. Cheira a incenso doce e chá quente de raiz.
 **Erro de forasteiro:** Remar rápido atravessando a fila de velas ou gritar preço na margem. O porto inteiro fecha as portas para a tripulação até a manhã seguinte.
 

@@ -142,7 +142,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** A pressão da água aperta os ouvidos até o casco atravessar a parede elástica da bolha dupla e cair num porto claro onde peixes passam voando no teto de ar. Cais de coral polido cercam ruas cheias de barracas de algas doces, conchas e guardas de tridente medindo cada navio humano que chega.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Caratê de Homem-Peixe e Haki). No fundo do mar, quem manipula a própria água ao redor manda no combate e protege a bolha contra piratas que acham que o reino é só ponte de passagem.
+**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Pugilato de Maré Funda e Haki). No fundo do mar, quem manipula a própria água ao redor manda no combate e protege a bolha contra piratas que acham que o reino é só ponte de passagem.
 
 **Quem manda.** O Palácio Real governa o reino pela Guarda de Netuno; no porto de entrada, oficiais da guarda registram cada navio e aplicam quarentena em bandeiras hostis.
 
@@ -152,7 +152,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Pappag**, estilista estrela-do-mar. Quer abrir uma filial da marca lá em cima na superfície sem ser tratado como mercadoria. Segredo: paga taxa por fora a um contrabandista pra trazer tecidos secos da Grand Line.
 3. **Damião**, estivador homem-peixe. Quer que o filho possa subir pra conhecer o sol de verdade sem levar pedra de humano no cais. Segredo: viu dois mercadores da superfície trocando correntes de ferro no trapiche 3.
 
-**Com poder.** **Damião Sarmento (obra: One Piece)** · Timoneiro/Lutador · Haki (estágio 4) · Técnica: Caratê de Homem-Peixe · rank A. Mestre calmo e respeitado nos dois lados da Red Line; prefere evitar sangue com conversa firme, mas um golpe dele na água desloca navio inteiro.
+**Com poder.** **Damião Sarmento (obra: One Piece)** · Timoneiro/Lutador · Haki (estágio 4) · Técnica: Pugilato de Maré Funda · rank A. Mestre calmo e respeitado nos dois lados da Red Line; prefere evitar sangue com conversa firme, mas um golpe dele na água desloca navio inteiro.
 
 **Conflito.** A guarda fechou o canal de entrada após um navio humano furar a fila e ferir um fiscal de cais, exigindo fiança alta em ouro ou entrega das armas de bordo pra liberar o ancoradouro. Entregar as armas deixa o bando vulnerável aos radicais da ilha; forçar entrada bota a Guarda de Netuno inteira em cima do navio.
 
@@ -185,7 +185,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Dona Corina**, cultivadora de pérolas. Quer vender a colheita do ano sem atravessador humano derrubando o preço pela metade. Segredo: descobriu um corte pequeno feito a faca na membrana da bolha leste e ainda não sabe quem entrou.
 3. **Bento Peixe-Anjo**, músico de concha. Quer tocar no festival da luz solar antes de ficar sem fôlego. Segredo: ouviu dois forasteiros falando sobre uma rede de kairouseki escondida fora da bolha.
 
-**Com poder.** **Tenente-Guarda Ostin Arraia** · Combatente/Lanceiro · Haki (estágio 2, Armamento básico) · Técnica: Caratê de Homem-Peixe · rank B. Chefe da patrulha do recife; desconfia de todo humano armado até ver ação limpa, e luta em dobro de velocidade quando a briga cai na água.
+**Com poder.** **Tenente-Guarda Ostin Arraia** · Combatente/Lanceiro · Haki (estágio 2, Armamento básico) · Técnica: Pugilato de Maré Funda · rank B. Chefe da patrulha do recife; desconfia de todo humano armado até ver ação limpa, e luta em dobro de velocidade quando a briga cai na água.
 
 **Conflito.** Traficantes com escafandros de cobre cortaram um trecho da membrana secundária pra infiltrar redes de captura durante o descanso da maré. Tentar fechar o rasgo enquanto enfrenta os invasores arrisca inundar duas casas e afogar quem tem Akuma no Mi; deixar a guarda resolver sozinha atrasa o resgate de três civis.
 
@@ -208,7 +208,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** A luz das raízes quase não chega nessa bolha baixa cheia de cascos podres empilhados como moradia sobre lama escura e coral morto. Nas paredes de pedra úmida há frases riscadas contra humanos e caixas de comprimidos duvidosos passando de mão em mão nos becos.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Homens-Peixe Radicais (One Piece — força bruta de homem-peixe e Caratê de Homem-Peixe agressivo). É o distrito abandonado onde órfãos criados no ódio pela escravidão da superfície formam bandos violentos pra atacar navios humanos que descem pro abismo.
+**Poder dominante.** Corsários dos Mares Indomáveis / Homens-Peixe Radicais (One Piece — força bruta de homem-peixe e Pugilato de Maré Funda agressivo). É o distrito abandonado onde órfãos criados no ódio pela escravidão da superfície formam bandos violentos pra atacar navios humanos que descem pro abismo.
 
 **Quem manda.** Os chefes de gangue do distrito mandam no grito e na força; a Guarda Real só entra aqui em esquadrão fechado de dia.
 
@@ -218,7 +218,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Selma**, costureira de redes. Quer conseguir licença pra se mudar pra parte clara do reino. Segredo: sabe onde um pirata humano capturado tá preso num casco virado pra servir de moeda de troca.
 3. **Rato-de-Coral**, menino batedor (11 anos). Quer ganhar respeito no bairro sem precisar matar ninguém. Segredo: viu um mercador humano entrar escondido no distrito pra vender armas de fogo pros próprios radicais.
 
-**Com poder.** **Bruto Tubarão-Martelo** · Combatente/Brutamontes · Nenhuma (força de homem-peixe) · Técnica: Caratê de Homem-Peixe, impacto de onda d'água · rank A. Tenente de uma facção radical que guarda cicatriz de corrente no pulso; odeia desculpa de humano e quebra madeira de navio com soco seco.
+**Com poder.** **Bruto Tubarão-Martelo** · Combatente/Brutamontes · Nenhuma (força de homem-peixe) · Técnica: Pugilato de Maré Funda, impacto de onda d'água · rank A. Tenente de uma facção radical que guarda cicatriz de corrente no pulso; odeia desculpa de humano e quebra madeira de navio com soco seco.
 
 **Conflito.** O grupo radical bloqueou o túnel de carga que liga o distrito ao porto e cobra tributo em pólvora de qualquer navio humano pra não furar a bolha do casco no escuro. Pagar arma quem odeia a superfície; enfrentar a facção dentro da cúpula baixa bota a tripulação cercada em beco alagado.
 
@@ -251,7 +251,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Maraia**, pescadora de lanternas-do-mar. Quer pagar o tratamento da mãe sem precisar vender corais da floresta protegida. Segredo: conhece uma passagem seca dentro de um galeão partido onde se esconde carga de contrabando.
 3. **Teco**, menino colecionador de moedas. Quer achar um relógio de bolso que ainda funcione. Segredo: viu homens mascarados tirando molde em cera das letras da pedra antiga ontem à noite.
 
-**Com poder.** **Guardião Den-Lobo** · Especialista/Arqueólogo · Haki (estágio 3, Observação ampla no escuro) · Técnica: Caratê de Homem-Peixe · rank B. Homem-peixe idoso que sente passos a cem metros entre os corais; não ataca visitante calado, mas fecha a saída da bolha se alguém sacar ferramenta perto da pedra antiga.
+**Com poder.** **Guardião Den-Lobo** · Especialista/Arqueólogo · Haki (estágio 3, Observação ampla no escuro) · Técnica: Pugilato de Maré Funda · rank B. Homem-peixe idoso que sente passos a cem metros entre os corais; não ataca visitante calado, mas fecha a saída da bolha se alguém sacar ferramenta perto da pedra antiga.
 
 **Conflito.** Saqueadores disfarçados de peregrinos montaram cargas de pólvora pra abrir o cofre de um galeão afundado, o que pode rachar a raiz de coral que segura o teto da bolha. Parar os ladrões exige combate em silêncio no meio dos mastros podres; deixar explodir arrisca inundar a floresta inteira com o bando dentro.
 
@@ -340,7 +340,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** Chaminés vulcânicas submarinas sopram água fervente ao redor de uma bolha espessa onde o vapor mantém banhos medicinais e estufas de algas quentes o ano inteiro. As paredes de pedra negra suam gotas salgadas e o cheiro de enxofre se mistura ao de peixe cozido no vapor.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Caratê de Homem-Peixe) com técnicas de fôlego em vapor denso. A energia térmica das fendas aquece metade das cúpulas do reino e permite curar ferimentos de pressão e frio extremo.
+**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Pugilato de Maré Funda) com técnicas de fôlego em vapor denso. A energia térmica das fendas aquece metade das cúpulas do reino e permite curar ferimentos de pressão e frio extremo.
 
 **Quem manda.** Os Zeladores das Fontes, ligados ao Palácio Real, distribuem válvulas de calor e mantêm a casa de banho neutra pra feridos de qualquer mar que deixem as armas na porta.
 
@@ -350,7 +350,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Lúcio**, operador de válvula. Quer trocar o cilindro rachado da chaminé 3 antes que o calor corte no distrito vizinho. Segredo: vendeu pressão extra pra uma forja ilegal escondida atrás da rocha sul.
 3. **Jéssica**, garota mensageira de tubulação. Quer sair das cavernas quentes e ver neve de verdade um dia. Segredo: ouviu tremores vindo debaixo do leito vulcânico que não seguem o ritmo normal das fontes.
 
-**Com poder.** **Mestre Orfeu Peixe-Pedra** · Médico/Combatente · Haki (estágio 2, Armamento contra calor e impacto) · Técnica: Caratê de Homem-Peixe · rank B. Curandeiro grandalhão que bota osso no lugar no tapa e joga qualquer encrenqueiro pra fora da casa de banho antes de esfriar a água.
+**Com poder.** **Mestre Orfeu Peixe-Pedra** · Médico/Combatente · Haki (estágio 2, Armamento contra calor e impacto) · Técnica: Pugilato de Maré Funda · rank B. Curandeiro grandalhão que bota osso no lugar no tapa e joga qualquer encrenqueiro pra fora da casa de banho antes de esfriar a água.
 
 **Conflito.** Um bando pirata tomou a válvula principal exigindo passagem gratuita e suprimento médico sob ameaça de fechar o vapor que aquece o recife vizinho. Abrir a válvula na briga arrisca jato de água fervente que cozinha pele em segundos; ceder às exigências deixa metade do reino no frio e sem remédio.
 
@@ -383,7 +383,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Glória**, registradora de navios. Quer conseguir tinta que não borre com a umidade da parede da Red Line. Segredo: apaga nomes de navios fugitivos do livro oficial quando um oficial corrupto manda saco de prata.
 3. **Nino**, amarrador de cabos. Quer juntar moedas pra comprar luvas de couro grosso que não rasguem no cabo molhado. Segredo: soltou a amarra de um barco rival mais cedo por raiva de uma ofensa e quase causou naufrágio.
 
-**Com poder.** **Capitão-Guarda Nereu Espadarte** · Timoneiro/Piloto de Tempestade · Haki (estágio 3, Observação e Armamento) · Técnica: Caratê de Homem-Peixe · rank A. Veterano da Guarda de Netuno que conhece cada curva da subida pro Novo Mundo; não aceita suborno e afunda na boca do túnel quem tentar atropelar barco civil na fila.
+**Com poder.** **Capitão-Guarda Nereu Espadarte** · Timoneiro/Piloto de Tempestade · Haki (estágio 3, Observação e Armamento) · Técnica: Pugilato de Maré Funda · rank A. Veterano da Guarda de Netuno que conhece cada curva da subida pro Novo Mundo; não aceita suborno e afunda na boca do túnel quem tentar atropelar barco civil na fila.
 
 **Conflito.** Dois navios piratas rivais estão travando a boca da corrente ascendente em duelo de canhão, ameaçando arrebentar a comporta de guia bem na janela de subida da semana. Furar no meio do fogo cruzado rasga a bolha e mata o casco; ajudar a guarda a desobstruir o canal custa dano de combate mas garante janela limpa pro Novo Mundo.
 
@@ -1328,7 +1328,7 @@ Códex: `ORG-004`
 **Vizinhos e rotas:** Ruína antiga ligada a boatos sobre o Portão da Verdade do Abismo
 **Rivalidades:** Estudiosos de Xing e Central discutem se o local deve ser selado ou estudado
 
-## atlas-torre-do-grimorio-de-cinco-folhas-negras — Torre do Grimório de Cinco Folhas Negras
+## atlas-torre-do-grimorio-de-cinco-folhas-negras — Torre do Grimório de Capa de Chumbo Negras
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Inferno** · faixa SS–SSS · tradição: Reinos de Grimórios & Torres (Black Clover)  
@@ -1391,8 +1391,8 @@ Códex: `MYS-001`, `EVT-006`
 **Discordância:** Ninguém concorda sobre quem construiu o campanário nem por que o sino fica submerso — só se sabe que, quando ele vibra, até o mar de cima sente.
 **Ditado local:** "Quando o sino lá do fundo mexe, ninguém pergunta quem bateu."
 
-## RUN-ILH-aldeias-rakkor-encosta-de-targon — Aldeias Rakkor (Encosta de Targon)
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-aldeias-rakkor-encosta-de-targon — Terraços da Cabra Alta
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Velhos do terraço fecham o conselho no pátio e definem quem recebe corda seca e pão duro para subir.
 **Economia:** Cânhamo trançado em rolo, queijo de cabra esticado ao sol, lenha rachada e bico de lança em bronze martelado.
 **Conflito atual:** A moçada discute com os pais entre largar tudo pela subida fria ou segurar a horta antes da geada chegar.
@@ -1400,8 +1400,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Casebres de laje clara empilhados em prateleiras estreitas por cima de um colchão branco de nuvem.
 **Fonte:** criação do jogo
 
-## RUN-ILH-templo-solari — Templo Solari
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-templo-solari — Pátio do Espelho Ardente
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Clérigos do disco quente mandam nos pátios amarelos, cuidam do braseiro alto e fazem pergunta chata para qualquer forasteiro.
 **Economia:** Lata de resina perfumada, broquel de bronze polido até doer o olho e escolta cara para comboio que sobe a ladeira.
 **Conflito atual:** Guardas reviram cova e fenda todo santo dia procurando sinal prateado ou família escondendo candeia.
@@ -1409,8 +1409,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Terreiro largo de pedra amarela que joga o sol inteiro na cara de quem entra, sem quase nenhum canto de sombra.
 **Fonte:** criação do jogo
 
-## RUN-ILH-santuarios-lunari — Santuários Lunari
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-santuarios-lunari — Grutas da Prata Calada
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Guias de manto fosco trocam o lugar da vigília todo mês e só soltam a pedra da entrada com senha falada rente ao ouvido.
 **Economia:** Folha rara que brota no sereno, fio de prata fina batida e cartas desenhadas com rota de estrela.
 **Conflito atual:** A caçada armada obriga famílias inteiras a largar gruta arrumada antes que um fiapo de fumaça entregue o esconderijo.
@@ -1418,8 +1418,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Cavernas fundas de rocha clara, iluminadas por chapas de prata viradas para o rasgo de céu acima da nuvem rala.
 **Fonte:** criação do jogo
 
-## RUN-ILH-escadaria-da-escalada — Escadaria da Escalada
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-escadaria-da-escalada — Subida do Fôlego Curto
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Conselho nenhum abre boca naqueles degraus; só a lufada de cima decide quem volta de barriga vazia.
 **Economia:** Abrigos de pedra seca, cobertor remendado a fio grosso e bucha de carne salgada vendida a peso de prata nas curvas finais.
 **Conflito atual:** Sopro de gelo e ar fino derrubam até carregador veterano que já subiu aquela parede dez vezes.
@@ -1427,8 +1427,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Degraus comidos no paredão claro sumindo num lençol grosso de nuvem cinzenta que cheira a granizo.
 **Fonte:** criação do jogo
 
-## RUN-ILH-cume-dos-aspectos — Cume dos Aspectos
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: SS · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-cume-dos-aspectos — Mesa dos Quatro Ventos
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: SS · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Mando humano nenhum chega ali; o peso do voto antigo trava a língua de qualquer falador.
 **Economia:** Nada para comprar nem colher: quem alcança aquele topo quer acerto de conta ou sentença.
 **Conflito atual:** Acordos fechados lá em cima descem como corrente torta pelos mares e empurram capitão desavisado para briga grande.
@@ -1436,8 +1436,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Laje pequena de rocha limpa debaixo de um céu quase preto, com todo o tapete de nuvem repousando lá embaixo.
 **Fonte:** criação do jogo
 
-## RUN-ILH-recife-dos-marai-abismo-da-pedra-da-lua — Recife dos Marai (Abismo da Pedra da Lua)
-`mar: Ilha dos Homens-Peixe · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-recife-dos-marai-abismo-da-pedra-da-lua — Baixio das Cúpulas de Nácar
+`original: sim · mar: Ilha dos Homens-Peixe · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Os velhos da vala organizam a ronda submersa e escolhem quem sobe com recado para o pessoal de terra seca.
 **Economia:** Pérola em tom de leite, alga que clareia lanterna sem óleo e prático experiente para desviar de corrente funda.
 **Conflito atual:** A pedra clara do poço perde calor aos poucos enquanto bichos de mandíbula larga rondam mais perto dos telhados.
@@ -1445,98 +1445,98 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Cúpulas de madrepérola ao redor de uma boca funda, pintadas por brilho fraco de azul lavado e prata.
 **Fonte:** criação do jogo
 
-## RUN-VZ-001 — Fenda de Icathia (Portal do Vazio)
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SSS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-001 — Boca do Caldo Violeta
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SSS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** O cordão de vigia fecha o canal, bate carimbo em cada salvo-conduto e barra casco miúdo antes da boia de ferro.
 **Economia:** Sem banca nem lucro: só desembarca lingote de ferro, tambor de óleo grosso e marujo pago para não dormir em pé.
 **Conflito atual:** A garganta roxa engole a água sem fazer barulho e cospe bicho que corrói breu, tábua e coragem.
-**História:** Miolo do bloqueio no Portal do Vazio, este sorvedouro apagou linhas antigas de comércio e forçou rivais a dividir o mesmo cais de cerco. Marinheiro escolado sabe que o susto ali não vem em forma de onda alta, mas de tinta sumindo e proa sem rumo.
+**História:** Miolo do bloqueio no Cratera da Areia Roxa, este sorvedouro apagou linhas antigas de comércio e forçou rivais a dividir o mesmo cais de cerco. Marinheiro escolado sabe que o susto ali não vem em forma de onda alta, mas de tinta sumindo e proa sem rumo.
 **Aparência:** Paredões partidos em roda de um poço violeta parado onde até a espuma perde a voz antes da borda.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** Tentar fechar a boca na pancada sem aliviar a pressão do vazamento roxo pode abrir rasgos menores em outros mares.
 
-## RUN-VZ-002 — Bastião de Jax (Contenção Leste)
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-002 — Farol do Pavio Velho
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** A turma cascuda da ponta leste fecha o posto no apito e despacha de volta quem treme ao ouvir o vento arroxeado.
 **Economia:** Chapa de aço espesso, lanterna de pavio tratado contra sal e barrica de peixe seco para turno que não acaba nunca.
 **Conflito atual:** A maresia violeta rói reboco dia após dia enquanto os vigias mais antigos caem sem gente nova para cobrir a escala.
-**História:** Fincado no flanco leste do Portal do Vazio, o farol segura a última luz amarela que presta naquela água. Navio de carga mira só na chama do alto porque toda bússola gira igual pião perto do buraco.
+**História:** Fincado no flanco leste do Cratera da Areia Roxa, o farol segura a última luz amarela que presta naquela água. Navio de carga mira só na chama do alto porque toda bússola gira igual pião perto do buraco.
 **Aparência:** Torre atarracada de pedra clara segurando um lampião âmbar grosso que não apaga na garoa roxa.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** O azeite daquele pavio guarda a última centelha de uma irmandade que caiu tentando tapar a fenda.
 
-## RUN-VZ-003 — Muralha de Kassadin (Contenção Norte)
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-003 — Dique dos Filtros Secos
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** A guarda fiel a Kassadin controla cada escotilha, troca de filtro e porta de ferro sem abrir exceção.
 **Economia:** Máscara de lona embebida, cabo grosso de amarra e facão temperado para quebrar casca dura no escuro.
 **Conflito atual:** Galerias cavadas embaixo do alicerce obrigam os rondas a abrir valeta nova o dia inteiro sem um turno de folga.
-**História:** Postado na aba norte do cerco ao Portal do Vazio, o dique fecha o corredor mais traiçoeiro da baía. Dentro dos tubos ninguém levanta a voz: um grito fora de hora sacode poeira venenosa para dentro dos beliches.
+**História:** Postado na aba norte do cerco ao Cratera da Areia Roxa, o dique fecha o corredor mais traiçoeiro da baía. Dentro dos tubos ninguém levanta a voz: um grito fora de hora sacode poeira venenosa para dentro dos beliches.
 **Aparência:** Muralha baixa espetada de dutos de ar, faroletes vermelhos fracos e vigias combinando ronda só com o dedo.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** As plantas velhas do porão têm riscos a canivete deixados por quem já desceu e voltou com outra pele.
 
-## RUN-VZ-004 — Posto de Kai'Sa (Contenção Subterrânea)
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
-**Autoridade:** Batedores ligados a Kai'Sa mandam nas passarelas de baixo e tiram ferido do buraco sem fazer alarde.
+## RUN-VZ-004 — Girau das Lanternas Baixas
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SS · coleção: RUNETERRA_VAZIO`
+**Autoridade:** Batedores ligados a Najla Dantas mandam nas passarelas de baixo e tiram ferido do buraco sem fazer alarde.
 **Economia:** Apito de chumbo para sentir tremor no chão, biscoito seco em saco lacrado e sebo grosso contra queimadura ácida.
 **Conflito atual:** Esconder os ninhos fundos exige boca fechada para não gerar correria nos pesqueiros ancorados lá fora.
-**História:** Pendurado sobre os corredores inferiores do Portal do Vazio, o girau nasceu para escutar o que raspa a rocha por baixo. As tábuas rangem toda vez que a terra treme, dando segundos preciosos para o toque de alarme.
+**História:** Pendurado sobre os corredores inferiores do Cratera da Areia Roxa, o girau nasceu para escutar o que raspa a rocha por baixo. As tábuas rangem toda vez que a terra treme, dando segundos preciosos para o toque de alarme.
 **Aparência:** Passarelas finas presas por cabo sobre buraco fundo, com lanternas miúdas marcando onde a casca roxa abriu.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** Quem comanda o girau conhece frestas secas que passam bem longe dos ninhos mais cheios.
 
-## RUN-VZ-005 — Torre do Eco de Zilean (Vigia Temporal)
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-005 — Campanário do Pêndulo Parado
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** Os ajudantes reunidos por Zilean cuidam dos pesos de bronze e trancam o portão quando a nuvem violeta engrossa.
 **Economia:** Cronômetro de metal acertado à mão, tábua de aviso de maré e carta fresca das correntes mais podres.
 **Conflito atual:** O sino de ferro atrasa a batida sempre que a neblina densa cobre o pé da torre e baralha a hora da rendição.
-**História:** Montado como posto de escuta do Portal do Vazio, o campanário lê o ritmo da espuma para chutar quando vem nova leva. Lá em cima, o pó fica suspenso quase sem descer até o assoalho.
+**História:** Montado como posto de escuta do Cratera da Areia Roxa, o campanário lê o ritmo da espuma para chutar quando vem nova leva. Lá em cima, o pó fica suspenso quase sem descer até o assoalho.
 **Aparência:** Cilindro estreito de pedra clara entupido de roda dentada muda e sinos lustrados virados para a barra.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** Aquele badalar não marca o minuto de agora: ele guarda o eco de um naufrágio que quase engoliu o cais.
 
-## RUN-VZ-006 — Mar de Lavanda de Bel'Veth
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SSS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-006 — Bacia das Docas de Salmoura
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SSS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** Nenhuma coroa ou capitão cobra imposto nessa calmaria; o trecho inteiro dobra ao capricho frio de quem manda embaixo da tinta púrpura.
 **Economia:** Zero negócio permitido: só madeira solta e casco distraído atravessam a borda.
 **Conflito atual:** Vultos que copiam vela branca e trapiche de verdade enganam prático cansado e puxam barca para dentro da nata roxa.
-**História:** A poça grossa que escorre do Portal do Vazio transforma ilhotas velhas em moldes lisos e sem cheiro. Vigias dobram o afastamento porque até o remo novo troca de cor depois de poucas horas molhado ali.
+**História:** A poça grossa que escorre do Cratera da Areia Roxa transforma ilhotas velhas em moldes lisos e sem cheiro. Vigias dobram o afastamento porque até o remo novo troca de cor depois de poucas horas molhado ali.
 **Aparência:** Lâmina quieta de água arroxeada reluzindo igual óleo, cheia de recifes lisos com cara de casa sem porta nem janela.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** O que sobe dessa salmoura está aprendendo a imitar porto de verdade antes de tragar a enseada inteira.
 
-## RUN-VZ-007 — Desfiladeiro de Malzahar (Culto do Vazio)
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-007 — Ravina dos Panfletos Rasgados
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** Pregadores do círculo de Malzahar mandam nas curvas da garganta e calam no grito quem tenta dar meia-volta.
 **Economia:** Esperteza barata de vender mapa falso de resgate e recolher anel e bota de náufrago apavorado.
 **Conflito atual:** Gente sem rumo fura a linha de boias atrás de promessa de terra boa e não volta para cobrar o troco.
-**História:** Escondido numa dobra seca perto do Portal do Vazio, o reduto vende medo em voz mansa para empurrar coitado rumo ao buraco. A patrulha toca fogo em pano rasgado sempre que o vento joga papel até o trapiche.
+**História:** Escondido numa dobra seca perto do Cratera da Areia Roxa, o reduto vende medo em voz mansa para empurrar coitado rumo ao buraco. A patrulha toca fogo em pano rasgado sempre que o vento joga papel até o trapiche.
 **Aparência:** Ravina apertada de areia arroxeada, entupida de bandeira desbotada e trapos parados no ar sem brisa.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** Os pregadores juntam gente e ferro escondido para tentar rasgar fendas menores fora da vista do cais.
 
-## RUN-VZ-008 — Vigília do Limiar (Quarentena Conjunta)
-`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: S-SS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-008 — Cais das Três Cordas
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: S-SS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** Oficiais de Demacia, Noxus, Shurima e dos guardas de lanterna dividem o cais numa trégua azeda, cheia de carimbo e fila.
 **Economia:** Carvão em monte, barril de sal grosso, enfermeiro de isolamento e pólvora lacrada para não pegar umidade.
 **Conflito atual:** Capitães que se chutaram em outros mares agora brigam feio por vez na bica de água doce e no reparo de vela.
-**História:** Esse píer cinza só fica de pé para segurar o vazamento do Portal do Vazio longe das rotas de peixe e grão. Mesmo com três cordas separando as bandeiras, ninguém se faz de surdo quando a sirene berra e o horizonte fica roxo.
+**História:** Esse píer cinza só fica de pé para segurar o vazamento do Cratera da Areia Roxa longe das rotas de peixe e grão. Mesmo com três cordas separando as bandeiras, ninguém se faz de surdo quando a sirene berra e o horizonte fica roxo.
 **Aparência:** Roda de boias chumbadas, três trapiches cinzentos e flâmulas rivais batendo bem longe uma da outra.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** Metade da oficialidade esconde carta no bolso mandando catar lasca de O Vazio se a barragem rachar.
 
-## RUN-VZ-009 — O Abismo do Vazio
-`mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Portal do Vazio · tier: SSS · coleção: RUNETERRA_VAZIO`
+## RUN-VZ-009 — Lagoa Sem Horizonte
+`original: sim · mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · zona: Cratera da Areia Roxa · tier: SSS · coleção: RUNETERRA_VAZIO`
 **Autoridade:** Guarda nenhuma dá as caras e lei nenhuma resiste; sobra apenas o oco aberto mastigando cor e direção.
 **Economia:** Nem troca nem coleta: quem entra ali paga o preço perdendo o caminho de volta ao sol.
 **Conflito atual:** Uma fome silenciosa apaga diário de bordo, amuleto e tábua de convés sem nem levantar marola.
-**História:** Trecho mais fundo depois da boca do Portal do Vazio, a lagoa mistura céu e água num lençol só. Os poucos que voltaram remando repetem o mesmo conselho seco: olha para o joelho e não vira o pescoço.
+**História:** Trecho mais fundo depois da boca do Cratera da Areia Roxa, a lagoa mistura céu e água num lençol só. Os poucos que voltaram remando repetem o mesmo conselho seco: olha para o joelho e não vira o pescoço.
 **Aparência:** Plano sem fim sob névoa violeta, espelho morto sem sol, sem vento e sem risco de horizonte.
 **Fonte:** criação do jogo
 [mestre] **Segredo:** No fundo dessa calmaria até lembrança velha fica boiando solta feito casca vazia.
 
-## RUN-MON-nascente-estelar — Nascente Estelar
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-nascente-estelar — Bica do Musgo Branco
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Zeladores calados de Monte Targon controlam quem enche cantil e barram fogueira perto da pedra.
 **Economia:** Água gelada em cantil lacrado, raiz que acalma tosse e canto de pedra seca contra a rajada fria.
 **Conflito atual:** O carreiro encolhe na boca da tarde quando turmas rivais brigam pela vez no fio d'água.
@@ -1544,8 +1544,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Bacia natural de beirada clara cercada por pedra de musgo curto e florzinha branca.
 **Fonte:** criação do jogo
 
-## RUN-MON-topo-do-targon — Topo do Targon
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-topo-do-targon — Crista das Estacas Gastas
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Ninguém bota ordem nesse mirante; guias da encosta só apontam a descida segura antes que o céu feche.
 **Economia:** Manto forrado vendido caro no patamar de baixo, corda extra e recado pago para descer sem quebrar tornozelo.
 **Conflito atual:** Chuva de pedra chega sem avisar e obriga grupos que não se bicam a dividir o mesmo arco de rocha.
@@ -1553,8 +1553,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Lombo estreito de pedra pálida cheio de estaca comida pelo vento e nuvem grossa raspando a laje.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-templo-velado — O Templo Velado
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-templo-velado — Arcos do Pano Esfiapado
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Sentinelas de capuz claro e escribas velhos decidem quem levanta a cortina durante a ronda noturna.
 **Economia:** Cera pálida em maço, cópia de carta celeste e guarda paga de relíquias subidas da encosta.
 **Conflito atual:** Esperar lua limpa sem nuvem deixa todo mundo azedo e alimenta fofoca entre grupos da montanha.
@@ -1562,8 +1562,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Arcos compridos tampados por panos claros rasgados nas pontas, cheiro fraco de resina e parede lisa de geada.
 **Fonte:** criação do jogo
 
-## RUN-MON-trilha-do-desabamento — Trilha do Desabamento
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-trilha-do-desabamento — Atalho do Seixo Solto
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Batedores das vilas altas cravam bandeirinha vermelha e cortam a passagem quando o cascalho começa a escorrer.
 **Economia:** Guia pago para desviar de rachadura, picareta curta de ferro e aluguel de mula com casco acostumado à pedra.
 **Conflito atual:** Qualquer rajada mais forte solta laje ladeira abaixo e bota o viajante entre esperar parado ou pular correndo.
@@ -1571,8 +1571,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Corredor fino de pedrisco branco espremido entre um paredão de corte reto e um buraco coberto de névoa.
 **Fonte:** criação do jogo
 
-## RUN-MON-escadas-espiraladas — Escadas Espiraladas
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-escadas-espiraladas — Caracol da Agulha Alva
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Voluntários da vila varrem a geada dos degraus e mandam calar a boca perto das curvas mais apertadas.
 **Economia:** Barraca miúda de chá de casca, cajado entalhado em madeira dura e remendo rápido de sola de bota.
 **Conflito atual:** Quando o nevoeiro encosta na parede, ninguém enxerga quem vem descendo e a fila trava inteira na curva.
@@ -1580,8 +1580,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Espiral de laje alva abraçando um pilar de rocha, cheia de fitas desbotadas batendo no vento sobre as nuvens.
 **Fonte:** criação do jogo
 
-## RUN-MON-pico-pontestrelado — Pico Pontestrelado
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-pico-pontestrelado — Espeto do Sextante
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Vigiadores do céu guardam lunetas de latão sob chave e só liberam a pedra do meio para quem anota vento.
 **Economia:** Tábua de dias claros para subir vela, mapa de corrente alta e vidrinho de prisma vendido caro.
 **Conflito atual:** Os astrônomos batem boca por causa de estrela fora do ponto enquanto os rondas temem má notícia no mar.
@@ -1589,8 +1589,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Ponta fina de granito claro espetada em suportes de bronze, varrida por vento limpo que não traz chuva.
 **Fonte:** criação do jogo
 
-## RUN-MON-olho-dos-ra-horak — Olho dos Ra-Horak
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-olho-dos-ra-horak — Mirante dos Discos de Bronze
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Guerreiros de escudo polido seguram o pátio de lança atravessada e cobram juramento antes de apontar a escada.
 **Economia:** Aula seca de escudo, pasta de areia fina para lustrar bronze e farnel salgado para guarda de altitude.
 **Conflito atual:** A paranoia contra batedores noturnos transforma qualquer bota arrastada fora da fila em toque de alarme.
@@ -1598,8 +1598,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Torre baixa de pedra dourada aberta direto para a queda, cheia de discos de bronze lustrado pelo vento.
 **Fonte:** criação do jogo
 
-## RUN-MON-poleiro-do-dragao — Poleiro do Dragão
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-poleiro-do-dragao — Cornija das Garras Queimadas
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Nenhum mascate estica lona ali; só rastreador teimoso mede risco de garra na pedra antes de descer correndo.
 **Economia:** Alguma escama caída achada no barranco e escolta bem paga para curioso que não quer virar almoço.
 **Conflito atual:** Bafo quente subindo da grota avisa que bichos de asa larga voltaram para ajeitar ninho velho.
@@ -1607,8 +1607,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Borda larga de rocha escura queimada pelo sol, sulcos fundos no piso e ar quente rodando devagar.
 **Fonte:** criação do jogo
 
-## RUN-MON-vortice-mistico — Vórtice Místico
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-vortice-mistico — Roda-Vento do Desfiladeiro
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Eremitas e leitores de nuvem cercam o vão com pedra pintada de vermelho para ninguém avançar de olho fechado.
 **Economia:** Rascunho de corrente de ar e cabo grosso vendido para ancorar casco aéreo em emergência.
 **Conflito atual:** O giro muda de lado sem avisar e joga botes leves para bem longe do porto de cima.
@@ -1616,8 +1616,8 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Funil claro de nuvens rodando sem pressa em cima de um círculo de lajes lisas de tanto atrito.
 **Fonte:** criação do jogo
 
-## RUN-MON-anfitriao-das-escamas-de-nevoa — Anfitrião das Escamas de Névoa
-`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-anfitriao-das-escamas-de-nevoa — Arco do Peixe-Bruma
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Cronistas de idade e guardas do abrigo cuidam das placas talhadas e separam briga de viajante teimoso.
 **Economia:** Roda de conversa perto do fogareiro, cópia de relato de maré, troca de carta de vento e resina seca.
 **Conflito atual:** Cada aldeia vizinha inventa um final diferente para a serpente de bruma desenhada na laje do meio.
@@ -1627,7 +1627,7 @@ Códex: `MYS-001`, `EVT-006`
 
 **Subcultura:** Monte Targon — Histórias de Nuvem e Guardiões do Pico
 **Clima:** Brisa fria e cortante no fim da tarde, nuvem baixa parada no piso e céu liso por cima da crista
-**Vizinhos e rotas:** Costura as subidas de Nascente Estelar aos mirantes que vigiam os caminhos das Ilhas do Céu
+**Vizinhos e rotas:** Costura as subidas de Bica do Musgo Branco aos mirantes que vigiam os caminhos das Ilhas do Céu
 **Rivalidades:** Escribas do abrigo brigam com guias da encosta sobre se o bicho entalhado anuncia bonança ou temporal
 
 ## COR-ZNP-triangulo-florian — Triângulo Florian (Mar da Névoa Muda)

@@ -1,12 +1,12 @@
 # Bestiário de Runeterra e do Vazio
 
-Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de League of Legends e fauna típica de cada região e do Portal do Vazio.
+Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de League of Legends e fauna típica de cada região e do Cratera da Areia Roxa.
 
 - Escala de rank: `E` a `SSS`.
 - Sem comentário de dados do jogo nas entradas novas.
 
-## RUN-BST-plumageiro-rastreador — Plumageiro Rastreador
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-plumageiro-rastreador — Saracura de Bico Curvo
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carroceiros do West Blue dizem que onde essa ave baixa fica parada sem fazer barulho, tem bicho grande escondido no capim.
 **Lore confirmada:** Ave pernalta magra do porte de um cão pequeno, penas cor de barro salpicadas de branco e bico achatado, comum nas estradas de Demacia.
 **Ecologia:** Aninha em touceira seca no pasto ventoso e corre ligeiro pelo chão atrás de besouro, rato e lagarto antes de dar voos rasos.
@@ -15,8 +15,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas rijas boas para pena de seta; o maior estrago é uma bicada no dedo de quem tenta pegar viva.
 **Fonte:** criação do jogo
 
-## RUN-BST-precursora-de-rapina — Precursora de Rapina
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-precursora-de-rapina — Gavião de Penhasco Claro
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Criadores de ovelha em Demacia fecham o curral cedo quando enxergam sombra larga dando duas voltas na mesma ladeira.
 **Lore confirmada:** Ave de rapina robusta, maior que águia de maré, de asa marrom-tijolo e barriga pintada, às vezes criada em poleiro mas bruta quando cresce solta no West Blue.
 **Ecologia:** Faz ninho em paredão de pedra branca e mergulha em silêncio contra o sol para catar cordeiro fora do grupo.
@@ -25,8 +25,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Garras curvas e penas largas vendem bem para armeiros; rasante mal aparado rasga ombro e couro de capa.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-valente — Poro Valente
-`família: Poros · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-valente — Ouriço-de-Lã Fardado
+`original: sim · família: Poros · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guardas de cais no West Blue juram que um bicho peludo com tampa de barril nas costas já desfilou com a tropa inteira até a taverna sem perder o passo.
 **Lore confirmada:** Ouriço-de-lã pequeno e redondinho, pelo branco encaracolado, orelhas caídas e uma tampa de caneca amarrada no lombo por recruta entediado.
 **Ecologia:** Vive perto de quartel e porto nas planícies comendo resto de pão, casca de queijo e carinho de vigia com sono.
@@ -35,8 +35,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Só chumaço de lã fofa solto na troca de pelo; o risco real é tropeçar nele de noite e derrubar a panela.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-solitario — Poro Solitário
-`família: Poros · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-solitario — Lontra-de-Neve Solta
+`original: sim · família: Poros · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Tropeiros do North Blue avisam que dividir sopa com um bicho desses perdido na neve garante companhia — e mais cinco pedindo prato no amanhecer.
 **Lore confirmada:** Lontra-de-neve miúda de focinho curto, pata gorda e bigode duro cinza, que perdeu o bando na ventania e segue cheiro de comida quente.
 **Ecologia:** Cava toca rasa debaixo de barranco nevado em Freljord para fugir do vento cortante e se esconde atrás de pedra morna.
@@ -45,8 +45,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Não paga matar criatura tão mansa; se deixarem perto da lona, esquenta os pés de quem dorme sem morder.
 **Fonte:** criação do jogo
 
-## RUN-BST-filhote-de-yeti — Filhote de Yeti
-`família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-filhote-de-yeti — Filhote de Gigante-da-Lapa
+`original: sim · família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caçadores do North Blue lembram sempre: achou cria peluda brincando na neve sozinha, olha logo para a crista atrás.
 **Lore confirmada:** Filhote do porte de um bezerro largo, coberto de pelo cor de farinha, quatro braços desengonçados e risada alta que ecoa longe.
 **Ecologia:** Cresce em caverna seca nas encostas frias e treina caça rolando pelota de neve sobre buraco de lebre.
@@ -55,8 +55,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Nenhum couro paga atrair a mãe adulta; mesmo sozinho, um esbarrão do filhote já joga homem no chão.
 **Fonte:** criação do jogo
 
-## RUN-BST-tropa-de-elnuks — Tropa de Elnuks
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-tropa-de-elnuks — Manada de Boi-da-Neve
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carroceiro experiente no North Blue sabe que quando esse rebanho decide cruzar o vale, até capitão teimoso desce do cavalo e espera.
 **Lore confirmada:** Manada compacta de bovinos atarracados de pelo espesso castanho e chifre chato voltado para fora, que anda colada contra lobo e vento forte.
 **Ecologia:** Roda pasto congelado cavando a neve com casco largo até achar capim duro e musgo rasteiro.
@@ -65,8 +65,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro grosso de inverno, chifre duro e carne farta; entrar na frente da disparada vira carroça ao avesso.
 **Fonte:** criação do jogo
 
-## RUN-BST-lobo-das-glacipresas — Lobo das Glacipresas
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-lobo-das-glacipresas — Lobo-Serrado de Geada
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pastores do North Blue garantem que o uivo desse lobo esfria a nuca antes de o vulto sair do pinheiro.
 **Lore confirmada:** Predador magro e comprido de pelo azul-cinzento e dentes duros gelados que deixam queimadura branca onde cravam.
 **Ecologia:** Caça em dupla pela mata fechada de neve funda, cansando presa grande até ela perder o passo.
@@ -75,8 +75,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pele boa para casaco de travessia e dente usado em cabo de faca; mordida mal limpa apodrece depressa no frio.
 **Fonte:** criação do jogo
 
-## RUN-BST-falcao-dos-pressagios — Falcão dos Presságios
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-falcao-dos-pressagios — Peneira-da-Neve
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescadores do gelo dizem que se essa ave clara pousa na retranca antes de largar âncora, vem ventania de cortar rosto.
 **Lore confirmada:** Ave fina de penas cinza-claro e rabo bifurcado, pouco maior que corvo, comum nas escarpas ventosas de Freljord.
 **Ecologia:** Aproveita corrente fria bem alto para achar resto de caça e roedor perdido no campo branco do North Blue.
@@ -85,8 +85,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas claras procuradas por gente supersticiosa e flecheiros; no máximo arranha dedo de curioso.
 **Fonte:** criação do jogo
 
-## RUN-BST-garreroz-alfa — Garreroz Alfa
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-garreroz-alfa — Quebra-Tora de Geada
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Lenhadores do North Blue juram que um adulto sozinho partiu uma cerca de toras ao meio só para lamber barril de toucinho.
 **Lore confirmada:** Besta quadrúpede pesada com lombo encouraçado de osso grosso, chifre curto e unhas largas capazes de abrir tronco congelado.
 **Ecologia:** Marca trecho grande na encosta gelada, dorme pouco e caça boi-da-neve desgarrado quando o inverno aperta.
@@ -95,8 +95,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro duríssimo, banha de lamparina e unha ótima para ferramenta; uma patada direta quebra escudo e costela juntos.
 **Fonte:** criação do jogo
 
-## RUN-BST-elnuk-bovino — Elnuk Bovino
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-elnuk-bovino — Boi-Lã de Trenó
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Criadores do North Blue brincam que esse boi puxa duas carroças na subida, contanto que ninguém meta chicote no lombo.
 **Lore confirmada:** Bovino parrudo de pelo castanho comprido, corcova grossa e chifres largos usados para empurrar neve e espantar lobo faminto.
 **Ecologia:** Pasta em grupinhos pelos campos frios de Freljord e encosta em parede de pedra quando vira nevasca.
@@ -105,8 +105,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Carne farta, sebo limpo e couro pesado; chifrada de perto joga homem adulto longe na neve.
 **Fonte:** criação do jogo
 
-## RUN-BST-yeti-ancestral — Yeti Ancestral
-`família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-yeti-ancestral — Velho Gigante-da-Lapa
+`original: sim · família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Velhos de fogueira no North Blue falam baixo sobre gigantes de quatro braços que lembram caminhos apagados antes da primeira vila.
 **Lore confirmada:** Fera velha e imensa de pelo azul-acinzentado nas costas, chifre grosso trincado e braço capaz de arremessar lasca de geleira.
 **Ecologia:** Mora em pico alto e fenda funda de gelo, descendo ao vale só quando a comida some ou forasteiro mexe na toca.
@@ -115,8 +115,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pele rara ótima contra vento extremo e caco de gelo antigo; encarar sem bando armado termina em osso moído.
 **Fonte:** criação do jogo
 
-## RUN-BST-coracao-da-fofuteia — Coração da Fofuteia
-`família: Poros · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-coracao-da-fofuteia — Novelo de Lontra-de-Neve
+`original: sim · família: Poros · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Bêbados de porto no North Blue juram ter visto uma bola gigante de bicho peludo rolando morro abaixo atrás de um saco de biscoito.
 **Lore confirmada:** Bolo vivo e barulhento formado por dezenas de lontras-de-neve agarradas umas nas outras por calor e teimosia, descendo rampa feito pedra macia.
 **Ecologia:** Aparece nas noites mais cruéis de Freljord quando o bando inteiro gruda junto para não gelar e acaba levando tudo na frente.
@@ -125,8 +125,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Deixa só tufo de pelo macio no chão; o perigo de verdade é virar tapete embaixo de uma avalanche peluda.
 **Fonte:** criação do jogo
 
-## RUN-BST-lobo-espreitador — Lobo Espreitador
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-lobo-espreitador — Lobo Ronda-Fogueira
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Sentinela que pisca demais no turno do North Blue acorda sem o saco de charque e com marca de pata colada na bota.
 **Lore confirmada:** Lobo magro de pelo branco encardido, menor que os caçadores de gelo, mas bem mais calado ao rondar barraca.
 **Ecologia:** Fica na borda das estradas nevadas seguindo caravana de longe para catar sobra e morder bicho ferido.
@@ -135,8 +135,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pele simples para forrar casaco e dente comum; belisca tornozelo distraído, mas corre se levar resposta.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-poderoso — Poro Poderoso
-`família: Poros · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-poderoso — Bode-Anão do Norte
+`original: sim · família: Poros · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carregadores do North Blue contam que um bicho baixinho de chifre grosso ganhou no peito uma disputa de cabeçada contra bode adulto.
 **Lore confirmada:** Bode-anão largo e atarracado, barba espessa cheia de gelo, perna curta e orgulho bem maior que a altura.
 **Ecologia:** Costuma andar na frente de bandos menores em campo frio, espantando raposa e cachorro curioso para longe dos filhotes.
@@ -145,8 +145,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lã fechada ótima se tosada com jeito; cabeçada direta na canela deixa roxo por uma semana.
 **Fonte:** criação do jogo
 
-## RUN-BST-yeti-gelido — Yeti Gélido
-`família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-yeti-gelido — Gigante-da-Lapa Branco
+`original: sim · família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Batedores de passo frio no North Blue garantem que o ar cai de temperatura de repente antes desse bicho virar a curva da fenda.
 **Lore confirmada:** Fera adulta agressiva de pelo rijo cheio de pingente de gelo, queixo largo e bafo capaz de endurecer capa molhada no ar.
 **Ecologia:** Caça nas partes altas das geleiras, derrubando presa grande com pancada que racha a crosta branca.
@@ -155,8 +155,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Dentes grossos, couro frio e pedra de gelo duro para oficina; briga sem preparo custa dedo congelado ou pior.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-parrudo — Poro Parrudo
-`família: Poros · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-parrudo — Lontrinha de Pátio
+`original: sim · família: Poros · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Aprendizes de pátio em Ionia riem de um bicho redondo que repete soco no ar até dormir de barriga no sol.
 **Lore confirmada:** Lontrinha de pelo claro aparado, fita vermelha velha amarrada na testa por aluno e peito estufado o dia inteiro.
 **Ecologia:** Vive perto de escola de luta e vila arborizada da Grand Line, comendo arroz frio e correndo atrás de folha solta.
@@ -165,8 +165,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Motivo nenhum para caçar; só rende risada e um encontrão leve no tornozelo de quem anda distraído.
 **Fonte:** criação do jogo
 
-## RUN-BST-demonio-da-sombra — Demônio da Sombra
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-demonio-da-sombra — Puxa-Capa de Raiz
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigias da madrugada na Grand Line evitam árvore muito fechada porque dizem que algumas manchas do chão levantam e puxam a barra do casaco.
 **Lore confirmada:** Bicho miúdo de névoa seca e unhas finas, do porte de um cão magro, nascido de resto de medo acumulado em mato velho.
 **Ecologia:** Fica entocado em beco úmido e raiz oca, só aparecendo para assustar gente cansada ou perdida sem lanterna.
@@ -175,8 +175,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Sobra só cinza fina sem serventia; o chato é levar arranhão frio e perder o rumo no escuro.
 **Fonte:** criação do jogo
 
-## RUN-BST-sabio-do-zefiro — Sábio do Zéfiro
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-sabio-do-zefiro — Mocho-de-Bambu
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescadores de ilha arborizada na Grand Line dizem que escutar essa coruja piando em cima do bambu promete brisa mansa até o cais.
 **Lore confirmada:** Ave alta e quieta de penas verde-acinzentadas, cara redonda serena e asas largas capazes de jogar vento forte em cada batida.
 **Ecologia:** Dorme no topo mais alto das matas da Grand Line e afasta fogo e caçador barulhento para longe das árvores velhas.
@@ -185,8 +185,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas leves boas para remendar biruta e vela fina; mexer no ninho em beira de barranco pode render queda feia.
 **Fonte:** criação do jogo
 
-## RUN-BST-escamossauro — Escamossauro
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-escamossauro — Lagarto-de-Casca Densa
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carpinteiros de Ionia vivem xingando um lagarto largo de costas duras que derruba pilha de tábua caçando besouro gordo.
 **Lore confirmada:** Réptil pesado do tamanho de cavalo baixo, escama verde-oliva espessa e rabo grosso que serve de tacape na Grand Line.
 **Ecologia:** Frequenta clareira úmida e beira de rio, pegando sol em pedra chata de manhã e fuçando casca podre à tarde.
@@ -195,8 +195,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escama boa para cobrir escudo leve e carne firme; chicotada do rabo quebra perna num estalo.
 **Fonte:** criação do jogo
 
-## RUN-BST-o-empireo — O Empíreo
-`família: Dragões e Serpes · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-o-empireo — Serpe-de-Fumaça Clara
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Marujos da Grand Line garantem ter visto uma serpente comprida de fumaça clara cortando nuvem de temporal acima das matas de Ionia.
 **Lore confirmada:** Serpe antiga de corpo fino, escamas que mudam de cor no sol e bafo seco que pega fogo fácil em copa ressecada.
 **Ecologia:** Fica em pico coberto de neblina acima da mata e raramente desce, só para caçar bicho grande ou espantar frota teimosa.
@@ -205,8 +205,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas raras ótimas contra calor e tendão elástico para arco forte; brigar em campo aberto costuma terminar em brasa.
 **Fonte:** criação do jogo
 
-## RUN-BST-cria-preciosa — Cria Preciosa
-`família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cria-preciosa — Aranha-de-Bota Fina
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Soldado acampado em encosta de pedra na Grand Line sacode o calçado antes de calçar porque bicho do tamanho de punho já estragou muita marcha.
 **Lore confirmada:** Aranha jovem de casca preta lustrosa e pernas ágeis, criada em ninhada cheia perto de fenda maior.
 **Ecologia:** Entoca em rachadura de muro e pedra solta, saindo à noite atrás de inseto e camundongo.
@@ -215,8 +215,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pingo pequeno de veneno útil em botica; a picada queima e dá febre chata, pior se vier bando junto.
 **Fonte:** criação do jogo
 
-## RUN-BST-anfitria-aracnidea — Anfitriã Aracnídea
-`família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-anfitria-aracnidea — Mãe-de-Saco Branca
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Exploradores de caverna na Grand Line avisam que derrubar a aranha grande no fundo é só meio serviço quando a bolsa branca dela rasga.
 **Lore confirmada:** Aranha enorme do tamanho de carroça baixa, barriga clara inchada carregando dezenas de filhotes prontos para pular.
 **Ecologia:** Arma teia grossa feito cabo de âncora em boca de gruta rochosa, pegando mula de carga e vigia distraído.
@@ -225,8 +225,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Fio duro ótimo para cordame e bolsa cheia de veneno; ficar embrulhado no meio das crias raramente tem saída.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-carinhoso — Poro Carinhoso
-`família: Poros · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-carinhoso — Cão-de-Lã de Guarita
+`original: sim · família: Poros · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Veteranos de posto de pedra na Grand Line fingem cara feia, mas todo dia sobra pão duro para o bicho peludo que dorme perto da porteira.
 **Lore confirmada:** Cão-de-lã baixinho de pelo macio claro e cara mansa que encosta o focinho em qualquer sujeito cansado ou machucado.
 **Ecologia:** Acompanha comboio lento entre pedreira e acampamento e tira soneca colado nas patas dos cavalos.
@@ -235,8 +235,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Nenhuma razão para bater num bicho manso desses; não machuca ninguém e acalma montaria assustada.
 **Fonte:** criação do jogo
 
-## RUN-BST-aranha-domestica — Aranha Doméstica
-`família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-aranha-domestica — Aranha-de-Caibro
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Donos de hospedaria em vila de pedra na Grand Line dizem que certos porões não têm um rato sequer porque uma aranha grande tomou conta das vigas.
 **Lore confirmada:** Aranha do porte de gato adulto, patas peludas cinzentas e temperamento fechado dentro de adega e depósito escuro.
 **Ecologia:** Fica parada em viga alta e fresta de muro, descendo num fio só quando sente tábua vibrando lá embaixo.
@@ -245,8 +245,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Fio forte bom para costura grossa; picada deixa o braço dormente por horas se demorar a lavar.
 **Fonte:** criação do jogo
 
-## RUN-BST-robo-de-montagem — Robô de Montagem
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-robo-de-montagem — Estivador de Lata
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Estivadores do West Blue avisam para não mexer em máquina velha encostada no cais porque ela ainda tenta parafusar quem passa perto.
 **Lore confirmada:** Boneco atarracado de latão e ferro com duas pinças articuladas, feito em Piltover para levantar caixote e fechar chapa.
 **Ecologia:** Anda por pátio portuário e galpão vazio repetindo serviço antigo enquanto sobrar pressão na caldeira de mola.
@@ -255,8 +255,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Engrenagem boa, mola firme e caldeirinha reaproveitável; pinça fechada no antebraço quebra osso sem dó.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-audacioso — Poro Audacioso
-`família: Poros · mar: West Blue · bioma: portuaria · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-audacioso — Furão-de-Oficina
+`original: sim · família: Poros · mar: West Blue · bioma: portuaria · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Estivadores do West Blue juram que viram um bicho peludo de óculos tortos pulando de telhado em telhado com um foguetinho de cobre nas costas.
 **Lore confirmada:** Furão elétrico e agitado criado por aprendiz de oficina, bigode chamuscado e bolsa de ferramentas amarrada no lombo.
 **Ecologia:** Corre pelo cais e oficina do West Blue roubando parafuso lustroso e pegando carona em carrinho de carga.
@@ -265,8 +265,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Não vale a caçada; o estrago maior é ferramenta derrubada da bancada e barra da calça sapecada.
 **Fonte:** criação do jogo
 
-## RUN-BST-espectro-da-nevoa — Espectro da Névoa
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-espectro-da-nevoa — Puxa-Remo de Brejo
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Barqueiros da Grand Line repetem sempre: não responda chamado vindo do meio do brejo quando a neblina para sem vento.
 **Lore confirmada:** Vulto fino feito de fumaça fria de brejo, braços compridos quase sem osso e toque que rouba calor na hora.
 **Ecologia:** Boia sobre canal morto e mangue fechado da Grand Line atrás de barulho de remo e vela acesa sozinha.
@@ -275,8 +275,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Fica só poeira úmida sem valor; deixar dois chegarem perto paralisa o braço de tanto frio.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-sinistro — Poro Sinistro
-`família: Poros · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-sinistro — Gambá-de-Musgo
+`original: sim · família: Poros · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Marinheiros supersticiosos contam que até nos brejos fechados da Grand Line vive um bicho arrepiado que dá risinho fino e corre atrás de rato de cais.
 **Lore confirmada:** Gambá pequeno de pelo cinza-arroxeado espetado e olho claro esverdeado, mais bagunceiro do que perigoso de verdade.
 **Ecologia:** Faz toca entre raiz podre e tábua de bote quebrado no mangue, comendo cogumelo e resto de panela.
@@ -285,8 +285,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Não compensa caçar; no máximo arranca um pulo no escuro e mastiga cadarço de quem senta no chão.
 **Fonte:** criação do jogo
 
-## RUN-BST-terror-aracnideo — Terror Aracnídeo
-`família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-terror-aracnideo — Patuda-de-Brejo
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia de mangue na Grand Line marca com giz branco a árvore onde o estalo dessa aranha corta o coro dos sapos.
 **Lore confirmada:** Aranha magra de perna comprida escura e olho verde opaco, ligeira o bastante para atravessar poça parada sem afundar.
 **Ecologia:** Caça no escuro em lagoa turva, escondida debaixo de raiz torta para pular em presa distraída.
@@ -295,8 +295,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Glândula boa para boticário; mordida traz calafrio forte e vista tonta depressa.
 **Fonte:** criação do jogo
 
-## RUN-BST-predadora-desenfreada — Predadora Desenfreada
-`família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-predadora-desenfreada — Caranguejeira-de-Estiva
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Sobreviventes de brejo na Grand Line dizem que quando essa aranha escolhe um alvo, ela apanha sem parar e segue batendo até derrubar a porta.
 **Lore confirmada:** Aranha bruta do porte de cavalo magro, casca cheia de espinho escuro e mandíbula grossa que rasga couro duplo.
 **Ecologia:** Toma conta de trecho fundo de mangue, rondando passarela estreita onde viajante não consegue desviar.
@@ -305,8 +305,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Casca dura boa para ombreira e fio grosso; deixar colar no peito quase sempre custa membro.
 **Fonte:** criação do jogo
 
-## RUN-BST-crocolito-ancestral — Crocólito Ancestral
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-crocolito-ancestral — Jacaré-de-Laje
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescadores da Grand Line avisam para nunca botar pé em tronco de musgo com duas fileiras retas de calo duro na lama.
 **Lore confirmada:** Jacaré imenso de costas rijas feito pedra de calçada velha e bocarra pesada, capaz de esperar imóvel horas inteiras na margem.
 **Ecologia:** Enterra quase o corpo todo no barranco lodoso atrás de boi perdido, canoa rasa e caçador distraído.
@@ -315,8 +315,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro duro bem pago por seleiro e dente enorme; ser arrastado para o fundo raramente dá chance.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-saqueador — Poro Saqueador
-`família: Poros · mar: East Blue · bioma: oceano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-saqueador — Sagui-de-Porão
+`original: sim · família: Poros · mar: East Blue · bioma: oceano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Marujos do East Blue garantem que um bichinho de lenço vermelho já carregou o queijo inteiro do capitão descendo pela amarra da âncora.
 **Lore confirmada:** Sagui gorducho de pelo salgado, fita velha amarrada no pescoço e vício incurável em roubar lanche de convés.
 **Ecologia:** Viaja escondido em porão de barco mercante, saltando de amurada em amurada quando atraca em porto cheio.
@@ -325,8 +325,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ninguém mata mascote de barco por besteira; o pior prejuízo é ficar sem ceia no turno da madrugada.
 **Fonte:** criação do jogo
 
-## RUN-BST-colecionadora-de-naufragios — Colecionadora de Naufrágios
-`família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-colecionadora-de-naufragios — Casco-Andante de Âncora
+`original: sim · família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Velhos timoneiros do East Blue falam de uma ilhota de tábuas podres que afunda sem aviso quando algum curioso rema até lá.
 **Lore confirmada:** Tartaruga marinha colossal de casco áspero cheio de proa quebrada, âncora velha e corrente cravada nas costas.
 **Ecologia:** Roda rota de temporal no oceano aberto mastigando destroço inteiro e puxando embarcação lenta para baixo.
@@ -335,8 +335,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ferro bom e baú preso no casco rendem fortuna, mas encarar sem navio bem armado vira naufrágio na certa.
 **Fonte:** criação do jogo
 
-## RUN-BST-estatua-de-macaco — Estátua de Macaco
-`família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-estatua-de-macaco — Sapo-de-Pavio
+`original: sim · família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Contrabandistas do East Blue dizem para nunca chutar barrilzinho pintado de sapo que aparecer largado no trapiche.
 **Lore confirmada:** Sapo tosco feito de aduela velha e pólvora prensada com mola de cobre nas pernas, montado por pirata de cais para saltar e estourar.
 **Ecologia:** Fica em bote abandonado, beira de cais e esconderijo de praia como cilada barata de bando rival.
@@ -345,8 +345,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Desarmado no tempo certo, rende pólvora seca e madeira; se estourar colado, rasga vela e queima braço.
 **Fonte:** criação do jogo
 
-## RUN-BST-olho-abissal — Olho Abissal
-`família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-olho-abissal — Enguia-de-Lanterna
+`original: sim · família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescadores de alto-mar do East Blue recolhem a rede na corrida toda vez que um clarão amarelo sobe devagar debaixo da espuma.
 **Lore confirmada:** Enguia gigante de couro liso com um bulbo redondo claro na testa usado para cegar cardume e marujo em noite sem lua.
 **Ecologia:** Sobe da fossa funda para engolir peixe inteiro e derrubar barco pequeno afastado da costa.
@@ -355,8 +355,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Óleo claro muito caro para farol; encarar a investida em bote de remo vira a canoa num piscar.
 **Fonte:** criação do jogo
 
-## RUN-BST-a-fera-submarina — A Fera Submarina
-`família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-a-fera-submarina — Cação-de-Sino
+`original: sim · família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mergulhadores do East Blue contam que às vezes o banco de areia mexe sozinho, abre duas nadadeiras e engole o sino de descida.
 **Lore confirmada:** Tubarão grosso de pele cinzenta cheia de calos e boca larga forrada de dentes serrados, muito rápido em água funda.
 **Ecologia:** Ronda canal de porto e recife acompanhando navio que joga tripas de peixe pela borda.
@@ -365,8 +365,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Dentes duros, posta firme e óleo de fígado bem pago; bote sem chapa racha no meio na primeira batida.
 **Fonte:** criação do jogo
 
-## RUN-BST-devorador-das-profundezas — Devorador das Profundezas
-`família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-devorador-das-profundezas — Boca-de-Chalupa
+`original: sim · família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Capitães mercantes do East Blue dobram a escolta na vala funda porque dizem que uma boca maior que chalupa sobe sem dar sinal.
 **Lore confirmada:** Bicho marinho comprido de bocarra elástica capaz de engolir canoa inteira com remador, carga e tudo.
 **Ecologia:** Mora em fenda funda do oceano e sobe na maré cheia atrás de cardume grande e navio solitário.
@@ -375,8 +375,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Barba resistente, âmbar marinho e dente enorme caríssimo; atrasar a fuga significa sumir sem deixar tábua.
 **Fonte:** criação do jogo
 
-## RUN-BST-submiaurino — Submiaurino
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-submiaurino — Barrica-de-Periscópio
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Marinheiros do West Blue juram ter visto um guaxinim de boné espiando por tubo de latão antes de um barril de ferro soltar espuma no cais.
 **Lore confirmada:** Bote de lata fechado e submersível tocado por dois guaxinins espertos de oficina, com garra de mola e carga de ar.
 **Ecologia:** Cruza doca e canal do West Blue caçando peixe gordo e pregando peça em patrulha lenta.
@@ -385,8 +385,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Válvula boa, engrenagem de cobre e luneta inteira; carga de perto abre rombo sério em barco pequeno.
 **Fonte:** criação do jogo
 
-## RUN-BST-terror-das-mares — Terror das Marés
-`família: Colossos do Mar · mar: Grand Line · bioma: pantano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-terror-das-mares — Alagadeira de Salmoura
+`original: sim · família: Colossos do Mar · mar: Grand Line · bioma: pantano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Práticos dos estuários da Grand Line dizem que quando a água baixa de uma vez e deixa o lodo sem borbulha, não é calmaria: a carcaça está tomando fôlego embaixo da lama.
 **Lore confirmada:** Bicho marinho descomunal de ossatura à mostra, couro acinzentado cheio de cracas e goela que cospe rajadas de salmoura trincando de fria.
 **Ecologia:** Esconde-se em manguezais fundos e canais enlameados da Grand Line, onde embosca barcos encalhados na maré baixa e puxa vigias desatentos para o brejo.
@@ -395,8 +395,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Costelas pesadas disputadas por construtores de arpão e banha fria usada em tintas de casco; sem equipe treinada e fogo contínuo, quebra uma escuna ao meio.
 **Fonte:** criação do jogo
 
-## RUN-BST-fera-da-casca — Fera da Helena Padilha
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-fera-da-casca — Toco-Mordedor
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Cortadores de lenha da Grand Line sempre dão dois chutes no tronco antes de sacar o machado, porque metade dos tocos caídos nessa mata cria perna e morde o calcanhar.
 **Lore confirmada:** Bicho pequeno do feitio de um cachorro torto, montado em casca podre, cipó molhado e galhos afiados que andam sozinhos por conta da umidade carregada do pântano.
 **Ecologia:** Fica estirado junto a raízes velhas nos alagados da Grand Line, fingindo ser lenha até alguém encostar a bota ou sentar para comer.
@@ -405,8 +405,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Rende apenas cavaco úmido e seiva turva sem valor no porto; o incômodo são os arranhões cheios de terra que inflamam depressa.
 **Fonte:** criação do jogo
 
-## RUN-BST-sapo-espinhoso — Sapo Espinhoso
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-sapo-espinhoso — Rã-de-Sovela
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mateiros da Grand Line não confiam em pedra redonda no meio do brejo: quem senta para descansar acorda com a bunda cheia de espeto e um coaxar na orelha.
 **Lore confirmada:** Anfíbio barrigudo do porte de um barril de salmoura, forrado de pontas rígidas no dorso e coberto por gosma que arde igual pimenta na ferida.
 **Ecologia:** Passa o dia afundado até os olhos nas lagoas rasas da Grand Line, estalando a língua grudenta em besouros grandes e aves que voam baixo.
@@ -415,8 +415,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Boticários pagam bem pela secreção irritante e seleiros aproveitam o couro grosso; um passo errado no dorso abre cortes que infeccionam em poucas horas.
 **Fonte:** criação do jogo
 
-## RUN-BST-lagarto-boemio — Lagarto Boêmio
-`família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-lagarto-boemio — Calango-de-Rolha
+`original: sim · família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Garçons do cais do East Blue guardam a torneira dos barris com corrente porque um calango de duas pernas e pano amarrado no pescoço bebe as sobras e dá rabanada em quem cobra a conta.
 **Lore confirmada:** Réptil bípede atarracado e de cara feia, cria de doca e areia batida, forte o suficiente para tombar mesa de taverna cheia de garrafa.
 **Ecologia:** Circula por trapiches, feiras de peixe e praias do East Blue catar restos de peixe frito, tampas de rolha e briga barata de estivador.
@@ -425,8 +425,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro grosso para cinto e eventuais frascos furtados enfiados na faixa; mordida e rabada juntas partem os dedos de qualquer curioso.
 **Fonte:** criação do jogo
 
-## RUN-BST-polvo-boxeador — Polvo Boxeador
-`família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-polvo-boxeador — Molenga-de-Porrete
+`original: sim · família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carregadores do East Blue nunca apostam braço-de-ferro no trapiche quando a maré sobe, porque o molusco encarnado aparece na beira e trapaceia usando os outros sete braços por baixo da tábua.
 **Lore confirmada:** Cefalópode parrudo do tamanho de um marujo acocorado, capaz de aguentar alguns minutos no seco para bater forte com os tentáculos grossos.
 **Ecologia:** Mora em fendas fundas sob as estacas dos portos do East Blue, trepando no cais na preamar para pilhar siri e balde de isca.
@@ -435,8 +435,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Saco de tinta negra muito valorizado por cartógrafos e carne dura apreciada em caldeirada; uma pancada seca joga marujo distraído no canal.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-furioso — Dragão Furioso
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-furioso — Soprador de Serra-Ruiva
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Lavrador das planícies do West Blue apaga candeia e fogão assim que o vento vira quente de noite e a vidraça treme com um ronco vindo da serra.
 **Lore confirmada:** Dragão adulto de lombo cor de telha velha, asas largas feito pano de galeão e baforada quente o bastante para dobrar ferro de ferrador.
 **Ecologia:** Faz toca em fendas quentes e gargantas secas acima das terras de Demacia, baixando ao vale para levar boi inteiro e cabra criada.
@@ -445,8 +445,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placas de escama disputadas por armeiros e glândula quente raríssima; tentar peitar um desses sem tropa inteira acaba em cinza de porto.
 **Fonte:** criação do jogo
 
-## RUN-BST-kadregrin-o-infernal — Kadregrin, o Infernal
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-kadregrin-o-infernal — Mordaz de Serra-Funda
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Soldado velho de guarita baixa a voz quando lembra da noite em que três postos na serra arderam até o chão e a única coisa que sobrou em pé foi a marca de chifre na pedra.
 **Lore confirmada:** Dragão velho e gigantesco de chifres tortos cor de carvão, couro riscado por dezenas de lanças e fogo grosso que gruda no tijolo feito piche aceso.
 **Ecologia:** Toma conta sozinho das cristas altas do West Blue e expulsa a mordida qualquer dragão menor que cisme de caçar na sua encosta.
@@ -455,8 +455,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas grossas quase impossíveis de furar e cinza quente de alto preço; encarar essa fera sem preparo significa perder a companhia e o vilarejo ao pé da serra.
 **Fonte:** criação do jogo
 
-## RUN-BST-matriarca-vigilante — Matriarca Vigilante
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-matriarca-vigilante — Choca-de-Bronze
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caçador calejado do West Blue avisa que catar ovo nas escarpas é pedir para uma parede de escama rasgar o telhado da sua casa antes do café.
 **Lore confirmada:** Dragoa adulta de peito largo e couro acobreado, brava com qualquer vulto e capaz de varar a noite inteira vigiando a entrada da toca.
 **Ecologia:** Bota ninho em grutas altas de frente para as campinas de Demacia e nunca se afasta muito na caça para não deixar a ninhada sozinha.
@@ -465,8 +465,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas de cobre boas para escudo e garras compridas; mexer na ninhada atrai perseguição sem trégua até o último fôlego.
 **Fonte:** criação do jogo
 
-## RUN-BST-florzinha-de-estimacao — Florzinha de Estimação
-`família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-florzinha-de-estimacao — Brotinho-de-Bolso
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Roceiro da Grand Line jura de pé junto que uma margarida azul saiu trotando da horta atrás de um garoto que assobiava samba no pé da cerca.
 **Lore confirmada:** Broto vivo do tamanho de uma caneca, pétalas vivas abertas ao sol e raizinhas curtas que dão passinhos miúdos na terra fofa.
 **Ecologia:** Vaga em clareiras molhadas e bosques claros da Grand Line, bebendo orvalho cedo e correndo atrás de raio de sol entre as copas.
@@ -475,8 +475,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pólen suave usado em chá para acalmar tosse, colhido sem arrancar o pé; criatura mansa que não machuca nem mosca.
 **Fonte:** criação do jogo
 
-## RUN-BST-silfo-saboroso — Silfo Saboroso
-`família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-silfo-saboroso — Asa-de-Canela
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Padeiro das vilas de mata conta que um insetinho brilhante com cheiro de broa assada puxou dois lobos famintos direto para o atoleiro só por pirraça.
 **Lore confirmada:** Ser pequeno de asas finas quase transparentes e rastro adocicado que vive de néctar e adora pregar peça em predador maior.
 **Ecologia:** Dá rasante entre pomares e clareiras fechadas da Grand Line, beliscando fruta madura e escapando de rede com curva fechada.
@@ -485,8 +485,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Gota de essência perfumada vendida a confeiteiro e boticário; correr atrás dele sem olhar o chão termina em buraco ou espinheiro.
 **Fonte:** criação do jogo
 
-## RUN-BST-esquilo-bombado — Esquilo Bombado
-`família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-esquilo-bombado — Lenhador-de-Rabo
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Lenhador da Grand Line perdeu a mania de caçoar de bicho pequeno depois que um roedor de ombro largo jogou dois marmanjos no valo por causa de uma saca de nozes.
 **Lore confirmada:** Roedor da mata com braço grosso de estivador, rabo felpudo comprido e pavio curtíssimo com quem põe a mão na sua árvore.
 **Ecologia:** Mora em ocos de árvores velhas nas florestas da Grand Line, entupindo a toca de nozes gigantes e expulsando pássaro e caçador a soco.
@@ -495,8 +495,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Estoque de nozes graúdas que seguram viagem comprida; uma direta curta no queixo apaga marujo desatento antes dele piscar.
 **Fonte:** criação do jogo
 
-## RUN-BST-pix — Pix!
-`família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-pix — Pirilampo-de-Pirueta
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem cruza as clareiras da Grand Line aprende cedo: se uma faisquinha roxa rodear seu chapéu, olhe primeiro os cadarços antes que você dê de cara na lama.
 **Lore confirmada:** Ser voador miúdo de asas cintilantes, fuçador de tudo e viciado em faíscas coloridas e brincadeiras de distrair olho atento.
 **Ecologia:** Segue viajantes que carregam latinha brilhante, fita nova ou viola nas matas da Grand Line, sempre rondando risada alta.
@@ -505,8 +505,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pó luminoso que apaga antes de encher um vidro; não arranha ninguém, só tira o foco bem na hora de passar numa pinguela.
 **Fonte:** criação do jogo
 
-## RUN-BST-inviolus-vox — Inviolus Vox
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-inviolus-vox — Trombeta-de-Cume
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Escalador das Ilhas do Céu jura que quando o urro parece brotar de cinco nuvens ao mesmo tempo, o certo é agarrar a rocha e esperar o vento limpar.
 **Lore confirmada:** Dragão grande de escamas azul-chumbo cheias de pintas claras, dono de um grito tão grosso que chama outros da mesma raça de léguas de distância.
 **Ecologia:** Corta as correntes de altitude das Ilhas do Céu marcando seu pedaço com uivos graves que correm de pico em pico.
@@ -515,8 +515,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas que brilham no escuro e pedaços de cristal de altura; brigar com ele em campo limpo só traz mais asas para o céu.
 **Fonte:** criação do jogo
 
-## RUN-BST-o-dividemente-infinito — O Dividemente Infinito
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-o-dividemente-infinito — Tranca-Juízo de Platô
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia dos cumes altos conta de uma fera de chifre comprido que fixa o olhar num sujeito até ele travar o passo e esquecer o caminho de casa.
 **Lore confirmada:** Dragão grandão de passo calmo, galhada ramificada e olhos prateados parados, capaz de pregar uma presa no lugar com um estalo de pensamento.
 **Ecologia:** Vive em platôs silenciosos nas Ilhas do Céu e só dá as caras perto de trilhas quando alguém tira pedra demais da sua encosta.
@@ -525,8 +525,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placas prateadas aproveitadas em chapéus e elmos de foco e lascas de cristal limpo; quem perde a cabeça na frente dele não desce a montanha.
 **Fonte:** criação do jogo
 
-## RUN-BST-protetor-chamabranca — Protetor Chamabranca
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-protetor-chamabranca — Escama-de-Espuma
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Viajantes dos cumes das Ilhas do Céu respiram aliviados quando enxergam essa dragoa clara rodeando a ladeira, porque lobo e bandido dão meia-volta na hora.
 **Lore confirmada:** Dragão de porte médio, couraça alva limpa e baforada de calor pálido; sossegado longe da ninhada, mas intratável com quem cruza a beira da toca.
 **Ecologia:** Faz ninho em fendas batidas de sol nas Ilhas do Céu, perto de olhos d'água mornos onde os filhotes passam a tarde.
@@ -535,8 +535,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pó de escama alva que entra em pomada contra queimadura; chegar perto da fenda com má intenção rende bolha funda na pele.
 **Fonte:** criação do jogo
 
-## RUN-BST-poroboleta — Poroboleta
-`família: Poros · mar: Ilhas do Céu · bioma: montanha · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poroboleta — Felpudo-de-Cesto
+`original: sim · família: Poros · mar: Ilhas do Céu · bioma: montanha · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Criança das vilas altas põe pires de melado no parapeito da janela torcendo para a bolinha peluda de asas tortas pousar para tirar um cochilo.
 **Lore confirmada:** Criaturinha redonda de pelo branco macio com duas asas largas de borboleta que batem apressadas para segurá-la flutuando rente ao chão.
 **Ecologia:** Pula de moita em moita nas encostas floridas das Ilhas do Céu e se enfia em cesto de roupa morna toda vez que aperta a brisa.
@@ -545,8 +545,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Não serve para caça nem para panela; o maior prejuízo é dar risada alta demais e espantar o bicho pela janela.
 **Fonte:** criação do jogo
 
-## RUN-BST-marcabrasa-derretida — Marcabrasa Derretida
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-marcabrasa-derretida — Costado-de-Fumarola
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ferreiro das Ilhas do Céu conta que o caminho desse bicho derrete o gelo do ano inteiro e deixa a laje quente o bastante para fritar ovo até o pôr do sol.
 **Lore confirmada:** Dragão atarracado de couro preto cortado por rachaduras cor de brasa; pesado demais para ganhar altura longa, mas um trator em pedra firme.
 **Ecologia:** Mora junto a fendas fumegantes nas Ilhas do Céu, caça cabra graúda e dorme em cima de laje morna.
@@ -555,8 +555,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Carvão vivo e placas mornas de ótimo uso na bigorna; encostar na casca acesa torra até couro de soldado.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-do-eclipse — Dragão do Eclipse
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-do-eclipse — Asa-de-Dois-Tempos
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Gente antiga das Ilhas do Céu passa a tranca na janela quando a luz vira do avesso fora da hora e duas asas largas cobrem meio céu em silêncio.
 **Lore confirmada:** Dragão imenso com um flanco dourado que seca o suor no rosto e o outro prateado que congela a água no cantil, soltando rajadas alternadas de calor e gelo.
 **Ecologia:** Corta os ventos mais altos das Ilhas do Céu entre o dia e a noite e não admite bicho nenhum voando na mesma faixa.
@@ -565,8 +565,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas das duas cores estão entre as peças mais cobiçadas dos portos; mexer com ele sem preparo acaba em desastre rápido.
 **Fonte:** criação do jogo
 
-## RUN-BST-o-voo — O Voo
-`família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-o-voo — Pio-de-Encosta
+`original: sim · família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Povo de corda e gancho nas Ilhas do Céu abre um sorriso quando o bando azul passa raspando o chapéu, porque pedra solta quase nunca despenca atrás deles.
 **Lore confirmada:** Passarinho miúdo e rápido de penas azul-claras reluzentes que viaja em nuvens fechadas pelas encostas ventosas das Ilhas do Céu.
 **Ecologia:** Caça inseto de vento alto e semente seca, armando ninho raso embaixo de beiral protegido do granizo.
@@ -575,8 +575,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas leves usadas em chapéu de festa; zero ameaça para quem sobe a serra.
 **Fonte:** criação do jogo
 
-## RUN-BST-basilisqueiro-sanguinario — Basilisqueiro Sanguinário
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-basilisqueiro-sanguinario — Aríete-de-Cascalho
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carregador de caravana nas gargantas da Grand Line leva lança reserva porque um bicho desses solto atravessa uma fileira de escudos sem sequer pisar mais devagar.
 **Lore confirmada:** Réptil couraçado do tamanho de uma carroça de frete, testa larga feito chapa de ferro, couro vermelho duro e gênio ruim demais.
 **Ecologia:** Ronda pedreiras e desfiladeiros secos da Grand Line, onde derruba presa grande com pancada de cabeça antes de abocanhar.
@@ -585,8 +585,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placas duras procuradas por ferreiro e sangue grosso bom para tingir lona; uma corrida de frente amassa escudo e costela juntos.
 **Fonte:** criação do jogo
 
-## RUN-BST-miaudroide — Miaudroide
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-miaudroide — Bigode-de-Latão
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigia de porto no West Blue jura que um bicho de lata com cara de gato pulou de uma oficina queimada e derrubou três lampiões correndo atrás de um pardal.
 **Lore confirmada:** Boneco mecânico felino de tamanho médio feito de latão, vidro e bobinas de oficina, esperto no salto e cabeçudo quando fixa num alvo.
 **Ecologia:** Passeia por beirais e pátios portuários do West Blue até a carga arriar, copiando mania de gato de verdade entre uma faísca e outra.
@@ -595,8 +595,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Bobinas boas, lente grossa e chapa leve de latão; as garras de metal abrem couro e tábua feito manteiga.
 **Fonte:** criação do jogo
 
-## RUN-BST-porobot-recauchutado — Porobot Recauchutado
-`família: Poros · mar: West Blue · bioma: portuaria · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-porobot-recauchutado — Panela-de-Corda
+`original: sim · família: Poros · mar: West Blue · bioma: portuaria · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ferro-velho do West Blue morre de rir de um bicho redondo feito de panela velha que lambe óleo de engrenagem achando que é caldo quente.
 **Lore confirmada:** Engenho pequeno e barulhento montado com lata amassada, mola torta e dois bulbos nos olhos que piscam sempre fora de tempo.
 **Ecologia:** Cata parafuso, porca e prego caído pelos depósitos de sucata e docas do West Blue.
@@ -605,8 +605,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Molas aproveitáveis, punhado de pregos e um bulbo inteiro; o pior que faz é beliscar canela e derrubar caixa vazia.
 **Fonte:** criação do jogo
 
-## RUN-BST-observadora-estigia — Observadora Estígia
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-observadora-estigia — Bico-Mudo de Galho-Seco
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem cruza passarela no brejo da Grand Line não gosta nem um pouco quando uma ave pálida para de piscar no galho seco: é sinal de que bicho maior já ouviu seu passo.
 **Lore confirmada:** Coruja pálida do tamanho de uma ave comum, pena cor de cinza molhada e olho morto brilhando no escuro do mangue.
 **Ecologia:** Vigia de árvore seca nos pântanos da Grand Line, seguindo gente sem soltar um pio para apontar presa a caçadores maiores.
@@ -615,8 +615,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Deixa só pena acinzentada que vira pó no sol; sozinha não fere, mas entrega sua trilha ao brejo inteiro.
 **Fonte:** criação do jogo
 
-## RUN-BST-barbatelo-rubro — Barbatelo Rubro
-`família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-barbatelo-rubro — Facão-de-Marola
+`original: sim · família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescador do East Blue passa a faca na linha quando o puxão vem seco demais, porque o peixe vermelho sobe grudado nela e morde a borda do bote.
 **Lore confirmada:** Peixe caçador comprido de escama vermelha dura e espinha nas costas que corta que nem faca, enfezado perto de cardume.
 **Ecologia:** Cruza águas batidas da costa do East Blue e salta por cima de rede baixa para rasgar a malha e roubar o peixe preso.
@@ -625,8 +625,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Carne firme muito boa na grelha e nadadeira rija usada em faca simples; mordida funda rasga palma de pescador descuidado.
 **Fonte:** criação do jogo
 
-## RUN-BST-cardume-de-afianhas — Cardume de Afianhas
-`família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cardume-de-afianhas — Sardinha-de-Tesoura
+`original: sim · família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ninguém no East Blue lava mão machucada pendurada na borda do bote: em dois tempos a água vira espuma e sobra só espinha boiando.
 **Lore confirmada:** Nuvem de peixinhos miúdos de boca larga e dente serrado; um só é piada, mas o bando inteiro arranca pedaço de remo.
 **Ecologia:** Corre pelos canais rasos e saídas de porto do East Blue atrás de barco de pesca e tripa jogada pela borda.
@@ -635,8 +635,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Peixe miúdo excelente para caldo forte e isca de alto-mar; escorregar dentro d'água no meio do bando rende dezenas de cortes feios.
 **Fonte:** criação do jogo
 
-## RUN-BST-peixe-jaula — Peixe-jaula
-`família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-peixe-jaula — Arapuca-de-Espinha
+`original: sim · família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mergulhador do East Blue conta de um bicho de fundo com costelas curvas para fora que fecha náufrago dentro da pança e sai arrastando o desgraçado pela correnteza.
 **Lore confirmada:** Predador grande de águas fundas, armação óssea parecida com grade de porão, boca pesada e nado tão quieto que ninguém nota antes da batida.
 **Ecologia:** Ronda canais fundos e cemitérios de naufrágio no East Blue, subindo devagar sob casco avariado para fisgar quem cai na água.
@@ -645,8 +645,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Costelas rijas boas para ponta de arpão e óleo denso muito pago no cais; acabar preso naquele gradil em mar aberto quase sempre é sem volta.
 **Fonte:** criação do jogo
 
-## RUN-BST-tubarilho — Tubarilho
-`família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-tubarilho — Lixa-de-Trapiche
+`original: sim · família: Predadores de Duna · mar: East Blue · bioma: oceano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Garotada dos trapiches do East Blue joga cabeça de sardinha só para ver os bichinhos cinzentos brigarem em zigue-zague até o degrau da escada.
 **Lore confirmada:** Tubarão novo e pequeno, couro lixoso cor de chumbo, mais xereta do que perigoso nas águas calmas de beira-mar.
 **Ecologia:** Fica rodando enseadas mansas e estacas de píer no East Blue até ganhar corpo para encarar mar grosso.
@@ -655,8 +655,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pedaço de couro áspero usado por marceneiro para dar acabamento em tábua; pode arrancar um pedaço da canela de quem pula sem olhar.
 **Fonte:** criação do jogo
 
-## RUN-BST-kadregrin-o-destruido — Kadregrin, o Destruído
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-kadregrin-o-destruido — Chifre-Rachado da Serra
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Sentinela das estradas do West Blue não duvida mais de praga nenhuma depois que viu um dragão esfarrapado soltar fumaça verde-podre em cima das lavouras de trigo.
 **Lore confirmada:** Carcaça alada de um dragão vermelho tomado por mofo e febre antiga, asas rasgadas, costelas de fora e bafo frio que corrói madeira e ferro.
 **Ecologia:** Vaga sem pouso fixo pelos campos enevoados do West Blue, derrubando carroça e guarita sem defender toca nenhuma.
@@ -665,8 +665,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lascas de escama carcomida e cinza escura comprada por boticários de porto; mesmo meio apodrecido, desmancha patrulha que cochile na estrada.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-mitologico — Poro Mitológico
-`família: Poros · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-mitologico — Velho-de-Lã-Alta
+`original: sim · família: Poros · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Cantador nenhum do North Blue fecha uma roda de lareira sem meter no meio a história do carneiro barbudo que atravessou sete invernos sem perder um fio de lã.
 **Lore confirmada:** Bicho grande e lanudo das neves, chifres curtos amarelados e cara tranquila, tratado pelo povo gelado como sinal de pesca boa e inverno suportável.
 **Ecologia:** Surge nas trilhas antigas das serras brancas do North Blue, puxando bandos menores do mesmo pelo grosso até fontes mornas.
@@ -675,8 +675,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Mechas de lã comprida colhidas na neve valem bom dinheiro com alfaiate; mexer com ele arranja briga com o povo do lugar e cabeçada de quebrar costela.
 **Fonte:** criação do jogo
 
-## RUN-BST-abominavel-guardiao-das-neves — Abominável Guardião das Neves
-`família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-abominavel-guardiao-das-neves — Ombro-de-Geleira
+`original: sim · família: Yetis do Norte · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carregador do North Blue tranca os fardos de toucinho longe das grutas azuis porque diz que o grandão branco sente cheiro de comida debaixo de três metros de neve.
 **Lore confirmada:** Fera peluda gigantesca de ombros largos feito porta de estaleiro, pelo branco grosso e muque para rachar tronco de pinheiro ao meio.
 **Ecologia:** Toma conta de gargantas frias e desfiladeiros estreitos do North Blue, empurrando pedregulho em quem passa sem recuar.
@@ -685,8 +685,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pele espessa valiosa no inverno pesado e chifres maciços; uma patada cheia amassa peitoral de ferro sem nem desacelerar.
 **Fonte:** criação do jogo
 
-## RUN-BST-matriarca-das-glacipresas — Matriarca das Glacipresas
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-matriarca-das-glacipresas — Alva-de-Cerco
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caçador do North Blue aprende depressa: quando uma loba clara para quieta em cima do cômoro olhando você, o resto do bando já fechou a trilha atrás das suas costas.
 **Lore confirmada:** Loba líder enorme de pelo alvadio e caninos que parecem lasca de gelo, mais esperta e dura na queda que o resto da alcateia.
 **Ecologia:** Guia matilhas inteiras pelas planícies brancas do North Blue, mirando mula lenta e cercando grupo pequeno antes do bote.
@@ -695,8 +695,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pele prateada que rende casaco caro e dentes frios usados em adorno; ser cercado na neve até o joelho quase nunca acaba bem.
 **Fonte:** criação do jogo
 
-## RUN-BST-elemental-da-terra — Elemental da Terra
-`família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-elemental-da-terra — Barranco-que-Anda
+`original: sim · família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Garimpeiro das Ilhas do Céu dá duas batidas de cabo na parede antes de fincar a picareta, porque de vez em quando o paredão se coça e devolve o golpe.
 **Lore confirmada:** Corpo pesado feito de granito, cascalho solto e placa de musgo colados pela força seca da serra; devagar para andar, mas custa a rachar.
 **Ecologia:** Nasce em gargantas secas e encostas de pedra nas Ilhas do Céu, dormindo duro por semanas até alguém quebrar pedra perto demais.
@@ -705,8 +705,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pedra de miolo raro e quartzo limpo bons para oficina de porto; um murro cheio dessa mão de laje desmancha carroça e quebra perna.
 **Fonte:** criação do jogo
 
-## RUN-BST-ignifalco-solari — Ignifalco Solari
-`família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-ignifalco-solari — Gavião-de-Isqueiro
+`original: sim · família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigia dos morros altos nas Ilhas do Céu nem carrega pederneira: basta catar pena quente que esse gavião larga no pé da guarita para acender o lampião.
 **Lore confirmada:** Ave de rapina veloz do tamanho de um gavião forte, plumagem cor de brasa que solta fagulha seca quando corta o vento gelado.
 **Ecologia:** Bate as escarpas claras das Ilhas do Céu atrás de calango e rato de pedra, fazendo ninho em rachadura quente de sol.
@@ -715,8 +715,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas secas ótimas para acender fogueira na umidade; pode chamuscar mão e rasgar capa com rasante curto.
 **Fonte:** criação do jogo
 
-## RUN-BST-fiandeira-estridente — Fiandeira Estridente
-`família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-fiandeira-estridente — Rabeca-de-Gruta
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Garimpeiro das encostas duras da Grand Line mete algodão no ouvido antes de entrar em mina abandonada, porque o rangido dessa aranha deixa sujeito tonto até esbarrar no abismo.
 **Lore confirmada:** Aranha grande de perna comprida e barriga clara que esfrega as patas de trás como arco de viola para soltar um chiado que fura o tímpano.
 **Ecologia:** Mora em túnel estreito e fenda funda da Grand Line, deixando a presa mole com o barulho antes de enrolar tudo em fio grosso.
@@ -725,8 +725,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Glândula de fio fino e veneno fraco que entorpece; entrar em desespero com o guincho no escuro é meio caminho para ficar embrulhado.
 **Fonte:** criação do jogo
 
-## RUN-BST-sangrineo-carmesim — Sangríneo Carmesim 
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-sangrineo-carmesim — Pingo-de-Ralo
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ajudante de oficina vermelha aprende no primeiro dia: se uma mancha no chão começar a andar contra a água da lavagem, não pisa descalço.
 **Lore confirmada:** Bichinho mole e teimoso do tamanho de um rato gordo, gosma grossa de cor escura sobrada de feitiçaria velha que procura ferida aberta para colar.
 **Ecologia:** Aparece em porões úmidos e pátios de pedra da Grand Line depois de briga grande ou serviço sujo mal lavado.
@@ -735,8 +735,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Não rende nem um cobre no mercado; só incomoda com mordiscada suja que inflama se encostar em arranhão.
 **Fonte:** criação do jogo
 
-## RUN-BST-escamossauro-feroz — Escamossauro Feroz
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-escamossauro-feroz — Teiú-de-Pedreira
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Peão de pedreira na Grand Line perde a conta de quantas botas de couro furaram só porque o lagarto atarracado resolveu brigar com quem chegou perto da pedra morna dele.
 **Lore confirmada:** Réptil baixinho e largo do porte de um cão magro, couro grosso vermelho-barro e mordida de quem não larga nem com reza.
 **Ecologia:** Toma sol em rachaduras quentes das escarpas da Grand Line, disputando besouro gordo e ovo de ave com o vizinho.
@@ -745,8 +745,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Retalhos de escama usados em bainha de faca; a mordida aperta firme, mas raramente dá conta de adulto de botina.
 **Fonte:** criação do jogo
 
-## RUN-BST-declinio-felino — Declínio Felino
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-declinio-felino — Gato-de-Enguiço
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mestre de oficina no West Blue não espanta o gato magro preto que dorme em cima da válvula quebrada, porque toda caldeira onde ele se enrosca resolve parar na hora.
 **Lore confirmada:** Bichano de doca fino e ressabiado, especialista em mastigar corda encerada, empurrar chave de porca do balcão e sumir pelo cano da chaminé.
 **Ecologia:** Ronda telhados, becos e armazéns do West Blue atrás de rato gordo e quentura de forno desligando.
@@ -755,8 +755,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ninguém caça gato de rua sem passar vergonha no cais; o risco maior é arranhão no pulso e ferramenta quebrada na queda.
 **Fonte:** criação do jogo
 
-## RUN-BST-elnuk-voluntario — Elnuk Voluntário
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-elnuk-voluntario — Boi-de-Cais
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Estivadores do West Blue juram que um boi peludo fugiu de um navio vindo do frio e hoje puxa carroça de graça só porque os feirantes pagam com maçã e cenoura.
 **Lore confirmada:** Quadrúpede manso e parrudão de pelo grosso, acostumado a carregar barril de sal e empurrar gatuno para longe da carga com uma cabeçada.
 **Ecologia:** Vive nos pátios portuários do West Blue, dorme junto aos estábulos e aproveita verdura murcha descartada no fim da feira.
@@ -765,18 +765,18 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Muito mais caro vivo puxando frete do que no açougue; um encontrão sem querer derruba até carregador veterano.
 **Fonte:** criação do jogo
 
-## RUN-BST-devastadunas-xersai — Devastadunas Xer'Sai
-`família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-devastadunas-xersai — Quilha-de-Areia
+`original: sim · família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia de caravana na Grand Line trava as rédeas no segundo em que um lombo roxo começa a cortar a areia em linha reta na direção das tendas.
-**Lore confirmada:** Fera escavadora graúda escapada do Portal do Vazio, casca roxa rija, patas dianteiras em gancho e faro cego guiado por qualquer batida no chão.
+**Lore confirmada:** Fera escavadora graúda escapada do Cratera da Areia Roxa, casca roxa rija, patas dianteiras em gancho e faro cego guiado por qualquer batida no chão.
 **Ecologia:** Navega por baixo das dunas quentes da Grand Line, furando de baixo para cima em cima de comboio barulhento antes de mergulhar de volta.
 **Sinais de alerta:** Areia afundando num risco reto com chiado áspero e bichos de carga empacando sem ver nada.
 **Fraqueza:** Parar em cima de laje de pedra tira o ataque de baixo, e atirar pedregulho longe manda o bicho cego para o lado errado.
 **Espólio e risco:** Placas roxas bem pagas por ferreiros de fronteira; ser apanhado em areia fofa pode custar perna ou caravana inteira.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-destinado — Poro Destinado
-`família: Poros · mar: Grand Line · bioma: desertica · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-destinado — Fareja-Poço
+`original: sim · família: Poros · mar: Grand Line · bioma: desertica · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caravaneiro da Grand Line comenta que um bichinho felpudo de lenço amarrado sempre surge perto de viajante sem rumo pouco antes deles toparem com poço de água boa.
 **Lore confirmada:** Bicho miúdo de pelo curto cor de areia e orelha em pé, forte contra o calor seco e com faro esperto para umidade escondida.
 **Ecologia:** Cruza as trilhas antigas de oásis da Grand Line, tirando soneca à sombra de pedra ao meio-dia e acompanhando passo humano na fresca da noite.
@@ -785,38 +785,38 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Manso e sem serventia nenhuma de caça; não fere ninguém e de quebra às vezes aponta lençol d'água raso.
 **Fonte:** criação do jogo
 
-## RUN-BST-xerxareth-o-tita-subterraneo — Xerxa'reth, o Titã Subterrâneo
-`família: Predadores de Duna · mar: Grand Line · bioma: desertica · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-xerxareth-o-tita-subterraneo — Mói-Cascalho
+`original: sim · família: Predadores de Duna · mar: Grand Line · bioma: desertica · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Condutor de carga na Grand Line dá volta de dois dias quando sente o solo oco roncando debaixo da roda, porque essa máquina de dente engole barraca e mula juntas.
-**Lore confirmada:** Colosso de baixo das dunas saído do Portal do Vazio, casca roxa da grossura de um casco de nau e queixada feita para moer pedra arenosa.
+**Lore confirmada:** Colosso de baixo das dunas saído do Cratera da Areia Roxa, casca roxa da grossura de um casco de nau e queixada feita para moer pedra arenosa.
 **Ecologia:** Abre túneis enormes debaixo dos areais da Grand Line e só sobe à tona quando comboio grande ou tiroteio sacode bem o chão.
 **Sinais de alerta:** Trinca seca correndo na areia compacta e tremor surdo fazendo panela pular da carroça.
 **Fraqueza:** Pisar em rocha maciça quebra a emboscada por baixo, e barril de pólvora estourado sob o queixo abre a blindagem.
-**Espólio e risco:** Couraça raríssima ligada ao Portal do Vazio e glândulas que corroem ferro; peitar um desses em duna aberta quase sempre termina mal.
+**Espólio e risco:** Couraça raríssima ligada ao Cratera da Areia Roxa e glândulas que corroem ferro; peitar um desses em duna aberta quase sempre termina mal.
 **Fonte:** criação do jogo
 
-## RUN-BST-evocador-xersai — Evocador Xer'Sai
-`família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-evocador-xersai — Buzina-de-Areia
+`original: sim · família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigia da borda do deserto na Grand Line mira primeiro no bicho magro que sobe na pedra gritando, porque dois segundos depois a areia inteira acorda.
-**Lore confirmada:** Bicho esguio do Portal do Vazio com bolsa de ar no pescoço que estufa para soltar guincho fino e puxar escavadores de longe até o alvo.
+**Lore confirmada:** Bicho esguio do Cratera da Areia Roxa com bolsa de ar no pescoço que estufa para soltar guincho fino e puxar escavadores de longe até o alvo.
 **Ecologia:** Serve de olheiro na superfície seca da Grand Line, marcando viajante antes de chamar o resto da toca.
 **Sinais de alerta:** Estalo agudo vindo de cima de uma duna e vários calombos andando embaixo da areia ao redor.
 **Fraqueza:** Casca fina que cede fácil a seta bem posta ou golpe veloz antes que feche o primeiro grito.
 **Espólio e risco:** Bolsa vocal guardada para quem estuda fauna estranha; sozinho mal belisca, mas grito completo traz a família inteira.
 **Fonte:** criação do jogo
 
-## RUN-BST-filhote-xersai — Filhote Xer'Sai
-`família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-filhote-xersai — Belisca-Calcanhar
+`original: sim · família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem cava poço ou alicerce na Grand Line sempre dá duas pancadas de pá na areia solta antes de agachar, senão o bichinho roxo gruda no tornozelo sem pedir licença.
-**Lore confirmada:** Cria esfomeada do Portal do Vazio do tamanho de um cachorrinho, pata ligeira, casca fina roxa e mania de morder tudo o que passa.
+**Lore confirmada:** Cria esfomeada do Cratera da Areia Roxa do tamanho de um cachorrinho, pata ligeira, casca fina roxa e mania de morder tudo o que passa.
 **Ecologia:** Cata insetão e resto deixado pelos adultos perto das bordas secas da Grand Line, sempre rente a toca rasa.
 **Sinais de alerta:** Montinho de areia fresca andando ligeiro e clique fino de mandíbula rente ao calçado.
 **Fraqueza:** Couro grosso nas canelas e pancada seca de pá ou vareta partem a casca mole sem drama.
 **Espólio e risco:** Nada de preço no cais além de amostra para estudioso; mordida com areia suja arde feio e pede álcool e sabão na hora.
 **Fonte:** criação do jogo
 
-## RUN-BST-o-demonio-etereo — O Demônio Etéreo
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-o-demonio-etereo — Apaga-Pavio
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ronda de pântano na Grand Line nunca sai sem segunda lanterna pendurada no cinto, porque esse vulto se aproxima justamente quando o pavio enfraquece e o medo aperta.
 **Lore confirmada:** Vulto comprido e magro feito de frio e fumaça rala do brejo, chifres finos quase transparentes e unhas que rasgam madeira comum sem barulho.
 **Ecologia:** Frequenta cruzamentos alagados e trapiches apodrecidos da Grand Line, colando em gente desgarrada antes da alvorada.
@@ -825,8 +825,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Resto de cinza fria que só interessa a curioso de laboratório; encarar sozinho no brejo suga o fôlego até o sujeito cair.
 **Fonte:** criação do jogo
 
-## RUN-BST-fiandeiro-de-almas — Fiandeiro de Almas
-`família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-fiandeiro-de-almas — Tarrafa-de-Galho
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mateiro do mangue na Grand Line passa faca em qualquer fio claro que brilhe na bruma: dizem que não trava só o tornozelo, trava também o braço de remar.
 **Lore confirmada:** Aranha larga e descorada que vive no alagado e solta teia fina que puxa o calor do corpo e deixa o bicho lento que nem chumbo.
 **Ecologia:** Estica panos enormes entre galhos secos dos pântanos da Grand Line esperando viajante perder o rumo no nevoeiro.
@@ -835,8 +835,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Seda rara disputada por artesão de rede fina; se embrulhar sozinho ali dentro suga a força antes de alguém ouvir o grito.
 **Fonte:** criação do jogo
 
-## RUN-BST-raposa-astral — Raposa Astral
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-raposa-astral — Lume-de-Ponte
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Remador dos brejos da Grand Line respira fundo quando vê uma raposa clara cruzando a ponte sem espirrar lama: sinal de que a margem de onde ela veio ainda dá para pisar.
 **Lore confirmada:** Forma ligeira de raposa magra com rabo iluminado de azul fraco que rodeia água parada desviando de qualquer predador.
 **Ecologia:** Corre pelas beiradas mais secas dos pântanos da Grand Line atrás de água limpa e fresta de sol entre as árvores.
@@ -845,8 +845,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Sobra só pó claro que não dura até o amanhecer; nunca morde ninguém, a menos que tentem amarrá-la.
 **Fonte:** criação do jogo
 
-## RUN-BST-escaravelho-marinho — Escaravelho Marinho
-`família: Colossos do Mar · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-escaravelho-marinho — Roe-Breu
+`original: sim · família: Colossos do Mar · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Dono de bote nos brejos salgados da Grand Line xinga até perder o fôlego por causa do besourão do tamanho de uma tampa de barril que fura o casco atrás do breu.
 **Lore confirmada:** Crustáceo duro de casca verde-escura, tenaz curta de bom aperto e costume de andar tanto na lama mole quanto embaixo d'água.
 **Ecologia:** Mora em banco de lodo e estaca podre do litoral pantanoso da Grand Line, roendo tábua úmida e resto de peixe.
@@ -855,8 +855,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Carapaça firme usada em broquel miúdo e carne dura de caldo; a tenaz leva o dedo de quem enfia a mão na lama sem cuidado.
 **Fonte:** criação do jogo
 
-## RUN-BST-dracovibora-rastejante — Dracovíbora Rastejante
-`família: Dragões e Serpes · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dracovibora-rastejante — Chicote-de-Lodo
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia dos mangues da Grand Line não pisa em raiz grossa demais, porque uma cobra curta de asa rasgada salta de dentro da água turva direto na canela.
 **Lore confirmada:** Bicho comprido feito lança, sem perna de trás, duas asas curtas esfarrapadas e bote rápido carregado de peçonha.
 **Ecologia:** Escorrega por canais estreitos e troncos caídos nos pântanos da Grand Line, pegando ave graúda e pé descuidado de passagem.
@@ -865,8 +865,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Tira de pele firme e veneno aproveitado por boticário; mordida no pé dá febre forte se ninguém limpar depressa.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-camavorano — Dragão Camavorano
-`família: Dragões e Serpes · mar: Grand Line · bioma: pantano · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-camavorano — Apodrece-Mastro
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: pantano · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Capitão que cruza as ilhas mofadas da Grand Line baixa toda lanterna do convés quando surge um dragão cercado de fumaça verde rondando os recifes.
 **Lore confirmada:** Dragão velho estragado por podridão antiga, asa enorme, escamas abertas soltando bafo úmido e sopro ácido que apodrece madeira nova em minutos.
 **Ecologia:** Mora em torres quebradas no fundo dos mangues da Grand Line, atacando embarcação inteira e largando bruma gelada por onde passa.
@@ -875,8 +875,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas estragadas raras e cinza cara para estudiosos de veneno; encontrar essa fera sem barco pronto vira perda total de casco e gente.
 **Fonte:** criação do jogo
 
-## RUN-BST-minidactilo — Minidáctilo
-`família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-minidactilo — Furta-Fivela
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem entra nos bosques da Grand Line segura o chapéu com uma mão e a bolsa com a outra quando começa o grito agudo lá em cima, porque esses lagartos de asa levam tudo que brilha.
 **Lore confirmada:** Réptil voador pequeno do porte de um falcão, asa de couro rajada, bico dentado e mania chata de vir sempre em dupla.
 **Ecologia:** Põe ninho no alto dos bosques da Grand Line e mergulha em cima de viajante para puxar fivela, fruta madura e tira de carne seca.
@@ -885,8 +885,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro fino de pouco peso e bugiganga brilhante achada no ninho; bicada ligeira corta orelha e dorso da mão.
 **Fonte:** criação do jogo
 
-## RUN-BST-lagartiquinho — Lagartiquinho
-`família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-lagartiquinho — Calango-de-Goiaba
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Meninada de Bandópolis corre atrás desses lagartinhos só para apostar se a barriga dele vira amarela depois de comer goiaba madura.
 **Lore confirmada:** Lagarto miúdo e arisco dos bosques encantados, olhos redondos vivos, dedos que grudam em casca lisa e rabo que solta estalinho brilhante no susto.
 **Ecologia:** Sobe por cerca de madeira e tronco florido nos bosques da Grand Line catando mosquito e pegando sol da manhã.
@@ -895,8 +895,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Nenhum valor de venda no porto; o máximo que rende é uma mordida leve no dedo de quem puxa o rabo.
 **Fonte:** criação do jogo
 
-## RUN-BST-peixe-arco-iris — Peixe Arco-íris
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-peixe-arco-iris — Lambari-de-Lantejoula
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescador de riacho na Grand Line diz que devolver o peixe pintado para a correnteza garante rede pesada de lambari gordo no dia seguinte.
 **Lore confirmada:** Peixe fino e veloz de escamas que viram sete cores no raio de sol entre as folhas, bom de salto em corredeira baixa.
 **Ecologia:** Roda córregos limpos e poços claros nos bosques da Grand Line, espantando predador com um piscar rápido do lombo.
@@ -905,8 +905,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas vistosas vendidas para enfeite e tinta de brilho; só atrapalha com rabada molhada na cara do pescador apressado.
 **Fonte:** criação do jogo
 
-## RUN-BST-bibliotecaria-assistente — Bibliotecária Assistente
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-bibliotecaria-assistente — Pigarro-de-Estante
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem entra em casa velha nos bosques da Grand Line conta de uma criaturinha de óculos tortos que endireita folha dobrada e belisca a mão de quem derruba migalha no caderno.
 **Lore confirmada:** Ser pequeno e metódico que adota estante de madeira e carrega rolos de pergaminho maiores que a própria barriga sem deixar cair um.
 **Ecologia:** Mora em bibliotecas de campo, sótãos secos e guaritas de estudo nos bosques da Grand Line, espantando traça e umidade dos papéis.
@@ -915,8 +915,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Não tem proveito caçar quem limpa traça; o risco é levar livro grosso na testa se falar alto demais.
 **Fonte:** criação do jogo
 
-## RUN-BST-lanterninha-reluzente — Lanterninha Reluzente
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-lanterninha-reluzente — Candeia-de-Ramo
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Viajante sem lampião nos bosques da Grand Line segue essa luz amarela rezando para ela estar de bom humor e mostrar a estrada em vez do atoleiro.
 **Lore confirmada:** Bolinha viva do tamanho de um punho envolta em clarão morno que aperta ou apaga conforme a paciência do bicho.
 **Ecologia:** Voa baixo em trilha fechada e clareira molhada dos bosques da Grand Line, acompanhando gente de passo calmo à noite.
@@ -925,8 +925,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ótima companhia de viagem quando tratada bem; irritá-la garante um clarão na vista bem na beira do barranco.
 **Fonte:** criação do jogo
 
-## RUN-BST-pena-rapida — Pena Rápida
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-pena-rapida — Bico-de-Tinteiro
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Escrivão de Bandópolis não deixa tinteiro aberto perto da janela desde que o passarinho de rabo comprido borrou três recibos e desenhou uma careta no mapa do porto.
 **Lore confirmada:** Bichinho veloz parecido com passarinho de cauda em pena de escrever, maluco por tinta fresca e folha esticada.
 **Ecologia:** Arma ninho sob beiral de oficina e árvore oca na Grand Line, furtando barbante fino e pingo de tinta azul ou vermelha.
@@ -935,8 +935,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas boas para escrever quando caem sozinhas; o prejuízo real é estragar carta e caderno de bordo.
 **Fonte:** criação do jogo
 
-## RUN-BST-cogumelhotinho — Cogumelhotinho
-`família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cogumelhotinho — Chapéu-de-Espirro
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mateiro da Grand Line nunca dá pontapé em cogumelo gordo com pinta no chapéu, porque a nuvem de pó faz qualquer marmanjo espirrar até o almoço.
 **Lore confirmada:** Fungo vivo baixinho e redondo, chapéu manchado e raízes curtas que andam devagar rondando seu palmo de terra úmida.
 **Ecologia:** Fica encostado em tronco podre na sombra dos bosques da Grand Line e solta esporo grosso quando alguém pisa perto demais.
@@ -945,8 +945,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pó aproveitado em bomba caseira de fumaça; cheirar aquilo de perto arranca tosse seca e olho vermelho por uma hora.
 **Fonte:** criação do jogo
 
-## RUN-BST-muda-de-pinstouro — Muda de Pinstouro
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-muda-de-pinstouro — Broto-de-Coice
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Cortador de mato na Grand Line deixa folga larga de moita que resmunga, porque o broto invocado dá cabeçada certa na canela e derruba cesto no barranco.
 **Lore confirmada:** Planta viva nova de tronco curtinho, copa cheia de folha dura e temperamento ruim com tesoura e podão.
 **Ecologia:** Firma raiz em clareira boa dos bosques da Grand Line durante o sol alto e se arrasta à noite atrás de lama mais fresca.
@@ -955,8 +955,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Seiva cheirosa usada em cola de marcenaria; pancada na altura do joelho põe marujo sentado no barro.
 **Fonte:** criação do jogo
 
-## RUN-BST-treno-de-poros — Trenó de Poros
-`família: Poros · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-treno-de-poros — Pareia-de-Ladeira
+`original: sim · família: Poros · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mercador da Grand Line jura ter topado com uma carreta de madeira correndo em cima do capim seco, puxada por seis peludos ofegantes e um condutor sem freio.
 **Lore confirmada:** Parelha barulhenta de bichos fortes de pelo grosso engatados em trenó de ferro e tábua, feitos para descer ladeira a toda velocidade com fardo pesado.
 **Ecologia:** Roda trilhas abertas e ladeiras de bosque na Grand Line levando encomenda depressa entre postos e vilas.
@@ -965,8 +965,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Tábua firme e cordame bom se o veículo virar; ficar no meio do caminho rende atropelamento feio.
 **Fonte:** criação do jogo
 
-## RUN-BST-silfo-furioso — Silfo Furioso
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-silfo-furioso — Zanga-de-Copa
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem acende queimada nos bosques da Grand Line descobre rapidinho que bicho de mata também perde a paciência quando o vento começa a assobiar parado.
 **Lore confirmada:** Ser grande de bosque cercado por redemoinhos afiados de folha seca e fagulha, sem paciência nenhuma com machado ou fogo fora de hora.
 **Ecologia:** Ronda clareiras antigas e nascentes da Grand Line, limpando intruso com rajadas que partem galho da grossura de uma perna.
@@ -975,8 +975,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Essência de vento muito disputada por artesão de vela e leme; encarar sem abrigo rende corte fundo e osso trincado.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-primitivo — Poro Primitivo
-`família: Poros · mar: Grand Line · bioma: bosque · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-primitivo — Orelha-de-Toca
+`original: sim · família: Poros · mar: Grand Line · bioma: bosque · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mateiros dos bosques antigos da Grand Line dizem que certos peludinhos do mato nunca provaram biscoito e passam o dia roendo raiz dura e casca de pau.
 **Lore confirmada:** Bicho miúdo e descabelado de pelo castanho grosso e chifres curtos meio tortos; foge de grito alto, mas se chega perto quando tudo fica quieto.
 **Ecologia:** Mora em buraco de raiz no fundo das matas da Grand Line, longe de gavião grande, beliscando broto novo.
@@ -985,8 +985,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Correr atrás dele só cansa as pernas; no pior caso solta uma mordidinha curta em quem aperta forte demais.
 **Fonte:** criação do jogo
 
-## RUN-BST-sapo-pintado — Sapo Pintado
-`família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-sapo-pintado — Tambor-de-Lagoa
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Viajante nos bosques da Grand Line mantém mão longe de sapão azul e amarelo, porque um encostão rápido já deixa o braço mole feito pano.
 **Lore confirmada:** Anfíbio gordo e pesado de manchas vivas avisando do veneno no couro, capaz de saltar longe para engolir ave pequena inteira.
 **Ecologia:** Fica nas lagoas sombreadas e poços fundos dos bosques da Grand Line, roncando alto no cair da tarde para espantar rival.
@@ -995,8 +995,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Veneno fino muito procurado por boticário e caçador de mata; pegar sem luva grossa entorpece o braço na hora.
 **Fonte:** criação do jogo
 
-## RUN-BST-telescopio-errante — Telescópio Errante
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-telescopio-errante — Facho-de-Tripé
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Astrônomo de acampamento jura que uma luneta velha criou perna de bronze e saiu subindo o morro sozinha atrás de céu aberto.
 **Lore confirmada:** Engenho mágico de perna articulada com tubo óptico na ponta, fissurado em ponto brilhante e capaz de cuspir raio fino quando leva susto.
 **Ecologia:** Sobe colinas limpas e clareiras secas da Grand Line buscando lugar sem galho para apontar a lente para cima.
@@ -1005,8 +1005,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Cristal polido e engrenagem miúda de ótimo preço; o feixe de perto queima vista e acende pano seco.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-de-papel — Dragão de Papel
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-de-papel — Pipa-de-Navalha
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Navegador que corta os bosques da Grand Line conta de um bicho feito de folha dobrada que partiu um mastro inteiro sem amassar uma ponta sequer.
 **Lore confirmada:** Ser imenso de Bandópolis dobrado em folhas firmes vermelhas e amarelas, leve feito pena seca, mas com arestas mais afiadas que faca de carpinteiro.
 **Ecologia:** Voa acima das árvores mais altas da Grand Line pegando ar quente e se agarra a companheiro ou objeto antigo para ficar mais bravo.
@@ -1015,8 +1015,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Folhas raríssimas disputadas por cartógrafo e encadernador; o corte das asas e o sopro quente varrem grupo inteiro.
 **Fonte:** criação do jogo
 
-## RUN-BST-vovo-feerico — Vovô Feérico
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-vovo-feerico — Compadre-de-Oco
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Lenhador perdido nos bosques da Grand Line topa com um velhinho do tamanho de um candeeiro que mostra atalho bom, desde que você pague contando um causo direito.
 **Lore confirmada:** Ancião miúdo de Bandópolis, barba comprida, apoiado em pau torto e coberto de folhas secas que trocam de tom conforme ele se irrita.
 **Ecologia:** Vive em tronco oco antigo na Grand Line trocando semente, charada e amuleto simples com viajante educado.
@@ -1025,8 +1025,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Semente clara e casca perfumada; nunca briga sério, mas faz quem xinga andar em roda até o sol raiar.
 **Fonte:** criação do jogo
 
-## RUN-BST-circulo-dos-cogumelos — Círculo dos Cogumelos
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-circulo-dos-cogumelos — Roda-de-Riso
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Batedor de Bandópolis avisa que pisar dentro da roda roxa de cogumelo nos bosques da Grand Line rende risada solta sem motivo, tontura e sapato sujo de pó.
 **Lore confirmada:** Roda viva de cogumelos cheios e claros que anda devagar pela mata e solta baforada ácida que embaralha o juízo ao menor chute.
 **Ecologia:** Nasce em clareira molhada e terra podre dos bosques da Grand Line, chamando inseto e gente distraída com cheiro doce demais.
@@ -1035,8 +1035,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Esporos fortes comprados por boticário e alquimista; respirar a nuvem sem pano úmido na boca traz tontura feia e falta de ar.
 **Fonte:** criação do jogo
 
-## RUN-BST-cervo-de-petricita — Cervo de Petricita
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cervo-de-petricita — Galhada-de-Mármore
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Andarilho que usa feitiço no West Blue garante que metade das estátuas brancas de cervo no meio do capim não ficou ali só para enfeitar a porteira.
 **Lore confirmada:** Escultura de calcário branco talhada em Demacia com feitio de cervo fino; fica quieta igual pedra até puxar energia mágica por perto e levantar num pulo.
 **Ecologia:** Dorme junto a marcos velhos e campos abertos do West Blue, acordando só quando encanto ou peça carregada passa do lado.
@@ -1045,8 +1045,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lascas dessa pedra branca usadas por ferreiro contra bruxaria; cabeçada de galho de mármore vara escudo comum.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-da-montanha — Dragão da Montanha
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-da-montanha — Cume-Andante
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pedreiro das divisas de Demacia conta que um barranco inteiro levantou no horizonte do West Blue, bateu asa cheia de poeira e engoliu seis bois.
 **Lore confirmada:** Dragão largo forrado de lajes cinzentas e pontas de granito nas costas, pesado o suficiente para derrubar muro de pedra com uma peitada.
 **Ecologia:** Cava grutas fundas nos morros ao redor das planícies do West Blue e baixa aos pastos atrás de gado e pedra com ferro.
@@ -1055,8 +1055,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placas de pedra quase impenetráveis e osso grosso bem pago por ferreiros; varrida de cauda derruba guarita inteira.
 **Fonte:** criação do jogo
 
-## RUN-BST-cao-de-petricita — Cão de Petricita
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cao-de-petricita — Perdigueiro-de-Cal
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Contrabandista de amuleto no West Blue prefere rodar três léguas a mais do que passar perto daquele cachorrinho branco de pedra sentado em cima da cerca.
 **Lore confirmada:** Cãozinho esculpido em pedra alva por canteiros de Demacia, leve na corrida e teimoso quando fareja qualquer resquício de magia acesa.
 **Ecologia:** Vigia porteira, pedreira e estrada de terra do West Blue; vira enfeite parado em dia quieto e dispara atrás de qualquer encanto solto.
@@ -1065,8 +1065,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pedaços pequenos de pedra alva bons para broche de proteção; fora mordida chata na canela, quase não assusta.
 **Fonte:** criação do jogo
 
-## RUN-BST-sainen-das-mil-caudas — Sai'nen das Mil Caudas
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-sainen-das-mil-caudas — Leque-de-Cedro
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Monges das matas de Ionia contam que topar com uma raposa clara rodeada por leque de caudas transparentes na Grand Line é sinal de pisar devagar e não tocar no machado.
 **Lore confirmada:** Ser-raposa antigo vindo de Ionia, fino e brilhante, cercando o corpo com dezenas de caudas pálidas que varrem o ar feito pano de seda e rebatem golpe.
 **Ecologia:** Passa por altares escondidos e matas inteiras da Grand Line, segurando madeireiro e saqueador fora das clareiras fechadas.
@@ -1075,8 +1075,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Fios raros para quem trata com cuidado; mexer em seu canto traz chicotada limpa capaz de quebrar braço.
 **Fonte:** criação do jogo
 
-## RUN-BST-chamabranca-ferido — Chamabranca Ferido
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-chamabranca-ferido — Cicatriz-de-Fenda
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Escalador de Monte Targon foge de fenda manchada de fuligem clara nas Ilhas do Céu, porque dragão machucado bate duas vezes mais forte que bicho inteiro.
 **Lore confirmada:** Dragão novo de couraça alva marcada por talho fresco, asa rasgada e baforada curta de fogo branco que cega de perto.
 **Ecologia:** Entoca nas rachaduras altas das Ilhas do Céu para sarar briga velha e parte para cima de qualquer um que feche a saída.
@@ -1085,8 +1085,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas alvas que aguentam calor e garras boas para faca; trancar o bicho em corredor estreito garante queimadura feia.
 **Fonte:** criação do jogo
 
-## RUN-BST-megapresa — Megapresa
-`família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-megapresa — Bigode-de-Marfim
+`original: sim · família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Baleeiro de Águas de Sentina avisa que raspar a quilha num banco frio do East Blue é convite para duas presas grossas igual mastro entrarem pelo porão.
 **Lore confirmada:** Colosso do mar com jeito de morsa gigante, couro enrugado duro, bigode grosso e dois dentes curvos capazes de abrir casco de tábua.
 **Ecologia:** Mora em correntes frias e estreitos de pedra do East Blue, largando o corpo em laje rasa e mergulhando atrás de cardume gordo.
@@ -1095,8 +1095,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Marfim pesado e banha boa para calafetar fundo de navio; investida cheia vira bote e parte remo no meio.
 **Fonte:** criação do jogo
 
-## RUN-BST-patriarca-protetor — Patriarca Protetor
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-patriarca-protetor — Trovão-de-Ninho
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigia de Demacia jura que tirar ovo de dragão nas escarpas do West Blue é marcar o próprio velório para quando o macho velho voltar da rodada.
 **Lore confirmada:** Dragão rodado de ombro largo, couro cheio de costura de lança e crista óssea grossa, obcecado por cuidar da ninhada inteira.
 **Ecologia:** Roda paredões altos em cima das campinas do West Blue levando caça grande para o ninho e barrando intruso de léguas.
@@ -1105,8 +1105,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placas de costas rijas e tendão bom de arco caro; brigar colado no ninho quase sempre acaba em fogo e garra.
 **Fonte:** criação do jogo
 
-## RUN-BST-precursor-dos-servos — Precursor dos Servos
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-precursor-dos-servos — Faro-de-Fenda-Fria
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Batedor das geleiras de Freljord levanta acampamento no ato quando o bicho magro cheio de pontas de gelo preto ronda a barraca no North Blue.
 **Lore confirmada:** Quadrúpede seco e arrepiado de espinho de gelo escuro, faro bom para rachadura antiga onde coisas congeladas estão acordando.
 **Ecologia:** Anda por geleiras fundas e passos gelados do North Blue caçando bolsa de frio bravo e puxando bicho preso no gelo para fora.
@@ -1115,9 +1115,9 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Caco de gelo escuro bom para manter erva fresca; sozinho faz corte frio, mas o perigo real vem subindo atrás dele.
 **Fonte:** criação do jogo
 
-## RUN-BST-javali-de-caca — Javali de Caça
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Saqueador da Garra do Inverno se gaba de que um javali desses bem criado no North Blue bota cavalo de guerra no chão antes do cavaleiro achar o machado.
+## RUN-BST-javali-de-caca — Focinho-de-Arado
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+**Rumor:** Saqueador da Tropa-do-Cutelo-Frio se gaba de que um javali desses bem criado no North Blue bota cavalo de guerra no chão antes do cavaleiro achar o machado.
 **Lore confirmada:** Porco do mato parrudo de cerdas cinzentas grossas, peito largo e dentes tortos feitos para abrir trilha em neve dura.
 **Ecologia:** Desce em grupo pequeno pelas matas frias do North Blue arrancando raiz dura e indo direto em lobo ou intruso sem pensar.
 **Sinais de alerta:** Neve arada em rego fundo perto das raízes e ronco curto seguido de casco batendo entre os pinheiros.
@@ -1125,8 +1125,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Carne gorda para tripulação inteira, couro grosso e presa boa para cabo de faca; chifrada baixa rasga coxa fundo.
 **Fonte:** criação do jogo
 
-## RUN-BST-matilha-de-caes-estelares — Matilha de Cães Estelares
-`família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-matilha-de-caes-estelares — Alcateia-de-Cume-Claro
+`original: sim · família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem sobe as ladeiras de noite em Monte Targon garante que cães feitos de luz fria acompanham do lado quem mantém o passo firme nas Ilhas do Céu.
 **Lore confirmada:** Alcateia leve de cães de altitude, pelo escuro cheio de pontinho prateado, pulo quieto e caça bem ensaiada nos picos.
 **Ecologia:** Bate crista aberta e vale alto nas Ilhas do Céu sob céu sem nuvem, pegando cabra de pedra e cercando quem mexe nos altares.
@@ -1135,8 +1135,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pó claro colado no pelo e osso leve disputado por quem estuda o céu; se fecharem roda aberta, derrubam em poucos segundos.
 **Fonte:** criação do jogo
 
-## RUN-BST-lancador-de-feiticos — Lançador de Feitiços
-`família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-lancador-de-feiticos — Borrifa-Fio
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Soldado que varre porão de fortaleza na Grand Line sacode as botas duas vezes antes de calçar, com medo da aranha vermelha que cospe seda ardida direto no olho.
 **Lore confirmada:** Aranha ligeira de barriga preta riscada de vermelho, capaz de jogar fios pegajosos com veneno que trava junta de dedo e língua.
 **Ecologia:** Aninha em rachadura morna, muro caído e encosta de pedra da Grand Line, pulando em rato e vigia distraído de cima da viga.
@@ -1145,8 +1145,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Glândulas de fio ácido compradas por boticário; jato no rosto fecha a vista por minutos e entrega o sujeito a bicho pior.
 **Fonte:** criação do jogo
 
-## RUN-BST-yeti-acorrentado — Yeti Acorrentado
-`família: Yetis do Norte · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-yeti-acorrentado — Bruto-de-Grilhão
+`original: sim · família: Yetis do Norte · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Apostador de arena em Noxus garante que o pior dia da estação na Grand Line é quando o grandalhão peludo trazido do frio consegue torcer a argola da corrente.
 **Lore confirmada:** Bicho peludo de quatro braços e couro sujo de pó vermelho, capturado por domadores de Noxus e ainda puxando elos grossos de ferro nos pulsos.
 **Ecologia:** Jogado em fosso e cânion seco da Grand Line longe da neve, vira o dobro de raivoso no calor e bate em tudo que chocalha metal.
@@ -1155,8 +1155,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ferro forjado bom das algemas e pele grossa já curtida; chicotada de elo gira igual porrete e entorta couraça.
 **Fonte:** criação do jogo
 
-## RUN-BST-cao-dragao-obediente — Cão-dragão Obediente
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cao-dragao-obediente — Mastim-de-Batalhão
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Veterano de estrada respeita muito mais o apito de osso do treinador do que a espada do capitão quando esse bicho criado em Noxus solta ar quente nas rochas da Grand Line.
 **Lore confirmada:** Fera enorme saída dos canis de Noxus, porte de sabujo parrudo, couro coberto de escama grossa, mordida que parte aço doce e ouvido afinado para ordem curta.
 **Ecologia:** Fica em fortaleza e passo estreito de pedra na Grand Line junto a guarnição pesada, caçando desertor e abrindo rombo em linha de escudo.
@@ -1165,8 +1165,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro escamoso caríssimo para peitoral e presas grossas; em campo aberto, a investida certa desmonta pelotão inteiro.
 **Fonte:** criação do jogo
 
-## RUN-BST-aberracao-do-vazio — Aberração do Vazio
-`família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-aberracao-do-vazio — Troca-Forma de Areal
+`original: sim · família: Feras do Vazio · mar: Grand Line · bioma: desertica · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Condutor de camelo em Shurima conta que existe uma besta roxa nas dunas da Grand Line que cria asa, ferrão ou casco duro dependendo do bicho que engole pelo caminho.
 **Lore confirmada:** Predador mutante grandão nascido da fenda escura, chapas violetas tortas, vários olhos claros e membros remendados das presas que já derrubou.
 **Ecologia:** Bate ravinas secas e construções enterradas no areal da Grand Line, comendo fauna local para engrossar a própria armadura.
@@ -1175,8 +1175,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Chapas de casca raras cobiçadas por estudioso de porto; saliva ácida e garras tortas rasgam comboio sem esforço.
 **Fonte:** criação do jogo
 
-## RUN-BST-biblioteca-viva — Biblioteca Viva
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-biblioteca-viva — Armário-de-Carreira
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Estudioso perdido nos bosques da Grand Line jura que uma estante de carvalho saiu correndo pela clareira batendo as portas atrás de um caderno surrupiado.
 **Lore confirmada:** Armário vivo de Bandópolis trepado em raízes que andam, entupido de cadernos voadores e rolos de papel que estalam igual asa.
 **Ecologia:** Passa entre clareiras secas e atalhos fechados da Grand Line recolhendo diário perdido e acertando quem arranca folha na frente dela.
@@ -1185,8 +1185,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Cartas velhas e notas boas caídas das prateleiras; trombada de porta maciça e corte de papel duro deixam marca séria.
 **Fonte:** criação do jogo
 
-## RUN-BST-a-especialista-em-chas — A Especialista em Chás
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-a-especialista-em-chas — Ferve-Folha de Toco
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Viajante esgotado nos bosques da Grand Line decora cedo: nunca diga não à caneca do bicho de bule quente, mas pergunte o ingrediente antes do primeiro gole.
 **Lore confirmada:** Ser pequenininho e agitado de Bandópolis rodeado por xícaras flutuando e mato cheiroso; mistura água fervida que muda voz, tamanho ou juízo de quem bebe.
 **Ecologia:** Arruma banquinha improvisada em toco coberto de musgo na Grand Line, chamando forasteiro perdido para testar receita nova.
@@ -1195,8 +1195,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ervas boas contra cansaço e veneno leve; beber a xícara errada deixa marujo encolhido ou tagarelando até amanhecer.
 **Fonte:** criação do jogo
 
-## RUN-BST-criacao-de-sucata — Criação de Sucata
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-criacao-de-sucata — Chaleira-de-Pernas
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ferreiro acampado nos bosques da Grand Line põe cadeado no saco de prego de noite, senão metade das panelas cria perna e vai embora carregando o fole.
 **Lore confirmada:** Boneco miúdo de Bandópolis feito de chaleira amassada, colher torta, engrenagem velha e uma brasa teimosa estalando no meio do peito.
 **Ecologia:** Fuça acampamento abandonado e beira de trilha na Grand Line juntando ferro solto para remendar a própria lata.
@@ -1205,8 +1205,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Peças de latão, molinha e roda dentada úteis em oficina; no máximo belisca dedo e derruba tampa de ferro no pé.
 **Fonte:** criação do jogo
 
-## RUN-BST-guia-do-reino — Guia do Reino
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-guia-do-reino — Mostra-Atalho
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Batedores de Bandópolis contam de um andarilho de manto verde nos bosques da Grand Line que abre atalho onde não cabe bote — e fecha o mato para quem quebra promessa.
 **Lore confirmada:** Espírito fino de capa feita de folha e lampião aceso, dono das passagens velhas, que entorta galho e neblina em volta de quem ele guia.
 **Ecologia:** Bate encruzilhada úmida dos bosques da Grand Line levando adiante quem trata o mato bem e mandando saqueador para barranco sem saída.
@@ -1215,8 +1215,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Resina brilhante e amuleto de trilha valorizados por pilotos; mexer com ele deixa a tripulação rodando em círculo por dias.
 **Fonte:** criação do jogo
 
-## RUN-BST-tritao-travesso — Tritão Travesso
-`família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-tritao-travesso — Corta-Amarra
+`original: sim · família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescador de Águas de Sentina solta palavrão em todo banco de bruma do East Blue onde o bicho risonho desata amarra, corta linha e deixa peixe podre no balde.
 **Lore confirmada:** Criatura de mar leve, escama azul-verde, barbatana cortante no braço e mania de piada ruim em emboscada rasa na espuma.
 **Ecologia:** Mora em recife baixo e estaca submersa nos portos do East Blue, puxando fivela e espelho de barco fundeado antes de sumir na corrente.
@@ -1225,8 +1225,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escamas que mudam de cor e miudezas catadas de naufrágio; em turma, arrastam marujo desatento para baixo da estaca.
 **Fonte:** criação do jogo
 
-## RUN-BST-loba-leal — Loba Leal
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-loba-leal — Cinza-de-Cerca
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caçador das bordas de Demacia conta que certa loba cinzenta do West Blue nunca larga o cheiro de presa ferida nem abandona quem deu comida a ela.
 **Lore confirmada:** Loba ágil de pelo claro e olho esperto, habituada a bater campo junto de patrulheiro ou tocar pequena matilha em pasto aberto.
 **Ecologia:** Roda colina baixa e estrada rural do West Blue vigiando cerca de pedra e cercando invasor perto do acampamento ou toca.
@@ -1235,8 +1235,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pele limpa de frio e dentes firmes; mira mão armada e tornozelo em arrancada curta que rasga fundo.
 **Fonte:** criação do jogo
 
-## RUN-BST-capricao-de-confianca — Capricão de Confiança
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-capricao-de-confianca — Pastor-de-Topada
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pastor de Demacia se gaba de que um único bicho barbado daqueles segura o rebanho no West Blue e ainda derruba ladrão de ovelha com uma topada limpa.
 **Lore confirmada:** Bicho manso do tamanho de um cão parrudo, lã grossa cor de creme, focinho curto de cachorro e dois chifrinhos virados de carneiro.
 **Ecologia:** Vai atrás de rebanho e viajante pelas estradas do West Blue, deita perto da fogueira e fareja lobo antes de todo mundo.
@@ -1245,8 +1245,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lã grossa boa na tosquia de primavera; matar um vigia desses é burrice pura, e o estrago maior é roxo na canela.
 **Fonte:** criação do jogo
 
-## RUN-BST-touro-de-petricita — Touro de Petricita
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-touro-de-petricita — Chifre-de-Calcário
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Sentinela de muro em Demacia conta de uma estátua branca de touro parada no campo do West Blue que arrebentou o portão da guarita assim que um bruxo riscou faísca perto dela.
 **Lore confirmada:** Escultura pesada de boi feita de calcário branco compacto; vira enfeite calado até engolir magia próxima, quando dispara igual carroça sem freio.
 **Ecologia:** Para perto de ponte velha e pedreira nas campinas do West Blue, acordando feito guarda surdo toda vez que encanto acende por perto.
@@ -1255,8 +1255,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pedra alva limpa muito usada em escudo contra feitiço; ficar na reta do peito esmaga gente e carroça juntos.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-emburrado — Poro Emburrado
-`família: Poros · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-emburrado — Cara-Fechada de Fogão
+`original: sim · família: Poros · mar: North Blue · bioma: nevada · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Remador de Freljord morre de rir dizendo que no North Blue tem uma bola peluda tão mal-humorada que vira as costas até para peixe assado na brasa.
 **Lore confirmada:** Bichinho branco despenteado de sobrancelha fechada e chifres tortos que se enfia no canto de cara amarrada toda vez que alguém fala alto.
 **Ecologia:** Mora atrás de barril de salga e banco de neve nos acampamentos do North Blue, vigiando a fogueira de testa franzida até criar confiança.
@@ -1265,8 +1265,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Zero lucro e quase zero perigo; se puxar o bigode sem licença ganha uma cabeçada fofa no calcanhar.
 **Fonte:** criação do jogo
 
-## RUN-BST-serpe-serafica — Serpe Seráfica
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-serpe-serafica — Clara-de-Pináculo
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigia das ladeiras de Monte Targon conta que certas serpes aladas nas Ilhas do Céu refletem o sol de meio-dia tão forte que cegam o atirador antes mesmo do mergulho.
 **Lore confirmada:** Serpe comprida de couro branco-dourado e ponta de asa emplumada, veloz no vento quente e capaz de cuspir jato curto de fagulha clara.
 **Ecologia:** Aninha nos pináculos abertos das Ilhas do Céu, caçando ave grande e rodando gargantas perto de pedras antigas.
@@ -1275,8 +1275,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas duras e placas claras cobiçadas por ourives e ferreiro; rasante de frente corta capa e queima pele aberta.
 **Fonte:** criação do jogo
 
-## RUN-BST-protetora-crepuscular — Protetora Crepuscular
-`família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-protetora-crepuscular — Vigia-de-Cume-Frio
+`original: sim · família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia das trilhas de Monte Targon sussurra que uma fera clara acompanha as curvas das Ilhas do Céu bem no instante em que o sol afunda atrás do morro.
 **Lore confirmada:** Fera fina de montanha, pelo cinza-claro e olhos acesos na penumbra, ligeira para se botar entre forasteiro e subida sagrada.
 **Ecologia:** Cochila em fenda sombreada das Ilhas do Céu de dia e sai no fim de tarde para rondar nascente e pedra riscada.
@@ -1285,8 +1285,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pelo macio ótimo para capuz noturno; se você fica na trilha ela só escolta, mas furar o altar rende unhada funda.
 **Fonte:** criação do jogo
 
-## RUN-BST-pombo-carmesim — Pombo Carmesim
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-pombo-carmesim — Bico-de-Lacre
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mensageiro de Noxus não abre carta na praça da Grand Line porque esse pombo cor de vinho baixa do telhado para bicar a cera — e leva metade do dedo junto.
 **Lore confirmada:** Passarinho atrevido de pena escura avermelhada criado perto dos solares de Noxus, com mania esquisita de rondar cheiro de ferro e ferida fresca.
 **Ecologia:** Fica em parapeito de pedra e torre da costa rochosa da Grand Line, seguindo ronda ferida e levando bilhete lacrado entre agentes.
@@ -1295,8 +1295,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Vez ou outra carrega tubinho com recado bom preso na pata; fora bicada chata, o perigo é entregar seu paradeiro.
 **Fonte:** criação do jogo
 
-## RUN-BST-urdidora-sorrateira — Urdidora Sorrateira
-`família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-urdidora-sorrateira — Trama-de-Teto
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Escavador dos túneis de Noxus garante que ninguém escuta a aranha grande chegar na Grand Line: você só sabe quando a canela trava num cabo grosso de seda.
 **Lore confirmada:** Aranha parruda de perna preta e barriga riscada de vermelho, paciente demais para armar rede grossa em corredor de rocha.
 **Ecologia:** Toma caverna seca, galeria parada e rachadura de pedra na Grand Line, descendo de ponta-cabeça para embrulhar quem bateu no fio.
@@ -1305,8 +1305,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Seda firme ótima para cabo leve e veneno que trava músculo; enroscar sozinho sem faca para cortar acaba em picada feia.
 **Fonte:** criação do jogo
 
-## RUN-BST-gatinho-ardiloso — Gatinho Ardiloso
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-gatinho-ardiloso — Bichano-de-Cadeado
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ajudante de oficina em Piltover amarra o molho de chaves no cós no West Blue desde que um gato de óculos de bronze abriu o cadeado e fugiu com as engrenagens.
 **Lore confirmada:** Bichano ligeiro dos armazéns de Piltover, pelo curto pintado e olho esperto, craque em abrir trinco e carregar peça miúda que brilha.
 **Ecologia:** Corre telhado de cobre, guindaste e depósito portuário do West Blue, trocando sobra de sardinha por canto quente de caldeira.
@@ -1315,8 +1315,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Às vezes junta parafuso e moeda no ninho; zero perigo sério além de arranhão rápido e prejuízo na bancada.
 **Fonte:** criação do jogo
 
-## RUN-BST-horror-camuflado — Horror Camuflado
-`família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-horror-camuflado — Funil-de-Queixada
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia de areal em Shurima cutuca a areia fofa da Grand Line com vara comprida porque certas lombadas baixas guardam dente embaixo da crosta amarela.
 **Lore confirmada:** Bicho couraçado chato, casca cor de ocre e queixada em foice, que enterra o lombo inteiro e espera alguém pisar por cima.
 **Ecologia:** Entoca em bacia seca e leito morto do deserto da Grand Line, mudando de canto quando o vento de areia fecha a vista.
@@ -1325,8 +1325,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couraça leve de camuflagem boa e mandíbulas rijas; cair direto dentro da boca custa perna ou mais.
 **Fonte:** criação do jogo
 
-## RUN-BST-espectro-dos-ecos — Espectro dos Ecos
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-espectro-dos-ecos — Eco-de-Atoleiro
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Barqueiro na entrada das Ilhas das Sombras avisa que responder a pedido de socorro vindo do mangue na Grand Line faz você remar direto para boca vazia.
 **Lore confirmada:** Vulto esverdeado das Ilhas das Sombras feito de fumaça fria e farrapo solto, craque em repetir certinho a última frase de quem afundou ali.
 **Ecologia:** Ronda água parada e raiz alagada dos brejos da Grand Line puxando patrulha perdida para dentro de atoleiro fundo.
@@ -1335,8 +1335,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pó luminoso usado em lampião de vigia; cair cercado no lamaçal seca o fôlego e derruba o marujo.
 **Fonte:** criação do jogo
 
-## RUN-BST-fada-das-laminas-esculpida — Fada das Lâminas Esculpida
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-fada-das-laminas-esculpida — Lasca-de-Esgrima
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carpinteiro que corta madeira fresca nos bosques da Grand Line acorda com a corda da barraca em tirinhas por causa de um bonequinho de pau que voa zumbindo.
 **Lore confirmada:** Bichinho de Bandópolis esculpido em pau de espinheiro, asa fina parecida com lasca lixada e duas facas minúsculas no lugar das mãos.
 **Ecologia:** Mora em tronco caído e oficina velha da Grand Line, treinando golpe no ar contra folha solta e galho verde.
@@ -1345,8 +1345,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Madeira dura ótima para cabo de adaga e entalhe fino; sozinho faz talho raso que arde bastante se ficar sujo.
 **Fonte:** criação do jogo
 
-## RUN-BST-filhote-gelido — Filhote Gélido
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-filhote-gelido — Branquinho-de-Berro
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caçador de pele do North Blue garante que o ursinho branco não derruba ninguém, mas o urro que estoura três pinheiros atrás quando ele chora bota qualquer valentão para correr.
 **Lore confirmada:** Cria parruda de urso branco das neves de Freljord, ombro cheio de geada dura, pata larga demais para o corpo e jeito teimoso e xereta.
 **Ecologia:** Segue a mãe pelas ladeiras brancas do North Blue aprendendo a pescar em furo de gelo e abrir toca contra o vento cortante.
@@ -1355,8 +1355,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Matar filhote não rende couro bom e arruma briga com uma ursa furiosa pela viagem inteira; sozinho rasga luva grossa.
 **Fonte:** criação do jogo
 
-## RUN-BST-asaluz-real — Asaluz Real
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-asaluz-real — Poeira-de-Salgueiro
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Navegador que encosta nas matas de Ionia na Grand Line conta de uma mariposa grande cor de ouro e verde-água cujo pó faz contramestre ver estrela ao meio-dia.
 **Lore confirmada:** Ser voador de Ionia maior que um falcão, asa quase transparente que brilha ao sol e nuvem de pó claro feita para tontear caçador.
 **Ecologia:** Pousa em salgueiro antigo e clareira florida da Grand Line levando pólen entre árvores raras e empurrando madeireiro para longe.
@@ -1365,8 +1365,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pólen brilhante caro em tinta e pomada; respirar a nuvem fechada derruba o equilíbrio e embaça a vista por minutos.
 **Fonte:** criação do jogo
 
-## RUN-BST-cobra-fascinante — Cobra Fascinante
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cobra-fascinante — Gola-de-Ouro
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mateiro das matas da Grand Line decora na hora: deu de cara com serpente verde gigante abrindo gola dourada no caminho, baixe o olho antes de sacar a faca.
 **Lore confirmada:** Serpente enorme de Ionia de capelo largo riscado de ouro que mexe em compasso lento para travar a cabeça da presa antes do abraço mortal.
 **Ecologia:** Dorme enrolada em galho baixo e paredão cheio de musgo na Grand Line, segurando bicho grande com o olho antes de apertar.
@@ -1375,8 +1375,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro caro demais e bolsa de veneno rara; ficar preso no olhar dela quase sempre termina esmagado.
 **Fonte:** criação do jogo
 
-## RUN-BST-companheiro-sepulcral — Companheiro Sepulcral
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-companheiro-sepulcral — Ossada-de-Lápide
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Quem mexe em túmulo velho nas Ilhas das Sombras diz que toda cova aberta na Grand Line solta um cão seco de osso que fareja o saque até o convés.
 **Lore confirmada:** Bicho seco das Ilhas das Sombras no jeito de sabujo magro com costela de fora e olho azulado, preso ao morto que o amarrou ali.
 **Ecologia:** Ronda lápide caída e raiz podre dos mangues da Grand Line, sentindo cheiro de gente viva mesmo embaixo de chuva pesada.
@@ -1385,8 +1385,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ossos frios comprados por colecionador esquisito; mordida quase não sangra, mas deixa a carne gelada e dura de cicatrizar.
 **Fonte:** criação do jogo
 
-## RUN-BST-felpudinhos-ferozes — Felpudinhos Ferozes
-`família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-felpudinhos-ferozes — Texugos-de-Pua
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Novato de expedição acha graça quando topa com uma bola de lã roncando num bosque da Grand Line — e perde a risada no instante em que a moita inteira mostra três fileiras de dentes.
 **Lore confirmada:** Matilha atarracada dos bosques altos da Grand Line, cada bicho do tamanho de um javali gordo. A pelagem grossa e o focinho curto enganam à primeira vista, mas sob a lã há mandíbula de morsa e pata com garra em gancho.
 **Ecologia:** Dormem amontoados em clareiras úmidas perto de pomares bravos e se fecham em parede se alguém pisar num galho perto do dormitório. Costumam revezar vigília sem deixar sinal óbvio.
@@ -1395,8 +1395,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lã grossa que segura corte de facão barato e garras boas para ferrar anzol grande. Quem acha que o bicho é manso sai com antebraço quebrado e botas em tiras.
 **Fonte:** criação do jogo
 
-## RUN-BST-estudioso-do-portal — Estudioso do Portal
-`família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-estudioso-do-portal — Tico-de-Bússola
+`original: sim · família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Agrimensor perdido em mata fechada da Grand Line jura que uma ave miúda risca traços de cal nos troncos e desaparece no meio do galho sempre que alguém tenta ler o desenho.
 **Lore confirmada:** Espírito de asa curta nascido nos bosques retorcidos da Grand Line, sempre carregando um alforje de pena seca, lente rachada presa no bico e tiras de casca riscadas a carvão. Passa os dias catalogando frestas entre árvores antigas.
 **Ecologia:** Prefere raízes tortas cobertas de musgo e pedras de riacho onde a bruma nunca seca. Dá pulos curtos que encurtam vinte passos num piscar de olho.
@@ -1405,8 +1405,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** As cascas riscadas às vezes indicam trilha seca através do charco e as lentes quebradas servem para acender isca. Não briga com aço, mas adora largar intruso teimoso no meio de um brejo fundo.
 **Fonte:** criação do jogo
 
-## RUN-BST-falcoleao-cristado — Falcoleão Cristado
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-falcoleao-cristado — Carcará-de-Crina
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Escolta de fronteira perto de Demacia no West Blue aperta a fivela do capacete quando uma sombra larga cruza o capinzal e o vento traz um guincho que faz cavalo disparar.
 **Lore confirmada:** Predador pesado das savanas de Demacia, peito de mastim grande, bico torto de abutre e penacho rígido atrás da nuca que abre como leque na hora da caça. As asas vencem distância curta carregando um bezerro inteiro.
 **Ecologia:** Ergue ninho de galho grosso nos morros pelados que cercam as planícies do West Blue. Caça alternando corrida rasante no capim com planeios silenciosos sobre o rebanho.
@@ -1415,8 +1415,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Penas do penacho rendem boa prata nos salões de porto e o couro das pernas vira bainha de respeito. O bico curvo rasga malha de ferro sem precisar de impulso.
 **Fonte:** criação do jogo
 
-## RUN-BST-garrafiada-gelida — Garrafiada Gélida
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-garrafiada-gelida — Roncador-da-Tundra
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Madeireiro de Freljord no North Blue não precisa ver rastro no chão para dar meia-volta: basta um tronco grosso partido na altura do peito como se fosse palito de dente.
 **Lore confirmada:** Besta atarracada das estepes de Freljord, ombro largo coberto por crosta dura de gelo e pelo claro quase azulado. As patas dianteiras terminam em lâminas ósseas grossas feito talhadeira de calafate.
 **Ecologia:** Ronda cordilheiras e matas nevadas do North Blue atrás de manadas de boi-peludo e disputa abrigo de pedra com ursos brancos quando a nevasca fecha.
@@ -1425,8 +1425,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** As lâminas das patas viram ponta de arpão de primeira e a pele segura frio de alto-mar. Um bofetão errado abre escudo de carvalho e manda o dono para o médico de bordo.
 **Fonte:** criação do jogo
 
-## RUN-BST-sauriano-glacial — Sauriano Glacial
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-sauriano-glacial — Teiú-de-Fenda
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia das geleiras de Freljord jura que há réptil do tamanho de bote pequeno dormindo debaixo da neve dura no North Blue só esperando bota pesada estalar por cima.
 **Lore confirmada:** Lagarto corpulento feito para o inverno de Freljord, escama azul-acinzentada grossa como telha, espinha em crista serrilhada e rabo musculoso que varre o chão em arco largo.
 **Ecologia:** Passa os dias perto de nascentes mornas e fendas de gelo no North Blue. Quando sente passo firme na superfície, arranca curto em linha reta para derrubar a presa antes que ela corra.
@@ -1435,8 +1435,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escama fria reforça sola de bota e tampa de escudo contra vento cortante. A mordida fecha feito torno e a rabada deita quatro marujos numa passada.
 **Fonte:** criação do jogo
 
-## RUN-BST-trovoado-cristalino — Trovoado Cristalino
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-trovoado-cristalino — Carneiro-de-Bobina
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pastor de cabra nas cristas do North Blue enfia faca e ferradura no saco de couro sempre que vê chifre transparente estalando azul no meio do vendaval.
 **Lore confirmada:** Quadrúpede seco e nervoso de Freljord, casaco escuro arrepiado o tempo todo e galhada translúcida que junta carga do vento seco para soltar faísca curta em quem chega perto.
 **Ecologia:** Pula entre lajes altas e paredões batidos de vento no North Blue sempre que chega frente seca. Evita mato baixo e dorme de costas para o abismo.
@@ -1445,8 +1445,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ponta de galhada paga bem nas oficinas de instrumentos e farol. Levar cabeçada usando peitoral de ferro derruba o sujeito na neve fedendo a pano queimado.
 **Fonte:** criação do jogo
 
-## RUN-BST-courosseo-de-tres-caudas — Courósseo de Três Caudas
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-courosseo-de-tres-caudas — Chicote-de-Laje
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Muleque tropeiro nas estradas quentes de Noxus na Grand Line aprende cedo a nunca virar as costas para lagarto de pedra: o bicho acerta três chicotadas antes do sujeito ajeitar o broquel.
 **Lore confirmada:** Lagarto baixo e ossudo das serras de Noxus, dorso coberto por placas secas cor de barro e três rabos flexíveis com esporão curvo na ponta.
 **Ecologia:** Fura toca debaixo de laje morna na faixa rochosa da Grand Line, comendo rato grande do mato e enxotando predador a base de estalo seco contra a cascalheira.
@@ -1455,8 +1455,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placa do dorso é leve e vira braçadeira firme; os esporões servem de seta. Solto, o chicote rasga panturrilha e arranca escudo fino do braço.
 **Fonte:** criação do jogo
 
-## RUN-BST-anura-e-froop — Anura e Froop
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-anura-e-froop — Bochecha e Parafuso
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Estivador dos canais de Piltover no West Blue garante que já viu um sapão de papo inchado e um roedor esperto montarem farsa inteira no cais só para sumir com caixote de porcas de latão.
 **Lore confirmada:** Dupla inseparável dos esgotos portuários de Piltover: um anfíbio parrudo de língua grudenta e língua rápida no bote, junto de uma criaturinha magrela carregada de arame torto e tampa de lata que arma a distração.
 **Ecologia:** Circulam pelos bueiros baixos e trapiches velhos do West Blue, pescando sucata que cai da cidade de cima e passando a perna em guarda distraído.
@@ -1465,8 +1465,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Nos bolsos improvisados do menor costumam sobrar válvulas e parafusos caros. Não matam ninguém, mas jogam descuidado na água podre e levam a bolsa do cinto.
 **Fonte:** criação do jogo
 
-## RUN-BST-filhote-pakaa — Filhote Pakaa
-`família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-filhote-pakaa — Pinta-de-Oásis
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Guia de caravana perto dos oásis do sul de Shurima na Grand Line larga carne seca no chão e anda devagar para trás quando um gato pintado novo aparece sem pressa na trilha.
 **Lore confirmada:** Cria já taluda de felino dos brejos secos de Shurima, esguia, pata calada no cascalho e ligeira o bastante para pegar bode distraído na corrida curta.
 **Ecologia:** Treina bote entre espinheiros e pedras mornas em volta de olhos-d'água rasos na faixa desértica da Grand Line, quase sempre sob a vista da família mais velha.
@@ -1475,8 +1475,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pele pintada pequena demais para valer briga com os pais. Encurralado, porém, abre talho fundo no pulso de quem tenta pegar no susto.
 **Fonte:** criação do jogo
 
-## RUN-BST-aurora-alucinati — Aurora Alucinati
-`família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-aurora-alucinati — Mariposa-de-Vitral
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mercador que sai cedo nas dunas de Shurima pela Grand Line conta de um inseto grande de asas brilhantes que faz poço rachado parecer cheia de água limpa.
 **Lore confirmada:** Criatura fina e colorida dos vales áridos de Shurima, equipada com asas de película quase transparente que quebram a luz da manhã em ondas tortas e embaralham o olho de quem encara.
 **Ecologia:** Dá as caras só no começo da manhã em gargantas claras e ruínas na área desértica da Grand Line. Engana gavião e falcão alterando o foco da distância com o próprio reflexo.
@@ -1485,8 +1485,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** As películas vendem caro para vidreiro de farol e fazedor de luneta. Quem segue o brilho sem cuidado despenca em fenda ou atola em areia mole.
 **Fonte:** criação do jogo
 
-## RUN-BST-aracnideo-necrotico — Aracnídeo Necrótico
-`família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-aracnideo-necrotico — Aranha-de-Fossa
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Sobrevivente de encalhe nas Ilhas das Sombras diz que onde o mato do brejo na Grand Line morre em roda certinha há uma aranha gigante escorrendo calda verde no centro.
 **Lore confirmada:** Aranha grande do brejo podre das Ilhas das Sombras, barriga estufada feito barril fermentado com fendas que soltam vapor azedo capaz de derreter casca de árvore e pano úmido.
 **Ecologia:** Toma conta de troncos mortos e trapiches caídos nos pântanos da Grand Line, esticando teia gosmenta que deixa qualquer presa lerda antes da chegada.
@@ -1495,8 +1495,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** A bile corroente vale pequena fortuna para boticário de porão. Picada ou respingo direto come carne viva mais rápido do que ácido de oficina.
 **Fonte:** criação do jogo
 
-## RUN-BST-caranguejeira-fiandeira — Caranguejeira Fiandeira
-`família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-caranguejeira-fiandeira — Aranha-de-Caniço
+`original: sim · família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Cortador de junco nos charcos das Ilhas das Sombras pela Grand Line nunca larga o facão da canela porque bicho peludo puxa tornozelo descuidado para debaixo da raiz.
 **Lore confirmada:** Tarântula parruda dos brejos encharcados das Ilhas das Sombras, dorso cheio de pelos duros cinza que queimam a pele e passo ligeiro ao puxar fio grosso rente à lama.
 **Ecologia:** Mora em oco de raiz e debaixo de tronco caído no pântano da Grand Line. Sai ao cair da tarde para apanhar rã grande e morder calcanhar distraído.
@@ -1505,8 +1505,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Seda boa para consertar rede rasgada em porto úmido. Os pelos fazem o braço coçar até empolhar e a mordida deixa febre ruim por três marés.
 **Fonte:** criação do jogo
 
-## RUN-BST-portia-a-peculiar — Portia, a Peculiar
-`família: Dragões e Serpes · mar: Grand Line · bioma: bosque · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-portia-a-peculiar — Zabelê, a Revirada
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: bosque · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Piloto que se meteu em bosque encantado da Grand Line jura que uma dragonesa brilhosa reduziu meio pelotão ao tamanho de caneca só porque chutaram um cogumelo redondo dela.
 **Lore confirmada:** Dragão pequeno-para-grande de escama furta-cor roxa e verde-água, nascida nos rincões antigos onde a mata da Grand Line dobra a estrada. Sopra bafejo caprichoso que entorta, encolhe ou incha qualquer objeto ou tripulante.
 **Ecologia:** Manda em clareiras antigas cheias de bugiganga torta que recolhe de navios perdidos e caravanas confusas. Prefere humilhar invasor antes de engolir alguém.
@@ -1515,8 +1515,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escama brilhante rende saco cheio de moeda na mão de mestre relojoeiro. Tirar a bicha do sério custa garras enormes sob truques difíceis de prever.
 **Fonte:** criação do jogo
 
-## RUN-BST-sefirsa-flagelo-das-profundezas — Sefirsa, Flagelo das Profundezas
-`família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-sefirsa-flagelo-das-profundezas — Murçala, Espinho-da-Quilha
+`original: sim · família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Baleeiro de Águas de Sentina vira o leme no East Blue sempre que corrente fria traz lasca de osso com farpa azul e tábua de brigue mordida no meio.
 **Lore confirmada:** Monstro marinho de costado largo cravejado de espinhos azulados que brilham debaixo d'água e nadadeira em serrilha. Tem o hábito ruim de correr atrás de navio carregado para rachar quilha no ombro.
 **Ecologia:** Ronda fossas escuras e trilhas de pesca gorda no mar aberto do East Blue. Sobe para a tona quando escuta casco vibrar pesado ou sente cheiro de gordura de peixe.
@@ -1525,8 +1525,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Espinho aceso e posta firme pagam um ano de cais e corda nova. Subestimar a bucha do animal manda o convés inteiro fazer companhia às âncoras.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-das-nuvens — Dragão das Nuvens
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-das-nuvens — Dragão-de-Barlavento
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigia de torre em Demacia pelo West Blue tranca cada postigo quando a ventania vira de sopetão para o alto e arranca telha de barro sob céu limpo.
 **Lore confirmada:** Dragão comprido de escama azul pálido e asa enorme talhada para cortar rajada forte. Bate as membranas em compasso rápido até virar redemoinho capaz de derrubar mastro e muralha baixa.
 **Ecologia:** Cavalga correntes altas acima das planícies do West Blue, mergulhando sem barulho para fisgar potro ou boi antes de alguém armar arco.
@@ -1535,8 +1535,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Membrana leve de asa paga ouro em oficina de velame e escama fina reforça couraça sem pesar. O empurrão de ar joga homem adulto contra a pedra feito saco de sal.
 **Fonte:** criação do jogo
 
-## RUN-BST-alatis-o-imponente — Alatis, o Imponente
-`família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-alatis-o-imponente — Garbo, o Peito-de-Latão
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Cavaleiro de patrulha no West Blue guarda respeito por um dragão de peito de cobre que ignora pastor e cabra, mas desce reto quando avista coluna armada.
 **Lore confirmada:** Dragão corpulento de peitoral largo com brilho de latão polido, crista curva e asa pesada cujo bater sacode telhado longe. Escolha orgulhosa: nunca pega quem não está de arma em punho.
 **Ecologia:** Domina os altos pelados que olham as planícies do West Blue, espantando serpe pequena e estudando marcha de soldado lá embaixo.
@@ -1545,8 +1545,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escama grossa de latão e garra curvada valem fortuna na forja de porto rico. O mergulho frontal fende escudo de chapa e derruba uma fila inteira no barro.
 **Fonte:** criação do jogo
 
-## RUN-BST-rhond-a-serpente-de-magma — Rhond, a Serpente de Magma
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-rhond-a-serpente-de-magma — Sifão, a Víbora-de-Forno
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Ferreiro das encostas vulcânicas de Freljord no North Blue já viu a neve rachar sem tremor e uma cobra de pedra acesa subir fervendo o barranco em vapor branco.
 **Lore confirmada:** Cobra subterrânea gigantesca feita de placas de basalto quente ligadas por veios de brasa líquida, moradora das fendas mornas embaixo do gelo de Freljord.
 **Ecologia:** Abre túneis úmidos debaixo de geleiras e desfiladeiros do North Blue, comendo veio de ferro e enxotando garimpeiro curioso com bafejo de forno.
@@ -1555,8 +1555,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Núcleo de brasa pura e escória limpa vendem caro em qualquer fundição. Encostar no costado cozinha bota e pele antes do sujeito gritar.
 **Fonte:** criação do jogo
 
-## RUN-BST-cao-das-neves-yadulskiano — Cão das Neves Yadulskiano
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cao-das-neves-yadulskiano — Perdigueiro-de-Geleira
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Viajante engolido pela ventania branca do North Blue respira aliviado quando um cachorro peludo de focinho escuro sai do nevoeiro: nunca anda longe de trenó nem de fogueira.
 **Lore confirmada:** Raça dura criada nas aldeias altas de Freljord, casaco duplo oleoso, patas abertas que não afundam na neve e faro preciso mesmo com vento na cara.
 **Ecologia:** Trabalha ao lado de lenhadores e caravanas geladas do North Blue puxando carga pesada e cavando crosta dura para desenterrar gente soterrada.
@@ -1565,8 +1565,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ninguém com vergonha na cara caça cão de resgate; quem tenta roubar o trenó ganha mordida firme no pulso.
 **Fonte:** criação do jogo
 
-## RUN-BST-boadir-do-gelo-preto — Boadir do Gelo Preto
-`família: Dragões e Serpes · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-boadir-do-gelo-preto — Cobalto, o Bico-de-Vidro
+`original: sim · família: Dragões e Serpes · mar: North Blue · bioma: nevada · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Vigia da muralha gelada no North Blue sobe o cachecol quando lasca preta desce misturada à neve: é o aviso de que o dragão de obsidiana deixou a greta do penhasco.
 **Lore confirmada:** Dragão esguio das serras mais altas do North Blue, escama escura quase azulada cravada de vidro negro cortante. O bafo congela madeira e ferro até trincarem num estalo.
 **Ecologia:** Aninha em paredão sem sol no fundo do North Blue e desce durante borrasca fechada atrás de barco preso no gelo e comboio atrasado.
@@ -1575,8 +1575,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lascas do vidro frio rendem prata pesada com colecionador de arma. Cair na frente do bafo congela o peito e parte elmo ao meio.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-do-oceano — Dragão do Oceano
-`família: Dragões e Serpes · mar: Grand Line · bioma: floresta · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-do-oceano — Dragão-de-Ressaca
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: floresta · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Pescador do litoral arborizado de Ionia pela Grand Line arrasta canoa lá para o alto do barranco quando a chuva cai morna e com cheiro forte de alga de fundo.
 **Lore confirmada:** Dragão comprido de escama verde-garrafa e crista alta ao longo do lombo, capaz de erguer coluna d'água salgada e lavar encosta inteira de mata.
 **Ecologia:** Circula entre enseadas fundas e mangues altos das florestas da Grand Line. Fecha talho rápido sempre que molha o couro na maré cheia ou no temporal.
@@ -1585,8 +1585,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escama que não apodrece nem encharca vale fortuna em estaleiro e frasco de água de maré vende alto. Os jatos partem tronco de cedro e afogam fila inteira.
 **Fonte:** criação do jogo
 
-## RUN-BST-heisho-concha-do-mundo — Heisho, Concha do Mundo
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-heisho-concha-do-mundo — Tucum, a Ilha-de-Casco
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Cartógrafo que tenta desenhar os vales de Ionia pela Grand Line rasga a folha quando um morro com pinheiro e córrego acorda de madrugada e caminha para a ilha vizinha.
 **Lore confirmada:** Tartaruga velha e descomunal das matas de Ionia, tão carregada de décadas que leva musgo grosso, árvores adultas e pedras de santuário assentadas em cima do casco.
 **Ecologia:** Anda devagar pelos vales úmidos das florestas da Grand Line sem dar bola para bicho pequeno. Espalha garoa fértil atrás do casco e só reage se atacarem direto.
@@ -1595,8 +1595,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Erva rara colhida no rastro úmido paga um navio pequeno sem precisar sacar faca. Enfurecer o bichão termina em pisada capaz de enterrar acampamento.
 **Fonte:** criação do jogo
 
-## RUN-BST-arauto-da-convergencia-celestial — Arauto da Convergência Celestial
-`família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-arauto-da-convergencia-celestial — Faroleiro-das-Alturas
+`original: sim · família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Olheiro do observatório em Monte Targon pelas Ilhas do Céu fecha a tampa da luneta e reza baixinho quando um risco de poeira acesa cruza o pico trazendo noite fora de hora.
 **Lore confirmada:** Besta gigantesca dos altos ares de Monte Targon, corpo esguio feito de luz fria e cacos de pedra clara flutuando em cadência. Dobra o vento no lombo e apaga nuvem só de passar.
 **Ecologia:** Raramente desce abaixo das cristas geladas das Ilhas do Céu; só aparece quando certos grupos de estrelas alinham sobre os picos velhos.
@@ -1605,8 +1605,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Grão de poeira fria petrificada paga navio armado na mão de sábio rico. Um único clarão do corpo transforma embarcação aérea e patrulha em cinza seca.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-das-gemas-docil — Dragão das Gemas Dócil
-`família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-das-gemas-docil — Serpe-de-Drusa
+`original: sim · família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Garimpeiro das encostas de Monte Targon nas Ilhas do Céu garante que existe um dragão cravejado de ametista que deixa viajante cansado cochilar no calor da barriga — desde que ninguém levante a picareta.
 **Lore confirmada:** Dragão grandão de escama rosada e blocos de cristal bruto cravados na espinha. Ignora quem cruza em paz, mas vira terremoto se encostarem ferro nas pedras do dorso.
 **Ecologia:** Dorme em furnas cheias de quartzo e terraços altos das montanhas nas Ilhas do Céu, comendo veio mineral e jogando reflexo lilás pelo vale na aurora.
@@ -1615,8 +1615,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lasca solta recolhida no chão da furna já rende bolsa boa. Tentar arrancar do couro vivo desperta rajada brilhante que trinca peitoral inteiro.
 **Fonte:** criação do jogo
 
-## RUN-BST-cospe-fogo-enfurecido — Cospe-Fogo Enfurecido
-`família: Dragões e Serpes · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-cospe-fogo-enfurecido — Papo-de-Fornalha
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: rochosa · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Batedor de fronteira perto de Noxus na Grand Line volta ligeiro quando ouve seixo estalando no calor do desfiladeiro: esse dragãozinho esquentado cospe brasa antes de perguntar o nome.
 **Lore confirmada:** Serpe curta e entroncada de escama cor de tijolo, papo inchado que dispara golada curta de escória quente e humor pior que de cabo de manhã.
 **Ecologia:** Mora em fendas secas e encostas de pedra preta na faixa rochosa da Grand Line. Disputa carniça com lagarto grande e bota fogo em moita para encurralar presa.
@@ -1625,8 +1625,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Bolsa de fogo boa para mestre de pólvora e escama firme para escudo pequeno. Um jato limpo incendeia capa e caixa de madeira num piscar.
 **Fonte:** criação do jogo
 
-## RUN-BST-reptilio-farpado — Reptílio Farpado
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-reptilio-farpado — Lagarto-de-Anzol
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Soldado de Noxus na Grand Line não encosta a mão em lagarto grande no barranco porque os ganchos do lombo abrem luva de couro feito navalha de barbeiro.
 **Lore confirmada:** Réptil baixo e apressado das terras áridas de Noxus, armado da nuca até a ponta do rabo com fileiras de anzóis ósseos virados para trás.
 **Ecologia:** Fica parado em cima de pedra quente na serra rochosa da Grand Line e rola de lado ou açoita o rabo quando alguém fecha o cerco.
@@ -1635,8 +1635,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Anzol de osso ótimo para ponta de seta e couro grosso para cinto. Qualquer pegada torta rasga palma e antebraço fundo.
 **Fonte:** criação do jogo
 
-## RUN-BST-prototipo-de-porobot — Protótipo de Porobot
-`família: Poros · mar: West Blue · bioma: portuaria · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-prototipo-de-porobot — Bolinha-de-Corda
+`original: sim · família: Poros · mar: West Blue · bioma: portuaria · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Estivador de Piltover no West Blue cansa de juntar um bichinho de latão redondo que escapa dos fundos de oficina, solta vapor pelos chifres e tenta lamber graxa de catraca no trapiche.
 **Lore confirmada:** Engenhoca miúda de cobre martelado montada em Piltover sobre duas perninhas curtas, com olhos de fundo de garrafa e barriga de mola torcida que imita os roedores peludos do norte.
 **Ecologia:** Vagueia por pátios de oficina, cais baixo e pontes levadiças do West Blue atrás de cheiro de óleo quente e marmita aberta por simples erro de regulagem.
@@ -1645,8 +1645,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Molas finas, pinhão de bronze e pilha de zinco úteis em qualquer bancada de reparo. No pior dos casos belisca canela e queima bota de quem tropeça.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-quimtec — Dragão Quimtec
-`família: Dragões e Serpes · mar: West Blue · bioma: portuaria · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-quimtec — Dragão-do-Destilado
+`original: sim · família: Dragões e Serpes · mar: West Blue · bioma: portuaria · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Barqueiro das docas baixas entre Piltover e Zaun no West Blue apaga os lampiões de óleo quando névoa verde grossa escorre dos canos trazendo um urro rouco que arde no nariz.
 **Lore confirmada:** Dragão corrompido pela borra ácida dos esgotos industriais de Zaun, couro descascando em crosta esverdeada e bolsas ferventes entre as costelas. Quanto mais ferido, mais furioso e descuidado fica.
 **Ecologia:** Faz toca dentro de tanques velhos e galerias de despejo perto da faixa portuária do West Blue, soprando bafo tóxico por cima de estaleiros e trapiches.
@@ -1655,8 +1655,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escama imune a ácido e frasco de caldo cáustico que pagam fortuna em Zaun. O bafo abre buraco em casco de cedro e deixa pulmão em carne viva.
 **Fonte:** criação do jogo
 
-## RUN-BST-hordamante-cornifero — Hordamante Cornífero
-`família: Dragões e Serpes · mar: Grand Line · bioma: desertica · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-hordamante-cornifero — Dragão-de-Tumba-Seca
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: desertica · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Saqueador de escombro em Shurima garante que toda câmara cheia de moeda velha na areia da Grand Line já tem proprietário — e ele usa dois chifres espiralados maiores que vela latina.
 **Lore confirmada:** Dragão seco e parrudo de Shurima, escama cor de barro queimado e chifres enrolados para cavar templo soterrado. Junta lata, cobre e ouro velho com apego de velho avarento.
 **Ecologia:** Cochila meio enterrado na duna perto de pátio de pedra antiga na zona desértica da Grand Line, erguendo redemoinho quente se alguém encher o saco de pilhagem.
@@ -1665,8 +1665,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** O que sobra no monte de ouro e a escama grossa valem uma temporada no mar. Mexer no baú desperta um berro que soterra tenda e camelo debaixo da duna.
 **Fonte:** criação do jogo
 
-## RUN-BST-erastin-o-desonrado — Erastin, o Desonrado
-`família: Dragões e Serpes · mar: Grand Line · bioma: pantano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-erastin-o-desonrado — Casmurro, o Asa-Rota
+`original: sim · família: Dragões e Serpes · mar: Grand Line · bioma: pantano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Marujo que costeia as Ilhas das Sombras na Grand Line baixa o tom ao citar um dragão de asa esburacada que odeia quem navega com bandeira limpa e mastro inteiro.
 **Lore confirmada:** Dragão velho apodrecido pela maresia doente das Ilhas das Sombras, costelas aparecendo através do couro cinza e membrana rota pingando vapor esverdeado que amolece madeira boa.
 **Ecologia:** Roda por cima de quilha encalhada e manguezal seco no pântano da Grand Line, pegando barco desgarrado e bicho menor que corta seu céu fechado.
@@ -1675,8 +1675,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Osso cinzento seco e borra da neblina rendem boa prata com colecionador excêntrico. O sopro frio seca tripulação inteira antes do bote descer à água.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-ultrafofuxo — Poro Ultrafofuxo
-`família: Poros · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-ultrafofuxo — Tonel-de-Lã
+`original: sim · família: Poros · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caçador de Freljord no North Blue jura pela própria barcaça que já viu seta de besta quicar para longe num bicho redondo tão coberto de lã branca que parecia saco de farinha com chifrinho.
 **Lore confirmada:** Quadrúpede rechonchudo das neves de Freljord, manto branco tão grosso e fofo que amortece paulada e segura calor melhor do que edredom de pena.
 **Ecologia:** Desce ladeira escorregando de lado pelas estradas geladas do North Blue, abrindo trilha para os pequenos da mesma família sempre que sente cheiro de fornada.
@@ -1685,38 +1685,38 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Chumaço caído de lã que não molha vende bem sem tirar um pelo à força. O único estrago acontece se o gorducho rolar empolgado para cima da sua perna.
 **Fonte:** criação do jogo
 
-## RUN-BST-barao-nashor — Barão Na'Shor
-`família: Feras do Vazio · mar: Portal do Vazio · bioma: abismo · tier: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Capitão que escapou da boca do Portal do Vazio não pronuncia o nome dessa besta perto da bússola: basta lembrar da torre roxa de três bocas que derreteu três brigues armados como se fossem sabão.
-**Lore confirmada:** Verme marinho monumental saído do fundo do Portal do Vazio, anéis de casca violeta grossa como muralha, três mandíbulas que abrem em cruz e saliva azeda capaz de furar âncora de ferro.
-**Ecologia:** Sobe de fendas abertas bem no miolo do Portal do Vazio, entortando recife e correndo a água com ácido morno, espinho de pedra e estalo lilás sem pausa.
+## RUN-BST-barao-nashor — Zambujal, a Torre-da-Fossa
+`original: sim · família: Feras do Vazio · mar: Cratera da Areia Roxa · bioma: abismo · tier: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+**Rumor:** Capitão que escapou da boca do Cratera da Areia Roxa não pronuncia o nome dessa besta perto da bússola: basta lembrar da torre roxa de três bocas que derreteu três brigues armados como se fossem sabão.
+**Lore confirmada:** Verme marinho monumental saído do fundo do Cratera da Areia Roxa, anéis de casca violeta grossa como muralha, três mandíbulas que abrem em cruz e saliva azeda capaz de furar âncora de ferro.
+**Ecologia:** Sobe de fendas abertas bem no miolo do Cratera da Areia Roxa, entortando recife e correndo a água com ácido morno, espinho de pedra e estalo lilás sem pausa.
 **Sinais de alerta:** Calmaria morta num raio largo sem gaivota, água virando óleo roxo e pancada surda rachando pedra lá embaixo do leme.
 **Fraqueza:** Não há bando pequeno que dê conta: pede esquadra inteira batendo de três lados, longe do rabo e mantendo fogo pesado para travar a cicatrização do bicho.
 **Espólio e risco:** Casca roxa e frasco de saliva tratada dão para forjar aço melhor que qualquer porto conhece — mas desafiar sem armada pronta termina em tábuas boiando.
 **Fonte:** criação do jogo
 
-## RUN-BST-arauto-do-vale — Arauto do Vale
-`família: Feras do Vazio · mar: Portal do Vazio · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Mestre de obra das paliçadas no Portal do Vazio dobra o reforço de pedra sempre que corre aviso do besourão violeta que derruba torre de vigia só com a testa.
-**Lore confirmada:** Crustáceo descomunal nascido nas rachaduras do Portal do Vazio, frente blindada em chapa arroxeada quase intocável, pinça grossa e um olhão molhado batendo bem no meio das costas.
-**Ecologia:** Ronda o cascalho escuro ao redor do Portal do Vazio, tomando vigor das gretas e baixando a cabeça em disparada contra qualquer cais ou muro erguido perto.
+## RUN-BST-arauto-do-vale — Aríete-de-Carapaça
+`original: sim · família: Feras do Vazio · mar: Cratera da Areia Roxa · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+**Rumor:** Mestre de obra das paliçadas no Cratera da Areia Roxa dobra o reforço de pedra sempre que corre aviso do besourão violeta que derruba torre de vigia só com a testa.
+**Lore confirmada:** Crustáceo descomunal nascido nas rachaduras do Cratera da Areia Roxa, frente blindada em chapa arroxeada quase intocável, pinça grossa e um olhão molhado batendo bem no meio das costas.
+**Ecologia:** Ronda o cascalho escuro ao redor do Cratera da Areia Roxa, tomando vigor das gretas e baixando a cabeça em disparada contra qualquer cais ou muro erguido perto.
 **Sinais de alerta:** Casca raspando seco nas pedras soltas e clarão lilás piscando quando o olho nas costas abre antes da corrida.
 **Fraqueza:** Pancada de frente quica fora da chapa como bolinha de gude; virar pelo lado e atingir o olho dorsal dobra o bicho de dor e corta o embalo.
 **Espólio e risco:** Placa violeta e lente do olho rendem fortuna em estaleiro de guerra. Ficar na linha reta da investida vira muro, casco e gente em lasca solta.
 **Fonte:** criação do jogo
 
-## RUN-BST-vastilarvas — Vastilarvas
-`família: Feras do Vazio · mar: Portal do Vazio · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Guarda dos cais de vigia no Portal do Vazio não teme um gigante só: o arrepio vem do barulho mole das três larvas gordas que roem um píer de tora até sobrar só o prego flutuando.
-**Lore confirmada:** Trio voraz de larvas enormes da borda do Portal do Vazio, cercadas de nuvem de bichinhos roxos miúdos que pingam ácido leve capaz de transformar tijolo e viga em pó.
-**Ecologia:** Aninham em buraco raso perto dos píeres do Portal do Vazio, soltando mais parasita sempre que casco grande encosta por perto.
+## RUN-BST-vastilarvas — Brocas-de-Cais
+`original: sim · família: Feras do Vazio · mar: Cratera da Areia Roxa · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+**Rumor:** Guarda dos cais de vigia no Cratera da Areia Roxa não teme um gigante só: o arrepio vem do barulho mole das três larvas gordas que roem um píer de tora até sobrar só o prego flutuando.
+**Lore confirmada:** Trio voraz de larvas enormes da borda do Cratera da Areia Roxa, cercadas de nuvem de bichinhos roxos miúdos que pingam ácido leve capaz de transformar tijolo e viga em pó.
+**Ecologia:** Aninham em buraco raso perto dos píeres do Cratera da Areia Roxa, soltando mais parasita sempre que casco grande encosta por perto.
 **Sinais de alerta:** Zumbido seco de pata miúda batendo junta, pedra desmanchando em farelo roxo junto à maré e três sacos gordos mexendo em compasso.
 **Fraqueza:** Tacho de fogo espalhado e estilhaço matam o enxame miúdo antes que cresça, abrindo caminho para picar cada larva grande sem deixar que cubra a outra.
 **Espólio e risco:** Pasta corrosiva usada por mestre de demolição. Dar tempo para o bando engordar derruba muralha e afunda barca no próprio ancoradouro.
 **Fonte:** criação do jogo
 
-## RUN-BST-atakhan — Atakhan
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-atakhan — Carcavelos, o Feitor-da-Chacina
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Veterano de Noxus vira o copo e corta a conversa quando aparece na roda o nome do chifrudo de ferro que surge sempre onde muita gente tombou nas serras da Grand Line.
 **Lore confirmada:** Entidade antiga de matança mantida à força por séculos nos porões de Noxus: vulto alto de ferro escuro, galhos de roseira seca cravados no peito e fome sem fundo por briga suja.
 **Ecologia:** Brota em desfiladeiro e campo de batalha da Grand Line depois de choque pesado, sugando vigor de cada ferido que tomba por perto para crescer ainda mais.
@@ -1725,8 +1725,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Ferragem antiga e relíquia que não têm preço em taverna normal; chegar perto sem turma treinada vira massacre limpo.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-infernal — Dragão Infernal
-`família: Fauna de Runeterra · mar: Novo Mundo · bioma: oceano · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-infernal — Dragão-de-Carvão-Vivo
+`original: sim · família: Fauna de Runeterra · mar: Novo Mundo · bioma: oceano · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Timoneiro velho do Novo Mundo não espera trombeta: basta o céu pegar cor de carvão aceso no horizonte para mandar ensopar vela antes do bicho vermelho descer raspando o topo do mastro.
 **Lore confirmada:** Dragão robusto de escama cor de tijolo partido por frestas de fogo, capaz de cuspir torrão de cinza quente que acende até remo encharcado de onda.
 **Ecologia:** Cavalga arquipélagos vulcânicos e rotas quentes do Novo Mundo, fazendo ninho em cratera aberta e pescando fera grande que passa perto da espuma.
@@ -1735,8 +1735,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Escama que não pega fogo e cinza boa para forja naval rendem baú cheio. Uma golada limpa transforma vela e casco em fogueira flutuante.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-hextec — Dragão Hextec
-`família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-hextec — Dragão-de-Dínamo
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Eletricista de oficina nas docas de Piltover desliga as alavancas do West Blue toda vez que o dragão de bobina pousa nos guindastes jogando faísca azul até no cabo da âncora.
 **Lore confirmada:** Dragão remendado com chapa de latão e cristais de descarga de Piltover, cuja boca cospe arcos azuis que pulam de fivela em fivela pela tripulação inteira.
 **Ecologia:** Procura torre alta, farol de vidro e cargueiro cheio de metal no West Blue, chupando energia de pilha para carregar as asas.
@@ -1745,8 +1745,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placa condutora e cristal carregado pagam muito bem em Piltover. Descarga inteira queima marujo de armadura e frita guindaste de doca.
 **Fonte:** criação do jogo
 
-## RUN-BST-rubrivira-buff-vermelho — Rubrivira (Buff Vermelho)
-`família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-rubrivira-buff-vermelho — Tronco-de-Brasa
+`original: sim · família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Caçador de Ixtal no South Blue ensina que moita cheia de raiz vermelha não é boa sombra: basta pisar na clareira para o tronco levantar e largar tapa que chamusca camisa.
 **Lore confirmada:** Guardião de madeira dura nascido nos bosques de Ixtal, trançado em cipó grosso, casca de brasa apagada e musgo aceso que fecha ferida devagar sob sol forte.
 **Ecologia:** Senta em clareira quente e beira de riacho nas florestas do South Blue, levantando em passos duros para correr com caçador e ladrão de madeira.
@@ -1755,8 +1755,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Seiva morna usada por boticário para esquentar sangue frio e fechar corte pequeno. Um soco direto abre bolha queimada que atrapalha até na fuga.
 **Fonte:** criação do jogo
 
-## RUN-BST-azupora-buff-azul — Azuporã (Buff Azul)
-`família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-azupora-buff-azul — Bate-Pedra-de-Nascente
+`original: sim · família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mateiro de Ixtal no South Blue conta que lajota musgosa em beira de nascente cria braço se alguém tenta levar o cristal azul cravado no meio da barriga.
 **Lore confirmada:** Boneco antigo de pedra rachada e musgo úmido erguido nas matas de Ixtal, trazendo riscos azuis acesos que guardam olho-d'água fundo.
 **Ecologia:** Fica parado feito estátua em clareira escura junto a córrego nas florestas do South Blue, despertando só quando mexem nas pedras da fonte.
@@ -1765,8 +1765,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pedra azulada rara cobiçada por quem precisa manter a cabeça fresca e o fôlego largo no trabalho pesado. Levar pancada plena quebra tábua de escudo e costela.
 **Fonte:** criação do jogo
 
-## RUN-BST-aronguejo — Aronguejo
-`família: Fauna de Runeterra · mar: Novo Mundo · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-aronguejo — Siri-de-Bonança
+`original: sim · família: Fauna de Runeterra · mar: Novo Mundo · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Botequeiro de canal no Novo Mundo corre atrás desse caranguejo esverdeado sempre que ele cruza água rasa porque a espuma mansa que ele deixa acalma correnteza ruim.
 **Lore confirmada:** Crustáceo grande e medroso de casco achatado verde de lodo, olho espetado e pata ligeira que prefere correr de lado em vez de revidar beliscão.
 **Ecologia:** Circula em banco de areia, pedra baixa e boca de canal no mar aberto do Novo Mundo catando alga e frutinha podre levada pela maré.
@@ -1775,8 +1775,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** A água parada onde ele desiste limpa o fundo e empurra barco leve com facilidade. Não machuca ninguém, mas junta bando rival disputando o trecho.
 **Fonte:** criação do jogo
 
-## RUN-BST-grompe — Grompe
-`família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-grompe — Cururu-de-Bolha
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Remeiro dos brejos das Ilhas das Sombras pela Grand Line segura o remo longe de cogumelo grande porque o sapão debaixo cospe calda que come bota inteira.
 **Lore confirmada:** Anfíbio enorme dos charcos das Ilhas das Sombras, pele empolada com fungo brilhoso e língua pesada pingando veneno que arde na madeira e na carne.
 **Ecologia:** Passa o dia meio afundado em poça parada rodeada de cogumelo no pântano da Grand Line, atirando jato ácido contra quem pisa no barranco.
@@ -1785,8 +1785,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Glândula ácida e cogumelo brilhoso pagam bem em farmácia de beco. Um respingo na mão levanta bolha rápida e febre ruim.
 **Fonte:** criação do jogo
 
-## RUN-BST-lobos-trevosos — Lobos Trevosos
-`família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-lobos-trevosos — Alcateia-de-Duas-Guelas
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Viajante atrasado nas matas de Ionia na Grand Line escuta dois rosnados diferentes saindo do mesmo mato segundos antes de três pares de olhos cercarem a brasa.
 **Lore confirmada:** Matilha pequena guiada por um lobo alto de couro cinzento com duas cabeças na mesma nuca, sempre cercado por dois filhotes crescidos e apressados.
 **Ecologia:** Dormem em toca de raiz nos trechos fechados das florestas da Grand Line e caçam em pinça, filhote beliscando canela enquanto o chefe aperta a frente.
@@ -1795,8 +1795,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro grosso que não encharca e presas compridas boas para adorno. Deixar o trio fechar roda rende mordida dupla que deita marujo no chão.
 **Fonte:** criação do jogo
 
-## RUN-BST-acuaminas — Acuâminas
-`família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-acuaminas — Emas-de-Serrilha
+`original: sim · família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Mateiro de Ixtal no South Blue não mexe em ninho avermelhado no meio da samambaia porque onde sai uma ave de bico serrilhado pulam mais cinco em cima da canela.
 **Lore confirmada:** Bando agitado de aves corredoras cor de brasa, topete em pé e garra fina feita gilete, conduzido por uma fêmea maior que não leva desaforo perto da ninhada.
 **Ecologia:** Fazem cama de folha seca embaixo de raiz larga nas florestas do South Blue, disparando todas juntas para bicar invasor que ronda os ovos.
@@ -1805,8 +1805,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Pena firme boa para emplumar dardo e peito magro de assar. Encurralado pela turma inteira, sai gente cheia de talho no rosto e no antebraço.
 **Fonte:** criação do jogo
 
-## RUN-BST-krugues — Krugues
-`família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-krugues — Cascudos-de-Cascalho
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: desertica · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Garimpeiro das encostas secas de Shurima pela Grand Line solta palavrão quando racha um cascudo de pedra no martelo e vê a casca virar dois bichos — que logo se partem em quatro pedras mordendo o sapato.
 **Lore confirmada:** Bicho duro feito bloco de arenito rachado e seixo vivo que se divide em cópias menores e mais ligeiras cada vez que leva pancada forte.
 **Ecologia:** Dormem misturados a monte de brita nos barrancos da faixa desértica da Grand Line e rolam morro abaixo em cima de quem fuça o cascalho.
@@ -1815,9 +1815,9 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Seixo bom de acender fogo e cascalho de metal limpo. O erro clássico é guardar a arma depois da primeira quebra e ser cercado pelas pedrinhas.
 **Fonte:** criação do jogo
 
-## RUN-BST-jaull-peixe-tubarao-de-sentina — Jaull-Peixe (Tubarão de Sentina)
-`família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Arpoador das Docas da Matança em Águas de Sentina jura que no East Blue um único exemplar inteiro paga as contas do ano inteiro — desde que o sujeito não vire janta antes.
+## RUN-BST-jaull-peixe-tubarao-de-sentina — Tubarão-de-Bile-Verde
+`original: sim · família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+**Rumor:** Arpoador das Docas da Corrente Grossa em Águas de Sentina jura que no East Blue um único exemplar inteiro paga as contas do ano inteiro — desde que o sujeito não vire janta antes.
 **Lore confirmada:** Tubarão grandalhão das fossas de Águas de Sentina, couro azulado riscado de craca, fileira dupla de dentes claros e bolsa de bile verde que vale pequena fortuna.
 **Ecologia:** Acompanha correntes fundas e canais cheios de sobra de pesca no oceano do East Blue, subindo à superfície atraído por sangue fresco e barcaça baleeira.
 **Sinais de alerta:** Vulto largo verde-claro riscando embaixo da quilha e resto de peixe grande cortado no meio como machado.
@@ -1825,8 +1825,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Bile acesa, dente curvo e azeite grosso disputados em todo trapiche. A mandíbula abre largo bastante para sumir com mergulhador inteiro numa bocada.
 **Fonte:** criação do jogo
 
-## RUN-BST-serpente-navalha — Serpente-Navalha
-`família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-serpente-navalha — Enguia-de-Serra-Fina
+`original: sim · família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Calafate de casco em Águas de Sentina confere a água duas vezes no East Blue porque uma enguia metálica de dorso afiado corta cabo de segurança sem fazer barulho.
 **Lore confirmada:** Enguia comprida e veloz de couro escuro brilhante, levando na espinha fileira de lâminas finas afiadas feito serrote de marceneiro.
 **Ecologia:** Mora em fresta de recife, corrente de âncora velha e destroço afundado no East Blue, disparando bote curto contra cardume e perna nua.
@@ -1835,8 +1835,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Placas do lombo viram serra fina e farpa de arpão. Um giro rápido dentro d'água rasga coxa fundo e chama tubarão pelo cheiro.
 **Fonte:** criação do jogo
 
-## RUN-BST-basilisco-de-noxus — Basilisco de Noxus
-`família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-basilisco-de-noxus — Trotador-de-Cascalho
+`original: sim · família: Fauna de Runeterra · mar: Grand Line · bioma: rochosa · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Carregador de estrada em Noxus garante que bicho bem selado puxa carreta inteira ladeira acima na Grand Line — mas solto no desfiladeiro esmaga cavalo e cavaleiro juntos.
 **Lore confirmada:** Réptil baixote e maciço de Noxus, couro escamoso duro feito sola velha e cabeça chata blindada. Serve há gerações como besta de tração em marcha pesada.
 **Ecologia:** Vaga em chapada seca e garganta rochosa da Grand Line, mastigando capim grosso e resto seco, sempre guardando sombra própria contra intruso.
@@ -1845,8 +1845,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro excelente para tirante e forro de escudo. Uma mordida ou patada limpa amassa elmo leve e parte osso sem cerimônia.
 **Fonte:** criação do jogo
 
-## RUN-BST-baleia-da-morte-de-freljord — Baleia-da-Morte de Freljord
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-baleia-da-morte-de-freljord — Racha-Banquisa
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Baleeiro dos fiordes de Freljord guarda o remo e faz sinal de proteção no North Blue quando uma placa grossa de gelo racha de baixo para cima sob lombo cheio de risco.
 **Lore confirmada:** Baleia gigante e brava das águas geladas de Freljord, couro claro marcado por cicatriz velha, presas grossas na mandíbula de baixo e testa dura feita para arrebentar gelo.
 **Ecologia:** Cruza estreitos cheios de gelo solto na região nevada do North Blue, pegando foca, urso e barco pequeno quebrando o chão branco por baixo.
@@ -1855,28 +1855,28 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Óleo quente fino, costela imensa e marfim que pagam o inverno de uma vila inteira. Em bote pequeno, uma rabanada encerra a viagem na hora.
 **Fonte:** criação do jogo
 
-## RUN-BST-xersai-subterraneo — Xer'Sai Subterrâneo
-`família: Feras do Vazio · mar: Portal do Vazio · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Sentinela das pontas do Portal do Vazio ensina recruta a pisar de ponta de pé na pedra seca: esse bicho cego escuta bota pesada a cem passos abaixo do solo.
-**Lore confirmada:** Predador escavador enorme criado nas gretas do Portal do Vazio, sem olhos mas fino demais para qualquer tremida no chão, com carapaça roxa afilada e crista dorsal cortante.
-**Ecologia:** Fura galeria embaixo das ilhas rachadas e bordas do abismo no Portal do Vazio, explodindo de baixo da areia com cascalho e dente junto.
+## RUN-BST-xersai-subterraneo — Serrão-de-Túnel
+`original: sim · família: Feras do Vazio · mar: Cratera da Areia Roxa · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+**Rumor:** Sentinela das pontas do Cratera da Areia Roxa ensina recruta a pisar de ponta de pé na pedra seca: esse bicho cego escuta bota pesada a cem passos abaixo do solo.
+**Lore confirmada:** Predador escavador enorme criado nas gretas do Cratera da Areia Roxa, sem olhos mas fino demais para qualquer tremida no chão, com carapaça roxa afilada e crista dorsal cortante.
+**Ecologia:** Fura galeria embaixo das ilhas rachadas e bordas do abismo no Cratera da Areia Roxa, explodindo de baixo da areia com cascalho e dente junto.
 **Sinais de alerta:** Poeira pulando em linha reta no chão seco, chiado metálico embaixo da sola e barbatana roxa abrindo laje em disparada.
 **Fraqueza:** Estouro de bomba ou barulho batido no chão atordoa o bicho e força a subida para o claro, onde tiro na barriga e fogo pesado resolvem.
 **Espólio e risco:** Lâmina da crista e casca roxa disputadas por armeiro de elite. Deixar erguer embaixo da formação racha um grupo inteiro em dois.
 **Fonte:** criação do jogo
 
-## RUN-BST-voidling-cria-do-vazio — Voidling (Cria do Vazio)
-`família: Feras do Vazio · mar: Portal do Vazio · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Veterano das guaritas do Portal do Vazio avisa que matar um bichinho roxo é moleza; o aperto começa quando a greta atrás cospe outros quarenta antes da recarga.
-**Lore confirmada:** Praga frenética saída direto das fissuras do Portal do Vazio, perna fina de casca violeta, pata feita faca e boca que rói madeira, vela e carne em segundos.
-**Ecologia:** Saem em enxame sem pausa das rachaduras do abismo no Portal do Vazio, raspando carga, provisão e gente viva para sustentar o ninho.
+## RUN-BST-voidling-cria-do-vazio — Traça-de-Fenda
+`original: sim · família: Feras do Vazio · mar: Cratera da Areia Roxa · bioma: abismo · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+**Rumor:** Veterano das guaritas do Cratera da Areia Roxa avisa que matar um bichinho roxo é moleza; o aperto começa quando a greta atrás cospe outros quarenta antes da recarga.
+**Lore confirmada:** Praga frenética saída direto das fissuras do Cratera da Areia Roxa, perna fina de casca violeta, pata feita faca e boca que rói madeira, vela e carne em segundos.
+**Ecologia:** Saem em enxame sem pausa das rachaduras do abismo no Cratera da Areia Roxa, raspando carga, provisão e gente viva para sustentar o ninho.
 **Sinais de alerta:** Estalo rápido parecendo pedra de granizo em chapa de metal e tapete brilhante de olho lilás avançando rente ao chão.
 **Fraqueza:** Um sozinho quebra com paulada simples; parar o mar inteiro exige fogo aberto, óleo queimando e pedra fechando a brecha.
 **Espólio e risco:** Carapaça partida vira pó azedo e quase não presta para oficina. O perigo real é a quantidade, capaz de engolir guarnição inteira.
 **Fonte:** criação do jogo
 
-## RUN-BST-baleia-bufalo-de-ixtal — Baleia-Búfalo de Ixtal
-`família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-baleia-bufalo-de-ixtal — Manatim-de-Chifre
+`original: sim · família: Fauna de Runeterra · mar: South Blue · bioma: floresta · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Barqueiro dos rios fundos de Ixtal no South Blue encosta a canoa no barranco e espera quieto quando dois chifres largos apontam na água — ninguém ganha disputa de passagem contra essa massa.
 **Lore confirmada:** Bicho manso e enorme dos rios de Ixtal, cara larga de búfalo, chifre curvo grosso, pele lisa cinza-ardósia e rabo forte para virar balsa cheia.
 **Ecologia:** Pasta capim submerso nos rios largos e várzeas das florestas do South Blue, tranquilo quando ninguém mexe mas imparável se ameaçarem os pequenos.
@@ -1885,8 +1885,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Couro grosso que segura chuva e chifre maciço. Provocar termina em chifrada e onda alta desmanchando barracão na margem.
 **Fonte:** criação do jogo
 
-## RUN-BST-gargolita-de-petricita — Gargolita de Petricita
-`família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-gargolita-de-petricita — Carranca-de-Cal
+`original: sim · família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Batedor que passa por ponte velha perto de Demacia no West Blue vigia duas vezes as estátuas de asa dobrada nos pilares — acende um amuleto perto e o bloco salta do pedestal.
 **Lore confirmada:** Estátua alada pequena talhada em pedra branca por canteiros de Demacia. Fica morta até sentir fluxo de feitiço ativo perto; aí chupa a energia, abre as asas de cal e desce pesada.
 **Ecologia:** Empoleira em guarita antiga, aqueduto e marco de estrada nas planícies do West Blue, esperando qualquer faísca fora de hora para cair de chapa em cima.
@@ -1895,8 +1895,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Lascas da pedra branca valem bem na mão de armeiro e escudeiro. O mergulho do alto amassa chapa de escudo e trinca ombro.
 **Fonte:** criação do jogo
 
-## RUN-BST-dragao-boi-de-camavor — Dragão-Boi de Camavor
-`família: Fauna de Runeterra · mar: Novo Mundo · bioma: oceano · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-dragao-boi-de-camavor — Dragão-Canga-do-Mar
+`original: sim · família: Fauna de Runeterra · mar: Novo Mundo · bioma: oceano · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Capitão cascudo do Novo Mundo conta que nas falésias partidas dos reinos perdidos do leste ainda rondam dragões com chifre de touro largos o suficiente para aguentar peça de bronze nas costas.
 **Lore confirmada:** Dragão corpulento e velho como âncora enferrujada, chifre maciço de boi bravo, flanco encascado em placa grossa e asa larga feita para varrer convés em uma passada.
 **Ecologia:** Vive em paredão de basalto e canal varrido de ventania no mar do Novo Mundo, disputando pedra com fera grande e afundando vela que encosta demais.
@@ -1905,8 +1905,8 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 **Espólio e risco:** Chifre denso e placa escura alcançam alto preço em mercado do Novo Mundo. Receber investida sem casco reforçado vira tábua flutuando.
 **Fonte:** criação do jogo
 
-## RUN-BST-poro-rei-errante-das-neves — Poro-Rei Errante das Neves
-`família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
+## RUN-BST-poro-rei-errante-das-neves — Pachorra, o Bigode-de-Seda
+`original: sim · família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
 **Rumor:** Taverna do North Blue já bota caldeirão dobrado no fogo quando uma bola peluda tamanho de tonel entra de coroa torta e bigode branco seguida por vinte miúdos lambendo as tábuas.
 **Lore confirmada:** Chefe redondo e folgado das bolotas brancas de Freljord, bigodão farfalhudo, pano vermelho gasto nas costas e coroa de latão caindo em cima do olho. Anda sempre cercado por uma turma barulhenta.
 **Ecologia:** Cutuca portos gelados e estradas nevadas do North Blue farejando fornada, fogueira de pátio e sobra de ensopado, catando desgarrado pelo caminho.

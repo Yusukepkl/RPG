@@ -1,13 +1,13 @@
 # Códex de Poder: Runeterra (Arquipélagos das Runas e da Névoa)
 
 ## Resumo
-- Tradição marítima formada por treze regiões distintas espalhadas por todos os mares, das Ilhas do Céu ao Portal do Vazio.
+- Tradição marítima formada por treze regiões distintas espalhadas por todos os mares, das Ilhas do Céu ao Cratera da Areia Roxa.
 - Não cria um sistema paralelo de poder: cada escola de Runeterra opera dentro dos 12 sistemas já conhecidos no oceano.
 - Reúne magia rúnica e elemental (`mana`), lâminas espirituais e Wuju (`reiatsu`), equilíbrio e sombras (`chakra`), sopro do vento (`respiracao`), monges (`ki`), aço e petricita (`ferro_negro`), Hextec e Quimtec (`alquimia`), tiro de precisão (`arsenal_vigilante`), linhagens vastaya e mutações (`fator_mutante`), votos de caça (`nen`), vontade de Sentina (`haki`) e pragas como Névoa Negra, Darkin e Vazio (`energia_amaldicoada`).
-- A geografia respeita o mundo único: Águas de Sentina fica no mar de piratas do East Blue; Piltover, Zaun e Demacia dividem o West Blue; Freljord domina o gelo do North Blue; Ixtal e o deserto sul ficam no South Blue; Ionia, Noxus, Shurima, Bandópolis e as Ilhas das Sombras ocupam a Grand Line; Monte Targon sobe às Ilhas do Céu; o Recife dos Marai mergulha sob os recifes abissais; e a Fenda de Icathia abre o Portal do Vazio no Novo Mundo.
+- A geografia respeita o mundo único: Águas de Sentina fica no mar de piratas do East Blue; Piltover, Zaun e Demacia dividem o West Blue; Freljord domina o gelo do North Blue; Ixtal e o deserto sul ficam no South Blue; Ionia, Noxus, Shurima, Bandópolis e as Ilhas das Sombras ocupam a Grand Line; Monte Targon sobe às Ilhas do Céu; o Recife dos Marai mergulha sob os recifes abissais; e a Fenda de Urro das Dunas Partidas abre o Cratera da Areia Roxa no Novo Mundo.
 - Anulações e travas naturais: **Petricita** absorve e amortece magia (`mana`); **Gelo Verdadeiro** resiste a chamas comuns e exige vontade firme ou magia alta para manejar; a **Corrupção do Vazio** consome reserva arcana e espiritual em contato direto.
 - Armas **Darkin** guardam almas antigas presas no metal e cobram o corpo de quem não segura a própria vontade.
-- O **Portal do Vazio** (`RUN-VZ-001`) funciona como o Portal do Inferno: cercado por ilhas de contenção e patrulha conjunta, com ameaça de topo (`SSS`).
+- O **Cratera da Areia Roxa** (`RUN-VZ-001`) funciona como o Portal do Inferno: cercado por ilhas de contenção e patrulha conjunta, com ameaça de topo (`SSS`).
 - Todo personagem das cartas e campeões respeita a escala de `E` a `SSS`; pessoas comuns e aprendizes ocupam a base dos portos.
 - Assinatura na prosa: cheiro de sal, cobre e ozônio em Piltover; névoa fria e pedra branca em Demacia; cinza doce e sino de osso nas Ilhas das Sombras; poeira de ouro em Shurima; silêncio roxo perto do Vazio.
 - Nenhuma linha deste códex decide o rumo do capitão nem entrega desfecho oculto de arcos ou quadrinhos.
@@ -29,4 +29,4 @@ Nos portos de ferro e pólvora, o que decide uma abordagem é ofício bruto. Pil
 ## Raridade e presença no mar
 A maioria dos moradores de Runeterra vive de pesca, forja, escrita, estaleiro e escolta sem poder algum (`E` ou civil). Portadores de Hextec e Quimtec dependem de oficina e dinheiro; soldados de Demacia e Noxus sobem pelo aço e disciplina. Magos elementais, vastaya e discípulos de Ionia são menos comuns e raramente vendem o ofício fora do próprio arquipélago.
 
-Ascendentes de Shurima, Aspectos do cume de Targon, mestres de Runas Globais, líderes Darkin e criaturas maiores do Vazio são forças raras de topo (`SS`–`SSS`), mais presentes como boato, marco histórico ou encontro perigoso no Novo Mundo e no Portal do Vazio.
+Ascendentes de Shurima, Aspectos do cume de Targon, mestres de Lascas de Chumbo Vivo, líderes Darkin e criaturas maiores do Vazio são forças raras de topo (`SS`–`SSS`), mais presentes como boato, marco histórico ou encontro perigoso no Novo Mundo e no Cratera da Areia Roxa.

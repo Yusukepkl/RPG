@@ -1,6 +1,6 @@
 # Eventos, Encontros e Invasões no jogo: Runeterra
 
-Encontros entre personagens, festas regionais e invasões do Portal do Vazio usando `{ilha}`, `{1}` e `{2}` (sem termos de ficha nem comentário de dados do jogo).
+Encontros entre personagens, festas regionais e invasões do Cratera da Areia Roxa usando `{ilha}`, `{1}` e `{2}` (sem termos de ficha nem comentário de dados do jogo).
 
 ## RUN-EV-01 — Duelista sem bainha no trapiche
 `cultura: Runeterra (League of Legends) · região: Grand Line · tipo: encontro · figuras: RUN-CAM-yasuo, RUN-CAM-yone · coleção: RUNETERRA_EVENTOS`
@@ -123,7 +123,7 @@ Encontros entre personagens, festas regionais e invasões do Portal do Vazio usa
 [mestre] **Escolha C 4:** Saco cheio de raiz perfumada sobe para o convés, mas os batedores da selva agora vigiam cada corda que sai dali.
 
 ## RUN-EV-13 — Invasão da Fenda: enchente roxa na quarentena
-`cultura: Runeterra (League of Legends) · região: Portal do Vazio · tipo: invasao-vazio · figuras: RUN-CAM-jax, RUN-CAM-kaisa · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Cratera da Areia Roxa · tipo: invasao-vazio · figuras: RUN-CAM-jax, RUN-CAM-kaisa · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** A água junto às estacas de {ilha} perde a cor e vira espuma roxa sem barulho. Os sinos da quarentena batem curtos; {1} apoia o lampião de latão no muro de pedra enquanto {2} acende os propulsores dos ombros sobre a maré baixa.
 [mestre] **Escolha A 1:** Fechar a barreira de tochas de piche junto com a tropa da muralha
 [mestre] **Escolha A 4:** A fumaça quente segura a espuma na ponta da doca, mas o cansaço derruba metade da guarnição no piso molhado.
@@ -133,7 +133,7 @@ Encontros entre personagens, festas regionais e invasões do Portal do Vazio usa
 [mestre] **Escolha C 4:** A venda enche o cofre com folga, porém a madeira do porão fica gelada e sem cheiro de sal por várias noites.
 
 ## RUN-EV-14 — Invasão da Fenda: cascos que cantam em silêncio
-`cultura: Runeterra (League of Legends) · região: Portal do Vazio · tipo: invasao-vazio · figuras: RUN-CAM-belveth, RUN-CAM-kassadin · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Cratera da Areia Roxa · tipo: invasao-vazio · figuras: RUN-CAM-belveth, RUN-CAM-kassadin · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Um doce cheiro de sal podre invade o trapiche de {ilha} quando três barcos vazios batem juntos sem ranger. {1} flutua sob a água lisa com asas lilases oferecendo rendição cortês, enquanto {2} respira pela máscara metálica e aponta a lâmina curta.
 [mestre] **Escolha A 1:** Queimar as amarras dos cascos afetados antes que o canto silencioso contagie o píer
 [mestre] **Escolha A 4:** Os barcos à deriva afundam longe do molhe, salvando a frota com o rosto dos vigias chamuscado de brasa.
@@ -143,7 +143,7 @@ Encontros entre personagens, festas regionais e invasões do Portal do Vazio usa
 [mestre] **Escolha C 4:** Peças finas rendem lucro rápido na oficina vizinha, mas um zumbido doce persiste nos compartimentos fechados.
 
 ## RUN-EV-15 — Invasão da Fenda: cardume de cascas vazias
-`cultura: Runeterra (League of Legends) · região: Portal do Vazio · tipo: invasao-vazio · figuras: RUN-CAM-chogath, RUN-CAM-reksai · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Cratera da Areia Roxa · tipo: invasao-vazio · figuras: RUN-CAM-chogath, RUN-CAM-reksai · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Os pregos do chão de {ilha} saltam antes do tremor chegar ao porto. Uma sombra de espinhos na arrebentação revela {1} abrindo a mandíbula, enquanto a barbatana cega de {2} rasga as pedras atrás de cada passo apressado.
 [mestre] **Escolha A 1:** Rolar barris de óleo em chamas pela rampa para frear a carapaça
 [mestre] **Escolha A 4:** O estrondo devolve as duas feras ao mar agitado, embora parte das carroças do pátio vire cinza.
@@ -153,7 +153,7 @@ Encontros entre personagens, festas regionais e invasões do Portal do Vazio usa
 [mestre] **Escolha C 4:** Ferreiros do mar pagam prata boa por aquele osso liso, mas o cheiro de carniça roxa gruda nas luvas.
 
 ## RUN-EV-16 — Invasão da Fenda: o olho que olha da água
-`cultura: Runeterra (League of Legends) · região: Portal do Vazio · tipo: invasao-vazio · figuras: RUN-CAM-velkoz, RUN-CAM-zilean · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Cratera da Areia Roxa · tipo: invasao-vazio · figuras: RUN-CAM-velkoz, RUN-CAM-zilean · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** A água lisa de {ilha} acende em linhas rosadas que medem cada poste como prumo de mestre. {1} flutua sobre a boia girando três tentáculos, enquanto {2} toca o aro do relógio nas costas tentando prever onde o feixe vai rasgar.
 [mestre] **Escolha A 1:** Espalhar lonas molhadas sobre os telhados e marcar o ponto pelo aviso do relógio
 [mestre] **Escolha A 4:** O raio derrete apenas a ponta de duas chaminés, poupando o arquivo de cartas e as caixas de água limpa.
@@ -163,7 +163,7 @@ Encontros entre personagens, festas regionais e invasões do Portal do Vazio usa
 [mestre] **Escolha C 4:** Comerciantes estranhos compram cada caco por bom preço, porém o relógio do porto atrasa sempre que a neblina passa.
 
 ## RUN-EV-17 — Invasão da Fenda: o pregador da maré lavanda
-`cultura: Runeterra (League of Legends) · região: Portal do Vazio · tipo: invasao-vazio · figuras: RUN-CAM-malzahar, RUN-ORI-sargento-veridiana-do-limiar · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Cratera da Areia Roxa · tipo: invasao-vazio · figuras: RUN-CAM-malzahar, RUN-ORI-sargento-veridiana-do-limiar · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Insetos miúdos cor de ameixa saem pelas frestas do quebra-mar de {ilha} seguindo um coro baixo. {1} flutua descalço de braços abertos junto à água parada, enquanto {2} risca nomes na prancheta mandando fechar a comporta.
 [mestre] **Escolha A 1:** Formar cordão de ferro junto à guarda para empurrar os devotos da comporta
 [mestre] **Escolha A 4:** A tranca desce a tempo e os insetos voltam ao mar, mas a marujada sai com arranhões roxos ardendo nos punhos.

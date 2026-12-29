@@ -18,7 +18,9 @@
     },
     "RUN-CAM-jhin": {
       "nome": "Soraio Terada",
-      "trocar": ["Khada Jhin"],
+      "trocar": [
+        "Khada Jhin"
+      ],
       "antigo": "Jhin"
     },
     "RUN-CAM-jinx": {
@@ -138,7 +140,9 @@
     },
     "RUN-CAM-lux": {
       "nome": "Clarice Azevedo",
-      "trocar": ["Luxanna"],
+      "trocar": [
+        "Luxanna"
+      ],
       "antigo": "Lux"
     },
     "RUN-CAM-malphite": {
@@ -163,7 +167,9 @@
     },
     "RUN-CAM-mel": {
       "nome": "Amélia Gamboa",
-      "trocar": ["Mel Medarda"],
+      "trocar": [
+        "Mel Medarda"
+      ],
       "antigo": "Mel"
     },
     "RUN-CAM-milio": {

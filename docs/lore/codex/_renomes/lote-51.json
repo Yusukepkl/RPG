@@ -1,55 +1,257 @@
 {
   "lote": 51,
   "nomes": {
-    "RUN-CAM-vex": { "nome": "Beralda", "trocar": [] },
-    "RUN-CAM-vi": { "nome": "Dália Cunha", "trocar": [] },
-    "RUN-CAM-viego": { "nome": "Galdino de Valecima", "trocar": [] },
-    "RUN-CAM-viktor": { "nome": "Aristeu Biela", "trocar": [] },
-    "RUN-CAM-vladimir": { "nome": "Estêvão Castelan", "trocar": [] },
-    "RUN-CAM-volibear": { "nome": "Brágor das Geadas", "trocar": [] },
-    "RUN-CAM-warwick": { "nome": "Serrão das Valas", "trocar": [] },
-    "RUN-CAM-xayah": { "nome": "Jandaia", "trocar": [] },
-    "RUN-CAM-xerath": { "nome": "Hisham Al-Fulgor", "trocar": [] },
-    "RUN-CAM-xin-zhao": { "nome": "Leôncio Vereda", "trocar": [] },
-    "RUN-CAM-yasuo": { "nome": "Kansuke", "trocar": [] },
-    "RUN-CAM-yone": { "nome": "Sadayoshi", "trocar": [] },
-    "RUN-CAM-yorick": { "nome": "Bartolomeu da Vala", "trocar": [] },
-    "RUN-CAM-yunara": { "nome": "Kiyoe", "trocar": [] },
-    "RUN-CAM-yuumi": { "nome": "Tangerina", "trocar": [] },
-    "RUN-CAM-zaahen": { "nome": "Orduvan", "trocar": [] },
-    "RUN-CAM-zac": { "nome": "Gomão", "trocar": [] },
-    "RUN-CAM-zed": { "nome": "Tadamasa", "trocar": [] },
-    "RUN-CAM-zeri": { "nome": "Vânia Chispa", "trocar": [] },
-    "RUN-CAM-ziggs": { "nome": "Chico Traque", "trocar": [] },
-    "RUN-CAM-zilean": { "nome": "Alfeu Pêndulo", "trocar": [] },
-    "RUN-CAM-zoe": { "nome": "Pepita", "trocar": [] },
-    "RUN-CAM-zyra": { "nome": "Aroeira", "trocar": [] },
-    "RUN-CAM-norra": { "nome": "Dona Palmira", "trocar": [] },
-    "RUN-CAM-jack": { "nome": "Tito Quebra-Banca", "trocar": [] },
-    "RUN-CAM-o-rei-poro": { "nome": "O Rei Bolota", "trocar": [] },
-    "RUN-CAM-dragao-anciao": { "nome": "Brasa-Velha", "trocar": [] },
-    "RUN-CAM-lux-iluminada": { "nome": "Clarissa Alvor", "trocar": [] },
-    "RUN-CRT-porta-estandarte-da-vanguarda": { "nome": "Bandeiro da Frente", "trocar": [] },
-    "RUN-CRT-tianna-stemmaguarda": { "nome": "Adelaide Monteiro", "trocar": ["Tianna"] },
-    "RUN-CRT-espadeiro-dos-laurent": { "nome": "Cuteleiro de Duelo", "trocar": [] },
-    "RUN-CRT-vanguarda-de-rapinas-prateadas": { "nome": "Patrulha de Gaviões", "trocar": [] },
-    "RUN-CRT-sargento-da-vanguarda": { "nome": "Sargento de Pátio", "trocar": [] },
-    "RUN-CRT-protetora-aciaria": { "nome": "Rebitadeira de Escudo", "trocar": [] },
-    "RUN-CRT-lanceiro-de-rapina": { "nome": "Lanceiro de Penhasco", "trocar": [] },
-    "RUN-CRT-protegido-dos-laurent": { "nome": "Pupilo de Florete", "trocar": [] },
-    "RUN-CRT-guardia-radiante": { "nome": "Escolta de Lanterna", "trocar": [] },
-    "RUN-CRT-defensora-da-vanguarda": { "nome": "Segura-Portão", "trocar": [] },
-    "RUN-CRT-investigadora-dos-cacadores-de-magos": { "nome": "Inspetora de Feitiço", "trocar": [] },
-    "RUN-CRT-tutor-dos-cacadores-de-magos": { "nome": "Preceptor de Busca", "trocar": [] },
-    "RUN-CRT-cavalaria-da-vanguarda": { "nome": "Tropa de Sela Alta", "trocar": [] },
-    "RUN-CRT-oradores-da-alvorada": { "nome": "Pregoeiros da Manhã", "trocar": [] },
-    "RUN-CRT-ferreiro-de-batalha": { "nome": "Marteleiro de Estrada", "trocar": [] },
-    "RUN-CRT-escudeira-da-vanguarda": { "nome": "Ajudante de Armeira", "trocar": [] },
-    "RUN-CRT-senna-sentinela-da-luz": { "nome": "Júlia Bessa, Faroleira", "trocar": [] },
-    "RUN-CRT-cithria-de-campinuvem": { "nome": "Tábata de Várzea Clara", "trocar": [] },
-    "RUN-CRT-doutrinador-dos-cacadores-de-magos": { "nome": "Cartorário da Busca", "trocar": [] },
-    "RUN-CRT-chefs-de-guerra": { "nome": "Rancheiros do Cais", "trocar": [] },
-    "RUN-CRT-vigia-da-vanguarda": { "nome": "Olheiro de Torreta", "trocar": [] },
-    "RUN-CRT-instigador-dos-cacadores-de-magos": { "nome": "Berrador de Calçada", "trocar": [] }
+    "RUN-CAM-vex": {
+      "nome": "Beralda",
+      "trocar": [],
+      "antigo": "Vex"
+    },
+    "RUN-CAM-vi": {
+      "nome": "Dália Cunha",
+      "trocar": [],
+      "antigo": "Vi"
+    },
+    "RUN-CAM-viego": {
+      "nome": "Galdino de Valecima",
+      "trocar": [],
+      "antigo": "Viego"
+    },
+    "RUN-CAM-viktor": {
+      "nome": "Aristeu Biela",
+      "trocar": [],
+      "antigo": "Viktor"
+    },
+    "RUN-CAM-vladimir": {
+      "nome": "Estêvão Castelan",
+      "trocar": [],
+      "antigo": "Vladimir"
+    },
+    "RUN-CAM-volibear": {
+      "nome": "Brágor das Geadas",
+      "trocar": [],
+      "antigo": "Volibear"
+    },
+    "RUN-CAM-warwick": {
+      "nome": "Serrão das Valas",
+      "trocar": [],
+      "antigo": "Warwick"
+    },
+    "RUN-CAM-xayah": {
+      "nome": "Jandaia",
+      "trocar": [],
+      "antigo": "Xayah"
+    },
+    "RUN-CAM-xerath": {
+      "nome": "Hisham Al-Fulgor",
+      "trocar": [],
+      "antigo": "Xerath"
+    },
+    "RUN-CAM-xin-zhao": {
+      "nome": "Leôncio Vereda",
+      "trocar": [],
+      "antigo": "Xin Zhao"
+    },
+    "RUN-CAM-yasuo": {
+      "nome": "Kansuke",
+      "trocar": [],
+      "antigo": "Yasuo"
+    },
+    "RUN-CAM-yone": {
+      "nome": "Sadayoshi",
+      "trocar": [],
+      "antigo": "Yone"
+    },
+    "RUN-CAM-yorick": {
+      "nome": "Bartolomeu da Vala",
+      "trocar": [],
+      "antigo": "Yorick"
+    },
+    "RUN-CAM-yunara": {
+      "nome": "Kiyoe",
+      "trocar": [],
+      "antigo": "Yunara"
+    },
+    "RUN-CAM-yuumi": {
+      "nome": "Tangerina",
+      "trocar": [],
+      "antigo": "Yuumi"
+    },
+    "RUN-CAM-zaahen": {
+      "nome": "Orduvan",
+      "trocar": [],
+      "antigo": "Zaahen"
+    },
+    "RUN-CAM-zac": {
+      "nome": "Gomão",
+      "trocar": [],
+      "antigo": "Zac"
+    },
+    "RUN-CAM-zed": {
+      "nome": "Tadamasa",
+      "trocar": [],
+      "antigo": "Zed"
+    },
+    "RUN-CAM-zeri": {
+      "nome": "Vânia Chispa",
+      "trocar": [],
+      "antigo": "Zeri"
+    },
+    "RUN-CAM-ziggs": {
+      "nome": "Chico Traque",
+      "trocar": [],
+      "antigo": "Ziggs"
+    },
+    "RUN-CAM-zilean": {
+      "nome": "Alfeu Pêndulo",
+      "trocar": [],
+      "antigo": "Zilean"
+    },
+    "RUN-CAM-zoe": {
+      "nome": "Pepita",
+      "trocar": [],
+      "antigo": "Zoe"
+    },
+    "RUN-CAM-zyra": {
+      "nome": "Aroeira",
+      "trocar": [],
+      "antigo": "Zyra"
+    },
+    "RUN-CAM-norra": {
+      "nome": "Dona Palmira",
+      "trocar": [],
+      "antigo": "Norra"
+    },
+    "RUN-CAM-jack": {
+      "nome": "Tito Quebra-Banca",
+      "trocar": [],
+      "antigo": "Jack"
+    },
+    "RUN-CAM-o-rei-poro": {
+      "nome": "O Rei Bolota",
+      "trocar": [],
+      "antigo": "O Rei Poro"
+    },
+    "RUN-CAM-dragao-anciao": {
+      "nome": "Brasa-Velha",
+      "trocar": [],
+      "antigo": "Dragão Ancião"
+    },
+    "RUN-CAM-lux-iluminada": {
+      "nome": "Clarissa Alvor",
+      "trocar": [],
+      "antigo": "Lux: Iluminada"
+    },
+    "RUN-CRT-porta-estandarte-da-vanguarda": {
+      "nome": "Bandeiro da Frente",
+      "trocar": [],
+      "antigo": "Porta-Estandarte da Vanguarda"
+    },
+    "RUN-CRT-tianna-stemmaguarda": {
+      "nome": "Adelaide Monteiro",
+      "trocar": [
+        "Tianna"
+      ],
+      "antigo": "Tianna Stemmaguarda"
+    },
+    "RUN-CRT-espadeiro-dos-laurent": {
+      "nome": "Cuteleiro de Duelo",
+      "trocar": [],
+      "antigo": "Espadeiro dos Laurent"
+    },
+    "RUN-CRT-vanguarda-de-rapinas-prateadas": {
+      "nome": "Patrulha de Gaviões",
+      "trocar": [],
+      "antigo": "Vanguarda de Rapinas Prateadas"
+    },
+    "RUN-CRT-sargento-da-vanguarda": {
+      "nome": "Sargento de Pátio",
+      "trocar": [],
+      "antigo": "Sargento da Vanguarda"
+    },
+    "RUN-CRT-protetora-aciaria": {
+      "nome": "Rebitadeira de Escudo",
+      "trocar": [],
+      "antigo": "Protetora Aciária"
+    },
+    "RUN-CRT-lanceiro-de-rapina": {
+      "nome": "Lanceiro de Penhasco",
+      "trocar": [],
+      "antigo": "Lanceiro de Rapina"
+    },
+    "RUN-CRT-protegido-dos-laurent": {
+      "nome": "Pupilo de Florete",
+      "trocar": [],
+      "antigo": "Protegido dos Laurent"
+    },
+    "RUN-CRT-guardia-radiante": {
+      "nome": "Escolta de Lanterna",
+      "trocar": [],
+      "antigo": "Guardiã Radiante"
+    },
+    "RUN-CRT-defensora-da-vanguarda": {
+      "nome": "Segura-Portão",
+      "trocar": [],
+      "antigo": "Defensora da Vanguarda"
+    },
+    "RUN-CRT-investigadora-dos-cacadores-de-magos": {
+      "nome": "Inspetora de Feitiço",
+      "trocar": [],
+      "antigo": "Investigadora dos Caçadores de Magos"
+    },
+    "RUN-CRT-tutor-dos-cacadores-de-magos": {
+      "nome": "Preceptor de Busca",
+      "trocar": [],
+      "antigo": "Tutor dos Caçadores de Magos"
+    },
+    "RUN-CRT-cavalaria-da-vanguarda": {
+      "nome": "Tropa de Sela Alta",
+      "trocar": [],
+      "antigo": "Cavalaria da Vanguarda"
+    },
+    "RUN-CRT-oradores-da-alvorada": {
+      "nome": "Pregoeiros da Manhã",
+      "trocar": [],
+      "antigo": "Oradores da Alvorada"
+    },
+    "RUN-CRT-ferreiro-de-batalha": {
+      "nome": "Marteleiro de Estrada",
+      "trocar": [],
+      "antigo": "Ferreiro de Batalha"
+    },
+    "RUN-CRT-escudeira-da-vanguarda": {
+      "nome": "Ajudante de Armeira",
+      "trocar": [],
+      "antigo": "Escudeira da Vanguarda"
+    },
+    "RUN-CRT-senna-sentinela-da-luz": {
+      "nome": "Júlia Bessa, Faroleira",
+      "trocar": [],
+      "antigo": "Senna, Sentinela da Luz"
+    },
+    "RUN-CRT-cithria-de-campinuvem": {
+      "nome": "Tábata de Várzea Clara",
+      "trocar": [],
+      "antigo": "Cithria de Campinuvem"
+    },
+    "RUN-CRT-doutrinador-dos-cacadores-de-magos": {
+      "nome": "Cartorário da Busca",
+      "trocar": [],
+      "antigo": "Doutrinador dos Caçadores de Magos"
+    },
+    "RUN-CRT-chefs-de-guerra": {
+      "nome": "Rancheiros do Cais",
+      "trocar": [],
+      "antigo": "Chefs de Guerra"
+    },
+    "RUN-CRT-vigia-da-vanguarda": {
+      "nome": "Olheiro de Torreta",
+      "trocar": [],
+      "antigo": "Vigia da Vanguarda"
+    },
+    "RUN-CRT-instigador-dos-cacadores-de-magos": {
+      "nome": "Berrador de Calçada",
+      "trocar": [],
+      "antigo": "Instigador dos Caçadores de Magos"
+    }
   }
 }

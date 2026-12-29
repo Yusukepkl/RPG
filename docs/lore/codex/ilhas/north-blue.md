@@ -3294,8 +3294,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Discordância:** Os baleeiros dizem que o fiorde pertence a quem enfrenta o gelo; os corsários lembram que sem o dinheiro deles o guincho enferrujaria.
 **Ditado local:** "No Fiorde, quem não paga o guincho sai remando."
 
-## RUN-ILH-rakelstake — Rakelstake
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-rakelstake — Porto do Pinho Escuro
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Clãs mercantes do norte negociam vaga no gelo aberto e cobram escolta armada contra ladrão da costa.
 **Economia:** Pele curtida em gordura, óleo de foca para candeia, barra de ferro gelado e viga pesada de pinheiro.
 **Conflito atual:** Barqueiros se empurram pelas últimas faixas de mar sem placa antes que a baía tranque inteira na nevasca.
@@ -3303,8 +3303,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Trapiche de prancha grossa prensado entre paredões azulados de gelo, com fogueiras altas na areia preta.
 **Fonte:** criação do jogo
 
-## RUN-ILH-terras-avarosanas — Terras Avarosanas
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-terras-avarosanas — Campos das Tendas Azuis
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Conselhos dos acampamentos repartem comida, seguram acordo de abrigo e julgam rixa sem pressa.
 **Economia:** Aveia grossa de inverno, carne seca no vento, ferradura simples e pouso quente para tropa cansada.
 **Conflito atual:** A estiagem branca esvazia paióis enquanto bandos armados rondam as encostas atrás de rebanho.
@@ -3312,17 +3312,17 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Planície branca batida de vento, coalhada de tendas largas de couro e pano azul claro esticado.
 **Fonte:** criação do jogo
 
-## RUN-ILH-territorio-da-garra-do-inverno — Território da Garra do Inverno
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Chefes de bando da Garra do Inverno mandam na força do braço e na divisão imediata de tudo que chega.
+## RUN-ILH-territorio-da-garra-do-inverno — Encostas do Machado Seco
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Chefes de bando da Tropa-do-Cutelo-Frio mandam na força do braço e na divisão imediata de tudo que chega.
 **Economia:** Couro grosso de porco-do-mato, lâmina pesada de caça e carga arrancada em ataque de surpresa.
 **Conflito atual:** Toda vez que uma incursão volta de mãos abanando, um desafiante novo cobra a cadeira perto da brasa.
-**História:** O canto áspero onde a Garra do Inverno levanta cerca no North Blue nunca quis cais de pedra nem livro de dívida. Para os grupos de Freljord que seguem essa vida, conforto amolece o ombro e chama invasor.
+**História:** O canto áspero onde a Tropa-do-Cutelo-Frio levanta cerca no North Blue nunca quis cais de pedra nem livro de dívida. Para os grupos de Freljord que seguem essa vida, conforto amolece o ombro e chama invasor.
 **Aparência:** Estacas móveis de tora chamuscada, fumaça densa rente ao chão e rastro pisado em encosta seca.
 **Fonte:** criação do jogo
 
-## RUN-ILH-cidadela-da-guarda-gelida — Cidadela da Guarda Gélida
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-cidadela-da-guarda-gelida — Forte do Paredão Serrado
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Videntes do gelo velho e guardas calados vigiam os corredores e mandam mercador comum dar meia-volta.
 **Economia:** Achado gelado tirado de túnel, lasca de pedra preta e ronda dura em volta das rachaduras.
 **Conflito atual:** Estrondos fundos sobem do porão e chefe nenhum explica aos moradores o que se mexe lá embaixo.
@@ -3330,8 +3330,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Muralha dentada cavada direto no paredão de gelo sob céu cinza que mal mostra sol morno.
 **Fonte:** criação do jogo
 
-## RUN-ILH-abismo-dos-lamentos — Abismo dos Lamentos
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-abismo-dos-lamentos — Ponte do Vento Agudo
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Morador nenhum constrói casa nas pontas; só vigias quietos acendem brasa baixa e proíbem barraca.
 **Economia:** Passagem evitada por comboio de comércio; só carga escoltada ou mensageiro com pressa atravessa.
 **Conflito atual:** Trincas novas cortam o piso de pedra e soltam rajada afiada subindo do buraco.
@@ -3339,8 +3339,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Ponte fina e lascada sobre garganta escura, tomada por redemoinho de neve e estátua comida.
 **Fonte:** criação do jogo
 
-## RUN-ILH-lareira-lar-de-ornn — Lareira-Lar de Ornn
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-lareira-lar-de-ornn — Gruta do Basalto Quente
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Ferreiros quietos e poucos aprendizes pacientes controlam a trilha e despacham curioso barulhento.
 **Economia:** Têmpera rara de machado, martelo bem equilibrado, bigorna pesada e concerto de ferragem de convés.
 **Conflito atual:** Forasteiro teimoso sobe a pedra atrás de arma fácil e atrapalha o trabalho calado do monte.
@@ -3348,8 +3348,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Salão aberto em pedra preta cercado de neve dura, com fios calmos de lava em calha talhada.
 **Fonte:** criação do jogo
 
-## RUN-ILH-posto-naval-noxiano-de-freljord — Posto Naval Noxiano de Freljord
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: C · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-posto-naval-noxiano-de-freljord — Molhe da Chaminé Preta
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: C · coleção: RUNETERRA_ILHAS`
 **Autoridade:** O comandante da flotilha de Noxus impõe rédea curta no píer e pune desobediência antes de esfriar.
 **Economia:** Pilha de carvão e barril salgado, remessa de ferro em barra e alistamento forçado de marujo avulso.
 **Conflito atual:** Placas de gelo prendem as quilhas perto do molhe enquanto caçadores da ilha atacam carroça na encosta.
@@ -3357,8 +3357,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Paliçada alta de tora escura, guincho de ferro coberto de geada e chaminé cuspindo fumaça preta.
 **Fonte:** criação do jogo
 
-## RUN-ILH-arquipelago-dos-yetis — Arquipélago dos Yetis
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-arquipelago-dos-yetis — Ilhotas da Neve Redonda
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Grupos soltos e pastores afastados combinam trilha entre si para deixar o gado longe das fendas.
 **Economia:** Lã grossa penteada na mão, raiz dura que aguenta geada e risco de mapa marcando caverna seca.
 **Conflito atual:** Caçador de fora corta o estreito atrás de pele rara e acaba irritando bicho grande nas tocas.
@@ -3366,8 +3366,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Ilhotas baixas cobertas de neve funda, ligadas por pontes grossas de gelo e estaca de aviso.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-abismo-uivante — O Abismo Uivante
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-abismo-uivante — A Fenda das Estacas de Gelo
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Vigias da passagem guardam os portões lascados e berram aviso quando a rajada muda de lado.
 **Economia:** Abrigo raro de pedra contra nevasca, lata de óleo quente e troca rápida de pele rasgada.
 **Conflito atual:** Fendas rasas no chão empurram caravanas rivais para o único canto largo da ponte.
@@ -3375,8 +3375,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Paredes de gelo azul cortadas por degraus gastos, poeira branca no ar e arcos roídos pelo frio.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-lar-das-cicatrizes — O Lar das Cicatrizes
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-lar-das-cicatrizes — O Salão dos Escudos Lascados
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Veteranos marcados em briga governam a roda de pedra e escolhem hóspede pela firmeza do rosto.
 **Economia:** Pomada de erva amarga, costura de couro grosso e teto curto em troca de lenha seca.
 **Conflito atual:** Gente nova discute se a porta segue aberta para forasteiro ou se fecha antes da nevasca.
@@ -3384,8 +3384,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Casa baixa de tronco cheio de nó meio afundada na neve, com escudo lascado pendurado fora.
 **Fonte:** criação do jogo
 
-## RUN-MON-servo-congelado — Servo Congelado
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-servo-congelado — Maciço da Fita Congelada
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Anotadores do gelo e vigias de sinal medem as trincas da parede sem deixar fogueira chegar perto.
 **Economia:** Vela de sebo lacrada, aviso copiado para os portos e turno de ronda pago pelos clãs da costa.
 **Conflito atual:** Espera por qualquer sinal de degelo deixa viajante tenso e ronda cismada com martelada.
@@ -3393,8 +3393,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Parede meio transparente cavada no penhasco branco, cercada de estaca de osso e pano duro de geada.
 **Fonte:** criação do jogo
 
-## RUN-MON-ravina-arruinada — Ravina Arruinada
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-ravina-arruinada — Garganta do Quartzo Solto
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Rondantes de clãs vizinhos dividem o turno da beira norte e trancam trilha quando cai pedra.
 **Economia:** Apanha cuidadosa de lasca de quartzo, corda trançada e mapa de fenda atualizado por guia.
 **Conflito atual:** Laje solta rola depois de cada nevasca e força caravana a pagar caro por outro desvio.
@@ -3402,8 +3402,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Fenda escura na rocha branca cheia de muro caído, pingente de gelo comprido e pó de neve voando.
 **Fonte:** criação do jogo
 
-## RUN-MON-forja-de-ornn — Forja de Ornn
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-forja-de-ornn — Oficina das Chaminés Baixas
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Mestres marteleiros e vigias de brasa despacham qualquer comprador apressado ou de metal ruim.
 **Economia:** Reforço de lâmina grossa, fundição de dobradiça de barco e troca de carvão limpo por têmpera.
 **Conflito atual:** Mascates brigam pelo turno do ferro bom enquanto falam em sabotagem nos foles lá fora.
@@ -3411,8 +3411,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Chaminés baixas de pedra preta, bigorna marcada de pancada e faísca laranja contra muro branco.
 **Fonte:** criação do jogo
 
-## RUN-MON-templo-ao-gelo-verdadeiro — Templo ao Gelo Verdadeiro
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-templo-ao-gelo-verdadeiro — Santuário da Geada Dura
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Sacerdotes calados e guardas de lança fria vigiam a porta e contam quem pisa no terraço.
 **Economia:** Juramento curto antes de viagem polar, pomada contra frio queimado e guarda de amuleto.
 **Conflito atual:** A chegada do mês mais gelado aumenta o atrito entre peregrinos disputando a primeira bênção.
@@ -3420,8 +3420,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Aparência:** Colunas pálidas de brilho azulado, bacias apagadas cheias de gelo e piso liso feito espelho.
 **Fonte:** criação do jogo
 
-## RUN-MON-desfile-de-poros — Desfile de Poros
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-desfile-de-poros — Festa dos Carneiros de Neve
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Velhos das aldeias e cantadores abrem a trilha pelos campos e proíbem qualquer laço contra o rebanho.
 **Economia:** Biscoito quente na banca, fita colorida, pele simples e cantoria em volta de fogueira baixa.
 **Conflito atual:** Cada família emenda um final novo para o causo do rebanho branco que guiou um trenó perdido na nevasca.
@@ -3431,7 +3431,7 @@ Códex: `MYS-004`, `ITEM-018`
 
 **Subcultura:** Freljord — Festas de Vale e Trilha Segura
 **Clima:** Frio seco sobre gelo azul, vento assobiando na encosta e raras manhãs limpas de sol baixo
-**Vizinhos e rotas:** Liga rápido as pastagens das Terras Avarosanas ao trapiche movimentado de Rakelstake
+**Vizinhos e rotas:** Liga rápido as pastagens das Campos das Tendas Azuis ao trapiche movimentado de Rakelstake
 **Rivalidades:** Pescador e pastor brigam para saber quem assa o biscoito mais cheiroso antes da travessia do rebanho
 
 

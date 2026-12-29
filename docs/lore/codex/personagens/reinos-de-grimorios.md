@@ -274,7 +274,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Segredo/Laço:** Copiou um caderno de rotas para um barco honesto; aprendiz de Odair Mesquita.
 **Costume:** Guarda numa lata cada folha solta que o vento derruba das torres.
 **Pedido/Sem ajuda:** Caderno grosso em branco; continua copiando nas margens de recibos velhos.
-**Após Marco 6 (Cerco às Cinco Folhas Negras):** Consegue matrícula aberta nas estantes públicas com a reforma.
+**Após Marco 6 (Cerco às Capa de Chumbo Negras):** Consegue matrícula aberta nas estantes públicas com a reforma.
 - "Sem mana não subo a escada alta, mas acho qualquer mapa pelo cheiro!"
 - "Se trouxer história de ilha nova, conserto a capa do seu diário de graça."
 **Papel:** Aprendiz de encadernação; quer ler todos os mapas das torres.
@@ -285,7 +285,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
-**Via e sistema:** Magia de Criação e Forma / União com Espírito Elemental (mana)
+**Via e sistema:** Feitiço de Molde e Prumo / Parceria de Elemental Solto (mana)
 **Voz:** Fala firme e direita que nunca pesa o berço de ninguém; repara primeiro na coragem de quem segurou o leme na chuva.
 **Gesto:** Ajeita a fivela quadrada do cinto de couro e encara o interlocutor de braços soltos, sem gesto de corte.
 **Objetivo:** Manter os quarteirões da Capital do Trevo Dourado de pé com trabalho duro e chama controlada.
@@ -298,7 +298,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Casa do Espigão Fino
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Tom frio, medido e exigente de oficial que pesa cada palavra como ordem de convés antes de ventania.
 **Gesto:** Acerta os botões de estanho do casaco com dois dedos enluvados e espera o silêncio completo antes de responder.
 **Objetivo:** Segurar a disciplina da Capital do Trevo Dourado enquanto engole calado a culpa antiga dentro da própria casa.
@@ -311,7 +311,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
-**Via e sistema:** Magia de Cura e Botânica (mana)
+**Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Fala mansa e clara, soltando verdades diretas demais quando nota alguém fingindo que não está cansado.
 **Gesto:** Abre a cesta de vime a tiracolo para separar ataduras limpas e raminhos frescos antes de fazer o primeiro corte.
 **Objetivo:** Firmar o próprio trabalho de campo fora da sombra pesada da família rica na Capital do Trevo Dourado.
@@ -324,7 +324,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Fala curta e firme de comandante veterana que corta enrolação logo na primeira frase de ronda.
 **Gesto:** Apoia os dois punhos no cinto de ferramentas e ajeita a tiara de cobre antes de dar ordem.
 **Objetivo:** Segurar o respeito da própria companhia na Capital do Trevo Dourado sem dever favor a nenhum salão rico.
@@ -337,7 +337,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Voz calma e pausada que costuma baixar o tom de uma sala inteira antes que alguém puxe ferro.
 **Gesto:** Acerte ou erre a conversa, corre o dedo pela borda da viseira de madeira cinza presa sobre a sobrancelha.
 **Objetivo:** Reconquistar a confiança da gente do Companhia da Maré Clara sem fugir da conta das escolhas erradas que já fez.
@@ -350,7 +350,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Risada rouca e provocação curta de quem só sossega quando o ferro encontra madeira dura ou couraça velha.
 **Gesto:** Raspa a palma calejada num retalho de couro do cinto e inclina o ombro para medir a guarda do outro.
 **Objetivo:** Encarar briga grande na Capital do Trevo Dourado e esfregar na cara da corte que quem veio do barro também corta fundo.
@@ -363,7 +363,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Trevo Dourado
-**Via e sistema:** Magia de Passagem e Espaço (mana)
+**Via e sistema:** Dobras de Fresta e Atalho (mana)
 **Voz:** Fala arrastada de quem acabou de acordar, mas vira matracada animada se o assunto for feitiço de casa ou costura.
 **Gesto:** Ajeita o lenço bordado da cabeça entre um bocejo e outro enquanto se encosta na manta listrada.
 **Objetivo:** Dormir em paz entre uma vigília e outra e manter seguras as moradoras da Floresta das Bruxas (Círculo de Seiva).
@@ -376,7 +376,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Pressa animada de pintor de casco que explica luta inteira falando de cor, secagem e pincelada grossa.
 **Gesto:** Tira uma tampa de pote de estanho com o dente e esfrega o dedo sujo de pigmento laranja no suspensório.
 **Objetivo:** Achar um assunto vivo o bastante nas ruas e nos mares para virar o próprio traço de cabeça para baixo.
@@ -389,7 +389,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
-**Via e sistema:** Magia de Cura e Botânica (mana)
+**Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Sussurros rapidíssimos e bem-humorados que só chegam inteiros a quem cola o ouvido perto do cachecol.
 **Gesto:** Arruma os óculos grossos na ponta do nariz e aperta o saco de estopa com ervas secas contra o quadril.
 **Objetivo:** Ajudar os colegas do casarão no Rochedo da Esquadra do Casco Torto sem espantar a turma com a fama azeda da própria família.
@@ -402,7 +402,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Resposta curta e atravessada para qualquer um do cais, que só amacia quando o assunto vira a segurança da irmã caçula.
 **Gesto:** Bate o nó do dedo no pequeno espelho preso ao pulso direito antes de bufar e virar o ombro.
 **Objetivo:** Juntar moeda limpa e manter a irmã caçula bem longe de cadeia, cobrador e confusão de porto.
@@ -415,7 +415,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
-**Via e sistema:** Magia de Cura e Botânica (mana)
+**Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Pedidos de desculpa baixinhos e frases cortadas antes de remodelar madeira lascada ou ferro torto.
 **Gesto:** Puxa a aba do boné cáqui sobre a testa e enfia as mãos nas mangas compridas do suéter quando alguém repara demais.
 **Objetivo:** Parar de se esconder embaixo de disfarces perto da turma do Rochedo da Esquadra do Casco Torto que a trata sem risada torta.
@@ -428,7 +428,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Palavras lentas e bem espaçadas de quem morou tempo demais sozinho escutando as vigas rangerem.
 **Gesto:** Enrola a ponta da fita métrica de pano no dedo enquanto vigia o rangido da porta de entrada.
 **Objetivo:** Proteger cada um dos barulhentos que transformaram o casarão do Rochedo da Esquadra do Casco Torto em casa cheia.
@@ -441,7 +441,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Esquadra do Casco Torto
-**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Ironia ácida e xingamento curto contra gente de casaco limpo que esquece quem segura o arado e paga imposto.
 **Gesto:** Risca um sinal torto com giz branco numa tábua solta e ajeita o cachecol de estopa antes de soltar riso seco.
 **Objetivo:** Obrigar os próprios cavaleiros da capital a lembrar o serviço honesto que o velho pai defendeu até morrer.
@@ -454,7 +454,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Esquadra do Casco Torto
-**Via e sistema:** Esgrima de Anti-Magia (mana)
+**Via e sistema:** Ferro que Cala Mana (mana)
 **Voz:** Tom educado, seco e sem conforto algum de quem odeia barulho e diz o pior cenário logo de saída.
 **Gesto:** Confere os ganchos de escalada presos ao cinto e olha só de canto de olho para o beco de saída.
 **Objetivo:** Pagar erros velhos desmontando na surdina o acordo podre que congelou a Cidadela de Espadas Geladas.
@@ -467,7 +467,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
-**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Mistura conselho firme de governante com gaguejada distraída toda vez que tropeça no próprio mapa molhado.
 **Gesto:** Segura a barra úmida do blusão com uma mão e desenrola a carta do rio com a outra enquanto sorri sem jeito.
 **Objetivo:** Encontrar saída forte para guardar o Átrio das Águas de Copas sem roubar a calma de quem pesca ali todo dia.
@@ -480,7 +480,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Frases mínimas e sem calor; trata perda de aliado ou derrota como conta que fechou errado no livro.
 **Gesto:** Abre e fecha devagar a tampa do relógio de bolso na corrente grossa enquanto escuta o vento do pátio.
 **Objetivo:** Manter as fronteiras da Cidadela de Espadas Geladas sob rédea curta na base da frieza e da conta exata.
@@ -493,7 +493,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Fala empolada e soberba de dono de ilha que gosta do estrago desde que seja ele mandando na batida.
 **Gesto:** Gira o anel grosso de ferro no polegar com sorriso largo enquanto olha a bagunça que acabou de causar.
 **Objetivo:** Esfregar na cara das torres velhas que ambição sem freio dobra qualquer código de honra na Cidadela de Espadas Geladas.
@@ -506,7 +506,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Risada solta e impaciente de quem perde o interesse no primeiro minuto se o oponente não revidar pesado.
 **Gesto:** Cutuca o corte velho no canto do queixo com a unha e dá um passo fora da linha só para provocar.
 **Objetivo:** Encontrar uma briga quente fora da Cidadela de Espadas Geladas que espante o tédio dos salões gelados.
@@ -539,7 +539,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Ilha das Duas Torres
 **Facção:** Sem esquadrão
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Protege registros velhos com carinho quase teimoso contra umidade e traças.
 **Aparência:** Senhor magro de pele clara, careca no topo com fios brancos nas têmporas, colete azul escuro e braçadeiras de couro, segurando volume encadernado diante de estantes altas de pedra clara iluminadas por janela estreita.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -569,7 +569,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
-**Via e sistema:** Magia de Cura e Botânica (mana)
+**Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Fala mansa enquanto escolhe raízes frescas e mede febre só com o pulso.
 **Aparência:** Mulher serena de pele clara sardenta, cabelos castanho-avermelhados em trança longa, vestido verde simples de mangas dobradas e bolsa lateral de cestaria leve, separando ervas úmidas sob varanda de madeira cercada por folhagem densa.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -599,7 +599,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
-**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Avalia veios de cristal com olho cirúrgico e desconfia de ordens vindas de cima.
 **Aparência:** Mulher firme de pele oliva, cabelos escuros curtos presos por faixa cinza, casaco pesado de mina cheio de bolsos com giz e martelinho no cinto, examinando pedra clara em entrada escura de galeria.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -619,7 +619,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
-**Via e sistema:** Magia de Passagem e Espaço (mana)
+**Via e sistema:** Dobras de Fresta e Atalho (mana)
 **Voz:** Rabisca atalhos costeiros em rolos de pergaminho que nunca vende pela metade.
 **Aparência:** Mulher jovem de pele clara, cabelos castanhos curtos com pena fina atrás da orelha, casaco creme ajustado e tubo de mapas preso às costas, desenrolando carta náutica em mesa de porto ao ar livre.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -629,7 +629,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Sem esquadrão
-**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Testa cada degrau de pedra antiga com giz branco antes de deixar alguém avançar.
 **Aparência:** Rapaz alto e curvado de pele morena clara, óculos quadrados escuros, cabelo ondulado curto e túnica cinza coberta de riscos claros de giz, segurando bastão branco diante de escadaria antiga de pedra cinza.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -639,7 +639,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
-**Via e sistema:** Magia de Cura e Botânica (mana)
+**Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Conhece o preço de cada pétala rara e espanta fiscal mal-educado com sorriso frio.
 **Aparência:** Mulher de pele clara, cabelos pretos presos em coque solto com flor azul pequena, blusa clara de mangas curtas e avental cinza simples, acomodando cesta larga de botões frescos sob toldo claro de praça.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -649,7 +649,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Templo Submerso da Corrente
 **Facção:** Patrulha das Águas Limpas
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Fala devagar perto das cúpulas e exige silêncio quando a corrente vira.
 **Aparência:** Homem forte de pele morena escura, cabelos raspados, barba curta alinhada, túnica azul marinho com bordas prateadas e lança curta sem enfeite, em postura ereta diante de arco úmido de pedra azulada clara.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -659,7 +659,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
-**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Mantém o sorriso diplomático firme mesmo quando negocia com nobre orgulhoso.
 **Aparência:** Mulher elegante de pele clara, cabelos dourado-escuros em coque baixo liso, túnica verde-água longa com faixa branca e caderno fino seguro à frente do peito, parada junto a parapeito florido e canal claro.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -669,7 +669,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Zona de Mana Grande (Mar em Ebulição)
 **Facção:** Frota Real do Trevo
-**Via e sistema:** Magia de Passagem e Espaço (mana)
+**Via e sistema:** Dobras de Fresta e Atalho (mana)
 **Voz:** Grita ordem seca para baixar vela antes mesmo da nuvem começar a faiscar.
 **Aparência:** Homem maduro de pele queimada pelo vento, cicatriz pequena na bochecha, cabelo castanho crespo grisalho e casaco impermeável verde-escuro fechado até o queixo, segurando corda grossa diante de céu cinzento e mar agitado.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -709,7 +709,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
-**Via e sistema:** Magia de Cura e Botânica (mana)
+**Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Observa estranhos da sombra das árvores até ter certeza de que trazem respeito.
 **Aparência:** Mulher alta de pele clara pálida, cabelos ruivo-escuros soltos, capa verde-musgo com capuz baixo e cinturão cheio de frascos âmbar, parada serena entre raízes enormes sob névoa verde suave de bosque fechado.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -719,7 +719,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sem esquadrão
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Fala baixo nas encostas brancas e só acende lanterna quando o sinal está certo.
 **Aparência:** Homem robusto de pele rosada pelo frio, barba ruiva fechada, casaco grosso cinza forrado de pele e gorro escuro cobrindo as orelhas, vigiando trilha de pinheiros brancos com lanterna apagada junto à cintura.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -729,7 +729,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sem esquadrão
-**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Guia famílias entre pinheiros cobertos de neve sem deixar rastro de bota.
 **Aparência:** Mulher ágil de pele clara, cabelos pretos curtos sob capuz de lã escura, cachecol cinzento cobrindo o queixo e adaga fria embainhada na cintura, parada atenta junto a muro baixo coberto de neve fina.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -739,7 +739,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Anota horários de patrulha com rigor de relógio e detesta atraso de cinco passos.
 **Aparência:** Jovem magro de pele clara, cabelos loiros bem cortados, olhos verdes claros, capa dourada alinhada sobre túnica branca e luneta de latão no cinto, observando o pátio alto sob céu limpo de primavera.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -749,7 +749,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sem esquadrão
-**Via e sistema:** Esgrima de Anti-Magia (mana)
+**Via e sistema:** Ferro que Cala Mana (mana)
 **Voz:** Finca estacas no gelo sob vento cortante sem deixar um resmungo escapar.
 **Aparência:** Mulher forte de pele retinta, cabelos crespos curtos, rosto marcado pelo frio, armadura escura leve sobre manto grosso e luvas pesadas gastas, segurando estaca de ferro diante de rochas negras e vento branco.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -769,7 +769,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
-**Via e sistema:** Magia de Cura e Botânica (mana)
+**Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Mistura seiva âmbar em paz, mas expulsa curioso barulhento com um olhar seco.
 **Aparência:** Mulher jovem de pele morena clara, cabelos negros cacheados sob chapéu pontudo discreto, avental escuro manchado e colar de sementes secas, segurando colher de madeira perto de mesa com vidros altos e ervas.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -789,7 +789,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
-**Via e sistema:** Magia de Criação e Forma (mana)
+**Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Treina calouros cedo no pátio elogiando quem levanta rápido depois de cair.
 **Aparência:** Mulher atlética de pele parda, cabelos castanhos curtos com faixa vermelha, capa alva de borda rubra e botas reforçadas de marcha, braços apoiados na cintura diante de pátio murado de pedra clara ao amanhecer.
 **Fonte:** adaptacao/reinos-de-grimorios
@@ -805,11 +805,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-30 — Sâmia Escriba
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Torre do Grimório de Cinco Folhas Negras · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
 **Cultura:** Reinos de Grimórios (Black Clover)
-**Ilha:** Torre do Grimório de Cinco Folhas Negras
+**Ilha:** Torre do Grimório de Capa de Chumbo Negras
 **Facção:** Sem esquadrão
-**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Copia riscos antigos em silêncio absoluto sabendo bem o perigo de acordar selo velho.
 **Aparência:** Mulher serena de pele retinta, tranças compridas com miçangas discretas, capa cinzenta de gola alta e caderno encapado em couro preto, segurando pincel seco junto a arco de pedra antiga coberto de neblina.
 **Fonte:** adaptacao/reinos-de-grimorios

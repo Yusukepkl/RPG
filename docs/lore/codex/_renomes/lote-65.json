@@ -3,55 +3,68 @@
   "nomes": {
     "RUN-CRT-cacador-de-magos-estrambolico": {
       "nome": "Ademar Sonda-Frouxa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Caçador de Magos Estrambólico"
     },
     "RUN-CRT-alina-sonhaluz": {
       "nome": "Clarice Pavio-Mansinho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Alina Sonhaluz"
     },
     "RUN-CRT-brynhir-cantotrovejante": {
       "nome": "Dagmar Voz-de-Muralha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Brynhir Cantotrovejante"
     },
     "RUN-CRT-jardineira-ophelis": {
       "nome": "Hanae Canteiro-Baixo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jardineira Ophelis"
     },
     "RUN-CRT-mae-espirito": {
       "nome": "Dama da Bica Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mãe-Espírito"
     },
     "RUN-CRT-dona-raiz": {
       "nome": "Vó Kasumi do Pilão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dona Raiz"
     },
     "RUN-CRT-fadinha-floral": {
       "nome": "Bisca do Pólen",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fadinha Floral"
     },
     "RUN-CRT-sonhadora-da-cancao-draconica": {
       "nome": "Selma da Corda Fina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sonhadora da Canção Dracônica"
     },
     "RUN-CRT-domador-de-yetis": {
       "nome": "Galdino Laço-Rijo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Domador de Yetis"
     },
     "RUN-CRT-cartografia-alada": {
       "nome": "Tereza Vela-de-Prumo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cartografia Alada"
     },
     "RUN-CRT-reconstrutora-do-imperio": {
       "nome": "Zainab Pedra-Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Reconstrutora do Império"
     },
     "RUN-CRT-tristalio": {
       "nome": "Pingo de Garoa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tristálio"
     },
     "RUN-CRT-kharox": {
       "nome": "Tranco do Quebra-Mar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kharox"
     },
     "RUN-ORI-branca-do-casco-de-pedra": {
       "manter": true
@@ -67,22 +80,26 @@
     },
     "RUN-ORI-vanda-de-rokrund": {
       "nome": "Vanda Cinzel-Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vanda de Rokrund"
     },
     "RUN-ORI-dario-da-garca-preta": {
       "manter": true
     },
     "RUN-ORI-kaelen-vento-calmo": {
       "nome": "Kenji Rema-Manso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Kaelen Vento-Calmo"
     },
     "RUN-ORI-yumi-das-folhas-de-sal": {
       "nome": "Soraia Nó-de-Junco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yumi das Folhas de Sal"
     },
     "RUN-ORI-soren-tranca-de-sino": {
       "nome": "Bira Tigela-Morna",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Soren Trança-de-Sino"
     },
     "RUN-ORI-bjorn-quebra-gelo": {
       "manter": true
@@ -113,18 +130,21 @@
     },
     "RUN-ORI-amira-da-cisterna-dourada": {
       "nome": "Salma da Cisterna Funda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Amira da Cisterna Dourada"
     },
     "RUN-ORI-khalid-guia-de-duna": {
       "manter": true
     },
     "RUN-ORI-samir-sombra-de-palmeira": {
       "nome": "Tariq da Varanda Fresca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Samir Sombra-de-Palmeira"
     },
     "RUN-ORI-liria-da-brasa-solar": {
       "nome": "Nadira do Braseiro Alto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Líria da Brasa Solar"
     },
     "RUN-ORI-ciro-do-arco-prateado": {
       "manter": true
@@ -155,7 +175,8 @@
     },
     "RUN-ORI-pipa-do-chapeu-de-cogumelo": {
       "nome": "Fani da Sacola de Noz",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pipa do Chapéu de Cogumelo"
     },
     "RUN-ORI-tico-da-bussola-torta": {
       "manter": true
@@ -168,7 +189,8 @@
     },
     "RUN-ORI-nora-sem-patente": {
       "nome": "Dalva Sem-Patente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Nora Sem-Patente"
     }
   }
 }

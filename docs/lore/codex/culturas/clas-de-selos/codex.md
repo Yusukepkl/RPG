@@ -6,7 +6,7 @@
 - `[adaptação]` Origem nativa deste oceano, sem linhagens de fora do mundo; clãs costeiros moldaram a prática antiga para mar, espionagem e combate.
 - Guiado por **selos de mão**, o chakra varia por **Transformação de Forma** e **Transformação de Natureza** (Fogo, Vento, Raio, Terra, Água, Yin e Yang).
 - Assinatura na prosa: dedos correndo em selos, ar frio na nuca, passos firmes sobre a água do mar e fumaça que some sem vento.
-- `[adaptação]` Ninjutsu elemental tem natureza **Força da Natureza** (ciclo `Fogo > Vento > Raio > Terra > Água > Fogo`) e **não toca maldições**.
+- `[adaptação]` Ninjutsu elemental tem natureza **Couraça de Mangue-Pedra** (ciclo `Fogo > Vento > Raio > Terra > Água > Fogo`) e **não toca maldições**.
 - `[adaptação]` **Fūinjutsu (Selo Shinobi)** é anulação nomeada: sela reserva de chakra e **contém maldições** mediante preparo e contato.
 - Água do mar, Kairouseki e Anti-Magia não desligam chakra; o "passo nas águas" torna shinobis temidos em abordagens navais.
 - Civis não têm volume para ninjutsu; a maioria dos shinobis tem 1 afinidade elemental, veteranos dominam 2 e poucos dominam as 5.
@@ -41,7 +41,7 @@ Os shinobis usam **selos de mão** para guiar o fluxo em dois eixos: **Transform
 | **Forma Pura (ex.: Mó de Palma)** | Gira e comprime chakra puro em esfera de impacto sem selos de mão. | Exige domínio altíssimo de rotação; errar dissipa o golpe na mão. | A–S |
 | **Fūinjutsu (Selamento)** | Tranca objetos, pergaminhos, chakra, feras ou entidades em fórmulas traçadas com tinta ou marcas. | Exige preparo, escrita e contato (ou barreira); desfeito por contra-fórmula (`Kai`) ou desequilíbrio par/ímpar. | C–SS |
 | **Forma + Natureza** | Une forma avançada com elemento (ex.: esfera de vento feita de lâminas microscópicas). | Raríssimo; gasto pesado e risco de ferir o próprio braço se não arremessado. | S–SS |
-| **Oito Portões (`Hachimon`)** | Remove os oito limitadores internos do corpo (que travam o uso normal a um quinto do potencial). | Do 3º ao 7º portão rasga músculos e quebra ossos; o **8º Portão (Morte)** cozinha o corpo por dentro até virar cinzas. | B–SSS |
+| **Oito Portões (`Fornalha do Último Sopro`)** | Remove os oito limitadores internos do corpo (que travam o uso normal a um quinto do potencial). | Do 3º ao 7º portão rasga músculos e quebra ossos; o **8º Portão (Morte)** cozinha o corpo por dentro até virar cinzas. | B–SSS |
 | **Senjutsu / Modo Sábio** | Equilibra energia natural externa com energia física e espiritual, elevando força, sentidos e recuperação. | Exige imobilidade para reunir energia e reserva imensa prévia; excesso petrifica o corpo em pedra para sempre. | SS–SSS |
 | **Kekkei Genkai** | Dōjutsu (Olho de Cal Aberto, Íris de Cinabre: Terceiro Traço, Íris de Cinabre: Giro de Sangue, Pupila dos Seis Anéis), elementos combinados (Gelo, Madeira, Lava, Tempestade, Ímã) ou mutações de sangue. | Não se aprende por treino; olhos transplantados drenam chakra brutalmente; Íris de Cinabre: Giro de Sangue causa cegueira progressiva. | C–SSS |
 
@@ -70,7 +70,7 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 ## Quem afeta quem — Chakra e Selos
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Narutopedia:
 
-- **Ninjutsu Elemental (`Força da Natureza`):** segue o ciclo elemental contra outros jutsus e Logias (**Fogo > Vento > Raio > Terra > Água > Fogo**), embora técnica de grau muito superior vença a desvantagem. **Não toca maldições** (Energia Amaldiçoada) nem entidades puramente amaldiçoadas sem selamento `[adaptação]`.
+- **Ninjutsu Elemental (`Couraça de Mangue-Pedra`):** segue o ciclo elemental contra outros jutsus e Logias (**Fogo > Vento > Raio > Terra > Água > Fogo**), embora técnica de grau muito superior vença a desvantagem. **Não toca maldições** (Energia Amaldiçoada) nem entidades puramente amaldiçoadas sem selamento `[adaptação]`.
 - **Fūinjutsu (`Anulação nomeada` `[adaptação]`):** **sela a reserva de chakra** de outros shinobis, tranca relíquias e **contém maldições** em barreiras ou recipientes. Exige preparo, fórmula traçada e contato; pode ser desfeito por contra-selo (`Kai`). Não desliga Haki puro nem Fator Mutante.
 - **Genjutsu (`Ilusão / Mente` `[adaptação]`):** desorienta sentidos (som alcança à distância), mas quebra com dor real, aliado interrompendo o fluxo, névoa/vento ou resistência mental/espiritual alta (Haki de Observação firme, Reiatsu, telepatia).
 - **Taijutsu e Oito Portões (`Físico / Vital` `[adaptação]`):** quebra defesas materiais e pressiona até usuários de Haki por força bruta, mas **não toca Logias intangíveis nem maldições** sem arma consagrada ou apoio espiritual.

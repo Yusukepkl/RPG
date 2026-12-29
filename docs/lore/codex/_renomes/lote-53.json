@@ -4,252 +4,306 @@
     "RUN-CRT-yone-o-perseguidor-de-ventos": {
       "nome": "Tadao da Encosta Seca",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Yone, o Perseguidor de Ventos"
     },
     "RUN-CRT-assassina-das-sombras": {
       "nome": "Agulha de Breu",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Assassina das Sombras"
     },
     "RUN-CRT-agente-de-apostas-da-arena": {
       "nome": "Tico do Juro Curto",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Agente de Apostas da Arena"
     },
     "RUN-CRT-aristocrata-carmesim": {
       "nome": "Gaspar do Broche Frio",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Aristocrata Carmesim"
     },
     "RUN-CRT-apresentador-da-arena": {
       "nome": "Garganta de Latão",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Apresentador da Arena"
     },
     "RUN-CRT-basilisqueiro": {
       "nome": "Tropeira de Couraça",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Basilisqueiro"
     },
     "RUN-CRT-favorito-do-publico": {
       "nome": "Rufino do Fosso",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Favorito do Público"
     },
     "RUN-CRT-general-da-legiao": {
       "nome": "Brigadeiro de Caserna",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "General da Legião"
     },
     "RUN-CRT-retaguarda-da-legiao": {
       "nome": "Praça da Carreta",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Retaguarda da Legião"
     },
     "RUN-CRT-shiraza-a-lamina": {
       "nome": "Naiara, a Navalha",
-      "trocar": ["Shiraza"],
-      "genero": "f"
+      "trocar": [
+        "Shiraza"
+      ],
+      "genero": "f",
+      "antigo": "Shiraza, a Lâmina"
     },
     "RUN-CRT-aspirante-a-trifariano": {
       "nome": "Recruta do Alvo Quebrado",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Aspirante a Trifariano"
     },
     "RUN-CRT-percussionista-da-legiao": {
       "nome": "Marcador de Remada",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Percussionista da Legião"
     },
     "RUN-CRT-saqueador-da-legiao": {
       "nome": "Arrombador de Armazém",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Saqueador da Legião"
     },
     "RUN-CRT-kato-o-braco": {
       "nome": "Bento, o Quebra-Mar",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Kato, o Braço"
     },
     "RUN-CRT-trifariano-imprudente": {
       "nome": "Cabeça-Dura da Muralha",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Trifariano Imprudente"
     },
     "RUN-CRT-veterano-da-legiao": {
       "nome": "Cabo de Três Cercos",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Veterano da Legião"
     },
     "RUN-CRT-discipula-carmesim": {
       "nome": "Aprendiz do Fio Rubro",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Discípula Carmesim"
     },
     "RUN-CRT-trifariana-ambiciosa": {
       "nome": "Desafiante de Divisa",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Trifariana Ambiciosa"
     },
     "RUN-CRT-evocador-carmesim": {
       "nome": "Escrivão da Cera Rubra",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Evocador Carmesim"
     },
     "RUN-CRT-avaliadora-trifariana": {
       "nome": "Aferidora do Pátio",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Avaliadora Trifariana"
     },
     "RUN-CRT-fa-numero-1-do-draven": {
       "nome": "Grude da Arquibancada",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Fã Número 1 do Draven"
     },
     "RUN-CRT-desafiador-minotauro": {
       "nome": "Chifre-de-Bigorna",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Desafiador Minotauro"
     },
     "RUN-CRT-granadeiro-da-legiao": {
       "nome": "Estoura-Tranca",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Granadeiro da Legião"
     },
     "RUN-CRT-sabotadora-da-legiao": {
       "nome": "Fura-Barris da Maré",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Sabotadora da Legião"
     },
     "RUN-CRT-quebra-escudos-trifariano": {
       "nome": "Racha-Tábua da Frente",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Quebra-escudos Trifariano"
     },
     "RUN-CRT-ariete": {
       "nome": "Turma da Viga-Mestra",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Aríete"
     },
     "RUN-CRT-desafiador-selvagem": {
       "nome": "Tira-Teima da Fronteira",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Desafiador Selvagem"
     },
     "RUN-CRT-vigia-aracnidea": {
       "nome": "Escuta-de-Teia",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Vigia Aracnídea"
     },
     "RUN-CRT-curador-carmesim": {
       "nome": "Zeladora das Taças",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Curador Carmesim"
     },
     "RUN-CRT-capitao-farron": {
       "nome": "Capitão Torquato",
-      "trocar": ["Farron"],
-      "genero": "m"
+      "trocar": [
+        "Farron"
+      ],
+      "genero": "m",
+      "antigo": "Capitão Farron"
     },
     "RUN-CRT-barman-do-beco": {
       "nome": "Balconista da Brecha",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Barman do Beco"
     },
     "RUN-CRT-guardiao-da-praca": {
       "nome": "Rondante das Pontes",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Guardião da Praça"
     },
     "RUN-CRT-carro-alegorico": {
       "nome": "Charanga de Rodas",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Carro Alegórico"
     },
     "RUN-CRT-aeronauta-amador": {
       "nome": "Saltadora de Penhasco",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Aeronauta Amador"
     },
     "RUN-CRT-mordidinha-flamejante": {
       "nome": "Caranguejos de Faísca!",
       "trocar": [],
-      "genero": "mp"
+      "genero": "mp",
+      "antigo": "Mordidinha Flamejante!"
     },
     "RUN-CRT-experimentador-aprimorado": {
       "nome": "Cobaia de Si Mesmo",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Experimentador Aprimorado"
     },
     "RUN-CRT-vendedor-de-barris-usados": {
       "nome": "Mascate de Tambores",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Vendedor de Barris Usados"
     },
     "RUN-CRT-prodigio-da-academia": {
       "nome": "Bolsista de Oficina",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Prodígio da Academia"
     },
     "RUN-CRT-aprendiz-dedicado": {
       "nome": "Ajudante de Bancada",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Aprendiz Dedicado"
     },
     "RUN-CRT-capangas-de-midenstokke": {
       "nome": "Trio da Catraca",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Capangas de Midenstokke"
     },
     "RUN-CRT-professor-von-yipp": {
       "nome": "Doutor Bigode-Branco",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Professor Von Yipp"
     },
     "RUN-CRT-volticista-instavel": {
       "nome": "Eletricista do Estalo",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Volticista Instável"
     },
     "RUN-CRT-comerciante-de-cogumelos": {
       "nome": "Feirante de Esporos",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Comerciante de Cogumelos"
     },
     "RUN-CRT-benfeitor-ilustre": {
       "nome": "Sócia das Placas",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Benfeitor Ilustre"
     },
     "RUN-CRT-individuo-suspeito": {
       "nome": "Vendedor de Casaco Largo",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Indivíduo Suspeito"
     },
     "RUN-CRT-catador-do-sumidouro": {
       "nome": "Catadora da Vala Funda",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Catador do Sumidouro"
     },
     "RUN-CRT-jae-medarda": {
       "nome": "Breno Passa-Porto",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Jae Medarda"
     },
     "RUN-CRT-draga-do-sumidouro": {
       "nome": "Operadora de Garra-Funda",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Draga do Sumidouro"
     },
     "RUN-CRT-marinheira-intrepida": {
       "nome": "Fura-Neblina do Canal",
       "trocar": [],
-      "genero": "m"
+      "genero": "m",
+      "antigo": "Marinheira Intrépida"
     },
     "RUN-CRT-ladrao-quimiopunk": {
       "nome": "Sobe-Cano das Galerias",
       "trocar": [],
-      "genero": "f"
+      "genero": "f",
+      "antigo": "Ladrão Quimiopunk"
     }
   }
 }

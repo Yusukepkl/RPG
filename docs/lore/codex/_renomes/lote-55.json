@@ -3,203 +3,268 @@
   "nomes": {
     "RUN-CRT-mercador-clandestino": {
       "nome": "Estêvão Tranca-Fardo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mercador Clandestino"
     },
     "RUN-CRT-xerife-lariette-rose": {
       "nome": "Alcaide Benedita Ferraz",
-      "trocar": ["Lariette Rose", "Lariette"]
+      "trocar": [
+        "Lariette Rose",
+        "Lariette"
+      ],
+      "antigo": "Xerife Lariette Rose"
     },
     "RUN-CRT-narval-dourado": {
       "nome": "Espora-de-Cobre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Narval Dourado"
     },
     "RUN-CRT-zap-nadajato": {
       "nome": "Sarapó-Estalo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Zap Nadajato"
     },
     "RUN-CRT-cacadores-de-peixe-jaula": {
       "nome": "Dupla do Covo Pesado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Caçadores de Peixe-Jaula"
     },
     "RUN-CRT-artilharia-cascuda": {
       "nome": "Guaiamu-Obus",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Artilharia Cascuda"
     },
     "RUN-CRT-catadores-de-refugo": {
       "nome": "Pivetes da Vazante",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Catadores de Refugo"
     },
     "RUN-CRT-solista-serena": {
       "nome": "Nadir da Rabeca Mansa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Solista Serena"
     },
     "RUN-CRT-capataz-farpada": {
       "nome": "Encarregada Zilda do Turno",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Capataz Farpada"
     },
     "RUN-CRT-mergulhador-evasivo": {
       "nome": "Cícero Quilha-Funda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mergulhador Evasivo"
     },
     "RUN-CRT-carniceiro-farpado": {
       "nome": "Moisés Serra-Osso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Carniceiro Farpado"
     },
     "RUN-CRT-corsaria-atiradora": {
       "nome": "Pina Pavio-Curto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Corsária Atiradora"
     },
     "RUN-CRT-navegadora-nativa": {
       "nome": "Dona Cida da Ressaca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Navegadora Nativa"
     },
     "RUN-CRT-texurso-leal": {
       "nome": "Graxaim-de-Mochila",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Texurso Leal"
     },
     "RUN-CRT-guardiao-da-presa-verde": {
       "nome": "Gervásio Trilha-Firme",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guardião da Presa Verde"
     },
     "RUN-CRT-companheiro-chifrideo": {
       "nome": "Casco-Seco da Serra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Companheiro Chifrídeo"
     },
     "RUN-CRT-guarda-grisalho": {
       "nome": "Tadeu Barba-de-Musgo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guarda Grisalho"
     },
     "RUN-CRT-genevieve-cordielmo": {
       "nome": "Inês Carvalheira",
-      "trocar": ["Cordielmo", "Genevieve"]
+      "trocar": [
+        "Cordielmo",
+        "Genevieve"
+      ],
+      "antigo": "Genevieve Cordielmo"
     },
     "RUN-CRT-guerreira-incandescente": {
       "nome": "Dagna Sem-Manto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guerreira Incandescente"
     },
     "RUN-CRT-ursine-caminhalma": {
       "nome": "Halvar da Serra Cinza",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Ursine Caminhalma"
     },
     "RUN-CRT-guerreira-impiedosa": {
       "nome": "Marga Quebra-Proa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guerreira Impiedosa"
     },
     "RUN-CRT-a-colmilhadora": {
       "nome": "Bocarra da Serra",
-      "trocar": ["Colmilhadora"]
+      "trocar": [
+        "Colmilhadora"
+      ],
+      "antigo": "A Colmilhadora"
     },
     "RUN-CRT-guerreira-lupina": {
       "nome": "Mila Assobio-Fino",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guerreira Lupina"
     },
     "RUN-CRT-garras-do-dragao": {
       "nome": "Palma de Bambu",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Garras do Dragão"
     },
     "RUN-CRT-escamas-do-dragao": {
       "nome": "Dorso de Basalto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Escamas do Dragão"
     },
     "RUN-CRT-olho-do-dragao": {
       "nome": "Vista de Maré",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olho do Dragão"
     },
     "RUN-CRT-chifres-do-dragao": {
       "nome": "Bastão de Cedro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chifres do Dragão"
     },
     "RUN-CRT-o-leviata": {
       "nome": "O Quebra-Cais",
-      "trocar": []
+      "trocar": [],
+      "antigo": "O Leviatã"
     },
     "RUN-CRT-aurok-chifreluzente": {
       "nome": "Tarsor Quebra-Tranca",
-      "trocar": ["Chifreluzente", "Aurok"]
+      "trocar": [
+        "Chifreluzente",
+        "Aurok"
+      ],
+      "antigo": "Aurok Chifreluzente"
     },
     "RUN-CRT-demolidora-imperial": {
       "nome": "Dina Pólvora-Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Demolidora Imperial"
     },
     "RUN-CRT-balista-de-ferro": {
       "nome": "Bateria de Virolão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Balista de Ferro"
     },
     "RUN-CRT-devasta-cidades": {
       "nome": "Carreta de Morteiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Devasta-Cidades"
     },
     "RUN-CRT-montapresa-encouracado": {
       "nome": "Correio do Queixada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Montapresa Encouraçado"
     },
     "RUN-CRT-mecanica-chefe-zevi": {
       "nome": "Mestra Vera Pinho",
-      "trocar": ["Zevi"]
+      "trocar": [
+        "Zevi"
+      ],
+      "antigo": "Mecânica Chefe Zevi"
     },
     "RUN-CRT-vigias-da-ronda": {
       "nome": "Rondantes da Ponte Leste",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vigias da Ronda"
     },
     "RUN-CRT-investigadora-perspicaz": {
       "nome": "Perita Júlia Barros",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Investigadora Perspicaz"
     },
     "RUN-CRT-investigador-veterano": {
       "nome": "Bento Caieiras",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Investigador Veterano"
     },
     "RUN-CRT-colecionador-da-nunclareira": {
       "nome": "Ajunta-Tralha da Restinga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Colecionador da Nunclareira"
     },
     "RUN-CRT-videira-vigorosa": {
       "nome": "Sarça do Trapiche",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Videira Vigorosa"
     },
     "RUN-CRT-defensora-arruinada": {
       "nome": "Vigia sem Rendição",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Defensora Arruinada"
     },
     "RUN-CRT-florimorta-errante": {
       "nome": "Erva-Chamariz",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Florimorta Errante"
     },
     "RUN-CRT-sabichao": {
       "nome": "Nunes do Ábaco Torto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sabichão"
     },
     "RUN-CRT-jack-o-vencedor": {
       "nome": "Zeca Quebra-Queixo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jack, o Vencedor"
     },
     "RUN-CRT-radivinha": {
       "nome": "Cururu da Bacia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rãdivinha"
     },
     "RUN-CRT-senhor-resmunguejo": {
       "nome": "Siri-Carranca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Senhor Resmunguejo"
     },
     "RUN-CRT-bolheixe-ondulante": {
       "nome": "Cospe-Sal do Tanque",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bolheixe Ondulante"
     },
     "RUN-CRT-vigia-da-dracoguarda": {
       "nome": "Atalaia da Crista",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vigia da Dracoguarda"
     },
     "RUN-CRT-capita-arrika": {
       "nome": "Capitã Raquel Mendonça",
-      "trocar": ["Arrika"]
+      "trocar": [
+        "Arrika"
+      ],
+      "antigo": "Capitã Arrika"
     },
     "RUN-CRT-pesquisador-academico": {
       "nome": "Naturalista Celina Braga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pesquisador Acadêmico"
     },
     "RUN-CRT-tenente-da-dracoguarda": {
       "nome": "Tenente das Correntes",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tenente da Dracoguarda"
     }
   }
 }

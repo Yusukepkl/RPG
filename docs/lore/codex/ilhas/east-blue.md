@@ -1221,13 +1221,13 @@ Códex: `ANT-01`, `MYS-005`
 **Boato:** Escutei na taberna que há mapas costurados em couro humano escondidos na biblioteca do grêmio, mostrando tesouros que naufragaram na costa negra.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":143,"id":144,"code":"EB-144","name":"Pico da Baleia Sombrio","sea":"East Blue","culture":"Corsários (One Piece)","danger":4,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
-## EB-145 — Porto de Prata Branco
+## EB-145 — Bacia da Vela Alva Branco
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
 **Autoridade:** Tropas uniformizadas mantêm vigília ininterrupta nos faróis e revistam bolsos de qualquer pessoa que desça nos cais principais.
 **Conflito atual:** Descobertas de túneis de fuga debaixo das muralhas fizeram comandantes prenderem estivadores sob suspeita de traição.
-**História:** O Porto de Prata Branco ostenta fortes de pedra polida e muralhas adornadas com bandeiras impecáveis. Antigamente, linhagens burguesas mancharam a baía com batalhas pelo monopólio, até que a farda interveio e impôs controle absoluto. A beleza arquitetônica contrasta com clima opressivo, onde cidadãos andam de cabeça baixa e evitam aglomerações públicas.
+**História:** O Bacia da Vela Alva Branco ostenta fortes de pedra polida e muralhas adornadas com bandeiras impecáveis. Antigamente, linhagens burguesas mancharam a baía com batalhas pelo monopólio, até que a farda interveio e impôs controle absoluto. A beleza arquitetônica contrasta com clima opressivo, onde cidadãos andam de cabeça baixa e evitam aglomerações públicas.
 **Boato:** Prisioneiros relatam que masmorras mais fundas do porto têm frestas ligadas direto ao mar, por onde pequenos barcos passam durante marés vazantes.
-<!-- dados: {"_col":"ALL_ISLANDS","_ord":144,"id":145,"code":"EB-145","name":"Porto de Prata Branco","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
+<!-- dados: {"_col":"ALL_ISLANDS","_ord":144,"id":145,"code":"EB-145","name":"Bacia da Vela Alva Branco","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-146 — Passagem do Crepúsculo Dourada
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
@@ -3157,7 +3157,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Subcultura:** Escola da Tartaruga e Ilhas de Praia
 **Clima:** Sol forte quase o ano inteiro com brisa mansa de mar morno
 **Vizinhos e rotas:** Ponto alegre no East Blue ligado à Ilha Kame e ao Porto do Sino Dourado
-**Rivalidades:** Discípulos novos apostam corridas contra alunos da Escola da Garça
+**Rivalidades:** Discípulos novos apostam corridas contra alunos da Mira Seca
 
 ## atlas-porto-do-sino-dourado — Porto do Sino Dourado
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3187,7 +3187,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** Dois amassados largos na borda do gongo de bronze lembram a noite em que tentaram derrubá-lo.
 **Discordância:** Alguns juram que o sino já foi banhado a ouro de verdade; os ferreiros riem e dizem que é bronze bem polido.
 **Ditado local:** "Quando o sino bate, até o mar para para olhar."
-**Subcultura:** Escola da Garça e Cumes Secos
+**Subcultura:** Mira Seca e Cumes Secos
 **Clima:** Brisa fresca seca sacudindo flâmulas sobre degraus de pedra clara
 **Vizinhos e rotas:** Porto animado do East Blue frequente em rotas para o torneio
 **Rivalidades:** Atrito bem-marcado entre mestres formais e pescadores sem etiqueta
@@ -3287,8 +3287,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Discordância:** Os mercadores dizem que a balança torta é aviso contra trapaça; os piratas juram que ela ainda pende para quem paga mais.
 **Ditado local:** "Na Balança Torta, só o peso da moeda fala direito."
 
-## RUN-ILH-arquipelago-das-ilhas-da-serpente — Arquipélago das Ilhas da Serpente
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-arquipelago-das-ilhas-da-serpente — Arquipélago dos Cascos Virados
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Uma junta nervosa de três capitães baleeiros e duas rezadeiras da maré alta decide quem ancora no canal fundo e quem espera na barra.
 **Economia:** Lombo seco de bicho do fundo, barril de gordura para lampião, conserto de quilha no estaleiro de lama e mesa de aposta até o galo cantar.
 **Conflito atual:** Depois que o velho chefe das amarrações desapareceu no mar bravo, duas flotilhas travam o canal cobrando pedágio duplo pelo mesmo poço.
@@ -3296,8 +3296,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Ilhotas cortadas por valas de água oleosa, estacas esculpidas em costela de baleia e neblina morna agarrada aos telhados de lona alcatroada.
 **Fonte:** criação do jogo
 
-## RUN-ILH-porto-de-aguas-de-sentina — Porto de Águas de Sentina
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-porto-de-aguas-de-sentina — Porto do Lastro Velho
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Dono de trapiche manda no próprio beco: um conselho frouxo de capitães divide os berços do cais e cobra taxa de proteção direto na prancha.
 **Economia:** Carga desembarcada sem pergunta indiscreta, troca de mastro em um dia, taverna cheia o dia inteiro e leilão de arpão já usado.
 **Conflito atual:** Escunas corsárias e barqueiros de contrabando discutem a faca quem fica com as boias fundas depois da última ressaca que arrancou meio píer.
@@ -3305,8 +3305,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Casebres de tábua escura pendurados no penhasco, passarelas de corda balançando entre telhados e fumaça salgada de peixe na brasa.
 **Fonte:** criação do jogo
 
-## RUN-ILH-baia-da-matanca — Baía da Matança
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-baia-da-matanca — Baía do Gancho Curvo
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Os arpoadores das balsas de corte governam a praia inteira e tocam a paulada qualquer curioso que atrapalhe o guincho.
 **Economia:** Desossa de fera marinha, tachos de azeite de bicho, colar de dente serrilhado e couro esticado no sal grosso até ficar duro.
 **Conflito atual:** Duas turmas de içamento brigam pela conta de um gaiolão arrombado que devolveu meio peixe vivo direto no meio do mercado.
@@ -3314,17 +3314,17 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Água turva tingida de ferrugem, guindastes manchados de graxa preta e varais de arpão pesado pingando salmoura ao sol.
 **Fonte:** criação do jogo
 
-## RUN-ILH-docas-do-matadouro — Docas do Matadouro
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-docas-do-matadouro — Docas da Graxa Negra
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Capatazes de avental de couro cuidam das mesas de corte, conferem o peso na balança torta e ditam a fila das barcaças.
 **Economia:** Desmanche de embarcação condenada, barrica de carne curada, cabo grosso trançado na mão e lata de sebo para roldana rangendo.
 **Conflito atual:** A estiva cruzou os braços por causa do preço do sal racionado enquanto os donos de barraca trocam empurrão pelo pátio do meio.
-**História:** O bairro nasceu como quintal encardido da Baía da Matança, onde ninguém joga fora osso, cavilha ou tábua podre. Virou o ponto de reparo mais ligeiro de Águas de Sentina fora dos grandes cais, mesmo que o cheiro espante capitão de casaca limpa.
+**História:** O bairro nasceu como quintal encardido da Baía do Gancho Curvo, onde ninguém joga fora osso, cavilha ou tábua podre. Virou o ponto de reparo mais ligeiro de Águas de Sentina fora dos grandes cais, mesmo que o cheiro espante capitão de casaca limpa.
 **Aparência:** Tábuas lisas de gordura entre galpões defumados, fumaça densa saindo de panelões de ferro e barris amontoados até a beirada da maré.
 **Fonte:** criação do jogo
 
-## RUN-ILH-ilha-da-chama-azul-buhru — Ilha da Chama Azul (Buhru)
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-ilha-da-chama-azul-buhru — Ilha do Braseiro de Sal
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Anciãs e guardiões do rito da Maré Viva comandam a escadaria de pedra, recusam moeda de pilhagem e mandam marujo arrogante embora.
 **Economia:** Benzedura de proa antes de travessia longa, pasta de alga preta para corte fundo, pulseira de concha furada e água doce do morro.
 **Conflito atual:** Tripulantes de fora zombam do juramento exigido na porta do pátio e acabam empurrados de volta ao bote sem guia para o recife.
@@ -3332,17 +3332,17 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Terraço de laje verde-escura cortado por sulcos redondos e bacias de sal em brasa azulada que não apagam na chuvarada.
 **Fonte:** criação do jogo
 
-## RUN-ILH-baia-do-sussurro — Baía do Sussurro
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: E-D · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-baia-do-sussurro — Baía da Areia Oca
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: E-D · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Três pescadores idosos e a dona da estalagem combinam batidas de lanterna para liberar ou barrar a entrada no banco de areia.
 **Economia:** Sardinha defumada no varal, frasco de óleo claro para candeia e conversa paga de piloto velho sobre corrente traiçoeira.
 **Conflito atual:** Em noite sem lua, botes de pano rasgado aparecem parados no raso e somem antes que um remo consiga chegar perto.
-**História:** Longe do berreiro da Baía da Matança, esta angra rasa virou refúgio de jangada cansada e contrabando miúdo de Águas de Sentina. Ganhou fama pelo assobio da água quando entra no cascalho oco por baixo das tábuas.
+**História:** Longe do berreiro da Baía do Gancho Curvo, esta angra rasa virou refúgio de jangada cansada e contrabando miúdo de Águas de Sentina. Ganhou fama pelo assobio da água quando entra no cascalho oco por baixo das tábuas.
 **Aparência:** Enseada baixa coalhada de canoas presas em estaca cinzenta, com vidros embaçados clareando a água parada.
 **Fonte:** criação do jogo
 
-## RUN-ILH-taverna-do-peixe-podre — Taverna do Peixe Podre
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-taverna-do-peixe-podre — Taverna do Bote Furado
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D · coleção: RUNETERRA_ILHAS`
 **Autoridade:** O dono da casa paga dois carregadores de cais para separar briga de faca antes que o assoalho podre abra no meio.
 **Economia:** Rum áspero em caneca lascada, dado raspado no canto, baralho marcado e recado sigiloso passado de marujo para marujo.
 **Conflito atual:** Dois patrões de escuna apostaram a mesma carga na última rodada e agora vigiam a porta atrás de quem sirva de testemunha.
@@ -3350,8 +3350,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Casebre torto equilibrado em cima de casco preto, janelas verdes gordurosas e viola rouca escapando pelas frestas.
 **Fonte:** criação do jogo
 
-## RUN-ILH-cais-de-bandopolis-portal-oriental — Cais de Bandópolis (Portal Oriental)
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: D · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-cais-de-bandopolis-portal-oriental — Cais das Estacas Azuis
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: D · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Vigia de baixa estatura vindo de Bandópolis e um barqueiro calado liberam quem atravessa o arco úmido na ponta do trapiche.
 **Economia:** Miudezas de latão que brilham no nevoeiro, torta quente de fruta silvestre e rabisco de atalho que muda quando o vento vira.
 **Conflito atual:** Pescadores curiosos remam atrás da faixa brilhante na água quando a cerração fecha e acabam voltando exatamente para o mesmo poste.
@@ -3359,8 +3359,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Três estacas azul-claras ao lado de um arco forrado de musgo vivo que só fica brilhoso quando a neblina lambe a maré.
 **Fonte:** criação do jogo
 
-## RUN-MON-docas-da-matanca — Docas da Matança
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-docas-da-matanca — Docas da Corrente Grossa
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Contramestres de apito no pescoço mandam em cada roldana e em cada palmo de tábua ensopada junto às barcaças.
 **Economia:** Descarga de presa fresca, arremate rápido de peixe grosso, venda de croque forjado e aposta de palpite no peso da caça.
 **Conflito atual:** Uma turma de corte fechou a ponta sul do cais acusando os cobradores de medir o barril de óleo com fundo falso.
@@ -3368,8 +3368,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Estacas escuras grossas de craca, cabos de sisal pingando salmoura e barracas de lona remendada sobre prancha empenada.
 **Fonte:** criação do jogo
 
-## RUN-MON-baia-do-estripador — Baía do Estripador
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-baia-do-estripador — Baía da Proa Apagada
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Pilotos calejados de chalupa vigiam a garganta estreita e dizem quem entra sem ralar a quilha nos dentes de pedra.
 **Economia:** Troca de osso serrilhado, remendo apressado em pano rasgado, lata de breu quente e escolta barata até a ilha vizinha.
 **Conflito atual:** Alguém rabiscou uma lista de dívidas antigas nos postes do píer durante a madrugada e a ronda finge que não enxergou.
@@ -3377,8 +3377,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Costão denteado batido por espuma cinzenta, ancoradouro baixo feito de verga velha e cordame estalando no vento frio.
 **Fonte:** criação do jogo
 
-## RUN-MON-angra-do-ladrao — Angra do Ladrão
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-angra-do-ladrao — Angra da Maré Fechada
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Velhos leitores de maré e guardas de lampião vigiam a gruta onde cada tripulação paga seu voto antes de cortar o canal.
 **Economia:** Saquinho de sal escuro, cópia clandestina de mapa de baixio e guarda silenciosa de baú trancado até a vazante seguinte.
 **Conflito atual:** Uma noite de calmaria atrasou o aviso de lanterna da caverna, deixando barco carregado impaciente e fiscal de orelha em pé.
@@ -3386,8 +3386,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Arco de rocha escorrendo água, buracos cheios de sebo derretido e mostradores de cobre verdejados pelo sal.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-covil-do-vigarista — O Covil do Vigarista
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-covil-do-vigarista — O Sobrado da Dívida
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Quatro corretores de letra promissória ditam a ordem do salão e botam para fora quem saca faca antes da rodada terminar.
 **Economia:** Empréstimo de prazo curto, pregão de relíquia de origem torta, carimbo falso de carga e recado pago em prata viva.
 **Conflito atual:** Dois mascates acabaram de descobrir que o mesmo croqui de recife foi vendido três vezes entre o jantar e a meia-noite.
@@ -3395,8 +3395,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Galpão sobre pilares tortos, toldos vermelhos desbotados pelo sol e correntes enferrujadas prendendo a escada acima da água.
 **Fonte:** criação do jogo
 
-## RUN-MON-pinaculo-coralino-marai — Pináculo Coralino Marai
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-pinaculo-coralino-marai — Pináculo da Concha Clara
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Mergulhadores anfíbios e famílias da encosta protegem a passagem debaixo d'água e proíbem rede de arrasto perto da rocha.
 **Economia:** Apanha controlada de coral que brilha no escuro, guia para bote pequeno e troca de concha sonora com viajantes curiosos.
 **Conflito atual:** Coletores sem licença andam lascando pontas vivas da colônia para vender pó colorido nas bancas da capital.
@@ -3404,8 +3404,8 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Aparência:** Agulha de recife rosado e esverdeado rasgando a água calma, cercada de poças turquesa e cipós curtidos de sal.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-campea-da-arena — A Campeã da Arena
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-campea-da-arena — A Coluna da Mão Pesada
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Anotadores do cais e antigos lutadores de punho limpo cuidam da tábua de nomes e seguram a plateia quando a aposta esquenta.
 **Economia:** Palpite em queda de braço, venda de verso cantado, mapa desenhado a carvão no balcão e costura de luva rachada.
 **Conflito atual:** Cada taberna defende um final diferente para a briga lembrada no pilar, o que sempre termina em cadeira quebrada.
@@ -3415,7 +3415,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 
 **Subcultura:** Águas de Sentina — Pátios de Desafio do Cais
 **Clima:** Sol quente abafado com lufadas úmidas da baía e nuvens altas mudando de tom quando o dia cai
-**Vizinhos e rotas:** Amarra os pátios de aposta vizinhos da Baía da Matança aos barcos de rota curta que costeiam o East Blue
+**Vizinhos e rotas:** Amarra os pátios de aposta vizinhos da Baía do Gancho Curvo aos barcos de rota curta que costeiam o East Blue
 **Rivalidades:** Anotadores de estalagem discutem qual é a versão certa do duelo contra capitães que juram ter vencido ali
 
 ## COR-ILH-fuschia-cais-baixo — Vila Fuschia (Cais Baixo)
@@ -3485,7 +3485,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Conflito atual:** Discípulos bagunceiros atrapalham a sesta tranquila da praia.
 **História:** Pequena faixa de areia dourada com uma única casa rosada e coqueiros inclinados.
 **Clima e vizinhos:** Sol aberto quase sempre e água rasa calma.
-**Rivalidades:** Zomba amigavelmente da rigidez da Escola da Garça.
+**Rivalidades:** Zomba amigavelmente da rigidez da Mira Seca.
 **Fonte:** dragonball.fandom.com/wiki/Kame_House
 
 ## TKI-ILH-arena-do-torneio-mundial — Arena do Torneio Mundial

@@ -338,7 +338,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Chama (respiracao)
+**Via e sistema:** Golpe de Fornalha Alta (respiracao)
 **Voz:** Tom aberto e caloroso de quem elogia até o cheiro do pão quente antes de desenrolar a lâmina fina.
 **Gesto:** Apoia os cotovelos no balcão da feira rindo alto enquanto divide bolinho doce com quem chega cansado.
 **Objetivo:** Segurar um porto tranquilo onde a própria força bruta e o jeito risonho não assustem quem está por perto.
@@ -351,7 +351,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta da Chama e do Veneno
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Água (respiracao)
+**Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Fala curta e ácida de fiscal desconfiado que só abranda quando trata com gente já testada no aperto.
 **Gesto:** Confere os nós do próprio cinto e toca o apito de osso no pulso antes de deixar alguém dar um passo.
 **Objetivo:** Pagar a dívida velha do próprio sangue mantendo a encosta limpa até a última vigília.
@@ -364,7 +364,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila Oculta dos Ferreiros
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Pedra (respiracao)
+**Via e sistema:** Base de Cantaria e Corrente (respiracao)
 **Voz:** Voz rouca, apressada e briguenta que esconde cuidado teimoso pelo irmão e pelos aprendizes da forja.
 **Gesto:** Bate o punho fechado na palma aberta e cospe ao lado quando ouve desculpa comprida.
 **Objetivo:** Limpar as serras da Corte das Doze Noites Frias para que o irmão mais novo possa dormir sem trancar a janela.
@@ -377,7 +377,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Fala baixa e firme que acalma até os veteranos mais esquentados antes da ronda começar.
 **Gesto:** Apoia as duas mãos na bengala de madeira escura e escuta o vento nas telhas antes de responder.
 **Objetivo:** Manter os batedores da Bando das Lanternas de Cedro unidos sob o mesmo teto antes que o próprio corpo peça descanso.
@@ -390,7 +390,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Boticários da Folha Roxa
-**Via e sistema:** Respiração do Inseto (respiracao)
+**Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Tom manso e direto de boticária que pesa cada palavra e não foge da própria culpa antiga.
 **Gesto:** Seca os dedos manchados de tinta herbal num pano limpo enquanto vira o frasco contra a janela.
 **Objetivo:** Fechar a fórmula que corta o mal do sangue antes de cruzar de novo com o inimigo de anos atrás.
@@ -403,7 +403,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Capela da Lua Seca
 **Facção:** Boticários da Folha Roxa
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Resmungos secos e protetores contra qualquer desconhecido que bata na porta da botica sem aviso.
 **Gesto:** Cruza os braços diante do batente e confere duas vezes se o ferrolho ficou passado.
 **Objetivo:** Garantir que nenhum curioso ou cobrador estrague o trabalho da médica na capela.
@@ -416,7 +416,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila Oculta dos Ferreiros
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Pedra (respiracao)
+**Via e sistema:** Base de Cantaria e Corrente (respiracao)
 **Voz:** Jeito travado e ríspido na chegada que derrete rápido quando alguém divide o prato sem ironia.
 **Gesto:** Ajeita a fivela de latão do avental e olha para o chão de cascalho quando recebe elogio.
 **Objetivo:** Arrancar respeito do irmão mais velho e proteger os companheiros mesmo sem dominar a escola clássica.
@@ -429,7 +429,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Guardas da Trilha de Inverno
-**Via e sistema:** Respiração da Água (respiracao)
+**Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Fala seca e limpa de veterano novo que cobra joelho firme antes de dar conselho amigo.
 **Gesto:** Bate a ponta lascada do bastão na palma da mão marcando o compasso da respiração dos recrutas.
 **Objetivo:** Endurecer os aprendizes da encosta para que voltem inteiros da primeira travessia noturna.
@@ -442,7 +442,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Guardas da Trilha de Inverno
-**Via e sistema:** Respiração da Água (respiracao)
+**Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Sussurro paciente e sem pressa que acerta o fôlego de quem trava no meio da ladeira.
 **Gesto:** Puxa o ar devagar mostrando o ritmo com os dedos abertos perto do ombro.
 **Objetivo:** Segurar os nervos de quem se perde na névoa da encosta durante os treinos da madrugada.
@@ -455,7 +455,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra do Carvão Preto
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Chama (respiracao)
+**Via e sistema:** Golpe de Fornalha Alta (respiracao)
 **Voz:** Voz quieta e cansada de quem nunca levanta o tom e pede desculpa até pelo próprio ofício.
 **Gesto:** Desce devagar o olhar para as próprias mãos calejadas enquanto apoia os dedos na bainha enrolada em corda.
 **Objetivo:** Deixar a técnica limpa para os mais novos antes que outro vilarejo apague a luz na hora errada.
@@ -468,7 +468,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Tom baixo, duro e medido de mestre velho corroído por inveja quieta do próprio irmão.
 **Gesto:** Pousa as luvas foscas no punho da espada longa e fica imóvel como estaca de cais.
 **Objetivo:** Alcançar uma esgrima sem falha que nem o passar das marés nem o nome do irmão consigam diminuir.
@@ -481,7 +481,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Capela da Lua Seca
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Fala mansa e risonha de falso pregador que soa acolhedora até mostrar indiferença total.
 **Gesto:** Dobra e desdobra a barra da manga cinza-pérola sem deixar o sorriso de canto murchar.
 **Objetivo:** Manter gente perdida rendida e quieta dentro das paredes geladas da capela.
@@ -494,7 +494,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração do Trovão (respiracao)
+**Via e sistema:** Saque de Estouro Seco (respiracao)
 **Voz:** Choradeira trêmula que empurra a culpa para todo mundo antes de destilar veneno frio.
 **Gesto:** Puxa o gorro de lã sobre as orelhas e espia por cima do molho de chaves enferrujadas.
 **Objetivo:** Escapar de qualquer cobrança noturna escondido atrás dos próprios disfarces de medo e raiva.
@@ -507,7 +507,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Pântano das Luas Altas
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração da Água (respiracao)
+**Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Riso fino e vaidoso de quem trata aberração de lama e caco como peça de vitrine.
 **Gesto:** Passa o polegar sujo de verniz na borda de uma peça torta saída do baú de vime.
 **Objetivo:** Invadir oficinas e constranger ferreiros humildes para provar a própria arte torta.
@@ -520,7 +520,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração do Inseto (respiracao)
+**Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Fala arrastada e amarga contra quem anda de roupa limpa no cais, macia só quando chama a irmã.
 **Gesto:** Ajusta a gola do casaco de chuva escondendo os ganchos curtos de estiva.
 **Objetivo:** Defender a irmã mais nova a qualquer custo contra o desprezo das casas ricas do porto.
@@ -533,7 +533,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Tom empinado e mimado que vira birra seca na hora em que alguém belisca o orgulho.
 **Gesto:** Aponta quem a aborrece com a ponta da sombrinha fechada sem desviar o queixo.
 **Objetivo:** Comandar os salões do sul mantendo o irmão por perto nos fundos da rua.
@@ -546,7 +546,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Estação do Trem de Ferro
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Voz macia e cansada de fiscal noturno que vende sossego para passageiro descuidado.
 **Gesto:** Perfura um bilhete devagar enquanto segura o olho semicerrado sob a pala do boné.
 **Objetivo:** Prender viajantes sonolentos nos vagões da noite sem levantar suspeita na plataforma.
@@ -559,7 +559,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Monte Natagumo (Matas da Teia)
 **Facção:** Corte das Doze Noites Frias
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Fala curta e fria de garoto sozinho que cobra obediência de família a qualquer preço.
 **Gesto:** Puxa devagar um fio de barbante encerado do carretel preso ao pulso entre os arbustos frios.
 **Objetivo:** Costurar uma família inteira na marra mesmo perdendo o sentido de quem fica por vontade própria.
@@ -622,7 +622,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra da Névoa de Glicínia
 **Facção:** Guardas da Trilha de Inverno
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Cuida dos ramos roxos na subida e orienta recrutas calados a respirar devagar.
 **Aparência:** Mulher serena de pele morena clara, cabelos pretos presos em coque com flor roxa discreta, quimono lilás simples bem ajustado e tesoura de poda erguida junto a arcos floridos.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -662,7 +662,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra da Névoa de Glicínia
 **Facção:** Boticários da Folha Roxa
-**Via e sistema:** Respiração do Inseto (respiracao)
+**Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Separa pétalas claras e escuras com cuidado para nunca confundir o chá do remédio.
 **Aparência:** Mulher jovem de pele clara, cabelos castanho-claros presos por fita lilás, vestido simples branco sob avental escuro e sorriso calmo, acomodando cesto cheio de flores frescas na entrada da horta.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -672,7 +672,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila Oculta dos Ferreiros
 **Facção:** Martelos da Rocha Quente
-**Via e sistema:** Respiração da Chama (respiracao)
+**Via e sistema:** Golpe de Fornalha Alta (respiracao)
 **Voz:** Peneira minério solar em silêncio absoluto sabendo bem quando alguém trocou o lote.
 **Aparência:** Homem alto de pele bronzeada, cabelo escuro preso em rabo curto, máscara oval clara levantada de lado no rosto e braços musculosos firmes agitando peneira fina sob luz aberta.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -692,7 +692,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Caverna da Glicínia Negra
 **Facção:** Boticários da Folha Roxa
-**Via e sistema:** Respiração do Inseto (respiracao)
+**Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Molha o pano do rosto antes de descer na gruta sabendo que pressa mata ali.
 **Aparência:** Homem magro de pele oliva, cabelos escuros curtos, máscara úmida clara presa no pescoço, casaco cinza reforçado com bolsos e corda firme enrolada no ombro diante de entrada rochosa.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -712,7 +712,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Guardas da Trilha de Inverno
-**Via e sistema:** Respiração da Água (respiracao)
+**Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Corrige base e ombro com vara de bambu sem nunca humilhar aprendiz teimoso.
 **Aparência:** Homem idoso firme de pele curtida, barba branca aparada, quimono azul-acinzentado com mangas presas e postura reta, apoiando espada de madeira sobre o ombro no pátio aberto.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -752,7 +752,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Pântano das Luas Altas
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Água (respiracao)
+**Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Reconhece pegada molhada na lama escura antes mesmo da lanterna mostrar o rastro.
 **Aparência:** Homem magro de pele bronzeada, cabelo castanho espetado, uniforme escuro de gola alta coberto por capa verde-escura gasta e lanterna baixa presa no cinto junto a margem úmida.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -762,7 +762,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Escuna Borboleta
-**Via e sistema:** Respiração do Inseto (respiracao)
+**Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Ajeita ataduras limpas cantando baixinho para acalmar espadachins recém-chegados.
 **Aparência:** Jovem de pele clara, cabelos castanhos curtos com laço branco discreto, uniforme branco de enfermaria sob avental limpo, segurando bacia de madeira e panos dobrados perto de janela clara.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -772,7 +772,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Monte Natagumo (Matas da Teia)
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração do Trovão (respiracao)
+**Via e sistema:** Saque de Estouro Seco (respiracao)
 **Voz:** Corre pelas encostas com avisos curtos evitando pisar em fio prateado escondido.
 **Aparência:** Rapaz esguio de pele clara, cabelos loiro-escuros, uniforme escuro simples, polainas brancas firmes bem amarradas e capa amarela gasta, parado atento entre árvores escuras úmidas.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -782,7 +782,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta da Chama e do Veneno
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Chama (respiracao)
+**Via e sistema:** Golpe de Fornalha Alta (respiracao)
 **Voz:** Acende fogueiras baixas ao entardecer conferindo sempre o lado de onde sopra o vento.
 **Aparência:** Mulher forte de pele clara, cabelos ruivos presos em rabo alto, uniforme escuro sob haori curto alaranjado e bainha firme presa junto ao cinto diante de colina seca.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -812,7 +812,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Pedra (respiracao)
+**Via e sistema:** Base de Cantaria e Corrente (respiracao)
 **Voz:** Finca estacas fortes na madeira antes de avançar para garantir sempre volta aberta.
 **Aparência:** Homem alto e musculoso de pele retinta, cabeça raspada brilhante, uniforme escuro reforçado com polainas cinzentas e expressão decidida, carregando rolo pesado de corda sobre o ombro.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -832,7 +832,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Névoa (respiracao)
+**Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Mantém mão leve na corda avisando antes mesmo da madeira ranger em falso.
 **Aparência:** Homem esguio de pele parda, cabelos pretos curtos com faixa branca na testa, uniforme escuro sob capa cinza gasta e mão segura na corda em corredor de tábuas escuras.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -842,7 +842,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Capela da Lua Seca
 **Facção:** Boticários da Folha Roxa
-**Via e sistema:** Respiração do Inseto (respiracao)
+**Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Deixa frascos de antídoto escondidos perto do muro para fugitivos do templo.
 **Aparência:** Mulher discreta de pele clara, cabelos castanhos escuros sob capuz simples, vestido cinza com avental escuro e bolsa pequena de couro com vidro âmbar junto a muro antigo.
 **Fonte:** adaptacao/serras-da-respiracao
@@ -862,7 +862,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Monte Natagumo (Matas da Teia)
 **Facção:** Bando das Lanternas de Cedro
-**Via e sistema:** Respiração da Água (respiracao)
+**Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Limpa fios finos da trilha sem perder a calma mesmo quando o silêncio aperta.
 **Aparência:** Mulher ágil de pele clara, cabelos pretos curtos bem aparados, uniforme escuro ajustado sob capa azul escura gasta e katana apoiada firme no quadril diante da mata fechada.
 **Fonte:** adaptacao/serras-da-respiracao

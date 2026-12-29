@@ -93,7 +93,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Costumes:** Nunca mostrar a capa do grimório em estalagem cheia, pagar dívidas em ferro frio e vigiar a sombra do próprio pé.
 **Crenças:** Certeza amarga de que o poder só muda mãos quando alguém aceita o preço mais pesado.
 **Tribos e grupos:** Caçadores exilados, bruxas independentes e raros usuários de lâminas sem mana.
-**Cidades e portos:** Torre do Grimório de Cinco Folhas Negras e becos fundos das ilhas.
+**Cidades e portos:** Torre do Grimório de Capa de Chumbo Negras e becos fundos das ilhas.
 **Festas:** Sem festa pública; apenas rito solitário na noite sem lua.
 **Culinária:** Carne seca salgada, vinho tinto grosso e pão duro de viagem.
 **Roupas:** Capas negras esfarrapadas com capuz largo, luvas escuras e bolsas de couro trancadas.

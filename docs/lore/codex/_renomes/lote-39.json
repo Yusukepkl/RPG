@@ -1,105 +1,513 @@
 {
   "lote": 39,
   "nomes": {
-    "JT-0877": { "nome": "Vala da Resina Escura", "trocar": [] },
-    "JT-0878": { "nome": "Guilho de Nuvem Partida", "trocar": [] },
-    "JT-0879": { "nome": "Lareira do Sal Morto", "trocar": [] },
-    "JT-0880": { "nome": "Agulha de Caldeira Fina", "trocar": [] },
-    "JT-0881": { "nome": "Anteparo de Vento Fechado", "trocar": [] },
-    "JT-0882": { "nome": "Rastilho de Brisa Ruim", "trocar": [] },
-    "JT-0883": { "nome": "Raspão de Pedra Moída", "trocar": [] },
-    "JT-0884": { "nome": "Carimbo de Nuvem Pesada", "trocar": [] },
-    "JT-0885": { "nome": "Pelouro de Piche Vivo", "trocar": [] },
-    "JT-0886": { "nome": "Cortina de Cal Virgem", "trocar": [] },
-    "JT-0887": { "nome": "Sopro de Remo Largo", "trocar": [] },
-    "JT-0888": { "nome": "Pião de Cisco Miúdo", "trocar": [] },
-    "JT-0889": { "nome": "Arco de Vento Cortado", "trocar": [] },
-    "JT-0890": { "nome": "Bafinho de Forja Apagada", "trocar": [] },
-    "JT-0891": { "nome": "Serrote de Água Salgada", "trocar": [] },
-    "JT-0892": { "nome": "Couraça Rubra de Forja", "trocar": [] },
-    "JT-0893": { "nome": "Derrame de Escória Rubra", "trocar": [] },
-    "JT-0894": { "nome": "Sorvedouro de Aguaceiro Cru", "trocar": [] },
-    "JT-0895": { "nome": "Estaca de Ferro Firme", "trocar": [] },
-    "JT-0896": { "nome": "Arfada de Maré Seca", "trocar": [] },
-    "JT-0897": { "nome": "Manta de Fôlego Cheio", "trocar": [] },
-    "JT-0898": { "nome": "Forno Redondo de Seca-Mar", "trocar": [] },
-    "JT-0899": { "nome": "Chuva Miúda de Engano", "trocar": [] },
-    "JT-0900": { "nome": "Fio de Caldeira Presa", "trocar": [] },
-    "JT-0901": { "nome": "Ressaca de Dois Fôlegos", "trocar": [] },
-    "JT-0902": { "nome": "Flecha de Estiagem Brava", "trocar": [] },
-    "JT-0903": { "nome": "Sopro de Varanda Limpa", "trocar": [] },
-    "JT-0904": { "nome": "Cortina de Chuva Agulha", "trocar": [] },
-    "JT-0905": { "nome": "Giro de Sangue Vivo", "trocar": [] },
-    "JT-0906": { "nome": "Laço de Chakra Comprido", "trocar": [] },
-    "JT-0907": { "nome": "Curva de Latão Duro", "trocar": [] },
-    "JT-0908": { "nome": "Rastro de Garoa Brava", "trocar": [] },
-    "JT-0909": { "nome": "Fita de Bafo Clara", "trocar": [] },
-    "JT-0910": { "nome": "Rosário de Estalos Altos", "trocar": [] },
-    "JT-0911": { "nome": "Dobra de Gancho Curto", "trocar": [] },
-    "JT-0912": { "nome": "Tachinha de Quatro Pontas", "trocar": [] },
-    "JT-0081": { "nome": "Transe do Cágado de Sal", "trocar": [] },
-    "JT-0082": { "nome": "Fôlego da Moreia de Basalto", "trocar": [] },
-    "JT-0083": { "nome": "Prumo das Raízes Altas", "trocar": [] },
-    "JT-0084": { "nome": "Colosso de Cem Remos de Cedro", "trocar": ["Shinsūsenju"] },
-    "JT-0085": { "nome": "Palmada de Ar Encorpado", "trocar": ["Kawazu Kumite"] },
-    "JT-0086": { "nome": "Pulso da Laje Acordada", "trocar": ["Muki Tensei"] },
-    "JT-0087": { "nome": "Fio de Aguaceiro Partido", "trocar": ["Ranton Kōga"] },
-    "JT-2193": { "nome": "Vão de Barro Pesado", "trocar": [] },
-    "JT-2194": { "nome": "Estalido de Seixo Quente", "trocar": [] },
-    "JT-2195": { "nome": "Redemoinho de Faísca Molhada", "trocar": [] },
-    "JT-2196": { "nome": "Passo de Chapa Cinzenta", "trocar": [] },
-    "JT-2197": { "nome": "Bate-Folha de Costão", "trocar": [] },
-    "JT-2198": { "nome": "Mordida de Sol a Pino", "trocar": [] },
-    "JT-2199": { "nome": "Bate-Estaca de Trovão Raso", "trocar": [] },
-    "JT-2200": { "nome": "Rebordo de Cunha Fria", "trocar": [] },
-    "JT-2201": { "nome": "Diadema de Quartzo Vivo", "trocar": [] },
-    "JT-2202": { "nome": "Fagulha de Pedra Quente", "trocar": [] },
-    "JT-2203": { "nome": "Baforada de Brasa Grossa", "trocar": [] },
-    "JT-2204": { "nome": "Sarrafo de Raiz Solta", "trocar": [] },
-    "JT-2205": { "nome": "Estalo de Sincelo Cru", "trocar": [] },
-    "JT-2206": { "nome": "Arco de Garoa Elétrica", "trocar": [] },
-    "JT-2207": { "nome": "Lascas de Vidro Salgado", "trocar": [] },
-    "JT-2208": { "nome": "Passo de Névoa Saltada", "trocar": [] },
-    "JT-2209": { "nome": "Auréola de Chuva Morna", "trocar": [] },
-    "JT-2210": { "nome": "Mói-Pedra de Barro Frio", "trocar": [] },
-    "JT-2211": { "nome": "Empurrão de Cais Cheio", "trocar": [] },
-    "JT-2212": { "nome": "Toque de Maré Mansa", "trocar": [] },
-    "JT-2213": { "nome": "Dente de Vento Parado", "trocar": [] },
-    "JT-2214": { "nome": "Gancho de Ferro Bruto", "trocar": [] },
-    "JT-2215": { "nome": "Tapa de Brisa Virada", "trocar": [] },
-    "JT-2216": { "nome": "Manto de Pavio Curto", "trocar": [] },
-    "JT-2217": { "nome": "Zumbido de Nuvem Baixa", "trocar": [] },
-    "JT-2218": { "nome": "Estampido de Vendaval Aberto", "trocar": [] },
-    "JT-2219": { "nome": "Aro de Mormaço Seco", "trocar": [] },
-    "JT-2220": { "nome": "Risco de Fôlego Firme", "trocar": [] },
-    "JT-2221": { "nome": "Aquecedor de Mão Fria", "trocar": [] },
-    "JT-2222": { "nome": "Anel de Cratera Viva", "trocar": [] },
-    "JT-2223": { "nome": "Sentinela de Pelo Arrepiado", "trocar": [] },
-    "JT-2224": { "nome": "Palmada de Maré Quebra-Cais", "trocar": [] },
-    "JT-2225": { "nome": "Brado de Escolta Seca", "trocar": [] },
-    "JT-2226": { "nome": "Polo de Casco Virado", "trocar": [] },
-    "JT-2227": { "nome": "Sopro que Calou a Enseada", "trocar": [] },
-    "JT-2228": { "nome": "Vigília de Olho Parado", "trocar": [] },
-    "JT-2229": { "nome": "Grito de Pedreira Aberta", "trocar": [] },
-    "JT-2230": { "nome": "Nublado de Caldeira Frouxa", "trocar": [] },
-    "JT-2231": { "nome": "Nó de Dedo Calejado", "trocar": [] },
-    "JT-2232": { "nome": "Berro de Estivador Firme", "trocar": [] },
-    "JT-2233": { "nome": "Rajada de Lona Cheia", "trocar": [] },
-    "JT-2234": { "nome": "Vassoura de Brisa Baixa", "trocar": [] },
-    "JT-2235": { "nome": "Susto de Bule Fervendo", "trocar": [] },
-    "JT-2236": { "nome": "Sopro de Pedreira Seca", "trocar": [] },
-    "JT-2237": { "nome": "Giro de Bigorna Armada", "trocar": [] },
-    "JT-2238": { "nome": "Cerração de Sal Congelado", "trocar": [] },
-    "JT-2239": { "nome": "Redemoinho de Cal Bruta", "trocar": [] },
-    "JT-2240": { "nome": "Gota de Fornalha Curta", "trocar": [] },
-    "JT-2241": { "nome": "Assovio de Chuva Agitada", "trocar": [] },
-    "JT-2242": { "nome": "Mormaço de Casco Aberto", "trocar": [] },
-    "JT-2243": { "nome": "Soco de Vela Cheia", "trocar": [] },
-    "JT-2244": { "nome": "Farpa de Rocha Polida", "trocar": [] },
-    "JT-2245": { "nome": "Caldeirão de Ar Ressecado", "trocar": [] },
-    "JT-2246": { "nome": "Estalo de Feixe Seco", "trocar": [] },
-    "JT-2247": { "nome": "Eixo de Salto Curto", "trocar": [] },
-    "JT-2248": { "nome": "Trovejo de Chão Solto", "trocar": [] },
-    "JT-2249": { "nome": "Roda de Foco e Peso", "trocar": [] }
+    "JT-0877": {
+      "nome": "Vala da Resina Escura",
+      "trocar": [],
+      "antigo": "Doton: Sombra de Cinzas (Doton) — Forma 8"
+    },
+    "JT-0878": {
+      "nome": "Guilho de Nuvem Partida",
+      "trocar": [],
+      "antigo": "Raiton: Lâmina do Falcão (Raiton) — Forma 7"
+    },
+    "JT-0879": {
+      "nome": "Lareira do Sal Morto",
+      "trocar": [],
+      "antigo": "Yin-Yang: Chama do Abismo — Forma 3"
+    },
+    "JT-0880": {
+      "nome": "Agulha de Caldeira Fina",
+      "trocar": [],
+      "antigo": "Vapor: Seta de Prata (Vapor) — Forma 8"
+    },
+    "JT-0881": {
+      "nome": "Anteparo de Vento Fechado",
+      "trocar": [],
+      "antigo": "Tufão: Muralha do Corvo (Tufão) — Forma 10"
+    },
+    "JT-0882": {
+      "nome": "Rastilho de Brisa Ruim",
+      "trocar": [],
+      "antigo": "Explosão: Corrente de Cinzas (Explosão) — Forma 9"
+    },
+    "JT-0883": {
+      "nome": "Raspão de Pedra Moída",
+      "trocar": [],
+      "antigo": "Poeira: Corrente do Tigre (Poeira) — Forma 10"
+    },
+    "JT-0884": {
+      "nome": "Carimbo de Nuvem Pesada",
+      "trocar": [],
+      "antigo": "Tempestade: Selo de Chumbo (Tempestade) — Forma 9"
+    },
+    "JT-0885": {
+      "nome": "Pelouro de Piche Vivo",
+      "trocar": [],
+      "antigo": "Chama: Bala do Relâmpago (Chama) — Forma 8"
+    },
+    "JT-0886": {
+      "nome": "Cortina de Cal Virgem",
+      "trocar": [],
+      "antigo": "Poeira: Sombra da Lua Negra (Poeira) — Forma 2"
+    },
+    "JT-0887": {
+      "nome": "Sopro de Remo Largo",
+      "trocar": [],
+      "antigo": "Onda do Oeste — Forma 4"
+    },
+    "JT-0888": {
+      "nome": "Pião de Cisco Miúdo",
+      "trocar": [],
+      "antigo": "Tufão: Espiral de Pólvora (Tufão) — Forma 4"
+    },
+    "JT-0889": {
+      "nome": "Arco de Vento Cortado",
+      "trocar": [],
+      "antigo": "Tufão: Anel de Geada (Tufão) — Forma 6"
+    },
+    "JT-0890": {
+      "nome": "Bafinho de Forja Apagada",
+      "trocar": [],
+      "antigo": "Calor: Sombra do Falcão (Calor) — Forma 8"
+    },
+    "JT-0891": {
+      "nome": "Serrote de Água Salgada",
+      "trocar": [],
+      "antigo": "Suiton: Dragão da Cicatriz (Suiton) — Forma 8"
+    },
+    "JT-0892": {
+      "nome": "Couraça Rubra de Forja",
+      "trocar": [],
+      "antigo": "Aço: Chama de Lava (Aço) — Forma 3"
+    },
+    "JT-0893": {
+      "nome": "Derrame de Escória Rubra",
+      "trocar": [],
+      "antigo": "Lava: Cascata da Cicatriz (Lava) — Forma 4"
+    },
+    "JT-0894": {
+      "nome": "Sorvedouro de Aguaceiro Cru",
+      "trocar": [],
+      "antigo": "Tempestade: Redemoinho do Abismo (Tempestade) — Forma 2"
+    },
+    "JT-0895": {
+      "nome": "Estaca de Ferro Firme",
+      "trocar": [],
+      "antigo": "Aço: Pilar do Relâmpago (Aço) — Forma 8"
+    },
+    "JT-0896": {
+      "nome": "Arfada de Maré Seca",
+      "trocar": [],
+      "antigo": "Sopro de Jade — Forma 6"
+    },
+    "JT-0897": {
+      "nome": "Manta de Fôlego Cheio",
+      "trocar": [],
+      "antigo": "Yang: Nuvem da Neblina — Forma 4"
+    },
+    "JT-0898": {
+      "nome": "Forno Redondo de Seca-Mar",
+      "trocar": [],
+      "antigo": "Calor: Esfera do Dragão (Calor) — Forma 2"
+    },
+    "JT-0899": {
+      "nome": "Chuva Miúda de Engano",
+      "trocar": [],
+      "antigo": "Yin-Yang: Tempestade da Neblina — Forma 10"
+    },
+    "JT-0900": {
+      "nome": "Fio de Caldeira Presa",
+      "trocar": [],
+      "antigo": "Vapor: Corrente de Aço (Vapor) — Forma 3"
+    },
+    "JT-0901": {
+      "nome": "Ressaca de Dois Fôlegos",
+      "trocar": [],
+      "antigo": "Yin-Yang: Maré do Lobo — Forma 8"
+    },
+    "JT-0902": {
+      "nome": "Flecha de Estiagem Brava",
+      "trocar": [],
+      "antigo": "Calor: Seta do Oeste (Calor) — Forma 2"
+    },
+    "JT-0903": {
+      "nome": "Sopro de Varanda Limpa",
+      "trocar": [],
+      "antigo": "Fūton: Cascata de Areia (Fūton) — Forma 5"
+    },
+    "JT-0904": {
+      "nome": "Cortina de Chuva Agulha",
+      "trocar": [],
+      "antigo": "Tempestade: Sombra de Ferro (Tempestade) — Forma 2"
+    },
+    "JT-0905": {
+      "nome": "Giro de Sangue Vivo",
+      "trocar": [],
+      "antigo": "Yang: Vórtice da Alvorada — Forma 4"
+    },
+    "JT-0906": {
+      "nome": "Laço de Chakra Comprido",
+      "trocar": [],
+      "antigo": "Chicote do Horizonte — Forma 6"
+    },
+    "JT-0907": {
+      "nome": "Curva de Latão Duro",
+      "trocar": [],
+      "antigo": "Aço: Arco da Cicatriz (Aço) — Forma 3"
+    },
+    "JT-0908": {
+      "nome": "Rastro de Garoa Brava",
+      "trocar": [],
+      "antigo": "Tempestade: Sombra do Relâmpago (Tempestade) — Forma 3"
+    },
+    "JT-0909": {
+      "nome": "Fita de Bafo Clara",
+      "trocar": [],
+      "antigo": "Vapor: Corrente de Cristal (Vapor) — Forma 8"
+    },
+    "JT-0910": {
+      "nome": "Rosário de Estalos Altos",
+      "trocar": [],
+      "antigo": "Explosão: Corrente do Céu Aberto (Explosão) — Forma 10"
+    },
+    "JT-0911": {
+      "nome": "Dobra de Gancho Curto",
+      "trocar": [],
+      "antigo": "Espaço-Tempo: Selo da Serpente — Forma 3"
+    },
+    "JT-0912": {
+      "nome": "Tachinha de Quatro Pontas",
+      "trocar": [],
+      "antigo": "Aço: Estrela do Juramento (Aço) — Forma 5"
+    },
+    "JT-0081": {
+      "nome": "Transe do Cágado de Sal",
+      "trocar": [],
+      "antigo": "Modo Sábio dos Sapos"
+    },
+    "JT-0082": {
+      "nome": "Fôlego da Moreia de Basalto",
+      "trocar": [],
+      "antigo": "Modo Sábio das Cobras"
+    },
+    "JT-0083": {
+      "nome": "Prumo das Raízes Altas",
+      "trocar": [],
+      "antigo": "Modo Sábio de Noboru Morikawa"
+    },
+    "JT-0084": {
+      "nome": "Colosso de Cem Remos de Cedro",
+      "trocar": [
+        "Shinsūsenju"
+      ],
+      "antigo": "Senpō: Mokuton — Shinsūsenju"
+    },
+    "JT-0085": {
+      "nome": "Palmada de Ar Encorpado",
+      "trocar": [
+        "Kawazu Kumite"
+      ],
+      "antigo": "Senpō: Kawazu Kumite"
+    },
+    "JT-0086": {
+      "nome": "Pulso da Laje Acordada",
+      "trocar": [
+        "Muki Tensei"
+      ],
+      "antigo": "Senpō: Muki Tensei"
+    },
+    "JT-0087": {
+      "nome": "Fio de Aguaceiro Partido",
+      "trocar": [
+        "Ranton Kōga"
+      ],
+      "antigo": "Senpō: Ranton Kōga"
+    },
+    "JT-2193": {
+      "nome": "Vão de Barro Pesado",
+      "trocar": [],
+      "antigo": "Aura da Nascente de Fumaça (Doton)"
+    },
+    "JT-2194": {
+      "nome": "Estalido de Seixo Quente",
+      "trocar": [],
+      "antigo": "Aura da Nascente da Cachoeira (Explosão)"
+    },
+    "JT-2195": {
+      "nome": "Redemoinho de Faísca Molhada",
+      "trocar": [],
+      "antigo": "Vórtice da Terra de Obsidiana (Raiton)"
+    },
+    "JT-2196": {
+      "nome": "Passo de Chapa Cinzenta",
+      "trocar": [],
+      "antigo": "Dança dos Ventos do Crepúsculo (Aço)"
+    },
+    "JT-2197": {
+      "nome": "Bate-Folha de Costão",
+      "trocar": [],
+      "antigo": "Sopro Natural de Obsidiana (Tufão)"
+    },
+    "JT-2198": {
+      "nome": "Mordida de Sol a Pino",
+      "trocar": [],
+      "antigo": "Presa do Sábio da Tempestade (Calor)"
+    },
+    "JT-2199": {
+      "nome": "Bate-Estaca de Trovão Raso",
+      "trocar": [],
+      "antigo": "Eco da Rocha do Abismo (Tempestade)"
+    },
+    "JT-2200": {
+      "nome": "Rebordo de Cunha Fria",
+      "trocar": [],
+      "antigo": "Dança dos Ventos do Relâmpago (Aço)"
+    },
+    "JT-2201": {
+      "nome": "Diadema de Quartzo Vivo",
+      "trocar": [],
+      "antigo": "Coroa Natural do Falcão (Cristal)"
+    },
+    "JT-2202": {
+      "nome": "Fagulha de Pedra Quente",
+      "trocar": [],
+      "antigo": "Eco da Rocha de Espinhos (Katon)"
+    },
+    "JT-2203": {
+      "nome": "Baforada de Brasa Grossa",
+      "trocar": [],
+      "antigo": "Sopro Natural das Profundezas (Chama)"
+    },
+    "JT-2204": {
+      "nome": "Sarrafo de Raiz Solta",
+      "trocar": [],
+      "antigo": "Sopro Natural da Tempestade (Madeira)"
+    },
+    "JT-2205": {
+      "nome": "Estalo de Sincelo Cru",
+      "trocar": [],
+      "antigo": "Pulso Selvagem do Relâmpago (Gelo)"
+    },
+    "JT-2206": {
+      "nome": "Arco de Garoa Elétrica",
+      "trocar": [],
+      "antigo": "Coroa Natural da Cachoeira (Raiton)"
+    },
+    "JT-2207": {
+      "nome": "Lascas de Vidro Salgado",
+      "trocar": [],
+      "antigo": "Fúria da Serra do Redemoinho (Cristal)"
+    },
+    "JT-2208": {
+      "nome": "Passo de Névoa Saltada",
+      "trocar": [],
+      "antigo": "Dança dos Ventos do Lobo"
+    },
+    "JT-2209": {
+      "nome": "Auréola de Chuva Morna",
+      "trocar": [],
+      "antigo": "Coroa Natural da Fênix (Tempestade)"
+    },
+    "JT-2210": {
+      "nome": "Mói-Pedra de Barro Frio",
+      "trocar": [],
+      "antigo": "Vórtice da Terra de Geada (Doton)"
+    },
+    "JT-2211": {
+      "nome": "Empurrão de Cais Cheio",
+      "trocar": [],
+      "antigo": "Pulso Selvagem do Vendaval"
+    },
+    "JT-2212": {
+      "nome": "Toque de Maré Mansa",
+      "trocar": [],
+      "antigo": "Palma da Mata do Horizonte"
+    },
+    "JT-2213": {
+      "nome": "Dente de Vento Parado",
+      "trocar": [],
+      "antigo": "Presa do Sábio da Neblina"
+    },
+    "JT-2214": {
+      "nome": "Gancho de Ferro Bruto",
+      "trocar": [],
+      "antigo": "Presa do Sábio da Neblina (Aço)"
+    },
+    "JT-2215": {
+      "nome": "Tapa de Brisa Virada",
+      "trocar": [],
+      "antigo": "Fúria da Serra da Maré Alta (Fūton)"
+    },
+    "JT-2216": {
+      "nome": "Manto de Pavio Curto",
+      "trocar": [],
+      "antigo": "Aura da Nascente de Pólvora (Chama)"
+    },
+    "JT-2217": {
+      "nome": "Zumbido de Nuvem Baixa",
+      "trocar": [],
+      "antigo": "Pulso Selvagem de Cristal (Tempestade)"
+    },
+    "JT-2218": {
+      "nome": "Estampido de Vendaval Aberto",
+      "trocar": [],
+      "antigo": "Eco da Rocha do Céu Aberto (Tufão)"
+    },
+    "JT-2219": {
+      "nome": "Aro de Mormaço Seco",
+      "trocar": [],
+      "antigo": "Coroa Natural de Jade (Calor)"
+    },
+    "JT-2220": {
+      "nome": "Risco de Fôlego Firme",
+      "trocar": [],
+      "antigo": "Fúria da Serra da Serpente"
+    },
+    "JT-2221": {
+      "nome": "Aquecedor de Mão Fria",
+      "trocar": [],
+      "antigo": "Arte Sábia de Aço (Calor)"
+    },
+    "JT-2222": {
+      "nome": "Anel de Cratera Viva",
+      "trocar": [],
+      "antigo": "Coroa Natural da Lua Negra (Lava)"
+    },
+    "JT-2223": {
+      "nome": "Sentinela de Pelo Arrepiado",
+      "trocar": [],
+      "antigo": "Coroa Natural de Espinhos"
+    },
+    "JT-2224": {
+      "nome": "Palmada de Maré Quebra-Cais",
+      "trocar": [],
+      "antigo": "Palma da Mata do Norte (Suiton)"
+    },
+    "JT-2225": {
+      "nome": "Brado de Escolta Seca",
+      "trocar": [],
+      "antigo": "Rugido Antigo do Falcão"
+    },
+    "JT-2226": {
+      "nome": "Polo de Casco Virado",
+      "trocar": [],
+      "antigo": "Aura da Nascente de Lava (Magnetismo)"
+    },
+    "JT-2227": {
+      "nome": "Sopro que Calou a Enseada",
+      "trocar": [],
+      "antigo": "Pulso Selvagem da Lua Negra"
+    },
+    "JT-2228": {
+      "nome": "Vigília de Olho Parado",
+      "trocar": [],
+      "antigo": "Aura da Nascente do Redemoinho"
+    },
+    "JT-2229": {
+      "nome": "Grito de Pedreira Aberta",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Areia (Explosão)"
+    },
+    "JT-2230": {
+      "nome": "Nublado de Caldeira Frouxa",
+      "trocar": [],
+      "antigo": "Aura da Nascente de Areia (Vapor)"
+    },
+    "JT-2231": {
+      "nome": "Nó de Dedo Calejado",
+      "trocar": [],
+      "antigo": "Palma da Mata da Tempestade (Aço)"
+    },
+    "JT-2232": {
+      "nome": "Berro de Estivador Firme",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Chumbo"
+    },
+    "JT-2233": {
+      "nome": "Rajada de Lona Cheia",
+      "trocar": [],
+      "antigo": "Fúria da Serra de Obsidiana (Fūton)"
+    },
+    "JT-2234": {
+      "nome": "Vassoura de Brisa Baixa",
+      "trocar": [],
+      "antigo": "Arte Sábia de Fumaça (Fūton)"
+    },
+    "JT-2235": {
+      "nome": "Susto de Bule Fervendo",
+      "trocar": [],
+      "antigo": "Pulso Selvagem de Jade (Vapor)"
+    },
+    "JT-2236": {
+      "nome": "Sopro de Pedreira Seca",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Âmbar (Poeira)"
+    },
+    "JT-2237": {
+      "nome": "Giro de Bigorna Armada",
+      "trocar": [],
+      "antigo": "Dança dos Ventos da Cicatriz (Aço)"
+    },
+    "JT-2238": {
+      "nome": "Cerração de Sal Congelado",
+      "trocar": [],
+      "antigo": "Arte Sábia de Pólvora (Gelo)"
+    },
+    "JT-2239": {
+      "nome": "Redemoinho de Cal Bruta",
+      "trocar": [],
+      "antigo": "Dança dos Ventos do Leão (Poeira)"
+    },
+    "JT-2240": {
+      "nome": "Gota de Fornalha Curta",
+      "trocar": [],
+      "antigo": "Presa do Sábio do Vazio (Lava)"
+    },
+    "JT-2241": {
+      "nome": "Assovio de Chuva Agitada",
+      "trocar": [],
+      "antigo": "Rugido Antigo do Lobo (Tempestade) — Forma 7"
+    },
+    "JT-2242": {
+      "nome": "Mormaço de Casco Aberto",
+      "trocar": [],
+      "antigo": "Arte Sábia de Lava (Calor) — Forma 8"
+    },
+    "JT-2243": {
+      "nome": "Soco de Vela Cheia",
+      "trocar": [],
+      "antigo": "Palma da Mata do Redemoinho (Fūton) — Forma 4"
+    },
+    "JT-2244": {
+      "nome": "Farpa de Rocha Polida",
+      "trocar": [],
+      "antigo": "Eco da Rocha de Lava (Cristal) — Forma 9"
+    },
+    "JT-2245": {
+      "nome": "Caldeirão de Ar Ressecado",
+      "trocar": [],
+      "antigo": "Vórtice da Terra do Abismo (Calor) — Forma 2"
+    },
+    "JT-2246": {
+      "nome": "Estalo de Feixe Seco",
+      "trocar": [],
+      "antigo": "Coroa Natural de Prata (Explosão) — Forma 5"
+    },
+    "JT-2247": {
+      "nome": "Eixo de Salto Curto",
+      "trocar": [],
+      "antigo": "Rugido Antigo da Cicatriz — Forma 5"
+    },
+    "JT-2248": {
+      "nome": "Trovejo de Chão Solto",
+      "trocar": [],
+      "antigo": "Rugido Antigo do Lobo (Doton) — Forma 7"
+    },
+    "JT-2249": {
+      "nome": "Roda de Foco e Peso",
+      "trocar": [],
+      "antigo": "Vórtice da Terra do Relâmpago — Forma 2"
+    }
   }
 }

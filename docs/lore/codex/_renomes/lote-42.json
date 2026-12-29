@@ -3,405 +3,505 @@
   "nomes": {
     "JT-2127": {
       "nome": "Mortalha de Breu no Convés",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu Dimensional do Corvo"
     },
     "JT-2128": {
       "nome": "Primeiro Clarão de Sal",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei da Alvorada"
     },
     "JT-2129": {
       "nome": "Berro da Galerna Velha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco Divino do Vendaval"
     },
     "JT-2130": {
       "nome": "Carimbo de Queda Bruta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca Divina da Cachoeira"
     },
     "JT-2131": {
       "nome": "Estalo do Paiol Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco Divino de Pólvora"
     },
     "JT-2132": {
       "nome": "Sentença de Fossa Negra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei das Profundezas"
     },
     "JT-2133": {
       "nome": "Rasgo de Quilha Submersa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cicatriz do Abismo"
     },
     "JT-2134": {
       "nome": "Cortina de Cinza de Turfa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu Dimensional de Fumaça"
     },
     "JT-2135": {
       "nome": "Sinete de Escama Ardente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca Divina do Dragão — Forma 6"
     },
     "JT-2136": {
       "nome": "Dobra do Mar Afora",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Murmúrio de Linha D'Água — Forma 6"
     },
     "JT-2137": {
       "nome": "Ordem de Resina Dura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Decreto de Âmbar — Forma 7"
     },
     "JT-2138": {
       "nome": "Crosta que Cala o Pulso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei de Âmbar — Forma 8"
     },
     "JT-2139": {
       "nome": "Uivo da Maré de Pedra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco Divino do Lobo — Forma 7"
     },
     "JT-2140": {
       "nome": "Veredito das Penas Molhadas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Decreto do Corvo — Forma 8"
     },
     "JT-2141": {
       "nome": "Caracol de Ralo Salgado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca Divina do Redemoinho — Forma 3"
     },
     "JT-2142": {
       "nome": "Mandado do Vento Quente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Decreto do Sul — Forma 7"
     },
     "JT-2143": {
       "nome": "Fissura Branca no Casco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cicatriz de Geada — Forma 10"
     },
     "JT-2144": {
       "nome": "Ressonância de Bateria Morta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco Divino de Pólvora — Forma 6"
     },
     "JT-2145": {
       "nome": "Greta de Fuligem Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fenda de Fumaça — Forma 5"
     },
     "JT-2146": {
       "nome": "Fiança da Rajada Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pacto Cósmico do Vendaval — Forma 6"
     },
     "JT-2147": {
       "nome": "Íris de Ouriço-do-Mar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olho Celeste de Espinhos — Forma 6"
     },
     "JT-2148": {
       "nome": "Baque do Pavio Curto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Eco Divino de Pólvora — Forma 3"
     },
     "JT-2149": {
       "nome": "Régua da Pedra Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei de Jade — Forma 5"
     },
     "JT-2150": {
       "nome": "Hélice de Seiva Velha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espiral Eterna de Âmbar — Forma 2"
     },
     "JT-2151": {
       "nome": "Sulco de Sal Congelado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fenda de Geada — Forma 4"
     },
     "JT-2152": {
       "nome": "Sentença do Rastro Trocado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Decreto da Raposa — Forma 3"
     },
     "JT-2153": {
       "nome": "Veto da Barra do Poente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Decreto do Oeste — Forma 5"
     },
     "JT-2154": {
       "nome": "Lacre de Goma Salgada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei de Âmbar — Forma 7"
     },
     "JT-2155": {
       "nome": "Ordem do Borralho Mudo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Decreto de Cinzas — Forma 9"
     },
     "JT-2156": {
       "nome": "Teimosia da Bigorna Fria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Vontade de Ferro — Forma 8"
     },
     "JT-2157": {
       "nome": "Cortina de Azinhavre Velho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu Dimensional de Bronze — Forma 9"
     },
     "JT-2158": {
       "nome": "Lona de Escama Espelhada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu Dimensional de Prata — Forma 5"
     },
     "JT-2159": {
       "nome": "Brecha de Vidro Preto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fenda de Obsidiana — Forma 9"
     },
     "JT-2160": {
       "nome": "Bafo de Sino Rachado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sopro Astral de Bronze — Forma 3"
     },
     "JT-2161": {
       "nome": "Fôlego da Enguia de Fundo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sopro Astral da Serpente — Forma 9"
     },
     "JT-2162": {
       "nome": "Preceito da Areia Negra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei de Obsidiana — Forma 2"
     },
     "JT-2163": {
       "nome": "Friso da Torrente Partida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cicatriz da Cachoeira — Forma 3"
     },
     "JT-2164": {
       "nome": "Carimbo de Garoa Parada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca Divina da Neblina — Forma 3"
     },
     "JT-2165": {
       "nome": "Pupila de Lua Mordida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olho Celeste do Eclipse — Forma 8"
     },
     "JT-2166": {
       "nome": "Assento da Borrasca Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trono da Tempestade — Forma 9"
     },
     "JT-2167": {
       "nome": "Sinete de Orvalho Fechado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marca Divina da Neblina — Forma 5"
     },
     "JT-2168": {
       "nome": "Parafuso de Escória Viva",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espiral Eterna de Lava — Forma 6"
     },
     "JT-2169": {
       "nome": "Regra da Brasa que Volta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei da Fênix — Forma 7"
     },
     "JT-2170": {
       "nome": "Manto de Luz Rasa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu Dimensional da Alvorada — Forma 3"
     },
     "JT-2171": {
       "nome": "Redemoinho de Caça Curta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espiral Eterna do Lobo — Forma 3"
     },
     "JT-2172": {
       "nome": "Mandato da Pedra Fria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei de Vidro Vulcânico — Forma 4"
     },
     "JT-2173": {
       "nome": "Talho de Unha de Roca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cicatriz do Leão — Forma 2"
     },
     "JT-2174": {
       "nome": "Juramento de Corrente Pesada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pacto Cósmico de Ferro — Forma 8"
     },
     "JT-2175": {
       "nome": "Palavra Selada no Sal",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Édito do Juramento — Forma 8"
     },
     "JT-2176": {
       "nome": "Vinco de Lua no Casco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cicatriz de Prata — Forma 9"
     },
     "JT-2177": {
       "nome": "Vórtice do Polo de Neve",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espiral Eterna do Norte — Forma 3"
     },
     "JT-2178": {
       "nome": "Pano de Fuligem Molhada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu Dimensional de Cinzas — Forma 8"
     },
     "JT-2179": {
       "nome": "Mira do Gavião de Cais",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olho Celeste do Tigre — Forma 9"
     },
     "JT-2180": {
       "nome": "Roda de Sarça Brava",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espiral Eterna de Espinhos — Forma 10"
     },
     "JT-2181": {
       "nome": "Olho de Chapa Polida",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Olho Celeste de Aço — Forma 7"
     },
     "JT-2182": {
       "nome": "Sulco de Ar Sem Som",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cicatriz do Vazio — Forma 6"
     },
     "JT-2183": {
       "nome": "Dívida do Vento Polar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pacto Cósmico do Norte — Forma 2"
     },
     "JT-2184": {
       "nome": "Trato da Maré Quente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pacto Cósmico do Sul — Forma 10"
     },
     "JT-2185": {
       "nome": "Biombo de Vidro Salino",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu Dimensional de Cristal — Forma 3"
     },
     "JT-2186": {
       "nome": "Expiração de Cinza Rubra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sopro Astral da Fênix — Forma 9"
     },
     "JT-2187": {
       "nome": "Bússola de Raio Curto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Risca de Raio Obediente — Forma 4"
     },
     "JT-2188": {
       "nome": "Giro de Nuvem Alta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espiral Eterna do Céu Aberto — Forma 8"
     },
     "JT-2189": {
       "nome": "Lufada de Ocaso Morno",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sopro Astral do Sol Poente — Forma 9"
     },
     "JT-2190": {
       "nome": "Caução do Nevoeiro Baixo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pacto Cósmico da Neblina — Forma 2"
     },
     "JT-2191": {
       "nome": "Racha de Coral Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fenda de Jade — Forma 7"
     },
     "JT-2192": {
       "nome": "Édito do Basalto Negro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lei de Vidro Vulcânico — Forma 2"
     },
     "JT-0065": {
       "nome": "Fornalha do Último Sopro",
       "trocar": [
         "Hachimon"
-      ]
+      ],
+      "antigo": "Hachimon Tonkō — 8º Portão (Portão da Morte)"
     },
     "JT-0066": {
       "nome": "Voo da Quilha Incandescente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yagai (Gai Noturno)"
     },
     "JT-0067": {
       "nome": "Aríete de Vento Branco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hirudora (Tigre Diurno)"
     },
     "JT-0068": {
       "nome": "Serrilha de Punhos Acesos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Asakujaku (Pavão Matinal)"
     },
     "JT-0069": {
       "nome": "Cadência dos Nós Fechados",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hakke Rokujūyon Shō (64 Palmas)"
     },
     "JT-0070": {
       "nome": "Carapaça do Giro Seco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hakkeshō Kaiten (Rotação Celestial)"
     },
     "JT-0071": {
       "nome": "Tombo da Corda Enrolada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Omote Renge (Lótus Frontal)"
     },
     "JT-0072": {
       "nome": "Pinças de Maré Faminta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jūho Sōshiken (Punhos Gêmeos de Leão)"
     },
     "JT-0073": {
       "nome": "Vassoura de Convés em Giro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Konoha Senpū (Furacão da Folha)"
     },
     "JT-0913": {
       "nome": "Bailado da Matilha Magra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dança do Lobo"
     },
     "JT-0914": {
       "nome": "Joelhada do Apagão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Golpe do Eclipse"
     },
     "JT-0915": {
       "nome": "Ginga da Meia-Vela",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dança do Vendaval"
     },
     "JT-0916": {
       "nome": "Pião de Sombra Curta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Turbilhão do Eclipse"
     },
     "JT-0917": {
       "nome": "Ceifa de Calcanhar Fino",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rasteira de Espinhos"
     },
     "JT-0918": {
       "nome": "Curva de Bota Molhada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Arco de Chumbo"
     },
     "JT-0919": {
       "nome": "Desabamento de Popa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Queda do Oeste"
     },
     "JT-0920": {
       "nome": "Tesoura de Antebraço",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Presa de Prata"
     },
     "JT-0921": {
       "nome": "Passada de Ar Morto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Dança do Vazio"
     },
     "JT-0922": {
       "nome": "Trinco de Cotovelo Grosso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cotovelada do Leão"
     },
     "JT-0923": {
       "nome": "Base de Estivador Velho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Postura da Cicatriz"
     },
     "JT-0924": {
       "nome": "Prensa de Cais Afundado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lótus de Chumbo"
     },
     "JT-0925": {
       "nome": "Três Toques de Beco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sequência de Jade"
     },
     "JT-0926": {
       "nome": "Empurrão de Taberna",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Furacão de Pólvora"
     },
     "JT-0927": {
       "nome": "Pulo da Verga Solta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Salto do Vendaval"
     },
     "JT-0928": {
       "nome": "Catapulta de Mastro Partido",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lótus do Horizonte"
     },
     "JT-0929": {
       "nome": "Moinho de Ferro Vivo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Furacão de Aço"
     },
     "JT-0930": {
       "nome": "Varredura de Areia Frouxa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rasteira do Sul"
     },
     "JT-0931": {
       "nome": "Sola de Boca Vermelha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Chute de Sangue"
     },
     "JT-0932": {
       "nome": "Arrancada do Fundo do Poço",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Impulso do Abismo"
     },
     "JT-0933": {
       "nome": "Engate de Jarrete Largo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Queda da Serpente"
     },
     "JT-0934": {
       "nome": "Marreta de Costela Seca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Martelo de Chumbo"
     },
     "JT-0935": {
       "nome": "Bico de Gaivota Rasa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Salto de Cristal"
     },
     "JT-0936": {
       "nome": "Dobradinha de Noite Fechada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sequência da Lua Negra"
     },
     "JT-0937": {
       "nome": "Pancada de Tora Molhada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Martelo do Oeste"
     }
   }
 }

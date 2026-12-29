@@ -3,209 +3,259 @@
   "nomes": {
     "RUN-CRT-detonador-quimiopunk": {
       "nome": "Sandro Maçarico",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Detonador Quimiopunk"
     },
     "RUN-CRT-pedinte-zaunita": {
       "nome": "Tião da Escadaria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pedinte Zaunita"
     },
     "RUN-CRT-barril-caustico": {
       "nome": "Tambor de Soda Brava",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Barril Cáustico"
     },
     "RUN-CRT-corina-veraza": {
       "nome": "Nádia Alvarenga",
       "trocar": [
         "Veraza"
-      ]
+      ],
+      "antigo": "Corina Veraza"
     },
     "RUN-CRT-malucanica": {
       "nome": "Dália Catraca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Malucânica"
     },
     "RUN-CRT-bando-de-raxinins": {
       "nome": "Turma dos Quatis da Doca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bando de Raxinins"
     },
     "RUN-CRT-bombardeiro-novato": {
       "nome": "Tomé Carrega-Estopa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bombardeiro Novato"
     },
     "RUN-CRT-academica-astuta": {
       "nome": "Inês do Compasso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Acadêmica Astuta"
     },
     "RUN-CRT-raxinim-grandona": {
       "nome": "Zuca do Quati de Cobre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Raxinim Grandona"
     },
     "RUN-CRT-esmagobo-dourado": {
       "nome": "Bate-Estaca de Latão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Esmagobô Dourado"
     },
     "RUN-CRT-perdicao-das-aguas-sombrias": {
       "nome": "Sinal do Recife Morto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Perdição das Águas Sombrias"
     },
     "RUN-CRT-crustageist": {
       "nome": "Pinça-de-Lastro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Crustageist"
     },
     "RUN-CRT-espiritos-agitados": {
       "nome": "Vizinhos da Neblina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Espíritos Agitados"
     },
     "RUN-CRT-acougueiro-voraz": {
       "nome": "Rói-Ossos do Muro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Açougueiro Voraz"
     },
     "RUN-CRT-pescador-distraido": {
       "nome": "Velho Amaro do Píer",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pescador Distraído"
     },
     "RUN-CRT-evocadora-de-espectros": {
       "nome": "Sineira dos Afogados",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Evocadora de Espectros"
     },
     "RUN-CRT-escriba-das-lamentacoes": {
       "nome": "Notário da Maré Fria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Escriba das Lamentações"
     },
     "RUN-CRT-o-reacendedor": {
       "nome": "O Forjador de Restos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "O Reacendedor"
     },
     "RUN-CRT-carruagem-de-tubaroes": {
       "nome": "Parelha de Cações",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Carruagem de Tubarões"
     },
     "RUN-CRT-pastora-de-almas": {
       "nome": "Faroleira dos Perdidos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pastora de Almas"
     },
     "RUN-CRT-presa-do-guardiao": {
       "nome": "Escapado da Algema",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Presa do Guardião"
     },
     "RUN-CRT-precursor-de-ferro": {
       "nome": "Rondante do Portão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Precursor de Ferro"
     },
     "RUN-CRT-cronista-da-ruina": {
       "nome": "Relator da Neblina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cronista da Ruína"
     },
     "RUN-CRT-comandante-ledros": {
       "nome": "Marechal Damasceno",
       "trocar": [
         "Ledros"
-      ]
+      ],
+      "antigo": "Comandante Ledros"
     },
     "RUN-CRT-rhasa-o-ruptor": {
       "nome": "Carniz, o Parte-Proa",
       "trocar": [
         "Rhasa"
-      ]
+      ],
+      "antigo": "Rhasa, o Ruptor"
     },
     "RUN-CRT-fantasma-travessa": {
       "nome": "Moleca da Gávea",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Fantasma Travessa"
     },
     "RUN-CRT-o-imortal": {
       "nome": "O Cabeça-Dura da Praia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "O Imortal"
     },
     "RUN-CRT-aristocrata-azarado": {
       "nome": "Cavalheiro de Mala Vazia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Aristocrata Azarado"
     },
     "RUN-CRT-matrona-espectral": {
       "nome": "Governanta do Salão Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Matrona Espectral"
     },
     "RUN-CRT-guardiao-amaldicoado": {
       "nome": "Chaveiro do Portão Torto",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Guardião Amaldiçoado"
     },
     "RUN-CRT-prodigio-atormentado": {
       "nome": "Estudante do Terceiro Selo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Prodígio Atormentado"
     },
     "RUN-CRT-devora-almas": {
       "nome": "Mergulhão de Bico Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Devora-Almas"
     },
     "RUN-CRT-mensageiro-etereo": {
       "nome": "Estafeta da Costa Fria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mensageiro Etéreo"
     },
     "RUN-CRT-o-apavorador": {
       "nome": "O Casco-de-Fornalha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "O Apavorador"
     },
     "RUN-CRT-ajudante-do-apavorador": {
       "nome": "Carregador de Paiol",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Ajudante do Apavorador"
     },
     "RUN-CRT-assassina-de-aluguel": {
       "nome": "Pistoleira da Dívida Fechada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Assassina de Aluguel"
     },
     "RUN-CRT-magico-mistificador": {
       "nome": "Embusteiro da Boina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mágico Mistificador"
     },
     "RUN-CRT-apostadora-audaciosa": {
       "nome": "Sônia Dobra-Aposta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Apostadora Audaciosa"
     },
     "RUN-CRT-suboficial": {
       "nome": "Imediato do Apito",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Suboficial"
     },
     "RUN-CRT-malandro-da-sinuca": {
       "nome": "Zeca do Giz Azul",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Malandro da Sinuca"
     },
     "RUN-CRT-yordle-vigarista": {
       "nome": "Fininho do Mapa Falso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Yordle Vigarista"
     },
     "RUN-CRT-degoladora-a-espreita": {
       "nome": "Cobradora de Capa Oleada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Degoladora à Espreita"
     },
     "RUN-CRT-criaturas-coralinas": {
       "nome": "Miúdos de Recife",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Criaturas Coralinas"
     },
     "RUN-CRT-a-sereia": {
       "nome": "A Vela-de-Coral",
-      "trocar": []
+      "trocar": [],
+      "antigo": "A Sereia"
     },
     "RUN-CRT-cassinobo": {
       "nome": "Engole-Soldo de Três Rolos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Cassinobô"
     },
     "RUN-CRT-caixeiro-citrico": {
       "nome": "Sebastião da Laranja",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Caixeiro Cítrico"
     },
     "RUN-CRT-bolhurso": {
       "nome": "Foca-Balão da Baía",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Bolhurso"
     },
     "RUN-CRT-cacador-de-escamaminas": {
       "nome": "Arpoador de Couro Salgado",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Caçador de Escamâminas"
     },
     "RUN-CRT-frota-cacadora": {
       "nome": "Flotilha de Cerco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Frota Caçadora"
     },
     "RUN-CRT-rex-correnteza": {
       "nome": "Mordedor de Seis Bocas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rex Correnteza"
     }
   }
 }

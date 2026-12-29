@@ -84,7 +84,7 @@ não entrega estágio novo de presente: mostra o treino, o custo e o primeiro ac
 |---|---|---|
 | Espírito / Vontade | Força da alma (Haki, Reiatsu) | Toca o imaterial: Logia, maldições, entidades. Vence maldição. |
 | Energia Vital | Energia do próprio corpo (Nen, Ki, Respiração) | Reforça golpes; alcança maldições só em parte. |
-| Força da Natureza | Elementos moldados por técnica (chakra elemental, Logia) | Segue o ciclo elemental. **Não toca maldição.** |
+| Couraça de Mangue-Pedra | Elementos moldados por técnica (chakra elemental, Logia) | Segue o ciclo elemental. **Não toca maldição.** |
 | Maldição | Emoção negativa refinada (Jujutsu) | Invisível e intocável para quem não tem espírito, vital, arcano ou maldição. |
 | Arcano / Mana | Magia de grimório | Alcança maldição em parte. Cortado por Anti-Magia. |
 | Matéria | Transmutação (Alquimia, Paramecia) | Molda o mundo; não cria vida, não toca a alma nem maldição. |

@@ -335,7 +335,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Fala firme e direta de médica de porto frio que desmancha conversa mole com ficha clínica e bom senso.
 **Gesto:** Tranca o livro de registros no gancho do cinto e empurra os óculos de aro fino pra cima antes de responder.
 **Objetivo:** Manter os arquivos de sangue longe de espião e segurar o abrigo funcionando durante o inverno fechado.
@@ -348,7 +348,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Vocabulário arrumado e bom humor seco de mestre que prefere chá quente a barulho de canhão no cais.
 **Gesto:** Pousa a lupa de latão na página aberta e limpa a tinta dos dedos no avental de lona.
 **Objetivo:** Escrever cartas e livretos simples que reduzam a desconfiança nos portos vizinhos antes que estoure cerco.
@@ -361,7 +361,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Via e sistema:** Regência de Rajada e Nevoeiro (fator_mutante)
 **Voz:** Tom calmo e educado de herdeiro de estaleiro que paga resgate de bote sem exigir placa com o próprio nome.
 **Gesto:** Confere as amarras do manto de lona nos antebraços e solta um estalo curto no ar para testar o vento.
 **Objetivo:** Sustentar botes rápidos de socorro pra tirar despertos encurralados antes que a patrulha feche a barra.
@@ -374,7 +374,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Poucas palavras limpas e sem rodeio; fala como vigia que não precisa repetir ameaça duas vezes.
 **Gesto:** Mantém o polegar encostado no cabo de madeira sem lâmina e testa o foco no brilho quieto dos olhos.
 **Objetivo:** Limpar os armazéns baixos de Porto de Madripoor de espiões pagos sem deixar civil no meio do tiroteio.
@@ -387,7 +387,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Sobreviventes de Genosha
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Voz rouca e econômica de veterano que aprendeu a dormir com um olho aberto em trapiche quebrado.
 **Gesto:** Bate a coronha de ferro do trabuco no chão de tábuas e conta rápido as saídas da doca.
 **Objetivo:** Impedir que os jovens de Genosha (Porto Partido) caiam nas mesmas armadilhas que arruinaram seu antigo atol.
@@ -400,7 +400,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Sobreviventes de Genosha
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Fala seca e direta de patrulheiro que prefere ler a maré antes de confiar em assinatura de tratado.
 **Gesto:** Cruza os antebraços largos no peito e observa cada bote que entra na barra sem desviar o olhar.
 **Objetivo:** Barrar navios de caça e impedir que perseguições voltem a crescer pelos portos do Novo Mundo.
@@ -413,7 +413,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Ironia fina e educada de dona de salão; corta arrogância de capitão metido e protege os alunos sem fazer alarde.
 **Gesto:** Toca a aba do leque fechado no queixo e pesa em silêncio o valor da roupa de quem acaba de entrar.
 **Objetivo:** Usar dinheiro de salão e favor de comerciante pra bancar escolas e passagens seguras para jovens despertos.
@@ -426,7 +426,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Cratera de Genosha
 **Facção:** Junta das Raízes Vivas
-**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Via e sistema:** Puxo de Âncora e Prego (fator_mutante)
 **Voz:** Voz baixa e antiga de comandante cansado de desculpa; cobra preparo duro de quem quer segurar ilha própria.
 **Gesto:** Fica imóvel na beira da pedra com as mãos cruzadas atrás das costas enquanto poeira de ferro gruda nas botas.
 **Objetivo:** Testar se os atóis aguentam bloqueio naval comprido sem pedir socorro nem abrir mão da própria terra.
@@ -439,7 +439,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Polidez exagerada e riso seco de colecionador que trata gente desperta como amostra em gaveta de farmácia.
 **Gesto:** Endireita os botões de madrepérola do punho e rabisca uma linha curta no caderno de capa dura antes de sorrir.
 **Objetivo:** Mapear linhagens raras até achar um jeito de remendar fraqueza de corpo e esticar a vida sem cobrar preço alto.
@@ -452,7 +452,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Liga do Ferro Livre
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Gargalhada grossa e fala impaciente de estivador que acha parede de pedra apenas um jeito barulhento de abrir porta.
 **Gesto:** Bate as costas da mão larga no próprio peito fazendo tilintar as argolas de ferro presas ao cinto.
 **Objetivo:** Provar que aguenta o tranco de qualquer guarnição e conseguir um canto sossegado longe de apito de quartel.
@@ -465,7 +465,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
-**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Via e sistema:** Regência de Rajada e Nevoeiro (fator_mutante)
 **Voz:** Tom acolhedor e rouco de velho faroleiro que gosta de café preto e confere cada corda antes de o nevoeiro baixar.
 **Gesto:** Concha a mão atrás da orelha e inclina o rosto pra ouvir o assobio da maré nos arrecifes.
 **Objetivo:** Guiar aprendizes pelas rotas geladas sem deixar barco novo cair em emboscada de patrulha ou arrecife falso.
@@ -478,7 +478,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Sede da Ilha da Neblina
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Via e sistema:** Pulo Curto e Troca de Rosto (fator_mutante)
 **Voz:** Humor seco e língua curta de quem aprendeu cedo a ler neblina fechada e não se impressiona com grito de porto.
 **Gesto:** Gira o punho do sabre curto no indicador enquanto marca com o olho a fresta mais perto pra saltar.
 **Objetivo:** Cobrir as travessias frias do norte e segurar o irmão mais velho longe de armadilha disfarçada de acordo.
@@ -491,7 +491,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Voz leve e animada de cantora de taverna que transforma noite pesada de cais em risada rápida e pista cheia.
 **Gesto:** Bate um ritmo curto no tampo do balcão e solta um lampejo claro na ponta dos dedos sem queimar o pano.
 **Objetivo:** Fazer o povo do porto enxergar despertos como vizinhos comuns de boa música, em vez de bicho de boato.
@@ -504,7 +504,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Liga do Ferro Livre
-**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Via e sistema:** Puxo de Âncora e Prego (fator_mutante)
 **Voz:** Fala firme e direta, um pouco tensa, de quem carrega o cais quebrado nas costas sem querer repetir a teimosia do pai.
 **Gesto:** Fecha a palma sobre um punhado de cavilhas soltas e faz todas rodarem num anel calmo acima do punho.
 **Objetivo:** Segurar Genosha (Porto Partido) de pé por conta própria sem arrastar a doca pra guerra de frota.
@@ -517,7 +517,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Fala aberta e meio inquieta de quem ainda briga pra ser visto pelo próprio serviço, não pelo nome do irmão.
 **Gesto:** Afasta os antebraços do tronco pra segurar o calor que sobe entre as costelas antes de responder.
 **Objetivo:** Medir força e diálogo pra defender as ilhas pequenas sem acender incêndio à toa nos cais vizinhos.
@@ -530,7 +530,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Voz curta e prática de torneiro de estaleiro que desmonta um relógio no olho antes de terminar o café.
 **Gesto:** Limpa uma lente grossa de vidro na barra da camisa e aperta o pino lateral da peça sem parar de falar.
 **Objetivo:** Montar lunetas, sinos e travas simples pros vigias do abrigo nunca levarem susto na neblina.
@@ -543,7 +543,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
-**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Via e sistema:** Pulo Curto e Troca de Rosto (fator_mutante)
 **Voz:** Voz baixa e arisca que abaixa a guarda depressa assim que vê alguém tratar o pessoal dos canais sem nojo.
 **Gesto:** Agacha nos calcanhares na borda da laje úmida, apoia os dedos no chão e mede o próximo salto pro vão seco.
 **Objetivo:** Achar galeria enxuta e comida fresca pra segurar os moradores de Túneis Morlock do Cais durante a maré cheia.
@@ -556,7 +556,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol do Ferro Vivo
 **Facção:** Liga do Ferro Livre
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Tom de cronista debochado e meio teatral, sempre anotando uma frase boa no meio de duas labaredas.
 **Gesto:** Puxa uma brasa de um fósforo molhado, faz girar entre os dedos e rabisca uma linha no caderno.
 **Objetivo:** Deixar uma história que o cais inteiro repita sem virar lenha descartável nos planos de capitão grande.
@@ -569,7 +569,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol da Maré Rasa
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Voz mansa que avisa quando a maré baixa esconde pedra lisa.
 **Aparência:** Homem de meia-idade pele clara bronzeada, cabelos castanhos curtos, camisa bege simples aberta no colarinho e calça enrolada até a canela segurando remo de madeira gasta.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -579,7 +579,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Fala paciente sempre lembrando jovens novatos a respirar antes de falar.
 **Aparência:** Mulher serena pele morena clara, cabelos pretos cacheados presos com grampo simples, óculos leves e blusa azul-marinho sob casaco de tricô creme no pátio.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -589,7 +589,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Via e sistema:** Regência de Rajada e Nevoeiro (fator_mutante)
 **Voz:** Poucas palavras atentas sobre chuva de outono e raiz forte.
 **Aparência:** Idoso baixo pele parda, chapéu de palha gasto, bigode branco cheio, avental de pano escuro com bolsos e tesoura pequena de poda junto ao cinto.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -599,7 +599,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Humor acolhedor servindo chá doce em caneca quente aos assustados.
 **Aparência:** Mulher forte pele negra retinta, lenço estampado claro no cabelo, avental branco engomado sobre vestido azul simples e sorriso aberto diante de bandeja limpa.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -609,7 +609,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol da Maré Rasa
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Via e sistema:** Pulo Curto e Troca de Rosto (fator_mutante)
 **Voz:** Fala rápida curiosa perguntando como evitar tropeçar atravessando porta.
 **Aparência:** Rapaz adolescente pele clara sardenta, cabelos ruivos bagunçados, moletom azul-escuro simples com bolso frontal e mochila leve de lona nos ombros.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -619,7 +619,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Olhar quieto que avisa passos estranhos muito antes do portão abrir.
 **Aparência:** Homem alto pele morena, cabelos castanhos curtos com barba rasa, capa leve escura sobre camisa cinza e lanterna pequena apagada na cintura.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -629,7 +629,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
 **Facção:** Junta das Raízes Vivas
-**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Via e sistema:** Regência de Rajada e Nevoeiro (fator_mutante)
 **Voz:** Voz gentil cheirando a erva doce e folha recém-colhida.
 **Aparência:** Mulher alta pele parda clara, cabelos negros compridos em trança única grossa, túnica verde clara solta de fibra vegetal e pequena bolsa de frascos.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -639,7 +639,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
 **Facção:** Junta das Raízes Vivas
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Cortesia equilibrada defendendo o atol sem levantar a voz na mesa.
 **Aparência:** Homem maduro pele clara, cabelos grisalhos alinhados para trás, capa fina verde-musgo sobre colete dourado discreto e caderno limpo dobrado no braço.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -649,7 +649,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
 **Facção:** Junta das Raízes Vivas
-**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Via e sistema:** Pulo Curto e Troca de Rosto (fator_mutante)
 **Voz:** Empolgação serena descrevendo cada broto novo que surge após chuva.
 **Aparência:** Jovem pele negra escura, cabelos crespos em dois coques altos, avental claro de lona sobre túnica verde e pequenos ramos guardados no cesto.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -659,7 +659,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Krakoa (Atol Vivo)
 **Facção:** Junta das Raízes Vivas
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Fala curta garantindo que ninguém pisa nas raízes sagradas sem aviso.
 **Aparência:** Homem robusto pele morena, barba fechada escura, faixa larga verde no peito descoberto parcialmente por túnica leve de fibra e bastão liso de madeira.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -669,7 +669,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Sobreviventes de Genosha
-**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Via e sistema:** Puxo de Âncora e Prego (fator_mutante)
 **Voz:** Tom firme e direto contando cada tijolo reerguido em mutirão.
 **Aparência:** Mulher forte pele parda escura, lenço azul claro amarrado na testa, camiseta cinza suada com avental de couro e luvas grossas de obra.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -679,7 +679,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Sobreviventes de Genosha
-**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Via e sistema:** Regência de Rajada e Nevoeiro (fator_mutante)
 **Voz:** Sabe apontar nuvem de chuva duas horas antes do vento virar.
 **Aparência:** Homem maduro pele bronzeada pelo sal, bigode grosso grisalho, camisa de linho gasto com calça arregaçada e rede leve dobrada sobre o ombro.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -689,7 +689,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Sobreviventes de Genosha
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Voz tímida sorrindo ao acender pequenas faíscas para iluminar a mesa.
 **Aparência:** Menina jovem pele clara morena, cabelos castanhos curtos com presilha simples, blusa amarela larga e saia escura modesta segurando pequena lanterna vazia.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -699,7 +699,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Genosha (Porto Partido)
 **Facção:** Liga do Ferro Livre
-**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Via e sistema:** Puxo de Âncora e Prego (fator_mutante)
 **Voz:** Poucas palavras pesadas sobre vigas retas que não cedem na tempestade.
 **Aparência:** Homem largo pele branca queimada de sol, cabelos escuros curtos, avental escuro longo sobre camisa preta e martelo simples de cabo liso.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -709,7 +709,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Asteroide Flutuante de Ferro
 **Facção:** Liga do Ferro Livre
-**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Via e sistema:** Puxo de Âncora e Prego (fator_mutante)
 **Voz:** Disciplina fria checando bússolas e fendas no minério a cada turno.
 **Aparência:** Mulher ereta pele negra clara, cabelos pretos curtos lisos, casaco longo cinza-escuro de ombro reto e botas altas limpas sem metal solto.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -719,7 +719,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Asteroide Flutuante de Ferro
 **Facção:** Liga do Ferro Livre
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Voz grave elogiando liga metálica que aguenta vento cortante alto.
 **Aparência:** Homem maduro pele clara robusta, barba cheia castanha, jaqueta grossa vinho fechada com cinto simples de couro escuro e luvas reforçadas.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -729,7 +729,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
-**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Via e sistema:** Pulo Curto e Troca de Rosto (fator_mutante)
 **Voz:** Sussurro calmo guiando botes baixos pelos arcos escuros do canal.
 **Aparência:** Mulher jovem pele parda, cabelos pretos presos sob capuz de lona cinza, capa remendada seca e vara longa de madeira para empurrar barca.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -739,7 +739,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Orgulho quieto costurando lona que aguenta frio de inverno inteiro.
 **Aparência:** Idoso magro pele clara pálida, óculos de aro fino, casaco grosso marrom gasto com fita de medir no pescoço e agulha simples.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -749,7 +749,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Sempre escuta eco de bota no piso acima antes de abrir a grade.
 **Aparência:** Mulher esguia pele negra escura, cabelos trançados curtos, capa preta impermeável fechada sobre blusa cinza e pequena corda enrolada na mão.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -759,7 +759,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Voz calma explicando dosagens de tônico para febre pós-despertar.
 **Aparência:** Homem jovem pele clara, cabelos castanhos curtos bem penteados, suéter cinza sob jaleco branco limpo com pequeno caderno azul no bolso.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -769,7 +769,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Sede da Ilha da Neblina
 **Facção:** Patrulha do Norte (Sede da Neblina)
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Tom rápido prático conferindo óleo de pinho e mantas de emergência.
 **Aparência:** Mulher atlética pele clara corada pelo frio, cabelos loiros em trança curta, parka vermelha e branca forrada de lã e luvas escuras.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -779,7 +779,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Conta histórias leves de tempestade enquanto limpa espelho de vidro.
 **Aparência:** Homem idoso pele clara enrugada, gorro escuro de lã, casaco grosso azul-escuro abotoado e lata de óleo claro segurada firme.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -789,7 +789,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Sede da Ilha da Neblina
 **Facção:** Patrulha do Norte (Sede da Neblina)
-**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Via e sistema:** Regência de Rajada e Nevoeiro (fator_mutante)
 **Voz:** Riso curto confiante guiando barco pequeno em neblina espessa.
 **Aparência:** Jovem pele morena clara, cabelos escuros curtos sob toca de lã vermelha, casaco acolchoado branco com detalhes escuros e botas altas.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -799,7 +799,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Educação fria pedindo convite sem levantar um tom acima do necessário.
 **Aparência:** Homem largo pele branca, cabelos escuros lisos curtos, terno preto bem cortado com camisa branca fechada e postura imóvel junto à porta.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -809,7 +809,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
-**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Via e sistema:** Trava e Recado de Mente (fator_mutante)
 **Voz:** Voz aveludada conduzindo lances altos sem jamais piscar primeiro.
 **Aparência:** Mulher elegante pele morena, cabelos pretos longos em coque alto, vestido comprido cinza-prateado sob xale branco leve e leque simples fechado.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -819,7 +819,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
-**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Via e sistema:** Pulo Curto e Troca de Rosto (fator_mutante)
 **Voz:** Fala mansa negociando cartas de crédito e sedas sem revelar nome.
 **Aparência:** Homem de meia-idade pele clara, bigode fino aparado, colete escuro bordado sobre camisa branca e chapéu baixo apoiado no braço.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -829,7 +829,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Entrega cartas seladas depressa sumindo na curva antes da resposta.
 **Aparência:** Mulher ágil pele parda, cabelos castanhos curtos, capa curta azul-petróleo sobre blusa clara e bolsa fina de couro presa ao ombro.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -839,7 +839,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Zona das Sentinelas de Ferro
 **Facção:** Ofício das Caças de Bronze
-**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Via e sistema:** Descarga de Lente e Carga (fator_mutante)
 **Voz:** Tom burocrático tenso tentando manter máquinas velhas apenas isoladas.
 **Aparência:** Homem maduro pele clara, cabelos cinzentos curtos, uniforme naval cinza-aço com quepe baixo e pasta metálica simples sob o braço.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -849,7 +849,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Terra Selvagem (Vulcão)
 **Facção:** Sobreviventes de Genosha
-**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Via e sistema:** Couro Fechado e Faro (fator_mutante)
 **Voz:** Voz firme apontando pegadas frescas no barro quente perto da mata.
 **Aparência:** Mulher musculosa pele parda avermelhada, cabelos negros compridos presos em faixa de couro, túnica leve marrom e cajado liso de madeira.
 **Fonte:** adaptacao/atois-dos-despertos
@@ -859,7 +859,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Terra Selvagem (Vulcão)
 **Facção:** Sobreviventes de Genosha
-**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Via e sistema:** Regência de Rajada e Nevoeiro (fator_mutante)
 **Voz:** Fala atenta lembrando todos de evitar rios ferventes durante neblina.
 **Aparência:** Jovem robusto pele negra escura, cabelos curtos crespos, colete simples de fibra bege sobre calça escura reforçada e bolsa de água.
 **Fonte:** adaptacao/atois-dos-despertos

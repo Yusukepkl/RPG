@@ -2419,13 +2419,13 @@
 **Boato:** A maldição do porto teria a forma de um pescador sem rosto, e quem o encarar ouviria o nome de cada afogado.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1343,"id":1344,"code":"SB-294","name":"Pico da Baleia Bravo","sea":"South Blue","culture":"Conventos de Barreiras (Jujutsu)","danger":4,"tier":"D","region":"South Blue","specialZone":"Superfície","tradition":"energia_amaldicoada","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
-## SB-295 — Porto de Prata Esquecido
+## SB-295 — Bacia da Vela Alva Esquecido
 `mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: South Blue · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Um mestre de forja alquimista que governa o porto e não tolera ordens de ninguém.
 **Conflito atual:** Um carregador da forja sumiu no píer, e o mestre agora manda expulsar à força qualquer barco que tente atracar.
 **História:** O porto foi construído sobre veios de prata esquecidos pelos mapas, e as ruas brilham quando chove. Alquimistas forjam ali armas e ferramentas de prata, mas guardam a técnica com violência. Estranhos são vistos como ladrões e tratados como tal.
 **Boato:** Uma rua do porto teria sido feita de prata pura, e os alquimistas a cobriram com pedra para esconder do governo.
-<!-- dados: {"_col":"ALL_ISLANDS","_ord":1344,"id":1345,"code":"SB-295","name":"Porto de Prata Esquecido","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
+<!-- dados: {"_col":"ALL_ISLANDS","_ord":1344,"id":1345,"code":"SB-295","name":"Bacia da Vela Alva Esquecido","sea":"South Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","danger":5,"tier":"C","region":"South Blue","specialZone":"Superfície","tradition":"alquimia","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Minério, próteses e reparos","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## SB-296 — Passagem do Crepúsculo Mística
 `mar: South Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: South Blue · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
@@ -3029,7 +3029,7 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 
 **Aparência.** Pomares baixos de pessegueiro cercam uma vila empoeirada que desce até um cais de pedra amarela onde barcos trocam fruta seca por lâmina e sal. Cestos de flores roxas ficam pendurados em cada poste desde que ataques noturnos começaram nas estradas de barro.
 
-**Poder dominante.** Serras da Respiração & Forja Solar (Demon Slayer — Respiração do Trovão). Um antigo mestre de espada aposentado ensinou alunos aqui antes de morrer, deixando na vila o respeito pelo treino do som e do golpe único.
+**Poder dominante.** Serras da Respiração & Forja Solar (Demon Slayer — Saque de Estouro Seco). Um antigo mestre de espada aposentado ensinou alunos aqui antes de morrer, deixando na vila o respeito pelo treino do som e do golpe único.
 
 **Quem manda.** A Associação dos Produtores de Fruta segura o comércio diurno; depois das seis, quem patrulha a estrada do pomar é quem tiver coragem e aço bom.
 
@@ -3251,8 +3251,8 @@ Códex: `sn-07`
 **Discordância:** A Irmandade diz que a dureza mantém os diques vivos; capitães de passagem juram que o basalto é mais macio que o coração dos mestres.
 **Ditado local:** "Entrou no basalto, paga em moeda ou deixa o leme."
 
-## RUN-ILH-ixaocan-cidadela-de-ixtal — Ixaocan (Cidadela de Ixtal)
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-ixaocan-cidadela-de-ixtal — Cidadela das Calhas Verdes
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** O conselho de mestres da mata baixa as ordens, tranca estrada de pedra e pune quem quebra as regras da água e do vento.
 **Economia:** Pedra verde talhada em bloco, folha curativa tratada no barro, vidro esverdeado e mapa de correnteza de rio.
 **Conflito atual:** Os aprendizes mais novos já não engolem a conversa oficial sobre o mar lá fora e fogem até a cerca para conferir.
@@ -3260,8 +3260,8 @@ Códex: `sn-07`
 **Aparência:** Pirâmides em degrau de pedra verde abraçadas por árvores gigantescas e calhas limpas despejando água clara.
 **Fonte:** criação do jogo
 
-## RUN-ILH-selvas-elementais-de-ixtal — Selvas Elementais de Ixtal
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-selvas-elementais-de-ixtal — Matas do Chão Vivo
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Batedores de beirada e grupos que moram nas raízes controlam quem pisa nas trilhas rumo às minas de água.
 **Economia:** Fruto de casca rija, goma que brilha fraco dentro de vidro e toras de madeira que afundam feito chumbo.
 **Conflito atual:** Bichos que trocam de pele rondam as poças mornas e pregam peça feia em ronda solitária.
@@ -3269,8 +3269,8 @@ Códex: `sn-07`
 **Aparência:** Teto fechado de folhas enormes onde o barro estala de leve e poças mornas refletem o verde da copa.
 **Fonte:** criação do jogo
 
-## RUN-ILH-muralha-de-jade — Muralha de Jade
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-muralha-de-jade — Comporta de Cipó e Pedra
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Sentinelas escondidos na folhagem vigiam cada rachadura e cospem no chão quando mercador oferece moeda.
 **Economia:** Ronda de passagem apertada, corte de favo silvestre e taxa proibida que quase sempre acaba em carga apreendida.
 **Conflito atual:** Contrabandistas da praia sobem pelas raízes no escuro da madrugada para driblar o bloqueio verde.
@@ -3278,8 +3278,8 @@ Códex: `sn-07`
 **Aparência:** Paredão comprido de rocha esverdeada costurado por cipó grosso que fecha o vale inteiro feito comporta.
 **Fonte:** criação do jogo
 
-## RUN-ILH-aldeia-de-kumungu — Aldeia de Kumungu
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: D-C · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-aldeia-de-kumungu — Palafitas do Bambu Rouco
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: D-C · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Os velhos das palafitas dividem a carne da caça e combinam batida de bambu para avisar barco de fora.
 **Economia:** Caça rápida de lamaçal, raiz amarga contra febre, farinha de castanha e cesto trançado que não encharca.
 **Conflito atual:** Ladrões de bugiganga vindos em escuna sem bandeira sobem o rio caçando pedaço de estátua no lodo.
@@ -3287,8 +3287,8 @@ Códex: `sn-07`
 **Aparência:** Casas em palafita de palha sobre raízes tortas, canoas estreitas e neblina grossa deitada no rio parado.
 **Fonte:** criação do jogo
 
-## RUN-ILH-belzhun — Bel'Zhun
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C-B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-belzhun — Docas de Âmbar e Areia
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C-B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Mercadores gordos da beira repartem a vigia do molhe com uma tropa local que já não fala a mesma língua.
 **Economia:** Saco de tempero cheiroso, garrafa fina de vidro âmbar, pano leve de seda e monte de sal branco secando no vento.
 **Conflito atual:** A turma do cais briga entre jurar lealdade ao velho trono de Shurima ou deixar o frete correr solto.
@@ -3296,8 +3296,8 @@ Códex: `sn-07`
 **Aparência:** Cais claro em degraus largos, toldo esticado contra o sol forte e pedras mornas batidas pelo vento sul.
 **Fonte:** criação do jogo
 
-## RUN-ILH-nashramae — Nashramae
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-nashramae — Porto das Ânforas
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Donos de poço formam conselho para ditar hora da fila de água, saída de barcaça chata e taxa de barraca.
 **Economia:** Ânfora lacrada de água limpa, tapete listrado, cesta de tâmara doce e frete curto em barco de fundo reto.
 **Conflito atual:** Salteadores da duna fecham o caminho de fora e empurram o preço de cada comboio de água lá para cima.
@@ -3305,8 +3305,8 @@ Códex: `sn-07`
 **Aparência:** Cúpulas cor de barro cozido brilhando no sol, panos brancos cobrindo ruas largas e valas retas entre blocos claros.
 **Fonte:** criação do jogo
 
-## RUN-ILH-portos-do-deserto-exterior — Portos do Deserto Exterior
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D-C · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-portos-do-deserto-exterior — Ancoradouros da Areia Seca
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D-C · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Dono de galpão e mestre de cabotagem combinam ronda curta para evitar fogo e roubo de cisterna.
 **Economia:** Calafeto simples, balde de água salobra, troca direta de sal por couro e rede armada debaixo de telha furada.
 **Conflito atual:** Seca comprida esvaziou os tanques de reserva justo quando mercenários sem nome encostam pedindo água na marra.
@@ -3314,8 +3314,8 @@ Códex: `sn-07`
 **Aparência:** Trapiches baixos em areia compacta, velas creme cheias de remendo e barracões abertos sob luz branca e seca.
 **Fonte:** criação do jogo
 
-## RUN-ILH-oasis-de-kalduga — Oásis de Kalduga
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-oasis-de-kalduga — Poços do Barro Frio
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Famílias antigas que cuidam das cisternas medem cada balde servido e barram quem encosta na cerca sem pedir.
 **Economia:** Erva seca para infusão, pão fino assado em pedra quente e guia bom de trilha costeira.
 **Conflito atual:** Duas estiagens seguidas baixaram a lâmina d'água e todo mundo já dorme com porrete perto do tanque.
@@ -3325,7 +3325,7 @@ Códex: `sn-07`
 
 **Subcultura:** Shurima — Postos e Cisternas do Litoral Seco
 **Clima:** Calor seco de rachar beiço ao meio-dia, noite fria depressa sobre areia clara e quase nenhuma nuvem no ano inteiro
-**Vizinhos e rotas:** Funciona como respiro entre Portos do Deserto Exterior e os canais internos que seguem para Nashramae
+**Vizinhos e rotas:** Funciona como respiro entre Ancoradouros da Areia Seca e os canais internos que seguem para Porto das Ânforas
 **Rivalidades:** Os zeladores dos poços torcem o nariz para mercador do sul tentando arrendar a boca das cisternas
 
 

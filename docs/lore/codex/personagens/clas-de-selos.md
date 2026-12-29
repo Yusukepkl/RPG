@@ -248,7 +248,7 @@ ID: a definir; 71 anos; Fabricante de papel de selo; Arquipélago de Névoa-Tint
 **Papel:** Fabricante de papel de selo; quer manter o papel puro da família.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":8,"id":"PESSOA-HIDEO-TANAKA","name":"Hideo Tanaka","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de papel de selo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":71,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
 
-## pessoa-mikael-fujimoto — Mikael Fujimoto
+## pessoa-mikael-fujimoto — Badalada de Cais Limpo Fujimoto
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
 ID: a definir; 38 anos; Barqueiro de balsa civil; Ponte da Geada Cinzenta (North Blue); Sem poder (—)
 **Rotina:** Manhã raspa gelo da proa; tarde cruza o canal; noite aquece os pés na taverna; madrugada vigia amarras.
@@ -260,7 +260,7 @@ ID: a definir; 38 anos; Barqueiro de balsa civil; Ponte da Geada Cinzenta (North
 - "Não liga para o breu: conta dez remadas e vira para o sino."
 - "Quem grita na balsa me faz perder o eco da pedra."
 **Papel:** Barqueiro de balsa civil; quer quitar a última parcela da balsa.
-<!-- dados: {"_col":"WORLD_FOLK","_ord":9,"id":"PESSOA-MIKAEL-FUJIMOTO","name":"Mikael Fujimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":9,"id":"PESSOA-MIKAEL-FUJIMOTO","name":"Badalada de Cais Limpo Fujimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-satsuki-ono — Satsuki Ono
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -295,7 +295,7 @@ ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (North Blue); Chak
 ID: a definir; 49 anos; Dona de barraca de caldo; Ponte da Geada Cinzenta (North Blue); Sem poder (—)
 **Rotina:** Manhã ferve ossos de peixe; tarde serve tigelas no cais; noite limpa panelas; madrugada descansa atrás do balcão.
 **Quer/Teme:** Manter o caldo barato para barqueiros; lenha dobrar de preço no inverno.
-**Segredo/Laço:** Deixa tigela quente atrás da porta para um desertor jovem; comadre de Mikael Fujimoto.
+**Segredo/Laço:** Deixa tigela quente atrás da porta para um desertor jovem; comadre de Badalada de Cais Limpo Fujimoto.
 **Costume:** Serve macarrão com algas secas e barra armas perto da panela.
 **Pedido/Sem ajuda:** Dois sacos de gengibre fresco; cozinha sem tempero e perde metade da fila.
 **Após Marco 4 (Caçada da capa de nuvens):** Vê a barraca encher de viajantes trocando boatos tensos.
@@ -591,7 +591,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
 **Ilha:** Vila da Folha Oculta
 **Facção:** Linhagens dos Olhos Antigos
-**Classe e poder:** Combatente/Duelista · Punho Suave
+**Classe e poder:** Combatente/Duelista · Toque de Nó Vital
 **Aparência:** Rapaz compacto e ágil de pele clara, cabelo preto muito curto com franja reta, olhos cinzento-azulados límpidos e uma pulseira fina de couro trançado no pulso esquerdo. Veste camisa de algodão cinza-chumbo sem mangas e calça ampla cor de areia atada com faixas nas canelas, mantendo o peso centrado sobre o estrado de madeira do pátio.
 **Voz:** Rente, exato e sem enfeite; aponta falha de guarda antes mesmo do cumprimento.
 **Gesto:** Gira o tornozelo direito no tabuado e mantém as palmas abertas à altura da cintura.

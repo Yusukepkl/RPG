@@ -3932,8 +3932,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Discordância:** A Marinha diz que os bosques oficiais garantem ordem; os revestidores murmuram que a melhor resina nasce nos bosques onde ninguém olha.
 **Ditado local:** "Bolha bem fechada desce fundo; bolha apressada estoura no cais."
 
-## RUN-ILH-placidium-de-navori — Placidium de Navori
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-placidium-de-navori — Pátio das Pontes Rubras
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Anciões das vilas costeiras e guardas do pátio debatem cada acordo nas varandas abertas acima da enseada.
 **Economia:** Chá verde de folha miúda, papel fino prensado na água, marcenaria entalhada e oficinas onde se aprende ofício com calma.
 **Conflito atual:** As bancadas se dividem entre segurar a trégua da safra ou armar barcas de escolta contra quem ameaça o estreito.
@@ -3941,8 +3941,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Jardins em degraus pela encosta, pontes pintadas de vermelho vivo e beirais curvos se abrindo sob céu lavado.
 **Fonte:** criação do jogo
 
-## RUN-ILH-mosteiro-de-hirana — Mosteiro de Hirana
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-mosteiro-de-hirana — Mosteiro dos Sinos de Barro
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Monges guardiões do arquivo trancam as salas altas e revistam até o forro da capa de quem pede para ler os cadernos velhos.
 **Economia:** Cópia feita a pincel, garrafada de erva calmante e cama dura para viajante que desce do barco com febre ou corte.
 **Conflito atual:** Espiões fingem voto de silêncio para copiar listas de rota guardadas atrás do altar de madeira.
@@ -3950,8 +3950,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Torre fina de cedro escuro escondida no meio de um bambuzal denso, com sinos de barro batendo devagar no vento.
 **Fonte:** criação do jogo
 
-## RUN-ILH-templo-kinkou — Templo Kinkou
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-templo-kinkou — Templo do Lago Cinza
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Três zeladores do equilíbrio distribuem as rondas pela mata e repreendem aprendiz que quer resolver tudo no grito ou no corte.
 **Economia:** Vareta de incenso leve, folha seca para defumação, selo pintado em papel e patrulha contra assombração inquieta.
 **Conflito atual:** Os alunos mais novos reclamam que a paciência dos velhos demora demais quando aparece ameaça rondando o canal.
@@ -3959,17 +3959,17 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Pavilhões baixos apoiados em blocos cinzentos sobre um espelho d'água cheio de peixes laranjas lentos.
 **Fonte:** criação do jogo
 
-## RUN-ILH-fortaleza-da-ordem-das-sombras — Fortaleza da Ordem das Sombras
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A-S · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-fortaleza-da-ordem-das-sombras — Cidadela da Bruma Baixa
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A-S · coleção: RUNETERRA_ILHAS`
 **Autoridade:** O comandante do pátio impõe disciplina calada aos acólitos e cobra obediência seca antes mesmo do nascer do sol.
 **Economia:** Tinta preta de pedra moída, treino duro de lâmina curta e contrato fechado de guarda para comboios de costa.
-**Conflito atual:** A rixa aberta com a Ordem Kinkou se mistura ao medo de ver patrulhas de Noxus testando o calado dos estreitos vizinhos.
+**Conflito atual:** A rixa aberta com a Mosteiro-do-Prumo se mistura ao medo de ver patrulhas de Noxus testando o calado dos estreitos vizinhos.
 **História:** Nasceu no meio da garoa fria quando guerreiros de Ionia romperam a moderação dos antigos templos para rebater ataques na Grand Line. Ali ninguém ganha respeito no discurso: só no silêncio firme e no corte limpo.
 **Aparência:** Muralha baixa de basalto preto tomada por névoa fina que abafa até o estalo das botas no cascalho.
 **Fonte:** criação do jogo
 
-## RUN-ILH-porto-de-wehle — Porto de Weh'le
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-porto-de-wehle — Porto das Barcas Pintadas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um conselho de mascates de praia e mestres de balsa acerta as filas de atracação, as taxas e o bote de socorro na virada do tempo.
 **Economia:** Fardo de seda clara, peixe defumado no espeto, tigela de barro azulado e travessia curta entre as ilhotas vizinhas.
 **Conflito atual:** Famílias antigas reclamam de soldados de fora que fecham hospedarias inteiras e dobram o preço da refeição.
@@ -3977,8 +3977,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Enseada em meia-lua coalhada de canoas coloridas, lanternas baixas avermelhadas e telhados agarrados no morro.
 **Fonte:** criação do jogo
 
-## RUN-ILH-vila-de-wuju — Vila de Wuju
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-vila-de-wuju — Vila do Cabo Limpo
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Poucos veteranos sobreviventes e dois velhos armeiros decidem quem cruza o portão dos pátios de reconstrução.
 **Economia:** Afiação cuidadosa de folha de espada, chá de encosta colhido cedo e conserto fino de bainha e empunhadura.
 **Conflito atual:** A cicatriz deixada por um ataque de fumaça venenosa ainda assusta o povo sempre que vela estranha surge na barra.
@@ -3986,8 +3986,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Casas simples de tábua clara entre pinheiros jovens, firmadas sobre alicerces antigos de pedra já gasta.
 **Fonte:** criação do jogo
 
-## RUN-ILH-santuario-de-shojin — Santuário de Shojin
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-santuario-de-shojin — Santuário do Tambor Largo
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Mestres de postura e fôlego regem o pátio aberto e mandam embora quem só sobe a ladeira atrás de briga de vaidade.
 **Economia:** Endireitamento de osso quebrado, treino firme de equilíbrio e água pura da serra descida por calha de bambu.
 **Conflito atual:** A fila de feridos vindos de canais vizinhos cresce sem parar e já aperta os quartos mais velhos da encosta.
@@ -3995,8 +3995,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Terreiro aberto de lajes claras batidas pelo vento, com tambores enormes guardados debaixo de beiral largo.
 **Fonte:** criação do jogo
 
-## RUN-ILH-florestas-vastaya-de-ionia — Florestas Vastaya de Ionia
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-florestas-vastaya-de-ionia — Matas do Musgo Azul
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Clãs nativos da mata defendem as clareiras mais fundas e trancam a picada de quem aparece com machado na cintura.
 **Economia:** Raiz amarga para febre, pena brilhante, resina cheirosa e escolta pela trilha paga em favor devido.
 **Conflito atual:** Cortadores de madeira de fora empurram os acampamentos rio acima enquanto nascentes antigas secam sem motivo claro.
@@ -4004,8 +4004,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Troncos largos retorcidos pela umidade, chão grosso de musgo verde e pontos azulados de insetos subindo ao anoitecer.
 **Fonte:** criação do jogo
 
-## RUN-ILH-ilha-de-qaelin — Ilha de Qaelin
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-ilha-de-qaelin — Ilha da Angra Fina
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Conselhos das duas aldeias repartem as faixas de roça e combinam os dias de pesca na barra estreita.
 **Economia:** Salina rasa, arroz plantado em degrau, madeira torta para remo e transporte miúdo entre ilhas vizinhas.
 **Conflito atual:** Restos de um antigo acampamento armado atiçam discórdia entre famílias que juram ter direito sobre a mesma praia.
@@ -4013,8 +4013,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Encostas íngremes cortadas por angra fina, botes descansando na areia escura e neblina parada nos morros.
 **Fonte:** criação do jogo
 
-## RUN-ILH-bastiao-imortal-noxus — Bastião Imortal (Noxus)
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: A-S · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-bastiao-imortal-noxus — Bastião do Aço Grosso
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: A-S · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um conselho de três comandantes governa na base da ordem seca, colocando mérito de serviço acima de berço ou sobrenome.
 **Economia:** Fundição de ferro escuro, casco blindado de galé, depósito de trigo e tributo cobrado de cada cais vizinho.
 **Conflito atual:** Brigas discretas nos porões de pedra alimentam desconfiança entre chefes de tropa e emissários da praça.
@@ -4022,8 +4022,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Fortaleza quadrada de blocos pretos cortados em quina viva, sob panos vermelhos puídos pelo vento do mar.
 **Fonte:** criação do jogo
 
-## RUN-ILH-rokrund — Rokrund
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-rokrund — Paredão da Escória
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um comandante de guarnição e os mestres de forno impõem turnos pesados ao lado das bicas de ferro derretido.
 **Economia:** Minério em pedra bruta, machado de cerco, cabo de aço torcido e eixo reforçado para carreta pesada.
 **Conflito atual:** Frotas famintas por metal drenam o estoque de carvão bom e atrasam as entregas do cais.
@@ -4031,8 +4031,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Muros grossos de ferro sem brilho olhando para ravinas cheias de fumaça cinza e clarão laranja de brasa.
 **Fonte:** criação do jogo
 
-## RUN-ILH-basilich — Basilich
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-basilich — Cais dos Vinhedos
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um intendente mandado por Noxus divide a mesa com famílias ricas que possuem adega funda e frota própria.
 **Economia:** Vinho grosso de exportação, couraça leve para oficial, manual de manobra naval e veleiro rápido de correio.
 **Conflito atual:** A ostentação dos banquetes de terraço deixa mudo de raiva o recruta magro parado na fila do cais.
@@ -4040,8 +4040,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Ruas largas em pedra rubra enfileiradas de estátuas de capitães velhos viradas para a boca do porto.
 **Fonte:** criação do jogo
 
-## RUN-ILH-arena-dos-desafiantes-noxus — Arena dos Desafiantes (Noxus)
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-arena-dos-desafiantes-noxus — Roda de Laje Rubra
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Diretores de ringue e banqueiros de aposta acertam a ordem das lutas e seguram a gritaria da geral.
 **Economia:** Entrada cobrada em cobre, pomada forte para fechar corte e espetinho salgado assado na brasa do corredor.
 **Conflito atual:** Lutas de desfecho torto azedam o clima entre desafiantes de fora e queridinhos apadrinhados pela casa.
@@ -4049,8 +4049,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Anfiteatro de ferro rebitado e pedra vermelha de onde o berro da plateia rola até o fundeadouro.
 **Fonte:** criação do jogo
 
-## RUN-ILH-dregbourne — Dregbourne
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-dregbourne — Posto da Cancela Velha
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Mercadores da divisa e uma guarda alugada dividem a chave dos galpões e a porteira do caminho seco.
 **Economia:** Couro bem curtido, erva seca de barranco, arma consertada na prensa e mula firme para carga pesada.
 **Conflito atual:** Becos furados no muro servem para esconder desertor que pula fora das galés antes da aurora.
@@ -4058,8 +4058,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Casas baixas de pedra encardida onde caravana de lona encosta direto no estrado dos trapiches.
 **Fonte:** criação do jogo
 
-## RUN-ILH-capital-do-disco-solar-shurima — Capital do Disco Solar (Shurima)
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: A-S · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-capital-do-disco-solar-shurima — Capital do Canal Dourado
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: A-S · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um soberano recém-erguido e os sacerdotes da praça alta cobram decreto, obra e tributo sobre os canais abertos.
 **Economia:** Ouro antigo tirado do cascalho, laje talhada, água trazida em calha suspensa e achados velhos das dunas.
 **Conflito atual:** Vilas independentes torcem o nariz para a conversa de império renovado e recusam imposto e bandeira alheia.
@@ -4067,8 +4067,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Muros ocre saindo do chão seco em volta de uma grande roda de pedra clara erguida acima dos telhados.
 **Fonte:** criação do jogo
 
-## RUN-ILH-nazumah — Nazumah
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-nazumah — Vale da Carapaça Branca
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um conselho escolhido na praça dispensa qualquer rei de longe e organiza os caçadores do vale.
 **Economia:** Caça a feras encouraçadas da duna, pedra lapidada e curtume de pele grossa que não rasga fácil.
 **Conflito atual:** O povoado tenta frear bichos gigantes enquanto observa de canto o avanço de frotas com bandeira estrangeira.
@@ -4076,8 +4076,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Vila branca fechada entre paredões altos cheios de figuras esculpidas de antigos caçadores.
 **Fonte:** criação do jogo
 
-## RUN-ILH-vekaura — Vekaura
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-vekaura — Feira dos Poços Fundos
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um velho chefe de bazar negocia com donos de galpão para segurar as estradas abertas entre bandos rivais.
 **Economia:** Barra de cobre, garrafa de vidro soprado, saca de cereal seco e balde d'água puxado de poço fundo.
 **Conflito atual:** Os moradores pagam taxa dupla toda vez que tropas de lados opostos cruzam a feira na mesma quinzena.
@@ -4085,8 +4085,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Casario baixo de barro claro entre ravinas secas, cortado por toldos vermelhos estalando no vento quente.
 **Fonte:** criação do jogo
 
-## RUN-ILH-tumulo-dos-imperadores — Túmulo dos Imperadores
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: S · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-tumulo-dos-imperadores — Sepulcro da Areia Vermelha
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: S · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Bandeira nenhuma toma conta da entrada; só armadilha de pedra e laje solta seguram quem força o trinco.
 **Economia:** Nada legal entra ou sai dali; só saqueador teimoso enfia a cabeça na fresta atrás de ouro enterrado.
 **Conflito atual:** Bandos de pilhagem somem inteiros quando a rajada empurra areia grossa fechando a boca do corredor.
@@ -4094,8 +4094,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Câmara afundada de colunas lascadas presa no meio de morros quietos de areia vermelha escaldante.
 **Fonte:** criação do jogo
 
-## RUN-ILH-rammus-vazio-dunas-espinhosas — Rammus-Vazio (Dunas Espinhosas)
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-rammus-vazio-dunas-espinhosas — Planalto do Cascalho Vivo
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Nenhum porto reivindica estas cristas áridas; só andarilhos de couro duro conhecem onde a pedra guarda umidade.
 **Economia:** Cascalho rígido para pedra de moinho, pele de lagarto do seco e caso contado em voz baixa na fogueira.
 **Conflito atual:** Rajadas de areia apagam trilha inteira antes da noite e empurram comboio desatento para barranco sem água.
@@ -4103,8 +4103,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Chapada de areia grossa salpicada de lajes pontudas onde estaca de madeira some enterrada no pó.
 **Fonte:** criação do jogo
 
-## RUN-ILH-clareira-dos-portais-de-bandopolis — Clareira dos Portais de Bandópolis
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-clareira-dos-portais-de-bandopolis — Bosque das Placas Tortas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Vigias baixinhos viram as setas de madeira ao contrário toda vez que entra viajante com pressa demais.
 **Economia:** Folha que clareia no escuro, chapéu costurado no tamanho da cabeça e entrega rápida de recado absurdo.
 **Conflito atual:** Bretes de passagem aparecem no meio de feiras vizinhas e trocam cestos de fruta fresca por quinquilharia brilhante.
@@ -4112,8 +4112,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Bosque redondo de árvores tortas onde rodas de flores alvas se acendem quando a brisa vira de lado.
 **Fonte:** criação do jogo
 
-## RUN-ILH-arvore-mae-de-bandopolis — Árvore-Mãe de Bandópolis
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-arvore-mae-de-bandopolis — Figueira das Oficinas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Uma roda bem-humorada de moradores de Bandópolis organiza festa, conserto de telhado e a saída educada de gente mal-humorada.
 **Economia:** Doce perfumado, peça de latão cheia de mola, xarope leve para tosse e mapa todo rabiscado de margem a margem.
 **Conflito atual:** Invento pela metade solta fumaça colorida pela janela enquanto visitante distraído arruma desculpa para perder a maré.
@@ -4121,8 +4121,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Tronco colossal cheio de casinhas arredondadas, escada em caracol e chaminé baixa soltando cheiro de açúcar.
 **Fonte:** criação do jogo
 
-## RUN-ILH-helia-arruinada-ilhas-das-sombras — Helia Arruinada (Ilhas das Sombras)
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A-S · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-helia-arruinada-ilhas-das-sombras — Cidade do Mármore Frio
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A-S · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Nenhuma junta de vivos segura o cais; só a cerração verde e fria dita até onde o barco pode chegar.
 **Economia:** Não há feira firme; caçadores de peça velha arriscam o pescoço entre lajes quebradas atrás de metal antigo.
 **Conflito atual:** Paredões de neblina escorrem pela barra nas noites sem lua e chegam a encobrir pesqueiros bem afastados.
@@ -4130,8 +4130,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Salões cinzentos de mármore rachado presos por raiz grossa debaixo de bruma esverdeada.
 **Fonte:** criação do jogo
 
-## RUN-ILH-floresta-retorcida-de-maokai — Floresta Retorcida de Maokai
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-floresta-retorcida-de-maokai — Mata do Broto Verde
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Um guardião antigo da copa espanta gente armada e protege o único olho d'água limpo que sobrou na ilha.
 **Economia:** Semente rara de casca dura e garrafa pequena de água limpa cobiçada em segredo por ervateiros de porto.
 **Conflito atual:** Raízes podres avançam depressa em direção ao pequeno poço que ainda mantém o meio da mata vivo.
@@ -4139,8 +4139,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Mata fechada de troncos pretos cercando uma mina clara de água escondida entre pedras molhadas.
 **Fonte:** criação do jogo
 
-## RUN-ILH-criptas-do-guardiao-das-correntes — Criptas do Guardião das Correntes
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A-S · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-criptas-do-guardiao-das-correntes — Galerias dos Elos Parados
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A-S · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Nenhuma lei vale para forasteiro; armadilha enferrujada e vultos presos a corrente mandam nas galerias.
 **Economia:** Zero negócio ou coleta sensata; capitão que preza a tripulação dá volta larga ao ouvir ferro rangendo.
 **Conflito atual:** Sinos comidos de ferrugem tocam sozinhos abaixo da maré fria e puxam barco perdido na cerração.
@@ -4148,8 +4148,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Túneis úmidos de pedra preta atravessados por elos de ferro balançando devagar mesmo sem vento.
 **Fonte:** criação do jogo
 
-## RUN-ILH-costa-da-nevoa-negra — Costa da Névoa Negra
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-A · coleção: RUNETERRA_ILHAS`
+## RUN-ILH-costa-da-nevoa-negra — Costa do Cascalho Mudo
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-A · coleção: RUNETERRA_ILHAS`
 **Autoridade:** Pequenos ranchos de vigias de lanterna conferem cascos de passagem e guiam botes de resgate com luz fria.
 **Economia:** Vela de cera clara, saquinho de sal benzido e curativo rápido para náufrago tirado da arrebentação.
 **Conflito atual:** Barcos inteiros batem na areia escura trazendo marujo mudo que esqueceu até o nome da mãe.
@@ -4157,8 +4157,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Praia preta de cascalho fino batida por onda lenta que morre numa espuma cinzenta e calada.
 **Fonte:** criação do jogo
 
-## RUN-MON-monasterio-de-hirana — Monastério de Hirana
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-monasterio-de-hirana — Retiro da Escada Úmida
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Mestres da escrita e monges da porta controlam a subida dos degraus e barram qualquer ferro na cintura.
 **Economia:** Cópia de caderno antigo, chá de folha larga, tinta cheirosa e doação quieta deixada no cesto de bambu.
 **Conflito atual:** Recadeiros de fora tentam pagar travessia furando fila enquanto a casa esconde seus rolos mais frágeis.
@@ -4166,8 +4166,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Telhado escuro curvado entre bambus apertados, escada coberta de folha úmida e campanas miúdas.
 **Fonte:** criação do jogo
 
-## RUN-MON-arena-de-noxkraya — Arena de Noxkraya
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-arena-de-noxkraya — Fosso das Tochas Altas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Juízes da tropa e organizadores de torneio cuidam da banca de apostas e castigam trapaça na hora.
 **Economia:** Bilhete de entrada, frasco de pó que estanca corte, escudo de madeira barata e carne salgada na grade.
 **Conflito atual:** Capitães rivais reclamam que o sorteio das chaves sempre facilita a vida dos lutadores apadrinhados.
@@ -4175,8 +4175,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Círculo largo de terra batida rodeado por bancada de ferro preto, tocha acesa e faixa vermelha.
 **Fonte:** criação do jogo
 
-## RUN-MON-criptas-de-helia — Criptas de Helia
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-criptas-de-helia — Cofres do Limo Verde
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Guarda vivo nenhum desce aos cofres; figuras mudas de bruma vigiam cada porta de pedra.
 **Economia:** Comércio totalmente cortado; ladrão teimoso ainda foge com baú vazio e mão queimada de frio.
 **Conflito atual:** A água verde que vaza dos degraus denuncia aberturas novas onde antes só havia parede fechada.
@@ -4184,8 +4184,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Abóbadas rachadas de mármore cinzento tomadas por limo brilhante, grade caída e neblina grossa.
 **Fonte:** criação do jogo
 
-## RUN-MON-preservario — Preservário
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-preservario — Celeiro do Barro Fresco
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Anotadores de safra e guardas de lança vigiam as caixas de semente e abrem a porta só com senha do dia.
 **Economia:** Reserva de grão antigo, troca de registro de olho d'água e mapa de poço escondido no areal.
 **Conflito atual:** O tempo seco espicha demais e atrai saqueador faminto tentando arrombar a tranca antes da próxima colheita.
@@ -4193,8 +4193,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Câmara larga de tijolo claro meio enterrada na duna, com frestas finas puxando brisa de fora.
 **Fonte:** criação do jogo
 
-## RUN-MON-pinaculo-de-sal — Pináculo de Sal
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-pinaculo-de-sal — Morro da Crosta Branca
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Chefes de caravana e sentinelas do poço repartem a quebra dos blocos e evitam briga na única sombra.
 **Economia:** Bloco de sal branco puro, correia grossa de couro e gole racionado de água para animal de carga.
 **Conflito atual:** Chuva rara abre rachadura na encosta branca e joga turma rival contra turma pelo lado menos podre.
@@ -4202,8 +4202,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Torre natural de crosta alva e ponta seca rebatendo sol duro no meio da planície.
 **Fonte:** criação do jogo
 
-## RUN-MON-preparativos-ancestrais — Preparativos Ancestrais
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-preparativos-ancestrais — Canteiro dos Blocos Claros
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Mestres pedreiros e vigias de Shurima marcam o turno das talhas e mandam curioso esperar fora da corda.
 **Economia:** Corte de bloco claro, corda grossa de arrasto, óleo contra ferrugem e pousada seca para tropa de carga.
 **Conflito atual:** Atraso na remessa de pedra boa acende fofoca de sabotagem entre duas turmas do mesmo canteiro.
@@ -4211,8 +4211,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Plataforma cheia de andaimes de tábua clara, bloco de arenito no meio do corte e pó dourado.
 **Fonte:** criação do jogo
 
-## RUN-MON-pedregurso-hibernado — Pedregurso Hibernado
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-pedregurso-hibernado — Colina do Dorso de Laje
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Rondantes da cerca e benzedeiras das tendas pedem voz baixa perto do morro cinzento.
 **Economia:** Banca pequena de sal, pingente de barro cozido e escolta cautelosa para estudioso de rota.
 **Conflito atual:** Estremecimentos breves embaixo da terra racham a dúvida entre largar o acampamento ou dobrar a cerca.
@@ -4220,8 +4220,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Elevação arredondada coberta de lajes rachadas, musgo cinza e riscos parecidos com garras recolhidas.
 **Fonte:** criação do jogo
 
-## RUN-MON-sacrario-interior — Sacrário Interior
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-sacrario-interior — Sala da Pedra Polida
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Sacerdotes mais velhos fecham a entrada com tranca de bronze e só deixam passar quem traz selo de ofício.
 **Economia:** Vela de resina doce, prato de cobre batido e consulta rápida de sorte antes de travessia comprida.
 **Conflito atual:** Grupos de fora batem boca na porta discutindo qual ramo antigo pode abrir a câmara sem quebrar rito.
@@ -4229,8 +4229,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Sala quadrada de pedra clara polida, frestas altas riscando luz e fumaça grossa de incenso.
 **Fonte:** criação do jogo
 
-## RUN-MON-palanque-do-imperador — Palanque do Imperador
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-palanque-do-imperador — Estrado das Flâmulas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Arautos da casa e lanceiros alinhados seguram o estrado livre sempre que chega ordem nova da capital.
 **Economia:** Barraca de feira no entorno, água fresca em moringa de barro e cópia barata dos avisos pregados ali.
 **Conflito atual:** A praça inteira resmunga baixo toda vez que anunciam aumento de taxa embaixo das flâmulas.
@@ -4238,8 +4238,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Terraço em degraus de pedra amarela enfeitado com escudos de bronze e longos panos claros no vento.
 **Fonte:** criação do jogo
 
-## RUN-MON-disco-solar-soterrado — Disco Solar Soterrado
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-disco-solar-soterrado — Roda de Pedra Soterrada
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Turmas de escavação e sentinelas de turno cercam as valas para espantar saqueador de madrugada.
 **Economia:** Diária paga a cavador, conserto de pá gasta e venda de cantil cheio para jornada de sol forte.
 **Conflito atual:** A duna escorrega toda noite de volta para o degrau aberto e obriga o turno da manhã a recomeçar.
@@ -4247,8 +4247,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Aro curvo de pedra amarela saindo torto do chão vermelho, cercado de cesto, corda e estaca.
 **Fonte:** criação do jogo
 
-## RUN-MON-tumba-arenosa — Tumba Arenosa
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-tumba-arenosa — Fenda dos Degraus Gastos
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Vila nenhuma mora perto da fenda; rastreadores deixam sinal de perigo riscado na pedra da entrada.
 **Economia:** Nenhuma banca nem comércio limpo; só caçador de ouro velho aguenta o ar seco cheio de poeira.
 **Conflito atual:** Desmoronamento de areia quente tranca duas turmas rivais no escuro até alguém abrir saída na unha.
@@ -4256,8 +4256,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Boca triangular entre pedras avermelhadas com degraus gastos descendo para o escuro seco.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-arvoredo-retorcido — O Arvoredo Retorcido
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-arvoredo-retorcido — O Bosque do Osso Seco
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Nenhum guarda civil para embaixo desses galhos; só batedor apressado atravessa a beirada antes de o sol cair.
 **Economia:** Retirada arriscada de seiva preta e tora cheia de nó disputada por ferreiro de gosto estranho.
 **Conflito atual:** Raízes grossas empurram toda noite a estrada de pedra e engolem os velhos postes de aviso.
@@ -4265,8 +4265,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Copa cerrada de ramos negros trançados, folha sem cor e raiz larga rompendo lajes cinzentas.
 **Fonte:** criação do jogo
 
-## RUN-MON-campo-minado-de-hexplosivos — Campo Minado de Hexplosivos
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-campo-minado-de-hexplosivos — Pasto das Crateras Tortas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Artesãos miúdos de Bandópolis rodeiam o pasto com tabuletas tortas rabiscadas a carvão grosso.
 **Economia:** Sucata estourada, óculos de proteção em segunda mão e aposta sobre qual galpão aguenta mais tranco.
 **Conflito atual:** Erro no rabisco do caderno deixa carga enterrada fora da cerca e assusta o gado da vizinhança.
@@ -4274,8 +4274,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Capim rasgado por covas cheias de fumaça, estaca pintada de vermelho e mola retorcida presa nos arbustos.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-arvore-de-bandopolis — A Árvore de Bandópolis
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-arvore-de-bandopolis — A Copa das Portinhas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Anfitriões animados de Bandópolis recebem visita com meia dúzia de regras curtas e um saco de conselho que se desmente.
 **Economia:** Confeito enrolado em folha verde, lampião pintado e reparo inventivo de bússola ou relógio de convés.
 **Conflito atual:** Viajante com pressa sempre tropeça em portinha que muda de corredor depois de qualquer espirro forte.
@@ -4283,8 +4283,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Tronco largo furado de janelas redondas, vaso de flor nos beirais e escada subindo em curva.
 **Fonte:** criação do jogo
 
-## RUN-MON-muda-de-salgueiro-divino — Muda de Salgueiro Divino
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-muda-de-salgueiro-divino — Broto das Duas Águas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Zeladores idosos de Ionia regam o terreno ao clarear e tiram do canteiro qualquer um que pise na terra fofa.
 **Economia:** Fita de promessa, chá feito da ponta caída e vasinho moldado em barro claro.
 **Conflito atual:** Sumiços calados de lasca de casca verde deixam guardas voluntários de olho aberto em noite mansa.
@@ -4292,8 +4292,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Árvore fina de ramos compridos que reluzem de leve, cerca baixa de bambu e seixos alvos no pé.
 **Fonte:** criação do jogo
 
-## RUN-MON-obelisco-do-poder — Obelisco do Poder
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-obelisco-do-poder — Agulha dos Riscos Fundos
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Lanceiros mandados por Shurima guardam o largo e afastam comprador clandestino de lasca antiga.
 **Economia:** Pouso seco de tropa, água dividida em tonel e pedra bruta cortada na pedreira vizinha.
 **Conflito atual:** Cada grupo tenta riscar o próprio sinal no pé da coluna, rendendo empurrão entre recadeiros.
@@ -4301,8 +4301,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Coluna alta de pedra dourada cortada por sinais fundos, de pé sozinha no meio do planalto.
 **Fonte:** criação do jogo
 
-## RUN-MON-altar-erguido — Altar Erguido
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-altar-erguido — Platô dos Jarros Vazios
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Sacerdotes de estrada de Shurima conduzem as ofertas e impedem acampamento com animal solto.
 **Economia:** Lamparina de barro cozido, grão torrado para viagem e mapa rabiscado em pano cru.
 **Conflito atual:** Nômades discutem quem tem vez de subir antes da virada para o mês mais seco.
@@ -4310,8 +4310,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Mesa alta de arenito talhado em campo aberto, rodeada de jarro vazio e pouca sombra.
 **Fonte:** criação do jogo
 
-## RUN-MON-catalogo-de-arrependimentos — Catálogo de Arrependimentos
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-catalogo-de-arrependimentos — Pátio das Cartas Molhadas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Ninguém vivo governa o pátio; só ecos chatos repetem promessa velha junto às estantes caídas.
 **Economia:** Não existe troca nem lucro limpo; só teimoso descuidado entra para virar folha molhada.
 **Conflito atual:** Tábuas gravadas trocam o nome escrito quando quem lê carrega culpa ou pressa demais.
@@ -4319,8 +4319,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Pátio sem teto coalhado de prateleiras tortas, papel endurecido e vapor gelado colado no chão.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-arvore-de-papel — A Árvore de Papel
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-arvore-de-papel — A Copa de Dobradura
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Artesãos baixinhos de Bandópolis tocam oficinas barulhentas e proíbem vela acesa debaixo dos ramos.
 **Economia:** Tira colorida de dobradura, caderninho costurado à mão, pipa leve e lanterna de papel fino.
 **Conflito atual:** Vento forte arranca a copa inteira e espalha bilhete pelos quintais, gerando briga engraçada de vizinho.
@@ -4328,8 +4328,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Copa cheia de passarinhos e flores de papel vivo farfalhando em cima de um jardim redondo.
 **Fonte:** criação do jogo
 
-## RUN-MON-monte-da-ventania — Monte da Ventania
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-monte-da-ventania — Crista da Relva Deitada
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Eremitas e alunos do sopro em Ionia cuidam das pontes de corda e gritam aviso quando a rajada vira.
 **Economia:** Rancho firme contra chuva, corda bem trançada e chá de flor brava que aguenta vento cortante.
 **Conflito atual:** Espadachins de pavio curto sobem para acertar conta antiga e acabam rasgando os cabos da ponte.
@@ -4337,8 +4337,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Crista estreita de capim deitado pelo vento, sinos batendo sem parar e nuvem raspando a pedra.
 **Fonte:** criação do jogo
 
-## RUN-MON-conservatorio-floricorvus — Conservatório Floricorvus
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-conservatorio-floricorvus — Estufa das Pétalas Rubras
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Boticários ligados às famílias ricas de Noxus trancam as vidraças e conferem o nome de cada visitante.
 **Economia:** Pétala de veneno caro, tintura rara, extrato que fecha talho depressa e ave de recado adestrada.
 **Conflito atual:** Corvos nervosos fogem dos poleiros de cima e carregam semente perigosa para as ruas baixas.
@@ -4346,8 +4346,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Abóbada de ferro preto com vidro esverdeado, canteiros vermelhos e corvos quietos nos ferros.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-botica-cinzenta — A Botica Cinzenta
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-botica-cinzenta — A Casa dos Frascos Opacos
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Médicos secos e ex-oficiais de Noxus guardam os armários de pó e cobram adiantado no balcão.
 **Economia:** Pasta contra infecção, xarope amargo, faixa fervida e veneno discreto vendido só para rosto conhecido.
 **Conflito atual:** A falta de raiz fresca joga a botica em briga direta com mascates do cais por cada saca.
@@ -4355,8 +4355,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Frente estreita de pedra cinza, vidros escuros na janela e cheiro forte de cravo torrado.
 **Fonte:** criação do jogo
 
-## RUN-MON-treinamento-trifariano — Treinamento Trifariano
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-treinamento-trifariano — Quadra dos Bonecos Lascados
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Instrutores ásperos indicados pelo alto comando de Noxus tocam exercício sem pausa e mandam embora quem amarela.
 **Economia:** Conserto de escudo amassado, bota pesada de couro grosso e contrato de escolta para quem aguenta o fim.
 **Conflito atual:** Recrutas esgotados chiando contra a dureza batem de frente com veterano que quer ainda mais aperto.
@@ -4364,8 +4364,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Quadra fechada de muro preto cheia de boneco lascado, pano vermelho gasto e barra de ferro.
 **Fonte:** criação do jogo
 
-## RUN-MON-cripta-da-renovacao — Cripta da Renovação
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-cripta-da-renovacao — Cisterna do Fio Claro
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Sacerdotes antigos de Shurima fecham a boca principal e anotam nome por nome quem desce ao tanque.
 **Economia:** Água fresca guardada para seca braba, unguento de erva murcha e croqui de fonte funda.
 **Conflito atual:** Gente infiltrada tenta puxar desvio clandestino para revender odre caro lá fora dos muros.
@@ -4373,8 +4373,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Escada larga levando a um quarto de cal e arenito banhado por fio manso de água clara.
 **Fonte:** criação do jogo
 
-## RUN-MON-tumba-assombrada — Tumba Assombrada
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-tumba-assombrada — Mausoléu do Portão Caído
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Governo vivo nenhum chega perto; vigias do farol só deixam boia de aviso bem longe da praia.
 **Economia:** Zero banca; só ladrão desesperado cava anel enferrujado na lama escura.
 **Conflito atual:** Clarões frios piscam lá dentro quando o vento enfia a neblina pelas rachaduras.
@@ -4382,8 +4382,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Cúpula rachada cheia de musgo cinza, portão de ferro tombado e silêncio grosso na porta.
 **Fonte:** criação do jogo
 
-## RUN-MON-rebimbocas-da-sucatita — Rebimbocas da Sucatita
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-rebimbocas-da-sucatita — Barracão das Rodas Tortas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Inventores baixinhos de Bandópolis e sucateiros apressados disputam cada caixote de mola aberto.
 **Economia:** Engrenagem torta, mola pintada, parafuso avulso e concerto improvisado de instrumento de bordo.
 **Conflito atual:** Engenhoca armada sem desenho joga fagulha no telhado e tira do sério o vizinho mais calmo.
@@ -4391,8 +4391,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Monte colorido de rodas empenadas, tubo torto de cobre e faísca pulando de janela redonda.
 **Fonte:** criação do jogo
 
-## RUN-MON-vale-da-nevoa — Vale da Névoa
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-vale-da-nevoa — Dobra do Vapor Branco
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Vigias de Ionia usam sino de bambu lá no alto para orientar quem desce na cerração fechada.
 **Economia:** Guia de morro pago em prata miúda, erva cheirosa colhida na umidade e xícara quente no rancho.
 **Conflito atual:** Forasteiro sem guia se perde no vapor branco e entra em clareira proibida pelo pessoal da mata.
@@ -4400,8 +4400,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Encostas verdes afundadas em branco espesso, ponte baixa de cedro e lampião discreto.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-chama-sombria — A Chama Sombria
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-chama-sombria — A Taça de Fuligem
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Mestres severos de Ionia controlam o pátio escuro e punem qualquer invasor que mexa no braseiro.
 **Economia:** Treino calado de atenção, tinta preta de fuligem e guarda segura de carta reservada.
 **Conflito atual:** Aprendiz apressado procura atalho perigoso perto da brasa roxa e bate de frente com os mais velhos.
@@ -4409,8 +4409,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Taça alta de ferro fosco ardendo em fogo roxo-azulado sobre piso preto rodeado de pedra molhada.
 **Fonte:** criação do jogo
 
-## RUN-MON-portal-do-vazio — Portal do Vazio
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-portal-do-vazio — Cratera da Areia Roxa
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Patrulhas rápidas de Shurima cercam a borda com estaca e barram mercador curioso.
 **Economia:** Nenhum negócio liberado; só remessa seca mandada aos postos que vigiam a fenda.
 **Conflito atual:** Trincas pequenas cospem poeira violeta após noite quente e obrigam a ronda a recuar a cerca.
@@ -4418,8 +4418,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Cova redonda de terra queimada soltando fumaça roxa rala entre lajes comidas pelo vento.
 **Fonte:** criação do jogo
 
-## RUN-MON-arsenal-enterrado — Arsenal Enterrado
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-arsenal-enterrado — Paiol de Bronze Velho
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Oficiais das frentes de Shurima selam os alçapões e contam cada lança puxada para fora.
 **Economia:** Recuperação cautelosa de bronze maciço, escudo velho e peça de cerco guardada na areia seca.
 **Conflito atual:** Mercenários rondam o areal de madrugada tentando levar espada antes de fechar a lista.
@@ -4427,8 +4427,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Câmara larga de pedra ocre aberta pela escavação, cheia de suportes de bronze e pontas no pó.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-altar-de-sangue — O Altar de Sangue
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-altar-de-sangue — A Laje do Óxido Rubro
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Raros devotos errantes e rondas cautelosas de Shurima vigiam a laje sem jamais cruzar ao mesmo tempo.
 **Economia:** Banca legal não existe ali; só troca rápida de vela vermelha e aviso seco de estrada.
 **Conflito atual:** Riscos frescos na pedra do meio convencem os vigias de que algum juramento feio voltou a correr.
@@ -4436,8 +4436,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Pedra larga manchada de ferrugem vermelha sob arco gasto, cercada de areia sem pegada.
 **Fonte:** criação do jogo
 
-## RUN-MON-relicario-do-acolito — Relicário do Acólito
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-relicario-do-acolito — Capela do Cedro Lacrado
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Uma irmandade miúda de Shurima guarda as caixas de papel velho e proíbe rasgar ou copiar lacre.
 **Economia:** Amuleto simples de viagem, pomada para queimadura de sol e esteira limpa por uma noite.
 **Conflito atual:** Ladrões de achado velho pagam carregador por fora para saber onde dormem os pedaços mais caros.
@@ -4445,8 +4445,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Capela baixa de tijolo claro repleta de caixas de cedro lacradas e lamparina mansa nas prateleiras.
 **Fonte:** criação do jogo
 
-## RUN-MON-saguao-opulento — Saguão Opulento
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-saguao-opulento — Salão das Taças de Cinza
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Porteiros parados e donos fantasmas das Ilhas das Sombras acolhem quem desrespeita a tabuleta da entrada.
 **Economia:** Não tem negócio vivo; prata e taça na mesa desmancham em cinza se saírem da porta.
 **Conflito atual:** Música abafada vaza pelas janelas altas e puxa marujo exausto direto para o banco molhado.
@@ -4454,8 +4454,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Salão enorme de tapete podre, lustre torto coberto de teia e claridade pálida saindo das frestas.
 **Fonte:** criação do jogo
 
-## RUN-MON-salao-de-banquetes-carmesim — Salão de Banquetes Carmesim
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-salao-de-banquetes-carmesim — Casa do Veludo Rubro
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Fidalgos discretos de Noxus controlam a lista da porta e dizem quem senta perto da cabeceira.
 **Economia:** Vinho guardado, taça gravada, música de câmara e acordo político cochichado entre pratos.
 **Conflito atual:** Conversa sobre convidado que não voltou para casa trava o sorriso das famílias que seguem indo à mesa.
@@ -4463,8 +4463,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Mesas compridas de pano vermelho, castiçal escuro e paredes altas sem uma janela aberta.
 **Fonte:** criação do jogo
 
-## RUN-MON-arapuca — Arapuca
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-arapuca — Passo do Chão Oco
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Batedores de Shurima escondidos no barranco vigiam a passagem e só gritam quando o chão afunda.
 **Economia:** Sucata catada de caixote quebrado, corda grossa de resgate e aviso cobrado em moeda ao comboio.
 **Conflito atual:** Bandos de estrada armam laje solta debaixo da areia toda vez que a ronda limpa a pista.
@@ -4472,8 +4472,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Passagem estreita de areia lisa entre barrancos baixos salpicada de tábua velha e laje bamba.
 **Fonte:** criação do jogo
 
-## RUN-MON-vale-da-imitacao — Vale da Imitação
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-vale-da-imitacao — Bacia dos Espelhos Claros
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Nômades velhos de Shurima avisam forasteiro para nunca seguir rastro que morre fazendo círculo.
 **Economia:** Espelhinho de latão para dar sinal no sol e escolta cuidadosa pela beirada seca.
 **Conflito atual:** Miragem grossa desenha oásis inteiro ao meio-dia e separa quem desamarra os olhos do companheiro.
@@ -4481,8 +4481,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Roda de areia clara cercada de placas naturais de quartzo devolvendo vultos tremidos ao sol.
 **Fonte:** criação do jogo
 
-## RUN-MON-limiar-cinzento — Limiar Cinzento
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-limiar-cinzento — Ponte das Lanternas Brancas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Vigias cansados de farol conferem o cais de fora e abrem cada mochila atrás de tábua tomada de limo verde.
 **Economia:** Ração quente no prato de lata, óleo claro para lampião e madeira seca para casco comido pela travessia.
 **Conflito atual:** A borda cinzenta anda mais perto depois de cada ressaca e vai encurtando a água boa de ancorar.
@@ -4490,8 +4490,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Píer desbotado sem pintura, postes compridos com lanterna branca e água parada debaixo de névoa baixa.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-reuniao-de-familia — A Reunião de Família
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-reuniao-de-familia — A Praça das Bandeirolas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Tios e avós de Bandópolis disputam a ponta da mesa e encerram discussão quente enchendo prato com torta.
 **Economia:** Receita de caderno gasto, pano bordado, chapéu feito na medida e lembrancinha trocada a cada chegada.
 **Conflito atual:** Todo mundo aparece com visita surpresa, empurrando mesa e banco até o meio da estrada do bosque.
@@ -4499,8 +4499,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Clareira atravessada por varal de bandeirola, mesas redondas tortas e cheiro quente de forno no ar.
 **Fonte:** criação do jogo
 
-## RUN-MON-dadiva-alada — Dádiva Alada
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-dadiva-alada — Poleiro de Cipó Claro
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Criadores calmos de Bandópolis cuidam dos viveiros abertos e não toleram pedrada nem grito alto.
 **Economia:** Pena brilhosa recolhida no chão, semente pintada e bilhete mandado por pássaro ligeiro.
 **Conflito atual:** Colecionador de fora tenta passar rede nos filhotes de madrugada e acorda a vila inteira.
@@ -4508,8 +4508,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Estrados leves de cipó e tábua clara cobertos de ninho colorido e sininho de folha de flandres.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-colheita-das-gotas-de-orvalho — A Colheita das Gotas de Orvalho
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-colheita-das-gotas-de-orvalho — Terraço das Taças de Bambu
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Ervateiras antigas de Ionia marcam a hora exata da manhã para recolher a água e dividem os vidros entre as vilas.
 **Economia:** Orvalho puro fechado em garrafa fina, chá brando e pasta usada para aliviar corte de corda.
 **Conflito atual:** Comerciantes apressados acenam com bolsa cheia querendo comprar a safra toda, o que parte o conselho.
@@ -4517,8 +4517,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Degraus verdes molhados no nascer do dia, cuia de bambu estendida e cerração rala brilhando no sol.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-caminho-da-raiz — O Caminho da Raiz
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-caminho-da-raiz — A Passarela das Samambaias
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Zeladores da mata em Ionia vigiam as pranchas e chamam atenção de quem atropela o passo calmo do bosque.
 **Economia:** Bálsamo feito de casca seca, cajado polido para ladeira e abrigo curto para peregrino cansado.
 **Conflito atual:** Temporais recentes soltam laje nos barrancos e obrigam quem sobe a improvisar desvio lateral.
@@ -4526,8 +4526,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Passadiço feito de tronco unido, tapete de folha ensopada e parede alta de samambaias.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-coracao-da-arvore — O Coração da Árvore
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-coracao-da-arvore — A Clareira das Velas Rosas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Anciões e guardas de Ionia impedem qualquer golpe de machado e seguram rondas caladas em torno do tronco.
 **Economia:** Oferta de chá cheiroso, fita de agradecimento presa em galho baixo e cuidado com muda recém-plantada.
 **Conflito atual:** Gente de fora caça lasca da madeira achando que vira remédio fácil e põe o bosque inteiro em risco.
@@ -4535,8 +4535,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Tronco imenso de raiz arqueada em portais baixos, vela protegida de folha seca e copa rosada.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-maioral-da-arena — O Maioral da Arena
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-maioral-da-arena — O Pedestal de Ferro Batido
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** O chefe de pátio de Noxus escala as duplas, cobra taxa de desafio e segura confusão encostada na grade.
 **Economia:** Palpite barulhento em luta, medalha de bronze simples e caldo quente servido com atadura nos intervalos.
 **Conflito atual:** Combate de resultado suspeito tira lutador honesto do sério e quase vira quebradeira antes da última rodada.
@@ -4544,8 +4544,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Estátua grossa de ferro batido na frente de arquibancada gasta, lona vermelha e poeira no ar.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-exercito-do-imperador — O Exército do Imperador
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-exercito-do-imperador — A Parada de Arenito
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Comandantes de Shurima vigiam as filas de pedra e barram curioso que tenta arrancar escudo ou lança.
 **Economia:** Vigia de estrada, miniatura de barro vendida na feira vizinha e relato cantado quando o sol baixa.
 **Conflito atual:** A areia que chia debaixo das hastes alimenta conversa de marcha nova entre os povos soltos.
@@ -4553,8 +4553,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Filas certinhas de guerreiros cavados em arenito amarelo diante de um arco largo.
 **Fonte:** criação do jogo
 
-## RUN-MON-a-conquista-de-ferro — A Conquista de Ferro
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-a-conquista-de-ferro — O Baluarte da Lama Cinza
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Nenhum comandante vivo segura o forte; vigias de farol observam de longe esperando passo de tropa.
 **Economia:** Não há comércio; só maluco desesperado recolhe pedaço de couraça preta no raso.
 **Conflito atual:** Ferrugem úmida e marca de bota pesada aparecem no cais vazio toda vez que a neblina fecha a curva.
@@ -4562,8 +4562,8 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Aparência:** Baluarte partido de metal escuro fincado na lama cinza debaixo de céu baixo e espuma fria.
 **Fonte:** criação do jogo
 
-## RUN-MON-o-belo-desastre — O Belo Desastre
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+## RUN-MON-o-belo-desastre — O Mural das Fitas Pálidas
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: B-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Velhos do trapiche vizinho e cronistas cuidadosos protegem as placas partidas e cortam gritaria perto da parede.
 **Economia:** Roda baixa ao redor de braseiro, cópia de relato de mar e troca discreta de mapa de corrente.
 **Conflito atual:** Cada tripulação conta um desfecho diferente para a perda lamentada no mural rachado.
@@ -4573,7 +4573,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 
 **Subcultura:** Ilhas das Sombras — Crônicas de Naufrágio e Estrago
 **Clima:** Bruma fina ao cair da tarde, garoa salgada e parada súbita do vento antes da rajada de leste
-**Vizinhos e rotas:** Fica junto às boias de alerta que separam o Limiar Cinzento dos canais cheios da Grand Line
+**Vizinhos e rotas:** Fica junto às boias de alerta que separam o Ponte das Lanternas Brancas dos canais cheios da Grand Line
 **Rivalidades:** Cronistas do cais batem boca com pilotos supersticiosos sobre qual versão chama azar para o leme
 
 

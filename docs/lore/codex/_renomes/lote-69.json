@@ -3,401 +3,499 @@
   "nomes": {
     "RUN-ITM-gema-ardente": {
       "nome": "Âmbar de Braseiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gema Ardente"
     },
     "RUN-ITM-glaive-sombria": {
       "nome": "Pique de Breu",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Glaive Sombria"
     },
     "RUN-ITM-grevas-belicas": {
       "nome": "Botinas de Rebote",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grevas Bélicas"
     },
     "RUN-ITM-grevas-vorazes": {
       "nome": "Botas de Craca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grevas Vorazes"
     },
     "RUN-ITM-grevas-do-berserker": {
       "nome": "Borzeguins de Arranco",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Grevas do Berserker"
     },
     "RUN-ITM-gume-do-infinito": {
       "nome": "Espadão do Meridiano",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Gume do Infinito"
     },
     "RUN-ITM-hexdrinker": {
       "nome": "Alfanje de Maré-Morta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hexdrinker"
     },
     "RUN-ITM-hexoplaca-experimental": {
       "nome": "Peitoral de Manômetro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hexoplaca Experimental"
     },
     "RUN-ITM-hexotica-c44": {
       "nome": "Visor de Alidade",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hexótica C44"
     },
     "RUN-ITM-hidra-profana": {
       "nome": "Alabarda de Dois Bicos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hidra Profana"
     },
     "RUN-ITM-hidra-raivosa": {
       "nome": "Acha de Varredura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hidra Raivosa"
     },
     "RUN-ITM-hidra-titanica": {
       "nome": "Acha de Estaleiro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hidra Titânica"
     },
     "RUN-ITM-hino-belico-de-shurelya": {
       "nome": "Trompa de Voga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Hino Bélico de Shurelya"
     },
     "RUN-ITM-hubris": {
       "nome": "Punhal de Entalhe",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Húbris"
     },
     "RUN-ITM-invadominio-de-zazzak": {
       "nome": "Gancho de Fossa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Invadomínio de Zaz'Zak"
     },
     "RUN-ITM-jaksho-o-inconstante": {
       "nome": "Couraça de Muda-Casca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Jak'Sho, o Inconstante"
     },
     "RUN-ITM-joia-da-ruina": {
       "nome": "Prisma de Fissura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Joia da Ruína"
     },
     "RUN-ITM-juramento-do-cavaleiro": {
       "nome": "Tarjas de Dois-Nós",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Juramento do Cavaleiro"
     },
     "RUN-ITM-lacre-sombrio": {
       "nome": "Sinete de Aposta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lacre Sombrio"
     },
     "RUN-ITM-ladrao-de-almas-de-mejai": {
       "nome": "Tomo do Cobrador",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Ladrão de Almas de Mejai"
     },
     "RUN-ITM-lanca-negra-da-kalista": {
       "nome": "Zagaia de Desforra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lança Negra da Kalista"
     },
     "RUN-ITM-lanca-de-shojin": {
       "nome": "Lança de Cadência",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lança de Shojin"
     },
     "RUN-ITM-lembrancas-do-lorde-dominik": {
       "nome": "Arbalete de Tombadilho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lembranças do Lorde Dominik"
     },
     "RUN-ITM-lembrete-mortal": {
       "nome": "Cutelo de Salitre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lembrete Mortal"
     },
     "RUN-ITM-lente-do-oraculo": {
       "nome": "Candeia de Varredura",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lente do Oráculo"
     },
     "RUN-ITM-limiar-da-noite": {
       "nome": "Capote de Cerração",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Limiar da Noite"
     },
     "RUN-ITM-limite-da-razao": {
       "nome": "Sabre de Assobio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Limite da Razão"
     },
     "RUN-ITM-lucidez-escarlate": {
       "nome": "Botas de Estafeta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lucidez Escarlate"
     },
     "RUN-ITM-lagrima-da-deusa": {
       "nome": "Gota de Sereno",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lágrima da Deusa"
     },
     "RUN-ITM-lamina-fantasma-de-youmuu": {
       "nome": "Sabre de Barlavento",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lâmina Fantasma de Youmuu"
     },
     "RUN-ITM-lamina-da-furia-de-guinsoo": {
       "nome": "Foice de Fornalha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lâmina da Fúria de Guinsoo"
     },
     "RUN-ITM-lamina-de-doran": {
       "nome": "Cutelo de Conscrito",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lâmina de Doran"
     },
     "RUN-ITM-lamina-do-apostador": {
       "nome": "Sabre de Cartada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lâmina do Apostador"
     },
     "RUN-ITM-lamina-do-guardiao": {
       "nome": "Espada de Guarita",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Lâmina do Guardião"
     },
     "RUN-ITM-machado-termestre": {
       "nome": "Machadinha de Enxárcia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Machado Termestre"
     },
     "RUN-ITM-maldicao-sanguinaria": {
       "nome": "Breviário de Azinhavre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Maldição Sanguinária"
     },
     "RUN-ITM-malevolencia": {
       "nome": "Cajado de Vitríolo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Malevolência"
     },
     "RUN-ITM-manamune": {
       "nome": "Sabre de Turmalina",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Manamune"
     },
     "RUN-ITM-mandato-imperial": {
       "nome": "Flâmula de Sinal",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mandato Imperial"
     },
     "RUN-ITM-mandibula-de-malmortius": {
       "nome": "Montante de Quebra-Lume",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mandíbula de Malmortius"
     },
     "RUN-ITM-manopla-dos-glacinatas": {
       "nome": "Manopla de Granizo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Manopla dos Glacinatas"
     },
     "RUN-ITM-manto-anula-magia": {
       "nome": "Capa de Fio-de-Estanho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Manto Anula-Magia"
     },
     "RUN-ITM-manto-da-noite-estrelada": {
       "nome": "Sobretudo de Mica",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Manto da Noite Estrelada"
     },
     "RUN-ITM-marcha-celere": {
       "nome": "Botinas de Vento-Largo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Marcha Célere"
     },
     "RUN-ITM-martelo-de-guerra-de-caulfield": {
       "nome": "Martelo de Calafate",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Martelo de Guerra de Caulfield"
     },
     "RUN-ITM-martelo-do-guardiao": {
       "nome": "Malho de Comporta",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Martelo do Guardião"
     },
     "RUN-ITM-mata-craquens": {
       "nome": "Balestra de Três Farpos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mata-Cráquens"
     },
     "RUN-ITM-medalhao-dos-solari-de-ferro": {
       "nome": "Disco de Meio-Dia",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Medalhão dos Solari de Ferro"
     },
     "RUN-ITM-mobilizacao-blindada": {
       "nome": "Grevas de Tombadilho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Mobilização Blindada"
     },
     "RUN-ITM-morellonomicon": {
       "nome": "Tomo de Mofo-Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Morellonomicon"
     },
     "RUN-ITM-mascara-abissal": {
       "nome": "Elmo de Carranca",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Máscara Abissal"
     },
     "RUN-ITM-mascara-assustadora": {
       "nome": "Face de Esmalte",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Máscara Assustadora"
     },
     "RUN-ITM-oposicao-celestial": {
       "nome": "Astrolábio de Alabastro",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Oposição Celestial"
     },
     "RUN-ITM-orbe-do-guardiao": {
       "nome": "Farol de Mão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Orbe do Guardião"
     },
     "RUN-ITM-orbe-do-oblivio": {
       "nome": "Pomo de Verdete",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Orbe do Oblívio"
     },
     "RUN-ITM-particula-brilhante": {
       "nome": "Gema de Pulso",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Partícula Brilhante"
     },
     "RUN-ITM-passos-de-mercurio": {
       "nome": "Botas de Contra-Nó",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Passos de Mercúrio"
     },
     "RUN-ITM-perdicao-de-lich": {
       "nome": "Alfanje de Descarga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Perdição de Lich"
     },
     "RUN-ITM-picareta": {
       "manter": true
     },
     "RUN-ITM-pistola-laminar-hextec": {
       "nome": "Garrucha de Cutelo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pistola Laminar Hextec"
     },
     "RUN-ITM-placa-gargolitica": {
       "nome": "Peitoral de Cantaria",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Placa Gargolítica"
     },
     "RUN-ITM-pocao-com-refil": {
       "nome": "Cantil de Tônico",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Poção com Refil"
     },
     "RUN-ITM-pocao-de-vida": {
       "manter": true
     },
     "RUN-ITM-presa-da-serpente": {
       "nome": "Faca de Rasga-Selo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Presa da Serpente"
     },
     "RUN-ITM-pressagio-de-randuin": {
       "nome": "Pavês de Quebra-Mar",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Presságio de Randuin"
     },
     "RUN-ITM-punhal-serrilhado": {
       "nome": "Faca de Borda-Dentada",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Punhal Serrilhado"
     },
     "RUN-ITM-perola-do-rejuvenescimento": {
       "nome": "Conta de Ostra-Morna",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Pérola do Rejuvenescimento"
     },
     "RUN-ITM-quebra-bastiao": {
       "nome": "Lança de Arrombo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Quebra-Bastião"
     },
     "RUN-ITM-quebracascos": {
       "nome": "Malho de Abordagem",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Quebracascos"
     },
     "RUN-ITM-quebrapassos": {
       "nome": "Gadanha de Elos",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Quebrapassos"
     },
     "RUN-ITM-rancor-de-serylda": {
       "nome": "Arbalete de Vento-Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rancor de Serylda"
     },
     "RUN-ITM-redencao": {
       "nome": "Incensário de Bonança",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Redenção"
     },
     "RUN-ITM-regenerador-de-pedra-lunar": {
       "nome": "Cajado de Madrepérola",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Regenerador de Pedra Lunar"
     },
     "RUN-ITM-resplendor-vazio": {
       "nome": "Peitoral de Fumarola",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Resplendor Vazio"
     },
     "RUN-ITM-retriz": {
       "nome": "Adaga de Andorinha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Retriz"
     },
     "RUN-ITM-rookern-lamurico": {
       "nome": "Peitoral de Lousa-Surda",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Rookern Lamúrico"
     },
     "RUN-ITM-sapatos-enfeiticados": {
       "nome": "Botinas de Fio-de-Cobre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sapatos Enfeitiçados"
     },
     "RUN-ITM-sapatos-do-feiticeiro": {
       "nome": "Sapatos de Escriba",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sapatos do Feiticeiro"
     },
     "RUN-ITM-sedenta-por-sangue": {
       "nome": "Alfanje de Sanguessuga",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sedenta por Sangue"
     },
     "RUN-ITM-semblante-espiritual": {
       "nome": "Couraça de Limo-Verde",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Semblante Espiritual"
     },
     "RUN-ITM-sentinela-invisivel": {
       "nome": "Pino de Espreita",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sentinela Invisível"
     },
     "RUN-ITM-sentinela-de-controle": {
       "nome": "Baliza de Enxofre",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sentinela de Controle"
     },
     "RUN-ITM-serrespada-quimiopunk": {
       "nome": "Serrote de Caldeira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Serrespada Quimiopunk"
     },
     "RUN-ITM-sigilo-de-aco": {
       "nome": "Braçal de Patrulha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sigilo de Aço"
     },
     "RUN-ITM-sinal-de-sterak": {
       "nome": "Manopla de Casco-Forte",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Sinal de Sterak"
     },
     "RUN-ITM-suco-de-chapeu": {
       "nome": "Xarope de Lona-Velha",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Suco de Chapéu"
     },
     "RUN-ITM-talisma-da-ascensao-de-veigar": {
       "nome": "Pingente de Capricho",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Talismã da Ascensão de Veigar"
     },
     "RUN-ITM-terminus": {
       "nome": "Arco de Dupla-Têmpera",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Terminus"
     },
     "RUN-ITM-tiamat": {
       "nome": "Cutelo de Três-Bocas",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tiamat"
     },
     "RUN-ITM-tiara-sussurrante": {
       "nome": "Arco de Diapasão",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tiara Sussurrante"
     },
     "RUN-ITM-tocha-de-chamas-negras": {
       "nome": "Tocha de Breu-Roxo",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tocha de Chamas Negras"
     },
     "RUN-ITM-tomo-amplificador": {
       "nome": "Caderno de Risco-Fino",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tomo Amplificador"
     },
     "RUN-ITM-tormento-de-liandry": {
       "nome": "Carranca de Brasa",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tormento de Liandry"
     },
     "RUN-ITM-treno-do-solsticio": {
       "nome": "Sino de Patim",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Trenó do Solstício"
     },
     "RUN-ITM-tunelizador": {
       "nome": "Pua de Sapador",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Tunelizador"
     },
     "RUN-ITM-turibulo-ardente": {
       "nome": "Braseiro de Corrente",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Turíbulo Ardente"
     },
     "RUN-ITM-varinha-explosiva": {
       "nome": "Vara de Pederneira",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Varinha Explosiva"
     },
     "RUN-ITM-veu-da-banshee": {
       "nome": "Gargantilha de Sal-Frio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Véu da Banshee"
     },
     "RUN-ITM-zelo": {
       "nome": "Cruzadas de Fita-Rubra",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Zelo"
     },
     "RUN-ITM-zefiro": {
       "nome": "Botas de Alísio",
-      "trocar": []
+      "trocar": [],
+      "antigo": "Zéfiro"
     }
   }
 }

@@ -545,20 +545,20 @@
 **Motivo:** Águas de Sentina divide tavernas, rotas de contrabando e o mesmo gosto por apostas de cais com os portos corsários.
 **Troca:** Corsários trocam mapas de correntes e pólvora seca por arpões Buhru e conserto rápido nas docas do matadouro.
 **Pelas costas:** "Marujo de Sentina chama corsário de 'garoto de bandeira nova'; corsário chama Sentina de 'barril de pólvora com música'."
-**Cena de porto:** Na Baía do Sussurro, um piloto corsário e uma capitã de Sentina apostam quem cruza o canal mais rápido sem acordar a serpente.
+**Cena de porto:** Na Baía da Areia Oca, um piloto corsário e uma capitã de Sentina apostam quem cruza o canal mais rápido sem acordar a serpente.
 
 ## RUN-LAC-02 — Runeterra × Clãs de Selos
 `cultura: Runeterra (League of Legends) · par: Clãs de Selos · coleção: RUNETERRA_LACOS`
 **Tom:** respeito
-**Motivo:** A Ordem Kinkou e a Ordem das Sombras de Ionia reconhecem nos clãs de selos a mesma disciplina silenciosa de guarda.
+**Motivo:** A Mosteiro-do-Prumo e a Pacto-do-Breu de Ionia reconhecem nos clãs de selos a mesma disciplina silenciosa de guarda.
 **Troca:** Trocam tintas resistentes à maré, pergaminhos de vedação e sinais discretos de patrulha na névoa.
 **Pelas costas:** "Shinobis acham Ionia sonhadora demais; mestres de Ionia acham os clãs apressados para selar o que mal ouviram."
-**Cena de porto:** No cais de Weh'le, um batedor de névoa compara nós de papel com um discípulo Kinkou enquanto a chuva engrossa.
+**Cena de porto:** No cais de Porto das Barcas Pintadas, um batedor de névoa compara nós de papel com um discípulo Kinkou enquanto a chuva engrossa.
 
 ## RUN-LAC-03 — Runeterra × Conventos de Barreiras
 `cultura: Runeterra (League of Legends) · par: Conventos de Barreiras · coleção: RUNETERRA_LACOS`
 **Tom:** aliança
-**Motivo:** Os Sentinelas da Luz e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
+**Motivo:** Os Patrulha-da-Lanterna-Branca e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
 **Troca:** Conventos oferecem sinos de contenção e talismãs; os Sentinelas fornecem lanternas claras e rondas em alto-mar.
 **Pelas costas:** "Freiras dizem que caçador de Sentinela só aparece depois do estrago; Sentinelas dizem que convento tranca a porta cedo demais."
 **Cena de porto:** Nas docas frias da costa, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes do anoitecer.
@@ -569,12 +569,12 @@
 **Motivo:** A nobreza maga de torres despreza a desconfiança de Demacia contra feitiços e disputa o comércio de pedras rúnicas com Ixtal.
 **Troca:** Apesar do atrito, estudiosos ainda trocam tomos de história e lentes astronômicas no mercado cinzento.
 **Pelas costas:** "Magos de torre riem das muralhas de pedra branca; guardas demacianos juram que torre alta cai mais rápido no vento."
-**Cena de porto:** Diante de Porto de Prata, um fiscal exige revista num baú de livros enquanto o mensageiro de torre ergue o nariz.
+**Cena de porto:** Diante de Bacia da Vela Alva, um fiscal exige revista num baú de livros enquanto o mensageiro de torre ergue o nariz.
 
 ## RUN-LAC-05 — Runeterra × Dojôs da Lâmina Espiritual
 `cultura: Runeterra (League of Legends) · par: Dojôs da Lâmina Espiritual · coleção: RUNETERRA_LACOS`
 **Tom:** respeito
-**Motivo:** O Estilo Wuju e os caçadores de azakana enxergam nos dojôs uma irmandade dedicada a acalmar almas presas.
+**Motivo:** O Respiro de Aço Liso e os caçadores de azakana enxergam nos dojôs uma irmandade dedicada a acalmar almas presas.
 **Troca:** Partilham técnicas de afiação, cuidado de bainhas e ritos fúnebres para marinheiros afogados.
 **Pelas costas:** "Dojôs acham a espada de Ionia leve demais; discípulos de Ionia dizem que o aço do norte nunca descansa."
 **Cena de porto:** No pátio de um mosteiro costeiro, um espadachim de Wuju e um veterano de quimono limpam as lâminas lado a lado sem trocar palavra.
@@ -649,8 +649,8 @@
 ## SEL-LAC-runeterra — Clãs de Selos × Runeterra
 `cultura: Clãs de Selos (Naruto) · par: Runeterra · coleção: SELOS_LACOS`
 **Tom:** respeito
-**Motivo:** A disciplina silenciosa de Ionia e da Ordem Kinkou lembra diretamente o código antigo dos clãs de selos.
-**Troca:** Trocando papel impermeável, tinta fria e sinais de patrulha entre os arquipélagos da névoa e Weh'le.
+**Motivo:** A disciplina silenciosa de Ionia e da Mosteiro-do-Prumo lembra diretamente o código antigo dos clãs de selos.
+**Troca:** Trocando papel impermeável, tinta fria e sinais de patrulha entre os arquipélagos da névoa e Porto das Barcas Pintadas.
 **Pelas costas:** "Os mestres de Ionia demoram demais ouvindo árvore, mas nunca furam palavra em ronda."
 **Cena de porto:** Num píer úmido do norte, um batedor shinobi testa a dobra de um papel de selo ao lado de um vigia Kinkou.
 **História do laço:** O primeiro pacto de troca nasceu quando um bote de Ionia salvou aprendizes perdidos no nevoeiro fechado.
@@ -658,7 +658,7 @@
 ## CON-LAC-runeterra — Conventos de Barreiras × Runeterra
 `cultura: Conventos de Barreiras (Jujutsu) · par: Runeterra · coleção: CONVENTOS_LACOS`
 **Tom:** aliança
-**Motivo:** Os Sentinelas da Luz e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
+**Motivo:** Os Patrulha-da-Lanterna-Branca e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
 **Troca:** Conventos fornecem sinos de contenção e talismãs; os Sentinelas entregam lanternas claras e rondas em alto-mar.
 **Pelas costas:** "Sentinelas chegam depois do estrago, mas pelo menos nunca viram as costas na hora da bruma."
 **Cena de porto:** Num píer frio ao entardecer, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes da saída.
@@ -670,7 +670,7 @@
 **Motivo:** A nobreza maga das torres despreza a desconfiança de Demacia contra magia e disputa o comércio rúnico com Ixtal.
 **Troca:** Apesar do atrito aberto, estudiosos trocam tomos velhos e lentes de observação no mercado cinza.
 **Pelas costas:** "Guardas de pedra branca têm medo até de acender vela; vamos ver se seguram uma tempestade de verdade."
-**Cena de porto:** No cais de Porto de Prata, um fiscal demaciano abre um baú de livros enquanto um mensageiro de torre ergue o queixo irritado.
+**Cena de porto:** No cais de Bacia da Vela Alva, um fiscal demaciano abre um baú de livros enquanto um mensageiro de torre ergue o queixo irritado.
 **História do laço:** Um navio carregado de grimórios foi barrado em Demacia décadas atrás, acendendo o orgulho ferido dos esquadrões.
 
 ## DOJ-LAC-runeterra — Dojôs da Lâmina Espiritual × Runeterra
