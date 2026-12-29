@@ -3283,178 +3283,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-nidalee-impeto-selvagem-patada — Ímpeto Selvagem / Patada (Nidalee E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Nidalee · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Na postura humana ela desperta o vigor da selva em si mesma ou num aliado próximo, fechando arranhões e apressando os braços para o combate; como fera, rasga um arco largo de garras quentes à frente atingindo todos no alcance curto.
-**Custo e limite:** A cura exige pausa curta de mana e perde eficácia contra golpes súbitos que derrubam antes do fôlego voltar. A patada felina só cobre um leque bem perto do focinho, exigindo coragem para ficar colada na linha inimiga.
+**Efeito narrativo:** Na forma humana, o usuário acende o vigor da mata em si mesmo ou num companheiro ao lado, fechando arranhão e apressando os braços para a troca; em pele de fera, rasga um leque quente de garras à frente que pega todo mundo no alcance curto.
+**Custo e limite:** A cura pede uma pausa curta e perde a corrida contra pancada brusca que derruba antes do fôlego voltar. A unhada felina cobre só um palmo diante do focinho, exigindo peito aberto bem perto da fila inimiga.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nidalee#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nidalee-aspecto-do-puma — Aspecto do Puma (Nidalee R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Nidalee · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com uma torção fluida de ombros e garras, Nidalee alterna entre a caçadora equipada com lanças e arapucas e o puma ágil feito para rasgar carne de perto. Essa troca constante encadeia desgaste à distância e finalização veloz sem perder o embalo.
-**Custo e limite:** Ficar presa em forma de fera durante um cerco de longe impede arremessar lanças ou socorrer aliados machucados. Mudar no tempo errado desperdiça janelas curtas em que um salto ou cura salvaria a pele.
+**Efeito narrativo:** Numa torção seca de ombros e garras, quem domina o truque alterna entre o porte humano — armado com haste e ratoeira — e o corpo ágil de fera feito para rasgar carne de perto. Essa troca costura desgaste de longe com finalização rápida sem quebrar o ritmo.
+**Custo e limite:** Ficar preso na casca de fera durante cerco à distância impede lançar dardo ou fechar corte de aliado. Trocar no instante errado desperdiça a janela curta em que um pulo ou curativo salvaria o couro.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nidalee#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nilah-alegria-eterna — Gargalhada de Salmoura (Nilah P)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 1 · rank: B · campeão: Nilah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O sorriso inabalável de Nilah faz toda cura ou proteção cedida por um companheiro render muito mais firmeza sobre o próprio corpo. Lutando ombro a ombro com um parceiro ao abater alvos, os dois também apuram juntos a leitura da briga em ritmo acelerado.
-**Custo e limite:** Quando age totalmente isolada sem nenhum aliado para amparar ou partilhar o ritmo, esse bônus deixa de render frutos. Depende de manter companhia constante mesmo no meio de batalhas caóticas.
+**Efeito narrativo:** A risada firme do combatente faz toda cura ou escudo cedido por um aliado render muito mais firmeza no próprio corpo. Quando luta ombro a ombro com um parceiro derrubando alvos, os dois apuram juntos a leitura da briga bem mais depressa.
+**Custo e limite:** Sozinho sem ninguém para segurar o cabo ou dividir o serviço, o brio extra deixa de render um tostão. A vantagem depende de manter gente perto mesmo quando o convés vira um formigueiro.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Nilah#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nilah-lamina-sem-forma — Chicotada de Meia-Quilha (Nilah Q)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Nilah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um estalo do chicote líquido rasga em linha reta, estendendo por um instante o alcance de seus açoites em arcos largos que respingam longe. Seu domínio sobre a corrente ainda fura placas de armadura e transforma excesso de cura em escudo aguado sobre o peito.
-**Custo e limite:** Mesmo com o chicote alongado, ela ainda precisa permanecer mais perto do perigo do que atiradores de arco longo ou pistola. Se o estalo errar o primeiro corte, o alcance estendido não desperta e deixa a abordagem encurtada.
+**Efeito narrativo:** Um estalo do açoite líquido rasga em linha reta e estica por um momento o alcance das chicotadas seguintes em arcos largos que respingam longe. O fio molhado ainda fura placa grossa e transforma sobra de cura em película d'água sobre o peito.
+**Custo e limite:** Mesmo alongado, o açoite ainda obriga o usuário a entrar bem mais perto do perigo que gente de arco ou garrucha. Errar o primeiro estalo deixa o alcance curto e encolhe a pressão inteira.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Nilah#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nilah-veu-jubiloso — Véu Jubiloso (Nilah W)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Nilah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma névoa reluzente de água encantada cobre Nilah, apressando o passo, amaciando o peso de feitiços e fazendo todo golpe direto ou disparo comum escorregar sem acertá-la. Encostar num aliado durante a corrida envolve o companheiro no mesmo manto protetor por menos tempo.
-**Custo e limite:** O véu não impede explosões largas, atordoamentos lançados no chão nem garras arcanas que ignoram esquiva simples. Queimado antes do momento crítico, abre espaço largo para rajadas físicas cobrarem caro.
+**Efeito narrativo:** Uma garoa fina e brilhante envolve o usuário, solta o passo, amacia feitiço alheio e faz pancada direta ou tiro comum escorregar sem morder. Encostar num companheiro durante a corrida estende o mesmo manto ao parceiro por um tempo menor.
+**Custo e limite:** O véu não segura estouro largo, trava plantada no piso nem garra arcana que ignora esquiva simples. Queimar cedo demais deixa flanco escancarado para rajada de ferro cobrar a fatura inteira.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Nilah#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nilah-turbilhao — Turbilhão (Nilah E)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 3 · rank: A · campeão: Nilah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela desliza sobre um jorro rápido atravessando um aliado ou inimigo e fustigando todo adversário que cruza a esteira d'água. Com fôlego guardado para duas investidas seguidas, consegue cortar fundo até o alvo frágil e ainda saltar para fora antes do contra-ataque.
-**Custo e limite:** A corrida exige sempre um corpo visível para servir de ponto de apoio, travando fugas solitárias em terreno completamente vazio. Gasta em sequência sem mirar saída segura, larga Nilah no olho da tempestade.
+**Efeito narrativo:** O lutador desliza sobre um jorro rápido atravessando aliado ou inimigo e açoitando quem cruza o rastro d'água. Com fôlego guardado para duas passadas em seguida, entra fundo até o alvo frágil e ainda escapa antes do troco fechar.
+**Custo e limite:** A investida exige sempre um corpo visível para apoiar o impulso, travando fuga sozinha em convés vazio. Gastar as duas passadas sem mirar saída limpa larga o usuário no meio da roda armada.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Nilah#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nilah-apoteose — Apoteose (Nilah R)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 5 · rank: S · campeão: Nilah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O chicote se abre num redemoinho radiante que varre em volta com golpes contínuos antes de fechar num puxão violento, arrastando todo o bando inimigo para o centro. O estrago causado também lava as feridas da guerreira e veste a sobra em escudo reluzente.
-**Custo e limite:** Como precisa mergulhar no coração dos adversários para prender o grupo inteiro, fica exposta a ser parada com pancada bruta ou explosão antes do puxão final. Inimigos atentos saltam para fora da roda assim que o açoite começa a girar.
+**Efeito narrativo:** O açoite d'água abre em redemoinho largo que varre em volta sem pausa e fecha num puxão seco, arrastando o bando rival inteiro para o miolo. O estrago feito também lava os cortes do usuário e veste o excesso em escudo brilhante.
+**Custo e limite:** Entrar no meio dos inimigos para prender o grupo deixa o corpo na mira de pancada bruta ou estouro antes do puxão final. Quem lê o giro cedo salta para fora da roda e deixa a água bater no vento.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Nilah#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nocturne-laminas-sombrias — Lâminas Sombrias (Nocturne P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: B · campeão: Nocturne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Periodicamente as garras curvas de Nocturne varrem um círculo completo em torno do tronco, rasgando todos os corpos vizinhos e chupando fôlego fresco para sua casca de pesadelo. Cada golpe comum encaixado apressa o retorno do giro cortante.
-**Custo e limite:** A varredura só rende bom alívio quando morde vários corpos colados perto dele, secando sua sustentação se lutar contra um rival arisco à distância. Golpeado sem chance de devolver cortes, o intervalo do giro parece eterno.
+**Efeito narrativo:** De tempo em tempo as lâminas curvas varrem um círculo fechado em volta do tronco, rasgando todos os corpos encostados e puxando fôlego fresco para a casca do combatente. Cada talho comum encaixado apressa o retorno do giro.
+**Custo e limite:** A varredura só rende alívio de verdade quando morde vários alvos colados ao peito, secando rápido em duelo contra gente arisca de longe. Apanhar sem conseguir devolver corte faz a espera parecer uma maré parada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nocturne#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nocturne-portador-do-anoitecer — Portador do Anoitecer (Nocturne Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: A · campeão: Nocturne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma lâmina de breu parte à frente deixando no chão um rastro viscoso que também escorre dos calcanhares de qualquer inimigo ferido pelo corte. Ao pisar sobre essa trilha escura, o caçador desliza veloz atravessando multidões sem travar e sente os braços cortarem com muito mais fúria.
-**Custo e limite:** Quem desvia do arremesso inicial evita espalhar a tinta pelo terreno e obriga Nocturne a lutar fora do próprio rastro. Perseguir alguém que salta por cima de muralhas interrompe a vantagem de passada logo no meio da investida.
+**Efeito narrativo:** Uma lâmina de breu corre à frente e deixa no chão um rastro grosso de piche que também escorre dos calcanhares de quem leva o corte. Ao pisar nessa trilha, o usuário desliza veloz atravessando gente sem travar e sente os braços baterem mais pesado.
+**Custo e limite:** Desviar do arremesso inicial evita espalhar tinta no piso e força a luta fora do trilho vantajoso. Alvo que salta por cima de muro ou viga quebra a corrida bem no meio da perseguição.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nocturne#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nocturne-protecao-das-trevas — Capote de Bruma Salgada (Nocturne W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: A · campeão: Nocturne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mesmo apagada, a habilidade acelera a cadência das lâminas curvas; quando desperta, envolve o corpo numa película negra fina que engole por inteiro o próximo feitiço hostil lançado contra ele. Toda vez que a película devora uma magia, os cortes de Nocturne disparam em ritmo enfurecido.
-**Custo e limite:** A película aguenta apenas um único feitiço e some rápido caso o rival saiba esperar o momento exato de quebrá-la com truque barato. Ataques secos de lâmina ou pólvora passam por ela sem hesitar.
+**Efeito narrativo:** Mesmo em repouso, a técnica acelera o compasso das lâminas; acionada, veste o corpo numa película negra fina que engole inteiro o próximo feitiço hostil. Cada magia devorada faz o ritmo dos cortes disparar numa raiva curta.
+**Custo e limite:** A película aguenta um feitiço só e cai rápido se o rival queimar a proteção com um truque barato antes do golpe real. Ferro cru e bala de chumbo atravessam o véu sem sentir cócega.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nocturne#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nocturne-horror-indescritivel — Mão de Maré Fria (Nocturne E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: A · campeão: Nocturne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um fio gelado de angústia liga as garras ao peito do alvo, raspando os nervos até a mente rachar. Caso a vítima não consiga rasgar distância antes de o laço apertar de vez, o terror cega sua razão e a faz fugir tonta sem poder reagir.
-**Custo e limite:** O fio se rompe na hora se o inimigo usar salto, empurrão ou corrida firme para escapar do raio curto da ligadura. Até que o medo feche completamente, Nocturne precisa manter o passo grudado e aguentar o troco direto.
+**Efeito narrativo:** Um fio gelado prende as garras ao peito do rival, raspando os nervos até a cabeça rachar. Se a vítima não conseguir abrir distância antes de o nó apertar de vez, o pavor fecha o raciocínio e a põe para correr tonta sem reação.
+**Custo e limite:** Salto, empurrão ou corrida firme arrebenta o fio na hora que o alvo sai do alcance curto. Enquanto o medo não trava completo, o usuário precisa colar o passo e engolir o troco direto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nocturne#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nocturne-paranoia — Paranoia (Nocturne R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: S · campeão: Nocturne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A claridade desaba num crepúsculo espesso que engole a visão de cada rival, isolando-os do restante da própria escolta em pânico cego. Com o campo mergulhado na penumbra, Nocturne dispara como seta escura de longe direto contra o alvo marcado, sem poder ser barrado no voo.
-**Custo e limite:** Alvos muito distantes ainda escapam do alcance do bote mesmo sob o véu escuro, e ele precisa chegar a enxergar a presa antes de voar. Atirar-se num alvo protegido por aliados escondidos dentro do breu vira suicídio certo.
+**Efeito narrativo:** A luz cai de uma vez num breu grosso que apaga a vista de todo rival, isolando cada um da própria escolta em pânico cego. Com o pátio no escuro, o caçador voa de longe como flecha direta até o alvo marcado sem que ninguém barre a passagem.
+**Custo e limite:** Alvo distante demais ainda escapa do bote mesmo debaixo do apagão, e o usuário precisa enxergar a presa antes de decolar. Voar em cima de gente escoltada escondida no escuro vira passagem só de ida pro fundo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nocturne#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nunu-e-willump-chamado-de-freljord — Chamado de Freljord (Bino e Gurgel P)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: D · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fustigar inimigos rijos ou feras grandes acorda o brio gelado de Willump, acelerando as garras do yeti e o ritmo do companheiro mais ligeiro ao lado enquanto respinga frio nos corpos colados perto da pancada. Até uma briga demorada ganha embalo quando o monstro solta o rugido.
-**Custo e limite:** Sem bater em alvos robustos ou monstros, o brio não desperta e deixa a dupla bem menos rápida nas trocas. Se os aliados ficarem afastados demais, apenas o próprio yeti colhe o ritmo extra.
+**Efeito narrativo:** Castigar rival duro ou bicho graúdo acorda o sangue frio do gigante peludo, acelerando as garras da fera e o braço do aliado mais ligeiro ao lado enquanto respinga geada em quem ficou colado. Até briga arrastada pega ritmo quando o urro ecoa.
+**Custo e limite:** Sem alvo firme ou criatura grande para socar, o brio não sobe e deixa a dupla mais devagar na troca. Se o bando abrir demais pelo convés, só a fera colhe o embalo extra.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nunu#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nunu-e-willump-consumir — Consumir (Bino e Gurgel Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: C · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Willump escancara a mandíbula e abocanha ferozmente um inimigo ou criatura, arrancando vigor da mordida para fechar hematomas profundos na pelagem branca. O alívio fica ainda mais gordo quando ele morde já machucado ou devora um monstro de sangue quente.
-**Custo e limite:** A abocanhada exige distância de braço esticado e oferece bem menos estrago contra combatentes ágeis que evitam o abraço. Ser impedido de morder por corte de cura reduz boa parte da teimosia que mantém a dupla viva.
+**Efeito narrativo:** A criatura abre a boca larga e abocanha rival ou fera, tirando vigor da mordida para fechar hematomas fundos no pelo. O ganho engorda quando o corpo já está moído ou quando mastiga bicho de sangue quente.
+**Custo e limite:** A mordida exige distância de braço esticado e rende bem menos contra lutador arisco que foge do abraço. Corte de cura quebra boa parte da teimosia que mantém a dupla em pé.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nunu#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nunu-e-willump-a-maior-bola-de-neve-de-todas — A Maior Bola de Neve de Todas! (Bino e Gurgel W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: C · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Nunu empurra uma bola de neve minúscula que engorda a olhos vistos enquanto Willump corre atrás embalado, ganhando peso e pressa a cada volta. Ao bater numa presa ou mureta — ou seguir rolando solta se ele a largar — a massa explode lançando os rivais para o alto.
-**Custo e limite:** O tamanho descomunal dificulta curvas fechadas em becos ou corredores cheios de colunas e deixa fácil ouvir a descida de longe. Um único encontrão lateral ou obstáculo estreito estoura a bola antes de alcançar quem foge atrás.
+**Efeito narrativo:** O condutor empurra uma bola miúda de neve que engorda rápido enquanto a fera dispara atrás embalada, ganhando peso e corrida a cada volta. Ao bater em alvo ou mureta — ou seguir rolando solta se for largada — a massa estoura arremessando todo mundo para o alto.
+**Custo e limite:** Gorda desse jeito, não faz curva fechada em beco nem corredor cheio de pilar e entrega o barulho da descida de longe. Um encontrão lateral ou quina estreita desmancha a bola antes de atingir quem foge atrás.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nunu#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nunu-e-willump-rajada-de-bolas-de-neve — Rajada de Bolas de Neve (Bino e Gurgel E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: C · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Do ombro do yeti, o menino despeja punhados seguidos de neve socada que travam as botas dos inimigos à frente. Em seguida Willump crava uma onda de geada no piso que imobiliza por completo quem ficou coberto pelo frio ainda por perto.
-**Custo e limite:** Os disparos alcançam curta distância e exigem que Willump fique colado no alvo até o estalo final da geada acontecer. Se a vítima escapar com salto rápido antes do congelamento fechar, sai apenas molhada e irritada.
+**Efeito narrativo:** De cima do ombro da fera, o parceiro despeja punhados seguidos de neve socada que travam as botas dos inimigos à frente. Logo depois a criatura soca uma onda de geada no chão que prega no lugar quem ainda ficou coberto de frio por perto.
+**Custo e limite:** Os punhados alcançam curto e pedem que a fera cole no alvo até o estalo final da geada. Se a presa pular longe antes do congelamento fechar, sai só ensopada e de cara feia.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nunu#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nunu-e-willump-zero-absoluto — Zero Absoluto (Bino e Gurgel R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: B · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Agarrando o próprio pelo sob uma crosta de gelo protetor, Willump puxa todo o calor de uma roda larga ao redor, prendendo o passo de quem tenta sair enquanto carrega uma nevasca devastadora. Quanto mais fundo o frio suga, maior a detonação — embora cortar o canto antes dispare um estouro mais modesto.
-**Custo e limite:** Enquanto concentra o gelo a dupla fica imóvel como estátua, e qualquer empurrão, atordoamento ou silêncio arrebenta o preparo na metade. Em campo aberto contra gente com passos ligeiros, poucos ficam parados até o estouro pleno.
+**Efeito narrativo:** Vestindo crosta de gelo sobre o pelo, a fera puxa todo o calor de uma roda larga, freia o passo de quem tenta correr e carrega uma nevasca de rachar tábua. Quanto mais tempo segura o frio, mais bruto o estouro — e cortar o preparo cedo ainda solta um baque menor.
+**Custo e limite:** Durante a carga a dupla vira estátua no meio do chão, e qualquer empurrão, silêncio ou atordoamento desmancha tudo na metade. Em campo aberto, gente de perna leve raramente espera o estouro inteiro.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nunu#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-olaf-furia-berserker — Fúria Berserker (Olaf P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Olaf · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quanto mais machucado e ensanguentado Olaf fica, mais rápido os machados descem em arco selvagem e mais fôlego cada golpe suga de volta da carne inimiga. O berserker vira um perigo mortal exatamente quando parece prestes a tombar de pé.
-**Custo e limite:** Lutar no limite da própria pele não perdoa um cálculo errado contra pancadas súbitas de finalização. Efeitos que cortam regeneração estrangulam a sobrevida que ele espera arrancar da troca.
+**Efeito narrativo:** Quanto mais surrado e aberto de corte o combatente fica, mais rápido os machados descem em arco e mais fôlego cada batida arranca da carne inimiga. O sujeito vira o pior vizinho do convés bem na hora que parece cair de pé.
+**Custo e limite:** Brigar com a pele no limite não perdoa erro contra golpe seco de finalização. Remédio ou ferida que trava cura aperta o pescoço de quem conta com a troca para se manter em pé.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Olaf#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-olaf-ressaca — Ressaca (Olaf Q)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Olaf · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele arremessa um dos machados pesados em linha reta atravessando quem está no caminho, travando as pernas alheias e rachando armaduras grossas onde a lâmina pega. Recolher o ferro cravado no chão limpa quase todo o tempo de espera para jogá-lo novamente.
-**Custo e limite:** Se o machado cair atrás de barricada inimiga ou dentro de uma emboscada fechada, Olaf fica sem o arremesso e precisa arriscar o pescoço para buscá-lo. Perseguir gente que muda de direção o tempo todo drena fôlego rápido.
+**Efeito narrativo:** O lutador manda um machado pesado em linha reta varando quem está na fila, travando pernas e abrindo trinca em armadura grossa. Ir lá apanhar o ferro fincado no piso limpa quase toda a espera para arremessar outra vez.
+**Custo e limite:** Se o machado cair atrás de barricada inimiga ou no miolo de emboscada, quem jogou fica sem o ferro e precisa arriscar o pescoço para buscar. Caçar rival que ziguezagueia toda hora suga o fôlego ligeiro.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Olaf#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-olaf-duro-na-queda — Duro na Queda (Olaf W)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Olaf · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num urro que estala o peito, o guerreiro acelera subitamente o ritmo dos machados e fecha uma couraça firme de teimosia que engrossa quanto mais ferido ele já está. A postura ainda corta o compasso morto entre uma machadada e a seguinte para pressionar sem pausa.
-**Custo e limite:** A casca aguenta apenas uns poucos instantes e some antes mesmo da troca terminar caso ele recue cedo. Ativada com o corpo ainda inteiro e descansado, rende proteção muito menor que no meio do aperto.
+**Efeito narrativo:** Num berro de rachar peito, o guerreiro apressa de repente o braço dos machados e ergue uma casca de teimosia que engrossa quanto mais ferido ele está. A postura ainda corta o tempo morto entre uma machadada e outra para não soltar a pressão.
+**Custo e limite:** A casca aguenta só poucos segundos e apaga antes da briga acabar se o usuário recuar cedo. Soltar com o corpo ainda inteiro rende bem menos proteção que usar no olho do sufoco.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Olaf#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-olaf-balanco-temerario — Balanço Temerário (Olaf E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Olaf · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Olaf gira os dois machados num corte violento que atravessa escudos, couraças e defesas duras sem perder força no metal, mordendo o próprio ombro com o coice da batida. Se a pancada derrubar o alvo, a dor cobrada se apaga — e cada golpe comum encurta o retorno dessa brutalidade.
-**Custo e limite:** O preço em sangue sai na hora mesmo se o oponente aguentar o tranco e responder com mais força. Usada no desespero à beira da queda contra alguém mais firme, pode acabar abreviando a própria derrota.
+**Efeito narrativo:** Os dois machados giram num corte grosso que atravessa escudo, placa e defesa sem perder força, mordendo o próprio ombro com o tranco. Derrubar o alvo apaga a dor cobrada — e cada golpe comum encurta a volta dessa brutalidade.
+**Custo e limite:** A cobrança em sangue sai na hora mesmo se o rival segurar firme e devolver em dobro. Jogada no desespero quase sem fôlego contra alguém mais rijo, acaba abreviando o tombo do próprio usuário.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Olaf#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-olaf-ragnarok — Ragnarok (Olaf R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Olaf · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sua casca aguenta castigos por puro instinto de guerra; quando explode no frenesi, ele quebra correntes, gelo, travas e atordoamentos de uma vez só, tornando-se impossível de parar enquanto continua retalhando adversários. Cada golpe encaixado no inimigo estende a fúria indefinidamente.
-**Custo e limite:** Se o bando rival conseguir espalhar, fechar portas ou correr longe do alcance das lâminas, o frenesi apaga depressa sem renovar. A imunidade a prisões também não apaga o estrago bruto que chuvas de flechas ainda abrem no peito.
+**Efeito narrativo:** A casca aguenta castigo por teimosia bruta; quando estoura o frenesi, o lutador quebra corrente, gelo, trava e atordoamento de uma vez só e vira bicho impossível de parar enquanto continua retalhando. Cada corte acertado empurra o prazo para mais longe.
+**Custo e limite:** Se o bando rival espalhar, fechar porta ou correr para fora do braço das lâminas, o frenesi murcha sem renovar. Ficar livre de prisão também não impede chuva de flecha ou bala de abrir buraco no peito.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Olaf#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-orianna-dando-corda — Dando Corda (Orianna P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · campeão: Orianna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada pancada que Orianna mantém focada no mesmo adversário sem desviar a mira, o mecanismo de latão acelera a tensão interna e morde com precisão crescente. Engrenagens afinadas tornam até golpes discretos dolorosos quando o compasso não quebra.
-**Custo e limite:** Trocar de alvo no meio da briga zera toda a tensão acumulada e obriga o relógio a dar corda novamente. Como ela precisa se expor para manter os tiros constantes, qualquer assassino próximo pune esse foco fixo.
+**Efeito narrativo:** A cada batida que o operador crava no mesmo alvo sem desviar a mira, o mecanismo de latão aperta a mola interna e morde com força crescente. Engrenagem afinada faz até pancada miúda doer quando o compasso não falha.
+**Custo e limite:** Virar a mira para outro rival zera toda a tensão e obriga a dar corda do começo. Como precisa ficar à vista para manter o ritmo seguido, qualquer emboscador pune esse foco preso.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Orianna#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-orianna-comando-atacar — Comando: Atacar (Orianna Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Orianna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um toque de pulso, a bailarina envia a esfera de latão rasgando o ar até o ponto indicado, ferindo tudo que cruza o voo antes de deixá-la parada ali como âncora para suas próximas ordens. É a peça central que controla onde cada ameaça vai estourar.
-**Custo e limite:** A bola perde força ao atravessar múltiplos alvos em fila e deixa Orianna sem cobertura imediata enquanto estiver longe do próprio peito. Reposicioná-la demais fora de hora queima reservas antes da briga de verdade começar.
+**Efeito narrativo:** Com um giro curto de pulso, o operador manda a esfera de latão rasgar o ar até o ponto escolhido, ferindo tudo na passagem antes de pousá-la ali como âncora para as ordens seguintes. É o pino que decide onde cada ameaça vai estourar.
+**Custo e limite:** A bola perde peso quando vara muita gente enfileirada e deixa o dono sem cobertura perto do peito enquanto voa longe. Mover o engenho à toa queima reserva antes mesmo da briga engrenar.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Orianna#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-orianna-comando-dissonancia — Comando: Dissonância (Orianna W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Orianna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A esfera solta um acorde elétrico que sacode todos os oponentes próximos e deixa o assoalho vibrando numa roda de energia. Inimigos apanhados no campo perdem firmeza nos passos enquanto aliados disparam velozes por cima das faíscas.
-**Custo e limite:** O choque só acontece exatamente onde a esfera repousa; se Orianna errar o avanço da bola, o pulso se perde em chão vazio. O custo de energia sobe rápido quando ela tenta usar a roda só para apressar marchas.
+**Efeito narrativo:** A esfera solta um estalo elétrico que sacode quem está perto e deixa o tablado vibrando numa roda de faísca. Inimigos na mancha perdem firmeza no passo enquanto aliados passam voando por cima do piso estalado.
+**Custo e limite:** O choque nasce só onde a bola repousa; se o arremesso passar longe, o pulso se perde em madeira vazia. Usar essa roda só para apressar caminhada come a reserva em ritmo de fogueira.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Orianna#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-orianna-comando-proteger — Comando: Proteger (Orianna E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Orianna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`

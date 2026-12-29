@@ -125,6 +125,131 @@
       "nome": "Garra de Ratoeira e Salto",
       "trocar": [],
       "antigo": "Arapuca / Investida (Nidalee W)"
+    },
+    "RUN-HAB-nidalee-impeto-selvagem-patada": {
+      "nome": "Seiva de Cura e Unhada",
+      "trocar": [],
+      "antigo": "Ímpeto Selvagem / Patada (Nidalee E)"
+    },
+    "RUN-HAB-nidalee-aspecto-do-puma": {
+      "nome": "Troca de Couro e Garra",
+      "trocar": [],
+      "antigo": "Aspecto do Puma (Nidalee R)"
+    },
+    "RUN-HAB-nilah-alegria-eterna": {
+      "nome": "Riso que Dobra o Socorro",
+      "trocar": [],
+      "antigo": "Gargalhada de Salmoura (Nilah P)"
+    },
+    "RUN-HAB-nilah-lamina-sem-forma": {
+      "nome": "Açoite de Espuma Fina",
+      "trocar": [],
+      "antigo": "Chicotada de Meia-Quilha (Nilah Q)"
+    },
+    "RUN-HAB-nilah-veu-jubiloso": {
+      "nome": "Manto de Garoa Escorregadia",
+      "trocar": [],
+      "antigo": "Véu Jubiloso (Nilah W)"
+    },
+    "RUN-HAB-nilah-turbilhao": {
+      "nome": "Risca de Quilha Dupla",
+      "trocar": [],
+      "antigo": "Turbilhão (Nilah E)"
+    },
+    "RUN-HAB-nilah-apoteose": {
+      "nome": "Giro do Laço de Água",
+      "trocar": [],
+      "antigo": "Apoteose (Nilah R)"
+    },
+    "RUN-HAB-nocturne-laminas-sombrias": {
+      "nome": "Ceifa de Roda Curta",
+      "trocar": [],
+      "antigo": "Lâminas Sombrias (Nocturne P)"
+    },
+    "RUN-HAB-nocturne-portador-do-anoitecer": {
+      "nome": "Sulco de Piche Vivo",
+      "trocar": [],
+      "antigo": "Portador do Anoitecer (Nocturne Q)"
+    },
+    "RUN-HAB-nocturne-protecao-das-trevas": {
+      "nome": "Película de Engole-Feitiço",
+      "trocar": [],
+      "antigo": "Capote de Bruma Salgada (Nocturne W)"
+    },
+    "RUN-HAB-nocturne-horror-indescritivel": {
+      "nome": "Cabresto de Calafrio",
+      "trocar": [],
+      "antigo": "Mão de Maré Fria (Nocturne E)"
+    },
+    "RUN-HAB-nocturne-paranoia": {
+      "nome": "Apagão de Lampião e Bote",
+      "trocar": [],
+      "antigo": "Paranoia (Nocturne R)"
+    },
+    "RUN-HAB-nunu-e-willump-chamado-de-freljord": {
+      "nome": "Urro de Convés Gelado",
+      "trocar": [],
+      "antigo": "Chamado de Freljord (Bino e Gurgel P)"
+    },
+    "RUN-HAB-nunu-e-willump-consumir": {
+      "nome": "Dentada de Encher Bucho",
+      "trocar": [],
+      "antigo": "Consumir (Bino e Gurgel Q)"
+    },
+    "RUN-HAB-nunu-e-willump-a-maior-bola-de-neve-de-todas": {
+      "nome": "Barril de Neve Rolante",
+      "trocar": [],
+      "antigo": "A Maior Bola de Neve de Todas! (Bino e Gurgel W)"
+    },
+    "RUN-HAB-nunu-e-willump-rajada-de-bolas-de-neve": {
+      "nome": "Saraivada de Pedra de Gelo",
+      "trocar": [],
+      "antigo": "Rajada de Bolas de Neve (Bino e Gurgel E)"
+    },
+    "RUN-HAB-nunu-e-willump-zero-absoluto": {
+      "nome": "Caldeira de Geada Parada",
+      "trocar": [],
+      "antigo": "Zero Absoluto (Bino e Gurgel R)"
+    },
+    "RUN-HAB-olaf-furia-berserker": {
+      "nome": "Sangue Quente na Beira",
+      "trocar": [],
+      "antigo": "Fúria Berserker (Olaf P)"
+    },
+    "RUN-HAB-olaf-ressaca": {
+      "nome": "Machadada de Vai-e-Busca",
+      "trocar": [],
+      "antigo": "Ressaca (Olaf Q)"
+    },
+    "RUN-HAB-olaf-duro-na-queda": {
+      "nome": "Peito de Casca Teimosa",
+      "trocar": [],
+      "antigo": "Duro na Queda (Olaf W)"
+    },
+    "RUN-HAB-olaf-balanco-temerario": {
+      "nome": "Talho de Sangue Cobrado",
+      "trocar": [],
+      "antigo": "Balanço Temerário (Olaf E)"
+    },
+    "RUN-HAB-olaf-ragnarok": {
+      "nome": "Frenesi de Quebra-Corrente",
+      "trocar": [],
+      "antigo": "Ragnarok (Olaf R)"
+    },
+    "RUN-HAB-orianna-dando-corda": {
+      "nome": "Mola de Batida Certa",
+      "trocar": [],
+      "antigo": "Dando Corda (Orianna P)"
+    },
+    "RUN-HAB-orianna-comando-atacar": {
+      "nome": "Despacho de Esfera de Latão",
+      "trocar": [],
+      "antigo": "Comando: Atacar (Orianna Q)"
+    },
+    "RUN-HAB-orianna-comando-dissonancia": {
+      "nome": "Estalo de Corda no Piso",
+      "trocar": [],
+      "antigo": "Comando: Dissonância (Orianna W)"
     }
   }
 }
