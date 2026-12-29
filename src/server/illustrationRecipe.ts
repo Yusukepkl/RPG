@@ -1,4 +1,4 @@
-import { sanitizeNarrativeText } from './sanitizeText';
+import { sanitizeNarrativeText } from './sanitizeText.js';
 
 /**
  * A receita da imagem, sem disco nem rede: serve ao servidor do computador (illustrationService) e ao
