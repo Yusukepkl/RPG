@@ -375,6 +375,131 @@
       "nome": "Saque de Chão Emprestado",
       "trocar": [],
       "antigo": "Terraforme (Qiyana W)"
+    },
+    "RUN-HAB-qiyana-audacia": {
+      "nome": "Trespassa de Aro Cheio",
+      "trocar": [],
+      "antigo": "Audácia (Qiyana E)"
+    },
+    "RUN-HAB-qiyana-suprema-demonstracao-de-talento": {
+      "nome": "Racha-Borda de Três Fronteiras",
+      "trocar": [],
+      "antigo": "Suprema Demonstração de Talento (Qiyana R)"
+    },
+    "RUN-HAB-quinn-rapina": {
+      "nome": "Grito de Mira no Ombro",
+      "trocar": [],
+      "antigo": "Rapina (Quinn P)"
+    },
+    "RUN-HAB-quinn-investida-anuviante": {
+      "nome": "Voo de Pena no Olho",
+      "trocar": [],
+      "antigo": "Rasante ao Sol (Quinn Q)"
+    },
+    "RUN-HAB-quinn-sentidos-apurados": {
+      "nome": "Olho Alto de Vigia",
+      "trocar": [],
+      "antigo": "Sentidos Apurados (Quinn W)"
+    },
+    "RUN-HAB-quinn-salto": {
+      "nome": "Chute de Recuo na Besta",
+      "trocar": [],
+      "antigo": "Salto (Quinn E)"
+    },
+    "RUN-HAB-quinn-retaguarda-do-inimigo": {
+      "nome": "Carona de Garra e Saraiva",
+      "trocar": [],
+      "antigo": "Retaguarda do Inimigo (Quinn R)"
+    },
+    "RUN-HAB-rakan-plumas-magicas": {
+      "nome": "Manto de Pluma Fechada",
+      "trocar": [],
+      "antigo": "Plumas Mágicas (Rakan P)"
+    },
+    "RUN-HAB-rakan-pena-reluzente": {
+      "nome": "Dardo de Pena que Cura",
+      "trocar": [],
+      "antigo": "Pena Reluzente (Rakan Q)"
+    },
+    "RUN-HAB-rakan-entrada-triunfal": {
+      "nome": "Giro de Voo em Roda",
+      "trocar": [],
+      "antigo": "Entrada Triunfal (Rakan W)"
+    },
+    "RUN-HAB-rakan-danca-da-batalha": {
+      "nome": "Bate-Asa de Resgate Duplo",
+      "trocar": [],
+      "antigo": "Dança da Batalha (Rakan E)"
+    },
+    "RUN-HAB-rakan-rapidez": {
+      "nome": "Cortejo de Brilho Tonto",
+      "trocar": [],
+      "antigo": "Rapidez (Rakan R)"
+    },
+    "RUN-HAB-rammus-casco-espetado": {
+      "nome": "Soco de Placa e Espinho",
+      "trocar": [],
+      "antigo": "Casco Espetado (Rammus P)"
+    },
+    "RUN-HAB-rammus-bola-do-poder": {
+      "nome": "Roda de Casco Baixado",
+      "trocar": [],
+      "antigo": "Bola do Poder (Rammus Q)"
+    },
+    "RUN-HAB-rammus-bola-curva-defensiva": {
+      "nome": "Postura de Ouriço Travado",
+      "trocar": [],
+      "antigo": "Bola Curva Defensiva (Rammus W)"
+    },
+    "RUN-HAB-rammus-provocacao-enlouquecedora": {
+      "nome": "Afronta de Casco Rijo",
+      "trocar": [],
+      "antigo": "Provocação Enlouquecedora (Rammus E)"
+    },
+    "RUN-HAB-rammus-colisao-ascendente": {
+      "nome": "Tombo de Abalo em Roda",
+      "trocar": [],
+      "antigo": "Colisão Ascendente (Rammus R)"
+    },
+    "RUN-HAB-reksai-furia-dos-xersai": {
+      "nome": "Remendo de Toca Funda",
+      "trocar": [],
+      "antigo": "Fúria dos Serrão-de-Túnel (Serrilha-do-Baixio P)"
+    },
+    "RUN-HAB-reksai-ira-da-rainha-sondar-presas": {
+      "nome": "Trio de Garra e Sonda Seca",
+      "trocar": [],
+      "antigo": "Ira da Rainha / Sondar Presas (Serrilha-do-Baixio Q)"
+    },
+    "RUN-HAB-reksai-escavar-emergir": {
+      "nome": "Remo de Areia e Solavanco",
+      "trocar": [],
+      "antigo": "Escavar / Emergir (Serrilha-do-Baixio W)"
+    },
+    "RUN-HAB-reksai-mordida-feroz-tunel": {
+      "nome": "Mordida e Galeria Dupla",
+      "trocar": [],
+      "antigo": "Mordida Feroz / Túnel (Serrilha-do-Baixio E)"
+    },
+    "RUN-HAB-reksai-investida-do-vazio": {
+      "nome": "Uivo do Bote Subterrâneo",
+      "trocar": [],
+      "antigo": "Investida do Vazio (Serrilha-do-Baixio R)"
+    },
+    "RUN-HAB-rell-a-ferro-e-fogo": {
+      "nome": "Furto de Placa no Contato",
+      "trocar": [],
+      "antigo": "A Ferro e Fogo (Rell P)"
+    },
+    "RUN-HAB-rell-golpe-estilhacador": {
+      "nome": "Estocada de Rasga-Escudo",
+      "trocar": [],
+      "antigo": "Golpe Estilhaçador (Rell Q)"
+    },
+    "RUN-HAB-rell-ferromante-queda-esmagadora": {
+      "nome": "Desmonte de Ferro e Retomada",
+      "trocar": [],
+      "antigo": "Ferromante: Queda Esmagadora (Rell W)"
     }
   }
 }

@@ -3633,178 +3633,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-qiyana-audacia — Audácia (Qiyana E)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 3 · rank: B · campeão: Qiyana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Qiyana investe em linha firme através do inimigo alvo, atravessando-o num arco elegante que corta a guarda na passagem. Quando o salto encaixa junto ao corte elemental, o disparo busca automaticamente o sujeito marcado pelo avanço.
-**Custo e limite:** O trajeto exige um alvo físico para impulsionar a passada e termina sempre numa distância fixa atrás ou ao lado dele. Se o rival recuar para perto de guardas fortes, a princesa aterrissa direto na emboscada.
+**Efeito narrativo:** O combatente corta o espaço em linha reta através do alvo, passando por ele num giro curto que rasga a guarda no caminho. Juntando o salto ao disparo do aro carregado, a lâmina já sai buscando quem acabou de receber o avanço.
+**Custo e limite:** A investida precisa de um corpo físico para puxar o impulso e para sempre a uma distância fixa atrás ou ao lado do inimigo. Se a presa recuar para perto de escolta fechada, quem saltou cai direto na tocaia.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Qiyana#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-qiyana-suprema-demonstracao-de-talento — Suprema Demonstração de Talento (Qiyana R)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 5 · rank: A · campeão: Qiyana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Qiyana dispara uma onda de choque que empurra todos os inimigos da faixa até baterem em parede, rio ou moita. O impacto faz o elemento inteiro explodir em cadeia ao longo da borda atingida, atordoando e rasgando quem estiver por perto.
-**Custo e limite:** Num pátio liso sem água, vegetação ou rocha na trajetória, a onda apenas empurra e não detona a explosão principal. Qualquer desvio antes da quina deixa o combo inteiro sem graça.
+**Efeito narrativo:** Uma onda de choque varre a faixa à frente e empurra os rivais até baterem em muro, água ou moita. No impacto, a borda inteira daquele trecho estoura em cadeia, atordoando e rasgando quem estiver perto da beirada.
+**Custo e limite:** Em pátio nu sem poça, folhagem nem parede no fim da reta, a onda só empurra e não acende o estouro principal. Qualquer passo de lado antes da quina desmonta a sequência toda.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Qiyana#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-quinn-rapina — Rapina (Quinn P)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 1 · rank: D · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Valor sobrevoa o campo de batalha e marca alvos próximos com um grito agudo que denuncia o ponto fraco no ombro ou no flanco. A próxima flechada de Quinn contra o marcado fere fundo e ainda apressa os passos e o ritmo da besta.
-**Custo e limite:** A ave alterna sozinha o foco entre oponentes ou espera técnicas da caçadora para remarcar quem interessa. Quando vários inimigos colam juntos, fica fácil perder o disparo no alvo errado.
+**Efeito narrativo:** A ave de caça ronda no alto e aponta o ponto fraco no ombro ou flanco de um alvo com um grito agudo. O próximo virote do atirador contra o marcado morde bem mais fundo e ainda apressa os passos e o braço da besta.
+**Custo e limite:** O bicho escolhe sozinho o próximo foco ou espera ordem das outras técnicas para trocar de presa. Quando o bando inimigo se amontoa, fica fácil gastar o disparo no alvo errado.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Quinn#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-quinn-investida-anuviante — Rasante ao Sol (Quinn Q)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quinn ordena que Valor dispare em rasante retilíneo e estoure penas e poeira no primeiro adversário acertado. O alvo e quem estiver colado levam uma estocada seca, ficam quase cegos por instantes e ganham a marca da presa.
-**Custo e limite:** A investida trava no primeiro obstáculo vivo no caminho, permitindo que alguém mais robusto absorva o voo no lugar do atirador inimigo. Errar o rasante deixa Quinn exposta a ataques diretos.
+**Efeito narrativo:** A ave desce em rasante reto e estoura penas e poeira na cara do primeiro adversário acertado. O alvo e quem está colado levam uma bicada seca, perdem quase toda a vista por alguns instantes e ganham a marca da presa.
+**Custo e limite:** O mergulho morre no primeiro corpo que entrar na frente, deixando um bruto mais cascudo engolir o voo no lugar do atirador. Errar o rasante deixa o usuário aberto ao troco direto.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Quinn#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-quinn-sentidos-apurados — Sentidos Apurados (Quinn W)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando ativa o chamado, Valor ergue voo bem alto e abre o terreno ao redor revelando matas fechadas, becos escuros e armadilhas ocultas. De modo contínuo, acertar presas marcadas sempre embala os pés e o gatilho da caçadora.
-**Custo e limite:** A leitura aérea não alcança quem some por invisibilidade mágica e demora para repetir o reconhecimento. Além disso, não entrega proteção física se uma emboscada já estiver em cima dela.
+**Efeito narrativo:** Ao ouvir o chamado, a ave sobe bem alto e varre a vizinhança com o olho, denunciando mato fechado, beco sem luz e ratoeira escondida. De quebra, cada flecha encaixada em alvo marcado sempre embala a passada e o gatilho.
+**Custo e limite:** A vigia aérea não acha quem sumiu por magia de camuflagem e demora para repetir a ronda. E olhar longe não ergue escudo nenhum se a emboscada já está no convés.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Quinn#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-quinn-salto — Salto (Quinn E)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 3 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quinn dispara contra o adversário, crava os calcanhares no peito dele para brecar sua corrida e quica para trás pousando na distância exata da besta. O tranco empurra o alvo um passo, deixa tudo lento e já pinta a marca de Valor.
-**Custo e limite:** Por sempre saltar na reta entre ela e o alvo, qualquer rival astuto antecipa o ponto de pouso e arma um golpe ali. No meio do arco, um empurrão ou atordoamento corta o recuo ao meio.
+**Efeito narrativo:** O atirador dispara contra o rival, finca os calcanhares no peito da presa para brecar a corrida e quica para trás pousando na medida exata da besta. O coice joga o alvo um passo atrás, pesa as pernas dele e já pinta a marca da ave.
+**Custo e limite:** Por sempre voltar na mesma reta entre os dois corpos, qualquer lutador esperto já calcula o ponto do pouso e espera armado ali. Um empurrão ou atordoamento no meio do arco corta o recuo na metade.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Quinn#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-quinn-retaguarda-do-inimigo — Retaguarda do Inimigo (Quinn R)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 5 · rank: B · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após breve fôlego de preparo, Valor agarra Quinn pelos ombros e dispara pelos ares cruzando rotas inteiras em velocidade impressionante. Ao encerrar o voo ou disparar a besta, a dupla mergulha num chuveiro de flechas que atinge todos ao redor e marca o alvo.
-**Custo e limite:** O preparo inicial se quebra se Quinn sofrer pancada direta ou atordoamento, forçando a recomeçar a decolagem. Em pleno ar, um simples arranhão inimigo derruba a formação e cobra fôlego alto.
+**Efeito narrativo:** Depois de um fôlego parado, a ave agarra o atirador pelos ombros e cruza rotas inteiras pelo alto em corrida de vento. Ao encerrar o voo ou disparar a besta, a dupla desce numa saraiva curta de flechas que atinge em volta e marca a presa.
+**Custo e limite:** Qualquer pancada direta ou trava corta o preparo no chão e obriga a recomeçar a decolagem. Já no ar, um simples arranhão inimigo derruba a dupla de volta às tábuas e cobra fôlego caro.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Quinn#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rakan-plumas-magicas — Plumas Mágicas (Rakan P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um manto de plumas alvas e douradas se assenta periodicamente sobre os ombros de Rakan, erguendo um escudo leve que amortece golpes. Cada golpe ou habilidade que acerta um adversário encurta a espera até a plumagem se fechar de novo.
-**Custo e limite:** A camada cede rápido sob fogo contínuo e só volta a se formar depois de um intervalo sem quebrar o ritmo. Sem alvos por perto para provocar, o vastaya fica bem mais frágil.
+**Efeito narrativo:** Um manto de plumas claras se fecha de tempo em tempo sobre os ombros do acrobata, levantando uma casca leve que amacia pancadas. Cada golpe ou técnica que acerta um adversário encurta a espera até a plumagem voltar a fechar.
+**Custo e limite:** A camada cede rápido sob tiro contínuo e só torna a se juntar se o usuário mantiver ritmo. Longe de alvos para provocar, o lutador fica bem mais fácil de derrubar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Rakan#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rakan-pena-reluzente — Pena Reluzente (Rakan Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rakan dispara uma pena encantada em linha reta que belisca o primeiro inimigo atingido e faz o manto brilhar em retorno. Logo depois, ou ao encostar num companheiro, a pena solta um pulso suave que fecha ferimentos leves ao redor.
-**Custo e limite:** O projétil morre em qualquer alvo menor na frente da trajetória, negando a cura se não tocar num combatente real. A cura só floresce depois de um instante ou de colar em alguém aliado.
+**Efeito narrativo:** Uma pena afiada voa reta, belisca o primeiro adversário acertado e faz o manto brilhar na volta. Pouco depois, ou assim que o usuário encosta num companheiro, a pena solta um pulso leve que fecha arranhões em roda.
+**Custo e limite:** O disparo para em qualquer peça miúda que cruze a linha, negando a cura se não tocar num combatente de verdade. O alívio só abre depois de um piscar ou ao colar num aliado.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Rakan#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rakan-entrada-triunfal — Entrada Triunfal (Rakan W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um giro teatral, Rakan salta até o ponto marcado no chão, para um piscar sob os pés dos adversários e explode para cima num redemoinho de penas. Quem estiver no círculo é jogado ao alto e perde a postura na hora.
-**Custo e limite:** Há uma pausa curta entre o pouso e o arremesso, tempo suficiente para inimigos atentos rolarem para fora da marca. Se for interrompido no voo, Rakan cai cercado sem levantar ninguém.
+**Efeito narrativo:** Com um giro vistoso, o acrobata salta até o ponto marcado no piso, segura um piscar sob os pés dos inimigos e explode para cima num redemoinho de penas. Todo mundo no círculo sobe pelos ares e perde a postura na mesma hora.
+**Custo e limite:** Existe uma pausa curta entre o pouso e o tranco vertical, tempo justo para rival ligeiro rolar para fora da roda. Se for cortado no meio do voo, cai cercado sem levantar ninguém.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Rakan#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rakan-danca-da-batalha — Dança da Batalha (Rakan E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rakan voa em arco gracioso até um aliado próximo, envolvendo o parceiro com uma couraça leve de plumas, e ainda pode repetir o salto logo depois. Ao lado de Xayah, o alcance aumenta bastante e a manobra vira fuga limpa.
-**Custo e limite:** Sem um companheiro vivo dentro da distância útil, a dança não oferece saída alguma. Um empurrão ou prisão no meio da pirueta trava o vastaya no pior lugar da briga.
+**Efeito narrativo:** O lutador voa em arco até um companheiro perto, vestindo o parceiro com uma casca leve de plumas, e ainda guarda fôlego para repetir o salto logo atrás. Junto de uma dupla afinada, o alcance estica longe e a manobra vira fuga limpa.
+**Custo e limite:** Sem aliado vivo dentro da distância útil, não existe apoio para tirar os pés do chão. Empurrão ou corrente no meio do giro larga o usuário no pior canto da briga.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Rakan#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rakan-rapidez — Rapidez (Rakan R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Rakan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O manto inteiro acende em brilho hipnótico e Rakan dispara em corrida vertiginosa pela frente de batalha. Todo inimigo que esbarra na trilha de penas leva um choque doce e caminha fascinado em direção ao dançarino, que ganha embalo no primeiro toque.
-**Custo e limite:** Para encantar a multidão, Rakan precisa atravessar colado no meio do perigo, expondo o corpo a pancadas diretas e travas. Qualquer proteção mental forte ou atordoamento corta o cortejo pela metade.
+**Efeito narrativo:** O manto inteiro acende em brilho que prende a vista enquanto o acrobata atravessa a frente de briga correndo solto. Todo inimigo que esbarra na trilha toma um choque doce e caminha enfeitiçado atrás dele, ainda rendendo embalo extra no primeiro toque.
+**Custo e limite:** Para encantar o bando, precisa passar colado no meio do ferro, expondo o couro a pancada direta e trava. Qualquer proteção de mente ou atordoamento corta o cortejo bem no meio.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Rakan#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rammus-casco-espetado — Casco Espetado (Rammus P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: C · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As placas duras e os espinhos do casco reforçam cada patada de Rammus, devolvendo força áspera proporcional à couraça que ele carrega. Quanto mais blindado fica o tatu-blindado, mais cada pancada pesada castiga o rival no contato.
-**Custo e limite:** Depende inteiramente de lutar de perto e manter a própria defesa íntegra. Se o oponente rasgar sua carapaça ou atacar apenas de longe, os espinhos quase não acham trabalho.
+**Efeito narrativo:** As placas grossas e os espinhos da casca engrossam cada patada da criatura, devolvendo tranco proporcional à blindagem carregada. Quanto mais couraça junta nas costas, mais pesado sai o soco no contato.
+**Custo e limite:** Funciona só na troca curta e exige manter a própria defesa em dia. Se o adversário descascar a blindagem ou só bater de longe, os espinhos quase não acham serviço.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Rammus#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rammus-bola-do-poder — Bola do Poder (Rammus Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rammus recolhe patas e focinho dentro da carapaça e começa a rolar ganhando velocidade crescente por estradas e trilhas. Ao bater num inimigo, solta um estouro seco que empurra quem está colado e pesa os joelhos do grupo.
-**Custo e limite:** A primeira barreira viva interrompe a corrida de uma vez, permitindo que escudeiros ou servos barrem o caminho do alvo principal. Enrolar a bola desfaz a postura fechada dos espinhos.
+**Efeito narrativo:** A criatura recolhe patas e cabeça para dentro das placas e sai rolando, ganhando corrida crescente por trilha e estrada. Ao bater num inimigo, solta um estouro seco que empurra quem está colado e pesa os joelhos em volta.
+**Custo e limite:** O primeiro corpo vivo no caminho trava a rolada na hora, deixando escudeiro ou figurante barrar o alvo de trás. Entrar na bola desfaz a postura fechada dos espinhos.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Rammus#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rammus-bola-curva-defensiva — Bola Curva Defensiva (Rammus W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rammus trava os pés e fecha as placas do corpo numa formação de ouriço, multiplicando a resistência contra pancadas e feitiços. Cada golpe físico que acerta sua carapaça rebate na mesma hora nos punhos ou lâminas do agressor.
-**Custo e limite:** Enquanto fica encolhido, sua marcha cai quase a passo de tartaruga e qualquer inimigo sensato dá meia-volta. Não bloqueia ferimentos contínuos que ignoram a armadura grossa.
+**Efeito narrativo:** O bicho trava as botas no chão e ergue as placas em formato de ouriço, multiplicando a resistência contra ferro e feitiço. Toda pancada física que acerta o casco rebate na hora no pulso ou lâmina de quem bateu.
+**Custo e limite:** Encolhido assim, anda devagar feito casco na areia e qualquer rival esperto vira as costas e sai. Não barra ferida contínua que atravessa por baixo da couraça grossa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Rammus#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rammus-provocacao-enlouquecedora — Provocação Enlouquecedora (Rammus E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um rosnado curto e olhar teimoso, Rammus irrita um adversário ou fera até forçá-lo a marchar e golpear apenas seu casco espetado. Enquanto o rival perde a cabeça, o tatu acelera os próprios golpes mantendo o casco em alerta.
-**Custo e limite:** A provocação só alcança quem já está bem próximo e falha contra alvos imunes ao descontrole mental. Puxar um oponente feroz demais sem a carapaça erguida pode custar caro.
+**Efeito narrativo:** Com um rosnado teimoso e cara dura, o lutador tira um adversário próximo do sério até obrigá-lo a marchar e bater só no casco espetado. Enquanto o rival perde a cabeça, o provocador acelera os próprios socos com o casco armado.
+**Custo e limite:** Só alcança quem já está perto demais e não pega em inimigo imune a provocações. Puxar um brutamontes sem fechar as placas antes cobra caro no couro.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Rammus#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rammus-colisao-ascendente — Colisão Ascendente (Rammus R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: A · campeão: Rammus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rammus salta bem alto — indo ainda mais longe se embalado na bola — e despenca abrindo rachaduras no solo que atrapalham o passo geral. Se cair rolando, joga o miolo para o alto e dispara tremores seguidos que sacodem até muralhas e torres.
-**Custo e limite:** A sombra do salto denuncia onde ele vai aterrissar, deixando espaço para inimigos ágeis saltarem da cratera. Depois de gastar a queda, Rammus fica sem mobilidade aérea para recuar.
+**Efeito narrativo:** O combatente pula bem alto — indo ainda mais longe se vier embalado na rolada — e despenca abrindo fendas no chão que atrapalham a corrida alheia. Caindo enrolado, joga o miolo para o alto e dispara tremores seguidos que sacodem até muro e torre.
+**Custo e limite:** A sombra da queda denuncia onde vai bater, dando chance para gente leve saltar fora da cratera. Depois de gastar o tombo, sobra pouca mobilidade para recuar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Rammus#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-reksai-furia-dos-xersai — Fúria dos Serrão-de-Túnel (Serrilha-do-Baixio P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mordidas e patadas alimentam uma cólera surda no interior da rainha xer'sai. Ao mergulhar sob a areia com esse calor acumulado, Serrilha-do-Baixio consome a fúria aos poucos para fechar rasgaduras e recompor a carapaça.
-**Custo e limite:** A regeneração só funciona escondida no subsolo e para assim que a fúria seca. Voltar à superfície antes da hora interrompe a cura e desperdiça o embalo conquistado.
+**Efeito narrativo:** Mordida e unhada alimentam uma raiva surda por dentro da fera escavadora. Mergulhar sob a areia com esse calor cheio gasta a fúria aos poucos para fechar rasgo e remendar a casca.
+**Custo e limite:** O remendo só acontece enterrado e corta na hora que a fúria acaba. Sair acima do solo cedo demais quebra o alívio e desperdiça o embalo reunido.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/RekSai#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-reksai-ira-da-rainha-sondar-presas — Ira da Rainha / Sondar Presas (Serrilha-do-Baixio Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em pé, Serrilha-do-Baixio emenda três varreduras violentas de garras que dilaceram tudo ao redor. Escavada na terra, cospe uma rajada de areia carregada do Vazio em linha reta que revela o contorno da presa escondida e acorda sua caçada.
-**Custo e limite:** No chão, o alcance das garras é curto; no subsolo, o disparo para no primeiro obstáculo sólido que encontrar. Errar a rajada subterrânea deixa a rainha cega para o paradeiro exato do alvo.
+**Efeito narrativo:** Em pé, a fera emenda três varreduras secas de garra que rasgam tudo em volta. Debaixo da terra, cospe uma rajada de areia turva em linha reta que desenha o contorno da presa escondida e acorda a caçada.
+**Custo e limite:** Acima do piso as garras cobrem curto alcance; no subsolo o jorro morre no primeiro muro ou obstáculo firme. Errar a sonda subterrânea deixa o bicho às cegas sobre onde a presa correu.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/RekSai#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-reksai-escavar-emergir — Escavar / Emergir (Serrilha-do-Baixio W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Serrilha-do-Baixio afunda no piso e corre mais depressa sob a terra, trocando os olhos por sensores que sentem cada passo ou tremor alheio nas redondezas. Quando rompe a superfície outra vez, arremessa inimigos próximos pelos ares com um solavanco brutal.
-**Custo e limite:** Enquanto anda enterrada, enxerga pouco além do próprio focinho e não consegue desferir mordidas comuns. Quem fica completamente imóvel escapa dos tremores até a criatura emergir às cegas.
+**Efeito narrativo:** A criatura afunda no solo e dispara mais rápido por baixo, trocando a vista por orelha aberta a cada passo e tremor das redondezas. Quando rompe a crosta de volta, arremessa todos os rivais perto pelos ares num tranco seco.
+**Custo e limite:** Enterrada, enxerga mal além do focinho e não morde nada de perto. Quem para quieto sem fazer tremor escapa do faro até a fera sair às cegas.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/RekSai#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-reksai-mordida-feroz-tunel — Mordida Feroz / Túnel (Serrilha-do-Baixio E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Acima do solo, a xer'sai crava as mandíbulas com força brutal, mordendo ainda mais fundo quando a fúria transborda. Debaixo da areia, abre um túnel comprido de duas bocas que ela reutiliza sempre que quiser cruzar muros ou cortar caminho.
-**Custo e limite:** Sem fúria cheia, a mordida perde seu corte implacável. Os túneis ficam visíveis na superfície e qualquer inimigo pode pisar em cima de uma entrada para desmoronar a passagem inteira.
+**Efeito narrativo:** Por cima da terra, o predador crava a mandíbula com peso brutal, mordendo ainda mais fundo quando a raiva está cheia. No subsolo, cava uma galeria comprida de duas bocas que pode ser usada de novo para cruzar parede ou cortar estrada.
+**Custo e limite:** Sem a raiva transbordando, a mordida perde o rasgo pior. As duas entradas do túnel ficam bem visíveis no chão e qualquer rival pode pisar em cima para desabar a passagem.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/RekSai#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-reksai-investida-do-vazio — Investida do Vazio (Serrilha-do-Baixio R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: S · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Todo adversário ferido recentemente pela rainha ganha o cheiro da presa marcada. Ao uivar, Serrilha-do-Baixio desaparece no chão longe do perigo e irrompe direto contra o alvo marcado, rasgando com violência maior quanto mais debilitado ele estiver.
-**Custo e limite:** Precisa tocar o inimigo antes para abrir a marca e não consegue trocar de alvo depois do mergulho. Se a vítima se afastar com teleporte ou escapar do cerco, o bote aterrissa em emboscada.
+**Efeito narrativo:** Todo inimigo ferido há pouco ganha cheiro de presa marcada. Com um uivo baixo, a criatura afunda no piso longe do perigo e irrompe direto no marcado, rasgando com violência maior quanto mais moído o alvo estiver.
+**Custo e limite:** Precisa tocar a vítima antes para abrir a marca e não troca de alvo depois que mergulha. Se a presa escapar por salto de feitiço para dentro de escolta, o bote sai direto no aperto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/RekSai#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rell-a-ferro-e-fogo — A Ferro e Fogo (Rell P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada estocada de lança ou técnica de Rell entorta o aço inimigo e arranca parte das proteções físicas e arcanas do adversário. O metal arrancado se cola temporariamente às próprias placas da cavaleira, reforçando seu avanço.
-**Custo e limite:** O enfraquecimento se acumula devagar e depende de manter contato contínuo contra os mesmos oponentes. Inimigos rápidos que escapam da lança deixam a ferromante sem reservas roubadas.
+**Efeito narrativo:** Cada estocada de lança ou truque entorta o metal inimigo e arranca parte da proteção física e arcana da vítima. O aço roubado gruda por um tempo nas próprias placas da cavaleira, engrossando a linha de frente.
+**Custo e limite:** O desgaste sobe devagar e pede contato seguido contra os mesmos rivais. Alvo arisco que foge da ponta deixa a usuária sem ferro extra para roubar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Rell#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rell-golpe-estilhacador — Golpe Estilhaçador (Rell Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rell estoca a lança de metal líquido numa linha reta, rompendo de uma só vez barreiras e escudos protetores de quem estiver no caminho antes de paralisar o alvo. É a abertura limpa que desfaz qualquer guarda aprontada.
-**Custo e limite:** O golpe exige alinhar bem a ponta estreita e carrega um balanço breve antes de sair, dando margem para esquiva lateral. Se o rival não tiver escudo nem aliado por perto, a quebra rende pouco.
+**Efeito narrativo:** A lança de metal líquido rasga em linha reta, partindo de uma vez só barreira e escudo de quem cruza o caminho antes de travar o alvo no lugar. É a abertura limpa que desmonta guarda montada.
+**Custo e limite:** O golpe exige alinhar bem a ponta estreita e carrega um balanço breve antes de sair, dando folga para quem sai de lado. Contra inimigo sem escudo nem escolta, o efeito rende bem menos.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Rell#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rell-ferromante-queda-esmagadora — Ferromante: Queda Esmagadora (Rell W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Montada, Rell dissolve o corcel em armadura pesada ao despencar sobre os inimigos, jogando todos para cima sob um escudo firme. Desmontada, remonta de súbito com embalo curto e prepara a próxima estocada para virar o alvo por cima do ombro.
-**Custo e limite:** Fora da sela, as placas grossas pesam demais e deixam a guerreira lenta para recuar ou perseguir. Um salto mal medido no meio dos rivais prende Rell sob chuva de golpes.
+**Efeito narrativo:** Montada, a cavaleira desmancha a montaria em armadura grossa ao cair sobre os inimigos, jogando todos para cima sob um escudo firme. Desmontada, volta para a sela num pulo curto e prepara a próxima estocada para virar o alvo por cima do ombro.
+**Custo e limite:** A pé, as placas pesadas arrastam os passos e complicam tanto fuga quanto perseguição. Um salto mal medido no meio da roda inimiga prende a lutadora sob chuva de pancadas.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Rell#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rell-investida-absoluta — Investida Absoluta (Rell E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Rell · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
