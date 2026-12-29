@@ -166,6 +166,7 @@
     CULTURE_BOND_CHANGED: ev('UVP_CULTURE_ENGINE', ['culture', 'before', 'after', 'reason', 'day'], [], 'O laço do bando com uma cultura mudou.'),
     NEWS_EDITION_DELIVERED: ev('UVP_LIVING_WORLD', ['edition', 'day', 'region', 'items', 'leadId'], [], 'Uma edição do jornal chegou ao navio (até 6 notícias, metade do mundo).'),
     DEED_RECORDED: ev('UVP_LIVING_WORLD', ['id', 'kind', 'code', 'region', 'witnessed', 'day'], [], 'Ato do bando do jogador registrado (só vira consequência quando alguém viu).'),
+    BOUNTY_PURSUIT_ARRIVED: ev('UVP_LIVING_WORLD', ['npcId', 'facId', 'rank', 'total', 'day'], [], 'Um caçador de recompensa ou a Marinha alcançou o capitão por causa do cartaz.'),
     BOUNTY_ISSUED: ev('UVP_LIVING_WORLD', ['posterId', 'alvo', 'valor', 'valorAntigo', 'day'], [], 'Cartaz BNT emitido ou valor novo de cartaz do bando do jogador.'),
     ISLAND_CHANGED: ev('UVP_NARRATOR', ['code', 'locId', 'name', 'sea'], ['UVP_VECTOR_MEMORY'], 'O navio chegou a outra ilha do atlas.'),
     ISLAND_DESTROYED: ev('UVP_CAUSALITY_ENGINE', ['locId', 'day'], ['UVP_WORLD_SYNC', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_PROCEDURAL_ENGINE', 'UVP_VECTOR_MEMORY'], 'Ilha destruída (destino interditado).'),
@@ -187,7 +188,7 @@
     CREW_ACTED_ALONE: ev('UVP_CREW_ENGINE', ['memberId', 'actId', 'scene', 'defies'], [], 'Tripulante agiu por conta própria (custo e efeito reais).'),
     CREW_ACTIVITY_DONE: ev('UVP_SYSTEMIC_ENGINES', ['memberId', 'activityId'], [], 'Tripulante fez uma atividade de bordo.'),
     COMBAT_TURN_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['turn', 'attackerId', 'defenderId', 'physicalDamageApplied', 'defenderHpAfter', 'defenderDefeated', 'sourceCancelled'], [], 'Um turno de combate foi resolvido.'),
-    CAPTAIN_DEFEATED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'berriesLost', 'hpAfter'], [], 'O capitão caiu numa luta e pagou o preço.'),
+    CAPTAIN_DEFEATED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'berriesLost', 'hpAfter', 'gearLost', 'memberTaken', 'bounty'], [], 'O capitão caiu numa luta e pagou o preço.'),
     SHIP_GAINED: ev('UVP_VOYAGE_ENGINE', ['name', 'how', 'hull'], [], 'O capitão passou a ter navio próprio.'),
     PLAYER_RESTED: ev('UVP_COMBAT_RESOLVER', ['fatigue', 'stamina'], ['UVP_POWER_ENGINE'], 'O capitão descansou.'),
     NAVAL_ATTACK_RESOLVED: ev('UVP_CAUSALITY_ENGINE', ['orgId', 'day', 'physicalDamage'], [], 'Ataque naval contra uma organização.'),
@@ -202,6 +203,7 @@
     POWER_TECHNIQUE_USED: ev('UVP_POWER_ENGINE', ['systemId', 'techniqueId', 'stage', 'cost'], [], 'Técnica usada (custo de energia).'),
     FRUIT_EATEN: ev('UVP_POWER_ENGINE', ['fruit', 'type', 'reason'], [], 'O capitão comeu uma Akuma no Mi.'),
     GEAR_ACQUIRED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'rank', 'source'], [], 'Peça de equipamento ganha.'),
+    GEAR_STOLEN: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'foeId'], [], 'Quem derrubou o capitão levou uma peça dele.'),
     GEAR_BOUGHT: ev('UVP_EQUIPMENT_ENGINE', ['itemId', 'locId', 'price'], [], 'Peça comprada na loja do porto.'),
     GEAR_SOLD: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'value'], [], 'Peça vendida.'),
     GEAR_EQUIPPED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'slot', 'previous'], [], 'Peça equipada.'),
@@ -2435,7 +2437,8 @@
       );
     }
 
-    if (!o.noCache) {
+    // Antes de o texto do mundo chegar, a ficha sai incompleta: não fica guardada.
+    if (!o.noCache && UVP_PACOTES.pronto('mundo')) {
       if (_bgCache.size >= BG_CACHE_MAX) {
         const firstKey = _bgCache.keys().next().value;
         if (firstKey !== undefined) _bgCache.delete(firstKey);
@@ -4285,15 +4288,13 @@
   const COLECAO_MESTRE = new Set(['SECRETS_SEED_20', 'CULTURE_MILESTONES', 'CULTURE_EVENTS', 'POWER_PACTS']);
   const PROSA_MIN = 40;
   const store = { entradas: null, porId: new Map(), df: null, avgLen: 1, erro: '' };
-  /** @type {Promise<boolean>|null} */
-  let pedido = null;
+  /** O que a enciclopédia lê: o índice e também o texto que cada ficha do catálogo recebe depois da abertura. */
+  const PACOTES = ['textos', 'mundo', 'jutsus', 'lore'];
 
   function dados() { return (typeof window !== 'undefined' && window.UVP_CODEX_DADOS) || null; }
-  /** A leitura da enciclopédia (public/js/codex/textos.js), se já chegou e se é da mesma versão do códex. */
+  /** A leitura da enciclopédia (public/js/codex/textos.js), se tudo o que ela usa já chegou, na mesma versão do códex. */
   function textos() {
-    const D = dados();
-    const T = (typeof window !== 'undefined' && window.UVP_CODEX_TEXTOS) || null;
-    return D && T && T.hash === D.hash ? T : null;
+    return PACOTES.every(UVP_PACOTES.juntar) ? window.UVP_CODEX_TEXTOS : null;
   }
 
   /**
@@ -4302,23 +4303,10 @@
    * @returns {Promise<boolean>} true quando a enciclopédia está pronta para ler
    */
   function carregar() {
-    if (textos()) return Promise.resolve(true);
-    if (pedido) return pedido;
-    const base = document.querySelector('script[src*="00-codex-dados.js"]');
-    if (!base) return Promise.resolve(false);
-    pedido = new Promise(done => {
-      const tag = document.createElement('script');
-      const end = ok => {
-        store.erro = ok ? '' : 'falhou';
-        if (!ok) { pedido = null; tag.remove(); }
-        done(ok);
-      };
-      tag.onload = () => end(Boolean(textos()));
-      tag.onerror = () => end(false);
-      tag.src = base.getAttribute('src').replace('00-codex-dados.js', 'codex/textos.js');
-      document.head.appendChild(tag);
+    return UVP_PACOTES.pedir(...PACOTES).then(ok => {
+      store.erro = ok ? '' : 'falhou';
+      return ok;
     });
-    return pedido;
   }
   function norm(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   function tokens(s) { return norm(s).split(/[^a-z0-9]+/).filter(t => t.length > 2 && !STOP.has(t)); }
@@ -4493,7 +4481,7 @@
     const D = dados();
     return {
       disponivel: !!textos(),
-      carregando: !!pedido && !textos(),
+      carregando: PACOTES.some(UVP_PACOTES.pedindo),
       versao: D ? D.versao : 0,
       hash: D ? D.hash : '',
       total: Object.values(categorias).reduce((a, n) => a + n, 0),
