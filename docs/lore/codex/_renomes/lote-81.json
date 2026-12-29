@@ -1,0 +1,505 @@
+{
+  "lote": 81,
+  "nomes": {
+    "RUN-HAB-ivern-semente-engatilhada": {
+      "nome": "Casca de Pólen Bravo",
+      "trocar": [],
+      "antigo": "Semente Engatilhada (Ivern E)"
+    },
+    "RUN-HAB-ivern-margarida": {
+      "nome": "Assobio do Colosso de Musgo",
+      "trocar": [],
+      "antigo": "Margarida! (Ivern R)"
+    },
+    "RUN-HAB-janna-brisa-de-impulso": {
+      "nome": "Esteira de Vento a Favor",
+      "trocar": [],
+      "antigo": "Brisa de Impulso (Janna P)"
+    },
+    "RUN-HAB-janna-ventania-uivante": {
+      "nome": "Tornado de Travessa Aberta",
+      "trocar": [],
+      "antigo": "Assobio de Beco Estreito (Janna Q)"
+    },
+    "RUN-HAB-janna-zefiro": {
+      "nome": "Andorinha de Proa Leve",
+      "trocar": [],
+      "antigo": "Botas de Alísio (Janna W)"
+    },
+    "RUN-HAB-janna-olho-da-tempestade": {
+      "nome": "Cinturão de Ar Retido",
+      "trocar": [],
+      "antigo": "Bonança de Vão de Vela (Janna E)"
+    },
+    "RUN-HAB-janna-moncao": {
+      "nome": "Olho Calmo de Ciclone",
+      "trocar": [],
+      "antigo": "Monção (Janna R)"
+    },
+    "RUN-HAB-jarvan-iv-cadencia-marcial": {
+      "nome": "Primeiro Peso de Aríete",
+      "trocar": [],
+      "antigo": "Cadência Marcial (Domício Barreto P)"
+    },
+    "RUN-HAB-jarvan-iv-ataque-do-dragao": {
+      "nome": "Bote de Rente ao Mastro",
+      "trocar": [],
+      "antigo": "Ataque do Dragão (Domício Barreto Q)"
+    },
+    "RUN-HAB-jarvan-iv-egide-de-ouro": {
+      "nome": "Carapaça de Roda Cheia",
+      "trocar": [],
+      "antigo": "Bandeira de Chapa Limpa (Domício Barreto W)"
+    },
+    "RUN-HAB-jarvan-iv-estandarte-demaciano": {
+      "nome": "Pavilhão de Aço Fincado",
+      "trocar": [],
+      "antigo": "Estandarte Demaciano (Domício Barreto E)"
+    },
+    "RUN-HAB-jarvan-iv-cataclisma": {
+      "nome": "Arena de Pedra Rachada",
+      "trocar": [],
+      "antigo": "Cataclisma (Domício Barreto R)"
+    },
+    "RUN-HAB-jax-investida-implacavel": {
+      "nome": "Cadência do Poste de Bronze",
+      "trocar": [],
+      "antigo": "Investida Implacável (Jax P)"
+    },
+    "RUN-HAB-jax-salto-atacante": {
+      "nome": "Voo de Baliza Firme",
+      "trocar": [],
+      "antigo": "Salto Atacante (Jax Q)"
+    },
+    "RUN-HAB-jax-energizar": {
+      "nome": "Cabeça de Brasa Âmbar",
+      "trocar": [],
+      "antigo": "Energizar (Jax W)"
+    },
+    "RUN-HAB-jax-contra-ataque": {
+      "nome": "Molinete de Desviar Chumbo",
+      "trocar": [],
+      "antigo": "Contra-Ataque (Jax E)"
+    },
+    "RUN-HAB-jax-grao-mestre-de-armas": {
+      "nome": "Guarda do Terceiro Estrondo",
+      "trocar": [],
+      "antigo": "Grão-Mestre de Armas (Jax R)"
+    },
+    "RUN-HAB-jayce-capacitor-hextec": {
+      "nome": "Sopro de Engrenagem Trocada",
+      "trocar": [],
+      "antigo": "Capacitor Hextec (Jayce P)"
+    },
+    "RUN-HAB-jayce-aos-ceus-disparo-chocante": {
+      "nome": "Marreta de Queda / Pelouro Voltaico",
+      "trocar": [],
+      "antigo": "Aos Céus! / Arco de Garfo Duplo (Jayce Q)"
+    },
+    "RUN-HAB-jayce-campo-eletrico-hipercarga": {
+      "nome": "Aro de Chispa / Gatilho em Frenesi",
+      "trocar": [],
+      "antigo": "Campo Elétrico / Hipercarga (Jayce W)"
+    },
+    "RUN-HAB-jayce-golpe-trovejante-portao-acelerador": {
+      "nome": "Tranco de Rebote / Arco de Embalo",
+      "trocar": [],
+      "antigo": "Golpe Trovejante / Portão Acelerador (Jayce E)"
+    },
+    "RUN-HAB-jayce-canhao-de-mercurio-martelo-de-mercurio": {
+      "nome": "Canhão de Dobradiça / Malho de Dobradiça",
+      "trocar": [],
+      "antigo": "Canhão de Mercúrio / Martelo de Mercúrio (Jayce R)"
+    },
+    "RUN-HAB-jhin-sussurro": {
+      "nome": "Tambor de Quatro Contas",
+      "trocar": [],
+      "antigo": "Sussurro (Jhin P)"
+    },
+    "RUN-HAB-jhin-granada-dancante": {
+      "nome": "Pote de Pólvora Ricochete",
+      "trocar": [],
+      "antigo": "Granada Dançante (Jhin Q)"
+    },
+    "RUN-HAB-jhin-florescer-mortal": {
+      "nome": "Risco de Chumbo Fino",
+      "trocar": [],
+      "antigo": "Florescer Mortal (Jhin W)"
+    },
+    "RUN-HAB-jhin-audiencia-cativa": {
+      "nome": "Roseta de Pólvora Oculta",
+      "trocar": [],
+      "antigo": "Audiência Cativa (Jhin E)"
+    },
+    "RUN-HAB-jhin-aclamacao": {
+      "nome": "Quatro Tiros de Mira Fincada",
+      "trocar": [],
+      "antigo": "Aclamação (Jhin R)"
+    },
+    "RUN-HAB-jinx-anime-se": {
+      "nome": "Sangue Quente de Queda",
+      "trocar": [],
+      "antigo": "Rojão de Boca de Cação (Jinx P)"
+    },
+    "RUN-HAB-jinx-trocando": {
+      "nome": "Catraca Curta e Morteiro de Ombro",
+      "trocar": [],
+      "antigo": "Trocando! (Jinx Q)"
+    },
+    "RUN-HAB-jinx-zap": {
+      "nome": "Estalo de Faísca Reta",
+      "trocar": [],
+      "antigo": "Zap! (Jinx W)"
+    },
+    "RUN-HAB-jinx-mordidinha-flamejante": {
+      "nome": "Trio de Tenazes Estouradas",
+      "trocar": [],
+      "antigo": "Caranguejos de Faísca! (Jinx E)"
+    },
+    "RUN-HAB-jinx-super-mega-missil-da-morte": {
+      "nome": "Torpedo de Pavio Longo",
+      "trocar": [],
+      "antigo": "Super Mega Míssil da Morte! (Jinx R)"
+    },
+    "RUN-HAB-ksante-instinto-valente": {
+      "nome": "Fenda de Troca Seca",
+      "trocar": [],
+      "antigo": "Instinto Valente (Tarek Mansur P)"
+    },
+    "RUN-HAB-ksante-golpes-de-ntofo": {
+      "nome": "Marretada de Puxar Fila",
+      "trocar": [],
+      "antigo": "Golpes de Ntofo (Tarek Mansur Q)"
+    },
+    "RUN-HAB-ksante-criador-de-caminhos": {
+      "nome": "Aríete de Trave Fechada",
+      "trocar": [],
+      "antigo": "Criador de Caminhos (Tarek Mansur W)"
+    },
+    "RUN-HAB-ksante-passo-forte": {
+      "nome": "Salto de Escudo de Laje",
+      "trocar": [],
+      "antigo": "Passo Forte (Tarek Mansur E)"
+    },
+    "RUN-HAB-ksante-forma-irrestrita": {
+      "nome": "Lâminas Soltas do Duelo",
+      "trocar": [],
+      "antigo": "Forma Irrestrita (Tarek Mansur R)"
+    },
+    "RUN-HAB-kaisa-segunda-pele": {
+      "nome": "Cinco Picadas de Casca Viva",
+      "trocar": [],
+      "antigo": "Segunda Pele (Najla Dantas P)"
+    },
+    "RUN-HAB-kaisa-chuva-icathiana": {
+      "nome": "Enxame de Ombro Aberto",
+      "trocar": [],
+      "antigo": "Chuva Icathiana (Najla Dantas Q)"
+    },
+    "RUN-HAB-kaisa-exploradora-do-vazio": {
+      "nome": "Flecha de Brilho Roxo",
+      "trocar": [],
+      "antigo": "Agulha de Fenda Rasteira (Najla Dantas W)"
+    },
+    "RUN-HAB-kaisa-sobrecarga": {
+      "nome": "Arranco de Casca Quente",
+      "trocar": [],
+      "antigo": "Sobrecarga (Najla Dantas E)"
+    },
+    "RUN-HAB-kaisa-instinto-assassino": {
+      "nome": "Mergulho de Marca Acesa",
+      "trocar": [],
+      "antigo": "Instinto Assassino (Najla Dantas R)"
+    },
+    "RUN-HAB-kalista-aprumo-marcial": {
+      "nome": "Passo de Lança e Juramento",
+      "trocar": [],
+      "antigo": "Aprumo Marcial (Kalista P)"
+    },
+    "RUN-HAB-kalista-perfurar": {
+      "nome": "Arpão de Fileira Corrida",
+      "trocar": [],
+      "antigo": "Perfurar (Kalista Q)"
+    },
+    "RUN-HAB-kalista-vigia": {
+      "nome": "Sentinela de Voto Pálido",
+      "trocar": [],
+      "antigo": "Vigia (Kalista W)"
+    },
+    "RUN-HAB-kalista-lacerar": {
+      "nome": "Arranco de Todas as Hastes",
+      "trocar": [],
+      "antigo": "Lacerar (Kalista E)"
+    },
+    "RUN-HAB-kalista-chamado-do-destino": {
+      "nome": "Puxão do Juramento de Guerra",
+      "trocar": [],
+      "antigo": "Chamado do Destino (Kalista R)"
+    },
+    "RUN-HAB-karma-impeto-ardente": {
+      "nome": "Pavios do Fôlego Gêmeo",
+      "trocar": [],
+      "antigo": "Ímpeto Ardente (Karma P)"
+    },
+    "RUN-HAB-karma-chama-interior": {
+      "nome": "Estalo de Jade Duplo",
+      "trocar": [],
+      "antigo": "Chama Interior (Karma Q)"
+    },
+    "RUN-HAB-karma-decisao-absorta": {
+      "nome": "Corda de Ouro Atado",
+      "trocar": [],
+      "antigo": "Decisão Absorta (Karma W)"
+    },
+    "RUN-HAB-karma-inspiracao": {
+      "nome": "Manto de Vento Translúcido",
+      "trocar": [],
+      "antigo": "Inspiração (Karma E)"
+    },
+    "RUN-HAB-karma-mantra": {
+      "nome": "Coro do Fôlego Antigo",
+      "trocar": [],
+      "antigo": "Mantra (Karma R)"
+    },
+    "RUN-HAB-karthus-desafio-da-morte": {
+      "nome": "Vigília Após a Queda",
+      "trocar": [],
+      "antigo": "Desafio da Morte (Karthus P)"
+    },
+    "RUN-HAB-karthus-devastar": {
+      "nome": "Estalo de Cova Verde",
+      "trocar": [],
+      "antigo": "Devastar (Karthus Q)"
+    },
+    "RUN-HAB-karthus-barreira-da-dor": {
+      "nome": "Cortina de Passo Pesado",
+      "trocar": [],
+      "antigo": "Barreira da Dor (Karthus W)"
+    },
+    "RUN-HAB-karthus-perverter": {
+      "nome": "Aro de Maré Fétida",
+      "trocar": [],
+      "antigo": "Perverter (Karthus E)"
+    },
+    "RUN-HAB-karthus-requiem": {
+      "nome": "Ladainha dos Pilares Pálidos",
+      "trocar": [],
+      "antigo": "Réquiem (Karthus R)"
+    },
+    "RUN-HAB-kassadin-pedra-do-vazio": {
+      "nome": "Placas de Cortar Feitiço",
+      "trocar": [],
+      "antigo": "Pedra do Vazio (Kassadin P)"
+    },
+    "RUN-HAB-kassadin-esfera-nula": {
+      "nome": "Bala de Calar Canto",
+      "trocar": [],
+      "antigo": "Esfera Nula (Kassadin Q)"
+    },
+    "RUN-HAB-kassadin-lamina-infera": {
+      "nome": "Faca de Beber Faísca",
+      "trocar": [],
+      "antigo": "Lâmina Ínfera (Kassadin W)"
+    },
+    "RUN-HAB-kassadin-forca-de-pulso": {
+      "nome": "Leque de Eco Sugado",
+      "trocar": [],
+      "antigo": "Força de Pulso (Kassadin E)"
+    },
+    "RUN-HAB-kassadin-caminhar-na-fenda": {
+      "nome": "Salto de Rasgar Ar",
+      "trocar": [],
+      "antigo": "Caminhar na Fenda (Kassadin R)"
+    },
+    "RUN-HAB-katarina-voracidade": {
+      "nome": "Colheita de Faca Caída",
+      "trocar": [],
+      "antigo": "Voracidade (Katarina P)"
+    },
+    "RUN-HAB-katarina-lamina-saltitante": {
+      "nome": "Adaga de Quique Curto",
+      "trocar": [],
+      "antigo": "Lâmina Saltitante (Katarina Q)"
+    },
+    "RUN-HAB-katarina-preparacao": {
+      "nome": "Faca ao Alto e Arranco",
+      "trocar": [],
+      "antigo": "Preparação (Katarina W)"
+    },
+    "RUN-HAB-katarina-shunpo": {
+      "nome": "Pulo de Rastro Curto",
+      "trocar": [],
+      "antigo": "Shunpo (Katarina E)"
+    },
+    "RUN-HAB-katarina-lotus-da-morte": {
+      "nome": "Pião de Facas Cruzadas",
+      "trocar": [],
+      "antigo": "Chuva de Navalha Cega (Katarina R)"
+    },
+    "RUN-HAB-kayle-ascensao-divina": {
+      "nome": "Asas de Três Brasas",
+      "trocar": [],
+      "antigo": "Ascensão Divina (Kayle P)"
+    },
+    "RUN-HAB-kayle-explosao-radiante": {
+      "nome": "Espada de Clarão Fendido",
+      "trocar": [],
+      "antigo": "Explosão Radiante (Kayle Q)"
+    },
+    "RUN-HAB-kayle-bencao-celestial": {
+      "nome": "Unguento de Ouro Quente",
+      "trocar": [],
+      "antigo": "Duas Penas de Sol (Kayle W)"
+    },
+    "RUN-HAB-kayle-lamina-de-fogo-estelar": {
+      "nome": "Gume de Fagulha Alta",
+      "trocar": [],
+      "antigo": "Lâmina de Fogo Estelar (Kayle E)"
+    },
+    "RUN-HAB-kayle-sentenca-divina": {
+      "nome": "Halo de Lâminas Caídas",
+      "trocar": [],
+      "antigo": "Cúpula de Fogo Branco (Kayle R)"
+    },
+    "RUN-HAB-kayn-a-foice-darkin": {
+      "nome": "Cabo em Queda de Braço",
+      "trocar": [],
+      "antigo": "Ceifador do Cabo Febril (Kayn P)"
+    },
+    "RUN-HAB-kayn-corte-ceifador": {
+      "nome": "Avanço de Arco Duplo",
+      "trocar": [],
+      "antigo": "Corte Ceifador (Kayn Q)"
+    },
+    "RUN-HAB-kayn-alcance-da-lamina": {
+      "nome": "Talho de Meia-Lua Rasa",
+      "trocar": [],
+      "antigo": "Alcance da Lâmina (Kayn W)"
+    },
+    "RUN-HAB-kayn-passo-das-sombras": {
+      "nome": "Travessia de Muro Vivo",
+      "trocar": [],
+      "antigo": "Passo das Sombras (Kayn E)"
+    },
+    "RUN-HAB-kayn-transgressao-do-umbral": {
+      "nome": "Esconderijo de Pele Alheia",
+      "trocar": [],
+      "antigo": "Transgressão do Umbral (Kayn R)"
+    },
+    "RUN-HAB-kennen-marca-da-tormenta": {
+      "nome": "Três Faíscas de Trava",
+      "trocar": [],
+      "antigo": "Marca da Tormenta (Kennen P)"
+    },
+    "RUN-HAB-kennen-shuriken-trovejante": {
+      "nome": "Estrela de Ferro Zunindo",
+      "trocar": [],
+      "antigo": "Shuriken Trovejante (Kennen Q)"
+    },
+    "RUN-HAB-kennen-surto-eletrico": {
+      "nome": "Chicote de Casaco Elétrico",
+      "trocar": [],
+      "antigo": "Surto Elétrico (Kennen W)"
+    },
+    "RUN-HAB-kennen-investida-relampago": {
+      "nome": "Novelo de Chispa Corrida",
+      "trocar": [],
+      "antigo": "Rabada de Enguia-Branca (Kennen E)"
+    },
+    "RUN-HAB-kennen-turbilhao-cortante": {
+      "nome": "Gaiola de Trovoada Girando",
+      "trocar": [],
+      "antigo": "Turbilhão Cortante (Kennen R)"
+    },
+    "RUN-HAB-khazix-ameaca-invisivel": {
+      "nome": "Peçonha de Tocaias Fechadas",
+      "trocar": [],
+      "antigo": "Ameaça Invisível (Raspal das Fendas P)"
+    },
+    "RUN-HAB-khazix-sabor-de-medo": {
+      "nome": "Tesoura de Presa Sozinha",
+      "trocar": [],
+      "antigo": "Sabor de Medo (Raspal das Fendas Q)"
+    },
+    "RUN-HAB-khazix-espinho-do-vazio": {
+      "nome": "Rajada de Farpas Acres",
+      "trocar": [],
+      "antigo": "Farpa de Olhar Torto (Raspal das Fendas W)"
+    },
+    "RUN-HAB-khazix-pulo": {
+      "nome": "Salto de Casca Aberta",
+      "trocar": [],
+      "antigo": "Pulo (Raspal das Fendas E)"
+    },
+    "RUN-HAB-khazix-massacre-do-vazio": {
+      "nome": "Sumiço de Mutações Novas",
+      "trocar": [],
+      "antigo": "Massacre do Vazio (Raspal das Fendas R)"
+    },
+    "RUN-HAB-kindred-marca-familiar": {
+      "nome": "Rótulo de Caça da Dupla",
+      "trocar": [],
+      "antigo": "Marca Familiar (Kindred P)"
+    },
+    "RUN-HAB-kindred-danca-de-flechas": {
+      "nome": "Salto de Setas Rápidas",
+      "trocar": [],
+      "antigo": "Dança de Flechas (Kindred Q)"
+    },
+    "RUN-HAB-kindred-frenesi-do-lobo": {
+      "nome": "Cercado da Fera de Névoa",
+      "trocar": [],
+      "antigo": "Frenesi do Lobo (Kindred W)"
+    },
+    "RUN-HAB-kindred-pesar-crescente": {
+      "nome": "Terceiro Bote da Mandíbula",
+      "trocar": [],
+      "antigo": "Pesar Crescente (Kindred E)"
+    },
+    "RUN-HAB-kindred-refugio-da-ovelha": {
+      "nome": "Trégua do Aro Prateado",
+      "trocar": [],
+      "antigo": "Círculo de Sal e Cal (Kindred R)"
+    },
+    "RUN-HAB-kled-skaarl-a-lagarto-covarde": {
+      "nome": "Sela de Bicho Frouxo",
+      "trocar": [],
+      "antigo": "Skaarl, a Lagarto Covarde (Kled P)"
+    },
+    "RUN-HAB-kled-armadilha-na-corda": {
+      "nome": "Gancho de Corda Curta",
+      "trocar": [],
+      "antigo": "Armadilha na Corda (Kled Q)"
+    },
+    "RUN-HAB-kled-tendencias-violentas": {
+      "nome": "Quatro Rachadas de Teima",
+      "trocar": [],
+      "antigo": "Tendências Violentas (Kled W)"
+    },
+    "RUN-HAB-kled-justar": {
+      "nome": "Ida e Volta na Sela",
+      "trocar": [],
+      "antigo": "Justar (Kled E)"
+    },
+    "RUN-HAB-kled-avancaaaaaaar": {
+      "nome": "Corneta de Bando Corrido",
+      "trocar": [],
+      "antigo": "Avançaaaaaaar!!! (Kled R)"
+    },
+    "RUN-HAB-kogmaw-surpresa-icathiana": {
+      "nome": "Bucho de Estouro Final",
+      "trocar": [],
+      "antigo": "Surpresa Icathiana (Papo-Ácido P)"
+    },
+    "RUN-HAB-kogmaw-cusparada-caustica": {
+      "nome": "Cuspe de Corroer Ferro",
+      "trocar": [],
+      "antigo": "Cusparada Cáustica (Papo-Ácido Q)"
+    },
+    "RUN-HAB-kogmaw-barragem-bio-arcana": {
+      "nome": "Papo Cheio de Chuva Ácida",
+      "trocar": [],
+      "antigo": "Barragem Bio-Arcana (Papo-Ácido W)"
+    }
+  }
+}
