@@ -2233,178 +2233,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-kayn-passo-das-sombras — Passo das Sombras (Kayn E)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 3 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Afunda o corpo na penumbra da alvenaria para atravessar paredes, amuradas e rochas sólidas feito fumaça viva, remendando cortes leves enquanto escorrega pelos vãos invisíveis da fortaleza ou do convés fechado.
-**Custo e limite:** Qualquer golpe certeiro devolve peso à carne e encurta a travessia; em campo limpo sem muro por perto, a forma se desfaz quase na hora.
+**Efeito narrativo:** O corpo escorre para dentro da alvenaria e atravessa paredão, amurada ou rocha inteira feito fumaça viva, remendando cortes rasos enquanto desliza pelos vãos fechados da fortaleza ou do porão.
+**Custo e limite:** Qualquer golpe certeiro devolve peso à carne e encurta o passeio; em terreno limpo sem muro onde enfiar o ombro, o truque morre quase na hora.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kayn#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-transgressao-do-umbral — Transgressão do Umbral (Kayn R)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 5 · rank: S · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Escorrega para dentro de um rival já arranhado pelo seu ferro, viajando oculto sob a pele alheia até rasgar a saída com a foice aberta ou sugar vida farta para si quando Rhaast governa o braço.
-**Custo e limite:** Exige ter tirado sangue do alvo instantes antes; se o hospedeiro corre para o meio dos companheiros, Kayn salta direto numa emboscada.
+**Efeito narrativo:** Quem ataca escorrega para dentro de um rival já riscado pelo seu ferro, viajando oculto sob a pele alheia até saltar para fora com a foice aberta — ou arrancar fôlego gordo da presa quando o cabo faminto domina o braço.
+**Custo e limite:** Só abre passagem se tiver tirado sangue do alvo um instante antes; se o hospedeiro correr para junto dos amigos, o salto cai no meio de uma emboscada.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kayn#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-marca-da-tormenta — Marca da Tormenta (Kennen P)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 1 · rank: C · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada impacto carregado de Kennen cola uma faísca azulada na roupa do oponente; somadas as marcas no mesmo peito, um estalo forte trava músculos e articulações no lugar enquanto devolve fôlego rápido ao pequeno mestre.
-**Custo e limite:** Quem recua para longe e espera a eletricidade escorrer para a terra apaga o sinal antes que a descarga paralise a guarda.
+**Efeito narrativo:** Cada impacto carregado gruda uma chispa azulada no casaco do oponente; juntando três sinais no mesmo peito, um estalo forte trava músculos e juntas no lugar enquanto devolve fôlego rápido ao lutador.
+**Custo e limite:** Quem se afasta e espera a carga escorrer para a terra apaga o sinal antes que a trava congele a guarda.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kennen#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-shuriken-trovejante — Shuriken Trovejante (Kennen Q)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara uma estrela metálica zunindo em linha reta, encharcada de raio seco, que crava no primeiro ombro alcançado e acende uma fagulha estática sob o tecido. O silvo corta o vento antes mesmo de o brilho chegar.
-**Custo e limite:** Qualquer caixa, marujo ou escudo interposto absorve a estrela inteira, protegendo quem fica alinhado atrás da barreira.
+**Efeito narrativo:** A mão dispara uma estrela de ferro zunindo numa reta limpa, encharcada de raio seco, que espeta o primeiro ombro achado e deixa uma fagulha acesa sob o pano. O assobio corta o ar antes mesmo de a luz chegar.
+**Custo e limite:** Qualquer caixote, marujo ou escudo no meio da linha engole a peça inteira e livra quem se esconde logo atrás.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kennen#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-surto-eletrico — Surto Elétrico (Kennen W)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Impregna cada arremesso recorrente com carga extra e, quando libera o surto, chicoteia arcos de relâmpago do próprio casaco para atingir de uma vez todos os oponentes já salpicados pelas faíscas da tempestade.
-**Custo e limite:** Disparado contra quem não traz sinal elétrico algum, o pulso cai no chão sem morder, exigindo preparação prévia com estrela ou investida.
+**Efeito narrativo:** De vez em quando um arremesso sai com carga dobrada e, ao disparar o surto, chicoteia arcos de raio do próprio casaco para atingir juntos todos os rivais já salpicados pelas chispas.
+**Custo e limite:** Soltado contra quem não traz sinal elétrico nenhum, o choque se perde no piso sem morder — precisa preparar o alvo antes.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kennen#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-investida-relampago — Rabada de Enguia-Branca (Kennen E)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 3 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Encolhe o corpo num novelo de faíscas brancas que desliza pelo meio das tropas eletrizando cada perna raspada, e desfaz a bola logo depois lançando golpes acelerados com cheiro de ferro chovido.
-**Custo e limite:** Enquanto corre embrulhado no raio, não consegue mirar estrelas nem aparar pancadas, perdendo embalo se um tranco seguro travar sua rota.
+**Efeito narrativo:** O lutador se encolhe num novelo de faíscas brancas que desliza pelo meio das filas dando choque em cada perna raspada, e desfaz a bola logo depois para bater em ritmo acelerado com cheiro de ferro molhado.
+**Custo e limite:** Enquanto corre embrulhado no raio, não consegue mirar estrela nem aparar porrada, perdendo o embalo se um tranco travar o caminho.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kennen#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-turbilhao-cortante — Turbilhão Cortante (Kennen R)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 5 · rank: A · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Convoca uma gaiola giratória de relâmpagos em volta do próprio corpo, endurecendo a postura enquanto raios sucessivos castigam todo inimigo dentro do aro e acumulam travas elétricas sobre o grupo inteiro.
-**Custo e limite:** A tempestade anda colada aos pés de Kennen e consome grande esforço; adversários ágeis recuam para fora do círculo e esperam a nuvem passar.
+**Efeito narrativo:** Uma gaiola de raios gira em torno do corpo, endurecendo a postura enquanto descargas seguidas batem em todo rival dentro do aro e acumulam travas elétricas sobre o grupo inteiro.
+**Custo e limite:** A tormenta acompanha só os pés de quem conjura e pesa pesado no fôlego; gente ágil sai da roda e espera o clarão acabar.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kennen#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-khazix-ameaca-invisivel — Ameaça Invisível (Raspal das Fendas P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que fica fora da vista inimiga atrás de arbustos, caixas ou fumaça lavanda, as garras de quitina de Raspal das Fendas escurecem com peçonha da fenda roxa; o próximo talho abre ferida mais funda e deixa as pernas da presa pesadas.
-**Custo e limite:** A carga venenosa some assim que o caçador permanece exposto à luz aberta, onde lanternas e vigias atentos negam qualquer emboscada.
+**Efeito narrativo:** Basta sumir da vista atrás de moita, pilha de caixas ou fumaça espessa para as garras escurecerem com peçonha fresca; o próximo corte rasga mais fundo e deixa as botas da presa arrastadas.
+**Custo e limite:** A peçonha seca assim que o caçador fica parado no claro, onde lampião aceso e vigia esperto matam qualquer tocaia.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Khazix#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-khazix-sabor-de-medo — Sabor de Medo (Raspal das Fendas Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rasga o alvo de perto com as foices articuladas dos braços; quando a presa está isolada longe de aliados, a fenda roxa vibra na carapaça e multiplica a fúria do corte contra couraça e tendão. Com evolução, as garras crescem e atacam em cadência mais rápida.
-**Custo e limite:** Perde grande parte do terror contra inimigos que lutam ombro a ombro; metido no meio de um grupo compacto, o rasgo apenas arranha.
+**Efeito narrativo:** O bicho rasga de perto com as foices dobráveis dos braços; se a vítima estiver sozinha longe de colegas, a carapaça vibra e multiplica a violência do talho sobre pele e tendão. Com o corpo maduro, ganha alcance e bate em ritmo mais curto.
+**Custo e limite:** Perde quase todo o peso contra inimigos colados ombro a ombro; dentro de um bolo compacto, a foice só faz cócegas.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Khazix#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-khazix-espinho-do-vazio — Farpa de Olhar Torto (Raspal das Fendas W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cospe espinhos quitinosos do lombo que estouram numa poça acre de energia da fenda, arrastando passos e ferindo quem cruza o jato enquanto costuram rachaduras na carapaça se ele estiver perto da explosão. Evoluído, dispara um leque triplo que revela alvos arredios.
-**Custo e limite:** O primeiro tronco ou marinheiro no caminho segura o espinho inteiro, e atirar de muito longe nega ao inseto o efeito de remendo.
+**Efeito narrativo:** O lombo cospe farpas duras que rebentam numa poça azeda, atrasando passos e mordendo quem cruza o jato enquanto remendam rachaduras na própria casca se o estouro for perto. Evoluído, solta um leque triplo que delata fujões.
+**Custo e limite:** O primeiro tronco ou marujo na frente barra a farpa inteira, e disparar longe demais nega o efeito de remendo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Khazix#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-khazix-pulo — Pulo (Raspal das Fendas E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dobra as patas traseiras e salta num arco largo por cima de rochas, amuradas ou mastros caídos para desabar com garras abertas sobre o alvo. As asas evoluídas alongam o voo e permitem novo salto imediato após derrubar uma presa.
-**Custo e limite:** Atira o corpo sem rede direto no ponto de queda; travado no ar ou com o solo escorregadio, vira presa fácil diante de lanças prontas.
+**Efeito narrativo:** As patas traseiras se comprimem e jogam o corpo num arco comprido por cima de rocha, amurada ou mastro tombado para cair de garras abertas sobre o alvo. Quando evoluem as asas, o voo espicha e recarrega na hora após derrubar uma presa.
+**Custo e limite:** Manda o corpo sem corda direto no ponto da queda; travado no ar ou pisando em piso ensaboado, vira alvo dado contra lança pronta.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Khazix#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-khazix-massacre-do-vazio — Massacre do Vazio (Raspal das Fendas R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Apaga a silhueta em estalo violeta para correr camuflado pelo meio da briga, rearmando a peçonha das garras entre cada aparição e adaptando o próprio corpo com mutações de carapaça, asas ou espinhos.
-**Custo e limite:** A camuflagem dura um piscar e se desfaz diante de chamas largas, golpes em varredura ou esbarrão acidental contra um ombro rival.
+**Efeito narrativo:** O vulto apaga num estalo violeta para correr fora da vista pelo meio da briga, recarregando a peçonha das garras entre cada sumiço e adaptando a própria carne com asas, farpas ou casca mais espessa.
+**Custo e limite:** O disfarce segura só um suspiro e cai diante de labareda larga, varredura de área ou esbarrão bobo no ombro de um rival.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Khazix#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kindred-marca-familiar — Marca Familiar (Kindred P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: S · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A Ovelha assinala uma presa mortal enquanto o Lobo marca feras errantes pelo mar e pelas matas; cumprir essas caçadas afia a mira da dupla, alargando o alcance do arco e endurecendo as mordidas e flechas do par.
-**Custo e limite:** O sinal avisa tanto a vítima quanto os bandos próximos com antecedência, atraindo escoltas inteiras para proteger quem carrega a marca.
+**Efeito narrativo:** A arqueira marca uma presa armada enquanto a fera parceira escolhe bichos errantes pelas matas e enseadas; cumprir essas caçadas estica o tiro do arco e deixa cada flecha e mordida mais pesada.
+**Custo e limite:** O sinal avisa tanto o marcado quanto os bandos vizinhos com folga, chamando escolta inteira para proteger o alvo.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kindred#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kindred-danca-de-flechas — Dança de Flechas (Kindred Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: SS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A Ovelha salta com leveza por sobre tábuas e raízes, soltando flechas pálidas em pleno ar contra os ameaçadores mais próximos e puxando a corda mais ligeiro ao tocar o chão outra vez.
-**Custo e limite:** O salto é curto e as setas buscam quem estiver à frente primeiro, permitindo que escudeiros engulam o tiro no lugar do alvo ferido.
+**Efeito narrativo:** Um pulo leve cruza tábuas e raízes enquanto o arco cospe flechas pálidas ainda no ar contra os mais próximos, e o braço puxa a corda mais depressa assim que as solas tocam o chão.
+**Custo e limite:** O salto é curto e as setas acertam quem vem à frente primeiro, deixando escudeiro engolir o tiro no lugar de quem já sangra.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kindred#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kindred-frenesi-do-lobo — Frenesi do Lobo (Kindred W)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: SS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Traça uma roda enevoada no terreno onde o Lobo se solta em fumaça azulada para morder sem descanso quem pisar dentro, sobretudo o alvo fustigado pela Ovelha. Enquanto ela dança dentro do círculo, o vigor volta e o próximo salto chega antes.
-**Custo e limite:** Deixar a neblina interrompe imediatamente a fúria do companheiro, puxando o Lobo de volta ao calcanhar e devolvendo lentidão aos pés.
+**Efeito narrativo:** A neblina desenha um círculo no terreno onde a fera parceira corre solta mordendo sem trégua quem pisa dentro, sobretudo quem a arqueira fustigou. Dançar dentro da roda recupera fôlego e antecipa o próximo salto.
+**Custo e limite:** Sair do cercado corta a fúria da fera na hora, puxando-a de volta ao calcanhar e devolvendo demora aos pés.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kindred#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kindred-pesar-crescente — Pesar Crescente (Kindred E)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 3 · rank: SS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava um presságio frio que pesa as botas do inimigo; duas flechas seguidas despertam o Lobo, que dispara do ar com mandíbula aberta para morder fundo quem já está quase sem fôlego.
-**Custo e limite:** Se a vítima escapa da mira ou se esconde atrás de cobertura antes da mordida final, o feitiço apaga sem causar o bote.
+**Efeito narrativo:** Um frio seco gruda nas pernas do rival; duas flechadas seguidas acordam a fera parceira, que salta com a boca aberta para morder fundo quem já está quase sem fôlego.
+**Custo e limite:** Se a presa sair da mira ou se abrigar atrás de cobertura antes da terceira batida, o feitiço morre sem chamar o bote.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kindred#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kindred-refugio-da-ovelha — Círculo de Sal e Cal (Kindred R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: SSS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abate o solo com um círculo prateado onde ninguém — amigo ou rival — pode cruzar para a morte; ferimentos param à beira do fim até a luz apagar e devolver alívio súbito a todos que ficaram dentro da roda.
-**Custo e limite:** Poupa adversários com a mesma teimosia que salva aliados, podendo manter de pé o capitão inimigo para virar a briga quando a calma termina.
+**Efeito narrativo:** Um risco prateado fecha o piso numa roda onde ninguém — aliado ou inimigo — consegue cruzar pro outro lado; ferimento estaciona na beira do fim até o brilho apagar e trazer alívio súbito a todos dentro da marca.
+**Custo e limite:** Segura de pé rival com a mesma teimosia que salva parceiro, capaz de manter vivo o capitão inimigo para virar a briga depois.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kindred#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kled-skaarl-a-lagarto-covarde — Skaarl, a Lagarto Covarde (Kled P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Kled cavalga a lagarta escamosa Skaarl, que absorve pancadas pesadas até se assustar e sair correndo; a pé, o velho ranzinza saca sua garrucha curta e parte para a machadada bruta, juntando coragem suficiente para fazer a montaria retornar.
-**Custo e limite:** Desmontado, Kled manca devagar e precisa caçar briga de perto para encher coragem, sem qualquer ganho ao tentar fugir da roda.
+**Efeito narrativo:** O briguento monta uma lagarta escamosa arisca que engole cacetadas até se assustar e sair correndo; a pé, puxa a garrucha curta e parte para a machadada bruta, juntando brio até o bicho voltar.
+**Custo e limite:** Sem a montaria ele manca lento e precisa buscar porrada de perto para encher coragem — correr da briga não rende nada.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Kled#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kled-armadilha-na-corda — Armadilha na Corda (Kled Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Montado, arremessa uma armadilha enferrujada amarrada em corda que morde o tornozelo, estanca curas e puxa o alvo na direção do machado; a pé, dispara a garrucha cheia de pregos e recua com o coice do tiro.
-**Custo e limite:** Manter a corda esticada exige acompanhar o tranco de perto; se o inimigo corre rápido para longe, os dentes soltam antes do puxão.
+**Efeito narrativo:** Na sela, joga uma boca de ferro enferrujada amarrada numa corda que morde o tornozelo, estanca curativo e puxa o alvo pro machado; a pé, estoura a garrucha entupida de prego e pula para trás no coice.
+**Custo e limite:** Segurar a corda esticada exige colar junto do tranco; se o inimigo disparar longe, os dentes largam antes do puxão.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Kled#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kled-tendencias-violentas — Tendências Violentas (Kled W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos a teimosia ferve e Kled desfere uma sequência frenética de golpes velozes com a alabarda, encerrada por uma desabada pesada capaz de rachar encouraçados resistentes.
-**Custo e limite:** O acesso de fúria dispara no primeiro alvo que aparecer pela frente, desperdiçando o ritmo num caixote ou barril se não segurar o braço.
+**Efeito narrativo:** De tempo em tempo a teimosia ferve e o braço descarrega uma sequência frenética de cortes curtos com a alabarda, fechada por uma pancada pesada que racha armadura dura.
+**Custo e limite:** O acesso estoura no primeiro alvo que aparecer na ponta, torrando o embalo em barril ou caixote se o sujeito não segurar o pulso.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Kled#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kled-justar — Justar (Kled E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A galope sobre Skaarl, avança raspando poeira para atravessar o peito do inimigo e marcar o casaco dele, podendo virar a rédea logo em seguida para tornar a cruzar exatamente pelo mesmo oponente em um único embalo.
-**Custo e limite:** Sem a lagarta por perto o truque não existe, e passar batido sem tocar em ninguém deixa o retorno morto na bota.
+**Efeito narrativo:** Em disparada na montaria, raspa poeira atravessando o peito do inimigo e risca o casaco dele, podendo puxar rédea logo depois para cruzar de volta exatamente pelo mesmo rival num embalo só.
+**Custo e limite:** A pé esse truque não existe, e passar vazio sem raspar em ninguém deixa o retorno morto na bota.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Kled#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kled-avancaaaaaaar — Avançaaaaaaar!!! (Kled R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Kled · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sopra uma corneta rachada e lança Skaarl num disparo ensurdecedor que levanta rastro de poeira acelerando aliados atrás dele, envolve o cavaleiro numa couraça crescente e empurra o primeiro inimigo atingido com um trombão brutal.
-**Custo e limite:** A corrida faz barulho de trovoada e curva devagar, dando tempo para vigias saírem da estrada ou fecharem o portão à frente.
+**Efeito narrativo:** Uma corneta rachada berra e lança a corrida numa ventania de poeira que acelera todo companheiro atrás, ergue casca grossa no cavaleiro e joga o primeiro inimigo atingido num trombão pesado.
+**Custo e limite:** A arrancada faz barulho de trovão e faz curva devagar, dando folga para vigia sair da estrada ou bater o portão na cara.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Kled#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kogmaw-surpresa-icathiana — Surpresa Icathiana (Papo-Ácido P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mesmo abatido, o bicho nascido da fenda roxa continua correndo em disparada enquanto a barriga acende com brilho ácido de lavanda, buscando encostar nos matadores antes de rebentar em gosma corrosiva que ignora qualquer couraça.
-**Custo e limite:** Não salva a própria carcaça depois da queda, e inimigos com perna leve atravessam o raio antes do estouro derradeiro.
+**Efeito narrativo:** Mesmo abatido, o bicho ainda dispara em corrida curta com o bucho acendendo de ácido roxo, tentando colar em quem o derrubou antes de rebentar numa gosma que atravessa qualquer chapa.
+**Custo e limite:** Não salva a própria pele depois da queda, e gente de perna leve sai do raio antes do estouro final.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/KogMaw#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kogmaw-cusparada-caustica — Cusparada Cáustica (Papo-Ácido Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cospe uma bola ácida amarelada e roxa em linha reta que derrete chapas de ferro e enfraquece proteções mágicas no primeiro corpo molhado, enquanto a mandíbula mantém ritmo natural mais veloz de disparo.
-**Custo e limite:** Para na primeira guarda, escudo ou barril colocado na frente e passa batido se o adversário der passo curto de lado.
+**Efeito narrativo:** Cospe uma bola ácida amarelada numa reta seca que derrete chapa de ferro e enfraquece proteção arcana no primeiro corpo molhado, enquanto a mandíbula mantém ritmo natural ligeiro para seguir atirando.
+**Custo e limite:** Para na primeira guarda, escudo ou barril posto na frente e passa batida se o rival der um passo curto de lado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/KogMaw#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kogmaw-barragem-bio-arcana — Barragem Bio-Arcana (Papo-Ácido W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Infla as glândulas do pescoço para cuspir jatos ácidos a distâncias muito maiores, corroendo carne dura e monstros avantajados em proporção ao próprio tamanho deles enquanto a boca pinga vapor roxo.
-**Custo e limite:** O corpo molenga fica indefeso quando para para arremessar e, assim que o pescoço murcha, o alcance encolhe drasticamente.
+**Efeito narrativo:** O pescoço infla para cuspir jato ácido a distâncias bem maiores, corroendo carne dura e fera graúda em proporção ao próprio tamanho delas enquanto a boca solta vapor azedo.
+**Custo e limite:** O corpo mole fica fácil de alcançar quando para para atirar e, murchando o papo, o alcance encolhe drasticamente.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/KogMaw#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kogmaw-gosma-do-vazio — Gosma do Vazio (Papo-Ácido E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
