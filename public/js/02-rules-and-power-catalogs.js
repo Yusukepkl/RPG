@@ -689,6 +689,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   naval_inspection: { label: 'Passar pela inspeção do porto', port: true },
   repair_ship: { label: 'Reparar o navio', port: true, ship: true },
   buy_boat: { label: 'Comprar um barco', port: true },
+  buy_nav_gear: { label: 'Comprar instrumento de navegação', port: true },
   buy_item: { label: 'Comprar equipamento', port: true },
   sell_item: { label: 'Vender equipamento', port: true },
   repair_item: { label: 'Reparar equipamento', port: true },
@@ -747,7 +748,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   arc_act: { label: 'Agir no arco' },
   // Procedural
   procedural_place: { label: 'Procurar gente e serviço na ilha', island: true },
-  procedural_event: { label: 'Provocar um encontro ou achado' }
+  procedural_event: { label: 'Provocar um encontro ou achado' },
+  explore_part: { label: 'Explorar um lugar da ilha', port: true, island: true }
 }).map(([id, rule]) => [id, Object.freeze(rule)])));
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
@@ -759,7 +761,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   train_power: 'train_power', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
-  buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
+  explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -1386,6 +1388,50 @@ function visitNextPlaceOnIsland(m) {
   if (typeof addLedger === 'function') addLedger('LUGAR', `Novo lugar visitado em ${m.name}: ${next.name} (${next.role}).`);
   if (typeof saveState === 'function') saveState();
   return next;
+}
+
+/**
+ * Partes da ilha longe do cais: ruína, gruta e vila escondida. Cada uma custa dias e mantimentos, e só se
+ * explora uma vez. `finds` diz o que ela rende (UVP_VOYAGE_ENGINE.explorePart paga pelos motores que já existem).
+ * hours: 24 a 72 (UVP_WORLD_SIM.advanceHours). berries: faixa antes do ajuste de preço do mar.
+ */
+const ISLAND_PART_KINDS = Object.freeze({
+  ruina: Object.freeze({
+    label: 'Ruína', days: 2, suppliesPerDay: 4, finds: 'peca', berries: Object.freeze([3000, 9000]), hint: 'Dá para achar peça antiga e moeda velha.',
+    names: Object.freeze(['Torre sem Telhado', 'Muralha Engolida', 'Templo Afundado', 'Forte dos Degraus Partidos', 'Aqueduto Quebrado', 'Salão das Colunas Caídas']),
+    go: 'O mato fecha atrás de quem passa, e as pedras começam a ter canto reto.',
+    after: 'No segundo dia, uma laje cede e mostra o que ninguém vinha buscar há muito tempo.'
+  }),
+  gruta: Object.freeze({
+    label: 'Gruta', days: 1, suppliesPerDay: 3, finds: 'agua', berries: Object.freeze([4000, 12000]), hint: 'Dá para encher o barril e tirar o que a maré guardou.',
+    names: Object.freeze(['Gruta da Maré Baixa', 'Boca do Eco', 'Gruta dos Morcegos Brancos', 'Fenda da Água Doce', 'Gruta do Teto Azul', 'Garganta Fria']),
+    go: 'A entrada só aparece quando a água desce, e a lanterna mal alcança a parede do outro lado.',
+    after: 'No fundo corre água doce, e a areia guarda o que muito naufrágio trouxe.'
+  }),
+  vila: Object.freeze({
+    label: 'Vila escondida', days: 3, suppliesPerDay: 3, finds: 'gente', berries: Object.freeze([0, 0]), hint: 'Dá para conhecer gente que não aparece no porto.',
+    names: Object.freeze(['Vila do Fim da Trilha', 'Aldeia das Portas Baixas', 'Vila das Lanternas Apagadas', 'Povoado do Vale Fechado', 'Aldeia do Poço Fundo', 'Vila dos Telhados de Folha']),
+    go: 'A trilha some duas vezes, e na terceira há fumaça de cozinha no meio das árvores.',
+    after: 'A porta demora a abrir. Quando abre, alguém já pôs mais um prato na mesa.'
+  })
+});
+
+/**
+ * As partes de uma ilha (1 a 3), sempre as mesmas para a mesma ilha (função pura).
+ * @param {{code: string}} isl
+ * @returns {Array<{id: string, kind: string, label: string, name: string, days: number, supplies: number, hint: string}>}
+ */
+function islandParts(isl) {
+  if (!isl || !isl.code) return [];
+  const h = _hashPlaceSeed('partes|' + isl.code);
+  const kinds = Object.keys(ISLAND_PART_KINDS);
+  const count = 1 + h % 3;
+  const first = Math.floor(h / 3) % 3;
+  return Array.from({ length: count }, (_, i) => {
+    const kind = kinds[(first + i) % 3];
+    const k = ISLAND_PART_KINDS[kind];
+    return { id: kind, kind, label: k.label, name: k.names[_hashPlaceSeed(kind + '|' + isl.code) % k.names.length], days: k.days, supplies: k.days * k.suppliesPerDay, hint: k.hint };
+  });
 }
 
 let tripSubTab = 'fichas';
@@ -4484,6 +4530,11 @@ function newsDelayBetweenRegions(from, to) {
   return d === 0 ? 1 : d === 1 ? 4 : 9;
 }
 
+/** Ilhas do atlas de base. O que se sorteia pela semente da campanha usa estas: ilha nova não muda a história de um save. */
+function baseIslandsOfRegion(region) {
+  return islandsOfRegion(region).filter(i => !i.ref);
+}
+
 /** Ilhas do atlas por região (só leitura; calculado uma vez). */
 const _islandsByRegionMemo = new Map();
 function islandsOfRegion(region) {
@@ -4515,7 +4566,7 @@ function buildStrawHatSchedule(seedKey) {
       day += span[0] + Math.floor(rnd() * (span[1] - span[0] + 1));
       if (prev.n === 18) day += T.trainingDays;
     }
-    const isl = islandsOfRegion(m.region);
+    const isl = baseIslandsOfRegion(m.region);
     const code = isl.length ? isl[npcHash32('chapeu-ilha|' + String(seedKey || 'uvp') + '|' + m.n) % isl.length].code : null;
     return { n: m.n, title: m.title, region: m.region, outcome: m.outcome, day, code };
   });
@@ -5808,14 +5859,14 @@ function arcText(tpl, fields) {
   return String(tpl || '').replace(/\{(\w+)\}/g, (m, k) => (f[k] === undefined || f[k] === null ? '' : String(f[k])));
 }
 
-/** Número da ilha dentro do mar (GL-390 → 390). */
+/** Lugar da ilha dentro do mar pelo código (GL-390 → 390; ilha nova do códex usa o `pos` dela). */
 function islandPosition(code) {
-  return Number(String(code || '').split('-')[1]) || 0;
+  return atlasPos(UVP_SLICES.findIsland(String(code || '')) || { code });
 }
 
 /** A ilha é do arquipélago de passagem? (não conta ilha que ainda é só boato) */
 function isPassageIsland(isl) {
-  if (!isl || !/^GL-/.test(String(isl.code)) || isl.rumorOnly) return false;
+  if (!isl || !/^GL-/.test(String(isl.code)) || isl.rumorOnly || regionOfPlace(isl) !== 'Grand Line') return false;
   const p = islandPosition(isl.code);
   return p >= ARC_TUNING.passagePos[0] && p <= ARC_TUNING.passagePos[1];
 }
@@ -5828,7 +5879,7 @@ function clashesWithStrawHat(code, day, seed) {
 /** Palco da catástrofe (S4-b): uma ilha da passagem pela semente, nunca a do marco 15. */
 function pickPassageStage(seed) {
   const avoid = strawHatSchedule(seed).filter(m => m.n === ARC_TUNING.strawHatMilestone).map(m => m.code);
-  const pool = islandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && !avoid.includes(i.code));
+  const pool = baseIslandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && !avoid.includes(i.code));
   return pool.length ? pool[npcHash32('arco5-palco|' + seed) % pool.length] : null;
 }
 
@@ -6091,7 +6142,7 @@ function buildCultureSchedule(seedKey) {
   return CULTURE_MILESTONES.map(m => {
     const slot = (m.n - 1) * order.length + order.indexOf(m.culture);
     const h = npcHash32('cultura-marco|' + seedKey + '|' + m.key);
-    const all = islandsOfRegion(m.region).filter(i => !i.rumorOnly);
+    const all = baseIslandsOfRegion(m.region).filter(i => !i.rumorOnly);
     const free = all.filter(i => !taken.has(i.code));
     const own = free.filter(i => cultureIndexOf(i) === m.culture);
     // Primeiro as ilhas da própria cultura; região de uma ilha só (Portal, Inferno) usa a que tem.

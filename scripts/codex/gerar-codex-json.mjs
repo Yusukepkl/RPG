@@ -15,10 +15,12 @@
 // - Qualquer outra linha da entrada é lore livre (voz, história, acréscimos do Gemini).
 // - Linha que começa com [mestre] é só do mestre. Arquivos com "_" na frente, README.md e guias/
 //   são referência: ficam fora dos dados do jogo.
+// - As ilhas do Atlas e das culturas (sem "dados") viram a coleção ATLAS_NOVAS: ver ilhas-do-mapa.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
+import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilhas-do-mapa.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -104,8 +106,9 @@ export function lerCodex() {
       const prosa = new Map();
       const pub = []; const gm = [];
       let primeira = true;
+      let cab = '';
       for (const l of resto) {
-        if (primeira && /^`[^`]+`$/.test(l.trim())) { primeira = false; continue; }
+        if (primeira && /^`[^`]+`$/.test(l.trim())) { primeira = false; cab = l.trim(); continue; }
         if (l.trim()) primeira = false;
         const pm = l.match(/^(\[mestre\] )?\*\*(.+?):\*\* (.*)$/);
         if (pm && ph.has(pm[2]) && !prosa.has(pm[2])) { prosa.set(pm[2], pm[3]); continue; }
@@ -133,6 +136,8 @@ export function lerCodex() {
         const e = { id, nome, cat, arq: rel, cultura: ctx.cultura, mar: ctx.mar, texto: textoLivre };
         if (textoMestre) e.mestre = textoMestre;
         if (b.nota) e.nota = true;
+        // A linha de leitura (mar, cultura, rank) só serve para montar o mapa: não vai para o jogo.
+        if (ehIlhaDoMapa(id)) Object.defineProperty(e, 'cab', { value: cab });
         textos.push(e);
       }
     }
@@ -143,8 +148,12 @@ export function lerCodex() {
   return { colecoes, lore, loreMestre, textos, entradas, referencias, problemas };
 }
 
-export function gerar() {
+export function gerar({ darCodigos = false } = {}) {
   const d = lerCodex();
+  const mapa = montarIlhasDoMapa(d, lerTabela(ROOT));
+  d.problemas.push(...mapa.problemas);
+  if (mapa.novas.length && !darCodigos) d.problemas.push(`ilhas novas sem código no mapa (rode npm run codex): ${mapa.novas.join(', ')}`);
+  d.colecoes.ATLAS_NOVAS = mapa.ilhas;
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
   // O hash é do códex inteiro e vai nos dois arquivos: o jogo recusa um par de versões diferentes.
@@ -155,18 +164,19 @@ export function gerar() {
   const aviso = '// Gerado por scripts/codex/gerar-codex-json.mjs a partir de docs/lore/codex. Não edite à mão: edite o códex e rode npm run codex.\n';
   const js = aviso + `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(${base}, { versao: 3, hash: '${hash}' }));\n`;
   const jsTextos = aviso + `window.UVP_CODEX_TEXTOS = Object.freeze(${leitura});\n`;
-  return { js, jsTextos, hash, contagem, total: d.entradas.length + d.textos.length };
+  return { js, jsTextos, hash, contagem, tabela: mapa.tabela, novas: mapa.novas, total: d.entradas.length + d.textos.length };
 }
 
 function main() {
   let r;
-  try { r = gerar(); } catch (e) { console.error(e.message); process.exit(1); }
+  try { r = gerar({ darCodigos: !process.argv.includes('--check') }); } catch (e) { console.error(e.message); process.exit(1); }
   if (process.argv.includes('--check')) {
     const ler = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '');
     if (ler(OUT) !== r.js || ler(OUT_TEXTOS) !== r.jsTextos) { console.error('Códex fora de dia: rode npm run codex (node scripts/codex/gerar-codex-json.mjs)'); process.exit(1); }
     console.log(`Códex em dia: ${r.total} entradas, hash ${r.hash}`);
     return;
   }
+  if (r.novas.length) gravarTabela(ROOT, r.tabela);
   fs.writeFileSync(OUT, r.js);
   fs.mkdirSync(path.dirname(OUT_TEXTOS), { recursive: true });
   fs.writeFileSync(OUT_TEXTOS, r.jsTextos);
