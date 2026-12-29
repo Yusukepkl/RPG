@@ -1,0 +1,130 @@
+{
+  "lote": 75,
+  "nomes": {
+    "RUN-FEI-pos-choque": {
+      "nome": "Marretada de Pistão",
+      "trocar": [],
+      "antigo": "Pós-choque"
+    },
+    "RUN-FEI-melhoria-iterada": {
+      "nome": "Gabarito de Remendo",
+      "trocar": [],
+      "antigo": "Melhoria Iterada"
+    },
+    "RUN-FEI-criacoes-calculadas": {
+      "nome": "Três Gavetas de Bronze",
+      "trocar": [],
+      "antigo": "Criações Calculadas"
+    },
+    "RUN-FEI-improbulador-trivolt": {
+      "nome": "Maçarico de Três Bicos",
+      "trocar": [],
+      "antigo": "Improbulador Trivolt"
+    },
+    "RUN-FEI-canhao-de-poros": {
+      "nome": "Trombone de Cuícas",
+      "trocar": [],
+      "antigo": "Canhão de Poros"
+    },
+    "RUN-FEI-give-it-all": {
+      "nome": "Rede de Dínamo Comum",
+      "trocar": [],
+      "antigo": "Give It All"
+    },
+    "RUN-FEI-teste-de-tensao": {
+      "nome": "Válvula no Vermelho",
+      "trocar": [],
+      "antigo": "Teste de Tensão"
+    },
+    "RUN-FEI-horror-indescritivel": {
+      "nome": "Mão de Maré Fria",
+      "trocar": [],
+      "antigo": "Horror Indescritível"
+    },
+    "RUN-FEI-sombras-perseguidoras": {
+      "nome": "Quatro Ecos no Lodo",
+      "trocar": [],
+      "antigo": "Sombras Perseguidoras"
+    },
+    "RUN-FEI-protecao-das-trevas": {
+      "nome": "Capote de Bruma Salgada",
+      "trocar": [],
+      "antigo": "Proteção das Trevas"
+    },
+    "RUN-FEI-derrocada": {
+      "nome": "Maremoto de Lastro Vivo",
+      "trocar": [],
+      "antigo": "Derrocada"
+    },
+    "RUN-FEI-passagem-imerecida": {
+      "nome": "Pedágio do Lampião Enferrujado",
+      "trocar": [],
+      "antigo": "Passagem Imerecida"
+    },
+    "RUN-FEI-nevoas-etereas": {
+      "nome": "Vigília de Espuma Verde",
+      "trocar": [],
+      "antigo": "Névoas Etéreas"
+    },
+    "RUN-FEI-sombras-invasoras": {
+      "nome": "Pacto da Única Bordada",
+      "trocar": [],
+      "antigo": "Sombras Invasoras"
+    },
+    "RUN-FEI-go-hard": {
+      "nome": "Cadência de Sangria",
+      "trocar": [],
+      "antigo": "Go Hard"
+    },
+    "RUN-FEI-gula": {
+      "nome": "Goela da Troca Podre",
+      "trocar": [],
+      "antigo": "Gula"
+    },
+    "RUN-FEI-espeto-de-osso": {
+      "nome": "Estaca de Mandíbula",
+      "trocar": [],
+      "antigo": "Espeto de Osso"
+    },
+    "RUN-FEI-isca-de-sangue": {
+      "nome": "Caneca de Tripa Rala",
+      "trocar": [],
+      "antigo": "Isca de Sangue"
+    },
+    "RUN-FEI-a-lista": {
+      "nome": "Caderno do Nome Riscado",
+      "trocar": [],
+      "antigo": "A Lista"
+    },
+    "RUN-FEI-riquezas-perdidas": {
+      "nome": "Caixote de Maré Morta",
+      "trocar": [],
+      "antigo": "Riquezas Perdidas"
+    },
+    "RUN-FEI-arpao-de-monstros": {
+      "nome": "Trava-Mandíbula de Ferro",
+      "trocar": [],
+      "antigo": "Arpão de Monstros"
+    },
+    "RUN-FEI-dados-viciados": {
+      "nome": "Osso de Chumbo Torto",
+      "trocar": [],
+      "antigo": "Dados Viciados"
+    },
+    "RUN-FEI-todos-alinhados": {
+      "nome": "Barril no Pavio Curto",
+      "trocar": [],
+      "antigo": "Todos Alinhados"
+    },
+    "RUN-FEI-egide-de-ouro": {
+      "nome": "Bandeira de Chapa Limpa",
+      "trocar": [],
+      "antigo": "Égide de Ouro"
+    },
+    "RUN-FEI-cataclisma": {
+      "nome": "Cerca de Calcanhar",
+      "trocar": [],
+      "antigo": "Cataclisma"
+    }
+  }
+}
