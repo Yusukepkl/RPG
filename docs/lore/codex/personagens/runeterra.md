@@ -3489,303 +3489,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-ariete — Aríete
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Equipe de engenharia pesada de Noxus que opera um aríete blindado sobre rodas para derrubar portões de pedra e barricadas de porto.
-**Aparência:** Quatro soldados suados em capacetes simples empurrando uma viga imensa de carvalho com ponta de ferro em forma de cabeça de carneiro sob cobertura de tábuas.
+**Papel:** Equipe de engenharia pesada de Noxus que empurra um tronco ferrado sobre rodas baixas para rachar portões de pedra e barricadas de porto.
+**Aparência:** Cinco operários de braço grosso com faixas amarelas no braço e tamancos de sola de ferro, guiando uma viga de ipê com bico chato de bronze sobre um carrinho coberto por lona encharcada.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Equipe pesada de cerco da Legião de Noxus comandada em campanha pelo Capitão Farron e escoltada pelo Percussionista da Legião; derruba portões de cidades resistentes de Demacia e Shurima.
-**Voz:** Gritada em coro curto de esforço físico, só param para tomar água quando o portão finalmente cede. Firmam os pés na lama puxando as cordas laterais juntos.
-**Fonte:** lor/set1/01NX044
-- "Um, dois e empurra! Mais duas pancadas nessa dobradiça e a gente entra no armazém sem precisar de chave!"
+**Laços:** Turma de cerco da Legião de Ferro de Noxus que marcha no compasso do Percussionista da Legião sob o comando do Capitão Farron; arromba docas teimosas em Demacia e nas fronteiras secas de Shurima.
+**Voz:** Gritada em coro curto pra acertar o embalo, só baixa o volume na hora de beber água quando a dobradiça finalmente estala.
+**Fonte:** criação do jogo
+- "Firma o calcanhar na lama e empurra no três! Mais duas pancadas nessa trava e o depósito abre sem chave."
 
 ## RUN-CRT-desafiador-selvagem — Desafiador Selvagem
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guerreiro de fronteira alistado em Noxus que luta fora de formação buscando sempre o rival mais forte do campo para provar seu valor no mano a mano.
-**Aparência:** Homem alto de pele marcada pelo sol, capa de pelo rasgada no ombro, cabelo comprido solto e machado pesado preso por tira de couro gasto.
+**Papel:** Lutadora de fronteira incorporada por Noxus que ignora fila e formação para caçar logo o oponente mais forte do ancoradouro no mano a mano.
+**Aparência:** Mulher alta de tranças grossas castanho-claras, marcas de sol nas têmporas, manto de pelagem cinza de cabra-do-mato, peitoral de couro trançado e um facão de corte pesado preso por corrente no quadril.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Combatente das fronteiras anexadas por Noxus que ignora ordens calmas do General da Legião; respeita a ferocidade de Darius e Kled e provoca duelistas de Demacia e Freljord.
-**Voz:** Rouca e impaciente com ordens de fila, prefere resolver qualquer impasse num duelo curto no meio da rua. Crava o machado num caixote vazio e aponta o dedo.
-**Fonte:** lor/set1/01NX045
-- "Deixa os sargentos gritarem fila lá atrás. Eu vim pra ver se esse teu grandalhão aguenta segurar meu machado."
+**Laços:** Combatente arisca vinda das costas anexadas por Noxus que testa a paciência do General da Legião; admira o ímpeto de Darius e Kled e provoca capitães duros de Demacia e Freljord.
+**Voz:** Rouca e sem paciência pra fila de sargento, prefere encerrar conversa comprida riscando um círculo no chão da rua.
+**Fonte:** criação do jogo
+- "Deixa os oficiais berrando ordem lá atrás. Eu subi nesse trapiche pra ver se o mais forte aqui aguenta meu facão."
 
 ## RUN-CRT-vigia-aracnidea — Vigia Aracnídea
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espiã ligada aos cultos de Elise em Noxus que vigia becos e navios mercantes usando aranhas pequenas treinadas para ouvir conversas atrás das portas.
-**Aparência:** Mulher magra de capa escura fechada, cabelo preto liso preso alto, olhos atentos sem piscar e duas aranhas pequenas andando quietas pela manga.
+**Papel:** Espião discreto dos cultos de Elise em Noxus que vigia becos e cascos ancorados soltando aranhas pequenas atrás de portas fechadas para pescar segredos.
+**Aparência:** Homem velho de postura curva, gorro de veludo verde-escuro, óculos com uma lente trincada, manga larga forrada de pano claro onde aranhas miúdas correm e uma gaiolinha de arame presa no cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Informante da Casa Kythera e do culto de Vilemaw sob as ordens diretas de Elise em Noxus; alimenta dossiês secretos da Rosa Negra de LeBlanc espionando casas rivais e espiões de Swain.
-**Voz:** Sussurrada e calma, relata tudo que descobriu sem demonstrar pressa nem simpatia. Estende o pulso deixando uma aranha descer por um fio fino até a mesa.
-**Fonte:** lor/set1/01NX046
-- "Minhas pequenas já contaram quantas armas vocês esconderam no porão. Fica quieto e escuta o recado da minha senhora."
+**Laços:** Informante fiel a Elise nos porões de Bastião Imortal (Noxus); alimenta cadernos secretos da Rosa Negra de LeBlanc e escuta até os mensageiros mais discretos de Swain.
+**Voz:** Chiada e paciente, conta tudo que ouviu atrás da porta como quem lê lista de mantimento enquanto solta uma aranha pelo punho.
+**Fonte:** criação do jogo
+- "Minhas pequenas já contaram quantas caixas vocês enfiaram no porão. Senta quieto aí que eu trouxe recado da minha patroa."
 
 ## RUN-CRT-curador-carmesim — Curador Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cuida das obras raras e taças antigas nos salões fechados de Noxus, filtrando quem tem convite de sangue e quem entrou por engano.
-**Aparência:** Homem esguio de luvas claras de seda, colete bordô abotoado até o pescoço, óculos finos sem haste e chave pequena presa ao cordão.
+**Papel:** Guardiã rigorosa das peças raras e taças antigas nos salões reservados de Noxus, filtrando quem trouxe convite de verdade e quem chegou de bico.
+**Aparência:** Senhora baixa de cabelo prateado preso com travessa de osso, avental de seda cinza-pérola sobre vestido fechado azul-marinho, luvas de algodão branco e argola de ferro cheia de chaves pequenas no punho.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Guardião das relíquias e convites do Círculo Carmesim de Vladimir no Bastião Imortal; filtra o acesso do Aristocrata Carmesim e da Discípula Carmesim longe dos olhares do Trifarix.
-**Voz:** Baixa e afetada, fala de quadros caros e visitas indesejadas com a mesma calma entediada. Passa um lenço seco numa moldura sem olhar para a porta.
-**Fonte:** lor/set1/01NX048
-- "Se não trouxe convite lacrado, admira o salão pelo lado de fora antes que eu chame os porteiros."
+**Laços:** Zeladora das coleções fechadas de Vladimir em Bastião Imortal (Noxus); regula a entrada do Aristocrata Carmesim e das provas da Discípula Carmesim sem chamar atenção da rua.
+**Voz:** Seca e comedida, trata marujo mal-vestido e moldura rachada com o mesmo olhar cansado enquanto passa o espanador.
+**Fonte:** criação do jogo
+- "Sem convite lacrado não pisa nem no capacho. Admira a porta pelo lado de fora antes que eu chame os porteiros."
 
 ## RUN-CRT-capitao-farron — Capitão Farron
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comanda cargas pesadas de ferro e mangual na vanguarda noxiana, preferindo arrombar portões de frente a esperar negociação de cerco.
-**Aparência:** Veterano gigantesco em armadura preta rachada de pancada, rosto cheio de marcas antigas e um mangual colossal apoiado no ombro direito.
+**Papel:** Capitão bruto da vanguarda de ferro de Noxus que prefere abrir muralha de frente no peso da corrente a esperar semana de cerco parado na chuva.
+**Aparência:** Homem parrudo de cabelo branco raspado rente, bigode grosso cinzento, couraça de cobre escurecido com riscos de sal e um porrete de corrente com cabeça de âncora pequena apoiado no ombro esquerdo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Comandante temido de cercos da Legião Trifariana sob Darius e Swain em Noxus; lidera o Aríete, o Granadeiro e o Quebra-escudos contra muralhas de Demacia sem paciência para tréguas.
-**Voz:** Grossa e impaciente, ri curto quando alguém propõe cercar um porto sem derrubar o muro primeiro. Gira a corrente pesada do mangual uma volta curta no pulso.
-**Fonte:** lor/set1/01NX051
-- "Conversa de rendição cansa a garganta. Me dá cinco minutos na porta principal que o prefeito sai andando sozinho."
+**Laços:** Comandante de assalto em Bastião Imortal (Noxus) que responde a Darius e Swain; guia o Aríete da Legião de Ferro de Noxus contra muralhas teimosas de Demacia sem paciência para acordo de papel.
+**Voz:** Funda e impaciente, solta riso curto quando ouve proposta de cerco longo e gira a corrente curta no pulso grosso.
+**Fonte:** criação do jogo
+- "Conversa de trégua seca a boca. Me dá cinco minutos na porta principal que esse prefeito sai acenando pano branco."
 
 ## RUN-CRT-barman-do-beco — Barman do Beco
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mantém uma taberna escondida entre Piltover e o sumidouro, servindo bebida barata, trocando boatos de doca e escondendo fugitivos nos fundos.
-**Aparência:** Homem parrudo de mangas arregaçadas, avental cinza úmido, bigode grosso e um pano encardido sempre limpando o mesmo copo de vidro.
+**Papel:** Dona de taverna discreta na fresta entre Piltover e Zaun que serve destilado barato, vende boato de doca e esconde fugitivo atrás dos tonéis.
+**Aparência:** Mulher larga de antebraços tatuados com garrafas, lenço verde amarrado na testa, colete de couro marrom cheio de bolsos de troco e um esfregão pequeno de crina com que enxuga o tampo de zinco.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Dono de taverna discreta na divisa entre Piltover e Zaun; ouve rumores dos Capangas de Midenstokke e de fugitivos dos Fogolumes de Ekko mantendo a boca fechada diante dos Guardiões de Caitlyn.
-**Voz:** Raspada e malandra, responde metade do que sabe e guarda o resto pra quem paga a segunda rodada. Empurra um copo cheio pelo balcão sem fazer barulho.
-**Fonte:** lor/set1/01PZ002
-- "Aqui ninguém pergunta teu nome nem o que tem no saco. Paga adiantado e não quebra minha porta de trás."
+**Laços:** Taverneira respeitada nos becos entre Piltover e Zaun; escuta segredos dos Capangas de Midenstokke e dá café forte aos aliados de Ekko sem entregar ninguém aos oficiais de Caitlyn.
+**Voz:** Raspada e malandra, entrega só metade da fofoca na primeira caneca e guarda o filé pra quem pede a segunda sem chorar preço.
+**Fonte:** criação do jogo
+- "Aqui ninguém pergunta nome nem o que chacoalha no saco. Paga adiantado e não lasca minha porta dos fundos."
 
 ## RUN-CRT-guardiao-da-praca — Guardião da Praça
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Faz ronda diária nas pontes comerciais de Piltover conferindo licenças de venda, separando briga de carroceiro e vigiando carteiras apressadas.
-**Aparência:** Guarda jovem de uniforme azul-escuro bem passado, quepe reto, apito de latão no peito e cassetete curto preso à cinta.
+**Papel:** Patrulheiro veterano das pontes altas de Piltover que cobra licença de banca, separa briga de carroça e segura ladrão perigoso no bastão ferrado.
+**Aparência:** Homem grisalho de porte rijo, capa de lona ocre impermeável, chapéu redondo de aba curta, sineta de latão no ombro e bastão maciço de madeira ferrada com anéis de cobre.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Patrulheiro das pontes altas sob a jurisdição da xerife Caitlyn e de Vi em Piltover; vigia o Indivíduo Suspeito, aplica multas a inventores afoitos e teme emboscadas de Jinx.
-**Voz:** Educada mas cansada de repetir as mesmas regras de trânsito o dia inteiro. Bate duas vezes com a ponta dos dedos na aba do quepe.
-**Fonte:** lor/set1/01PZ006
-- "Carroça de peixe só sobe a ponte depois das seis, cidadão. Desencosta da faixa antes que eu lavre multa."
+**Laços:** Rondante respeitado nas pontes de Platô do Progresso (Piltover) sob o comando de Caitlyn; não tira o olho do Indivíduo Suspeito e fecha as vias toda vez que Jinx resolve aprontar.
+**Voz:** Firme e cansada de repetir placa de aviso, toca duas vezes na aba do chapéu antes de aplicar multa sem discutir.
+**Fonte:** criação do jogo
+- "Carroça de peixe só sobe a ponte depois das seis, amigo. Desencosta a roda dessa faixa antes que saia multa."
 
 ## RUN-CRT-carro-alegorico — Carro Alegórico
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Banda de rua e inventores de feira que empurram uma engenhoca musical barulhenta pelas praças de Piltover anunciando festas e leilões.
-**Aparência:** Plataforma sobre rodas enfeitada com bandeirinhas douradas, tubos de latão soltando vapor colorido e três artistas acenando sobre tambores pequenos.
+**Papel:** Banda mambembe de inventores e músicos de feira que empurra um tablado barulhento pelas praças de Piltover anunciando leilões, regatas e festas de porto.
+**Aparência:** Plataforma baixa com rodinhas de ferro puxada por cabos, coberta de fitas vermelhas e verdes, cornetões de cobre soltando vapor de chá verde e três músicos tocando sanfona, prato e bombo.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Trupe festiva e inventores de feira que animam o Platô do Progresso e a Ponte do Sol em Piltover; compartilham entusiasmo musical com Seraphine e irritam a seriedade do Clã Ferros.
-**Voz:** Animada e ruidosa, falam gritando por cima da própria corneta mecânica enquanto distribuem folhetos. Puxam a alavanca do apito espalhando confete pelo cais.
-**Fonte:** lor/set1/01PZ007
-- "Abre alas na calçada! Hoje tem mostra de invenção na praça alta e bebida pela metade do preço pro primeiro que chegar!"
+**Laços:** Trupe animada que cruza Platô do Progresso (Piltover) e a Ponte do Sol anunciando eventos; divide o palco improvisado com Seraphine e irrita os moradores ricos de Piltover que odeiam barulho cedo.
+**Voz:** Esganiçada e festeira, berram anúncio por cima do próprio bombo enquanto atiram bilhete amassado pros marujos.
+**Fonte:** criação do jogo
+- "Abre espaço na calçada! Hoje tem mostra de engenhoca na praça e caneca pela metade pros dez primeiros que colarem!"
 
 ## RUN-CRT-aeronauta-amador — Aeronauta Amador
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Testa asas de lona e motores pequenos nos penhascos de Piltover sonhando em cruzar o estreito sem depender de navio.
-**Aparência:** Rapaz magro de óculos grandes de aviador, capacete de couro amassado, asas dobráveis amarradas às costas e joelhos cheios de esparadrapo.
+**Papel:** Inventora teimosa que testa asas de bambu e pano nos penhascos de Piltover sonhando em cruzar a baía sem depender de remo nem maré.
+**Aparência:** Moça magrela de trança curta espetada, viseira de madeira com vidro verde, casaco acolchoado com remendos amarelos, estrutura dobrável de bambu e vela de algodão nas costas e botas de borracha pesada.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Inventor sonhador das oficinas de Piltover inspirado pelas façanhas de Corki e pelos projetos de Heimerdinger; irrita o Guardião da Praça sempre que testa asas improvisadas perto das pontes.
-**Voz:** Empolgada e otimista até depois de cair no telhado vizinho, fala de vento ascendente o tempo todo. Solta uma pena ao ar conferindo a direção da rajada.
-**Fonte:** lor/set1/01PZ009
-- "Dessa vez o parafuso da asa esquerda tá firme! Só afasta o mastro desse barco uns dois metros pro lado!"
+**Laços:** Entusiasta das alturas em Platô do Progresso (Piltover) que estuda cadernos velhos de Heimerdinger e admira os voos de Corki; sempre leva bronca do Guardião da Praça quando cai perto das pontes.
+**Voz:** Empolgada mesmo com galo na testa, fala de rajada de vento e ângulo de pano enquanto aperta mais um nó no bambu.
+**Fonte:** criação do jogo
+- "Agora a vara esquerda não enverga mais! Só pede pro teu timoneiro afastar o mastro dois passos antes que eu pule."
 
 ## RUN-CRT-mordidinha-flamejante — Mordidinha Flamejante!
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Engenhocas de mandíbula metálica montadas por Jinx nas oficinas de sucata para morder tornozelos de guardas e soltar faísca nos becos.
-**Aparência:** Duas pequenas armadilhas redondas pintadas com cara de macaco sorridente, dentes de serra e pavios curtos chiando fumaça rosa.
+**Papel:** Armadilhas de mola e lata montadas por Jinx nas oficinas clandestinas para beliscar canela de guarda e acender faísca nos becos.
+**Aparência:** Duas caixinhas articuladas de latão pintadas de azul-ferrugem com carinha de caranguejo vesgo, tenazes serrilhadas de mola e pavio verde soltando centelhas âmbar e cheiro de enxofre.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Armadilhas explosivas montadas por Jinx nas oficinas clandestinas de Zaun com toque caótico parecido ao de Ziggs; espalham pânico nos turnos de Caitlyn, Vi e dos Guardiões de Piltover.
-**Voz:** Não têm voz humana; só estalam a mandíbula de metal em compasso rápido antes de disparar. Saltitam duas vezes na tábua do trapiche procurando uma bota.
-**Fonte:** lor/set1/01PZ012
-- "(Clac-clac-clac! A mandíbula de lata fecha no ar soltando faísca rosa bem na frente da porta do armazém.)"
+**Laços:** Criação travessa de Jinx montada com sucata de Zaun em estilo tão barulhento quanto o de Ziggs; vive dando dor de cabeça pras rondas de Caitlyn em Platô do Progresso (Piltover).
+**Voz:** Sem voz nenhuma: apenas batem as pinças num estalo rápido enquanto saltitam no assoalho atrás do pé mais distraído.
+**Fonte:** criação do jogo
+- "(Tec-tec-tec! As duas tenazes de latão fecham no vazio soltando faísca âmbar bem diante da bota do vigia.)"
 
 ## RUN-CRT-experimentador-aprimorado — Experimentador Aprimorado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pesquisador obcecado de Piltover que testa lentes e implantes direto no próprio corpo para não esperar aprovação lenta do conselho.
-**Aparência:** Homem esguio de jaleco chamuscado, monóculo metálico preso à têmpora por fios finos e braço direito coberto por tubos de vidro azulado.
+**Papel:** Pesquisadora apressada de Piltover que testa lente, mola e frasco direto no próprio braço para não perder semana esperando papelada oficial.
+**Aparência:** Mulher alta de cabelo preso em touca de pano queimado, tapa-olho de cobre com lente giratória, avental de borracha preta e um braço esquerdo cheio de molas e frascos de óleo verde claro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Cientista imprudente da Academia de Piltover influenciado pelas ideias de evolução de Viktor; ignora alertas de Heimerdinger e de Jayce e negocia peças raras com contrabandistas de Zaun.
-**Voz:** Acelerada e nervosa, anota medições em voz alta enquanto o próprio equipamento solta cheiro de ozônio. Ajusta um botão no pulso com um clique seco.
-**Fonte:** lor/set1/01PZ013
-- "Não encosta na bateria ainda — a última carga fritou minhas duas botas, mas quase dobrou a luz da lanterna!"
+**Laços:** Cientista imprudente de Platô do Progresso (Piltover) encantada com as ideias de Viktor; ignora conselhos prudentes de Heimerdinger e Jayce enquanto compra peças de contrabando vindas de Zaun.
+**Voz:** Acelerada e nervosa, murmura conta de pressão enquanto a manga do avental solta cheiro doce de óleo queimado.
+**Fonte:** criação do jogo
+- "Não encosta nesse vidro quente ainda! A carga anterior derreteu minhas solas, mas dobrou o alcance do meu foco."
 
 ## RUN-CRT-vendedor-de-barris-usados — Vendedor de Barris Usados
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Negocia tambores velhos, sucata química e latas amassadas nos fundos das docas baixas, garantindo sempre que o fundo ainda aguenta mais uma viagem.
-**Aparência:** Comerciante baixo de casaco remendado, chapéu torto, mãos manchadas de graxa escura e uma carroça cheia de barris com cheiro suspeito.
+**Papel:** Comerciante esperto das docas baixas de Piltover que passa adiante tambores amassados, cobre torto e latões químicos jurando que aguentam mais uma travessia.
+**Aparência:** Velho comprido de barba trançada com arruelas, chapéu de palha encerado, tamanco de madeira e carrinho de mão cheio de latões enferrujados amarrados com corda de sisal.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Mercador malandro das docas baixas entre Piltover e Zaun; compra restos do Catador do Sumidouro e da Draga do Sumidouro para revender aos Barões da Química e a oficinas clandestinas.
-**Voz:** Malandra e apressada, baixa o preço antes mesmo de você reclamar do vazamento. Dá um tapa sonoro na tampa de um barril que responde com eco mole.
-**Fonte:** lor/set1/01PZ017
-- "Olha que lata firme, capitão! Só não sacode muito nem chega com vela acesa perto que ele aguenta até o próximo porto."
+**Laços:** Mascate veterano nas rampas entre Piltover e Zaun; arremata restos do Catador do Sumidouro e da Draga do Sumidouro para revender rápido a oficinas apertadas de dinheiro.
+**Voz:** Ligeira e espertalhona, já oferece desconto antes de alguém notar o furo tapado com cera no fundo da lata.
+**Fonte:** criação do jogo
+- "Olha que tambor jeitoso, capitão! Só não chacoalha na chuva nem aproxima lampião que ele vai até a próxima ilha."
 
 ## RUN-CRT-prodigio-da-academia — Prodígio da Academia
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudante jovem da Academia de Piltover que passa noites montando baterias de bolso e adora corrigir cálculos de marinheiros veteranos.
-**Aparência:** Moça de uniforme estudantil azul-claro desabotoado, lápis preso no coque, luva de isolamento numa mão e caderno grosso cheio de rabiscos.
+**Papel:** Estudante inventivo das oficinas de Piltover que passa a noite armando pilhas pequenas e adorando corrigir conta de carpinteiro naval veterano.
+**Aparência:** Rapaz sardento de macacão cinza arregaçado, lenço xadrez no pescoço, régua de cálculo enfiada atrás da orelha, dedos queimados de solda e pilha de cadernos amarrados com barbante.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Estudante brilhante da Academia de Piltover moldada sob a influência de Heimerdinger e Jayce; trabalha lado a lado com o Aprendiz Dedicado e evita negócios escusos do Clã Ferros.
-**Voz:** Rápida, entusiasmada e meio exibida, fala sem vírgula quando encontra alguém interessado em engrenagem. Bate o lápis na capa do caderno apontando um erro.
-**Fonte:** lor/set1/01PZ018
-- "Esse guindaste tá perdendo força na roldana errada — me empresta uma chave inglesa que eu conserto antes da aula!"
+**Laços:** Bolsista aplicado de Platô do Progresso (Piltover) que segue as aulas de Heimerdinger e Jayce; reparte bancada com o Aprendiz Dedicado para aperfeiçoar roldanas e guinchos de carga.
+**Voz:** Tagarela e um pouco exibida, emenda uma frase na outra batendo a régua na palma toda vez que vê polia mal montada.
+**Fonte:** criação do jogo
+- "Essa talha tá perdendo metade do peso na roldana errada. Me passa uma chave que eu acerto antes do sinal!"
 
 ## RUN-CRT-aprendiz-dedicado — Aprendiz Dedicado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Auxilia mestres de oficina em Piltover limpando lentes, carregando peças de latão e copiando projetos difíceis no fim do expediente.
-**Aparência:** Rapaz tímido de óculos grossos, avental limpo de lona, bolsos estufados de parafusos miúdos e dedos marcados de graxa fresca.
+**Papel:** Auxiliar esforçada das oficinas de Piltover que limpa vidro, separa parafuso miúdo e passa a limpo desenho técnico depois que os mestres fecham a porta.
+**Aparência:** Moça baixa de cabelo cacheado preso num pano branco, lupa presa no bolso da blusa listrada, avental cinza cheio de pregos miúdos e dedos escuros de polimento de cobre.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Auxiliar esforçado das oficinas de Piltover que admira Jayce, Heimerdinger e o Prodígio da Academia; sonha em conseguir financiamento do Benfeitor Ilustre sem perder a própria patente.
-**Voz:** Educada e apressada, pede desculpa quando esbarra em alguém carregando caixa pesada. Ajeita os óculos com o ombro porque as mãos estão ocupadas.
-**Fonte:** lor/set1/01PZ019
-- "Com licença, tô levando cristal pro segundo andar! Se deixar cair essa caixa eu passo o resto do ano pagando."
+**Laços:** Ajudante cuidadosa de Platô do Progresso (Piltover) que admira Jayce, Heimerdinger e o Prodígio da Academia; busca apoio do Benfeitor Ilustre tentando não assinar contrato que tome seu trabalho.
+**Voz:** Educada e apressada, pede licença com o cotovelo enquanto equilibra caixa pesada perto da beira da escada.
+**Fonte:** criação do jogo
+- "Licença que essa caixa vai pro andar de cima! Se um vidro desses rachar, passo o ano inteiro lixando engrenagem de graça."
 
 ## RUN-CRT-capangas-de-midenstokke — Capangas de Midenstokke
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Quadrilha de rua que cobra proteção nas galerias entre Piltover e Zaun usando porretes de cano e avisando quem entra no bairro sem permissão.
-**Aparência:** Três sujeitos de jaquetas gastas, lenços cobrindo o queixo, botas de bico de ferro e canos curtos enrolados em fita escura.
+**Papel:** Trio de rua que cobra pedágio nas escadarias e pontes baixas entre Piltover e Zaun usando chaves-inglesas enroladas em pano e cara fechada.
+**Aparência:** Três brutamontes de capa curta encerada, boinas chatas cinzas, cotoveleiras de pneu recortado e chaves-inglesas gigantes enroladas em trapo de graxa.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Gangue de rua das galerias entre Piltover e Zaun ligada a cobranças locais dos Barões da Química e de Renata Glasc; troca pancada frequente com Vi, Ekko e o Ladrão Quimiopunk.
-**Voz:** Seca e provocadora, um faz a cobrança enquanto os outros dois já fecham a saída do beco. Batem os canos na palma da mão em ritmo lento.
-**Fonte:** lor/set1/01PZ021
-- "Rua errada pra andar de bolsa cheia, forasteiro. Deixa dez moedas pela escolta ou volta pro cais descalço."
+**Laços:** Quadrilha cobradora nas passagens entre Piltover e Zaun que presta serviço sujo ligado a Renata Glasc; tromba direto com o pessoal de Ekko e vive caçando o Ladrão Quimiopunk pelos canos.
+**Voz:** Deboche seco em coro curto: um cobra o preço enquanto os outros dois já encostam o ombro na saída do beco.
+**Fonte:** criação do jogo
+- "Beco errado pra desfilar bolsa gorda, viajante. Deixa dez pratas pela passagem segura ou volta pro píer descalço."
 
 ## RUN-CRT-professor-von-yipp — Professor Von Yipp
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Gato brilhante que tomou o lugar do próprio dono cientista em Piltover e hoje conduz experimentos ousados de engenharia com patinhas impacientes.
-**Aparência:** Gato cinza elegante de coleira alta, óculos redondos equilibrados no focinho e jaleco sob medida cercado por frascos e engrenagens limpas.
+**Papel:** Gato teimoso e brilhante que ocupou a cadeira do próprio dono inventor em Piltover e hoje comanda projetos navais e frascos delicados com patas exigentes.
+**Aparência:** Gato malhado amarelo e branco bem gordo, gravatinha borboleta verde-garrafa, monóculo de latão preso à orelha e pequeno colete de feltro cinza sentado em cima de pilhas de planta naval.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Gato cientista brilhante dos laboratórios secretos de Piltover que trocou de lugar com o próprio dono; troca rivalidade intelectual distante com Heimerdinger e Viktor sem revelar sua identidade ao Conselho.
-**Voz:** Esganiçada, orgulhosa e cheia de desprezo gentil pela lentidão dos humanos da academia. Lambe a pata dianteira e empurra um papel errado da mesa.
-**Fonte:** lor/set1/01PZ023
-- "Humanos demoram três dias pra montar o que eu calculo antes da soneca da tarde. Traz peixe fresco e anota a fórmula!"
+**Laços:** Mente afiada escondida nos fundos de Platô do Progresso (Piltover); acompanha de longe o trabalho de Heimerdinger e Viktor sem nunca deixar os guardas de Piltover descobrirem quem assina os cálculos.
+**Voz:** Esganiçada e cheia de pose, reclama da lerdeza humana enquanto empurra compasso torto pro chão com a pata.
+**Fonte:** criação do jogo
+- "Vocês gastam três tardes no que eu calculo antes da sesta. Traz sardinha fresca e copia essa linha sem borrar!"
 
 ## RUN-CRT-volticista-instavel — Volticista Instável
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Conserta postes elétricos nas pontes altas de Piltover carregando bobinas improvisadas que dão choque em quem encosta perto demais.
-**Aparência:** Homem magro de cabelo todo arrepiado de estática, luvas grossas de borracha queimada, cinto de fios de cobre e sorriso nervoso.
+**Papel:** Técnica de manutenção elétrica das pontes altas de Piltover que anda com bobinas improvisadas e dá choque em quem esbarra na mochila.
+**Aparência:** Mulher atarracada de cabelo raspado e sobrancelhas grisalhas, botas altas de borracha crua, capa amarela isolante e duas pinças de cobre ligadas a uma mochila cheia de vidros faiscantes.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Técnico de bobinas das pontes altas de Piltover que fornece reparos apressados para projetos ligados a Jayce e Heimerdinger; desperta cautela nos Guardiões de Caitlyn e curiosidade em Zeri.
-**Voz:** Acelerada e meio trêmula, solta estalinhos curtos quando gesticula empolgado. Bate duas hastes de cobre juntas fazendo pular uma faísca azul.
-**Fonte:** lor/set1/01PZ024
-- "Não me cumprimenta de mão molhada! O transformador do cais tá quase pronto, só precisa parar de piscar desse jeito."
+**Laços:** Eletricista apressada de Platô do Progresso (Piltover) que faz remendo rápido para oficinas ligadas a Jayce e Heimerdinger; deixa os homens de Caitlyn de cabelo em pé e chama a atenção curiosa de Zeri.
+**Voz:** Acelerada e trepidante, ri baixo quando uma faísca estala nas pinças bem perto do próprio nariz.
+**Fonte:** criação do jogo
+- "Não aperta minha mão de luva molhada! O lampião do trapiche já pega firme, só falta parar de chiar quando ventar."
 
 ## RUN-CRT-comerciante-de-cogumelos — Comerciante de Cogumelos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cultiva e vende cogumelos raros nos becos úmidos sob Piltover, misturando tempero bom para sopa com variedades que nenhum guarda devia provar.
-**Aparência:** Sujeito baixo de chapéu largo manchado, cesta funda forrada de pano escuro, dedos arroxeados de esporo e olhar esperto de feira.
+**Papel:** Feirante das vielas úmidas sob Piltover que vende fungos secos pra temperar ensopado e guarda espécies duvidosas pro fundo do balaio.
+**Aparência:** Mulher velha de xale verde-musgo, lenço estampado na cabeça, balaio de vime pendurado nos ombros e unhas tingidas de azul-petróleo de tanto colher fungo no escuro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Vendedor clandestino das galerias úmidas entre Zaun e Piltover que negocia fungos ligados às trilhas de Bandópolis e aos venenos de Teemo; foge de batidas dos Guardiões de Caitlyn.
-**Voz:** Baixa, amigável e cheia de risadinha, sempre oferece amostra grátis antes de dizer o preço. Levanta um canto do pano da cesta deixando subir cheiro forte de terra.
-**Fonte:** lor/set1/01PZ025
-- "O marrom vai bem no ensopado do navio; o roxo só compra se quiser deixar o fiscal do porto rindo sozinho até amanhã."
+**Laços:** Vendedora esperta das galerias úmidas entre Zaun e Piltover que negocia variedades raras vindas de Bandópolis e usadas nas armadilhas de Teemo; fecha o balaio e some quando vê o apito de Caitlyn.
+**Voz:** Mansa e divertida, sempre oferece um pedacinho pra cheirar antes de soltar o valor da medida.
+**Fonte:** criação do jogo
+- "O claro salva qualquer sopa de marisco. O azulado só leva se quiser ver o fiscal rindo pro próprio chapéu."
 
 ## RUN-CRT-benfeitor-ilustre — Benfeitor Ilustre
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Financia oficinas, expedições marítimas e projetos novos em Piltover em troca de participação gorda no lucro e placa com o próprio nome na porta.
-**Aparência:** Senhor bem vestido de colete de veludo claro, bengala de cabo dourado, barba branca aparada e relógio grosso pendurado no bolso.
+**Papel:** Investidora rica de Piltover que financia oficinas, cascos novos e experimentos em troca de fatia pesada nos lucros e placa com o próprio nome na fachada.
+**Aparência:** Mulher elegante de cabelo preto liso num coque baixo, jaqueta verde-garrafa com broche de coral, luvas de pelica cinza e leque de madeira lacada com o qual marca os termos do contrato.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Patrocinador rico das casas mercantes de Piltover próximo aos interesses do Clã Medarda e do Clã Ferros; banca projetos do Aprendiz Dedicado e de inventores de Jayce visando retorno imediato.
-**Voz:** Calorosa na aparência e fria nos números, elogia o talento do inventor enquanto reduz a parte dele no contrato. Bate a ponta da bengala de leve no tapete.
-**Fonte:** lor/set1/01PZ029
-- "Adoro gente ousada com boas ideias! Assina aqui que eu pago teu casco novo — e fico com metade de tudo que achar."
+**Laços:** Patrocinadora atenta das casas comerciais de Platô do Progresso (Piltover); financia protótipos do Aprendiz Dedicado e ronda inventores de Jayce de olho no primeiro lucro fácil.
+**Voz:** Simpática na saudação e cortante na cláusula, elogia a invenção enquanto já diminui a parcela do criador.
+**Fonte:** criação do jogo
+- "Gente inventiva me empolga mesmo! Assina aqui que pago teu leme novo e fico com metade de cada carga que entrar."
 
 ## RUN-CRT-individuo-suspeito — Indivíduo Suspeito
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle malandro que circula pelas docas de Piltover vendendo mapas riscados, chaves falsas e relógios parados como se fossem relíquias raras.
-**Aparência:** Yordle baixinho escondido dentro de um sobretudo grande demais cheio de bolsos internos, chapéu caído nos olhos e sorriso largo demais para ser honesto.
+**Papel:** Pequeno trambiqueiro orelhudo que circula pelas docas de Piltover empurrando cartas náuticas tortas, chaves falsas e relógios parados como achados raros.
+**Aparência:** Criatura pequena e orelhuda de pelo cinza-claro, capa de chuva dobrada até arrastar no chão, gorro de pescador furado, bigodes compridos e um cinturão cheio de apitos falsos e lunetas rachadas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle trambiqueiro vindo das rotas de Bandópolis para as docas de Piltover; vende mapas falsos a exploradores como Ezreal e foge das rondas do Guardião da Praça e de Caitlyn.
-**Voz:** Sussurrada e apressada, olha pros dois lados da rua antes de abrir o casaco. Abre a aba do sobretudo mostrando três bússolas tortas penduradas.
-**Fonte:** lor/set1/01PZ030
-- "Psst, capitão! Tá precisando de licença de porto carimbada hoje mesmo? Faço precinho de amigo se pagar sem recibo."
+**Laços:** Mascate manhoso chegado de Bandópolis às docas de Platô do Progresso (Piltover); já enganou exploradores afoitos como Ezreal e vive correndo das voltas do Guardião da Praça e de Caitlyn.
+**Voz:** Sussurrada e saltitante, confere as duas esquinas antes de abrir a capa e balançar uma luneta sem vidro.
+**Fonte:** criação do jogo
+- "Ei, capitão! Quer selo de porto datado pra hoje mesmo? Faço metade do preço se pagar em moeda viva e sem recibo."
 
 ## RUN-CRT-catador-do-sumidouro — Catador do Sumidouro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Garimpa parafusos, vidro intacto e sobras úteis nos canais de esgoto de Zaun para revender nas oficinas pequenas antes que a maré leve tudo.
-**Aparência:** Jovem magro de botas altas remendadas, saco grande de lona nas costas, lenço úmido no pescoço contra o cheiro e gancho curto de ferro na mão.
+**Papel:** Garimpeira ágil dos canais baixos de Zaun que pesca parafuso, vidro inteiro e pedaço de latão antes que a maré carregue tudo para fora.
+**Aparência:** Mulher magra e ágil de calça de lona enrolada até o joelho, cesto de arame amarrado nas costas, pano seco no rosto contra a névoa ácida e vara de bambu com imã grande na ponta.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Garimpeiro dos canais baixos de Zaun que abastece o Vendedor de Barris Usados e oficinas pequenas; já foi salvo de vazamentos por Blitzcrank e evita cobradores dos Capangas de Midenstokke.
-**Voz:** Rápida e esperta, conhece o valor exato de cada pedaço de cobre que o pessoal lá de cima joga fora. Balança o saco pesado nas costas checando o barulho das peças.
-**Fonte:** lor/set1/01PZ034
-- "O pessoal de Piltover joga fora engrenagem inteira só porque arranhou. Melhor pra mim — hoje já garanti o jantar da semana."
+**Laços:** Buscadora de sucata dos canais fundos de Zaun ligada à Alquimia local; abastece o Vendedor de Barris Usados, já recebeu socorro de Blitzcrank e desvia dos cobradores dos Capangas de Midenstokke.
+**Voz:** Viva e rápida, sabe de cabeça quanto rende cada pino de cobre descartado no alto enquanto sacode o cesto de arame.
+**Fonte:** criação do jogo
+- "Lá em cima jogam parafuso bom fora só por causa de ferrugem. Melhor pra mim que já garante a feira da semana."
 
 ## RUN-CRT-jae-medarda — Jae Medarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Parente aventureiro do Clã Medarda que prefere caçar antiguidades em ruínas distantes e negociar em tavernas a ficar preso em reuniões de conselho.
-**Aparência:** Homem elegante de casaco aberto de viagem, lenço claro no pescoço, luvas gastas de escalada e bolsa de couro cheia de peças embrulhadas em pano.
+**Papel:** Parente viajante de uma família influente de Piltover que troca salão de reunião por leilão em taverna, busca de relíquia e rota arriscada.
+**Aparência:** Homem barbudo de pele acobreada, camisa azul-desbotado aberta no peito, colete de couro curtido com muitos bolsos, botas de escalada sujas de areia e luneta pequena pendurada na cintura.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Aventureiro excêntrico do Clã Medarda em Piltover e parente distante de Mel e Ambessa; prefere caçar relíquias em Shurima e competir com Ezreal a obedecer à política rígida da família.
-**Voz:** Descontraída, charmosa e cheia de histórias de porto, fala de perigo como se fosse leilão animado. Tira uma moeda antiga do bolso e gira sobre os dedos.
-**Fonte:** lor/set1/01PZ035
-- "Minha família prefere mandar sentado em cadeira alta; eu prefiro achar a relíquia primeiro e discutir o preço depois."
+**Laços:** Aventureiro inquieto de Platô do Progresso (Piltover) ligado por sangue distante a Ambessa; prefere vasculhar areias de Shurima e disputar achados com Ezreal a escutar discursos de gabinete.
+**Voz:** Descontraída e bem-humorada, trata fuga de armadilha como história de bar enquanto gira uma moeda antiga nos dedos.
+**Fonte:** criação do jogo
+- "Os da minha casa gostam de mandar de cadeira alta. Eu prefiro tirar a relíquia da areia e negociar depois no cais."
 
 ## RUN-CRT-draga-do-sumidouro — Draga do Sumidouro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Operador de máquina pesada que desentope canais químicos e puxa destroços do fundo dos rios de Zaun com garra mecânica barulhenta.
-**Aparência:** Trabalhador largo em máscara de filtro grossa, macacão manchado de óleo preto e uma garra articulada presa ao braço direito fumegando vapor.
+**Papel:** Operadora de equipamento pesado nos canais fundos de Zaun que desentope comportas e pesca ferro velho com uma pinça hidráulica ruidosa.
+**Aparência:** Mulher forte de cabelos curtos escondidos em touca de pano, avental de lona encerada, respirador de cobre com mangueira nas costas e uma pinça hidráulica dupla montada no antebraço esquerdo.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Operador de máquinas pesadas nos canais tóxicos de Zaun que trabalha perto das rotas vigiadas por Blitzcrank; desentope galerias sob pressão dos Barões da Química e vende ferro ao Catador do Sumidouro.
-**Voz:** Abafada pelo filtro e direta, reclama que todo mundo joga ferro velho no canal e depois cobra passagem limpa. Aciona a garra num chiado alto de pistão.
-**Fonte:** lor/set1/01PZ038
-- "Afasta da beira do cais que vou puxar um casco velho lá de baixo — e não me pede pra catar chapéu caído!"
+**Laços:** Trabalhadora de doca pesada na Alquimia dos canais de Zaun que cruza sempre com Blitzcrank; repassa sucata boa ao Catador do Sumidouro quando desentope passagem pros barcos de Piltover.
+**Voz:** Abafada pela máscara e curta de paciência, reclama de quem despeja porcaria no canal enquanto aciona a pinça num chiado seco.
+**Fonte:** criação do jogo
+- "Afasta da mureta que vou erguer casco podre lá do lodo. E não vem me pedir pra pescar chapéu derrubado!"
 
 ## RUN-CRT-marinheira-intrepida — Marinheira Intrépida
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pilota barcos de carga rápidos entre as docas de Piltover e Águas de Sentina furando neblina fechada quando os outros capitães ficam ancorados.
-**Aparência:** Mulher bronzeada de cabelo preso sob gorro de lã, casaco impermeável surrado, mapa dobrado no cinto e mãos firmes marcadas de cabo grosso.
+**Papel:** Piloto de carga ligeira entre Piltover e Águas de Sentina que corta cerração fechada quando os outros mestres preferem esperar no ancoradouro.
+**Aparência:** Homem baixo e atarracado de barba ruiva salpicada de sal, japona amarela de oleado, gorro de tricô verde e carta náutica presa numa prancheta de latão.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Capitã de carga rápida das rotas marítimas entre Piltover e Águas de Sentina; negocia fretes com o Benfeitor Ilustre e fura bloqueios piratas perto das docas de Miss Fortune e Gangplank.
-**Voz:** Franca e animada, ri do medo de marinheiro de água calma e fala sempre olhando para as nuvens. Dá um nó rápido na corda da amurada sem tirar o olho do horizonte.
-**Fonte:** lor/set1/01PZ042
-- "Vento atravessado e mar picado? Melhor assim — menos barco lento atrapalhando a entrada do canal hoje."
+**Laços:** Condutor veloz das linhas entre Piltover e Águas de Sentina; fecha frete apressado com o Benfeitor Ilustre e fura bloqueios perto das docas disputadas por Miss Fortune e Gangplank.
+**Voz:** Franca e animada, caçoa de capitão que só sai com céu limpo enquanto confere as nuvens acima do mastro.
+**Fonte:** criação do jogo
+- "Neblina baixa e onda curta? Melhor ainda — sobra mais espaço no canal pros barcos que têm pressa de descarregar."
 
 ## RUN-CRT-ladrao-quimiopunk — Ladrão Quimiopunk
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor de carteiras e depósitos nas galerias de Zaun que sobe canos quentes para sumir com caixas leves antes da sirene tocar.
-**Aparência:** Rapaz ágil de calça cheia de bolsos, óculos verdes na testa, luvas sem dedos e pequena bolsa de lona cruzada no peito.
+**Papel:** Batedora ligeira dos depósitos de Zaun que escala canos quentes com ventosas para sumir com caixotes leves antes do apito tocar.
+**Aparência:** Moça esguia de cabelo verde-escuro curto, capa curta de remendo azulado, óculos de solda rachados na testa, cinto de ventosas de borracha e mochila fina nas costas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Gateiro veloz das galerias de Zaun que rouba cargas dos depósitos de Piltover e dos Capangas de Midenstokke; admira a ousadia de Ekko e Jinx enquanto escapa de Vi e Caitlyn.
-**Voz:** Zombeteira e ligeira, fala andando de costas já mirando o próximo cano para escalar. Joga uma chave roubada pro alto e guarda no bolso num piscar.
-**Fonte:** lor/set1/01PZ043
-- "Relaxa, chefe — só levei o que você não tava vigiando direito. Da próxima vez compra um cadeado mais caro!"
+**Laços:** Gateira ágil da Alquimia das ruas baixas de Zaun que alivia galpões de Piltover e irrita os Capangas de Midenstokke; admira a ousadia de Ekko e Jinx enquanto dribla as rondas de Caitlyn.
+**Voz:** Zombeteira e ligeira, fala andando de costas já mirando o cano mais perto para escalar se alguém gritar.
+**Fonte:** criação do jogo
+- "Calma, chefe, só carreguei o que ficou sem olho em cima. Da próxima vez paga cadeado mais grosso na porta!"
 
 ## RUN-CRT-detonador-quimiopunk — Detonador Quimiopunk
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
