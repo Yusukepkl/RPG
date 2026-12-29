@@ -1351,7 +1351,7 @@ function fullRereadIntegration() {
 
   registerProvider({
     id: 'fruits',
-    label: 'Akuma no Mi (Frutas)',
+    label: 'Frutas do Diabo',
     shortLabel: 'Frutas',
     domainType: 'Fonte de Poder Biológica/Mística',
     energySource: 'Física / Vigor (fraqueza: água do mar e Kairoseki)',
@@ -1489,7 +1489,7 @@ function fullRereadIntegration() {
     domainType: 'Disciplinas de Vontade & Corpo',
     energySource: 'Vontade / Aura / Vitalidade',
     schemaFields: ['id', 'system', 'sub', 'stage', 'rank', 'cost', 'limit', 'desc'],
-    rulesSummary: 'Estágios progressivos independentes de Akuma no Mi, funcionam como ponte tática e contrapeso universal.',
+    rulesSummary: 'Estágios progressivos independentes de Fruta do Diabo, funcionam como ponte tática e contrapeso universal.',
     filterALabel: 'Sistema',
     filterBLabel: 'Rank',
     isBuiltIn: true,
@@ -1578,13 +1578,13 @@ function fullRereadIntegration() {
   });
 
   /**
-   * Provedor dos 12 sistemas de poder (um por universo do mundo único) e da Akuma no Mi.
+   * Provedor dos 12 sistemas de poder (um por universo do mundo único) e da Fruta do Diabo.
    * Os registros são as técnicas de POWER_SYSTEMS_12 e AKUMA_POWER_SYSTEM (02); a regra de
    * quem afeta quem vem de POWER_NATURE_MATRIX e é aplicada pelo UVP_POWER_ENGINE (11).
    */
   registerProvider({
     id: 'power_systems_12',
-    label: 'Sistemas de Poder (12 afinidades + Akuma no Mi)',
+    label: 'Sistemas de Poder (12 afinidades + Fruta do Diabo)',
     shortLabel: 'Afinidades',
     domainType: 'Afinidade do personagem com estágios de domínio',
     energySource: 'Reserva própria de cada sistema (sobe com o estágio)',
@@ -1601,13 +1601,13 @@ function fullRereadIntegration() {
       }, t))));
       if (typeof AKUMA_POWER_SYSTEM !== 'undefined' && AKUMA_POWER_SYSTEM && AKUMA_POWER_SYSTEM.techniquesByType) {
         Object.keys(AKUMA_POWER_SYSTEM.techniquesByType).forEach(type => (AKUMA_POWER_SYSTEM.techniquesByType[type] || []).forEach(t => out.push(Object.assign({
-          systemId: 'akuma_no_mi', systemLabel: 'Akuma no Mi (' + type + ')', universe: 'One Piece',
+          systemId: 'akuma_no_mi', systemLabel: 'Fruta do Diabo (' + type + ')', universe: 'One Piece',
           nature: (AKUMA_POWER_SYSTEM.natureByType && AKUMA_POWER_SYSTEM.natureByType[type]) || 'MATERIA'
         }, t))));
       }
       return out;
     },
-    getFilterAOptions: () => ['Todos'].concat(((typeof POWER_SYSTEMS_12 !== 'undefined') ? POWER_SYSTEMS_12 : []).map(s => s.label), ['Akuma no Mi']),
+    getFilterAOptions: () => ['Todos'].concat(((typeof POWER_SYSTEMS_12 !== 'undefined') ? POWER_SYSTEMS_12 : []).map(s => s.label), ['Fruta do Diabo']),
     getFilterBOptions: () => ['Todos', '1', '2', '3', '4', '5'],
     matchFilterA: (r, val) => val === 'Todos' || norm(r.systemLabel).includes(norm(val)),
     matchFilterB: (r, val) => val === 'Todos' || String(r.stage) === String(val),

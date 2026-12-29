@@ -121,7 +121,7 @@ function vectorSearch(query, opts = {}) {
     title: r.source,
     text: includeHiddenTruth ? `${r.trueVersion || ''} ${r.spreadVersion || ''}` : `${r.spreadVersion || ''}`
   }));
-  (state.fruits || []).forEach(fr => docs.push({ kind: 'Akuma no Mi', title: fr.name, text: `${fr.type} ${fr.status} ${fr.sea} ${fr.cost} ${fr.rumorNote}` }));
+  (state.fruits || []).forEach(fr => docs.push({ kind: 'Fruta do Diabo', title: fr.name, text: `${fr.type} ${fr.status} ${fr.sea} ${fr.cost} ${fr.rumorNote}` }));
   state.npcs.forEach(n => docs.push({ kind: 'NPC', title: n.name, text: `${n.role} ${n.culture || ''} ${n.summary || ''}` }));
   state.quests.forEach(q => docs.push({ kind: 'Missão', title: q.title, text: `${q.nextStep}` }));
   state.journal.forEach(j => docs.push({ kind: 'Diário', title: `Cena ${j.scene}`, text: `${j.decision} ${j.consequence}` }));
@@ -221,7 +221,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: `Banco de NPCs (${NPC_BANK.length} · obras e originais conferidos)`, ok: npcBankIntegrity().ok },
     { name: `Itens & Armas (${ITEMS_CATALOG.length} · rank, preço e eixo conferidos)`, ok: itemsCatalogIntegrity().ok },
     { name: 'Manopla de energia no catálogo (1/1)', ok: ITEMS_CATALOG.filter(i => i.kind === 'Manopla').length === 1 },
-    { name: 'Akuma no Mi (350+ · 200 Míticas + 140+ Canônicas)', ok: FRUITS_CATALOG.length >= 350 && CANON_FRUITS_140.length >= 138 && MYTHIC_FRUITS_200.length === 200 && state.locks.noManualFruitAdd === true },
+    { name: 'Frutas do Diabo (350+ · 200 Míticas + 140+ Canônicas)', ok: FRUITS_CATALOG.length >= 350 && CANON_FRUITS_140.length >= 138 && MYTHIC_FRUITS_200.length === 200 && state.locks.noManualFruitAdd === true },
     { name: 'Bandos rivais Supernova no mundo', ok: Array.isArray(state.supernovaCrews) && state.supernovaCrews.length > 0 },
     { name: 'Grand Line aberta (dif. extrema)', ok: state.locks.grandLineLockedUntilReady === false && state.locks.grandLineOpenHighDifficulty === true },
     { name: 'Sem travas de história (bando, navio e recrutas livres)', ok: typeof RETIRED_STORY_LOCKS === 'undefined' || RETIRED_STORY_LOCKS.every(k => !(k in state.locks)) },
@@ -1391,7 +1391,7 @@ function run10SceneAuditBattery(reason = 'manual') {
 
     // 4. (retirada em 20/12) Haki deixou de ser travado por arco: ele vem da ficha de poder e do estágio.
 
-    // 5. Reivindicação remota de títulos / assento Shichibukai-Yonkou
+    // 5. Reivindicação remota de títulos / assento Corsário-Imperador
     if (/virar\s+(yonkou|shichibukai|almirante)|reivindicar\s+assento/i.test(raw) && locks.noRemoteDuelOrSeatClaim) {
       violations.push({ code: 'LOCK-NO-REMOTE-SEAT', msg: 'Trava noRemoteDuelOrSeatClaim: assento exige presença física e vitória ou convite formal.' });
     }

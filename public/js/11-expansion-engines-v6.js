@@ -3207,7 +3207,7 @@
   }
 
   // ---------------------------------------------------------------------------
-  // UVP_POWER_ENGINE (Sistemas de poder dos 12 universos + Akuma no Mi)
+  // UVP_POWER_ENGINE (Sistemas de poder dos 12 universos + Fruta do Diabo)
   // Ficha de poder do jogador, estágios de domínio, energia, técnicas e a regra
   // de interação por natureza de energia (quem afeta quem). Dados em 02.
   // ---------------------------------------------------------------------------
@@ -3419,20 +3419,20 @@
   }
 
   /**
-   * O capitão come a Akuma no Mi escolhida na criação (marco do tesouro do arco 1). Uma vez só.
+   * O capitão come a Fruta do Diabo escolhida na criação (marco do tesouro do arco 1). Uma vez só.
    * @param {string} reason o que aconteceu na história
    * @returns {{ok: boolean, fruit?: object, msg?: string}}
    */
   function eatPendingFruit(reason) {
     const ps = ensurePowerSheet();
     if (!ps) return { ok: false, msg: 'O capitão ainda não tem ficha de poder.' };
-    if (ps.fruit) return { ok: false, msg: 'O capitão já comeu uma Akuma no Mi.' };
+    if (ps.fruit) return { ok: false, msg: 'O capitão já comeu uma Fruta do Diabo.' };
     if (!ps.pendingFruit) return { ok: false, msg: 'Nenhuma fruta escolhida na criação.' };
     const why = String(reason || '').trim();
     if (!why) return { ok: false, msg: 'Comer a fruta precisa de um motivo na história.' };
     const blocked = playerGate('eat_fruit');
     if (blocked) return blocked;
-    return sheetWrite('Ficha de poder: Akuma no Mi', (tx) => {
+    return sheetWrite('Ficha de poder: Fruta do Diabo', (tx) => {
       ps.fruit = ps.pendingFruit;
       ps.pendingFruit = null;
       ps.mastery.akuma_no_mi = 0;
@@ -3488,7 +3488,7 @@
       const nextSt = powerData().stages.find(s => s.stage === st.stage + 1) || null;
       return {
         id: sysId,
-        label: sysId === 'akuma_no_mi' ? ('Akuma no Mi · ' + (ps.fruit ? ps.fruit.name : '')) : sys.label,
+        label: sysId === 'akuma_no_mi' ? ('Fruta do Diabo · ' + (ps.fruit ? ps.fruit.name : '')) : sys.label,
         universe: sys ? sys.universe : '',
         nature: systemNature(sysId, ps.fruit),
         resource: sys ? sys.resource : 'Energia',
@@ -3631,7 +3631,7 @@
       reasons.push((d.natures[atkNature] ? d.natures[atkNature].label : atkNature) + ' → ' + (d.natures[defNature] ? d.natures[defNature].label : defNature) + ': ×' + row[defNature]);
     }
 
-    // Fruta calada (Kairouseki, Trevas) devolve o corpo de carne à Logia.
+    // Fruta calada (Pedra do Mar, Trevas) devolve o corpo de carne à Logia.
     const bodyId = p.defenderBody === 'intangivel' && nulHits('akuma_no_mi') ? null : p.defenderBody;
     const body = bodyId ? d.bodies[bodyId] : null;
     if (body && body.natureFloor && multiplier < body.natureFloor) {
@@ -3707,7 +3707,7 @@
     const ps = ensurePowerSheet();
     if (!ps || !activeSystemIds(ps).includes(found.systemId)) return { ok: false, msg: 'Essa técnica não pertence aos poderes do capitão.', blockedByRule: 'POWER-NOT-OWNED' };
     if (found.systemId === 'akuma_no_mi' && ps.fruit && found.fruitType !== ps.fruit.type) return { ok: false, msg: 'Essa técnica é de outro tipo de fruta.', blockedByRule: 'POWER-NOT-OWNED' };
-    if (o.fruitSuppressed && found.systemId === 'akuma_no_mi') return { ok: false, msg: 'A fruta está desligada (Kairouseki ou água parada).', blockedByRule: 'NULL-KAIROUSEKI' };
+    if (o.fruitSuppressed && found.systemId === 'akuma_no_mi') return { ok: false, msg: 'A fruta está desligada (Pedra do Mar ou água parada).', blockedByRule: 'NULL-KAIROUSEKI' };
     const own = sheetTechniques(ps, found.systemId).find(t => t.id === found.tech.id);
     if (!own) return { ok: false, msg: found.tech.name + ' é de um caminho que o capitão não segue.', blockedByRule: 'POWER-PATH' };
     found.tech = own;
@@ -4211,7 +4211,7 @@
     let fruit = null;
     if (rules.powerModes[mode].fruit) {
       const offered = draw ? Object.values(draw).flat().map(f => f.value) : null;
-      if (!p.fruit) errors.push('Escolha uma das Akuma no Mi sorteadas, ou mude para "só afinidade".');
+      if (!p.fruit) errors.push('Escolha uma das Frutas do Diabo sorteadas, ou mude para "só afinidade".');
       else if (offered && !offered.includes(String(p.fruit))) errors.push('Essa fruta não está entre as sorteadas.');
       else fruit = String(p.fruit);
     }
@@ -5734,7 +5734,7 @@
 
   function affinityText(n) {
     const parts = [];
-    if (n.akumaType) parts.push('Akuma no Mi (' + n.akumaType + ')');
+    if (n.akumaType) parts.push('Fruta do Diabo (' + n.akumaType + ')');
     const sys = n.affinityId && typeof POWER_SYSTEMS_12 !== 'undefined' ? POWER_SYSTEMS_12.find(s => s.id === n.affinityId) : null;
     if (sys) parts.push(sys.label);
     return parts.join(' + ');
@@ -6779,7 +6779,7 @@
   }
 
   /**
-   * O tesouro que o antagonista guardava: a Akuma no Mi escolhida na criação (comida agora) ou,
+   * O tesouro que o antagonista guardava: a Fruta do Diabo escolhida na criação (comida agora) ou,
    * sem fruta, a peça da classe e da afinidade do capitão (itemForClass). Só depois da vitória.
    */
   function arc1ClaimTreasure() {
