@@ -1,30 +1,205 @@
 {
   "lote": 70,
   "nomes": {
-    "RUN-ITM-apice-da-tempestade": { "nome": "Garrafa de Faísca Tardia", "trocar": [] },
-    "RUN-ITM-egide-de-fogo-solar": { "nome": "Couraça de Brasa Branca", "trocar": [] },
-    "RUN-ITM-idolo-proibido": { "nome": "Chocalho de Ossos Salgados", "trocar": [] },
-    "RUN-ITM-impeto-cosmico": { "nome": "Astrolábio de Passada Curta", "trocar": [] },
-    "RUN-ITM-ultimo-sussurro": { "nome": "Arco Fura-Rebite", "trocar": [] },
-    "RUN-ITM-cortador-de-origami": { "nome": "Sabre de Papiro Seco", "trocar": [] },
-    "RUN-ITM-o-cajado-darkin": { "nome": "Bastão da Raiz Fervida", "trocar": [] },
-    "RUN-ITM-mechpulverizador": { "nome": "Punho de Caldeira", "trocar": [] },
-    "RUN-ITM-o-arpao-darkin": { "nome": "Fisga de Quilha Podre", "trocar": [] },
-    "RUN-ITM-alfanje-irregular": { "nome": "Facão de Doca Velha", "trocar": [] },
-    "RUN-ITM-olho-da-deusa": { "nome": "Pingente de Estopa e Coral", "trocar": [] },
-    "RUN-ITM-a-egide-darkin": { "nome": "Pavese do Casco Roto", "trocar": [] },
-    "RUN-ITM-aco-demaciano": { "nome": "Espada de Regra Limpa", "trocar": [] },
-    "RUN-ITM-a-lanca-darkin": { "nome": "Chuzo da Geada Ruim", "trocar": [] },
-    "RUN-ITM-porrete-de-osso": { "nome": "Moca de Quebra-Gelo", "trocar": [] },
-    "RUN-ITM-o-leque-darkin": { "nome": "Abano de Seda Seca", "trocar": [] },
-    "RUN-ITM-espada-da-alma": { "nome": "Sabre de Água Mansa", "trocar": [] },
-    "RUN-ITM-a-magnetita-darkin": { "nome": "Prumo da Nuvem Torta", "trocar": [] },
-    "RUN-ITM-bandas-draconicas": { "nome": "Munhequeiras de Casco Quente", "trocar": [] },
-    "RUN-ITM-a-balista-darkin": { "nome": "Engenho de Virote Seco", "trocar": [] },
-    "RUN-ITM-martelos-gloriosos": { "nome": "Par de Bate-Cavilha", "trocar": [] },
-    "RUN-ITM-a-harpa-darkin": { "nome": "Bandolim de Fundo Preto", "trocar": [] },
-    "RUN-ITM-projetos-inspirados": { "nome": "Caderno de Rascunho Molhado", "trocar": [] },
-    "RUN-ITM-gatalista-v10": { "nome": "Apito de Latão Chiante", "trocar": [] },
-    "RUN-ITM-as-carniceiras-darkin": { "nome": "Ganchos de Abate Salgado", "trocar": [] }
+    "RUN-ITM-apice-da-tempestade": {
+      "nome": "Garrafa de Faísca Tardia",
+      "trocar": []
+    },
+    "RUN-ITM-egide-de-fogo-solar": {
+      "nome": "Couraça de Brasa Branca",
+      "trocar": []
+    },
+    "RUN-ITM-idolo-proibido": {
+      "nome": "Chocalho de Ossos Salgados",
+      "trocar": []
+    },
+    "RUN-ITM-impeto-cosmico": {
+      "nome": "Astrolábio de Passada Curta",
+      "trocar": []
+    },
+    "RUN-ITM-ultimo-sussurro": {
+      "nome": "Arco Fura-Rebite",
+      "trocar": []
+    },
+    "RUN-ITM-cortador-de-origami": {
+      "nome": "Sabre de Papiro Seco",
+      "trocar": []
+    },
+    "RUN-ITM-o-cajado-darkin": {
+      "nome": "Bastão da Raiz Fervida",
+      "trocar": []
+    },
+    "RUN-ITM-mechpulverizador": {
+      "nome": "Punho de Caldeira",
+      "trocar": []
+    },
+    "RUN-ITM-o-arpao-darkin": {
+      "nome": "Fisga de Quilha Podre",
+      "trocar": []
+    },
+    "RUN-ITM-alfanje-irregular": {
+      "nome": "Facão de Doca Velha",
+      "trocar": []
+    },
+    "RUN-ITM-olho-da-deusa": {
+      "nome": "Pingente de Estopa e Coral",
+      "trocar": []
+    },
+    "RUN-ITM-a-egide-darkin": {
+      "nome": "Pavese do Casco Roto",
+      "trocar": []
+    },
+    "RUN-ITM-aco-demaciano": {
+      "nome": "Espada de Regra Limpa",
+      "trocar": []
+    },
+    "RUN-ITM-a-lanca-darkin": {
+      "nome": "Chuzo da Geada Ruim",
+      "trocar": []
+    },
+    "RUN-ITM-porrete-de-osso": {
+      "nome": "Moca de Quebra-Gelo",
+      "trocar": []
+    },
+    "RUN-ITM-o-leque-darkin": {
+      "nome": "Abano de Seda Seca",
+      "trocar": []
+    },
+    "RUN-ITM-espada-da-alma": {
+      "nome": "Sabre de Água Mansa",
+      "trocar": []
+    },
+    "RUN-ITM-a-magnetita-darkin": {
+      "nome": "Prumo da Nuvem Torta",
+      "trocar": []
+    },
+    "RUN-ITM-bandas-draconicas": {
+      "nome": "Munhequeiras de Casco Quente",
+      "trocar": []
+    },
+    "RUN-ITM-a-balista-darkin": {
+      "nome": "Engenho de Virote Seco",
+      "trocar": []
+    },
+    "RUN-ITM-martelos-gloriosos": {
+      "nome": "Par de Bate-Cavilha",
+      "trocar": []
+    },
+    "RUN-ITM-a-harpa-darkin": {
+      "nome": "Bandolim de Fundo Preto",
+      "trocar": []
+    },
+    "RUN-ITM-projetos-inspirados": {
+      "nome": "Caderno de Rascunho Molhado",
+      "trocar": []
+    },
+    "RUN-ITM-gatalista-v10": {
+      "nome": "Apito de Latão Chiante",
+      "trocar": []
+    },
+    "RUN-ITM-as-carniceiras-darkin": {
+      "nome": "Ganchos de Abate Salgado",
+      "trocar": []
+    },
+    "RUN-ITM-lamina-pendular": {
+      "nome": "Podão de Contrapeso",
+      "trocar": []
+    },
+    "RUN-ITM-a-alabarda-darkin": {
+      "nome": "Pique do Charco Branco",
+      "trocar": []
+    },
+    "RUN-ITM-lanca-malefica": {
+      "nome": "Chuço da Praia Cinza",
+      "trocar": []
+    },
+    "RUN-ITM-socrustaceo": {
+      "nome": "Soqueira de Siri Velho",
+      "trocar": []
+    },
+    "RUN-ITM-chave-de-retornancia": {
+      "nome": "Chave de Estai Volta-Mão",
+      "trocar": []
+    },
+    "RUN-ITM-tomo-corvino": {
+      "nome": "Almanaque de Vela Negra",
+      "trocar": []
+    },
+    "RUN-ITM-tesouras-sagradas": {
+      "nome": "Tesourão de Vela Clara",
+      "trocar": []
+    },
+    "RUN-ITM-arreio-adequado": {
+      "nome": "Peitoral de Cabo Grosso",
+      "trocar": []
+    },
+    "RUN-ITM-oculos-suspeitos": {
+      "nome": "Luneta de Cara Torta",
+      "trocar": []
+    },
+    "RUN-ITM-machado-de-guerra-deteriorado": {
+      "nome": "Cutelo de Ferrugem Alta",
+      "trocar": []
+    },
+    "RUN-ITM-o-cajado-darkin-2": {
+      "nome": "Colosso do Cerne Fervido",
+      "trocar": []
+    },
+    "RUN-ITM-o-arpao-darkin-2": {
+      "nome": "O Arpoeiro da Quilha Podre",
+      "trocar": []
+    },
+    "RUN-ITM-a-egide-darkin-2": {
+      "nome": "Sentinela do Casco Roto",
+      "trocar": []
+    },
+    "RUN-ITM-espatula-dourada": {
+      "nome": "Escumadeira do Almirante",
+      "trocar": []
+    },
+    "RUN-ITM-a-lanca-darkin-2": {
+      "nome": "Andarilha da Geada Ruim",
+      "trocar": []
+    },
+    "RUN-ITM-o-leque-darkin-2": {
+      "nome": "Espectro do Abano Cinza",
+      "trocar": []
+    },
+    "RUN-ITM-a-magnetita-darkin-2": {
+      "nome": "Dama do Prumo Torto",
+      "trocar": []
+    },
+    "RUN-ITM-forma-corrompida": {
+      "nome": "Couraça de Crosta Quente",
+      "trocar": []
+    },
+    "RUN-ITM-a-balista-darkin-2": {
+      "nome": "Carapaça do Virote Seco",
+      "trocar": []
+    },
+    "RUN-ITM-a-harpa-darkin-2": {
+      "nome": "Trovador do Fundo Preto",
+      "trocar": []
+    },
+    "RUN-ITM-foice-sombria": {
+      "nome": "Foice de Gume Calado",
+      "trocar": []
+    },
+    "RUN-ITM-foice-corrompida": {
+      "nome": "Foice de Cabo Febril",
+      "trocar": []
+    },
+    "RUN-ITM-a-foice-darkin": {
+      "nome": "Ceifador do Cabo Febril",
+      "trocar": []
+    },
+    "RUN-ITM-a-chama-de-icathia": {
+      "nome": "Lampião de Cais Morto",
+      "trocar": []
+    },
+    "RUN-ITM-o-arco-darkin": {
+      "nome": "Arco da Corda Partida",
+      "trocar": []
+    }
   }
 }

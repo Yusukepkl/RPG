@@ -2477,253 +2477,253 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 
 ## RUN-ITM-lamina-pendular — Lâmina Pendular
 `mar: Grand Line · sistema: mana · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bazar de caçadores de ruínas nas ruas quentes da Capital do Disco Solar, em Shurima.
-**Aparência:** Glaive comprida de bronze dourado com ponta curva em meia-lua e corrente curta presa a um contrapeso no pé da haste.
-**História:** Feita para quem atravessa corredores estreitos de tumbas na Grand Line sem tempo de trocar de arma, a haste equilibra giro rápido e alcance longo. Muitos mercadores a vendem já com marcas de areia antiga nos vincos.
-**Quem usa:** Exploradores de ruína, sentinelas de caravana e acrobatas armados que batem e saem do alcance.
-**Uso:** O pêndulo no cabo facilita giros amplos e estocadas certeiras logo na abertura do combate, mantendo inimigos à distância segura. Permite também enganchar cordas e atravessar fendas curtas.
-**Custo e limite:** Em teto baixo ou porão entupido de caixas, a haste longa enrosca antes de completar a curva. O bronze decorado perde o fio rápido se martelado contra placas grossas de aço.
-**Fonte:** lor/set6cde/06SH038
+**Origem:** Feira de sucata e achados de tumba nos portos de areia de Shurima.
+**Aparência:** Haste longa de jaqueira queimada com lâmina estreita em bico de garça e uma bola de ferro chumbada no pé do cabo.
+**História:** Feita para quem limpa corredor apertado sem espaço para sacar segunda arma na Grand Line. Quase toda peça vendida nos trapiches de Shurima ainda traz areia seca grudada nos vincos da madeira.
+**Quem usa:** Escoltadores de caravana, saqueadores de galeria velha e brigões que batem de longe e saem correndo.
+**Uso:** O chumbo na ponta de trás facilita giros rápidos e estocadas secas na abertura da briga, mantendo rival longe do peito. Serve ainda para pescar corda solta e apoiar salto curto sobre fenda.
+**Custo e limite:** Em porão de teto baixo ou corredor cheio de barris, a haste enrosca antes de fechar a volta. O ferro do bico perde o fio rápido se martelado contra placa grossa.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-alabarda-darkin — A Alabarda Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Pátio inundado por névoa fria em Helia Arruinada, nas Ilhas das Sombras.
-**Aparência:** Alabarda escura e longa com lâmina em asa partida, nervuras em ferro rubro e ponta farpada por onde escorre orvalho escuro.
-**História:** Preso dentro desse ferro dorme Taarosh, um guerreiro antigo que enfrentou até a própria irmandade antes de ser trancado na ruína. Na Grand Line, saqueadores que tentaram arrancá-la da lama nunca mais voltaram com o próprio nome.
-**Quem usa:** Necromantes temerários, caçadores de relíquia perdida e vigias que preferem mantê-la no chão.
-**Uso:** Erguida mesmo sob o peso da névoa, entrega golpes largos que varrem grupos e deixam medo gelado nos sobreviventes. A ponta carrega um resto de energia antiga capaz de acordar eco ruim onde cai.
-**Custo e limite:** Quem fecha a mão no cabo sente o coração esfriar e ouve marchas antigas atrás das têmporas. Perder o controle aqui significa ceder carne e alma ao habitante da alabarda.
-**Fonte:** lor/set6cde/06SI007
+**Origem:** Lodaçal de água fria nas margens cobertas de neblina das Ilhas das Sombras.
+**Aparência:** Pique alto de ferro salitreiro com lâmina torta furada por dois ganchos rombos e um pano podre pingando limo escuro.
+**História:** Dentro dessa madeira velha dorme a raiva de um antigo sargento que virou as costas ao próprio regimento antes de afundar no brejo das Ilhas das Sombras. Na Grand Line, quem arrancou o ferro da lama acabou esquecendo o próprio nome antes do fim da viagem.
+**Quem usa:** Caçadores de tralha proibida, conjuradores imprudentes e vigias pagos para deixar a peça quietinha no chão.
+**Uso:** Erguido no nevoeiro, entrega varreduras longas que jogam uma fileira inteira para trás e deixam friagem ruim na espinha dos sobreviventes. A ponta acorda qualquer resíduo ruim enterrado por perto.
+**Custo e limite:** Esfria o sangue de quem aperta o cabo e enche o ouvido de passo marchando fora de hora. Perder a cabeça aqui é entregar braço e memória para o antigo morador da haste.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-lanca-malefica — Lança Maléfica
 `mar: Grand Line · sistema: energia_amaldicoada · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas abandonadas de Helia Arruinada, moldadas depois com cinza recolhida nas praias de névoa.
-**Aparência:** Lança reta de ferro cinzento retorcido, ponta bifurcada em gancho e faixa de pano esgarçado verde-pálido junto à base.
-**História:** Usada por batedores que espreitam viajantes perdidos na costa da Grand Line, a arma ganhou reputação ruim porque até seu silvo no vento faz marinheiro veterano dar um passo para trás. Ninguém a guarda dentro da cabine onde dorme.
-**Quem usa:** Emboscadores da névoa, guardas noturnos e mercenários que vencem pelo pavor antes do choque.
-**Uso:** Mantém alcance firme em corredor escuro e espalha uma presença fria que abala inimigos menos firmes de espírito, abrindo brecha na guarda. O gancho lateral também serve para puxar capa ou escudo.
-**Custo e limite:** O ferro gelado castiga os dedos sem luva e enferruja rápido sob sol forte longe da névoa. Contra adversários acostumados ao medo ou sem nervos, vira só uma lança torta.
-**Fonte:** lor/set6cde/06SI029
+**Origem:** Barracão vazio na praia de areia cinzenta da costa da Grand Line, reforjada com cinza de fogueira apagada.
+**Aparência:** Chuço estreito de ferro retorcido com farpa lateral em gancho e uma tira de pano verde-mofo amarrada no pescoço da ponta.
+**História:** Usada por salteadores de beira de neblina para espantar quem ancora sem lanterna. Nenhum marujo veterano deixa essa peça encostada perto da rede onde dorme, porque o vento passando na farpa assobia feio demais.
+**Quem usa:** Vigias da madrugada, emboscadores de trapiche e mercenários que preferem vencer pelo susto antes do choque.
+**Uso:** Guarda distância firme em corredor sem luz e solta um peso frio que faz rival nervoso recuar e abrir a defesa. O gancho lateral puxa capa, saco ou borda de escudo com facilidade.
+**Custo e limite:** Queima os dedos de frio se empunhada sem luva e enferruja rápido longe da umidade salgada. Diante de gente acostumada a passar medo, não passa de um chuço empenado.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-socrustaceo — Socrustáceo
 `mar: East Blue · sistema: haki · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Fosso de lutas clandestinas e tabernas de apostas no fundo das docas de Águas de Sentina.
-**Aparência:** Par de soqueiras grossas feitas de pinça endurecida de crustáceo gigante, rebitadas em cobre gasto com moedas presas nas juntas.
-**História:** Nascidas num rinque do East Blue onde marinheiros apostavam o salário do mês em brigas sem espada, as peças ganharam nome por quebrar maxilar e pagar a bebida na mesma pancada. A carapaça dura ainda guarda marcas de dente e sal.
-**Quem usa:** Briguentos de cais, cobradores de dívida e lutadores atrevidos que entram na roda sem pensar duas vezes.
-**Uso:** Endurece o nó dos dedos para socos rasos que intimidam oponente covarde e derrubam guarda apressada. Toda vez que um golpe limpo estala no ringue, o ritmo empolga a plateia e rende moeda fresca nas apostas de beira.
-**Custo e limite:** A pinça bruta deixa o pulso aberto para contra-ataque de quem não se intimida e recua no tempo certo. Se molha em óleo quente ou cai sobre aço, a borda lasca e perde o encaixe confortável.
-**Fonte:** lor/set7/07BW041
+**Origem:** Rinha clandestina embaixo das palafitas onde os pescadores de Águas de Sentina apostam o pagamento inteiro.
+**Aparência:** Par de soqueiras grossas feitas de carapaça de siri-pedra rachado, presas ao pulso por tiras de couro cru e fichas de latão gastas.
+**História:** Nasceram num porão do East Blue onde era proibido sacar faca, só valia quebrar dente e levar a bolsa de moedas. A casca ainda guarda marca de salmoura e cheiro de mesa virada.
+**Quem usa:** Cobradores de doca, brigões de taverna e marujos atrevidos que entram na roda antes de olhar o tamanho do outro.
+**Uso:** Endurece o punho para pancadas curtas que quebram a coragem de valentão e abrem guarda apressada. Cada vez que o estalo fecha limpo no queixo, anima a torcida e engorda a aposta de beira de cais.
+**Custo e limite:** A carapaça larga deixa o pulso exposto para quem não se assusta e recua no compasso certo. Se cair em óleo fervendo ou bater de lado em ferro, a borda trinca e perde o encaixe.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-chave-de-retornancia — Chave de Retornância
 `mar: Grand Line · sistema: mana · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bancada de ajustes rápidos nos ramos altos da Árvore-Mãe de Bandópolis.
-**Aparência:** Chave inglesa curvada de latão polido com mola azul na fenda, cabo de cortiça pintada e pequenos riscos em bumerangue.
-**História:** Inventada por um artífice yordle cansado de perder ferramentas no fundo dos precipícios da Grand Line, ela volta para o cinto num arco curto assim que é jogada fora. Alguns tripulantes a atiram de propósito só para ver o truque assustar ladrão novo.
-**Quem usa:** Mecânicos errantes, mensageiros yordles e batedores que improvisam conserto de barco e briga curta.
-**Uso:** Serve tanto para apertar porcas enferrujadas quanto para arremessar no joelho de alguém e recuperar na mesma volta sem precisar andar até lá. A curvatura ainda ajuda a enganchar cabos soltos no alto do mastro.
-**Custo e limite:** O retorno perde força se a chave bate numa parede de pedra ou é agarrada por alguém com luva grossa no meio do trajeto. Em porão apertado, pode ricochetear na testa de quem a lançou sem espaço.
-**Fonte:** lor/set7b/07BC016
+**Origem:** Mesa de ajuste e conserto rápido nos galhos altos da Árvore-Mãe de Bandópolis.
+**Aparência:** Chave de boca curvada em bronze leve com anel de cobre retorcido na fenda e cabo pintado de cortiça velha.
+**História:** Feita por um calafate de Bandópolis cansado de perder ferramenta ribanceira abaixo nas trilhas da Grand Line. Basta atirar de lado que ela faz a curva e volta para a palma antes do sujeito piscar.
+**Quem usa:** Carpinteiros itinerantes, mensageiros baixinhos e batedores que consertam o casco enquanto trocam pancada.
+**Uso:** Aperta porca enferrujada no porão ou voa no joelho de quem atrapalha a descarga e volta na mesma curva para o cinto. A boca curva também engancha cabo solto lá em cima no mastro.
+**Custo e limite:** Perde o retorno se bate em parede de pedra ou se alguém de luva grossa agarrar no ar. Em camarote apertado, volta rápido demais e acerta a testa de quem jogou sem mirar direito.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-tomo-corvino — Tomo Corvino
 `mar: Grand Line · sistema: ferro_negro · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Gabinetes de inteligência e escribas de campanha nas torres internas do Bastião Imortal, em Noxus.
-**Aparência:** Volume estreito encadernado em couro preto fosco, fecho de ferro com bico de ave e páginas riscadas em tinta vermelha.
-**História:** Compilado por oficiais que acompanham voos de corvos mensageiros na Grand Line, o manual reúne notas de cerco, códigos de rota e segredos de fraqueza de praças rivais. Poucos exemplares escapam intactos da vigilância das fortalezas.
-**Quem usa:** Estrategistas de expedição, oficiais de vanguarda e batedores que leem o campo antes do primeiro choque.
-**Uso:** Consulta rápida no intervalo de marcha orienta onde concentrar pressão, como desestruturar uma defesa fechada e que sinal acender para chamar apoio no momento certo. O fecho metálico ainda serve como tranca secreta de bolso.
-**Custo e limite:** Um livro não para machado e exige olhos descansados para decifrar mapas traçados em pressa. Se cair em mãos inimigas, entrega códigos inteiros da frota sem precisar de tortura.
-**Fonte:** lor/set7b/07NX032
+**Origem:** Mesa de escrita de um escrevente militar enfiado nos corredores internos do Bastião, em Noxus.
+**Aparência:** Caderno magro de capa dura em lona encerada preta, fecho chato de latão enferrujado e folhas riscadas a carvão e tinta marrom.
+**História:** Juntado por capitães de estrada que anotam cada maré, erro de guarda e porto mal vigiado pela Grand Line. Pouca cópia sai inteira do Bastião sem passar pelo olho de algum contrabandista.
+**Quem usa:** Navegadores de guerra, oficiais de vanguarda e batedores que estudam o terreno antes de descer a prancha.
+**Uso:** Uma espiada rápida antes do ataque aponta onde empurrar mais gente, qual porta cede primeiro e que lanterna acender para chamar apoio. O fecho duro ainda trava bem bolsa secreta.
+**Custo e limite:** Papel não segura machadada e exige vista descansada para ler rabisco feito em pressa. Se cair na mão de inimigo, entrega rota, senha e ponto fraco da frota sem precisar perguntar nada.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-tesouras-sagradas — Tesouras Sagradas
 `mar: Grand Line · sistema: energia_amaldicoada · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficina de costura preservada em meio às ruínas frias de Helia Arruinada, nas Ilhas das Sombras.
-**Aparência:** Tesouras enormes de alfaiate em aço azul-celeste claro, argolas trabalhadas em filigrana dourada e corte reluzente mesmo no breu.
-**História:** Dizem que a primeira dupla saiu de mãos que recusaram deixar a névoa de Helia engolir o calor de um lar antigo na Grand Line. Sempre que se abrem no ar, uma brisa limpa afasta o cheiro de mofo e recorda os mortos que defenderam a costa.
-**Quem usa:** Costureiras de combate, guardiões da costa e duelistas que enfrentam ecos da névoa com golpes curtos.
-**Uso:** A cada investida decidida, as lâminas rasgam tecido, malha e névoa residual com a ajuda de uma bênção leve que cresce conforme outros tombam ao lado. O par também fecha velas rasgadas em minutos no convés.
-**Custo e limite:** A abertura das argolas pede pulso ágil e não rende defesa boa contra pancadas vindas de machado longo. Fora de locais marcados por luto ou névoa, parte do brilho protetor dorme no aço.
-**Fonte:** lor/set7b/07SI004
+**Origem:** Barraca de velame e costura salva da maresia fria nas Ilhas das Sombras.
+**Aparência:** Tesourão de alfaiate naval em aço esbranquiçado fosco, argolas largas enroladas em barbante cru e pino de prata velha no meio.
+**História:** Dizem nas docas da Grand Line que o primeiro par pertenceu a uma costureira que não aceitou abandonar a oficina quando a neblina fechou a vila. Quando abre no ar, um vento limpo empurra o cheiro de mofo para longe.
+**Quem usa:** Remendeiros de vela, guardas da costa e duelistas que encaram eco de neblina no corte curto.
+**Uso:** A cada investida firme, corta lona, corrente fina e neblina espessa com mais leveza conforme o combate esquenta. Fora da briga, fecha rasgo de vela mestra em poucos minutos.
+**Custo e limite:** Pede pulso solto nas argolas e defende mal contra pancada vinda de machado comprido. Longe de ilha marcada por luto ou neblina densa, perde parte da força no aço.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-arreio-adequado — Arreio Adequado
 `mar: North Blue · sistema: ferro_negro · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Cocheiras cobertas de neve nas trilhas de caça das Terras Avarosanas, em Freljord.
-**Aparência:** Conjunto de correias grossas em couro de elnuke curtido, fivelas largas de ferro frio e manta de lã azul-acinzentada.
-**História:** Feito por domadores do North Blue para aguentar puxão de fera chifruda no meio da nevasca, o arreio raramente se parte mesmo sob gelo grosso. Viajantes que chegam em trenó juram que a peça vale mais que um barril de rum quente.
-**Quem usa:** Condutores de trenó, patrulheiros montados e guardas de caravana que levam peso em terreno ruim.
-**Uso:** Distribui melhor a carga entre ombros e montaria, dando firmeza e arranco extra na hora de atravessar lama, encosta ou neve alta. Em aperto, as correias viram amarras confiáveis para segurar prisioneiro ou barril solto.
-**Custo e limite:** O couro endurece como tábua se não receber gordura de peixe toda semana no frio úmido. Em briga de espada dentro de beco, não passa de um peso atravessado no peito.
-**Fonte:** lor/set8/08FR028
+**Origem:** Cocheira nevada nos caminhos de carga das Terras Avarosanas, em Freljord.
+**Aparência:** Conjunto de correias largas de couro de foca curtido, fivelas quadradas de ferro batido e manta grossa de lã cinza.
+**História:** Costurado em Freljord para segurar bicho chifrudo bravo no meio do vendaval no North Blue. Tropeiros juram que um arreio desses vale mais que meio barril de rum quente quando o gelo quebra.
+**Quem usa:** Condutores de trenó, escoltas de carga e vigias que puxam peso em estrada ruim.
+**Uso:** Reparte o peso entre ombro e montaria, garantindo passo firme e arranco forte na lama, subida ou neve fofa. Em aperto, as tiras viram corda segura para amarrar barril solto no convés.
+**Custo e limite:** O couro vira tábua dura se esquecerem de passar óleo de peixe toda semana no frio úmido. Em duelo de faca dentro de beco, só serve de trambolho atravessado no peito.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-oculos-suspeitos — Óculos Suspeitos
 `mar: West Blue · sistema: alquimia · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Banca improvisada nos fundos do Platô do Progresso, em Piltover, montada por um optometrista sem licença.
-**Aparência:** Armação torta de latão escurecido com lentes espelhadas em espiral, hastes desiguais e parafuso solto pingando resina verde.
-**História:** Ninguém explica direito como o espelho dentro do vidro engana o olho alheio, e o próprio vendedor muda de história a cada semana no West Blue. Em tabernas vigiadas, o artefato vira moeda cara para quem precisa trocar de cara rápido.
-**Quem usa:** Infiltradores, trapaceiros de salão e agentes que confundem inimigos copiando o porte do parceiro.
-**Uso:** Enquanto apoiados no rosto, projetam sobre o usuário o contorno exato e o porte de um aliado escolhido por perto, embaralhando escolhas de ataque e vigília. Ajuda a criar distrações limpas no meio de confusão.
-**Custo e limite:** O espelho deixa a visão de perto ligeiramente turva e dá dor de cabeça depois de poucos minutos. Uma pancada seca na ponte do nariz trinca a lente e desfaz o disfarce na frente de todos.
-**Fonte:** lor/set8/08PZ031
+**Origem:** Tabuleiro escondido nos fundos de um beco de vidro em Piltover, tocado por um oculista sem papel.
+**Aparência:** Armação torta de cobre remendado com lentes opacas azuladas e uma borracha gasta amarrada com barbante atrás da orelha.
+**História:** Cada semana o vendedor de Piltover inventa uma explicação nova para o truque do vidro. Nas tavernas vigiadas do West Blue, vira item caro para quem precisa atravessar o salão sem ser reconhecido de longe.
+**Quem usa:** Espiões de convés, trapaceiros de salão e gente que confunde vigia imitando o porte do companheiro.
+**Uso:** Apoiados no nariz, emprestam ao dono o contorno exato e o jeito de andar de um parceiro próximo, embaralhando o olho de quem vigia. Dão conta de criar distração limpa no meio do tumulto.
+**Custo e limite:** Embaçam a visão de perto e dão pontada na testa depois de poucos minutos. Um tapa seco na ponte do nariz trinca a lente e acaba com o truque diante de todo mundo.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-machado-de-guerra-deteriorado — Machado de Guerra Deteriorado
 `mar: Grand Line · sistema: ferro_negro · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos esquecidos de antiga batalha além das muralhas do Bastião Imortal, em Noxus.
-**Aparência:** Machado de duas mãos em ferro comido por ferrugem verde-acinzentada, lascas fundas no fio e cabo envolto em faixas podres.
-**História:** Abandonado na lama onde tropas desertoras foram punidas sem clemência na Grand Line, o aço absorveu rancor e desânimo demais para ser refundido. Quem o recolhe sente o metal empurrar o corpo sempre para frente, nunca para defesa.
-**Quem usa:** Desesperados de trincheira, duelistas vingativos e combatentes que preferem cair atacando.
-**Uso:** A lâmina podre descarrega cortes amplos e contagia os feridos com um desânimo pesado que mina vontade e fôlego. Em compensação, não aceita postura recuada nem ajuda a aparar avanço rival.
-**Custo e limite:** Torna impossível levantar guarda para proteger o próprio peito ou cobrir aliado em fuga. O cabo solta farpas tóxicas que adoecem a palma de quem segura o ferro por semanas.
-**Fonte:** lor/set9/09NX033
+**Origem:** Caminho de lama além das muralhas do Bastião, em Noxus, onde deixaram cair as armas da última retirada.
+**Aparência:** Machado comprido de lâmina comida de salitre e tinta velha descascada, cabo rachado envolto em trapo duro de óleo seco.
+**História:** Largado no chão onde tropas de Noxus foram cobradas sem pena, o ferro pegou gosto azedo demais para entrar em forja decente. Na Grand Line, quem pega essa peça sente o cabo puxar sempre para a frente, nunca para recuar.
+**Quem usa:** Desesperados de trincheira, duelistas sem plano B e gente que prefere cair batendo.
+**Uso:** Entrega golpes largos que contaminam o ferimento com um cansaço ruim, minando vontade e fôlego do rival. Por outro lado, recusa postura fechada e não ajuda a aparar nada.
+**Custo e limite:** Torna impossível levantar o braço para cobrir o peito ou salvar aliado que foge. O trapo podre solta farpa suja que inflama a palma depois de dias de uso seguido.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-o-cajado-darkin-2 — O Cajado Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Clareira devastada junto à Árvore-Mãe de Bandópolis, no instante em que o selo do cajado cedeu.
-**Aparência:** Colosso de madeira retorcida e carne cinzenta guiado por um cajado vivo que brota espinhos rubros e raízes famintas.
-**História:** Esta é a forma desperta de Baalkux depois de engolir por inteiro o portador que não largou a vara selada na Grand Line. Os troncos próximos inclinam a casca para longe enquanto o corpo erguido marcha com galhos rangendo em fúria.
-**Quem usa:** Nenhum mortal comanda esta presença; ela própria arrasta o corpo tomado como armadura e marreta.
-**Uso:** Libera a força plena da criatura antiga dentro da mata, partindo troncos e esmagando barreiras com golpes que ecoam pelo chão. Cada aliado ferido ou caído por perto engrossa o tronco retorcido em mais galhos duros.
-**Custo e limite:** O corpo hospedeiro já está perdido sob casca e seiva escura, restando apenas um eco mudo preso no peito. Sem adversários para golpear, o colosso começa a devorar as próprias raízes até tombar imóvel.
-**Fonte:** lor/set6cde/06BC029T3
+**Origem:** Clareira rachada aos pés da Árvore-Mãe de Bandópolis, quando as cordas do bastão rebentaram de vez.
+**Aparência:** Vulto alto de madeira nodosa coberto de musgo cinza e veios quentes de seiva escura, carregando o portador como casca encalhada.
+**História:** É o que sobra quando o morador do Bastão da Raiz Fervida come a vontade de quem segurou demais o cabo na Grand Line. Os troncos vizinhos chegam a entortar para o lado quando o bicho cruza o bosque de Bandópolis.
+**Quem usa:** Nenhum marinheiro manda nessa coisa; ela própria arrasta o corpo tomado como armadura e tronco de aríete.
+**Uso:** Solta a força cheia da raiz antiga, partindo viga e amassando barreira com pancadas que fazem o chão tremer. Cada companheiro ferido ou caído por perto engorda a carcaça em mais galho grosso.
+**Custo e limite:** O corpo original já sumiu debaixo da casca escura, sobrando só um sussurro abafado. Sem rival por perto para bater, começa a morder as próprias raízes até tombar seco.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-o-arpao-darkin-2 — O Arpão Darkin
 `mar: East Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Baía enevoada diante de Águas de Sentina, onde o ferro salgado puxou um casco inteiro para o fundo.
-**Aparência:** Gigante encouraçado de escamas rubras e ossos marinhos fundidos ao arpão vivo, pingando salmoura espessa e sangue antigo.
-**História:** Quando o arpoeiro do East Blue fraquejou no convés e ouviu o canto debaixo da quilha, Ibaaros emergiu por inteiro através da carne dele. O mar abre espuma escura onde o monstro apoia o pé e puxa navios menores com a corrente.
-**Quem usa:** Somente o próprio Ibaaros governa a carcaça despertada, usando o antigo marinheiro como casca.
-**Uso:** Varre tábuas e molhes com estocadas brutais que crescem conforme o estrago aumenta, arrastando inimigos pelo arpão preso à mão. O couro grosso quase ignora tiros leves de pistola ou corte raso.
-**Custo e limite:** Distante do mar aberto, a carcaça pesa o dobro e perde fôlego depressa sob sol seco. O antigo dono não volta atrás enquanto a criatura estiver em pé e respirando pela lâmina.
-**Fonte:** lor/set6cde/06BW014T3
+**Origem:** Baía fechada de neblina na frente de Águas de Sentina, depois que o ferro puxou uma barcaça inteira para baixo.
+**Aparência:** Carcaça alta de tábuas velhas, ossos de baleia e escamas de ferrugem cravadas no peito, com a fisga fundida ao antebraço direito.
+**História:** Quando o arpoeiro do East Blue fraquejou no convés e deu ouvido ao batuque debaixo da quilha, a Fisga de Quilha Podre vestiu o sujeito inteiro. O mar borbulha sujo onde o pé pisa e puxa bote pequeno pela corrente.
+**Quem usa:** Só a própria entidade presa no ferro dirige esse corpo, tratando o antigo pescador como casca descartável.
+**Uso:** Varre trapiche e amurada com estocadas pesadas que crescem conforme o estrago aumenta, arrastando gente pelo gancho preso ao pulso. O couro duro ri de tiro leve e corte raso.
+**Custo e limite:** Longe de água salgada, a carcaça pesa o dobro e perde o gás depressa no sol seco. O antigo dono não volta enquanto o bicho seguir em pé respirando pela haste.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-egide-darkin-2 — A Égide Darkin
 `mar: West Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Pátio rachado da Grande Cidade de Demacia após a quebra das correntes que prendiam o escudo.
-**Aparência:** Guerreiro blindado de peito oco e pele petrificada em metal carmesim, erguendo o escudo-torre fundido diretamente ao braço esquerdo.
-**História:** Aqui Joraal já dobrou a mente do vigia e se ergue de novo no West Blue, murmurando ordens de uma guerra contra o Vazio que terminou há eras. Seu grito arranha ouvido de quem ainda tem juízo e faz cavaleiro recuar dois passos.
-**Quem usa:** É a manifestação ativa do próprio Joraal, impossível de emprestar ou guardar em baú comum.
-**Uso:** Fecha passagens inteiras como muralha ambulante, refletindo pancadas e esmagando o ânimo de quem ousa encarar os olhos abertos no bronze. Até golpes em grupo param na borda da placa viva.
-**Custo e limite:** A mente rachada confunde sombras e bandeiras aliadas com monstros antigos, obrigando todos a manter distância segura. Se o portador original for arrancado ou sucumbir de vez, o metal torna a cair dormente.
-**Fonte:** lor/set6cde/06DE011T4
+**Origem:** Pátio estourado da Grande Cidade de Demacia depois que os cadeados do escudo saltaram longe.
+**Aparência:** Figura pesada de tronco em lata cinza e braço esquerdo fundido ao pavese rachado, largando bafo de cal quente por cada fresta.
+**História:** É o Pavese do Casco Roto desperto no West Blue, murmurando ordens de um cerco acabado faz décadas. O grito oco arranha o ouvido de quem ainda tem juízo e faz vigia de Demacia recuar dois passos sem pensar.
+**Quem usa:** Manifestação viva da própria tábua amaldiçoada, impossível de emprestar ou trancar num baú comum.
+**Uso:** Tranca rua inteira feito muralha andante, devolvendo pancada e secando o ânimo de quem encara a fenda aberta no ferro. Mesmo ataque de grupo morre na borda da placa.
+**Custo e limite:** A cabeça rachada confunde bandeira aliada com inimigo antigo, forçando todo mundo a ficar longe. Se o antigo portador for arrancado ou cair de vez, o metal volta a dormir quieto.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-espatula-dourada — Espátula Dourada
 `mar: West Blue · sistema: ferro_negro · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Cozinha de campanha real atrás dos muros claros da Grande Cidade de Demacia.
-**Aparência:** Espátula larga inteiramente banhada a ouro brilhante, cabo polido sem risco de uso e brilho quase ridículo sob o sol.
-**História:** Contam nas tabernas do West Blue que um cozinheiro obstinado fritou o último ovo da guarnição durante um cerco usando uma placa sagrada tomada de um nobre distraído. A peça atravessou mãos de capitães e virou troféu excêntrico em torneios de porto.
-**Quem usa:** Mestres de cozinha audaciosos, duelistas bem-humorados e colecionadores cheios de moeda.
-**Uso:** Surpreende qualquer rival sério com pancadas chatas e ágeis que deixam o rosto vermelho e a dignidade no chão. Fora da briga, serve para virar posta grossa na chapa sem grudar uma migalha sequer.
-**Custo e limite:** O metal dourado é macio e entorta se alguém tentar aparar sabre pesado de frente. Carregá-la pendurada na cintura atrai risada, curiosos e ladrões de carteira em todo porto cheio.
-**Fonte:** lor/set6cde/06DE026T3
+**Origem:** Cozinha de campanha montada nos fundos do muro branco da Grande Cidade de Demacia.
+**Aparência:** Escumadeira larga de cabo de nogueira e concha chata banhada a latão amarelo tão polido que ofusca no sol do meio-dia.
+**História:** As tavernas do West Blue contam que um cozinheiro de Demacia fritou o último pão da guarnição no meio do cerco com uma peça tirada do salão de um nobre distraído. Acabou virando troféu ridículo e caro em disputa de cais.
+**Quem usa:** Cozinheiros teimosos, duelistas de humor torto e colecionadores com moeda demais no bolso.
+**Uso:** Pega rival sério de surpresa com tapas chatos e rápidos que deixam a orelha vermelha e a pose no chão. Fora da briga, vira posta grossa na chapa sem grudar uma casquinha.
+**Custo e limite:** O banho amarelo é mole e entorta na hora se alguém tentar aparar sabre pesado de frente. Andar com isso na cintura atrai risada, curioso e mão leve em qualquer porto cheio.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-lanca-darkin-2 — A Lança Darkin
 `mar: North Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campo de gelo partido nas encostas altas das Terras Avarosanas, quando a haste deixou de dormir.
-**Aparência:** Vulto alto de placas negras e chifres rubros fundido à lança comprida, pisando neve derretida que ferve em vapor.
-**História:** Depois que o caçador desesperado cedeu no frio do North Blue, Anaakca levantou seu próprio corpo usando a carne dele como molde novo. Cada passada larga solta cheiro de ferro quente e apaga pegadas de fera comum.
-**Quem usa:** Apenas a consciência de Anaakca controla essa aparição armada, nunca um aliado voluntário.
-**Uso:** Atropela formações inteiras com investidas em linha reta que puxam reforços antigos para a ponta do combate. O alcance da arma rasga couraças grossas e mantém até ursos gigantes longe do peito.
-**Custo e limite:** A fúria constante aquece o entorno até derreter gelo sob os próprios pés, derrubando a postura em encosta íngreme. Nenhum comando tático consegue refrear sua marcha enquanto restar inimigo de pé.
-**Fonte:** lor/set6cde/06FR018T3
+**Origem:** Encosta rachada de gelo nas Terras Avarosanas, quando a haste deixou de dormir debaixo da neve.
+**Aparência:** Vulto alto metido em placas cinza-escuro com elmo de ossos de alce e o chuzo avermelhado saindo do punho, fazendo a neve chiar em vapor.
+**História:** Depois que o caçador desistiu no frio do North Blue, o Chuzo da Geada Ruim vestiu o corpo dele como roupa nova. Cada passo deixa cheiro de ferro assado e afugenta qualquer fera das Terras Avarosanas.
+**Quem usa:** Só a vontade presa no chuzo comanda a marcha; nenhum aliado voluntário encosta na haste.
+**Uso:** Passa por cima de fila fechada em arrancada reta que arrasta reforço direto para a ponta do combate. O alcance fura peitoral grosso e mantém até urso bravo fora do alcance do peito.
+**Custo e limite:** O calor constante derrete a crosta de gelo debaixo das próprias botas e derruba o passo em encosta inclinada. Nenhuma ordem consegue segurar o avanço enquanto sobrar gente de pé.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-o-leque-darkin-2 — O Leque Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Margem enevoada da ponte velha do Placidium de Navori, quando as folhas metálicas se abriram sozinhas.
-**Aparência:** Figura esguia sem rosto definido cercada por leques flutuantes de aço vermelho e tiras esfiapadas de pano espiritual.
-**História:** Liberto sobre o rio da Grand Line, Praa ergue o corpo emprestado como marionete de papel e brasa, caminhando sem molhar as pontas dos pés na água. As aves da floresta emudecem sempre que o vento traz o estalo das varetas.
-**Quem usa:** O próprio Praa guia cada gesto dessa forma desperta sem ouvir súplica de ninguém.
-**Uso:** Desdobra reflexos enganosos e rajadas afiadas que confundem a direção do próximo ataque e permitem atravessar bloqueios fechados. A presença leve facilita sumir do alcance logo após um talho certeiro.
-**Custo e limite:** A travessia entre vivos e espíritos fragiliza a casca mortal sempre que alguém alcança o corpo verdadeiro sem cair nas cópias. Quando o silêncio volta ao santuário, o leque cai vazio no assoalho.
-**Fonte:** lor/set6cde/06IO023T3
+**Origem:** Margem enevoada da ponte velha do Placidium de Navori, no instante em que as varetas se abriram sozinhas.
+**Aparência:** Figura magra sem rosto visível, rodeada por abanos soltos de ferro fino que giram devagar e trapos cinzentos de lona molhada.
+**História:** Solto sobre o rio da Grand Line, o Abano de Seda Seca ergue o antigo dono feito marionete de papel e brasa, pisando na água sem molhar a barra da calça. Os pássaros perto do Placidium de Navori calam no mesmo instante.
+**Quem usa:** A própria presença das varetas move cada gesto sem escutar pedido de ninguém.
+**Uso:** Multiplica reflexos falsos e golpes de ar afiado que embaralham o rumo da defesa e permitem furar bloqueio fechado. A leveza deixa sumir logo depois do corte certo.
+**Custo e limite:** Andar entre vivo e assombração fragiliza a casca sempre que alguém acerta o corpo de verdade sem cair no engano. Quando o vento para, as ripas caem quietas no chão.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-magnetita-darkin-2 — A Magnetita Darkin
 `mar: Ilhas do Céu · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Alto de uma crista estelar das Aldeias Rakkor, em Targon, após a pedra se abrir em veios incandescentes.
-**Aparência:** Corpo erguido por armadura celeste escurecida e coroa de fragmentos minerais que orbitam um coração de ferro carmesim.
-**História:** Livre do sono imposto pelos guardiões das Ilhas do Céu, Horazi se recompõe com o saber frio colhido entre astros mortos e o corpo de quem tentou contê-la. Ela observa o campo inteiro com calma cruel antes de mexer um dedo.
-**Quem usa:** A própria vontade de Horazi domina a manifestação armada e recusa qualquer pacto igualitário.
-**Uso:** Puxa projéteis metálicos para longe do tronco e desaba golpes pesados carregados com o peso do mineral estelar. A mente antiga calcula trajetórias com frieza e fortalece aliados que marcham sob seu comando.
-**Custo e limite:** A arrogância fria isola a entidade de quem ainda sangra por afeto, quebrando confiança em qualquer bando. Se o hospedeiro morre sob magia de luz pura, os fragmentos tornam a travar numa única esfera.
-**Fonte:** lor/set6cde/06MT006T3
+**Origem:** Alto de uma crista cinzenta nas Ilhas do Céu, onde a pedra furou o chão em veios quentes.
+**Aparência:** Corpo coberto por chapas escuras de chumbo furado e três arcos de bronze soltos que giram em volta da cabeça, com um coração de ferro batendo frio no peito.
+**História:** Quando o Prumo da Nuvem Torta soltou a amarra nas Ilhas do Céu, dobrou o corpo de quem tentava contê-lo e recolheu ferro solto da montanha. Examina o pátio inteiro em silêncio antes de levantar um dedo.
+**Quem usa:** A vontade gelada do próprio prumo governa tudo e recusa parceria de igual para igual.
+**Uso:** Desvia tiro e lasca de metal para longe do tronco e descarrega golpes duros com peso de bigorna. Calcula caminho com frieza e aperta o ritmo de quem marcha atrás.
+**Custo e limite:** O desprezo seco isola a figura de quem briga por afeto, quebrando confiança em qualquer bando. Se a casca cai debaixo de golpe limpo de luz, os arcos travam de novo numa bola parada.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-forma-corrompida — Forma Corrompida
 `mar: Ilhas do Céu · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Encosta maculada de pedra quente perto das Aldeias Rakkor, onde sangue antigo manchou a rocha.
-**Aparência:** Carapaça orgânica de escamas roxo-escuras e nervuras douradas rachadas, grudada nos ombros como se tivesse crescido da própria pele.
-**História:** Quando o toque de magia proibida atinge um guardião celeste das Ilhas do Céu, a couraça limpa entorta até virar casca viva e febril. Os padres targoneses fogem do som oco que essa armadura faz quando respira.
-**Quem usa:** Servos tomados pela corrupção de sangue e desafortunados que aceitaram poder demais para aguentar.
-**Uso:** Sustenta impacto bruto além do que músculo normal aguentaria e espalha um medo abafado para quem tenta se aproximar de rosto descoberto. Cada ferimento fechado deixa a casca ainda mais rígida.
-**Custo e limite:** A armadura não se tira como cota comum e consome lembranças claras de quem a veste semana após semana. Voltar à forma anterior exige sacrifício raro ou intervenção direta de luz sagrada.
-**Fonte:** lor/set6cde/06MT037T1
+**Origem:** Encosta manchada de rocha morna nas escarpas mais altas das Ilhas do Céu.
+**Aparência:** Crosta cinza-arroxeada de pedra áspera e nervuras amarelas que gruda nos ombros e costelas feito craca de quilha impossível de raspar.
+**História:** Quando um encantamento ruim morde o peito de um guarda das Ilhas do Céu, a couraça entorta e gruda na carne viva. Os padres locais fecham a porta só de ouvir o chiado oco que essa casca faz quando puxa ar.
+**Quem usa:** Servos tomados por pacto errado e azarados que aceitaram poder pesado demais para o próprio ombro.
+**Uso:** Aguenta pancada muito além do que músculo comum suporta e solta um incômodo gelado para quem olha de perto. Cada ferimento que fecha deixa a crosta ainda mais grossa.
+**Custo e limite:** Não sai como camisa nem cota normal e vai comendo lembranças boas semana após semana. Arrancar a pedra pede sacrifício raro ou reza forte feita por mão limpa.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-balista-darkin-2 — A Balista Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Estrada aberta de cinzas além do Bastião Imortal, em Noxus, depois do disparo que rachou o muro.
-**Aparência:** Besta colossal de patas encouraçadas e carapaça rubra com a arma de cerco brotando diretamente do dorso arqueado.
-**História:** Com o corpo do artilheiro consumido sem volta na Grand Line, Naganeka caminha sobre o campo como torre viva, carregando virotes forjados na própria fúria. Fortalezas inteiras abaixam as bandeiras só de ouvir suas garras no cascalho.
-**Quem usa:** Somente Naganeka decide quando o dorso dispara, tratando a antiga tripulação como obstáculo.
-**Uso:** Solta rajadas pesadas capazes de derrubar baluartes e abrir valas no meio de tropas fechadas antes que alguém chegue perto. A carapaça frontal aguenta bem flechas comuns e tiros apressados.
-**Custo e limite:** O corpo imenso vira devagar em ladeiras estreitas e tem dificuldade em acertar gente muito rápida colada sob as patas. Cada tiro forte sacode o chão e denuncia sua marcha por todo o vale.
-**Fonte:** lor/set6cde/06NX020T5
+**Origem:** Estrada de cinza atrás dos muros do Bastião, em Noxus, logo depois do tiro que rachou a guarita.
+**Aparência:** Bicho enorme de patas de ferro torcido e dorso chato onde a besta enferrujada cresce entre costelas cinzentas, cuspindo óleo preto pelas juntas.
+**História:** Com o artilheiro engolido sem volta na Grand Line, o Engenho de Virote Seco anda pelo campo feito carroça de guerra sem cavalo. Guarnições de Noxus abaixam bandeira só de escutar o arrastar das patas no cascalho.
+**Quem usa:** Só a própria carapaça decide quando atira, tratando antiga tripulação como estorvo no caminho.
+**Uso:** Cospe rajadas que derrubam guarita e cavam vala no meio de fileira fechada antes do inimigo encostar. A frente dura aguenta flecha barata e tiro apressado.
+**Custo e limite:** O tamanho grande vira devagar em beco estreito e erra fácil quem cola debaixo das patas. Cada disparo sacode a rua e entrega a posição por léguas.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-harpa-darkin-2 — A Harpa Darkin
 `mar: West Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Praça vazia perto do Platô do Progresso, em Piltover, logo após o último acorde rasgar o ar.
-**Aparência:** Ser esguio de pele metálica rubra e braços compridos em arco, com cordas esticadas entre costelas abertas e pulsos erguidos.
-**História:** Ao engolir a mente do músico que ousou tocá-la no West Blue, Styraatu virou seu próprio instrumento e espalha hinos de ruína onde pisa. Guardas tampam os ouvidos com cera derretida, mas o chão ainda vibra sob as botas.
-**Quem usa:** A criatura despertada governa a si mesma, sem aceitar ordem de maestro ou capitão.
-**Uso:** Empurra ondas sonoras que tiram equilíbrio de adversários e inflam o ímpeto de combatentes dominados pelo ritmo. O alcance amplo alcança fileiras escondidas atrás de barricadas de madeira.
-**Custo e limite:** Em silêncio quebrado por explosão ou em meio a ventania forte, o compasso desanda e abre falhas na defesa do corpo estreito. Se as cordas vivas arrebentam de uma vez, a presença tomba de volta ao silêncio.
-**Fonte:** lor/set6cde/06PZ008T3
+**Origem:** Praça vazia no fim da ladeira de Piltover, logo depois que o último acorde estragou os vidros.
+**Aparência:** Figura seca de braços compridos e peito aberto em caixa de ferro onde arames esticados vibram sozinhos a cada passo na pedra.
+**História:** Depois de comer a cabeça do tocador no West Blue, o Bandolim de Fundo Preto levantou perna própria e saiu espalhando barulho azedo por Piltover. Guardas enfiam cera de vela nos ouvidos, mas a sola da bota ainda formiga.
+**Quem usa:** O próprio ser comanda cada nota, sem ouvir sinal de maestro ou capitão.
+**Uso:** Solta ondas grossas de som que tiram o passo de rival e excitam brigão tomado pelo compasso. O barulho atravessa tapume de madeira e pega gente escondida atrás de barril.
+**Custo e limite:** No meio de explosão seca ou ventania feia, o ritmo quebra e deixa o corpo estreito descoberto. Se os arames do peito rebentarem juntos, a coisa desaba muda.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-foice-sombria — Foice Sombria
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Templo oculto de assassinos ionianos levado depois às estradas de guerra do Novo Mundo.
-**Aparência:** Foice esguia de cabo negro laqueado e lâmina azul-escura reluzente como noite sem lua, sem nenhum olho aberto no ferro.
-**História:** Trata-se do resultado raro em que Kayn vence a disputa de vontade contra o habitante da arma e silencia a voz presa no metal. No Novo Mundo, veteranos baixam o tom ao contar que até uma relíquia antiga pode ser dobrada.
-**Quem usa:** Apenas assassinos de disciplina férrea que domaram por completo o ferro que carregam.
-**Uso:** Corta silenciosamente através de defesas desprevenidas e acelera investidas furtivas antes que o alvo consiga girar o pescoço. A leveza da lâmina permite recuar por frestas estreitas logo após o golpe decisivo.
-**Custo e limite:** Exige sangue frio constante e não perdoa hesitação contra guerreiros protegidos por armadura pesada demais. Se o usuário vacila na arrogância e baixa a vigilância, ecos dormentes ainda arranham o fundo do cabo.
-**Fonte:** lor/set6cde/06RU005T10
+**Origem:** Pátio reservado de um grupo de espadachins quietos, carregada pelas rotas duras do Novo Mundo.
+**Aparência:** Foice esguia de cabo de ébano fosco e lâmina azulada seca, sem olho nem fenda nem chiado, equilibrada como agulha de vela.
+**História:** Raro caso em que Kayn vence a queda de braço contra a voz enfiada no metal e cala de vez o ferro. No Novo Mundo, gente velha abaixa a voz quando conta que até peça amaldiçoada aprende a obedecer dono firme.
+**Quem usa:** Apenas assassinos de disciplina seca que já quebraram a teimosia da arma.
+**Uso:** Passa quieta por defesa distraída e acelera arrancada curta antes que o alvo vire o pescoço. Leve, deixa sumir por vão estreito logo depois do corte certo.
+**Custo e limite:** Pede cabeça fria o tempo todo e apanha contra oponente enfiado em lata pesada demais. Se o dono relaxa no orgulho, ainda escuta arranhão lá no fundo do cabo.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-foice-corrompida — Foice Corrompida
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos devastados entre ruínas antigas no Novo Mundo, onde a voz do ferro começou a vencer.
-**Aparência:** Foice larga de aço escurecido com veios carmesins palpitantes e um olho amarelo semicerrado na dobra da lâmina.
-**História:** Enquanto o duelo interno dentro do cabo não termina, o metal vaza febre e rancor pelas mãos do portador até deformar a própria folha. Ninguém sabe direito quem ainda respira por trás da empunhadura.
-**Quem usa:** Pactuantes divididos no limite da exaustão ou guerreiros feridos que recusam soltar a arma.
-**Uso:** O corte fica mais fundo e cruel a cada ferida aberta, sugando ânimo fresco dos atingidos enquanto endurece a pele do braço armado. Mesmo travada, rasga escudos de madeira com um puxão.
-**Custo e limite:** A briga de vontades deixa os reflexos descompassados em momentos de pressa extrema. Uma única fraqueza grave durante o sono basta para encerrar a disputa e entregar o resto do corpo.
-**Fonte:** lor/set6cde/06RU005T11
+**Origem:** Terreno remexido perto de velhos cascos encalhados no Novo Mundo, onde o cabo começou a ganhar voz.
+**Aparência:** Foice larga de ferro cinza com veios quentes alaranjados que pulsam sob o punho e uma rachadura estreita na dobra que range de noite.
+**História:** Enquanto a briga dentro da madeira não acaba, o metal vaza febre e rancor pela palma de quem segura até entortar a folha. Ninguém no cais sabe dizer quem ainda manda no braço.
+**Quem usa:** Pactuantes exaustos no fim do fôlego ou guerreiros teimosos demais para largar a peça no chão.
+**Uso:** Cada corte sai mais fundo e sujo, puxando vigor do atingido enquanto endurece o couro do antebraço. Mesmo travada no golpe, rasga tábua de escudo num puxão seco.
+**Custo e limite:** A disputa interna atrasa reflexo na hora de aperto. Um cochilo mal dado no meio da madrugada pode decidir a briga e entregar o dono inteiro.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-foice-darkin — A Foice Darkin
 `mar: Novo Mundo · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos de batalha arrasados do Novo Mundo, onde o antigo morador da foice retomou carne inteira.
-**Aparência:** Guerreiro alto de pele escura, chifres curvados para frente e armadura viva em ferro vermelho fundida à foice imensa.
-**História:** Aqui Rhaast venceu por completo a disputa contra Kayn e caminhou outra vez livre para rir sobre as cinzas. Todo sobrevivente do Novo Mundo reconhece a silhueta arqueada da lâmina antes mesmo de escutar sua gargalhada seca.
-**Quem usa:** Apenas o próprio Rhaast comanda esse corpo, sem dividir espaço com ninguém.
-**Uso:** Desce cortes circulares imensos que devoram fôlego de inimigos e fecham os próprios arranhões no calor da carnificina. Quanto mais gente o cerca em roda aberta, mais rápido ele aguenta seguir de pé.
-**Custo e limite:** A sede de combate não sabe parar nem ouvir retirada, atraindo emboscada de atiradores longe do alcance da haste. Sob cerco disciplinado de distância e controle, até o gigante apanha demais.
-**Fonte:** lor/set6cde/06RU005T3
+**Origem:** Vão cheio de cinza e ferro quebrado no Novo Mundo, onde o morador da foice retomou as pernas.
+**Aparência:** Sujeito alto de pele acinzentada, ombros largos forrados de chapa enferrujada e um par de chifres chatos de bode-ferro fundido à foice comprida.
+**História:** Aqui a entidade da lâmina dobrou Kayn por inteiro e saiu andando sobre a poeira do Novo Mundo com sorriso torto. Qualquer sobrevivente reconhece o arco grosso da folha antes mesmo de ouvir a risada áspera.
+**Quem usa:** A própria entidade comanda essa carcaça e não divide espaço com ninguém.
+**Uso:** Gira cortes redondos enormes que roubam fôlego de quem é alcançado e fecham os próprios arranhões no calor do combate. Quanto mais gente fecha em roda perto, mais difícil derrubar o sujeito.
+**Custo e limite:** A vontade de brigar não sabe ouvir retirada e chama tiro de atirador longe do alcance do cabo. Sob cerco organizado à distância, até bicho grande sente o peso.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-chama-de-icathia — A Chama de Icathia
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Ruína soterrada de Icathia e carregada por estradas longas até os portos do Novo Mundo.
-**Aparência:** Poste pesado de latão escurecido com lanterna octogonal na ponta, onde arde uma chama roxa-dourada que nunca apaga no vento.
-**História:** Jax escolheu essa peça modesta porque nenhuma lâmina fina aguenta o ritmo de sua mão sem trincar no terceiro golpe. Dentro da cúpula de vidro ainda vive o último sopro quente de uma cidade caída para o Vazio.
-**Quem usa:** Mestres de armas itinerantes, veteranos teimosos e combatentes que transformam qualquer pau em perigo.
-**Uso:** Pesado o bastante para partir escudo no impacto seco e veloz na mão experiente, abre a guarda rival com estocadas rápidas e luz que espanta trevas fechadas. Quando o portador esquenta no duelo, até couraça cede.
-**Custo e limite:** Não corta tecido nem aço como espada afiada; vence no jeito e na pancada limpa. O poste longo atrapalha em cabines baixas e chama atenção em qualquer trilha noturna por causa da brasa.
-**Fonte:** lor/set6cde/06RU008T6
+**Origem:** Cidade engolida por sal e areia cuja lanterna rodou de convés em convés até parar no Novo Mundo.
+**Aparência:** Vara grossa de bronze gasto com lanterna de seis lados na ponta, abrigando uma brasa clara que não apaga nem em rajada forte.
+**História:** Um espadachim veterano sem nome fixo escolheu essa tralha porque nenhuma espada fina aguenta o ritmo da mão dele sem trincar no terceiro golpe. Dentro do vidro queima o último calor de um cais sumido do mapa.
+**Quem usa:** Mestres de bordoada errantes, veteranos teimosos e quem transforma qualquer vara de remo em encrenca.
+**Uso:** Pesado para partir escudo na pancada seca e rápido em mão calejuda, fura guarda com estocada e ilumina fumaça fechada. Quando o duelo esquenta, até chapa grossa cede.
+**Custo e limite:** Não corta tecido nem ferro como sabre; vence no jeito e no tranco limpo. O poste comprido enrosca em cabine baixa e entrega o portador de longe no escuro por causa da brasa.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-o-arco-darkin — O Arco Darkin
 `mar: Novo Mundo · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Poço antigo de pedra escura trazido por rumores de guerra até os mares do Novo Mundo.
-**Aparência:** Arco recurvo comprido em osso e ferro carmesim com corda de energia arroxeada que vibra sem vento.
-**História:** A arma encerra Varus, mas também duas vozes humanas que se recusam a entregar de vez o corpo fundido aos disparos. No Novo Mundo, essa disputa muda o humor do arqueiro entre fúria fria e piedade rara.
-**Quem usa:** O próprio ser unido ao arco ou, em lenda temida, quem tentar arrancá-lo de mãos caídas.
-**Uso:** Tesa flechas penetrantes capazes de furar muralhas e deixar marcas fundas que explodem em dor ao próximo acerto. O alcance cobre quase toda a extensão de uma ponte antes de o inimigo ouvir a corda.
-**Custo e limite:** O corpo dividido trava de repente quando as consciências brigam sobre poupar ou ferir um alvo. De perto, sem espaço para puxar o arco até a bochecha, a arma cobra muito esforço.
-**Fonte:** lor/set6cde/06RU009T7
+**Origem:** Poço antigo de pedra escura que virou conversa de taberna nos portos do Novo Mundo.
+**Aparência:** Arco comprido de osso cinzento e chapa vermelha com corda de tendão trançado que vibra baixa mesmo dentro do saco de pano.
+**História:** A peça prende a vontade de Varus junto com duas vozes teimosas que recusam entregar o corpo de vez. No Novo Mundo, essa briga interna faz o arqueiro oscilar entre frieza seca e piedade inesperada.
+**Quem usa:** O próprio ser preso ao arco ou, em boato temido de porto, quem ousar arrancá-lo de mão fria.
+**Uso:** Puxa setas capazes de atravessar tapume e deixar marca dolorosa que estoura no tiro seguinte. O alcance cobre quase todo o comprimento de uma doca antes que o alvo escute a corda.
+**Custo e limite:** O corpo dividido trava num átimo quando as consciências brigam sobre poupar ou furar o alvo. Colado corpo a corpo, sem espaço para abrir o braço, a arma cobra esforço dobrado.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-faz-tudo-5000 — Faz-Tudo 5.000
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
