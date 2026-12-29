@@ -12,6 +12,9 @@ const ROOT = process.cwd();
 const GAME_HTML = fs.readFileSync(path.join(ROOT, 'public/game.html'), 'utf8');
 const MODULE_ORDER = [
   'public/js/00-codex-dados.js',
+  'public/js/codex/mundo.js',
+  'public/js/codex/jutsus.js',
+  'public/js/codex/lore.js',
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',
   'public/js/03-rules-authority.js',

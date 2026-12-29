@@ -113,7 +113,7 @@ await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de c
   assert.ok(lista.total >= 352);
   const est = g('UVP_CODEX_UNICO.estado()');
   assert.equal(est.disponivel, true);
-  assert.equal(est.colecoes, COLECOES.length);
+  assert.equal(est.colecoes, COLECOES.length + 1, 'as coleções do códex e as ilhas novas do mapa (ATLAS_NOVAS)');
   assert.ok(est.total > 8000, 'entradas: ' + est.total);
   const ilha = g(`UVP_CODEX_UNICO.obter('EB-001')`);
   assert.equal(ilha.colecao, 'ALL_ISLANDS');
