@@ -250,6 +250,131 @@
       "nome": "Marcha dos Dois Machados",
       "trocar": [],
       "antigo": "A União Faz a Força"
+    },
+    "RUN-FEI-giratempo": {
+      "nome": "Mola de Dois Estalos",
+      "trocar": [],
+      "antigo": "Giratempo"
+    },
+    "RUN-FEI-artimanha-temporal": {
+      "nome": "Lupa de Três Riscos",
+      "trocar": [],
+      "antigo": "Artimanha Temporal"
+    },
+    "RUN-FEI-cronologias-simultaneas": {
+      "nome": "Banca de Três Moldes",
+      "trocar": [],
+      "antigo": "Cronologias Simultâneas"
+    },
+    "RUN-FEI-jogada-anunciada": {
+      "nome": "Risco de Giz no Horizonte",
+      "trocar": [],
+      "antigo": "Jogada Anunciada"
+    },
+    "RUN-FEI-pico-de-producao": {
+      "nome": "Caldeira no Talo",
+      "trocar": [],
+      "antigo": "Pico de Produção"
+    },
+    "RUN-FEI-gloriosa-evolucao": {
+      "nome": "Forja de Corpo Unido",
+      "trocar": [],
+      "antigo": "Gloriosa Evolução"
+    },
+    "RUN-FEI-peso-do-julgamento": {
+      "nome": "Prumo de Arenito Quente",
+      "trocar": [],
+      "antigo": "Peso do Julgamento"
+    },
+    "RUN-FEI-ataque-sifao": {
+      "nome": "Lança do Sopro Recolhido",
+      "trocar": [],
+      "antigo": "Ataque Sifão"
+    },
+    "RUN-FEI-ritual-de-dominancia": {
+      "nome": "Tributo de Areia e Sopro",
+      "trocar": [],
+      "antigo": "Ritual de Dominância"
+    },
+    "RUN-FEI-alteracao-temporal": {
+      "nome": "Aro da Segunda Chance",
+      "trocar": [],
+      "antigo": "Alteração Temporal"
+    },
+    "RUN-FEI-futuro-promissor": {
+      "nome": "Espelhos de Colheita Dupla",
+      "trocar": [],
+      "antigo": "Futuro Promissor"
+    },
+    "RUN-FEI-dia-do-pagamento": {
+      "nome": "Troco de Bazar Seco",
+      "trocar": [],
+      "antigo": "Dia do Pagamento"
+    },
+    "RUN-FEI-terra-desfiada": {
+      "nome": "Valas de Cascalho Solto",
+      "trocar": [],
+      "antigo": "Terra Desfiada"
+    },
+    "RUN-FEI-areias-oscilantes": {
+      "nome": "Maremoto de Pó Quente",
+      "trocar": [],
+      "antigo": "Areias Oscilantes"
+    },
+    "RUN-FEI-exaustao": {
+      "nome": "Bafo de Sol Parado",
+      "trocar": [],
+      "antigo": "Exaustão"
+    },
+    "RUN-FEI-ritual-de-negacao": {
+      "nome": "Cortina que Cala Magia",
+      "trocar": [],
+      "antigo": "Ritual de Negação"
+    },
+    "RUN-FEI-tempo-engarrafado": {
+      "nome": "Ampola de Areia Rápida",
+      "trocar": [],
+      "antigo": "Tempo Engarrafado"
+    },
+    "RUN-FEI-predador-desumano": {
+      "nome": "Faro de Jacaré de Duna",
+      "trocar": [],
+      "antigo": "Predador Desumano"
+    },
+    "RUN-FEI-indigno": {
+      "nome": "Foco da Torre Seca",
+      "trocar": [],
+      "antigo": "Indigno"
+    },
+    "RUN-FEI-decreto-do-imperador": {
+      "nome": "Falange de Areia Batida",
+      "trocar": [],
+      "antigo": "Decreto do Imperador"
+    },
+    "RUN-FEI-ampulheta-ancestral": {
+      "nome": "Casulo de Vidro Amarelo",
+      "trocar": [],
+      "antigo": "Ampulheta Ancestral"
+    },
+    "RUN-FEI-areias-videntes": {
+      "nome": "Punhado de Pó Prateado",
+      "trocar": [],
+      "antigo": "Areias Videntes"
+    },
+    "RUN-FEI-convocacao-do-bando": {
+      "nome": "Batida na Laje Oca",
+      "trocar": [],
+      "antigo": "Convocação do Bando"
+    },
+    "RUN-FEI-caminho-ruinoso": {
+      "nome": "Atalho das Pedras Caídas",
+      "trocar": [],
+      "antigo": "Caminho Ruinoso"
+    },
+    "RUN-FEI-pressagio-voraz": {
+      "nome": "Estalo na Pupila Seca",
+      "trocar": [],
+      "antigo": "Presságio Voraz"
     }
   }
 }
