@@ -108,6 +108,112 @@
     "RUN-CRT-guardiao-do-sol": {
       "nome": "Alferes da Arcada Sul",
       "trocar": []
+    },
+    "RUN-CRT-cygnus-o-cacador-da-lua": {
+      "nome": "Nicanor, o Guia do Escuro",
+      "trocar": [
+        "Cygnus"
+      ]
+    },
+    "RUN-CRT-doadora-de-dadivas": {
+      "nome": "Celina do Cantil",
+      "trocar": []
+    },
+    "RUN-CRT-forjassol-solari": {
+      "nome": "Anselmo da Bigorna Alta",
+      "trocar": []
+    },
+    "RUN-CRT-protetor-vigoroso": {
+      "nome": "Arnaldo Costas-Largas",
+      "trocar": []
+    },
+    "RUN-CRT-faiscologa-avoada": {
+      "nome": "Tânia do Caco Claro",
+      "trocar": []
+    },
+    "RUN-CRT-sonhaluna": {
+      "nome": "Mirna do Luar Seco",
+      "trocar": []
+    },
+    "RUN-CRT-ibex-de-cristal": {
+      "nome": "Carneiro de Sal-Gema",
+      "trocar": []
+    },
+    "RUN-CRT-viajante-tyari": {
+      "nome": "Ramiro das Cartas",
+      "trocar": [
+        "Tyari"
+      ]
+    },
+    "RUN-CRT-lunari-portadora-do-anoitecer": {
+      "nome": "Tereza do Breu Raso",
+      "trocar": []
+    },
+    "RUN-CRT-sacerdotisa-lunari": {
+      "nome": "Noemi do Orvalho Frio",
+      "trocar": []
+    },
+    "RUN-CRT-vidente-da-montanha": {
+      "nome": "Seu Romão do Granizo",
+      "trocar": []
+    },
+    "RUN-CRT-pestinha-estelar": {
+      "nome": "Fuinha de Botão",
+      "trocar": []
+    },
+    "RUN-CRT-guardiao-da-nascente": {
+      "nome": "Nélio da Bica Quente",
+      "trocar": []
+    },
+    "RUN-CRT-peregrinos-da-montanha": {
+      "nome": "Fila do Bordão",
+      "trocar": []
+    },
+    "RUN-CRT-artista-sonhadora": {
+      "nome": "Rina da Brocha",
+      "trocar": []
+    },
+    "RUN-CRT-soldado-solari": {
+      "nome": "Rondante da Guarita Alta",
+      "trocar": []
+    },
+    "RUN-CRT-guardia-crescente": {
+      "nome": "Célia da Hora Ruiva",
+      "trocar": []
+    },
+    "RUN-CRT-cabra-da-montanha": {
+      "nome": "Chifruda do Sal Grosso",
+      "trocar": []
+    },
+    "RUN-CRT-lunari-espreitadora": {
+      "nome": "Sílvia do Cesto de Figo",
+      "trocar": []
+    },
+    "RUN-CRT-sacerdotisa-solari": {
+      "nome": "Beata do Turíbulo",
+      "trocar": []
+    },
+    "RUN-CRT-sombras-celestes": {
+      "nome": "Dupla da Fresta Alta",
+      "trocar": []
+    },
+    "RUN-CRT-a-encruzilhada": {
+      "nome": "Vulto da Bifurcação",
+      "trocar": []
+    },
+    "RUN-CRT-as-presas": {
+      "nome": "Mastim da Neblina",
+      "trocar": []
+    },
+    "RUN-CRT-tecela-de-runas": {
+      "nome": "Marlene do Cinzel",
+      "trocar": []
+    },
+    "RUN-CRT-arrel-a-rastreadora": {
+      "nome": "Cármen, a Fareja-Lama",
+      "trocar": [
+        "Arrel"
+      ]
     }
   }
 }

@@ -5289,303 +5289,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-cygnus-o-cacador-da-lua — Cygnus, o Caçador da Lua
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor noturno dos Lunari que vigia desfiladeiros escuros guiando famílias perseguidas para abrigos seguros longe das patrulhas do sol.
-**Aparência:** Homem esguio de capa azul-noite gasta, rosto meio coberto por lenço prateado, olhos muito atentos e arco curvo silencioso nas costas.
+**Papel:** Mateiro noturno que conhece cada fenda seca dos desfiladeiros e tira famílias da encosta quando a ronda do dia aperta o cerco.
+**Aparência:** Homem magro de ombros curvados, capa de sarja chumbo com remendo de lona de barco, barba rala aparada em bico, lenço cinza-ardósia no pescoço e uma besta curta de madeira escura dobrada nas costas.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Batedor veterano da resistência Lunari em Monte Targon alinhado a Diana e Aphelios; protege a Sacerdotisa Lunari e famílias perseguidas das patrulhas diurnas de Leona e Rahvun.
-**Voz:** Baixa e firme, fala quase sem mexer os lábios para não quebrar o silêncio da encosta à noite. Ergue dois dedos pedindo parada antes da curva.
-**Fonte:** lor/set3/03MT047
-- "A ronda do sol acabou de passar lá embaixo. Apaga essa vela e anda nas pedras secas que eu tiro vocês daqui."
+**Laços:** Corre pelos desfiladeiros de Aldeias Rakkor (Encosta de Targon) a serviço da causa de Diana e Aphelios em Monte Targon. Tira a Sacerdotisa Lunari e gente acuada do alcance das patrulhas diurnas de Leona e da Ordem Solari.
+**Voz:** Baixa e cortada, mal abre a boca para não soltar eco na pedra fria. Levanta dois dedos de luva gasta e espera o vento cobrir o ruído das botas.
+**Fonte:** criação do jogo
+- "A guarda do templo acabou de virar lá embaixo. Apaga esse lampião e pisa só na pedra seca que eu abro a saída."
 
 ## RUN-CRT-doadora-de-dadivas — Doadora de Dádivas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Curandeira itinerante das aldeias Rakkor que sobe e desce os caminhos levando água limpa, mel e ataduras para quem caiu no meio da escalada.
-**Aparência:** Mulher serena de avental claro cheio de frascos simples, cabelos presos em lenço colorido e cantil grande de couro cruzado no peito.
+**Papel:** Curandeira de estrada que faz ida e volta entre os pousos da serra levando água doce, mel de flor seca e faixa limpa para quem arriou na subida.
+**Aparência:** Mulher atarracada de pele curtida pelo sol, cabelos grisalhos enrolados em coque firme com grampo de osso, avental de brim verde-claro cheio de bolsos costurados e dois cantis de cobre presos em cruz no peito.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Curandeira generosa das aldeias Rakkor em Monte Targon inspirada pela compaixão de Soraka e Taric; socorre tanto Solari quanto Lunari feridos na escalada sem fazer perguntas.
-**Voz:** Calorosa e objetiva, nunca faz discurso comprido — apenas entrega água e confere se o tornozelo torceu. Destampa o cantil e estende para o viajante cansado.
-**Fonte:** lor/set3/03MT048
-- "Bebe devagar que o ar aqui em cima engasga fácil. Descansa dez minutos na sombra antes de encarar a próxima escada."
+**Laços:** Atende viajantes de qualquer lado em Aldeias Rakkor (Encosta de Targon), seguindo o jeito compassivo de Soraka e Taric em Monte Targon. Enfaixa pé torcido e febre tanto de devoto da Ordem Solari quanto de gente escondida pela noite.
+**Voz:** Prática e calorosa, não dá sermão enquanto limpa arranhão: só pergunta onde dói e quanta água sobrou. Já estende o cantil destampado antes de escutar a desculpa.
+**Fonte:** criação do jogo
+- "Gole pequeno que o ar fino aqui dá tontura. Senta dez minutos naquela laje fria antes de tentar a escadaria."
 
 ## RUN-CRT-forjassol-solari — Forjassol Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ferreiro devoto do templo que trabalha perto de fornalhas abertas batendo escudos, pontas de lança e ferraduras resistentes para o frio da montanha.
-**Aparência:** Homem largo de pele queimada pelo calor da forja, avental espesso de couro escuro, barba curta chamuscada e martelo brilhando em brasa na mão.
+**Papel:** Ferreiro do pátio alto que bate ferro perto de braseiros abertos, consertando ponta de lança, aro de escudo e ferradura grossa capaz de morder gelo duro.
+**Aparência:** Homem calvo de peito largo, bigode grisalho curto aparado acima do lábio, avental de lona encerada cor de tabaco cheio de queimaduras redondas e uma marreta chata de cabo curto apoiada no ombro.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Ferreiro do templo Solari em Monte Targon que tempera lanças e escudos para Leona, Rahvun e a Escudeira Solari; orgulha-se do aço solar que sustenta os postos contra invasores e monstros.
-**Voz:** Grave e bem-humorada, diz que ferro bem temperado reza melhor que boca cansada. Mergulha uma chapa quente no balde d'água fazendo subir vapor branco.
-**Fonte:** lor/set3/03MT057
-- "Aço frio quebra na primeira queda de pedra. Deixa esse machado aqui que eu acerto o gume antes do meio-dia."
+**Laços:** Sustenta a bigorna quente de Aldeias Rakkor (Encosta de Targon) para a Ordem Solari em Monte Targon. A têmpera dele equipa Leona e a Escudeira Solari contra invasores e bichos da garganta alta.
+**Voz:** Grave e bem-humorada, jura que aço bem batido aguenta mais que reza comprida. Afunda a peça em brasa no cocho d'água e mede a fumaça com olho de ofício.
+**Fonte:** criação do jogo
+- "Ferro frio racha no primeiro tombo de pedra. Deixa esse machado aqui até a tarde que eu te devolvo um gume honesto."
 
 ## RUN-CRT-protetor-vigoroso — Protetor Vigoroso
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Escolta peregrinos exaustos nas trilhas geladas da encosta, carregando água morna e suprimentos de reserva.
-**Aparência:** Homem corpulento de capa de lã branca manchada de lama, escudo largo às costas e barba curta coberta de geada.
+**Papel:** Escolta parrudo das rampas geladas que carrega mochila extra, água morna e paciência suficiente para puxar gente sem fôlego até o próximo abrigo.
+**Aparência:** Homem troncudo de cabeça raspada e pescoço grosso, jaquetão acolchoado cor de areia cheio de remendos nos cotovelos, botas pregadas com cravo de ferro e um banco dobrável de carregar doente amarrado às costas.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Escolta fiel dos caminhos gelados de Monte Targon ligado ao ideal de proteção de Taric; acompanha os Peregrinos da Montanha e a Doadora de Dádivas nas passagens mais perigosas.
-**Voz:** Calorosa e constante, chama quem perde o fôlego pelo primeiro nome e nunca apressa o passo. Estende o cantil ainda destampado.
-**Fonte:** lor/set3/03MT060
-- "Respira pelo nariz e apoia no meu ombro. A curva do vento acaba logo depois daquelas pedras."
+**Laços:** Puxa a retaguarda dos comboios de Aldeias Rakkor (Encosta de Targon) em Monte Targon seguindo o ideal de cuidado de Taric e da Ordem Solari. Anda quase sempre junto de Peregrinos da Montanha e da Doadora de Dádivas.
+**Voz:** Constante e animada, decora o nome de cada novato que tropeça na rampa e nunca apressa quem perde o ritmo. Passa a mão no gelo da gola e espera de ombro baixo.
+**Fonte:** criação do jogo
+- "Puxa o ar devagar pelo nariz e firma a mão no meu cinto. O vento vira logo depois daquele paredão cinza."
 
 ## RUN-CRT-faiscologa-avoada — Faiscóloga Avoada
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudiosa atrapalhada que mede a luz de pedras caídas do céu e esquece onde deixou a própria bolsa.
-**Aparência:** Jovem de óculos redondos tortos, manto azul cheio de bolsos estufados e mãos sempre sujas de pó brilhante.
+**Papel:** Pesquisadora distraída que junta lascas de pedra quente caídas do céu para medir brilho em prato de latão e costuma esquecer o próprio chapéu na curva anterior.
+**Aparência:** Moça baixa de cabelo ruivo emaranhado preso por um lápis mordido, monóculo de aro de cobre amarrado numa fita no ouvido, blusão marrom-claro estufado de vidros e dedos cheios de pó amarelado.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Estudiosa distraída das encostas de Monte Targon fascinada pelos rastros estelares de Zoe e Aurelion Sol; troca notas desordenadas com a Contempladora de Estrelas enquanto persegue os Furins Furtivos.
-**Voz:** Acelerada e cheia de desvios, muda de assunto no meio da frase quando vê um reflexo novo. Limpa as lentes na manga.
-**Fonte:** lor/set3/03MT062
-- "Espera, não mexe nesse caco! Ele estava piscando mais rápido antes de você fazer sombra em cima dele."
+**Laços:** Estuda pedras caídas em Aldeias Rakkor (Encosta de Targon) por causa dos rastros que Aurelion Sol deixa acima de Monte Targon. Troca mapas tortos com a Contempladora de Estrelas enquanto tenta reaver o caderno dos Furins Furtivos.
+**Voz:** Rápida e atravessada, corta a própria pergunta se vê uma faísca nova na sarjeta. Limpa o monóculo na barra do blusão e acaba sujando ainda mais.
+**Fonte:** criação do jogo
+- "Ei, não pisa nesse caco ainda! Ele tava piscando duas vezes por segundo antes da tua bota fazer sombra nele."
 
 ## RUN-CRT-sonhaluna — Sonhaluna
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vigia dos caminhos altos que guia rebanhos e viajantes perdidos durante as noites sem nuvem.
-**Aparência:** Mulher esguia de túnica prateada sob um xale grosso, cabelo longo preso com fios de cobre e lanterna apagada na cintura.
+**Papel:** Guia das noites abertas que conduz tropeiros e rebanhos pelas curvas estreitas quando a lua limpa o céu, sem precisar de archote nem grito.
+**Aparência:** Mulher madura de traços secos, cabelos pretos curtos com uma faixa de algodão cru, poncho cinza-azulado costurado com linha branca, sandálias leves e uma pequena sineta de barro presa no punho.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Vigia serena das noites sem nuvens em Monte Targon próxima aos círculos secretos de Diana e da Sacerdotisa Lunari; orienta pastores e viajantes noturnos longe dos braseiros dos Solari.
-**Voz:** Baixa e cadenciada, fala como quem conta os passos no escuro para não acordar a aldeia. Aponta o cume com o queixo.
-**Fonte:** lor/set3/03MT063
-- "Quando a lua bate naquela laje, o atalho aparece. Se você correr, perde a trilha antes da meia-noite."
+**Laços:** Costuma aparecer nas noites limpas de Aldeias Rakkor (Encosta de Targon) em Monte Targon para ajudar quem segue o jeito de Diana e da Sacerdotisa Lunari. Desvia os rebanhos da estrada principal vigiada pela Ordem Solari.
+**Voz:** Baixa e cadenciada, fala no compasso do passo para manter a turma acordada sem alarde. Ergue o queixo devagar em direção à laje mais clara da curva.
+**Fonte:** criação do jogo
+- "Espera o clarão bater na pedra branca antes de virar. Se apressar a passada aqui, desce o barranco sem freio."
 
 ## RUN-CRT-ibex-de-cristal — Íbex de Cristal
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Besta arisca das escarpas altas cujos chifres claros refletem a luz da manhã e orientam escaladores.
-**Aparência:** Cabra selvagem de patas finas, pelagem acinzentada e chifres translúcidos que brilham como quartzo molhado.
+**Papel:** Caprino bravo das agulhas de pedra cujos chifres claros espelham a luz da manhã e viram farol acidental para quem subiu sem bússola.
+**Aparência:** Carneiro magro de pernas rijas, pelagem grossa cor de sal sujo, barriga clara e chifres grossos curvos feitos de sal-gema fosco que centelham quando recebem sol raso.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Fera arisca dos picos de Monte Targon respeitada pelos seguidores de Taric e pelo Mentor das Pedras; seus chifres brilhantes guiam escaladores solitários nas manhãs frias.
-**Voz:** Não fala; responde com um bufo agudo e o estalo seco dos cascos quando alguém pisa perto demais. Inclina os chifres para a luz.
-**Fonte:** lor/set3/03MT067
-- "(Solta um assobio curto pelas narinas, raspa o casco na rocha e salta para uma saliência fora de alcance.)"
+**Laços:** Ronda os picos secos acima de Aldeias Rakkor (Encosta de Targon) em Monte Targon, respeitado por Taric e pelo Mentor das Pedras. Escaladores costumam mirar o reflexo dos chifres dele quando o céu começa a clarear.
+**Voz:** Não fala; responde com um bufo curto pelo nariz e o estalo seco dos cascos quando forasteiro chega perto demais. Vira o focinho de lado e apanha a primeira luz no chifre.
+**Fonte:** criação do jogo
+- "(Solta um sopro duro, raspa o casco na pedra solta e salta de costas para uma saliência impossível de subir.)"
 
 ## RUN-CRT-viajante-tyari — Viajante Tyari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Escalador determinado que sobe a montanha levando cartas, promessas e dúvidas de quem ficou nas aldeias.
-**Aparência:** Jovem de casaco acolchoado remendado, mochila abarrotada de cordas, cajado de madeira clara e expressão atenta.
+**Papel:** Estafeta teimoso que sobe as ladeiras geladas carregando cartas lacradas, encomendas de família e recados que ninguém mais quis levar acima das nuvens.
+**Aparência:** Rapaz magricela de pele morena queimada de vento, cabelo enrolado sob gorro de lã mostarda, capa curta de couro de carneiro sobre bolso transversal cheio de envelopes e um cajado de bambu gasto.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Jovem das aldeias Rakkor que deixou para trás o conforto junto ao Vovô Rumul e ao Mentor das Pedras para subir Monte Targon sob o olhar de Taric e do Árbitro do Pico.
-**Voz:** Franca e cheia de curiosidade, faz perguntas simples sobre quem encontra na estrada. Ajusta a alça da mochila nos ombros.
-**Fonte:** lor/set3/03MT071
-- "Todo mundo diz que lá em cima o ar acaba, mas ninguém volta sem mudar o jeito de olhar o mar."
+**Laços:** Deixou a rotina segura perto de Vovô Rumul e do Mentor das Pedras em Aldeias Rakkor (Encosta de Targon) para cruzar Monte Targon. Mira o caminho de Taric mesmo sabendo que terá de encarar o Árbitro do Pico.
+**Voz:** Aberta e curiosa, faz uma pergunta boba de cada encontro para decorar quem merece resposta na descida. Puxa a alça da sacola de couro para o ombro menos dolorido.
+**Fonte:** criação do jogo
+- "Todo mundo jura que o vento lá de cima rouba o fôlego, mas ninguém que voltou olha o mar do mesmo jeito."
 
 ## RUN-CRT-lunari-portadora-do-anoitecer — Lunari Portadora do Anoitecer
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora noturna da Ordem Lunari que abre passagem segura para irmãos escondidos nas aldeias Rakkor.
-**Aparência:** Guerreira de capuz escuro com borda prateada, duas lâminas curvas nas costas e botas macias que não rangem na pedra.
+**Papel:** Batedora silenciosa da Ordem Lunari que abre frestas nas rondas da encosta e escolta famílias fugidas por atalhos que nem o mapa da aldeia conhece.
+**Aparência:** Mulher jovem e musculosa de cabelo preso em coque bem apertado, jaqueta curta de brim preto sem brilho, cinto largo de fivelas de ferro escurecido e duas adagas de cabo de madeira cinza presas nas coxas.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
-**Laços:** Batedora ágil da resistência Lunari em Monte Targon sob a causa de Diana e Aphelios; atua ao lado de Cygnus, o Caçador da Lua, e da Lunari Espreitadora abrindo rotas secretas.
-**Voz:** Contida e direta, mede cada palavra como se houvesse patrulha atrás da parede. Acomoda o capuz antes de sair da sombra.
-**Fonte:** lor/set3/03MT073
-- "Apague essa tocha antes do portão. Quem anda sob o sol já sabe demais sobre os nossos caminhos."
+**Laços:** Atua na linha de frente da Ordem Lunari em Aldeias Rakkor (Encosta de Targon) sob a bandeira de Diana e Aphelios em Monte Targon. Divide rotas noturnas com Cygnus, o Caçador da Lua, e a Lunari Espreitadora.
+**Voz:** Seca e contida, escolhe três palavras quando outra pessoa usaria dez, sempre checando se há bota estranha atrás do muro. Aperta a correia do coturno antes de entrar no escuro.
+**Fonte:** criação do jogo
+- "Apaga essa tocha antes do desvio. Quem anda com luz aberta vira alvo fácil para a patrulha de baixo."
 
 ## RUN-CRT-sacerdotisa-lunari — Sacerdotisa Lunari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardiã dos ritos noturnos que recolhe ervas de altitude e cuida de feridos longe dos olhos Solari.
-**Aparência:** Mulher serena de vestes azul-noite, crescente de prata fina na testa e cesta de vime coberta por pano escuro.
+**Papel:** Zeladora dos ritos calados da Ordem Lunari que colhe erva amarga nas grotas frias e trata doente longe da vista dos guardas do dia.
+**Aparência:** Senhora esguia de pele clara e olhos fundos, lenço cinza-azulado cobrindo metade da testa, bata simples de algodão grosso tingido de anil e uma bolsa de pano cheia de ervas secas e barbante.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
-**Laços:** Guardiã dos ritos antigos da lua em Monte Targon fiel a Diana, Aphelios e Alune; trata feridos perseguidos pelas tropas de Rahvun e recebe notícias sigilosas da Lunari Espreitadora.
-**Voz:** Suave e firme, consola sem prometer milagres e lembra o valor do silêncio. Desata um saquinho de folhas secas.
-**Fonte:** lor/set3/03MT075
-- "A lua não pede gritos nem fogueiras. Beba o chá devagar e deixe a febre baixar antes do amanhecer."
+**Laços:** Guarda os costumes noturnos da Ordem Lunari em Aldeias Rakkor (Encosta de Targon), ligada a Diana e Aphelios em Monte Targon. Trata feridos escondidos e troca aviso rápido com a Lunari Espreitadora sobre as rondas.
+**Voz:** Mansa e firme ao mesmo tempo, não promete milagre para ferida feia e cobra silêncio enquanto faz curativo. Desata um saquinho de raiz ralada com calma.
+**Fonte:** criação do jogo
+- "Não precisa gritar prece nem acender fogueira. Toma esse chá morno agora que a febre cai antes do dia raiar."
 
 ## RUN-CRT-vidente-da-montanha — Vidente da Montanha
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Velho leitor de nuvens e ventos que avisa os pastores quando uma nevasca vai fechar o passo.
-**Aparência:** Idoso de barba comprida trançada, manto marrom remendado, cajado torto e olhos quase fechados pelo clarão da neve.
+**Papel:** Velho leitor de rajada e nuvem baixa que fareja granizo antes da hora e manda recolher cabra e barco seco no sopé da serra.
+**Aparência:** Velho magro e torto de chapéu de palha encerada amarrado com barbante, sobrancelhas brancas grossas cobrindo metade da pálpebra, capote de retalho marrom e um bastão ferrado com fita vermelha para medir o vento.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Velho observador do clima nas encostas de Monte Targon respeitado pelo Vovô Rumul e pelos Rakkor; prevê tempestades de altitude e observa com apreensão o retorno de Pantheon e dos Aspectos.
-**Voz:** Lenta e seca, raramente repete um aviso e deixa quem duvida aprender no frio. Ergue um dedo molhado para testar a brisa.
-**Fonte:** lor/set3/03MT076
-- "O vento virou para o sul com cheiro de granizo. Quem quiser subir hoje vai jantar neve pura."
+**Laços:** Velho amigo de Vovô Rumul nas encostas de Aldeias Rakkor (Encosta de Targon), dentro de Monte Targon. Acompanha com o pé atrás os boatos sobre Pantheon e os movimentos mais duros da Ordem Solari.
+**Voz:** Lenta e mal-humorada, avisa uma vez só e deixa teimoso aprender na carne com o frio na orelha. Molha o polegar na boca e levanta para medir a corrente.
+**Fonte:** criação do jogo
+- "A brisa virou para o sul com cheiro de ferro e granizo. Quem insistir em subir hoje vai mastigar neve pura."
 
 ## RUN-CRT-pestinha-estelar — Pestinha Estelar
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Criaturinha travessa dos penhascos que rouba fivelas brilhantes das mochilas e troca por pedrinhas luminosas.
-**Aparência:** Bichinho pequeno de orelhas compridas, pelo roxo salpicado de pontos claros e sorriso miúdo cheio de dentes pontudos.
+**Papel:** Bichinho atrevido das beiras de penhasco que bate botão brilhante, anzol novo e moedas da bolsa alheia, largando no lugar cascalhos mornos que acendem no escuro.
+**Aparência:** Criatura miúda parecida com uma fuinha de pelo cinza-chumbo salpicado de branco, rabo comprido enroscado no tornozelo e uma sacolinha de pano sujo presa ao pescoço com um botão dourado.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Criatura celeste brincalhona das escarpas de Monte Targon que segue o rastro caótico de Zoe; troca objetos brilhantes com a Faiscóloga Avoada e prega peças nos soldados de Rahvun.
-**Voz:** Aguda e saltitante, ri baixinho antes de sumir atrás de uma pedra. Sacode uma moeda roubada entre as patinhas.
-**Fonte:** lor/set3/03MT079
-- "Você deixou isso cair no caminho! Agora é meu, mas pode ficar com essa pedra que brilha no escuro."
+**Laços:** Ronda as escarpas de Aldeias Rakkor (Encosta de Targon) em Monte Targon trocando bugigangas com a Faiscóloga Avoada. Costuma irritar sentinelas da Ordem Solari quando rouba fivelas dos cintos deixados na porta.
+**Voz:** Aguda e espoleta, solta um risinho fino antes de mergulhar atrás da pedra. Gira a moeda furtada entre as patinhas dianteiras enquanto encara a vítima.
+**Fonte:** criação do jogo
+- "Deixou o botão brilhante dando sopa na pedra? Agora é meu, mas toma esse seixo quente para não cair no buraco."
 
 ## RUN-CRT-guardiao-da-nascente — Guardião da Nascente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Zelador das fontes termais da encosta que mantém a água limpa e cobra respeito de quem se banha ali.
-**Aparência:** Homem de meia-idade com túnica úmida arregaçada, colar de seixos lisos e vareta de madeira usada para medir a temperatura.
+**Papel:** Zelador ranzinza dos poços de água quente da ladeira que mantém a bica sem lama e corta briga no grito antes que vire sangue dentro do tanque.
+**Aparência:** Homem baixinho de braços cabeludos, calça enrolada até a canela, camisa de pano cru manchada de enxofre, tamanco seco no lado de fora e uma régua de madeira marcada com riscos de temperatura.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Zelador das fontes termais de Monte Targon que abriga viajantes exaustos enviados por Soraka e pela Doadora de Dádivas; exige paz absoluta entre Solari e Lunari enquanto estiverem perto da água.
-**Voz:** Tranquila mas inflexível, repreende barulho como quem protege um doente. Afunda a vareta na borda fumegante.
-**Fonte:** lor/set3/03MT080
-- "Tire as botas sujas antes de chegar perto da bica. Essa água esquenta metade da aldeia no inverno."
+**Laços:** Segura a ordem nas nascentes de Aldeias Rakkor (Encosta de Targon) em Monte Targon, recebendo gente arrebentada que Soraka e a Doadora de Dádivas mandam aquecer o osso. Não tolera facão nem disputa perto da água limpa.
+**Voz:** Calma mas dura como borda de poço, trata briguento como criança suja de barro. Afunda a régua de madeira na espuma quente e olha feio por cima do vapor.
+**Fonte:** criação do jogo
+- "Tira essa bota cheia de lama antes de encostar na borda. É daqui que sai água morna pro inverno da vila inteira."
 
 ## RUN-CRT-peregrinos-da-montanha — Peregrinos da Montanha
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Grupo de moradores e forasteiros que sobem juntos em fila lenta, dividindo cobertores, sopa rala e coragem.
-**Aparência:** Viajantes de idades variadas com capas gastas, cajados improvisados e rosários de pedra pendurados no pulso.
+**Papel:** Fila lenta de moradores e viajantes de fora que amarram a mesma corda na cintura para subir a encosta dividindo cobertor, caldo ralo e teimosia.
+**Aparência:** Grupo variado de homens, mulheres e velhos em capotes costurados de pano grosso, bordões descascados de uso, chapéus atados com barbante contra o vento e canecas de lata batendo nas mochilas.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Comitiva de devotos e curiosos de toda Runeterra que sobem Monte Targon guiados pelas histórias de Taric, Leona e Pantheon; contam com o apoio do Protetor Vigoroso e do Vovô Rumul.
-**Voz:** Alternada entre ofegos e conversas baixas, cheia de incentivo mútuo nos trechos íngremes. Passam uma tigela quente de mão em mão.
-**Fonte:** lor/set3/03MT081
-- "Se alguém travar na subida, a gente para dez minutos. Ninguém aqui precisa virar estátua de gelo por pressa."
+**Laços:** Juntam gente de todos os cantos subindo Aldeias Rakkor (Encosta de Targon) em Monte Targon atrás das histórias de Taric, Leona e Pantheon. Sobrevivem à nevasca graças à paciência do Protetor Vigoroso e à panela de Vovô Rumul.
+**Voz:** Mistura de ofego, riso seco e incentivo curto para quem quer sentar cedo demais. Passam uma caneca morna de mão em mão até chegar ao último da fila.
+**Fonte:** criação do jogo
+- "Se o joelho de alguém travar, a corda toda para dez minutos. Ninguém aqui pagou caro para virar estátua de neve."
 
 ## RUN-CRT-artista-sonhadora — Artista Sonhadora
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pintora de muros e estandartes que mistura pó de pedra e tinta mineral para registrar constelações.
-**Aparência:** Moça de avental manchado de ocre e índigo, cabelo preso com dois pincéis e dedos sempre marcados de azul.
+**Papel:** Pintora de muro e bandeira de navio que mói ocre, barro vermelho e pedra azul em pilão de ferro para desenhar céu limpo nos panos da aldeia.
+**Aparência:** Jovem de cabelos castanhos curtos com uma faixa amarrada na testa, jaleco grosso de lona todo respingado de tinta seca, bolso cheio de brochas de crina e unhas encardidas de índigo.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Pintora das encostas de Monte Targon inspirada pelas visões de Zoe, pela Contempladora de Estrelas e pelo brilho de Aurelion Sol; registra constelações em estandartes para as aldeias Rakkor.
-**Voz:** Leve e distraída, descreve pessoas pela cor que elas lembram sob a luz do fim de tarde. Limpa o pincel na borda do pote.
-**Fonte:** lor/set3/03MT086
-- "Fica parado só um instante com o rosto virado para o sol. Esse tom de cobre não dura cinco minutos."
+**Laços:** Trabalha nos pátios de Aldeias Rakkor (Encosta de Targon) pintando estandartes com os mapas de céu que Aurelion Sol e a Contempladora de Estrelas marcam sobre Monte Targon.
+**Voz:** Leve e desligada, mede o rosto dos outros pela tinta que precisaria misturar na tábua. Bate o cabo da brocha na borda do pote de água suja.
+**Fonte:** criação do jogo
+- "Não se mexe agora e deixa o queixo virado para o sol baixo. Esse tom de ferrugem no nariz não dura cinco minutos."
 
 ## RUN-CRT-soldado-solari — Soldado Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sentinela de rotina dos postos Solari que confere cargas, acende braseiros e mantém a estrada desimpedida.
-**Aparência:** Guarda jovem de couraça bronzeada bem lustrada, lança curta apoiada no ombro e capa dourada poeirenta na barra.
+**Papel:** Rondante comum da guarita alta que confere saco de farinha, mantém os braseiros acesos no vento e afasta mula teimosa do portão estreito.
+**Aparência:** Rapaz de ombros retos, bigode novo quase sumindo, capa curta cor de mostarda presa por broche de cobre, túnica de algodão duro sobre peitoral de lata grossa e uma lança sem enfeite apoiada no ombro.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Sentinela disciplinado dos postos de estrada em Monte Targon sob comando de Leona e Rahvun; faz guarda junto ao Guardião do Sol e vigia suspeitos ligados a Cygnus e aos Lunari.
-**Voz:** Reta e prática, segue o regulamento sem inventar drama e só engrossa o tom com quem fura fila. Bate o cabo da lança no chão.
-**Fonte:** lor/set3/03MT088
-- "Abra o fardo devagar e mostre o passe de viagem. Quanto mais rápido a gente conferir, mais cedo você desce."
+**Laços:** Cumpre turno nas barreiras de Aldeias Rakkor (Encosta de Targon) sob ordens de Leona na Ordem Solari em Monte Targon. Trabalha junto do Guardião do Sol revistando fardos atrás de recado clandestino.
+**Voz:** Seca e certinha, recita a regra sem inventar drama e só engrossa quando alguém tenta furar fila na marra. Bate o fundo da haste da lança duas vezes na laje.
+**Fonte:** criação do jogo
+- "Abre esse fardo sem pressa e mostra o selo de viagem. Quanto menos enrolar aqui, mais cedo você come embaixo."
 
 ## RUN-CRT-guardia-crescente — Guardiã Crescente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Escolta de templos antigos que patrulha os arcos de pedra durante a virada do dia para a noite.
-**Aparência:** Guerreira alta de armadura clara riscada por granizo, escudo em meia-lua e trança grossa caindo sobre o peito.
+**Papel:** Escolta antiga dos arcos altos que faz o turno ingrato da boca da noite, quando o sol já caiu e o frio ainda não firmou.
+**Aparência:** Mulher alta e quieta de cabelos grisalhos em trança grossa batendo no ombro, gibão de couro escuro marcado por granizo, bracelete de cobre gasto e um escudo comprido de bordo arredondado.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Escolta veterana dos templos antigos em Monte Targon que respeita tanto o sol quanto a lua antes do cisma aberto; protege arcos sagrados sob tensão constante entre Leona e Diana.
-**Voz:** Firme e comedida, fala pouco e observa as mãos de quem se aproxima antes de responder. Apoia o escudo na perna.
-**Fonte:** lor/set3/03MT089
-- "Os portões fecham quando a primeira estrela aparece. Se tem recado para o altar, entregue antes da sombra cobrir o pátio."
+**Laços:** Mantém o posto antigo acima de Aldeias Rakkor (Encosta de Targon) em Monte Targon, respeitando tanto o dia de Leona quanto a noite de Diana antes do cisma azedar de vez.
+**Voz:** Curta e comedida, vigia as mãos de quem se aproxima antes de dar bom-dia. Apoia o escudo na canela e olha o horizonte que começa a escurecer.
+**Fonte:** criação do jogo
+- "O arco tranca assim que o último raio sumir do muro. Se trouxe recado pro altar, entrega antes que caia a geada."
 
 ## RUN-CRT-cabra-da-montanha — Cabra da Montanha
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Animal de carga teimoso que carrega sacos de sal e lenha por trilhas onde nenhuma carroça passa.
-**Aparência:** Cabra robusta de pelo lanoso sujo de barro, chifres grossos curtos e sininho de latão preso ao pescoço.
+**Papel:** Animal de carga mal-humorado que aguenta ladeira íngreme carregando saco de sal grosso, lenha seca e corda onde mula nenhuma topa subir.
+**Aparência:** Cabra baixinha e atarracada de pelo áspero cinza-sujo, barbicha dura, chifres grossos curvos gastos de esfregar na pedra e uma coleira de couro com sineta de latão amassada.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Animal teimoso criado pelos pastores das aldeias Rakkor e pelo Vovô Rumul em Monte Targon; carrega sal e mantimentos para o Protetor Vigoroso e para os Peregrinos da Montanha.
-**Voz:** Não fala; masca qualquer capim seco que encontra e dá cabeçadas curtas em quem puxa a corda forte demais. Balança o sino.
-**Fonte:** lor/set3/03MT092
-- "(Mastiga um tufo de erva dura, bufa na direção da subida e só anda depois de receber uma pitada de sal.)"
+**Laços:** Criada nos currais de Aldeias Rakkor (Encosta de Targon) sob o cuidado de Vovô Rumul em Monte Targon. Carrega os fardos do Protetor Vigoroso e acompanha Peregrinos da Montanha mesmo empacando nas curvas.
+**Voz:** Não fala; rumina qualquer talo seco pela frente e dá cabeçada baixa em quem puxa a corda sem jeito. Sacode a sineta de latão quando acha passo ruim.
+**Fonte:** criação do jogo
+- "(Masca um ramo duro sem piscar, trava os quatro cascos na rampa e só sobe mais um palmo depois de lamber sal.)"
 
 ## RUN-CRT-lunari-espreitadora — Lunari Espreitadora
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Informante da Ordem Lunari que escuta conversas nas feiras da encosta e repassa rotas de patrulha.
-**Aparência:** Mulher miúda de xale cinzento comum, cesto de frutas no braço e punhal estreito escondido sob o punho.
+**Papel:** Informante da Ordem Lunari misturada às barracas da feira que vende figo seco enquanto escuta o horário de troca da guarda.
+**Aparência:** Mulher miúda de vestido de algodão marrom sem destaque, lenço listrado no cabelo, avental cheio de folhas secas, cesto de vime gasto no braço e um canivete fino guardado dentro da manga.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
-**Laços:** Espiã silenciosa da resistência Lunari nas feiras das aldeias Rakkor em Monte Targon; repassa movimentos do Soldado Solari e de Rahvun para Diana, Aphelios e a Sacerdotisa Lunari.
-**Voz:** Quase um murmúrio, fala sem olhar direto para o interlocutor e muda o tom se um guarda passa perto. Ajeita os figos no cesto.
-**Fonte:** lor/set3/03MT094
-- "A troca de turno atrasou no mirante norte. Quem precisar atravessar o desfiladeiro tem meia hora de folga."
+**Laços:** Vigia as feiras de Aldeias Rakkor (Encosta de Targon) para a Ordem Lunari em Monte Targon. Repassa a troca de turno do Soldado Solari direto para Diana, Aphelios e a Sacerdotisa Lunari.
+**Voz:** Quase um sopro baixo, entrega a pista olhando para as frutas do cesto e muda de assunto para o preço do figo se passa guarda. Ajeita o pano úmido sobre o vime.
+**Fonte:** criação do jogo
+- "O turno do mirante norte atrasou meia hora hoje. Quem precisa passar pelo corte seco tem pouco tempo antes do apito."
 
 ## RUN-CRT-sacerdotisa-solari — Sacerdotisa Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Celebrante das aldeias Rakkor que abençoa casamentos, colheitas secas e partidas antes do inverno.
-**Aparência:** Mulher madura de manto ocre bordado a ouro, tiara simples de latão e incensário pequeno preso à corrente.
+**Papel:** Celebrante do povoado que benze barco seco, telhado novo e colheita magra antes que as primeiras geadas desçam a encosta.
+**Aparência:** Senhora firme de cabelo branco preso numa rede de linha preta, túnica simples cor de palha sem bordado chamativo, cinto de cordão trançado e um turíbulo pequeno de bronze pendurado numa corrente curta.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Celebrante devota das aldeias Rakkor em Monte Targon ligada ao templo de Leona; abençoa famílias locais e prega obediência ao sol contra a influência oculta dos Lunari.
-**Voz:** Clara e segura, acostumada a falar ao ar livre contra o vento da montanha. Ergue o incensário até a fumaça subir reta.
-**Fonte:** lor/set3/03MT096
-- "Agradeça o calor que ainda resta no dia e guarde lenha para o frio. Fé nenhuma substitui telhado bem calafetado."
+**Laços:** Acompanha as famílias de Aldeias Rakkor (Encosta de Targon) pela Ordem Solari e pela doutrina de Leona em Monte Targon. Cobra respeito ao dia claro e vê com maus olhos quem se reúne escondido na madrugada.
+**Voz:** Limpa e acostumada ao vento de pátio aberto, fala sem berrar mas atravessa o barulho da feira inteira. Balança o turíbulo até a fumaça fina subir reta.
+**Fonte:** criação do jogo
+- "Agradece a réstia de calor e guarda lenha seca sob o telhado. Oração nenhuma segura telha frouxa no temporal."
 
 ## RUN-CRT-sombras-celestes — Sombras Celestes
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de batedores silenciosos que usa técnicas de sombra entre os desfiladeiros altos para vigiar invasores.
-**Aparência:** Figuras magras de mantos escuros salpicados de pó claro, máscaras de pano sobre o nariz e lâminas foscas nos antebraços.
+**Papel:** Dupla de batedores silenciosos que vigiam gargantas estreitas à noite, checando pegada de bota pesada antes que expedição de fora alcance o santuário.
+**Aparência:** Duas figuras baixas e ágeis em jaquetas de sarja cor de carvão com cotoveleiras de couro cru, capuz comum cobrindo até o nariz e punhais curtos foscados amarrados no lado de dentro do pulso.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem das Sombras (`chakra`)
-**Laços:** Dupla furtiva dos desfiladeiros de Monte Targon ligada à resistência de Diana, Aphelios e Cygnus; vigia movimentos de invasores de Noxus e patrulhas avançadas dos Solari.
-**Voz:** Seca e entrecortada, trocam poucas sílabas entre si e raramente se dirigem a estranhos. Deslizam para trás de uma coluna.
-**Fonte:** lor/set3/03MT216
-- "Pegadas frescas de ferro pesado na trilha oeste. Não são peregrinos, e não vamos deixá-los chegar ao santuário."
+**Laços:** Empregam truques aprendidos com a Ordem das Sombras nos paredões de Aldeias Rakkor (Encosta de Targon) em Monte Targon, apoiando Diana e Aphelios. Cortam o avanço de espiões de Noxus que sobem escondidos pela mata.
+**Voz:** Curta e cortada, trocam sinal seco com os dedos e mal falam com forasteiro. Somem atrás de um bloco de pedra antes que a conversa esfrie.
+**Fonte:** criação do jogo
+- "Rastro fresco de bota ferrada lá na crista oeste. Não é romaria de aldeia, então vamos fechar a curva antes que desçam."
 
 ## RUN-CRT-a-encruzilhada — A Encruzilhada
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guia sereno que aparece nos entroncamentos de neblina para mostrar a quem duvida qual trilha leva de volta.
-**Aparência:** Vulto alto de manto cor de céu limpo, cajado com duas pontas curvas e rosto calmo iluminado por brilho suave.
+**Papel:** Guia sereno das bifurcações tomadas pela neblina que só aparece para quem está prestes a virar na ladeira errada e deixa o viajante pagar a própria escolha.
+**Aparência:** Figura alta de costas retas em capote comprido cor de chumbo molhado, chapéu redondo de feltro claro, dois fios de barbante amarrados no cajado torto e olhos calmos em meio à barba aparada.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Guia silencioso das neblinas de Monte Targon ligado às provações de Taric e do Árbitro do Pico; aparece diante de escaladores como o Viajante Tyari que precisam escolher entre subir ou voltar.
-**Voz:** Pausada e acolhedora, nunca empurra ninguém para um lado e deixa a escolha inteira nos ombros do viajante. Traça dois riscos na neve.
-**Fonte:** lor/set3/03MT220
-- "O caminho curto cobra caro nos joelhos, e o longo cobra na paciência. Escolha qual preço você quer pagar hoje."
+**Laços:** Surge nos cruzamentos altos acima de Aldeias Rakkor (Encosta de Targon) em Monte Targon, no meio do caminho guardado pelo Árbitro do Pico e seguido por Taric. Aponta o desvio certo quando o Viajante Tyari hesita no frio.
+**Voz:** Pausada e mansa, sem empurrar nem consolar quem perdeu a coragem no meio da névoa. Traça duas linhas curtas na neve dura com a ponta do cajado.
+**Fonte:** criação do jogo
+- "A rampa curta destrói o joelho; a longa gasta o pão e a paciência. Aponta qual conta você topa pagar hoje."
 
 ## RUN-CRT-as-presas — As Presas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lobo luminoso das altitudes que ronda acampamentos isolados e afugenta predadores de verdade na madrugada.
-**Aparência:** Fera esguia de pelagem azulada translúcida, presas finas brilhantes e patas que quase não afundam na neve fofa.
+**Papel:** Fera luminosa das cristas que rodeia fogueira pequena na madrugada para espantar predador de verdade e some assim que o fogo cresce.
+**Aparência:** Cão-lobo magro de peito largo, pelo ralo cinza-azulado que solta névoa clara ao correr, orelhas cortadas de briga velha e presas finas reluzindo fraco quando abre a mandíbula.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Lobo celeste das cristas de Monte Targon moldado sob o céu de Aurelion Sol e dos Aspectos; ronda acampamentos dos Peregrinos da Montanha afastando feras comuns durante a noite.
-**Voz:** Não fala; solta um uivo grave que ecoa pelos rochedos e some quando o fogo da fogueira sobe alto. Senta-se no alto da pedra.
-**Fonte:** lor/set3/03MT221
-- "(Rosna baixo para a escuridão do vale, bate a cauda na neve e desaparece sem deixar rastro atrás das nuvens.)"
+**Laços:** Percorre as cristas acima de Aldeias Rakkor (Encosta de Targon) sob o céu vasto que Aurelion Sol atravessa em Monte Targon. Roda longe dos acampamentos dos Peregrinos da Montanha mantendo fera faminta fora do perímetro.
+**Voz:** Não fala; solta um uivo grave que rebate nos paredões e bate a cauda seca na neve quando dá o recado. Senta reto no alto do morro esperando a lenha estalar.
+**Fonte:** criação do jogo
+- "(Rosna baixo para o breu do vale, sacode a geada das costas e desaparece atrás da nuvem sem deixar pegada.)"
 
 ## RUN-CRT-tecela-de-runas — Tecelã de Runas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artesã de guerra que grava marcas de reforço em escudos, correntes e placas antes das marchas noxianas.
-**Aparência:** Mulher de braços marcados por fuligem, avental de couro pesado, cinzel de ferro negro e cabelo preso num coque firme.
+**Papel:** Gravadora de oficina que abre sulcos fundos em chapa de escudo, corrente de âncora e peitoral antes que a tropa de Noxus zarpe para fora do cais.
+**Aparência:** Mulher encorpada de ombros marcados de queimadura de faísca, cabelo grisalho amarrado com tira de couro, avental pesado cor de ferrugem e um cinzel achatado preso na cinta junto ao martelo de orelha.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Artesã de guerra noxiana que forja runas de aço na mesma tradição da espada quebrada de Riven; trabalha em segredo nas fronteiras sob olhos atentos da Rosa Negra e do comando de Darius.
-**Voz:** Prática e impaciente com quem mexe na bancada sem pedir, fala no compasso das marteladas. Sopra a limalha da placa.
-**Fonte:** lor/set3/03NX001
-- "Se quiser ferro que aguente lança, espere esfriar direito. Pressa na forja só fabrica escudo partido no meio."
+**Laços:** Trabalha na mesma linha de forja dura de Bastião Imortal (Noxus) que gerou a lâmina quebrada de Riven, sob as ordens de Darius na Legião de Ferro de Noxus. Opera quietinha para não dar pano pra manga à Rosa Negra.
+**Voz:** Curta e ríspida com curioso que encosta na bancada, fala no ritmo de cada batida no metal. Assopra a limalha quente para o lado antes de responder.
+**Fonte:** criação do jogo
+- "Quer escudo que não abra no primeiro bote? Espera o aço esfriar quieto no óleo e tira a mão da minha bancada."
 
 ## RUN-CRT-arrel-a-rastreadora — Arrel, a Rastreadora
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caçadora de desertores e fugitivos que segue pistas em lama, mata fechada e porto sem perder o rastro.
-**Aparência:** Mulher enxuta de capa curta escura, botas reforçadas de ferro, arco composto às costas e cicatriz fina na sobrancelha.
+**Papel:** Caçadora de fujão que atravessa mangue, pedra solta e cais sujo atrás de desertores de Noxus, sem engolir desculpa nem aceitar metade do prêmio.
+**Aparência:** Mulher alta e seca de pele queimada, cabelo castanho raspado nas têmporas, jaqueta curta de couro cru manchada de lama seca, botas com trava de ferro e uma zarabatana de chumbo presa na coxa.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Caçadora de desertores a serviço da Legião de Noxus e companheira de caçada das antigas irmãs de armas de Riven; segue pegadas de fugitivos pelas matas de Ionia com o Escudeiro da Lâmina.
-**Voz:** Raspada e sem rodeios, conversa como quem já calculou todas as saídas da rua. Agacha-se para cheirar um ramo quebrado.
-**Fonte:** lor/set3/03NX002
-- "Ele passou por aqui faz menos de duas horas e está mancando da esquerda. Pode guardar o suborno, eu prefiro o prêmio inteiro."
+**Laços:** Sai de Bastião Imortal (Noxus) com contrato da Legião de Ferro de Noxus e cruza até Ionia atrás de antigos soldados da turma de Riven. Costuma levar o Escudeiro da Lâmina carregando corda e isca no rastro.
+**Voz:** Áspera e objetiva, conversa como quem já contou todas as saídas do beco antes de bater à porta. Agacha para esfregar um pedaço de lama seca entre o polegar e o indicador.
+**Fonte:** criação do jogo
+- "Ele passou faz duas horas e puxa a perna esquerda. Guarda essa moeda furada que eu só saio com a recompensa cheia."
 
 ## RUN-CRT-escudeiro-da-lamina — Escudeiro da Lâmina
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
