@@ -6189,303 +6189,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-baccai-enfurecido — Baccai Enfurecido
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sobrevivente deformado de um ritual solar fracassado que vaga pelas dunas atacando patrulhas que se aproximam demais.
-**Aparência:** Corpo musculoso assimétrico com placas de osso nos ombros, olhos ardentes e braços marcados por cicatrizes de calor.
+**Papel:** Desgraçado que saiu meio torto de um ritual solar malfeito e agora patrulha encostas secas, investindo contra quem acende fogo perto da sua toca.
+**Aparência:** Corpo largo e desigual, com o braço direito bem mais comprido que o esquerdo, couraça improvisada de ferro retorcido atada por tiras de lona e mandíbula marcada de cinza.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Ascendido falho das dunas de Shurima aparentado em destino ao Ceifeiro Baccai e à Fiandeira Baccai; rejeitado pela ordem antiga de Azir e Nasus, investe contra patrulhas do deserto e caravanas desavisadas.
-**Voz:** Estourada e ofegante, alterna silêncio tenso com gritos secos que assustam os animais de carga. Fecha os punhos enormes.
-**Fonte:** lor/set4/04SH009
-- "Não chegue perto com essa tocha! Eu já queimei uma vez debaixo daquele disco e não vou queimar de novo."
+**Laços:** Divide a mesma sina amarga do Ceifeiro Baccai e da Fiandeira Baccai pelos lados de Shurima; escorraçado pelos seguidores de Azir e ignorado por Nasus, espanta tropeiros e escoltas que cruzam sua encosta.
+**Voz:** Rouca e atravessada, fala entre bufadas curtas como se a garganta estivesse cheia de saibro. Bate uma corrente grossa na própria coxa.
+**Fonte:** criação do jogo
+- "Apaga esse lampião agora e dá meia-volta com as mulas. Calor de verdade queima até o osso, e eu não divido a sombra da minha pedra."
 
 ## RUN-CRT-pesquisadoras-de-xenotipo — Pesquisadoras de Xenótipo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de estudiosas de campo que cataloga ossos, cascas e pegadas estranhas encontradas nos limites do deserto.
-**Aparência:** Duas mulheres de chapéus largos de palha, bolsas cheias de frascos de vidro e cadernos presos com cordão ao punho.
+**Papel:** Dupla de naturalistas teimosas que bate as bordas áridas do deserto desenhando cascos, dentes e rastros estranhos antes que o vento apague tudo.
+**Aparência:** Uma usa turbante azul-petróleo, colete de lona cheio de tiras de couro e binóculo rachado; a outra é baixinha, de calça arregaçada, prancheta de cedro e mão sempre suja de carvão.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Dupla de estudiosas das fronteiras de Shurima que examina vestígios de monstros do Vazio e ossos antigos ao lado do Naturalista do Deserto; repassam alertas sobre Rek'Sai para a Vigília de Icathia e para Taliyah.
-**Voz:** Animada e sobreposta, discutem medidas e nomes enquanto desenham tudo no papel. Medem uma pegada com régua de madeira.
-**Fonte:** lor/set4/04SH011
-- "Olha a largura dessa garra na argila seca! Anota direito que ninguém na capital vai acreditar sem desenho."
+**Laços:** Trocam croquis e amostras de pedra com o Naturalista do Deserto e avisam Taliyah quando acham túnel novo em Shurima; registram rastro da ninhada de Rek'Sai sem chegar perto demais da toca.
+**Voz:** Acelerada e cheia de atropelo, uma começa a medida e a outra já corrige em voz alta. Espetam um esquadro de ferro no rastro seco.
+**Fonte:** criação do jogo
+- "Segura o pano contra o vento que esse risco no barro some já! Se o capitão do porto não acreditar na escala, leva o pedaço de casco junto."
 
 ## RUN-CRT-hierofante-consagrado — Hierofante Consagrado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sacerdote idoso dos pátios solares que conduz leituras de pedra e mantém acesas as cerimônias de reconstrução da capital.
-**Aparência:** Homem alto de vestes brancas e douradas impecáveis, cajado com disco pequeno de latão e rosto vincado pelo sol.
+**Papel:** Mestre de cerimônias veterano dos pátios de pedra que alinha pedreiros ao sol do meio-dia e decide quando uma obra está firme o bastante para abrir.
+**Aparência:** Senhor baixo e ombros largos, túnica cinza de barras cor de tijolo, fio de prumo de chumbo pendurado no pulso e barba aparada curta rente ao queixo.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Sacerdote idoso da Ordem Solar em Shurima fiel ao imperador Azir e aos Conselheiros Devotos; conduz ritos na Capital do Disco Solar e condena a traição antiga de Xerath.
-**Voz:** Solene mas acessível, fala devagar para que tanto pedreiros quanto nobres acompanhem cada palavra. Ergue o cajado.
-**Fonte:** lor/set4/04SH012
-- "A pedra cai depressa, mas leva gerações para voltar ao prumo. Ponham água na argamassa e sigam o alinhamento do meio-dia."
+**Laços:** Sustenta as solenidades da corte de Azir em Shurima junto aos Conselheiros Devotos; aponta o dedo sem rodeios para o estrago velho deixado por Xerath na Capital do Disco Solar (Shurima).
+**Voz:** Calma e seca, mede cada palavra como quem confere o alinhamento de uma parede antes de pagar a diária. Deixa o fio de prumo pender firme.
+**Fonte:** criação do jogo
+- "Reza nenhuma segura telhado torto quando bate o vento sul. Acerta a calha com água boa, depois eu canto a bênção da obra."
 
 ## RUN-CRT-raz-sanguescama — Raz Sanguescama
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comandante reptiliano das patrulhas do deserto que cobra tributo de caravanas e mantém a ordem nas rotas do sul.
-**Aparência:** Guerreiro alto de pele escamosa avermelhada, lança pesada de bronze nos ombros e manto curto rasgado pelo vento.
+**Papel:** Capitão de patrulha de couro escamoso que fecha os cruzamentos do sul e cobra pedágio salgado de qualquer carroça ou barco de rio seco.
+**Aparência:** Sujeito corpulento de escamas acinzentadas e crista curta no pescoço, braceira de bronze escovado, machado de meia-lua e bolsa de taxas presa na faixa verde-oliva.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Comandante reptiliano das rotas do sul de Shurima ligado à facção brutal de Renekton e aos bandos de saqueadores; cobra tributos pesados de caravanas e evita entrar em duelo direto com Nasus.
-**Voz:** Grave e sibilante, fala sem pressa enquanto mede o peso das cargas na carroça. Bate a haste da lança na roda de madeira.
-**Fonte:** lor/set4/04SH015
-- "Quem cruza a estrada seca sob minha guarda paga em ferro ou em água. Não aceito promessa de mercador."
+**Laços:** Bate ponto no mesmo bando truculento de Renekton nas estradas ao sul de Shurima; arranca tributo pesado de mascates e muda de rota sem pensar se fareja a presença de Nasus.
+**Voz:** Áspera e entediada, conversa contando moedas entre os dentes e não tolera choro de comerciante. Risca o cabo do machado na roda do carro.
+**Fonte:** criação do jogo
+- "Dois barris de água limpa ou uma barra de estanho por eixo. Se não gosta do preço, vira a parelha e tenta a sorte pela pedra solta."
 
 ## RUN-CRT-khahiri-o-regressado — Khahiri, o Regressado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Explorador veterano que voltou de uma travessia longa pelas ruínas soterradas trazendo mapas riscados e uma espada nova.
-**Aparência:** Homem curtido pelo sol com capa bege cheia de remendos, lâmina larga de bronze polido e olhar calmo de quem já viu muita areia.
+**Papel:** Navegador de dunas calejado que reapareceu depois de sumir por anos entre cidades soterradas, trazendo cartas remendadas e olho afiado para fenda ruim.
+**Aparência:** Homem maduro de cabelo raspado, jaqueta curta de couro marrom-escuro, cimitarra curva com cabo de osso e lenço azul-marinho gasto no pescoço.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Versão veterana de Khahiri após sobreviver às trilhas ocultas guiadas por Zilean na Torre do Eco; volta à Capital do Disco Solar trazendo alertas sobre o avanço do Vazio e de Xerath.
-**Voz:** Firme e comedida, conta o que viu no interior sem exagerar perigo nem se gabar da volta. Apoia a mão no cabo da espada.
-**Fonte:** lor/set4/04SH021
-- "Saí daqui menino achando que conhecia o deserto. Voltei sabendo que a areia guarda mais cidades do que o mapa mostra."
+**Laços:** Sobreviveu às rotas retorcidas abertas por Zilean nos confins de Shurima; volta à Capital do Disco Solar (Shurima) alertando que os desmandos de Xerath abriram fissuras fundas demais na areia.
+**Voz:** Direta e gastada pelo pó, relata perigo grande no mesmo tom de quem avisa que vai chover. Fecha o fecho da carta de couro.
+**Fonte:** criação do jogo
+- "Deixei meia bota e três bússolas enterradas nessas dunas antes de achar o caminho de volta. Quer atravessar? Me paga em água boa e obedece ao sinal."
 
 ## RUN-CRT-vigilante-das-dunas — Vigilante das Dunas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sentinela de torre baixa que observa o horizonte quente e solta fumaça de alerta quando saqueadores se aproximam.
-**Aparência:** Homem enxuto de turbante claro cobrindo quase todo o rosto, luneta gasta de cobre e arco curto apoiado no parapeito.
+**Papel:** Olheiro de guarita baixa que fica torrando ao sol sobre o poço e solta rolo de fumaça preta assim que vê bandeira suspeita no horizonte.
+**Aparência:** Rapaz magro de camisa larga verde-água, viseira de palha trançada amarrada sob o queixo, buzina de lata na cintura e funda de couro enrolada no pulso.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Sentinela das torres baixas de Shurima que serve à reconstrução de Azir e colabora com a Marechal Inspiradora; acende fumaça de alerta sempre que bandos de Renekton ou Xer'Sai cruzam a linha do horizonte.
-**Voz:** Baixa e seca, economiza saliva no calor do meio-dia e só fala para dar direção e distância. Aponta duas dunas à frente.
-**Fonte:** lor/set4/04SH026
-- "Três camelos levantando poeira a leste, sem bandeira de comércio. Acorda o pessoal do poço antes que cheguem."
+**Laços:** Toma conta dos postos avançados de Shurima a serviço de Azir, passando recado à Marechal Inspiradora; acende o braseiro na hora que patrulhas de Renekton apontam no topo do morro.
+**Voz:** Curta e rouca de tanto sol, não desperdiça frase enquanto conta poeira no longe. Inclina a mão sobre a testa.
+**Fonte:** criação do jogo
+- "Duas bandeiras vermelhas vindo pelo desvio do poço, sem carga de sal. Puxa os baldes para dentro e tranca a cancela."
 
 ## RUN-CRT-trituradora-impiedosa — Trituradora Impiedosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mercenária de escolta que abre caminho a marteladas quando bandos bloqueiam os desfiladeiros de pedra.
-**Aparência:** Mulher forte de braços marcados de sol, manto curto de couro grosso e clava pesada com cabeça de pedra lascada.
+**Papel:** Quebra-galho de escolta que desbloqueia passagem de cânion na base da marretada quando bando malandro atravessa pedra no caminho.
+**Aparência:** Mulher atarracada de trança grossa preta presa por argola de ferro, avental de couro de cabra sobre camisa branca e malho curto de cabeça sextavada.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Mercenária de escolta das estradas de Shurima que disputa contratos no mesmo ramo de Sivir e da Caçadora Implacável; abre passagem contra salteadores nos cânions sem jurar fidelidade a Azir.
-**Voz:** Raspada e sem paciência para conversa fiada, resolve discussão dando um passo à frente. Gira a clava numa mão só.
-**Fonte:** lor/set4/04SH032
-- "Vocês têm até eu contar três para tirar essa carroça do meio do passo. Eu não gosto de contar devagar."
+**Laços:** Disputa frete bruto nos desfiladeiros de Shurima com Sivir e a Caçadora Implacável; cobra em cobre vivo e não assina lealdade nem a Azir nem a senhor de duna.
+**Voz:** Seca e zombeteira, prefere encerrar discussão medindo o tamanho do estrago que vai fazer na cerca. Bate o malho na palma esquerda.
+**Fonte:** criação do jogo
+- "Ou vocês empurram essa pedra para o lado em dois minutos, ou eu abro passagem por cima da carroça. O frete já tá pago, não me faz suar à toa."
 
 ## RUN-CRT-a-mao-do-relogio — A Mão do Relógio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Construto gigante de latão e areia que guarda a torre dos cronomantes e marca as horas grandes do sol no pátio.
-**Aparência:** Colosso de anéis dourados girando em torno de um tronco de pedra, mãos enormes de bronze e areia escorrendo pelas juntas.
+**Papel:** Gigante de metal e areia compactada que vigia a torre dos relógios, girando pesos enormes para marcar a virada da maré seca e barrar intrusos.
+**Aparência:** Estrutura larga de bronze oxidado e tábuas de cedro enfaixadas em arame grosso, um mostrador redondo sem ponteiros no peito e braços de barra fundida.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Construto colossal de latão erguido por Zilean para guardar a Torre do Eco nas bordas de Shurima e Icathia; protege aprendizes como Khahiri e o Aprendiz de Cronomante contra ataques do Vazio.
-**Voz:** Não fala; anuncia cada movimento com o tique-taque grave de engrenagens imensas e o sussurro de areia caindo. Ergue a palma de bronze.
-**Fonte:** lor/set4/04SH034
-- "(Gira o anel solar nas costas com um estalo profundo, bloqueia a entrada da torre e faz a areia vibrar no chão.)"
+**Laços:** Montado por Zilean para fechar o portão da torre dos relógios nos confins de Shurima; defende alunos como Khahiri, o Aluno e o Aprendiz de Cronomante de qualquer bicho saído das fendas.
+**Voz:** Não diz palavra; anuncia presença com estalo metálico de catraca e chiado seco de areia correndo por tubo estreito. Cruza as barras na frente da porta.
+**Fonte:** criação do jogo
+- "(Trava a catraca do ombro com um estrondo grave, despeja um fio grosso de areia no degrau e fecha a passagem da torre.)"
 
 ## RUN-CRT-saltador-de-pedras — Saltador de Pedras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mensageiro ágil das aldeias de cânion que corta caminho pulando entre lajes altas onde nenhuma montaria sobe.
-**Aparência:** Jovem de sandálias reforçadas com couro cru, túnica leve amarrada na cintura e bolsa de cartas presa ao peito.
+**Papel:** Estafeta ligeiro das aldeias de encosta que entrega bilhete e remédio saltando de cornija em cornija onde mula nenhuma bota a pata.
+**Aparência:** Rapaz de pernas compridas, short de sarja azulada, cinto de lona crua cruzado no peito, bolsa impermeável de recados e sapatilhas de corda.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Mensageiro ágil das aldeias de cânion em Shurima ligado à tribo nômade de Taliyah; leva avisos entre oásis sobre avanços de tropas de Azir, Xerath e caçadores de Noxus.
-**Voz:** Ofegante e bem-humorada, fala rápido porque nunca fica parado tempo demais no mesmo degrau. Limpa o suor da testa.
-**Fonte:** lor/set4/04SH038
-- "Se eu descer pela estrada das mulas, essa carta só chega amanhã. Me dá meia hora que eu vou por cima das pedras."
+**Laços:** Corre recado entre as aldeias nômades de Shurima que andam com Taliyah; avisa os poços escondidos sempre que tropas de Azir, agentes de Xerath ou escoltas de Noxus sobem o chapadão.
+**Voz:** Risonha e sem fôlego, conta a notícia pulando de um pé para o outro enquanto amarra o cadarço. Dá dois tapas na bolsa de cartas.
+**Fonte:** criação do jogo
+- "Pela estrada de baixo você perde metade do dia na fila da aduana. Se o recado for urgente, dobra o pagamento que eu corto pelas lajes."
 
 ## RUN-CRT-vigilante-do-sai — Vigilante do Sai
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Rastreador das planícies secas que conhece os túneis de feras subterrâneas e marca os trechos perigosos com estacas.
-**Aparência:** Homem magro de capa de linho desbotada, vara comprida de sondagem e botas grossas riscadas de areia dura.
+**Papel:** Guia das planícies de cascalho que ausculta o chão com haste de ferro para achar galerias cavadas por feras antes que uma caravana inteira afunde.
+**Aparência:** Homem corcunda de poncho cinza-poeira, chapéu cônico de palha escura, barra de ferro pontuda em vez de vara e botinas amarradas com barbante encerado.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Rastreador das planícies de Sai Kahleek em Shurima que marca túneis da ninhada de Rek'Sai; trabalha em alerta conjunto com Taliyah, Kai'Sa e caravanas que atravessam a região.
-**Voz:** Calma e atenta, interrompe a própria frase para escutar o chão quando o vento silencia. Crava a vara na areia.
-**Fonte:** lor/set4/04SH041
-- "Não pisa nessa faixa fofa aí na frente. O chão oco quer dizer que tem bicho grande dormindo logo abaixo."
+**Laços:** Marca túneis da ninhada de Rek'Sai nas chapadas de Shurima; troca avisos de rota com Taliyah e Kai'Sa para tirar carroça viva da zona de caça.
+**Voz:** Baixa e arrastada, manda todo mundo calar a boca no meio da frase quando sente tremer o calcanhar. Encosta a ponta da barra no chão.
+**Fonte:** criação do jogo
+- "Freia os animais aqui e nem cospe na areia. Esse ruído oco embaixo da tua bota não é cupim, é bicho esperando peso."
 
 ## RUN-CRT-curador-mecanizado — Curador Mecanizado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Zelador de oficina no oásis que repara mecanismos antigos de irrigação e troca peças quebradas usando ferramentas de latão.
-**Aparência:** Artesão de meia-idade com óculos de poeira na testa, braço esquerdo reforçado por uma prótese de cobre e avental sujo de graxa.
+**Papel:** Mecânico teimoso de vila seca que remenda bomba d'água, comporta de barro e catraca de poço usando lata velha e solda quente.
+**Aparência:** Homem robusto de barba salpicada de branco, camisa sem gola azul-clara, gancho articulado de latão no lugar do antebraço direito e pano oleoso no ombro.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Engenheiro de oásis em Shurima que combina peças antigas do deserto com ferramentas vindas de mercadores de Piltover; ajuda aldeias locais a resistir ao calor sem depender dos cofres de Azir.
-**Voz:** Paciente e orgulhosa do ofício, explica cada engrenagem como quem fala de um parente querido. Bate a chave no cano.
-**Fonte:** lor/set4/04SH044
-- "Essa roda d'água puxa poço faz trinta anos sem falhar. Só precisava de óleo limpo e menos chute de camelo."
+**Laços:** Faz gambiarra fina nos poços de Shurima usando parafusos e chaves compradas de mascate vindo de Piltover; garante água para as vilas sem precisar pedir favor aos tesoureiros de Azir.
+**Voz:** Tranquila e orgulhosa, trata bomba velha feito tripulante fiel de barco antigo. Dá um peteleco na válvula e escuta o chiado.
+**Fonte:** criação do jogo
+- "Troquei três pinos tortos e o couro da válvula antes do almoço. Agora puxa água até a seca acabar, só não esquece a graxa."
 
 ## RUN-CRT-quimera-de-arenito — Quimera de Arenito
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Criatura de pedra e alquimia escapada de uma oficina de fronteira que ronda pedreiras abandonadas à noite.
-**Aparência:** Fera pesada com corpo de arenito rachado, juntas brilhando em verde alquímico e cauda grossa que arrasta cascalho.
+**Papel:** Bicho artificial de pedra calcária e óleo verde que fugiu de um porão clandestino na divisa e agora assombra pedreira parada depois do pôr do sol.
+**Aparência:** Corpo baixo e pesado de mastim feito de lajes presas por rebites de ferro, cilindro de vidro embaçado no lombo vazando vapor esmeralda e focinho chato de cal.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Fera alquímica escapada de oficinas de fronteira entre Shurima e agentes de Zaun; ronda pedreiras desertas longe das patrulhas de Nasus e afasta saqueadores como a Caçadora de Tesouros.
-**Voz:** Não fala; solta um estalo de rocha trincando e um sopro quente de vapor antes de investir. Raspa a pata no chão.
-**Fonte:** lor/set4/04SH046
-- "(Estala o pescoço de pedra, solta um jato curto de fumaça verde pelas frestas e derruba uma pilha de blocos.)"
+**Laços:** Saiu de um laboratório improvisado entre Shurima e contrabando vindo de Zaun; ronda pedreiras vazias longe das patrulhas de Nasus e faz a Caçadora de Tesouros correr sem olhar para trás.
+**Voz:** Não fala; range pedra contra rebite e cospe fumaça morna de cheiro ácido antes de dar o bote. Arrasta as patas pesadas na brita.
+**Fonte:** criação do jogo
+- "(Cospe um jato verde pelo cilindro das costas, trinca a beira de um bloco solto e avança rangendo ferro.)"
 
 ## RUN-CRT-cacadora-de-tesouros — Caçadora de Tesouros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aventureira prática que compra mapas duvidosos nas tavernas do oásis e divide o lucro com quem carrega as pás.
-**Aparência:** Mulher ágil de lenço vermelho no cabelo, mochila cheia de cordas e picareta curta pendurada no cinto de couro.
+**Papel:** Batedora de taverna que compra mapa rabiscado em guardanapo, junta parceiro de pá e racha o achado antes que a guarda apareça.
+**Aparência:** Mulher esguia de jaqueta azul-turquesa sem manga, cabelo crespo preso em lenço amarelo, pás curtas atadas à mochila e anel de ferro em cada dedo.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Aventureira das tavernas de Nashramae e Vekaura em Shurima que compete por tumbas com Sivir, Ezreal e Jae Medarda; barganha relíquias na praça fugindo dos guardas da Ordem Solar.
-**Voz:** Espirituosa e direta, ri dos próprios prejuízos e nunca revela o destino real antes de sair da cidade. Enrola um mapa gasto.
-**Fonte:** lor/set4/04SH054
-- "Se o mapa for verdadeiro, a gente compra um barco novo. Se for falso, pelo menos conhecemos um poço fresco."
+**Laços:** Briga pelos mesmos buracos secos de Nashramae e Vekaura em Shurima contra Sivir, Ezreal e Jae Medarda; repassa cacos na praça evitando a ronda de Azir.
+**Voz:** Zombeteira e apressada, ri até quando o poço sai seco e já emenda outra aposta na conversa. Bate um pergaminho sujo no balcão.
+**Fonte:** criação do jogo
+- "Quem nunca cavou o dia inteiro para achar um caco de panela não sabe nada de aventura. Bora rachar essa pá que a maré de poeira já vai virar."
 
 ## RUN-CRT-exploradora-das-ruinas — Exploradora das Ruínas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudiosa de campo que limpa inscrições soterradas com pincel fino e briga com saqueadores para proteger estátuas inteiras.
-**Aparência:** Jovem de túnica cheia de bolsos, cantil grande a tiracolo, pincéis presos no cinto e joelhos sujos de poeira clara.
+**Papel:** Arqueóloga de campo que desenterra muro antigo a pincelada curta e briga no grito com qualquer garimpeiro que tente arrancar relevo a marreta.
+**Aparência:** Jovem de calça cáqui dobrada acima do tornozelo, camisa de linho branco amarrada na barra, turbante laranja-claro, caixa de espátulas e cantil de folha-de-flandres.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Arqueóloga de campo em Shurima aliada ao Preservacionista e admiradora dos arquivos guardados por Nasus; discute com saqueadores como Sivir e a Caçadora de Tesouros para impedir a pilhagem de estátuas.
-**Voz:** Animada e insistente, fala de cada pedra gravada como se fosse uma carta escrita ontem. Sopra a areia de uma laje.
-**Fonte:** lor/set4/04SH055
-- "Tira essa alavanca daí antes de quebrar o relevo! Isso aqui vale mais inteiro num museu do que derretido na feira."
+**Laços:** Trabalha em parceria com o Preservacionista nos arquivos enterrados de Shurima seguindo o exemplo de estudo de Nasus; vive em atrito com Sivir e a Caçadora de Tesouros por causa de peças inteiras.
+**Voz:** Firme e apaixonada, dispara bronca rápida quando alguém pisa perto de inscrição fresca. Sopra o pó fino de um ladrilho azul.
+**Fonte:** criação do jogo
+- "Larga essa alavanca antes que eu quebre teu cabo no joelho! Um ladrilho inteiro vale mais que três bolsas de moeda raspada."
 
 ## RUN-CRT-barganhadora — Barganhadora
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comerciante de barraca no mercado da capital que compra sucata de ruínas por pouco e revende como peça rara.
-**Aparência:** Mulher madura de xale colorido, pulseiras de cobre tilintando nos braços e balança pequena de latão sobre o balcão.
+**Papel:** Vendedora de barraca no bazar da capital que compra ferro velho e fivela velha por ninharia e revende com discurso caprichado.
+**Aparência:** Senhora baixa de túnica grená bordada na manga, turbante largo branco, avental de bolsos fundos e balança de prato pequeno pendurada no pulso.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Mercadora esperta dos bazares da Capital do Disco Solar em Shurima; compra cacos trazidos pela Caçadora de Tesouros e revende a curiosos de Piltover sob os olhos desconfiados da Guardiã do Sacrário.
-**Voz:** Acolhedora no começo e afiada na hora do preço, nunca fecha negócio sem oferecer um copo de chá. Pesa uma moeda na palma.
-**Fonte:** lor/set4/04SH056
-- "Essa fivela está torta, sim, mas foi forjada antes do seu avô nascer. Pago metade do que pediu e ainda saio no prejuízo."
+**Laços:** Domina os cantos de feira na Capital do Disco Solar (Shurima), comprando sobras da Caçadora de Tesouros para vender a viajantes de Piltover; a Guardiã do Sacrário não tira o olho da sua barraca.
+**Voz:** Mansa para chamar freguês e afiada na hora do troco, nunca fecha preço sem servir gole de chá amargo. Confere a borda de uma moeda com a unha.
+**Fonte:** criação do jogo
+- "Torta mesmo, mas aguentou três gerações de areia sem abrir ferrugem. Te faço por três pratas e ainda levo bronca do marido hoje."
 
 ## RUN-CRT-marechal-inspiradora — Marechal Inspiradora
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Oficial de linha de frente que mantém recrutas firmes sob tempestade de areia gritando ordens curtas e dividindo a própria água.
-**Aparência:** Mulher alta de peitoral dourado riscado, capa longa cor de açafrão e estandarte leve preso à haste curta.
+**Papel:** Oficial de pelotão que segura recruta apavorado no meio da ventania gritando ordem seca e repartindo a própria água no caneco.
+**Aparência:** Mulher alta de cabelo grisalho raspado dos lados, cota de malha fina sob casaco ocre, bandeira triangular costurada no ombro e garrafa de cobre amassada.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Oficial respeitada dos regimentos de Azir na Capital do Disco Solar em Shurima; marcha com o Vigilante das Dunas e o Artífice das Areias contra forças de Xerath e guarnições de Noxus no norte.
-**Voz:** Clara e segura, carrega autoridade sem precisar humilhar ninguém do pelotão. Finca o estandarte na duna.
-**Fonte:** lor/set4/04SH057
-- "Fechem o lenço no rosto e mantenham a fileira unida! Quem segura o passo na ventania chega inteiro na muralha."
+**Laços:** Lidera tropas fiéis a Azir em Shurima, coordenando o Vigilante das Dunas e o Artífice das Areias contra os avanços de Xerath e destacamentos de Noxus.
+**Voz:** Reta e limpa, comanda fila sem precisar berrar à toa nem pisar em novato. Crava a haste da bandeira no saibro duro.
+**Fonte:** criação do jogo
+- "Trava o lenço na boca e fecha a fileira! Ninguém vira as costas para a poeira, e quem cair a gente puxa pela gola."
 
 ## RUN-CRT-artifice-das-areias — Artífice das Areias
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Oleiro e escultor de guerra que molda muralhas provisórias e figuras de areia endurecida para proteger acampamentos.
-**Aparência:** Homem esguio de mãos sempre secas de pó fino, túnica sem mangas e braceletes de barro cozido nos antebraços.
+**Papel:** Mestre oleiro de acampamento que mistura areia úmida, calor e feitiço curto para erguer mureta dura onde a tropa precisa dormir em paz.
+**Aparência:** Homem de ombros largos e antebraços brancos de barro seco, avental grosso azul-marinho, colher de pedreiro no cinto e argola de ferro na orelha.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Escultor militar ligado à corte de Azir na Capital do Disco Solar; ergue muralhas e sentinelas de areia ao lado da Marechal Inspiradora para proteger obras civis das investidas de Renekton.
-**Voz:** Serena e metódica, fala como quem mede a umidade da argila antes de pôr a peça no forno. Deixa a areia escorrer pelos dedos.
-**Fonte:** lor/set4/04SH058
-- "Areia solta só serve para cansar o joelho. Com um pouco de calma e calor, ela segura um portão inteiro."
+**Laços:** Ergue defesas provisórias na Capital do Disco Solar (Shurima) sob ordens de Azir e lado a lado com a Marechal Inspiradora, segurando o tranco dos ataques de Renekton.
+**Voz:** Pausada e prática, explica muro como quem assa pão em forno quente de cais. Alisa a borda de um tijolo ainda morno.
+**Fonte:** criação do jogo
+- "Areia solta só serve para entupir bota. Dá um pouco de água e calor certo que ela para até flecha pesada."
 
 ## RUN-CRT-profetisa — Profetisa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vidente respeitada nos mercados que lê padrões de vento, fumaça e sombras solares para aconselhar chefes de caravana.
-**Aparência:** Mulher madura de véu leve azulado, colar de discos pequenos de latão e mãos pintadas com linhas finas de hena.
+**Papel:** Conselheira de feira que observa o jeito da fumaça, a virada da brisa e o desenho da sombra na parede antes de avisar se vale sair de viagem.
+**Aparência:** Mulher magra de lenço terracota amarrado no queixo, manto de algodão listrado, punhado de conchinhas penduradas na cintura e mãos manchadas de fuligem clara.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Vidente respeitada nos mercados de Shurima que interpreta sinais próximos aos estudos de Zilean e do Aprendiz de Cronomante; orienta caravanas longe de tempestades e de fendas do Vazio.
-**Voz:** Pausada e enigmática na medida certa, prefere avisos curtos a discursos compridos. Solta um punhado de pó ao vento.
-**Fonte:** lor/set4/04SH072
-- "A estrada do norte parece limpa hoje, mas o vento traz cheiro de cinza. Se puder esperar um dia, espere."
+**Laços:** Troca observações de vento com o Aprendiz de Cronomante e consulta os registros velhos de Zilean em Shurima para desviar caravanas de tempestades secas e fendas perigosas.
+**Voz:** Lenta e direta, evita rodeio e entrega o mau agouro com naturalidade de boletim de porto. Solta um punhado de cinza fina no ar.
+**Fonte:** criação do jogo
+- "O horizonte tá limpo demais pro gosto desse vento, cheirando a barro queimado. Se puder segurar a carga até amanhã, segura."
 
 ## RUN-CRT-voz-dos-reerguidos — Voz dos Reerguidos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Arauto oficial que percorre vilas e oásis anunciando obras públicas, leis novas e o reerguimento da capital.
-**Aparência:** Homem alto de manto dourado bem cuidado, pergaminho enrolado com selo de cera e voz treinada para praças cheias.
+**Papel:** Pregoeiro oficial que bate tambor pequeno em praça de oásis para anunciar canal novo, obra paga e decreto da capital.
+**Aparência:** Homem corado de barba curta preta, capa verde-musgo sem manga, cinto de sinos miúdos, cilindro de latão lacrado para leis e voz treinada de cais.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Arauto oficial da Ordem Solar de Azir em Shurima; percorre vilas e oásis anunciando o retorno da capital ao lado da Embaixadora Dourada, enfrentando a desconfiança de nômades como Taliyah e o povo de Nazumah.
-**Voz:** Ressonante e formal, fala pausando no fim de cada frase para a multidão repetir o recado. Desenrola o pergaminho.
-**Fonte:** lor/set4/04SH077
-- "Ouçam, moradores do oásis! Os canais antigos voltam a correr neste mês, e há trabalho pago para todo pedreiro livre."
+**Laços:** Anuncia as ordens de Azir por toda Shurima junto à Embaixadora Dourada; costuma ouvir resmungo desconfiado da gente de Nazumah e de viajantes ligados a Taliyah.
+**Voz:** Aberta e ensaiada, projeta a última palavra para bater lá no fundo do mercado. Toca uma sineta pequena e desenrola o papel.
+**Fonte:** criação do jogo
+- "Atenção quem trabalha com pá e tijolo! A obra do canal sul abre amanhã cedo, com ração seca e jornal em cobre no fim do dia."
 
 ## RUN-CRT-fiandeira-baccai — Fiandeira Baccai
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tecelã deformada pela antiga ascensão que vive isolada numa caverna seca fiando mantos resistentes ao calor extremo.
-**Aparência:** Figura curvada de braços alongados demais, rosto coberto por pano leve e fuso de osso girando sem parar entre os dedos.
+**Papel:** Mulher deformada pelo mesmo ritual solar falho que vive numa lapa seca trançando mantos grossos que rebatem o sol forte.
+**Aparência:** Corpo baixo encurvado com dedos compridos e calejados, lenço cinza-azulado cobrindo metade do rosto, agulha curva de osso e cesta funda de fibras amarelas.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Sobrevivente deformada da antiga Ascensão de Shurima aparentada ao destino do Ceifeiro Baccai; prefere tecer mantos em sua caverna isolada sob a tolerância silenciosa de Nasus em vez de lutar por Azir ou Xerath.
-**Voz:** Baixa e cansada, fala pouco com visitas e cobra silêncio enquanto mede o tecido. Puxa o fio dourado com cuidado.
-**Fonte:** lor/set4/04SH081
-- "Leve o manto e não pergunte como eu aprendi a fiar essa fibra. Ele segura o sol do meio-dia melhor que qualquer tenda."
+**Laços:** Carrega o mesmo destino quebrado do Ceifeiro Baccai em Shurima; Nasus deixa que ela viva sossegada em sua caverna enquanto foge das guerras entre Azir e Xerath.
+**Voz:** Baixa e arranhada, pede silêncio toda vez que conta ponto no tecido. Passa a fibra grossa pelo buraco da agulha.
+**Fonte:** criação do jogo
+- "Paga na pedra e leva o manto dobrado. Não me pergunta de onde saiu a linha que eu também não pergunto do teu passado."
 
 ## RUN-CRT-naturalista-do-deserto — Naturalista do Deserto
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Botânico paciente que estuda cactos, raízes fundas e lagartos para ensinar aldeias novas a encontrar água sem cavar à toa.
-**Aparência:** Homem magro de chapéu de aba larga, prensa de madeira para folhas secas e cantil de barro preso na cintura.
+**Papel:** Estudioso de mato seco que fareja raiz funda e observa folha torta para ensinar vila nova a cavar poço sem perder enxada.
+**Aparência:** Senhor simpático de chapéu de couro furado para ventilação, camisa de botões de madeira, pasta de tábuas amarradas para prensar broto e saco de cantis de barro.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Botânico das rotas secas de Shurima que troca cadernos com as Pesquisadoras de Xenótipo e com Taliyah; ensina vilas jovens a encontrar água longe de territórios dominados por Rek'Sai.
-**Voz:** Calorosa e didática, se empolga fácil com qualquer broto verde no meio da pedra. Aponta uma folha grossa no chão.
-**Fonte:** lor/set4/04SH089
-- "Quando esse arbusto inclina para o mesmo lado, tem umidade a menos de dois metros. A terra sempre avisa quem olha direito."
+**Laços:** Reparte anotações de campo com as Pesquisadoras de Xenótipo e dá aula de sobrevivência para grupos de Taliyah em Shurima, mantendo as vilas longe dos ninhos de Rek'Sai.
+**Voz:** Calorosa e tagarela, abre sorriso largo por causa de qualquer folha miúda saída da fenda. Mostra um talo úmido quebrado ao meio.
+**Fonte:** criação do jogo
+- "Quando essa moita vira toda para o lado da serra, tem água fria a menos de duas varas. O mato mente menos que vendedor de mapa."
 
 ## RUN-CRT-khahiri-o-aluno — Khahiri, o Aluno
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudante jovem e impaciente da torre dos cronomantes que passa horas copiando mapas antigos sonhando com grandes expedições.
-**Aparência:** Rapaz de túnica clara manchada de tinta, cabelo bagunçado e rolo de pergaminhos amarrado de qualquer jeito nas costas.
+**Papel:** Estudante apressado da torre dos relógios que passa o dia copiando tábuas de maré e sonhando em botar a bota numa expedição longa.
+**Aparência:** Menino alto e desengonçado de avental cinza cheio de borrões de nanquim, cabelo raspado de lado, tinteiro pendurado no pescoço e tubo de cartas de papel sob o braço.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Discípulo impaciente da Torre do Eco sob a tutela de Zilean antes de sua longa viagem pelas fendas; estuda ao lado do Aprendiz de Cronomante sonhando em explorar ruínas inteiras de Shurima.
-**Voz:** Empolgada e apressada, faz duas perguntas antes de ouvir a resposta da primeira. Folheia um caderno solto.
-**Fonte:** lor/set4/04SH091
-- "Eu já decorei todos os relógios do pátio! Quando o mestre vai me deixar sair para mapear as ruínas de verdade?"
+**Laços:** Aprende conta e relógio sob o olhar paciente de Zilean na Capital do Disco Solar (Shurima), dividindo mesa e tinta com o Aprendiz de Cronomante.
+**Voz:** Acelerada e curiosa, emenda três dúvidas antes que alguém consiga abrir a boca. Vira uma folha ainda molhada de tinta.
+**Fonte:** criação do jogo
+- "Já copiei o catálogo inteiro de sombra e hora pela terceira vez! Me solta uma semana na estrada que eu volto com mapa melhor que o velho."
 
 ## RUN-CRT-guardia-do-sacrario — Guardiã do Sacrário
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vigia dos arquivos de pedra da capital que confere quem entra nas câmaras frescas e impede que levem tábuas antigas.
-**Aparência:** Mulher firme de armadura leve bronzeada, lança curta apoiada na ombreira e chave pesada presa ao cinto.
+**Papel:** Chaveira rigorosa dos arquivos soterrados que exige assinatura na entrada, confere mochila na saída e impede roubo de placa gravada.
+**Aparência:** Mulher sisuda de colete de couro grosso azul-marinho, cinto largo cheio de chaves chatas de ferro, vara curta com ponta chata e cabelo preso em rede de barbante.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Vigia severa dos arquivos de pedra da Capital do Disco Solar em Shurima subordinada à autoridade de Nasus e dos Conselheiros Devotos; barra saqueadores como Ezreal, Cassiopeia e a Caçadora de Tesouros.
-**Voz:** Cortês mas inflexível, abaixa o tom dentro da sala como se o eco pudesse quebrar as peças. Indica a mesa de registro.
-**Fonte:** lor/set4/04SH097
-- "Deixe a mochila no banco da entrada e assine o livro. Quem toca nessas tábuas sem luva limpa não volta amanhã."
+**Laços:** Obedece às ordens de Nasus e dos Conselheiros Devotos dentro da Capital do Disco Solar (Shurima); mantém na porta gente intrometida como Ezreal, Cassiopeia e a Caçadora de Tesouros.
+**Voz:** Educada mas dura igual tampa de cofre, fala baixo para não dar eco no salão. Aponta o caderno aberto no banco de pedra.
+**Fonte:** criação do jogo
+- "Bolsa fica no gancho de fora e nome vai inteiro na folha. Se passar o dedo na tábua sem luva de pano, não entra mais nem na calçada."
 
 ## RUN-CRT-conselheiros-devotos — Conselheiros Devotos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de anciãos que organiza audiências, administra estoques de grãos e lembra os jovens oficiais dos costumes antigos.
-**Aparência:** Dois homens grisalhos de mantos claros com barras azuis, tábuas de registro sob o braço e passos lentos sincronizados.
+**Papel:** Dupla de oficiais idosos que pesa grão na cisterna, marca audiência e cobra os mais novos para não bagunçar as contas da capital.
+**Aparência:** Dois anciãos miúdos de turbantes brancos simples, capas cinzas de gola vermelha, tábuas de cera amarradas no cinto e óculos de armação grossa de arame.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Dupla de anciãos da corte de Azir em Shurima que coordena cerimônias com o Hierofante Consagrado e administra grãos na capital; defende a tradição imperial diante das pressões de Noxus.
-**Voz:** Pausada e complementar, um começa o relatório e o outro fecha com a conta exata de sacas. Ajustam os óculos ao mesmo tempo.
-**Fonte:** lor/set4/04SH101
-- "As cisternas cheias garantem paz melhor do que qualquer discurso. Primeiro a água nos bairros, depois a festa na praça."
+**Laços:** Acertam o calendário de Azir em Shurima junto ao Hierofante Consagrado; tentam segurar os estoques e o humor da praça diante da pressão aberta de Noxus.
+**Voz:** Combinada e metódica, o primeiro lança a notícia e o segundo já devolve o número de sacas que falta. Conferem o mesmo papel por cima do ombro um do outro.
+**Fonte:** criação do jogo
+- "Cisterna cheia segura briga melhor que muralha nova. Primeiro a água nos bairros baixos, depois a gente conversa sobre festa na praça."
 
 ## RUN-CRT-embaixadora-dourada — Embaixadora Dourada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Enviada diplomática que negocia acordos de comércio com portos vizinhos levando tecidos finos, especiarias e cartas seladas.
-**Aparência:** Mulher de porte sereno em vestes cor de mel, diadema simples de latão e caixa lacrada carregada junto ao peito.
+**Papel:** Comissária de comércio que cruza portos secos e cais vizinhos levando amostra de tâmara, barra de cobre e proposta de taxa justa.
+**Aparência:** Mulher esguia de túnica ocre com gola azul-escura, argolas discretas de cobre nos pulsos, bolsa rígida de couro marrom a tiracolo e carimbo de ferro no bolso.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Diplomata oficial da Ordem Solar de Azir em Shurima que negocia rotas comerciais com casas de Piltover e portos vizinhos; atua em sintonia com a Voz dos Reerguidos e evita intrigas de agentes noxianos.
-**Voz:** Elegante e precisa, sorri mesmo quando recusa um imposto abusivo e nunca levanta o volume. Estende uma carta selada.
-**Fonte:** lor/set4/04SH102
-- "Nossos navios trazem cobre limpo e tâmaras frescas. Se o seu porto baixar essa taxa, fechamos rota fixa ainda hoje."
+**Laços:** Fala em nome de Azir nas negociações de Shurima com mercadores de Piltover; combina agenda com a Voz dos Reerguidos e desvia das armadilhas armadas por agentes de Noxus.
+**Voz:** Serena e calculada, mantém o sorriso educado mesmo quando devolve imposto absurdo na cara do fiscal. Empurra um envelope selado sobre a mesa.
+**Fonte:** criação do jogo
+- "Trago cobre limpo e tâmara fresca de primeira colheita. Tira essa taxa extra da balança que fechamos navio quinzenal hoje mesmo."
 
 ## RUN-CRT-cacadora-implacavel — Caçadora Implacável
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`

@@ -1,0 +1,130 @@
+{
+  "lote": 58,
+  "nomes": {
+    "RUN-CRT-baccai-enfurecido": {
+      "nome": "Escaldado das Dunas",
+      "trocar": [],
+      "antigo": "Baccai Enfurecido"
+    },
+    "RUN-CRT-pesquisadoras-de-xenotipo": {
+      "nome": "Cadernistas da Areia",
+      "trocar": [],
+      "antigo": "Pesquisadoras de Xenótipo"
+    },
+    "RUN-CRT-hierofante-consagrado": {
+      "nome": "Oficiante do Meio-Dia",
+      "trocar": [],
+      "antigo": "Hierofante Consagrado"
+    },
+    "RUN-CRT-raz-sanguescama": {
+      "nome": "Tarim Dente-de-Cobre",
+      "trocar": [],
+      "antigo": "Raz Sanguescama"
+    },
+    "RUN-CRT-khahiri-o-regressado": {
+      "nome": "Fadel da Volta Longa",
+      "trocar": [],
+      "antigo": "Khahiri, o Regressado"
+    },
+    "RUN-CRT-vigilante-das-dunas": {
+      "nome": "Atalaia do Poço",
+      "trocar": [],
+      "antigo": "Vigilante das Dunas"
+    },
+    "RUN-CRT-trituradora-impiedosa": {
+      "nome": "Rachadora de Cânion",
+      "trocar": [],
+      "antigo": "Trituradora Impiedosa"
+    },
+    "RUN-CRT-a-mao-do-relogio": {
+      "nome": "Catraca de Latão",
+      "trocar": [],
+      "antigo": "A Mão do Relógio"
+    },
+    "RUN-CRT-saltador-de-pedras": {
+      "nome": "Corredor de Cornija",
+      "trocar": [],
+      "antigo": "Saltador de Pedras"
+    },
+    "RUN-CRT-vigilante-do-sai": {
+      "nome": "Batedor de Chão Oco",
+      "trocar": [],
+      "antigo": "Vigilante do Sai"
+    },
+    "RUN-CRT-curador-mecanizado": {
+      "nome": "Caldeireiro do Oásis",
+      "trocar": [],
+      "antigo": "Curador Mecanizado"
+    },
+    "RUN-CRT-quimera-de-arenito": {
+      "nome": "Mastim de Cal e Vapor",
+      "trocar": [],
+      "antigo": "Quimera de Arenito"
+    },
+    "RUN-CRT-cacadora-de-tesouros": {
+      "nome": "Garimpeira de Beco",
+      "trocar": [],
+      "antigo": "Caçadora de Tesouros"
+    },
+    "RUN-CRT-exploradora-das-ruinas": {
+      "nome": "Escovadora de Laje",
+      "trocar": [],
+      "antigo": "Exploradora das Ruínas"
+    },
+    "RUN-CRT-barganhadora": {
+      "nome": "Peseira do Bazar",
+      "trocar": [],
+      "antigo": "Barganhadora"
+    },
+    "RUN-CRT-marechal-inspiradora": {
+      "nome": "Sargenta da Ventania",
+      "trocar": [],
+      "antigo": "Marechal Inspiradora"
+    },
+    "RUN-CRT-artifice-das-areias": {
+      "nome": "Oleiro de Trincheira",
+      "trocar": [],
+      "antigo": "Artífice das Areias"
+    },
+    "RUN-CRT-profetisa": {
+      "nome": "Leitora de Vento Quente",
+      "trocar": [],
+      "antigo": "Profetisa"
+    },
+    "RUN-CRT-voz-dos-reerguidos": {
+      "nome": "Pregoeiro dos Canais",
+      "trocar": [],
+      "antigo": "Voz dos Reerguidos"
+    },
+    "RUN-CRT-fiandeira-baccai": {
+      "nome": "Trançadeira da Gruta",
+      "trocar": [],
+      "antigo": "Fiandeira Baccai"
+    },
+    "RUN-CRT-naturalista-do-deserto": {
+      "nome": "Ervanário do Chapadão",
+      "trocar": [],
+      "antigo": "Naturalista do Deserto"
+    },
+    "RUN-CRT-khahiri-o-aluno": {
+      "nome": "Fadel, o Copista",
+      "trocar": [],
+      "antigo": "Khahiri, o Aluno"
+    },
+    "RUN-CRT-guardia-do-sacrario": {
+      "nome": "Chaveira das Câmaras",
+      "trocar": [],
+      "antigo": "Guardiã do Sacrário"
+    },
+    "RUN-CRT-conselheiros-devotos": {
+      "nome": "Meirinhos da Cisterna",
+      "trocar": [],
+      "antigo": "Conselheiros Devotos"
+    },
+    "RUN-CRT-embaixadora-dourada": {
+      "nome": "Comissária das Tâmaras",
+      "trocar": [],
+      "antigo": "Embaixadora Dourada"
+    }
+  }
+}
