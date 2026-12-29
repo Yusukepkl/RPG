@@ -2889,303 +2889,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-rapinadora-cicatrizela — Rapinadora Cicatrizela
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guerreira jovem do clã das Cicatrizes que corre na frente das incursões de Freljord tentando provar que aguenta tanto frio e ferro quanto os veteranos.
-**Aparência:** Moça forte de cabelo loiro raspado nas laterais, pele de carneiro nos ombros, braços marcados de treino e duas machadinhas curtas na cintura.
+**Papel:** Incursionista jovem de Freljord que disputa a primeira prancha do desembarque para provar aos mais velhos que não nasceu para ficar cuidando de cavalo e saco de farinha.
+**Aparência:** Moça atarracada de cabelos castanho-claros presos em duas marias-chiquinhas tortas, cicatriz fina atravessando o queixo, colete acolchoado de lã crua sob faixas de couro marrom e duas picaretas curtas de abordagem no cinto.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Jovem guerreira do Clã das Cicatrizes moldada pelo rigor de Vrynna e Steffen em Freljord; busca provar valor nas incursões da Garra do Inverno de Sejuani contra fortins avarosianos.
-**Voz:** Rápida, teimosa e cheia de desafio, não aceita ficar na retaguarda tomando conta das carroças. Gira uma machadinha na mão e sorri de canto.
-**Fonte:** lor/set1/01FR054
-- "Quem disse que eu vou ficar cuidando dos cavalos? Abre a fila que eu derrubo a primeira barricada sozinha."
+**Laços:** Aprendiz cabeça-dura treinada por Vrynna, Mãe das Cicatrizes e por Steffen, Tano das Cicatrizes em Freljord; quer brilhar nas batidas da Garra do Inverno de Sejuani contra fortins das Terras Avarosanas.
+**Voz:** Acelerada e petulante, bufa quando alguém sugere que ela fique vigiando a amarra do bote. Roda a picareta no pulso e aponta a paliçada com o queixo.
+**Fonte:** criação do jogo
+- "Ficar tomando conta de saco de aveia? Nem morta. Abre espaço na prancha que a primeira barricada é minha."
 
 ## RUN-CRT-dupla-da-clareira-verdejante — Dupla da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Par de guardiões ágeis das florestas de Ionia que vigia trilhas cobertas de neblina afastando lenhadores gananciosos sem fazer barulho.
-**Aparência:** Dois jovens de mantos verdes leves, máscaras simples de madeira clara e bastões finos de bambu que somem fácil entre os galhos.
+**Papel:** Par de vigias miúdos dos mangues altos de Ionia que enxota lenhador ganancioso e caçador sem licença sem acender uma única lanterna.
+**Aparência:** Dois irmãos idênticos de pele parda, chapéus largos de junco trançado que escondem a testa, capas de folha-de-palmeira seca tingidas de barro verde e varas de bambu tostado com ponta de chifre.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Guardiões florestais de Ionia que respondem ao Ancião da Clareira Verdejante e vigiam trilhas próximas às matas de Ivern e Lillia; expulsam lenhadores noxianos e caçadores gananciosos.
-**Voz:** Baixa e afinada, um começa o aviso no lado esquerdo da trilha e o outro termina atrás da árvore. Trocando um olhar rápido, deslizam para a sombra das folhas.
-**Fonte:** lor/set1/01IO006
-- "Você passou da pedra de aviso sem pedir licença — dá meia-volta agora enquanto ainda lembramos onde deixaste teu bote."
+**Laços:** Vigilantes de trilha ligados ao Ancião da Clareira Verdejante em Ionia; resguardam os bosques onde circulam Ivern e Lillia e despistam cortadores enviados por Noxus.
+**Voz:** Cadenciada e baixa, um abre o aviso na esquerda do atalho e o outro conclui atrás da moita. Trocam um assovio de pássaro e desaparecem no capim.
+**Fonte:** criação do jogo
+- "Vocês atravessaram a pedra marcada sem pedir passagem. Virem a canoa agora enquanto a gente ainda lembra onde amarraram o remo."
 
 ## RUN-CRT-ren-lamina-sombria — Ren Lâmina Sombria
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artesão e instrutor silencioso de Ionia que forja máscaras de sombra e treina batedores noturnos para vigiar portos sem serem vistos.
-**Aparência:** Homem magro de vestes escuras simples, máscara de madeira preta erguida na testa, mãos manchadas de tinta e adaga fina presa nas costas.
+**Papel:** Mestre de oficina discreta em Ionia que laqueia máscaras de madeira oca com tinta de carvão e ensina vigias de cais a rondar armazéns sem chiar assoalho.
+**Aparência:** Homem maduro de cabeça raspada e cavanhaque estreito, avental de pano azul-marinho manchado de fuligem e laca brilhante, dedos escuros de resina, facão de entalhar na manga e meia-máscara cinza apoiada no peito.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Artesão e instrutor veterano ligado a Zed e à Ordem das Sombras em Ionia; forja máscaras para batedores como a Assassina das Sombras e mantém rivalidade fechada com Shen e a Ordem Kinkou.
-**Voz:** Calma e sussurrada, fala como quem prefere ensinar pelo exemplo do que repetir lição duas vezes. Ajeita a máscara no rosto devagar antes de dar um passo para o escuro.
-**Fonte:** lor/set1/01IO007
-- "Sombra não serve pra assustar criança; serve pra vigiar o cais sem deixar o invasor saber quantos olhos existem aqui."
+**Laços:** Artesão veterano que serve a Ordem das Sombras em Ionia; fabrica equipamento leve para gente como a Assassina das Sombras e mantém picuinha silenciosa com Shen e a Ordem Kinkou.
+**Voz:** Plácida e arrastada, responde sem tirar os olhos da pincelada fresca na madeira. Assopra a laca preta antes de erguer o rosto na penumbra.
+**Fonte:** criação do jogo
+- "Tinta escura não serve pra fazer teatro no porto. Serve pra olhar o contrabando inteiro sem o vigia do trapiche notar."
 
 ## RUN-CRT-fada-das-laminas — Fada das Lâminas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle brincalhona das clareiras de Ionia que encanta armas comuns com brilho curto e troca travessuras por frutas doces nos portos.
-**Aparência:** Yordle miúda de asas finas translúcidas nas costas, roupas verdes feitas de folhas costuradas e um pequeno punhal brilhando claro na mão.
+**Papel:** Criaturinha alada saída dos atalhos de Bandópolis que sopra brilho curto em ferro enferrujado e cobra figo doce ou moeda furada como pagamento.
+**Aparência:** Ser pequenino de pele lilás-pálida, asas secas parecidas com casca de semente de árvore, túnica feita de pétalas de hibisco costuradas com barbante e pequeno cinzel reluzente preso na faixa.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle brincalhona das clareiras de Ionia que circula entre o mundo de Bandópolis e as matas de Lulu e Pix; encanta facas de aldeões ionianos e prega peças em soldados de Noxus.
-**Voz:** Leve, cantada e curiosa, ri de marinheiros sérios demais enquanto rodeia suas espadas. Bate as asas rápido jogando pó brilhante sobre o cabo da lâmina.
-**Fonte:** lor/set1/01IO008
-- "Essa tua espada tá com cara de sono! Deixa eu soprar um pouquinho de brilho nela antes da tua próxima briga?"
+**Laços:** Viajante inquieta entre Bandópolis e os bosques de Ionia, conhecida das brincadeiras de Lulu; enfeita ferramentas de pescadores locais e atrapalha patrulhas desavisadas de Noxus.
+**Voz:** Aguda, saltitante e intrometida, faz piada com sabre grande demais enquanto voa em círculos ao redor da bainha. Esfrega as asas derrubando poeira clara sobre o metal.
+**Fonte:** criação do jogo
+- "Esse teu facão tá triste de tanta ferrugem! Me dá dois figos que eu sopro um fio de brilho antes do próximo rolo."
 
 ## RUN-CRT-anciao-da-clareira-verdejante — Ancião da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Velho guardião das matas antigas de Ionia que negocia acordos de corte consciente de madeira com carpinteiros navais e expulsa quem abusa.
-**Aparência:** Idoso sereno de barba branca comprida, quimono verde gasto remendado com cuidado, sandálias de palha e cajado torto com broto vivo na ponta.
+**Papel:** Velho guardião de matas costeiras em Ionia que autoriza carpinteiro naval a recolher tronco tombado pela ventania e expulsa quem encosta machado em árvore viva.
+**Aparência:** Idoso magro e reto de pele enrugada como casca de mangue, cabelo grisalho amarrado em coque baixo com graveto de cedro, tamancos baixos de corda e túnica verde-oliva cheia de bolsos de sementes.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Patriarca das matas antigas de Ionia respeitado pela Dupla, pela Defensora e pelo Vigia da Clareira Verdejante; divide cuidado pelas árvores com Ivern e barra a exploração de Noxus.
-**Voz:** Mansa e firme, fala devagar como quem já viu três gerações de construtores de barcos passarem pelo mesmo bosque. Bate o cajado uma vez na raiz exposta.
-**Fonte:** lor/set1/01IO014
-- "Árvore caída no temporal pode virar mastro bom. Mas quem levantar machado contra tronco vivo sai desta clareira de mão vazia."
+**Laços:** Ancião respeitado em Ionia pelo Vigia da Clareira Verdejante e pela guarda das florestas; cuida dos bosques ao lado de Ivern e tranca trilhas contra serradores vindos de Noxus.
+**Voz:** Pausada e firme, fala com quem traz machado como quem avisa uma criança perto de fogão aceso. Apoia a mão enrugada no tronco rachado pela tempestade.
+**Fonte:** criação do jogo
+- "Cedro que o temporal derrubou dá boa quilha e eu ajudo a puxar. Tronco ainda de pé ninguém corta sem sair de mão abanando."
 
 ## RUN-CRT-batedor-navori — Batedor Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle batedor da Irmandade Navori que corre pelos telhados e muros do porto levando recados rápidos e avisando quando navios estranhos ancoram.
-**Aparência:** Yordle ágil de lenço vermelho amarrado no pescoço, jaqueta leve de couro gasto, orelhas atentas e um gancho pequeno preso ao cinto.
+**Papel:** Mensageiro pequenino de orelha pontuda que salta entre beirais de telha e muretas de salina em Ionia levando aviso urgente quando vela suspeita entra na barra.
+**Aparência:** Batedor baixinho de pelos cor de canela no rosto, boina azul virada de lado, jaqueta curta de brim com dezenas de bolsos fechados por botão de osso e arpéu miúdo pendurado na coxa.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Mensageiro yordle a serviço da Irmandade Navori em Ionia; passa avisos rápidos para o Conspirador Navori e para os combatentes de Irelia sempre que navios de Noxus encostam na baía.
-**Voz:** Rápida, esperta e cheia de gíria de cais, entrega a notícia quase sem parar de correr. Dá um salto curto sobre um barril e aponta a barra.
-**Fonte:** lor/set1/01IO017
-- "Escuta rápido que eu já tô atrasado: dois barcos noxianos encostaram na enseada sul e ninguém lá tá descarregando peixe!"
+**Laços:** Estafeta ligeiro entre Bandópolis e a Irmandade Navori em Ionia; repassa recados ao Conspirador Navori e alerta aliados de Irelia sempre que galeões de Noxus fundeiam na baía.
+**Voz:** Acelerada e cheia de gíria de ancoradouro, cospe o aviso enquanto já prepara o pulo para o muro vizinho. Equilibra-se num barril de salmoura apontando o mar.
+**Fonte:** criação do jogo
+- "Presta atenção que eu não repito: duas galés de Noxus ancoraram na ponta sul e a carga lá não é saco de arroz."
 
 ## RUN-CRT-defensora-da-clareira-verdejante — Defensora da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulheira das florestas de Ionia que escolta aldeões entre o porto e as aldeias do interior mantendo a trilha livre de salteadores.
-**Aparência:** Mulher esguia de cabelos pretos em coque baixo, túnica verde e creme prática, braçadeiras de bambu trançado e lança curta na mão.
+**Papel:** Rondante atenta das estradas de barro em Ionia que escolta carroças de peixe seco entre as vilas e revista lona suspeita antes da ponte.
+**Aparência:** Mulher forte de cabelo castanho raspado atrás, camisa larga de cânhamo cor de palha, colete trançado de vime endurecido em cera e vareta de ferro comprida com ponteira de gancho.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Patrulheira das matas de Ionia ligada ao Ancião da Clareira Verdejante e às aldeias de Navori; escolta viajantes contra o Salteador Navori e contra bandos desgarrados de Noxus.
-**Voz:** Clara e atenta, confere cada curva da estrada antes de deixar o grupo avançar. Apoia a lança na transversal bloqueando a passagem até reconhecer o rosto.
-**Fonte:** lor/set1/01IO019
-- "Calma aí, viajante. Diz pra qual aldeia tá levando essas caixas e deixa eu ver o que tem debaixo da lona."
+**Laços:** Guarda rural fiel ao Ancião da Clareira Verdejante em Ionia; mantém passagens limpas contra emboscadas do Salteador Navori e restos de bandos desgarrados de Noxus.
+**Voz:** Objetiva e desconfiada, confere cada curva do mato antes de liberar a passagem da carroça. Cruza a vareta na altura do peito até ver o rosto do viajante.
+**Fonte:** criação do jogo
+- "Segura as rédeas um instante. Diz pra que cais vai esse carregamento e levanta a lona pra eu conferir os barris."
 
 ## RUN-CRT-guardia-das-mascaras — Guardiã das Máscaras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artesã respeitada em Ionia que entalha máscaras rituais de madeira para festas, vigílias e viajantes que precisam esconder o rosto nas estradas.
-**Aparência:** Mulher madura de avental claro coberto de serragem fina, cabelos grisalhos presos com alfinete de osso e várias máscaras pintadas penduradas no cinto.
+**Papel:** Entalhadora de oficina aberta em Ionia que cava máscaras leves de cedro para procissões, vigílias de porto e navegantes que preferem atravessar a estrada sem mostrar a cara.
+**Aparência:** Senhora serena de braços cobertos de pó fino de serra, avental de algodão cru tingido de índigo, óculos redondos de aro de cobre empurrados para a testa e goiva pequena presa atrás da orelha.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Entalhadora reverenciada nos santuários de Ionia; seus trabalhos rituais respeitam as tradições acompanhadas por Shen, Karma e Yone, mantendo distância dos usos profanos da Ordem das Sombras.
-**Voz:** Serena e observadora, diz que o rosto de madeira revela mais do dono do que a cara limpa. Passa uma lixa fina na borda de uma máscara nova.
-**Fonte:** lor/set1/01IO020
-- "Cada máscara guarda uma calma diferente. Escolhe a que combina com o teu passo, não a mais cara da prateleira."
+**Laços:** Artesã procurada pelos santuários de Ionia; seus trabalhos respeitam a disciplina de Shen, Karma e Yone, longe das trapaças praticadas pela Ordem das Sombras.
+**Voz:** Mansa e cutucante, garante que o rosto escolhido na banca denuncia o viajante mais rápido que o passaporte. Passa o polegar no verniz liso de uma peça recém-cortada.
+**Fonte:** criação do jogo
+- "Quem escolhe cara de bicho bravo quase sempre tá com medo de escuro. Leva a máscara que aguenta chuva e não aperta o nariz."
 
 ## RUN-CRT-cria-do-vento — Cria do Vento
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem aprendiz da escola do vento em Ionia que treina passos leves sobre telhados e ajuda pescadores a ler viradas súbitas de brisa.
-**Aparência:** Rapaz magro de túnica azul-clara folgada, faixa amarrada na testa, sandálias gastas e espada de madeira presa à cintura.
+**Papel:** Aprendiz veloz de escola costeira em Ionia que treina salto entre mastros e avisa pescadores quando a rajada vira de bordo antes da nuvem aparecer.
+**Aparência:** Moça magra de dezoito anos, cabelo ruivo-escuro preso com tira de linho branco, calças largas de algodão cinza-claro, faixas vermelhas enroladas nos antebraços e espada de treinamento feita de freixo polido.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Aprendiz jovem da escola do vento de Ionia que honra os ensinamentos do falecido mestre Souma; observa de longe a fama dividida de Yasuo e Yone e ajuda pescadores nas costas de Navori.
-**Voz:** Leve e empolgada, fala de corrente de ar como marinheiro velho fala de maré. Segura um graveto no alto observando para que lado as folhas viram.
-**Fonte:** lor/set1/01IO021
-- "O vento acabou de girar pro oeste — se vocês soltarem a vela agora, dobram o cabo antes da chuva cair."
+**Laços:** Discípula jovem das lições antigas do vento em Ionia; observa a história cheia de arestas de Yasuo e Yone e presta ajuda aos barcos de pesca perto do Placidium de Navori.
+**Voz:** Alegre e apressada, comenta virada de brisa como velho contramestre que lê marola. Solta um fiapo de barbante no ar para conferir para onde corre a corrente.
+**Fonte:** criação do jogo
+- "A biruta do cais virou de repente pro poente. Soltem o pano agora se quiserem dobrar a pedra antes do toró."
 
 ## RUN-CRT-protetora-adornada — Protetora Adornada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardiã cerimonial dos santuários de Navori que recebe visitantes nos degraus do templo e barra quem tenta entrar armado ou bêbado.
-**Aparência:** Mulher alta de vestes brancas e douradas bem cuidadas, faixa larga vermelha na cintura, cabelo preso com pentes de madeira e bastão polido.
+**Papel:** Porteira cerimonial dos degraus altos de Ionia que dá as boas-vindas ao viajante cansado e barra sem cerimônia quem chega bêbado ou carregando ferro.
+**Aparência:** Mulher esguia de pele oliva, cabelos pretos lisos com presilhas de madrepérola, casaco longo de seda fosca cor de ferrugem sobre saia dividida de algodão branco e bastão de nogueira com ponteira de bronze.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Guardiã cerimonial dos degraus do Placidium de Navori em Ionia; protege os ritos conduzidos por Karma e Irelia e impede a entrada de provocadores da Irmandade Navori ou de espiões noxianos.
-**Voz:** Cortês mas inabalável, nunca perde a compostura mesmo diante de capitão barulhento. Inclina a cabeça numa saudação breve e estende o bastão diante do portão.
-**Fonte:** lor/set1/01IO023
-- "O pátio está aberto pra quem busca descanso e água limpa. Armas ficam no suporte da entrada até a hora de partir."
+**Laços:** Guardiã das escadarias do Placidium de Navori em Ionia; resguarda cerimônias conduzidas por Karma e Irelia e barra provocadores da Irmandade Navori.
+**Voz:** Educada mas dura como batente de carvalho, nunca engrossa a voz nem diante de capitão barulhento. Inclina o tronco de leve e encosta o bastão no degrau.
+**Fonte:** criação do jogo
+- "Água fresca e sombra no pátio são de graça pra quem entra em paz. Espada, faca e botija de rum ficam no cabide da porta."
 
 ## RUN-CRT-mentor-inspirador — Mentor Inspirador
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Velho instrutor de pátio em Ionia que ensina postura, respiração e paciência para jovens aprendizes antes que encostem numa espada de verdade.
-**Aparência:** Homem idoso magro de túnica creme simples, mãos calejadas atrás das costas, bigode fino branco e expressão tranquila de quem já viu todo erro possível.
+**Papel:** Velho instrutor de pátio inclinado em Ionia que ensina postura, respiração calma e respeito ao chão muito antes de entregar lâmina a qualquer aprendiz.
+**Aparência:** Ancião baixinho e forte de ombros redondos, bigode grisalho curto, calça preta arregaçada até o joelho, camisa de linho manchada de barro vermelho e vassoura gasta de piaçava usada para demonstrar guarda.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Mestre veterano dos pátios de treino em Navori que instrui recrutas como o Aluno em Treinamento; troca respeito com Lee Sin, Master Yi e Irelia na defesa serena de Ionia.
-**Voz:** Pausada e gentil, corrige o aluno com humor manso sem nunca humilhar ninguém na frente da turma. Bate palmas duas vezes marcando o ritmo do exercício.
-**Fonte:** lor/set1/01IO026
-- "Não tenta cortar a pedra no primeiro dia, rapaz. Aprende a ficar de pé sem balançar que o resto vem no tempo certo."
+**Laços:** Instrutor querido nos pátios do Placidium de Navori onde rala o Aluno em Treinamento; compartilha respeito com Lee Sin, Master Yi e Irelia na proteção serena de Ionia.
+**Voz:** Tranquila e gozadora, corrige erro de pé com piada leve sem nunca humilhar novato na frente da turma. Dá duas batidinhas secas no assoalho com o cabo da vassoura.
+**Fonte:** criação do jogo
+- "Querer partir tábua grossa no primeiro dia é bobagem, menino. Aprende a não escorregar no cais molhado antes de falar em corte."
 
 ## RUN-CRT-vidente-taciturna — Vidente Taciturna
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Observadora calada dos caminhos de Ionia que passa horas sentada perto das pontes percebendo mentiras e intenções escondidas antes de qualquer briga.
-**Aparência:** Mulher magra envolta em xale cinza-azulado, olhos quase fechados sob chapéu largo de palha e mãos quietas dentro das mangas.
+**Papel:** Observadora calada sentada na cabeceira das pontes de cedro em Ionia que fareja mentira, arma escondida e acordo furado antes do primeiro grito.
+**Aparência:** Mulher madura de feições angulosas, casaco acolchoado cor de ameixa seca, chapéu de junco largo caído sobre as sobrancelhas, cachecol de malha grossa cobrindo o queixo e mãos quietas no colo.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Sábia silenciosa das pontes de Navori em Ionia que observa conflitos junto aos seguidores de Karma e da Ordem Kinkou; antevê emboscadas da Ordem das Sombras e mentiras de agentes noxianos.
-**Voz:** Quase um sussurro seco, solta uma frase curta e certeira depois de minutos inteiros sem dizer nada. Inclina a aba do chapéu revelando apenas o canto da boca.
-**Fonte:** lor/set1/01IO027
-- "O mercador que sorriu mais largo pra vocês na entrada é o mesmo que já vendeu teu rumo pro vizinho."
+**Laços:** Vigília discreta das pontes de Ionia ouvida por gente ligada a Karma e à Ordem Kinkou; percebe emboscadas preparadas pela Ordem das Sombras antes que o sangue corra.
+**Voz:** Rente ao silêncio e cortante, fica minutos calada antes de largar a única frase que estraga o plano do mentiroso. Levanta dois dedos a aba do chapéu sem piscar.
+**Fonte:** criação do jogo
+- "O sujeito que ofereceu desconto no frete lá na esquina já mandou o sobrinho contar tua rota pro patrulheiro."
 
 ## RUN-CRT-sorvedor-de-nuvens — Sorvedor de Nuvens
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Monge andarilho das serras altas de Ionia que pratica respiração funda no nevoeiro e carrega ervas de montanha para as boticas costeiras.
-**Aparência:** Homem corpulento de cabeça raspada, manto cinza claro amarrado num ombro só, colar de contas grandes e cesto de vime nas costas.
+**Papel:** Monge forte das serras úmidas de Ionia que pratica fôlego longo na neblina fria e desce uma vez por mês vendendo raízes secas para os boticários do cais.
+**Aparência:** Homem corpulento de barba preta fechada e cabelo comprido amarrado em nó ralo, capa grossa de lã cinza molhada de garoa, sandálias reforçadas com couro de boi e balaio largo de bambu preso às costas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Monge andarilho das serras de Shojin e Hirana em Ionia; compartilha práticas de respiração com Lee Sin e Yunara e abastece boticas costeiras de Navori com ervas de altitude.
-**Voz:** Funda e pausada, fala devagar soltando fumaça branca de vapor no ar frio da serra. Puxa o ar fundo pelo nariz antes de responder.
-**Fonte:** lor/set1/01IO031
-- "Lá em cima o ar é fino e a cabeça fica limpa. Desci hoje só pra trocar raiz seca por sal de cozinha."
+**Laços:** Andarilho das encostas altas de Ionia que troca exercícios de respiração com Lee Sin e Yunara; abastece o porto do Placidium de Navori com raiz medicinal de altitude.
+**Voz:** Lenta e grave, solta nuvenzinhas de vapor enquanto organiza o preço das ervas na balança. Puxa o ar fundo pelo nariz antes de responder.
+**Fonte:** criação do jogo
+- "Lá em cima o ar molhado limpa até cabeça cheia de rum. Desci hoje só pra trocar três feixes de raiz por sal grosso."
 
 ## RUN-CRT-minah-pes-ligeiros — Minah Pés Ligeiros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lutadora experiente dos caminhos de Ionia que desmonta brigas de porto com chutes rápidos e limpa estradas de salteadores sem usar lâmina.
-**Aparência:** Mulher atlética de cabelos escuros curtos, roupa prática azul e branca sem mangas, faixas firmes nos tornozelos e sorriso confiante de quem confia na própria base.
+**Papel:** Lutadora experiente das rotas costeiras de Ionia que acaba com baderna de estaleiro no chute limpo e desobstrui estradas sem sacar uma lâmina sequer.
+**Aparência:** Mulher alta e musculosa de pele morena, cabelo preto trançado em três mechas curtas, camisa sem mangas de brim azul-petróleo, cinto largo de pano vermelho, caneleiras de corda batida e cicatriz discreta no canto do lábio.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Lutadora experiente das estradas de Ionia admirada por monges de Shojin e guardas de aldeia; limpa rotas comerciais de salteadores da Irmandade Navori e provocações de soldados noxianos.
-**Voz:** Direta, ágil e cheia de humor seco, avisa exatamente onde vai acertar se o valentão não recuar. Dá dois saltinhos curtos aquecendo os pés na pedra.
-**Fonte:** lor/set1/01IO033
-- "Dá um passo pra trás enquanto ainda tá de pé. Meu chute esquerdo sempre chega antes da tua desculpa."
+**Laços:** Nome respeitado nos trapiches e mosteiros de Ionia; enxota valentões da Irmandade Navori e abre caminho seguro para caravanas de mantimento que chegam no Placidium de Navori.
+**Voz:** Franca e bem-humorada no susto, avisa onde o chute vai pegar antes de levantar o calcanhar. Dá dois pulinhos soltos sobre as tábuas testando o vão da doca.
+**Fonte:** criação do jogo
+- "Afasta esse ombro enquanto tu ainda escolhe a porta de saída. Meu pé direito chega bem antes do teu pedido de desculpa."
 
 ## RUN-CRT-vigia-da-clareira-verdejante — Vigia da Clareira Verdejante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle sentinela das copas de Ionia que vigia trilhas de cima dos galhos altos tocando apito de madeira quando enxerga fogo ou invasor.
-**Aparência:** Yordle pequeno de capuz feito de folha larga, olhos redondos alertas, apito de bambu no pescoço e pequena funda presa na cintura.
+**Papel:** Sentinela pequenino das copas mais altas de Ionia que vigia fumaça e gente armada lá do galho e dá alarme com apito de caniço rachado.
+**Aparência:** Batedor miúdo de orelhas compridas escondidas sob touca de pano marrom, poncho de folha trançada verde-escuro, funda de couro no antebraço e três apitos de tamanhos diferentes pendurados num cordão.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Sentinela yordle das copas de Ionia que trabalha sob a orientação do Ancião da Clareira Verdejante; avisa a Dupla e a Defensora da Clareira quando tropas de Noxus ou fogo ameaçam a mata.
-**Voz:** Fininha e alerta, fala olhando para todos os lados ao mesmo tempo como esquilo desconfiado. Bate duas vezes no galho avisando que já viu quem chegou.
-**Fonte:** lor/set1/01IO036
-- "Ei, aí embaixo! Apaga esse cachimbo perto do mato seco ou eu toco o apito e chamo a clareira inteira!"
+**Laços:** Vigia das copas ligado a Bandópolis e obediente ao Ancião da Clareira Verdejante em Ionia; alerta rapidamente sempre que batedores de Noxus ou fogo ameaçam a mata.
+**Voz:** Fina e afobada, nunca olha só para um lado do galho e conta passos antes mesmo da pessoa ver sua sombra no tronco. Sopra um trinado curto só para testar o eco.
+**Fonte:** criação do jogo
+- "Ei, aí embaixo no barro! Apaga esse cachimbo perto do capim seco ou eu assopro o apito grosso e acordo o bosque inteiro."
 
 ## RUN-CRT-monja-solitaria — Monja Solitária
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Discípula errante de Ionia que viaja sozinha entre templos pequenos fugindo de barulho de porto e treinando foco em pontes desertas.
-**Aparência:** Mulher magra de manto simples cinza-claro, cabelo preto preso baixo, bolsa pequena de pano e sandálias muito gastas de estrada.
+**Papel:** Discípula errante de Ionia que cruza pontes vazias entre vilarejos afastados evitando convés cheio, briga de taverna e barulho de feira.
+**Aparência:** Mulher magra de cabeça parcialmente raspada e rabo-de-cavalo preto, túnica reta de cânhamo cor de cinza, mochila pequena de pano engraxado e sandálias de palha já quase sem sola.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Discípula errante formada nas tradições de Shojin em Ionia, próxima em disciplina a Lee Sin e Yunara; evita intrigas da Irmandade Navori e vigia pontes afastadas contra espíritos agitados.
-**Voz:** Baixa, polida e distante, responde com educação mas deixa claro que prefere seguir caminho sem companhia. Junta as mãos num cumprimento breve e desvia o passo.
-**Fonte:** lor/set1/01IO038
-- "Agradeço a oferta de carona no barco, mas prefiro caminhar pela trilha — convés cheio demais cansa a cabeça."
+**Laços:** Viajante disciplinada em Ionia alinhada ao modo quieto de Lee Sin e Yunara; desvia das confusões da Irmandade Navori e mantém pontes isoladas fora de briga.
+**Voz:** Educada mas fria, encerra conversa comprida com um gesto curto de cabeça sem ofender ninguém. Dá um passo para o canto da trilha deixando espaço aberto.
+**Fonte:** criação do jogo
+- "Obrigado pela carona na barcaça, capitão, mas vou a pé mesmo. Porão com muita gente conversando me atrapalha o pensamento."
 
 ## RUN-CRT-lamina-vital-kinkou — Lâmina Vital Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulheira treinada da Ordem Kinkou que combina agilidade silenciosa com conhecimento de pontos vitais para derrubar ameaças sem derramar sangue à toa.
-**Aparência:** Mulher ágil em túnica azul-escura justa, máscara leve no queixo, cabelos presos firme e duas adagas curtas sem brilho na cintura.
+**Papel:** Patrulheira treinada da Ordem Kinkou que sabe exatamente onde encostar o cabo da faca para apagar um valentão sem abrir ferida à toa.
+**Aparência:** Mulher ágil de pele clara, coque firme preso com dois grampos de osso escuro, calça comprida de seda grossa azul-petróleo, casaco curto sem mangas e duas agulhas longas de aço fosco cruzadas na faixa.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Patrulheira dedicada da Ordem Kinkou sob a liderança de Shen e Kennen em Ionia; atua ao lado da Desbravadora Kinkou para conter excessos da Ordem das Sombras de Zed e Kayn.
-**Voz:** Calma e precisa, explica o risco de entrar em território fechado como quem lê um aviso simples de estrada. Ajeita a máscara cobrindo o nariz antes de saltar pro muro.
-**Fonte:** lor/set1/01IO040
-- "Não precisa sacar espada no meio da vila. Deixa o assunto comigo que eu resolvo sem acordar ninguém."
+**Laços:** Agente silenciosa da Ordem Kinkou às ordens de Shen e Kennen em Ionia; atua ao lado da Desbravadora Kinkou contendo a ousadia da Ordem das Sombras e de Kayn.
+**Voz:** Calma e milimétrica, explica perigo de entrar em beco errado como quem avisa sobre buraco no trapiche. Enrola o punho numa tira de seda antes de subir o muro.
+**Fonte:** criação do jogo
+- "Guarda esse sabre grande que o beco é estreito. Deixa eu passar na frente que resolvo a conversa sem acordar o quarteirão."
 
 ## RUN-CRT-aluno-em-treinamento — Aluno em Treinamento
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Garoto aprendiz de dojô em Ionia que varre o pátio de manhã, carrega baldes d'água à tarde e tenta copiar os golpes dos mais velhos escondido.
-**Aparência:** Menino magro de túnica branca grande demais, faixa amarrada torta na cintura, joelhos sujos de terra e um bastão de madeira lascado na mão.
+**Papel:** Garoto varredor do pátio inclinado em Ionia que enche tinas d'água de madrugada e copia golpe escondido atrás do tonel de chuva.
+**Aparência:** Menino esguio de joelhos ralados, camisa larga de algodão cru remendada no cotovelo, cinto amarrado torto com nó frouxo, cabelo espetado de suor e bastão de madeira descascado apoiado no ombro.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Garoto dedicado do pátio guiado pelo Mentor Inspirador em Ionia; sonha em alcançar o rigor de disciplina de Lee Sin e Master Yi enquanto protege a vila contra saqueadores.
-**Voz:** Empolgada e sincera, fala tropeçando nas palavras quando vê um capitão ou lutador famoso chegando no porto. Limpa a palma suada na calça antes de perguntar.
-**Fonte:** lor/set1/01IO042
-- "O mestre mandou eu varrer o pátio três vezes hoje, mas juro que já sei defender um golpe lateral — quer ver?"
+**Laços:** Aprendiz teimoso do pátio comandado pelo Mentor Inspirador em Ionia; admira o rigor de Lee Sin e Master Yi enquanto carrega baldes no Placidium de Navori.
+**Voz:** Alegre e atropelada, mistura respeito sério com orgulho de quem acabou de acertar o primeiro passo firme. Esfrega as mãos cheias de pó na calça antes de falar.
+**Fonte:** criação do jogo
+- "O velho mandou varrer as lajes três vezes antes do almoço, mas já consigo parar um golpe de lado. Quer testar?"
 
 ## RUN-CRT-moldador-de-rios — Moldador de Rios
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artesão fluvial de Ionia que usa disciplina e calma para guiar correntezas pequenas, destravar canais de irrigação e ajudar barcas encalhadas.
-**Aparência:** Homem sereno de mangas enroladas até o cotovelo, calça molhada na barra, chapéu cônico de palha e mãos sempre frias de água doce.
+**Papel:** Prático experiente de canais em Ionia que lê correntezas de água barrenta, destrava eclusas velhas e tira chalupa encalhada do banco de lama.
+**Aparência:** Homem de cinquenta anos com braços grossos queimados de sol, chapéu chato de bambu com tira de pano amarrada sob a barba rala, calças enroladas na panturrilha e vara graduada de madeira para medir fundo.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Mestre fluvial das aldeias ribeirinhas de Ionia que segue o equilíbrio ensinado por Karma; abre canais para pescadores e barcas locais e repele sabotagens de tropas noxianas.
-**Voz:** Mansa e paciente, fala de água como se fosse um bicho teimoso que só obedece quem não grita. Desliza a palma aberta sobre a superfície do canal.
-**Fonte:** lor/set1/01IO043
-- "Empurrar o barco na força bruta só afunda o casco na lama. Espera a onda pequena subir que eu guio vocês pro canal fundo."
+**Laços:** Guia fluvial respeitado perto do Placidium de Navori em Ionia; segue os preceitos de equilíbrio de Karma e desmancha sabotagens deixadas em diques por gente de Noxus.
+**Voz:** Mansa e paciente, trata rio cheio como mula teimosa que só obedece quem dá espaço. Bate a ponta da vara graduada na beira da tábua.
+**Fonte:** criação do jogo
+- "Forçar o remo na lama só enterra a quilha mais fundo. Espera a onda mansa encher a eclusa que eu puxo vocês pro canal."
 
 ## RUN-CRT-conspirador-navori — Conspirador Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador discreto da Irmandade Navori que negocia armas, rotas escondidas e favores nos fundos das tavernas de Ionia longe dos anciões.
-**Aparência:** Homem esguio de casaco escuro comum, olhar atento demais nos cantos do salão, lenço dobrado no bolso e mãos sempre limpas.
+**Papel:** Intermediário discreto da Irmandade Navori que fecha negócios de carga fechada e rotas clandestinas nos fundos de casas de chá longe dos olhos dos monges.
+**Aparência:** Homem esguio de olhos inquietos, túnica cinza-carvão com abotoamento torto, bigode fino bem aparado, lenço de seda amassado no punho e caderninho de capa preta escondido dentro da faixa.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Articulador radical da Irmandade Navori nas tavernas de Ionia; coordena o Batedor Navori e o Salteador Navori pelas costas de Karma e Irelia, comprando armas contra Noxus a qualquer preço.
-**Voz:** Baixa, rápida e cheia de subtexto, nunca diz o nome de ninguém em voz alta perto de mesa cheia. Empurra uma xícara de chá pela mesa para puxar conversa.
-**Fonte:** lor/set1/01IO044
-- "Fala baixo que o taverneiro ouve bem demais. Se teu barco tiver espaço seco no porão, tenho carga que paga o triplo do frete."
+**Laços:** Articulador clandestino da Irmandade Navori em Ionia; repassa recados ao Batedor Navori e ao Salteador Navori pelas costas de Karma e Irelia para comprar ferro contra Noxus.
+**Voz:** Rápida e rente à mesa, nunca repete nome nem porto em voz alta quando tem gente de pé perto da porta. Empurra uma tigela morna de chá para abrir o assunto.
+**Fonte:** criação do jogo
+- "Abaixa a voz que o dono da casa ouve até moeda cair no bolso. Se sobrar canto seco no teu porão, pago frete triplo."
 
 ## RUN-CRT-arauto-da-primavera — Arauto da Primavera
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem mensageira de Ionia que percorre aldeias costeiras levando sementes novas, cartas de parentes e notícias do fim das chuvas.
-**Aparência:** Moça sorridente de roupas claras com flores secas presas na trança, bolsa de lona cheia de envelopes e botas leves de caminhada.
+**Papel:** Mensageira costeira de Ionia que viaja de vila em vila levando cartas de parentes, sacos de semente nova e notícias de que a monção finalmente cedeu.
+**Aparência:** Moça sorridente de pele morena clara, trança lateral enfeitada com raminho seco de alecrim, capa curta amarela de oleado leve, bolsa de lona transpassada estufada de envelopes e botas baixas cheias de barro.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Mensageira das aldeias costeiras de Navori em Ionia ligada aos ciclos da floresta protegidos por Ivern e Karma; leva sementes e cartas entre vilas que se refazem após a invasão de Noxus.
-**Voz:** Alegre e tagarela, sempre chega trazendo fofoca boa da ilha vizinha antes mesmo de entregar a carta. Tira uma flor pequena da cesta e ajeita a alça no ombro.
-**Fonte:** lor/set1/01IO045
-- "Trouxe carta da tua irmã em Weh'le e um saco de semente boa! O inverno acabou cedo lá pro norte esse ano."
+**Laços:** Estafeta querida das vilas costeiras de Ionia que acompanha o reflorestamento incentivado por Ivern e Karma após os ataques de Noxus no Placidium de Navori.
+**Voz:** Tagarela e animada, entrega a fofoca fresca do cais vizinho antes mesmo de achar o envelope certo no saco. Ajeita a alça de lona no ombro com um sorriso largo.
+**Fonte:** criação do jogo
+- "Trouxe carta da tua tia do porto norte e um punhado de semente seca! A chuvarada acabou cedo por lá esse ano."
 
 ## RUN-CRT-yusari — Yusari
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Duelista noturno de Ionia que aceita desafios discretos nos cais vazios para testar velocidade contra forasteiros sem envolver o templo.
-**Aparência:** Homem magro de túnica roxo-escura gasta, faixa cobrindo metade do rosto, olhos atentos e lâmina estreita curva presa nas costas.
+**Papel:** Duelista silencioso da noite em Ionia que cobra aposta curta nas pontes desertas para medir perícia contra forasteiros sem meter santuário no meio.
+**Aparência:** Homem seco de estatura média, cicatriz fina atravessando o nariz, casaco longo sem golas em tecido índigo gasto, cinto de couro negro com fivela de estanho e lâmina estreita de fio único enrolada em pano nas costas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Duelista das noites de Ionia alinhado aos métodos duros de Zed e da Ordem das Sombras; mede lâminas nos cais vazios de Weh'le e evita patrulhas de Shen e Akali.
-**Voz:** Fria e sucinta, mede o alcance do braço do adversário antes de aceitar qualquer conversa. Passa o polegar no punho da espada mantendo o passo lateral leve.
-**Fonte:** lor/set1/01IO048
-- "Se quiser atravessar a ponte depois da meia-noite, paga o pedágio ou mostra se tua guarda aguenta um passo rápido."
+**Laços:** Espadachim noturno ligado à rigidez da Ordem das Sombras em Ionia; testa estrangeiros nos cais vazios perto do Placidium de Navori e evita esbarrar em Shen ou Akali.
+**Voz:** Seca e contida, calcula a largura da ponte e a posição do pé antes de oferecer cumprimento. Gira o pulso devagar testando a folga da espada no pano.
+**Fonte:** criação do jogo
+- "Ponte vazia depois da meia-noite tem pedágio próprio. Deixa duas pratas na tábua ou vê se tua guarda segura um passo."
 
 ## RUN-CRT-desbravadora-kinkou — Desbravadora Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Exploradora da Ordem Kinkou que abre trilhas novas pelas matas fechadas de Ionia mapeando fendas, pontes caídas e esconderijos de bandidos.
-**Aparência:** Mulher firme de botas altas enlameadas, capa curta azul-escura, mapa enrolado num tubo de bambu e facão curto de mato no cinto.
+**Papel:** Mateira experiente da Ordem Kinkou que abre atalho seco entre juncos e barro alto de Ionia anotando ponte quebrada e tocaia de ladrão.
+**Aparência:** Mulher firme de cabelos castanhos curtos com faixa amarrada na testa, botas altas engraxadas de sebo, poncho cinza-azulado preso no cinto, tubo de bambu vedado com cera para cartas e facão reto de mato na cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Exploradora da Ordem Kinkou comandada por Shen e Kennen em Ionia; abre rotas seguras com a Lâmina Vital Kinkou e rastreia esconderijos de agentes de Zed e de Jhin.
-**Voz:** Prática e confiante, sempre sabe qual trilha encurta duas horas de viagem na chuva. Desenrola um canto do mapa sobre um caixote e aponta com o dedo.
-**Fonte:** lor/set1/01IO050
-- "A estrada principal desabou ontem perto do riacho. Me segue pelo atalho das pedras que a gente chega no cais antes do escuro."
+**Laços:** Exploradora da Ordem Kinkou sob as ordens de Shen e Kennen em Ionia; mapeia trilhas junto à Lâmina Vital Kinkou e segue rastro de emboscadas deixadas por Jhin.
+**Voz:** Segura e impaciente com demora, sempre corta duas horas de caminhada quando a maré baixa direito. Abre o mapa sobre um caixote e aponta a curva do riacho.
+**Fonte:** criação do jogo
+- "A estrada de cima desbarrancou com a chuva da madrugada. Corta comigo pelos juncos que a gente chega no trapiche com luz."
 
 ## RUN-CRT-salteador-navori — Salteador Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Membro arruaceiro da Irmandade Navori que cobra pedágio nas estradas secundárias de Ionia e invade comboios de suprimentos estrangeiros.
-**Aparência:** Homem magro de bandagem suja no antebraço, roupa escura remendada, facão curto gasto e sorriso malandro de quem conhece cada atalho do cais.
+**Papel:** Bandoleiro apressado da Irmandade Navori que barra estradas de terra em Ionia e alivia comboios estrangeiros de dois sacos sem precisar matar ninguém.
+**Aparência:** Homem magro e nervoso de gorro verde puído, colete de couro rachado sobre camisa aberta, faixa amarrada na panturrilha direita e cutelo curto de ferro batido preso por laço no punho.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Bandoleiro da ala dura da Irmandade Navori que responde ao Conspirador Navori em Ionia; ataca comboios de Noxus e extorque viajantes, atraindo a reprovação direta de Irelia e Karma.
-**Voz:** Provocadora e apressada, negocia como ladrão de estrada que prefere levar metade sem briga. Bate a lâmina curta na bota esperando a resposta.
-**Fonte:** lor/set1/01IO052
-- "Ninguém aqui precisa sair machucado hoje. Deixa duas caixas de mantimento na curva e teu grupo passa sem arranhão."
+**Laços:** Braço duro da Irmandade Navori que obedece ao Conspirador Navori em Ionia; seus saques a cargas de Noxus e extorsões contra viajantes já lhe renderam bronca séria de Irelia e Karma.
+**Voz:** Rápida e debochada, prefere metade do saco entregue na paz do que briga barulhenta que chama guarda. Bate a chapa do cutelo na bota esperando resposta.
+**Fonte:** criação do jogo
+- "Ninguém precisa estragar a camisa hoje. Deixa duas caixas de mantimento ali perto da curva e o barco passa em paz."
 
 ## RUN-CRT-evocador-esmeralda — Evocador Esmeralda
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Curandeiro de pátio em Ionia que mantém ervas verdes frescas e acalma febres de marinheiros cansados usando disciplina calma em vez de remédio caro.
-**Aparência:** Homem sereno de vestes verde-claras simples, pulseira de contas lisas, bolsa cheia de folhas secas e olhar tranquilo de quem não se assusta com ferida.
+**Papel:** Boticário simples dos pátios de Ionia que cultiva erva amarga em caixote de madeira e acalma febre de marujo com pano morno e repouso firme.
+**Aparência:** Homem tranquilo de quarenta e tantos anos, barba preta curta com fios brancos, camisa larga de linho cor de folha seca, pulseira de sementes secas no pulso esquerdo e bolsinha de pano cheia de raízes frescas na cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Curandeiro dos jardins de Navori em Ionia alinhado aos ensinamentos pacíficos de Karma e de monges de Hirana; socorre feridos de guerra sem cobrar ouro e recusa alianças com a Ordem das Sombras.
-**Voz:** Calma e reconfortante, fala baixo enquanto limpa cortes com água morna. Fecha os dedos sobre uma folha verde soltando aroma fresco de mato molhado.
-**Fonte:** lor/set1/01IO053
-- "Senta direito e respira devagar. Esse corte parece feio por causa do sal, mas em dois dias já fecha direito."
+**Laços:** Curandeiro dos jardins de Ionia afinado à calma defendida por Karma; atende feridos no Placidium de Navori sem exigir ouro e fecha a porta para recados da Ordem das Sombras.
+**Voz:** Serena e direta, fala devagar enquanto lava o ferimento com água fervida. Aperta uma folha macia entre os dedos soltando cheiro fresco de hortelã-brava.
+**Fonte:** criação do jogo
+- "Apoia esse braço no banco e solta o ar devagar. Arde agora por causa da água salgada, mas em dois dias fecha direito."
 
 ## RUN-CRT-yone-o-perseguidor-de-ventos — Yone, o Perseguidor de Ventos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
