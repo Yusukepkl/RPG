@@ -108,7 +108,7 @@ await t('LUT-04 a vitória aparece na prosa e no título, e o vencido sai da rua
   assert.ok(r.me > 0 && r.me < 90, 'a vitória custa: ' + r.me);
 });
 
-await t('LUT-05 cair custa dinheiro, horas e uma lesão curta, e o jogo segue', () => {
+await t('LUT-05 cair custa dinheiro, horas e uma ferida que dura, e o jogo segue', () => {
   const sb = boot('luta');
   const r = run(sb, `(() => { const b = T.boss(); state.meta.berries = 10000; T.hp('PLAYER'); state.enginesV6.combat.actorVitals.PLAYER.hp = 2;
     const h0 = state.worldDay * 24 + UVP_CLOCK.getMinute() / 60; const s = T.hit(b); const h1 = state.worldDay * 24 + UVP_CLOCK.getMinute() / 60;
@@ -120,7 +120,7 @@ await t('LUT-05 cair custa dinheiro, horas e uma lesão curta, e o jogo segue', 
   assert.ok(r.inj.length && r.inj.every(p => !p));
   assert.ok(/Rui Maré cai/.test(r.title));
   assert.ok(r.opts > 1 && r.c.captainHp > 1);
-  assert.ok(r.lost.some(n => /3\.000 B\$/.test(n)), r.lost.join(' | '));
+  assert.ok(r.lost.some(n => /4\.000 B\$/.test(n)), r.lost.join(' | '));
   assert.equal(r.poor.berries, 0);
   assert.equal(r.poor.fallen.berriesLost, 0);
 });

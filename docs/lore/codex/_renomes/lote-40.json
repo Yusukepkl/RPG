@@ -1,0 +1,505 @@
+{
+  "lote": 40,
+  "nomes": {
+    "JT-2250": {
+      "nome": "Recife de Vidro Salgado",
+      "trocar": [],
+      "antigo": "Pulso Selvagem do Redemoinho (Cristal) — Forma 3"
+    },
+    "JT-2251": {
+      "nome": "Pesadelo da Calmaria Bruta",
+      "trocar": [],
+      "antigo": "Aura da Nascente da Tempestade — Forma 8"
+    },
+    "JT-2252": {
+      "nome": "Casquinha de Quartzo Mole",
+      "trocar": [],
+      "antigo": "Vórtice da Terra do Redemoinho (Cristal) — Forma 3"
+    },
+    "JT-2253": {
+      "nome": "Floresta Que Engole Ancoradouro",
+      "trocar": [],
+      "antigo": "Dança dos Ventos do Sol Poente (Madeira) — Forma 4"
+    },
+    "JT-2254": {
+      "nome": "Sopro de Caldeira Aberta",
+      "trocar": [],
+      "antigo": "Dança dos Ventos de Sangue (Calor) — Forma 5"
+    },
+    "JT-2255": {
+      "nome": "Atalho do Cabo Frouxo",
+      "trocar": [],
+      "antigo": "Sopro Natural de Fumaça — Forma 6"
+    },
+    "JT-2256": {
+      "nome": "Estalo de Nuvem Baixa",
+      "trocar": [],
+      "antigo": "Vórtice da Terra da Cicatriz (Tempestade) — Forma 6"
+    },
+    "JT-2257": {
+      "nome": "Peneira de Cinza Fina",
+      "trocar": [],
+      "antigo": "Rugido Antigo do Vazio (Poeira) — Forma 5"
+    },
+    "JT-2258": {
+      "nome": "Risca de Vento Salgado",
+      "trocar": [],
+      "antigo": "Sopro Natural do Sol Poente (Fūton) — Forma 3"
+    },
+    "JT-2259": {
+      "nome": "Bafo de Pano Esticado",
+      "trocar": [],
+      "antigo": "Presa do Sábio da Cachoeira (Fūton) — Forma 6"
+    },
+    "JT-2260": {
+      "nome": "Ímã Que Afunda Esquadra",
+      "trocar": [],
+      "antigo": "Aura da Nascente do Horizonte (Magnetismo) — Forma 2"
+    },
+    "JT-2261": {
+      "nome": "Mandíbula de Cascalho Grosso",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Âmbar (Doton) — Forma 3"
+    },
+    "JT-2262": {
+      "nome": "Candeia de Sombra Torta",
+      "trocar": [],
+      "antigo": "Aura da Nascente do Eclipse — Forma 10"
+    },
+    "JT-2263": {
+      "nome": "Esquecimento da Maré Rasa",
+      "trocar": [],
+      "antigo": "Arte Sábia de Areia — Forma 9"
+    },
+    "JT-2264": {
+      "nome": "Soco Que Não Avisa o Ar",
+      "trocar": [],
+      "antigo": "Sopro Natural do Eclipse — Forma 7"
+    },
+    "JT-2265": {
+      "nome": "Redemoinho de Cisca-Velas",
+      "trocar": [],
+      "antigo": "Pulso Selvagem de Fumaça (Tufão) — Forma 5"
+    },
+    "JT-2266": {
+      "nome": "Bote de Água Choca",
+      "trocar": [],
+      "antigo": "Rugido Antigo da Serpente (Suiton) — Forma 7"
+    },
+    "JT-2267": {
+      "nome": "Funil Que Arranca Teto",
+      "trocar": [],
+      "antigo": "Vórtice da Terra da Cicatriz (Tufão) — Forma 7"
+    },
+    "JT-2268": {
+      "nome": "Risca-Céu da Barra",
+      "trocar": [],
+      "antigo": "Eco da Rocha de Cristal (Tempestade) — Forma 7"
+    },
+    "JT-2269": {
+      "nome": "Mordaça de Ferrugem Viva",
+      "trocar": [],
+      "antigo": "Eco da Rocha das Profundezas (Magnetismo) — Forma 7"
+    },
+    "JT-2270": {
+      "nome": "Caldeirão do Cais Fechado",
+      "trocar": [],
+      "antigo": "Arte Sábia de Lava (Vapor) — Forma 9"
+    },
+    "JT-2271": {
+      "nome": "Bico de Brasa na Verga",
+      "trocar": [],
+      "antigo": "Eco da Rocha da Fênix (Katon) — Forma 5"
+    },
+    "JT-2272": {
+      "nome": "Breu Que Arde em Silêncio",
+      "trocar": [],
+      "antigo": "Aura da Nascente do Norte (Chama) — Forma 4"
+    },
+    "JT-2273": {
+      "nome": "Chiado de Panela de Barro",
+      "trocar": [],
+      "antigo": "Dança dos Ventos de Fumaça (Vapor) — Forma 5"
+    },
+    "JT-2274": {
+      "nome": "Rabo de Vendaval Cortante",
+      "trocar": [],
+      "antigo": "Pulso Selvagem da Raposa (Tufão) — Forma 10"
+    },
+    "JT-2275": {
+      "nome": "Passo da Maré Pulada",
+      "trocar": [],
+      "antigo": "Coroa Natural da Tempestade — Forma 4"
+    },
+    "JT-2276": {
+      "nome": "Verniz de Folha de Flandres",
+      "trocar": [],
+      "antigo": "Dança dos Ventos de Obsidiana (Aço) — Forma 3"
+    },
+    "JT-2277": {
+      "nome": "Pulso Que Acorda Casco Morto",
+      "trocar": [],
+      "antigo": "Coroa Natural de Obsidiana — Forma 2"
+    },
+    "JT-2278": {
+      "nome": "Incêndio de Baía Negra",
+      "trocar": [],
+      "antigo": "Sopro Natural de Cristal (Chama) — Forma 9"
+    },
+    "JT-2279": {
+      "nome": "Escama de Quartzo Partido",
+      "trocar": [],
+      "antigo": "Presa do Sábio do Tigre (Cristal) — Forma 10"
+    },
+    "JT-2280": {
+      "nome": "Selo de Quilha Quebrada",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Aço — Forma 7"
+    },
+    "JT-2281": {
+      "nome": "Gaiola de Vidro do Molhe",
+      "trocar": [],
+      "antigo": "Coroa Natural do Horizonte (Cristal) — Forma 10"
+    },
+    "JT-2282": {
+      "nome": "Muro de Água Que Engole Nau",
+      "trocar": [],
+      "antigo": "Sopro Natural de Lava (Suiton) — Forma 4"
+    },
+    "JT-2283": {
+      "nome": "Enxurrada de Convés Lavado",
+      "trocar": [],
+      "antigo": "Aura da Nascente de Geada (Suiton) — Forma 4"
+    },
+    "JT-2284": {
+      "nome": "Inverno Que Trava o Estreito",
+      "trocar": [],
+      "antigo": "Rugido Antigo do Eclipse (Gelo) — Forma 5"
+    },
+    "JT-2285": {
+      "nome": "Navalha de Barlavento",
+      "trocar": [],
+      "antigo": "Fúria da Serra do Leste (Fūton) — Forma 8"
+    },
+    "JT-2286": {
+      "nome": "Rojão de Pedra Rachada",
+      "trocar": [],
+      "antigo": "Eco da Rocha do Oeste (Explosão) — Forma 10"
+    },
+    "JT-2287": {
+      "nome": "Tromba de Porão Estourado",
+      "trocar": [],
+      "antigo": "Coroa Natural do Lobo (Suiton) — Forma 6"
+    },
+    "JT-2288": {
+      "nome": "Piche de Brasa Persistente",
+      "trocar": [],
+      "antigo": "Arte Sábia do Leão (Chama) — Forma 8"
+    },
+    "JT-2289": {
+      "nome": "Fôlego de Casco Fechado",
+      "trocar": [],
+      "antigo": "Dança dos Ventos de Bronze — Forma 5"
+    },
+    "JT-2290": {
+      "nome": "Sopapo de Cal Solta",
+      "trocar": [],
+      "antigo": "Arte Sábia do Norte (Poeira) — Forma 10"
+    },
+    "JT-2291": {
+      "nome": "Estalo de Pavio Curto",
+      "trocar": [],
+      "antigo": "Arte Sábia do Corvo (Katon) — Forma 10"
+    },
+    "JT-2292": {
+      "nome": "Nó de Corda Que Não Volta",
+      "trocar": [],
+      "antigo": "Sopro Natural de Sangue — Forma 3"
+    },
+    "JT-2293": {
+      "nome": "Sinal do Farol Apagado",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Areia — Forma 10"
+    },
+    "JT-2294": {
+      "nome": "Seca Que Racha o Porto",
+      "trocar": [],
+      "antigo": "Rugido Antigo do Juramento (Calor) — Forma 8"
+    },
+    "JT-2295": {
+      "nome": "Ancoragem de Ferro Torto",
+      "trocar": [],
+      "antigo": "Eco da Rocha da Cicatriz (Magnetismo) — Forma 9"
+    },
+    "JT-2296": {
+      "nome": "Toque de Sombra Manca",
+      "trocar": [],
+      "antigo": "Presa do Sábio de Geada — Forma 6"
+    },
+    "JT-2297": {
+      "nome": "Chuva de Fio Elétrico",
+      "trocar": [],
+      "antigo": "Arte Sábia do Juramento (Tempestade) — Forma 4"
+    },
+    "JT-2298": {
+      "nome": "Encouraçado de Carne e Ferro",
+      "trocar": [],
+      "antigo": "Sopro Natural do Eclipse (Aço) — Forma 5"
+    },
+    "JT-2299": {
+      "nome": "Voz de Bote Vazio",
+      "trocar": [],
+      "antigo": "Sopro Natural do Redemoinho — Forma 10"
+    },
+    "JT-2300": {
+      "nome": "Chaleira de Escotilha",
+      "trocar": [],
+      "antigo": "Fúria da Serra da Lua Negra (Vapor) — Forma 9"
+    },
+    "JT-2301": {
+      "nome": "Ilha Que Sobe na Garganta",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Lava (Doton) — Forma 7"
+    },
+    "JT-2302": {
+      "nome": "Furacão Que Parte Recife",
+      "trocar": [],
+      "antigo": "Rugido Antigo do Sul (Fūton) — Forma 8"
+    },
+    "JT-2303": {
+      "nome": "Bigorna de Punho Fechado",
+      "trocar": [],
+      "antigo": "Pulso Selvagem do Juramento (Aço) — Forma 10"
+    },
+    "JT-2304": {
+      "nome": "Escória Quente na Amurada",
+      "trocar": [],
+      "antigo": "Dança dos Ventos de Obsidiana (Lava) — Forma 9"
+    },
+    "JT-2305": {
+      "nome": "Quebra-Quilha de Basalto",
+      "trocar": [],
+      "antigo": "Pulso Selvagem do Falcão (Doton) — Forma 10"
+    },
+    "JT-2306": {
+      "nome": "Unguento de Resina Viva",
+      "trocar": [],
+      "antigo": "Sopro Natural de Prata — Forma 5"
+    },
+    "JT-2307": {
+      "nome": "Sol Que Engole a Enseada",
+      "trocar": [],
+      "antigo": "Vórtice da Terra de Espinhos (Calor) — Forma 5"
+    },
+    "JT-2308": {
+      "nome": "Bússola Que Mente o Norte",
+      "trocar": [],
+      "antigo": "Fúria da Serra do Vendaval — Forma 9"
+    },
+    "JT-2309": {
+      "nome": "Maré de Sangue Novo",
+      "trocar": [],
+      "antigo": "Rugido Antigo da Raposa — Forma 9"
+    },
+    "JT-2310": {
+      "nome": "Cerca de Cipó Teimoso",
+      "trocar": [],
+      "antigo": "Sopro Natural de Espinhos (Madeira) — Forma 6"
+    },
+    "JT-2311": {
+      "nome": "Fornalha Que Engole Porto",
+      "trocar": [],
+      "antigo": "Arte Sábia de Ferro (Katon) — Forma 9"
+    },
+    "JT-2312": {
+      "nome": "Crosta de Geada no Timão",
+      "trocar": [],
+      "antigo": "Palma da Mata do Abismo (Gelo) — Forma 10"
+    },
+    "JT-2313": {
+      "nome": "Braseiro de Vento Morto",
+      "trocar": [],
+      "antigo": "Presa do Sábio de Ferro (Calor) — Forma 9"
+    },
+    "JT-2314": {
+      "nome": "Puxa-Prego de Carpinteiro",
+      "trocar": [],
+      "antigo": "Coroa Natural de Cristal (Magnetismo) — Forma 10"
+    },
+    "JT-2315": {
+      "nome": "Empurrão de Costas Retas",
+      "trocar": [],
+      "antigo": "Arte Sábia do Horizonte — Forma 9"
+    },
+    "JT-2316": {
+      "nome": "Dobra Que Come a Milha",
+      "trocar": [],
+      "antigo": "Fúria da Serra do Eclipse — Forma 2"
+    },
+    "JT-2317": {
+      "nome": "Moeda Que Cai de Lado",
+      "trocar": [],
+      "antigo": "Arte Sábia de Jade — Forma 6"
+    },
+    "JT-2318": {
+      "nome": "Pesagem do Último Passo",
+      "trocar": [],
+      "antigo": "Presa do Sábio do Juramento — Forma 5"
+    },
+    "JT-2319": {
+      "nome": "Vulto do Píer Molhado",
+      "trocar": [],
+      "antigo": "Fúria da Serra do Vendaval — Forma 10"
+    },
+    "JT-2320": {
+      "nome": "Estaca de Sal Endurecido",
+      "trocar": [],
+      "antigo": "Pulso Selvagem de Jade (Cristal) — Forma 4"
+    },
+    "JT-2321": {
+      "nome": "Lama Lisa de Alvorada",
+      "trocar": [],
+      "antigo": "Vórtice da Terra de Geada (Gelo) — Forma 2"
+    },
+    "JT-2322": {
+      "nome": "Geleira Que Parte Armada",
+      "trocar": [],
+      "antigo": "Arte Sábia do Relâmpago (Gelo) — Forma 7"
+    },
+    "JT-2323": {
+      "nome": "Tizna-Vela de Carvão",
+      "trocar": [],
+      "antigo": "Sopro Natural do Tigre (Chama) — Forma 2"
+    },
+    "JT-2324": {
+      "nome": "Pisca de Cansaço Velho",
+      "trocar": [],
+      "antigo": "Vórtice da Terra de Ferro — Forma 9"
+    },
+    "JT-2325": {
+      "nome": "Marretada de Ar Maciço",
+      "trocar": [],
+      "antigo": "Rugido Antigo da Alvorada — Forma 2"
+    },
+    "JT-2326": {
+      "nome": "Baforada de Terral Seco",
+      "trocar": [],
+      "antigo": "Presa do Sábio do Céu Aberto (Calor) — Forma 3"
+    },
+    "JT-2327": {
+      "nome": "Rasgo de Escota Firme",
+      "trocar": [],
+      "antigo": "Sopro Natural da Neblina (Fūton) — Forma 7"
+    },
+    "JT-2328": {
+      "nome": "Reboco de Osso Novo",
+      "trocar": [],
+      "antigo": "Eco da Rocha de Obsidiana — Forma 7"
+    },
+    "JT-2329": {
+      "nome": "Miragem de Cais Dobrado",
+      "trocar": [],
+      "antigo": "Dança dos Ventos da Tempestade — Forma 9"
+    },
+    "JT-2330": {
+      "nome": "Troca de Caneca na Mesa",
+      "trocar": [],
+      "antigo": "Palma da Mata do Abismo — Forma 4"
+    },
+    "JT-2331": {
+      "nome": "Rajada de Pó de Concha",
+      "trocar": [],
+      "antigo": "Palma da Mata da Tempestade (Fūton) — Forma 7"
+    },
+    "JT-2332": {
+      "nome": "Vigor de Timoneiro Que Não Cai",
+      "trocar": [],
+      "antigo": "Sopro Natural do Lobo — Forma 9"
+    },
+    "JT-2333": {
+      "nome": "Estalo de Pólvora Úmida",
+      "trocar": [],
+      "antigo": "Vórtice da Terra de Bronze (Explosão) — Forma 5"
+    },
+    "JT-2334": {
+      "nome": "Anel de Alcatrão Aceso",
+      "trocar": [],
+      "antigo": "Aura da Nascente da Alvorada (Chama) — Forma 4"
+    },
+    "JT-2335": {
+      "nome": "Foice de Vento da Enseada",
+      "trocar": [],
+      "antigo": "Arte Sábia do Vazio (Fūton) — Forma 8"
+    },
+    "JT-2336": {
+      "nome": "Giro de Roda de Popa",
+      "trocar": [],
+      "antigo": "Aura da Nascente do Falcão (Tufão) — Forma 8"
+    },
+    "JT-2337": {
+      "nome": "Pulo de Meio Palmo",
+      "trocar": [],
+      "antigo": "Fúria da Serra do Eclipse — Forma 3"
+    },
+    "JT-2338": {
+      "nome": "Boca de Canal Que Engole",
+      "trocar": [],
+      "antigo": "Eco da Rocha de Âmbar (Suiton) — Forma 10"
+    },
+    "JT-2339": {
+      "nome": "Pisada de Quilha Firme",
+      "trocar": [],
+      "antigo": "Coroa Natural de Chumbo — Forma 2"
+    },
+    "JT-2340": {
+      "nome": "Trégua de Ar Parado",
+      "trocar": [],
+      "antigo": "Presa do Sábio de Jade — Forma 4"
+    },
+    "JT-2341": {
+      "nome": "Bate-Lona Que Desmonta Gávea",
+      "trocar": [],
+      "antigo": "Pulso Selvagem do Abismo (Tufão) — Forma 9"
+    },
+    "JT-2342": {
+      "nome": "Tromba de Bolina",
+      "trocar": [],
+      "antigo": "Eco da Rocha da Lua Negra (Tufão) — Forma 7"
+    },
+    "JT-2343": {
+      "nome": "Trava de Gelo na Polia",
+      "trocar": [],
+      "antigo": "Arte Sábia do Oeste (Gelo) — Forma 7"
+    },
+    "JT-2344": {
+      "nome": "Cabeça de Pavio Negro",
+      "trocar": [],
+      "antigo": "Vórtice da Terra do Corvo (Chama) — Forma 10"
+    },
+    "JT-2345": {
+      "nome": "Sermão de Ar Cortado",
+      "trocar": [],
+      "antigo": "Rugido Antigo de Âmbar (Fūton) — Forma 5"
+    },
+    "JT-2346": {
+      "nome": "Palma Que Tira a Poeira",
+      "trocar": [],
+      "antigo": "Dança dos Ventos da Tempestade — Forma 10"
+    },
+    "JT-2347": {
+      "nome": "Forno de Salina Branca",
+      "trocar": [],
+      "antigo": "Aura da Nascente de Areia (Calor) — Forma 9"
+    },
+    "JT-2348": {
+      "nome": "Ponte de Vidro Trincado",
+      "trocar": [],
+      "antigo": "Dança dos Ventos de Areia (Cristal) — Forma 4"
+    },
+    "JT-2349": {
+      "nome": "Eco de Apito Falso",
+      "trocar": [],
+      "antigo": "Pulso Selvagem do Dragão — Forma 4"
+    }
+  }
+}

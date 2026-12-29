@@ -15,6 +15,9 @@ const ROOT = process.cwd();
 const CHROME_PATH = requireChrome();
 const MODULES = [
   '00-codex-dados.js',
+  'codex/mundo.js',
+  'codex/jutsus.js',
+  'codex/lore.js',
   '01-state-and-world-catalogs.js',
   '02-rules-and-power-catalogs.js',
   '03-rules-authority.js',
