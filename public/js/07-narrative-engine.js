@@ -1296,6 +1296,25 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Uma frase para a hora em que o dia muda de parte. */
+  const PART_TURN_LINES = {
+    manha: ['O sol sai devagar, e quem trabalha já estava de pé.', 'Amanhece sem pedir licença, e a água troca de cor.', 'O primeiro galo canta, e ninguém agradece.'],
+    tarde: ['O sol passa do alto, e as sombras trocam de lado.', 'O calor da tarde deixa todo mundo mais lento e menos paciente.', 'O sino do meio-dia já bateu, e metade do dia foi embora.'],
+    noite: ['A noite cai de uma vez, como faz por aqui.', 'Escurece, e as vozes ficam mais baixas e mais próximas.', 'As lanternas acendem uma por uma, e cada uma esconde um canto.']
+  };
+
+  /** O que só esta parte do dia oferece em terra (DAY_PART_JOBS). null = nada que o capitão possa pagar. */
+  function dayPartOption(partId, cap, sceneNumber) {
+    const J = DAY_PART_JOBS;
+    const id = `opt-${sceneNumber}-hora-${partId}`;
+    if (partId === 'manha') return { id, label: 'Descarregar navio no cais com o turno da manhã', rumo: 'Trabalho da manhã', prioridade: 'Dinheiro honesto', risco: 'Ombro moído e capataz sem paciência', preco: 'Horas de sol e de saco nas costas',
+      outcome: `${cap} carrega saco por horas ao lado de gente que faz isso todo dia, e recebe o mesmo que ela.`, berriesDelta: J.cais.berries, suppliesDelta: -1, hours: J.cais.hours };
+    if (partId === 'tarde') return { id, label: 'Pescar nas pedras enquanto tem luz', rumo: 'Trabalho da tarde', prioridade: 'Comida', risco: 'Voltar com menos do que a fome pede', preco: 'Boa parte da tarde',
+      outcome: `${cap} passa horas com a linha na água, perde duas iscas para o mesmo peixe e volta com o balde cheio.`, suppliesDelta: J.pesca.supplies, hours: J.pesca.hours };
+    return Number(state.meta.berries) < J.rodada.berries ? null : { id, label: 'Pagar uma rodada na taverna e ouvir quem fala demais', rumo: 'Conversa da noite', prioridade: 'Um nome novo', risco: 'Quem paga a rodada também é visto', preco: `${J.rodada.berries.toLocaleString('pt-BR')} B$`,
+      outcome: `${cap} paga uma rodada e escuta mais do que fala.`, berriesDelta: -J.rodada.berries, engineAction: { type: 'tavern_round' } };
+  }
+
   /** No meio da briga só existe a briga: bater, usar o que se tem, comprar a saída ou recuar. */
   function buildFightOptions(fight, ctx) {
     const { cap, sceneNumber, bribe } = ctx;
@@ -1334,7 +1353,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     const directorBeat = (liveCtx && liveCtx.director && liveCtx.director.beat) || 'exploracao';
     // Quem apanhou feio não aparece na rua como se nada fosse.
-    const liveNpcs = ((liveCtx && liveCtx.liveNpcs) || []).filter(n => !window.UVP_COMBAT_RESOLVER.isBeaten(n.id) && !(fight && String(n.id).toUpperCase() === String(fight.defenderId).toUpperCase()));
+    const part = dayPartOf(UVP_CLOCK.getMinute());
+    // Quem está em casa, no campo ou no mar a esta hora (rotina) não está na rua para a cena achar.
+    const outside = (n) => { const rec = window.UVP_NPC_ENGINE.findKnown(n.id); return !rec || !window.UVP_NPC_ENGINE.placeNow(rec).away; };
+    const liveNpcs = ((liveCtx && liveCtx.liveNpcs) || []).filter(n => outside(n) && !window.UVP_COMBAT_RESOLVER.isBeaten(n.id) && !(fight && String(n.id).toUpperCase() === String(fight.defenderId).toUpperCase()));
     const leadNpc = liveNpcs.length ? liveNpcs[sceneNumber % liveNpcs.length] : null;
     // Favor se pede a quem não é o problema: nem o chefe do cais nem o capitão rival.
     const arcBoss = state.enginesV6.arc1 && state.enginesV6.arc1.antagonist;
@@ -1384,6 +1406,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const place = { atSea: voyageActive, ship: hasOwnShip(state) };
     const hour = parseInt(state.sceneTimeHour, 10);
     const fresh = (list, opts) => freshLine((list || []).filter(x => { const t = typeof x === 'string' ? x : x && x.text; return placeFits(t, place) && hourFits(t, hour); }), sceneNumber, opts);
+    // A virada da parte do dia aparece uma vez, na cena em que acontece.
+    const partBefore = state.currentScene && state.currentScene.dayPart;
+    const turnLine = !calm || !partBefore || partBefore === part.id ? '' : fresh(PART_TURN_LINES[part.id].map((text, i) => ({ key: `virada-${part.id}-${i}`, text })));
     const hazardLine = moment || !sysBrief ? '' : fresh(HAZARD_LINES[sysBrief.hazardLevel]);
     const moved = sanitizeNarrativeOutput(outcome);
     let openingText;
@@ -1398,7 +1423,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const roughSea = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
       const seaSky = fresh(roughSea ? ['Mar aberto, e o tempo virando.', 'A água fica escura antes do céu.', 'O horizonte sumiu faz uma hora.']
         : [{ key: 'mar-1', text: `${weather} em mar aberto.` }, { key: 'mar-2', text: `${weather}, e nenhuma terra à vista.` }, { key: 'mar-3', text: `${weather}. O casco corta a água e o resto é silêncio.` }], { always: !moved });
-      openingText = [seaSky, moved, hazardLine, pressure].filter(Boolean).join(' ');
+      openingText = [seaSky, moved, turnLine, hazardLine, pressure].filter(Boolean).join(' ');
     } else if (moment) {
       openingText = [moved, pickOf(moment.images)].filter(Boolean).join(' ');
     } else if (fight) {
@@ -1410,7 +1435,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const rough = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
       const sky = fresh(rough ? [{ key: 'virando-1', text: `Tempo virando sobre ${loc}.` }, { key: 'virando-2', text: `Em ${loc}, já tem gente pregando tábua na janela.` }]
         : [{ key: 'ceu-1', text: `${weather} sobre ${loc}.` }, { key: 'ceu-2', text: `${weather}, e ${loc} segue no próprio passo.` }, { key: 'ceu-3', text: `${weather}. No cais de ${loc}, a carga não para de chegar.` }], { always: !image && !moved });
-      openingText = [sky, image, moved, hazardLine || fresh(REGION_LINES[region])].filter(Boolean).join(' ');
+      openingText = [sky, image, moved, turnLine, hazardLine || fresh(REGION_LINES[region])].filter(Boolean).join(' ');
     }
 
     const capSpeech = moment ? pickOf(moment.captain) : fresh(capLines, { always: true });
@@ -1614,7 +1639,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         rumo: needsRespiro ? 'Respiro & Reparo' : ownShip ? 'Marinharia & Sobrevivência' : 'Preparo & Sobrevivência',
         prioridade: needsRespiro ? 'Recuperar fôlego sem apagar cicatrizes' : 'Preparo sem concessões',
         risco: 'O tempo passa enquanto rivais se movimentam nas outras ilhas',
-        preco: ownShip ? 'Consumo racionado de víveres e manutenção física' : 'Consumo racionado de víveres e um dia parado',
+        preco: `${ownShip ? 'Consumo racionado de víveres' : 'Consumo racionado de víveres e um dia parado'}. ${part.id === 'noite' ? 'De noite o sono rende' : 'De dia o corpo descansa menos'}`,
         outcome: fresh(ownShip
           ? ['A tripulação revisa as amarras, prega tábua nova onde o casco gemia e dorme em turnos, um olho aberto por vez.', 'O balde de breu passa de mão em mão, e no fim do dia o convés cheira a remendo novo.', 'Alguém costura vela, alguém costura gente, e a noite passa sem sino.', 'A despensa é contada duas vezes. A segunda conta sai menor, e ninguém confessa.']
           : ['A comida é dividida em partes quase iguais, e cada um dorme um pouco com um olho aberto.', 'As botas secam perto do fogo, e as lâminas ganham fio outra vez.', 'A noite passa devagar, com um acordado e o resto fingindo que dorme.', 'Alguém remenda a mochila com linha de pesca, e o ponto fica torto e firme.'], { always: true }),
@@ -1646,7 +1671,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: 'Poder & Segredos Navais',
         risco: 'Correntes violentas e possibilidade de emboscada costeira',
         preco: ownShip ? 'Desgaste de velas e cansaço dos remadores' : 'Braço cansado e roupa molhada',
-        outcome: ownShip || voyageActive ? 'O barco passa rente aos recifes rasos, contra a arrebentação, para ver de perto se o boato tem fundo.' : `Um pescador empresta o bote por uma tarde, e ${cap} rema rente aos recifes para ver se o boato tem fundo.`,
+        outcome: ownShip || voyageActive ? 'O barco passa rente aos recifes rasos, contra a arrebentação, para ver de perto se o boato tem fundo.' : `Um pescador empresta o bote por umas horas, e ${cap} rema rente aos recifes para ver se o boato tem fundo.`,
         hullDelta: -2,
         suppliesDelta: -3
       });
@@ -1671,7 +1696,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
           locationId: liveCtx ? liveCtx.currentLocId : 'LOC-001'
         }
       });
-    } else if (!voyageActive && sceneNumber % 2 === 0) {
+    } else if (!voyageActive && part.id !== 'noite' && sceneNumber % 2 === 0) {
       options.push({
         id: `opt-${sceneNumber}-d`,
         label: 'Intervir na contenda dos armazéns portuários e conquistar o respeito dos estivadores',
@@ -1683,6 +1708,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         berriesDelta: 2500,
         suppliesDelta: -1
       });
+    }
+
+    // O que só esta parte do dia oferece em terra: descarga de manhã, pesca à tarde, taverna à noite.
+    if (!voyageActive && !bedridden) {
+      const job = dayPartOption(part.id, cap, sceneNumber);
+      if (job && fresh([{ key: 'opcao-hora|' + part.id, text: 'hora' }], { rest: 4 })) options.splice(1, 0, job); // logo no começo: some da lista quando a hora passa
     }
 
     // Arco 1: o diretor diz o que está ao alcance do capitão agora.
@@ -1709,7 +1740,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
           outcome: `${cap} faz o convite a ${met.name} sem promessas fáceis e espera a resposta.`,
           engineAction: { type: 'recruit', candidateId: met.id, candidateName: met.name }
         });
-      } else if (sceneNumber % 3 === 0) {
+      } else if (part.id !== 'noite' && sceneNumber % 3 === 0) {
         options.push({
           id: `opt-${sceneNumber}-e`,
           label: `Procurar gente capaz e sem rumo pelo cais de ${loc}`,
@@ -1800,6 +1831,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       options,
       readSnapshot: snap,
       directorBeat,
+      dayPart: part.id,
       arcMoment,
       liveContext: liveCtx ? {
         currentLocId: liveCtx.currentLocId,
@@ -2318,6 +2350,11 @@ function tellPursuit(arrival, scene) {
 const WORLD_SCENE_ACTIONS = {
   arc_antagonist: (ea) => window.UVP_ARC1.dealWithAntagonist(ea.way),
   rare_meet: () => window.UVP_NPC_ENGINE.actOnRare(),
+  tavern_round: () => {
+    const r = window.UVP_NPC_ENGINE.tavernRound();
+    return r.ok ? { ok: true, prose: `Lá pela terceira história, alguém baixa a voz e fala de ${r.npc.name}, que anda por estes mares.`, note: `Boato novo no dossiê: ${r.npc.name}.` }
+      : { ok: true, prose: 'A mesa ri, bebe e não conta nada que o cais já não soubesse.', note: 'Nenhum nome novo esta noite.' };
+  },
   straw_hat: (ea) => window.UVP_NPC_ENGINE.actWithStrawHat(ea.choice),
   culture_act: (ea) => window.UVP_CULTURE_ENGINE.act(ea.choice),
   culture_event: (ea) => window.UVP_CULTURE_ENGINE.actOnEvent(ea.choice),
@@ -2326,7 +2363,7 @@ const WORLD_SCENE_ACTIONS = {
   warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
   second_path: (ea) => {
     const r = window.UVP_POWER_ENGINE.chooseSecondPath(ea.pathId);
-    return r.ok ? { ok: true, prose: 'O primeiro dia é humilhante. O segundo é só ruim. No fim da tarde, alguma coisa responde.', note: `Segundo caminho: ${r.path.name}.` } : r;
+    return r.ok ? { ok: true, prose: 'O primeiro dia é humilhante. O segundo é só ruim. No terceiro, alguma coisa responde.', note: `Segundo caminho: ${r.path.name}.` } : r;
   },
   seal_pact: (ea) => {
     const r = window.UVP_POWER_ENGINE.sealPact(ea.scene);
@@ -2344,7 +2381,7 @@ const WORLD_SCENE_ACTIONS = {
     const sign = window.UVP_NARRATIVE_ENGINE.freshLine(window.UVP_POWER_ENGINE.birthSigns(), scene, { once: true });
     const prose = sys.gate && sys.gate.held && !r.stageUp ? 'O golpe sai certo todas as vezes, e isso é o problema: ele não melhora mais sozinho.'
       : r.master && r.master.name ? `${r.master.name} corrige um pé, um cotovelo e uma ideia, nessa ordem.`
-        : 'No fim da tarde o corpo treme inteiro, mas o último golpe sai do jeito certo.';
+        : 'No fim o corpo treme inteiro, mas o último golpe sai do jeito certo.';
     return { ok: true, prose: prose + (sign ? ' ' + sign : ''), note: `Treino de ${sys.label}: estágio ${sys.stageName}, domínio ${sys.xp}${sys.nextStageXp ? ' de ' + sys.nextStageXp : ''}.` };
   },
   collect_material: (ea) => {

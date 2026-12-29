@@ -41,3 +41,15 @@
     ou do dia do cartaz, então save antigo não ganha uma luta por abrir.
 
 Evento novo: `BOUNTY_PURSUIT_ARRIVED`. Testes RIT-12 a RIT-17.
+
+## Parte 3: o dia em três partes
+
+11. **`DAY_PARTS` e `dayPartOf` (02) leem o relógio único.** Manhã das 6h às 12h, tarde até as 18h, noite até as 6h. O tempo e
+    o céu continuam com quatro fases (`dayPhaseOf`); a madrugada só é noite para as regras e para a tela.
+12. **A cena lê a hora uma vez, em `generateScene`** (07), depois que o relógio andou, e guarda `scene.dayPart`. Save antigo não
+    tem esse campo: a primeira cena nova o cria sem anunciar virada nenhuma.
+13. **Quem está na rua vem da rotina que já existia** (`UVP_NPC_ENGINE.placeNow`). Quem está em casa, no campo ou no mar sai da
+    cena. Quem o capitão acabou de encontrar fica.
+14. **Descanso cura pela hora em que começa** (`restHpPct` saiu de `COMBAT_FLOW` e foi para `DAY_PARTS`).
+
+Testes RIT-18 a RIT-22.

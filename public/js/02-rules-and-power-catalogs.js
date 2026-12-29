@@ -754,7 +754,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
 const SCENE_ACTION_RULES = Object.freeze({
-  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest',
+  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
@@ -2421,7 +2421,7 @@ const COMBAT_RECOVERY_TUNING = Object.freeze({
  * A luta de cena vai e volta: quem apanha e fica de pé responde (UVP_COMBAT_RESOLVER.exchange).
  * replyByRank: peso do revide pelo rank de quem bate; varia replySwing para cima e para baixo e cresce
  * replyPerFatigue por ponto de fadiga do capitão. retreatMult: o golpe em quem já está saindo pega pior.
- * restHpPct: vida que um respiro devolve.
+ * A vida que um respiro devolve depende da hora (DAY_PARTS).
  * beatenDays: dias que quem perdeu para o capitão passa longe da rua.
  * hurtTaken: quanto a resistência ferida aumenta o golpe que entra (0,5 = metade da penalidade).
  * defeat: o preço de cair. Nunca encerra a campanha.
@@ -2435,7 +2435,6 @@ const COMBAT_FLOW = Object.freeze({
   replySwing: 0.3,
   replyPerFatigue: 0.004,
   retreatMult: 0.6,
-  restHpPct: 25,
   beatenDays: 3,
   hurtTaken: 0.5,
   defeat: Object.freeze({
@@ -3948,7 +3947,7 @@ const ARC1_RULES = Object.freeze({
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
     default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
-    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
+    rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
     mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, culture_act: 4, culture_event: 2
@@ -4129,6 +4128,25 @@ function dayPhaseOf(minute) {
   const m = ((Math.floor(Number(minute) || 0) % 1440) + 1440) % 1440;
   const ph = WEATHER_TUNING.phases.find(p => m >= p.from && m <= p.to);
   return ph ? ph.id : 'manha';
+}
+
+/**
+ * O dia em três partes (ADR 0016, parte 3). A madrugada conta como noite. restHpPct: vida que um respiro devolve
+ * quando começa nessa parte. pursuitMult: chance de alguém chegar atrás do cartaz. pursuitSide: quem essa hora
+ * puxa e quanto (a patrulha ronda de manhã, o caçador espera a noite).
+ */
+const DAY_PARTS = freezeDeep({
+  manha: { id: 'manha', label: 'Manhã', restHpPct: 15, pursuitMult: 0.7, pursuitSide: { fac: 'fac-mar', weight: 25 } },
+  tarde: { id: 'tarde', label: 'Tarde', restHpPct: 15, pursuitMult: 1, pursuitSide: null },
+  noite: { id: 'noite', label: 'Noite', restHpPct: 25, pursuitMult: 1.2, pursuitSide: { fac: 'fac-hun', weight: 25 } }
+});
+
+/** Trabalho de cada parte do dia que a cena oferece em terra. */
+const DAY_PART_JOBS = freezeDeep({ cais: { hours: 4, berries: 2000 }, pesca: { hours: 4, supplies: 6 }, rodada: { berries: 1500 } });
+
+/** Parte do dia pelo minuto do relógio (manhã, tarde ou noite). */
+function dayPartOf(minute) {
+  return DAY_PARTS[dayPhaseOf(minute)] || DAY_PARTS.noite;
 }
 
 /**
@@ -5587,8 +5605,8 @@ function pursuitBandFor(total) {
 
 /**
  * Alguém chega atrás do cartaz nesta cena? (função pura)
- * @param {{total: number, heat?: Object<string, number>, hunt?: (null|{fac: string}), present: string[]}} ctx
- *   present: ids das facções que têm gente na região (fac-mar, fac-hun)
+ * @param {{total: number, heat?: Object<string, number>, hunt?: (null|{fac: string}), present: string[], part?: string}} ctx
+ *   present: ids das facções que têm gente na região (fac-mar, fac-hun); part: parte do dia (sem ela, vale a tarde)
  * @param {number} roll 0–1, a chance de alguém chegar
  * @param {number} sideRoll 0–1, quem é
  * @returns {null|{facId: string, band: object, pct: number}}
@@ -5600,9 +5618,10 @@ function pursuitPick(ctx, roll, sideRoll) {
   if (!band || !sides.length) return null;
   const heatOf = (id) => Math.max(0, Number((c.heat || {})[id]) || 0);
   const hunted = (id) => Boolean(c.hunt && c.hunt.fac === id);
-  const pct = band.scenePct + sides.reduce((s, id) => s + heatOf(id) * PURSUIT.heatPct + (hunted(id) ? PURSUIT.huntPct : 0), 0);
+  const part = DAY_PARTS[c.part] || DAY_PARTS.tarde;
+  const pct = (band.scenePct + sides.reduce((s, id) => s + heatOf(id) * PURSUIT.heatPct + (hunted(id) ? PURSUIT.huntPct : 0), 0)) * part.pursuitMult;
   if (Number(roll) * 100 >= pct) return null;
-  const weights = sides.map(id => (id === 'fac-hun' ? band.hunterPct : 100 - band.hunterPct) + heatOf(id) * PURSUIT.heatWeight + (hunted(id) ? PURSUIT.huntWeight : 0));
+  const weights = sides.map(id => (id === 'fac-hun' ? band.hunterPct : 100 - band.hunterPct) + heatOf(id) * PURSUIT.heatWeight + (hunted(id) ? PURSUIT.huntWeight : 0) + (part.pursuitSide && part.pursuitSide.fac === id ? part.pursuitSide.weight : 0));
   const x = Number(sideRoll) * weights.reduce((s, w) => s + w, 0);
   return { facId: sides.length > 1 && x >= weights[0] ? sides[1] : sides[0], band, pct };
 }

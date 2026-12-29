@@ -278,12 +278,68 @@ t('RIT-16 a mesma cena sorteia igual, e save antigo sem a memória da perseguiç
 t('RIT-17 num mês de cenas, cartaz grande traz mais gente que cartaz pequeno', () => {
   const month = (valor) => runArcs(`${PURSUE}
     T.poster(${valor}); T.tx(T0); let n = 0;
-    for (let d = 0; d < 60; d++) { for (let i = 0; i < 6; i++) if (LW.pursuitArrival(d * 6 + i)) n++; UVP_WORLD_SIM.advanceDays(1); T.tx(() => { state.enginesV6.arcs.phase = null; state.enginesV6.living.hunts = []; }); }
+    for (let d = 0; d < 60; d++) { for (let i = 0; i < 6; i++) { if (LW.pursuitArrival(d * 6 + i)) n++; UVP_WORLD_SIM.advanceHours(4, 'teste'); } T.tx(() => { state.enginesV6.arcs.phase = null; state.enginesV6.living.hunts = []; }); }
     return n;`);
   const [small, mid, big] = [month(5e6), month(50e6), month(2e9)];
   console.log(`  chegadas em 60 dias de seis cenas: ${small} (5 milhões), ${mid} (50 milhões), ${big} (2 bilhões)`);
   assert.ok(small >= 1 && small < mid && mid < big, [small, mid, big].join(' '));
   assert.ok(small <= 5 && big <= 20, [small, mid, big].join(' '));
+});
+
+t('RIT-18 o dia tem três partes, a madrugada é noite, e a hora muda a chance e o lado de quem vem', () => {
+  const r = run(`
+    const at = (part) => { const ctx = { total: 50e6, present: ['fac-mar', 'fac-hun'], part }; let n = 0, mar = 0;
+      for (let i = 0; i < 1000; i++) for (let j = 0; j < 50; j++) { const p = pursuitPick(ctx, (i + 0.5) / 1000, (j + 0.5) / 50); if (p) { n++; if (p.facId === 'fac-mar') mar++; } }
+      return [n / 500, Math.round(100 * mar / n)]; };
+    return { parts: [0, 359, 360, 719, 720, 1079, 1080, 1439].map(m => dayPartOf(m).label), manha: at('manha'), tarde: at('tarde'), noite: at('noite'), none: at(undefined) };`);
+  assert.deepEqual(r.parts, ['Noite', 'Noite', 'Manhã', 'Manhã', 'Tarde', 'Tarde', 'Noite', 'Noite']);
+  assert.ok(r.manha[0] < r.tarde[0] && r.tarde[0] < r.noite[0], JSON.stringify(r));
+  assert.ok(r.manha[1] > r.tarde[1] && r.tarde[1] > r.noite[1], JSON.stringify(r));
+  assert.deepEqual(r.none, r.tarde);
+});
+
+t('RIT-19 dormir de noite cura mais que cochilar de dia', () => {
+  const r = run(`
+    const nap = (minute) => { UVP_COMBAT_RESOLVER.getActorVitals('PLAYER'); let vit; T.tx(() => { vit = state.enginesV6.combat.actorVitals.PLAYER; vit.hp = 1; state.enginesV6.worldSim.minute = minute; }); UVP_COMBAT_RESOLVER.restPlayer(); vit = state.enginesV6.combat.actorVitals.PLAYER; return [vit.hp - 1, vit.maxHp]; };
+    return { manha: nap(500), tarde: nap(800), noite: nap(1200), madrugada: nap(100) };`);
+  const pct = ([hp, max], p) => assert.equal(hp, Math.round(max * p / 100));
+  pct(r.manha, 15); pct(r.tarde, 15); pct(r.noite, 25); pct(r.madrugada, 25);
+});
+
+t('RIT-20 cada parte do dia tem o próprio trabalho, a virada é contada uma vez, e a tela diz a parte', () => {
+  const r = runArcs(`
+    T.tx(() => { state.meta.berries = 50000; }); const seen = { manha: new Set(), tarde: new Set(), noite: new Set() }; const turns = []; const bad = []; let before = null;
+    const lines = /sol sai devagar|Amanhece sem|primeiro galo|sol passa do alto|calor da tarde|sino do meio-dia|noite cai de uma vez|Escurece, e|lanternas acendem/;
+    for (let i = 0; i < 60; i++) { UVP_COMBAT_RESOLVER.restPlayer(); advanceScene('Andar', 'Rui Maré anda.', { label: 'Andar', silentRender: true }); const s = state.currentScene; const p = dayPartOf(UVP_CLOCK.getMinute()).id;
+      if (s.dayPart !== p) bad.push([s.dayPart, p]); s.options.forEach(o => { if (/-hora-/.test(o.id)) seen[p].add(o.id.split('-hora-')[1]); if (p === 'noite' && o.engineAction && o.engineAction.type === 'seek_companion') bad.push(o.label); });
+      if (lines.test(s.paragraphs[0].text)) turns.push(before !== p); before = p; }
+    return { seen: Object.fromEntries(Object.entries(seen).map(([k, v]) => [k, [...v]])), turns, bad };`);
+  assert.deepEqual(r.seen, { manha: ['manha'], tarde: ['tarde'], noite: ['noite'] });
+  assert.ok(r.turns.length >= 3 && r.turns.every(Boolean), JSON.stringify(r.turns));
+  assert.deepEqual(r.bad, []);
+});
+
+t('RIT-21 o trabalho da manhã paga e gasta horas, e a rodada da noite traz um nome', () => {
+  const r = runArcs(`
+    const clock = () => (state.worldDay * 1440) + UVP_CLOCK.getMinute(); const play = (part, minute) => {
+      for (let i = 0; i < 40; i++) { T.tx(() => { state.enginesV6.worldSim.minute = minute; }); advanceScene('Andar', 'Rui Maré anda.', { label: 'Andar', silentRender: true, hours: 0.25 }); const o = state.currentScene.options.find(x => /-hora-/.test(x.id)); if (o && dayPartOf(minute + 15).id === part) { const b = state.meta.berries, t = clock(), n = state.npcs.length, f = state.meta.supplies; advanceScene(o.label, o.outcome, Object.assign({ silentRender: true }, o)); return [state.meta.berries - b, clock() - t, state.npcs.length - n, state.currentScene.mechanicalNotes.join(' | '), state.meta.supplies - f]; } } return null; };
+    T.tx(() => { state.meta.berries = 50000; state.meta.supplies = 40; });
+    const poor = (() => { T.tx(() => { state.meta.berries = 100; state.enginesV6.worldSim.minute = 1200; }); for (let i = 0; i < 12; i++) { T.tx(() => { state.enginesV6.worldSim.minute = 1200; }); advanceScene('Andar', 'Rui Maré anda.', { label: 'Andar', silentRender: true, hours: 0.25 }); if (state.currentScene.options.some(x => /-hora-/.test(x.id))) return true; } return false; })();
+    T.tx(() => { state.meta.berries = 50000; state.meta.supplies = 40; });
+    return { manha: play('manha', 420), tarde: play('tarde', 780), noite: play('noite', 1200), poor };`);
+  assert.deepEqual([r.manha[0], r.manha[1]], [2000, 240]);
+  assert.ok(r.tarde[1] === 240 && r.tarde[4] > 0, JSON.stringify(r.tarde));
+  assert.ok(r.noite[0] === -1500 && r.noite[1] === 180 && r.noite[2] >= 1 && /Boato novo/.test(r.noite[3]), JSON.stringify(r.noite));
+  assert.equal(r.poor, false);
+});
+
+t('RIT-22 quem está em casa a essa hora não aparece na rua', () => {
+  const r = runArcs(`
+    T.tx(() => { state.npcs.push({ id: 'NPC-FEIRA-T', name: 'Dona Berenice Prata', kind: 'civil', profession: 'comerciante', role: 'Comerciante', origin: 'Procedural', relationScore: 0, alive: true, status: 'conhecido', islandCode: state.islandCode }); UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence(state.islandCode, { id: 'NPC-FEIRA-T', name: 'Dona Berenice Prata', role: 'Comerciante', source: 'teste' }); });
+    const rec = state.npcs.find(n => n.id === 'NPC-FEIRA-T'); const look = (minute) => { let hits = 0; for (let i = 0; i < 12; i++) { T.tx(() => { state.enginesV6.worldSim.minute = minute; }); advanceScene('Andar', 'Rui Maré anda.', { label: 'Andar', silentRender: true, hours: 0.25 }); if (state.currentScene.liveContext.liveNpcIds.includes('NPC-FEIRA-T')) hits++; } return [hits, UVP_NPC_ENGINE.placeNow(rec).away]; };
+    return { day: look(600), night: look(120) };`);
+  assert.deepEqual(r.night, [0, true]);
+  assert.ok(r.day[0] > 0 && r.day[1] === false, JSON.stringify(r));
 });
 
 console.log(`\n${passed}/${total} testes de ritmo e consequência passaram.`);

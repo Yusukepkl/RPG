@@ -485,7 +485,7 @@ function renderJogar() {
             </div>
           </div>` : '';
   // No celular a premissa não aparece duas vezes seguidas: se a narração já a conta, o topo só mostra o título.
-  const whenAndWhere = [`Cena ${s.id}`, `dia ${state.worldDay}`, state.sceneTimeHour || '06:00', sceneIsland ? sceneIsland.name : 'em alto-mar'].join(' · ');
+  const whenAndWhere = [`Cena ${s.id}`, `dia ${state.worldDay}`, `${dayPartOf(UVP_CLOCK.getMinute()).label.toLowerCase()}, ${state.sceneTimeHour || '06:00'}`, sceneIsland ? sceneIsland.name : 'em alto-mar'].join(' · ');
   // Quem não tem navio não tem casco nem porão para vigiar.
   const statusChips = [['Caixa', fmtBerries(state.meta.berries)]]
     .concat(hasOwnShip() ? [['Casco', `${state.meta.hull}%`], ['Comida', `${state.meta.supplies}%`]] : [])

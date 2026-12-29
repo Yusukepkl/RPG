@@ -35,8 +35,9 @@
     if (h >= 17 && h < 20) return 'dusk';
     return 'night';
   }
-  function getPhaseLabelPt(phase) {
-    return phase === 'dawn' ? 'Alvorada' : phase === 'day' ? 'Dia' : phase === 'dusk' ? 'Crepúsculo' : 'Noite';
+  /** O nome que o jogador lê é o das três partes do dia; a luz da tela segue em quatro tons (getDayPhase). */
+  function getPhaseLabelPt() {
+    return dayPartOf(UVP_CLOCK.getMinute()).label;
   }
   function getActiveIslandObj() {
     if (typeof state === 'undefined' || !state) return null;
@@ -257,7 +258,7 @@
       day: state.worldDay || 1,
       hour: state.sceneTimeHour || '06:00',
       phase,
-      phaseLabel: getPhaseLabelPt(phase),
+      phaseLabel: getPhaseLabelPt(),
       weather: state.weather || 'Céu Aberto',
       islandName: isl ? isl.name : (state.meta && state.meta.location) || 'East Blue',
       sea: isl ? isl.sea : (state.meta && state.meta.startingSea) || 'East Blue',
@@ -440,7 +441,7 @@
       pill.className = 'hidden xl:inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-900/90 border border-slate-700 text-[10px] text-sky-200 shrink-0 tabular-nums';
       hdr.insertBefore(pill, hdr.firstChild);
     }
-    const label = getPhaseLabelPt(phase || getDayPhase(state.sceneTimeHour));
+    const label = getPhaseLabelPt();
     const warDot = (islSt && islSt.warStatus === 'conflito ativo') ? ' · <strong class="text-rose-300">Conflito</strong>' : '';
     pill.innerHTML = `<span>${label} · ${esc(String(state.sceneTimeHour || '06:00'))}${warDot}</span>`;
   }
