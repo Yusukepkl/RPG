@@ -1909,6 +1909,13 @@
     }, { persist: false });
   }
 
+  /** Preço e ganho do conserto na ilha de agora (porto e carpinteiro contam). @returns {{cost: number, gain: number}} */
+  function repairQuote() {
+    const econ = window.UVP_ECON_ENGINE.getIslandEconomy(ensureState().voyage.currentLocId);
+    const cm = window.UVP_CREW_ENGINE.getCrewModifiers();
+    return { cost: Math.round(18000 * (econ ? econ.effectiveMult : 1) * (cm ? cm.repairCostMult : 1)), gain: 20 + (cm ? Math.round(cm.repairGain) : 0) };
+  }
+
   function repairPart(part) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
@@ -1916,10 +1923,7 @@
     if (blocked) return blocked;
     return runTx('Reparo de ' + String(part || 'hull'), ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
       const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
-      const econ = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
-      const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-      const cost = Math.round(18000 * (econ ? econ.effectiveMult : 1) * (cm ? cm.repairCostMult : 1));
-      const gain = 20 + (cm ? Math.round(cm.repairGain) : 0);
+      const { cost, gain } = repairQuote();
       if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
       state.meta.berries -= cost;
       v.craft.wear[key] = clamp(v.craft.wear[key] + gain, 0, 100);
@@ -2035,6 +2039,7 @@
     priority: 'P2',
     applyWear,
     repairPart,
+    repairQuote,
     collectMaterial,
     materialHere,
     craftMulticulturalGauntletRecipe,

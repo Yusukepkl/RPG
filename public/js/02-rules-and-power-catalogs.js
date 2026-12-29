@@ -1984,15 +1984,21 @@ function validateAllPowerCostsAndLimits() {
   return { ...missing, totalMissing: missing.jutsus + missing.jujutsu + missing.powers4, ok: (missing.jutsus + missing.jujutsu + missing.powers4) === 0 };
 }
 
+/** Nome de cada nível (0 a 5) da vigilância da Marinha. */
+const MARINE_HEAT_LABELS = Object.freeze(['Invisível', 'Vigilância Local', 'Alerta Costeiro', 'Patrulha Dupla', 'Fragata em Caçada', 'Buster Call / Almirante']);
 /** Modo mestre: mostra a Mesa Mestre e os comandos que mexem no mundo por fora da história. Quem joga não vê nada disso. */
 let gmMode = false;
+/** Telas de quem mestra: catálogos crus, regras, testes e a Mesa. Fora do modo mestre elas não aparecem nem abrem. */
+const GM_TABS = Object.freeze(['mesa', 'banco', 'mecanicas']);
+/** @param {string} tab @returns {boolean} true quando a tela é de quem mestra e o modo mestre está desligado */
+const tabNeedsGm = (tab) => !gmMode && GM_TABS.includes(tab);
 /** @param {boolean} on @returns {boolean} o valor aceito */
 function setGmMode(on) {
   gmMode = Boolean(on);
   if (typeof document === 'undefined' || !document.body || !document.body.classList) return gmMode;
   document.body.classList.toggle('uvp-gm-mode', gmMode);
   mobProEnsureThumbBar();
-  if (!gmMode && _uvpGetActiveTab() === 'mesa') jumpToTab('jogar');
+  if (tabNeedsGm(_uvpGetActiveTab())) jumpToTab('jogar');
   return gmMode;
 }
 function openShortcutsModal() {
@@ -2006,7 +2012,7 @@ function openShortcutsModal() {
     <div class="space-y-1 text-slate-300">
       <div><strong>Cmd/Ctrl + K:</strong> Abrir Busca Rápida</div>
       <div><strong>Alt + 1..9:</strong> Trocar entre as abas principais</div>
-      <div><strong>Alt + 0:</strong> Abrir o Banco</div>
+      ${gmMode ? '<div><strong>Alt + 0:</strong> Abrir o Banco</div>' : ''}
       <div><strong>Alt + M:</strong> Calar ou devolver todo o som</div>
       <div><strong>[ e ]:</strong> Diminuir ou aumentar a fonte</div>
       <div><strong>F:</strong> Leitura cinematográfica</div>

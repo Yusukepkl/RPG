@@ -123,7 +123,7 @@ t('02. Todos os 9 motores e UVP_SYSTEMIC_ENGINES executam via núcleo transacion
   assert.equal(sb.window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-002', 100000).ok, true);
   assert.equal(sb.window.UVP_CRAFT_ENGINE.repairPart('hull').ok, true);
   vm.runInContext('state.meta.supplies = 50', sb); // navio cheio não compra (economia viva)
-  { const tr = sb.window.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies'); assert.equal(tr.ok, true, JSON.stringify(tr)); }
+  { const tr = sb.window.UVP_ECON_ENGINE.buyProvisions(['supplies'], false); assert.equal(tr.ok, true, JSON.stringify(tr)); }
   assert.equal(sb.window.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair').ok, true);
 
   const tx1 = sb.window.UVP_TRANSACTION_ENGINE.getStats();

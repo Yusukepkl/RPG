@@ -327,7 +327,7 @@ check('B8-04', 'Estresse de 56 operações mistas (comércio→viagem→combate�
   let ops = 0;
   for (let cycle = 0; cycle < 8; cycle++) {
     // 1. Comércio
-    const tr = sb.window.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies');
+    const tr = sb.window.UVP_ECON_ENGINE.buyProvisions(['supplies'], false);
     assert.ok(tr && typeof tr.ok === 'boolean');
     ops++;
     // 2. Viagem

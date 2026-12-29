@@ -302,7 +302,7 @@ const wantsBrowser = !ONLY.length || ONLY.some(id => /^(TEL|PRO|MES|ENC)/.test(i
 if (wantsBrowser) {
   const { page, close } = await openRealBrowser();
   const pause = (ms) => new Promise(ok => setTimeout(ok, ms));
-  const TABS = ['jogar', 'local', 'missoes', 'mundo', 'tripulacao', 'poderes', 'codex', 'dossie', 'banco', 'mecanicas'];
+  const TABS = ['jogar', 'local', 'missoes', 'mundo', 'tripulacao', 'poderes', 'codex', 'dossie'];
   try {
     await page.size(390, 844, true);
     await page.openGame();
@@ -361,6 +361,47 @@ if (wantsBrowser) {
       assert.deepEqual(r.off, [0, 0]);
       assert.notEqual(r.refused, 'mesa');
       assert.deepEqual([r.on, r.after], ['mesa', 'jogar']);
+    });
+
+    await t('MES-02 Banco e Regras só abrem no modo mestre: fora dele, nem na barra do Códex, nem por atalho, nem pela busca', async () => {
+      const r = await page.eval(`(() => {
+        const sub = () => { jumpToTab('codex'); return [...document.querySelectorAll('[data-subnav-tab]')].map(b => b.dataset.subnavTab); };
+        const opens = (t) => { jumpToTab('jogar'); jumpToTab(t); return _uvpGetActiveTab() === t; };
+        const altZero = () => { jumpToTab('jogar'); document.dispatchEvent(new KeyboardEvent('keydown', { key: '0', altKey: true })); return _uvpGetActiveTab(); };
+        const rule = () => proQuickSearch('banco').some(h => h.kind === 'Regra');
+        const look = () => [sub(), opens('banco'), opens('mecanicas'), altZero(), rule()];
+        const off = look(); UVP_A11Y.setMasterMode(true); const on = look(); jumpToTab('mecanicas'); UVP_A11Y.setMasterMode(false);
+        return { off, on, after: _uvpGetActiveTab() }; })()`);
+      assert.deepEqual(r.off, [['codex', 'dossie'], false, false, 'jogar', false]);
+      assert.deepEqual(r.on, [['codex', 'dossie', 'banco', 'mecanicas'], true, true, 'banco', true]);
+      assert.equal(r.after, 'jogar');
+    });
+
+    await t('MES-03 o que era ação do jogador continua à mão sem o modo mestre: Local, Navio, facções e Opções', async () => {
+      const r = await page.eval(`(() => {
+        const has = (tab, sels) => sels.filter(s => !document.querySelector('#tab-' + tab + ' ' + s));
+        state.prisonersList = [{ id: 'PR-T', name: 'Ulisses', status: 'Detido' }]; state.meta.shipName = 'Gaivota'; state.factions[0].heat = 3; state.debts = [{ title: 'x', amount: 500, day: 1 }];
+        jumpToTab('local'); renderLocalV2(); const local = has('local', ['#btn-mh-bribe', '#btn-mh-hide', '#btn-sv-resupply', '#btn-desk-rest', '#local-mercado-negro']);
+        tripSubTab = 'lavender'; jumpToTab('tripulacao'); renderTripulacaoV2(); const ship = has('tripulacao', ['[data-repair="hull"]', '[data-repair="rigging"]', '[data-repair="weapons"]', '#btn-desk-forge', '.pr-btn', '.pr-deliver-btn']);
+        jumpToTab('mundo'); renderMundo(); const fac = has('mundo', ['[data-truce]']); const heat = state.factions[0].heat; document.querySelector('#tab-mundo [data-truce]').click(); const cooler = heat - state.factions[0].heat;
+        const day = state.worldDay, h0 = state.sceneTimeHour; jumpToTab('local'); document.getElementById('btn-desk-rest').click(); const rested = state.worldDay !== day || state.sceneTimeHour !== h0;
+        openOptionsModal(); const modal = document.getElementById('modal-body'); const options = ['.bsave-btn', '#btn-export-json', '#btn-import-json', '#cfg-narrator-select'].filter(s => !modal.querySelector(s));
+        const firstTitle = modal.querySelector('h3').textContent; closeDialog(document.getElementById('modal-overlay'));
+        const ids = [...document.querySelectorAll('[id]')].map(e => e.id); return { local, ship, fac, cooler, rested, options, firstTitle, repeated: ids.filter((x, i) => ids.indexOf(x) !== i) }; })()`);
+      assert.deepEqual(r, { local: [], ship: [], fac: [], cooler: 1, rested: true, options: [], firstTitle: 'Campanhas guardadas', repeated: [] });
+    });
+
+    await t('MES-04 o desfecho e o botão de disparar um momento são de quem mestra, e o conserto cobra o preço da tela', async () => {
+      await page.openGame();
+      const r = await page.eval(`(() => {
+        const see = () => { UVP_CODEX_HUB.ui.cat = 'moments'; jumpToTab('codex'); renderCodex(); const tab = document.getElementById('tab-codex');
+          return { ending: tab.innerText.includes(ev.consequences.slice(0, 40)), force: [...tab.querySelectorAll('[data-hub-evt]')].some(b => b.offsetParent !== null) }; };
+        const ev = UVP_EXPANSAO_COLOSSAL.db.events.find(e => !UVP_EXPANSAO_COLOSSAL.isEventActivated(e.id)); const player = see();
+        UVP_A11Y.setMasterMode(true); setGmMode(true); const master = see(); setGmMode(false); UVP_A11Y.setMasterMode(false);
+        const eng = UVP_CRAFT_ENGINE; state.meta.shipName = 'Gaivota'; state.meta.berries = 900000; state.enginesV6.craft.wear.hull = 40;
+        const quote = eng.repairQuote(); eng.repairPart('hull');
+        return { player, master, paid: 900000 - state.meta.berries === quote.cost, gain: state.enginesV6.craft.wear.hull - 40 === quote.gain }; })()`);
+      assert.deepEqual(r, { player: { ending: false, force: false }, master: { ending: true, force: true }, paid: true, gain: true });
     });
 
     await t('ENC-01 a leitura da enciclopédia só é baixada quando se abre, e a falha oferece tentar de novo', async () => {

@@ -217,10 +217,12 @@ try {
       const tabs = ['jogar','local','dossie','missoes','mundo','tripulacao','poderes','codex','banco','mecanicas','mesa'];
       const issues = [];
       for (const t of tabs) {
+        UVP_A11Y.setMasterMode(['banco', 'mecanicas', 'mesa'].includes(t));
         jumpToTab(t);
         const h = document.documentElement;
         if (h.scrollWidth > h.clientWidth + 2) issues.push({ tab: t, sw: h.scrollWidth, cw: h.clientWidth });
       }
+      UVP_A11Y.setMasterMode(false);
       jumpToTab('jogar');
       return { checked: tabs.length, issues };
     })()`;

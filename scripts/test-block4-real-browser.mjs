@@ -228,10 +228,10 @@ try {
       tabStats.push({ t, clicked: !!btn, htmlLen });
     }
 
-    // Exercita todos os 4 segmentos de Mecânicas clicando nos botões reais
+    // Exercita os 3 segmentos de Mecânicas clicando nos botões reais
     const mecBtn = document.querySelector('[data-tab="mecanicas"]');
     if (mecBtn) mecBtn.click();
-    const mecSegs = ['combate', 'forja', 'misterios', 'sistemico'].map(seg => {
+    const mecSegs = ['combate', 'misterios', 'sistemico'].map(seg => {
       const b = document.querySelector('[data-uni-mec="' + seg + '"]');
       if (b) b.click();
       const sec = document.getElementById('tab-mecanicas');
@@ -269,7 +269,7 @@ try {
   assert.equal(navResult.mesaSegs.every(s => s.hasContent), true, `Falha em Mesa Mestre: ${JSON.stringify(navResult.mesaSegs)}`);
   assert.equal(navResult.noteInsideMesa, true, 'Nota histórica #uni-mesa-temporal-note deve estar exclusivamente dentro de tab-mesa');
   assert.equal(navResult.dupLegacyHosts, 0, 'Não deve haver hosts legados duplicados');
-  record('B4-03', 'Navegação DOM real: 9 abas + 4 segs Mecânicas + 4 segs Mesa Mestre + 0 leaks/duplicatas', `clickedTabs=${navResult.tabStats.filter(s => s.clicked).length}`);
+  record('B4-03', 'Navegação DOM real: 9 abas + 3 segs Mecânicas + 4 segs Mesa Mestre + 0 leaks/duplicatas', `clickedTabs=${navResult.tabStats.filter(s => s.clicked).length}`);
 
   // -----------------------------------------------------------------------
   // B4-04: Ações transacionais reais + F5 real (Page.reload) + localStorage
@@ -281,7 +281,7 @@ try {
     state.meta.supplies = 50; // navio cheio não compra (economia viva)
     const tx0 = window.UVP_TRANSACTION_ENGINE.getStats().committed;
     const wd = window.UVP_WORLD_SIM.advanceDays(2, 'browser-e2e');
-    const tr = window.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies');
+    const tr = window.UVP_ECON_ENGINE.buyProvisions(['supplies'], false);
     const rp = window.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair');
     const cb = window.UVP_COMBAT_RESOLVER.resolveTurn({
       attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001',

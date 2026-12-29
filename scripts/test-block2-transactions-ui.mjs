@@ -562,7 +562,7 @@ try {
       ];
       // Sem berries suficientes
       state.meta.berries = 2000;
-      document.querySelector('[data-tab="mecanicas"]').click();
+      jumpToTab('local');
       const poorBtn = document.querySelector('.bm-buy-btn[data-lot="LOT-TEST-1"]');
       const disabledWhenPoor = !!(poorBtn && poorBtn.disabled);
       if (poorBtn) {
@@ -573,7 +573,7 @@ try {
 
       // Com berries suficientes + duplo clique no mesmo botão
       state.meta.berries = 50000;
-      renderMecanicas();
+      renderLocalV2();
       const btn = document.querySelector('.bm-buy-btn[data-lot="LOT-TEST-1"]');
       btn.click();
       btn.dispatchEvent(new MouseEvent('click', { bubbles: true }));
@@ -601,7 +601,9 @@ try {
       state.marineHeat = { level: 3, label: 'Patrulha Dupla', patrolAlert: 'Alto', lastIncident: 'Teste', log: [] };
       state.meta.supplies = 40;
       state.meta.berries = 50000;
-      renderMecanicas();
+      renderLocalV2();
+      tripSubTab = 'lavender';
+      renderTripulacaoV2();
 
       const tx0 = window.UVP_TRANSACTION_ENGINE.getStats().committed;
 

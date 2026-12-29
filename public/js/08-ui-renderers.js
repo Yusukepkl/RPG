@@ -997,6 +997,7 @@ function livingFactionsPanelHtml() {
           <div class="text-[11px] text-slate-300"><strong class="text-slate-400">Meta:</strong> ${esc(f.meta)}</div>
           <div class="text-[11px] text-violet-200"><strong class="text-slate-400">Próximo passo:</strong> ${esc(stepText(f.next))}${f.pending && f.pending.waiting ? ' <span class="text-slate-400">(esperando: ' + esc(f.pending.waiting) + ')</span>' : ''} <span class="text-slate-500 tabular-nums">· relógio ${f.clock}/${f.maxClock}</span></div>
           ${f.lastAction ? `<div class="text-[11px] text-emerald-300">${esc(f.lastAction)}</div>` : ''}
+          ${f.heat > 0 ? `<button type="button" data-truce="${esc(f.id)}" class="${DESK_BTN} bg-amber-500/20 border-amber-400/40 text-amber-200">Negociar trégua</button>` : ''}
         </div>`;
       }).join('')}
     </div>`;
@@ -1281,6 +1282,11 @@ function renderMundo() {
   if (crPrev) crPrev.onclick = () => { if (crewsFilter.page > 1) { crewsFilter.page--; renderMundo(); } };
   const crNext = document.getElementById('cr-next');
   if (crNext) crNext.onclick = () => { crewsFilter.page++; renderMundo(); };
+  el.querySelectorAll('[data-truce]').forEach(b => b.addEventListener('click', () => {
+    const r = window.UVP_SYSTEMIC_ENGINES.negotiateFactionAction(state.factions.findIndex(f => f.id === b.dataset.truce));
+    showToast(r.msg, r.ok ? 'ok' : 'err');
+    renderMundo();
+  }));
   el.querySelectorAll('.cr-card').forEach(card => card.addEventListener('click', () => {
     const c = livingCrewsView(state).find(x => x.id === card.dataset.cr);
     if (!c) return;
@@ -1630,12 +1636,15 @@ function wireSavesPanel(root, redraw) {
   }
 }
 
-/** Janela Opções: campanhas guardadas, conforto, som, imagens e modo mestre. */
+/** Janela Opções: campanhas guardadas, voz do narrador, conforto, som, imagens e modo mestre. */
 function openOptionsModal() {
-  openModal('Opções', '<div id="opcoes-saves"></div><div id="uvp-hub-v41-host"></div>');
+  openModal('Opções', '<div id="opcoes-saves"></div><div id="opcoes-voz"></div><div id="uvp-hub-v41-host"></div>');
   const host = document.getElementById('opcoes-saves');
   const draw = () => { host.innerHTML = savesPanelHtml(); wireSavesPanel(host, draw); };
   draw();
+  const voice = document.getElementById('opcoes-voz');
+  const drawVoice = () => { voice.innerHTML = narratorVoicePanelHtml(); wireNarratorVoicePanel(voice, drawVoice); };
+  drawVoice();
   window.UVP_HUB.renderUvpHub();
 }
 
@@ -1703,71 +1712,12 @@ function renderMesa() {
   window.UVP_UNIFIED_PANELS.renderMesa(el);
 }
 
+/** Regras (só no modo mestre): cartazes, bichos e glossário crus, com os painéis de teste do módulo 13. */
 function renderMecanicas() {
   const el = document.getElementById('tab-mecanicas');
   if (!el) return;
-  const sp = state.shipParts || { polvora: 20, madeira: 10 };
-  const rep = state.reputationAxes || { fame: 0, infamy: 0, streetCred: 0, honor: 50 };
-  const mh = state.marineHeat;
-  const sv = state.survivalState;
-  const heatLabels = ['Invisível', 'Vigilância Local', 'Alerta Costeiro', 'Patrulha Dupla', 'Fragata em Caçada', 'Buster Call / Almirante'];
-  const starStr = '★'.repeat(mh.level) + '☆'.repeat(Math.max(0, 5 - mh.level));
-  const bmOpen = isAtBlackMarket();
-
   el.innerHTML = `
-
-    <div class="grid lg:grid-cols-2 gap-4 text-xs">
-      <!-- 1. CONVÉS NOTURNO AUTOMÁTICO (Somente Leitura) -->
-      <div class="card p-4 space-y-3 border-emerald-500/35">
-        <div class="flex items-center justify-between gap-2">
-          <h2 class="font-display text-base font-bold text-emerald-200">Noite no convés</h2>
-        </div>
-        <p class="text-[11px] text-slate-400">Quem conversa, quem dorme e quem fica olhando a água quando o dia acaba.</p>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Vida a bordo">
-          ${state.crewLife.length ? state.crewLife.slice(0, 6).map(cl => `<div class="p-2 rounded bg-slate-950 border border-slate-800 text-[11px]"><span class="text-emerald-300 font-semibold">[${esc(cl.stage)}]</span> ${esc(cl.detail)}</div>`).join('') : '<div class="text-slate-400">Nenhum registro noturno ainda — acontece automaticamente quando a tripulação se formar.</div>'}
-        </div>
-      </div>
-
-      <!-- 2. MERCADO NEGRO & DÍVIDAS (Travado por local + saldo) -->
-      <div class="card p-4 space-y-3 border-amber-500/35">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <h2 class="font-display text-base font-bold text-amber-200">Mercado Negro & Dívidas</h2>
-          <div class="flex items-center gap-2">
-            <span class="pill !py-0 !px-2 ${bmOpen ? 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40' : 'bg-rose-500/20 text-rose-200 border-rose-400/40'}">${bmOpen ? 'Aberto neste local' : 'Indisponível fora de Mercado Negro'}</span>
-            <span class="text-amber-300 font-bold tabular-nums">${fmtBerries(state.meta.berries)}</span>
-          </div>
-        </div>
-        ${bmOpen ? `
-          <div class="space-y-1.5">
-            ${(state.blackMarketLots || []).map(lot => {
-              const canAfford = state.meta.berries >= lot.price;
-              const lotRank = (typeof rankOf === 'function' ? rankOf('item', lot) : null) || 'C';
-              const lbg = (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.enrichEntity === 'function')
-                ? window.UVP_BACKGROUND_ENGINE.enrichEntity('item', lot, { forGm: false })
-                : null;
-              return `
-                <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
-                  <div class="min-w-0"><strong>${esc(lot.item)}</strong> <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(lotRank)}">Rank ${esc(lotRank)}</span><div class="text-[10px] text-slate-400">${esc(lot.note)}</div>${lbg ? `<div class="text-[10px] text-violet-300/90">${esc(lbg.popInspiration)} · ${esc(lbg.signatureTrait)}</div>` : ''}</div>
-                  <button data-lot="${lot.id}" ${canAfford ? '' : 'disabled'} class="bm-buy-btn shrink-0 px-2 py-1 rounded text-[10px] font-semibold ${canAfford ? 'bg-amber-500/20 border border-amber-400/50 text-amber-200' : 'bg-slate-800 border border-slate-700 text-slate-500 cursor-not-allowed'}">${fmtBerries(lot.price)}</button>
-                </div>
-              `;
-            }).join('')}
-          </div>
-          <div class="pt-2 border-t border-slate-800 flex flex-wrap items-center gap-2">
-            <button id="btn-take-loan" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/50 text-rose-200 font-semibold text-[10px]">Pegar empréstimo (+20.000 B$ · juros 5%/d)</button>
-            <span class="text-[11px] text-slate-300">Dívidas ativas: ${(state.debts || []).reduce((a, d) => a + d.amount, 0).toLocaleString('pt-BR')} B$</span>
-          </div>
-        ` : `
-          <div class="p-3 rounded-lg bg-slate-950/80 border border-slate-800 text-[11px] text-slate-400">
-            Você não está em um Mercado Negro agora (<strong>${esc(state.meta.location || 'Local atual')}</strong>). Lotes clandestinos e empréstimos só ficam acessíveis quando o grupo entrar fisicamente em um submundo ou ilha sem lei — e exigem Berries suficientes no caixa.
-            <div class="pt-1.5 text-slate-300">Dívidas ativas: <strong>${(state.debts || []).reduce((a, d) => a + d.amount, 0).toLocaleString('pt-BR')} B$</strong></div>
-          </div>
-        `}
-      </div>
-    </div>
-
-    <div class="grid lg:grid-cols-2 gap-4 text-xs">
-      <!-- 3. CARTAZES DE PROCURADOS (Somente Leitura) -->
+    <div class="grid lg:grid-cols-3 gap-4 text-xs">
       <div class="card p-4 space-y-3 border-amber-500/35">
         <div class="flex items-center justify-between gap-2">
           <h2 class="font-display text-base font-bold text-amber-200">Procurados</h2>
@@ -1790,74 +1740,10 @@ function renderMecanicas() {
           `).join('')}
         </div>
       </div>
-
-      <!-- 4. PRISIONEIROS & INTERROGATÓRIO -->
-      <div class="card p-4 space-y-3 border-sky-500/35">
-        <div class="flex items-center justify-between">
-          <h2 class="font-display text-base font-bold text-sky-200">Prisioneiros & Interrogatório</h2>
-          <span class="pill bg-slate-800 border border-amber-500/40 text-amber-200 text-[10px] font-semibold">Pela história</span>
-        </div>
-        <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Prisioneiros">
-          ${(state.prisonersList || []).length ? state.prisonersList.map(pr => `
-            <div class="p-2 rounded bg-slate-900 border border-slate-800 flex flex-wrap items-center justify-between gap-2">
-              <div><strong>${esc(pr.name)}</strong><div class="text-[10px] text-slate-400">${esc(pr.status)}</div></div>
-              <div class="flex gap-1">
-                <button data-pr="${pr.id}" data-act="interrogar" class="pr-btn px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 text-[10px]">Interrogar</button>
-                <button data-pr="${pr.id}" data-act="libertar" class="pr-btn px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 text-[10px]">Libertar</button>
-                <button data-pr="${pr.id}" class="pr-deliver-btn px-2 py-0.5 rounded bg-sky-500/20 text-sky-200 text-[10px]" title="Só no porto, com a Marinha neste mar">Entregar à Marinha</button>
-              </div>
-            </div>
-          `).join('') : '<div class="text-slate-400">Nenhum prisioneiro a bordo. Preso come da mesma comida e passa o dia procurando saída.</div>'}
-        </div>
-        <div class="text-[10px] text-slate-400">Fama: ${rep.fame} · Infâmia: ${rep.infamy} · Respeito na rua: ${rep.streetCred} · Honra: ${rep.honor}</div>
-      </div>
-    </div>
-
-    <div class="grid lg:grid-cols-2 gap-4 text-xs">
-      <!-- 5. VIGILÂNCIA DA MARINHA / WANTED LEVEL -->
-      <div class="card p-4 space-y-3 border-sky-500/35">
-        <div class="flex items-center justify-between">
-          <h2 class="font-display text-base font-bold text-sky-200">Justiça & Vigilância da Marinha</h2>
-          <span class="text-amber-300 font-bold tracking-wider">${starStr}</span>
-        </div>
-        <div class="grid grid-cols-2 gap-2">
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Status atual</div><div class="font-bold text-sky-200">${esc(heatLabels[mh.level] || mh.label)}</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Alerta de patrulha</div><div class="font-bold text-amber-200">${esc(mh.patrolAlert)}</div></div>
-        </div>
-        <div class="flex flex-wrap gap-1.5">
-          <button id="btn-mh-bribe" class="px-2 py-1 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200 text-[10px] font-semibold">Subornar contato (-5.000 B$)</button>
-          <button id="btn-mh-hide" class="px-2 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-[10px] font-semibold">Baixar bandeira (-4% sup.)</button>
-        </div>
-        <div class="text-[10px] text-slate-400 truncate">${esc((mh.log && mh.log[0]) || mh.lastIncident)}</div>
-      </div>
-
-      <!-- 6. CLIMA, SOBREVIVÊNCIA & SUPRIMENTOS -->
-      <div class="card p-4 space-y-3 border-violet-500/35">
-        <div class="flex items-center justify-between">
-          <h2 class="font-display text-base font-bold text-violet-200">Clima & Sobrevivência Naval</h2>
-          <span class="pill bg-violet-500/20 text-violet-200">${esc(sv.weather)}</span>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Água</div><div class="font-bold text-sky-200">${sv.water}%</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Rações</div><div class="font-bold text-emerald-200">${sv.rations}%</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Madeira</div><div class="font-bold text-amber-200">${sp.madeira ?? 10}</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Risco tempestade</div><div class="font-bold text-rose-200">${sv.stormRisk}%</div></div>
-        </div>
-        <div id="sv-forecast" class="text-[10px] text-slate-300">${((view) => view.days.map(f => `<span class="inline-block mr-2"><span class="text-slate-400 tabular-nums">Dia ${f.day}</span> ${esc(f.label)}</span>`).join('') + (view.navigator ? '' : '<span class="text-slate-500">Sem navegador a bordo, o tempo de amanhã é palpite.</span>'))(window.UVP_LIVING_WORLD.forecastHere())}</div>
-        <div class="flex flex-wrap gap-1.5">
-          <button id="btn-sv-resupply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-semibold">${(() => { const E = window.UVP_ECON_ENGINE; const qs = E ? ['water', 'supplies'].map(k => E.provisionQuote(k, true)) : []; const cost = qs.filter(q => q.ok).reduce((a, q) => a + q.cost, 0); return qs.length && qs.every(q => q.ok) ? (cost ? 'Reabastecer no porto (' + cost.toLocaleString('pt-BR') + ' B$)' : 'Navio abastecido') : 'Porto sem venda'; })()}</button>
-        </div>
-        <div class="text-[10px] text-slate-400 truncate">${esc((sv.log && sv.log[0]) || '')}</div>
-      </div>
-    </div>
-
-    <div class="grid lg:grid-cols-2 gap-4 text-xs">
-      <!-- 7. BESTIÁRIO VIVO -->
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-amber-300">Bichos do mar</h3>
         ${(state.bestiary || []).map(b => `<div class="p-2 rounded bg-slate-900 border border-slate-800 flex justify-between"><div><strong>${esc(b.name)}</strong><div class="text-[10px] text-slate-400">${esc(b.sea)} · Fraqueza: ${esc(b.weakness)}</div></div><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(b.tier)}">${b.tier}</span></div>`).join('')}
       </div>
-      <!-- 8. GLOSSÁRIO -->
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-violet-300">Glossário do Mundo</h3>
         <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Glossário do mundo">
@@ -1866,32 +1752,199 @@ function renderMecanicas() {
       </div>
     </div>
   `;
+  window.UVP_UNIFIED_PANELS.renderMecanicas(el);
+  window.UVP_RULES_AUTHORITY.renderRulesAuthorityPanel(el);
+}
 
-  // Helper transacional local para ações de Mecânicas/UI
-  const runUiTx = (spec) => {
-    if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-      const txRes = window.UVP_TRANSACTION_ENGINE.run(Object.assign({ throwOnResultFalse: true }, spec));
-      if (txRes.duplicate) return { ok: true, duplicate: true };
-      if (!txRes.ok) return { ok: false, msg: txRes.error || 'Ação revertida.' };
-      return txRes.result || { ok: true };
-    }
-    return spec.execute(null);
+/** Botão das mesas: alto o bastante para o dedo. */
+const DESK_BTN = 'px-3 py-2 rounded border text-[11px] font-semibold';
+
+// ---------- Mesas do bando: o que o capitão faz por conta própria, na tela onde faz sentido ----------
+// Cada mesa é só desenho; wireDesks liga os botões da tela que a mostra.
+
+/** Local: a vigilância da Marinha e como baixar o alerta. */
+function marineDeskHtml() {
+  const mh = state.marineHeat;
+  return `
+      <div id="local-marinha" class="card p-4 space-y-3 text-xs border-sky-500/35">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-sky-200">A Marinha e o bando</h3>
+        <div class="text-amber-300 font-bold tracking-wider" role="img" aria-label="Alerta ${mh.level} de 5">${'★'.repeat(mh.level) + '☆'.repeat(Math.max(0, 5 - mh.level))}</div>
+        <div class="grid grid-cols-2 gap-2">
+          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Situação</div><div class="font-bold text-sky-200">${esc(MARINE_HEAT_LABELS[mh.level] || mh.label)}</div></div>
+          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Alerta de patrulha</div><div class="font-bold text-amber-200">${esc(mh.patrolAlert)}</div></div>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" id="btn-mh-bribe" class="${DESK_BTN} bg-amber-500/20 border-amber-400/40 text-amber-200">Subornar contato (5.000 B$)</button>
+          <button type="button" id="btn-mh-hide" class="${DESK_BTN} bg-emerald-500/20 border-emerald-400/40 text-emerald-200">Baixar a bandeira (4% dos víveres)</button>
+        </div>
+        <div class="text-[11px] text-slate-400">${esc((mh.log && mh.log[0]) || mh.lastIncident)}</div>
+      </div>`;
+}
+
+/** Local: água, víveres, previsão do tempo, compra no porto e descanso. */
+function provisionsDeskHtml() {
+  const sv = state.survivalState;
+  const E = window.UVP_ECON_ENGINE;
+  const quotes = E ? ['water', 'supplies'].map(k => E.provisionQuote(k, true)) : [];
+  const canBuy = quotes.length > 0 && quotes.every(q => q.ok);
+  const cost = quotes.filter(q => q.ok).reduce((sum, q) => sum + q.cost, 0);
+  const combat = window.UVP_ENGINES_V6.ensureState().combat;
+  const view = window.UVP_LIVING_WORLD.forecastHere();
+  const tile = (label, value, cls) => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">${label}</div><div class="font-bold tabular-nums ${cls}">${value}</div></div>`;
+  return `
+      <div id="local-provisoes" class="card p-4 space-y-3 text-xs border-violet-500/35">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-violet-200">Água, víveres e descanso</h3>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
+          ${tile('Água', sv.water + '%', 'text-sky-200')}
+          ${tile('Víveres', Math.round(Number(state.meta.supplies) || 0) + '%', 'text-emerald-200')}
+          ${tile('Vigor', combat.playerStamina + '%', 'text-amber-200')}
+          ${tile('Risco de tempestade', sv.stormRisk + '%', 'text-rose-200')}
+        </div>
+        <div class="text-[11px] text-slate-300"><strong class="text-slate-400">Tempo:</strong> ${esc(sv.weather)}</div>
+        <div id="sv-forecast" class="text-[11px] text-slate-300">${view.days.map(f => `<span class="inline-block mr-2"><span class="text-slate-400 tabular-nums">Dia ${f.day}</span> ${esc(f.label)}</span>`).join('') + (view.navigator ? '' : '<span class="text-slate-400">Sem navegador a bordo, o tempo de amanhã é palpite.</span>')}</div>
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" id="btn-sv-resupply" class="${DESK_BTN} bg-emerald-500/20 border-emerald-400/50 text-emerald-200">${!canBuy ? 'Aqui ninguém vende' : cost ? 'Reabastecer no porto (' + cost.toLocaleString('pt-BR') + ' B$)' : 'Tudo abastecido'}</button>
+          <button type="button" id="btn-desk-rest" class="${DESK_BTN} bg-slate-800 border-slate-600 text-slate-200">Descansar</button>
+        </div>
+        ${sv.log && sv.log[0] ? `<div class="text-[11px] text-slate-400">${esc(sv.log[0])}</div>` : ''}
+      </div>`;
+}
+
+/** Local: balcão clandestino e dívidas. Só existe onde há mercado negro, ou enquanto o bando deve. */
+function blackMarketDeskHtml() {
+  const open = isAtBlackMarket();
+  const owed = (state.debts || []).reduce((sum, d) => sum + d.amount, 0);
+  if (!open && !owed) return '';
+  const lotHtml = (lot) => {
+    const canAfford = state.meta.berries >= lot.price;
+    const rank = rankOf('item', lot) || 'C';
+    const lore = window.UVP_BACKGROUND_ENGINE ? window.UVP_BACKGROUND_ENGINE.enrichEntity('item', lot, { forGm: false }) : null;
+    return `
+            <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
+              <div class="min-w-0"><strong>${esc(lot.item)}</strong> <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(rank)}">Rank ${esc(rank)}</span><div class="text-[11px] text-slate-400">${esc(lot.note)}</div>${lore ? `<div class="text-[10px] text-violet-300/90">${esc(lore.popInspiration)} · ${esc(lore.signatureTrait)}</div>` : ''}</div>
+              <button type="button" data-lot="${esc(lot.id)}" ${canAfford ? '' : 'disabled'} class="bm-buy-btn shrink-0 ${DESK_BTN} ${canAfford ? 'bg-amber-500/20 border-amber-400/50 text-amber-200' : 'bg-slate-800 border-slate-700 text-slate-500 cursor-not-allowed'}">${fmtBerries(lot.price)}</button>
+            </div>`;
   };
+  return `
+      <div id="local-mercado-negro" class="card p-4 space-y-3 text-xs border-amber-500/35">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Mercado negro e dívidas</h3>
+        <div class="text-[11px] text-slate-300">No caixa: <strong class="text-amber-300 tabular-nums">${fmtBerries(state.meta.berries)}</strong> · Dívidas: <strong class="tabular-nums">${fmtBerries(owed)}</strong></div>
+        ${open ? `
+          <div class="space-y-1.5">${(state.blackMarketLots || []).map(lotHtml).join('') || '<div class="text-slate-400">O balcão está vazio hoje.</div>'}</div>
+          <button type="button" id="btn-take-loan" class="${DESK_BTN} bg-rose-500/20 border-rose-400/50 text-rose-200">Pegar 20.000 B$ emprestados (juros de 5% ao dia)</button>`
+        : '<div class="text-[11px] text-slate-400">O balcão clandestino só atende em ilha sem lei. A dívida corre do mesmo jeito.</div>'}
+      </div>`;
+}
 
-  /** Pergunta à autoridade de regras e avisa o jogador; true = barrada. */
-  const uiGate = (actionId, meta) => {
-    const blocked = playerGate(actionId, meta);
-    if (blocked) showToast(blocked.msg, 'err');
-    return Boolean(blocked);
+/** Tripulação, parte Navio: presos a bordo. */
+function prisonersDeskHtml() {
+  const list = state.prisonersList || [];
+  const rep = state.reputationAxes || { fame: 0, infamy: 0, streetCred: 0, honor: 50 };
+  const prBtn = (pr, act, label, cls) => `<button type="button" data-pr="${esc(pr.id)}" data-act="${act}" class="pr-btn ${DESK_BTN} ${cls}">${label}</button>`;
+  return `
+      <div id="navio-presos" class="card p-4 space-y-3 text-xs border-sky-500/35">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-sky-200">Presos a bordo (${list.length})</h3>
+        <div class="space-y-1.5">
+          ${list.length ? list.map(pr => `
+            <div class="p-2 rounded bg-slate-900 border border-slate-800 space-y-1.5">
+              <div><strong>${esc(pr.name)}</strong><div class="text-[11px] text-slate-400">${esc(pr.status)}</div></div>
+              <div class="flex flex-wrap gap-1.5">
+                ${prBtn(pr, 'interrogar', 'Interrogar', 'bg-amber-500/20 border-amber-400/40 text-amber-200')}
+                ${prBtn(pr, 'libertar', 'Libertar', 'bg-emerald-500/20 border-emerald-400/40 text-emerald-200')}
+                <button type="button" data-pr="${esc(pr.id)}" class="pr-deliver-btn ${DESK_BTN} bg-sky-500/20 border-sky-400/40 text-sky-200">Entregar à Marinha</button>
+              </div>
+            </div>`).join('') : '<div class="text-slate-400">Ninguém preso. Preso come da mesma comida e passa o dia procurando saída.</div>'}
+        </div>
+        ${list.length ? '<div class="text-[11px] text-slate-400">A entrega é no porto, com a Marinha neste mar.</div>' : ''}
+        <div class="text-[11px] text-slate-400">Fama ${rep.fame} · Infâmia ${rep.infamy} · Respeito na rua ${rep.streetCred} · Honra ${rep.honor}</div>
+      </div>`;
+}
+
+/** Tripulação, parte Navio: conserto de casco, velas e armas, e a manopla. */
+function workshopDeskHtml() {
+  const craft = window.UVP_ENGINES_V6.ensureState().craft;
+  const g = craft.gauntlet;
+  const quote = window.UVP_CRAFT_ENGINE.repairQuote();
+  const price = (cost) => cost.toLocaleString('pt-BR') + ' B$';
+  const repairBtn = (id, label, whole, cls) => `<button type="button" data-repair="${id}" ${whole ? 'disabled' : ''} class="${DESK_BTN} ${whole ? 'bg-slate-800 border-slate-700 text-slate-500 cursor-not-allowed' : cls}">${label}</button>`;
+  const part = (id, label) => `
+          <div class="p-2.5 rounded bg-slate-900 border border-slate-800 space-y-1.5">
+            ${renderProgressBarHtml(label, craft.wear[id], 100, craft.wear[id] >= 70 ? 'bg-emerald-400' : craft.wear[id] >= 45 ? 'bg-amber-400' : 'bg-rose-500')}
+            ${repairBtn(id, craft.wear[id] >= 100 ? 'Inteiro' : `Consertar +${quote.gain}% (${price(quote.cost)})`, craft.wear[id] >= 100, 'bg-sky-500/20 border-sky-400/40 text-sky-200')}
+          </div>`;
+  const started = g.stage > 0 || g.unlockedBlueprint || Object.keys(CRAFT_MATERIALS.items).some(id => craft.inventory[id] > 0);
+  return `
+      <div id="navio-oficina" class="card p-4 space-y-3 text-xs border-amber-500/35">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Oficina</h3>
+        ${hasOwnShip(state) ? `
+        <div class="grid sm:grid-cols-3 gap-2">${part('hull', 'Casco')}${part('rigging', 'Velas')}${part('weapons', 'Armas do navio')}</div>
+        ${repairBtn('calafetar', `Calafetar o casco às pressas +12% (${price(window.UVP_SYSTEMIC_ENGINES.emergencyRepairCost())})`, craft.wear.hull >= 100, 'bg-slate-800 border-slate-600 text-slate-200')}
+        <div class="text-[11px] text-slate-400">Conserto se faz em porto. Carpinteiro a bordo cobra menos e rende mais.</div>` : '<div class="text-slate-400">Sem navio próprio, não há casco para consertar.</div>'}
+        <div class="p-2.5 rounded bg-slate-900 border border-slate-800 space-y-1.5">
+          <div class="font-bold text-slate-100">Manopla</div>
+          ${started ? `<div class="text-[11px] text-amber-200">${esc(g.stageNames[g.stage])}</div>` : '<div class="text-[11px] text-slate-400">Uma peça única, que só nasce com três materiais raros.</div>'}
+          ${Object.entries(CRAFT_MATERIALS.items).map(([id, it]) => { const home = window.UVP_SLICES.findIsland(it.locId); return `<div class="text-[11px] text-slate-300">${esc(it.name)}: <strong class="tabular-nums">${craft.inventory[id] || 0}</strong>${home ? ` <span class="text-slate-400">(${esc(home.name)})</span>` : ''}</div>`; }).join('')}
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" id="btn-desk-forge" class="${DESK_BTN} bg-emerald-500/20 border-emerald-400/40 text-emerald-200">Forjar com os três</button>
+            <button type="button" id="btn-desk-evolve" class="${DESK_BTN} bg-slate-800 border-slate-600 text-slate-200">Evoluir a manopla</button>
+          </div>
+        </div>
+      </div>`;
+}
+
+/** Tripulação, parte Vida entre eles: o que se passa no convés quando o dia acaba. */
+function nightDeckHtml() {
+  return state.crewLife.length ? `
+      <div id="vida-conves" class="p-3 rounded-xl bg-slate-900 border border-emerald-500/30 space-y-1.5 text-xs">
+        <h3 class="font-bold text-emerald-200">Noite no convés</h3>
+        ${state.crewLife.slice(0, 6).map(cl => `<div class="text-[11px] text-slate-300"><span class="text-emerald-300 font-semibold">${esc(cl.stage)}:</span> ${esc(cl.detail)}</div>`).join('')}
+      </div>` : '';
+}
+
+/** Ação das mesas numa transação só: ou vale inteira, ou nada muda. */
+function deskTx(spec) {
+  const txRes = window.UVP_TRANSACTION_ENGINE.run(Object.assign({ throwOnResultFalse: true }, spec));
+  if (txRes.duplicate) return { ok: true, duplicate: true };
+  if (!txRes.ok) return { ok: false, msg: txRes.error || 'Não deu certo, e nada mudou.' };
+  return txRes.result || { ok: true };
+}
+
+/** Pergunta à autoridade de regras e avisa o jogador; true = barrada. */
+function uiGate(actionId, meta) {
+  const blocked = playerGate(actionId, meta);
+  if (blocked) showToast(blocked.msg, 'err');
+  return Boolean(blocked);
+}
+
+/**
+ * Liga os botões das mesas que estão em root.
+ * @param {HTMLElement} root aba onde as mesas foram desenhadas
+ * @param {() => void} redraw redesenha a aba depois de uma ação
+ */
+function wireDesks(root, redraw) {
+  const act = (selector, run, okMsg) => {
+    const btn = root.querySelector(selector);
+    if (btn) btn.onclick = () => {
+      const r = run();
+      showToast(r.ok ? okMsg(r) : r.msg, r.ok ? 'ok' : 'err');
+      updateHeader(); redraw();
+    };
   };
+  act('#btn-desk-rest', () => window.UVP_COMBAT_RESOLVER.takeRest(), r => `O bando descansou até as ${r.hour}. Ferida que ficou não some com o sono.`);
+  act('[data-repair="hull"]', () => window.UVP_CRAFT_ENGINE.repairPart('hull'), r => `Casco em ${r.value}%.`);
+  act('[data-repair="rigging"]', () => window.UVP_CRAFT_ENGINE.repairPart('rigging'), r => `Velas em ${r.value}%.`);
+  act('[data-repair="weapons"]', () => window.UVP_CRAFT_ENGINE.repairPart('weapons'), r => `Armas do navio em ${r.value}%.`);
+  act('[data-repair="calafetar"]', () => window.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair'), () => 'Casco calafetado às pressas.');
+  act('#btn-desk-forge', () => window.UVP_CRAFT_ENGINE.craftMulticulturalGauntletRecipe(), r => r.msg);
+  act('#btn-desk-evolve', () => window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(), r => 'A manopla subiu: ' + r.label + '.');
 
-  // Wire Black Market (only active when physically at a Black Market & enough Berries)
-  el.querySelectorAll('.bm-buy-btn').forEach(b => b.addEventListener('click', () => {
+  // Mercado negro: só com o bando nele e com dinheiro no caixa.
+  root.querySelectorAll('.bm-buy-btn').forEach(b => b.addEventListener('click', () => {
     const lotId = b.dataset.lot;
     const lotPreview = (state.blackMarketLots || []).find(x => x.id === lotId);
     if (!lotPreview) return;
     if (uiGate('black_market_buy', { berriesDelta: -lotPreview.price, strictCost: true })) return;
-    const res = runUiTx({
+    const res = deskTx({
       name: 'Compra Mercado Negro (' + lotPreview.item + ')',
       idempotencyKey: 'bm-buy-' + lotId,
       engines: ['UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_WORLD_SYNC', 'UVP_LIVING_WORLD'],
@@ -1923,14 +1976,14 @@ function renderMecanicas() {
     });
     if (res.duplicate) return;
     if (!res.ok) return showToast(res.msg || 'Compra falhou.', 'err');
-    updateHeader(); renderMecanicas(); renderJogar();
+    updateHeader(); redraw(); renderJogar();
     showToast(`${res.item} adicionado ao inventário!`, 'ok');
   }));
 
-  const loanBtn = document.getElementById('btn-take-loan');
+  const loanBtn = root.querySelector('#btn-take-loan');
   if (loanBtn) loanBtn.onclick = () => {
     if (uiGate('clandestine_loan')) return;
-    const res = runUiTx({
+    const res = deskTx({
       name: 'Empréstimo clandestino (20.000 B$)',
       engines: ['UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'],
       resources: ['player:berries'],
@@ -1950,19 +2003,19 @@ function renderMecanicas() {
       }
     });
     if (!res.ok) return showToast(res.msg || 'Empréstimo bloqueado.', 'err');
-    updateHeader(); renderMecanicas(); renderJogar();
+    updateHeader(); redraw(); renderJogar();
     showToast('20.000 B$ recebidos (dívida com juros ativa).', 'info');
   };
 
-  // Wire Prisoners (captura exclusivamente pela história; sem registro manual)
-  el.querySelectorAll('.pr-btn').forEach(b => b.addEventListener('click', () => {
+  // Presos: só entram pela história.
+  root.querySelectorAll('.pr-btn').forEach(b => b.addEventListener('click', () => {
     const prId = b.dataset.pr;
     const act = b.dataset.act;
     const held = state.prisonersList.find(x => x.id === prId);
     // Preso de save antigo só tem o texto do status.
     const talked = Boolean(held && (held.interrogated || /^Interrogado/.test(String(held.status || ''))));
     if (act === 'interrogar' ? uiGate('interrogate_prisoner', { actorId: prId, done: talked }) : uiGate('free_prisoner', { actorId: prId })) return;
-    const res = runUiTx({
+    const res = deskTx({
       name: 'Ação de prisioneiro (' + act + ')',
       engines: ['UVP_SOCIAL_MEMORY', 'UVP_WORLD_SYNC'],
       resources: ['prisoner:' + prId],
@@ -1990,30 +2043,32 @@ function renderMecanicas() {
       }
     });
     if (!res.ok) return showToast(res.msg || 'Falha na ação.', 'err');
-    renderMecanicas();
+    redraw();
     if (res.act === 'interrogar') showToast('Pista adicionada em Rumores!', 'ok');
   }));
 
   // Entregar preso à Marinha: o motor do mundo vivo decide (porto, Marinha no mar, cartaz) e paga.
-  el.querySelectorAll('.pr-deliver-btn').forEach(b => b.addEventListener('click', () => {
+  root.querySelectorAll('.pr-deliver-btn').forEach(b => b.addEventListener('click', () => {
     const LW = window.UVP_LIVING_WORLD;
     if (!LW || typeof LW.deliverPrisoner !== 'function') return showToast('Mundo vivo indisponível.', 'err');
     const res = LW.deliverPrisoner(b.dataset.pr);
     if (!res || !res.ok) return showToast((res && res.msg) || 'A entrega não aconteceu.', 'warn');
     saveState();
-    updateHeader(); renderMecanicas();
+    updateHeader(); redraw();
     showToast(res.name + ' entregue à Marinha: +' + fmtBerries(res.reward) + '.', 'ok');
   }));
 
-  // Wire Marine Heat
+  // Marinha
+  const mh = state.marineHeat;
   const syncHeat = () => {
     mh.level = Math.max(0, Math.min(5, mh.level));
-    mh.label = heatLabels[mh.level];
+    mh.label = MARINE_HEAT_LABELS[mh.level];
     mh.patrolAlert = ['Nulo', 'Baixo', 'Moderado', 'Alto', 'Crítico', 'Máximo'][mh.level];
   };
-  document.getElementById('btn-mh-bribe').onclick = () => {
+  const bribeBtn = root.querySelector('#btn-mh-bribe');
+  if (bribeBtn) bribeBtn.onclick = () => {
     if (uiGate('bribe_patrol', { berriesDelta: -5000, strictCost: true })) return;
-    const res = runUiTx({
+    const res = deskTx({
       name: 'Suborno de patrulha da Marinha (-5.000 B$)',
       engines: ['UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'],
       resources: ['player:berries', 'marine:heat'],
@@ -2033,11 +2088,12 @@ function renderMecanicas() {
       }
     });
     if (!res.ok) return showToast(res.msg || 'Berries insuficientes!', 'err');
-    updateHeader(); renderMecanicas();
+    updateHeader(); redraw();
   };
-  document.getElementById('btn-mh-hide').onclick = () => {
+  const hideBtn = root.querySelector('#btn-mh-hide');
+  if (hideBtn) hideBtn.onclick = () => {
     if (uiGate('hide_flag')) return;
-    const res = runUiTx({
+    const res = deskTx({
       name: 'Evasão discreta da Marinha',
       engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_SOCIAL_MEMORY'],
       resources: ['marine:heat'],
@@ -2056,11 +2112,12 @@ function renderMecanicas() {
       }
     });
     if (!res.ok) return showToast(res.msg || 'Falha na evasão.', 'err');
-    updateHeader(); renderMecanicas();
+    updateHeader(); redraw();
   };
 
-  // Clima: só leitura (frente do dia e previsão do Navegador; Pacote V). Sobrevivência:
-  document.getElementById('btn-sv-resupply').onclick = () => {
+  // Porto: o tempo é só leitura (frente do dia e previsão do Navegador; Pacote V).
+  const resupplyBtn = root.querySelector('#btn-sv-resupply');
+  if (resupplyBtn) resupplyBtn.onclick = () => {
     // Enche água e víveres pelo preço do dia no porto e pelo que o porto tem (economia viva, Pacote V).
     const E = window.UVP_ECON_ENGINE;
     if (!E) return showToast('Mercado indisponível.', 'err');
@@ -2069,14 +2126,14 @@ function renderMecanicas() {
     if (bad) return showToast(bad.msg, 'err');
     const cost = quotes.reduce((a, q) => a + q.cost, 0);
     if (uiGate('buy_provisions', { berriesDelta: -cost, strictCost: true })) return;
-    const res = runUiTx({
+    const res = deskTx({
       name: 'Reabastecimento completo no porto',
       engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'],
       resources: ['player:berries', 'ship:survival'],
       execute: (tx) => {
         const r = E.buyProvisions(['water', 'supplies'], true);
         if (!r || !r.ok) return { ok: false, msg: (r && r.msg) || 'Compra recusada.' };
-        sv.log.unshift(`Dia ${state.worldDay}: ${r.msg}`);
+        state.survivalState.log.unshift(`Dia ${state.worldDay}: ${r.msg}`);
         if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
           window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'PORT_RESUPPLY', label: 'Reabastecimento completo (' + r.cost.toLocaleString('pt-BR') + ' B$)', worldDay: state.worldDay || 1, entities: ['PLAYER_SHIP'], engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'] });
         }
@@ -2086,16 +2143,8 @@ function renderMecanicas() {
       }
     });
     if (!res.ok) return showToast(res.msg || 'Berries insuficientes!', 'err');
-    updateHeader(); renderMecanicas();
+    updateHeader(); redraw();
   };
-  if (typeof window !== 'undefined') {
-    if (window.UVP_UNIFIED_PANELS && typeof window.UVP_UNIFIED_PANELS.renderMecanicas === 'function') {
-      window.UVP_UNIFIED_PANELS.renderMecanicas(el);
-    }
-    if (window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.renderRulesAuthorityPanel === 'function') {
-      window.UVP_RULES_AUTHORITY.renderRulesAuthorityPanel(el);
-    }
-  }
 }
 
 function renderDossie() {
@@ -2279,7 +2328,7 @@ function jumpToTab(tabId) {
   const resolved = (window.UVP_ARCH_CORE && typeof window.UVP_ARCH_CORE.resolveRoute === 'function')
     ? window.UVP_ARCH_CORE.resolveRoute(tabId).tab
     : tabId;
-  if (resolved === 'mesa' && !gmMode) return showToast('A Mesa Mestre só abre com o modo mestre ligado, em Opções.', 'info');
+  if (tabNeedsGm(resolved)) return showToast('Esta parte é de quem mestra. Ligue o modo mestre em Opções para abrir.', 'info');
   if (typeof _uvpActivateTab === 'function') {
     _uvpActivateTab(resolved);
   } else {
@@ -2845,6 +2894,12 @@ function renderLocalV2() {
         </div>
       </div>
 
+      <div class="grid lg:grid-cols-2 gap-4">
+        ${provisionsDeskHtml()}
+        ${marineDeskHtml()}
+        ${blackMarketDeskHtml()}
+      </div>
+
       <div class="card p-4 space-y-3 text-xs">
         <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Ações possíveis daqui</h3>
         ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong>${sheetRowsHtml([['Rumo', o.rumo], ['Prioridade', o.prioridade], ['Risco', o.risco], ['Preço', o.preco]]).replace(/text-slate-400/g, 'text-[11px] text-slate-400')}<button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar em Jogar →</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na aba Jogar assim que a história iniciar.</div>'}
@@ -2926,6 +2981,7 @@ function renderLocalV2() {
     </div>
   `;
 
+  wireDesks(el, renderLocalV2);
   el.querySelectorAll('.loc-subp-btn').forEach(b => b.addEventListener('click', () => {
     activeSubPlaceIdx = Number(b.dataset.subp || 0);
     renderLocalV2();
@@ -3446,6 +3502,7 @@ function renderTripulacaoV2() {
         <div class="font-bold text-amber-200 text-[11px]">Entre uma cena e outra</div>
         <div class="text-[11px] text-slate-300">Quem está sem tarefa convive: conversa, compete, cuida. Cada momento mexe na relação dos dois.</div>
       </div>
+      ${nightDeckHtml()}
       <div class="flex flex-wrap gap-1">${cats.map(c => `<button data-vcat="${c}" class="vcat-btn px-2.5 py-1 rounded-full text-[11px] border ${tripVidaCat === c ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}</div>
       <div class="space-y-2 text-xs">
         ${shownVida.length ? shownVida.map(e => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><strong>${esc(e.pair)}</strong> · <span class="text-amber-300">${esc(e.cat)}</span> · <span class="text-slate-400">Dia ${e.day}</span><div class="text-[11px] text-slate-300 mt-0.5">${esc(e.text)}</div></div>`).join('') : '<div class="text-slate-400">Nenhum registro nesta categoria ainda. Precisa de pelo menos duas pessoas a bordo sem tarefa.</div>'}
@@ -3487,6 +3544,8 @@ function renderTripulacaoV2() {
           </div>
         `).join('')}
       </div>
+      ${workshopDeskHtml()}
+      ${prisonersDeskHtml()}
     `;
   }
 
@@ -3528,6 +3587,7 @@ function renderTripulacaoV2() {
 
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
   bindCaptainGearHandlers(el);
+  wireDesks(el, renderTripulacaoV2);
   el.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));
   const closeS = el.querySelector('#btn-close-sheet'); if (closeS) closeS.onclick = () => { selectedCrewSheetName = null; renderTripulacaoV2(); };
   wireCrewClassForm(el);

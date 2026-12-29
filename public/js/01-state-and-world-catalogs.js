@@ -2791,7 +2791,7 @@ function proQuickSearch(query) {
   (typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : []).filter(j => (j.name + ' ' + j.category + ' ' + j.nature).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jutsu', `${j.name} (${j.category} · ${j.rank})`, 'codex'));
   (typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : []).filter(j => (j.name + ' ' + j.category + ' ' + j.grade).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jujutsu Kaisen', `${j.name} (${j.category} · ${j.grade})`, 'codex'));
   (typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : []).filter(p => (p.system + ' ' + p.sub + ' ' + p.stage).toLowerCase().includes(q)).slice(0, 4).forEach(p => push(p.system, `${p.stage} (${p.sub})`, 'codex'));
-  (typeof ADVENTURE_RULES_33 !== 'undefined' ? ADVENTURE_RULES_33 : []).filter(r => r.title.toLowerCase().includes(q)).slice(0, 4).forEach(r => push('Regra', `${r.id}. ${r.title}`, 'banco'));
+  (gmMode ? ADVENTURE_RULES_33 : []).filter(r => r.title.toLowerCase().includes(q)).slice(0, 4).forEach(r => push('Regra', `${r.id}. ${r.title}`, 'banco'));
   (state.sceneArchive || []).filter(s => `${s.title || ''} ${s.text || ''}`.toLowerCase().includes(q)).slice(0, 4).forEach(s => push('Cena', s.title || s.id, 'codex'));
   return hits;
 }

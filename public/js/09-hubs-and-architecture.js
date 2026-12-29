@@ -728,9 +728,8 @@
     const isHeatEvent = ev.kind === 'marinha' || ev.kind === 'guerra' || ev.kind === 'conquista' || ev.kind === 'crime';
     if (!isHeatEvent) return;
     const mh = state.marineHeat;
-    const labels = ['Invisível', 'Vigilância Local', 'Alerta Costeiro', 'Patrulha Dupla', 'Fragata em Caçada', 'Buster Call / Almirante'];
     if (sev >= 6) mh.level = Math.min(5, (mh.level || 1) + 1);
-    mh.label = labels[Math.min(5, Math.max(0, mh.level || 1))];
+    mh.label = MARINE_HEAT_LABELS[Math.min(5, Math.max(0, mh.level || 1))];
     mh.patrolAlert = mh.level >= 4 ? 'Crítico' : mh.level >= 3 ? 'Alto' : mh.level === 2 ? 'Moderado' : 'Baixo';
     mh.lastIncident = `Dia ${day}: ${ev.title || 'Movimento naval'}`;
     mh.log.unshift(mh.lastIncident);
@@ -1858,9 +1857,12 @@
     if (kind === 'ITEM' || kind === 'ITM') return { kind: 'item', data: { name, bg: ent.summary } };
     if (kind === 'ORG') return { kind: 'bandeira', data: { name, look: ent.ideology } };
     if (['SYS', 'SKL', 'TEC'].includes(kind)) return { kind: 'poder', data: { name, look: ent.description || ent.effect || ent.summary } };
-    const look = kind === 'MYS' ? getPublicMystery(ent).knowledge : ent.summary || ent.consequences || name;
+    const look = kind === 'MYS' ? getPublicMystery(ent).knowledge : ent.summary || (ent.consequences && momentTold(ent)) || name;
     return { kind: 'cena', data: { name, look, sea: ent.sea } };
   }
+
+  /** O que se conta de um momento: o desfecho só depois de acontecer (ou para quem mestra). */
+  const momentTold = (ent) => (gmMode || isEventActivated(ent.id) ? ent.consequences : 'Ainda não aconteceu. O que vem depois, só a história dirá.');
 
   function openEntityModal(id, allowGmTruth) {
     const all = getAllEntities();
@@ -1900,7 +1902,7 @@
         '<div><span class="text-slate-400">Momento e local:</span> ' + esc(ent.whenWhere) + '</div>' +
         '<div><span class="text-slate-400">Participantes:</span> ' + esc(ent.participants) + '</div>' +
         '<div><span class="text-slate-400">Causas e interesses:</span> ' + esc(ent.causes) + '</div>' +
-        '<div><span class="text-slate-400">Consequências:</span> ' + esc(ent.consequences) + '</div>' +
+        '<div><span class="text-slate-400">Consequências:</span> ' + esc(momentTold(ent)) + '</div>' +
         '</div>';
     } else if (ent._kind === 'SKL') {
       bodyHtml = '<div class="space-y-2 text-xs leading-relaxed">' +
@@ -1970,6 +1972,7 @@
     revealByWorldContext,
     auditExpansao,
     openEntityModal,
+    momentTold,
     entityPicture,
     ensureExpansaoState,
     isTruthRevealed,
@@ -2139,8 +2142,8 @@
     ];
     if (mHits.length) groups.push({ cat: 'mysteries', title: 'Mistérios, Juramentos e Segredos', items: mHits.slice(0, 18) });
 
-    const evHits = db.events.filter(e => seaOk(e.sea) && hit(e.id + ' ' + e.title + ' ' + e.causes + ' ' + e.consequences))
-      .map(e => ({ kind: 'Momento', id: e.id, title: e.title, meta: e.id + ' · ' + (exp.isEventActivated(e.id) ? 'Ativo' : 'Em espera'), text: e.consequences, openId: e.id }));
+    const evHits = db.events.filter(e => seaOk(e.sea) && hit(e.id + ' ' + e.title + ' ' + e.causes + ' ' + exp.momentTold(e)))
+      .map(e => ({ kind: 'Momento', id: e.id, title: e.title, meta: e.id + ' · ' + (exp.isEventActivated(e.id) ? 'Ativo' : 'Em espera'), text: exp.momentTold(e), openId: e.id }));
     if (evHits.length) groups.push({ cat: 'moments', title: 'Momentos Narrativos', items: evHits });
 
     const gHits = getMergedGlossary().filter(g => hit(g.term + ' ' + g.def + ' ' + g.category))
@@ -2615,18 +2618,18 @@
 
     if (ui.cat === 'moments') {
       const evts = db.events.filter(e => seaOk(e.sea));
-      return '<div class="uvp-hub-meta mb-3">Os momentos acontecem naturalmente conforme o mundo avança (você também pode ativar ou pausar qualquer um).</div>' +
+      return '<div class="uvp-hub-meta mb-3">Os momentos acontecem conforme o mundo avança.</div>' +
         '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Momentos narrativos (' + evts.length + '/10)</h3>' +
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           evts.map(e => {
             const on = exp.isEventActivated(e.id);
-            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: e.title, look: e.consequences, sea: e.sea }) + '' +
+            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: e.title, look: exp.momentTold(e), sea: e.sea }) + '' +
               '<div class="uvp-hub-meta">' + esc(e.id) + ' · ' + (on ? 'Acontecendo agora' : 'Ainda por vir') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div>' +
-              '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(e.consequences) + '</div>' +
+              '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(exp.momentTold(e)) + '</div>' +
               '<div class="flex flex-wrap gap-1.5 pt-1">' +
                 '<button data-hub-open="' + esc(e.id) + '" class="uvp-hub-btn">Ver momento</button>' +
-                '<button data-hub-evt="' + esc(e.id) + '" class="uvp-hub-btn ' + (on ? 'active' : '') + '">' + (on ? 'Colocar em espera' : 'Ativar momento') + '</button>' +
+                '<button data-hub-evt="' + esc(e.id) + '" class="gm-only uvp-hub-btn ' + (on ? 'active' : '') + '">' + (on ? 'Colocar em espera' : 'Ativar momento') + '</button>' +
               '</div>' +
             '</div>';
           }).join('') +
@@ -2825,7 +2828,7 @@
     box.innerHTML =
       '<div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">' +
         '<div><h3 class="font-display text-sm font-bold text-slate-100">Contexto Regional · ' + esc(sea) + '</h3><p class="uvp-hub-meta">O que se conta deste mar</p></div>' +
-        '<button data-loc-evt="' + esc(ev.id) + '" class="uvp-hub-btn ' + (on ? 'active' : '') + '">' + (on ? 'Momento ativo' : 'Ativar momento') + '</button>' +
+        '<button data-loc-evt="' + esc(ev.id) + '" class="gm-only uvp-hub-btn ' + (on ? 'active' : '') + '">' + (on ? 'Momento ativo' : 'Ativar momento') + '</button>' +
       '</div>' +
       (il ? '<div class="text-slate-300"><strong>Memória local:</strong> ' + esc(il.foundingEra || 'Era Única') + (il.localBeast ? ' · criatura comentada: ' + esc(lore.getPublicView(il.localBeast).title) : '') + '</div>' : '') +
       '<div class="text-slate-300"><strong>Neste mar:</strong> ' + esc(ev.title) + ' — ' + (on ? 'Acontecendo agora' : 'Ainda por vir') + '</div>' +
@@ -3069,7 +3072,7 @@
       id: 'enciclopedia',
       label: 'Códex',
       icon: 'book-open',
-      desc: 'Acervo unificado, dossiês, vozes e regras',
+      desc: 'Acervo unificado e dossiês; no modo mestre, também catálogo, vozes e regras',
       defaultTab: 'codex',
       subtabs: [
         { tab: 'codex', label: 'Enciclopédia' },
@@ -3165,7 +3168,8 @@
     const subHost = document.getElementById('uvp-pillar-subnav');
     const pillar = PILLARS.find(p => p.id === route.pillar);
     if (subHost && pillar) {
-      subHost.innerHTML = pillar.subtabs.map(st =>
+      const subtabs = pillar.subtabs.filter(st => !tabNeedsGm(st.tab));
+      subHost.innerHTML = subtabs.map(st =>
         '<button type="button" data-subnav-tab="' + st.tab + '" role="tab" aria-selected="' + (st.tab === route.tab) + '" class="uvp-subnav-btn' + (st.tab === route.tab ? ' active' : '') + '">' + st.label + '</button>'
       ).join('');
       subHost.querySelectorAll('[data-subnav-tab]').forEach(b => {
@@ -3174,7 +3178,7 @@
         });
       });
     }
-    if (subWrap) subWrap.classList.toggle('is-single', !pillar || pillar.subtabs.length < 2);
+    if (subWrap) subWrap.classList.toggle('is-single', !pillar || pillar.subtabs.filter(st => !tabNeedsGm(st.tab)).length < 2);
     showActiveInRow(document.getElementById('main-nav'), '.uvp-pillar-btn.active');
     showActiveInRow(subHost && subHost.parentElement, '.uvp-subnav-btn.active');
   }

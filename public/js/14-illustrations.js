@@ -535,7 +535,7 @@
     const never = window.UVP_STORE.loadPrefs().images === 'nunca';
     let note = img.why || STATE_TEXT[img.state] || '';
     if (!note && subject.rumor && !never) note = 'O capitão só ouviu falar. A imagem sai como ele imagina.';
-    else if (!busy && !img.src && !note && never) note = 'As imagens novas estão desligadas em Conforto e sistema, na aba Banco.';
+    else if (!busy && !img.src && !note && never) note = 'As imagens novas estão desligadas em Opções.';
     else if (!busy && !note && server && server.available && server.remaining === 0 && !img.src) note = limitText();
     const offer = !never && !busy && img.from !== 'acervo' && canDraw();
     const askCode = !never && !busy && img.from !== 'acervo' && needsCode();
