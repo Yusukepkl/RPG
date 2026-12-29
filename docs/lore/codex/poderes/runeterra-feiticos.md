@@ -2170,178 +2170,178 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-caminhos-ocultos — Caminhos Ocultos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Vaga-lumes de tom âmbar desenham trilhas secretas entre raízes e tábuas rachadas, abrindo passagem curta que ninguém da vigília enxerga. O mago desliza o braço pelo vão iluminado e recolhe dois recursos frescos guardados do outro lado.
-**Custo e limite:** A brecha súbita se fecha assim que o conjurador recolhe o achado, sem deixar resposta inimiga. Normalmente cobra bastante mana da mata, aliviando o desgaste apenas quando o usuário já improvisou outras criações mágicas na mesma cena.
+**Efeito narrativo:** Um risco fino de sal branco acende frestas no assoalho e abre um vão estreito que passa despercebido pela vigília. O conjurador enfia o braço ali dentro e puxa dois suprimentos guardados no escuro do porão.
+**Custo e limite:** A brecha súbita se fecha assim que a mão sai, sem deixar brecha para resposta inimiga. Cobra mana pesado quando armada do zero, mas pesa bem menos se quem conjura já improvisa outras bugigangas mágicas na mesma briga.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-troca-de-amuletos — Troca de Amuletos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Conchas polidas, botões tortos e berloques brilham sobre o pano estendido enquanto um focinho úmido de lontra espia por trás do bolso alheio. Da barganha salta ou a criaturinha travessa pronta para aprontar, ou um pergaminho leve escolhido de uma trinca curiosa.
-**Custo e limite:** A barganha súbita resolve na hora, antes que o rival feche a bolsa. Pede pouco mana, mas só oferece feitiços simples e nunca garante o truque exato que a enrascada pede.
+**Efeito narrativo:** Tampinhas, dentes de cação e botões de lata tilintam sobre um caixote úmido enquanto um bicho miúdo de cais espia a barganha. O escambo rende ou a criaturinha travessa pronta para aprontar no convés, ou um bilhete de feitiço escolhido entre três opções simples.
+**Custo e limite:** O negócio súbito fecha antes que o rival consiga travar o pano. Gasta pouco mana, só oferece truques miúdos e nunca entrega exatamente a peça que o aperto mais pede.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-shake-de-roxamora — Shake de Roxamora
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um jorro espumoso de fruta roxa banha os ombros de um companheiro magro, enchendo o braço de vigor açucarado e deixando os dentes manchados de violeta. Em um segundo, quem parecia frágil ganha corpo firme para aguentar tranco de frente.
-**Custo e limite:** Gole súbito que não abre janela para corte inimigo antes de o brilho subir à pele. Cobra quase nada de mana, mas a euforia evapora no encerramento da troca e não eleva quem já é maior do que a receita.
+**Efeito narrativo:** Uma caneca grossa de caldo ardido com salmoura e casca de marisco desce pela goela do marujo mais franzino, avermelhando o rosto e estufando o antebraço. Num piscar de olho, quem parecia frágil firma o pé para segurar pancada de frente.
+**Custo e limite:** Gole súbito que não abre fresta para corte inimigo antes de o calor subir à pele. Exige quase nada de mana, mas o vigor seca quando a escaramuça esfria e nem faz diferença em quem já nasceu parrudo.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cacarecos-preciosos — Cacarecos Preciosos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O fundo da mochila rasga e despeja engrenagens tortas, frascos rachados, apitos brilhantes e sinos zumbindo por todo o chão do convés. Cada tralha acorda com centelha livre de custo, oferecendo um arsenal maluco e imprevisível para virar o jogo na marra.
-**Custo e limite:** Ritmo lento que exige fôlego largo e esvazia quase toda a reserva de mana numa única sacudida de saco. Quase tudo ali é fugaz e virou cinza assim que a poeira baixa, além de deixar apenas três usos viáveis antes de o caos travar.
+**Efeito narrativo:** O fundo do baú arrebenta e esparrama apitos de lata, garrafas trincadas, anzóis velhos e sinetas estalando por todo o tabuado. Cada tralha acorda carregada de faísca sem gasto extra, oferecendo um monte de improviso maluco para virar o aperto na marra.
+**Custo e limite:** Ritmo lento que pede fôlego largo e raspa quase todo o mana numa única virada de baú. Quase tudo ali vira poeira quando a poeira assenta, e só três peças prestam antes de o resto travar de vez.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC052
+**Fonte:** criação do jogo
 
 ## RUN-FEI-arpao-eletrico — Arpão Elétrico
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um arpão farpado preso a bobinas de cobre dispara com cheiro forte de ozônio e fura a chapa adversária num estalo azulado. O tranco joga o rival contra o parapeito enquanto fagulhas dançam pelos rebites soltos.
-**Custo e limite:** A mira lenta denuncia o carregamento da mola antes do disparo, e quem usa precisa sacrificar uma peça ou recurso da mão para ligar a bateria sem sobrecarregar o mana. Fora desse atalho, o trambolho cobra caro e pesa no braço.
+**Efeito narrativo:** Um gancho farpado preso a fio de cobre pelado dispara chiando cheiro de ferrugem molhada e fura chapa ou couraça num estalo seco. O tranco joga o alvo contra a amurada enquanto fagulhas pulam nos rebites frouxos.
+**Custo e limite:** A armação lenta denuncia a mola esticando antes do disparo, e pede sacrificar uma sucata ou recurso da mão para ligar a carga sem esfolar o mana. Sem esse atalho, o trambolho cobra caro e deixa o ombro moído.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC078
+**Fonte:** criação do jogo
 
 ## RUN-FEI-forca-primitiva — Força Primitiva
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pelos alaranjados arrepiam, a postura encurva e o aliado solta um rosnado abafado enquanto os punhos engrossam com força antiga da mata. Cada golpe passa a carregar um tranco seco que atravessa escudos e sacode a retaguarda inteira.
-**Custo e limite:** A explosão súbita pega a guarda inimiga de surpresa sem chance de reação mágica imediata. Consome boa porção de mana e deixa o protegido afobado, perdendo elegância quando precisa segurar terreno devagar.
+**Efeito narrativo:** O sangue ferve nas têmporas, o peito estufa e o aliado solta um grunhido rouco de cais enquanto fecha o punho grosso feito remo de carvalho. Cada pancada atravessa tábua grossa e entorta escudo fino sem cerimônia.
+**Custo e limite:** O surto súbito pega a guarda distraída sem chance de resposta imediata. Gasta uma boa talagada de mana e deixa o protegido afobado demais para segurar posto com calma.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC104
+**Fonte:** criação do jogo
 
 ## RUN-FEI-yordles-unidos — Yordles Unidos 
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Flâmulas costuradas de várias costas sobem de uma vez entre botas curtas e capacetes tortos, acompanhadas por apito fino e grito em coro. Quando aliados de terras diferentes dividem o mesmo convés, o ânimo dobra e cada golpe cai com peso redobrado.
-**Custo e limite:** A reunião lenta dá tempo para o adversário tentar romper a fila antes do avanço conjunto. Consome mana alto e perde metade da vibração se a tropa vier toda do mesmo canto, sem mistura de tradições.
+**Efeito narrativo:** Panos costurados de dez docas sobem no mastro de uma vez, ao som de apito de metal e coro fora de tom. Quando tripulantes de cantos diferentes dividem o mesmo convés, o ânimo dobra e cada golpe cai com peso redobrado.
+**Custo e limite:** A convocação lenta dá espaço para o rival cortar a fila antes de o ritmo pegar. Drena mana alto e perde metade da força se o bando inteiro vier da mesma enseada, sem mistura de ofícios.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC111
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tiro-destruidor — Tiro Destruidor
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O canhão de boca larga cospe um projétil rechonchudo com assobio agudo que explode direto no peito do alvo numa bola de fuligem e centelhas quentes. O recuo joga poeira até nos cabelos de quem puxou a alavanca.
-**Custo e limite:** Como disparo lento, entrega o foguete subindo antes do estrondo e deixa margem para proteção de última hora. Cobra mana salgado, ficando bem mais leve apenas quando uma trupe de origens diversas ou uma atiradora veterana já aqueceu o combate.
+**Efeito narrativo:** O morteiro bojudo dá um assobio fino e cospe uma bola pesada de ferro que estoura direto no peito do alvo em nuvem de fuligem e lasca quente. O coice joga poeira até na sobrancelha de quem acendeu a espoleta.
+**Custo e limite:** Por sair lento, entrega a curva do tiro no ar e deixa margem para cobertura apressada. Cobra mana salgado, aliviando só quando gente de praias variadas ou um artilheiro calejado já esquentou a refrega.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC132
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tiro-duplo — Tiro Duplo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Sob o comando rápido, um aliado dispara ou investe num ângulo limpo contra o inimigo marcado, aproveitando o desequilíbrio do primeiro tranco. Quando carrega sangue ou arte de duas terras diferentes, ele engata um segundo tiro antes que a fumaça abra.
-**Custo e limite:** Rápido e direto, ainda pode ser frustrado se o rival derrubar o atirador ou puxá-lo da mira antes da sequência. Exige mana mediano e só dobra a pancada em combatentes de linhagem ou estilo misto.
+**Efeito narrativo:** Um assobio curto aponta o alvo marcado e o aliado manda chumbo ou aço num ângulo limpo, aproveitando o desequilíbrio do primeiro choque. Se o sujeito domina duas escolas ou traz sangue de dois mares, emenda outra descarga antes da fumaça subir.
+**Custo e limite:** Rápido e seco, mas ainda fracassa se o inimigo derrubar o atirador ou puxar o alvo antes da repetição. Pede mana mediano e só dobra a pancada em combatentes de formação misturada.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC135
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sucateiro — Sucateiro
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um parafuso torto e um retalho de lata voam para dentro de uma pilha barulhenta de sucata que solta fumaça oleosa, chacoalha por dentro e cospe uma invenção mecânica recém-parafusada. Molas estalam enquanto o autômato sacode a poeira pronto para a briga.
-**Custo e limite:** Montagem súbita que nasce pronta sem deixar o rival intervir no encaixe. Gasta mana baixo, mas sempre exige jogar fora um item ou recurso da mão como matéria-prima e deixa a escolha restrita a engrenagens barulhentas.
+**Efeito narrativo:** Um rebite torto e um pedaço de lata voam para dentro de uma pilha de restos de estaleiro que chacoalha, arrota graxa quente e cospe uma engenhoca recém-amarrada de arame. As molas estalam enquanto o trambolho sacode o pó pronto para a briga.
+**Custo e limite:** A montagem súbita nasce pronta sem brecha para sabotagem. Cobra mana enxuto, mas obriga a torrar uma tralha útil da mão como matéria-prima e deixa a escolha presa a apetrechos ruidosos.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC136
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contencao-heroica — Contenção Heroica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um refrão alegre de tambor e flauta varre o ar com pólen luminoso, firmando os pulsos e endireitando os ombros de dois aliados lado a lado. Os dois ganham fôlego curto para bater mais forte e absorver a próxima pancada sem recuar.
-**Custo e limite:** O coro súbito acende os dois peitos antes que o inimigo recalcule a distância. Drena mana moderado, mas a coragem se esvai junto com o último acorde no encerramento da refrega.
+**Efeito narrativo:** Uma colher bate em panela de ferro no compasso dos remadores, levantando ânimo seco que firma os pulsos de dois companheiros lado a lado. Os dois ganham fôlego curto para bater pesado e aguentar a próxima pancada sem dobrar o joelho.
+**Custo e limite:** O batuque súbito entra antes de o adversário recalcular o passo. Pesa no mana de forma moderada, e a valentia escorre para longe junto com o último toque assim que a troca acaba.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC141
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dardo-venenoso — Dardo Venenoso
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A zarabatana de bambu solta um sopro seco e crava um espinho roxo no alvo escolhido, deixando uma picada leve e um rastro de pó arroxeado no ar. Os esporos invisíveis se grudam nas provisões e mantos do adversário, esperando o próximo movimento para arder.
-**Custo e limite:** O tiro lento obriga o atirador a parar e mirar, denunciando a posição entre os arbustos. Custa pouco mana e fere quase nada de imediato, apostando todo o estrago no veneno adiado.
+**Efeito narrativo:** Um tubo fino cospe um espinho de baiacu seco que belisca a nuca do alvo e deixa grãozinhos cinzentos espalhados nas bolsas e no capote alheio. A peçonha fica quietinha ali dentro, esperando o próximo movimento para arder.
+**Custo e limite:** O disparo lento obriga a parar e mirar, entregando o esconderijo entre cordames e caixas. Custa pouco mana e quase não arranha de saída, apostando tudo no estrago que vem depois.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC164
+**Fonte:** criação do jogo
 
 ## RUN-FEI-graveto-pontudo — Graveto Pontudo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma varinha afiada cutuca sem piedade a junta da armadura, a canela ou a barriga de quem já está de mau humor, arrancando um ai irritado e uma brecha limpa. Enquanto o alvo baixa os olhos para o arranhão, o autor puxa outro recurso de reserva.
-**Custo e limite:** A espetada rápida pode ser desviada por escudo mágico antes de beliscar a pele. Cobra mana enxuto, mas seu impacto físico é miúdo e serve muito mais para quebrar barreiras frágeis e girar recursos do que para derrubar gigantes.
+**Efeito narrativo:** Uma cavilha fina cutuca sem educação a junta do joelho ou o vão da fivela de alguém já irritado, arrancando um xingo e uma brecha limpa. Enquanto o alvo olha para o arranhão, quem espetou já puxa mais uma reserva do cinto.
+**Custo e limite:** A espetada rápida pode ser barrada por escudo mágico antes de beliscar o couro. Cobra mana barato, mas machuca pouco e serve mais para furar proteção fina e girar tralha do que para tombar grandalhão.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC166
+**Fonte:** criação do jogo
 
 ## RUN-FEI-amizade — Amizade!
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois companheiros batem o ombro num sinal combinado e um halo brilhante desce sobre o escolhido conforme a ameaça pede. Pode fechar uma casca dourada contra corte físico ou levantar um véu lilás que desvia o próximo feitiço inimigo.
-**Custo e limite:** A proteção súbita entra na hora certa e impede resposta imediata antes do brilho firmar. Consome mana considerável, dura apenas uma troca e nunca cobre magia e lâmina ao mesmo tempo.
+**Efeito narrativo:** Dois parceiros batem os punhos suados num sinal de doca e um brilho firme abraça quem precisa conforme a ameaça. Pode fechar casca âmbar contra aço ou erguer véu azulado que empurra para longe o próximo feitiço rival.
+**Custo e limite:** A fiança súbita firma na hora certa e corta reação alheia antes de a defesa fechar. Consome mana considerável, dura só uma troca e nunca cobre lâmina e feitiço juntos.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC174
+**Fonte:** criação do jogo
 
 ## RUN-FEI-projetil-errante — Projétil Errante
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um feixe cintilante faz curva travessa no ar como pena levada por vento quente: raspa primeiro a arma de um aliado para afiá-la em definitivo e, num ricochete alegre, estala direto no queixo de um adversário próximo.
-**Custo e limite:** Pelo ritmo rápido, dá tempo de o alvo protegido sair da trajetória ou interceptar a fagulha. Cobra mana baixo, mas entrega apenas um beliscão de dano e depende de existir um companheiro e um rival vivos na mira.
+**Efeito narrativo:** Uma tampinha de cobre encantada faz curva besta no ar como moeda quicando em balcão: raspa primeiro a arma de um aliado para amolá-la de vez e, no ricochete, estala direto no queixo do inimigo mais perto.
+**Custo e limite:** No ritmo rápido, o alvo ainda consegue sair da rota ou abafar a quicada. Gasta pouco mana, mas dá só um beliscão e depende de parceiro e oponente de pé no mesmo convés.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC176
+**Fonte:** criação do jogo
 
 ## RUN-FEI-apressar — Apressar
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um redemoinho de folhas e riso seco empurra qualquer combatente menos robusto para fora da disputa imediata, tirando-o da linha de golpe num piscar de poeira. Serve tanto para salvar um aliado encurralado quanto para expulsar um batedor chato da abordagem.
-**Custo e limite:** O sopro rápido pode perder o efeito se o alvo receber reforço de força antes da ventania chegar. Exige mana modesto e simplesmente falha contra brutamontes cuja pegada supera o limite do truque.
+**Efeito narrativo:** Uma rajada baixa com cheiro de lodo passa nos tornozelos e empurra qualquer combatente mais leve para fora da disputa, arrancando-o da linha de corte num escorregão feio. Vale tanto para salvar aliado encurralado quanto para varrer espião chato da passarela.
+**Custo e limite:** O sopro rápido falha se o alvo firmar o pé com reforço antes de o vento chegar. Cobra mana modesto e nem sacode brutamontes cuja pegada passa do limite do truque.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC180
+**Fonte:** criação do jogo
 
 ## RUN-FEI-postura-da-nuvem — Postura da Nuvem
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um salto leve ergue o aliado sobre nuvens de algodão e vento de colina, deixando seus golpes mais afiados até o cair da troca. Quando o embate esfria, a brisa o puxa inteiro de volta para trás da linha, longe da retaliação.
-**Custo e limite:** A postura súbita entra antes de qualquer corte adversário e evita resposta mágica imediata. Cobra pouco mana, mas o recuo forçado no fecho da rodada também apaga reforços temporários e deixa uma brecha aberta na posição abandonada.
+**Efeito narrativo:** Um impulso seco ergue o aliado sobre o guarda-corpo, afinando o golpe até o fim da escaramuça. Quando a gritaria baixa, o vento puxa o sujeito inteiro de volta para a popa, fora do alcance do revide.
+**Custo e limite:** O salto súbito entra antes de qualquer lâmina inimiga e evita corte mágico imediato. Custa pouco mana, mas o recuo forçado apaga reforços provisórios e deixa um vão aberto no lugar abandonado.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC181
+**Fonte:** criação do jogo
 
 ## RUN-FEI-investida-relampago — Investida Relâmpago
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O companheiro escolhido vira um feixe branco-azulado e recua em zigue-zague para a retaguarda, deixando uma descarga elétrica estalar direto no alvo inimigo. O cheiro de chuva parada e ozônio corta o ar enquanto o relâmpago salta do rastro vazio.
-**Custo e limite:** Por rodar em ritmo rápido, dá margem para o rival abater ou proteger quem recuaria e frustrar o disparo inteiro. Gasta mana comedido, mas cobra sempre a retirada imediata de um aliado útil do centro da briga.
+**Efeito narrativo:** O companheiro escolhido vira um risquinho branco e recua em zigue-zague para a retaguarda, largando uma rabada de faísca salgada na cara do rival. Fica cheiro de chuva seca e arame queimado onde o rastro apaga.
+**Custo e limite:** Por correr em ritmo rápido, dá margem para o inimigo derrubar ou cobrir quem recua e melar o disparo inteiro. Gasta mana comedido, mas sempre tira um braço bom do miolo da briga.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC182
+**Fonte:** criação do jogo
 
 ## RUN-FEI-jogo-das-conchas — Borralho das Conchas
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três conchas furta-cor giram depressa numa confusão de brilho e cascalho que confunde os olhos da guarda inimiga. Um aliado escapa por trás das sombras para atacar sem ser barrado, enquanto o truque ainda renova o fôlego reservado para feitiços.
-**Custo e limite:** A manobra súbita engata instantaneamente e não abre flanco para interrupção antes de a ilusão fechar. Pede gasto inicial alto de mana para compensar o retorno rápido, mas o disfarce escorregadio dura só até o fim daquela investida.
+**Efeito narrativo:** Três copos amassados giram sobre a tábua numa trapaça de taverna tão veloz que os olhos da guarda perdem o foco e a direção do golpe. Um aliado escorrega por fora sem trava para bater limpo, enquanto o truque devolve fôlego guardado para feitiços.
+**Custo e limite:** A finta súbita engata de estalo e não abre flanco para interrupção. Cobra mana alto na saída para compensar o retorno rápido, mas a ilusão dura só até aquela investida acabar.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC185
+**Fonte:** criação do jogo
 
 ## RUN-FEI-veredito-da-guardia — Veredito da Guardiã
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um martelo colossal desce de lado com tilintar metálico e arremessa o inimigo lá para o alto, além das nuvens do horizonte. Quando a poeira assenta na tábua, o sujeito sumiu da refrega e só volta a aparecer na peleja seguinte, caindo sem aviso.
-**Custo e limite:** A pancada lenta exige preparo visível e entrega a curva do golpe a quem estiver atento para desviar ou bloquear com magia. Drena mana alto e não mata o oponente de vez, apenas empurra o problema para mais adiante.
+**Efeito narrativo:** Uma marreta de calafate exagerada desce de lado num som oco de sino e despacha o adversário por cima da amurada, longe demais para voltar andando. Quando a poeira baixa, o sujeito só reaparece na peleja seguinte, caindo de mau jeito entre barris e cabos.
+**Custo e limite:** A pancada lenta mostra o arco largo a quem presta atenção para desviar ou bloquear com magia. Drena mana alto e não mata ninguém, apenas joga o problema para mais adiante.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC191
+**Fonte:** criação do jogo
 
 ## RUN-FEI-foto-da-galera — Foto da Galera
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um lampejo barulhento de pólvora e lente de vidro estoura no rosto do alvo, deixando manchas roxas piscando na visão e uma queimadura curta no peito. Quanto mais aliados posam lado a lado no mesmo quadro, mais pesado sai o pipoco da explosão.
-**Custo e limite:** O clarão rápido entra no meio da troca e pode ser apagado por defesa mágica ou troca de alvo. Custa pouquíssimo mana, porém arranha quase nada quando o grupo está miúdo e depende de bando cheio para machucar de verdade.
+**Efeito narrativo:** Um saquinho de pólvora seca e caco de vidro estoura na frente do rosto alheio, largando manchas claras na vista e um chamuscado no peito. Quanto mais marujos do bando se apertam lado a lado atrás do disparo, mais pesado sai o tranco.
+**Custo e limite:** O clarão rápido entra no meio da troca e pode ser apagado por defesa mágica ou troca de alvo. Custa pouquíssimo mana, porém faz cócega com grupo miúdo e pede convés cheio para doer de verdade.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC198
+**Fonte:** criação do jogo
 
 ## RUN-FEI-portal-yordle — Portal Yordle
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um rasgo redondo de folhas verdes e pólen dourado abre-se no ar sobre o convés enquanto o conjurador descarta uma tralha à mão. Pelo arco saltam risadas, botas miúdas e um reforço de chapéu torto recém-chegado para entrar na briga.
-**Custo e limite:** A abertura súbita despeja o recruta na hora sem deixar o rival impedir a passagem. Exige descartar um recurso útil como pedágio, gasta mana moderado e só traz gente pequena de bolso leve, sem controle exato sobre quem aparece.
+**Efeito narrativo:** Uma bugiganga some pela fresta de um alçapão que não devia estar ali, rangendo madeira úmida com cheiro de capim molhado. Pelo buraco sobem risada baixa, botina gasta e um reforço miúdo de bolso vazio pronto para a confusão.
+**Custo e limite:** A abertura súbita bota o recruta em pé antes que o rival feche a passagem. Exige descartar um recurso útil como pedágio, gasta mana médio e nunca deixa escolher quem sai dali.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC200
+**Fonte:** criação do jogo
 
 ## RUN-FEI-horizonte-de-eventos — Horizonte de Eventos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cinco estacas violetas brotam em círculo no chão e esticam paredes negras de energia que prendem qualquer pé descuidado. O alvo principal e os inimigos mais fracos ao redor congelam no lugar, presos em estalo arroxeado que desmancha a investida.
-**Custo e limite:** A jaula rápida ainda dá brecha para contrafeitiço ou avanço antes de os pilares fecharem. Cobra mana pesado e só imobiliza os menores junto com o escolhido, deixando adversários de força elevada livres fora do foco.
+**Efeito narrativo:** Cinco estacas de ferro enegrecido afundam em roda no tabuado e esticam correntes tensas que travam qualquer tornozelo apressado. O alvo escolhido e os inimigos mais fracos ao redor empacam ali mesmo, engolidos por um estalo duro que mata a corrida.
+**Custo e limite:** A cerca rápida ainda abre brecha para contrafeitiço ou avanço antes de as correntes fecharem. Cobra mana pesado e só prende os menores junto do escolhido, deixando os brutos livres fora da roda.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC205
+**Fonte:** criação do jogo
 
 ## RUN-FEI-investida-heroica — Investida Heroica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com ombro firme e grito agudo, um aliado parte como bala contra o inimigo e crava o escudo no estômago alheio. Se o rival aguentar a pancada sem cair no chão, o empurrão o joga tonto contra a parede, incapaz de atacar ou defender.
-**Custo e limite:** O avanço lento exige corredor limpo e denuncia a corrida antes do encontro. Pesa no mana e vira desastre se o alvo inimigo desviar do bote ou contra-atacar com proteção antes do impacto.
+**Efeito narrativo:** De ombro baixo e maxilar travado, um aliado dispara contra o inimigo como proa de casco partindo barril. Se o sujeito aguentar em pé sem cair, bate as costas na antepara e fica zonzo demais para cortar ou aparar.
+**Custo e limite:** A corrida lenta pede passagem limpa e denuncia o bote bem antes do encontro. Pesa no mana e vira vexame se o rival esquivar ou trancar o impacto antes da batida.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC208
+**Fonte:** criação do jogo
 
 ## RUN-FEI-defesa-estressante — Defesa Estressante
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Sob pressão demais, a criatura ou alvo escolhido incha as penas, encolhe a agressividade e vira uma bola teimosa de casca grossa e pata mole. Tanto segura um bruto inimigo reduzindo seu soco quanto blinda um aliado frágil para sobreviver ao pior.
-**Custo e limite:** A reação súbita muda a cena num suspiro, sem chance de defesa mágica prévia. Consome mana intermediário e perde todo o efeito quando a poeira da rodada abaixa, devolvendo o tamanho real ao alvo.
+**Efeito narrativo:** Apertado contra a parede, o alvo encolhe o pescoço, arrepia o pelo ou a barba e vira um torrão teimoso de casca grossa e passo curto. Tanto segura um bruto inimigo murchando a pancada quanto acolchoa um aliado frágil para atravessar o aperto.
+**Custo e limite:** A reação súbita muda o corpo num piscar de olhos, sem chance de defesa mágica prévia. Consome mana intermediário e devolve o tamanho real assim que a poeira da troca abaixa.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC209
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cospe-fogo — Cospe-Fogo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
