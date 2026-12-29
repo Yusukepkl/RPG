@@ -96,7 +96,7 @@
 
   // UI state for segmented unified panels (survives re-renders cleanly)
   const uiSeg = {
-    mecanicas: 'combate' // combate | forja | misterios | sistemico
+    mecanicas: 'combate' // combate | misterios | sistemico
   };
 
   // A Mesa Mestre tem um único console (UVP_CODEX_HUB.renderUnifiedMesa, em 09).
@@ -125,7 +125,7 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 2. PAINEL ÚNICO UNIFICADO DE MECÂNICAS (Combate · Forja · Mistérios · 5 Eixos v5)
+  // 2. PAINEL ÚNICO UNIFICADO DE MECÂNICAS (Combate · Mistérios · 5 Eixos v5), só no modo mestre
   // ---------------------------------------------------------------------------
   function renderUnifiedMecanicas(container) {
     if (!container || !window.UVP_ENGINES_V6) return;
@@ -152,7 +152,6 @@
             '<div class="text-[11px] text-slate-400">Quem afeta quem segue a natureza de cada energia. Cortar um poder interrompe só a energia ativa: o dano físico já causado não volta.</div>' +
             '<div class="flex flex-wrap gap-2 pt-1">' +
               '<button type="button" id="uni-cbt-run" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100 whitespace-nowrap">Resolver turno</button>' +
-              '<button type="button" id="uni-cbt-rest" class="px-3 py-1.5 rounded bg-slate-800 border border-slate-600 text-slate-200 whitespace-nowrap">Descansar</button>' +
             '</div>' +
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
@@ -162,28 +161,6 @@
                 '<div class="text-[11px] text-slate-200 tabular-nums">Dano físico: <strong>' + lastTurn.physicalDamageApplied + '</strong> (preservado) · Fluxo cancelado: ' + (lastTurn.sourceCancelled ? 'sim' : 'não') + '</div>' +
                 '<div class="text-[11px] text-slate-400">' + escHtml(lastTurn.interactionRule || '') + '</div>'
               : '<div class="text-[11px] text-slate-500">Nenhum turno resolvido nesta sessão.</div>') +
-          '</div>' +
-        '</div>';
-    } else if (active === 'forja') {
-      const g = v.craft.gauntlet;
-      bodyHtml =
-        '<div class="grid md:grid-cols-2 gap-3">' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
-            '<div class="font-semibold text-slate-100">Desgaste e Manutenção</div>' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">Casco ' + v.craft.wear.hull + '% · Armas ' + v.craft.wear.weapons + '% · Velame ' + v.craft.wear.rigging + '%</div>' +
-            '<div class="flex flex-wrap gap-2 pt-1">' +
-              '<button type="button" id="uni-crf-hull" class="px-3 py-1.5 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 whitespace-nowrap">Reparar casco</button>' +
-              '<button type="button" id="uni-crf-wep" class="px-3 py-1.5 rounded bg-slate-800 border border-slate-600 text-slate-200 whitespace-nowrap">Reparar armas</button>' +
-            '</div>' +
-          '</div>' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
-            '<div class="font-semibold text-slate-100">Receita Multicultural & Manopla Arcana 1/1</div>' +
-            '<div class="text-[11px] text-slate-300">' + Object.keys(CRAFT_MATERIALS.items).map(function (id) { var it = CRAFT_MATERIALS.items[id]; var home = window.UVP_SLICES.findIsland(it.locId); return '<div>' + escHtml(it.name) + ': <strong class="tabular-nums">' + (v.craft.inventory[id] || 0) + '</strong> <span class="text-slate-400">(' + escHtml(home ? home.name : '') + ')</span></div>'; }).join('') + '</div>' +
-            '<div class="text-[11px] text-amber-200">' + escHtml(g.stageNames[g.stage]) + '</div>' +
-            '<div class="flex flex-wrap gap-2 pt-1">' +
-              '<button type="button" id="uni-crf-rec" class="px-3 py-1.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 whitespace-nowrap">Forjar receita</button>' +
-              '<button type="button" id="uni-crf-evo" class="px-3 py-1.5 rounded bg-slate-800 border border-slate-600 text-slate-200 whitespace-nowrap">Evoluir 1/1</button>' +
-            '</div>' +
           '</div>' +
         '</div>';
     } else if (active === 'misterios') {
@@ -217,11 +194,6 @@
               '<div class="p-2.5 rounded bg-slate-950 border border-slate-800"><div class="font-semibold text-emerald-300">Tripulação</div><div class="text-slate-200 tabular-nums">Coesão ' + sys5.crewAgency.cohesion + '%</div><div class="text-[11px] text-slate-400">' + escHtml(sys5.crewAgency.lastAutonomousAct) + '</div></div>' +
               '<div class="p-2.5 rounded bg-slate-950 border border-slate-800"><div class="font-semibold text-rose-300">Diplomacia</div><div class="text-slate-200 tabular-nums">Acordos ' + sys5.diplomacy.activeTreaties + '</div><div class="text-[11px] text-slate-400">' + escHtml(sys5.diplomacy.lastEnvoyNote) + '</div></div>' +
             '</div>' +
-            '<div class="flex flex-wrap gap-2">' +
-              '<button type="button" id="uni-s5-repair" class="px-3 py-1.5 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 whitespace-nowrap">Reparo emergencial</button>' +
-              '<button type="button" id="uni-s5-supply" class="px-3 py-1.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 whitespace-nowrap">Reabastecer víveres</button>' +
-              '<button type="button" id="uni-s5-diplo" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200 whitespace-nowrap">Negociar trégua</button>' +
-            '</div>' +
           '</div>'
         : '<div class="text-slate-400">Resumo sistêmico indisponível.</div>';
     }
@@ -230,12 +202,11 @@
       '<div class="card p-4 space-y-3 border-slate-700/80 text-xs">' +
         '<div class="flex flex-wrap items-center justify-between gap-2">' +
           '<div>' +
-            '<div class="text-[11px] text-slate-400">O estado do bando para a próxima briga</div>' +
-            '<h3 class="font-display text-sm font-semibold text-slate-100">Combate, forja e pistas</h3>' +
+            '<div class="text-[11px] text-slate-400">Testes de combate, casos e motores</div>' +
+            '<h3 class="font-display text-sm font-semibold text-slate-100">Combate e pistas</h3>' +
           '</div>' +
           '<div class="flex flex-wrap gap-1.5" role="group" aria-label="Seções de mecânicas">' +
             '<button type="button" data-uni-mec="combate" aria-pressed="' + (active === 'combate') + '" class="' + segBtnClass(active === 'combate') + '">Combate & Regras</button>' +
-            '<button type="button" data-uni-mec="forja" aria-pressed="' + (active === 'forja') + '" class="' + segBtnClass(active === 'forja') + '">Forja & Manopla 1/1</button>' +
             '<button type="button" data-uni-mec="misterios" aria-pressed="' + (active === 'misterios') + '" class="' + segBtnClass(active === 'misterios') + '">Mistérios</button>' +
             '<button type="button" data-uni-mec="sistemico" aria-pressed="' + (active === 'sistemico') + '" class="' + segBtnClass(active === 'sistemico') + '">Resumo Sistêmico</button>' +
           '</div>' +
@@ -247,28 +218,12 @@
       btn.onclick = () => { uiSeg.mecanicas = btn.getAttribute('data-uni-mec'); renderUnifiedMecanicas(container); };
     });
     const bRun = host.querySelector('#uni-cbt-run');
-    const bRest = host.querySelector('#uni-cbt-rest');
-    const bHull = host.querySelector('#uni-crf-hull');
-    const bWep = host.querySelector('#uni-crf-wep');
-    const bRec = host.querySelector('#uni-crf-rec');
-    const bEvo = host.querySelector('#uni-crf-evo');
-    const bS5R = host.querySelector('#uni-s5-repair');
-    const bS5S = host.querySelector('#uni-s5-supply');
-    const bS5D = host.querySelector('#uni-s5-diplo');
 
     if (bRun) bRun.onclick = () => {
       const r = window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', defenderNullifier: 'anti_magia' });
       safeToast(r.ok ? 'Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.' : r.msg, r.ok ? 'ok' : 'err');
       renderUnifiedMecanicas(container);
     };
-    if (bRest) bRest.onclick = () => { const r = window.UVP_COMBAT_RESOLVER.takeRest(); safeToast(r.ok ? 'O bando descansou até as ' + r.hour + '. Ferimentos permanentes continuam.' : r.msg, r.ok ? 'info' : 'err'); renderUnifiedMecanicas(container); };
-    if (bHull) bHull.onclick = () => { const r = window.UVP_CRAFT_ENGINE.repairPart('hull'); safeToast(r.ok ? ('Casco reparado para ' + r.value + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };
-    if (bWep) bWep.onclick = () => { const r = window.UVP_CRAFT_ENGINE.repairPart('weapons'); safeToast(r.ok ? ('Armas reparadas para ' + r.value + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };
-    if (bRec) bRec.onclick = () => { const r = window.UVP_CRAFT_ENGINE.craftMulticulturalGauntletRecipe(); safeToast(r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };
-    if (bEvo) bEvo.onclick = () => { const r = window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(); safeToast(r.ok ? ('Evoluído: ' + r.label) : r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };
-    if (bS5R) bS5R.onclick = () => { const r = window.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair'); safeToast(r.msg, r.ok ? 'ok' : 'err'); if (typeof updateHeader === 'function') updateHeader(); renderUnifiedMecanicas(container); };
-    if (bS5S) bS5S.onclick = () => { const r = window.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies'); safeToast(r.msg, r.ok ? 'ok' : 'err'); if (typeof updateHeader === 'function') updateHeader(); renderUnifiedMecanicas(container); };
-    if (bS5D) bS5D.onclick = () => { const r = window.UVP_SYSTEMIC_ENGINES.negotiateFactionAction(0); safeToast(r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };
     host.querySelectorAll('[data-uni-clue]').forEach(btn => {
       btn.onclick = () => {
         const id = btn.getAttribute('data-uni-clue');

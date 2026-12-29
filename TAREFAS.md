@@ -119,7 +119,6 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 
 - **Comentários `<!-- dados: ... -->`:** todas as novas entradas `COR-*`..`DET-*` nascem sem comentário de dados para o Claude ligar às coleções do jogo.
 - **Zonas perigosas (`*-ZNP-*`):** implementar suporte de mapa, dificuldade até `SSS`, criaturas nativas e eventos de crise espelhando `GL-013`/`IF-001` (Portal do Inferno) para as `36` zonas (`3` por cultura).
-- **Acervo de criaturas (`src/server/acervoIndex.ts`):** incluir `criatura: 'criatura'` no mapa `KINDS` para indexar os arquivos `public/assets/img/fichas/exp-criatura-*.json`.
 - **Coexistência de laços com Runeterra:** ao mesclar tanto o PR #60 (`RUN-LAC-01..12`) quanto este branch (`<PREF>-LAC-runeterra`), decidir a visão unificada dos 12 pares em `culturas/lacos.md`.
 - **Mecânicas de técnicas especiais:**
   - *Corsários:* recarga atmosférica das **Conchas Dials** (vento/impacto/luz), limite de **Kairouseki** só para frutas (não Haki puro) e três zonas perigosas (`COR-ZNP-triangulo-florian`, `COR-ZNP-impel-down-fossa`, `COR-ZNP-ilha-dos-raios-eternos`).
