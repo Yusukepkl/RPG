@@ -2727,120 +2727,120 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 
 ## RUN-ITM-faz-tudo-5000 — Faz-Tudo 5.000
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficina ambulante de mestres de armas errantes espalhada pelas feiras de sucata do Novo Mundo.
-**Aparência:** Bastão metálico cheio de engates laterais com faca, chave de fenda, gancho curto e serrinha dobrável em volta do punho.
-**História:** Montado num desafio de taberna para provar que uma só peça resolve dez problemas de viagem, virou favorito de lutadores sem paciência para carregar bainha cheia. Sempre falta uma mola, mas o resto aguenta o tranco.
-**Quem usa:** Mestres de improviso, batedores de estrada e marinheiros práticos que odeiam bolsa pesada.
-**Uso:** Permite golpear rápido com pontas diferentes no meio da troca, desorientando quem espera apenas corte reto. Também serve para destravar caixa, cortar corda molhada e apertar dobradiça frouxa no barco.
-**Custo e limite:** Nenhuma peça isolada substitui espada ou machado verdadeiro quando a briga aperta de verdade. A trava central costuma beliscar o dedo se o usuário gira a ponta sem atenção.
-**Fonte:** lor/set6cde/06RU010
+**Origem:** Banca ambulante de remendos nos cais barulhentos de sucata do Novo Mundo.
+**Aparência:** Haste curta de cobre furado com seis peças dobráveis em volta do punho: canivete, saca-rolhas, formão, gancho de vela, alicate torto e liminha fina.
+**História:** Nasceu de uma aposta de mesa entre contramestres que juraram aguentar a travessia inteira com uma peça só no bolso. Sempre falta um parafuso, mas na hora do aperto resolve briga e vazamento de barril na mesma sentada.
+**Quem usa:** Improvisadores de convés, batedores práticos e quem detesta carregar cinco bainhas batendo na coxa.
+**Uso:** Alterna pontas diferentes no meio da troca para confundir quem espera apenas golpe reto. Fora da briga, abre tampa emperrada, corta corda molhada e aperta dobradiça frouxa de escotilha.
+**Custo e limite:** Peça por peça não substitui espada nem machado de verdade quando a chapa engrossa. A trava do meio costuma beliscar o dedo de quem vira o punho com pressa.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-caldeirao-da-dor — Caldeirão da Dor
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Acampamento de veteranos errantes que atravessam as rotas secas do Novo Mundo.
-**Aparência:** Caldeirão de ferro fundido fundo com duas alças grossas e fundo amassado pelo uso em fogueira e cabeça dura.
-**História:** Quando o cozinheiro do bando foi acordado por saqueadores antes do ensopado ferver, virou a panela e resolveu o cerco com duas batidas secas. Até hoje a peça mistura cheiro de alho queimado com amassado de elmo.
-**Quem usa:** Cozinheiros valentes, escudeiros improvisados e guerreiros que não dispensam boa refeição depois da briga.
-**Uso:** Bate como maça larga para atordoar e empurrar inimigos com impacto pesado, além de servir como escudo improvisado na frente do peito. Acabada a luta, volta para o fogo com água e osso.
-**Custo e limite:** Pesado demais para balançar seguido sem cansar o pulso e o ombro. Se racha contra machado pesado, vaza caldo pela fenda e obriga a tripulação a comer biscoito seco.
-**Fonte:** lor/set6cde/06RU012
+**Origem:** Acampamento de velhos tripulantes que cruzam as estradas secas do Novo Mundo.
+**Aparência:** Tacho fundo de ferro fundido com duas alças de argola, tampa presa em corrente curta e fundo cheio de amassados em formato de nariz.
+**História:** Quando saqueadores invadiram a cozinha antes do feijão dar ponto, o cozinheiro virou o tacho e resolveu a cobrança em duas pancadas secas. Até hoje a peça mistura cheiro de alho queimado com risco de capacete.
+**Quem usa:** Cozinheiros de mão pesada, escudeiros improvisados e gente que valoriza boa boia depois da pancada.
+**Uso:** Desce feito maça chata para tontear e empurrar rival, e fecha bem o peito quando usado como escudo. Acabada a confusão, volta para o fogo com água, sal e osso.
+**Custo e limite:** Cansa o ombro e o pulso se balançado por muito tempo seguido. Se rachar em machado pesado, vaza caldo pela fenda e condena a tripulação a biscoito seco até o próximo porto.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-espada-darkin — A Espada Darkin
 `mar: Novo Mundo · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Campos devastados do Novo Mundo, onde o general antigo deixou um rastro de estandartes caídos.
-**Aparência:** Espada-lâmina colossal em metal enegrecido com veios vermelhos vivos, empunhada por um colosso alado moldado de carne tomada.
-**História:** Aqui Aatrox governa por inteiro o corpo de guerra, carregando a fúria de quem busca um adversário capaz de encerrar sua existência. No Novo Mundo, ninguém ousa gritar desafio sem preparar o próprio enterro.
-**Quem usa:** O próprio Aatrox conduz a espada; mortais comuns viram apenas matéria para o próximo corpo.
-**Uso:** Corta o ar em arcos devastadores que partem chãos e refazem o vigor do gigante cada vez que o aço encontra carne. Suas asas negras abrem distância numa arrancada súbita.
-**Custo e limite:** O corpo emprestado apodrece rápido demais sob a pressão do poder e exige troca contínua em meio à batalha. Sob ataques à distância sem parar, o colosso sente o peso de cada passo até desabar.
-**Fonte:** lor/set6cde/06RU026T1
+**Origem:** Terra pisoteada entre estandartes quebrados nas rotas quentes do Novo Mundo.
+**Aparência:** Montante enorme de aço enegrecido com nervura quente no meio, empunhada por um vulto alto de asas secas remendadas com carne tomada.
+**História:** Aqui Aatrox governa inteiro o corpo de guerra, procurando alguém capaz de aguentar sua fúria sem desmanchar no primeiro golpe. No Novo Mundo, ninguém puxa briga com essa silhueta sem antes deixar recado para a família.
+**Quem usa:** O próprio Aatrox leva a lâmina; gente comum vira só remendo para o próximo corpo.
+**Uso:** Abre arcos enormes que racham o chão e devolvem vigor à criatura toda vez que o metal pega carne. As asas largas cortam a distância de um galpão inteiro num salto só.
+**Custo e limite:** O corpo emprestado estraga rápido demais debaixo da pressão e precisa de troca constante no meio da pancadaria. Sob tiro repetido de longe, cada passo pesa até a carcaça ceder.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-amuleto-das-areias — Amuleto das Areias
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Acampamento de peregrinos e mestres de armas acampados nos confins quentes do Novo Mundo.
-**Aparência:** Disco pequeno de argila vidrada e bronze seco preso a cordão de couro áspero, contendo areia avermelhada que se move sem vento.
-**História:** Talhado sobre ruínas velhas deixadas por caravanas perdidas perto dos Campos de Batalha Darkin, o amuleto ganhou fama por fazer sentinelas inexperientes recuarem antes da briga começar. Ninguém o guarda junto da bússola para não embaralhar o norte.
-**Quem usa:** Batedores solitários, duelistas secos e viajantes do deserto que preferem assustar antes de sacar a lâmina.
-**Uso:** Ao ser balançado contra a luz, espalha um assobio baixo e poeira fria que faz adversários hesitantes tremerem o pulso e perderem a firmeza na guarda. Facilita abrir passagem sem derramar suor à toa.
-**Custo e limite:** Não oferece defesa material contra seta ou facada dada por quem não teme mau agouro. Se o vidro trinca em queda dura e a areia escorre fora, o charme evapora no mesmo dia.
-**Fonte:** lor/set6cde/06RU028
+**Origem:** Pouso de mercadores e vigias montado nas margens quentes perto dos Campos de Batalha Darkin.
+**Aparência:** Frasco chato de barro vidrado preso em cordão áspero de linho, cheio de areia fina vermelha que corre para o lado errado quando o vento para.
+**História:** Achado por carregadores do Novo Mundo em volta dos Campos de Batalha Darkin, virou moda porque faz sentinela novo dar meia-volta antes mesmo da briga abrir. Ninguém pendura junto da bússola para não deixar a agulha boba.
+**Quem usa:** Batedores solitários, duelistas secos e viajantes que preferem assustar antes de tirar a arma da bainha.
+**Uso:** Balançado contra o sol, solta chiado seco e poeira fria que faz oponente nervoso tremer o punho e soltar a guarda. Facilita abrir passagem sem suar a camisa.
+**Custo e limite:** Não apara tiro nem facada de quem não tem medo de assombração. Se o barro racha numa queda feia e a areia escapa, vira apenas um caco pendurado no pescoço.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-peixada — Peixada
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Fogueira de pescadores veteranos e espadachins improvisadores na costa do Novo Mundo.
-**Aparência:** Peixe enorme defumado e enrijecido em salmoura grossa, com cabo de madeira enfiado nas guelras e tiras de couro amarradas na cauda.
-**História:** Começou como brincadeira num acampamento sem ferro suficiente depois de um temporal perto dos Campos de Batalha Darkin, quando um mestre de armas derrubou dois saqueadores com o jantar. O apelido pegou e hoje todo aprendiz duvida até sentir o peso na têmpora.
-**Quem usa:** Marujos parrudos, brigões bem-humorados e mestres que provam técnica com qualquer coisa à mão.
-**Uso:** O corpo denso e duro desce com pancada esmagadora capaz de quebrar guarda frouxa e atropelar quem tenta aparar com escudo fino. O cheiro forte de salmoura ainda desconcerta oponente descuidado na primeira rodada.
-**Custo e limite:** A pele grossa atrai cães vadios, gaivotas e ratos de porão onde quer que o dono durma. Sob calor úmido demais, o peixe amolece e perde tanto a rigidez quanto a graça.
-**Fonte:** lor/set6cde/06RU029
+**Origem:** Fogueira de pescadores velhos na costa arenosa perto dos Campos de Batalha Darkin.
+**Aparência:** Bacalhau inteiro seco no sol até endurecer feito tábua de carvalho, com cabo de remo enfiado na boca e tira de lona enrolada no rabo.
+**História:** Começou por falta de ferro depois de um temporal no Novo Mundo perto dos Campos de Batalha Darkin, quando um mestre derrubou dois ladrões com a janta. Todo aprendiz ri na primeira vez e para de rir depois de levar no ouvido.
+**Quem usa:** Marujos largos de braço, brigões de bom humor e veteranos que gostam de vencer com qualquer coisa à mão.
+**Uso:** O peso seco desce duro demais para guarda mole e atravessa escudo fino sem dó. O cheiro forte de salmoura ainda desconcentra rival metido a cheiroso logo no início.
+**Custo e limite:** Junta gato de porto, gaivota e rato de porão em qualquer lugar onde o dono dorme. Em clima abafado e úmido, o bicho amolece e perde tanto o golpe quanto a piada.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-rastelo-renovado — Rastelo Renovado
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Galpão de ferramentas reformadas por veteranos de guerra estabelecidos nas bordas do Novo Mundo.
-**Aparência:** Rastelo longo de madeira avermelhada reforçado com dentes triangulares de aço forjado e empunhadura envolta em pano escuro.
-**História:** Quando um antigo soldado desistiu da lança para cuidar da horta perto dos Campos de Batalha Darkin, bastou uma incursão noturna para ele soldar ferro velho nas pontas do rastelo. A peça acabou copiada por vigias de toda a estrada.
-**Quem usa:** Patrulheiros de aldeia, guardas de muro e lutadores versáteis que preferem distância média.
-**Uso:** Os dentes curvos travam lâminas inimigas, puxam tornozelos em fuga e ajudam o vigia a manter o olho vivo durante emboscada no mato. Ainda funciona para limpar brita, feno e restos de acampamento antes de partir.
-**Custo e limite:** Os ganchos agarram fácil em raízes e redes se o dono errar o balanço no escuro. Contra uma espada longa batida de cima com força, o cabo fino de madeira racha logo abaixo do ferro.
-**Fonte:** lor/set6cde/06RU030
+**Origem:** Alpendre de ferramentas remendadas perto dos Campos de Batalha Darkin, nas bordas do Novo Mundo.
+**Aparência:** Forcado comprido de madeira de ipê com cinco dentes chatos de ferro torto soldados em barra grossa e cabo envolto em pano alcatroado.
+**História:** Quando um veterano cansou de lança para cuidar de horta junto dos Campos de Batalha Darkin, bastou um susto noturno para ele soldar ponta velha no forcado. Virou cópia comum nos portões de fazenda da região.
+**Quem usa:** Guardas de aldeia, vigias de portão e gente que prefere segurar encrenca a dois passos do peito.
+**Uso:** Os dentes travam lâmina inimiga, puxam perna de fujão e ajudam a vigiar mato alto no escuro. Na folga, limpa cascalho e palha antes do acampamento levantar.
+**Custo e limite:** Engata fácil em raiz e rede quando girado sem espaço. Se levar pancada pesada de cima para baixo, a madeira abaixo do ferro abre racha na hora.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-autoridade-do-pastoreio — Autoridade do Pastoreio
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Pastos secos e pedregosos mantidos por antigos guerreiros errantes nas fronteiras do Novo Mundo.
-**Aparência:** Cajado grosso de carvalho escuro com gancho largo de bronze na ponta, chocalho amarrado ao centro e marcas profundas de estrada.
-**História:** Nascido nas mãos de um pastor cansado de perder o rebanho para ladrões e feras perto dos Campos de Batalha Darkin, o bastão virou símbolo de marcha sem volta. Quem o carrega aprende cedo que recuar custa mais que bater primeiro.
-**Quem usa:** Batedores obstinados, guias de tropa e combatentes agressivos que não desperdiçam fôlego fechando defesa.
-**Uso:** Apoia avanços firmes em terreno ruim e entrega pancadas pesadas que empurram o rival de lado com o gancho curvo. O ritmo do chocalho ajuda o grupo a manter o passo firme na arrancada.
-**Custo e limite:** Não foi pensado para parar estocadas ou defender companheiros atrás das costas, deixando o portador totalmente aberto na retranca. Se o gancho prende num galho durante a corrida, torce o pulso na hora.
-**Fonte:** lor/set6cde/06RU031
+**Origem:** Pasto seco e cheio de pedra guardado por ex-marinheiros perto dos Campos de Batalha Darkin.
+**Aparência:** Vara pesada de nogueira descascada com gancho chato de ferro no topo, sino pequeno de lata amarrado no meio e punho lustrado pelo suor.
+**História:** Nasceu no braço de um pastor cansado de perder cabra para ladrão nas trilhas do Novo Mundo junto dos Campos de Batalha Darkin. Quem segura aprende depressa que recuar custa mais caro que bater primeiro.
+**Quem usa:** Guias teimosos, batedores de passo duro e lutadores que não gastam fôlego fechando defesa.
+**Uso:** Firma a subida em chão ruim e desce golpes que empurram rival de lado com o gancho. A batida do sino ajuda o grupo a manter o ritmo sem olhar para trás.
+**Custo e limite:** Não foi feita para aparar estocada nem proteger quem vem atrás, deixando o dono aberto na retranca. Se o gancho prende em galho durante a corrida, torce o pulso na hora.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-molinete-de-combate — Molinete de Combate
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Cais pedregoso e ranchos de pesca que abastecem expedições no Novo Mundo.
-**Aparência:** Vara curta e grossa de bambu encapado em aço, carretilha de bronze com manivela reforçada e gancho triplo de pesca na linha.
-**História:** Adaptada por um pescador que se cansou de ver piratas cortarem sua rede junto aos Campos de Batalha Darkin, a peça junta truque de mar com força de cabo. Entre mestres errantes, virou recurso certeiro contra inimigo que insiste em fugir.
-**Quem usa:** Pescadores guerreiros, caçadores de fuga e tripulantes que adoram enganchar alvo distraído.
-**Uso:** Lança o anzol grosso à média distância para fisgar manga, escudo ou alça de bolsa e puxar o adversário fora do equilíbrio. Quando enrolada firme, a haste aguenta golpe seco como bastão curto.
-**Custo e limite:** A linha de arame torce e dá nó cego se for lançada no meio de árvores ou mastros lotados. Se um oponente parrudo segura o anzol e puxa de volta com tudo, derruba o dono de cara no chão.
-**Fonte:** lor/set6cde/06RU033
+**Origem:** Trapiche de pedra e ranchos de pesca que abastecem barcos perto dos Campos de Batalha Darkin.
+**Aparência:** Caniço grosso de bambu envernizado com carretilha de ferro enferrujado, linha de arame fino e garateia larga sem farpa pequena.
+**História:** Um pescador irritado com pirata cortando rede perto dos Campos de Batalha Darkin trocou o barbante por arame de âncora. Virou truque comum no Novo Mundo contra fujão de perna comprida.
+**Quem usa:** Pescadores brigões, caçadores de fugitivo e marujos que gostam de pescar alvo distraído.
+**Uso:** Joga o gancho à meia distância para fisgar manga, escudo ou alça de bolsa e arrancar o sujeito do passo. Com o fio recolhido, a haste aguenta golpe seco feito bastão curto.
+**Custo e limite:** O arame embola e dá nó feio se jogado no meio de cordame ou árvore fechada. Se um grandalhão segurar a garateia e puxar com força, leva o dono de cara na tábua.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-frigideira-da-dor — Frigideira da Dor
 `mar: Novo Mundo · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Barraca de cozinha móvel que acompanha os errantes nos acampamentos do Novo Mundo.
-**Aparência:** Frigideira funda e grossa de ferro negro batido, cabo comprido rebitado com tira de couro cru e fundo coberto de marcas redondas.
-**História:** Forjada espessa demais para fritar rápido e pesada demais para esquecer na mesa, salvou a cabeça de um cozinheiro em meio a brigas nos Campos de Batalha Darkin. O estalo metálico dela ecoando num elmo virou anedota conhecida em todo porto.
-**Quem usa:** Cozinheiros de navio, escudeiros improvisados e lutadores práticos que valorizam ferro teimoso.
-**Uso:** Funciona como broquel robusto para absorver facadas e impactos curtos enquanto rebate golpes no queixo do agressor com uma virada limpa de pulso. Em calma, resolve o café da manhã do bando inteiro.
-**Custo e limite:** Cansa o antebraço depressa quando erguida à frente por muito tempo e deixa pernas descobertas. O metal oleoso escorrega fácil da mão molhada de chuva se o couro do cabo estiver gasto.
-**Fonte:** lor/set6cde/06RU034
+**Origem:** Cozinha de carroça que acompanha batedores perto dos Campos de Batalha Darkin.
+**Aparência:** Chapa funda de ferro martelado com cabo comprido rebitado em placa dupla, mancha eterna de banha e um amassado raso feito por ponta de faca.
+**História:** Grossa demais para fritar rápido e pesada demais para largar na mesa, segurou a nuca de um cozinheiro em confusão nos Campos de Batalha Darkin. O estalo seco dela batendo em capacete virou história repetida nos cais do Novo Mundo.
+**Quem usa:** Cozinheiros de barco, escudeiros improvisados e brigões que confiam mais em ferro grosso que em esgrima.
+**Uso:** Cobre bem o rosto feito broquel contra facada e devolve a pancada no queixo na volta do pulso. Fora da briga, frita posta para a tripulação inteira sem empenar.
+**Custo e limite:** Pesa no antebraço depois de alguns minutos parada na frente e deixa a canela descoberta. Cabo ensopado de chuva e gordura escorrega fácil se o couro já estiver gasto.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-as-carniceiras-darkin-2 — As Carniceiras Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Círculo de areia tingida de rubro junto à Capital do Disco Solar, em Shurima, quando a vontade presa venceu.
-**Aparência:** Figura esbelta e monstruosa de braços alongados e olhos acesos em violeta, agitando as foices-correntes soldadas diretamente aos pulsos.
-**História:** Esta é a forma desperta de Xolaani, a Tecelã de Sangue, depois que as lâminas dobraram a carne do hospedeiro na Grand Line. Antigos rivais recuam ao reconhecer o mesmo canto macio com que ela costuma dobrar até outros seres presos em metal.
-**Quem usa:** Somente Xolaani governa essa aparição; quem já tocou as correntes vira extensão da vontade dela.
-**Uso:** Tece fios invisíveis de sangue para erguer servos tombados, arrancar vitalidade de ferimentos próximos e obrigar inimigos fracos a obedecerem à força. A cada corpo dominado na praça, a criatura ganha porte mais alto.
-**Custo e limite:** A ânsia de controlar tudo transforma cada aliado perto em marionete e atrai ódio imediato de qualquer guerreiro livre. Sob golpes limpos que partem a ligação com as vítimas, perde ritmo e fôlego.
-**Fonte:** lor/set6cde/06SH004T4
+**Origem:** Cova de areia tingida perto de Shurima, no dia em que a corrente venceu o dono.
+**Aparência:** Figura alta e magra de braços compridos e olhar cinza, girando os ganchos soldados direto nos ossos dos pulsos.
+**História:** É o despertar inteiro de Xolaani, a Tecelã de Sangue, depois que os Ganchos de Abate Salgado engoliram a vontade do portador na Grand Line. Até velhos rivais em Shurima dão passo para trás só de ouvir o arrastar macio das correntes.
+**Quem usa:** Só Xolaani, a Tecelã de Sangue governa a aparição; quem encosta na corrente vira extensão da mão dela.
+**Uso:** Puxa fios de sangue para erguer gente caída, sugar vigor de ferimento aberto e obrigar inimigo fraco a marchar à força. Quanto mais corpos domina na praça, mais alta e pesada fica.
+**Custo e limite:** A pressa de mandar em tudo vira cada aliado próximo em marionete e atrai ódio imediato de qualquer banda livre. Golpe limpo que corta o fio com as vítimas quebra o fôlego dela.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-tesouro-das-areias — Tesouro das Areias
 `mar: Grand Line · sistema: mana · rank: S · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Câmara soterrada sob colunas partidas da Capital do Disco Solar, em Shurima.
-**Aparência:** Arco de braço e lâmina cerimonial banhados em ouro envelhecido, incrustados com pedras turquesa e faixas finas de linho seco.
-**História:** Resgatada da poeira de um palácio esquecido na Grand Line, a peça mistura enfeite de soberano antigo com corte surpreendentemente sério. Mercadores disputam cada exemplar intacto para vender a capitães que gostam de mostrar poder antes do duelo.
-**Quem usa:** Exploradores de ruína, nobres de caravana e campeões que buscam equilíbrio entre brilho e serventia.
-**Uso:** Empresta firmeza na empunhadura e um brilho dourado discreto que realça presença e confiança diante de multidões ou tropas cansadas. Ainda abre selos antigos de pedra e serve como prova de linhagem em bazar distante.
-**Custo e limite:** Chama atenção demais em viela apertada e faz qualquer ladrão de estrada seguir o rastro do dono. O ouro trabalhado entorta em choque direto contra martelo ou machado bruto de guerra.
-**Fonte:** lor/set6cde/06SH031
+**Origem:** Sala enterrada sob colunas quebradas nos portos antigos de Shurima.
+**Aparência:** Braçadeira larga de latão escovado ligada a uma adaga curva de fio fino, com pastilhas de vidro azul claro e fita de linho seco.
+**História:** Tirada da poeira de um depósito velho de Shurima e levada à Grand Line, a peça mistura enfeite de rico com corte sério de trabalho. Mercador paga caro para vender a capitão que gosta de mostrar brilho antes da briga.
+**Quem usa:** Escoltadores de caravana, ricos de convés e duelistas que gostam de junta firme e boa aparência.
+**Uso:** Firma o pulso no golpe e solta brilho discreto que ajuda a impor respeito diante de tripulação cansada. Serve também para abrir trinco antigo de pedra e provar linhagem em mercado de longe.
+**Custo e limite:** Chama olho grande em rua apertada e atrai ladrão de bolsa por todo trapiche. O latão macio entorta se levar martelada ou machado bruto de frente.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-alabarda-darkin-2 — A Alabarda Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Costa quebrada sob névoa espessa em Helia Arruinada, no instante em que a alabarda ergueu seu dono morto.
-**Aparência:** Guerreiro alado colossal de placas negras e peito fendido em brasa vermelha, brandindo a alabarda soldada à própria garra.
-**História:** Aqui Taarosh despertou por completo na Grand Line, usando os restos do saqueador de Helia como novo corpo de batalha sobre as ondas. Sua asa partida varre a neblina enquanto ecos antigos se erguem de baixo das pedras molhadas.
-**Quem usa:** Nenhum mortal empunha essa forma; Taarosh age sozinho e arrasta todos ao redor para a ruína.
-**Uso:** Plana baixo sobre fileiras inimigas e desfere golpes largos capazes de partir navio menor ao meio, acordando sombras antigas da própria névoa para marchar junto. A carcaça aguenta tiros pesados sem perder impulso.
-**Custo e limite:** Longe de ruínas antigas e névoa fria, o corpo alado perde apoio rápido e sente cada ferimento com mais demora para fechar. Se a vontade presa perde o último resquício de hospedeiro, a alabarda torna a afundar quieta.
-**Fonte:** lor/set6cde/06SI007T4
+**Origem:** Costa quebrada sob névoa fria nas Ilhas das Sombras, quando o pique ergueu o corpo do ladrão.
+**Aparência:** Figura alta de costas largas coberta por chapas de ferro podre e asas rasgadas de lona cinzenta, com o pique fundido à garra direita.
+**História:** Quando o Pique do Charco Branco tomou de vez quem o tirou da lama na Grand Line, levantou as asas e saiu varrendo a neblina das Ilhas das Sombras. Até peixe de baía some quando a sombra cruza a arrebentação.
+**Quem usa:** Ninguém comanda essa coisa; ela age por conta própria e leva todo mundo em volta para o fundo.
+**Uso:** Desce rasante sobre fileira fechada e solta golpes largos capazes de rachar casco pequeno, acordando ecos ruins do chão molhado para marchar junto. A lata grossa aguenta tiro pesado sem recuar.
+**Custo e limite:** Longe de charco antigo e neblina espessa, as asas pesam e cada corte demora mais para fechar. Se perder o último resto de corpo tomado, o pique volta a afundar quieto na lama.
+**Fonte:** criação do jogo

@@ -200,6 +200,106 @@
     "RUN-ITM-o-arco-darkin": {
       "nome": "Arco da Corda Partida",
       "trocar": []
+    },
+    "RUN-ITM-faz-tudo-5000": {
+      "nome": "Trambique de Convés",
+      "trocar": []
+    },
+    "RUN-ITM-caldeirao-da-dor": {
+      "nome": "Panela de Boca Larga",
+      "trocar": []
+    },
+    "RUN-ITM-a-espada-darkin": {
+      "nome": "Montante da Asa Queimada",
+      "trocar": []
+    },
+    "RUN-ITM-amuleto-das-areias": {
+      "nome": "Ampulheta de Barro Vermelho",
+      "trocar": []
+    },
+    "RUN-ITM-peixada": {
+      "nome": "Bacalhau de Pancada",
+      "trocar": []
+    },
+    "RUN-ITM-rastelo-renovado": {
+      "nome": "Forcado de Beira de Muro",
+      "trocar": []
+    },
+    "RUN-ITM-autoridade-do-pastoreio": {
+      "nome": "Cajado de Chocalho Grosso",
+      "trocar": []
+    },
+    "RUN-ITM-molinete-de-combate": {
+      "nome": "Vara de Fisgar Trapaceiro",
+      "trocar": []
+    },
+    "RUN-ITM-frigideira-da-dor": {
+      "nome": "Frigideira de Calafate",
+      "trocar": []
+    },
+    "RUN-ITM-as-carniceiras-darkin-2": {
+      "nome": "Tecelã dos Ganchos Salgados",
+      "trocar": []
+    },
+    "RUN-ITM-tesouro-das-areias": {
+      "nome": "Adaga de Duna Velha",
+      "trocar": []
+    },
+    "RUN-ITM-a-alabarda-darkin-2": {
+      "nome": "Vigia do Charco Branco",
+      "trocar": []
+    },
+    "RUN-BST-plumageiro-rastreador": {
+      "nome": "Saracura de Bico Curvo",
+      "trocar": []
+    },
+    "RUN-BST-precursora-de-rapina": {
+      "nome": "Gavião de Penhasco Claro",
+      "trocar": []
+    },
+    "RUN-BST-poro-valente": {
+      "nome": "Ouriço-de-Lã Fardado",
+      "trocar": []
+    },
+    "RUN-BST-poro-solitario": {
+      "nome": "Lontra-de-Neve Solta",
+      "trocar": []
+    },
+    "RUN-BST-filhote-de-yeti": {
+      "nome": "Filhote de Gigante-da-Lapa",
+      "trocar": []
+    },
+    "RUN-BST-tropa-de-elnuks": {
+      "nome": "Manada de Boi-da-Neve",
+      "trocar": []
+    },
+    "RUN-BST-lobo-das-glacipresas": {
+      "nome": "Lobo-Serrado de Geada",
+      "trocar": []
+    },
+    "RUN-BST-falcao-dos-pressagios": {
+      "nome": "Peneira-da-Neve",
+      "trocar": []
+    },
+    "RUN-BST-garreroz-alfa": {
+      "nome": "Quebra-Tora de Geada",
+      "trocar": []
+    },
+    "RUN-BST-elnuk-bovino": {
+      "nome": "Boi-Lã de Trenó",
+      "trocar": []
+    },
+    "RUN-BST-yeti-ancestral": {
+      "nome": "Velho Gigante-da-Lapa",
+      "trocar": []
+    },
+    "RUN-BST-coracao-da-fofuteia": {
+      "nome": "Novelo de Lontra-de-Neve",
+      "trocar": []
+    },
+    "RUN-BST-lobo-espreitador": {
+      "nome": "Lobo Ronda-Fogueira",
+      "trocar": []
     }
   }
 }
