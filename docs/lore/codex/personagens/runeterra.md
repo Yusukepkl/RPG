@@ -4689,303 +4689,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-olho-do-dragao — Olho do Dragão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Monja observadora de Ionia que medita nas varandas altas prevendo movimentos de combate e preparando pequenos amuletos de calma para feridos.
-**Aparência:** Mulher esguia de venda leve clara amarrada acima das sobrancelhas, quimono branco limpo com detalhes rubros e duas esferas de madeira girando na palma.
+**Papel:** Observa o balanço do vento nos terraços de Placidium de Navori, lendo o erro de postura dos aprendizes e preparando compressa de erva para corte e torção.
+**Aparência:** Mulher madura de coque grisalho preso por grampo de madeira, manto cinza-azulado sem adorno e um pequeno sino de barro amarrado no punho.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Monja vidente da Ordem de Shojin em Ionia alinhada a Lee Sin, Karma e Yunara; guia Garras e Escamas do Dragão com previsões serenas contra ataques de Noxus e da Ordem das Sombras.
-**Voz:** Suave e certeira, aponta o erro de postura de alguém mesmo de olhos quase fechados. Para o giro das esferas na mão e inclina levemente a cabeça.
-**Fonte:** lor/set2/02IO003
-- "Teu ombro direito sobe antes de cada ataque. Enquanto não acalmar a pressa, qualquer aluno daqui lê teu golpe antes de sair."
+**Laços:** Acompanha o trabalho de Lee Sin, Karma e Yunara em Ionia; orienta Escamas do Dragão e outros discípulos quando patrulhas de Noxus ou a Ordem das Sombras rondam os terraços.
+**Voz:** Baixa e direta, aponta vício de ombro ou passo curto sem erguer a voz. Para o badalo do sino com o polegar e inclina a testa em direção ao adversário.
+**Fonte:** criação do jogo
+- "Teu joelho abre antes do punho sair. Enquanto não segurar essa pressa, até aluno novo derruba teu golpe no meio do caminho."
 
 ## RUN-CRT-chifres-do-dragao — Chifres do Dragão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterano de bastão longo das serras de Ionia que patrulha pontes de pedra derrubando saqueadores com golpes duplos precisos sem matar quem se rende.
-**Aparência:** Homem maduro de cabelo grisalho preso em coque, manto escuro simples, sandálias firmes e um bastão comprido de madeira polida nas duas mãos.
+**Papel:** Guarda as passarelas de pedra nas gargantas de Placidium de Navori derrubando assaltante teimoso com pancada dupla de vara sem estender a briga além da conta.
+**Aparência:** Homem calvo de ombros secos, túnica bege remendada na barra, sandálias de palha trançada e uma vara grossa de cedro ferrada na ponta.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Veterano de bastão da Ordem de Shojin em Ionia, colega mais velho de Lee Sin e instrutor de Garras do Dragão; defende pontes montanhosas contra salteadores da Irmandade Navori e patrulhas noxianas.
-**Voz:** Grave e direta, oferece sempre uma única chance de recuo educado antes de girar o bastão. Bate a ponta da madeira duas vezes na pedra da ponte.
-**Fonte:** lor/set2/02IO004
-- "Essa ponte é estreita demais pra nós dois passarmos brigando. Larga o saque aqui ou desce pro rio de cabeça."
+**Laços:** Colega antigo de Lee Sin e instrutor exigente de Garras do Dragão em Ionia; barra salteadores da Irmandade Navori e tropas de fora nas pontes da serra.
+**Voz:** Seca e comedida, dá sempre um aviso educado antes de varrer os pés do intruso. Testa o peso do cedro batendo a ponteira de ferro duas vezes na laje.
+**Fonte:** criação do jogo
+- "A ponte só cabe um por vez e eu cheguei cedo. Deixa a trouxa no chão ou toma banho frio lá embaixo no rio."
 
 ## RUN-CRT-o-leviata — O Leviatã
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Navio de guerra blindado ligado ao alto comando de Swain que cruza oceanos disparando canhões pesados de proa para anunciar chegada oficial de Noxus.
-**Aparência:** Couraçado negro colossal de chapas de ferro rebitadas, bandeiras vermelhas enormes rasgando o vento e baterias laterais prontas atrás das escotilhas.
+**Papel:** Navio blindado de guerra atracado à voz de Swain que fecha entradas de porto à força e dispara artilharia de proa anunciando bloqueio de Noxus.
+**Aparência:** Galera larga de casco cinza-chumbo, toldos de lona ocre sobre o convés superior, castelo de popa baixo e esporão de bronze chato cortando a água.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Encouraçado de guerra principal da frota de Jericho Swain em Noxus; transporta tropas do Trifarix, do Capitão Farron e da Demolidora Imperial para impor o peso do império sobre Ionia e Demacia.
-**Voz:** Fala pela buzina grave de ferro e pela voz seca do oficial de convés anunciando bloqueio naval no porto. O casco blindado empurra a água escura fazendo todos os botes balançarem.
-**Fonte:** lor/set2/02NX001
-- "Atenção no cais! O Leviatã assumiu o controle da barra — todo navio sem salvo-conduto baixa a vela agora mesmo!"
+**Laços:** Nave de bandeira ligada a Swain em Noxus; leva equipamentos de cerco, escolta a Demolidora Imperial e leva ordens diretas do Capitão Farron nas costas de Ionia e Demacia.
+**Voz:** Se expressa pelo apito grave da caldeira e pela ordem seca do sargento na proa. O arrasto do casco empurra onda larga fazendo todo bote encostado bater na pedra.
+**Fonte:** criação do jogo
+- "Aviso na barra! O Leviatã assumiu a passagem — barco sem salvo-conduto recolhe o pano antes do terceiro apito!"
 
 ## RUN-CRT-aurok-chifreluzente — Aurok Chifreluzente
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lidera cargas de infantaria pesada pelas fronteiras noxianas derrubando portões de madeira e abrindo espaço para as carroças de cerco passarem.
-**Aparência:** Minotauro colossal de chifres polidos presos em anéis de latão, armadura escura gasta no peito e um martelo de guerra enorme apoiado no ombro.
+**Papel:** Empurra a primeira linha de infantaria em campanhas de Bastião Imortal (Noxus), estourando portão de madeira para a passagem do equipamento pesado.
+**Aparência:** Touro bípede malhado de branco e marrom, chifres curtos serrados, colete de chapas de bronze escovado e maça de corrente presa ao pulso esquerdo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Minotauro veterano que serve voluntariamente na frente pesada da Legião de Noxus sob Darius e Swain; abre caminho para o Devasta-Cidades e encara o desprezo de minotauros rebeldes como Alistar.
-**Voz:** Grossa e firme, fala curto sem perder a calma mesmo no meio de gritaria de cerco. Bate os cascos pesados na pedra soltando faísca seca.
-**Fonte:** lor/set2/02NX002
-- "Afasta da barricada que o primeiro golpe vai levantar lasca longe. Quem segurar escudo ali cai junto com a porta."
+**Laços:** Engrossa a dianteira pesada da Legião de Ferro de Noxus sob Darius e Swain; abre brecha para o Devasta-Cidades e convive com a raiva aberta de rebeldes como Alistar.
+**Voz:** Grossa e calma demais para quem arromba portão, nunca desperdiça ar gritando palavra solta. Bate o cabo da maça no peito avisando que vai correr.
+**Fonte:** criação do jogo
+- "Sai da frente dessa tranca que a madeira já tá podre. Quem insistir em segurar vai junto pro meio do pátio."
 
 ## RUN-CRT-demolidora-imperial — Demolidora Imperial
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Carrega pólvora seca e toras de ferro nas expedições noxianas derrubando torres de vigia antes que o sino da ilha consiga tocar.
-**Aparência:** Mulher robusta de cabelo preso curto, avental de couro chamuscado sobre cota cinza e um pequeno barril com pavio preso ao quadril.
+**Papel:** Planta carga seca e cunha de ferro nos alicerces de torre inimiga a serviço de Bastião Imortal (Noxus) antes que o alarme do porto toque.
+**Aparência:** Mulher alta e magra de cabelo ruivo trançado para trás, luvas de raspa grossa, bolsa de lona cheia de cunhas e um cinzel pesado de pedreiro no cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Especialista em explosivos das campanhas de Jericho Swain em Noxus; atua à frente d'O Leviatã e do Devasta-Cidades demolindo torres costeiras de Demacia e fortalezas de Ionia.
-**Voz:** Prática e bem-humorada de um jeito bruto, elogia parede bem feita logo antes de pôr fogo na base dela. Raspa um fósforo grosso na fivela do cinto.
-**Fonte:** lor/set2/02NX004
-- "Pedra bem assentada dá gosto de derrubar! Tira os cavalos de perto que eu já achei a rachadura certa."
+**Laços:** Atua sob o plano de cerco de Swain em Noxus; abre o chão diante d'O Leviatã e do Devasta-Cidades para derrubar guaritas costeiras de Demacia e Ionia.
+**Voz:** Alegre de um jeito torto e muito prática, elogia alvenaria caprichada logo antes de derrubá-la. Bate a ponta do cinzel no reboco procurando o ponto oco.
+**Fonte:** criação do jogo
+- "Argamassa bem feita dá prazer de quebrar! Tira os cavalos de perto da base que a junta da direita já abriu."
 
 ## RUN-CRT-balista-de-ferro — Balista de Ferro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guarnição noxiana de artilharia que monta uma besta gigante sobre rodas para furar cascos e torres costeiras a longa distância.
-**Aparência:** Três soldados suados ajustando cordas grossas de aço numa balista escura com virotes do tamanho de remos empilhados ao lado.
+**Papel:** Opera uma besta sobre carreta pesada a serviço de Bastião Imortal (Noxus) para furar borda de navio e travessão de muralha de longe.
+**Aparência:** Três cabos de artilharia puxando carreta de madeira escura com cabo de cânhamo encerado e setas compridas de ponta chata empilhadas num engradado.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Guarnição de artilharia da Legião de Noxus que apoia as cargas de Aurok Chifreluzente e do Capitão Farron; fura muralhas da Vanguarda Destemida de Demacia sob as ordens de Darius.
-**Voz:** Objetiva e gritada, um confere o ângulo do vento enquanto os outros giram a manivela pesada. A trava de ferro estala alto anunciando tiro pronto.
-**Fonte:** lor/set2/02NX005
-- "Sobe dois dedos na alça de mira! Na próxima onda o barco deles entra reto na linha do virote."
+**Laços:** Cobre a distância para as cargas de Aurok Chifreluzente e do Capitão Farron em Noxus; mira diretamente nos escudos da Vanguarda Destemida de Demacia às ordens de Darius.
+**Voz:** Cheia de comando curto gritando medida de vento enquanto rodam a catraca. A tranca metálica estala fundo confirmando a peça armada.
+**Fonte:** criação do jogo
+- "Corrige um palmo pra esquerda por causa da rajada! Quando a popa girar, essa seta atravessa as duas tábuas."
 
 ## RUN-CRT-devasta-cidades — Devasta-Cidades
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tropa de cerco pesado encarregada de operar um canhão comprido sobre trilhos nas campanhas costeiras de Noxus.
-**Aparência:** Armação maciça de ferro negro puxada por bois cansados, cercada por quatro artilheiros cobertos de fuligem carregando bolas de aço.
+**Papel:** Arrasta e dispara um morteiro pesado sobre tábuas reforçadas nas expedições litorâneas de Bastião Imortal (Noxus) para dobrar porto teimoso.
+**Aparência:** Plataforma grossa puxada por duas mulas cinzentas e cercada por quatro serventes de lenço no rosto empurrando um morteiro curto de bronze fundido.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Equipe de canhão pesado subordinada ao alto comando de Swain e Darius em Noxus; avança escoltada pela Balista de Ferro e pela Demolidora Imperial para dobrar portos resistentes.
-**Voz:** Rouca de fumaça de pólvora, trocam ordens curtas para alinhar os calços de madeira sob as rodas. Um deles acende o estopim longo soprando a brasa.
-**Fonte:** lor/set2/02NX006
-- "Calça bem a roda esquerda! Se essa peça pular pro lado no disparo, a gente afunda metade do trapiche."
+**Laços:** Serve na artilharia pesada de Swain e Darius em Noxus; avança sempre coberto pela Balista de Ferro e pela Demolidora Imperial antes do desembarque geral.
+**Voz:** Rouca de pó preto e direta ao ponto, dividem a carga e gritam distância para calçar o eixo direito. Um servente sopra a mecha com a mão em concha.
+**Fonte:** criação do jogo
+- "Trava o calço traseiro antes da brasa descer! Se a carreta der coice pro lado, a gente afunda o trapiche junto."
 
 ## RUN-CRT-montapresa-encouracado — Montapresa Encouraçado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor noxiano que cavalga um javali blindado pelas estradas pedregosas perseguindo mensageiros e abrindo caminho no meio de mato fechado.
-**Aparência:** Cavaleiro baixo de elmo fechado e lança curta montado num javali imenso vestido em chapas amassadas de ferro escuro.
+**Papel:** Corta estrada de pedra e mato baixo em nome de Bastião Imortal (Noxus) montado em queixada feroz para alcançar mensageiros antes da curva.
+**Aparência:** Cavaleiro esguio de chapéu de ferro com aba larga e lança de flâmula branca, montado num queixada cinzento peludo de arreio pregado de tachas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Batedor da Legião de Noxus que abre rotas para o Devasta-Cidades e para a cavalaria de Darius; persegue mensageiros de Demacia e vigias da Irmandade Navori em terreno fechado.
-**Voz:** Áspera e apressada, fala batendo a bota no estribo para segurar a montaria impaciente. O javali raspa o chão com a pata levantando poeira grossa.
-**Fonte:** lor/set2/02NX010
-- "Sai do meio do caminho, feirante! Esse bicho não sabe frear em descida molhada!"
+**Laços:** Abre passagem para o Devasta-Cidades e para a linha montada de Darius em Noxus; caça estafetas de Demacia e vigias da Irmandade Navori nas trilhas de lama.
+**Voz:** Apressada e ríspida, segura a rédea curta xingando o mau humor da montaria. O porco bravo raspa o cascalho bufando vapor pelo focinho.
+**Fonte:** criação do jogo
+- "Tira a carroça da curva agora, mercador! Esse bicho odeia parar em ladeira molhada!"
 
 ## RUN-CRT-mecanica-chefe-zevi — Mecânica Chefe Zevi
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Coordena o turno noturno das docas de carga em Piltover mantendo guindastes, elevadores e barcos a vapor rodando sem atrasar nenhum frete.
-**Aparência:** Mulher madura de macacão azul manchado de graxa, cabelo grisalho preso num lenço vermelho, chave inglesa pesada no ombro e caderneta no bolso.
+**Papel:** Controla o turno da madrugada nos guindastes de Platô do Progresso (Piltover), garantindo que carga suba e caldeira apite sem atraso nem pane.
+**Aparência:** Mulher alta e forte de tranças negras presas com tira de couro, avental de lona amarela sobre camisa de flanela, grifa curta no cinto e relógio de bolso.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Supervisora influente dos guindastes e turnos noturnos das docas de Piltover; colabora com Vi e os Guardiões contra sabotagens de Zaun e negocia fretes sob pressão do Clã Ferros.
-**Voz:** Firme, rápida e sem rodeio, resolve briga de estivador e vazamento de caldeira no mesmo minuto. Bate a chave inglesa de leve numa viga de aço.
-**Fonte:** lor/set2/02PZ002
-- "Sem óleo limpo na engrenagem esse guindaste não levanta nem saco de batata. Troca o pino agora e reclama depois."
+**Laços:** Mantém a engrenagem girando nas docas de Piltover sob olho duro de famílias mercantes; apura sabotagens vindas de Zaun para não atrasar nenhum frete da costa.
+**Voz:** Reta, apressada e prática, desmancha intriga de estivador e vazamento de vapor na mesma frase. Bate o cabo da grifa no suporte de ferro chamando atenção.
+**Fonte:** criação do jogo
+- "Polia seca não levanta nem saco de farelo. Pinga graxa nesse pino agora ou amanhã cedo a gente empurra tudo no braço."
 
 ## RUN-CRT-vigias-da-ronda — Vigias da Ronda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de patrulheiros noturnos que percorre as passarelas altas de Piltover conferindo trancas de armazém e espantando batedores de carteira.
-**Aparência:** Dois guardas em casacos azuis impermeáveis, lanternas de gás acesas na cintura e botas gastas de subir escada o turno inteiro.
+**Papel:** Percorrem as passarelas elevadas de Platô do Progresso (Piltover) conferindo cadeado de galpão e despachando batedor de bolsa na noite úmida.
+**Aparência:** Dois rondantes em gabardinas verdes enceradas, chapéu de abas curtas, bastão de freixo e lampião de azeite preso a uma vara comprida.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Dupla de guardas noturnos subordinada à xerife Caitlyn e a Vi nas passarelas de Piltover; apoia a Mecânica Chefe Zevi nas docas e persegue o Ladrão Quimiopunk e os agentes de Corina Veraza.
-**Voz:** Cansada e companheira, dividem café frio na esquina enquanto conferem quem passou pela ponte. Um deles bate o bastão de leve no corrimão metálico.
-**Fonte:** lor/set2/02PZ005
-- "Tudo quieto na ponte leste, cidadão — só não deixa essa caixa encostada na saída de incêndio."
+**Laços:** Respondem a Caitlyn nas ruas altas de Piltover e ajudam a Mecânica Chefe Zevi no turno fechado das docas; ficam atentos a recados e truques de Corina Veraza.
+**Voz:** Sonolenta mas camarada, repartem chá morno na virada da esquina enquanto anotam horário de ronda. Um deles bate o bastão de leve na grade do corredor.
+**Fonte:** criação do jogo
+- "Passarela leste limpa até agora, amigo. Só arrasta esse engradado pra longe da escada antes da próxima vistoria."
 
 ## RUN-CRT-investigadora-perspicaz — Investigadora Perspicaz
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apura fraudes de seguro, cargas trocadas e sumiços nos escritórios de Piltover montando quadros de horários até achar quem mentiu no depoimento.
-**Aparência:** Moça de óculos estreitos, capa bege seca, lupa dobrável no bolso e dedos manchados de tinta azul de tanto anotar placa de barco.
+**Papel:** Destrincha seguro forjado, troca de caixote e sumiço de manifesto nos escritórios de Platô do Progresso (Piltover) até desmontar mentira de testemunha.
+**Aparência:** Moça alta sem óculos, cabelo curto ruivo, casaco de lã xadrez cinza, caderno de capa dura em couro e giz amarelo preso no bolso da frente.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Detetive dos arquivos de Piltover que trabalha de perto com Caitlyn, Vi e o Investigador Veterano; rastreia fraudes de casas mercantes e ligações secretas com os Barões da Química de Zaun.
-**Voz:** Rápida e certeira, faz perguntas aparentemente bobas que sempre fecham a saída do suspeito. Bate a ponta da caneta no caderno esperando a resposta.
-**Fonte:** lor/set2/02PZ007
-- "Se o teu barco saiu na maré baixa, como é que o recibo do cais foi assinado uma hora antes? Explica direito."
+**Laços:** Confere pistas de perto para Caitlyn e troca nota de porto com o Investigador Veterano em Piltover; segue trilha de dinheiro torto até fundos de armazém em Zaun.
+**Voz:** Veloz e irônica, solta pergunta boba com cara séria só para fechar o cerco no próximo minuto. Gira o giz entre os dedos esperando o sujeito gaguejar.
+**Fonte:** criação do jogo
+- "Engraçado o barco sair na baixa e o papel levar carimbo de maré cheia. Quer contar direito antes que eu risque teu nome?"
 
 ## RUN-CRT-investigador-veterano — Investigador Veterano
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle detetive aposentado pela metade em Piltover que ainda aceita casos difíceis de roubo de oficina usando cachimbo apagado e paciência infinita.
-**Aparência:** Yordle grisalho de chapéu xadrez torto, sobretudo marrom gasto, lupa grande pendurada no pescoço e bigode sempre cheirando a chá forte.
+**Papel:** Aceita quebra-cabeça antigo de roubo em oficina em Platô do Progresso (Piltover), puxando ponta de fio que todo oficial novo deixou passar.
+**Aparência:** Senhor baixinho de bigode ruivo-desbotado, boina redonda de lã cinza, colete de bolsos largos, lente de joalheiro no bolso e xícara de latão na mochila.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Detetive yordle experiente de Piltover, parceiro antigo nas investigações de Caitlyn e mentor informal da Investigadora Perspicaz; segue as pistas de Corina Veraza e de furtos de Hextec.
-**Voz:** Calma, irônica e cheia de causos curtos de casos antigos que sempre batem com a pista atual. Tira a lupa do bolso e examina a lama na sola da tua bota.
-**Fonte:** lor/set2/02PZ010
-- "Barro vermelho na sola quer dizer que alguém andou perto da fundição velha. A pista sempre fala mais alto que o álibi."
+**Laços:** Natural do povo miúdo de Bandópolis, apoiou Caitlyn em investigações velhas em Piltover e hoje dá palpite torto para a Investigadora Perspicaz; fareja os planos de Corina Veraza de longe.
+**Voz:** Mansa, zombeteira e cheia de história velha que estranhamente sempre encaixa no crime da semana. Encosta a lente perto do barro seco na roda da carroça.
+**Fonte:** criação do jogo
+- "Areia grossa misturada com óleo só tem lá perto da comporta norte. A sola do sapato raramente sabe mentir."
 
 ## RUN-CRT-colecionador-da-nunclareira — Colecionador da Nunclareira
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ronda as bordas mortas das Ilhas das Sombras juntando relógios parados, botões de latão e lembranças perdidas deixadas por náufragos.
-**Aparência:** Vulto curvado sob manto cheio de sininhos quebrados, saco úmido arrastando no chão e dedos finos brilhando verde-claro ao mexer em metal velho.
+**Papel:** Cata fivela enferrujada, botão sem par e bugiganga largada por náufrago nas praias mortas de Helia Arruinada (Ilhas das Sombras).
+**Aparência:** Vulto magro e esguio enrolado em trapos de vela apodrecida, bolsa de rede cheia de chaves velhas e dedos escuros pingando salmoura fria.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Espírito solitário das bordas da floresta retorcida de Maokai nas Ilhas das Sombras; recolhe lembranças de náufragos longe das hordas de Viego e evita os agentes de Thresh.
-**Voz:** Baixa e ansiosa de catador obcecado, murmura o valor afetivo de cada quinquilharia molhada. Sacode um relógio sem ponteiro perto do ouvido.
-**Fonte:** lor/set2/02SI001
-- "Olha esse botão de prata — o dono não precisa mais dele e fica lindo na minha prateleira seca."
+**Laços:** Ronda as matas paradas perto de Maokai em Ilhas das Sombras guardando quinquilharia longe dos bandos de Viego e mantendo distância dos ganchos de Thresh.
+**Voz:** Afoita e sibilante de juntador de entulho, repete o nome de coisas que ninguém mais usa. Vira uma chave sem dente entre os dedos gelados.
+**Fonte:** criação do jogo
+- "Esse cadeado ainda fecha bem — o dono largou no lodo e fica bonito demais na minha tábua seca."
 
 ## RUN-CRT-videira-vigorosa — Videira Vigorosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cipó vivo retorcido pela Névoa Negra que cresce depressa nos muros arruinados de Helia prendendo tornozelos de invasores distraídos.
-**Aparência:** Emaranhado grosso de raízes escuras e espinhos brilhando verde-pálido se arrastando devagar sobre tábuas podres do cais.
+**Papel:** Brota rápido nas rachaduras de Helia Arruinada (Ilhas das Sombras) agarrando canela de saqueador distraído que salta o muro atrás de espólio.
+**Aparência:** Torção espessa de mangue cinzento com casca prateada e brotos avermelhados serpenteando pelos degraus podres do cais.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Raiz viva despertada pela força amarga de Maokai nas ruínas de Helia; sufoca invasores gananciosos de Noxus e tenta conter a podridão espalhada pela Névoa Negra de Viego.
-**Voz:** Nenhum som de fala; apenas o estalo de galho verde esticando rápido sobre a pedra molhada. Uma gavinha fina se enrola no cabeço de amarração.
-**Fonte:** lor/set2/02SI002
-- "(Raízes úmidas raspam as tábuas do trapiche fechando a trilha de volta pro bote sem fazer barulho.)"
+**Laços:** Cresce do solo revoltado onde Maokai luta em Ilhas das Sombras; segura intrusos gananciosos de Noxus e tenta frear o avanço frio de Viego.
+**Voz:** Só responde com um ranger seco de galho retorcido apertando tábua molhada. Uma raiz fina sobe silenciosa pelo tornozelo da bota.
+**Fonte:** criação do jogo
+- "(Ramos cinzentos deslizam pelas tábuas úmidas fechando devagar a volta pro escaler sem dar um estalo.)"
 
 ## RUN-CRT-defensora-arruinada — Defensora Arruinada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antiga sentinela caída durante a Ruína que ainda bloqueia a entrada de uma capela quebrada em Helia protegendo relíquias que já viraram pó.
-**Aparência:** Guerreira translúcida de escudo rachado, elmo partido revelando olhos cansados e espada torta pingando neblina fria.
+**Papel:** Barra o patamar de uma capela tombada em Helia Arruinada (Ilhas das Sombras), defendendo um salão que virou poeira desde que a neblina tomou o arquipélago.
+**Aparência:** Aparição alta em couraça cinza corroída de sal, rosto cansado de cabeça descoberta e uma alabarda lascada segura com as duas mãos.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Antiga guardiã das Ilhas das Bênçãos corrompida pela Ruína de Viego; vaga perto das terras de Maokai e Yorick atacando qualquer viajante que tente profanar sua capela.
-**Voz:** Firme e triste, fala como guarda exausta esperando uma rendição de turno que nunca vai chegar. Ergue o escudo quebrado barrando a escada de pedra.
-**Fonte:** lor/set2/02SI004
-- "Ninguém sobe esses degraus sem ordem do capitão da guarda. Volta pro cais antes que a névoa apague tua lanterna."
+**Laços:** Antiga sentinela tragada pelo mar frio que serve a Viego em Ilhas das Sombras; vaga perto dos caminhos de Maokai e Yorick fechando passagem para curioso.
+**Voz:** Firme mas fatigada, soa como soldado dobrando o turno há tempo demais. Bate o conto da alabarda na laje barrando o degrau de cima.
+**Fonte:** criação do jogo
+- "Ninguém pisa aqui sem bilhete do tenente. Volta pro cais antes que o vento apague esse lampião fraco."
 
 ## RUN-CRT-florimorta-errante — Florimorta Errante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bicho-planta nascido em pântanos amaldiçoados das Ilhas das Sombras que solta pétalas frias atraindo insetos e viajantes cansados para a lama funda.
-**Aparência:** Criatura baixa de corpo fibroso escuro coroado por uma grande flor azul-pálida que brilha fraco no meio da garoa.
+**Papel:** Abre pétala fria no meio dos charcos de Helia Arruinada (Ilhas das Sombras) atraindo curioso fatigado para o trecho de lama que engole bota.
+**Aparência:** Criatura rasteira de bulbo cinzento cercado de raízes moles, escondendo uma corola roxo-acinzentada fechada até alguém pisar por perto.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Criatura vegetal retorcida dos pântanos de Helia sob o mesmo solo ferido que sustenta Maokai; devora intrusos perdidos na neblina longe das trilhas seguras da Pastora de Almas.
-**Voz:** Emite apenas um farfalhar seco de folhas molhadas e cheiro doce enjoativo quando abre a flor. Inclina as pétalas brilhantes em direção à trilha.
-**Fonte:** lor/set2/02SI010
-- "(Pétalas pálidas se abrem num sussurro de folhas úmidas enquanto o chão ao redor afunda em lama preta.)"
+**Laços:** Nasce nos brejos feridos que cercam Maokai em Ilhas das Sombras; pega imprudente desviado dos trechos menos perigosos guiados pela Pastora de Almas.
+**Voz:** Não fala nada; solta cheiro doce demais e um sussurro de mato molhado quando abre a corola. Gira o talo apontando para a poça mais funda.
+**Fonte:** criação do jogo
+- "(Pétalas roxas se abrem sem barulho enquanto a lama escura em volta engole a ponta da sandália.)"
 
 ## RUN-CRT-sabichao — Sabichão
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Contador esperto e tagarela nas casas de jogo de Águas de Sentina que calcula probabilidades de dados de cabeça e vende palpites caros.
-**Aparência:** Homem magro de óculos tortos presos com barbante, colete surrado cheio de anotações e sorriso miúdo de quem sempre cobra comissão.
+**Papel:** Vende conta de dado e palpite caro nos salões abafados de Porto de Águas de Sentina, prometendo acerto rápido a quem já perdeu metade do soldo.
+**Aparência:** Homem gordo e calvo com anel de latão em três dedos, camisa de linho manchada de rum e um ábaco pequeno de contas de osso no bolso.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Apostador astuto ligado aos acordos de Tahm Kench e ao ringue de Jack, o Vencedor, em Águas de Sentina; calcula chances contra a Apostadora Audaciosa e Twisted Fate esperando nunca dever demais ao Rei do Rio.
-**Voz:** Acelerada e pedante, corrige as contas dos piratas bêbados mesmo arriscando levar um empurrão. Bate dois dedos na testa conferindo o placar da mesa.
-**Fonte:** lor/set3/03BW003
-- "Seis rodadas sem sair duplo — matematicamente é agora que a banca quebra, capitão! Só me passa dez por cento do prêmio."
+**Laços:** Ronda as mesas pesadas ligadas a Tahm Kench e ao ringue de Jack, o Vencedor, em Águas de Sentina; calcula chances perto de Twisted Fate e da Apostadora Audaciosa cuidando para não entrar em dívida feia.
+**Voz:** Falastrona e cheia de arrogância, corrige palpite de marujo bravo mesmo arriscando empurrão. Corre o dedo no ábaco de osso antes de dizer o preço.
+**Fonte:** criação do jogo
+- "Já deu seis mãos sem sair par! Empurra tua pilha agora e separa só um décimo pro meu aviso!"
 
 ## RUN-CRT-jack-o-vencedor — Jack, o Vencedor
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bate ponto nos ringues flutuantes do cais como lutador imbatível de aposta alta antes de assumir o comando definitivo de sua própria embarcação.
-**Aparência:** Tubarão bípede largo de suspensórios gastos, camisa aberta no peito, punhos enfaixados de corda grossa e cicatriz funda sobre o olho.
+**Papel:** Reina nos ringues de madeira sobre a água em Porto de Águas de Sentina trocando soco limpo por saco cheio de moeda antes de comandar nau própria.
+**Aparência:** Tubarão-serra corpulento de camisa listrada sem manga, cinto de cabo de aço, cicatriz grossa no ombro e punhos enrolados em tira de lona molhada.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Lutador temido das arenas de Águas de Sentina preso a pactos arriscados com Tahm Kench antes de erguer sua própria frota; comanda seguidores como Sabichão e testa a autoridade de Miss Fortune e Gangplank.
-**Voz:** Grave e folgada, desafia qualquer desafiante no soco limpo prometendo pagar a rodada se alguém derrubá-lo. Cospe de lado e bate um punho enfaixado no outro.
-**Fonte:** lor/set3/03BW006
-- "Sem faca escondida na bota, combinado? Quem ficar de pé depois do terceiro sino leva o saco de moedas inteiro."
+**Laços:** Mantém acordos tortos com Tahm Kench nas arenas de Águas de Sentina antes de erguer barco próprio; leva atrás gente como Sabichão e cutuca a autoridade de Miss Fortune e Gangplank.
+**Voz:** Risonha e pesada, oferece bebida de graça para quem aguentar ficar em pé até o fim da aposta. Bate as tiras molhadas uma na outra estalando água no tablado.
+**Fonte:** criação do jogo
+- "Larga essa faca no balde, parceiro. Quem continuar de pé depois do terceiro sino sai levando a sacola de prata."
 
 ## RUN-CRT-radivinha — Rãdivinha
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Rã gigante vidente mantida num cesto úmido nas docas de Sentina cujos coaxos servem de presságio barato para pescadores antes de zarpar.
-**Aparência:** Anfíbio gordo de pele verde-escura cheia de pintas douradas, colar de miçangas tortas no pescoço e olhos grandes parados sobre uma bacia de água salgada.
+**Papel:** Vive num cesto de vime encharcado nos trapiches de Porto de Águas de Sentina coaxando avisos de maré que pescador assustado paga barato para ouvir.
+**Aparência:** Sapo-boi enorme de couro ocre rajado de marrom, fita de pano roxo amarrada no cesto e olhos claros bem fundos espiando por cima da borda.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Criatura anfíbia das docas de Águas de Sentina cercada pelas superstições ligadas a Tahm Kench e ao povo Buhru; ouvida por pescadores simples e ignorada por capitães frios como Gangplank.
-**Voz:** Só coaxa grave uma ou duas vezes enquanto o dono traduz como bem entende pro freguês. Estufa o papo devagar e solta uma bolha de espuma.
-**Fonte:** lor/set3/03BW008
-- "(Um coaxo fundo ecoa na bacia molhada; o pescador ao lado benze o remo e decide adiar a saída.)"
+**Laços:** Cercado de crença barata do cais ligada a Tahm Kench em Águas de Sentina; recebe moeda dos remadores mais antigos enquanto capitães secos como Gangplank passam direto rindo.
+**Voz:** Solta apenas um ronco úmido grave enquanto o dono traduz tudo conforme o valor da moeda. Incha o papo devagar respingando gota na laje.
+**Fonte:** criação do jogo
+- "(Um coaxo grosso sacode a bacia cheia d'água e o pescador desiste de soltar o bote até a lua virar.)"
 
 ## RUN-CRT-senhor-resmunguejo — Senhor Resmunguejo
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caranguejo velho e mal-humorado que mora embaixo da escada do mercado de peixe beliscando a bota de quem derruba resto de comida perto da toca.
-**Aparência:** Crustáceo robusto de carapaça vermelha cheia de riscos, bigode de algas pendurado perto da boca e uma pinça bem maior que a outra.
+**Papel:** Mora embaixo do primeiro degrau da peixaria de Porto de Águas de Sentina cobrando imposto em cabeça de sardinha de quem pisa perto da toca.
+**Aparência:** Siri grosso de casca cinza-arroxeada coberta de cracas, olhos curtos enfiados sob a aba do casco e duas pinças chatas sempre raspando a laje.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Caranguejo ranzinza dos cais baixos de Águas de Sentina habituado ao círculo bizarro de Tahm Kench e Jack, o Vencedor; belisca marujos distraídos e foge das redes da Frota Caçadora.
-**Voz:** Estala as pinças em ritmo irritado e solta borbulhas grossas como se xingasse cada passo pesado na tábua. Ergue a pinça grande fechando a passagem do degrau.
-**Fonte:** lor/set3/03BW015
-- "(Clac seco no degrau molhado! O caranguejo segura a ponta da bota do carregador e só solta depois de ganhar uma sardinha.)"
+**Laços:** Vira figura fixa nas docas sujas frequentadas por Tahm Kench e Jack, o Vencedor, em Águas de Sentina; dá beliscão em desavisado e foge das redes da Frota Caçadora.
+**Voz:** Estala as pinças com pressa irritada e solta bolha grossa quando ouve chinelo batendo perto demais. Levanta as duas garras trancando o canto da escada.
+**Fonte:** criação do jogo
+- "(Estalo seco no sapato! O siri só larga a barra da calça depois que cai uma cabeça de peixe no degrau.)"
 
 ## RUN-CRT-bolheixe-ondulante — Bolheixe Ondulante
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Peixe gorducho de barbatanas largas criado em tanques abertos perto das docas que engole espuma salgada para espantar aves ladrãs dos barcos.
-**Aparência:** Animal redondo de escamas azul-esverdeadas brilhantes, boca larga sempre aberta em surpresa e pequenas bolhas saindo pelas guelras.
+**Papel:** Ronda os tanques abertos da peixaria de Porto de Águas de Sentina cuspindo jato de espuma salgada para espantar gaivota ladrã da beira dos cestos.
+**Aparência:** Peixe comprido e bojudo de escamas cor de bronze-velho, barbatana dorsal pintada de branco e boca redonda pronta para espirrar água.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Peixe marinho dos tanques de Águas de Sentina ligado aos círculos ribeirinhos de Tahm Kench e aos recifes de Fizz; convive com pescadores das docas longe das lâminas do Carniceiro Farpado.
-**Voz:** Solta apenas plops alegres na água rasa quando alguém joga migalha de pão duro da amurada. Salta meio palmo fora do tanque molhando a calça de quem chega perto.
-**Fonte:** lor/set3/03BW017
-- "(Um jato curto de água salgada acerta o chapéu do marinheiro seguido de três bolhas grandes subindo na poça.)"
+**Laços:** Mantido nos viveiros de Águas de Sentina perto dos caminhos de Tahm Kench e dos recifes de Fizz; convive com carregadores de barraca longe das bancas do Carniceiro Farpado.
+**Voz:** Emite apenas um plop curto batendo na borda do tanque cada vez que alguém atira farelo seco. Joga água salgada direto na barra da camisa de quem encosta.
+**Fonte:** criação do jogo
+- "(Um esguicho firme acerta o chapéu do curioso antes que três bolhas grandes estourem no meio do tanque.)"
 
 ## RUN-CRT-vigia-da-dracoguarda — Vigia da Dracoguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Passa turnos compridos nas torres altas de Demacia vasculhando o céu cinza com luneta grossa para avisar se algum dragão selvagem descer para os pastos.
-**Aparência:** Soldado magro de capa curta cinza-azulada, elmo leve sem viseira, luneta riscada na mão direita e corneta de alarme pendurada no peito.
+**Papel:** Aguenta horas de vento gelado nas guaritas altas de Grande Cidade de Demacia dando sinal de espelho quando sombra de asa cruza a crista do morro.
+**Aparência:** Mulher atarracada de casaco curto de pele de carneiro, touca de couro amarrada no queixo, espelho de latão polido e sino pequeno preso na cintura.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Sentinela aérea da Dracoguarda de Demacia sob as ordens da Capitã Arrika e do Tenente da Dracoguarda; monitora o voo de dragões selvagens e respeita o papel singular de Shyvana junto a Jarvan IV.
-**Voz:** Rápida e concentrada, mal desvia o olho do horizonte enquanto conversa com quem sobe a escada da torre. Limpa a lente da luneta na barra da camisa.
-**Fonte:** lor/set3/03DE003
-- "Nuvem baixa engana fácil, mas sombra com asa desse tamanho não é gaivota. Prepara a corneta que ele tá descendo pro vale."
+**Laços:** Atende às ordens da Capitã Arrika e do Tenente da Dracoguarda na ronda das encostas de Demacia; vigia o voo de dragões selvagens e respeita Shyvana ao lado de Jarvan IV.
+**Voz:** Curta e alerta, nunca perde um segundo tirando os olhos da linha do horizonte enquanto explica a rota. Gira o espelho de latão buscando o ângulo certo do sol.
+**Fonte:** criação do jogo
+- "Gaivota nenhuma faz mancha daquele tamanho em cima do pasto. Bate o sino que o bicho virou pro lado dos currais!"
 
 ## RUN-CRT-capita-arrika — Capitã Arrika
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comanda o destacamento de caça a dragões nas montanhas de Demacia equilibrando disciplina militar dura com respeito pelas criaturas que não atacam vilas.
-**Aparência:** Mulher madura de cabelo escuro preso curto, armadura prateada marcada de calor, capa vermelha gasta e lança comprida de ponta reforçada.
+**Papel:** Dirige a patrulha de montanha fora de Grande Cidade de Demacia contra dragões famintos, barrando caçada boba quando o animal não ameaça fazenda.
+**Aparência:** Mulher alta de cabelo ruivo em franja reta, couraça fosca de bronze escurecido, capa curta azul-marinho e uma besta pesada de gancho cruzada nas costas.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Comandante da Dracoguarda nas montanhas de Demacia, aliada próxima de Shyvana e subordinada direta de Jarvan IV; dirige o Tenente da Dracoguarda e o Pesquisador Acadêmico para proteger vilas sem extermínio cego.
-**Voz:** Serena, firme e sem bravata inútil, cobra silêncio e preparo antes de qualquer subida na encosta. Aponta as rochas altas com o cabo da lança.
-**Fonte:** lor/set3/03DE004
-- "A gente não caça dragão pra pendurar troféu na sala. Só entra em combate se o bicho descer sobre as fazendas."
+**Laços:** Comanda o destacamento de encosta de Demacia sob Jarvan IV em sintonia com Shyvana; orienta o Tenente da Dracoguarda e apoia o caderno do Pesquisador Acadêmico.
+**Voz:** Firme e comedida, corta qualquer conversa de vaidade antes da turma subir a trilha pedregosa. Bate a palma no gancho da besta chamando formação.
+**Fonte:** criação do jogo
+- "A gente sobe pra proteger o gado, não pra enfeitar parede de quartel. Só levanta arma se o fogo descer pras casas."
 
 ## RUN-CRT-pesquisador-academico — Pesquisador Acadêmico
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cataloga escamas caídas, ninhos vazios e hábitos de dragões nos arquivos reais de Demacia para ensinar a guarda a evitar ataques desnecessários.
-**Aparência:** Homem jovem de óculos redondos, casaco claro sujo de terra de trilha, pasta cheia de desenhos de asas e pincel seco atrás da orelha.
+**Papel:** Recolhe escama solta, casca velha e marca de garra nas gargantas fora de Grande Cidade de Demacia para evitar emboscada inútil da patrulha.
+**Aparência:** Senhora de meia-idade com chapéu de palha amarrado no queixo, colete cheio de tubinhos de barro, bastão de carvão e lupa presa num barbante grosso.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Estudioso de dragões integrado à Dracoguarda da Capitã Arrika em Demacia; analisa rastros antigos ao lado de Shyvana e enfrenta o ceticismo duro de oficiais conservadores como Tianna Stemmaguarda.
-**Voz:** Empolgada e um pouco afobada, mistura termos de estudo com aviso prático de quem já correu de fogo real. Abre uma folha larga cheia de medidas de pegada.
-**Fonte:** lor/set3/03DE005
-- "Olha o espaço entre essas garras — é fêmea cuidando de ninho! Se o pelotão der a volta pelo rio, ninguém precisa puxar lança."
+**Laços:** Ajuda o destacamento da Capitã Arrika em Demacia a entender o passo de cada ninhada ao lado de Shyvana; esbarra sempre na desconfiança dura de Tianna Stemmaguarda.
+**Voz:** Entusiasmada e ligeira, fala de tamanho de asa e de distância segura no mesmo fôlego. Desenrola um rolo de papel manchado de carvão sobre a pedra seca.
+**Fonte:** criação do jogo
+- "Olha a fundura da pegada traseira — é bicho protegendo cria! Se a turma contornar pelo ribeirão, ninguém precisa gastar seta."
 
 ## RUN-CRT-tenente-da-dracoguarda — Tenente da Dracoguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Organiza redes de ferro, cordas ignífugas e vigias de campo na Dracoguarda garantindo que os novatos saibam recuar quando o vento vira quente.
-**Aparência:** Oficial robusto de barba curta bem aparada, peitoral polido com arranhões recentes, escudo curto térmico e apito metálico no cinto.
+**Papel:** Prepara corrente de ferro, corda úmida e plano de recuo na ronda de encosta fora de Grande Cidade de Demacia para recruta não travar no susto.
+**Aparência:** Homem jovem e alto de rosto liso, jaqueta de lona encerada vermelha sobre cota leve, rolo de corrente fina nos ombros e bandeira dobrada no cinto.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Oficial de campo da Dracoguarda de Demacia fiel à Capitã Arrika e ao príncipe Jarvan IV; prepara redes e vigias junto ao Vigia da Dracoguarda e treina recrutas para trabalhar ao lado de Shyvana.
-**Voz:** Clara e rigorosa, repete a ordem de posição duas vezes para ninguém congelar na hora do calor. Bate duas vezes na lateral do escudo conferindo as tiras.
-**Fonte:** lor/set3/03DE008
-- "Cheiro de enxofre no vento quer dizer capa fechada e fila aberta! Ninguém fica amontoado na mesma pedra."
+**Laços:** Apoia a Capitã Arrika e o comando de Jarvan IV em Demacia; repassa aviso de altura ao Vigia da Dracoguarda e treina novatos para atuar com Shyvana sem pânico.
+**Voz:** Clara e insistente, repete ordem curta duas vezes seguidas para ninguém esquecer o lado de saída. Confere a firmeza dos elos da corrente antes de soltar o nó.
+**Fonte:** criação do jogo
+- "Vento com cheiro de cinza quer dizer pano no rosto e turma espalhada! Quem ficar colado no mesmo rochedo vira alvo fácil."
 
 ## RUN-CRT-supressor-petreo — Supressor Pétreo
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
