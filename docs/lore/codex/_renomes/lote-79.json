@@ -200,6 +200,106 @@
     "RUN-HAB-braum-eu-te-protejo": {
       "nome": "Salto de Ombro Largo",
       "trocar": []
+    },
+    "RUN-HAB-braum-inquebravel": {
+      "nome": "Biombo de Porta Travada",
+      "trocar": []
+    },
+    "RUN-HAB-braum-fissura-glacial": {
+      "nome": "Vala de Gelo Rachado",
+      "trocar": []
+    },
+    "RUN-HAB-briar-maldicao-carmesim": {
+      "nome": "Gula de Ferida Aberta",
+      "trocar": []
+    },
+    "RUN-HAB-briar-vertigem": {
+      "nome": "Testada de Choque Curto",
+      "trocar": []
+    },
+    "RUN-HAB-briar-frenesi-sanguinario-ataque-faminto": {
+      "nome": "Quebra de Gargalheira",
+      "trocar": []
+    },
+    "RUN-HAB-briar-grito-arrepiante": {
+      "nome": "Berro de Freio Seco",
+      "trocar": []
+    },
+    "RUN-HAB-briar-morte-certa": {
+      "nome": "Arremesso de Rubi Vivo",
+      "trocar": []
+    },
+    "RUN-HAB-caitlyn-bem-na-mira": {
+      "nome": "Bala de Conta Fechada",
+      "trocar": []
+    },
+    "RUN-HAB-caitlyn-pacificadora-de-piltover": {
+      "nome": "Tiro de Espoleta Larga",
+      "trocar": []
+    },
+    "RUN-HAB-caitlyn-armadilha-mecanica-yordle": {
+      "nome": "Ratoeira de Bolinho Doce",
+      "trocar": []
+    },
+    "RUN-HAB-caitlyn-rede-calibre-90": {
+      "nome": "Malha de Recuo Seco",
+      "trocar": []
+    },
+    "RUN-HAB-caitlyn-as-na-manga": {
+      "nome": "Fio de Chumbo Riscado",
+      "trocar": []
+    },
+    "RUN-HAB-camille-defesa-adaptativa": {
+      "nome": "Blindagem de Um Lado",
+      "trocar": []
+    },
+    "RUN-HAB-camille-protocolo-de-precisao": {
+      "nome": "Tesoura de Dois Tempos",
+      "trocar": []
+    },
+    "RUN-HAB-camille-varredura-tatica": {
+      "nome": "Meia-Lua de Borda Viva",
+      "trocar": []
+    },
+    "RUN-HAB-camille-disparo-de-gancho": {
+      "nome": "Pêndulo de Estai Firme",
+      "trocar": []
+    },
+    "RUN-HAB-camille-ultimato-hextec": {
+      "nome": "Ringue de Arame Claro",
+      "trocar": []
+    },
+    "RUN-HAB-cassiopeia-graca-serpentina": {
+      "nome": "Rastro de Escama Solta",
+      "trocar": []
+    },
+    "RUN-HAB-cassiopeia-explosao-venenosa": {
+      "nome": "Bolha de Peçonha Quente",
+      "trocar": []
+    },
+    "RUN-HAB-cassiopeia-miasma": {
+      "nome": "Poça de Bafo Verde",
+      "trocar": []
+    },
+    "RUN-HAB-cassiopeia-presas-duplas": {
+      "nome": "Bote de Dente Fino",
+      "trocar": []
+    },
+    "RUN-HAB-cassiopeia-olhar-petrificador": {
+      "nome": "Candeia de Pedra Fria",
+      "trocar": []
+    },
+    "RUN-HAB-chogath-carnivoro": {
+      "nome": "Remendo de Carne Fresca",
+      "trocar": []
+    },
+    "RUN-HAB-chogath-ruptura": {
+      "nome": "Broto de Espinho Torto",
+      "trocar": []
+    },
+    "RUN-HAB-chogath-grito-selvagem": {
+      "nome": "Trombeta de Fome Rouca",
+      "trocar": []
     }
   }
 }

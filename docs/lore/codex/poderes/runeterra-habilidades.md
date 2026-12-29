@@ -658,178 +658,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-braum-inquebravel — Inquebrável (Braum E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Erguendo a porta pesada de ferro numa direção escolhida, Braum engole inteira a primeira rajada que bate no escudo e amortece todas as seguintes vindas daquele lado, aparando tiros destinados aos amigos atrás dele enquanto continua caminhando rápido.
-**Custo e limite:** A blindagem só fecha um lado do corpo e não detém golpes nas costas nem o veneno de atordoamentos que ainda acertam o próprio portador; girar no ângulo errado deixa os companheiros descobertos.
+**Efeito narrativo:** Braum vira o portão de ferro grosso para o lado escolhido, engole inteira a primeira rajada que bate na chapa e amortece todas as seguintes vindas daquele rumo, aparando chumbo feito para os parceiros atrás enquanto segue andando firme.
+**Custo e limite:** A blindagem cobre só um flanco e não barra golpe pelas costas nem tira o efeito de venenos e atordoamentos que atravessam para o dono. Virar o escudo no ângulo torto deixa a tripulação descoberta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Braum#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-braum-fissura-glacial — Fissura Glacial (Braum R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Braum bate a base do escudo contra o chão rasgando uma fenda comprida de gelo que arremessa inimigos para o alto — mais forte em quem está perto dele — e deixa uma trilha serrilhada que desacelera qualquer invasor que tente cruzar.
-**Custo e limite:** O avanço da rachadura tem um tempo visível que deixa gente ligeira escapar para os cantos; jogar a fissura num beco sem aliados atrás para aproveitar a trava desperdiça o empurrão inteiro.
+**Efeito narrativo:** Braum bate a base do portão contra o convés ou estrada e rasga uma vala comprida de gelo. O choque joga inimigos para o alto — mais forte em quem está colado no começo — e deixa o piso serrilhado travando a passada de quem tenta cruzar.
+**Custo e limite:** A rachadura avança num tempo visível que deixa gente esperta pular para os lados. Abrir a fenda em beco fechado sem parceiros atrás para aproveitar a trava desperdiça o empurrão.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Braum#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-briar-maldicao-carmesim — Maldição Carmesim (Briar P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Briar não fecha cortes em descanso parado: em troca, suas dentadas e golpes abrem sangramentos que drenam o inimigo e devolvem vitalidade à própria fera, além de fazer qualquer cura render ainda mais quando o corpo dela está castigado.
-**Custo e limite:** Longe da briga ela não recupera nada sozinha e sofre mais ao apanhar sem alvo para morder; quem consegue segurar distância e impedir o contato seca a vampira sem deixá-la se alimentar.
+**Efeito narrativo:** Briar não fecha arranhão descansando de braço cruzado. Em troca, seus cortes e dentadas abrem sangramento que morde o rival e puxa fôlego de volta para o corpo, além de fazer qualquer alívio render mais fundo quanto mais castigada ela está.
+**Custo e limite:** Longe da briga ela não recompõe nada sozinha e sofre pesado quando apanha sem ter carne perto para morder. Quem mantém distância e nega o contato seca a criatura sem deixá-la se alimentar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-briar-vertigem — Vertigem (Briar Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela salta direto em cima de um inimigo com cabeçada rápida que atordoa e racha a armadura física da vítima, redirecionando imediatamente a sede do frenesi para aquele alvo novo — ou até usando um aliado como apoio para mudar de direção.
-**Custo e limite:** O pulo alcança curta distância e não garante fuga livre se não houver companheiro atrás para servir de trampolim; bater em alvo imune a trava entrega Briar colada num risco desnecessário.
+**Efeito narrativo:** Ela pula em cima de um alvo com cabeçada seca que atordoa e trinca a defesa física, virando na hora a fúria do corpo inteiro para aquela presa nova — ou usando até um parceiro como apoio para saltar fora de aperto.
+**Custo e limite:** O salto é curto e não salva de cerco se não houver companheiro atrás servindo de degrau. Jogar a cabeça contra alvo que não trava entrega Briar colada num risco sem retorno.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-briar-frenesi-sanguinario-ataque-faminto — Frenesi Sanguinário/Ataque Faminto (Briar W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Briar quebra a trava do pelourinho num salto voraz e cai em frenesi cego, correndo e golpeando mais rápido contra o rival mais próximo em área; no meio da fome, pode cravar uma mordida faminta que rasga mais fundo carne já ferida e cura o próprio corpo com o sangue arrancado.
-**Custo e limite:** Enquanto a fúria dura ela perde o leme e persegue sem parar até o alvo morrer ou o surto acabar, entrando fácil em emboscadas e torres inimigas; perder a mordida faminta cedo demais deixa a vampira sem fôlego na volta.
+**Efeito narrativo:** Briar arrebenta a trava dos ombros num bote ansioso e cai em correria cega, batendo cada vez mais ligeiro no inimigo mais perto. No auge da fome, engata uma mordida funda que castiga mais feio carne já aberta e enche o próprio peito com o vigor arrancado.
+**Custo e limite:** Enquanto o surto corre ela larga o leme e persegue sem dó até a presa cair ou a fúria passar, invadindo fácil emboscadas e torres inimigas. Gastar a mordida cedo demais deixa a volta sem alívio.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-briar-grito-arrepiante — Grito Arrepiante (Briar E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Briar puxa as amarras de volta quebrando o frenesi na mesma hora, fecha a guarda aguentando bem menos pancada e bebe fôlego enquanto segura o berro. Ao soltar o grito, empurra todos os inimigos à frente, pesa o passo deles e esmaga contra paredes quem for jogado na pedra.
-**Custo e limite:** Fica parada no mesmo ponto durante o preparo do uivo, incapaz de perseguir quem corre para o lado de fora do cone; se ninguém bater na parede, o choque apenas afasta e atrasa sem prender.
+**Efeito narrativo:** Briar puxa as correntes no peito cortando o surto na mesma hora, fecha a guarda para segurar boa parte das pancadas e respira fôlego enquanto segura o grito. Ao soltar o berro, empurra todo mundo na frente, pesa as botas e amassa contra a parede quem bater na pedra.
+**Custo e limite:** Ela fica pregada no mesmo ladrilho enquanto enche o pulmão, sem poder seguir quem sai pela borda do leque. Se ninguém encontrar muro atrás, o empurrão apenas afasta e atrapalha sem prender.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-briar-morte-certa — Morte Certa (Briar R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela chuta o cristal rubro do próprio pelourinho rasgando uma distância enorme em linha reta; ao cravar num guerreiro inimigo, espalha pavor nos curiosos ao redor e voa direto até a vítima marcada, entrando num frenesi blindado que fortalece couro, corrida e sede até o desfecho.
-**Custo e limite:** O projétil viaja reto anunciando a chegada com som agudo e passa direto se a mira errar o alvo; acertar a linha de trás inimiga no lugar errado joga Briar sozinha no meio do bando inteiro sem saída fácil.
+**Efeito narrativo:** Ela chuta a pedra vermelha do próprio grilhão rasgando uma distância enorme em linha reta. Quando crava num combatente inimigo, espalha pânico nos vizinhos e voa direto até a vítima marcada, caindo em surto blindado que reforça couro, corrida e apetite até o fim.
+**Custo e limite:** A pedra assobia alto anunciando a linha reta e se perde se a mira raspar fora. Acertar o fundo da formação inimiga no momento torto despeja Briar sozinha no meio do bando inteiro.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-caitlyn-bem-na-mira — Bem na Mira (Caitlyn P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Caitlyn conta cada disparo do rifle e, ao completar a sequência ou ver um alvo preso em armadilha ou rede, alinha a luneta para soltar uma bala cirúrgica que dobra o impacto em ponto exposto. Atirar escondida em matagal ou atrás de parapeito encurta o ajuste do olho.
-**Custo e limite:** Exige ritmo firme de disparos e linha de visão limpa; fumaça densa, troca corpo a corpo ou um empurrão no cano quebram a conta da mira e obrigam a xerife a recomeçar do zero.
+**Efeito narrativo:** Caitlyn conta cada estampido do fuzil e, ao fechar a conta ou enxergar alguém preso em ratoeira ou rede, acerta o olho na luneta para soltar bala certeira que dobra o estrago num ponto aberto. Atirar abaixada em matagal ou atrás de parapeito encurta a contagem.
+**Custo e limite:** Pede cadência limpa e visão aberta do alvo. Fumaça grossa, briga de faca colada ou um tranco no cano zeram a conta inteira e obrigam a recomeçar do primeiro tiro.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-caitlyn-pacificadora-de-piltover — Pacificadora de Piltover (Caitlyn Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Apoia a coronha firme no ombro, engatilha o cartucho largo e dispara um projétil perfurante em linha reta que se abre em lâminas de ar após acertar o primeiro obstáculo, varrendo uma fila inteira. Alvos detidos por armadilha ou rede levam o impacto cheio mesmo atrás de outros corpos.
-**Custo e limite:** O recuo bruto pede travar os pés durante o preparo, entregando a linha de tiro para quem corre pelos flancos; fora de armadilha, o estrago afina assim que o projétil atravessa o primeiro alvo.
+**Efeito narrativo:** Apoia firme a coronha no ombro, engatilha cartucho largo e dispara bala perfurante reta que se abre em abas de ar depois do primeiro impacto, varrendo a fila atrás. Quem está detido em ratoeira ou rede leva o peso cheio mesmo atrás de outros corpos.
+**Custo e limite:** O tranco pesado exige plantar as botas no preparo e entrega a linha de mira a quem corre pelos flancos. Fora de armadilha, o ferimento afina assim que a bala atravessa o primeiro sujeito.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-caitlyn-armadilha-mecanica-yordle — Armadilha Mecânica Yordle (Caitlyn W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava no piso uma armadilha de mandíbulas de latão com um bolinho por isca que fecha num estalo metálico sobre a perna de quem pisar. O alvo fica imobilizado no lugar e exposto mesmo em beco escuro, abrindo janela imediata para um tiro de luneta de longa distância.
-**Custo e limite:** A mola demora um instante para armar depois de lançada e o brilho da isca trai o disfarce para quem repara no chão; o cinto carrega poucas peças por vez e não trava quem salta por cima.
+**Efeito narrativo:** Crava no tabuado ou calçamento uma ratoeira de mandíbulas de latão com bolinho doce por isca que fecha com estalo seco na canela de quem pisa. A vítima fica presa no chão e bem visível mesmo em beco escuro, abrindo tiro certeiro de longa distância.
+**Custo e limite:** A mola pede um respiro curto depois de armada e o doce entrega o truque a quem olha por onde anda. O cinto leva poucas peças de uma vez e não segura quem salta por cima.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-caitlyn-rede-calibre-90 — Rede Calibre 90 (Caitlyn E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara uma rede pesada com ganchos que prende e arrasta o passo do perseguidor à frente, enquanto o tranco seco da espingarda joga Caitlyn para trás. O recuo cria espaço na hora e ainda engatilha a próxima mira precisa contra quem ficou enroscado nos cabos.
-**Custo e limite:** A malha alcança curta distância e engancha no primeiro mastro, caixa ou muro no caminho; disparar de costas para beirada de cais ou beco estreito arrisca jogar a xerife contra a parede ou na água.
+**Efeito narrativo:** Atira uma malha grossa com ganchos que amarra e atrasa o perseguidor à frente, enquanto o coice seco da arma joga Caitlyn para trás. O salto cria distância na hora e já deixa armada a bala certeira contra quem ficou embolado nos cabos.
+**Custo e limite:** A corda alcança pouco e engata no primeiro mastro, caixote ou paredão no meio da rota. Puxar o gatilho de costas para beirada de píer arrisca arremessar a atiradora na pedra ou direto na água.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-caitlyn-as-na-manga — Ás na Manga (Caitlyn R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dobra o joelho, acopla a luneta reforçada e trava um risco luminoso no peito do alvo escolhido, acompanhando sua fuga por telhados e canais até soltar um tiro único e veloz que rasga o ar reto até o alvo.
-**Custo e limite:** Obriga a atiradora a permanecer parada durante todo o travamento e anuncia o alvo com um feixe visível; qualquer aliado mais robusto que entre na linha de tiro intercepta a bala antes dela.
+**Efeito narrativo:** Abaixa o joelho, encaixa a luneta reforçada e risca um fio claro no peito da presa escolhida, acompanhando sua fuga por telhado e beco até despejar um único tiro ligeiro que rasga reto até o alvo.
+**Custo e limite:** Exige ficar imóvel durante todo o ajuste e denuncia quem vai apanhar com um raio bem visível. Qualquer parceiro parrudo do alvo que pule na frente segura a bala no próprio peito.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-camille-defesa-adaptativa — Defesa Adaptativa (Camille P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: B · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ao chutar um oponente com as pernas de lâmina, o núcleo Hextec no peito de Camille lê a forma como o rival ataca e levanta uma carapaça translúcida feita para aparar impacto bruto ou descarga arcana, conforme o perigo dominante.
-**Custo e limite:** A blindagem segura apenas um tipo de ameaça por vez e pede folga antes de recalibrar as válvulas; se dois adversários de estilos opostos acertam juntos, o flanco descoberto sente o estrago inteiro.
+**Efeito narrativo:** Ao chutar um adversário com as pernas de lâmina, o núcleo no peito de Camille lê o jeito como o rival bate e levanta uma casca fina voltada contra pancada seca ou descarga arcana, conforme o perigo maior.
+**Custo e limite:** A blindagem segura só um tipo de golpe por vez e pede folga até reajustar as válvulas. Quando dois inimigos de estilos opostos acertam juntos, o lado descoberto paga a conta cheia.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-camille-protocolo-de-precisao — Protocolo de Precisão (Camille Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aplica um corte seco com a lâmina da perna que acelera sua passada e prepara um segundo chute; se aguardar o núcleo das juntas chiar num tom agudo antes do golpe final, a lâmina desce com precisão cirúrgica e atravessa placas reforçadas.
-**Custo e limite:** Exige frieza de ritmo e alcance de contato; apressar o segundo golpe perde o corte perfurante, e quem afasta Camille com empurrão ou corrente desperdiça o carregamento inteiro da perna.
+**Efeito narrativo:** Aplica corte limpo com a lâmina da perna que apressa a passada e prepara um segundo chute. Se esperar as juntas chiarem alto antes da volta, a lâmina desce certeira e vara placa reforçada como manteiga.
+**Custo e limite:** Cobra sangue-frio no compasso e contato curto. Apressar o segundo chute desperdiça o corte perfurante, e quem afasta Camille no empurrão ou corrente joga fora o carregamento inteiro.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-camille-varredura-tatica — Varredura Tática (Camille W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a perna metálica num arco largo à frente que corta o ar em leque; quem cai na faixa externa leva um rasgo fundo, perde firmeza nos joelhos e cede vitalidade que o circuito suga de volta para fechar feridas na carne de Camille.
-**Custo e limite:** Durante a varredura ela não engata outro golpe e a parte interna do arco mal arranha; lutadores atentos colam no tronco da agente para anular o corte fundo e barrar a recuperação.
+**Efeito narrativo:** Abre a perna de aço num leque largo que varre o ar à frente. Quem fica na faixa de fora leva rasgo fundo, perde firmeza nos joelhos e ainda cede vigor que o circuito puxa de volta para fechar feridas em Camille.
+**Custo e limite:** Enquanto gira a perna não engata outro ataque, e a parte de dentro do arco mal belisca. Duelista esperto cola no tronco dela para fugir do corte fundo e cortar a recuperação.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-camille-disparo-de-gancho — Disparo de Gancho (Camille E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa cabos de aço dos quadris contra parede, coluna ou mastro e puxa o próprio corpo até o alto; dali salta em linha reta contra o inimigo, derrubando e atordoando no choque enquanto as pernas aceleram os chutes seguintes.
-**Custo e limite:** Depende de ancoragem firme por perto, perdendo serventia em praia rasa ou convés vazio; a trajetória reta do salto avisa onde ela vai cair e expõe o peito a bloqueios no meio do ar.
+**Efeito narrativo:** Dispara cabos de aço dos quadris contra parede, coluna ou mastro e puxa o corpo até lá; dali salta reto no rival, derrubando e deixando zonzo no choque enquanto as pernas apressam os chutes seguintes.
+**Custo e limite:** Depende de ponto firme para ancorar, perdendo graça em praia aberta ou convés liso. A linha reta do pulo avisa onde ela cai e expõe o peito a bloqueios no ar.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-camille-ultimato-hextec — Ultimato Hextec (Camille R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: S · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Salta por cima do alvo selecionado, empurra os demais para fora com uma onda de pressão e fecha no chão uma jaula poligonal de luz Hextec intransponível, dentro da qual cada corte das pernas pesa ainda mais contra o prisioneiro.
-**Custo e limite:** A gaiola também prende Camille àquela arena e se desfaz no instante em que ela cruza a linha; isolar o rival errado no meio de reforços transforma o cerco particular em emboscada.
+**Efeito narrativo:** Salta sobre o inimigo escolhido, joga os outros longe com um tranco de ar e fecha no chão uma gaiola poligonal de arame claro que ninguém atravessa. Dentro dela, cada corte de Camille pesa ainda mais contra o prisioneiro.
+**Custo e limite:** A cerca prende a própria dona também e desmonta na hora se ela cruzar o risco. Isolar o sujeito errado no meio de reforço vira a armadilha contra quem abriu a jaula.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-cassiopeia-graca-serpentina — Graça Serpentina (Cassiopeia P)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: C · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cauda longa e escamosa desliza pelo chão sem tropeço nem peso de perna humana, ganhando velocidade a cada vez que Cassiopeia afina o controle sobre o próprio veneno. Como o corpo termina em anéis de serpente, bota alguma encaixa ou serve nela.
-**Custo e limite:** A ausência de pés impede usar calçados encantados e a fricção das escamas denuncia o rastro em pedra seca ou madeira oca; degraus íngremes e cordas verticais atrasam sua subida.
+**Efeito narrativo:** A cauda comprida de escama corre pelo piso sem tropeço nem peso de perna humana, ficando mais veloz conforme Cassiopeia domina o próprio veneno. Como o corpo acaba em anéis, bota alguma serve nela.
+**Custo e limite:** Sem pés não dá para calçar peça encantada, e o atrito das escamas entrega o caminho em pedra seca ou madeira oca. Escada íngreme e cabo vertical atrasam bastante a subida.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-cassiopeia-explosao-venenosa — Explosão Venenosa (Cassiopeia Q)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Faz brotar sob os pés do oponente uma golfada de vapor verde-ácido que arde na pele e deixa um rastro tóxico no sangue; ao sentir a peçonha pegar, Cassiopeia desliza com pressa redobrada para circular o alvo ou recuar.
-**Custo e limite:** O borbulhar no piso avisa por um instante antes da nuvem subir, permitindo que quem tenha reflexo curto escape da área; errar o jato também corta o embalo da fuga.
+**Efeito narrativo:** Faz borbulhar sob as botas do rival uma baforada verde-ácida que arde na pele e deixa veneno correndo no sangue. Sentindo o veneno pegar, Cassiopeia escorrega bem mais depressa para rodar a presa ou recuar.
+**Custo e limite:** O chiado no chão denuncia um respiro antes de a bolha subir, dando margem para gente de reflexo curto saltar fora. Errar a poça também corta o embalo da corrida.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-cassiopeia-miasma — Miasma (Cassiopeia W)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cospe uma faixa curva de névoa venenosa que se gruda no calçamento, sufoca pulmões, pesa os tornozelos e impede o inimigo de arrancar, saltar ou atravessar o espaço com manobras bruscas enquanto pisar no lodo verde.
-**Custo e limite:** A gosma exige distância mínima para se espalhar e deixa uma folga segura bem junto à cauda da nobre; rajada forte de vento no cais rasga a névoa e encurta sua duração.
+**Efeito narrativo:** Cospe uma faixa curva de vapor verde que gruda no chão, aperta o peito, pesa os tornozelos e impede o inimigo de arrancar, saltar ou atravessar o espaço com manobra brusca enquanto pisar na poça.
+**Custo e limite:** O lodo precisa de distância mínima para espalhar e deixa uma folga segura bem junto à cauda. Ventania forte no cais rasga a névoa e encurta depressa a duração.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-cassiopeia-presas-duplas — Presas Duplas (Cassiopeia E)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara em cadência rápida presas espectrais esverdeadas direto no peito do alvo; quando a vítima já arde em veneno, cada cravada rasga bem mais fundo e drena vigor de volta para sustentar a serpente.
-**Custo e limite:** Queima mana num ritmo feroz se for disparada contra corpos limpos de veneno, além de exigir linha de visão curta e contínua sem escudos ou paredes aparando as presas no trajeto.
+**Efeito narrativo:** Dispara em cadência apertada presas claras esverdeadas direto no peito da presa. Se a vítima já arde em veneno, cada cravada rasga bem mais fundo e puxa fôlego de volta para sustentar a serpente.
+**Custo e limite:** Bebe mana sem dó se disparada contra quem está limpo de veneno. Pede ainda linha de visão curta e seguida, sem escudo ou parede aparando o caminho.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-cassiopeia-olhar-petrificador — Olhar Petrificador (Cassiopeia R)
 `sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: A · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Escancara a mandíbula e solta um clarão dourado das pupilas em leque largo; quem encara o olhar de frente vira estátua de pedra fria por instantes sufocantes, enquanto quem desvia o rosto apenas trava os músculos e perde o passo.
-**Custo e limite:** O sibilo agudo que precede a luz entrega a deixa certa para o oponente girar os calcanhares; pegar só as costas de um guerreiro desperta apenas lentidão curta e gasta o trunfo da noxiana.
+**Efeito narrativo:** Escancara a boca e joga um clarão dourado das pupilas em leque largo. Quem encara de frente vira pedra fria por instantes sufocantes; quem vira o rosto apenas endurece os músculos e perde o passo.
+**Custo e limite:** O chiado seco antes da luz entrega a hora certa de virar as costas. Pegar só a nuca do inimigo rende lentidão curta e desperdiça o maior trunfo da serpente.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-chogath-carnivoro — Carnívoro (Cho'Gath P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: S · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que abate e devora uma criatura, recruta ou fera menor pelo caminho, a carapaça de Cho'Gath aproveita a carne fresca e o calor roubado para soldar fendas nas placas e renovar o fôlego corrompido.
-**Custo e limite:** Sem vítimas abatidas por perto para alimentar a bocarra, a recomposição cessa por completo; cercado por oponentes disciplinados que recuam feridos sem cair, o monstro sangra em aberto.
+**Efeito narrativo:** Cada vez que derruba e engole uma criatura, recruta ou bicho menor, a carapaça de Cho'Gath aproveita a carne fresca e o calor roubado para fechar rachaduras nas placas e recuperar o fôlego.
+**Custo e limite:** Sem presa abatida por perto para encher a boca, o remendo para na hora. Diante de gente cuidadosa que recua ferida sem tombar, o monstro sangra em aberto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-chogath-ruptura — Ruptura (Cho'Gath Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pateia o terreno e faz o chão rachar em anel antes de cuspirem espinhos negros e arroxeados do subsolo, lançando inimigos pelo ar e deixando as pernas pesadas e arrastadas quando caem de volta.
-**Custo e limite:** A poeira fina e o tremor violeta sob as botas avisam onde os espinhos vão brotar; quem mantém olho vivo no piso dá um passo fora da roda e evita o arremesso.
+**Efeito narrativo:** Bate as patas no chão e racha o piso em roda antes de fazer brotar espinhos grossos e roxos do subsolo, atirando inimigos para o alto e deixando as botas pesadas quando caem.
+**Custo e limite:** A poeira fina e o tremor violeta debaixo dos pés anunciam onde as pontas vão subir. Quem vigia o terreno dá um passo fora da roda e foge do tranco.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-chogath-grito-selvagem — Grito Selvagem (Cho'Gath W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estufa a carapaça e solta um rugido áspero e abafado em leque aberto que sacode o ar, rasga os ouvidos e emudece conjurações e ordens faladas de quem está logo à frente por um instante.
-**Custo e limite:** O predador precisa plantar as patas no lugar para encher o peito e urrar reto; quem se esgueira pelas costas escapa do cone curto e ainda encontra o flanco parado.
+**Efeito narrativo:** Estufa o peito e solta um berro grosso e rouco em leque aberto que chacoalha o ar, castiga os ouvidos e emudece conjurações e ordens gritadas de quem estava à frente.
+**Custo e limite:** O predador tem de cravar as patas para encher o fôlego e berrar reto. Quem roda pelas costas foge do cone curto e pega o flanco parado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-chogath-espinhos-vorpais — Espinhos Vorpais (Cho'Gath E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
