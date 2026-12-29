@@ -24,7 +24,7 @@
 ## MYS-004 — Quem mandou incendiar a Biblioteca do North Blue em outrora?
 `coleção: DB.mysteries`
 **Pergunta:** Quem mandou incendiar a Biblioteca do North Blue em outrora?
-[mestre] **Verdade do autor:** Um conselho secreto ligado à Mesa Alta dos Sete Portos para apagar registros de Ilhas Secretas e fatores mutantes.
+[mestre] **Verdade do autor:** Um conselho secreto ligado ao Governo Mundial para apagar registros de Ilhas Secretas e fatores mutantes.
 **O que o público sabe:** Versão oficial culpa "piratas desconhecidos". Só o caderno-chave prova o oposto.
 <!-- dados: {"_col":"DB.mysteries","_ord":3,"id":"MYS-004","question":"§Pergunta","authorTruth":"§Verdade do autor","publicKnowledge":"§O que o público sabe","links":"ITEM-018, NPC-003, NPC-013.","initialStatus":"Oculto","linkedLoreId":"mys-08"} -->
 
@@ -35,9 +35,9 @@
 **O que o público sabe:** NPC-002 suspeita e guarda o livro-caixa em cofre; ninguém provou publicamente.
 <!-- dados: {"_col":"DB.mysteries","_ord":4,"id":"MYS-005","question":"§Pergunta","authorTruth":"§Verdade do autor","publicKnowledge":"§O que o público sabe","links":"EVT-002, ORG-001, ORG-003.","initialStatus":"Em andamento","linkedLoreId":""} -->
 
-## MYS-006 — Qual é o custo oculto exigido para receber um convite Shichibukai?
+## MYS-006 — Qual é o custo oculto exigido para receber um convite Corsário do Governo?
 `coleção: DB.mysteries`
-**Pergunta:** Qual é o custo oculto exigido para receber um convite Shichibukai?
+**Pergunta:** Qual é o custo oculto exigido para receber um convite Corsário do Governo?
 [mestre] **Verdade do autor:** Além de feitos/fama reais, existem cláusulas confidenciais de "neutralização seletiva" que comprometem a autonomia do pirata.
 **O que o público sabe:** Boatos vagos no Novo Mundo; registro físico selado sob LOC-010.
 <!-- dados: {"_col":"DB.mysteries","_ord":5,"id":"MYS-006","question":"§Pergunta","authorTruth":"§Verdade do autor","publicKnowledge":"§O que o público sabe","links":"LOC-010, ORG-008.","initialStatus":"Oculto","linkedLoreId":""} -->
@@ -173,7 +173,7 @@
 [mestre] **Lore confirmada:** Anomalia magnética perto de recifes com restos de maldição.
 <!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":16,"id":"mys-17","title":"O Barco que Volta da Névoa","sea":"Grand Line","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
-## mys-18 — Caderno do Nome Riscado Omissa de Akuma no Mi
+## mys-18 — Caderno do Nome Riscado Omissa de Fruta do Diabo
 `mar: Novo Mundo · era: era-06 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Alguns poderes nunca constam em nenhum livro oficial.
 [mestre] **Lore confirmada:** Explica frutas raríssimas que reaparecem fora dos leilões oficiais.

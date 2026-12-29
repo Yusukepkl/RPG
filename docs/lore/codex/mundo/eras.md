@@ -31,14 +31,14 @@
 ## era-05 — Vigílias Ocultas e Despertos
 `coleção: LORE_ERAS_7`
 **Resumo público:** Surtos de habilidades inexplicáveis geraram tanto heróis de capa gasta quanto caçadas silenciosas.
-**Lore confirmada:** Após grandes tempestades elétricas na faixa tropical, linhagens biológicas raras despertaram mutações sem Akuma no Mi. Para evitar pânico e guerras urbanas, surgiram vigílias mascaradas, arquivos secretos de governos locais e o Refúgio dos Despertos — todos escondidos sob acordos de silêncio.
+**Lore confirmada:** Após grandes tempestades elétricas na faixa tropical, linhagens biológicas raras despertaram mutações sem Fruta do Diabo. Para evitar pânico e guerras urbanas, surgiram vigílias mascaradas, arquivos secretos de governos locais e o Refúgio dos Despertos — todos escondidos sob acordos de silêncio.
 **mysteryHook:** O que sumiu dos registros civis de nove ilhas durante o Ano da Neblina?
 <!-- dados: {"_col":"LORE_ERAS_7","_ord":4,"id":"era-05","span":"Memória Oculta","title":"Vigílias Ocultas e Despertos","tone":"HQs & Ordens Secretas","publicSummary":"§Resumo público","confirmedLore":"§Lore confirmada","relicsLeft":["Insígnias de Ferro Sem Brasão","Cadernos de Caso Lacrados"],"culturesBorn":["Refúgio dos Despertos","Vigílias Portuárias"],"mysteryHook":"§mysteryHook"} -->
 
 ## era-06 — Bandeiras e Lei Marítima
 `coleção: LORE_ERAS_7`
-**Resumo público:** A Mesa Alta dos Sete Portos padronizou recompensas, expandiu a Marinha e oficializou o equilíbrio das potências.
-**Lore confirmada:** Para conter frotas piratas e senhores de guerra, nasceram as bases da Marinha nos Quatro Blues, o pacto dos sete assentos Shichibukai (exigindo convite oficial) e o temor pelos quatro Imperadores Yonkou. O Jornal do Morgans tornou-se a artéria de informação — e distorção — do planeta inteiro.
+**Resumo público:** O Governo Mundial padronizou recompensas, expandiu a Marinha e oficializou o equilíbrio das potências.
+**Lore confirmada:** Para conter frotas piratas e senhores de guerra, nasceram as bases da Marinha nos Quatro Blues, o pacto dos sete assentos de Corsário do Governo (exigindo convite oficial) e o temor pelos quatro Imperadores. O Jornal do Morgans tornou-se a artéria de informação — e distorção — do planeta inteiro.
 **mysteryHook:** Quantos acordos secretos sustentam o equilíbrio entre Marinha e Submundo?
 <!-- dados: {"_col":"LORE_ERAS_7","_ord":5,"id":"era-06","span":"Passado Recente","title":"Bandeiras e Lei Marítima","tone":"Épico Político","publicSummary":"§Resumo público","confirmedLore":"§Lore confirmada","relicsLeft":["Primeiras Cartas de Corso","Selo de Ferro do QG"],"culturesBorn":["Marinha dos Blues","Guilda dos Caçadores"],"mysteryHook":"§mysteryHook"} -->
 
@@ -55,7 +55,7 @@
 **Resumo:** Natureza: Período pré-cartográfico. As correntes da Grand Line ainda não tinham faróis nem bússolas fixas. As populações viviam em platôs basálticos, ilhas flutuantes de calcário e arquipélagos isolados por tempestades magnéticas permanentes.
 **Detalhe 1:** Natureza: Período pré-cartográfico. As correntes da Grand Line ainda não tinham faróis nem bússolas fixas. As populações viviam em platôs basálticos, ilhas flutuantes de calcário e arquipélagos isolados por tempestades magnéticas permanentes.
 **Detalhe 2:** Cosmologia da Origem (Três Versões Contraditórias):
-**Detalhe 3:** Versão Naval (Mesa Alta dos Sete Portos): O oceano sempre existiu; as ilhas emergiram como dádiva de ordem natural, e os mares devem ser unificados sob lei escrita.
+**Detalhe 3:** Versão Naval (Governo Mundial): O oceano sempre existiu; as ilhas emergiram como dádiva de ordem natural, e os mares devem ser unificados sob lei escrita.
 **Detalhe 4:** Versão dos Monges da Maré Cinza (ORG-007): O mundo já foi um continente único quebrado por Sete Campanários de Ressonância que cederam à pressão de uma energia negativa primordial — e a Fenda Rubra (GL-013) é a última cicatriz aberta.
 **Detalhe 5:** Versão dos Clãs do Vento Antigo (Arquipélago Shinobi): A terra não afundou por castigo, mas para separar linhagens que haviam aprendido a dobrar a própria vontade sobre a matéria (chakra, energia amaldiçoada e grimórios arcaicos).
 **Detalhe 6:** Consequência agora: Cada facção justifica sua soberania usando sua própria versão da origem. Arqueólogos que tentam comparar sedimentos entre GL-013 e as Ilhas do Céu frequentemente desaparecem ou têm suas cartas confiscadas.
@@ -88,8 +88,8 @@
 **Detalhe 1:** (Expansão direta da entrada canônica tempo das bandeiras em WORLD_ERAS_TIMELINE)
 **Detalhe 2:** Ascensão das Grandes Frotas: A expansão comercial gerou impostos sufocantes nos Quatro Blues. Piratas deixaram de ser apenas saqueadores locais e formaram confederações inteiras.
 **Detalhe 3:** Tratado da Balança de Prata (em antigos tratados): A liga de banqueiros de Porto de Cobre (LOC-002) padronizou o B$ (Belli-Prata) como moeda universal de portos reconhecidos, criando as bases do câmbio atual (1.0x no East Blue até 6.5x no Novo Mundo).
-**Detalhe 4:** A Noite da Tinta Queimada (outrora): Um ataque atribuído a piratas desconhecidos destruiu a Biblioteca Cartográfica Central do North Blue. Na verdade (Verdade Interna — ver MYS-004), foi uma operação encoberta de limpeza documental ligada à Mesa Alta dos Sete Portos para apagar coordenadas de três Ilhas Secretas e relatórios sobre fatores mutantes hereditários.
-**Detalhe 5:** Consolidação dos Equilíbrios: Para conter a escalada no Novo Mundo, consolidou-se o tripé institucional: Marinha/QG, os 7 assentos Shichibukai e a vigilância contra os 4 Imperadores Yonkou.
+**Detalhe 4:** A Noite da Tinta Queimada (outrora): Um ataque atribuído a piratas desconhecidos destruiu a Biblioteca Cartográfica Central do North Blue. Na verdade (Verdade Interna — ver MYS-004), foi uma operação encoberta de limpeza documental ligada ao Governo Mundial para apagar coordenadas de três Ilhas Secretas e relatórios sobre fatores mutantes hereditários.
+**Detalhe 5:** Consolidação dos Equilíbrios: Para conter a escalada no Novo Mundo, consolidou-se o tripé institucional: Marinha/QG, os 7 assentos de Corsário do Governo e a vigilância contra os 4 Imperadores.
 <!-- dados: {"_col":"DB.eras","_ord":3,"id":"MEM-01V","order":4,"title":"§Título","span":"antes do tempo atual","mappedLoreEras":["era-05","era-06"],"summary":"§Resumo","details":["§Detalhe 1","§Detalhe 2","§Detalhe 3","§Detalhe 4","§Detalhe 5"]} -->
 
 ## MEM-05 — Passado Recente — A Tempestade Fria (no passado recente)
@@ -98,7 +98,7 @@
 **Resumo:** Período imediatamente anterior à campanha atual. Nenhum grande império caiu, mas três eventos moldaram o tabuleiro de agora:
 **Detalhe 1:** Período imediatamente anterior à campanha atual. Nenhum grande império caiu, mas três eventos moldaram o tabuleiro de agora:
 **Detalhe 2:** 1. Revolta do Ferro Salgado (outrora, South Blue): Trabalhadores de fundições derrubaram o duque local e fundaram a Guilda da Forja Livre (ORG-005), encarecendo o preço de canhões e aço naval no mundo inteiro.
-**Detalhe 3:** 2. O Incidente do Cais de Vidro (há algum tempo, West Blue): Um leilão clandestino de uma suposta Akuma no Mi terminou com a morte de 3 capitães e o sumiço da fruta — alimentando boatos de falsificações alquímicas no Mercado Negro.
+**Detalhe 3:** 2. O Incidente do Cais de Vidro (há algum tempo, West Blue): Um leilão clandestino de uma suposta Fruta do Diabo terminou com a morte de 3 capitães e o sumiço da fruta — alimentando boatos de falsificações alquímicas no Mercado Negro.
 **Detalhe 4:** 3. O Silêncio das Três Luas (recentemente, Grand Line): Durante 81 dias, os sinos de vigília de GL-013 tocaram sem vento nem embarcações visíveis. A Ordem da Cinza dobrou suas patrulhas e fechou seus arquivos ao público.
 <!-- dados: {"_col":"DB.eras","_ord":4,"id":"MEM-05","order":5,"title":"§Título","span":"no passado recente","mappedLoreEras":["era-06"],"summary":"§Resumo","details":["§Detalhe 1","§Detalhe 2","§Detalhe 3","§Detalhe 4"]} -->
 
@@ -108,5 +108,5 @@
 **Resumo:** (Corresponde diretamente à Era Atual canônica)
 **Detalhe 1:** (Corresponde diretamente à Era Atual canônica)
 **Detalhe 2:** As correntes sazonais do ano agora abriram janelas de travessia incomuns entre os Quatro Blues e a Grand Line, impulsionando a Pior Geração (10 tripulações Supernova distintas), o contrabando de armas e a procura desesperada por mapas não adulterados.
-**Detalhe 3:** No East Blue: A vida cotidiana ainda parece calma e distante dos mitos do Novo Mundo. Haki é quase lenda de taverna, Akuma no Mi são raridades comentadas em voz baixa, e o preço de um navio inteiro vale menos do que uma fração de uma fruta rara no Mercado Negro (260M a 5B B$).
+**Detalhe 3:** No East Blue: A vida cotidiana ainda parece calma e distante dos mitos do Novo Mundo. Haki é quase lenda de taverna, Fruta do Diabo são raridades comentadas em voz baixa, e o preço de um navio inteiro vale menos do que uma fração de uma fruta rara no Mercado Negro (260M a 5B B$).
 <!-- dados: {"_col":"DB.eras","_ord":5,"id":"MEM-05I","order":6,"title":"§Título","span":"agora (tempo contínuo)","mappedLoreEras":["era-07"],"summary":"§Resumo","details":["§Detalhe 1","§Detalhe 2","§Detalhe 3"]} -->

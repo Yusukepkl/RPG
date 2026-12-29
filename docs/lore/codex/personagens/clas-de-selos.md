@@ -26,6 +26,7 @@
 ## CAN-KONOHAMARU-SARUTOBI — Taro Kinoshita
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: E · região: North Blue · coleção: NPC_BANK`
 **Papel:** Aprendiz barulhento de uma enseada de selos.
+**Aparência:** Humano mirrado e agitado, de pele morena clara queimada de sol, cabelo castanho espetado para trás e olhos pretos atentos. Veste camisa grossa de algodão azul-claro fechada até o colarinho, calça marrom de brim remendada nos joelhos e lenço curto de lã cinza no antebraço direito, apoiando o pé num barril vazio do trapiche.
 **Voz (lore nova):**
 Rank: E · Região: North Blue · Papel: Aprendiz barulhento de uma enseada de selos.
 **Jeito:** Fala atropelada e cheia de gana; pula de assunto puxando treino, aposta de corrida e atenção dos mais velhos.
@@ -39,6 +40,7 @@ Rank: E · Região: North Blue · Papel: Aprendiz barulhento de uma enseada de s
 ## CAN-HAKU — Hanae Tanabe
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Fiel a um único patrão; lascas de geada e laço de nevoeiro.
+**Aparência:** Brumano jovem e esguio de pele cinza-pérola fria, escamas miúdas cintilando nos pulsos, cabelo azul-noite comprido amarrado baixo e olhos castanhos protegidos por fina membrana clara. Usa casaco longo de linho cinzento fechado por botões de osso com mangas compridas, onde cruza os dedos ao ouvir o vento da doca gelada.
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Fiel a um único patrão; lascas de geada e laço de nevoeiro.
 **Jeito:** Fala macia, pausada e bem-educada como neblina fina; puxa dever, raiz medicinal e calma antes do corte.
@@ -52,6 +54,7 @@ Rank: C · Região: North Blue · Papel: Fiel a um único patrão; lascas de gea
 ## CAN-ZABUZA-MOMOCHI — Genji Sakuma
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
 **Papel:** Espadachim desertor da névoa; mercenário de tabela cara.
+**Aparência:** Humano alto e seco de ombros caídos, pele castigada pelo sal, cabelo preto cortado rente nas laterais, olhos miúdos e cicatriz grossa cortando o lado do queixo descoberto. Veste capa encerada cor de chumbo sobre colete de couro rachado e botas pesadas de pesca, carregando nas costas um cutelo largo de abordagem preso por correia de lona.
 **Voz (lore nova):**
 Rank: B · Região: North Blue · Papel: Espadachim desertor da névoa; mercenário de tabela cara.
 **Jeito:** Fala seca, rouca e sem enfeite; mede gente em moeda, neblina e chance de sair inteiro da emboscada.
@@ -65,6 +68,7 @@ Rank: B · Região: North Blue · Papel: Espadachim desertor da névoa; mercená
 ## CAN-IRUKA-UMINO — Fumio Nakano
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 2 · rank: D · região: North Blue · coleção: NPC_BANK`
 **Papel:** Mestre de escola costeira que segura os órfãos longe de mau negócio.
+**Aparência:** Humano de meia-idade com barriga discreta e sorriso cansado, pele morena avermelhada, cabelo castanho preso num rabo baixo meio solto e rugas fundas em volta dos olhos. Traja camisa branca manchada de giz nos punhos, avental de pano azul-ferro com bolsos de lápis e sandálias gastas, segurando um livro de chamada atado com barbante de sisal.
 **Voz (lore nova):**
 Rank: D · Região: North Blue · Papel: Mestre de escola costeira que segura os órfãos longe de mau negócio.
 **Jeito:** Voz quente, firme e paciente; fala de rotina, erro consertado e cuidado com quem ainda tá crescendo.
@@ -78,6 +82,7 @@ Rank: D · Região: North Blue · Papel: Mestre de escola costeira que segura os
 ## CAN-HINATA-HYUGA — Yumi Morita
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
+**Aparência:** Anilada esguia de postura ereta, pele oliva clara com finos riscos naturais cor de anil descendo dos pulsos até a clavícula, cabelo castanho-escuro liso na altura das costas e olhos escuros com aro azulado discreto. Veste quimono curto de linho cor de aveia, faixa larga verde-musgo na cintura e mangas dobradas com cuidado sobre uma calça escura de viagem.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
 **Jeito:** Fala baixa e cuidadosa que vira pedra na hora ruim; puxa atenção ao detalhe, respeito e fôlego firme.
@@ -91,6 +96,7 @@ Rank: B · Região: Grand Line · Papel: Herdeira reservada de um clã com olhos
 ## CAN-ROCK-LEE — Koji Hayakawa
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Não molda chakra; vence no calo, na corrida e na força do corpo.
+**Aparência:** Humano compacto e musculoso de pele dourada de praia, cabelo preto bem curto repartido de lado, sobrancelhas retas e antebraços marcados de calo e arranhão de corda. Veste regata cinza de malha grossa, calça de algodão bege ajustada nos tornozelos e longas tiras de pano cru enroladas firme nas canelas sujas de areia molhada.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Não molda chakra; vence no calo, na corrida e na força do corpo.
 **Jeito:** Frases limpas, formais e empolgadas; conta repetição em voz alta e fala de suor, disciplina e pé no chão.
@@ -104,6 +110,7 @@ Rank: B · Região: Grand Line · Papel: Não molda chakra; vence no calo, na co
 ## CAN-SHIKAMARU-NARA — Renzo Shimada
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Estrategista sossegado que laça o alvo pela sombra no chão.
+**Aparência:** Humano magro e meio curvado de pele parda clara, cabelo castanho-escuro puxado num coque baixo desalinhado, barba rala por fazer e olhos sonolentos que varrem o chão o tempo todo. Anda com camisa bege larga desabotoada no colarinho, colete de lona verde-seca cheio de bolsos planos e botas surradas de couro claro que empurram pedrinhas no cais.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Estrategista sossegado que laça o alvo pela sombra no chão.
 **Jeito:** Fala curta, arrastada e cheia de suspiro; calcula atalho, problema que dá pra evitar e erro antes da hora.
@@ -117,6 +124,7 @@ Rank: B · Região: Grand Line · Papel: Estrategista sossegado que laça o alvo
 ## CAN-KAKASHI-HATAKE — Seiji Okada
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mestre de grupo veterano que copia truques e selos alheios de olho vivo.
+**Aparência:** Humano enxuto e relaxado de pele clara bronzeada, cabelo grisalho curto e arrepiado pelo vento, rosto inteiro à mostra com marca fina acima da sobrancelha direita e expressão meio entediada. Usa jaqueta marinho surrada com fivelas de latão, calça cinza de lã fina e mochila leve de correia larga enquanto mastiga um talo de canela no trapiche.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mestre de grupo veterano que copia truques e selos alheios de olho vivo.
 **Jeito:** Fala mole e cheia de desculpa boba até o caldo entornar; vira frio e preciso quando o bando corre risco.
@@ -130,6 +138,7 @@ Rank: S · Região: Grand Line · Papel: Mestre de grupo veterano que copia truq
 ## CAN-MIGHT-GUY — Takeshi Oshiro
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Lutador de corpo puro, rival de aposta antiga de Seiji Okada.
+**Aparência:** Humano largo de peito e costas, pele morena forte, barba curta cerrada, cabelo preto ondulado com fios brancos nas têmporas e dentes largos expostos num riso aberto. Traja camisa de pescador com mangas arregaçadas acima do bíceps, cinto grosso de couro marrom, calça resistente de brim preto e ataduras firmes enroladas nos pulsos.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Lutador de corpo puro, rival de aposta antiga de Seiji Okada.
 **Jeito:** Voz alta, orgulhosa e franca de estivador feliz; puxa vigor, disputa justa e orgulho de aguentar mais uma.
@@ -143,6 +152,7 @@ Rank: S · Região: Grand Line · Papel: Lutador de corpo puro, rival de aposta 
 ## CAN-GAARA — Nabil Darwish
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Chefe de porto árido que move areia e cascalho fino com a mão.
+**Aparência:** Argilense enxuto e firme de pele cor de tijolo seco, placas ásperas discretas nos cotovelos e costas das mãos, cabelo castanho grosso bem curto sem grão de poeira e olhos cor de âmbar parado. Veste túnica cor de areia limpa sob manto fino bordô sem mangas, turbante solto no pescoço e um alforje redondo de couro escuro preso na cintura.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Chefe de porto árido que move areia e cascalho fino com a mão.
 **Jeito:** Frases curtíssimas, baixas e paradas; fala de água racionada, abrigo de pé e o custo de cada erro.
@@ -155,6 +165,7 @@ Rank: S · Região: Grand Line · Papel: Chefe de porto árido que move areia e 
 
 ## CAN-KISAME-HOSHIGAKI — Daigo Mizuno
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Novo Mundo · coleção: NPC_BANK`
+**Aparência:** Brumano alto e maciço de pele verde-água acinzentada, fendas branquiais fundas atrás do maxilar, escamas grossas nos antebraços e cabelo preto crespo e úmido jogado para trás. Veste casaco aberto de oleado escuro sobre calça de sarja larga, cinto com argola de ferro e carrega um arpão pesado de latão apoiado nas tábuas molhadas.
 **Voz (lore nova):**
 Rank: S · Região: Novo Mundo · Papel: Espadachim de arpão largo que suga chakra de quem cruza o gume.
 **Jeito:** Educação pesada e riso rouco de baleeiro; fala de mentira de porto, apetite por luta dura e fôlego alheio.
@@ -168,6 +179,7 @@ Rank: S · Região: Novo Mundo · Papel: Espadachim de arpão largo que suga cha
 ## CAN-JIRAIYA — Goro Ishida
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Cronista errante que ronda portos perigosos disfarçado de bêbado alegre.
+**Aparência:** Humano corpulento e bem disposto de pele marcada por rugas de sol, cabelo branco grosso preso baixo na nuca, barba farta desalinhada e olhos risonhos que nunca param de contar saída. Veste casaco comprido cor de ferrugem cheio de bolsos costurados, faixa azul amarrada na barriga, tamancos baixos de madeira e cantil de barro quase vazio pendurado no ombro.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Cronista errante que ronda portos perigosos disfarçado de bêbado alegre.
 **Jeito:** Brincadeira de balcão que vira grave numa piscada; puxa boato de estaleiro, rascunho de viagem e aviso velho.
@@ -181,6 +193,7 @@ Rank: SS · Região: Novo Mundo · Papel: Cronista errante que ronda portos peri
 ## CAN-OROCHIMARU — Kyosuke Sawada
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Alquimista renegado atrás de corpo que não cede à velhice.
+**Aparência:** Casulino alto e seco de pele cor de palha queimada, marcas naturais de favo claro nos ombros e nos punhos, cabelo preto escorrido até o meio das costas e dedos ossudos de unhas grossas. Veste jaleco fechado cinza-esverdeado sem enfeite, cordões segurando gomos de bambu lacrados com cera junto ao cinto e lente pequena de metal apoiada perto do olho.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Alquimista renegado atrás de corpo que não cede à velhice.
 **Jeito:** Fala comprida, mansa e cheia de curiosidade fria; trata doença, tempo e gente forte como peça de bancada.
@@ -194,6 +207,7 @@ Rank: SS · Região: Novo Mundo · Papel: Alquimista renegado atrás de corpo qu
 ## CAN-ITACHI-UCHIHA — Tetsuo Kagawa
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Agente escondido de grupo fechado; guarda a verdade pra si.
+**Aparência:** Anilado magro e calado de ossatura fina, pele pálida marcada por riscos discretos de fuligem esverdeada atrás das orelhas e nos pulsos, cabelo preto liso preso num laço simples na nuca e olhos castanho-escuros parados. Traja jaquetão comprido azul-chumbo sobre camisa cinza fechada, cinto largo de lona escura nas costas e botas limpas de cano médio.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Agente escondido de grupo fechado; guarda a verdade pra si.
 **Jeito:** Frases mínimas, calmas e quase secas; pesa escolha dura, miragem de selo e conta que ninguém vê.
@@ -206,6 +220,7 @@ Rank: SS · Região: Novo Mundo · Papel: Agente escondido de grupo fechado; gua
 
 ## CAN-SASUKE-UCHIHA — Jiro Kagawa
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+**Aparência:** Anilado jovem e tenso de pele clara marcada por traços finos cor de anil na clavícula e no dorso dos pulsos, cabelo preto curto caindo sobre a testa e olhos escuros duros. Veste capote cinza de chuva até o joelho sobre túnica grafite sem manga, faixa de pano azul-escuro no quadril e bainha de couro com lâmina reta curta na mão.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Espadachim solitário que cobra rastro e dívida antiga do próprio clã.
 **Jeito:** Frases secas e cortadas; sem espaço pra conversa fiada, puxando pista, dívida antiga e passo solo.
@@ -219,6 +234,7 @@ Rank: SS · Região: Novo Mundo · Papel: Espadachim solitário que cobra rastro
 ## CAN-NARUTO-UZUMAKI — Yuto Akiyama
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Carismático · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Jovem líder de porto que carrega um bicho antigo selado no peito.
+**Aparência:** Humano robusto e de passo firme, pele bronzeada de convés aberto, cabelo castanho-ruivo curto e bagunçado pelo vento, olhos claros vivos e um sorriso aberto no rosto marcado de sol. Veste jaqueta azul-marinho desbotada com gola de algodão cru, camisa vermelha escura por baixo, calça resistente de lona dobrada no tornozelo e saco de pano com pão de milho preso ao cinto.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Jovem líder de porto que carrega um bicho antigo selado no peito.
 **Jeito:** Fala aberta, teimosa e quente; puxa trato de palavra, pão repartido e gente que ninguém ouve.
@@ -232,6 +248,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Jovem líder de porto que carrega um 
 ## NPC-003 — Kaori Takeda
 `cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Selador · estágio: 4 · rank: A · região: North Blue · local: LOC-003 · coleção: NPC_BANK`
 **Papel:** Anciã shinobi de Névoa-Tinta, guardiã de pergaminhos selados.
+**Aparência:** Anilada idosa de estatura baixa e coluna reta, pele macia com rugas finas e sulcos cor de musgo antigo marcando têmporas e antebraços, cabelo branco enrolado com grampo de cedro. Veste capa acolchoada cor de chumbo sobre quimono escuro de mangas ajustadas e carrega no peito um estojo cilíndrico de madeira escura amarrado com cordão encerado.
 <!-- dados: {"_col":"NPC_BANK","_ord":164,"id":"NPC-003","name":"Kaori Takeda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"A","regionBase":"North Blue","locId":"LOC-003","place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","especialista"]} -->
 
 ## pessoa-hideo-tanaka — Hideo Tanaka
@@ -246,6 +263,7 @@ ID: a definir; 71 anos; Fabricante de papel de selo; Arquipélago de Névoa-Tint
 - "Passa o dedo na borda: se raspar, é papel ruim de mercador apressado."
 - "Sem fibra firme, a melhor tinta do mar abre igual vela podre."
 **Papel:** Fabricante de papel de selo; quer manter o papel puro da família.
+**Aparência:** Humano idoso e curvado pelo ofício, pele enrugada de quem vive perto de tacho quente, cabelo ralo branco, barba curta parada e dedos manchados de fibra fervida e anil velho. Veste camisa grossa de cânhamo marrom com mangas presas por barbante, avental comprido de lona úmida e tamancos secos junto ao braseiro do telheiro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":8,"id":"PESSOA-HIDEO-TANAKA","name":"Hideo Tanaka","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de papel de selo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":71,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-mikael-fujimoto — Badalada de Cais Limpo Fujimoto
@@ -260,6 +278,7 @@ ID: a definir; 38 anos; Barqueiro de balsa civil; Ponte da Geada Cinzenta (North
 - "Não liga para o breu: conta dez remadas e vira para o sino."
 - "Quem grita na balsa me faz perder o eco da pedra."
 **Papel:** Barqueiro de balsa civil; quer quitar a última parcela da balsa.
+**Aparência:** Humano troncudo e calmo de pele rosada pelo vento frio, cabelo castanho crespo salpicado de fios brancos sob gorro de lã escura, ombros largos e mãos grossas calejadas pelo remo. Usa casaco pesado de feltro verde-garrafa com remendos nos cotovelos, calça grossa dobrada acima da bota de borracha e cachecol gasto de algodão cinza.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":9,"id":"PESSOA-MIKAEL-FUJIMOTO","name":"Badalada de Cais Limpo Fujimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-satsuki-ono — Satsuki Ono
@@ -274,6 +293,7 @@ ID: a definir; 11 anos; Entregadora de recados; Arquipélago de Névoa-Tinta (No
 - "Corre, moço, se a névoa baixar antes da entrega meu avô me dá bronca!"
 - "Quando eu crescer vou fazer um caderno inteiro que não molha nem na chuva!"
 **Papel:** Entregadora de recados; quer dobrar pássaros de papel que voem longe.
+**Aparência:** Humana pequena de bochechas rosadas pelo frio do cais, cabelo preto curto preso por um cordão sujo de tinta e olhos curiosos. Usa túnica fechada de algodão cinza sob colete acolchoado amarelo-mostarda, calça comprida escura, botas de lona e embrulho pequeno de pano oleado segurado firme nos braços enquanto para no degrau baixo da oficina.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":10,"id":"PESSOA-SATSUKI-ONO","name":"Satsuki Ono","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"entregadora de recados","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-tomoaki-abe — Tomoaki Abe
@@ -288,6 +308,7 @@ ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (North Blue); Chak
 - "Mantém a prancha firme que preciso anotar o barco antes do sino."
 - "Não parece muito ainda, mas já subo aquele mastro sem fazer barulho."
 **Papel:** Aprendiz de vigia; quer passar na prova de escolta da Ordem.
+**Aparência:** Garapeno esguio de tronco curto, pele lisa cor de oliva acinzentado, braços compridos com almofadas ásperas nos dedos e cabelo castanho liso cortado baixo. Usa jaqueta simples fechada de lã azul-ardósia sobre camisa de gola alta, calça de brim escuro sem rasgo e botas velhas de sola gasta, parado junto ao corrimão da escadaria com o caderno no bolso.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":11,"id":"PESSOA-TOMOAKI-ABE","name":"Tomoaki Abe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de vigia","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"anda sem fazer barulho, mesmo em telha solta","regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-yoko-hayashi — Yoko Hayashi
@@ -302,6 +323,7 @@ ID: a definir; 49 anos; Dona de barraca de caldo; Ponte da Geada Cinzenta (North
 - "Tira esse casaco molhado e come quente. Problema de mar espera cinco minutos."
 - "Aqui todo mundo paga igual, tenha selo na testa ou calo na mão."
 **Papel:** Dona de barraca de caldo; quer manter o caldo barato para barqueiros.
+**Aparência:** Humana madura e firme de rosto redondo, pele clara sempre vermelha do vapor da panela, cabelo preto com mechas grisalhas preso em rede de pano e braços fortes. Veste blusa escura de mangas dobradas, avental listrado de brim cru salpicado de gengibre e sandálias de corda enquanto limpa o balcão com pano limpo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":12,"id":"PESSOA-YOKO-HAYASHI","name":"Yoko Hayashi","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de barraca de caldo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":49,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-eiji-morimoto — Eiji Morimoto
@@ -316,6 +338,7 @@ ID: a definir; 33 anos; Piloto de barcaça fluvial; Reino das Dunas de Areia Viv
 - "No deserto, quem desperdiça água perde amigo mais rápido que ladrão."
 - "Segura firme na corda quando a comporta abrir ou o casco bate no muro."
 **Papel:** Piloto de barcaça fluvial; quer comprar moinho pequeno.
+**Aparência:** Humano magro e seco de pele muito tostada pelo sol do rio, sobrancelhas espessas cheias de poeira clara, cabelo preto aparado sob pano claro dobrado na cabeça e antebraços riscados de corda seca. Traja túnica leve de algodão cru, pano de linho solto sobre o queixo e boca, calça larga cinza e sandálias baixas de couro duro junto ao guincho da comporta.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":13,"id":"PESSOA-EIJI-MORIMOTO","name":"Eiji Morimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça fluvial","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Reino das Dunas de Areia Viva","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":33,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-noemi-shimizu — Noemi Shimizu
@@ -330,6 +353,7 @@ ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (North Blue); Ch
 - "Tira a mão da cicatriz e deixa limpar direito. Valente morto não navega."
 - "Não me importa quem começou a briga. Senta e bebe esse chá amargo."
 **Papel:** Curandeira de ervas; quer montar enfermaria com telhado seco.
+**Aparência:** Humana de porte leve e olhar desperto, pele morena com olheiras suaves de plantão noturno, cabelo castanho ondulado preso atrás com fita de algodão verde e pulsos protegidos por panos mornos. Usa vestido prático de linho claro sobre calça de tecido macio, bolsa larga de couro com vidros vazios a tiracolo e avental escuro manchado de raiz moída.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":14,"id":"PESSOA-NOEMI-SHIMIZU","name":"Noemi Shimizu","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"curandeira de ervas","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"aquece uma compressa só com as palmas","regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":26,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-kojiro-saito — Kojiro Saito
@@ -344,6 +368,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Sem carimbo de entrada você não cruza a ponte, capitão."
 - "O Novo Mundo engole gente todo dia; pelo menos os nomes eu guardo direito."
 **Papel:** Escriba portuário; quer salvar arquivos civis longe de guerra.
+**Aparência:** Humano comprido e cuidadoso de pele parda clara, cabelo castanho bem penteado já afinando na testa, dedos manchados de tinta vulcânica e uma chave de ferro presa por cordão no pescoço. Veste sobrecasaca fechada cor de carvão sobre colete bege de linho, calça alinhada e carrega uma folha de manifesto junto ao peito com sinete de cera verde no bolso.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":15,"id":"PESSOA-KOJIRO-SAITO","name":"Kojiro Saito","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"escriba portuário","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Arquipélago da Vila do Sol Selado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":44,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## SEL-CAN-sakura-haruno — Kana Watanabe

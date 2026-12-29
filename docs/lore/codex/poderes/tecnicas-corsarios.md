@@ -184,7 +184,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `haki`, organiz
 **Fonte:** onepiece.fandom.com/wiki/Haki
 
 ## COR-TEC-21 — Passo Sumido (Soru)
-`sistema: haki · cultura: Corsários (One Piece) · escola: Doutrina do Fôlego Naval · estágio: 2 · rank: C · coleção: CORSARIOS_TECNICAS`
+`sistema: haki · cultura: Corsários (One Piece) · escola: Seis Artes da Marinha · estágio: 2 · rank: C · coleção: CORSARIOS_TECNICAS`
 **Efeito:** O combatente chuta o piso várias vezes no mesmo ponto com Vontade firme nos tornozelos e arranca como um tiro curto por vários passos de distância. Em combate de convés, some da mira de uma garrucha e aparece já no ombro do atirador antes que ele acerte a recarga. Serve tanto pra fechar espaço atrás de cobertura quanto pra escapar de uma varredura larga de sabre sem gastar o fôlego inteiro numa corrida.
 **Custo e limite:** Exige tábuas secas ou pedra firme; lama fofa, areia de praia e chão encharcado de óleo engolem o apoio e arruínam o arranco. Repetir o passo sem pausa castiga as panturrilhas e consome a Vontade rápido demais.
 **Contramedida:** Ler a tensão inicial do quadril pela Observação permite acertar o ponto onde o usuário vai parar e deixar o golpe esperando lá. Jogar cascalho solto ou sabão no caminho também derruba a manobra no meio do salto.
@@ -193,7 +193,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `haki`, organiz
 **Fonte:** onepiece.fandom.com/wiki/Haki
 
 ## COR-TEC-22 — Corpo de Ferro (Tekkai)
-`sistema: haki · cultura: Corsários (One Piece) · escola: Doutrina do Fôlego Naval · estágio: 2 · rank: C · coleção: CORSARIOS_TECNICAS`
+`sistema: haki · cultura: Corsários (One Piece) · escola: Seis Artes da Marinha · estágio: 2 · rank: C · coleção: CORSARIOS_TECNICAS`
 **Efeito:** Travando os músculos do tronco e misturando o treino duro com uma camada rasa de Armamento, o agente transforma a própria carne em placa rígida. A defesa segura talhos de aço comum, estilhaços e balas leves de pistola sem deixar o corpo recuar um palmo sobre as tábuas. Num cerco de corredor estreito, deixa o oficial aguentar o primeiro impacto frontal pra proteger um superior ou segurar uma porta de acesso.
 **Custo e limite:** A maioria dos praticantes fica pregada no chão enquanto mantém a tensão, virando alvo parado para quem decide cercar por trás. Manter o corpo duro além de poucos fôlegos trava a respiração e desgasta depressa a Vontade do peito.
 **Contramedida:** Agarrões baixos, chaves no joelho ou golpes com Emissão que entram por baixo da couraça furam a proteção sem brigar contra o músculo. Um ataque pesado de flanco também aproveita a imobilidade pra derrubar o oficial inteiro de lado.
@@ -202,7 +202,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `haki`, organiz
 **Fonte:** onepiece.fandom.com/wiki/Haki
 
 ## COR-TEC-23 — Lâmina de Ar do Pé (Rankyaku)
-`sistema: haki · cultura: Corsários (One Piece) · escola: Doutrina do Fôlego Naval · estágio: 3 · rank: B · coleção: CORSARIOS_TECNICAS`
+`sistema: haki · cultura: Corsários (One Piece) · escola: Seis Artes da Marinha · estágio: 3 · rank: B · coleção: CORSARIOS_TECNICAS`
 **Efeito:** Um chute alto em chicote, reforçado por Armamento fino na canela, corta o ar e manda uma lâmina afiada de vento pela distância entre duas embarcações próximas. O fio atravessa lona grossa de vela, serra vigas de amurada e abre rachadura em barricada de sacos antes mesmo de o inimigo ouvir o grito de alerta. Em perseguição naval ou defesa de convés, atrapalha a manobra do barco rival derrubando enxárcia e cordame à distância.
 **Custo e limite:** Em mar aberto e convés limpo, a linha reta fica fácil de acompanhar de longe e exige bastante espaço acima da cabeça pra armar a perna. Soltar muitos cortes em fila puxa o ar do pulmão e esfria rápido a Vontade no quadril.
 **Contramedida:** Abaixar no tempo certo ou interceptar o feixe de través com lâmina bem firmada em Armamento quebra a força antes da madeira. Se o convés tiver mastros ou caixas de carga no meio, usar a cobertura corta o risco pela metade.
@@ -211,7 +211,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `haki`, organiz
 **Fonte:** onepiece.fandom.com/wiki/Haki
 
 ## COR-TEC-24 — Dedo de Ferro com Vontade
-`sistema: haki · cultura: Corsários (One Piece) · escola: Doutrina do Fôlego Naval · estágio: 4 · rank: A · coleção: CORSARIOS_TECNICAS`
+`sistema: haki · cultura: Corsários (One Piece) · escola: Seis Artes da Marinha · estágio: 4 · rank: A · coleção: CORSARIOS_TECNICAS`
 **Efeito:** Toda a força do braço se comprime numa única ponta de dedo escurecida em Armamento pesado, pronta pra perfurar escudos reforçados, placas finas de metal e até madeira dura de casco. O tiro seco do corpo abre um furo fundo sem deixar margem de reação e quebra a postura de qualquer adversário que apostou tudo numa guarda fechada. Contra um grupo organizado em muro de escudos, rompe a linha bem no meio e escancara a brecha pro resto da tropa entrar.
 **Custo e limite:** Errou o alvo por um dedo que seja, o ombro fica completamente aberto e o atacante leva revide limpo bem nas costelas. Concentrar tanta Vontade numa ponta tão pequena ainda esfola a junta e cansa pesado o antebraço depois de poucos usos.
 **Contramedida:** Um desvio curto pra fora da reta faz o dedo cravar no vazio ou na madeira e entrega a lateral inteira pro contra-ataque. Tentar aparar com broquel comum só rende furo no ferro e mão dormente.

@@ -1,0 +1,405 @@
+{
+  "lote": 86,
+  "nomes": {
+    "RUN-HAB-veigar-horizonte-de-eventos": {
+      "nome": "Cercado de Estacas-Travadas",
+      "trocar": []
+    },
+    "RUN-HAB-veigar-explosao-primordial": {
+      "nome": "Bola de Ruptura-Roxa",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-desconstrucao-organica": {
+      "nome": "Tríplice Medida de Carne",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-fissao-plasmatica": {
+      "nome": "Dardo de Esquadro-Partido",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-fenda-do-vazio": {
+      "nome": "Vala de Duplo-Estalo",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-ruptura-tectonica": {
+      "nome": "Erguimento de Laje-Falsa",
+      "trocar": []
+    },
+    "RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida": {
+      "nome": "Fachada de Brasa-Contínua",
+      "trocar": []
+    },
+    "RUN-HAB-vex-destruicao-e-escuridao": {
+      "nome": "Azedume de Corte-Salto",
+      "trocar": []
+    },
+    "RUN-HAB-vex-rajada-mistral": {
+      "nome": "Vela-Larga de Breu-Afiado",
+      "trocar": []
+    },
+    "RUN-HAB-vex-espaco-pessoal": {
+      "nome": "Redoma de Não-Encosta",
+      "trocar": []
+    },
+    "RUN-HAB-vex-penumbra-iminente": {
+      "nome": "Poça de Passo-Chumbo",
+      "trocar": []
+    },
+    "RUN-HAB-vex-onda-sombria": {
+      "nome": "Arpão de Vulto-Puxado",
+      "trocar": []
+    },
+    "RUN-HAB-vi-blindagem": {
+      "nome": "Película de Coice-Armado",
+      "trocar": []
+    },
+    "RUN-HAB-vi-quebra-cofres": {
+      "nome": "Aríete de Pistão-Cheio",
+      "trocar": []
+    },
+    "RUN-HAB-vi-pancada-certeira": {
+      "nome": "Trio de Quebra-Fivela",
+      "trocar": []
+    },
+    "RUN-HAB-vi-forca-implacavel": {
+      "nome": "Sopro de Vapor-Fendido",
+      "trocar": []
+    },
+    "RUN-HAB-vi-saque-e-enterrada": {
+      "nome": "Gatilho de Racha-Tabuado",
+      "trocar": []
+    },
+    "RUN-HAB-viego-dominacao-monarquica": {
+      "nome": "Mortalha de Casca-Alheia",
+      "trocar": []
+    },
+    "RUN-HAB-viego-espada-do-rei-destruido": {
+      "nome": "Estocada de Sangria-Verde",
+      "trocar": []
+    },
+    "RUN-HAB-viego-posse-espectral": {
+      "nome": "Bote de Garra-Fumaça",
+      "trocar": []
+    },
+    "RUN-HAB-viego-dominio-atormentado": {
+      "nome": "Corredor de Bruma-Muro",
+      "trocar": []
+    },
+    "RUN-HAB-viego-destruidor-de-coracoes": {
+      "nome": "Queda de Estaca-Rota",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-gloriosa-evolucao": {
+      "nome": "Têmpera de Caco-Doado",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-poder-do-sifao": {
+      "nome": "Dreno de Bobina-Curta",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-campo-gravitico": {
+      "nome": "Grade de Chumbo-Baixo",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-raio-hextec": {
+      "nome": "Risco de Garra-Quente",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-tempestade-arcana": {
+      "nome": "Vórtice de Fio-Solto",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-pacto-vermelho": {
+      "nome": "Troca de Pulso-Rijo",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-transfusao": {
+      "nome": "Gole de Veia-Puxada",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-poca-de-sangue": {
+      "nome": "Lagoa de Escarlate-Raso",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-mare-de-sangue": {
+      "nome": "Leque de Coágulo-Cheio",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-hemopraga": {
+      "nome": "Febre de Estouro-Tardio",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-a-tempestade-implacavel": {
+      "nome": "Arco de Pelo-Aceso",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-esmagamento-trovejante": {
+      "nome": "Galope de Patada-Seca",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-furia-selvagem": {
+      "nome": "Talho de Dentada-Dupla",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-divisor-de-ceus": {
+      "nome": "Círculo de Trovão-Baixo",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-emissario-da-tempestade": {
+      "nome": "Desaba de Torre-Muda",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-fome-eterna": {
+      "nome": "Rasgo de Cheiro-Fresco",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-presas-da-fera": {
+      "nome": "Trava de Queixo-Colado",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-cacada-sangrenta": {
+      "nome": "Faro de Rastro-Quente",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-uivo-primitivo": {
+      "nome": "Berro de Dorso-Eriçado",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-coercao-infinita": {
+      "nome": "Bote de Reto-Sem-Freio",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-cortes-certeiros": {
+      "nome": "Espeto de Pena-Vazada",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-punhais-duplos": {
+      "nome": "Par de Agulha-Rasa",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-plumagem-mortifera": {
+      "nome": "Rajada de Pluma-Rubra",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-invocadora-das-laminas": {
+      "nome": "Recolho de Fio-Volta",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-tempestade-de-plumas": {
+      "nome": "Leque de Pouso-Armado",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-oscilacao-de-mana": {
+      "nome": "Toque de Carga-Retorno",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-pulso-arcano": {
+      "nome": "Lança de Faísca-Longa",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-olho-da-destruicao": {
+      "nome": "Coluna de Miolo-Aceso",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-orbe-eletrizante": {
+      "nome": "Esfera de Trava-Distante",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-ritual-arcano": {
+      "nome": "Morteiro de Ancoragem-Azul",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-determinacao": {
+      "nome": "Cadência de Três-Estocadas",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-golpe-de-tres-garras": {
+      "nome": "Trinca de Sobe-Queixo",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-vento-vira-relampago": {
+      "nome": "Varredura e Ponta-Reta",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-investida-audaciosa": {
+      "nome": "Arranco de Desafio-Longo",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-guarda-crescente": {
+      "nome": "Roda de Repulsa-Fechada",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-estilo-do-errante": {
+      "nome": "Manto de Brisa-Andada",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-tempestade-de-aco": {
+      "nome": "Estocada de Giro-Seco",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-parede-de-vento": {
+      "nome": "Tapume de Ventania-Parada",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-espada-agil": {
+      "nome": "Passagem de Lâmina-Rasteira",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-ultimo-suspiro": {
+      "nome": "Salto de Tranca-no-Ar",
+      "trocar": []
+    },
+    "RUN-HAB-yone-estilo-do-cacador": {
+      "nome": "Troca de Aço e Rubi",
+      "trocar": []
+    },
+    "RUN-HAB-yone-aco-mortal": {
+      "nome": "Bote de Vendaval-Raso",
+      "trocar": []
+    },
+    "RUN-HAB-yone-fenda-espiritual": {
+      "nome": "Arco de Corte-Coberto",
+      "trocar": []
+    },
+    "RUN-HAB-yone-desatar-da-alma": {
+      "nome": "Saída de Casco-Fincado",
+      "trocar": []
+    },
+    "RUN-HAB-yone-destino-selado": {
+      "nome": "Risco de Fila-Puxada",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-pastor-de-almas": {
+      "nome": "Chamado de Cova-Aberta",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-extrema-uncao": {
+      "nome": "Pazada de Vala-Cheia",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-procissao-sombria": {
+      "nome": "Cerca de Mão-Cinza",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-nevoa-dos-lamentos": {
+      "nome": "Salpico de Bando-Solto",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-louvor-das-ilhas": {
+      "nome": "Escolta da Dama-Pálida",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-voto-as-primeiras-terras": {
+      "nome": "Fagulha de Fresta-Exata",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-cultivacao-do-espirito": {
+      "nome": "Terço de Pulso-Rápido",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-arco-do-julgamento-arco-da-ruina": {
+      "nome": "Conta de Freio e Feixe",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-passos-de-kanmei-sombra-intocavel": {
+      "nome": "Passada de Desvio-Fino",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-transcendencia-do-eu": {
+      "nome": "Vigia de Pulso-Aceso",
+      "trocar": []
+    },
+    "RUN-HAB-yuumi-amizade-felina": {
+      "nome": "Lambida de Pano-Bom",
+      "trocar": []
+    },
+    "RUN-HAB-yuumi-projetil-errante": {
+      "nome": "Fagulha de Volta-Longa",
+      "trocar": []
+    },
+    "RUN-HAB-yuumi-voce-e-eu": {
+      "nome": "Carona de Ombro-Fiel",
+      "trocar": []
+    },
+    "RUN-HAB-yuumi-frenetica": {
+      "nome": "Bolha de Patinha-Ágil",
+      "trocar": []
+    },
+    "RUN-HAB-yuumi-capitulo-final": {
+      "nome": "Folheio de Onda-Dourada",
+      "trocar": []
+    },
+    "RUN-HAB-zaahen-cultivacao-da-guerra": {
+      "nome": "Veio de Pé-Fincado",
+      "trocar": []
+    },
+    "RUN-HAB-zaahen-a-glaive-darkin": {
+      "nome": "Bis de Alavanca-Alta",
+      "trocar": []
+    },
+    "RUN-HAB-zaahen-temivel-retorno": {
+      "nome": "Espeto de Puxa-Fila",
+      "trocar": []
+    },
+    "RUN-HAB-zaahen-impeto-aureo": {
+      "nome": "Giro de Ponta-Externa",
+      "trocar": []
+    },
+    "RUN-HAB-zaahen-desfecho-fatidico": {
+      "nome": "Crava de Borda-Rubra",
+      "trocar": []
+    },
+    "RUN-HAB-zac-divisao-celular": {
+      "nome": "Quatro Pedaços de Lama",
+      "trocar": []
+    },
+    "RUN-HAB-zac-esticada": {
+      "nome": "Laço de Borracha-Dupla",
+      "trocar": []
+    },
+    "RUN-HAB-zac-materia-instavel": {
+      "nome": "Respingo de Calda-Ácida",
+      "trocar": []
+    },
+    "RUN-HAB-zac-estilingue-elastico": {
+      "nome": "Funda de Barriga-Cheia",
+      "trocar": []
+    },
+    "RUN-HAB-zac-vamos-pular": {
+      "nome": "Quique de Bola-Verde",
+      "trocar": []
+    },
+    "RUN-HAB-zed-desprezo-pelos-fracos": {
+      "nome": "Golpe de Sangue-Cansado",
+      "trocar": []
+    },
+    "RUN-HAB-zed-shuriken-laminado": {
+      "nome": "Disco de Ponta-Gêmea",
+      "trocar": []
+    },
+    "RUN-HAB-zed-sombra-viva": {
+      "nome": "Cópia de Piche-Fiel",
+      "trocar": []
+    },
+    "RUN-HAB-zed-corte-sombrio": {
+      "nome": "Roda de Pulso-Raso",
+      "trocar": []
+    },
+    "RUN-HAB-zed-marca-fatal": {
+      "nome": "Selo de Estalo-Atrasado",
+      "trocar": []
+    },
+    "RUN-HAB-zeri-bateria-viva": {
+      "nome": "Mochila de Raio-Guardado",
+      "trocar": []
+    },
+    "RUN-HAB-zeri-rajada-reluzente": {
+      "nome": "Rajada de Sete-Estalos",
+      "trocar": []
+    },
+    "RUN-HAB-zeri-laser-de-ultrachoque": {
+      "nome": "Tiro de Muro-Aceso",
+      "trocar": []
+    }
+  }
+}

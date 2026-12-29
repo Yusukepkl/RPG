@@ -75,7 +75,7 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Contra Físico (`Ferro Negro`) e Técnico (`Arsenal`):** grande vantagem tática contra aço comum — se conhece a liga, o alquimista pode desmontar escudos, armas e muros ao toque.
 - **Homúnculos (`Maldição` `[adaptação]`):** regeneram de feridas comuns; sofrem vantagem diante de **Espírito (Haki/Reiatsu)** e cedem quando a reserva interna se esgota.
 - **Contra Mana, Chakra, Nen e Ki:** altera o campo de batalha (cobertura, fogo, estacas), mas não anula energia alheia no ar.
-- **Anulações nomeadas `[adaptação]`:** **Anti-Magia** não corta alquimia (que é Matéria, não Mana); **Kairouseki** só trava Akuma no Mi; cortar ou molhar o círculo interrompe a transmutação.
+- **Anulações nomeadas `[adaptação]`:** **Anti-Magia** não corta alquimia (que é Matéria, não Mana); **Kairouseki** só trava Fruta do Diabo; cortar ou molhar o círculo interrompe a transmutação.
 
 ## Personagens — South Blue e Grand Line
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#210-fullmetal-alchemist-oficinas-da-troca-equivalente) (fora da região-base, só por boato ou evento raro):
