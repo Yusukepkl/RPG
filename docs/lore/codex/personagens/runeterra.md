@@ -2589,303 +2589,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-cithria-a-audaciosa — Cithria, a Audaciosa
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cithria anos depois de deixar Campinuvem, já promovida a líder de esquadrão da Vanguarda que inspira soldados novos marchando sempre na frente.
-**Aparência:** Mulher firme de armadura azul e dourada riscada de campanha, cabelo preso atrás, capa rasgada na ponta e espada longa erguida com segurança.
+**Papel:** Tenente promovida depois de anos no cais de pedra branca que puxa a marcha de novatos na linha de frente sem esconder o medo que sentiu no começo.
+**Aparência:** Mulher morena de trinta e poucos anos, trança grossa de cabelo preto presa sob lenço de lã bordô, couraça de cobre escovado cheia de arranhões de cabo de navio, braçadeira de couro verde no braço esquerdo e chuço curto pendurado junto ao sabre curvo de abordagem.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Oficial respeitada da Vanguarda Destemida sob as ordens de Garen e Jarvan IV na Grande Cidade de Demacia; inspira recrutas da guarda e encara de frente investidas de Noxus e a sombra rígida de Tianna Stemmaguarda.
-**Voz:** Clara, calorosa e sem arrogância, lembra o nome de cada recruta do pelotão e divide o peso da marcha. Bate o punho no peitoral e sorri para a fileira.
-**Fonte:** lor/set1/01DE051
-- "Eu também tremi na minha primeira ronda, pessoal. Respira fundo, fecha o passo comigo e ninguém fica pra trás."
+**Laços:** Oficial de confiança sob o comando de Garen e Jarvan IV na Grande Cidade de Demacia; segura a moral de recrutas diante de incursões de Noxus e evita bater de frente à toa com a dureza de Tianna Stemmaguarda.
+**Voz:** Direta, mansa no trato e com humor de quartel, decora até o nome do cachorro da família de cada recruta. Enxuga o suor da testa com a manga e acena para o último da fila.
+**Fonte:** criação do jogo
+- "Na primeira vigília eu apertei o cabo até sangrar a palma. Fica perto de mim que a ponta da prancha para de balançar."
 
 ## RUN-CRT-formacao-aciaria — Formação Aciária
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pelotão fechado de lanceiros e escudeiros de Demacia treinado para avançar em parede única bloqueando praças e pontes durante ataques.
-**Aparência:** Fileira alinhada de soldados em cota pesada e escudos retangulares encostados lado a lado, com pontas de lança saindo retas pelas frestas.
+**Papel:** Corpo fechado de alabardeiros e paveseiros de Demacia que fecha pontes de cais, portões de arsenal e ruas estreitas como uma comporta de madeira maciça.
+**Aparência:** Doze combatentes de ombros largos com chapéus-de-ferro fosco amarrados sob o queixo, gibões acolchoados cor de ocre, paveses altos reforçados com tiras de bronze e alabardas escuras projetadas por entalhes laterais.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Pelotão fechado da infantaria pesada de Demacia treinado ao lado da Protetora Aciária e sob comando de Garen; barra avanços da Legião de Noxus e tumultos liderados por seguidores de Sylas.
-**Voz:** Curta e sincronizada em coro de marcha, responde só com confirmações secas ao comando do cabo. Batem os escudos juntos no chão num único estrondo.
-**Fonte:** lor/set1/01DE052
-- "Escudo no ombro, passo curto! Ninguém quebra a linha nem pra ajudar quem caiu fora do alinhamento."
+**Laços:** Unidade pesada da Grande Cidade de Demacia que marcha junto da Protetora Aciária sob ordens de Garen; tranca acessos contra colunas de Noxus e contenção de motins ligados a Sylas.
+**Voz:** Seca e cadenciada em coro curto, ninguém fala além do comando de passo e de ferro. Os paveses batem juntos nas lajes num estalo só.
+**Fonte:** criação do jogo
+- "Trava o calcanhar na junta da pedra e fecha o vão! Quem sair do risco paga a rodada de castigo pro pelotão inteiro."
 
 ## RUN-CRT-cavaleiro-dos-laurent — Cavaleiro dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Escolta montado da Casa Laurent que acompanha carruagens nobres pelas estradas de Demacia e desafia bandidos de beira de estrada em nome da família.
-**Aparência:** Homem esguio em armadura polida azul-clara com penacho pequeno no elmo, capa bem dobrada e florete longo preso à sela.
+**Papel:** Escolta montado de uma casa nobre antiga que acompanha diligências entre portos e desafia salteadores de estrada com mais etiqueta do que paciência.
+**Aparência:** Homem ruivo de costeletas bem aparadas, gibão de veludo ameixa sob peitoral de aço escovado sem brilho, botas de cano alto com esporas de latão e espada de punho em cesto presa à barrigueira da montaria.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Escolta montado a serviço da Casa Laurent sob a autoridade de Fiora em Demacia; protege carruagens nobres entre Alta Prata e a capital e afugenta salteadores e agentes noxianos de estrada.
-**Voz:** Polida e um pouco empinada, trata qualquer briga de estrada como questão de boas maneiras mal aprendidas. Inclina o elmo de leve antes de puxar a luva.
-**Fonte:** lor/set1/01DE053
-- "Se os senhores pretendem cobrar pedágio nesta ponte, sugiro ao menos escolher uma lâmina limpa pro duelo."
+**Laços:** Escolta fiel à casa de esgrima ligada a Fiora na Grande Cidade de Demacia; cobre carregamentos valiosos entre Alta Prata e a capital e espanta ladrões de atalho e espiões de Noxus.
+**Voz:** Polida e cheia de ironia fria, trata emboscada de beira de estrada como falta de educação na mesa. Tira a luva de camurça devagar antes de descer do cavalo.
+**Fonte:** criação do jogo
+- "Se vão tentar levar a mala do correio, ao menos limpem a ferrugem dessa lâmina antes de arriscar um duelo decente."
 
 ## RUN-CRT-redentora-da-vanguarda — Redentora da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterana de campo da Vanguarda que recolhe companheiros feridos no meio do tumulto e reorganiza esquadrões desfeitos depois de uma emboscada.
-**Aparência:** Mulher madura de cabelo grisalho preso curto, armadura amassada nos ombros, bolsa de ataduras cruzada no peito e espada curta gasta.
+**Papel:** Veterana prática de praça de armas que arrasta feridos pra trás da carroça de pólvora, amarra talas rápidas e coloca de pé quem ainda segura um remo.
+**Aparência:** Mulher encorpada de pele curtida de sol, cabelos castanhos curtos com uma faixa cinza sobre a têmpora, avental grosso de lona marrom manchado de iodo por cima da meia-armadura e canivete de cirurgião amarrado ao pulso.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Veterana da Vanguarda Destemida que atua perto de Cithria e da Defensora da Vanguarda em Demacia; puxa soldados caídos da linha de fogo nas batalhas de fronteira contra a Legião de Darius.
-**Voz:** Firme e sem drama, dá ordens curtas para estancar sangue e botar quem ainda anda de volta no muro. Amarrou um pano limpo no antebraço e já aponta a brecha.
-**Fonte:** lor/set1/01DE054
-- "Quem ainda segura espada levanta agora; quem tá sangrando senta atrás da carroça que eu amarro o curativo já."
+**Laços:** Veterana respeitada da guarnição de Demacia que cobre o flanco da Defensora da Vanguarda em choques duros; puxa companheiros quebrados da zona de impacto aberta pelas tropas de Darius.
+**Voz:** Rápida, ríspida e sem melodrama, fala mandando segurar o pano limpo enquanto aperta o nó. Enxuga a mão num trapo úmido e aponta a brecha no muro.
+**Fonte:** criação do jogo
+- "Quem respira fundo sem tossir sangue volta pra murada. Quem tá pálido deita atrás da carroça e não atrapalha o curativo."
 
 ## RUN-CRT-duelista-dos-laurent — Duelista dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Competidora regular dos salões de esgrima da Casa Laurent que ganha a vida dando aulas caras e aceitando desafios de honra nas docas altas.
-**Aparência:** Mulher ágil de camisa clara justa, colete bordado fino, luva de couro só na mão direita e florete leve descansando sobre o ombro.
+**Papel:** Professora exigente dos pátios altos de esgrima que cobra caro por lição particular e vive aceitando aposta de doca contra marinheiros metidos a briga.
+**Aparência:** Mulher seca e flexível de pele negra, cabelo crespo cortado rente, jaleco de linho cor de tabaco com gola alta, munhequeira só no braço esquerdo e sabre fino de treino sem ponta descansando no ombro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Esgrimista veterana dos salões da Casa Laurent ligada a Fiora e ao Espadeiro dos Laurent em Demacia; testa a técnica do Protegido dos Laurent e mede forças com oficiais vaidosos da capital.
-**Voz:** Irônica e competitiva, observa os pés do adversário enquanto faz aposta baixa sobre em quantos segundos acaba a luta. Risca um círculo pequeno na terra com a ponta da lâmina.
-**Fonte:** lor/set1/01DE055
-- "Cinquenta moedas dizem que eu arranco esse teu sabre pesado antes do relógio da torre bater a próxima hora."
+**Laços:** Esgrimista veterana ligada ao círculo de Fiora na Grande Cidade de Demacia; troca golpes de estudo com o Espadeiro dos Laurent, corrige a base do Protegido dos Laurent e derruba capitães vaidosos.
+**Voz:** Provocadora e certeira, lê o peso do tornozelo do oponente enquanto calcula o lucro da aposta. Desenha um quadrado pequeno no assoalho com a ponta do sapato.
+**Fonte:** criação do jogo
+- "Trinta pratas como eu desarmo esse teu facão de convés antes da gaivota pousar naquela amarra."
 
 ## RUN-CRT-primeira-espada-da-vanguarda — Primeira-Espada da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Instrutor veterano de esgrima militar da Vanguarda que abre as cargas de infantaria e testa novatos no pátio de areia de Demacia.
-**Aparência:** Homem alto de cicatriz antiga na testa, armadura simples sem ouro nenhum, ombros largos e um montante gasto de aço cinzento.
+**Papel:** Mestre de armas cascudo que abre a primeira carga nos portões de fronteira e quebra manha de novato nos bancos de areia do pátio.
+**Aparência:** Homem maduro de cabeça quase raspada, orelha esquerda marcada por mordida antiga, peitoral de ferro escuro sem brasão e montante de lâmina larga envolta em tiras de couro cru perto do cabo.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Mestre de armas da Vanguarda Destemida em Demacia e braço de treino de Garen e do Sargento da Vanguarda; conduz o primeiro choque de escudos contra tropas de Noxus.
-**Voz:** Grave, paciente e direta, dispensa discurso bonito e cobra só postura firme e olho aberto. Apoia o cabo da espada no chão e aponta o queixo para a arena.
-**Fonte:** lor/set1/01DE056
-- "Primeiro você aprende a não tropeçar no próprio pé; depois a gente conversa sobre glória e medalha."
+**Laços:** Instrutor da guarnição da Grande Cidade de Demacia ao lado de Garen e do Sargento da Vanguarda; segura a primeira linha de choque quando colunas de Noxus testam as comportas de terra.
+**Voz:** Rouca, curta e paciente com quem escuta, só sobe o tom quando vê pé torto na guarda. Crava a ponta do montante na areia e espera o novato repetir.
+**Fonte:** criação do jogo
+- "Aprende a ficar de pé quando o casco balança primeiro. Medalha de latão não segura ombro deslocado."
 
 ## RUN-CRT-vigilante-avarosiano — Vigilante Avarosiano
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor da tribo Avarosana que vigia desfiladeiros nevados em Freljord avisando aldeias quando saqueadores ou tempestades se aproximam.
-**Aparência:** Homem magro envolto em peles cinzentas espessas, gorro de lã cobrindo as orelhas, arco curto nas costas e barba congelada de geada fina.
+**Papel:** Vigia solitário das gargantas de gelo que cheira fumaça a léguas e desce de esqui curto até a enseada para acordar o posto antes da borrasca.
+**Aparência:** Homem baixinho de olhos escuros miúdos, touca de couro de foca atada no queixo, parka desbotada cor de musgo com manchas de sal e binóculo velho de latão em volta do pescoço.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Batedor da Tribo Avarosana subordinado a Ashe e Tryndamere em Freljord; vigia passos nevados contra incursões da Garra do Inverno de Sejuani e contra espiões da Guarda Gélida de Lissandra.
-**Voz:** Curta e baixa para não chamar eco na neve, fala sempre conferindo a direção do vento. Esfrega as mãos enluvadas perto da boca antes de apontar o vale.
-**Fonte:** lor/set1/01FR003
-- "Tem fumaça de acampamento novo atrás da segunda crista. Acorda o chefe que hoje a noite não vai ser quieta."
+**Laços:** Batedor da Tribo Avarosana que responde a Ashe e Tryndamere em Freljord; vigia desfiladeiros contra colunas da Garra do Inverno de Sejuani e contra espiões enviados pela Guarda Gélida de Lissandra.
+**Voz:** Baixa e cortada pelo vento, mede cada palavra para não acordar avalanche no vale. Sopra o vapor quente nos dedos e aponta a fumaça atrás da crista.
+**Fonte:** criação do jogo
+- "O vento virou pro sul e trouxe cheiro de turfa queimada atrás do segundo morro. Apaga o candeeiro e chama o vigia da barra."
 
 ## RUN-CRT-bjerg-balbuciador — Bjerg Balbuciador
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Velho pescador e contador de causos de Freljord que jura ter visto criaturas gigantes sob o gelo e vive avisando viajantes nas tavernas do norte.
-**Aparência:** Ancião encurvado de barba branca enorme emaranhada, casaco de pele remendado com barbante, olhos arregalados e caneca de madeira sempre vazia na mão.
+**Papel:** Velho pescador de bacalhau de Freljord que passou um inverno preso no pack de gelo e agora jura de pé junto que existem pernas de pedra caminhando sob a neblina.
+**Aparência:** Ancião ossudo e curvado de bigodes ralos amarelos de fumo, gorro de pele de raposa cinzenta com uma aba rasgada, sobretudo verde-garrafa remendado com lona de vela e cachimbo apagado preso entre os dentes.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Velho contador de causos das tavernas de Freljord amigo do Taverneiro Gentil; avisa pescadores avarosianos sobre o despertar de Aqueles que Perduram, de Aquela que Vaga e dos horrores soterrados por Lissandra.
-**Voz:** Agitada, ofegante e cheia de exageros que às vezes acertam bem perto da verdade. Puxa a manga de quem passa perto da lareira com dedos trêmulos de frio.
-**Fonte:** lor/set1/01FR007
-- "Pode rir, marujo! Mas quando o gelo rachar e uma perna do tamanho de um mastro passar lá fora, lembra do velho Bjerg!"
+**Laços:** Freguês fixo da lareira do Taverneiro Gentil nas Terras Avarosanas; vive alertando pescadores de Freljord sobre Aqueles que Perduram, Aquela que Vaga e as coisas antigas escondidas por Lissandra.
+**Voz:** Afobada, meio sem fôlego e cheia de causos compridos que às vezes salvam embarcações inteiras. Bate a caneca de estanho vazia na mesa até alguém pagar outra.
+**Fonte:** criação do jogo
+- "Riam à vontade do velho da lareira! Mas quando o fiorde estalar e um joelho de rocha cruzar a névoa, lembra quem avisou."
 
 ## RUN-CRT-arqueiro-do-vale-de-gelo — Arqueiro do Vale de Gelo
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caçador habilidoso dos vales frios de Freljord que usa pontas geladas para imobilizar feras grandes e segurar invasores antes que alcancem as cabanas.
-**Aparência:** Rapaz de rosto corado pelo vento, capa branca de camuflagem na neve, aljava cheia de flechas de ponta azulada e arco recurvo bem encerado.
+**Papel:** Caçador paciente das baixadas úmidas de Freljord que usa virotes de ponta temperada no frio para travar pernas de feras e parar invasor antes do trapiche.
+**Aparência:** Jovem alto de trança ruiva curta, gibão de couro de rena tingido de ferrugem, luva reforçada só no dedão direito e besta curta de madeira escura pendurada a tiracolo com aljava de lona encerada.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Caçador de arcos da Tribo Avarosana fiel a Ashe nos vales gelados de Freljord; segura feras das neves e saqueadores da Garra do Inverno antes que alcancem as cabanas costeiras.
-**Voz:** Calma e econômica, fala devagar como quem prende a respiração antes de soltar a corda. Testa a pena da flecha contra a bochecha medindo a brisa.
-**Fonte:** lor/set1/01FR011
-- "Fica parado atrás da pedra. Uma flecha fria no joelho daquele bruto já compra tempo pro resto da vila correr."
+**Laços:** Atirador da Tribo Avarosana fiel a Ashe nas Terras Avarosanas; protege currais e trapiches de Freljord contra feras da tundra e batedores da Garra do Inverno.
+**Voz:** Tranquila e quase monótona, conversa devagar no ritmo de quem conta batida do coração antes do disparo. Testa a corda da besta no joelho para checar a geada.
+**Fonte:** criação do jogo
+- "Não gasta fôlego correndo pro bote. Um virote no tornozelo daquele bruto já segura ele tempo suficiente pro pessoal recolher a rede."
 
 ## RUN-CRT-vrynna-mae-das-cicatrizes — Vrynna, Mãe das Cicatrizes
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Chefe veterana do clã das Cicatrizes em Freljord que respeita apenas quem sobrevive ao golpe e volta mais duro para a próxima rodada.
-**Aparência:** Mulher alta e musculosa de cabelos grisalhos trançados, braços cheios de cicatrizes antigas descobertos mesmo na neve e machado largo apoiado no ombro.
+**Papel:** Chefe calejada de um bando duro de estaleiro em Freljord que mede caráter pela forma como alguém se levanta depois de engolir madeira e gelo.
+**Aparência:** Mulher maciça de cabeça raspada dos lados e trança espessa castanha atrás, nariz torto de briga velha, jaleco sem mangas de couro de foca preto com costuras grossas e duas marretas curtas de carpinteiro naval na cinta.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Líder veterana do Clã das Cicatrizes aliado à Garra do Inverno de Sejuani em Freljord; orienta Steffen e a Rapinadora Cicatrizela e despreza a busca por paz de Ashe e dos Avarosanos.
-**Voz:** Grossa, orgulhosa e cheia de risada seca, elogia ferida bem curada como outros elogiam colar de ouro. Bate no próprio braço marcado exibindo o corte mais fundo.
-**Fonte:** lor/set1/01FR013
-- "Cicatriz bonita é prova de que o golpe não te derrubou. Traz teu melhor lutador pra roda e deixa o frio julgar."
+**Laços:** Líder veterana aliada à Garra do Inverno de Sejuani em Freljord; treina no braço Steffen, Tano das Cicatrizes e a Rapinadora Cicatrizela enquanto zomba dos acordos de paz de Ashe.
+**Voz:** Rascante e franca, comemora marca de golpe bem sarado como quem exibe gancho novo no convés. Estala os nós dos dedos sobre o tampo de pinho.
+**Fonte:** criação do jogo
+- "Quem sai inteiro de uma pancada dessas aprende mais rápido que cem discursos. Bota teu imediato na roda e deixa o vento decidir."
 
 ## RUN-CRT-tarkaz-o-desgarrado — Tarkaz, o Desgarrado
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guerreiro solitário expulso do próprio clã em Freljord que vende a força do seu martelo em portos gelados e não recua nem quando sangra.
-**Aparência:** Homem imenso de pele cinzenta de frio, barba desalinhada, pele de urso velha amarrada nos ombros e clava pesada de pedra lascada.
+**Papel:** Mercenário expulso de três portos do norte que aluga o próprio braço por carga de bacalhau seco e nunca larga o posto antes do sol sair.
+**Aparência:** Homem corpulento de ombros caídos, cicatriz vertical cortando a sobrancelha direita, calças de lona preta embebida em óleo de peixe, túnica cinzenta esgarçada e remo quebrado reforçado com chapas de ferro como clava.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Guerreiro banido dos clãs do norte que vaga entre acampamentos de Freljord desafiando membros do Clã das Cicatrizes e mercenários de Noxus no cais sem responder a Ashe nem a Sejuani.
-**Voz:** Raspada e mal-humorada, responde em resmungos curtos até o sangue esquentar na briga. Cospe na neve e aperta o cabo da clava com as duas mãos.
-**Fonte:** lor/set1/01FR021
-- "Não preciso de clã nem de fogueira compartilhada. Paga em carne seca que eu seguro essa ponte até amanhecer."
+**Laços:** Andarilho de beira de cais nas Terras Avarosanas sem lealdade a Ashe nem a Sejuani; topa briga contra gente de Noxus e veteranos de Freljord se a paga for comida boa e fogo seco.
+**Voz:** Rude e econômica, resmunga de boca fechada até o primeiro empurrão começar. Cospe no gelo e enrola a tira de couro no cabo do remo ferrado.
+**Fonte:** criação do jogo
+- "Não quero bandeira nem cantiga de bando. Dois sacos de carne salgada e eu tranco esse trapiche até o alvorecer."
 
 ## RUN-CRT-pastor-de-poros — Pastor de Poros
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Criador pacato das colinas nevadas de Freljord que guia bandos inteiros de poros atrás de pasto seco e vende lã quentinha nos portos do norte.
-**Aparência:** Homem corado de casaco redondo de lã grossa, cajado curvo simples, bolsa cheia de biscoitos esfarelados e dois poros dormindo no seu capuz.
+**Papel:** Criador tranquilo das coxilhas frias de Freljord que conduz rebanhos de cabrinhas anãs de pelo felpudo atrás de líquen seco e vende lã engordurada pros navios do norte.
+**Aparência:** Homem baixo e barrigudo de barba preta cacheada cheia de fiapos brancos, poncho verde-musgo tecido grosso, botinas de feltro amarradas com barbante e uma cesta de vime presa às costas com dois filhotes felpudos dormindo.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Criador pacato das colinas da Tribo Avarosana em Freljord, muito amigo de Braum e seguido de perto pelo bando do Rei Poro; troca lã quente com aldeias costeiras e foge dos saqueadores da Garra do Inverno.
-**Voz:** Mansa, alegre e paciente, fala com marinheiros do mesmo jeito doce com que chama os bichinhos na neve. Joga um farelo de biscoito no chão e assobia baixo.
-**Fonte:** lor/set1/01FR025
-- "Devagar com essa bota perto dos pequenos! Quem dá um pedacinho de pão pra eles ganha lã seca pro inverno inteiro."
+**Laços:** Criador amigo da Tribo Avarosana em Freljord e velho conhecido de Braum; troca meias e lã grossa pelos cais das Terras Avarosanas e despista saqueadores da Garra do Inverno.
+**Voz:** Calma e cantada, trata capitão brigão do mesmo jeito paciente com que acalma bicho assustado na neblina. Tira um punhado de farelo seco do bolso e assobia baixinho.
+**Fonte:** criação do jogo
+- "Olha onde pisa com essa bota ferrada! Quem reparte uma côdea de pão duro com o rebanho sai com lã seca pro inverno todo."
 
 ## RUN-CRT-vidente-constelado — Vidente Constelado
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sábio nômade das estepes de Freljord que lê mudanças de clima e rotas de migração nas estrelas frias para orientar barcos e caravanas no escuro.
-**Aparência:** Homem magro de capuz azul-escuro bordado com pontos claros, cajado com aros de osso na ponta e barba curta salpicada de gelo.
+**Papel:** Navegador nômade das costas altas de Freljord que mede estrelas pálidas e mudança de vento com instrumentos de osso para livrar barcos pequenos da cerração.
+**Aparência:** Mulher magra de quarenta anos, cabelos prateados curtos sob chapéu de aba dobrada de pele de lontra, capa de lona ocre com manchas de breu e sextante rudimentar de osso de baleia pendurado no pescoço.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Sábio nômade das estepes de Freljord escutado pelos navegadores de Ashe e pelos andarilhos da tribo de Nunu; lê estrelas e ventos de Anivia mantendo distância das mentiras da Guarda Gélida.
-**Voz:** Pausada e tranquila, fala de nuvem, maré e estrela sem mistério exagerado, como ofício antigo de guia. Ergue o cajado alinhando os aros de osso com o céu limpo.
-**Fonte:** lor/set1/01FR032
-- "A estrela do norte baixou atrás da nuvem cinza. Se largarem o cais hoje, levam nevasca de frente antes da meia-noite."
+**Laços:** Guia estelar das Terras Avarosanas ouvida por timoneiros de Ashe e viajantes que contam histórias de Anivia; desconfia das promessas geladas espalhadas pela Guarda Gélida.
+**Voz:** Pausada e prática, fala de nuvem baixa e estrela firme sem pose de adivinha. Ergue o sextante de osso em direção à fenda aberta nas nuvens.
+**Fonte:** criação do jogo
+- "A guia do norte sumiu atrás da barra escura. Quem soltar amarra hoje pega vento de proa antes da segunda vigília."
 
 ## RUN-CRT-pedras-destinadas — Pedras Destinadas
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Círculo de guardiões silenciosos de Freljord que mantém marcos de pedra erguidos nas trilhas geladas para guiar viajantes perdidos na nevasca.
-**Aparência:** Pequeno grupo de vigias envoltos em capas cinzas de lã grossa, cajados de pinheiro e pequenas pedras gravadas penduradas nos cintos.
+**Papel:** Grupo silencioso de montanheses que empilha lajes altas nas encostas brancas de Freljord para marcar água rasa, precipício escondido e abrigo de vento.
+**Aparência:** Quatro vigias quietos de capas castanhas remendadas com saco de estopa, cinturões cheios de giz vermelho e pedra-sabão, pás de ferro curto e cordões de couro amarrados nas mangas para não perder o passo no branco.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Círculo de guardiões antigos das trilhas nevadas de Freljord ligados às lendas de Ornn e Anivia; orienta caravanas avarosianas na nevasca e resiste ao avanço de Volibear e de Lissandra.
-**Voz:** Grave e econômica, falam só o necessário para indicar o caminho seguro antes do vento fechar a visibilidade. Limpam a neve de uma pedra alta com a luva.
-**Fonte:** lor/set1/01FR033
-- "Segue os marcos de pedra até o pinheiro torto. Se perder o segundo marco na bruma, acende fogo e espera o sol."
+**Laços:** Guardiões antigos das trilhas altas de Freljord lembrados nos cantos sobre Ornn e Anivia; ajudam comboios das Terras Avarosanas na nevasca e evitam o alcance de Volibear e Lissandra.
+**Voz:** Seca e comedida, só falam o bastante para garantir que o grupo chegue seco até o próximo marco. Raspam a crosta de gelo de uma laje com as costas da pá.
+**Fonte:** criação do jogo
+- "Segue a pedra pintada de ocre até o pinheiro partido. Se o nevoeiro engolir o segundo marco, cava abrigo e espera clarear."
 
 ## RUN-CRT-aqueles-que-perduram — Aqueles que Perduram
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Gigantes de gelo antigo que vagam pelas geleiras mais afastadas de Freljord sobrevivendo a invernos que apagam vilas inteiras.
-**Aparência:** Vultos altíssimos de pedra coberta de geada espessa, chifres congelados e passos lentos que deixam marcas fundas no gelo duro.
+**Papel:** Criaturas enormes de basalto e gelo velho que arrastam passos lentos nos fiordes mais ermos de Freljord atravessando invernos capazes de apagar vilas inteiras.
+**Aparência:** Silhuetas altíssimas de rocha escura rachada, musgo branco petrificado nos ombros, barbas de estalactites nos queixos chatos e pernas grossas como pilares de ponte antiga.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Colossos ancestrais do norte gelado de Freljord temidos nos relatos de Bjerg Balbuciador; sua marcha antiga perturba tanto os acampamentos de Ashe e Sejuani quanto os vigias de Lissandra.
-**Voz:** Profunda e arrastada como vento uivando em caverna gelada, falam devagar como quem não mede o tempo em dias. Apoiam a mão enorme numa rocha fazendo o gelo estalar.
-**Fonte:** lor/set1/01FR034
-- "Muitos barcos passam na costa e somem no primeiro temporal. Só fica aqui quem aguenta o frio sem reclamar."
+**Laços:** Colossos antigos das Terras Avarosanas que aparecem nos sustos de Bjerg Balbuciador; sua travessia lenta preocupa acampamentos de Ashe e Sejuani e incomoda os vigias de Lissandra.
+**Voz:** Grave e arrastada como corda de âncora raspando na pedra, medem o tempo por desgelos e não por semanas. Uma mão larga encosta na encosta fazendo o cascalho rolar.
+**Fonte:** criação do jogo
+- "Veleiro novo passa todo verão gritando nome de capitão. Quando a borrasca fecha a barra, só fica pedra e silêncio."
 
 ## RUN-CRT-rapinadora-incolume — Rapinadora Incólume
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Saqueadora experiente da Garra do Inverno que entra na linha de frente levando pancada sem recuar até abrir espaço para o resto do bando.
-**Aparência:** Mulher forte de pele marcada pelo vento, cota grossa de ferro gasto sob pele de lobo, machadinha curta e sorriso torto de quem já quebrou o nariz duas vezes.
+**Papel:** Saqueadora teimosa da frente de desembarque que segura pancada de remo e porrete sem piscar até o resto do bote subir no trapiche.
+**Aparência:** Mulher atarracada de sobrancelhas grossas, cabelos pretos cortados com faca, camisa de malha enferrujada sob jaleco de couro de morsa e porrete de ferro octogonal preso ao cinto de corda.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Guerreira de frente da Garra do Inverno sob o estandarte de Sejuani e Olaf em Freljord; abre caminho contra barreiras da Tribo Avarosana e contra guarnições noxianas nas costas geladas.
-**Voz:** Áspera e debochada, ri quando alguém acerta um golpe fraco no seu ombro. Bate o punho no peitoral amassado e cospe de lado.
-**Fonte:** lor/set1/01FR035
-- "Só isso que teu imediato tem no braço? Na minha vila criança bate mais forte pra quebrar lenha congelada."
+**Laços:** Combatente de frente da Garra do Inverno sob Sejuani e Olaf em Freljord; empurra barreiras da Tribo Avarosana e briga nos cais gelados contra soldados de Noxus.
+**Voz:** Alta e debochada, abre riso torto toda vez que um golpe fraco bate no seu peitoral amassado. Dá um tapão no próprio ombro e cospe para o lado.
+**Fonte:** criação do jogo
+- "Isso aí era teu golpe forte? Até a cozinheira da chalupa bate mais duro pra partir bacalhau congelado."
 
 ## RUN-CRT-atirador-avarosiano — Atirador Avarosiano
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vigia de arco da tribo Avarosana que cobre a retirada de pescadores e acerta cordas de vela à distância quando piratas tentam fugir sem pagar.
-**Aparência:** Homem esguio de manto azul desbotado, luva de tiro só em três dedos, olhos estreitos acostumados ao reflexo da neve e arco longo nas costas.
+**Papel:** Vigia de escolta da Tribo Avarosana que acompanha pesqueiros e corta adriças de velas à distância quando corsário tenta fugir do porto sem pagar frete.
+**Aparência:** Mulher alta e magra de pele sardenta, capote cinza-chumbo de lã impermeável, viseira de couro estreita contra o brilho da neve e arco longo de pinho oleado preso nas costas por tira diagonal.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Vigia de arco da Tribo Avarosana que serve nas escoltas marítimas de Ashe e Braum em Freljord; protege barcos pesqueiros contra saqueadores da Garra do Inverno e corsários do norte.
-**Voz:** Calma e seca, mede distância e vento antes de responder qualquer pergunta. Puxa a corda dois dedos só para testar a tensão no frio.
-**Fonte:** lor/set1/01FR036
-- "Não preciso acertar teu timoneiro pra parar o barco — uma flecha bem posta na corda da vela já resolve."
+**Laços:** Escolta de arco da Tribo Avarosana nas travessias de Ashe e Braum em Freljord; cobre embarcações locais contra botes da Garra do Inverno e piratas oportunistas.
+**Voz:** Seca e comedida, conta passos e direção de rajada antes de abrir a boca. Puxa a corda dois dedos só para sentir se a neve endureceu o arco.
+**Fonte:** criação do jogo
+- "Nem preciso mirar no timoneiro. Uma flecha boa na driça da vela mestra derruba o pano e acaba com a fuga."
 
 ## RUN-CRT-batedores-avarosianos — Batedores Avarosianos
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulha jovem de batedores de Freljord que abre trilha na neve funda, marca poços de gelo fino e avisa o porto quando comboios chegam.
-**Aparência:** Três jovens agasalhados em casacos de pele clara, raquetes de neve amarradas nas mochilas, lanças curtas e rostos vermelhos de caminhada longa.
+**Papel:** Trio jovem que corre na frente dos comboios de Freljord testando espessura de gelo com varas ferradas e levando recado quente até a doca principal.
+**Aparência:** Três jovens de rostos cortados pelo vento usando gorros coloridos de lã caseira — mostarda, ferrugem e cinza —, polainas altas amarradas com tiras de couro e varas compridas de sondagem com gancho na ponta.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Patrulha jovem da Tribo Avarosana ligada ao Vigilante Avarosiano e a Ashe em Freljord; abre trilhas seguras para comboios de inverno e denuncia emboscadas da Guarda Gélida e de Trundle.
-**Voz:** Animada e meio ofegante, um completa a frase do outro enquanto apontam o rastro no chão. Sacodem a neve das botas batendo os pés na tábua do cais.
-**Fonte:** lor/set1/01FR037
-- "O canal leste tá limpo até a curva das pedras, chefe! Só não encosta na margem esquerda que o gelo tá fino."
+**Laços:** Patrulha nova da Tribo Avarosana que trabalha junto ao Vigilante Avarosiano e a Ashe em Freljord; abre caminho para trenós de carga e alerta sobre emboscadas da Guarda Gélida e de Trundle.
+**Voz:** Agitada e ligeira, um corta a frase do outro enquanto bate a bota na tábua para soltar a crosta de neve. Apontam o canal com as varas ao mesmo tempo.
+**Fonte:** criação do jogo
+- "Passa pela direita das boias velhas que o piso tá firme! Na curva da pedra o gelo oco afunda até o joelho."
 
 ## RUN-CRT-xama-das-glacipresas — Xamã das Glacipresas
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Curandeira e xamã dos clãs das geleiras que lê o humor dos lobos brancos e prepara chás fortes de raiz para baixar febre de congelamento.
-**Aparência:** Mulher madura de manto branco gasto, colar de presas de lobo no peito, rosto pintado com cinza clara e cajado curto cheio de fitas secas.
+**Papel:** Curandeira respeitada dos acampamentos altos de Freljord que trata dedo roxo de frio com infusão amarga de casca e entende o aviso de lobos em volta do cais.
+**Aparência:** Senhora firme de cabelos brancos enrolados em pano índigo, colar de osso de foca e âmbar opaco, avental de couro macio cheio de saquinhos de folha seca e colher de pau longa presa no cinturão.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Curandeira xamânica dos clãs das geleiras em Freljord próxima aos seguidores de Sejuani e aos espíritos de Udyr; escuta alcateias de lobos brancos e trata feridos longe da influência de Lissandra.
-**Voz:** Baixa e firme, fala de bichos e remédios como quem trata de vizinhos velhos. Esfrega folhas secas na palma soltando cheiro forte de hortelã do gelo.
-**Fonte:** lor/set1/01FR040
-- "Toma esse chá quente de uma vez e para de fazer careta. Sem esquentar o sangue, teus dedos não seguram remo amanhã."
+**Laços:** Curandeira de matilha respeitada por aliados de Sejuani e de Udyr em Freljord; ouve o movimento das alcateias das Terras Avarosanas e mantém seus doentes longe da Guarda Gélida de Lissandra.
+**Voz:** Grave e prática, trata mordida de lobo e teimosia de marinheiro com a mesma bronca mansa. Amassa uma raiz cinzenta entre os dedos soltando cheiro ácido de pinho.
+**Fonte:** criação do jogo
+- "Engole esse caldo amargo sem reclamar. Se o sangue não descer quente pro pulso hoje, amanhã tu não segura nem a caneca."
 
 ## RUN-CRT-guarda-termestre-avarosiano — Guarda Termestre Avarosiano 
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Líder de guarnição da tribo Avarosana responsável por manter lareiras acesas, estoques de lenha secos e muralhas vigiadas durante o auge do inverno.
-**Aparência:** Homem largo de barba ruiva salpicada de branco, cota de malha sob casaco pesado de pele e grande machado de lenha e guerra apoiado no ombro.
+**Papel:** Cabo veterano de guarnição que controla o paiol de lenha seca, a brasa das fornalhas e as trancas de madeira dos portões durante o auge da nevasca.
+**Aparência:** Homem largo e calvo com cavanhaque preto grisalho, avental de couro grosso manchado de fuligem sobre cota de ferro escovado, molho pesado de chaves no ombro e machado de cabo curto para lenha e briga.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Comandante de fortaleza da Tribo Avarosana sob a bandeira de Ashe e Tryndamere em Freljord; protege estoques de lenha e abrigo de inverno contra ataques da Garra do Inverno e dos trolls de Trundle.
-**Voz:** Firme e acolhedora sem perder o rigor de chefe de posto, sempre pergunta se a tropa já comeu. Joga uma tora grossa na fogueira e ajeita o cinturão.
-**Fonte:** lor/set1/01FR041
-- "Porta aberta pra quem traz comércio honesto e lenha seca. Quem vier arrumar confusão dorme do lado de fora na neve."
+**Laços:** Chefe de posto da Tribo Avarosana leal a Ashe e Tryndamere nas Terras Avarosanas; segura abrigos de inverno contra saques da Garra do Inverno e investidas de Trundle.
+**Voz:** Firme e boa praça sem afrouxar regra, pergunta primeiro se a tripulação tem onde secar bota antes de cobrar taxa. Joga um tronco rachado na grelha e sacode a cinza.
+**Fonte:** criação do jogo
+- "Quem chega com sal, cabo novo ou lenha seca entra pela porta da frente. Quem traz confusão fica ouvindo o vento do lado de fora."
 
 ## RUN-CRT-steffen-tano-das-cicatrizes — Steffen, Tano das Cicatrizes
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterano calejado do clã das Cicatrizes que organiza provas de resistência no gelo e julga quem merece sentar na mesa principal do salão.
-**Aparência:** Homem alto de tronco largo cheio de marcas antigas, cabelos claros compridos presos atrás, calça de pele grossa e machado curto no cinto.
+**Papel:** Juiz cascudo de pátio de gelo que organiza disputas de resistência e decide quem já aguenta puxar remo de guerra ao lado dos veteranos.
+**Aparência:** Homem seco e comprido de braços compridos cobertos de nós de cicatriz, barba trançada em dois cordões curtos com anéis de latão, calças de lona encerada e picareta curta de gelo engatada nas costas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Braço direito de Vrynna no Clã das Cicatrizes em Freljord; testa a resistência de recrutas como a Rapinadora Cicatrizela e marcha junto à Garra do Inverno de Sejuani contra os Avarosanos.
-**Voz:** Rouca e direta, respeita pouco conversa bonita e muito quem aguenta o frio sem tremer o queixo. Cruza os braços largos e encara quem chega no salão.
-**Fonte:** lor/set1/01FR045
-- "Aqui ninguém ganha respeito falando alto. Aguenta cinco minutos na roda de treino e a gente conversa sobre aliança."
+**Laços:** Braço direito de Vrynna, Mãe das Cicatrizes nas Terras Avarosanas; mede a teimosia da Rapinadora Cicatrizela e marcha junto à Garra do Inverno de Sejuani contra a Tribo Avarosana.
+**Voz:** Rascante e sem rodeio, despreza conversa de porto macio e só respeita quem fica de pé até o fim da prova. Cruza os antebraços e mede o novato de cima a baixo.
+**Fonte:** criação do jogo
+- "Discurso grande não aquece o convés. Aguenta cinco minutos no círculo de neve e a gente discute parte do saque."
 
 ## RUN-CRT-mistico-selvagem — Místico Selvagem
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Eremita andarilho das matas nevadas de Freljord que conversa com alces e corujas e troca previsões de degelo por sal grosso e anzóis.
-**Aparência:** Homem magro de barba emaranhada com galhos secos, manto de pele costurada à mão, bolsa de ervas e olhos muito claros sob sobrancelhas grossas.
+**Papel:** Ermitão dos charcos congelados de Freljord que lê comportamento de gansos e renas e troca palpite certeiro de degelo por anzol bom e sal grosso.
+**Aparência:** Homem curvado e magro com gorro feito de feltro velho costurado em retalhos, barba rala salpicada de musgo seco, botas altas de casca de bétula e cesto de raízes amarrado por corda na cintura.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Eremita das florestas nevadas de Freljord que respeita os sinais de Anivia, Udyr e Aurora; negocia previsões de degelo com aldeões avarosianos e evita os rituais frios de Lissandra.
-**Voz:** Solta e meio desconexa, mistura aviso sério de tempestade com comentários sobre o humor dos bichos do mato. Aponta um corvo no mastro e solta uma risadinha curta.
-**Fonte:** lor/set1/01FR047
-- "Os alces já desceram pro vale hoje cedo. Se você for esperto, amarra esse casco com corda dupla antes do sol cair."
+**Laços:** Andarilho das matas de Freljord atento aos sinais atribuídos a Anivia, Udyr e Aurora; avisa barqueiros das Terras Avarosanas sobre degelo e foge de quem fala em nome de Lissandra.
+**Voz:** Solta e meio desconcertante, troca aviso sério de vendaval por fofoca sobre uma coruja teimosa. Bate duas pedrinhas secas e sorri sem mostrar dente.
+**Fonte:** criação do jogo
+- "As renas desceram pro charco antes da hora hoje. Dobra a amarra do teu batelão que o rio vai empurrar gelo solto de noite."
 
 ## RUN-CRT-armadilheiro-avarosiano — Armadilheiro Avarosiano
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caçador prático de Freljord que arma laços de corda e armadilhas de neve nas trilhas de lobos para proteger os rebanhos e o cais da vila.
-**Aparência:** Homem de meia-idade com casaco curto de couro engraxado, gorro de pele gasto, faca de caça limpa e molas de ferro presas na mochila.
+**Papel:** Caçador prático das bordas da mata em Freljord que estica laços de cabo morto e ferros escondidos sob a neve para segurar predadores longe do cais.
+**Aparência:** Mulher robusta de cinquenta anos, cabelo castanho em rabo-de-cavalo grosso, jaquetão curto de couro engordurado, cinturão barulhento de molas de aço e faca curva embainhada na altura do peito.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Caçador habilidoso das fronteiras da Tribo Avarosana em Freljord; colabora com Batedores Avarosianos para manter yetis selvagens, lobos e saqueadores da Garra do Inverno longe das vilas de Ashe.
-**Voz:** Prática e desconfiada, odeia quando marinheiro desavisado pisa onde ele acabou de marcar aviso. Enfia uma vara com pano vermelho na neve ao lado do caminho.
-**Fonte:** lor/set1/01FR048
-- "Tá vendo esse pano vermelho? Significa que tem armadilha embaixo. Pisa fora da trilha e eu não pago tua bota nova."
+**Laços:** Especialista em cercos da Tribo Avarosana nas Terras Avarosanas; combina marcações de trilha com os Batedores Avarosianos para barrar lobos e invasores da Garra do Inverno.
+**Voz:** Seca e irritada com forasteiro distraído, perde a paciência quando marinheiro pisoteia sinal de alerta. Crava uma estaca com trapo amarelo ao lado da pegada.
+**Fonte:** criação do jogo
+- "Tá vendo o trapo amarelo? Tem ferro armado debaixo da neve. Se sair da trilha e perder o calcanhar, não manda conta pra mim."
 
 ## RUN-CRT-taverneiro-gentil — Taverneiro Gentil
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dono de estalagem aquecida nos portos de Freljord que serve caldo gordo, seca casacos encharcados e aparta briga antes que quebrem suas cadeiras.
-**Aparência:** Homem corpulento de avental grosso limpo, bochechas vermelhas do calor do fogão, bigode farto e uma jarra fumegante equilibrada no antebraço.
+**Papel:** Dono de bodega aquecida no cais de Freljord que mantém caldeirão cheio dia e noite, seca capa encharcada e cobra o dobro se quebrarem banco na briga.
+**Aparência:** Homem corpulento e careca de cavanhaque ruivo aparado, avental de lona crua com bolso fundo para moedas, mangas dobradas revelando braços queimados de forno e concha comprida de cobre sempre à mão.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Estalajadeiro querido nos portos da Tribo Avarosana em Freljord; serve caldo quente para Braum, Gragas e o falante Bjerg Balbuciador, apartando brigas antes que a Garra do Inverno estrague a noite.
-**Voz:** Calorosa, alta e bem-humorada, trata todo viajante cansado como freguês antigo assim que deixa as armas na porta. Limpa o balcão com um pano e empurra uma caneca quente.
-**Fonte:** lor/set1/01FR050
-- "Pendura esse casaco molhado perto do fogo e senta aí! Caldo de carne sai em dois minutos e briga aqui dentro custa o dobro."
+**Laços:** Estalajadeiro querido nos trapiches da Tribo Avarosana em Freljord; recebe Braum, Gragas e o falante Bjerg Balbuciador, apartando confusão antes que gente da Garra do Inverno vire a mesa.
+**Voz:** Firme, alta e bem-humorada, trata marujo cansado como freguês da casa assim que deixa o machado no barril da porta. Passa o pano no balcão e empurra uma tigela funda.
+**Fonte:** criação do jogo
+- "Machado no barril da entrada e casaco no gancho do fogão. O ensopado sai já — e banco quebrado custa dois dias de frete."
 
 ## RUN-CRT-aquela-que-vaga — Aquela que Vaga
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Colosso solitário de pedra e gelo que atravessa as planícies congeladas de Freljord sem clã nem destino, desviando apenas de montanhas maiores que ela.
-**Aparência:** Vulto gigantesco curvo coberto por placas de neve dura, braços compridos quase tocando o solo e olhos azul-pálidos brilhando sob névoa fina.
+**Papel:** Titã solitária de pedra cinzenta e neve compacta que cruza as planícies vazias de Freljord sem bando, desviando só de paredões maiores que ela.
+**Aparência:** Figura gigantesca meio curvada como uma encosta ambulante, lajes de granito escuro recobertas por gelo áspero nas costas, braços imensos arrastando quase no chão e dois pontos pálidos acesos sob uma crista de geada.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Titã solitária de pedra e gelo ligada aos relatos de Bjerg Balbuciador e a Aqueles que Perduram em Freljord; cruza geleiras sem jurar lealdade a Ashe, Sejuani ou Lissandra.
-**Voz:** Lenta e funda como gelo partindo no meio do lago, quase um suspiro comprido que faz as árvores balançarem. Inclina a cabeça enorme olhando o pequeno barco no canal.
-**Fonte:** lor/set1/01FR052
-- "Caminhos de gente pequena mudam todo verão. A neve continua igual depois que as velas somem."
+**Laços:** Entidade errante citada nos sustos de Bjerg Balbuciador e aparente prima de Aqueles que Perduram em Freljord; atravessa geleiras sem prestar conta a Ashe, Sejuani ou Lissandra.
+**Voz:** Funda e lenta como casco raspando em banco de gelo, cada pausa dura o tempo de uma onda longa na baía. Inclina a massa de pedra observando uma chalupa lá embaixo.
+**Fonte:** criação do jogo
+- "Bandeira de pano muda de dono em todo degelo. Quando a madeira apodrece, a costa continua do mesmo jeito."
 
 ## RUN-CRT-rapinadora-cicatrizela — Rapinadora Cicatrizela
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
