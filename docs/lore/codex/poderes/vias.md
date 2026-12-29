@@ -802,178 +802,178 @@
 
 ## CON-VIA-cortinas-e-dominios — Cortinas, Véus e Domínios
 `sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: rara · coleção: CONVENTOS_VIAS`
-**Resumo:** Construção de barreiras geométricas que ocultam combates, prendem maldições e no auge impõem território próprio.
-**Limite:** Cortina mal calculada deixa brecha fácil; quem perde o duelo dentro do domínio paga exaustão mental severa.
-**Quem usa:** Muneo Iwashita, Yorimasa e mestres de barreira.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Barrier_Techniques
+**Resumo:** Ergue toldos de energia fechada que escondem a briga da vista da rua, trancam assombração dentro do pátio e, no topo, impõem regras da própria casa.
+**Limite:** Pano geométrico mal medido deixa fresta para fuga; quem perde a queda de braço lá dentro sai com a cabeça fervendo.
+**Quem usa:** Muneo Iwashita, Yorimasa e zeladores de convento.
+**Fonte:** criação do jogo
 
 ## CON-VIA-sangue-manipulado — Arte do Sangue Manipulado
 `sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: incomum · coleção: CONVENTOS_VIAS`
-**Resumo:** Controle preciso da própria circulação e de frascos selados para disparos, reforços internos e cortes finos.
-**Limite:** Risco grave de tontura e anemia se perder sangue demais fora de reserva.
-**Quem usa:** Hideo Tsutsui e clã Kamo.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Blood_Manipulation
+**Resumo:** Regula a própria veia e bolsas rolhadas na cintura para lançar dardos vermelhos, firmar músculo no choque e aparar golpes sem lâmina.
+**Limite:** Se passar do ponto sem frasco reserva no bolso, a tontura derruba o lutador antes do inimigo.
+**Quem usa:** Hideo Tsutsui e guardiões de arquivo antigo.
+**Fonte:** criação do jogo
 
 ## CON-VIA-fala-amaldicoada — Fala Amaldiçoada
 `sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: rara · coleção: CONVENTOS_VIAS`
-**Resumo:** Palavras curtas carregadas de energia que ordenam parada, recuo ou choque imediato a quem ouve.
-**Limite:** Desgasta rapidamente a garganta; inimigos fortes devolvem o peso sobre a voz do próprio usuário.
+**Resumo:** Sopro curto carregado de energia que crava ordem seca — para, recua, cala — direto no ouvido de quem escuta.
+**Limite:** Arrebenta a garganta depois de poucos berros; alvo mais duro joga o peso inteiro de volta nas cordas vocais.
 **Quem usa:** Kiyoshi Hanada.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Speech
+**Fonte:** criação do jogo
 
 ## CON-VIA-shikigami-de-sombra — Invocação de Shikigami de Sombra
 `sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: incomum · coleção: CONVENTOS_VIAS`
-**Resumo:** Conjuração de aliados moldados em sombra ou papel para rastrear, cercar e dividir atenção do alvo.
-**Limite:** Se um shikigami cair, consome foco extra e enfraquece a rede de cobertura.
-**Quem usa:** Kaito Taniguchi e Geto.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shikigami
+**Resumo:** Dobra recortes de papel grosso e poças de breu em bicho ajudante para farejar beco, fechar passagem e puxar o olho do oponente.
+**Limite:** Cada peça derrubada cobra atenção dobrada e abre buraco no cerco até o fim do turno.
+**Quem usa:** Kaito Taniguchi e Kazuma Fukuda.
+**Fonte:** criação do jogo
 
 ## CON-VIA-tecnica-reversa-pura — Energia Positiva e Cura Reversa
 `sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: lendaria · coleção: CONVENTOS_VIAS`
-**Resumo:** Multiplica emoção negativa para gerar cura limpa capaz de fechar cortes profundos e purgar maldições.
-**Limite:** Custa o dobro da reserva comum e exige calma rara sob dor intensa.
-**Quem usa:** Haruna Takahashi, Takumi Ogawa e Gojo.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Reverse_Cursed_Technique
+**Resumo:** Choca duas cargas amargas uma na outra para tirar fôlego limpo capaz de costurar talho fundo e limpar podridão no osso.
+**Limite:** Bebe o dobro da reserva comum e cobra cabeça fria justamente quando o corpo berra de dor.
+**Quem usa:** Haruna Takahashi, Takumi Ogawa e Muneo Iwashita.
+**Fonte:** criação do jogo
 
 ## CON-VIA-restricao-celeste — Restrição Celeste do Corpo
 `sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: lendaria · coleção: CONVENTOS_VIAS`
-**Resumo:** Troca absoluta que elimina energia amaldiçoada em favor de força física, reflexo e sentidos aguçados.
-**Limite:** Sem ferramenta amaldiçoada especial não consegue ferir diretamente o corpo intangível de maldições.
+**Resumo:** Barganha bruta de berço: zera qualquer centelha de energia em troca de perna ligeira, couro grosso e ouvido que capta agulha caindo.
+**Limite:** De mãos vazias não arranha assombração intangível; depende de ferramenta amaldiçoada comprada ou tomada.
 **Quem usa:** Daisuke Taniguchi e Ayumi Hasegawa.
-**Fonte:** jujutsu-kaisen.fandom.com/wiki/Heavenly_Restriction
+**Fonte:** criação do jogo
 
 ## GRI-VIA-magia-de-criacao — Magia de Criação e Forma
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: comum · coleção: GRIMORIOS_VIAS`
-**Resumo:** Molda a própria mana elemental em escudos, pontes, armaduras e animais auxiliares.
-**Limite:** Sem grimório à mão, a forma desmorona rápido sob impacto físico.
+**Resumo:** Trabalha a mana como massa de cal e barro, erguendo passarela, couraça, broquel e bicho auxiliar no meio da escaramuça.
+**Limite:** Tomou tranco e soltou o grimório, a obra inteira vira cisco antes de cair no chão.
 **Quem usa:** Clarice Enseada, Vasco Basalto e Álvaro Enseada.
-**Fonte:** blackclover.fandom.com/wiki/Creation_Magic
+**Fonte:** criação do jogo
 
 ## GRI-VIA-armadilhas-runicas-copas — Armadilhas Rúnicas e Mana Natural
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: incomum · coleção: GRIMORIOS_VIAS`
-**Resumo:** Risca círculos simples no chão que usam mana do lugar para devolver ou conter feitiços.
-**Limite:** Pede tempo e terreno estável; vulnerável a chuva forte que apaga o giz.
-**Quem usa:** Jairo Ratoeira e guardiões de Copas.
-**Fonte:** blackclover.fandom.com/wiki/Trap_Magic
+**Resumo:** Rabisca marcas baratas na laje que sugam mana solta do beco para quicar feitiço de volta na cara de quem atirou.
+**Limite:** Precisa de piso firme e tempo de respiro; chuvarada forte borra o traço antes do primeiro passo.
+**Quem usa:** Jairo Ratoeira e sentinelas de canal.
+**Fonte:** criação do jogo
 
 ## GRI-VIA-esgrima-anti-magia — Esgrima de Anti-Magia
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: lendaria · coleção: GRIMORIOS_VIAS`
-**Resumo:** Lâminas pesadas capazes de cortar e dissipar feitiços ativos de mana com força física direta.
-**Limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; cobra vigor brutal nos braços.
+**Resumo:** Ferro largo e mal-humorado que atravessa e desfaz conjuração ativa de mana na base do muque puro.
+**Limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; esmaga ombro e pulso em luta demorada.
 **Quem usa:** Cadu Rebite.
-**Fonte:** blackclover.fandom.com/wiki/Anti_Magic
+**Fonte:** criação do jogo
 
 ## GRI-VIA-magia-de-espaco — Magia de Passagem e Espaço
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: rara · coleção: GRIMORIOS_VIAS`
-**Resumo:** Abre pequenos portais curtos para mover suprimentos, aliados ou esquivar de rajadas.
-**Limite:** Não atravessa barreiras seladas nem lugares ainda nunca vistos pelo conjurador.
-**Quem usa:** Otávio Fresta e Langris.
-**Fonte:** blackclover.fandom.com/wiki/Spatial_Magic
+**Resumo:** Belisca o ar e abre frestas curtas para despachar barril de água, tirar companheiro da mira ou driblar salva de feitiço.
+**Limite:** Trava em recinto selado e recusa destino que o conjurador nunca pisou com os próprios pés.
+**Quem usa:** Otávio Fresta e mensageiros de esquadra.
+**Fonte:** criação do jogo
 
 ## GRI-VIA-magia-de-cura-vegetal — Magia de Cura e Botânica
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: incomum · coleção: GRIMORIOS_VIAS`
-**Resumo:** Usa flores e seiva invocadas para fechar feridas e acalmar febres em pleno campo.
-**Limite:** Não ressuscita mortos nem repara membros já perdidos.
-**Quem usa:** Cecília Basalto e médicas de Copas.
-**Fonte:** blackclover.fandom.com/wiki/Healing_Magic
+**Resumo:** Brota talo, flor e seiva fresca do nada para puxar borda de ferimento e baixar febre ruim em barraca de campanha.
+**Limite:** Não levanta defunto do chão nem costura de volta braço perdido no mar.
+**Quem usa:** Cecília Basalto e botânicas de enfermaria.
+**Fonte:** criação do jogo
 
 ## GRI-VIA-uniao-de-espirito — União com Espírito Elemental
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: lendaria · coleção: GRIMORIOS_VIAS`
-**Resumo:** Parceria rara com salamandra, ondina ou sílfide elevando alcance e pureza do feitiço.
-**Limite:** Se o vínculo enfraquecer ou faltar confiança mútua, o espírito recolhe na hora.
+**Resumo:** Convivência rara com fagulha viva de fogo, água ou brisa que limpa o feitiço e estica o alcance bem além da média.
+**Limite:** Se a confiança azedar ou o trato furar, a criatura recolhe a asa e deixa o mago falando sozinho.
 **Quem usa:** Murilo Alísio, Vasco Basalto e Cássia Nascente.
-**Fonte:** blackclover.fandom.com/wiki/Elemental_Spirit
+**Fonte:** criação do jogo
 
 ## DOJ-VIA-zanjutsu-de-corte — Zanjutsu da Lâmina Desperta
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: comum · coleção: DOJOS_VIAS`
-**Resumo:** Esgrima espiritual precisa que transfere Reiatsu direto para o fio da Zanpakutō.
-**Limite:** Ferro comum sem sintonia desperdiça pressão e trinca rápido sob choque forte.
-**Quem usa:** Hayato Iwata, Masaki Fujii, Raizo Hori e capitães.
-**Fonte:** bleach.fandom.com/wiki/Zanjutsu
+**Resumo:** Jogo seco de pulso e quadril que empurra Reiatsu direto pelo fio de uma lâmina acordada até partir coisa que ferro comum nem arranha.
+**Limite:** Espada ordinária vaza pressão pelos lados e trinca na terceira aparada séria.
+**Quem usa:** Hayato Iwata, Masaki Fujii, Raizo Hori e comandantes de divisão.
+**Fonte:** criação do jogo
 
 ## DOJ-VIA-kido-hado-bakudo — Kidō de Hadō e Bakudō
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
-**Resumo:** Versos recitados que projetam destruição, barreiras de contenção e cura leve.
-**Limite:** Interromper o encantamento derruba o alcance e gasta reserva extra.
-**Quem usa:** Rukia, Emi Yoshida, Kotaro Maeda e Urahara.
-**Fonte:** bleach.fandom.com/wiki/Kid%C5%8D
+**Resumo:** Ladainha medida em versos curtos que cospe raio seco, ergue tranca de energia ou remenda corte raso sem precisar desembainhar.
+**Limite:** Engasgou no meio da estrofe, o tiro encolhe pela metade e cobra fôlego dobrado.
+**Quem usa:** Emi Yoshida, Kotaro Maeda e escrivães de dojô.
+**Fonte:** criação do jogo
 
 ## DOJ-VIA-hoho-passo-veloz — Hohō e Passo Relâmpago
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
-**Resumo:** Deslocamento explosivo em rajadas curtas que quebra distância antes do adversário reagir.
-**Limite:** Exige fôlego firme e chão estável; desliza mal em convés muito molhado.
+**Resumo:** Série de arrancadas secas que come seis passos no tempo de uma piscada e bota o aço nas costas do distraído.
+**Limite:** Bebe ar do peito depressa e escorrega feio em convés lavado de espuma ou pedra musgosa.
 **Quem usa:** Reika Mochizuki, Aya Morimoto e Masaki Fujii.
-**Fonte:** bleach.fandom.com/wiki/Shunpo
+**Fonte:** criação do jogo
 
 ## DOJ-VIA-arcos-de-luz-quincy — Arcos de Luz da Cruz Branca
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: rara · coleção: DOJOS_VIAS`
-**Resumo:** Reúne pressão espiritual do ambiente para formar arcos e flechas cortantes de luz.
-**Limite:** Em áreas pobres em energia livre, o carregamento fica muito mais lento.
+**Resumo:** Recolhe partícula solta do ambiente para esticar arco claro e disparar setas finas que perfuram defesa espiritual.
+**Limite:** Em porão abafado ou costa pobre de energia livre, o arco leva tempo demais para armar.
 **Quem usa:** Makoto Sano e Henrik Lindholm.
-**Fonte:** bleach.fandom.com/wiki/Quincy
+**Fonte:** criação do jogo
 
 ## DOJ-VIA-resurreccion-de-mascara — Resurrección das Máscaras
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: rara · coleção: DOJOS_VIAS`
-**Resumo:** Desperta a forma instintiva oculta sob a máscara branca ampliando força e velocidade.
-**Limite:** Dura poucos minutos antes de cobrar exaustão grave ou perda de calma.
+**Resumo:** Quebra a carranca branca presa ao rosto para liberar a feição bruta guardada por baixo, multiplicando arrancada e peso do golpe.
+**Limite:** Sustenta poucos minutos antes de derrubar a visão em branco e soltar o freio do juízo.
 **Quem usa:** Héctor Bazán, Alonso Carvajal, Nicolás Peñaloza e Inés Montoya.
-**Fonte:** bleach.fandom.com/wiki/Resurrecci%C3%B3n
+**Fonte:** criação do jogo
 
 ## DOJ-VIA-fullbring-de-objeto — Fullbring de Objeto Afetivo
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
-**Resumo:** Desperta o espírito preso a um item querido para criar escudos, armas ou impulsos.
-**Limite:** Perder ou quebrar o objeto encerra a técnica até reconstruir o vínculo.
-**Quem usa:** Ryuji Hase e irmãos dos portos.
-**Fonte:** bleach.fandom.com/wiki/Fullbring
+**Resumo:** Puxa o rasto grudado em relógio velho, pingente ou ferramenta de família para armar escudo, gancho ou impulso no aperto.
+**Limite:** Se a peça quebrar ou sumir na maré, a via inteira dorme até outra memória ocupar o lugar.
+**Quem usa:** Ryuji Hase e carregadores de cais.
+**Fonte:** criação do jogo
 
 ## CAC-VIA-reforco-e-punho-puro — Reforço e Punho Puro
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: comum · coleção: CACADORES_VIAS`
-**Resumo:** Concentra aura diretamente nos músculos, ossos ou armas para ampliar choque e defesa.
-**Limite:** Gasta fôlego rápido se usado de forma constante em golpes abertos.
+**Resumo:** Soca a aura inteira para dentro de punho, canela ou cabo de remo, endurecendo pele e multiplicando o tranco do impacto.
+**Limite:** Gasta reserva feito vela ao vento quando fica ligado à toa entre uma finta e outra.
 **Quem usa:** Téo Amaral, Breno Galhardo, Rogério Campos e Aurélio Fontoura.
-**Fonte:** hunterxhunter.fandom.com/wiki/Enhancement
+**Fonte:** criação do jogo
 
 ## CAC-VIA-transmutacao-de-fio — Transmutação de Forma e Fio
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
-**Resumo:** Muda as propriedades da própria aura dando elástico, eletricidade ou fio cortante.
-**Limite:** A técnica não pode superar a resistência pessoal do próprio corpo.
+**Resumo:** Dobra a qualidade da própria aura até virar fio cortante, goma elástica ou choque seco sem carregar tralha no bolso.
+**Limite:** A aura nunca aguenta mais castigo do que o próprio couro do praticante aguenta.
 **Quem usa:** Caio Vasques, César Palhares e Olívia Dantas.
-**Fonte:** hunterxhunter.fandom.com/wiki/Transmutation
+**Fonte:** criação do jogo
 
 ## CAC-VIA-emissao-de-distancia — Emissão de Longo Alcance
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
-**Resumo:** Separa a aura do corpo para disparar rajadas ou manter avisos à distância.
-**Limite:** Perde intensidade fora do campo de foco ou atrás de obstáculos grossos.
+**Resumo:** Solta o bolo de aura para longe do corpo em projéteis diretos ou vigias parados que avisam movimento na esquina.
+**Limite:** Enfraquece rápido atrás de parede grossa de pedra ou quando o olhar se distrai.
 **Quem usa:** Fábio Correia, Gilmar Brito e Jonas Azevedo.
-**Fonte:** hunterxhunter.fandom.com/wiki/Emission
+**Fonte:** criação do jogo
 
 ## CAC-VIA-conjuracao-de-regras — Conjuração de Regras e Itens
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: rara · coleção: CACADORES_VIAS`
-**Resumo:** Materializa armas ou objetos únicos apoiados em condições rígidas de uso.
-**Limite:** Quebrar o voto próprio desliga a técnica e traz custo severo imediato.
+**Resumo:** Ergue ferramenta ou arma fora do comum escorada em cláusulas duras que dão peso real ao objeto criado.
+**Limite:** Furou uma única linha do próprio voto, o truque apaga no instante e manda a conta direto no osso.
 **Quem usa:** Estêvão Matos, Simão Veríssimo e Eduardo Noronha.
-**Fonte:** hunterxhunter.fandom.com/wiki/Conjuration
+**Fonte:** criação do jogo
 
 ## CAC-VIA-manipulacao-de-agulhas — Manipulação de Agulhas e Fumaça
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
-**Resumo:** Controla pequenos objetos, fumaça densa ou bonecos com comandos claros de aura.
-**Limite:** Exige contato prévio ou marcador específico para funcionar com firmeza.
+**Resumo:** Empurra ordem seca por meio de alfinetes, bonecos de trapo ou nuvem espessa de fumaça obediente ao dedo.
+**Limite:** Sem contato prévio ou pino cravado no lugar certo, o comando patina feito leme frouxo.
 **Quem usa:** Álvaro Vasques, Valmir Cardoso e Válber Pimentel.
-**Fonte:** hunterxhunter.fandom.com/wiki/Manipulation
+**Fonte:** criação do jogo
 
 ## CAC-VIA-especializacao-de-contrato — Especialização de Contrato Único
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: lendaria · coleção: CACADORES_VIAS`
-**Resumo:** Poderes raros fora das outras cinco naturezas ligados a promessas e condições extremas.
-**Limite:** Preços altos e falhas graves se qualquer regra do contrato for burlada.
+**Resumo:** Capricho raro fora das cinco naturezas comuns, atado a juramentos estranhos e condições apertadas de uso.
+**Limite:** Cada brecha ignorada cobra juros pesados no corpo, na bolsa ou na própria memória.
 **Quem usa:** Tomás Alvim, Helena Moura e Talin.
-**Fonte:** hunterxhunter.fandom.com/wiki/Specialization
+**Fonte:** criação do jogo
 
 ## SER-VIA-respiracao-da-agua — Respiração da Água
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: comum · coleção: SERRAS_VIAS`
-**Resumo:** Movimentos contínuos e fluidos que adaptam defesa e ataque como corrente calma.
-**Limite:** Perde força brutal contra oponentes muito acima do próprio preparo físico.
+**Resumo:** Cadência lisa de ombro e fôlego que emenda aparada em contra-ataque sem dar quina viva nem parada brusca.
+**Limite:** Sofre para segurar pancada muito acima da própria carcaça quando não há espaço para ceder.
 **Quem usa:** Renato Remanso, Téo Serrano e Aníbal Lajeado.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Water_Breathing
+**Fonte:** criação do jogo
 
 ## SER-VIA-respiracao-do-trovao — Respiração do Trovão
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: incomum · coleção: SERRAS_VIAS`
