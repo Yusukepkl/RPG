@@ -4389,303 +4389,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-mercador-clandestino — Mercador Clandestino
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Contrabandista discreto dos armazéns de fundo em Águas de Sentina que compra carga sem nota fiscal e revende peças roubadas de outros mares.
-**Aparência:** Homem magro de casaco longo cinza, lanterna coberta por pano escuro para dar pouca luz e um livro pequeno de contas escondido no peito.
+**Papel:** Corre por fora nos becos secos de Porto de Águas de Sentina, trocando caixa sem manifesto por moeda miúda antes que o sol bata no cais.
+**Aparência:** Homem corcunda de avental de lona encerada verde-oliva, boina furada e um maço de chaves de latão enrolado em pano para não tinir.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Receptador dos armazéns fundos de Águas de Sentina que negocia espólio roubado com Twisted Fate, Graves e piratas de Gangplank; desvia constantemente das revistas de Miss Fortune e de Lariette Rose.
-**Voz:** Baixa, calma e desconfiada, nunca repete o preço duas vezes e odeia gente que faz pergunta sobre a origem da caixa. Fecha a tampa do baú assim que ouve passo na rua.
-**Fonte:** lor/set2/02BW033
-- "Não pergunto de qual navio isso caiu e você não pergunta pra quem eu vendo. Pega teu ouro e sai pela porta dos fundos."
+**Laços:** Atende encomendas discretas em Águas de Sentina para os lados de Twisted Fate, Graves e da turma de Gangplank; quando Miss Fortune ou Xerife Lariette Rose farejam um carregamento torto, ele fecha a porta dos fundos e some no beco.
+**Voz:** Rápida e rouca, fala sempre olhando para a fresta da porta e cobra mais caro se o cliente pronuncia nomes altos. Pesa o saco de moedas na palma sem tirar o olho da rua.
+**Fonte:** criação do jogo
+- "Traz a caixa sem rótulo e leva o troco em prata batida. Se perguntar de que porão veio o resto, o preço dobra."
 
 ## RUN-CRT-xerife-lariette-rose — Xerife Lariette Rose
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caçadora de recompensas elegante que mantém ordem própria nos cais de Águas de Sentina cobrando fianças, prendendo trapaceiros e fazendo parceria com capitães confiáveis.
-**Aparência:** Mulher firme de chapéu largo claro com fita vermelha, casaco comprido bem cortado, botas limpas e um revólver longo de cabo perolado no coldre.
+**Papel:** Impõe ordem no tapa e na papelada ao longo das docas de Porto de Águas de Sentina, recolhendo fiança de caloteiro e levando foragido amarrado pelo pulso.
+**Aparência:** Mulher alta de trança grossa castanha, sobrecasaca de sarja azul-petróleo, bota de fivela dupla e um par de algemas de ferro polido presas à cinta.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Caçadora de recompensas influente nos cais de Águas de Sentina que mantém acordos práticos com Miss Fortune; persegue foragidos como Graves, Twisted Fate e capangas de Gangplank.
-**Voz:** Firme, irônica e educada de um jeito seco, avisa uma única vez antes de puxar a arma. Gira a fivela do coldre com o dedo e encara o procurado sem piscar.
-**Fonte:** lor/set2/02BW035
-- "Teu cartaz tá pregado em três tavernas daqui, rapaz. Ou você vem andando bonito comigo, ou vai amarrado no carrinho de peixe."
+**Laços:** Fecha acordos práticos de patrulha em Águas de Sentina com Miss Fortune quando o porto ferve demais; vive no rastro de Twisted Fate, de Graves e dos batedores de Gangplank.
+**Voz:** Cortante e cheia de ironia seca, oferece uma escolha simples antes de quebrar o pulso de alguém. Estala a trava das algemas na beira do balcão.
+**Fonte:** criação do jogo
+- "Tua dívida já virou cartaz seco no poste do trapiche. Paga a fiança aqui comigo ou viaja no carrinho de lixo até a cadeia."
 
 ## RUN-CRT-narval-dourado — Narval Dourado
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Baleia ágil de chifre dourado que cruza os canais fundos perto de Águas de Sentina servindo de presságio de pesca farta para marinheiros antigos.
-**Aparência:** Grande animal marinho de dorso azul-escuro liso, barriga clara e presa comprida espiralada brilhando dourada quando corta a superfície da onda.
+**Papel:** Atravessa os estreitos fundos em frente a Porto de Águas de Sentina guiando jangadas para longe dos baixios quando a neblina fecha a barra.
+**Aparência:** Bicho marinho comprido de couro cinza-chumbo cheio de cracas nas costas e um chifre torcido cor de cobre que rompe a onda antes da cabeça.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Baleia ágil dos estreitos profundos perto de Águas de Sentina reverenciada por pescadores e pelos Buhru de Illaoi; acompanha rotas livres longe das redes da Frota Caçadora.
-**Voz:** Apenas um canto fundo e suave atravessando o casco de madeira quando passa perto da proa. Saltando leve fora d'água, espalha espuma clara sobre o convés.
-**Fonte:** lor/set2/02BW036
-- "(Um canto grave sobe debaixo do casco enquanto o chifre dourado rasga a onda e aponta o canal sem recife.)"
+**Laços:** Velhos pescadores de Águas de Sentina e os seguidores de Illaoi tratam sua passagem como sinal de canal livre; desvia sempre das linhas de arpão armadas pela Frota Caçadora.
+**Voz:** Responde apenas com um assobio grosso vibrando nas tábuas do fundo do barco. Gira o lombo ao lado da proa jogando água salgada na cara do timoneiro.
+**Fonte:** criação do jogo
+- "(Um assovio fundo sacode o casco e a ponta cor de cobre corta a espuma indicando a vala livre entre as pedras.)"
 
 ## RUN-CRT-zap-nadajato — Zap Nadajato
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bicho elétrico esperto que corre sobre a crista das ondas perto das docas de Águas de Sentina roubando iscas e carregando lanternas apagadas por diversão.
-**Aparência:** Criatura esguia azul-clara de barbatanas finas arrepiadas, cauda longa brilhando em faísca amarela e olhos grandes cheios de travessura.
+**Papel:** Dispara pela espuma em volta dos pilares de Porto de Águas de Sentina furtando isca fresca e acendendo pavio apagado com estalo de faísca.
+**Aparência:** Peixe ágil de corpo alaranjado com listras esverdeadas, barbatana dorsal dura como arame e rabo bifurcado que solta fagulha verde ao bater n'água.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Criatura elétrica veloz dos recifes de Águas de Sentina que brinca na esteira de Fizz e das Criaturas Coralinas; rouba iscas da Frota Caçadora e ilumina barcos na neblina.
-**Voz:** Só solta chiados elétricos curtos e pequenos estalos enquanto salta de uma boia para outra. Sacode a cauda espalhando faíscas secas sobre a água.
-**Fonte:** lor/set2/02BW038
-- "(Um estalo fino azulado corre pela corda molhada enquanto o bicho some atrás da boia levando o peixe fresco.)"
+**Laços:** Vive nos recifes rasos de Águas de Sentina aprontando travessuras ao lado de Fizz e das Criaturas Coralinas; tira a paciência dos vigias da Frota Caçadora roubando peixe do balde.
+**Voz:** Só emite estalos curtos parecidos com gordura quente em frigideira enquanto pula entre uma amarra e outra. Sacode as nadadeiras e deixa cheiro de corda chamuscada no ar.
+**Fonte:** criação do jogo
+- "(Um estalo verde corre pela amarra encharcada e a criatura some atrás da boia carregando metade da isca.)"
 
 ## RUN-CRT-cacadores-de-peixe-jaula — Caçadores de Peixe-Jaula
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de pescadores rústicos que mergulha gaiolas de ferro nas baías fundas de Águas de Sentina atrás de peixes gigantes e sucatas afundadas.
-**Aparência:** Dois marujos largos em botas molhadas, luvas grossas de couro rachado, cordas enroladas no ombro e uma gaiola pesada cheia de cracas.
+**Papel:** Descem covos de arame grosso no fundo das enseadas de Porto de Águas de Sentina para pescar enguia gigante e ferragem perdida de navio velho.
+**Aparência:** Dois pescadores secos em capa de borracha amarela rachada, gorro de lã puído, joelheira de pneu velho e uma armação de ferro pingando limo.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Dupla rústica das docas de Águas de Sentina que abastece o mercado da Capataz Farpada e evita cruzar águas vigiadas por Nautilus e Pyke; troca dicas de correnteza com a Navegadora Nativa.
-**Voz:** Prática e ofegante de trabalho braçal, discutem o peso da corda enquanto puxam a roldana juntos. Limpam a água salgada do rosto com a manga da camisa.
-**Fonte:** lor/set2/02BW039
-- "Puxa firme que a gaiola veio pesada hoje! Só reza pra ser peixe grande e não outra âncora enferrujada."
+**Laços:** Entregam a carga úmida na banca da Capataz Farpada em Águas de Sentina e trocam notícia de ressaca com a Navegadora Nativa; dão volta larga nos trechos assombrados por Nautilus e Pyke.
+**Voz:** Ofegante e cheia de berro curto para acertar o ritmo da roldana no convés. Cospem água salgada fora e conferem se o fundo do covo não abriu.
+**Fonte:** criação do jogo
+- "Trava o tambor que esse covo subiu pesado demais! Torce pra ser garoupa velha e não outro baú cheio de barro."
 
 ## RUN-CRT-artilharia-cascuda — Artilharia Cascuda
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caranguejo gigante adestrado por artilheiros de Águas de Sentina que carrega um pequeno morteiro de bronze amarrado nas costas pelas docas.
-**Aparência:** Crustáceo imenso de casco vermelho-escuro grosso, cordas de cânhamo prendendo um canhão curto no dorso e pinças largas raspando no cais.
+**Papel:** Serve de sentinela ambulante nas rampas de Porto de Águas de Sentina carregando um morteiro atarracado preso no casco para intimidar bote abusado.
+**Aparência:** Crustáceo largo de carapaça verde-musgo incrustada de ostras, correias de lona suja de piche segurando um tubo curto de ferro e patas grossas cheias de barro.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Caranguejo encouraçado adestrado por marujos de Águas de Sentina ligados à tripulação d'A Sereia e aos cais de Miss Fortune; intimida saqueadores de Gangplank nas docas baixas.
-**Voz:** Nenhum som humano; só o clique pesado da casca nas pedras e o barulho do morteiro sendo carregado atrás dele. Inclina o casco firme mirando a entrada do canal.
-**Fonte:** lor/set2/02BW040
-- "(As patas grossas travam na pedra molhada e o canhão curto no casco aponta reto pro barco que furou a fila.)"
+**Laços:** Criado na graxa e no resto de peixe pelos artilheiros d'A Sereia em Águas de Sentina, apoia a vigília dos cais de Miss Fortune e fecha a passagem contra espiões de Gangplank.
+**Voz:** Não solta palavra nenhuma; só o rangido áspero das garras raspando na laje enquanto o pavio fumaça atrás do casco. Vira o dorso inteiro para o lado do barulho.
+**Fonte:** criação do jogo
+- "(As patas travam na pedra escorregadia e o tubo curto no casco gira devagar mirando direto na proa do retardatário.)"
 
 ## RUN-CRT-catadores-de-refugo — Catadores de Refugo
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Grupo de jovens das margens pobres de Águas de Sentina que recolhe cordas soltas, pregos bons e madeira de naufrágio toda vez que a maré baixa.
-**Aparência:** Três jovens descalços de roupas remendadas, baldes de latão amassados e ganchos improvisados de ferro presos aos cintos de corda.
+**Papel:** Varrem a faixa de areia de Porto de Águas de Sentina depois de toda ressaca, catando prego torto, cabo seco e tábua inteira de casco arrebentado.
+**Aparência:** Três meninos miúdos de calça arregaçada até o joelho, sacola de estopa nas costas, chapéu feito de folha de lata e pedaço de vergalhão dobrado na mão.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Grupo de jovens das margens pobres de Águas de Sentina que recolhe destroços deixados pelos embates entre Miss Fortune e Gangplank; trocam peças aproveitáveis com o Mercador Clandestino.
-**Voz:** Alegre e ligeira, brigam de brincadeira por quem achou a peça melhor na areia molhada. Mostram um pedaço de cobre limpo brilhando na palma suja.
-**Fonte:** lor/set2/02BW047
-- "Achamos três tábuas inteiras de carvalho na ressaca! Se o carpinteiro pagar justo, hoje tem peixe frito pra todo mundo."
+**Laços:** Lucram com a sobra das brigas entre os homens de Miss Fortune e os de Gangplank em Águas de Sentina; revendem bronze e corrente velha direto para o Mercador Clandestino.
+**Voz:** Acelerada e debochada, disputam no grito quem enxergou o pedaço de ferro melhor dentro da poça. Mostram uma dobradiça limpa brilhando sob a lama preta.
+**Fonte:** criação do jogo
+- "Tem dois quilos de prego de cobre ali na espuma! Se o ferro-velho não tentar roubar no peso, hoje sobra pão quentinho."
 
 ## RUN-CRT-solista-serena — Solista Serena
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cantora de voz mansa que se apresenta nas tavernas barulhentas de Águas de Sentina acalmando tripulações cansadas antes que saia facada por bobagem.
-**Aparência:** Mulher esguia de vestido azul-escuro simples, xale leve nos ombros, olhos serenos e um pequeno alaúde de madeira gasta apoiado no peito.
+**Papel:** Segura a calma nas tavernas abarrotadas de Porto de Águas de Sentina com música mansa antes que alguém vire a mesa e saque faca por nada.
+**Aparência:** Mulher baixa de trança espessa grisalha, lenço ocre caído no ombro, blusa de algodão cru e uma rabeca pequena com braço remendado em fita.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Cantora respeitada nas tavernas de Águas de Sentina onde bebem marinheiros de Miss Fortune, Twisted Fate e Graves; sua voz acalma brigas antes que a Xerife Lariette Rose precise intervir.
-**Voz:** Doce, firme e sem medo de salão cheio de pirata bêbado, baixa o tom até todo mundo calar pra ouvir. Dedilha duas notas suaves pedindo silêncio à mesa do fundo.
-**Fonte:** lor/set2/02BW050
-- "Guarda essa garrafa quebrada por cinco minutos, marujo. Ninguém precisa sangrar no assoalho antes do fim da canção."
+**Laços:** Toca nas noites pesadas de Águas de Sentina diante das turmas de Miss Fortune, Twisted Fate e Graves; muita briga apaga na música dela antes que a Xerife Lariette Rose precise puxar ferro.
+**Voz:** Calma, rouca de sereno e segura de si, baixa o tom até o salão inteiro parar de berrar para escutar. Passa o arco devagar na corda mais grave pedindo silêncio.
+**Fonte:** criação do jogo
+- "Abaixa essa cadeira dois palmos, marujo. Se você quebrar o copo antes do refrão, vai pagar a rodada e o conserto."
 
 ## RUN-CRT-capataz-farpada — Capataz Farpada
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Supervisora dura das Docas do Matadouro que organiza turnos de corte, confere o peso do óleo de serpente e não aceita atraso nem desculpa de marujo.
-**Aparência:** Mulher alta e forte de avental de couro pesado manchado de sal, cabelo preso firme, gancho curto de carga na mão e caderneta úmida no cinto.
+**Papel:** Toca o serviço pesado das plataformas de corte em Docas do Matadouro, marcando peso de barril e cortando salário de quem faz corpo mole.
+**Aparência:** Mulher compacta e grisalha de macacão encerado marrom, apito de latão pendurado na gola, luva de raspa sem ponta nos dedos e prancheta raspada a faca.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Chefe dura das plataformas de corte nas Docas do Matadouro em Águas de Sentina; comanda o Carniceiro Farpado e o Caçador de Escamâminas, sempre atenta aos rumores sobre a lista de Pyke.
-**Voz:** Grossa e impaciente, fala apontando tarefas sem perder um segundo de serviço. Bate o gancho de ferro na mesa de madeira chamando o próximo turno.
-**Fonte:** lor/set2/02BW055
-- "Se o barril de óleo não sair pro armazém antes da chuva, ninguém aqui recebe o vale da semana. Mexe o braço!"
+**Laços:** Comanda o turno salgado nas Docas do Matadouro em Águas de Sentina sobre o Carniceiro Farpado e o Caçador de Escamâminas; finge não dar bola para o nome de Pyke, mas nunca fica sozinha no cais.
+**Voz:** Seca e cortante, solta ordem curta sem erguer a cabeça da tábua de anotação. Dá dois toques no apito para trocar a turma da balança.
+**Fonte:** criação do jogo
+- "Três barricas ainda faltam no cais e a maré sobe daqui a pouco. Quem encostar no poste antes do apito perde a diária."
 
 ## RUN-CRT-mergulhador-evasivo — Mergulhador Evasivo
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Nadador de fôlego comprido das costas de Águas de Sentina que desce sem escafandro para cortar redes presas, soltar âncoras enroscadas e esconder cargas sob o cais.
-**Aparência:** Rapaz magro de pele curtida de sal, faca pequena amarrada na panturrilha, olhos vermelhos de água salgada e cabelos molhados pingando nos ombros.
+**Papel:** Afunda sem equipamento sob os trapiches de Porto de Águas de Sentina para desenroscar ferro de âncora, cortar cabo de rede e ocultar fardo em fenda submersa.
+**Aparência:** Homem seco de barba rala, faixa preta amarrada na testa, calção de lona encerada e uma faca de lâmina curta presa ao pescoço por cordão fino.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Nadador livre dos canais de Águas de Sentina que presta serviços discretos para contrabandistas e para tripulações de Miss Fortune; conhece de cor onde evitar Nautilus e o Bolhurso.
-**Voz:** Baixa e tranquila, fala devagar economizando ar como quem passou a manhã inteira debaixo d'água. Tira uma concha do bolso e joga de volta no mar.
-**Fonte:** lor/set2/02BW057
-- "Tua âncora prendeu numa viga velha lá embaixo. Me paga cinco moedas e um casaco seco que eu solto antes da maré virar."
+**Laços:** Faz biscate submerso em Águas de Sentina para contrabandistas e para pilotos de Miss Fortune; mapeou de cabeça onde o fundo abre fenda para desviar de Nautilus e do Bolhurso.
+**Voz:** Pausada e mansa, fala economizando fôlego mesmo sentado em banco seco. Cospe uma gota salgada fora e aperta o nó do cordão no pescoço.
+**Fonte:** criação do jogo
+- "Tua corrente laçou num casco partido lá embaixo. Paga em moeda boa e me arruma uma camisa seca que eu solto na próxima vazante."
 
 ## RUN-CRT-carniceiro-farpado — Carniceiro Farpado
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cortador veterano das Docas do Matadouro que limpa monstros marinhos gigantes em plataformas molhadas usando cutelos largos e ganchos de aço.
-**Aparência:** Homem corpulento de braços grossos, avental emborrachado pesado, botas cheias de escamas e dois ganchos curvos pendurados na cintura.
+**Papel:** Retalha bicho de mar fundo nas rampas escorregadias de Docas do Matadouro, separando gordura boa, dente duro e couro grosso sem desperdiçar nada.
+**Aparência:** Homem seco e nervoso de lenço cinza na testa, avental de lona amarelada, bota de cano baixo e uma machadinha de serra com cabo de madeira gasta.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Cortador calejado das Docas do Matadouro subordinado à Capataz Farpada em Águas de Sentina; já trabalhou no mesmo tipo de embarcação onde Pyke foi traído e dorme com a faca ao alcance da mão.
-**Voz:** Rouca e direta, trata serpentes marinhas de dez metros com o mesmo tédio de quem limpa sardinha pequena. Afia o cutelo largo numa pedra molhada.
-**Fonte:** lor/set2/02BW058
-- "Quer comprar óleo de serpente fresco? Espera eu terminar de abrir essa carcaça aqui que hoje o corte rendeu bem."
+**Laços:** Trabalha nas mesas de corte das Docas do Matadouro sob a batuta da Capataz Farpada em Águas de Sentina; evita qualquer conversa velha sobre o navio de onde Pyke sumiu e tranca o quarto por dentro.
+**Voz:** Áspera e entediada, reclama do cheiro da maré enquanto limpa peça enorme com prática de décadas. Testa o fio da machadinha na unha do polegar.
+**Fonte:** criação do jogo
+- "Banha fresca só sai depois que eu serrar essa costela fora. Se tiver pressa, volta no cais daqui a meia hora."
 
 ## RUN-CRT-corsaria-atiradora — Corsária Atiradora
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle atiradora de elite das escunas de Águas de Sentina que vigia o cesto da gávea com mosquete comprido acertando pavios e cordas inimigas de longe.
-**Aparência:** Yordle ágil de chapéu torto com pena desbotada, tapa-olho de couro gasto, sorriso provocador e uma carabina longa quase do seu tamanho.
+**Papel:** Vigia o cesto do mastro nas escunas de Porto de Águas de Sentina derrubando pavio aceso e corda de vela inimiga com tiro certeiro de cima.
+**Aparência:** Atiradora miúda de orelhas compridas sob touca de lã verde, óculos de aro torto, jaqueta curta de couro e bacamarte pesado de pederneira apoiado no ombro.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle atiradora das escunas de Miss Fortune em Águas de Sentina; atua em sintonia com o Suboficial e vigia os mastros contra abordagens d'O Apavorador de Gangplank.
-**Voz:** Fininha, abusada e cheia de risadinha, aposta moedas com os marujos sobre qual barril vai estourar primeiro. Aperta o olho bom na mira apoiando o cano na amurada.
-**Fonte:** lor/set2/02BW060
-- "Aposto duas moedas que eu apago a lanterna daquele barco sem nem arranhar o chapéu do vigia!"
+**Laços:** Vinda do povo pequeno de Bandópolis, serve nas escunas de Miss Fortune em Águas de Sentina; faz par com o Suboficial nas apostas de gávea e espanta abordagens d'O Apavorador a mando de Gangplank.
+**Voz:** Estridente e cheia de deboche, conta piada do próprio tamanho enquanto limpa a pólvora do prato da arma. Fecha o olho esquerdo e mede a distância no polegar.
+**Fonte:** criação do jogo
+- "Quem aposta uma moeda de prata que eu arranco o chapéu daquele vigia sem nem tocar na testa dele?"
 
 ## RUN-CRT-navegadora-nativa — Navegadora Nativa
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Prática costeira criada nos recifes de Águas de Sentina que conhece cada banco de areia e correnteza traiçoeira sem precisar de mapa impresso.
-**Aparência:** Mulher madura de pele queimada de sol, tranças salpicadas de contas claras, camisa leve de linho e um pequeno astrolábio de latão gasto no pescoço.
+**Papel:** Conduz barcos grandes pelas barras rasas em volta de Porto de Águas de Sentina lendo só a cor da espuma e o puxo da correnteza.
+**Aparência:** Mulher de cabelo curto branco-sal, blusa de algodão cru arregaçada, cordão de búzios no pescoço e vara comprida de sondagem toda riscada a faca.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Prática experiente criada nos canais de Águas de Sentina sob os costumes do povo Buhru de Illaoi; guia embarcações de Miss Fortune e mercadores por recifes onde piratas rivais encalham.
-**Voz:** Serena e segura, corrige o rumo de capitães orgulhosos sem perder a calma. Aponta a espuma branca perto da pedra e gira a palma indicando bombordo.
-**Fonte:** lor/set2/02BW062
-- "Teu mapa bonito tem dois anos de atraso, capitão. Vira dois dedos pra esquerda ou esse casco vira lenha na próxima onda."
+**Laços:** Criada entre as famílias antigas da costa de Águas de Sentina ligadas aos ritos de Illaoi; orienta os timoneiros de Miss Fortune e mercadores atentos para fugir das pedras traiçoeiras.
+**Voz:** Reta e sem cerimônia, desmonta orgulho de piloto de mapa novo em duas frases. Bate a vara na borda do convés apontando o remoinho verde-claro.
+**Fonte:** criação do jogo
+- "Essa carta de papel aí só serve pra acender cachimbo. Dá dois dedos de leme pra fora ou a quilha fica espetada na laje."
 
 ## RUN-CRT-texurso-leal — Texurso Leal
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fera forte das matas de Demacia que acompanha patrulheiros florestais carregando suprimentos e rosnando para quem chega perto demais do acampamento.
-**Aparência:** Animal robusto parecido com urso baixo de pelagem rajada cinza e branca, garras largas cheias de terra e olhar atento seguindo o dono.
+**Papel:** Carrega fardo de água e carne seca para patrulheiros nas matas de Grande Cidade de Demacia, barrando estranhos que avançam além do fogo do acampamento.
+**Aparência:** Bicho atarracado com cara de lontra-javali, pelagem castanho-avermelhada grossa, cinta de lona presa nas costas com cantil e nariz sempre sujo de terra.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Companheiro feroz do Guardião da Presa Verde nas matas fronteiriças de Demacia; segue as trilhas patrulhadas por Quinn e Genevieve Cordielmo afastando lobos e batedores de Noxus.
-**Voz:** Só responde com grunhidos curtos e fungadas pesadas quando sente cheiro estranho na trilha. Senta-se firme diante da mochila do patrulheiro mostrando os dentes.
-**Fonte:** lor/set2/02DE003
-- "(Um rosnado baixo faz os galhos tremerem enquanto o bicho bloqueia a entrada da clareira protegendo o acampamento.)"
+**Laços:** Acompanha o Guardião da Presa Verde nas estradas de mato fechado de Demacia; ajuda os grupos de Quinn e Genevieve Cordielmo a farejar batedores vindos de Noxus antes que se aproximem.
+**Voz:** Solta bufo grosso e arranha o chão com a pata curta sempre que sente perfume de estranho. Encosta o ombro nas bolsas impedindo qualquer mão apressada.
+**Fonte:** criação do jogo
+- "(Um bufado grave sacode as folhas secas enquanto o bicho fecha o acesso da mochila mostrando os dentes amarelados.)"
 
 ## RUN-CRT-guardiao-da-presa-verde — Guardião da Presa Verde
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulheiro experiente das florestas de Demacia que escolta lenhadores e viajantes pelas trilhas fechadas acompanhado de seu fiel texurso.
-**Aparência:** Homem alto de capa verde-musgo gasta, barba aparada, botas altas de lama seca e lança de caça simples apoiada no ombro.
+**Papel:** Escolhe trilha firme e acompanha carroça de lenha nas matas fechadas perto de Grande Cidade de Demacia contando com a ajuda do seu bicho de carga.
+**Aparência:** Homem atarracado de gorro de pano pardo, colete de couro curtido, bigode espesso aparado torto e cajado de freixo ferrado na ponta.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Patrulheiro das florestas de Demacia subordinado à comandante Genevieve Cordielmo e aliado de Quinn e do Guarda Grisalho; protege vilas rurais ao lado de seu Texurso Leal.
-**Voz:** Calma e atenta, conversa com o bicho quase do mesmo jeito franco que conversa com viajantes perdidos. Dá um tapinha firme no flanco do animal para acalmá-lo.
-**Fonte:** lor/set2/02DE004
-- "Fica tranquilo que ele não morde quem anda na trilha certa. Só guarda essa carne seca na mochila antes que vire petisco."
+**Laços:** Responde em Demacia à chefia de Genevieve Cordielmo e anda nas rondas junto com Quinn e o Guarda Grisalho; divide fogueira e ração seca com seu Texurso Leal.
+**Voz:** Rústica e paciente, trata gente cansada da mesma maneira mansa que acalma animal bravo. Dá duas batidinhas na lateral do cajado chamando atenção para a curva da mata.
+**Fonte:** criação do jogo
+- "Ele só avança se sentir cheiro de toucinho no bolso ou passo fora da trilha. Segue atrás do meu passo e ninguém se machuca."
 
 ## RUN-CRT-companheiro-chifrideo — Companheiro Chifrídeo
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Grande cervo bravo das florestas costeiras de Demacia que corre na frente de patrulheiros guiando atalhos livres de lama na chuva forte.
-**Aparência:** Cervo alto de pelagem marrom-escura, galhada larga cheia de marcas de tronco e patas firmes que mal fazem ruído no barro.
+**Papel:** Abre caminho em encosta barrenta fora de Grande Cidade de Demacia, puxando batedores por desvio seco quando temporal derruba a estrada principal.
+**Aparência:** Veado-campeiro robusto de pelagem baia clara, chifres curtos cascudos cheios de musgo e patas enxutas cobertas de lama avermelhada até os joelhos.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Cervo bravo das matas costeiras de Demacia que guia os patrulheiros de Genevieve Cordielmo e de Quinn por trilhas escondidas longe de patrulhas de Noxus e caçadores ilegais.
-**Voz:** Comunica-se apenas com batidas secas de casco no chão e bufos curtos quando fareja predador adiante. Ergue a galhada olhando reto para a curva escura da estrada.
-**Fonte:** lor/set2/02DE008
-- "(O cervo bate o casco duas vezes na pedra úmida e dispara pelo atalho seco mostrando o caminho fora da emboscada.)"
+**Laços:** Guia as equipes costeiras de Genevieve Cordielmo e de Quinn em Demacia por grotas que escapam aos olhos de espiões de Noxus e de caçadores de couro clandestino.
+**Voz:** Não faz barulho além do estalo seco de casco na pedra lisa e uma soprada curta pelo nariz quando cheira armadilha. Volta a cabeça checando se o grupo acompanhou.
+**Fonte:** criação do jogo
+- "(O animal bate o casco firme na beira do barranco e dispara pelo desvio alto longe da poça funda da estrada.)"
 
 ## RUN-CRT-guarda-grisalho — Guarda Grisalho
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle patrulheiro veterano das matas de Demacia que conhece cada toca, ponte velha e esconderijo de contrabandista da fronteira há décadas.
-**Aparência:** Yordle corpulento de barba branca farta, chapéu de feltro surrado, capa verde remendada e besta curta bem lubrificada nas mãos.
+**Papel:** Ronda atalho de ponte velha e esconderijo de mato fechado fora de Grande Cidade de Demacia usando experiência de décadas para pegar contrabando no pulo.
+**Aparência:** Patrulheiro baixinho de bigodes compridos cor de palha, capa xadrez cinza, polainas de feltro manchadas e funda de couro reforçado com bolas de chumbo.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Patrulheiro yordle veterano das florestas de Demacia que serve ao lado de Genevieve Cordielmo, Quinn e do Guardião da Presa Verde; conhece cada atalho usado por contrabandistas e rebeldes de Sylas.
-**Voz:** Ranzinza e experiente, reclama que guarda novo faz barulho demais na mata mas sempre tira eles da encrenca. Bate a poeira do chapéu no joelho.
-**Fonte:** lor/set2/02DE009
-- "Vocês pisam em galho seco como se fossem uma banda inteira! Anda atrás de mim e cala a boca até passarmos o riacho."
+**Laços:** Saiu de Bandópolis há muitos invernos e serve em Demacia com Genevieve Cordielmo, Quinn e o Guardião da Presa Verde; conhece cada toca usada por contrabandista e seguidor de Sylas.
+**Voz:** Resmungona e vivaça, reclama da falta de cuidado dos recrutas enquanto evita que caiam em valeta. Bate o barro da polaina contra o tronco de um carvalho.
+**Fonte:** criação do jogo
+- "Vocês arrastam os pés igual carroça sem roda! Cala a boca e pisa onde eu pisei se não quiser acordar metade do vale."
 
 ## RUN-CRT-genevieve-cordielmo — Genevieve Cordielmo
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comandante dos patrulheiros florestais de Demacia que lidera escoltas de fronteira com disciplina prática e zero paciência para burocracia de salão.
-**Aparência:** Mulher firme de cabelos escuros curtos, capa verde escura presa por broche de prata simples, aljava cheia nas costas e olhar atento de batedora.
+**Papel:** Coordena as rondas florestais de fronteira fora de Grande Cidade de Demacia, cortando burocracia inútil para manter estrada aberta e comboio seguro.
+**Aparência:** Mulher alta de cabelo castanho em trança única, casaco de couro cru com ombros forrados de lã, botas até o joelho e compasso de madeira no cinto.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Comandante dos patrulheiros florestais de Demacia, companheira de ofício de Quinn e respeitada por Garen e Jarvan IV; lidera o Guarda Grisalho e o Guardião da Presa Verde contra incursões noxianas.
-**Voz:** Direta, calma e acostumada a decidir rápido na chuva, trata soldados e civis com respeito reto. Ajusta a luva de couro e aponta o mapa aberto sobre um tronco.
-**Fonte:** lor/set2/02DE010
-- "Na cidade eles discutem papéis; aqui fora a gente garante que a estrada fique aberta até o próximo comboio passar."
+**Laços:** Chefia os batedores de Demacia em parceria estreita com Quinn, sob a confiança de Garen e Jarvan IV; dirige o trabalho do Guarda Grisalho e do Guardião da Presa Verde na costa.
+**Voz:** Direta e prática, decide no vento frio sem pedir licença para escrivão da praça. Dobra o mapa encharcado sobre o joelho e aponta o vau do rio.
+**Fonte:** criação do jogo
+- "Lá dentro eles brigam por selo de papel. Aqui fora meu trabalho é deixar a estrada limpa até o último cargueiro encostar."
 
 ## RUN-CRT-guerreira-incandescente — Guerreira Incandescente
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guerreira devota dos cultos do frio bravo em Freljord que entra em combate de braços descobertos deixando o calor da raiva segurar a nevasca.
-**Aparência:** Mulher alta de cabelos vermelhos soltos, pintura clara no rosto, peles gastas na cintura e uma lança de ponta larga marcada de batalha.
+**Papel:** Avança sem agasalho na nevasca de Terras Avarosanas, confiando no próprio fôlego quente para segurar a linha de frente contra patrulha pesada.
+**Aparência:** Mulher baixa e larga de cabelo loiro-palha raspado dos lados, faixa de cinza no antebraço, saiote de lona grossa e porrete de ferro encadeado.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Combatente feroz das tribos do norte ligada à Garra do Inverno de Sejuani e aos ritos de Volibear em Freljord; marcha com a Guerreira Impiedosa contra postos da Tribo Avarosana.
-**Voz:** Forte e ofegante de adrenalina, ri do vento cortante enquanto desafia quem treme perto da fogueira. Bate a ponta da lança na neve levantando poeira branca.
-**Fonte:** lor/set2/02FR001
-- "Quem precisa de casaco grosso quando o sangue ferve na briga? Levanta do fogo e vem mostrar se aguenta o norte!"
+**Laços:** Guerreira dura da Garra do Inverno sob Sejuani em Freljord, adepta das provas secas de Volibear; desce a encosta junto com a Guerreira Impiedosa para pressionar a Tribo Avarosana.
+**Voz:** Alta e desafiadora, caçoa de quem enrola o pescoço em cobertor perto do braseiro. Gira a corrente do porrete até sair vapor fino do metal frio.
+**Fonte:** criação do jogo
+- "Casaco grosso só pesa na hora de descer o machado! Sai dessa fogueira e mostra se teu sangue aguenta o vento de verdade."
 
 ## RUN-CRT-ursine-caminhalma — Ursine Caminhalma
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Devoto selvagem de Volibear que vaga pelas neves de Freljord coberto de peles de urso convocando trovões secos para intimidar postos avançados.
-**Aparência:** Homem largo de cabeça coberta por crânio e pele de urso branco, tatuagens azuis nos braços nus e garras metálicas amarradas aos punhos.
+**Papel:** Prega a fúria do frio bravo pelos vales de Terras Avarosanas, agitando tambores de osso e chamando nuvem carregada para intimidar fortificação costeira.
+**Aparência:** Homem curvado de ombros largos em capote de pele de foca cinza, colar de seixos redondos de rio e braçadeiras largas feitas de osso de baleia.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Xamã devoto do semideus Volibear nas neves de Freljord; inspira raideiros da Garra do Inverno de Sejuani e despreza as muralhas da Tribo Avarosana de Ashe e os pactos de Lissandra.
-**Voz:** Grave e rosnada, fala como se a tempestade fosse uma promessa antiga que finalmente está chegando. Ergue os braços pesados sob o céu cinza fechado.
-**Fonte:** lor/set2/02FR005
-- "Tua casa de tábuas não segura o vento do norte. Escuta o trovão descendo a serra antes de acender outra tocha."
+**Laços:** Pregador devoto de Volibear pelas geleiras de Freljord; inflama os botes da Garra do Inverno de Sejuani e critica as cercas da Tribo Avarosana de Ashe e os acordos de Lissandra.
+**Voz:** Grave e ritmada, fala como trovão seco batendo no lado oposto do fiorde. Ergue os dois braços de osso medindo o peso das nuvens baixas.
+**Fonte:** criação do jogo
+- "Parede de madeira não segura inverno bravo. Escuta o estalo lá em cima da crista antes de acender outra lâmpada no porto."
 
 ## RUN-CRT-guerreira-impiedosa — Guerreira Impiedosa
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Saqueadora experiente das costas geladas de Freljord que escolhe o alvo mais armado do grupo inimigo para derrubar primeiro e quebrar o ânimo do resto.
-**Aparência:** Mulher musculosa de cicatriz funda no queixo, trança grossa escura, pele de lobo nos ombros e machado pesado de cabo curto na mão.
+**Papel:** Salta na frente durante os ataques das costas de Terras Avarosanas e marca o inimigo mais forte para quebrar a coragem do resto da guarnição.
+**Aparência:** Mulher de cabelo branco trançado rente à nuca, jaqueta curta de pele de foca marrom, braços riscados de corda e uma picareta pesada de abordagem.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Saqueadora veterana da Garra do Inverno sob Sejuani e Olaf em Freljord; atua junto à Guerreira Incandescente e à Guerreira Lupina para quebrar defesas dos Avarosanos e de postos noxianos.
-**Voz:** Seca e desafiadora, mede o tamanho do adversário com um sorriso duro antes de avançar. Apoia a lâmina do machado no ombro sem tirar o olho do capitão.
-**Fonte:** lor/set2/02FR006
-- "Não vou perder tempo com teus marujos assustados. Vem você mesmo aqui na frente e segura esse primeiro golpe!"
+**Laços:** Combate pela Garra do Inverno ao lado de Sejuani e Olaf em Freljord; coordena investidas com a Guerreira Incandescente e a Guerreira Lupina para abrir guarda de posto inimigo.
+**Voz:** Fria e sem rodeio, avalia a armadura alheia com meio sorriso seco. Encaixa o cabo da picareta no ombro sem desviar o olhar do chefe da tropa.
+**Fonte:** criação do jogo
+- "Tira esses grumetes da frente que eu não gasto ferro em peixe miúdo. Vem você segurar a primeira pancada no escudo."
 
 ## RUN-CRT-a-colmilhadora — A Colmilhadora
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lobo gigantesco de presas longas criado nas neves de Freljord que lidera matilhas de caça cercando caravanas lentas longe das aldeias.
-**Aparência:** Fera imensa de pelagem cinza-escura eriçada, presas brancas grossas saindo da mandíbula e patas enormes deixando pegadas fundas no gelo.
+**Papel:** Comanda matilhas famintas pelos corredores gelados de Terras Avarosanas, cercando trenó lento que perde o rumo antes do anoitecer.
+**Aparência:** Loba descomunal de pelo branco-sujo manchado de ferrugem, cauda curta grossa e um pedaço de corda arrebentada ainda preso no pescoço.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Loba colossal das estepes de Freljord acompanhada de perto pela Guerreira Lupina e por alcateias da Garra do Inverno; ameaça caravanas de Ashe e caçadores solitários no inverno fechado.
-**Voz:** Não fala; responde com um uivo comprido que chama a matilha inteira dos morros em volta. Baixa o focinho na neve farejando o cheiro das provisões.
-**Fonte:** lor/set2/02FR008
-- "(Um uivo grave ecoa pelo vale congelado e três pares de olhos amarelos acendem entre os pinheiros altos.)"
+**Laços:** Roda as neves de Freljord seguida de perto pela Guerreira Lupina e por alcateias da Garra do Inverno; vira dor de cabeça constante para comboios de Ashe durante o gelo fechado.
+**Voz:** Não emite som humano; solta um uivo curto e abafado que fecha as saídas do vale em segundos. Fareja o vento baixo procurando gordura na carga.
+**Fonte:** criação do jogo
+- "(Um uivo seco rebate no barranco branco e vultos peludos surgem em fila atrás dos pinheiros baixos.)"
 
 ## RUN-CRT-guerreira-lupina — Guerreira Lupina
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Rastreadora feroz das estepes de Freljord que caça lado a lado com lobos brancos protegendo as rotas de inverno do seu clã.
-**Aparência:** Mulher ágil de capa de pele cinza, rosto pintado de carvão sob os olhos, arco curto nas costas e duas facas de caça presas às botas.
+**Papel:** Segue rastro na neve fresca em torno de Terras Avarosanas usando lobos adestrados para cercar invasor antes que chegue às aldeias do clã.
+**Aparência:** Mulher mediana de capuz de lã parda, rosto limpo de marcas, funda de couro no quadril e três azagaias curtas presas numa bandoleira cruzada.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Rastreadora da Garra do Inverno em Freljord ligada à alcateia d'A Colmilhadora; segue as marchas de Sejuani e enfrenta patrulhas do Vigilante Avarosiano e dos Batedores Avarosianos.
-**Voz:** Baixa e seca, dá comandos curtos por assobio aos lobos antes de dirigir a palavra a desconhecidos. Agacha-se tocando uma pegada fresca na neve.
-**Fonte:** lor/set2/02FR009
-- "Os lobos já fecharam a saída do barranco. Diz logo quem te mandou pro nosso vale ou passa a noite subindo árvore."
+**Laços:** Rastreia inimigos da Garra do Inverno em Freljord junto da alcateia de A Colmilhadora; marcha com Sejuani contra as vigias do Vigilante Avarosiano e dos Batedores Avarosianos.
+**Voz:** Seca e comedida, manda sinal de assobio curto pros bichos antes de trocar palavra com estranhos. Apoia a ponta da azagaia na marca fresca da bota.
+**Fonte:** criação do jogo
+- "Os cães já taparam a descida do riacho. Fala quem te mandou pro nosso trecho ou passa a noite congelando em galho alto."
 
 ## RUN-CRT-garras-do-dragao — Garras do Dragão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Discípula disciplinada das montanhas de Ionia que treina golpes rápidos de mão aberta nas cachoeiras geladas para proteger aldeias de invasores.
-**Aparência:** Mulher atlética de cabelo preso alto, túnica vermelha e branca ajustada, mãos enfaixadas limpas e postura baixa firme de combate.
+**Papel:** Treina pancada seca de mão aberta perto das cachoeiras de Placidium de Navori para repelir bandos de desembarque sem perder o fôlego.
+**Aparência:** Mulher magra de trança preta curta caída no ombro, veste de algodão verde-água amarrada em cinto de cânhamo e caneleiras finas de bambu seco.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Discípula veloz das montanhas de Shojin em Ionia formada sob a orientação de Lee Sin; atua em harmonia com Escamas, Olho e Chifres do Dragão contra invasores de Noxus.
-**Voz:** Firme e calma, fala pouco e prefere mostrar a técnica num movimento limpo do que gastar saliva discutindo. Firma o pé direito atrás e abre as palmas em guarda.
-**Fonte:** lor/set2/02IO001
-- "Força desgovernada cansa rápido. Respira fundo, fecha a base e tenta de novo sem jogar o ombro pra frente."
+**Laços:** Formou base firme em Ionia sob as instruções de Lee Sin; fecha o cerco junto com Chifres do Dragão contra qualquer desembarque vindo de Noxus.
+**Voz:** Calma e precisa, prefere corrigir a base do aprendiz com dois toques no pé do que dar sermão comprido. Firma o calcanhar na laje molhada e sobe as mãos.
+**Fonte:** criação do jogo
+- "Bater com pressa só quebra o punho. Encaixa o quadril no chão, solta o ar devagar e traz o golpe de novo sem cair pra frente."
 
 ## RUN-CRT-escamas-do-dragao — Escamas do Dragão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardião paciente dos mosteiros de Ionia que treina resistência corporal sob pedras pesadas para segurar portões quando a vila precisa evacuar.
-**Aparência:** Homem sereno de ombros largos, vestes simples cor de ferrugem, braços cheios de calos de treino e faixa larga amarrada firme na cintura.
+**Papel:** Segura portão estreito e escada de pedra em Placidium de Navori enquanto moradores recolhem barco e sobem para o alto da serra.
+**Aparência:** Homem corpulento de barba cerrada, camisa de tecido cru cor de chumbo, corda grossa enrolada na cintura e antebraços calejados de empurrar pedra.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Monge guardião da Ordem de Shojin em Ionia companheiro de Lee Sin e de Garras do Dragão; protege portões de aldeias ionianas ao lado de Chifres do Dragão quando tropas noxianas avançam.
-**Voz:** Pausada e tranquila, fala com a calma de quem aprendeu a aguentar pancada sem perder o foco. Cruza os antebraços diante do peito firmando os calcanhares na laje.
-**Fonte:** lor/set2/02IO002
-- "A tempestade passa mais depressa do que parece. Fica atrás de mim até os civis embarcarem no último bote."
+**Laços:** Guardião de mosteiro em Ionia parceiro de Lee Sin e de Garras do Dragão; trava passagens de vila ao lado de Chifres do Dragão quando tropas de fora invadem a costa.
+**Voz:** Grave e pachorrenta, fala sem apressar mesmo com o barulho de madeira estalando perto do portão. Trava as botas na junta da pedra e fecha os antebraços na frente do peito.
+**Fonte:** criação do jogo
+- "Grito de invasor dura menos que aguaceiro de verão. Fica atrás do meu ombro até o último barco soltar a amarra."
 
 ## RUN-CRT-olho-do-dragao — Olho do Dragão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
