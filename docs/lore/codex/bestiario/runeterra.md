@@ -1887,30 +1887,30 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 
 ## RUN-BST-gargolita-de-petricita — Gargolita de Petricita
 `família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Batedores que cruzam pontes antigas de Demacia no West Blue olham duas vezes para as estátuas aladas nos pilares — basta alguém acender um amuleto para a pedra bater asas e cair em cima.
-**Lore confirmada:** Sentinela alada esculpida em petricita branca por artesãos demacianos, parecida com uma gárgula compacta que absorve magia ativa nas proximidades para se mover e golpear.
-**Ecologia:** Permanece empoleirada em torres de vigia, aquedutos e marcos de fronteira nas planícies do West Blue, caindo em mergulho pesado sobre qualquer feitiço detectado.
-**Sinais de alerta:** Cascalho caindo de um pilar aparentemente vazio, ar ficando opaco para conjurações e o rangido áspero de asas de pedra se abrindo.
-**Fraqueza:** Apagar qualquer fonte de poder próximo reduz seu ímpeto depressa, e marretas ou picaretas nas juntas das asas imobilizam o construto no chão.
-**Espólio e risco:** Blocos esculpidos de petricita fina valorizados por armeiros e escudeiros; seu mergulho do alto esmaga escudos e abre fraturas sérias.
-**Fonte:** universe/demacia
+**Rumor:** Batedor que passa por ponte velha perto de Demacia no West Blue vigia duas vezes as estátuas de asa dobrada nos pilares — acende um amuleto perto e o bloco salta do pedestal.
+**Lore confirmada:** Estátua alada pequena talhada em pedra branca por canteiros de Demacia. Fica morta até sentir fluxo de feitiço ativo perto; aí chupa a energia, abre as asas de cal e desce pesada.
+**Ecologia:** Empoleira em guarita antiga, aqueduto e marco de estrada nas planícies do West Blue, esperando qualquer faísca fora de hora para cair de chapa em cima.
+**Sinais de alerta:** Pó de pedra escorrendo de pilar quieto, ar secando para quem tenta conjurar e o rangido de asa grossa raspando no barro.
+**Fraqueza:** Cortar o feitiço por perto tira o embalo na hora; marreta de pedreiro e picareta na dobra da asa pregam o bicho no chão.
+**Espólio e risco:** Lascas da pedra branca valem bem na mão de armeiro e escudeiro. O mergulho do alto amassa chapa de escudo e trinca ombro.
+**Fonte:** criação do jogo
 
 ## RUN-BST-dragao-boi-de-camavor — Dragão-Boi de Camavor
 `família: Fauna de Runeterra · mar: Novo Mundo · bioma: oceano · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Capitães veteranos do Novo Mundo contam que nas ilhas quebradas ligadas ao antigo reino de Camavor ainda rondam dragões de chifres bovinos capazes de carregar canhões de bronze nas costas.
-**Lore confirmada:** Dragão pesado e antiquíssimo criado nos tempos de Camavor, dotado de chifres maciços de touro, couraça espessa nos flancos, asas largas e fôlego capaz de varrer convés inteiros.
-**Ecologia:** Sobrevive em falésias vulcânicas e estreitos varridos por tempestade no oceano do Novo Mundo, disputando território com feras marinhas e destruindo navios que se aproximam de seus rochedos.
-**Sinais de alerta:** Mugido metálico que se mistura ao trovão sobre o mar aberto e uma silhueta corpulenta de chifres curvos rompendo a neblina salgada.
-**Fraqueza:** Seu voo exige espaço aberto para ganhar altura; atraí-lo para canais estreitos entre paredões e concentrar artilharia pesada sob o ventre reduz sua vantagem.
-**Espólio e risco:** Chifres densos e placas antigas de altíssimo preço em mercados do Novo Mundo; encarar sua investida sem navio bem armado termina em casco partido e tripulação perdida.
-**Fonte:** universe/shadow-isles
+**Rumor:** Capitão cascudo do Novo Mundo conta que nas falésias partidas dos reinos perdidos do leste ainda rondam dragões com chifre de touro largos o suficiente para aguentar peça de bronze nas costas.
+**Lore confirmada:** Dragão corpulento e velho como âncora enferrujada, chifre maciço de boi bravo, flanco encascado em placa grossa e asa larga feita para varrer convés em uma passada.
+**Ecologia:** Vive em paredão de basalto e canal varrido de ventania no mar do Novo Mundo, disputando pedra com fera grande e afundando vela que encosta demais.
+**Sinais de alerta:** Mugido rouco de latão cortando o trovão em mar aberto e silhueta grossa de chifres curvos saindo da cerração salgada.
+**Fraqueza:** Precisa de céu aberto para pegar embalo; puxar o bicho para garganta estreita e bater artilharia na barriga derruba a vantagem.
+**Espólio e risco:** Chifre denso e placa escura alcançam alto preço em mercado do Novo Mundo. Receber investida sem casco reforçado vira tábua flutuando.
+**Fonte:** criação do jogo
 
 ## RUN-BST-poro-rei-errante-das-neves — Poro-Rei Errante das Neves
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Tavernas do North Blue servem tigela dobrada de ensopado quando um poro do tamanho de um barril entra de coroa torta e bigodão branco seguido por vinte súditos peludos lambendo o chão.
-**Lore confirmada:** Monarca gigantesco e bem-humorado dos poros de Freljord, com bigodes fartos, capa vermelha surrada e coroa dourada desequilibrada sobre os chifres, sempre escoltado por uma corte barulhenta.
-**Ecologia:** Percorre estradas nevadas e portos gelados do North Blue à procura de banquetes, fogueiras acesas e biscoitos quentes, reunindo poros desgarrados por onde passa.
-**Sinais de alerta:** Uma procissão alegre de dezenas de bolinhas brancas saltando na neve e um ronco satisfeito acompanhado do tilintar de uma coroa escorregando.
-**Fraqueza:** Não guarda malícia nenhuma; oferecer uma bandeja de biscoitos quentes encerra qualquer confusão e garante a simpatia da corte inteira.
-**Espólio e risco:** Ninguém em sã consciência tenta pilhar o Poro-Rei — tentar roubar sua coroa desperta uma avalanche coordenada de cabeçadas fofas e vinte línguas babadas que derrubam até guerreiro pesado.
-**Fonte:** lor/freljord
+**Rumor:** Taverna do North Blue já bota caldeirão dobrado no fogo quando uma bola peluda tamanho de tonel entra de coroa torta e bigode branco seguida por vinte miúdos lambendo as tábuas.
+**Lore confirmada:** Chefe redondo e folgado das bolotas brancas de Freljord, bigodão farfalhudo, pano vermelho gasto nas costas e coroa de latão caindo em cima do olho. Anda sempre cercado por uma turma barulhenta.
+**Ecologia:** Cutuca portos gelados e estradas nevadas do North Blue farejando fornada, fogueira de pátio e sobra de ensopado, catando desgarrado pelo caminho.
+**Sinais de alerta:** Fila animada de chumaços brancos quicando na neve e um ronco contente com o tilintar de coroa escorregando no chifre.
+**Fraqueza:** Zero malícia: bandeja de pão quente apaga qualquer briga e bota o bando inteiro dormindo no pé da porta.
+**Espólio e risco:** Só doido tenta roubar o velhote. Encostar na coroa desperta uma onda de cabeçada macia e vinte línguas babadas que derrubam soldado de elmo.
+**Fonte:** criação do jogo

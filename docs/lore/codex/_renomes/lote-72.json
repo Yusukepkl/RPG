@@ -263,6 +263,114 @@
     "RUN-BST-baleia-bufalo-de-ixtal": {
       "nome": "Manatim-de-Chifre",
       "trocar": []
+    },
+    "RUN-BST-gargolita-de-petricita": {
+      "nome": "Carranca-de-Cal",
+      "trocar": [
+        "Gargolita"
+      ]
+    },
+    "RUN-BST-dragao-boi-de-camavor": {
+      "nome": "Dragão-Canga-do-Mar",
+      "trocar": []
+    },
+    "RUN-BST-poro-rei-errante-das-neves": {
+      "nome": "Pachorra, o Bigode-de-Seda",
+      "trocar": [
+        "Poro-Rei"
+      ]
+    },
+    "RUN-FAC-vanguarda-destemida-de-demacia": {
+      "nome": "Escolta-de-Alabarda",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-dos-cacadores-de-magos": {
+      "nome": "Ronda-do-Ferrolho",
+      "trocar": []
+    },
+    "RUN-FAC-trifarix-de-noxus": {
+      "nome": "Mesa-dos-Três-Ferros",
+      "trocar": []
+    },
+    "RUN-FAC-rosa-negra": {
+      "nome": "Loja-do-Cravo-Seco",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-kinkou": {
+      "nome": "Mosteiro-do-Prumo",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-das-sombras": {
+      "nome": "Pacto-do-Breu",
+      "trocar": []
+    },
+    "RUN-FAC-irmandade-navori": {
+      "nome": "Liga-da-Maré-Livre",
+      "trocar": []
+    },
+    "RUN-FAC-ordem-wuju": {
+      "nome": "Mosteiro-do-Corte-Único",
+      "trocar": []
+    },
+    "RUN-FAC-tribo-avarosana": {
+      "nome": "Clã-da-Lareira-Aberta",
+      "trocar": []
+    },
+    "RUN-FAC-garra-do-inverno": {
+      "nome": "Tropa-do-Cutelo-Frio",
+      "trocar": []
+    },
+    "RUN-FAC-guarda-gelida": {
+      "nome": "Guarnição-da-Laje-Cega",
+      "trocar": []
+    },
+    "RUN-FAC-clas-de-piltover-e-guardioes": {
+      "nome": "Casas-da-Ponte-Alta",
+      "trocar": []
+    },
+    "RUN-FAC-quimibaroes-de-zaun": {
+      "nome": "Cartel-da-Caldeira",
+      "trocar": [
+        "Quimibarões"
+      ]
+    },
+    "RUN-FAC-fogolumes-de-zaun": {
+      "nome": "Turma-da-Claraboia",
+      "trocar": [
+        "Fogolumes"
+      ]
+    },
+    "RUN-FAC-ordem-solar-de-shurima": {
+      "nome": "Corte-do-Meio-Dia",
+      "trocar": []
+    },
+    "RUN-FAC-povo-livre-de-nazumah": {
+      "nome": "Liga-da-Cisterna-Livre",
+      "trocar": []
+    },
+    "RUN-FAC-sacerdocios-solari": {
+      "nome": "Congregação-do-Facho",
+      "trocar": []
+    },
+    "RUN-FAC-resistencia-lunari": {
+      "nome": "Seguidores-da-Lâmpada-Fria",
+      "trocar": []
+    },
+    "RUN-FAC-sentinelas-da-luz": {
+      "nome": "Patrulha-da-Lanterna-Branca",
+      "trocar": []
+    },
+    "RUN-FAC-sacerdotes-de-nagakabouros-buhru": {
+      "nome": "Culto-da-Corrente-Forte",
+      "trocar": []
+    },
+    "RUN-FAC-yun-tal-de-ixtal": {
+      "nome": "Junta-do-Muro-Verde",
+      "trocar": []
+    },
+    "RUN-FAC-conselho-dos-yordles-de-bandopolis": {
+      "nome": "Concílio-das-Fechaduras",
+      "trocar": []
     }
   }
 }
